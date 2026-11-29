@@ -1456,6 +1456,29 @@ jobs:
               },
           }
           control_commit = '${{ steps.authority.outputs.control_commit }}'
+          # Bind the exact intervening registered-key rebase when this
+          # display successor follows Grand Canyon's narrow key correction.
+          # The immutable original census and archived display request agree.
+          archived = (
+              control / '.remote-implementation/requests'
+              / last['request_id'] / 'request.json'
+          )
+          archived_bytes = archived.read_bytes()
+          assert hashlib.sha256(archived_bytes).hexdigest() == successor['request_sha256']
+          original_display_request = json.loads(archived_bytes)
+          key_path = census.get('stage2_current_program_key_rebase_successor_path')
+          key_sha = census.get('stage2_current_program_key_rebase_successor_sha256')
+          if key_path or key_sha:
+              key_ref = {'path': key_path, 'sha256': key_sha}
+              assert original_display_request.get(
+                  'stage2_current_program_key_rebase_successor'
+              ) == key_ref, key_ref
+              request['stage2_current_program_key_rebase_successor'] = key_ref
+          else:
+              assert original_display_request.get(
+                  'stage2_current_program_key_rebase_successor'
+              ) is None
+
           authority = verify_phase0_authority(
               request,
               control_commit,
@@ -1466,6 +1489,20 @@ jobs:
               == 'STAGE2_OPPONENT_DISPLAY_SUCCESSOR'
           ), authority.get('target_authority_kind')
           assert authority.get('phase0_target_sha') != request['target_sha']
+
+          from stage2_candidate_runtime_rehearsal import (
+              candidate_changed_paths,
+              validate_candidate_scope,
+          )
+          candidate_sha = subprocess.check_output(
+              ['git', '-C', str(candidate), 'rev-parse', 'HEAD'],
+              text=True,
+          ).strip()
+          changed_paths, scoped_main = candidate_changed_paths(
+              candidate, request['expected_protected_main_sha'], candidate_sha,
+          )
+          validate_candidate_scope(changed_paths)
+          assert scoped_main == request['expected_protected_main_sha']
 
           worktree = add_existing_onboarding_worktree(
               request['target_branch'],
@@ -1622,6 +1659,21 @@ jobs:
             scoped_main="$EXPECTED_MAIN_SHA"
           elif [[ "$AUTHORITY_MODE" == "LIVE_CENSUS_AFTER_OPPONENT_DISPLAY" ]]; then
             scoped_main="$EXPECTED_MAIN_SHA"
+            python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          proof = json.loads(Path(
+              '/tmp/stage2-candidate-runtime-rehearsal/live-census-after-opponent-display-summary.json'
+          ).read_text())
+          ref = 'refs/heads/data/' + proof['school_key'] + '-onboarding'
+          live = subprocess.check_output(
+              ['git', '-C', 'candidate', 'ls-remote', 'origin', ref],
+              text=True,
+          ).split()
+          assert len(live) == 2 and live[1] == ref and live[0] == proof['target_sha']
+          assert proof['expected_protected_main_sha'] == os.environ['EXPECTED_MAIN_SHA']
+          print('EXACT_DISPLAY_SUCCESSOR_HEAD_STABILITY=PASS')
+          PY
           elif [[ "$AUTHORITY_MODE" == "RECOVERED_IDLE" ]]; then
             scoped_main="$EXPECTED_MAIN_SHA"
             echo 'RECOVERED_IDLE_NO_HISTORICAL_REPLAY_REQUIRED=PASS'

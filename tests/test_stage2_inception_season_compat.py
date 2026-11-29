@@ -134,5 +134,25 @@ class Stage2InceptionSeasonCompatibilityTests(unittest.TestCase):
                 )
 
 
+class Stage2DisplaySuccessorCandidateRouteTests(unittest.TestCase):
+    def test_real_school_replay_binds_intervening_key_rebase(self):
+        workflow = (
+            ROOT / ".github/workflows/stage2-candidate-runtime-rehearsal.yml"
+        ).read_text(encoding="utf-8")
+        section = workflow.split(
+            "      - name: Replay live census after opponent-display normalization",
+            1,
+        )[1].split(
+            "      - name: Require control and actual PR head remained fixed",
+            1,
+        )[0]
+        self.assertIn("stage2_current_program_key_rebase_successor_path", section)
+        self.assertIn("stage2_current_program_key_rebase_successor_sha256", section)
+        self.assertIn("original_display_request.get(", section)
+        self.assertIn("verify_phase0_authority(", section)
+        self.assertIn("validate_candidate_scope(changed_paths)", section)
+        self.assertIn("result['stage2_status'] == 'CAPABILITY_CENSUS_READY'", section)
+
+
 if __name__ == "__main__":
     unittest.main()
