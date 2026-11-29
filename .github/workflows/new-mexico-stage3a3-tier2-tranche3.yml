@@ -1,0 +1,107 @@
+name: New Mexico Stage 3A-3 Tier 2 checkpoint 0016 institutional exact-site tranche
+on:
+  push:
+    branches: [research/new-mexico-stage3a3-tier2-tranche3-transport]
+    paths: [.github/workflows/new-mexico-stage3a3-tier2-tranche3.yml]
+permissions:
+  contents: write
+jobs:
+  tier2-tranche3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout New Mexico Research transport branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Checkout exact immutable research-base registry
+        uses: actions/checkout@v4
+        with:
+          repository: pollackelliott/college-basketball-history
+          ref: 242370fc551fd749c157c74d92917ddfafbe40e0
+          path: .exact-main
+          persist-credentials: false
+      - name: Authenticate Research parent, immutable reference registry and execute bounded exact-site tranche
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C .exact-main rev-parse HEAD)" = "242370fc551fd749c157c74d92917ddfafbe40e0"
+          test "$(git ls-remote origin refs/heads/research/new-mexico | cut -f1)" = "1342504538023df81bd57b17606c5b49df6c0998"
+          python research/new-mexico/.transport-stage3a3-tier2-tranche3.py
+      - name: Independently verify parent hashes and exactly 12 accepted site changes
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          import csv,hashlib,json
+          B=Path("research/new-mexico/checkpoints")
+          P=B/"0015-stage3a3-tier2-modern-events-tranche2"
+          O=B/"0016-stage3a3-tier2-pandemic-cancun-tranche3"
+          status=json.loads((O/"stage3a3-tier2-status.json").read_text())
+          m=json.loads((O/"checkpoint-content-hashes.json").read_text())
+          assert status["state"]=="TRANCHE3_COMPLETE_TIER2_IN_PROGRESS"
+          assert status["immutable_research_base_sha"]=="242370fc551fd749c157c74d92917ddfafbe40e0"
+          assert status["parent_research_commit_sha"]=="1342504538023df81bd57b17606c5b49df6c0998"
+          assert (status["tranche3_new_exact_venue"],status["tranche3_new_overseas_resort_locality"])==(10,2)
+          assert (status["remaining_modern"],status["remaining_historical"])==(7,42)
+          assert status["tier2_cumulative_site_complete"]==50 and status["tier2_cumulative_exact_venue"]==48
+          assert status["remaining_han_unknown"]==2 and status["preserved_home"]==1564
+          assert status["retained_room_unknown_cancun"]==2 and status["venue_key_unassigned_cancun"]==2
+          assert not status["protected_main_mutated"] and not status["stage3a4_started"] and not status["stage3b_started"]
+          for p in m["files"]:
+              b=(O/p["path"]).read_bytes()
+              assert len(b)==p["bytes"] and hashlib.sha256(b).hexdigest()==p["sha256"],p["path"]
+          def rows(p):
+              with p.open(encoding="utf-8",newline="") as f:return list(csv.DictReader(f))
+          old=rows(P/"stage3a3-tier2-working-ledger.csv")
+          new=rows(O/"stage3a3-tier2-working-ledger.csv")
+          assert len(old)==len(new)==2891
+          changed=[]
+          fields={"curated_venue_name","curated_venue_city","curated_venue_state","curated_venue_country","accepted_venue_key","curation_provenance"}
+          for o,n in zip(old,new):
+              assert o["research_game_id"]==n["research_game_id"]
+              diff={f for f in o if o[f]!=n[f]}
+              if diff:
+                  assert diff in [fields, fields-{"accepted_venue_key"}],(o["research_game_id"],diff)
+                  assert n["site_type"]=="NEUTRAL" and n["game_type"]=="REGULAR_SEASON"
+                  if n["curated_venue_country"]=="Mexico":
+                      assert diff==fields-{"accepted_venue_key"}
+                      assert not n["accepted_venue_key"] and n["curated_venue_name"]=="Moon Palace Resort"
+                  else:
+                      assert diff==fields and n["curated_venue_country"]=="USA"
+                  changed.append(o["research_game_id"])
+              else: assert not n["stage3a3_tranche3_resolution_note"]
+          assert len(changed)==12 and len(set(changed))==12
+          evidence=json.loads((O/"stage3a3-tier2-tranche3-evidence.json").read_text())
+          assert {x["research_game_id"] for x in evidence}==set(changed)
+          assert len(evidence)==12 and sum(not x["accepted_venue_key"] for x in evidence)==2
+          q=json.loads((O/"remaining-neutral-queue.json").read_text())
+          assert len(q)==49 and not {x["research_game_id"] for x in evidence}&{x["research_game_id"] for x in q}
+          assert sum(int(x["season"][:4])>=1996 for x in q)==7
+          v_old=rows(P/"stage4-authoring/venues.csv")
+          v_new=rows(O/"stage4-authoring/venues.csv")
+          assert len(v_old)==16 and len(v_new)==20 and v_new[:16]==v_old
+          assert {x["venue_key"] for x in v_new[16:]}=={"autry-court","rip-griffin-center","burns-arena-st-george","clune-arena"}
+          assert all(x["venue_id"] for x in v_new[16:])
+          for n in ["opponents.csv","institutional-scope.json"]:
+              assert (P/"stage4-authoring"/n).read_bytes()==(O/"stage4-authoring"/n).read_bytes()
+          print("INDEPENDENT_0016_VERIFICATION_PASSED",len(changed),len(q),len(v_new))
+          PY
+      - name: Upload independently inspectable checkpoint artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: new-mexico-stage3a3-tier2-tranche3-0016
+          path: research/new-mexico/checkpoints/0016-stage3a3-tier2-pandemic-cancun-tranche3
+          if-no-files-found: error
+          retention-days: 3
+      - name: Commit checkpoint only on disposable transport branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "New Mexico Research Tier2 CI"
+          git config user.email "new-mexico-tier2-ci@users.noreply.github.com"
+          git add research/new-mexico/checkpoints/0016-stage3a3-tier2-pandemic-cancun-tranche3
+          git diff --cached --quiet && exit 1
+          git commit -m "Generate New Mexico Tier 2 exact-site checkpoint 0016"
+          git push origin HEAD:refs/heads/research/new-mexico-stage3a3-tier2-tranche3-transport
