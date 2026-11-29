@@ -485,6 +485,108 @@ class ProgramHistoryScopeTests(unittest.TestCase):
             self.assertEqual(program["history_coverage_status"], "UNMIGRATED")
             self.assertEqual(program["program_inception_season"], "")
 
+    def test_frozen_short_inception_normalizes_without_changing_source(self):
+        for literal, canonical in (
+            ("1949-50", "1949-1950"),
+            ("1999-00", "1999-2000"),
+            ("2000-01", "2000-2001"),
+        ):
+            with self.subTest(literal=literal):
+                with tempfile.TemporaryDirectory() as tmp:
+                    repo = Path(tmp)
+                    notes = complete_institutional_scope_repo(
+                        repo, inception=literal, top_level_scope="2013-14+"
+                    )
+                    freeze = repo / ".onboarding/program-a/integration-freeze.json"
+                    original_notes = notes.read_bytes()
+                    original_freeze = freeze.read_bytes()
+                    authority = frozen_complete_institutional_scope_authority(
+                        repo, "program-a"
+                    )
+                    self.assertEqual(authority["program_inception_season"], canonical)
+                    self.assertEqual(authority["top_level_scope"], "2013-14+")
+                    self.assertIn(literal.encode(), original_notes)
+                    self.assertEqual(notes.read_bytes(), original_notes)
+                    self.assertEqual(freeze.read_bytes(), original_freeze)
+
+    def test_frozen_short_inception_stage2_projection_preserves_scope(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            complete_institutional_scope_repo(
+                repo, inception="1949-50", top_level_scope="2013-14+"
+            )
+            original = {
+                "program_key": "program-a",
+                "public_page_enabled": "No",
+                "program_inception_season": "",
+                "history_coverage_status": "UNMIGRATED",
+                "history_start_season": "2013-2014",
+                "history_scope_status": "OWNER_CONFIRMED",
+                "history_scope_basis": "TOP_LEVEL_INTERVALS",
+                "history_scope_intervals": "2013-14+",
+            }
+            projected = stage2_program_for_planning(repo, "program-a", original)
+            self.assertEqual(projected["program_inception_season"], "1949-1950")
+            self.assertEqual(projected["history_start_season"], "2013-2014")
+            self.assertEqual(projected["history_scope_intervals"], "2013-14+")
+            self.assertEqual(projected["history_coverage_status"], "COMPLETE_INSTITUTIONAL")
+            games = [
+                {"source_game_id": "BEFORE", "season_label": "1948-1949"},
+                {"source_game_id": "FIRST", "season_label": "1949-1950"},
+                {"source_game_id": "D1", "season_label": "2013-2014"},
+            ]
+            published, unpublished, top_level = partition_stage2_source_rows(
+                games, projected
+            )
+            self.assertEqual([g["source_game_id"] for g in published], ["FIRST", "D1"])
+            self.assertEqual([g["source_game_id"] for g in unpublished], ["BEFORE"])
+            self.assertEqual([g["source_game_id"] for g in top_level], ["D1"])
+            self.assertEqual(original["program_inception_season"], "")
+            self.assertEqual(original["history_coverage_status"], "UNMIGRATED")
+
+    def test_frozen_short_inception_preingest_stores_canonical_season(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            complete_institutional_scope_repo(
+                repo, inception="1949-50", top_level_scope="2013-14+"
+            )
+            programs = self._write_program_registry_fixture(repo, {
+                "program_key": "program-a",
+                "public_page_enabled": "No",
+                "program_inception_season": "",
+                "history_coverage_status": "UNMIGRATED",
+                "history_start_season": "2013-2014",
+                "history_scope_status": "OWNER_CONFIRMED",
+                "history_scope_basis": "TOP_LEVEL_INTERVALS",
+                "history_scope_intervals": "2013-14+",
+            })
+            approved = {"school_key": "program-a", "decisions": [
+                {"category": "publication", "decision": "ENABLE_PUBLIC_PAGE"}
+            ]}
+            result = prepare_pre_ingest_complete_institutional_coverage(
+                repo, approved
+            )
+            with programs.open(encoding="utf-8", newline="") as stream:
+                row = next(csv.DictReader(stream))
+            self.assertEqual(result, {"complete_institutional_coverage_transitions": 1})
+            self.assertEqual(row["program_inception_season"], "1949-1950")
+            self.assertEqual(row["history_coverage_status"], "COMPLETE_INSTITUTIONAL")
+            self.assertEqual(row["history_scope_intervals"], "2013-14+")
+            self.assertEqual(row["public_page_enabled"], "No")
+
+    def test_frozen_inception_rejects_nonconsecutive_or_invalid_season(self):
+        for invalid in ("1949-51", "1949-1948", "1949-1951", "", "unknown"):
+            with self.subTest(inception=invalid):
+                with tempfile.TemporaryDirectory() as tmp:
+                    repo = Path(tmp)
+                    complete_institutional_scope_repo(repo, inception=invalid)
+                    with self.assertRaisesRegex(
+                        WorkflowError, "invalid program inception season"
+                    ):
+                        frozen_complete_institutional_scope_authority(
+                            repo, "program-a"
+                        )
+
     def test_complete_institutional_scope_authority_rejects_top_level_scope_conflict(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
