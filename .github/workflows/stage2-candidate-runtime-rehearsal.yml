@@ -1531,6 +1531,7 @@ jobs:
           SELECTED_CANDIDATE: ${{ steps.authority.outputs.candidate_sha }}
           AUTHORITY_MODE: ${{ steps.authority.outputs.mode }}
           EXPECTED_MAIN_SHA: ${{ steps.authority.outputs.expected_main_sha }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
           PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
         run: |
           set -euo pipefail
@@ -1568,6 +1569,51 @@ jobs:
           from pathlib import Path
           summary = json.loads(Path('/tmp/stage2-candidate-runtime-rehearsal/blocked-census-candidate-summary.json').read_text())
           print(summary['candidate_scope_main_sha'])
+          PY
+          )"
+
+          elif [[ "$AUTHORITY_MODE" == "BLOCKED_CENSUS_REGISTERED_KEY_REBASE" ]]; then
+            # Immutable original census main is NOT the moving protected-main
+            # PR base. Require the separately authenticated current PR base,
+            # exact head ancestry, current target, and disposable proof.
+            scoped_main="$(python - <<'PY'
+          import json, os, subprocess, sys
+          from pathlib import Path
+          sys.path.insert(0, str(Path('candidate/tools').resolve()))
+          from stage2_registered_key_candidate_route import (
+              require_registered_key_candidate_stability,
+          )
+
+          def remote_sha(ref):
+              tokens = subprocess.check_output(
+                  ['git', '-C', 'candidate', 'ls-remote', 'origin', ref],
+                  text=True,
+              ).split()
+              return tokens[0] if len(tokens) == 2 and tokens[1] == ref else ''
+
+          base = os.environ['PR_BASE_SHA']
+          candidate = os.environ['SELECTED_CANDIDATE']
+          ancestor = subprocess.run(
+              ['git', '-C', 'candidate', 'merge-base', '--is-ancestor',
+               base, candidate],
+              stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+              check=False,
+          ).returncode == 0
+          proof = json.loads(Path(
+              '/tmp/grand-canyon-registered-key-candidate.json'
+          ).read_text())
+          print(require_registered_key_candidate_stability(
+              historical_main_sha=os.environ['EXPECTED_MAIN_SHA'],
+              pr_base_sha=base,
+              live_main_sha=remote_sha('refs/heads/main'),
+              live_target_sha=remote_sha(
+                  'refs/heads/data/grand-canyon-onboarding'
+              ),
+              control_sha=os.environ['SELECTED_CONTROL'],
+              candidate_sha=candidate,
+              base_is_candidate_ancestor=ancestor,
+              candidate_proof=proof,
+          ))
           PY
           )"
           elif [[ "$AUTHORITY_MODE" == "LIVE_CENSUS_AFTER_PHASE0" ]]; then

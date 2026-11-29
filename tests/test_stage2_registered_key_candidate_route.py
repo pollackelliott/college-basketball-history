@@ -63,3 +63,80 @@ class ExactRegisteredKeyRouteTests(unittest.TestCase):
                 (folder/'implementation-stage2-status.json').write_text(json.dumps(status,sort_keys=True)+'\n')
                 with self.assertRaises(KeyRebaseStop):
                     route.candidate_route(root,route.CONTROL,last,manifest,route.CHECKPOINT,raw)
+
+    def test_registered_key_live_stability_guard_and_rejections(self):
+        # Accepted census was established on immutable historical main; the
+        # PR was later integrated against a DIFFERENT, current protected main.
+        base = '1cde43ea49415d64b4fe9b59b1b44610fcad1716'
+        candidate = 'eba8f6c34735e08412f6f76a0c3bd208ca8ebe26'
+        self.assertNotEqual(base, route.MAIN)
+        proof = {
+            'status': 'EXACT_CANDIDATE_RUNTIME_REPLAY_PASS',
+            'candidate_runtime_sha': candidate,
+            'original_target_sha': route.TARGET,
+            'after_census_blockers': 39,
+            'only_display_blockers': True,
+            'original_game_count': 2147,
+            'original_opponent_count': 491,
+            'registered_key_rebase_cells': 2,
+            'semantic_drift': 'PASS',
+            'repository_validation': 'PASS',
+            'tracked_publication': 'NONE',
+        }
+        good = {
+            'historical_main_sha': route.MAIN,
+            'pr_base_sha': base,
+            'live_main_sha': base,
+            'live_target_sha': route.TARGET,
+            'control_sha': route.CONTROL,
+            'candidate_sha': candidate,
+            'base_is_candidate_ancestor': True,
+            'candidate_proof': proof,
+        }
+        self.assertEqual(
+            route.require_registered_key_candidate_stability(**good), base
+        )
+        for key, wrong in (
+            ('historical_main_sha', base),
+            ('pr_base_sha', 'x'*40),
+            ('live_main_sha', route.MAIN),
+            ('live_target_sha', '0'*40),
+            ('control_sha', '0'*40),
+            ('candidate_sha', 'x'*40),
+            ('base_is_candidate_ancestor', False),
+        ):
+            with self.subTest(moved=key), self.assertRaises(KeyRebaseStop):
+                route.require_registered_key_candidate_stability(
+                    **{**good, key: wrong}
+                )
+        for key, wrong in (
+            ('status', 'NOT_VERIFIED'),
+            ('candidate_runtime_sha', '0'*40),
+            ('original_target_sha', '0'*40),
+            ('after_census_blockers', 40),
+            ('registered_key_rebase_cells', 3),
+            ('semantic_drift', 'FAIL'),
+            ('repository_validation', 'FAIL'),
+            ('tracked_publication', 'YES'),
+        ):
+            with self.subTest(replay_mismatch=key), self.assertRaises(KeyRebaseStop):
+                route.require_registered_key_candidate_stability(
+                    **{**good, 'candidate_proof': {**proof, key: wrong}}
+                )
+
+    def test_final_stability_workflow_only_adds_exact_mode(self):
+        workflow = (
+            Path(__file__).resolve().parents[1]
+            / '.github/workflows/stage2-candidate-runtime-rehearsal.yml'
+        ).read_text()
+        final_guard = workflow.split(
+            '- name: Require control and actual PR head remained fixed', 1
+        )[1].split('- name: Rehearse recovered census-bound opponent display repair', 1)[0]
+        self.assertIn('PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}', final_guard)
+        self.assertIn('AUTHORITY_MODE" == "BLOCKED_CENSUS_REGISTERED_KEY_REBASE"', final_guard)
+        self.assertIn('require_registered_key_candidate_stability(', final_guard)
+        self.assertIn("remote_sha('refs/heads/main')", final_guard)
+        self.assertIn("'refs/heads/data/grand-canyon-onboarding'", final_guard)
+        self.assertIn("'merge-base', '--is-ancestor'", final_guard)
+        self.assertIn('test -n "$candidate" && test "$candidate" = "$SELECTED_CANDIDATE"', final_guard)
+        self.assertIn('test -n "$control" && test "$control" = "$SELECTED_CONTROL"', final_guard)

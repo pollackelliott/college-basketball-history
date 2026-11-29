@@ -5,6 +5,7 @@ and never converts it into a display-normalizer or synthetic decision universe.
 """
 from __future__ import annotations
 import json
+import re
 from pathlib import Path
 
 from remote_implementation_control import OP_STAGE2_CURRENT_PROGRAM_KEY_REBASE
@@ -61,3 +62,39 @@ def candidate_route(control_dir: Path, control_head: str, last: dict,
     if len(display) != 39 or BLOCKER not in artifacts['implementation-stage2-status.json']['blockers']:
         raise KeyRebaseStop('REGISTERED_KEY_ROUTE_BLOCKER_POPULATION_MISMATCH')
     return True
+
+def require_registered_key_candidate_stability(*, historical_main_sha: str,
+        pr_base_sha: str, live_main_sha: str, live_target_sha: str,
+        control_sha: str, candidate_sha: str, base_is_candidate_ancestor: bool,
+        candidate_proof: dict) -> str:
+    """Distinct immutable census and current PR-base authority, fail closed.
+
+    The historical main in a frozen census is evidence, not today's protected
+    main. The live base is supplied by the actual pull-request event and must
+    still be protected main and an ancestor of the exact candidate commit.
+    """
+    if historical_main_sha != MAIN or control_sha != CONTROL:
+        raise KeyRebaseStop('REGISTERED_KEY_STABILITY_FROZEN_AUTHORITY_MOVED')
+    if (not re.fullmatch(r'[0-9a-f]{40}', pr_base_sha or '')
+            or not re.fullmatch(r'[0-9a-f]{40}', candidate_sha or '')
+            or live_main_sha != pr_base_sha
+            or live_target_sha != TARGET
+            or base_is_candidate_ancestor is not True):
+        raise KeyRebaseStop('REGISTERED_KEY_STABILITY_LIVE_AUTHORITY_MOVED')
+    expected = {
+        'status': 'EXACT_CANDIDATE_RUNTIME_REPLAY_PASS',
+        'candidate_runtime_sha': candidate_sha,
+        'original_target_sha': TARGET,
+        'after_census_blockers': 39,
+        'only_display_blockers': True,
+        'original_game_count': 2147,
+        'original_opponent_count': 491,
+        'registered_key_rebase_cells': 2,
+        'semantic_drift': 'PASS',
+        'repository_validation': 'PASS',
+        'tracked_publication': 'NONE',
+    }
+    if not isinstance(candidate_proof, dict) or any(
+            candidate_proof.get(key) != value for key, value in expected.items()):
+        raise KeyRebaseStop('REGISTERED_KEY_STABILITY_CANDIDATE_PROOF_MISMATCH')
+    return pr_base_sha
