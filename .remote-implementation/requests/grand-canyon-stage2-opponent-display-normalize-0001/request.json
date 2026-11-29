@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "grand-canyon-stage2-opponent-display-normalize-0001",
+  "school_key": "grand-canyon",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "6c4f9dfa73b58eac0140b6c2d56e0b6a496db6dc",
+  "previous_control_state_sha256": "92f483b26c6653d0efc76549fb893ed27a168ca2cbff720eff083c6000fda848",
+  "expected_protected_main_sha": "a36abe345c128e95509750fef6a0a73d0d5def9b",
+  "target_branch": "data/grand-canyon-onboarding",
+  "target_sha": "bb75d825e4f0929fdbb1748b03a916e7bf0d9da4",
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-stage2-census-0002/checkpoint-manifest.json",
+    "sha256": "b2d4a4216e707e90e8b027a7584180297149e4a7c203b79ce4b006311696017d"
+  },
+  "stage2_current_program_key_rebase_successor": {
+    "path": ".remote-implementation/successors/grand-canyon/grand-canyon-stage2-current-program-key-rebase-0001/successor-manifest.json",
+    "sha256": "b7f6e0df8534a077db7f5430ba6027db3391c04aa9abf6b7f89911e594f5f280"
+  },
+  "integration_freeze_sha256": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
+  "semantic_snapshot_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+  "creation_provenance": {
+    "origin": "Grand Canyon same serialized Stage 2 Implementation lane, owner Success after census #0002 on 2026-11-29.",
+    "authorization": "One exact census-bound display-only normalization of 39 conflicts from independent PASS Stage 2 census #0002, following approved registered-key rebase. Permanent normalizer dry-run/key equality, no opponent-key/literal/historical mutation, global lock/write-ahead/expected-target CAS/fresh verification. No gates, release or protected-main changes."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_current_program_key_rebase": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": true,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  }
+}
