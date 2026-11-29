@@ -856,15 +856,15 @@
   "active_lock_commit": "05d14fd1750f9b658b53d0fdb564a8f6359efcf5",
   "active_lock_owner": "github-actions:46286587861:1",
   "active_operation": "STAGE2_CURRENT_PROGRAM_KEY_REBASE",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "bb75d825e4f0929fdbb1748b03a916e7bf0d9da4",
+  "active_prepared_tree_sha": "421a3ebaa99bf8cb0b8f426cb4badc6a2dba68e4",
   "active_request_id": "grand-canyon-stage2-current-program-key-rebase-0001",
   "active_request_sha256": "74f0a11ffc1f5e6106d7ac8b93897d2b23703a38e5d528ac1d7e5de778f7e1d3",
   "active_school_key": "grand-canyon",
   "active_target_branch": "data/grand-canyon-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/grand-canyon/grand-canyon-stage2-current-program-key-rebase-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "6b79bbf3b175e4edae37b40dd22a520a9a4c216df346d3933aaace2b4c453b3e",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -1702,5 +1702,5 @@
   "lock_acquisition_request_commit": "fd634c63e8a441bd3a14b9f3218f14d5dc1f2150",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }

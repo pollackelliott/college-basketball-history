@@ -1,0 +1,24 @@
+{
+  "allowed_paths": [
+    "schools/grand-canyon/opponents.csv",
+    "schools/grand-canyon/source-games.csv"
+  ],
+  "case": "grand-canyon-1989-90-035",
+  "field_changes": [
+    {
+      "after": "south-carolina-upstate",
+      "before": "usc-upstate",
+      "field": "canonical_opponent_key",
+      "path": "schools/grand-canyon/opponents.csv",
+      "row": 439
+    },
+    {
+      "after": "south-carolina-upstate",
+      "before": "usc-upstate",
+      "field": "normalized_opponent_key",
+      "path": "schools/grand-canyon/source-games.csv",
+      "row": 1499
+    }
+  ],
+  "school_key": "grand-canyon"
+}

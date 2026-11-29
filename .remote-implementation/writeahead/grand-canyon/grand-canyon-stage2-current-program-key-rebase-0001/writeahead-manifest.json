@@ -1,0 +1,60 @@
+{
+  "allowed_paths": [
+    "schools/grand-canyon/opponents.csv",
+    "schools/grand-canyon/source-games.csv"
+  ],
+  "case": "grand-canyon-1989-90-035",
+  "changed_file_sha256": {
+    "schools/grand-canyon/opponents.csv": "cf2ecc2310ecea7b576ac3ececf519ecf43675f68dc2f6314b8e1725d48ff747",
+    "schools/grand-canyon/source-games.csv": "bee104c8c95482a4a69dc5d4889c554fab501625102d504e07d44d57bb8e7e5e"
+  },
+  "changed_paths": [
+    "schools/grand-canyon/opponents.csv",
+    "schools/grand-canyon/source-games.csv"
+  ],
+  "expected_target_predecessor_sha": "f67371c2380b7b28255e525922e780a65737a475",
+  "field_level_proof_sha256": "fab461d5afa579fec0d1cc04726fcf178ee70df558a9cf83db8b78af4200fa11",
+  "global_lock_commit": "05d14fd1750f9b658b53d0fdb564a8f6359efcf5",
+  "integration_freeze_sha256": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "STAGE2_CURRENT_PROGRAM_KEY_REBASE",
+  "prepared_commit_sha": "bb75d825e4f0929fdbb1748b03a916e7bf0d9da4",
+  "prepared_parent_sha": "f67371c2380b7b28255e525922e780a65737a475",
+  "prepared_tree_sha": "421a3ebaa99bf8cb0b8f426cb4badc6a2dba68e4",
+  "protected_main_sha": "a36abe345c128e95509750fef6a0a73d0d5def9b",
+  "repository_validation": "PASS",
+  "request_id": "grand-canyon-stage2-current-program-key-rebase-0001",
+  "request_sha256": "74f0a11ffc1f5e6106d7ac8b93897d2b23703a38e5d528ac1d7e5de778f7e1d3",
+  "ruling_url": "https://github.com/pollackelliott/college-basketball-history/issues/736#issuecomment-7243473979",
+  "schema_version": 1,
+  "school_key": "grand-canyon",
+  "semantic_drift_after": {
+    "baseline_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+    "integration_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+    "school_key": "grand-canyon",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+    "integration_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+    "school_key": "grand-canyon",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "30a16fae7319d0c4015dc4e7b2f791313627517e6d54d64dc07a7429efa2d037",
+    "field-level-proof.json": "fab461d5afa579fec0d1cc04726fcf178ee70df558a9cf83db8b78af4200fa11",
+    "integration-freeze.json": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
+    "semantic-drift-proof.json": "e3e49e2c6f6527f309088e8621958d683800a9831a9a13160c02403eb290ab0c"
+  },
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-stage2-census-0001/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "30a16fae7319d0c4015dc4e7b2f791313627517e6d54d64dc07a7429efa2d037",
+  "target_branch": "data/grand-canyon-onboarding"
+}
