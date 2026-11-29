@@ -69,6 +69,7 @@ from program_history import (
     derive_top_level_ncaa_accomplishments,
     history_scope_errors,
     ncaa_game_counts_as_appearance,
+    normalize_scope_season,
     partition_stage2_source_rows,
     season_is_in_scope,
     valid_season_label,
@@ -380,11 +381,13 @@ def frozen_complete_institutional_scope_authority(
             "complete institutional scope authority research-base mismatch"
         )
 
-    inception = str(payload.get("program_inception_season", "")).strip()
-    if not valid_season_label(inception):
+    raw_inception = str(payload.get("program_inception_season", "")).strip()
+    try:
+        inception = normalize_scope_season(raw_inception)
+    except ValueError as exc:
         raise WorkflowError(
             "complete institutional scope authority has invalid program inception season"
-        )
+        ) from exc
     if not str(payload.get("top_level_scope", "")).strip():
         raise WorkflowError(
             "complete institutional scope authority lacks accepted top-level scope"
@@ -413,7 +416,9 @@ def frozen_complete_institutional_scope_authority(
         raise WorkflowError(
             "complete institutional scope authority has invalid parent hash"
         )
-    return dict(payload)
+    # Normalize only the planning value; the frozen source-notes payload and
+    # Integration Freeze hash remain immutable historical provenance.
+    return {**payload, "program_inception_season": inception}
 
 
 def accepted_top_level_scope_expression(program: dict[str, str]) -> str:
