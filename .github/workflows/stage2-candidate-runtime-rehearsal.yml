@@ -67,6 +67,10 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Test exact mixed-census route isolation
+        run: |
+          (cd candidate && python -m unittest discover -s tests \
+            -p 'test_stage2_registered_key_candidate_route.py' -v)
       - name: Test frozen venue-count compatibility guard
         shell: bash
         run: |
@@ -461,6 +465,14 @@ jobs:
                       or int(preflight.get('decision_count', -1)) != 0
                   ):
                       fail('blocked census does not bind exact verified last operation')
+                  # Route only the hash-bound, mixed registered-key case through
+                  # its own full candidate rebase, never through display sync.
+                  import sys
+                  sys.path.insert(0, str(Path('candidate/tools').resolve()))
+                  from stage2_registered_key_candidate_route import candidate_route
+                  if candidate_route(Path('control'), control_head, last,
+                                     manifest, checkpoint, raw):
+                      mode = 'BLOCKED_CENSUS_REGISTERED_KEY_REBASE'
               elif (last.get('operation') == 'STAGE2_CURRENT_MAIN_REFRESH'
                     and last.get('fresh_runner_verification') == 'PASS'
                     and last.get('remote_stage2_current_main_refresh_equivalence') == 'PASS'):
@@ -642,6 +654,45 @@ jobs:
           print('EXACT_PHASE0_AUTHENTICATED_WITH_CANDIDATE=PASS')
           print('CANDIDATE_STAGE2_CENSUS=' + status)
           print('TRACKED_STAGE2_MUTATION=NONE')
+          PY
+
+      - name: Check out exact registered-key target for candidate route
+        if: >-
+          github.event_name == 'pull_request' &&
+          steps.authority.outputs.mode == 'BLOCKED_CENSUS_REGISTERED_KEY_REBASE'
+        uses: actions/checkout@v4
+        with:
+          ref: f67371c2380b7b28255e525922e780a65737a475
+          path: target
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Replay exact authenticated registered-key case (not display sync)
+        if: >-
+          github.event_name == 'pull_request' &&
+          steps.authority.outputs.mode == 'BLOCKED_CENSUS_REGISTERED_KEY_REBASE'
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C candidate rev-parse HEAD)" = "${{ steps.authority.outputs.candidate_sha }}"
+          test "$(git -C control rev-parse HEAD)" = "${{ steps.authority.outputs.control_commit }}"
+          test "$(git -C target rev-parse HEAD)" = f67371c2380b7b28255e525922e780a65737a475
+          python candidate/tools/stage2_candidate_registered_key_rebase_rehearsal.py \
+            --runtime candidate --target target --control control \
+            | tee /tmp/grand-canyon-registered-key-candidate.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          proof = json.loads(Path('/tmp/grand-canyon-registered-key-candidate.json').read_text())
+          assert proof['status'] == 'EXACT_CANDIDATE_RUNTIME_REPLAY_PASS', proof
+          assert proof['registered_key_rebase_cells'] == 2, proof
+          assert proof['after_census_blockers'] == 39, proof
+          assert proof['only_display_blockers'] is True, proof
+          assert proof['semantic_drift'] == 'PASS', proof
+          assert proof['repository_validation'] == 'PASS', proof
+          assert proof['tracked_publication'] == 'NONE', proof
+          assert proof['original_game_count'] == 2147, proof
+          assert proof['original_opponent_count'] == 491, proof
           PY
 
       - name: Replay exact blocked census with candidate tooling
@@ -1405,6 +1456,45 @@ jobs:
               },
           }
           control_commit = '${{ steps.authority.outputs.control_commit }}'
+          # Bind the exact intervening registered-key rebase when this
+          # display successor follows Grand Canyon's narrow key correction.
+          # The immutable original census and archived display request agree.
+          archived = (
+              control / '.remote-implementation/requests'
+              / last['request_id'] / 'request.json'
+          )
+          archived_bytes = archived.read_bytes()
+          assert hashlib.sha256(archived_bytes).hexdigest() == successor['request_sha256']
+          original_display_request = json.loads(archived_bytes)
+          key_path = census.get('stage2_current_program_key_rebase_successor_path')
+          key_sha = census.get('stage2_current_program_key_rebase_successor_sha256')
+          if key_path or key_sha:
+              key_ref = {'path': key_path, 'sha256': key_sha}
+              assert original_display_request.get(
+                  'stage2_current_program_key_rebase_successor'
+              ) == key_ref, key_ref
+              request['stage2_current_program_key_rebase_successor'] = key_ref
+          else:
+              assert original_display_request.get(
+                  'stage2_current_program_key_rebase_successor'
+              ) is None
+
+          # Verify the exact live school ref, and fetch its immutable
+          # predecessor chain into the explicit control Git repository.
+          # Fetching is local read-only transport; never update remote refs.
+          target_remote_ref = 'refs/heads/' + request['target_branch']
+          target_cache_ref = 'refs/remotes/origin/stage2-display-candidate'
+          subprocess.run(
+              ['git', '-C', str(control), 'fetch', '--no-tags', 'origin',
+               '+' + target_remote_ref + ':' + target_cache_ref],
+              check=True,
+          )
+          fetched_target = subprocess.check_output(
+              ['git', '-C', str(control), 'rev-parse', target_cache_ref],
+              text=True,
+          ).strip()
+          assert fetched_target == request['target_sha']
+
           authority = verify_phase0_authority(
               request,
               control_commit,
@@ -1415,6 +1505,20 @@ jobs:
               == 'STAGE2_OPPONENT_DISPLAY_SUCCESSOR'
           ), authority.get('target_authority_kind')
           assert authority.get('phase0_target_sha') != request['target_sha']
+
+          from stage2_candidate_runtime_rehearsal import (
+              candidate_changed_paths,
+              validate_candidate_scope,
+          )
+          candidate_sha = subprocess.check_output(
+              ['git', '-C', str(candidate), 'rev-parse', 'HEAD'],
+              text=True,
+          ).strip()
+          changed_paths, scoped_main = candidate_changed_paths(
+              candidate, request['expected_protected_main_sha'], candidate_sha,
+          )
+          validate_candidate_scope(changed_paths)
+          assert scoped_main == request['expected_protected_main_sha']
 
           worktree = add_existing_onboarding_worktree(
               request['target_branch'],
@@ -1480,6 +1584,7 @@ jobs:
           SELECTED_CANDIDATE: ${{ steps.authority.outputs.candidate_sha }}
           AUTHORITY_MODE: ${{ steps.authority.outputs.mode }}
           EXPECTED_MAIN_SHA: ${{ steps.authority.outputs.expected_main_sha }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
           PR_HEAD_REF: ${{ github.event.pull_request.head.ref }}
         run: |
           set -euo pipefail
@@ -1519,12 +1624,72 @@ jobs:
           print(summary['candidate_scope_main_sha'])
           PY
           )"
+
+          elif [[ "$AUTHORITY_MODE" == "BLOCKED_CENSUS_REGISTERED_KEY_REBASE" ]]; then
+            # Immutable original census main is NOT the moving protected-main
+            # PR base. Require the separately authenticated current PR base,
+            # exact head ancestry, current target, and disposable proof.
+            scoped_main="$(python - <<'PY'
+          import json, os, subprocess, sys
+          from pathlib import Path
+          sys.path.insert(0, str(Path('candidate/tools').resolve()))
+          from stage2_registered_key_candidate_route import (
+              require_registered_key_candidate_stability,
+          )
+
+          def remote_sha(ref):
+              tokens = subprocess.check_output(
+                  ['git', '-C', 'candidate', 'ls-remote', 'origin', ref],
+                  text=True,
+              ).split()
+              return tokens[0] if len(tokens) == 2 and tokens[1] == ref else ''
+
+          base = os.environ['PR_BASE_SHA']
+          candidate = os.environ['SELECTED_CANDIDATE']
+          ancestor = subprocess.run(
+              ['git', '-C', 'candidate', 'merge-base', '--is-ancestor',
+               base, candidate],
+              stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
+              check=False,
+          ).returncode == 0
+          proof = json.loads(Path(
+              '/tmp/grand-canyon-registered-key-candidate.json'
+          ).read_text())
+          print(require_registered_key_candidate_stability(
+              historical_main_sha=os.environ['EXPECTED_MAIN_SHA'],
+              pr_base_sha=base,
+              live_main_sha=remote_sha('refs/heads/main'),
+              live_target_sha=remote_sha(
+                  'refs/heads/data/grand-canyon-onboarding'
+              ),
+              control_sha=os.environ['SELECTED_CONTROL'],
+              candidate_sha=candidate,
+              base_is_candidate_ancestor=ancestor,
+              candidate_proof=proof,
+          ))
+          PY
+          )"
           elif [[ "$AUTHORITY_MODE" == "LIVE_CENSUS_AFTER_PHASE0" ]]; then
             scoped_main="$EXPECTED_MAIN_SHA"
           elif [[ "$AUTHORITY_MODE" == "LIVE_CENSUS_AFTER_REFRESH" ]]; then
             scoped_main="$EXPECTED_MAIN_SHA"
           elif [[ "$AUTHORITY_MODE" == "LIVE_CENSUS_AFTER_OPPONENT_DISPLAY" ]]; then
             scoped_main="$EXPECTED_MAIN_SHA"
+            python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          proof = json.loads(Path(
+              '/tmp/stage2-candidate-runtime-rehearsal/live-census-after-opponent-display-summary.json'
+          ).read_text())
+          ref = 'refs/heads/data/' + proof['school_key'] + '-onboarding'
+          live = subprocess.check_output(
+              ['git', '-C', 'candidate', 'ls-remote', 'origin', ref],
+              text=True,
+          ).split()
+          assert len(live) == 2 and live[1] == ref and live[0] == proof['target_sha']
+          assert proof['expected_protected_main_sha'] == os.environ['EXPECTED_MAIN_SHA']
+          print('EXACT_DISPLAY_SUCCESSOR_HEAD_STABILITY=PASS')
+          PY
           elif [[ "$AUTHORITY_MODE" == "RECOVERED_IDLE" ]]; then
             scoped_main="$EXPECTED_MAIN_SHA"
             echo 'RECOVERED_IDLE_NO_HISTORICAL_REPLAY_REQUIRED=PASS'
