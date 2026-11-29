@@ -1,0 +1,108 @@
+name: New Mexico Stage 3A-3 Tier 2 recurring-event closeout checkpoint 0017
+on:
+  push:
+    branches: [research/new-mexico-stage3a3-tier2-closeout-transport]
+    paths: [.github/workflows/new-mexico-stage3a3-tier2-closeout.yml]
+permissions:
+  contents: write
+jobs:
+  tier2-closeout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout exact Research transport
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Checkout immutable accepted physical venue reference registry
+        uses: actions/checkout@v4
+        with:
+          repository: pollackelliott/college-basketball-history
+          ref: 242370fc551fd749c157c74d92917ddfafbe40e0
+          path: .exact-main
+          persist-credentials: false
+      - name: Authenticate parent and execute one final Tier 2 recurring-family tranche
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C .exact-main rev-parse HEAD)" = "242370fc551fd749c157c74d92917ddfafbe40e0"
+          test "$(git ls-remote origin refs/heads/research/new-mexico | cut -f1)" = "6e99f32dc152e028f0906956776b4ea03298c812"
+          python research/new-mexico/.transport-stage3a3-tier2-closeout.py
+      - name: Independent parent hash, exact-game field preservation, and tier-boundary verifier
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import csv,hashlib,json
+          from pathlib import Path
+          B=Path("research/new-mexico/checkpoints")
+          P=B/"0016-stage3a3-tier2-pandemic-cancun-tranche3"
+          O=B/"0017-stage3a3-tier2-modern-recurring-complete"
+          st=json.loads((O/"stage3a3-tier2-status.json").read_text())
+          m=json.loads((O/"checkpoint-content-hashes.json").read_text())
+          assert st["state"]=="TIER2_COMPLETE_TIER3_NOT_STARTED"
+          assert m["status"]==st["state"] and m["parent_research_commit_sha"]=="6e99f32dc152e028f0906956776b4ea03298c812"
+          assert st["immutable_research_base_sha"]=="242370fc551fd749c157c74d92917ddfafbe40e0"
+          assert st["tranche4_new_exact_venue"]==2 and st["tier2_cumulative_site_complete"]==52
+          assert st["tier2_cumulative_exact_venue"]==50 and st["tier2_foreign_locality_only"]==2
+          assert (st["remaining_total"],st["remaining_modern_oneoffs"],st["remaining_historical"],st["remaining_modern_recurring"])==(47,5,42,0)
+          assert (st["preserved_home"],st["preserved_unknown_han"])==(1564,2)
+          assert not any(st[k] for k in ("stage3a3_tier3_started","stage3a3_tier4_started","stage3a4_started","stage3b_started"))
+          for x in m["files"]:
+              b=(O/x["path"]).read_bytes()
+              assert len(b)==x["bytes"] and hashlib.sha256(b).hexdigest()==x["sha256"],x["path"]
+          def rows(path):
+              with path.open(encoding="utf-8",newline="") as f:return list(csv.DictReader(f))
+          a=rows(P/"stage3a3-tier2-working-ledger.csv")
+          b=rows(O/"stage3a3-tier2-working-ledger.csv")
+          assert len(a)==len(b)==2891
+          allowed={"curated_venue_name","curated_venue_city","curated_venue_state",
+                   "curated_venue_country","accepted_venue_key","curation_provenance"}
+          changed=[]
+          for old,new in zip(a,b):
+              gid=old["research_game_id"]
+              assert gid==new["research_game_id"]
+              diff={k for k in old if old[k]!=new[k]}
+              if diff:
+                  assert diff==allowed, (gid,diff)
+                  assert new["site_type"]=="NEUTRAL" and new["game_type"]=="REGULAR_SEASON"
+                  assert new["curated_venue_country"]=="USA"
+                  assert new["stage3a3_tier2_closeout_note"]
+                  changed.append(gid)
+              else:assert not new["stage3a3_tier2_closeout_note"],gid
+          assert set(changed)=={"NM-2011-12-0010","NM-2022-23-0010"}
+          ev=json.loads((O/"tier2-closeout-accepted-evidence.json").read_text())
+          assert {x["research_game_id"] for x in ev}==set(changed)
+          assert {x["accepted_venue_key"] for x in ev}=={"paycom-center","michelob-ultra-arena"}
+          q=json.loads((O/"remaining-neutral-queue.json").read_text())
+          assert len(q)==47 and not {x["research_game_id"] for x in q}&set(changed)
+          assert sum(int(x["season"][:4])>=1996 for x in q)==5
+          one=json.loads((O/"tier2-modern-oneoff-classification.json").read_text())
+          assert len(one)==5 and {x["research_game_id"] for x in one}=={x["research_game_id"] for x in q if int(x["season"][:4])>=1996}
+          assert all(not x["venue_research_started"] and x["classification"]=="STAGE_3A3_TIER_3_MODERN_ONEOFF" for x in one)
+          oldv=rows(P/"stage4-authoring/venues.csv")
+          newv=rows(O/"stage4-authoring/venues.csv")
+          assert len(oldv)==20 and len(newv)==22 and newv[:20]==oldv
+          assert {x["venue_key"] for x in newv[20:]}=={"paycom-center","michelob-ultra-arena"}
+          assert sum(int(x["games_currently_assigned"]) for x in newv[3:])==50
+          for name in ("opponents.csv","institutional-scope.json"):
+              assert (P/"stage4-authoring"/name).read_bytes()==(O/"stage4-authoring"/name).read_bytes()
+          print("INDEPENDENT_TIER2_CLOSEOUT_CHECKPOINT_0017_PASSED",len(changed),len(q))
+          PY
+      - name: Upload inspectable evidence ledger and checkpoint
+        uses: actions/upload-artifact@v4
+        with:
+          name: new-mexico-stage3a3-tier2-complete-0017
+          path: research/new-mexico/checkpoints/0017-stage3a3-tier2-modern-recurring-complete
+          if-no-files-found: error
+          retention-days: 3
+      - name: Commit checkpoint only on disposable transport branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "New Mexico Research Tier2 CI"
+          git config user.email "new-mexico-tier2-ci@users.noreply.github.com"
+          git add research/new-mexico/checkpoints/0017-stage3a3-tier2-modern-recurring-complete
+          git diff --cached --quiet && exit 1
+          git commit -m "Generate New Mexico Stage 3A-3 Tier 2 complete checkpoint 0017"
+          git push origin HEAD:refs/heads/research/new-mexico-stage3a3-tier2-closeout-transport
