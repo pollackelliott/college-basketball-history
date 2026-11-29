@@ -1,0 +1,95 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "4cdc6e7df619bdb95017e76c257f721f938f921f25ae211f06c2d81e52d857d3",
+    "implementation-stage2-status.json": "c0c01b362edca9f093739b4c0fbdb37a405a6d1efc960326daa4be6e2a032bfa",
+    "plan.json": "8d34635e5696311b8c6706673bf39ff724cbdc26cb13e03f8873cda320e4784f",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "c923ac69634e06a52b493397ebe3cfdf079946d3694cee6ee2ec4b5c0695fd76"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "4cdc6e7df619bdb95017e76c257f721f938f921f25ae211f06c2d81e52d857d3",
+    "implementation-stage2-status.json": "9890cdea1f79f7a5452f01290514a6e8b5954370b9f054153a88adf84089f754",
+    "plan.json": "2f7042f3156f07ca56ae412d29b588648fce311bcf434b0b25822ca3e1ca54a9",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "d115038778a8848f0725cbc53b317e6b3c5498843ba751bb726ac60a26c65471"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "4cdc6e7df619bdb95017e76c257f721f938f921f25ae211f06c2d81e52d857d3",
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "capability_preflight": {
+    "blocker_count": 39,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_fields": {},
+    "site_or_han_review_decision_ids": [],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 39,
+      "topology": "preflight_blockers"
+    }
+  ],
+  "command_exit_code": 1,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "grand-canyon"
+  ],
+  "phase0_protected_main_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "phase0_successor_path": ".remote-implementation/successors/grand-canyon/grand-canyon-phase0-0001/successor-manifest.json",
+  "phase0_successor_sha256": "a730d3508dafea48e6cfd33825e9803afc9cc03b54fd9e63662a8c52d4efcbb8",
+  "preflight": {
+    "blocker_count": 39,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/grand-canyon/plan.json",
+    "review_path": ".onboarding/grand-canyon/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "a36abe345c128e95509750fef6a0a73d0d5def9b",
+  "request_id": "grand-canyon-stage2-census-0002",
+  "schema_version": 1,
+  "school_key": "grand-canyon",
+  "semantic_snapshot_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+  "stage2_current_main_refresh_successor_path": null,
+  "stage2_current_main_refresh_successor_sha256": null,
+  "stage2_current_main_refresh_verification_path": null,
+  "stage2_current_program_key_rebase_successor_path": ".remote-implementation/successors/grand-canyon/grand-canyon-stage2-current-program-key-rebase-0001/successor-manifest.json",
+  "stage2_current_program_key_rebase_successor_sha256": "b7f6e0df8534a077db7f5430ba6027db3391c04aa9abf6b7f89911e594f5f280",
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "BLOCKED",
+  "target_authority_kind": "STAGE2_REGISTERED_KEY_REBASE_SUCCESSOR",
+  "target_branch": "data/grand-canyon-onboarding",
+  "target_sha": "bb75d825e4f0929fdbb1748b03a916e7bf0d9da4",
+  "target_tree_sha": "421a3ebaa99bf8cb0b8f426cb4badc6a2dba68e4",
+  "tracked_mutation_proof": {
+    "after_head_sha": "bb75d825e4f0929fdbb1748b03a916e7bf0d9da4",
+    "after_status": "",
+    "after_tree_sha": "421a3ebaa99bf8cb0b8f426cb4badc6a2dba68e4",
+    "before_head_sha": "bb75d825e4f0929fdbb1748b03a916e7bf0d9da4",
+    "before_status": "",
+    "before_tree_sha": "421a3ebaa99bf8cb0b8f426cb4badc6a2dba68e4",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
