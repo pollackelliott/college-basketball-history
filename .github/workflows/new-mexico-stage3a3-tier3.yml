@@ -1,0 +1,114 @@
+name: New Mexico Stage 3A-3 Tier 3 five modern one-off venues checkpoint 0018
+on:
+  push:
+    branches: [research/new-mexico-stage3a3-tier3-transport]
+    paths: [.github/workflows/new-mexico-stage3a3-tier3.yml]
+permissions:
+  contents: write
+jobs:
+  tier3-closeout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout disposable Research transport branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Checkout immutable authoritative research-base venue registry
+        uses: actions/checkout@v4
+        with:
+          repository: pollackelliott/college-basketball-history
+          ref: 242370fc551fd749c157c74d92917ddfafbe40e0
+          path: .exact-main
+          persist-credentials: false
+      - name: Authenticate immutable base and Research branch parent; write five supported venue rows
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C .exact-main rev-parse HEAD)" = "242370fc551fd749c157c74d92917ddfafbe40e0"
+          test "$(git ls-remote origin refs/heads/research/new-mexico | cut -f1)" = "7b14a6885078f7cda67b6da39c6b97a136543739"
+          python research/new-mexico/.transport-stage3a3-tier3.py
+      - name: Independent exact-parent full-population and Tier boundary verifier
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          import csv,json,hashlib
+          B=Path("research/new-mexico/checkpoints")
+          P=B/"0017-stage3a3-tier2-modern-recurring-complete"
+          O=B/"0018-stage3a3-tier3-modern-oneoffs-complete"
+          s=json.loads((O/"stage3a3-tier3-status.json").read_text())
+          m=json.loads((O/"checkpoint-content-hashes.json").read_text())
+          assert s["state"]=="TIER3_COMPLETE_TIER4_NOT_STARTED"
+          assert s["parent_research_commit_sha"]=="7b14a6885078f7cda67b6da39c6b97a136543739"
+          assert s["immutable_research_base_sha"]=="242370fc551fd749c157c74d92917ddfafbe40e0"
+          assert (s["total_accepted_games"],s["regular_season_neutral"])==(2891,99)
+          assert (s["modern_neutral_site_complete"],s["modern_with_exact_physical_venue"],s["modern_with_location_only_outside_us"])==(57,55,2)
+          assert (s["tier3_new_exact_venue"],s["tier3_research_unknown"])==(5,0)
+          assert (s["remaining_total"],s["remaining_modern"],s["remaining_historical"])==(42,0,42)
+          assert (s["preserved_home"],s["preserved_unknown_han"],s["preserved_postseason"])==(1564,2,164)
+          assert not any(s[k] for k in ("stage3a3_tier4_started","stage3a4_started","stage3b_started","protected_main_mutated"))
+          assert s["registered_global_venue_id_changes"]==0
+          assert m["kind"]=="NEW_MEXICO_STAGE3A3_TIER3_CLOSEOUT_CHECKPOINT_V1"
+          assert m["parent_research_commit_sha"]==s["parent_research_commit_sha"]
+          for z in m["files"]:
+              data=(O/z["path"]).read_bytes()
+              assert len(data)==z["bytes"] and hashlib.sha256(data).hexdigest()==z["sha256"],z["path"]
+          def read(p):
+              with p.open(encoding="utf-8",newline="") as f:return list(csv.DictReader(f))
+          old=read(P/"stage3a3-tier2-working-ledger.csv")
+          new=read(O/"stage3a3-tier3-working-ledger.csv")
+          assert len(old)==len(new)==2891
+          allowed={"curated_venue_name","curated_venue_city","curated_venue_state","curated_venue_country","accepted_venue_key","curation_provenance"}
+          diffs=[]
+          for a,b in zip(old,new):
+              assert a["research_game_id"]==b["research_game_id"]
+              changed={k for k in a if a[k]!=b[k]}
+              if changed:
+                  assert changed==allowed,(a["research_game_id"],changed)
+                  assert a["site_type"]==b["site_type"]=="NEUTRAL" and b["game_type"]=="REGULAR_SEASON"
+                  assert b["curated_venue_country"]=="USA" and b["accepted_venue_key"]
+                  assert b["stage3a3_tier3_research_note"]
+                  diffs.append(a["research_game_id"])
+              else:assert not b["stage3a3_tier3_research_note"]
+          assert set(diffs)=={"NM-2009-10-0010","NM-2013-14-0009","NM-2013-14-0011","NM-2018-19-0007","NM-2024-25-0002"}
+          assert len(diffs)==5
+          ev=json.loads((O/"tier3-five-oneoff-venue-evidence.json").read_text())
+          assert {e["research_game_id"] for e in ev}==set(diffs)
+          assert {e["physical_venue_key"] for e in ev}=={"toyota-center","t-mobile-center","mgm-grand-garden-arena","crypto-com-arena","lees-family-forum"}
+          q=json.loads((O/"remaining-neutral-queue.json").read_text())
+          assert len(q)==42 and len({r["research_game_id"] for r in q})==42
+          assert all(int(r["season"][:4])<1996 for r in q)
+          a=read(P/"stage4-authoring/venues.csv")
+          b=read(O/"stage4-authoring/venues.csv")
+          assert len(a)==22 and len(b)==25
+          aa={r["venue_key"]:r for r in a};bb={r["venue_key"]:r for r in b}
+          assert set(bb)-set(aa)=={"toyota-center","mgm-grand-garden-arena","crypto-com-arena"}
+          for key in aa:
+              if key in {"t-mobile-center","lees-family-forum"}:
+                  assert int(bb[key]["games_currently_assigned"])==int(aa[key]["games_currently_assigned"])+1
+                  assert bb[key]["venue_id"]==aa[key]["venue_id"]
+              else:assert aa[key]==bb[key]
+          assert sum(int(r["games_currently_assigned"]) for r in b[3:])==55
+          for n in ("institutional-scope.json","opponents.csv"):
+              assert (P/"stage4-authoring"/n).read_bytes()==(O/"stage4-authoring"/n).read_bytes()
+          print("INDEPENDENT_NEW_MEXICO_TIER3_CLOSEOUT_VERIFIED",len(diffs),len(q))
+          PY
+      - name: Upload independently inspectable complete Tier 3 checkpoint
+        uses: actions/upload-artifact@v4
+        with:
+          name: new-mexico-stage3a3-tier3-complete-0018
+          path: research/new-mexico/checkpoints/0018-stage3a3-tier3-modern-oneoffs-complete
+          if-no-files-found: error
+          retention-days: 3
+      - name: Commit verified checkpoint only to disposable transport branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "New Mexico Research Tier3 CI"
+          git config user.email "new-mexico-tier3-ci@users.noreply.github.com"
+          git add research/new-mexico/checkpoints/0018-stage3a3-tier3-modern-oneoffs-complete
+          git diff --cached --quiet && exit 1
+          git commit -m "Generate New Mexico Stage 3A-3 Tier 3 complete checkpoint 0018"
+          git push origin HEAD:refs/heads/research/new-mexico-stage3a3-tier3-transport
