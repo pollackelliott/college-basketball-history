@@ -1239,6 +1239,7 @@ def verify_phase0_authority(
         )
         registered_key_rebase_authority = verify_registered_key_successor(
             request, control_commit, phase0_sha=phase0_target_sha,
+            source_repo=source_repo,
         )
         effective_predecessor_sha = registered_key_rebase_authority["target_sha"]
 

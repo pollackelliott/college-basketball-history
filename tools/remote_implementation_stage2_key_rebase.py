@@ -260,12 +260,13 @@ def run_key_rebase(state: dict, request: dict, request_bytes: bytes,
 
 
 def _read_bound_successor(request: dict, control_head: str, *,
-                          base_sha: str | None = None, require_verified: bool = False) -> dict:
+                          base_sha: str | None = None, require_verified: bool = False,
+                          source_repo: Path = ROOT) -> dict:
     ref = request.get('stage2_current_program_key_rebase_successor') or {}
     path = str(ref.get('path') or '')
     if not path or not str(ref.get('sha256') or ''):
         raise Stop('KEY_REBASE_SUCCESSOR_NOT_BOUND')
-    raw = git_show_bytes(control_head, path)
+    raw = git_show_bytes(control_head, path, cwd=source_repo)
     if digest(raw) != ref['sha256']:
         raise Stop('KEY_REBASE_SUCCESSOR_HASH_MISMATCH')
     obj = json.loads(raw)
@@ -283,14 +284,14 @@ def _read_bound_successor(request: dict, control_head: str, *,
     if obj.get('integration_freeze_sha256') != request['integration_freeze_sha256'] \
             or obj.get('semantic_snapshot_sha256') != request['semantic_snapshot_sha256']:
         raise Stop('KEY_REBASE_SUCCESSOR_FREEZE_MISMATCH')
-    before = _files_at(obj['prepared_parent_sha'])
-    after = _files_at(obj['prepared_commit_sha'])
-    registry = git_show_bytes(obj['prepared_parent_sha'], 'data/reference/programs.csv')
+    before = _files_at(obj['prepared_parent_sha'], repo=source_repo)
+    after = _files_at(obj['prepared_commit_sha'], repo=source_repo)
+    registry = git_show_bytes(obj['prepared_parent_sha'], 'data/reference/programs.csv', cwd=source_repo)
     require_exact_target_files(before, after, registry)
-    parents = git('show', '-s', '--format=%P', obj['prepared_commit_sha']).stdout.strip().split()
-    tree = git('rev-parse', obj['prepared_commit_sha'] + '^{tree}').stdout.strip()
+    parents = git('show', '-s', '--format=%P', obj['prepared_commit_sha'], cwd=source_repo).stdout.strip().split()
+    tree = git('rev-parse', obj['prepared_commit_sha'] + '^{tree}', cwd=source_repo).stdout.strip()
     changed = sorted(git('diff', '--name-only', obj['prepared_parent_sha'],
-                         obj['prepared_commit_sha']).stdout.splitlines())
+                         obj['prepared_commit_sha'], cwd=source_repo).stdout.splitlines())
     if (parents != [obj['prepared_parent_sha']]
             or tree != obj['prepared_tree_sha']
             or changed != sorted(ALLOWED_PATHS)
@@ -298,7 +299,7 @@ def _read_bound_successor(request: dict, control_head: str, *,
                 f'schools/{SCHOOL}/{name}': TARGET_HASHES[name] for name in SOURCE_HASHES}):
         raise Stop('KEY_REBASE_SUCCESSOR_TREE_OR_DIFF_MISMATCH')
     apath = obj['writeahead_manifest_path']
-    raw_ahead = git_show_bytes(control_head, apath)
+    raw_ahead = git_show_bytes(control_head, apath, cwd=source_repo)
     if digest(raw_ahead) != obj.get('writeahead_manifest_sha256'):
         raise Stop('KEY_REBASE_WRITEAHEAD_HASH_MISMATCH')
     ahead = json.loads(raw_ahead)
@@ -310,12 +311,12 @@ def _read_bound_successor(request: dict, control_head: str, *,
         if obj.get(field) != ahead.get(field):
             raise Stop('KEY_REBASE_WRITEAHEAD_SUCCESSOR_MISMATCH:' + field)
     for name, h in (ahead.get('sidecars') or {}).items():
-        actual = git_show_bytes(control_head, (Path(apath).parent / name).as_posix())
+        actual = git_show_bytes(control_head, (Path(apath).parent / name).as_posix(), cwd=source_repo)
         if digest(actual) != h:
             raise Stop('KEY_REBASE_WRITEAHEAD_SIDECAR_MISMATCH:' + name)
     if require_verified:
         p = Path('.remote-implementation/verifications') / SCHOOL / obj['request_id'] / 'registered-key-rebase-verification.json'
-        v = json.loads(git_show_bytes(control_head, p.as_posix()))
+        v = json.loads(git_show_bytes(control_head, p.as_posix(), cwd=source_repo))
         if (v.get('kind') != 'REMOTE_IMPLEMENTATION_STAGE2_REGISTERED_KEY_REBASE_VERIFICATION'
                 or v.get('equivalence') != 'PASS'
                 or v.get('target_sha') != obj['prepared_commit_sha']
@@ -393,9 +394,11 @@ def verify_key_rebase(live_main: str, control_head: str, state: dict) -> int:
 
 
 def verify_registered_key_successor(request: dict, control_head: str,
-                                    *, phase0_sha: str) -> dict:
+                                    *, phase0_sha: str,
+                                    source_repo: Path = ROOT) -> dict:
     obj = _read_bound_successor(request, control_head,
-                                base_sha=phase0_sha, require_verified=True)
+                                base_sha=phase0_sha, require_verified=True,
+                                source_repo=source_repo)
     return {'target_sha': obj['prepared_commit_sha'], 'successor': obj}
 
 

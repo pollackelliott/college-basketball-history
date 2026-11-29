@@ -10,6 +10,7 @@ import sys
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
@@ -152,6 +153,64 @@ class Stage2DisplaySuccessorCandidateRouteTests(unittest.TestCase):
         self.assertIn("verify_phase0_authority(", section)
         self.assertIn("validate_candidate_scope(changed_paths)", section)
         self.assertIn("result['stage2_status'] == 'CAPABILITY_CENSUS_READY'", section)
+
+
+class Stage2RegisteredKeyGitContextTests(unittest.TestCase):
+    def test_key_successor_proof_receives_explicit_control_checkout(self):
+        # Regresses the original failure in actual Grand Canyon candidate CI:
+        # a cwd-less 'git show <control SHA>:<successor>' outside a repository.
+        import remote_implementation_stage2_key_rebase as key
+
+        control_checkout = Path("/tmp/verified-stage2-control-checkout")
+        request = {
+            "school_key": "grand-canyon",
+            "stage2_current_program_key_rebase_successor": {
+                "path": "immutable/successor.json",
+                "sha256": "a" * 64,
+            },
+        }
+        with patch.object(
+            key, "_read_bound_successor",
+            return_value={"prepared_commit_sha": "b" * 40},
+        ) as read:
+            result = key.verify_registered_key_successor(
+                request,
+                "c" * 40,
+                phase0_sha="d" * 40,
+                source_repo=control_checkout,
+            )
+        read.assert_called_once_with(
+            request,
+            "c" * 40,
+            base_sha="d" * 40,
+            require_verified=True,
+            source_repo=control_checkout,
+        )
+        self.assertEqual(result["target_sha"], "b" * 40)
+
+    def test_census_forwards_explicit_checkout_to_key_verifier(self):
+        source = (
+            ROOT / "tools/remote_implementation_stage2_census.py"
+        ).read_text(encoding="utf-8")
+        self.assertIn(
+            "request, control_commit, phase0_sha=phase0_target_sha,"
+            "\n            source_repo=source_repo,",
+            source,
+        )
+
+    def test_candidate_rehearsal_pins_fetched_school_target(self):
+        workflow = (
+            ROOT / ".github/workflows/stage2-candidate-runtime-rehearsal.yml"
+        ).read_text(encoding="utf-8")
+        section = workflow.split(
+            "      - name: Replay live census after opponent-display normalization",
+            1,
+        )[1].split(
+            "      - name: Require control and actual PR head remained fixed",
+            1,
+        )[0]
+        self.assertIn("target_cache_ref = 'refs/remotes/origin/stage2-display-candidate'", section)
+        self.assertIn("assert fetched_target == request['target_sha']", section)
 
 
 if __name__ == "__main__":

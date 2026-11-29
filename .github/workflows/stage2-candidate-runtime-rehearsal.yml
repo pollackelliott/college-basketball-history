@@ -1479,6 +1479,22 @@ jobs:
                   'stage2_current_program_key_rebase_successor'
               ) is None
 
+          # Verify the exact live school ref, and fetch its immutable
+          # predecessor chain into the explicit control Git repository.
+          # Fetching is local read-only transport; never update remote refs.
+          target_remote_ref = 'refs/heads/' + request['target_branch']
+          target_cache_ref = 'refs/remotes/origin/stage2-display-candidate'
+          subprocess.run(
+              ['git', '-C', str(control), 'fetch', '--no-tags', 'origin',
+               '+' + target_remote_ref + ':' + target_cache_ref],
+              check=True,
+          )
+          fetched_target = subprocess.check_output(
+              ['git', '-C', str(control), 'rev-parse', target_cache_ref],
+              text=True,
+          ).strip()
+          assert fetched_target == request['target_sha']
+
           authority = verify_phase0_authority(
               request,
               control_commit,
