@@ -1,0 +1,51 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_current_program_key_rebase": true,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "case": "grand-canyon-1989-90-035",
+  "creation_provenance": {
+    "authorization": "Binding issue #736 exact-case and CI-scope rulings. Protected main a36abe345c128e95509750fef6a0a73d0d5def9b, original Phase 0 target f67371c2380b7b28255e525922e780a65737a475, fresh-verified census grand-canyon-stage2-census-0001 of 40 blockers, immutable Freeze and semantic snapshot. Only two settled opponent-key cells may be rebased by the guarded registered-key operation with global lock, write-ahead, target CAS, and fresh verification. No display repair, other historical mutation, Owner Gate 1/2, release, or protected-main writes.",
+    "origin": "Grand Canyon same serialized Implementation Stage 2 lane; owner Continue after protected-main PR #737 tooling merge on 2026-11-29."
+  },
+  "expected_protected_main_sha": "a36abe345c128e95509750fef6a0a73d0d5def9b",
+  "integration_freeze_sha256": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CURRENT_PROGRAM_KEY_REBASE",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/grand-canyon/grand-canyon-phase0-0001/successor-manifest.json",
+    "sha256": "a730d3508dafea48e6cfd33825e9803afc9cc03b54fd9e63662a8c52d4efcbb8"
+  },
+  "previous_control_state_commit": "aac0317b1b120f74601b4c8b4a8ab6466aaf2561",
+  "previous_control_state_sha256": "33087d441b904595b425850023d120a90d04ef9c6ab71121dc479cf84850b4b4",
+  "request_id": "grand-canyon-stage2-current-program-key-rebase-0001",
+  "ruling_url": "https://github.com/pollackelliott/college-basketball-history/issues/736#issuecomment-7243473979",
+  "schema_version": 1,
+  "school_key": "grand-canyon",
+  "semantic_snapshot_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-stage2-census-0001/checkpoint-manifest.json",
+    "sha256": "30a16fae7319d0c4015dc4e7b2f791313627517e6d54d64dc07a7429efa2d037"
+  },
+  "target_branch": "data/grand-canyon-onboarding",
+  "target_sha": "f67371c2380b7b28255e525922e780a65737a475"
+}
