@@ -1,0 +1,56 @@
+{
+  "files": [
+    {
+      "bytes": 1194,
+      "path": "README.md",
+      "sha256": "a34c68b81c90f3969f0d846016e05b85f71c49aa968f2413c45de148432f7177"
+    },
+    {
+      "bytes": 4512,
+      "path": "event-edition-source-audit.json",
+      "sha256": "38c726dfd73fba342bf90eb4b1f41cd036e0717c0cc23f2376b8323da986e2fc"
+    },
+    {
+      "bytes": 117995,
+      "path": "remaining-neutral-queue.json",
+      "sha256": "9e44188f349d795a2c89c7c05799ae8acf44ea54764a6718ed4f728344e108ee"
+    },
+    {
+      "bytes": 1220,
+      "path": "stage3a3-tier2-status.json",
+      "sha256": "78d51082a081ccfc8ac53930921b10abe53925b0fccad8ed439ceb52c4490dff"
+    },
+    {
+      "bytes": 14969,
+      "path": "stage3a3-tier2-tranche2-evidence.json",
+      "sha256": "53044e5c6fc95d208f7a27d16913ecd7d001d9e596ebf833f38eca6a8f0dd141"
+    },
+    {
+      "bytes": 1779601,
+      "path": "stage3a3-tier2-working-ledger.csv",
+      "sha256": "7cfeef53a75f03a3b2755e052ab30129d6485e1687c37f9379052f6ac0d5b3ae"
+    },
+    {
+      "bytes": 840,
+      "path": "stage4-authoring/institutional-scope.json",
+      "sha256": "0a2f5f57442c13ab3fe39aca572ac006be2d508bf279eccd5ef00c87657d125e"
+    },
+    {
+      "bytes": 242748,
+      "path": "stage4-authoring/opponents.csv",
+      "sha256": "3f13c990306abe2b856cda74e768ecf3d3adf65b091c3ec80df60a1bd09efc44"
+    },
+    {
+      "bytes": 9131,
+      "path": "stage4-authoring/venues.csv",
+      "sha256": "fd2e89648218b01f068027cf217c99c1ab7502d60b88aacda627337a50a323ae"
+    }
+  ],
+  "kind": "NEW_MEXICO_STAGE3A3_TIER2_TRANCHE2_CHECKPOINT_V1",
+  "parent_checkpoint": "0014-stage3a3-tier2-modern-events-tranche1",
+  "parent_ledger_sha256": "f89489f3cd71edafa7ecf3c547891926a134eb46e79c3c514414448ce70ef799",
+  "parent_research_commit_sha": "e80bc8014040fc27f071f4684edfd74801763267",
+  "research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "schema_version": 1,
+  "state": "TRANCHE2_COMPLETE_TIER2_IN_PROGRESS"
+}
