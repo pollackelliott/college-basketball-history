@@ -1,0 +1,56 @@
+{
+  "files": [
+    {
+      "bytes": 1046,
+      "path": "README.md",
+      "sha256": "2dd1d9964196d007841a85659ff22e6a032523a93ce496b99328b6b58bb264f9"
+    },
+    {
+      "bytes": 90880,
+      "path": "remaining-neutral-queue.json",
+      "sha256": "a8390a733d62fc60f84947e96870b2065527d27852dbb18199a83b89b292c0f1"
+    },
+    {
+      "bytes": 1131,
+      "path": "stage3a3-tier2-status.json",
+      "sha256": "b4669e87b615a053da0785950ef55fbec8902b348f1296be727568d1916c94ab"
+    },
+    {
+      "bytes": 1790614,
+      "path": "stage3a3-tier2-working-ledger.csv",
+      "sha256": "05c3d8d8beee4bbfc8268771377ef0acdf0103c4faf0acc6e49727a56a40490d"
+    },
+    {
+      "bytes": 840,
+      "path": "stage4-authoring/institutional-scope.json",
+      "sha256": "0a2f5f57442c13ab3fe39aca572ac006be2d508bf279eccd5ef00c87657d125e"
+    },
+    {
+      "bytes": 242748,
+      "path": "stage4-authoring/opponents.csv",
+      "sha256": "3f13c990306abe2b856cda74e768ecf3d3adf65b091c3ec80df60a1bd09efc44"
+    },
+    {
+      "bytes": 12301,
+      "path": "stage4-authoring/venues.csv",
+      "sha256": "52e2af311709f29b3f50a851de371591d0c5b0ff14474b6b7fafa71dae636ebe"
+    },
+    {
+      "bytes": 2018,
+      "path": "tier2-closeout-accepted-evidence.json",
+      "sha256": "e49622f06487c40a81f01632c589a84a03450b1956b805a2dd24341ce51c84e6"
+    },
+    {
+      "bytes": 1207,
+      "path": "tier2-modern-oneoff-classification.json",
+      "sha256": "d9e71344bb96cdfba5cbd3631383ec6000494ccf79fb2c8130b08eb5109ac519"
+    }
+  ],
+  "kind": "NEW_MEXICO_STAGE3A3_TIER2_CLOSEOUT_CHECKPOINT_V1",
+  "parent_checkpoint": "0016-stage3a3-tier2-pandemic-cancun-tranche3",
+  "parent_ledger_sha256": "26475f46d0bce73b110dff9db30ef34be1c878e9baf634d607a867dbff893028",
+  "parent_research_commit_sha": "6e99f32dc152e028f0906956776b4ea03298c812",
+  "research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "schema_version": 1,
+  "status": "TIER2_COMPLETE_TIER3_NOT_STARTED"
+}
