@@ -852,18 +852,19 @@
     "grand-canyon-stage2-census-0001",
     "grand-canyon-stage2-current-program-key-rebase-0001",
     "grand-canyon-stage2-census-0002",
-    "grand-canyon-stage2-opponent-display-normalize-0001"
+    "grand-canyon-stage2-opponent-display-normalize-0001",
+    "grand-canyon-stage2-current-main-refresh-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:46323411923:1",
+  "active_operation": "STAGE2_CURRENT_MAIN_REFRESH",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "grand-canyon-stage2-current-main-refresh-0001",
+  "active_request_sha256": "371a7c4b299b1bfaece810c9ef31bea205e71790f7061b91191db14a2ca23320",
+  "active_school_key": "grand-canyon",
+  "active_target_branch": "data/grand-canyon-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1708,8 +1709,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/grand-canyon/grand-canyon-stage2-opponent-display-normalize-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "960472c7d783af845a3bb1709e09530a8c64997b9b5767f0190a8abbbf66e027"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46323411923",
+  "lock_acquisition_request_commit": "264891301c060577c9350e9acd4a0d1d42a8e408",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }

@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "grand-canyon-stage2-current-main-refresh-0001",
+  "school_key": "grand-canyon",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "previous_control_state_commit": "12df4e3d81df8e5d02e0fc025cf8cf0c00b23ee1",
+  "previous_control_state_sha256": "1163232133aeac20409fda82d00d4c50cd82c99fbf195c56fdeb708790680cb3",
+  "expected_protected_main_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
+  "target_branch": "data/grand-canyon-onboarding",
+  "target_sha": "8c36e5aaf4a8fda8975cbeca79f8401d5ccbae81",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/grand-canyon/grand-canyon-phase0-0001/successor-manifest.json",
+    "sha256": "a730d3508dafea48e6cfd33825e9803afc9cc03b54fd9e63662a8c52d4efcbb8"
+  },
+  "stage2_current_program_key_rebase_successor": {
+    "path": ".remote-implementation/successors/grand-canyon/grand-canyon-stage2-current-program-key-rebase-0001/successor-manifest.json",
+    "sha256": "b7f6e0df8534a077db7f5430ba6027db3391c04aa9abf6b7f89911e594f5f280"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/grand-canyon/grand-canyon-stage2-opponent-display-normalize-0001/successor-manifest.json",
+    "sha256": "371f561d3af7cbdb29ba9ffed86568fb6e77b0e84fa1e462db170abaad6e57d6"
+  },
+  "integration_freeze_sha256": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
+  "semantic_snapshot_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "Existing owner-authorized Grand Canyon Stage 2 and independently fresh-verified narrow registered-key and opponent-display successors. Protected main advanced solely through the exact validated tooling-only PR #741 two-parent merge 5a6b621a8c3367e931610cf7a421aa4a60b04587. GitHub comparison from merge base 242370fc551fd749c157c74d92917ddfafbe40e0 shows exactly 10 target-only and 25 main-only paths, zero overlap and no protected-main Grand Canyon school paths. Permanent runner must independently authenticate disjointness, the unchanged six-file target package, preserved Integration Freeze and semantic snapshot, guarded CAS, and exact-tree fresh verification. No historical/shared authority changes."
+  },
+  "creation_provenance": {
+    "origin": "Grand Canyon same serialized Implementation Stage 2; owner Proceed after PR #741 exact-head validation and verified tooling-only protected-main merge.",
+    "authorization": "Exactly one guarded STAGE2_CURRENT_MAIN_REFRESH from target 8c36e5aaf4a8fda8975cbeca79f8401d5ccbae81 to protected main 5a6b621a8c3367e931610cf7a421aa4a60b04587. Preserve immutable Research and Integration Freeze, phase0/registered-key/display chain. No phase_continuation because an authenticated prior recommendation map does not yet exist; next step after fresh PASS is a new read-only Stage 2 census. No owner-gate approval, basketball decision mutation, sealed apply, Preview, release, or Production authorized."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": true,
+    "stage2_current_program_key_rebase": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false,
+    "expansion_phase0": false
+  }
+}
