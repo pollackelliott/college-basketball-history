@@ -1,0 +1,313 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 1,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 1,
+      "conditional_discrepancy": 52,
+      "discrepancy": 63,
+      "identity": 20,
+      "publication": 1
+    },
+    "decision_count": 138,
+    "decision_fields": {
+      "game_date": 9,
+      "game_identity": 20,
+      "overtime_periods": 4,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 4,
+      "score": 51,
+      "site_metadata": 1,
+      "site_type": 47
+    },
+    "site_or_han_review_decision_ids": [
+      "CANONICAL-SITE-PATCH-CBBG-0207283",
+      "CONDITIONAL-DISCREPANCY-SJSU-1922-23-005-CBBG-0214042-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-SJSU-1922-23-005-CBBG-0214043-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-SJSU-1922-23-010-CBBG-0214042-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-SJSU-1922-23-010-CBBG-0214043-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-SJSU-1927-28-001-CBBG-0114489-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-SJSU-1930-31-015-CBBG-0214159-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-SJSU-1930-31-015-CBBG-0214160-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-SJSU-1937-38-012-CBBG-0216107-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-SJSU-1937-38-012-CBBG-0216108-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-SJSU-1945-46-001-CBBG-0114657-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-SJSU-1953-54-015-CBBG-0114750-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-SJSU-1957-58-004-CBBG-0071614-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-SJSU-1981-82-016-CBBG-0179413-SITE_TYPE",
+      "DISCREPANCY-SJSU-1924-25-006-SITE_TYPE",
+      "DISCREPANCY-SJSU-1928-29-001-SITE_TYPE",
+      "DISCREPANCY-SJSU-1928-29-002-SITE_TYPE",
+      "DISCREPANCY-SJSU-1929-30-003-SITE_TYPE",
+      "DISCREPANCY-SJSU-1929-30-011-SITE_TYPE",
+      "DISCREPANCY-SJSU-1929-30-012-SITE_TYPE",
+      "DISCREPANCY-SJSU-1930-31-014-SITE_TYPE",
+      "DISCREPANCY-SJSU-1931-32-011-SITE_TYPE",
+      "DISCREPANCY-SJSU-1931-32-012-SITE_TYPE",
+      "DISCREPANCY-SJSU-1932-33-009-SITE_TYPE",
+      "DISCREPANCY-SJSU-1932-33-010-SITE_TYPE",
+      "DISCREPANCY-SJSU-1932-33-011-SITE_TYPE",
+      "DISCREPANCY-SJSU-1932-33-012-SITE_TYPE",
+      "DISCREPANCY-SJSU-1933-34-013-SITE_TYPE",
+      "DISCREPANCY-SJSU-1933-34-014-SITE_TYPE",
+      "DISCREPANCY-SJSU-1934-35-017-SITE_TYPE",
+      "DISCREPANCY-SJSU-1934-35-018-SITE_TYPE",
+      "DISCREPANCY-SJSU-1935-36-004-SITE_TYPE",
+      "DISCREPANCY-SJSU-1940-41-003-SITE_TYPE",
+      "DISCREPANCY-SJSU-1948-49-009-SITE_TYPE",
+      "DISCREPANCY-SJSU-1948-49-010-SITE_TYPE",
+      "DISCREPANCY-SJSU-1951-52-005-SITE_TYPE",
+      "DISCREPANCY-SJSU-1952-53-010-SITE_TYPE",
+      "DISCREPANCY-SJSU-1952-53-011-SITE_TYPE",
+      "DISCREPANCY-SJSU-1956-57-003-SITE_TYPE",
+      "DISCREPANCY-SJSU-1970-71-005-SITE_TYPE",
+      "DISCREPANCY-SJSU-1971-72-008-SITE_TYPE",
+      "DISCREPANCY-SJSU-1976-77-009-SITE_TYPE",
+      "DISCREPANCY-SJSU-1976-77-022-SITE_TYPE",
+      "DISCREPANCY-SJSU-1993-94-027-SITE_TYPE",
+      "DISCREPANCY-SJSU-1994-95-007-SITE_TYPE",
+      "DISCREPANCY-SJSU-1994-95-027-SITE_TYPE",
+      "DISCREPANCY-SJSU-1996-97-009-SITE_TYPE",
+      "DISCREPANCY-SJSU-2001-02-003-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 328,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "lower_level_postseason_researched_nonblocking": 6,
+      "neutral_missing_location": 14,
+      "neutral_missing_venue": 76,
+      "postseason_missing_location": 2,
+      "postseason_missing_venue": 11,
+      "public_gap_rows": 438,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 328,
+      "researched_unresolved_home_venue_rows": 328,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2816,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 31
+    },
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0070742",
+        "CBBG-0110159",
+        "CBBG-0110193",
+        "CBBG-0111647",
+        "CBBG-0113428",
+        "CBBG-0114489",
+        "CBBG-0114845",
+        "CBBG-0116753",
+        "CBBG-0155357",
+        "CBBG-0173727",
+        "CBBG-0179165",
+        "CBBG-0179190"
+      ],
+      "lower_level_postseason_researched_nonblocking": [
+        "CBBG-0219906",
+        "CBBG-0219907",
+        "CBBG-0219946",
+        "CBBG-0219947",
+        "CBBG-0219970",
+        "CBBG-0220348"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0010714",
+        "CBBG-0219947",
+        "CBBG-0219970",
+        "CBBG-0220112",
+        "CBBG-0220329",
+        "CBBG-0220337",
+        "CBBG-0220354",
+        "CBBG-0220363",
+        "CBBG-0220364",
+        "CBBG-0220384",
+        "CBBG-0220393",
+        "CBBG-0220416"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0010714",
+        "CBBG-0018691",
+        "CBBG-0021393",
+        "CBBG-0021498",
+        "CBBG-0029155",
+        "CBBG-0031017",
+        "CBBG-0034615",
+        "CBBG-0034627",
+        "CBBG-0036413",
+        "CBBG-0064630",
+        "CBBG-0071924",
+        "CBBG-0072321"
+      ],
+      "postseason_missing_location": [
+        "CBBG-0219947",
+        "CBBG-0219970"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0219906",
+        "CBBG-0219907",
+        "CBBG-0219908",
+        "CBBG-0219909",
+        "CBBG-0219945",
+        "CBBG-0219946",
+        "CBBG-0219947",
+        "CBBG-0219968",
+        "CBBG-0219970",
+        "CBBG-0219984",
+        "CBBG-0220348"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0070742",
+        "CBBG-0110159",
+        "CBBG-0110193",
+        "CBBG-0111647",
+        "CBBG-0113428",
+        "CBBG-0114489",
+        "CBBG-0114845",
+        "CBBG-0116753",
+        "CBBG-0155357",
+        "CBBG-0173727",
+        "CBBG-0179165",
+        "CBBG-0179190"
+      ],
+      "unknown_site_type": [
+        "CBBG-0219773",
+        "CBBG-0219775",
+        "CBBG-0219777",
+        "CBBG-0219778",
+        "CBBG-0219780",
+        "CBBG-0219781",
+        "CBBG-0219782",
+        "CBBG-0219783",
+        "CBBG-0219786",
+        "CBBG-0219788",
+        "CBBG-0219790",
+        "CBBG-0220090"
+      ]
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 48,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0071613",
+          "fixed_confident_source_game_ids": [
+            "SJSU-1957-58-003"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "SJSU-1957-58-004"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0073727",
+          "fixed_confident_source_game_ids": [
+            "SJSU-1939-40-002"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "SJSU-1939-40-001"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0114657",
+          "fixed_confident_source_game_ids": [
+            "SJSU-1945-46-007"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "SJSU-1945-46-001"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0114750",
+          "fixed_confident_source_game_ids": [
+            "SJSU-1953-54-016"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "SJSU-1953-54-015"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0179413",
+          "fixed_confident_source_game_ids": [
+            "SJSU-1981-82-017"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "SJSU-1981-82-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0214159",
+          "fixed_confident_source_game_ids": [
+            "SJSU-1930-31-014"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "SJSU-1930-31-015"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0216062",
+          "fixed_confident_source_game_ids": [
+            "SJSU-1934-35-010"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "SJSU-1934-35-009"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0216108",
+          "fixed_confident_source_game_ids": [
+            "SJSU-1937-38-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "SJSU-1937-38-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0216248",
+          "fixed_confident_source_game_ids": [
+            "SJSU-1947-48-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "SJSU-1947-48-011"
+          ]
+        }
+      ],
+      "count": 9,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ]
+}
