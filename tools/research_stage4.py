@@ -531,6 +531,14 @@ def _legacy_date_projection(row: dict[str, str], game_id: str) -> tuple[str, str
     date = _first(row, "game_date")
     if date:
         return date, "", []
+    if row.get("source_game_date", "").strip():
+        exact = accepted_source_date_iso(row)
+        if exact:
+            return exact, "", []
+        return "", "", [{
+            "reason": "ACCEPTED_SOURCE_GAME_DATE_INVALID",
+            "source_game_id": game_id,
+        }]
     source_date = row.get("source_date", "").strip()
     if source_date:
         exact = accepted_source_date_iso(row)

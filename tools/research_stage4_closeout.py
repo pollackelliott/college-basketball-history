@@ -1064,6 +1064,36 @@ def accepted_source_date_iso(row: dict[str, str]) -> str:
     The explicit source year must match exactly one season year. This refuses
     geographic, source-order, century, or seasonal-date inference.
     """
+    # Legacy institutional ledgers may carry a researched exact ISO date
+    # together with the original month/day token and its explicit accepted
+    # evidence status. Project only when all three independently agree with
+    # the recorded season. Never invent a date from season order.
+    institutional_iso = row.get("source_game_date", "").strip()
+    if institutional_iso:
+        from datetime import date
+        try:
+            value = date.fromisoformat(institutional_iso)
+            assert value.isoformat() == institutional_iso
+            season = project_season_label(
+                _first_parent_value(row, "season_label", "season")
+            )
+            start, end = (int(x) for x in season.split("-"))
+            expected_year = start if value.month >= 9 else end
+            assert value.year == expected_year
+            token = row.get("source_date_token", "").strip().upper()
+            m = re.fullmatch(r"([NDJFMA])(\d{1,2})", token)
+            assert m is not None
+            months = {"N": 11, "D": 12, "J": 1, "F": 2, "M": 3, "A": 4}
+            assert (value.month, value.day) == (
+                months[m.group(1)], int(m.group(2))
+            )
+            assert row.get("date_evidence_status", "").strip() == (
+                "EXACT_DATE_FROM_SOURCE_TOKEN"
+            )
+            return institutional_iso
+        except (AssertionError, ValueError, TypeError):
+            return ""
+
     raw = row.get("source_date", "").strip()
     if not raw:
         return ""
