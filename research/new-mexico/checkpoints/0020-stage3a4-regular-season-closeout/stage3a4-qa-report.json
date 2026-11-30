@@ -1,0 +1,54 @@
+{
+  "ambiguity_count": 0,
+  "artifact_stage3a4_authoring_source": "research/new-mexico/checkpoints/0019-stage3a3-tier4-historical-location-complete",
+  "final_dispositions": {
+    "ACCEPTED_EXACT_HOME_VENUE": 1451,
+    "HAN_RESEARCHED_UNRESOLVED_PRIOR_STAGE3A1": 2,
+    "HISTORICAL_EXACT_VENUE_COMPLETE": 3,
+    "HISTORICAL_LOCALITY_SUFFICIENT_BUILDING_DEBT": 34,
+    "HISTORICAL_TERMINAL_RESEARCHED_UNKNOWN_LOCALITY": 5,
+    "HOME_RESEARCHED_UNRESOLVED_BUILDING": 113,
+    "MODERN_EXACT_VENUE_COMPLETE": 55,
+    "MODERN_OUTSIDE_US_RESEARCH_SUFFICIENT_LOCALITY": 2,
+    "OPPONENT_HOME_OUTSIDE_SOURCE_SCHOOL_BUILDING_RESPONSIBILITY": 1062,
+    "STAGE3B_POSTSEASON_SITE_RESEARCH_REQUIRED": 164
+  },
+  "full_ledger_source_parent_sha256": "cf6f5e4f2d6687f477fca3a0a9d64f8f26cd8a3fd7ffc0c8ebd6b07f0b757744",
+  "game_type_census": {
+    "CONFERENCE_TOURNAMENT": 93,
+    "NCAA_TOURNAMENT": 27,
+    "POSTSEASON": 44,
+    "REGULAR_SEASON": 2727
+  },
+  "material_unknown_han_ids": [
+    "NM-1919-20-0002",
+    "NM-1919-20-0003"
+  ],
+  "material_unknown_hist_ids": [
+    "NM-1940-41-0005",
+    "NM-1940-41-0006",
+    "NM-1941-42-0002",
+    "NM-1941-42-0003",
+    "NM-1941-42-0004"
+  ],
+  "opponent_home_sidecar_reconciler": {
+    "declared_stage3a4_rows": 1062,
+    "ledger_regular_season_opponent_home_rows": 1062,
+    "material_literal_source_gap_rows": 0,
+    "present": true,
+    "reconciled": true,
+    "sidecar_rows": 1062
+  },
+  "original_parent_fields_byte_semantically_unchanged": true,
+  "postseason_deferred_stable_ids": 164,
+  "regular_season_site_census": {
+    "HOME": 1564,
+    "NEUTRAL": 99,
+    "OPPONENT_HOME": 1062,
+    "UNKNOWN": 2
+  },
+  "stage1_game_id_set_reconciled": true,
+  "stage1_literal_source_fields_reconciled": true,
+  "stage3b_started": false,
+  "stage4_venue_assignments_reconciled": true
+}
