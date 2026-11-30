@@ -1,0 +1,63 @@
+{
+  "acceptance_status": "VERIFIED_STAGE1_COMPLETE_HANDOFF",
+  "authority_registry_git_blob_sha": "fddc06ad272bd562659311fc51265ece911cb2db",
+  "checkpoint_path": "research/fresno-state-all-history-expansion/stage1/owner-source-accounting-verified-closeout-0036/",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "kind": "FRESNO_STAGE1_VERIFIED_COMPLETE_CHECKPOINT_MANIFEST_0036",
+  "members": {
+    "README.md": {
+      "bytes": 580,
+      "git_blob_sha": "5a0b1c8e426c5f7607b9817f87bc785f3786007c",
+      "sha256": "f32130bc7cfc740326da8d56b9ad61457e8cbcc1b0a681060df2a66653dce822"
+    },
+    "parent-manifest-0035.json": {
+      "bytes": 1859,
+      "git_blob_sha": "61d96c72218343b1016e40302fee25200b3391c2",
+      "sha256": "ec2d6368fd9cddb7a8385862fd215172c034d02ff5aba8ab2de7c22bc0974f61"
+    },
+    "stage1-audit-0036.json": {
+      "bytes": 1517,
+      "git_blob_sha": "0d7fdb32e03489c61a90fe02853f08406265d8eb",
+      "sha256": "39c886a6aa737a26460c0fec59d9ad1c6888e25efe6dd9d8266f73a1cf5799cd"
+    },
+    "stage1-closeout-0036.zip": {
+      "bytes": 1260165,
+      "git_blob_sha": "128e1d0ebe33d3c85997477e44493fd712a7c482",
+      "sha256": "1c21a940a2cb246fa66765d700b742136e58edc4e40fec44db0d6eadc48812f9"
+    },
+    "stage1-sealed-handoff-0036.json": {
+      "bytes": 1377,
+      "git_blob_sha": "a45e72266cfe0be94ad1bbd98c9c5935cf442b57",
+      "sha256": "384752d8e1616b441db8e25d0efc66b39f71ac05ada7687c627c1061dc14dc56"
+    },
+    "stage1-status-0036.json": {
+      "bytes": 1719,
+      "git_blob_sha": "38f585f1808beef95e73ee6c97fceb7d7d6161d1",
+      "sha256": "6dccf958567d3164450f5a5ec9f7752b7b3c09b2fb0b6a02bb5e3fc606335423"
+    },
+    "stage1-verify-closeout-0036.json": {
+      "bytes": 606,
+      "git_blob_sha": "28702b38c7d0f6df2cc82aa8896ce82eaf356a1a",
+      "sha256": "5bc1e45728e10bd3526812ddfe2ea43c40c2e2b906224341cc87b173380a8978"
+    },
+    "stage1-verify-handoff-0036.json": {
+      "bytes": 452,
+      "git_blob_sha": "d597f202a1b1f46603e2958d0a6836ca42850fba",
+      "sha256": "9abf426fe707bcc63459f2108cf6e3f4802afe6b878a88d27e31ebc9ab52abb0"
+    },
+    "stage4-authoring-season-coverage-0036.json": {
+      "bytes": 1380,
+      "git_blob_sha": "050775547740911ab4ac035d70fe74eb3b21b697",
+      "sha256": "b492f7ee8955ce37aa34fb5330f2ed96d67247bf9e3a392a555991aa004f9278"
+    }
+  },
+  "permanent_tool_git_blob_sha": "7c0559f11d1b1575aa4cad48b8d30bc4080f7baf",
+  "protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "research_branch": "research/fresno-state-all-history-expansion",
+  "research_parent_sha": "b2996ffc3e0e9e5f780cd6e7ccbb56789b55754b",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "source_checkpoint_manifest_blob_sha": "61d96c72218343b1016e40302fee25200b3391c2",
+  "stage1_complete": true,
+  "stage2_authorized": false
+}
