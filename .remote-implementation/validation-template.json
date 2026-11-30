@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-jose-state-stage2-opponent-display-normalize-0001",
+  "school_key": "san-jose-state",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "expected_protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "target_branch": "data/san-jose-state-onboarding",
+  "target_sha": "7398c3f6027aeb37915761a2b92392f57e974a10",
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-stage2-census-0002/checkpoint-manifest.json",
+    "sha256": "dc055f48587e609374a5ca4d856dd5cfb248045607736a61a4387c2c425442f4"
+  },
+  "integration_freeze_sha256": "7beb2c01977ceee0ca354aa6f8d4714b87370f470bdce61da102a2de7791e3b0",
+  "semantic_snapshot_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
+  "creation_provenance": {
+    "origin": "Same serialized San José State Implementation Stage 2 lane, owner Continue after immutable fresh-verified Stage2 census 0002. Control plane last state BLOCKED solely by 7 historical opponent display conflicts; zero warnings, zero owner decisions and zero tracked mutation.",
+    "authorization": "Existing owner-authorized Stage 2 phase permits exactly one census-bound representation-only STAGE2_OPPONENT_DISPLAY_NORMALIZE repair. Exact seven census conflict keys: holy-names, menlo, merchant-marine, saint-katherine, simpson-california, st-francis-brooklyn, westminster-utah. The permanent normalizer selects established project display authority, requires dry-run exact census population equality, zero ambiguous keys, source-game normalized-opponent-name synchronization limited to changed opponent rows, strict only canonical_opponent_name and normalized_opponent_name field mutation, unmodified game/evidence/H-A-N/venue scores and opponent key, semantic-drift PASS, repo validation, global mutation lock, writeahead, target predecessor CAS, independent fresh verification and postrepair no-map Stage2 generation. Any broader/ambiguous population must STOP. No Research reopening, owner gate, other school mutation, Stage2 map/rehearsal, Preview, release, or protected-main mutation."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "venue_identity_maintenance": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": true,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false
+  }
+}
