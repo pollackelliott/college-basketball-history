@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "kind": "AIR_FORCE_STAGE5_NON_D1_OWNER_SANITY_DISPOSITION",
+  "school_key": "air-force",
+  "stage": "STAGE_5",
+  "status": "OWNER_APPROVED_AS_PRESENTED",
+  "owner_statement": "Air Force Stage 5 NON_D1 owner sanity scan: APPROVED as presented. All 47 identities and 251 games accepted. Proceed only under the next authorized Research boundary.",
+  "total_distinct_non_d1_identities": 47,
+  "total_games_in_scan": 251,
+  "flagged_identities": [],
+  "approved_identity_normalization_as_presented": true,
+  "predecessor_transport_commit": "94970968169b56c2d7644b612f380aa719fef6b2",
+  "primary_research_head_at_disposition": "5ff856c7a394ee07ea2457de622b33fe630a7aaf",
+  "immutable_research_base_sha": "3f5a15458aa468347e56e669327d6fe4c9c6ee69",
+  "stage4_complete_checkpoint_sha256": "1b962a19b1b1572cc4656b8238fba4f72f0ea0a67fba2f808afe8ad9d8455d09",
+  "stage4_six_file_package_sha256": "c95ebe6b6fa64a3fdff8d6e19f0fa2cd52b6c1b0071cea08dde0a16c4613a0cb",
+  "stage4_scan_csv_sha256": "51fa393f8d4e4039fe34115764356a5767757d3e9356e66757f44d1cbaae8335",
+  "stage4_scan_markdown_sha256": "0984ccec7c735bb9be981174d5be5198faeecf6fe49ccc95d9d14474c904924b",
+  "stage4_accepted_result_path": "research/air-force/stage4/owner-road-stage4-0052-result/closeout/",
+  "interpretation": "Owner approved complete 47-identity quick scan. No Stage 1-4 reopening, game change, global mutation, or automatic Research Freeze."
+}
