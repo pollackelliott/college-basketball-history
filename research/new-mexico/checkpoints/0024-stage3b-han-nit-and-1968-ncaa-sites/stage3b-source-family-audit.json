@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE3B_SOURCE_FAMILY_AUDIT_V1",
+  "primary_nit_table": "https://storage.googleapis.com/golobos-prod/2026/03/23/wfTpCoC2bn24wJMo9vWZbum0WD7EYONtcvGvYfpG.pdf",
+  "table_scope": "UNM game-by-game NIT year/date/round/site/opponent; 2026 update through March 24, latest Tulsa semifinal supported by UNM April 2 release",
+  "institutional_the_pit_chronology": "https://golobos.com/the-pit",
+  "NIT_counts": {
+    "games": 43,
+    "physical_Pit": 25,
+    "MSG_III": 6,
+    "MSG_IV": 3,
+    "hosted_road": 8,
+    "Hinkle_semifinal": 1
+  },
+  "naia_1947": {
+    "game_id": "NM-1946-47-0019",
+    "venue": "Municipal Auditorium",
+    "city": "Kansas City",
+    "state": "MO",
+    "NAIA_history": "https://www.naia.org/about/",
+    "UNM_archive": "https://storage.googleapis.com/golobos-prod/2012/03/2939258d-2560547.pdf"
+  },
+  "MSG_building_physical_identity": {
+    "MSG_III": "1925-1968 building for 1964/1965/1967",
+    "MSG_IV": "post-1968 building for 1973/1990",
+    "NPS": "https://home.nps.gov/places/madison-square-garden-1925-1968.htm"
+  },
+  "NIT_1992_Virginia_exception": {
+    "id": "NM-1991-92-0033",
+    "original_site_token": "vs",
+    "accepted_site_type": "OPPONENT_HOME",
+    "venue": "Richmond Coliseum",
+    "locality": "Richmond, VA",
+    "note": "UNM 0-8 all-time road NIT aggregate and Virginia-hosted NIT quarterfinal; official Virginia archive confirms game at Richmond Coliseum, distinct from 1992 MSG semifinal venue.",
+    "sources": [
+      "https://storage.googleapis.com/golobos-prod/2026/03/23/wfTpCoC2bn24wJMo9vWZbum0WD7EYONtcvGvYfpG.pdf",
+      "https://virginiasports.com/news/2002/03/12/virginia-to-host-south-carolina-in-nit-wednesday"
+    ]
+  },
+  "source_site_notation": {
+    "owner_rule": "at means OPPONENT_HOME; vs means NEUTRAL unless independently supported exception; blank means HOME only when same source season uses at/vs",
+    "checkpoint": "0009-stage3a1-owner-notation-systematic-pass",
+    "postseason_blank_rows_in_notated_seasons": 37,
+    "postseason_site_type_mechanics_applied_to_all": 156
+  },
+  "NCAA_1968_home_site": {
+    "games": [
+      "NM-1967-68-0027",
+      "NM-1967-68-0028"
+    ],
+    "venue": "The Pit",
+    "physical_venue_id": "VEN-000208",
+    "site_type": "HOME",
+    "basis": "same-season source notation and UNM documented playing both NCAA games in its home arena",
+    "UNM": "https://golobos.com/news/2013/03/07/209063510",
+    "caveat": "NCAA administrative neutral-label conventions are distinct; no H/A/N was inferred from neutral tournament status alone"
+  },
+  "road_NIT_source_families": {
+    "fresno": [
+      "https://gobulldogs.com/news/2000/7/12/the_north_gymnasium",
+      "https://www.sports-reference.com/cbb/schools/new-mexico/men/1985-schedule.html"
+    ],
+    "wake": "https://godeacs.com/news/2000/3/16/wake_forest_to_host_new_mexico_in_nit_second_round",
+    "memphis": "https://gotigersgo.com/documents/download/2015/5/27/_m_baskbl__2001-022000-01Review.pdf",
+    "minnesota": "https://gophersports.com/news/2002/3/13/men_s_basketball_trounces_new_mexico_in_nit_first_round_game",
+    "cal": "https://calbears.com/sports/2008/3/19/Stats_9463.aspx",
+    "notre_dame": "https://fightingirish.com/news/2009/03/18/irish-and-lobos-set-for-first-ever-meeting-in-second-round-of-nit-at-joyce-center",
+    "alabama": "https://rolltide.com/news/2011/3/21/Men_s_Basketball_Defeats_New_Mexico_in_NIT_Second_Round_74_67"
+  },
+  "extra_2026_NIT_semifinal": "https://golobos.com/news/2026/04/2/lobos-nit-run-ends-in-semifinal-loss-to-tulsa",
+  "prior_1984_WAC_date_discrepancy_preserved": true,
+  "new_unadjudicated_1968_NMSU_date_tension": {
+    "game_id": "NM-1967-68-0028",
+    "accepted_source_date": "1968-03-16",
+    "external_schedule_date": "1968-03-17",
+    "external": "https://www.sports-reference.com/cbb/schools/new-mexico/men/1968-schedule.html",
+    "action": "No Stage 1 date mutation; evaluate at bounded later source-conflict audit"
+  },
+  "prior_source_game_facts_unchanged": true,
+  "stage4_capsule_carry_forward_only": true
+}
