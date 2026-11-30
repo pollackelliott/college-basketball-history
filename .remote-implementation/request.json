@@ -19,31 +19,36 @@
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
-    "venue_identity_maintenance": true
+    "venue_identity_maintenance": false
+  },
+  "conference_reconciliation": {
+    "path": ".remote-implementation/requests/san-jose-state/san-jose-state-stage1-0002/conference-reconciliation.json",
+    "sha256": "fd7b9c08466b0f84af0e380407f85d38de59c51eede78dfe6ec81704ba9fa0ca"
   },
   "creation_provenance": {
-    "authorization": "Original explicit Control Center authority https://github.com/pollackelliott/college-basketball-history/issues/745#issuecomment-7280216190 persists. The unchanged one-merge spec was replanned on exact current main, zero blockers, identical complete affected population, plan SHA 4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd, workflow #46436601898. A single guarded venue-maintenance operation only; no Phase0/Stage2/owner gates or other changes.",
-    "origin": "San Jose State ordinary serialized Implementation Stage 1, immutable Research Freeze 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21. Raleigh venue duplicate validated against protected main 4ad6652375b0cd366925789ebb833fb90538ba5a; issue #745 binding Control Center ruling. Original attempt #0001 failed closed due to unrelated linear protected-main advancement and was recovered NOT_ATTEMPTED via recovery #46436441906; fresh main 0e5da26f5d8144c172e12984ace82161ee6462ad."
+    "authorization": "Owner and Control Center authorize a COMPLETE read-only Stage 1 inventory after exact merged-main rebase, with the two ordinary school-local schema-v1 reconciliations: Burns Arena reuse VEN-001147, Raleigh retired VEN-001094 -> survivor VEN-000110, and registration of frozen two missing conference keys non-d1 and northern-california while preserving all 10 frozen membership rows and accepted scope 1937-38..1938-39|1950-51+. Read-only Stage 1 only; no Phase 0, Stage 2, owner gate or unrelated shared mutation.",
+    "origin": "Same ordinary San Jose State serialized Implementation lane; original owner-designated immutable six-file RESEARCH_FROZEN zip (sha256 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21) and research_base_sha e7706912f5b7988d48faae47f33a48bd6a8abc62 preserved. Control Center authorized Raleigh single-venue shared-reference maintenance via issue #745; independently verified PR #747 merged into protected main commit 6aac49adfeddaf74db80e2099d170868834c9d66.; post-Raleigh-merge protected main also advanced linearly by PR #746 restricted to research Stage 4 tooling/tests; fresh request binds exact current main 9cffca5cc3d0ca14c6fd202197acd21f16870fff."
   },
-  "expected_plan_sha256": "4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd",
-  "expected_protected_main_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "expected_protected_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "maintenance_authorization": {
-    "approved": true,
-    "authority_kind": "CONTROL_CENTER_EXPLICIT",
-    "authorization_basis": "CONTROL_CENTER_EXPLICIT approved Raleigh single physical identity merge issue #745 comment #7280216190. Same spec and deterministic population on fresh main 0e5da26f5d8144c172e12984ace82161ee6462ad; permanent plan #46436601898 new plan SHA 4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd. Prior failed request recovered NOT_ATTEMPTED #46436441906.",
-    "spec_sha256": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80"
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "ddfadc4d46c8cc934522764a8ae924f6462d5944",
+  "previous_control_state_sha256": "8d6250b8161b6f7b56df0139780d4bada1b56d9e6e89bc5a294f6a417cd63875",
+  "request_id": "san-jose-state-stage1-0002",
+  "research_checkpoint": {
+    "research_base_sha": "e7706912f5b7988d48faae47f33a48bd6a8abc62",
+    "sha256": "360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21",
+    "transport": {
+      "commit_sha": "90e8de3c2f6a286760377a7550dd5fe76105f3a3",
+      "kind": "git_gzip_base64_parts",
+      "part_count": 8,
+      "path_prefix": ".remote-implementation/transports/san-jose-state/san-jose-state-stage1-0001/part-"
+    }
   },
-  "operation": "VENUE_IDENTITY_MAINTENANCE",
-  "previous_control_state_commit": "642be0d8519523492ee0dc50924400d4ff7d97e6",
-  "previous_control_state_sha256": "6d060f75b6b9345a81a9bce85c162ffea208d3f80cc89b6c70f9ba20d745db61",
-  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json",
-  "request_id": "san-jose-state-raleigh-venue-maintenance-0002",
   "schema_version": 1,
   "school_key": "san-jose-state",
-  "target_branch": "maintenance/san-jose-state-raleigh-identity-merge",
-  "venue_maintenance_spec": {
-    "path": ".remote-implementation/requests/san-jose-state/san-jose-state-raleigh-venue-maintenance-0001/venue-maintenance-spec.json",
-    "sha256": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80"
+  "venue_reconciliation": {
+    "path": ".remote-implementation/requests/san-jose-state/san-jose-state-stage1-0002/venue-reconciliation.json",
+    "sha256": "73401d52a2d283c212188039cf0aec6cd351ebbb22874ef7deca9fa8633f68de"
   }
 }
