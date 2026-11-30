@@ -16,7 +16,7 @@ jobs:
       - name: Checkout exact protected-main runtime
         uses: actions/checkout@v4
         with:
-          ref: 4ad6652375b0cd366925789ebb833fb90538ba5a
+          ref: 0e5da26f5d8144c172e12984ace82161ee6462ad
           path: exact-main
           persist-credentials: false
       - name: Checkout issue proposal
@@ -30,7 +30,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD)" = "4ad6652375b0cd366925789ebb833fb90538ba5a"
+          test "$(git rev-parse HEAD)" = "0e5da26f5d8144c172e12984ace82161ee6462ad"
           mkdir -p data/reconciliation/venue-identity-maintenance
           cp "../issue-proposal/data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json" "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json"
           python - <<'PY'
