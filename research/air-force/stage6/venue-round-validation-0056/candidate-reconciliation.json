@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "kind": "AIR_FORCE_STAGE6_ACCEPTANCE_REPRESENTATION_AND_VENUE_IDENTITY_SUCCESSOR",
+  "status": "READY_FOR_EXACT_HEAD_PERMANENT_CHECK",
+  "parent_commit_sha": "dd1f4b10b7cb62d7c96b9abb90256da6d2e812d7",
+  "stage6_parent_candidate": "fdbca97650d065d81ab0bb88e5f05a894a381e4a",
+  "school_key": "air-force",
+  "protected_main_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
+  "research_base_sha": "3f5a15458aa468347e56e669327d6fe4c9c6ee69",
+  "historical_changes": 0,
+  "game_rows_changed": 16,
+  "site_basis_relocated_ids": [
+    "AF-1996-97-008",
+    "AF-1998-99-008"
+  ],
+  "provenance_serialization_marker_repaired_ids": [
+    "AF-1958-59-007",
+    "AF-1963-64-006",
+    "AF-1964-65-002",
+    "AF-1965-66-002",
+    "AF-1966-67-006",
+    "AF-1966-67-007",
+    "AF-1972-73-006",
+    "AF-1973-74-004",
+    "AF-1976-77-010",
+    "AF-1983-84-001",
+    "AF-1983-84-002",
+    "AF-1988-89-010",
+    "AF-1990-91-008",
+    "AF-1994-95-009"
+  ],
+  "venue_metadata_keys_resolved": [
+    {
+      "old_key": "neutral-madison-square-garden-new-york-ny",
+      "new_key": "madison-square-garden-1968",
+      "selected_registry_id": "VEN-000124",
+      "rationale": "Stage 6 current-main physical identity resolved to VEN-000124 MSG IV, opened 1968-02-11, because both Air Force games are dated 2007-03-27 and 2017-12-17; do not attach to pre-1968 physical MSG III VEN-000123."
+    },
+    {
+      "old_key": "postseason-alumni-hall-chicago-il",
+      "new_key": "alumni-hall-depaul",
+      "selected_registry_id": "VEN-000006",
+      "rationale": "Stage 6 local physical identity resolved to original curated NCAA-site VEN-000006 (Alumni Hall DePaul) for exact 1960-03-07 Air Force at DePaul. Protected main also contains VEN-001028 DePaul Alumni Hall from 1985 Loyola evidence, a likely duplicate shared physical identity; DO NOT mutate global state or claim shared de-duplication. Owner DePaul HOME / Air Force AWAY intact."
+    }
+  ],
+  "original_game_count": 1928,
+  "verified_game_count": 1928,
+  "venue_rows": 54,
+  "non_d1_owner_approval": {
+    "identities": 47,
+    "games": 251
+  },
+  "unchanged_fields": "all source game identities, dates, scores, results, H/A/N, normalized opponents, raw source literal, event category, tournament round, curated site geography and physical venues",
+  "global_mutations": 0,
+  "owner_DePaul_ruling_preserved": true,
+  "home_venue_researched_blanks": 19,
+  "historical_regular_neutral_building_blanks": 50,
+  "modern_regular_neutral_building_blanks": 0,
+  "postseason_site_gaps": 0,
+  "known_shared_main_reconciliation_note": "Global VEN-001028 DePaul Alumni Hall is an additional registered same-name historical facility; this Research portfolio explicitly binds 1960 site to prior curated VEN-000006. Shared de-duplication is NOT performed or requested by this stage.",
+  "validation_status": "PERMANENT_RESEARCH_CHECK_REQUIRES_NEW_EXACT_HEAD_RUN"
+}

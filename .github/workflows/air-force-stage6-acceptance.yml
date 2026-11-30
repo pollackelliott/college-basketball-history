@@ -34,7 +34,7 @@ jobs:
           set -euo pipefail
           test "$(git -C runtime rev-parse HEAD)" = "5a6b621a8c3367e931610cf7a421aa4a60b04587"
           test "$(git -C candidate rev-parse HEAD)" = "$GITHUB_SHA"
-          test "$(git -C candidate rev-parse HEAD^)" = "fdbca97650d065d81ab0bb88e5f05a894a381e4a"
+          test "$(git -C candidate rev-parse HEAD^)" = "dd1f4b10b7cb62d7c96b9abb90256da6d2e812d7"
           test "$(git ls-remote https://github.com/pollackelliott/college-basketball-history.git refs/heads/main | cut -f1)" = "5a6b621a8c3367e931610cf7a421aa4a60b04587"
           test "$(git -C candidate show fdbca97650d065d81ab0bb88e5f05a894a381e4a:research/air-force/stage6/venue-round-repair-0055/candidate-reconciliation.json | python -c 'import sys,json;assert json.load(sys.stdin)["status"]=="RECONCILIATION_PASS_PERMANENT_RESEARCH_CHECK_PENDING"')" = ""
           mkdir -p output
@@ -42,7 +42,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          PYTHONPATH=runtime/tools python runtime/tools/onboarding_hardening.py research-check air-force candidate/research/air-force/stage6/venue-round-repair-0055/package | tee output/permanent-research-check.log
+          PYTHONPATH=runtime/tools python runtime/tools/onboarding_hardening.py research-check air-force candidate/research/air-force/stage6/venue-round-validation-0056/package | tee output/permanent-research-check.log
       - name: Independently reconcile game continuity and acceptance, emit immutable exact six-file zip
         shell: bash
         run: |
@@ -79,10 +79,14 @@ jobs:
               if pairs:
                   assert set(pairs)<=allowed,(key,pairs)
                   deltas[key]=pairs
-          assert set(deltas)=={
+          historical_ids={
               'AF-1996-97-008','AF-1998-99-008','AF-1959-60-006',
               'AF-1961-62-023','AF-2003-04-029','AF-2005-06-031'
-          },deltas
+          }
+          assert historical_ids.issubset(deltas),deltas
+          metadata_ids=set(deltas)-historical_ids
+          assert len(metadata_ids)==14,metadata_ids
+          assert all(set(deltas[key])=={'site_research_basis'} for key in metadata_ids),metadata_ids
           core=('game_date','source_opponent_label','normalized_opponent_key','team_score',
                 'opponent_score','played_result','raw_text','curated_site_type','curated_game_type',
                 'source_venue_name','source_page','country','state')
@@ -102,7 +106,7 @@ jobs:
           assert status['counts']['unknown_played_scores']==0,status
           sha={}
           for name in names: sha[name]=hashlib.sha256((new/name).read_bytes()).hexdigest()
-          zip_path=output/'air-force-stage6-successor-0055.zip'
+          zip_path=output/'air-force-stage6-successor-0056.zip'
           with zipfile.ZipFile(zip_path,'w',compression=zipfile.ZIP_STORED) as z:
               for name in sorted(names):
                   info=zipfile.ZipInfo(name,date_time=(1980,1,1,0,0,0))
@@ -144,7 +148,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: air-force-stage6-permanent-acceptance
+          name: air-force-stage6-permanent-acceptance-0056
           path: output/
           if-no-files-found: warn
           retention-days: 14
