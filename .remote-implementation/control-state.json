@@ -871,18 +871,19 @@
     "san-jose-state-raleigh-venue-maintenance-0001",
     "san-jose-state-raleigh-venue-maintenance-0002",
     "san-jose-state-stage1-0002",
-    "san-jose-state-phase0-0001"
+    "san-jose-state-phase0-0001",
+    "san-jose-state-stage2-current-main-refresh-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:46478982146:1",
+  "active_operation": "STAGE2_CURRENT_MAIN_REFRESH",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "san-jose-state-stage2-current-main-refresh-0001",
+  "active_request_sha256": "d878c5e0efb29c834f6de730f3691919cee38c449f007c75ff4cf0ab86b509c4",
+  "active_school_key": "san-jose-state",
+  "active_target_branch": "data/san-jose-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1737,8 +1738,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/san-jose-state/san-jose-state-phase0-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "a44b0fdc46a5a655bbbb776b4eb53a798b223cd0c120eadbe96623f777f85fc1"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46478982146",
+  "lock_acquisition_request_commit": "14cb50175ead301b2182e26b7ba90de183232792",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
