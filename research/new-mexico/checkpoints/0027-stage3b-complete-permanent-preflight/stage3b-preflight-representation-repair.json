@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE3B_PERMANENT_PREFLIGHT_REPRESENTATION_REPAIR_V1",
+  "school_key": "new-mexico",
+  "parent_research_sha": "927f7944225d90f2fd94aadf7dffc620fa2988e5",
+  "protected_main_sha": "4ad6652375b0cd366925789ebb833fb90538ba5a",
+  "research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "initial_stage4_preflight_status": "STAGE4_AUTHORING_INPUT_INVALID",
+  "initial_stage4_preflight_zip_sha256": "e0faaffb00adf005f3a8656a9ebcc6663c1940d5c23cc3107d5a035144368ae7",
+  "initial_defects": [
+    {
+      "curated_venue_name": "Moon Palace Resort",
+      "reason": "CURATED_VENUE_NOT_IN_AUTHORING_TABLE",
+      "source_game_id": "NM-2008-09-0006"
+    },
+    {
+      "curated_venue_name": "Moon Palace Resort",
+      "reason": "CURATED_VENUE_NOT_IN_AUTHORING_TABLE",
+      "source_game_id": "NM-2008-09-0007"
+    }
+  ],
+  "classification": "MECHANICAL_AUTHORING_REPRESENTATION",
+  "new_venue_authoring_rows": 1,
+  "unchanged_preexisting_venue_rows": 60,
+  "venue_name": "Moon Palace Resort",
+  "accepted_game_ids": [
+    "NM-2008-09-0006",
+    "NM-2008-09-0007"
+  ],
+  "accepted_sources": [
+    "https://golobos.com/news/2008/09/25/209056311",
+    "https://godrakebulldogs.com/news/2008/11/25/3623078.aspx"
+  ],
+  "old_venue_sha256": "a1295f787d89686493a9ab26cef4a2a3f9575b1d516dd4caa749cbd8dbee9ffd",
+  "repaired_venue_sha256": "e1159ace66d776e7b6573b27471040192ac89883510770f766de2d53706dbd71",
+  "unchanged_ledger_sha256": "1c88d29e4de4badd9f20fddb94d81945dfd93737e78e8bae86350661ccaa57a8",
+  "repaired_candidate_zip_sha256": "54a30e580ee81d36a9411beec7cec3157e62d9ab92b9238c1f89e998d05bc73b",
+  "permanent_preflight_result": "PASS",
+  "passing_preflight_output_sha256": "9901e0dbf61d889cdfb09475917610b1cca46968d7c0b984abd846bd9e02fb27",
+  "global_reference_mutation": false,
+  "stage4_started": false
+}

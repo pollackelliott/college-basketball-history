@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE3B_AUTHORING_CAPSULE_OWNER_SCOPED_REPLACEMENT_AUDIT_V1",
+  "parent_research_sha": "9acd836baf3fc5fa750606c15ba51c61765e4b48",
+  "source_stage3a4_ledger_git_blob_sha": "9096f1d34f9a158ab609ef2dac47a9449b4f26fe",
+  "current_stage3b_working_ledger_git_blob_sha": "d638bc049eecfc09b6c5e85ee1b7275ebd59f2bd",
+  "inherited_members": [
+    {
+      "name": "stage4-authoring/opponents.csv",
+      "sha256": "3f13c990306abe2b856cda74e768ecf3d3adf65b091c3ec80df60a1bd09efc44",
+      "git_blob_sha": "b7e4b9b75603cbeea392aa8b116f8d28b23b5d76"
+    },
+    {
+      "name": "stage4-authoring/institutional-scope.json",
+      "sha256": "0a2f5f57442c13ab3fe39aca572ac006be2d508bf279eccd5ef00c87657d125e",
+      "git_blob_sha": "0c1e3d61cebd444008e8c6e520c78e6444843b70"
+    }
+  ],
+  "authorized_replacements": [
+    {
+      "name": "stage4-authoring/venues.csv",
+      "owned_by": "Stage 3B",
+      "prior_sha256": "79aaddf71900990daa96bca28c6fdc5acbb9fd06637e69b10b68ed963c5521e7",
+      "new_sha256": "a1295f787d89686493a9ab26cef4a2a3f9575b1d516dd4caa749cbd8dbee9ffd",
+      "previous_rows": 26,
+      "new_rows": 60,
+      "new_reused_physical_registry_venue_identities": 34,
+      "previous_the_pit_games": 994,
+      "final_the_pit_games": 1031,
+      "notes": "Per-stage ownership permits update to venues authoring; no accepted physical chronology re-researched; all 34 reused exact immutable venue identities."
+    },
+    {
+      "name": "stage4-authoring/conferences.csv",
+      "owned_by": "Stage 3B",
+      "action": "ADDED",
+      "new_sha256": "3569f35dbe11c97ad2f31a9115fa90fc7556b36b3889b9b1c008f1324d3e4cb0",
+      "interval_rows": 5,
+      "basis": "https://golobos.com/new-mexico-mens-basketball-historical-stats-box-scores"
+    }
+  ],
+  "stage4_preflight_status": "NOT_EXECUTED_NOT_PASS",
+  "full_parent_ledger_semantic_preservation_defects": 0,
+  "stage4_started": false,
+  "stage3b_complete": false
+}

@@ -1,0 +1,69 @@
+{
+  "authoring_members": {
+    "conferences.csv": "stage4-authoring/conferences.csv",
+    "opponents.csv": "stage4-authoring/opponents.csv",
+    "venues.csv": "stage4-authoring/venues.csv"
+  },
+  "authoring_opponent_rows": 986,
+  "conference_rows": 5,
+  "coverage": {
+    "primary_source_historical_cutoff": "2025-2026",
+    "required_completed_season_cutoff": "2025-2026"
+  },
+  "defects": [
+    {
+      "curated_venue_name": "Moon Palace Resort",
+      "reason": "CURATED_VENUE_NOT_IN_AUTHORING_TABLE",
+      "source_game_id": "NM-2008-09-0006"
+    },
+    {
+      "curated_venue_name": "Moon Palace Resort",
+      "reason": "CURATED_VENUE_NOT_IN_AUTHORING_TABLE",
+      "source_game_id": "NM-2008-09-0007"
+    }
+  ],
+  "early_history_uncertainty": {
+    "present": false
+  },
+  "institutional_scope": {
+    "parent_artifact_sha256": "",
+    "present": true,
+    "program_inception_season": "1899-00",
+    "publication_universe": "INCEPTION_THROUGH_PRESENT",
+    "sha256": "0a2f5f57442c13ab3fe39aca572ac006be2d508bf279eccd5ef00c87657d125e",
+    "top_level_scope": "INCEPTION+",
+    "transition_mode": "NEW_LANE"
+  },
+  "ledger_rows": 2891,
+  "legacy_opponent_compatibility": {
+    "authoring_opponent_rows": 986,
+    "legacy_literal_mapping_rows_added": 0,
+    "package_opponent_rows": 986
+  },
+  "legacy_opponent_schema_compatibility": {
+    "legacy_schema_detected": false,
+    "projected_canonical_columns": [],
+    "projection_is_in_memory_only": true,
+    "source_opponent_rows": 986
+  },
+  "missing_authoring_files": [],
+  "opponent_rows": 986,
+  "projected_source_games": 2891,
+  "research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "stage": "STAGE_4_AUTHORING_PREFLIGHT",
+  "stage3a4_opponent_home_responsibility": {
+    "declared_stage3a4_rows": null,
+    "ledger_regular_season_opponent_home_rows": 1066,
+    "material_literal_source_gap_rows": 0,
+    "present": true,
+    "reconciled": true,
+    "sidecar_rows": 1066
+  },
+  "stage3b_checkpoint_sha256": "e0faaffb00adf005f3a8656a9ebcc6663c1940d5c23cc3107d5a035144368ae7",
+  "stage3b_parent_topology": "CURRENT_ROOT",
+  "stage3b_status": "INTEGRATION_PREFLIGHT_READY",
+  "status": "STAGE4_AUTHORING_INPUT_INVALID",
+  "venue_rows": 60
+}
