@@ -1,14 +1,14 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "grand-canyon-stage2-current-main-refresh-0001",
+  "request_id": "grand-canyon-stage2-census-0003",
   "school_key": "grand-canyon",
-  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
-  "previous_control_state_commit": "12df4e3d81df8e5d02e0fc025cf8cf0c00b23ee1",
-  "previous_control_state_sha256": "1163232133aeac20409fda82d00d4c50cd82c99fbf195c56fdeb708790680cb3",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "39efee760a896ce9b48df5e202b33a71cdd1282d",
+  "previous_control_state_sha256": "8fe5116770b28a3232714dc0a76d851e52f0a3e7337c4fa47cfc0cb7cafd00e3",
   "expected_protected_main_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
   "target_branch": "data/grand-canyon-onboarding",
-  "target_sha": "8c36e5aaf4a8fda8975cbeca79f8401d5ccbae81",
+  "target_sha": "80987917f9fa33b3a772cfdf59c43564840677fb",
   "phase0_successor": {
     "path": ".remote-implementation/successors/grand-canyon/grand-canyon-phase0-0001/successor-manifest.json",
     "sha256": "a730d3508dafea48e6cfd33825e9803afc9cc03b54fd9e63662a8c52d4efcbb8"
@@ -21,16 +21,15 @@
     "path": ".remote-implementation/successors/grand-canyon/grand-canyon-stage2-opponent-display-normalize-0001/successor-manifest.json",
     "sha256": "371f561d3af7cbdb29ba9ffed86568fb6e77b0e84fa1e462db170abaad6e57d6"
   },
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/grand-canyon/grand-canyon-stage2-current-main-refresh-0001/successor-manifest.json",
+    "sha256": "156c411cf7628b2e03d2e0c53f5ac992a0660e0430c4a1a9f418231268d7efc8"
+  },
   "integration_freeze_sha256": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
   "semantic_snapshot_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
-  "current_main_refresh_authorization": {
-    "approved": true,
-    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
-    "authorization_basis": "Existing owner-authorized Grand Canyon Stage 2 and independently fresh-verified narrow registered-key and opponent-display successors. Protected main advanced solely through the exact validated tooling-only PR #741 two-parent merge 5a6b621a8c3367e931610cf7a421aa4a60b04587. GitHub comparison from merge base 242370fc551fd749c157c74d92917ddfafbe40e0 shows exactly 10 target-only and 25 main-only paths, zero overlap and no protected-main Grand Canyon school paths. Permanent runner must independently authenticate disjointness, the unchanged six-file target package, preserved Integration Freeze and semantic snapshot, guarded CAS, and exact-tree fresh verification. No historical/shared authority changes."
-  },
   "creation_provenance": {
-    "origin": "Grand Canyon same serialized Implementation Stage 2; owner Proceed after PR #741 exact-head validation and verified tooling-only protected-main merge.",
-    "authorization": "Exactly one guarded STAGE2_CURRENT_MAIN_REFRESH from target 8c36e5aaf4a8fda8975cbeca79f8401d5ccbae81 to protected main 5a6b621a8c3367e931610cf7a421aa4a60b04587. Preserve immutable Research and Integration Freeze, phase0/registered-key/display chain. No phase_continuation because an authenticated prior recommendation map does not yet exist; next step after fresh PASS is a new read-only Stage 2 census. No owner-gate approval, basketball decision mutation, sealed apply, Preview, release, or Production authorized."
+    "origin": "Grand Canyon SAME serialized Implementation Stage 2; owner Continue following independently verified current-main refresh 0001 after PR #741.",
+    "authorization": "One ordinary tracked-read-only Stage 2 capability census against exact refreshed Grand Canyon head 80987917f9fa33b3a772cfdf59c43564840677fb and current protected main 5a6b621a8c3367e931610cf7a421aa4a60b04587. Authenticate Phase 0, registered-key rebase, display normalization and fresh-verified refresh successors, preserve immutable Integration Freeze/semantic snapshot, run the permanent Stage 2 coordinator, and checkpoint full blocker and decision-universe population. No stale hash assertion or recommendation map, no historical meaning adjustment, tracked basketball mutation, Gate 1 authority/approval, seal/apply, Preview, release, or Production."
   },
   "authority": {
     "owner_gate_1": false,
@@ -43,8 +42,8 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": false,
-    "stage2_current_main_refresh": true,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
     "stage2_current_program_key_rebase": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
