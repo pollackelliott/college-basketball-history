@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "kind": "AIR_FORCE_RESEARCH_FROZEN_EXACT_PACKAGE_MANIFEST",
+  "school_key": "air-force",
+  "status": "PASS",
+  "approved_research_base_sha": "3f5a15458aa468347e56e669327d6fe4c9c6ee69",
+  "protected_main_at_freeze": "e93cb113fed2255e3cf0904fc8fbbeda92802868",
+  "archive": {
+    "path": "research/air-force/freeze/0059-research-frozen/air-force-research-frozen.zip",
+    "sha256": "28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a",
+    "git_blob_sha": "742114145724f40f3dc5e4ca39b27ff1594b287d",
+    "bytes": 714526,
+    "compression": "ZIP_STORED",
+    "sorted_six_flat_members": true,
+    "entry_time": "1980-01-01T00:00:00",
+    "unix_file_mode": "100644",
+    "record_source": "Stage 6 accepted six file bytes"
+  },
+  "six_members": {
+    "conferences.csv": {
+      "sha256": "63ff694ac08bcb26d2fd9e02ae21b2473f5cd3cc7471771e93f59148135130cd",
+      "git_blob_sha": "c3af370460850d541def9a81c8f708f0fdb14651"
+    },
+    "notes.md": {
+      "sha256": "7555c1ed7172b3f5d9ee3e91a3ca8b90ba08f73ea7d6298ca8d95b654f2cf2c6",
+      "git_blob_sha": "a8df518895720e3ba8fca97f6903f392e6858ee1"
+    },
+    "opponents.csv": {
+      "sha256": "22c17b1767f4b51b0da4222133f295cee335c2ca393cbbca8380cc59b66ef84a",
+      "git_blob_sha": "9448e7c25b34a08dab54127961fd5f3587abfe8f"
+    },
+    "source-games.csv": {
+      "sha256": "ad70cdc991309514f28a0ab48625bea672eaf6757a1d92e296cc9c03cb995a73",
+      "git_blob_sha": "33148874555c7369b9f59ebe011ce74aeff0f933"
+    },
+    "source-notes.md": {
+      "sha256": "3577dbd62d3e37685da0d3c69f56b7dc329a4837dc9f032af167374ac167779f",
+      "git_blob_sha": "b3fe095c79afd65f8ecc94be97230f0221322418"
+    },
+    "venues.csv": {
+      "sha256": "d36cd8791505e474a947bfa1f8a1f0a3dce110b5f70d351c94c7ec8976277098",
+      "git_blob_sha": "9d1b370dcf6d364c07c9508458aad201fdc26b8e"
+    }
+  },
+  "authority": {
+    "stage5_owner_status": "APPROVED_AS_PRESENTED",
+    "stage6_terminal_commit_sha": "bae36536facc813ed05ae08017e0a389885e8c90",
+    "stage6_package_source_commit_sha": "9250e0b447ca4dade5c5cdd4561643fee997cc03",
+    "stage6_permanent_validation_run_id": 46336248591,
+    "stage6_validation_status": "PASS",
+    "stage7_owner_proceed": true
+  },
+  "binary_verification": {
+    "known_local_git_hash": "742114145724f40f3dc5e4ca39b27ff1594b287d",
+    "uploaded_git_blob_sha": "742114145724f40f3dc5e4ca39b27ff1594b287d",
+    "match": true,
+    "archive_sha256_from_independent_Stage6_proof": "28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a",
+    "archive_bytes_verified": 714526
+  }
+}
