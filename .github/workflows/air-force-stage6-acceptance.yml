@@ -1,0 +1,150 @@
+name: Air Force Stage 6 exact-head permanent acceptance
+on:
+  push:
+    branches:
+      - research/air-force-owner-road-0052-transport
+    paths:
+      - .github/workflows/air-force-stage6-acceptance.yml
+permissions:
+  contents: read
+jobs:
+  research-acceptance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout exact Air Force successor and immutable Stage 4 parent
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+          path: candidate
+      - name: Checkout exact protected-main permanent tooling
+        uses: actions/checkout@v4
+        with:
+          ref: '5a6b621a8c3367e931610cf7a421aa4a60b04587'
+          persist-credentials: false
+          path: runtime
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Authenticate exact Research parent, protected main, and candidate
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C runtime rev-parse HEAD)" = "5a6b621a8c3367e931610cf7a421aa4a60b04587"
+          test "$(git -C candidate rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git -C candidate rev-parse HEAD^)" = "fdbca97650d065d81ab0bb88e5f05a894a381e4a"
+          test "$(git ls-remote https://github.com/pollackelliott/college-basketball-history.git refs/heads/main | cut -f1)" = "5a6b621a8c3367e931610cf7a421aa4a60b04587"
+          test "$(git -C candidate show fdbca97650d065d81ab0bb88e5f05a894a381e4a:research/air-force/stage6/venue-round-repair-0055/candidate-reconciliation.json | python -c 'import sys,json;assert json.load(sys.stdin)["status"]=="RECONCILIATION_PASS_PERMANENT_RESEARCH_CHECK_PENDING"')" = ""
+          mkdir -p output
+      - name: Execute unchanged protected-main permanent research-check on Stage 6 successor
+        shell: bash
+        run: |
+          set -euo pipefail
+          PYTHONPATH=runtime/tools python runtime/tools/onboarding_hardening.py research-check air-force candidate/research/air-force/stage6/venue-round-repair-0055/package | tee output/permanent-research-check.log
+      - name: Independently reconcile game continuity and acceptance, emit immutable exact six-file zip
+        shell: bash
+        run: |
+          set -euo pipefail
+          PYTHONPATH=runtime/tools python - <<'PY'
+          import csv,io,json,hashlib,os,sys,zipfile,collections
+          from pathlib import Path
+          from onboarding_hardening import research_portfolio_report, venue_summary_consistency_report, refresh_venue_assignment_summaries
+          root=Path('candidate/research/air-force')
+          old=root/'stage4/owner-road-stage4-0052-result/package'
+          new=root/'stage6/venue-round-repair-0055/package'
+          output=Path('output')
+          output.mkdir(exist_ok=True)
+          names=('source-games.csv','opponents.csv','venues.csv','conferences.csv','notes.md','source-notes.md')
+          assert sorted(x.name for x in new.iterdir())==sorted(names)
+          assert all((new/name).is_file() for name in names)
+          assert (new/'opponents.csv').read_bytes()==(old/'opponents.csv').read_bytes()
+          assert (new/'conferences.csv').read_bytes()==(old/'conferences.csv').read_bytes()
+          def read(folder,name):
+              with (folder/name).open(newline='',encoding='utf-8') as stream:
+                  return list(csv.DictReader(stream))
+          before=read(old,'source-games.csv')
+          after=read(new,'source-games.csv')
+          v_before=read(old,'venues.csv')
+          v_after=read(new,'venues.csv')
+          assert len(before)==len(after)==1928 and len(v_before)==52 and len(v_after)==54
+          left={x['source_game_id']:x for x in before}
+          right={x['source_game_id']:x for x in after}
+          assert len(left)==len(right)==1928 and set(left)==set(right)
+          allowed={'notes','curated_postseason_round','curated_venue_name','city','site_research_basis','site_research_status'}
+          deltas={}
+          for key in sorted(left):
+              pairs={k:(left[key][k],right[key][k]) for k in left[key] if left[key][k]!=right[key][k]}
+              if pairs:
+                  assert set(pairs)<=allowed,(key,pairs)
+                  deltas[key]=pairs
+          assert set(deltas)=={
+              'AF-1996-97-008','AF-1998-99-008','AF-1959-60-006',
+              'AF-1961-62-023','AF-2003-04-029','AF-2005-06-031'
+          },deltas
+          core=('game_date','source_opponent_label','normalized_opponent_key','team_score',
+                'opponent_score','played_result','raw_text','curated_site_type','curated_game_type',
+                'source_venue_name','source_page','country','state')
+          assert all(all(left[k][f]==right[k][f] for f in core) for k in left)
+          assert right['AF-1959-60-006']['curated_site_type']=='OPPONENT_HOME'
+          assert right['AF-1959-60-006']['curated_venue_name']=='Alumni Hall'
+          summary=venue_summary_consistency_report(after,v_after)
+          assert summary['status']=='PASS' and not summary['errors'] and not summary['warnings'],summary
+          refreshed,refreshrpt=refresh_venue_assignment_summaries(after,v_after)
+          assert refreshrpt['status']=='PASS' and refreshrpt['changed_row_count']==0,refreshrpt
+          assert len(refreshed)==54
+          status=research_portfolio_report(new,school_key='air-force')
+          assert status['status']=='PASS' and not status['errors'] and not status['warnings'],status
+          assert status['counts']['competitive_games']==1928,status
+          assert status['counts']['unresolved_opponents']==0,status
+          assert status['counts']['unknown_exact_dates']==0,status
+          assert status['counts']['unknown_played_scores']==0,status
+          sha={}
+          for name in names: sha[name]=hashlib.sha256((new/name).read_bytes()).hexdigest()
+          zip_path=output/'air-force-stage6-successor-0055.zip'
+          with zipfile.ZipFile(zip_path,'w',compression=zipfile.ZIP_STORED) as z:
+              for name in sorted(names):
+                  info=zipfile.ZipInfo(name,date_time=(1980,1,1,0,0,0))
+                  info.compress_type=zipfile.ZIP_STORED
+                  info.external_attr=0o100644 <<16
+                  z.writestr(info,(new/name).read_bytes())
+          digest=hashlib.sha256(zip_path.read_bytes()).hexdigest()
+          zipped=research_portfolio_report(zip_path,school_key='air-force',expected_sha256=digest)
+          assert zipped['status']=='PASS' and not zipped['errors'] and not zipped['warnings'],zipped
+          s=status['counts']['site_completeness']
+          game_classes=collections.Counter(x['curated_site_type'] for x in after)
+          NCAA={x['source_game_id']:x['curated_postseason_round'] for x in after if x['curated_game_type']=='NCAA_TOURNAMENT'}
+          assert NCAA=={'AF-1959-60-006':'R32','AF-1961-62-023':'R32','AF-2003-04-029':'R64','AF-2005-06-031':'R64'}
+          unresolved_home=[x for x in after if x['curated_site_type']=='SOURCE_PROGRAM_HOME' and not x['curated_venue_name']]
+          unresolved_historical_neutral=[x for x in after if x['curated_site_type']=='NEUTRAL' and x['curated_game_type']=='REGULAR_SEASON' and not x['curated_venue_name'] and int(x['season_label'][:4])<=1995]
+          unresolved_modern_neutral=[x for x in after if x['curated_site_type']=='NEUTRAL' and x['curated_game_type']=='REGULAR_SEASON' and not x['curated_venue_name'] and int(x['season_label'][:4])>=1996]
+          assert len(unresolved_home)==19 and len(unresolved_historical_neutral)==50 and not unresolved_modern_neutral
+          result={'kind':'AIR_FORCE_STAGE6_PERMANENT_ACCEPTANCE_AND_PROVENANCE',
+                  'status':'PASS',
+                  'protected_main_tool_sha':'5a6b621a8c3367e931610cf7a421aa4a60b04587',
+                  'candidate_commit_sha':os.environ['GITHUB_SHA'],
+                  'parent_commit_sha':'fdbca97650d065d81ab0bb88e5f05a894a381e4a',
+                  'game_ids_changed':sorted(deltas),
+                  'changed_fields':{k:sorted(v) for k,v in deltas.items()},
+                  'game_count':1928,
+                  'game_classes':dict(game_classes),
+                  'venue_rows_old':52,'venue_rows_new':54,
+                  'site_debt':{'HOME':19,'HISTORICAL_NEUTRAL':50,'MODERN_NEUTRAL':0},
+                  'ncaa_rounds':NCAA,'venue_summary':{'status':summary['status'],'checked_groups':summary['checked_groups'],'mismatch_groups':summary['mismatch_groups'],'changed_on_refresh':refreshrpt['changed_row_count']},
+                  'research_check':status,'package_member_sha256':sha,
+                  'zip_sha256':digest,'zip_bytes':zip_path.stat().st_size,
+                  'zip_research_check_status':zipped['status'],'approval':{'non_d1_identity_count':47,'non_d1_game_count':251}}
+          (output/'stage6-permanent-validation.json').write_text(json.dumps(result,indent=2,sort_keys=True)+'\n')
+          print('PERMANENT_RESEARCH_CHECK_PASS',len(after),'GAMES','HOME_GAPS',len(unresolved_home),
+                'HISTORICAL_NEUTRAL_GAPS',len(unresolved_historical_neutral))
+          print('STAGE6_EXACT_SIX_FILE_ZIP_SHA256',digest)
+          PY
+      - name: Upload exact-head permanent Research validation and successor ZIP
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: air-force-stage6-permanent-acceptance
+          path: output/
+          if-no-files-found: warn
+          retention-days: 14
