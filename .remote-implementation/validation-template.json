@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-jose-state-raleigh-venue-maintenance-0001",
+  "school_key": "san-jose-state",
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "expected_protected_main_sha": "4ad6652375b0cd366925789ebb833fb90538ba5a",
+  "target_branch": "maintenance/san-jose-state-raleigh-identity-merge",
+  "venue_maintenance_spec": {
+    "path": ".remote-implementation/requests/san-jose-state/san-jose-state-raleigh-venue-maintenance-0001/venue-maintenance-spec.json",
+    "sha256": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80"
+  },
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json",
+  "expected_plan_sha256": "51cd33282544bc8dbcaa9206d5e7cd420e0144dfabebbf0a930bc10b5e133896",
+  "maintenance_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "authorization_basis": "Binding owner/Control Center explicit ruling https://github.com/pollackelliott/college-basketball-history/issues/745#issuecomment-7280216190 ; only approved VEN-001094 -> VEN-000110; one Fordham venue row, no geography correction. Permanent plan exact SHA from run https://github.com/pollackelliott/college-basketball-history/actions/runs/46434711659 .",
+    "spec_sha256": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80"
+  },
+  "creation_provenance": {
+    "origin": "San Jose State ordinary serialized Implementation Stage 1, immutable Research Freeze 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21. Raleigh venue duplicate validated against protected main 4ad6652375b0cd366925789ebb833fb90538ba5a; issue #745 binding Control Center ruling.",
+    "authorization": "CONTROL_CENTER_EXPLICIT exact venue identity maintenance only. One physical arena, VEN-001094 absorbed by VEN-000110, Fordham one school venue representation, no geographic corrections; complete permanent planner exact plan SHA 51cd33282544bc8dbcaa9206d5e7cd420e0144dfabebbf0a930bc10b5e133896, zero blockers. Guarded lock, write-ahead, CAS, independent exact-tree replay, then separate reviewed protected-main PR. Do not extend to Stage 2, Phase 0 or any owner gate."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": true,
+    "phase0_scope_supersession": false
+  }
+}
