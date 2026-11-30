@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE3B_NCAA_SOURCE_VARIANTS_AND_SITE_ALIAS_V1",
+  "research_parent": "2e45050bc3fcc092efd73a13a4eb920a0f685eb1",
+  "dates_and_scores_unchanged": true,
+  "unadjudicated_source_discrepancies": [
+    {
+      "game_id": "NM-1983-84-0032",
+      "issue": "1984 WAC date",
+      "accepted": "1984-03-07",
+      "alternate": "1984-03-08",
+      "prior_checkpoint": "0023"
+    },
+    {
+      "game_id": "NM-1967-68-0028",
+      "issue": "1968 NCAA date",
+      "accepted": "1968-03-16",
+      "alternate": "1968-03-17",
+      "prior_checkpoint": "0024"
+    },
+    {
+      "game_id": "NM-1995-96-0032",
+      "issue": "UNM retrospective 2021-22 NCAA history W 63-56 vs original accepted year-by-year literal W 69-48 and independent college-basketball matchup record",
+      "accepted_literal": "M15 [23] vs.Kansas State 1 NCAA W 69-48",
+      "source_alternate": "W 63-56",
+      "institutional_appearance_table": "https://storage.googleapis.com/golobos-com/2021/11/3bc8f8ba-2022mbb_recordbook.pdf",
+      "independent_url": "https://www.sports-reference.com/cbb/schools/new-mexico/men/1996-schedule.html",
+      "action": "PRESERVE_ACCEPTED_SOURCE_FACT_REPORT_DISCREPANCY_ONLY"
+    }
+  ],
+  "venue_aliases_are_identifications_not_new_venue_creations": true,
+  "separate_risk": "Checkpoint 0023 shared conference reference for 1992 WAC Delta Center, Salt Lake City and 2013 NCAA EnergySolutions Arena share one physical Salt Lake City building; Stage 3B venue authoring must merge aliases by identity, not create two physical keys.",
+  "reference_scope": "All 25 new NCAA site rows and prior 131 exact-site index are event/year/game ID matched; neither competitor home-location alone nor neutral H/A/N labels used as building evidence.",
+  "execution": {
+    "remote_workflow_dispatches": 0,
+    "new_bespoke_school_workflows": 0,
+    "owner_relay_questions": 0,
+    "independent_games_assessed": 25,
+    "venue_cohorts": 17,
+    "new_site_dispositions": 25,
+    "research_stage": "Stage 3B",
+    "Stage4_not_started": true
+  }
+}

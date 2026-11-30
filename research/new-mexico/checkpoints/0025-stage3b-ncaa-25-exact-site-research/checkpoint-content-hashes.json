@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE3B_NCAA_25_HISTORICAL_EXACT_SITE_MANIFEST_V1",
+  "checkpoint": "0025-stage3b-ncaa-25-exact-site-research",
+  "parent_research_sha": "2e45050bc3fcc092efd73a13a4eb920a0f685eb1",
+  "protected_main_sha": "e93cb113fed2255e3cf0904fc8fbbeda92802868",
+  "immutable_research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "parent_stage3a4_ledger_blob": "9096f1d34f9a158ab609ef2dac47a9449b4f26fe",
+  "previous_complete_NCAA_HAN_overlay_blob": "02adb487765ad8da284b44e8a4848c2b66abd220",
+  "full_sites_overlay_supported": 156,
+  "stage3b_complete": false,
+  "stage4_started": false,
+  "files": [
+    {
+      "path": "stage3b-ncaa-25-exact-sites.json",
+      "git_blob_sha": "39a4df4ee1857f34bd38a7f23ad89f93a2292bd1",
+      "sha256": "0075a5b87c5cfd28f9d23c5722bc19264d8f85215c4dabf6561177d7788509b5",
+      "bytes": 29807
+    },
+    {
+      "path": "stage3b-156-exact-site-index.json",
+      "git_blob_sha": "daf5ba46790680b985df8dc9419898b32f0ec9b1",
+      "sha256": "19a7da77e66c2e2fda0664e56593d2920647373b730398016ea6430ef65d8657",
+      "bytes": 42171
+    },
+    {
+      "path": "stage3b-ncaa-17-event-cohort-audit.json",
+      "git_blob_sha": "c7e72f29051a3c9e0ec6f8099cf760ebb7bc980b",
+      "sha256": "4dc6c79714858bf2fe2d7a7f08219af3aef95e226838c84f538ac595bdf584ad",
+      "bytes": 13084
+    },
+    {
+      "path": "stage3b-ncaa-venue-alias-notes.json",
+      "git_blob_sha": "36ab790b3a66d61a7da93fc1d289b572fb89565e",
+      "sha256": "cfc80252c3dab658175c4d5e7f9f29147d8f631dc623a4d5534c005285a796ca",
+      "bytes": 1637
+    },
+    {
+      "path": "stage3b-ncaa-qa.json",
+      "git_blob_sha": "1f48f9b4fa659a58232795b0e0aa51b5842b79ca",
+      "sha256": "d33f3a1be5cc34acfdb457e0a64d4a9387dbc3029cc03030f0c733a002f9b739",
+      "bytes": 852
+    },
+    {
+      "path": "stage3b-status.json",
+      "git_blob_sha": "7c123d2536490db99dc6353901645b39851de809",
+      "sha256": "fe137473f795f271210dc5085f124011860de53b6334a0b472990b20e3e0d7af",
+      "bytes": 1843
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha": "a579bb8865733b36e48103942d1189f9fdbf9a98",
+      "sha256": "14de0611e3eeafd551f22f65e0dfd071d4fdb9e973051c13b506a0aacf2664e8",
+      "bytes": 3798
+    },
+    {
+      "path": "stage3b-preserved-source-discrepancies.json",
+      "git_blob_sha": "015aec96641e029a88f12a176bfd0e0aee3a49e5",
+      "sha256": "f25be48bc2a484bb9f9852490ddf0dddc6dae63ff5ec4cf7acfa8c5d7597b3d6",
+      "bytes": 2069
+    },
+    {
+      "path": "stage4-authoring/institutional-scope.json",
+      "git_blob_sha": "0c1e3d61cebd444008e8c6e520c78e6444843b70",
+      "sha256": "0a2f5f57442c13ab3fe39aca572ac006be2d508bf279eccd5ef00c87657d125e",
+      "bytes": 840
+    },
+    {
+      "path": "stage4-authoring/opponents.csv",
+      "git_blob_sha": "b7e4b9b75603cbeea392aa8b116f8d28b23b5d76",
+      "sha256": "3f13c990306abe2b856cda74e768ecf3d3adf65b091c3ec80df60a1bd09efc44",
+      "bytes": 242748
+    },
+    {
+      "path": "stage4-authoring/venues.csv",
+      "git_blob_sha": "982af28670fdf6fb5918773e312156b5e1e9ed06",
+      "sha256": "79aaddf71900990daa96bca28c6fdc5acbb9fd06637e69b10b68ed963c5521e7",
+      "bytes": 15064
+    }
+  ]
+}
