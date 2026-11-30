@@ -886,15 +886,15 @@
   "active_lock_commit": "2de0776ffe2cd6732027a2c05029e1ea0414c40e",
   "active_lock_owner": "github-actions:46537597501:1",
   "active_operation": "STAGE2_SEALED_APPLY",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "889ca790bd211ebb59e25a67f2f9be3a91267b71",
+  "active_prepared_tree_sha": "78c12627c67437422ca3890595daa8c1668e0e6a",
   "active_request_id": "san-jose-state-stage2-sealed-apply-0001",
   "active_request_sha256": "bc92b5e52a3b4e1a7c3543829c91bfb2cedb47a77dcba321d4569d9c797a09c0",
   "active_school_key": "san-jose-state",
   "active_target_branch": "data/san-jose-state-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/san-jose-state/san-jose-state-stage2-sealed-apply-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "90b979dcddbbcdbba922eec35412c70e72570d286ac21a6f284ef211df2f13fb",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -1771,5 +1771,5 @@
   "lock_acquisition_request_commit": "ce78c96470cd262d91a88dc3457ef6553d8d20a7",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
