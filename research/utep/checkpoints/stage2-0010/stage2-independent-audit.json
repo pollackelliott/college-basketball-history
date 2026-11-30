@@ -1,0 +1,66 @@
+{
+  "kind": "UTEP_STAGE2_TRANCHE_0010_FULL_POPULATION_AUDIT_V1",
+  "result": "PASS_SAME_STAGE_NOT_STAGE2_COMPLETE",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_research_commit_sha": "5e8aa91f5634d4479cd56223b445b7be7ca60ba8",
+  "parent_checkpoint_manifest_sha256": "25db595b2c3caecdc64233eb90044624b79ed878e85b4c2abc5608a4482caa42",
+  "protected_main_sha_at_start": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "total_played_games": 2676,
+  "unique_game_ids": 2676,
+  "literal_opponent_labels": 867,
+  "newly_resolved_families": 7,
+  "newly_resolved_source_labels": 5,
+  "games_changed_identity_only": 10,
+  "new_non_d1_game_identities": 10,
+  "new_current_d1_game_identities": 0,
+  "stage1_facts_changed": 0,
+  "game_type_changed": 0,
+  "site_type_changed": 0,
+  "source_site_token_changed": 0,
+  "no_games_added_or_removed": true,
+  "source_literal_identity_projection_reconciles": "PASS_WITH_TWO_EXACT_GAME_ID_SCOPED_EXCEPTIONS",
+  "previously_researched_identity_keys_preserved": true,
+  "all_inherited_stage1_members_unchanged": true,
+  "owner_INCEPTION_plus_unchanged": true,
+  "current_d1_key_collision_check": "PASS_against_365_pinned_main_D1_keys",
+  "initial_unresolved_games": 40,
+  "remaining_unresolved_games": 30,
+  "remaining_unresolved_literal_labels": 12,
+  "remaining_unresolved_families": 11,
+  "source_era_qualifications": [
+    "Two 1950-51 source-literal at Chihuahua games are Chihuahuita per UTEP yearbook, NOT whole source-label Chihuahua series",
+    "Two 1919-20 Bankers City League games are period-specific; nine later Bankers unresolved",
+    "Feldmans 1926 is explicit game in UTEP four-game Feldman's series, matched to accepted historical key",
+    "Myers is a period El Paso City League opponent named in 1920 newspaper",
+    "Dowell's Cafe AAU documented by UTEP 1951 yearbook and contemporary Texas Tech sources",
+    "Johnson Floormen and San Antonio Reemers are source-exact named historical opponents with no sponsor genealogy"
+  ],
+  "preserved_ambiguous_holds": [
+    "Bankers 9 later games are not given a single organizational genealogy",
+    "Chihuahua 9 earlier games not merged with Chihuahuita or Dorados",
+    "Fort Bliss may refer to more than one military formation",
+    "Colonia Juarez may refer to school or community team",
+    "Western Arizona not mapped based solely on a similar institution name"
+  ],
+  "stage2_complete": false,
+  "opponent_authoring_capsule_deferred": true,
+  "newly_fully_resolved_families": 5,
+  "newly_partially_resolved_families": 2,
+  "mixed_literal_map_exceptions": {
+    "Bankers": {
+      "resolved_game_ids": [
+        "UTEP-1919-20-001",
+        "UTEP-1919-20-010"
+      ],
+      "remaining_game_count": 9
+    },
+    "at Chihuahua": {
+      "resolved_game_ids": [
+        "UTEP-1950-51-001",
+        "UTEP-1950-51-002"
+      ],
+      "remaining_game_count": 3
+    }
+  },
+  "mixed_literal_label_census_status": "REMAINS_UNRESOLVED_WHOLE_LABEL_MAPPING_BY_DESIGN"
+}
