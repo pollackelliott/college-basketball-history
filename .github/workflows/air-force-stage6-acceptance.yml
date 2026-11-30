@@ -34,7 +34,9 @@ jobs:
           set -euo pipefail
           test "$(git -C runtime rev-parse HEAD)" = "5a6b621a8c3367e931610cf7a421aa4a60b04587"
           test "$(git -C candidate rev-parse HEAD)" = "$GITHUB_SHA"
-          test "$(git -C candidate rev-parse HEAD^)" = "dd1f4b10b7cb62d7c96b9abb90256da6d2e812d7"
+          git -C candidate merge-base --is-ancestor 9250e0b447ca4dade5c5cdd4561643fee997cc03 HEAD
+          test "$(git -C candidate rev-parse HEAD:research/air-force/stage6/venue-round-validation-0056/package/source-games.csv)" = "33148874555c7369b9f59ebe011ce74aeff0f933"
+          test "$(git -C candidate rev-parse HEAD:research/air-force/stage6/venue-round-validation-0056/package/venues.csv)" = "9d1b370dcf6d364c07c9508458aad201fdc26b8e"
           test "$(git ls-remote https://github.com/pollackelliott/college-basketball-history.git refs/heads/main | cut -f1)" = "5a6b621a8c3367e931610cf7a421aa4a60b04587"
           test "$(git -C candidate show fdbca97650d065d81ab0bb88e5f05a894a381e4a:research/air-force/stage6/venue-round-repair-0055/candidate-reconciliation.json | python -c 'import sys,json;assert json.load(sys.stdin)["status"]=="RECONCILIATION_PASS_PERMANENT_RESEARCH_CHECK_PENDING"')" = ""
           mkdir -p output
