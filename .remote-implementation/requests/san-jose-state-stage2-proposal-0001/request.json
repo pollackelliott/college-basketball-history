@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-jose-state-stage2-proposal-0001",
+  "school_key": "san-jose-state",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "f67e196c95880be28f8c9afbb4e6201a3d53c72a",
+  "previous_control_state_sha256": "fbf1391c8a450f1576676297b9009523f3b17695fdce0e83e9aa3b9e63c0970d",
+  "expected_protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "target_branch": "data/san-jose-state-onboarding",
+  "target_sha": "ce84837229ee0fdd4fa2db8cc1c9fd4f26493464",
+  "stage2_authority": {
+    "path": ".remote-implementation/successors/san-jose-state/san-jose-state-stage2-opponent-display-normalize-0001/successor-manifest.json",
+    "sha256": "a61378efe890e1619f0e299d77c9294a8e7b1e38a9eefdfffd2978dea9818958"
+  },
+  "integration_freeze_sha256": "7beb2c01977ceee0ca354aa6f8d4714b87370f470bdce61da102a2de7791e3b0",
+  "semantic_snapshot_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
+  "decision_universe_sha256": "335f7bd484eb2ecbd09136514f45ce898641d33866d596af07b8cc05a492ab74",
+  "recommendation_map": {
+    "path": ".remote-implementation/requests/san-jose-state-stage2-proposal-0001/recommendation-map.json",
+    "sha256": "0671148af928c1f11242d90d5e5926e3df3d615b84491e67c3ceb2f77edcbace"
+  },
+  "creation_provenance": {
+    "origin": "ChatGPT serialized San José State Implementation lane via GitHub connector",
+    "authorization": "Owner said Continue within existing authorized Implementation Stage 2. All 138 exact non-authoritative working recommendations and the 9 cardinality checks were consolidated from GitHub issue #748 and its exact checkpoint comments; this request authorizes only one read-only permanent STAGE2_PROPOSAL_REHEARSAL with independent fresh verification against unchanged frozen authority. No Owner Gate 1 approval, fill, sealing, apply, merge, Preview, publication, release, second Implementation lane, Research, or protected-main mutation is authorized."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  }
+}

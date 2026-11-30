@@ -874,18 +874,19 @@
     "san-jose-state-phase0-0001",
     "san-jose-state-stage2-current-main-refresh-0001",
     "san-jose-state-stage2-census-0002",
-    "san-jose-state-stage2-opponent-display-normalize-0001"
+    "san-jose-state-stage2-opponent-display-normalize-0001",
+    "san-jose-state-stage2-proposal-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_PROPOSAL_REHEARSAL",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "san-jose-state-stage2-proposal-0001",
+  "active_request_sha256": "cff8bedec356d923c4e8f078d5f598137cc13c09bc597dda7a88adad1ee229c7",
+  "active_school_key": "san-jose-state",
+  "active_target_branch": "data/san-jose-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1750,8 +1751,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/san-jose-state/san-jose-state-stage2-opponent-display-normalize-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "14103c87d242f063cbc58990fe58aff44371874bbb488f08412c2e958a296de6"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46523305801",
+  "lock_acquisition_request_commit": "a8718fb86066efb9b34e55771f7b619421a6b088",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_PROPOSAL_REHEARSAL_RUNNING"
 }
