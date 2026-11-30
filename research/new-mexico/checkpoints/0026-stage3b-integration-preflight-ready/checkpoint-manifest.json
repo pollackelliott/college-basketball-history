@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE3B_INTEGRATION_PREFLIGHT_READY_MANIFEST_V1",
+  "school_key": "new-mexico",
+  "stage": "STAGE_3B",
+  "status": "PREFLIGHT_READY_NOT_COMPLETE",
+  "research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "protected_main_sha": "4ad6652375b0cd366925789ebb833fb90538ba5a",
+  "parent_research_sha": "9acd836baf3fc5fa750606c15ba51c61765e4b48",
+  "authoritative_working_ledger": {
+    "name": "stage3b-working-ledger.csv",
+    "sha256": "1c88d29e4de4badd9f20fddb94d81945dfd93737e78e8bae86350661ccaa57a8"
+  },
+  "stage3b_historical_research_complete": true,
+  "stage3b_complete": false,
+  "permanent_preflight_executed": false,
+  "files": [
+    {
+      "name": "stage3b-working-ledger.csv",
+      "git_blob_sha": "d638bc049eecfc09b6c5e85ee1b7275ebd59f2bd",
+      "sha256": "1c88d29e4de4badd9f20fddb94d81945dfd93737e78e8bae86350661ccaa57a8",
+      "bytes": 2288703
+    },
+    {
+      "name": "stage4-authoring/venues.csv",
+      "git_blob_sha": "30ca669c61803ed753ecd3b512fd06eb9630726f",
+      "sha256": "a1295f787d89686493a9ab26cef4a2a3f9575b1d516dd4caa749cbd8dbee9ffd",
+      "bytes": 47160
+    },
+    {
+      "name": "stage4-authoring/conferences.csv",
+      "git_blob_sha": "0fafbb54609a1b2e1b7d10d7379818fe91cbbe23",
+      "sha256": "3569f35dbe11c97ad2f31a9115fa90fc7556b36b3889b9b1c008f1324d3e4cb0",
+      "bytes": 2057
+    },
+    {
+      "name": "stage3b-integration-qa.json",
+      "git_blob_sha": "2430cd08d16fc7e15c504df61bc5755145340b26",
+      "sha256": "e3b05ab918d2a3d275d212507915e9f12859b81bf97fb9b8c1e7f5f80c76eedc",
+      "bytes": 1433
+    },
+    {
+      "name": "stage3a4-opponent-home-outside-responsibility.json",
+      "git_blob_sha": "9082da98ef207b24fd08f7ed8e4d06aba979d7a5",
+      "sha256": "8f9a4c5566e809daa1601b3c1c95cba2f2b563e7bf5c3510f057ba7b41073078",
+      "bytes": 428493
+    },
+    {
+      "name": "stage4-authoring/opponents.csv",
+      "git_blob_sha": "b7e4b9b75603cbeea392aa8b116f8d28b23b5d76",
+      "sha256": "3f13c990306abe2b856cda74e768ecf3d3adf65b091c3ec80df60a1bd09efc44",
+      "bytes": 242748
+    },
+    {
+      "name": "stage4-authoring/institutional-scope.json",
+      "git_blob_sha": "0c1e3d61cebd444008e8c6e520c78e6444843b70",
+      "sha256": "0a2f5f57442c13ab3fe39aca572ac006be2d508bf279eccd5ef00c87657d125e",
+      "bytes": 840
+    },
+    {
+      "name": "stage3b-status.json",
+      "git_blob_sha": "de9f2b39b5e365183f148a5b57c0543e3e0e7a69",
+      "sha256": "4a0f19a5276d56eefd240f894e0d451592c93166f0ce0c82c53ef53308e87681",
+      "bytes": 4371
+    },
+    {
+      "name": "README.md",
+      "git_blob_sha": "6f70f9403545aef89e2562de23e476c302e2c0f5",
+      "sha256": "2fdf4d87bc078d7b86f1684a4d9336302030edbfc5da2e5173089ed092c3af44",
+      "bytes": 5522
+    },
+    {
+      "name": "stage3b-authoring-replacement-audit.json",
+      "git_blob_sha": "f380416c88b41193558652e97e1e9046c968861c",
+      "sha256": "e1098795685e1a01da64efc1fa732f58363f7008e6a98a18453c0cfe7644ad4a",
+      "bytes": 1957
+    }
+  ]
+}
