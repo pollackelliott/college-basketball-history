@@ -14,45 +14,47 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
+    "stage2_gate1_seal": true,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": true,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from san-jose-state-stage2-gate1-fill-0001",
+    "authorization": "phase-persistent owner/Control Center authority inherited from san-jose-state-stage2-preseal-0001",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "bd4aeffe723f858ae6d3edea80033fa773a2b03fc425ab959e71edbcb1a28218",
   "decision_universe_sha256": "335f7bd484eb2ecbd09136514f45ce898641d33866d596af07b8cc05a492ab74",
+  "equivalence_sha256": "2477ffb838cf235ea52000bedf78c92e8d8752b48c6cf6728f902dccd5bae495",
   "expected_protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
   "filled_review_sha256": "cefd2f550d454e505068a17d94f2d9a6238746cfd80d53676adc950e7bfa5365",
   "integration_freeze_sha256": "7beb2c01977ceee0ca354aa6f8d4714b87370f470bdce61da102a2de7791e3b0",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_PRESEAL_REHEARSAL",
+  "operation": "STAGE2_GATE1_SEAL",
+  "owner_gate_1_approval_sha256": "44d2f514bdf3c9eb86124571f14940a862316742f52fcdda8931f1c880b96bb8",
   "phase_continuation": {
     "apply_request_id": "san-jose-state-stage2-sealed-apply-0001",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "san-jose-state-stage2-preseal-0001",
     "seal_request_id": "san-jose-state-stage2-gate1-seal-0001"
   },
-  "previous_control_state_commit": "3de4ed6cee2ff9043f8094c511072687bc235e1e",
-  "previous_control_state_sha256": "35c6c5b43e2925ce37898de3a74e97c66d625f62868fedefd08e84b2ee0e4b12",
+  "previous_control_state_commit": "61f9705b1790c8bb38e571829936533d5b28a162",
+  "previous_control_state_sha256": "e6eba01e32fc199ea8761620ba0614220045b48197415582912189eda069ad45",
   "recommendation_map_sha256": "ee824f55ed9252a2a2eaf6bcfdb92dbbb7e6857cc306902fcd89967788fc45d6",
-  "request_id": "san-jose-state-stage2-preseal-0001",
+  "request_id": "san-jose-state-stage2-gate1-seal-0001",
   "schema_version": 1,
   "school_key": "san-jose-state",
   "semantic_snapshot_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
-  "stage2_gate1_fill_checkpoint": {
-    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-stage2-gate1-fill-0001/checkpoint-manifest.json",
-    "sha256": "6a7ee3a0b52ac8e82a8ff4aa09a35121905b25f32d306ad266fa0c816aebc120"
+  "stage2_preseal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-stage2-preseal-0001/checkpoint-manifest.json",
+    "sha256": "1918432a4bc3d72c767b302279c51672c04417b904ed7545e185e0f49a52b06e"
   },
-  "stage2_gate1_fill_verification": {
-    "path": ".remote-implementation/verifications/san-jose-state/san-jose-state-stage2-gate1-fill-0001/stage2-gate1-fill-verification.json",
-    "sha256": "f70ef981bcd7f13dd5ff7d8b9d0cb85ac2cf9f0ee3ef018ac9740ee13c35507f"
+  "stage2_preseal_verification": {
+    "path": ".remote-implementation/verifications/san-jose-state/san-jose-state-stage2-preseal-0001/stage2-preseal-rehearsal-verification.json",
+    "sha256": "6b6498ff5168d13b60e3a35612fc3bf0a8d461248128127a1f438b71bad8f7e7"
   },
   "target_branch": "data/san-jose-state-onboarding",
   "target_sha": "ce84837229ee0fdd4fa2db8cc1c9fd4f26493464"
