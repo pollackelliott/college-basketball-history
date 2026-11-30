@@ -235,6 +235,20 @@ def _research_accounting(
     an unrelated resolved status mask a later unresolved one.
     """
 
+    # An explicit accepted HOME-venue research exception must not be masked by
+    # a generic legacy Stage 3A site-debt status. Require independent agreement
+    # across the accepted source and HOME-venue classifications; the permanent
+    # site gate still validates HOME, locality, and a substantive research basis.
+    if (
+        row.get("site_research_status", "").strip().upper()
+        == "RESEARCHED_UNRESOLVED_HOME_VENUE"
+        and row.get("stage3a2_home_venue_status", "").strip().upper()
+        == "RESEARCHED_UNRESOLVED_HOME_VENUE"
+    ):
+        return "RESEARCHED_UNRESOLVED_HOME_VENUE", _first(
+            row, "site_research_basis", "stage3a_site_research_basis"
+        )
+
     candidates = (
         (
             "stage3b_site_research_status",
@@ -558,7 +572,7 @@ def _legacy_score_projection(
     played result remain unchanged; only package-field orientation changes.
     """
 
-    team = _first(row, "team_score", "air_force_points", "wagner_points", "dayton_score", "score_for", "source_points_for", "source_score_for")
+    team = _first(row, "team_score", "new_mexico_points", "air_force_points", "wagner_points", "dayton_score", "score_for", "source_points_for", "source_score_for")
     opponent = _first(row, "opponent_score", "opponent_points", "score_against", "source_points_against", "source_score_against")
     result = _first(
         row, "played_result", "on_court_result", "source_result", "result"
@@ -1102,7 +1116,7 @@ def _semantic_projection_defects(
             "opponent_key",
             "canonical_opponent_key",
         ),
-        "team_score": ("team_score", "air_force_points", "wagner_points", "dayton_score", "score_for", "source_points_for", "source_score_for"),
+        "team_score": ("team_score", "new_mexico_points", "air_force_points", "wagner_points", "dayton_score", "score_for", "source_points_for", "source_score_for"),
         "opponent_score": ("opponent_score", "opponent_points", "score_against", "source_points_against", "source_score_against"),
         "played_result": (
             "played_result",
@@ -1134,7 +1148,7 @@ def _semantic_projection_defects(
         if projected[target] != expected:
             if target in {"team_score", "opponent_score"}:
                 original_team = _first(
-                    parent, "team_score", "air_force_points", "wagner_points", "dayton_score", "score_for", "source_points_for", "source_score_for"
+                    parent, "team_score", "new_mexico_points", "air_force_points", "wagner_points", "dayton_score", "score_for", "source_points_for", "source_score_for"
                 )
                 original_opponent = _first(
                     parent, "opponent_score", "opponent_points", "score_against", "source_points_against", "source_score_against"

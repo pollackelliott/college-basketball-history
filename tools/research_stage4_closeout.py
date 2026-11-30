@@ -633,7 +633,7 @@ def _administrative_representation_note(
         row, "played_result", "on_court_result", "source_result", "result"
     )
     team = _first_parent_value(
-        row, "team_score", "air_force_points", "wagner_points", "dayton_score", "score_for",
+        row, "team_score", "new_mexico_points", "air_force_points", "wagner_points", "dayton_score", "score_for",
         "source_points_for"
     )
     opponent = _first_parent_value(
@@ -996,7 +996,7 @@ def expected_parent_values(row: dict[str, str]) -> dict[str, str]:
             "canonical_opponent_key",
         ),
         "team_score": _first_parent_value(
-            row, "team_score", "air_force_points", "wagner_points", "dayton_score", "score_for", "source_points_for", "source_score_for"
+            row, "team_score", "new_mexico_points", "air_force_points", "wagner_points", "dayton_score", "score_for", "source_points_for", "source_score_for"
         ),
         "opponent_score": _first_parent_value(row, "opponent_score", "opponent_points", "score_against", "source_points_against", "source_score_against"),
         "played_result": _first_parent_value(
@@ -1098,7 +1098,7 @@ def _legacy_score_orientation_equivalent(
     """
 
     parent_team = _first_parent_value(
-        parent_row, "team_score", "air_force_points", "wagner_points", "dayton_score", "score_for", "source_points_for", "source_score_for"
+        parent_row, "team_score", "new_mexico_points", "air_force_points", "wagner_points", "dayton_score", "score_for", "source_points_for", "source_score_for"
     )
     parent_opponent = _first_parent_value(
         parent_row, "opponent_score", "opponent_points", "score_against", "source_points_against", "source_score_against"
