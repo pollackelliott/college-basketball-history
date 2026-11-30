@@ -1,6 +1,32 @@
 {
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "grand-canyon-release-readiness-0001",
+  "school_key": "grand-canyon",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "609ed95c2e6a129fe4fd5021c2823e201aeffd77",
+  "previous_control_state_sha256": "45eadb0d2f21a1b8e167e0c2bf9365af71e9273538d91e5eb6f9019b9fba67d3",
+  "expected_protected_main_sha": "e93cb113fed2255e3cf0904fc8fbbeda92802868",
+  "target_branch": "data/grand-canyon-onboarding",
+  "target_sha": "b67ca863a1e59794e336e5dc29000d35abf38f39",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/grand-canyon/grand-canyon-stage2-sealed-apply-0002/successor-manifest.json",
+    "sha256": "e9f41877546b85f51d662f632fcdfdff98dadf07882d6d61e4f024ddb904d83c"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/grand-canyon/grand-canyon-stage2-sealed-apply-0002/stage2-sealed-apply-verification.json",
+    "sha256": "f7cae0639e69abca43b9dcd38e3ab949da81ffcf74e1e7a1622fade01f3e1981"
+  },
   "approved_plan_hash": "6e9dba73a67a620416afec43de891cb252353caf4be3f52abd5543e09336e14b",
-  "approved_plan_sha256": "aabbebaa4706b1b4cce00814232362f18ea6643042b260ab85c3f734860778b6",
+  "release_manifest_sha256": "7bf51cd4a0a5b4d1ee4f27a40061e232096fa9a68865023f83d7d0533a879123",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "grand-canyon-release-preview-verify-0001"
+  },
+  "creation_provenance": {
+    "origin": "Grand Canyon same serialized Implementation lane; owner explicitly replied 'Proceed' after independent PASS of exact sealed apply successor b67ca863a1e59794e336e5dc29000d35abf38f39.",
+    "authorization": "Authorize the repository's one complete Stage 4 reversible release preparation phase for the exact sealed Grand Canyon successor: permanent read-only RELEASE_READINESS and independent fresh verification, connector-owned exact packet PR creation or exact-head reuse, ordinary required PR CI, Vercel exact-head Preview, and RELEASE_PREVIEW_VERIFY to independent OWNER_GATE_2_READY. Preserve the 51-path sealed plan and exact Owner Gate 1 approval; no new basketball mutation, no Owner Gate 2 approval, no PR merge, protected-main publication, or Production proof. The PREVIEW request ID is prebound; stop on changed main/target/approval/hashes/technical blocker."
+  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -9,47 +35,21 @@
     "recovery": false,
     "release": false,
     "release_gate2_approval": false,
+    "release_presentation_refresh": false,
     "release_preview_verify": false,
     "release_production_proof": false,
-    "release_readiness": false,
+    "release_readiness": true,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
+    "stage2_current_program_key_rebase": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": true,
-    "venue_identity_maintenance": false
-  },
-  "creation_provenance": {
-    "origin": "Grand Canyon same serialized Implementation Stage 3, replacement sealed apply after permanent NOT_ATTEMPTED abandonment and protected-main-only Research-doc advance.",
-    "authorization": "User's explicit APPROVED. Proceed Owner Gate 1 authorization for exactly ACCOMPLISHMENTS-GRAND-CANYON=VERIFY_REFERENCE_VALUES and PUBLICATION-GRAND-CANYON=ENABLE_PUBLIC_PAGE remains sealed under grand-canyon-stage2-gate1-seal-0001 and independently verified. The original grand-canyon-stage2-sealed-apply-0001 stopped after global lock but before any write-ahead/prepared commit/publication when protected main advanced; exact permanent RECOVER grand-canyon-stage2-sealed-apply-recovery-0001 succeeded with NOT_ATTEMPTED and IDLE/ABANDONED_NOT_ATTEMPTED. New main e93cb113fed2255e3cf0904fc8fbbeda92802868 merges PR #742 and differs from prior 5a6b621a8c3367e931610cf7a421aa4a60b04587 only in docs/research-portable-execution.md (Research-policy documentation), not basketball data or Implementation runtime. Re-run the existing permanent current-main pre-seal technical suite and all safeguards against exact unchanged data/grand-canyon-onboarding predecessor; under same owner-approved phase, authorize one guarded stage2 sealed apply and independent fresh verification only. No modification to sealed decisions, extra historical authority, direct protected-main mutation, release PR, Preview, Owner Gate 2, or Production."
-  },
-  "decision_id_set_sha256": "0587a43e19030ce4bde1a500fd2eb599d5119fd60b5f054908edd33cd64ffb7b",
-  "decision_universe_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
-  "expected_protected_main_sha": "e93cb113fed2255e3cf0904fc8fbbeda92802868",
-  "filled_review_sha256": "696d5773453a19a13687aa050ec101e3c0235172948f55caeffa673e7f3828d7",
-  "integration_freeze_sha256": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_SEALED_APPLY",
-  "owner_gate_1_approval_sha256": "08f394a4ab7667dd98c20197f97d809a0b1395df5f5dee3a347d4c468a11622f",
-  "previous_control_state_commit": "a2bf9f9d1bbdd4b4e0be5953b221199e52394434",
-  "previous_control_state_sha256": "10fbb8be537a4ce0169cf3dddd26024c8f4f19e33ca21956ab1b4e3ba8a2b5a0",
-  "recommendation_map_sha256": "2ecf21d2c7829ec6d808ef6a56c93f461e31a8d73cfeea1b9c971336d923c559",
-  "request_id": "grand-canyon-stage2-sealed-apply-0002",
-  "schema_version": 1,
-  "school_key": "grand-canyon",
-  "semantic_snapshot_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
-  "stage2_gate1_seal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-stage2-gate1-seal-0001/checkpoint-manifest.json",
-    "sha256": "7a18775e113823cd37642dd27356ad3354db4c5caa1ae453b16079f2b2a3351b"
-  },
-  "stage2_gate1_seal_verification": {
-    "path": ".remote-implementation/verifications/grand-canyon/grand-canyon-stage2-gate1-seal-0001/stage2-gate1-seal-verification.json",
-    "sha256": "45d0f227c6c5065785cda8528777a0b6d542fd8af2d33c5ecd950691e7ec3a4b"
-  },
-  "target_branch": "data/grand-canyon-onboarding",
-  "target_sha": "80987917f9fa33b3a772cfdf59c43564840677fb"
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false,
+    "expansion_phase0": false
+  }
 }
