@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "stage": "STAGE_2",
+  "status": "IN_PROGRESS",
+  "stage2_complete": false,
+  "stage3a_authorized": false,
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "parent_stage1_complete_commit": "da53042c963d2a25873345fdba18c7b8c906c0d2",
+  "parent_stage1_checkpoint_manifest_blob_sha": "4c7cd404380cf9e5adfe861dccea8098ec6179e5",
+  "stage1_game_ledger_blob_sha": "d51e78e88295e1abc8c89d13651c914adbad2c7a",
+  "stage1_accepted_games": 1011,
+  "stage1_record": {
+    "wins": 532,
+    "losses": 479
+  },
+  "source_representations": 1036,
+  "source_literal_opponent_labels": 221,
+  "mechanical_name_families": 180,
+  "source_prefix_counts": {
+    "at": 430,
+    "versus": 9,
+    "none": 572
+  },
+  "strict_base_registry": {
+    "families": 56,
+    "games": 574
+  },
+  "accepted_published_source_label_reuse": {
+    "families": 16,
+    "games": 239
+  },
+  "resolved": {
+    "families": 176,
+    "games": 1006,
+    "source_labels": 217
+  },
+  "unresolved": {
+    "families": 4,
+    "games": 5
+  },
+  "site_type_unknown_games": 1011,
+  "site_type_inferred_from_undocumented_source_prefix": 0,
+  "partial_stage4_opponents_table": true,
+  "stage4_authoring_season_coverage_exact_carried": true,
+  "reported_1965_66": {
+    "games": 29,
+    "wins": 21,
+    "losses": 8
+  },
+  "identified_1965_66": {
+    "games": 28,
+    "wins": 21,
+    "losses": 7
+  },
+  "additional_unidentified_loss_possible": true,
+  "stage1_games_modified": false,
+  "stage2_new_historical_external_research": true,
+  "stage2_next_unit": "Bounded historically targeted search for 4 families/5 games. Hawaiian All-Stars 1922-23 and 1946-47 cannot be merged as one continuous team; generic All-Stars 1937-38 has no sponsoring entity; Stanford Grays is distinct from Stanford varsity but exact affiliation needs verification; 1940-41 U.S. Marines Hawaiʻi itinerary has no proven named Marine unit. Preserve uncertainty, source literal, no Stage3A until Stage2 completion.",
+  "checkpoint_number": 46,
+  "checkpoint_kind": "FRESNO_STAGE2_INTERNATIONAL_VARSITY_AND_MARINE_TEAM_V1",
+  "parent_stage2_checkpoint_commit": "b9c43982c18427e45f68f089fdd40a09a1895545",
+  "protected_main_consulted_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5"
+}
