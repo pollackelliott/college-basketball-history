@@ -1,0 +1,49 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": true
+  },
+  "creation_provenance": {
+    "authorization": "Original explicit Control Center authority https://github.com/pollackelliott/college-basketball-history/issues/745#issuecomment-7280216190 persists. The unchanged one-merge spec was replanned on exact current main, zero blockers, identical complete affected population, plan SHA 4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd, workflow #46436601898. A single guarded venue-maintenance operation only; no Phase0/Stage2/owner gates or other changes.",
+    "origin": "San Jose State ordinary serialized Implementation Stage 1, immutable Research Freeze 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21. Raleigh venue duplicate validated against protected main 4ad6652375b0cd366925789ebb833fb90538ba5a; issue #745 binding Control Center ruling. Original attempt #0001 failed closed due to unrelated linear protected-main advancement and was recovered NOT_ATTEMPTED via recovery #46436441906; fresh main 0e5da26f5d8144c172e12984ace82161ee6462ad."
+  },
+  "expected_plan_sha256": "4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd",
+  "expected_protected_main_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "maintenance_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "authorization_basis": "CONTROL_CENTER_EXPLICIT approved Raleigh single physical identity merge issue #745 comment #7280216190. Same spec and deterministic population on fresh main 0e5da26f5d8144c172e12984ace82161ee6462ad; permanent plan #46436601898 new plan SHA 4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd. Prior failed request recovered NOT_ATTEMPTED #46436441906.",
+    "spec_sha256": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80"
+  },
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "previous_control_state_commit": "642be0d8519523492ee0dc50924400d4ff7d97e6",
+  "previous_control_state_sha256": "6d060f75b6b9345a81a9bce85c162ffea208d3f80cc89b6c70f9ba20d745db61",
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json",
+  "request_id": "san-jose-state-raleigh-venue-maintenance-0002",
+  "schema_version": 1,
+  "school_key": "san-jose-state",
+  "target_branch": "maintenance/san-jose-state-raleigh-identity-merge",
+  "venue_maintenance_spec": {
+    "path": ".remote-implementation/requests/san-jose-state/san-jose-state-raleigh-venue-maintenance-0001/venue-maintenance-spec.json",
+    "sha256": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80"
+  }
+}
