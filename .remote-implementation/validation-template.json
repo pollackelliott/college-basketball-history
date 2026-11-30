@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-jose-state-raleigh-venue-maintenance-0002",
+  "school_key": "san-jose-state",
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "expected_protected_main_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "target_branch": "maintenance/san-jose-state-raleigh-identity-merge",
+  "venue_maintenance_spec": {
+    "path": ".remote-implementation/requests/san-jose-state/san-jose-state-raleigh-venue-maintenance-0002/venue-maintenance-spec.json",
+    "sha256": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80"
+  },
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json",
+  "expected_plan_sha256": "4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd",
+  "maintenance_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "authorization_basis": "CONTROL_CENTER_EXPLICIT approval https://github.com/pollackelliott/college-basketball-history/issues/745#issuecomment-7280216190 ; prior accepted request officially ABANDONED_NOT_ATTEMPTED by run #46436441906; reauthenticated protected main 0e5da26f5d8144c172e12984ace82161ee6462ad; new zero-blocker permanent plan run #46436601898, exact plan SHA 4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd. Exact same venue identities/spec bytes.",
+    "spec_sha256": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80"
+  },
+  "creation_provenance": {
+    "origin": "Same San Jose State serialized Stage 1, original Raleigh maintenance attempt recovered NOT_ATTEMPTED after protected-main linear advancement; no write-ahead or target publication, global controller IDLE. Research Freeze SHA unchanged 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21.",
+    "authorization": "Only approved one Raleigh physical-identity merge VEN-001094 into VEN-000110, one Fordham venue row, no geography corrections; zero-blocker new exact permanent-tool plan SHA 4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd; guarded lock/writeahead/CAS, independent fresh verification. No extra historical authority, Phase 0, Stage 2, Gate 1, Gate 2 or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": true,
+    "phase0_scope_supersession": false
+  }
+}
