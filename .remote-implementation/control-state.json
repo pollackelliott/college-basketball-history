@@ -853,18 +853,19 @@
     "grand-canyon-stage2-current-program-key-rebase-0001",
     "grand-canyon-stage2-census-0002",
     "grand-canyon-stage2-opponent-display-normalize-0001",
-    "grand-canyon-stage2-current-main-refresh-0001"
+    "grand-canyon-stage2-current-main-refresh-0001",
+    "grand-canyon-stage2-census-0003"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "grand-canyon-stage2-census-0003",
+  "active_request_sha256": "87a1ac1908c48dd83ee8ce0b3cea2470d4de97268410ace6d00b26e88f0ad3bf",
+  "active_school_key": "grand-canyon",
+  "active_target_branch": "data/grand-canyon-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1703,8 +1704,11 @@
     "target_predecessor_sha": "8c36e5aaf4a8fda8975cbeca79f8401d5ccbae81",
     "target_sha": "80987917f9fa33b3a772cfdf59c43564840677fb"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46326636971",
+  "lock_acquisition_request_commit": "db496aa3d365ebbd749e2bfe6299185720cb308a",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
