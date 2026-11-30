@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-jose-state-stage2-census-0002",
+  "school_key": "san-jose-state",
+  "operation": "STAGE2_CENSUS",
+  "expected_protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "target_branch": "data/san-jose-state-onboarding",
+  "target_sha": "7398c3f6027aeb37915761a2b92392f57e974a10",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/san-jose-state/san-jose-state-phase0-0001/successor-manifest.json",
+    "sha256": "c286d2dbab10f8ac96efb40b1610864b236505ec4d90ba6200399e0d9749b936"
+  },
+  "integration_freeze_sha256": "7beb2c01977ceee0ca354aa6f8d4714b87370f470bdce61da102a2de7791e3b0",
+  "semantic_snapshot_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
+  "creation_provenance": {
+    "origin": "Same serialized San José State ordinary complete-institutional Implementation Stage 2 phase; first census's prepublication validator passed but prior-main census was never published because main advanced and required current-main refresh. Owner Proceed after fresh-verified stage2-current-main-refresh-0001.",
+    "authorization": "One read-only STAGE2_CENSUS on the exact independently verified refreshed target 7398c3f6027aeb37915761a2b92392f57e974a10 and protected main af9df1c789ed77ca96f8e42460923f4adb1d3dd5. The prior Phase 0 target and immutable Integration Freeze/semantic snapshot remain unchanged. The latest refresh (request san-jose-state-stage2-current-main-refresh-0001, commit 7398c3f6027aeb37915761a2b92392f57e974a10) has independent exact-tree fresh PASS, 0 path overlaps and no source-game mutation. Run unchanged repository Stage 2 coordinator, produce CAPABILITY_CENSUS_READY or honest durable BLOCKED with complete detectable normalization, decision, site, H/A/N and publication topology. No historical mutation, reconciliation-map rehearsal, Gate 1 approval, sealed apply, release, Preview, merge or protected-main changes."
+  },
+  "authority": {
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false
+  },
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/san-jose-state/san-jose-state-stage2-current-main-refresh-0001/successor-manifest.json",
+    "sha256": "b2cb9858ec5f96c1532418978de52e5679292e17bf4771d5eb8bae52a8bbdaa9"
+  }
+}
