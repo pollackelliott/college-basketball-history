@@ -1,12 +1,14 @@
 {
   "authority": {
+    "expansion_phase0": false,
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": false,
+    "phase0": true,
     "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
     "release_gate2_approval": false,
+    "release_presentation_refresh": false,
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
@@ -22,19 +24,25 @@
     "venue_identity_maintenance": false
   },
   "conference_reconciliation": {
-    "path": ".remote-implementation/requests/san-jose-state/san-jose-state-stage1-0002/conference-reconciliation.json",
+    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-stage1-0002/conference-reconciliation.json",
     "sha256": "fd7b9c08466b0f84af0e380407f85d38de59c51eede78dfe6ec81704ba9fa0ca"
   },
   "creation_provenance": {
-    "authorization": "Owner and Control Center authorize a COMPLETE read-only Stage 1 inventory after exact merged-main rebase, with the two ordinary school-local schema-v1 reconciliations: Burns Arena reuse VEN-001147, Raleigh retired VEN-001094 -> survivor VEN-000110, and registration of frozen two missing conference keys non-d1 and northern-california while preserving all 10 frozen membership rows and accepted scope 1937-38..1938-39|1950-51+. Read-only Stage 1 only; no Phase 0, Stage 2, owner gate or unrelated shared mutation.",
-    "origin": "Same ordinary San Jose State serialized Implementation lane; original owner-designated immutable six-file RESEARCH_FROZEN zip (sha256 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21) and research_base_sha e7706912f5b7988d48faae47f33a48bd6a8abc62 preserved. Control Center authorized Raleigh single-venue shared-reference maintenance via issue #745; independently verified PR #747 merged into protected main commit 6aac49adfeddaf74db80e2099d170868834c9d66.; post-Raleigh-merge protected main also advanced linearly by PR #746 restricted to research Stage 4 tooling/tests; fresh request binds exact current main 9cffca5cc3d0ca14c6fd202197acd21f16870fff."
+    "authorization": "Advance one bounded ordinary PHASE0/INTEGRATION_FROZEN transaction using the unchanged owner-designated frozen ZIP (SHA-256 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21), original research_base_sha e7706912f5b7988d48faae47f33a48bd6a8abc62, hash-bound current-main Stage 1 PASS and accepted venue/conference reconciliation sidecars. Stage1 confirmed 44 safe physical venue reuses, 5 new physical venue registrations, 2 new conference registrations preserving the exact ten frozen conference-history rows, and no ambiguous or maintenance blockers. The accepted top-level scope 1937-38..1938-39|1950-51+ supersedes the stale target row only, and accepted institutional inception is 1909-10. The guarded transaction may create one target onboarding branch data/san-jose-state-onboarding, establish the Integration Freeze and stable Phase 0, retain the original 2,813 source games, register ordinary target-school reference additions, use write-ahead/CAS, release the global lock and require independent fresh verification. No Research reopening, no new global/published maintenance PR, no unrelated school mutation, Stage 2, owner gate, Preview, release, merge or direct protected-main mutation.",
+    "origin": "Same serialized San José State ordinary complete-institutional Implementation lane; authenticated Stage 1 PASS at checkpoint san-jose-state-stage1-0002 against protected main 9cffca5cc3d0ca14c6fd202197acd21f16870fff, with 0 ambiguous, 0 blocker, 0 other/global maintenance. Owner requested Continue. The previous Control Center explicitly authorized deterministic continuation under the permanent guarded workflow after the separately approved Raleigh maintenance merge PR #747."
   },
   "expected_protected_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "history_scope": {
+    "basis": "TOP_LEVEL_INTERVALS",
+    "intervals": "1937-38..1938-39|1950-51+",
+    "notes": "The owner-accepted ordinary complete-institutional San José State Research Freeze establishes recognized varsity inception 1909-10 and preserves 2,813 competitive games from 1909-10 through completed 2025-26. The top-level/Division I-equivalent classification interval is 1937-38..1938-39|1950-51+, superseding the old reusable 1952-53+ reference row. This compatibility history_scope field and start_season identify the first top-level interval, NOT the institutional inception or a publication filter. The Phase 0 package must preserve all 2,813 accepted historical source games, including 1909-10 through 1936-37 and 1939-40 through 1949-50; retain source and evidence without silent clipping. The historical NON_D1 owner scan approved 155 identities and 478 games.",
+    "start_season": "1937-1938"
+  },
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "ddfadc4d46c8cc934522764a8ae924f6462d5944",
-  "previous_control_state_sha256": "8d6250b8161b6f7b56df0139780d4bada1b56d9e6e89bc5a294f6a417cd63875",
-  "request_id": "san-jose-state-stage1-0002",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "73606fa5f58dd82cccc80667e4ec359c980e7199",
+  "previous_control_state_sha256": "ea57eb56fd295ca5ec8974dd569670b70c6d65d1e5aa1f0c4590c1f03500d67b",
+  "request_id": "san-jose-state-phase0-0001",
   "research_checkpoint": {
     "research_base_sha": "e7706912f5b7988d48faae47f33a48bd6a8abc62",
     "sha256": "360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21",
@@ -47,8 +55,13 @@
   },
   "schema_version": 1,
   "school_key": "san-jose-state",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-stage1-0002/checkpoint-manifest.json",
+    "sha256": "b2e396889f5609c00f38fe96ee59c6358b2072e42aacfd20e8a23b2bf10c9295"
+  },
+  "target_branch": "data/san-jose-state-onboarding",
   "venue_reconciliation": {
-    "path": ".remote-implementation/requests/san-jose-state/san-jose-state-stage1-0002/venue-reconciliation.json",
+    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-stage1-0002/venue-reconciliation.json",
     "sha256": "73401d52a2d283c212188039cf0aec6cd351ebbb22874ef7deca9fa8633f68de"
   }
 }
