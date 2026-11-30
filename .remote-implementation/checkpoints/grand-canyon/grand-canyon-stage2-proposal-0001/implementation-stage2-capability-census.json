@@ -1,0 +1,129 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "publication": 1
+    },
+    "decision_count": 2,
+    "decision_fields": {
+      "program_accomplishments": 1,
+      "public_page_enabled": 1
+    },
+    "site_or_han_review_decision_ids": [],
+    "warning_count": 0
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 64,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "lower_level_postseason_researched_nonblocking": 24,
+      "neutral_missing_location": 5,
+      "neutral_missing_venue": 111,
+      "postseason_missing_location": 5,
+      "postseason_missing_venue": 24,
+      "public_gap_rows": 175,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 64,
+      "researched_unresolved_home_venue_rows": 64,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2147,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0
+    },
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0218099",
+        "CBBG-0218103",
+        "CBBG-0218104",
+        "CBBG-0218105",
+        "CBBG-0218107",
+        "CBBG-0218108",
+        "CBBG-0218109",
+        "CBBG-0218110",
+        "CBBG-0218111",
+        "CBBG-0218112",
+        "CBBG-0218117",
+        "CBBG-0218118"
+      ],
+      "lower_level_postseason_researched_nonblocking": [
+        "CBBG-0218136",
+        "CBBG-0218137",
+        "CBBG-0218138",
+        "CBBG-0218139",
+        "CBBG-0218583",
+        "CBBG-0218610",
+        "CBBG-0218611",
+        "CBBG-0218639",
+        "CBBG-0218640",
+        "CBBG-0218668",
+        "CBBG-0218669",
+        "CBBG-0218701"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0218583",
+        "CBBG-0218610",
+        "CBBG-0218611",
+        "CBBG-0218639",
+        "CBBG-0218640"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0218136",
+        "CBBG-0218137",
+        "CBBG-0218138",
+        "CBBG-0218139",
+        "CBBG-0218408",
+        "CBBG-0218409",
+        "CBBG-0218410",
+        "CBBG-0218432",
+        "CBBG-0218434",
+        "CBBG-0218457",
+        "CBBG-0218458",
+        "CBBG-0218459"
+      ],
+      "postseason_missing_location": [
+        "CBBG-0218583",
+        "CBBG-0218610",
+        "CBBG-0218611",
+        "CBBG-0218639",
+        "CBBG-0218640"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0218136",
+        "CBBG-0218137",
+        "CBBG-0218138",
+        "CBBG-0218139",
+        "CBBG-0218583",
+        "CBBG-0218610",
+        "CBBG-0218611",
+        "CBBG-0218639",
+        "CBBG-0218640",
+        "CBBG-0218668",
+        "CBBG-0218669",
+        "CBBG-0218701"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0218099",
+        "CBBG-0218103",
+        "CBBG-0218104",
+        "CBBG-0218105",
+        "CBBG-0218107",
+        "CBBG-0218108",
+        "CBBG-0218109",
+        "CBBG-0218110",
+        "CBBG-0218111",
+        "CBBG-0218112",
+        "CBBG-0218117",
+        "CBBG-0218118"
+      ]
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "topology_groups": []
+}

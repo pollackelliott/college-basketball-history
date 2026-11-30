@@ -1,0 +1,248 @@
+{
+  "action_counts": {
+    "ENABLE_PUBLIC_PAGE": 1,
+    "VERIFY_REFERENCE_VALUES": 1
+  },
+  "approved_plan_hash_preview": "218442bbb9a8f26005ec98b15ca63e0d7253b570f8405647d2d56975cdc4705c",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "88867fabdcf18bec7915198604145f24325f63c8eacd6223b736ab0209b47b5c",
+    "implementation-stage2-status.json": "c1152377943f2d3a67f218eb9d8c415f23e6f5dcd7b191043d6f35e5aa9d6b9a",
+    "last-rehearsal-site-gate.json": "f1e617d692df3c09b48dc636908372efa2235c4cb0768e881c27a1c3b4e8a388",
+    "plan.json": "3f34c71a3fa792406d8590f6d58449ce95f0e186c40060ee98c1c5d904444271",
+    "review.csv": "82a7eb7700beb019995cdd40a9ab220f03166b30b1da29b8579e15fa394b8d3e",
+    "review.md": "73dd3741d959f0b15ea231c6bac81c6ae0b75fe737ad5ff33827682319602175"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "88867fabdcf18bec7915198604145f24325f63c8eacd6223b736ab0209b47b5c",
+    "implementation-stage2-status.json": "22f7757edf468b9e53003b40b319f2c6d2db5f4159748e47adf9da82ef1d00fd",
+    "last-rehearsal-site-gate.json": "f1e617d692df3c09b48dc636908372efa2235c4cb0768e881c27a1c3b4e8a388",
+    "plan.json": "0618b8a596c3e20a11921031e2c93f66f2b050d2e5d2103763c1b3e9fb286c94",
+    "review.csv": "82a7eb7700beb019995cdd40a9ab220f03166b30b1da29b8579e15fa394b8d3e",
+    "review.md": "f9438c69733c0029b22057443a3cc1ccd365971d8511e4c1cf021c01b68faaff"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "PASS",
+  "capability_topology_groups": [],
+  "changed_path_count": 51,
+  "command_exit_code": 0,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
+    "runtime_decision_universe_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "grand-canyon",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "publication": 1
+    },
+    "decision_count": 2,
+    "decision_universe_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 111,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 2036,
+    "plan_path": ".onboarding/grand-canyon/plan.json",
+    "review_path": ".onboarding/grand-canyon/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "218442bbb9a8f26005ec98b15ca63e0d7253b570f8405647d2d56975cdc4705c",
+    "changed_path_count": 51
+  },
+  "protected_main_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
+  "recommendation_map": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "218442bbb9a8f26005ec98b15ca63e0d7253b570f8405647d2d56975cdc4705c",
+    "decision_count": 2,
+    "path": "/tmp/remote-stage2-proposal-map-9jnpjwmd/recommendation-map.json",
+    "sha256": "2ecf21d2c7829ec6d808ef6a56c93f461e31a8d73cfeea1b9c971336d923c559"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-stage2-proposal-0001/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/requests/grand-canyon-stage2-proposal-0001/recommendation-map.json",
+  "recommendation_map_sha256": "2ecf21d2c7829ec6d808ef6a56c93f461e31a8d73cfeea1b9c971336d923c559",
+  "request_id": "grand-canyon-stage2-proposal-0001",
+  "request_sha256": "df29e34a35ff1cff84fb5eb4d6e13d0b083b42ef9eb146a9705bc09717ae710f",
+  "runtime_commit_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
+  "runtime_decision_universe_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "100bbf38d2a2dd3fe58cd3c7a9bf4f0cb436fd7013206b115ef7436ec89612e5",
+    "tools/onboarding_hardening.py": "9229f31cb2885b38e7ba6940d75d325d9b6e7ecafee46c7119edd8a640ddb28f",
+    "tools/onboarding_plan.py": "84259268fee7068d1d8a733384899ba6f829e974bdf56c2940ae55d55ccbb64f",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "grand-canyon",
+  "semantic_snapshot_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 64,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "lower_level_postseason_researched_nonblocking": 24,
+      "neutral_missing_location": 5,
+      "neutral_missing_venue": 111,
+      "postseason_missing_location": 5,
+      "postseason_missing_venue": 24,
+      "public_gap_rows": 175,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 64,
+      "researched_unresolved_home_venue_rows": 64,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2147,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0
+    },
+    "errors": [],
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0218099",
+        "CBBG-0218103",
+        "CBBG-0218104",
+        "CBBG-0218105",
+        "CBBG-0218107",
+        "CBBG-0218108",
+        "CBBG-0218109",
+        "CBBG-0218110",
+        "CBBG-0218111",
+        "CBBG-0218112",
+        "CBBG-0218117",
+        "CBBG-0218118"
+      ],
+      "lower_level_postseason_researched_nonblocking": [
+        "CBBG-0218136",
+        "CBBG-0218137",
+        "CBBG-0218138",
+        "CBBG-0218139",
+        "CBBG-0218583",
+        "CBBG-0218610",
+        "CBBG-0218611",
+        "CBBG-0218639",
+        "CBBG-0218640",
+        "CBBG-0218668",
+        "CBBG-0218669",
+        "CBBG-0218701"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0218583",
+        "CBBG-0218610",
+        "CBBG-0218611",
+        "CBBG-0218639",
+        "CBBG-0218640"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0218136",
+        "CBBG-0218137",
+        "CBBG-0218138",
+        "CBBG-0218139",
+        "CBBG-0218408",
+        "CBBG-0218409",
+        "CBBG-0218410",
+        "CBBG-0218432",
+        "CBBG-0218434",
+        "CBBG-0218457",
+        "CBBG-0218458",
+        "CBBG-0218459"
+      ],
+      "postseason_missing_location": [
+        "CBBG-0218583",
+        "CBBG-0218610",
+        "CBBG-0218611",
+        "CBBG-0218639",
+        "CBBG-0218640"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0218136",
+        "CBBG-0218137",
+        "CBBG-0218138",
+        "CBBG-0218139",
+        "CBBG-0218583",
+        "CBBG-0218610",
+        "CBBG-0218611",
+        "CBBG-0218639",
+        "CBBG-0218640",
+        "CBBG-0218668",
+        "CBBG-0218669",
+        "CBBG-0218701"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0218099",
+        "CBBG-0218103",
+        "CBBG-0218104",
+        "CBBG-0218105",
+        "CBBG-0218107",
+        "CBBG-0218108",
+        "CBBG-0218109",
+        "CBBG-0218110",
+        "CBBG-0218111",
+        "CBBG-0218112",
+        "CBBG-0218117",
+        "CBBG-0218118"
+      ]
+    },
+    "history_start_season": "2013-2014",
+    "school_key": "grand-canyon",
+    "source_site_counts": {
+      "home_missing_venue": 64,
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 175,
+      "neutral_missing_location": 5,
+      "neutral_missing_venue": 111,
+      "postseason_missing_location": 5,
+      "postseason_missing_venue": 24,
+      "researched_gap_rows": 175,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 64,
+      "unaccounted_gap_rows": 0
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 2147
+    },
+    "status": "PASS",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-stage2-census-0003/checkpoint-manifest.json",
+  "stage2_authority_sha256": "d3be2cf0cf7aca6fa71ddde21c2063ae5c5c75c2807d18bff5c357c16eb2c211",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/grand-canyon-onboarding",
+  "target_sha": "80987917f9fa33b3a772cfdf59c43564840677fb",
+  "target_tree_sha": "7bbc581ff11726f71c719dc3e43fd22ed5c6ce88",
+  "tracked_mutation_proof": {
+    "after_head_sha": "80987917f9fa33b3a772cfdf59c43564840677fb",
+    "after_status": "",
+    "after_tree_sha": "7bbc581ff11726f71c719dc3e43fd22ed5c6ce88",
+    "before_head_sha": "80987917f9fa33b3a772cfdf59c43564840677fb",
+    "before_status": "",
+    "before_tree_sha": "7bbc581ff11726f71c719dc3e43fd22ed5c6ce88",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
