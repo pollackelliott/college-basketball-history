@@ -4,6 +4,7 @@ on:
     branches: [research/new-mexico-mw-mvc-approved-correction-transport]
     paths:
       - .github/workflows/new-mexico-approved-mwmvc-correction.yml
+      - research/new-mexico/.transport-mwmvc-correction.py
 permissions:
   contents: write
 jobs:
