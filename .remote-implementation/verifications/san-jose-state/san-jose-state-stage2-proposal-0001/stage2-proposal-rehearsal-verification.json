@@ -1,0 +1,50 @@
+{
+  "approved_plan_hash_preview": "a7865daf090440a2691db4ca2cba4ab4e8ade428660bef756e37445ae750d2dc",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "bbd506b61b7844b90da22ddf6619307a8a47facfe4472cb10477668ef0d4e2c2",
+    "implementation-stage2-status.json": "501b315889b87fc618b7bb9c22d6a126713dca5d55f53dbead6de07b87b19f5c",
+    "last-rehearsal-site-gate.json": "d204e7fe4edc33d947245beda11337e131faf59868cda0206b3a872b8a1b2cc5",
+    "plan.json": "26a7533b52e54ee60fbdadc17e7809dd16634d645c11c08049056e8fb47823e5",
+    "review.csv": "8698ad38817f4aee14e0815f5b6c2015233443ff70763073df2ce914b89a2e1b",
+    "review.md": "8471224a21e81bce0fd1e3f431293bc2d3a42f058d7005976298df9c16e4af5b"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "bbd506b61b7844b90da22ddf6619307a8a47facfe4472cb10477668ef0d4e2c2",
+    "implementation-stage2-status.json": "e70040eb3aecdf1b3ae2ff2697331312ef29409eb3004d96731b0621e398535c",
+    "last-rehearsal-site-gate.json": "d204e7fe4edc33d947245beda11337e131faf59868cda0206b3a872b8a1b2cc5",
+    "plan.json": "6a138487dfb1ae375e7c3ee45e1f6b18090bd88415ae9da2b2cd510fcaff20c8",
+    "review.csv": "8698ad38817f4aee14e0815f5b6c2015233443ff70763073df2ce914b89a2e1b",
+    "review.md": "70182dbd6632eb747aa0805d6e7d4dd2a96d01a33e3cb58d57a506246f4f8c65"
+  },
+  "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "335f7bd484eb2ecbd09136514f45ce898641d33866d596af07b8cc05a492ab74",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "335f7bd484eb2ecbd09136514f45ce898641d33866d596af07b8cc05a492ab74",
+    "runtime_decision_universe_sha256": "335f7bd484eb2ecbd09136514f45ce898641d33866d596af07b8cc05a492ab74",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "335f7bd484eb2ecbd09136514f45ce898641d33866d596af07b8cc05a492ab74",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "7beb2c01977ceee0ca354aa6f8d4714b87370f470bdce61da102a2de7791e3b0",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "recommendation_map_sha256": "0671148af928c1f11242d90d5e5926e3df3d615b84491e67c3ceb2f77edcbace",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "san-jose-state-stage2-proposal-0001",
+  "runtime_decision_universe_sha256": "335f7bd484eb2ecbd09136514f45ce898641d33866d596af07b8cc05a492ab74",
+  "schema_version": 1,
+  "school_key": "san-jose-state",
+  "semantic_snapshot_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/san-jose-state-onboarding",
+  "target_sha": "ce84837229ee0fdd4fa2db8cc1c9fd4f26493464",
+  "target_tree_sha": "cc17c1df6ada180e928cdda31889cf3b80fa63c5",
+  "tracked_stage2_mutation": "NONE"
+}
