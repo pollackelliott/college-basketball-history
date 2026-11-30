@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE4_AUTHORING_BLOCKED_V1",
+  "school_key": "new-mexico",
+  "stage": "STAGE_4",
+  "status": "BLOCKED",
+  "lifecycle_state": "STAGE_4_AUTHORING_CLOSEOUT_BLOCKED_AFTER_ONE_FAILED_AND_ONE_CORRECTED_CANDIDATE",
+  "parent_research_head": "1a0779f61273a447aa41444d6a99460fbc558bc9",
+  "parent_checkpoint": "0027-stage3b-complete-permanent-preflight",
+  "protected_main_sha": "4ad6652375b0cd366925789ebb833fb90538ba5a",
+  "research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "stage3b_ledger_sha256": "1c88d29e4de4badd9f20fddb94d81945dfd93737e78e8bae86350661ccaa57a8",
+  "stage3b_checkpoint_zip_sha256": "f7f3b584b0dd0c9473e9072299e6fde1b04f98d90d4c63390255bc54fa1deb40",
+  "permanent_tool": "tools/research_stage4.py",
+  "original_tool_git_sha": "2e47fa4b22fa614da9d25610ce268307dc86dfa1",
+  "stage4_preflight": {
+    "status": "PASS",
+    "defects": 0,
+    "ledger_rows": 2891,
+    "opponents": 986,
+    "venues": 61,
+    "conferences": 5
+  },
+  "first_original_permanent_authoring": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "closeout_research_check_status": "FAIL",
+    "error_count": 2891,
+    "categories": [
+      {
+        "category": "MECHANICAL_PROJECTION_TEAM_SCORE_ALIAS_MISSING",
+        "count": 2890,
+        "detail": "Accepted new_mexico_points present in parent ledger but not emitted to package team_score; 2890 rows have exact numeric game scores, one row legitimately score-blank."
+      },
+      {
+        "category": "MECHANICAL_PROJECTION_RESEARCHED_HOME_VENUE_STATUS_OVERWRITTEN",
+        "count": 1,
+        "affected_rows": 113,
+        "detail": "113 early HOME rows with blank physical venue already explicitly bear RESEARCHED_UNRESOLVED_HOME_VENUE in parent site_research_status and stage3a2_home_venue_status; package projects generic RESEARCHED_UNRESOLVED instead."
+      }
+    ],
+    "source_games_sha256": "620c791be06b8b69c490de8487adbbe25f6132c8097a8ac4bdf438882501a3dd",
+    "research_check_json_sha256": "3ff0e069e2d44a0397ae85f2e3dac4e52917a138ebb1ca15dcd6aa1b45c45023"
+  },
+  "corrected_local_candidate_validation": {
+    "status": "FAIL",
+    "exit_code": 1,
+    "first_research_check_errors_addressed": true,
+    "observed_package_team_scores_populated": 2890,
+    "observed_package_home_venue_exceptions_preserved": 113,
+    "remaining_semantic_comparison_mismatches": 2890,
+    "mismatch_field": "team_score",
+    "sample": [
+      {
+        "field": "team_score",
+        "package_value": "6",
+        "parent_value": "",
+        "source_game_id": "NM-1899-00-0001"
+      },
+      {
+        "field": "team_score",
+        "package_value": "10",
+        "parent_value": "",
+        "source_game_id": "NM-1901-02-0001"
+      },
+      {
+        "field": "team_score",
+        "package_value": "11",
+        "parent_value": "",
+        "source_game_id": "NM-1901-02-0002"
+      }
+    ],
+    "classification": "MECHANICAL_TOOL_VALIDATION_ALIAS_MISMATCH",
+    "detail": "Stage4 closeout semantic comparison checks package team_score against parent team_score aliases that omit new_mexico_points, even after score projection is corrected.",
+    "candidate_source_games_sha256": "bf641e770f5a56ac5feb09b71b5f8e4011c8ca73ec864e5e4fdbaff129706d5d",
+    "candidate_parent_sanity_json_sha256": "25bddb44c7072110d16586a0203ece70c26b756b5ed86f7e9b3043b29f0d9008",
+    "generic_patch_only_local_not_merged": true
+  },
+  "full_diagnostics_archive": {
+    "name": "execution-evidence.tar.gz",
+    "sha256": "33ff7b6c1377b6f5955258865176891ea997643d1e4a4efffc12434440b99608",
+    "bytes": 12669,
+    "contains": [
+      "stage4-out/stage4-authoring-preflight.json",
+      "stage4-out/closeout/stage4-research-check.json",
+      "stage4-out/closeout/stage4-parent-sanity-check.json",
+      "stage4-candidate/stage4-authoring-preflight.json",
+      "stage4-candidate/closeout/stage4-parent-sanity-check.json",
+      "author-stdout.json",
+      "author-stderr.txt",
+      "candidate-stdout.txt",
+      "candidate-stderr.txt",
+      "local-candidate-not-merged.patch"
+    ]
+  },
+  "accepted_game_universe": 2891,
+  "accepted_postseason_sites": 156,
+  "stage4_complete": false,
+  "stage5_started": false,
+  "research_frozen": false,
+  "shared_registries_mutated": false,
+  "protected_main_mutated": false,
+  "new_school_specific_workflows": 0,
+  "remote_workflow_runs_dispatched": 0,
+  "execution_boundary": "Two local exact-SHA candidate runs completed. PR #742 anti-loop boundary: stop now; next authorized unit may diagnose and repair generic tool plus regression tests, not reopen accepted historical research."
+}

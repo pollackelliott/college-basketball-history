@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE4_BLOCKED_MANIFEST_V1",
+  "school_key": "new-mexico",
+  "stage": "STAGE_4",
+  "status": "BLOCKED",
+  "parent_research_sha": "1a0779f61273a447aa41444d6a99460fbc558bc9",
+  "research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "protected_main_sha": "4ad6652375b0cd366925789ebb833fb90538ba5a",
+  "files": [
+    {
+      "name": "README.md",
+      "sha256": "d21740f11f0be7031bf3ae98f8fb0975682555f4eb614c125eb05e9cff16bb09",
+      "bytes": 1716,
+      "git_blob_sha": "583c32508f27c65a6ee1289f0b8a878abf3a561a"
+    },
+    {
+      "name": "execution-evidence.tar.gz",
+      "sha256": "33ff7b6c1377b6f5955258865176891ea997643d1e4a4efffc12434440b99608",
+      "bytes": 12669,
+      "git_blob_sha": "66f3c299519b368f9e78ea04f53ed415280c6fac"
+    },
+    {
+      "name": "stage4-status.json",
+      "sha256": "b68a84d21f0cb117aa9285c8ae89690e99e8d3ef327f09e3fcf39dfb2fe95901",
+      "bytes": 4601,
+      "git_blob_sha": "41daab76f0ff6d00f44262333bcb55d969cc055e"
+    }
+  ]
+}
