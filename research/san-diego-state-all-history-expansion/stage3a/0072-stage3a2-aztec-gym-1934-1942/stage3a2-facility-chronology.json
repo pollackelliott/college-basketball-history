@@ -1,0 +1,86 @@
+{
+  "kind": "SDSU_STAGE3A2_HOME_FACILITY_CHRONOLOGY_V1",
+  "school_key": "san-diego-state",
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "facilities": [
+    {
+      "name": "Aztec Gym",
+      "identity": "Original SDSU campus Dual Gymnasium basketball court",
+      "city": "San Diego",
+      "state": "CA",
+      "period": "1934-35 through 1941-42",
+      "home_games_assigned": 134,
+      "status": "SUPPORTED_SYSTEMATIC_DEFAULT",
+      "source_urls": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+        "https://caa.sdsu.edu/_resources/files/curriculum/general-catalog-archive/1930s/1933-1934-bulletin-and-announcement-of-courses.pdf",
+        "https://www.sandiego.gov/sites/default/files/2025-10/attachment-2-college-area_hcs-final-09.25.pdf"
+      ],
+      "exception_rule": "Any exact game-level evidence overrides historical-era default"
+    },
+    {
+      "name": "Dual Gymnasium opening transition",
+      "period": "1933-34",
+      "city": "San Diego",
+      "state": "CA",
+      "home_games_waiting_for_venue": 8,
+      "status": "TRANSITION_HOLD",
+      "source_urls": [
+        "https://caa.sdsu.edu/_resources/files/curriculum/general-catalog-archive/1930s/1933-1934-bulletin-and-announcement-of-courses.pdf",
+        "https://www.sandiego.gov/sites/default/files/2025-10/attachment-2-college-area_hcs-final-09.25.pdf"
+      ],
+      "note": "SDSU 1933-34 course catalog forecast September 1933 gym availability; city historic context dates completed Dual Gymnasium to 1934; defer exact building until credible game-date transition evidence"
+    },
+    {
+      "name": "Early off-campus home courts",
+      "period": "Before 1933-34",
+      "home_games_waiting_for_venue": 89,
+      "status": "NOT_YET_RESEARCHED",
+      "source_urls": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+        "https://www.sdsu.edu/about/facts-mission-and-history"
+      ],
+      "known_candidates": [
+        "Army-Navy YMCA",
+        "San Diego High School Gym"
+      ],
+      "note": "Do not infer historical facility from school geography"
+    },
+    {
+      "name": "Aztec Gym with 1940s alternates",
+      "period": "1942-43 through 1960-61",
+      "home_games_waiting_for_venue": 214,
+      "status": "PENDING_EXCEPTION_CLASSIFICATION",
+      "source_urls": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf"
+      ],
+      "known_source_exception_examples": [
+        {
+          "date": "1943-01-16",
+          "opponent": "Pepperdine",
+          "venue": "San Diego High School Gym"
+        },
+        {
+          "date": "1944-01-15",
+          "opponent": "Pepperdine",
+          "venue": "San Diego High School Gym"
+        }
+      ],
+      "note": "Reconcile game-level HS designations and other exceptions before applying bulk default"
+    },
+    {
+      "name": "Peterson Gym / San Diego Sports Arena",
+      "period": "1961-62 onward in expansion universe",
+      "home_games_waiting_for_venue": 112,
+      "status": "PENDING_EXCEPTION_CLASSIFICATION",
+      "source_urls": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+        "https://goaztecs.com/peterson-gym"
+      ],
+      "known_openings": "Peterson Gym May 1961; San Diego Sports Arena 1966",
+      "note": "Separate Peterson and Sports Arena home games before bulk assignment"
+    }
+  ],
+  "independent_row_level_adjudications": 0,
+  "original_home_away_neutral_untouched": true
+}

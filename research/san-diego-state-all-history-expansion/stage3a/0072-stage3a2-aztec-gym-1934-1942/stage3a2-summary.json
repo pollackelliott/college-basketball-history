@@ -1,0 +1,34 @@
+{
+  "kind": "SDSU_STAGE3A2_0072_AZTEC_GYM_CHRONOLOGY_TRANCHE_V1",
+  "school_key": "san-diego-state",
+  "stage": "STAGE_3A2",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "parent_research_head": "27748a562c1d15063b4c918405de5058da374dbf",
+  "parent_checkpoint": "research/san-diego-state-all-history-expansion/stage3a/0071-stage3a1-final-15-row-closeout",
+  "parent_manifest_sha256": "2f364fefdf6daff2ca4526806422e6960dd7c5cc49b631df25ea77caaf486428",
+  "home_total": 557,
+  "home_venue_exact_supported": 134,
+  "home_city_state_supported": 142,
+  "home_venue_remaining": 423,
+  "home_city_state_remaining": 415,
+  "transition_1933_34_pending": 8,
+  "other_site_types_untouched": {
+    "OPPONENT_HOME": 412,
+    "NEUTRAL": 2,
+    "regular_unknown": 72,
+    "postseason_deferred": 43
+  },
+  "original_48_ledger_columns_exactly_preserved": true,
+  "independent_game_level_adjudications": 0,
+  "provenance": "Institutional Aztec Gym chronology; explicit alternate-site indicators screened; transition-year held",
+  "next_step": "Continue Stage 3A-2 only: reconcile 1933-34 opening transition, 1942-61 home alternates, 1961-70 Peterson/Sports Arena, and pre-1933 gyms",
+  "research_execution_pilot": {
+    "research_chat_successions": "NOT_VERIFIABLE",
+    "owner_mechanical_relays_this_unit": 0,
+    "remote_workflow_runs_this_unit": 0,
+    "new_school_specific_workflows_this_unit": 0,
+    "hash_checks": "PENDING_INDEPENDENT_VERIFICATION"
+  }
+}
