@@ -1,0 +1,145 @@
+{
+  "kind": "SDSU_STAGE3A2_HOME_FACILITY_CHRONOLOGY_0076_V5",
+  "school_key": "san-diego-state",
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "facilities": [
+    {
+      "name": "Aztec Gym",
+      "identity": "Original SDSU campus Dual Gymnasium basketball court",
+      "city": "San Diego",
+      "state": "CA",
+      "period": "1934-35 through 1941-42",
+      "home_games_assigned": 134,
+      "status": "SUPPORTED_SYSTEMATIC_DEFAULT",
+      "source_urls": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+        "https://caa.sdsu.edu/_resources/files/curriculum/general-catalog-archive/1930s/1933-1934-bulletin-and-announcement-of-courses.pdf",
+        "https://www.sandiego.gov/sites/default/files/2025-10/attachment-2-college-area_hcs-final-09.25.pdf"
+      ],
+      "exception_rule": "Any exact game-level evidence overrides historical-era default"
+    },
+    {
+      "name": "Dual Gymnasium opening transition",
+      "period": "1933-34",
+      "city": "San Diego",
+      "state": "CA",
+      "home_games_waiting_for_venue": 8,
+      "status": "TRANSITION_HOLD",
+      "source_urls": [
+        "https://caa.sdsu.edu/_resources/files/curriculum/general-catalog-archive/1930s/1933-1934-bulletin-and-announcement-of-courses.pdf",
+        "https://www.sandiego.gov/sites/default/files/2025-10/attachment-2-college-area_hcs-final-09.25.pdf"
+      ],
+      "note": "SDSU 1933-34 course catalog forecast September 1933 gym availability; city historic context dates completed Dual Gymnasium to 1934; defer exact building until credible game-date transition evidence"
+    },
+    {
+      "name": "Early off-campus home courts",
+      "period": "Before 1933-34",
+      "home_games_waiting_for_venue": 0,
+      "status": "LOCATION_COMPLETE_WITH_RESEARCHED_UNRESOLVED_ANCIENT_HOME_VENUES",
+      "source_urls": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+        "https://www.sdsu.edu/about/facts-mission-and-history",
+        "https://www.sandiego.gov/sites/default/files/2025-10/attachment-2-college-area_hcs-final-09.25.pdf",
+        "https://www.sdsualumni.org/s/997/22/page.aspx?gid=1&pgid=10488&sid=997",
+        "https://sandiegohistory.org/journal/1982/april/oral/"
+      ],
+      "known_candidates": [
+        "Army-Navy YMCA",
+        "San Diego High School Gym"
+      ],
+      "note": "All 89 established HOME games have supported San Diego, CA locality; only the Feb 6 1926 Loyola game has an exact AN building. The 88 unrecoverable historic building identities are explicitly researched-unresolved; do not infer physical venues from the two San Diego campus addresses, from (D), or from opponent identities.",
+      "home_games": 89,
+      "home_venue_established": 1,
+      "researched_unresolved_home_venues": 88,
+      "home_geography_established": 89,
+      "exact_site_example": {
+        "game_id": "SDSU-EXP-S1-1925-26-0015",
+        "date": "1926-02-06",
+        "opponent": "Loyola Marymount",
+        "venue": "Army-Navy YMCA",
+        "official_series_page": 160,
+        "venue_legend_page": 168
+      }
+    },
+    {
+      "name": "Aztec Gym 1942-43 and 1943-44 with documented San Diego High School Gym exceptions",
+      "period": "1942-43..1943-44",
+      "home_games_waiting_for_venue": 18,
+      "status": "PARTIAL_EXACT_SITES_AND_FULL_GEOGRAPHY_SUPPORTED",
+      "source_urls": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf"
+      ],
+      "verified_exact_site_examples": [
+        {
+          "game_id": "SDSU-EXP-S1-1942-43-0004",
+          "venue": "San Diego High School Gym"
+        },
+        {
+          "game_id": "SDSU-EXP-S1-1942-43-0005",
+          "venue": "San Diego High School Gym"
+        },
+        {
+          "game_id": "SDSU-EXP-S1-1942-43-0007",
+          "venue": "San Diego High School Gym"
+        },
+        {
+          "game_id": "SDSU-EXP-S1-1943-44-0014",
+          "venue": "San Diego High School Gym"
+        }
+      ],
+      "note": "SDSU 2008-09 official p.164 Loyola Marymount Jan 8/9 1943 = HS, p.165 Pepperdine Jan 15 1943 = AG, Jan 16 1943 = HS, Jan 14 1944 = AG, Jan 15 1944 = HS; printed p.168 legend. Other 12 accepted HOME building identities held, not guessed from alternating 1943 venues.",
+      "home_games": 18,
+      "home_games_with_physical_venue": 6,
+      "home_games_building_pending": 12,
+      "home_geography_supported": 18,
+      "venue_split": {
+        "San Diego High School Gym": 4,
+        "Aztec Gym": 2
+      }
+    },
+    {
+      "name": "Aztec Gym",
+      "period": "1944-45..1960-61",
+      "city": "San Diego",
+      "state": "CA",
+      "home_games": 196,
+      "accepted_venue_rows": 195,
+      "held_tournament_building_rows": 1,
+      "status": "ACCEPTED_SYSTEMATIC_DEFAULT_WITH_EVENT_EXCEPTION",
+      "source_urls": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+        "https://ens.sdsu.edu/history/1935-1972",
+        "https://storage.googleapis.com/san-jose-state-prod/2023/06/28/44GWVSzhDsLLj4IY58Z68gBSZz0E3sSVj6fjmYww.pdf"
+      ],
+      "source_game_override": "1950-12-30 Indiana State 48-53 = San Diego (AG)",
+      "held_exception": "1958-12-12 San Jose State 63-50 Poinsettia Tournament (PO is event, physical gym unproven)",
+      "note": "Target official site-series AG chronology plus institution physical-plant dates; event exception isolated rather than presumed gym"
+    },
+    {
+      "name": "Peterson Gym / San Diego Sports Arena",
+      "period": "1961-62 onward in expansion universe",
+      "home_games_waiting_for_venue": 5,
+      "status": "SUPPORTED_ERA_DEFAULT_WITH_EXACT_1969_MARKERS_AND_1961_63_EVENT_HOLDS",
+      "source_urls": [
+        "https://goaztecs.com/peterson-gym",
+        "https://storage.googleapis.com/sdsu-prod/2024/06/21/RfxN0dcB6PasxknHsUY5I3XTV3K2C8WUTJ2BGeRQ.pdf",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf",
+        "https://storage.googleapis.com/sdsu-prod/2024/06/21/h1zAxqE2FJqJhKuPUDLLkuZ7EayqlZcoDfqCeJyE.pdf"
+      ],
+      "known_openings": "Peterson Gym May 1961; San Diego Sports Arena 1966",
+      "note": "1961-62 through 1968-69 ordinary HOME games default to Peterson where no alternate-site marker; 1969-70 exact (PG)/(SA) markings override; 1961/62 and 1962/63 Kiwanis event-specific building held on five rows with geography established.",
+      "home_games": 112,
+      "venues_established": 107,
+      "city_state_complete": 112,
+      "venue_split": {
+        "Peterson Gym": 104,
+        "San Diego Sports Arena": 3
+      },
+      "named_event_site_hold": 5
+    }
+  ],
+  "independent_row_level_adjudications": 0,
+  "original_home_away_neutral_untouched": true,
+  "parent_checkpoint": "research/san-diego-state-all-history-expansion/stage3a/0075-stage3a2-peterson-sports-arena-1961-1970",
+  "protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5"
+}
