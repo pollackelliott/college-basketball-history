@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "kind": "AIR_FORCE_STAGE6_PRE_FREEZE_SELF_CHALLENGE_DURABLE_REVIEW",
+  "school_key": "air-force",
+  "status": "CLASS_AUDIT_COMPLETE_PERMANENT_DIRECTORY_CHECK_PASS_EXACT_ZIP_PROOF_PENDING",
+  "freeze_authorized": false,
+  "stage6_terminal_complete": false,
+  "protected_main_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
+  "immutable_research_base_sha": "3f5a15458aa468347e56e669327d6fe4c9c6ee69",
+  "candidate_exact_commit": "9250e0b447ca4dade5c5cdd4561643fee997cc03",
+  "candidate_blob_shas": {
+    "source-games.csv": "33148874555c7369b9f59ebe011ce74aeff0f933",
+    "venues.csv": "9d1b370dcf6d364c07c9508458aad201fdc26b8e"
+  },
+  "candidate_package_path": "research/air-force/stage6/venue-round-validation-0056/package",
+  "owner_stage5_approval": {
+    "status": "APPROVED_AS_PRESENTED",
+    "distinct_non_d1": 47,
+    "games": 251,
+    "checkpoint": "research/air-force/stage5/owner-non-d1-disposition-0053.json"
+  },
+  "exact_validation": {
+    "directory_research_check": {
+      "status": "PASS",
+      "workflow_run_id": 46336039948,
+      "workflow_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/46336039948",
+      "head_sha": "9250e0b447ca4dade5c5cdd4561643fee997cc03",
+      "independent_step_finished_with_failure": "Supplementary validator erroneously targeted 0055; permanent directory Research acceptance itself passed on 0056; overall run failed."
+    },
+    "exact_zip_proof": {
+      "status": "PENDING",
+      "workflow_run_id": 46336248591,
+      "url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/46336248591",
+      "workflow_sha": "fb3cd8e7de2cfcbae13ea986f2e8bbeaeb2c28bb",
+      "verifier_inputs": [
+        "fixed 0056 exact candidate Git source/venue blobs",
+        "protected main exact 5a6b621a8c3367e931610cf7a421aa4a60b04587"
+      ]
+    },
+    "success_requirements": [
+      "exact-head action completed success",
+      "permanent ZIP research-check has 0 errors/0 warnings",
+      "all six file checksums and deterministic ZIP SHA published",
+      "class audit and full exact report consistent"
+    ]
+  },
+  "classes": {
+    "game_universe": {
+      "source_games": 1928,
+      "seasons": 70,
+      "first_season": "1956-57",
+      "last_season": "2025-26",
+      "school_inception": "1956-57",
+      "accepted_top_level_scope": "1957-58+",
+      "missing_dates": 0,
+      "missing_scores": 0,
+      "unknown_site_types": 0,
+      "game_types": {
+        "REGULAR_SEASON": 1866,
+        "CONFERENCE_TOURNAMENT": 50,
+        "POSTSEASON": 8,
+        "NCAA_TOURNAMENT": 4
+      },
+      "site_types": {
+        "SOURCE_PROGRAM_HOME": 979,
+        "OPPONENT_HOME": 792,
+        "NEUTRAL": 157
+      }
+    },
+    "home_venue": {
+      "classification": "TERMINAL_RESEARCHED_HISTORICAL_DEBT",
+      "populated_home_venue_rows": 960,
+      "permanent_home_chronology_checked": 960,
+      "home_chronology_mismatches": 0,
+      "research_accounted_home_missing_exact_building": 19,
+      "seasons": {
+        "1956-57": 9,
+        "1957-58": 10
+      },
+      "publication_blockers": 0,
+      "basis": "Official Air Force institutional season game schedule, 2010-11 institution guide page 94, footnoted Denver Auditorium exceptions, accepted 1958-59 Cadet Gym chronology (cannot project backward to 1956-58), Lowry Cadet Gym (separate physical facility), Eastern New Mexico/Creighton/Drake official reciprocals, published Creighton reciprocal 1958-01-29 blank, 1959 yearbook index and the one contradictory 1957 Drake gym naming claim. Neither old facility can be assigned to the exact 19 games without unsupported inference."
+    },
+    "unknown_HAN": {
+      "classification": "CLEAR",
+      "count": 0
+    },
+    "exact_dates": {
+      "classification": "CLEAR",
+      "count": 0
+    },
+    "neutral_site": {
+      "classification": "TERMINAL_HISTORICAL_DEBT_AFTER_BOUNDED_MODERN_RECOVERY",
+      "modern_1996_97_plus_exact_building_blanks": 0,
+      "recovered_modern_exact_venues": [
+        {
+          "game_id": "AF-1996-97-008",
+          "venue": "Worthington Arena",
+          "physical_id": "VEN-000447"
+        },
+        {
+          "game_id": "AF-1998-99-008",
+          "venue": "Brown County Arena",
+          "physical_id": "VEN-000462",
+          "source_event_locality": "Green Bay, WI",
+          "physical_locality": "Ashwaubenon, WI"
+        }
+      ],
+      "historical_1995_96_and_earlier_exact_building_blanks": 50,
+      "historical_domestic_locality_supported": 48,
+      "foreign_locality_sufficient": 2,
+      "foreign_ids": [
+        "AF-1985-86-008",
+        "AF-1985-86-009"
+      ],
+      "foreign_locale": "Tokyo, Japan",
+      "historical_standard": "Location-first; exact buildings not mandatory when accepted locality supported and obvious systematic opportunities exhausted. Source-check accounted 50, not as modern exact-building blockers."
+    },
+    "postseason_site": {
+      "classification": "CLEAR",
+      "rows": 62,
+      "exact_US_sites_missing": 0,
+      "source_side_exclusions": "Regular-season opponent-home venue archaeology remains outside target-school Research ownership."
+    },
+    "venues": {
+      "classification": "RECONCILED_CURRENT_MAIN_PROVISIONAL_WITH_ZERO_LOCAL_AMBIGUITY",
+      "total_local_venue_rows": 54,
+      "existing_physical_registry_reuse_rows": 50,
+      "existing_reuse_pinned_ID_rows": 9,
+      "existing_reuse_exact_alias_rows": 41,
+      "genuinely_new_unregistered_physical_candidates": 4,
+      "new_candidate_names": [
+        "Cadet Gymnasium (Colorado Springs CO)",
+        "Cameron Hall (Lexington VA)",
+        "Gateway Christian Academy (Bimini Bahamas)",
+        "Summit Arena at The Monument (Rapid City SD)"
+      ],
+      "ambiguous_local_physical_identity_matches": 0,
+      "distinct_physical_id_groups": 51,
+      "duplicate_local_alias_or_relationship_groups": 3,
+      "duplicate_groups": [
+        "Broadmoor World Arena two relationships",
+        "Hec Edmundson Pavilion / Bank of America Arena",
+        "Denver Auditorium Arena / Denver Auditorium"
+      ],
+      "explicit_ambiguity_resolutions": [
+        {
+          "identity": "Madison Square Garden",
+          "game_dates": [
+            "2007-03-27",
+            "2017-12-17"
+          ],
+          "selected_physical_id": "VEN-000124",
+          "rejected_distinct_building": "VEN-000123",
+          "basis": "1968 original MSG site chronology, both Air Force games after 1968"
+        },
+        {
+          "identity": "DePaul Alumni Hall",
+          "game_date": "1960-03-07",
+          "selected_physical_id": "VEN-000006",
+          "other_global_registered_ID": "VEN-001028",
+          "basis": "Exact 1960 DePaul NCAA site matches original protected-main NCAA curated seed. Another ID for DePaul Alumni Hall came from 1985 Loyola evidence; shared duplicate not rewritten."
+        }
+      ],
+      "global_registry_mutated": false,
+      "shared_reference_followup": "Global current-main DePaul Alumni Hall duplicate registrations may require separate Implementation reconciliation / Control Center review if they cause a shared physical identity blocker; outside Research mutation authority."
+    },
+    "opponent_identity": {
+      "classification": "OWNER_APPROVED_CURRENT_REGISTRY_RECHECK_PASS",
+      "opponent_mapping_rows": 745,
+      "distinct_resolved_opponent_keys": 271,
+      "unresolved": 0,
+      "approved_NON_D1_keys": 47,
+      "approved_NON_D1_game_rows": 251,
+      "current_registry_d1_canonical_key_splits_found": 0,
+      "current_registry_exact_name_collisions_found": 0,
+      "verified_program_alias_collisions_found": 0,
+      "modern_NON_D1_alias_groups_reviewed": "Colorado Christian, Colorado College, Dickinson State, Doane, Johnson & Wales Denver, McPherson, Regis, Savannah State, UCCS, Western Colorado; no exact current registry name or verified alias collision. Owners accepted all 47 NON_D1 identities."
+    },
+    "ncaa_rounds": {
+      "classification": "ALL_FOUR_HISTORICALLY_MAPPED",
+      "rows": 4,
+      "corrected_rounds": 4,
+      "rounds": {
+        "AF-1959-60-006": "R32",
+        "AF-1961-62-023": "R32",
+        "AF-2003-04-029": "R64",
+        "AF-2005-06-031": "R64"
+      },
+      "historically_unresolved_blanks": 0,
+      "owner_conflicts": 0,
+      "notes": "Historical actual 25-team brackets for 1960/1962; full 64-team tournament structure for 2004/2006. Do not infer H/A/N or site from bracket. 1960 owner DePaul HOME, Air Force AWAY remains binding."
+    },
+    "representation": {
+      "class": "MECHANICAL_RECOVERED",
+      "old_object_object_provenance_placeholders": 14,
+      "remaining_bad_provenance_placeholders": 0,
+      "orphan_site_basis_rows": 0,
+      "venue_assignments_sum": "Full permanent directory gate PASS; exact ZIP reconciliation pending",
+      "source_game_historical_core_mutations_other_than_6_accepted_changes": 0,
+      "original_accepted_stage4_immutable": true,
+      "unrelated_global_mutations": 0
+    }
+  },
+  "final_boundary": "Stage 6 must not declare COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS until exact ZIP and package parity validation reports success. Once terminal Stage 6 is documented, return to owner without advancing Stage 7 RESEARCH_FROZEN automatically."
+}
