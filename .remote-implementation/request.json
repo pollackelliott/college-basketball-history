@@ -1,48 +1,65 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "grand-canyon-stage2-proposal-0001",
+  "request_id": "grand-canyon-stage2-gate1-fill-0001",
   "school_key": "grand-canyon",
-  "operation": "STAGE2_PROPOSAL_REHEARSAL",
-  "previous_control_state_commit": "7da9a5664aa84667beb3ba5bfebaf777284b7070",
-  "previous_control_state_sha256": "3c465e7f47366d90f31ecc31bb626726b85702c7862a6492a417e81a5971b708",
+  "operation": "STAGE2_GATE1_FILL",
+  "previous_control_state_commit": "5db03a8c66845d45e3e79229b815d2eff38c4b7d",
+  "previous_control_state_sha256": "386d7b552b623feadc0a099c43db643e275fb9c3bec26cb1de7e0c118d9ea724",
   "expected_protected_main_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
   "target_branch": "data/grand-canyon-onboarding",
   "target_sha": "80987917f9fa33b3a772cfdf59c43564840677fb",
-  "stage2_authority": {
-    "path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-stage2-census-0003/checkpoint-manifest.json",
-    "sha256": "d3be2cf0cf7aca6fa71ddde21c2063ae5c5c75c2807d18bff5c357c16eb2c211"
+  "stage2_proposal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-stage2-proposal-0001/checkpoint-manifest.json",
+    "sha256": "d1e5ea0f9a67f4f91280f34296c0680fda25b5acd8fb6d2bfc60139d2558d490"
+  },
+  "stage2_proposal_verification": {
+    "path": ".remote-implementation/verifications/grand-canyon/grand-canyon-stage2-proposal-0001/stage2-proposal-rehearsal-verification.json",
+    "sha256": "77a5be6960567d582fec91f4685100c34e0e88cd402ff89ff218e87a78a26edc"
   },
   "integration_freeze_sha256": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
   "semantic_snapshot_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
   "decision_universe_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
-  "recommendation_map": {
-    "path": ".remote-implementation/requests/grand-canyon-stage2-proposal-0001/recommendation-map.json",
-    "sha256": "2ecf21d2c7829ec6d808ef6a56c93f461e31a8d73cfeea1b9c971336d923c559"
+  "recommendation_map_sha256": "2ecf21d2c7829ec6d808ef6a56c93f461e31a8d73cfeea1b9c971336d923c559",
+  "approved_plan_hash_preview": "218442bbb9a8f26005ec98b15ca63e0d7253b570f8405647d2d56975cdc4705c",
+  "owner_gate_1_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly replied 'Approved. Proceed' immediately after presentation of the exact Grand Canyon Owner Gate 1 consolidated packet for independently fresh-verified grand-canyon-stage2-proposal-0001. The packet bound exactly two recommended actions: ACCOMPLISHMENTS-GRAND-CANYON=VERIFY_REFERENCE_VALUES with authenticated 2 regular-season and 4 conference tournament championships, 4 NCAA Division I tournament appearances and 2024 Round of 32, preserving distinct NAIA national titles; PUBLICATION-GRAND-CANYON=ENABLE_PUBLIC_PAGE, covering the complete 1949-50 through 2025-26 institutional history of 2,147 games under existing site-accounted residual policy. It disclosed 175 researched nonblocking site gaps, zero unaccounted public gaps, zero site-gate errors, zero historical adjudications, 51 predicted changed paths, exact recommendation map SHA-256 2ecf21d2c7829ec6d808ef6a56c93f461e31a8d73cfeea1b9c971336d923c559, and approved-plan preview hash 218442bbb9a8f26005ec98b15ca63e0d7253b570f8405647d2d56975cdc4705c. This is exact Owner Gate 1 approval only and expressly excludes Preview, Owner Gate 2, merge, and Production.",
+    "proposal_checkpoint_sha256": "d1e5ea0f9a67f4f91280f34296c0680fda25b5acd8fb6d2bfc60139d2558d490",
+    "decision_universe_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
+    "recommendation_map_sha256": "2ecf21d2c7829ec6d808ef6a56c93f461e31a8d73cfeea1b9c971336d923c559",
+    "approved_plan_hash_preview": "218442bbb9a8f26005ec98b15ca63e0d7253b570f8405647d2d56975cdc4705c"
+  },
+  "phase_continuation": {
+    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
+    "preseal_request_id": "grand-canyon-stage2-preseal-0001",
+    "seal_request_id": "grand-canyon-stage2-gate1-seal-0001",
+    "apply_request_id": "grand-canyon-stage2-sealed-apply-0001"
   },
   "creation_provenance": {
-    "origin": "Grand Canyon same serialized Implementation Stage 2, owner Proceed to complete bounded two-decision recommendation and exact-map rehearsal, using independently verified census grand-canyon-stage2-census-0003.",
-    "authorization": "One read-only exact recommendation-map Stage 2 proposal rehearsal, grounded in official Grand Canyon University Athletics historical championships and NCAA tournament record, selecting VERIFY_REFERENCE_VALUES for existing accomplishment values (2 regular-season titles, 4 tournament titles, 4 NCAA D-I appearances, Round of 32 in 2024, 0 NCAA D-I national titles/Final Fours, NAIA titles separately identified) and ENABLE_PUBLIC_PAGE as a future gated publication recommendation for the complete 2,147-game institutional history. Source census has exactly two decisions, zero blockers/warnings, stable decision universe 6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978. The existing immutable research/integration/canonical history must not be modified. This request does not approve Owner Gate 1 or grant fill, seal, apply, Preview, Owner Gate 2, publication, merge, Production, recovery, shared/global historical mutation or another school lane."
+    "origin": "Grand Canyon same serialized Implementation lane. User explicitly approved the exact independently fresh-verified two-decision Owner Gate 1 reconciliation packet in the immediate prior exchange.",
+    "authorization": "Owner's 'Approved. Proceed' is exact historical Owner Gate 1 approval for grand-canyon-stage2-proposal-0001. Authorize the repository-defined guarded technical Stage 3 chain only: one gate1 fill, independent fresh verification, ordinary pre-seal rehearsal to READY_TO_SEAL, independent fresh verification, cryptographic Gate 1 seal, independent fresh verification, and one tracked sealed apply under global lock/write-ahead/exact target CAS and independent fresh verification. Use repository-owned STAGE2_GATE1_FILL_TO_APPLY_V1 continuation. Do not start any new Research or Implementation lane; do not mutate historical source evidence outside the sealed approved decisions; no automatic release readiness, release PR, Vercel Preview, Owner Gate 2, protected-main merge, or Production proof."
   },
   "authority": {
-    "owner_gate_1": false,
+    "owner_gate_1": true,
     "owner_gate_2": false,
     "phase0": false,
     "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
     "release_gate2_approval": false,
+    "release_presentation_refresh": false,
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_current_program_key_rebase": false,
-    "stage2_gate1_fill": false,
+    "stage2_gate1_fill": true,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": true,
+    "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false,
