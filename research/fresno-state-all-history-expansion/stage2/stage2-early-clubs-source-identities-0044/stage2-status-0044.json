@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "stage": "STAGE_2",
+  "status": "IN_PROGRESS",
+  "stage2_complete": false,
+  "stage3a_authorized": false,
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "parent_stage1_complete_commit": "da53042c963d2a25873345fdba18c7b8c906c0d2",
+  "parent_stage1_checkpoint_manifest_blob_sha": "4c7cd404380cf9e5adfe861dccea8098ec6179e5",
+  "stage1_game_ledger_blob_sha": "d51e78e88295e1abc8c89d13651c914adbad2c7a",
+  "stage1_accepted_games": 1011,
+  "stage1_record": {
+    "wins": 532,
+    "losses": 479
+  },
+  "source_representations": 1036,
+  "source_literal_opponent_labels": 221,
+  "mechanical_name_families": 180,
+  "source_prefix_counts": {
+    "at": 430,
+    "versus": 9,
+    "none": 572
+  },
+  "strict_base_registry": {
+    "families": 56,
+    "games": 574
+  },
+  "accepted_published_source_label_reuse": {
+    "families": 16,
+    "games": 239
+  },
+  "resolved": {
+    "families": 163,
+    "games": 992,
+    "source_labels": 204
+  },
+  "unresolved": {
+    "families": 17,
+    "games": 19
+  },
+  "site_type_unknown_games": 1011,
+  "site_type_inferred_from_undocumented_source_prefix": 0,
+  "partial_stage4_opponents_table": true,
+  "stage4_authoring_season_coverage_exact_carried": true,
+  "reported_1965_66": {
+    "games": 29,
+    "wins": 21,
+    "losses": 8
+  },
+  "identified_1965_66": {
+    "games": 28,
+    "wins": 21,
+    "losses": 7
+  },
+  "additional_unidentified_loss_possible": true,
+  "stage1_games_modified": false,
+  "stage2_new_historical_external_research": true,
+  "stage2_next_unit": "Continue the exact 17-family/19-game residual queue. Do not collapse Hawaiian All-Stars 1922/1946, Oilfields, generic foreign universities, Tahoe College, Stanford Grays, or Marines into unsupported institutions. Stage 2 IN_PROGRESS; no Stage 3A.",
+  "checkpoint_number": 44,
+  "checkpoint_kind": "FRESNO_STAGE2_SOURCE_NAMED_EARLY_CLUBS_AND_HIGH_SCHOOL_V1",
+  "parent_stage2_checkpoint_commit": "ae45be7b3816db325356fb61f4a0e657ac26300b",
+  "protected_main_consulted_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5"
+}
