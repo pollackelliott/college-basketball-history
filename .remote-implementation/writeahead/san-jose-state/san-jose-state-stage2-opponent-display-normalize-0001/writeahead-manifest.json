@@ -1,0 +1,72 @@
+{
+  "allowed_paths": [
+    "schools/san-jose-state/opponents.csv",
+    "schools/san-jose-state/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/san-jose-state/opponents.csv": "0dc0278cfd13d575f8e5c6ff1562fef564af4ddcae54847c553eebb64c83125a",
+    "schools/san-jose-state/source-games.csv": "a24b92a251a3847a4fd6256c1b69edbefa8780e4bea1f392e62620a900da5f43"
+  },
+  "changed_paths": [
+    "schools/san-jose-state/opponents.csv",
+    "schools/san-jose-state/source-games.csv"
+  ],
+  "commit_message": "Normalize san-jose-state historical opponent display representation",
+  "expected_blocker_keys": [
+    "holy-names",
+    "menlo",
+    "merchant-marine",
+    "saint-katherine",
+    "simpson-california",
+    "st-francis-brooklyn",
+    "westminster-utah"
+  ],
+  "expected_target_predecessor_sha": "7398c3f6027aeb37915761a2b92392f57e974a10",
+  "field_level_proof_sha256": "1bd58b05325692e07275f38d6e267c0ba02a6eaa21f3620a364baf2b681d1783",
+  "global_lock_commit": "4c03d89ef2dabd56bbab6b8f994178c7e84f5402",
+  "integration_freeze_sha256": "7beb2c01977ceee0ca354aa6f8d4714b87370f470bdce61da102a2de7791e3b0",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "957d3ce3e33a9f83607661453b8ce7a296b0eb1686dd33ab7311183bc16132d6",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "ce84837229ee0fdd4fa2db8cc1c9fd4f26493464",
+  "prepared_parent_sha": "7398c3f6027aeb37915761a2b92392f57e974a10",
+  "prepared_tree_sha": "cc17c1df6ada180e928cdda31889cf3b80fa63c5",
+  "protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "repository_validation": "PASS",
+  "request_id": "san-jose-state-stage2-opponent-display-normalize-0001",
+  "request_sha256": "5989c0f893cb6d83487f29030fce80da8df84899e5ae10ea15b72f157d2cc071",
+  "schema_version": 1,
+  "school_key": "san-jose-state",
+  "semantic_drift_after": {
+    "baseline_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
+    "integration_base_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+    "school_key": "san-jose-state",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
+    "integration_base_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+    "school_key": "san-jose-state",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "dc055f48587e609374a5ca4d856dd5cfb248045607736a61a4387c2c425442f4",
+    "field-level-proof.json": "1bd58b05325692e07275f38d6e267c0ba02a6eaa21f3620a364baf2b681d1783",
+    "integration-freeze.json": "7beb2c01977ceee0ca354aa6f8d4714b87370f470bdce61da102a2de7791e3b0",
+    "normalization-report.json": "957d3ce3e33a9f83607661453b8ce7a296b0eb1686dd33ab7311183bc16132d6",
+    "semantic-drift-proof.json": "e526c08d98ea3cd217e4ef72f864be19064d62df5f82065b575537daf6f997be"
+  },
+  "source_game_normalized_name_row_count": 15,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-stage2-census-0002/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "dc055f48587e609374a5ca4d856dd5cfb248045607736a61a4387c2c425442f4",
+  "sync_current_d1": false,
+  "target_branch": "data/san-jose-state-onboarding"
+}
