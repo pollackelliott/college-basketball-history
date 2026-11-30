@@ -1,0 +1,77 @@
+{
+  "changed_file_sha256": {
+    ".github/workflows/fresno-stage1-owner-source-accounting-validation.yml": "16e70699d7dc22bf5e3fb167d8e844c2340f616af8d1311523c6e2a22ca0017c",
+    "data/governance/research-stage1-owner-source-accounting-authorities.json": "a7260281a8ab6438cf8e7022528787a3724eb4efc883dcd32f31dd857e7f8f39",
+    "docs/research-stage4-authoring-contract.md": "44bf379f84a76c842bccff97b4ee0fd4abe49359ccdeee64783c46491ce00c7e",
+    "docs/stage1-game-universe-contract.md": "50792a0d1715a1ed8277d12a5dc894ba83ba505786caed5005ce5ccdb2de9724",
+    "tests/test_research_stage1_owner_source_accounting.py": "e118d8bd439f85a95dd4d77c89c54e1c5d07e9a1799f25d2fa8276e152c099e9",
+    "tools/research_stage1_owner_source_accounting.py": "af85b8a660041ab6f8067205cc3b642b6ff7c00791077314ee3227702544da69"
+  },
+  "changed_paths": [
+    ".github/workflows/fresno-stage1-owner-source-accounting-validation.yml",
+    "data/governance/research-stage1-owner-source-accounting-authorities.json",
+    "docs/research-stage4-authoring-contract.md",
+    "docs/stage1-game-universe-contract.md",
+    "tests/test_research_stage1_owner_source_accounting.py",
+    "tools/research_stage1_owner_source_accounting.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "25007f7df4c5dbb31ee35c434fa7f71e09a834a8",
+  "main_changed_paths": [
+    ".github/workflows/fresno-stage1-owner-source-accounting-validation.yml",
+    "data/governance/research-stage1-owner-source-accounting-authorities.json",
+    "docs/research-stage4-authoring-contract.md",
+    "docs/stage1-game-universe-contract.md",
+    "tests/test_research_stage1_owner_source_accounting.py",
+    "tools/research_stage1_owner_source_accounting.py"
+  ],
+  "merge_base_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "overlap_paths": [],
+  "package_member_sha256": {
+    "conferences.csv": "bd91db2a8366d573881f8d6bb6cfaa5f981ae8d5bc3a502326e003fcfc9911a2",
+    "notes.md": "3ee91d7bdb6d9c882711c43f36f721913e689fb7e876016e43141b6c93ebd03e",
+    "opponents.csv": "8d08171ab46bb34268b4faf0972a84aa5832d5c906fb5d6173d2e2178816733c",
+    "source-games.csv": "569d1da3440e52337aca77bb4a6ffda5ba460d2caa40fd83b4b05ddd720cf51e",
+    "source-notes.md": "22b2393abcc688f67175e2600294bf01fa0b018dbb1e3e4ed9a991b352b3cd5e",
+    "venues.csv": "f40281d6877c97b6978848a0d8dc6827be7c0367b8ec6e4ef5815f52fa48b7bc"
+  },
+  "prepared_commit_sha": "7398c3f6027aeb37915761a2b92392f57e974a10",
+  "prepared_parents": [
+    "25007f7df4c5dbb31ee35c434fa7f71e09a834a8",
+    "af9df1c789ed77ca96f8e42460923f4adb1d3dd5"
+  ],
+  "prepared_tree_sha": "a172fb6210bb3a89cff3966f880f97fd5209a64a",
+  "preserved_target_file_sha256": {
+    "data/reference/conferences.csv": "1a5e8aa9fb333c2f9fce60fdaf28d145a1813258c018c8f59210d86b261d93a9",
+    "data/reference/program-top-level-scope.csv": "226e69cbc544c68ed65c09c261811ecb39d9fcc090cd0ec40f1686bbf8c9bb10",
+    "data/reference/programs.csv": "bd37ccedd432625c7b134a40ef1f58e14172d37e8f1efaa1c1d66997e51eb196",
+    "data/reference/venue-names.csv": "6957eea21edfbc6f5795b02192ae3744fee9d999d7aacaa15d001d6568015a12",
+    "data/reference/venues.csv": "aa4413559d207b700ef3e954d2819e3312d7fd2dc147076641c6a82945a94f05",
+    "schools/san-jose-state/conferences.csv": "bd91db2a8366d573881f8d6bb6cfaa5f981ae8d5bc3a502326e003fcfc9911a2",
+    "schools/san-jose-state/notes.md": "3ee91d7bdb6d9c882711c43f36f721913e689fb7e876016e43141b6c93ebd03e",
+    "schools/san-jose-state/opponents.csv": "8d08171ab46bb34268b4faf0972a84aa5832d5c906fb5d6173d2e2178816733c",
+    "schools/san-jose-state/source-games.csv": "569d1da3440e52337aca77bb4a6ffda5ba460d2caa40fd83b4b05ddd720cf51e",
+    "schools/san-jose-state/source-notes.md": "22b2393abcc688f67175e2600294bf01fa0b018dbb1e3e4ed9a991b352b3cd5e",
+    "schools/san-jose-state/venues.csv": "f40281d6877c97b6978848a0d8dc6827be7c0367b8ec6e4ef5815f52fa48b7bc"
+  },
+  "protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "repository_validation": "PASS",
+  "schema_version": 1,
+  "school_key": "san-jose-state",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
+  "target_branch": "data/san-jose-state-onboarding",
+  "target_changed_paths": [
+    "data/reference/conferences.csv",
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/san-jose-state/conferences.csv",
+    "schools/san-jose-state/notes.md",
+    "schools/san-jose-state/opponents.csv",
+    "schools/san-jose-state/source-games.csv",
+    "schools/san-jose-state/source-notes.md",
+    "schools/san-jose-state/venues.csv"
+  ]
+}
