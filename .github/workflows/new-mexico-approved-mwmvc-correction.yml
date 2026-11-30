@@ -1,0 +1,155 @@
+name: New Mexico owner-approved eight MW MVC classification corrections checkpoint 0022
+on:
+  push:
+    branches: [research/new-mexico-mw-mvc-approved-correction-transport]
+    paths:
+      - .github/workflows/new-mexico-approved-mwmvc-correction.yml
+permissions:
+  contents: write
+jobs:
+  correction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout disposable Research transport branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Checkout exact protected-main permanent Stage 3A-4 accounting validator
+        uses: actions/checkout@v4
+        with:
+          repository: pollackelliott/college-basketball-history
+          ref: e93cb113fed2255e3cf0904fc8fbbeda92802868
+          path: .current-main
+          persist-credentials: false
+      - name: Authenticate accepted parent and generate narrowly corrected complete ledgers
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C .current-main rev-parse HEAD)" = "e93cb113fed2255e3cf0904fc8fbbeda92802868"
+          test "$(git ls-remote origin refs/heads/research/new-mexico | cut -f1)" = "21534e0a27b2a6ee53838132681326076ffed9d7"
+          python research/new-mexico/.transport-mwmvc-correction.py
+      - name: Independent exact eight-row full population plus permanent helper QA
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import csv,hashlib,io,json,sys,zipfile
+          from collections import Counter
+          from pathlib import Path
+          B=Path("research/new-mexico/checkpoints")
+          O=B/"0022-owner-approved-mw-mvc-correction"
+          P=B/"0020-stage3a4-regular-season-closeout"
+          originals=[
+            B/"0004-stage1-complete-game-universe"/"accepted-source-games.csv",
+            B/"0006-stage2-complete-opponent-identities"/"structured-stage2-ledger.csv",
+            P/"stage3a4-final-game-ledger.csv"]
+          corrected=[
+            O/"corrected-stage1-source-games.csv",
+            O/"corrected-stage2-structured-ledger.csv",
+            O/"corrected-stage3a4-final-game-ledger.csv"]
+          expected={"NM-2009-10-0012","NM-2010-11-0006","NM-2011-12-0008","NM-2012-13-0008",
+                    "NM-2015-16-0003","NM-2016-17-0008","NM-2017-18-0007","NM-2018-19-0005"}
+          status=json.loads((O/"correction-status.json").read_text())
+          assert status["state"]=="EIGHT_OWNER_APPROVED_GAME_TYPES_CORRECTED_STAGE3A_RECONCILED_STAGE3B_NOT_STARTED"
+          assert status["parent_research_commit_sha"]=="21534e0a27b2a6ee53838132681326076ffed9d7"
+          assert status["research_base_sha"]=="242370fc551fd749c157c74d92917ddfafbe40e0"
+          assert status["protected_policy_main_sha"]=="e93cb113fed2255e3cf0904fc8fbbeda92802868"
+          manifest=json.loads((O/"checkpoint-content-hashes.json").read_text())
+          assert manifest["kind"]=="NEW_MEXICO_APPROVED_MW_MVC_EIGHT_GAME_CORRECTION_CHECKPOINT_V1"
+          for x in manifest["files"]:
+            bb=(O/x["path"]).read_bytes()
+            assert len(bb)==x["bytes"] and hashlib.sha256(bb).hexdigest()==x["sha256"],x["path"]
+          def reader(p):
+            with p.open(encoding="utf-8",newline="") as f:
+              o=csv.DictReader(f);return o.fieldnames,list(o)
+          allowed_type={"game_type","game_type_basis"}
+          allowed_other=allowed_type|{"site_type","stage3a_final_population","stage3a_final_site_type",
+            "stage3a_final_site_disposition","stage3a2_resolution_note",
+            "curated_venue_name","curated_venue_city","curated_venue_state","curated_venue_country",
+            "accepted_venue_key","stage3a2_home_venue_status","stage3a2_home_venue_basis",
+            "stage3a_final_venue_name","stage3a_final_city","stage3a_final_state","stage3a_final_country"}
+          sets=[]
+          for i,(src,dst) in enumerate(zip(originals,corrected)):
+            oldcols,prev=reader(src);newcols,now=reader(dst)
+            assert newcols==oldcols and len(prev)==len(now)==2891
+            changed=set()
+            for a,b in zip(prev,now):
+              assert a["research_game_id"]==b["research_game_id"]
+              delta={k for k in oldcols if a[k]!=b[k]}
+              if a["research_game_id"] not in expected:assert not delta,(i,a["research_game_id"],delta)
+              else:
+                assert {"game_type","game_type_basis"}<=delta and delta<=(allowed_other if i==2 else allowed_type),(i,a["research_game_id"],delta)
+                assert a["game_type"]=="CONFERENCE_TOURNAMENT" and b["game_type"]=="REGULAR_SEASON"
+                assert a["source_row_literal"]==b["source_row_literal"] and a["source_score_literal"]==b["source_score_literal"]
+                changed.add(a["research_game_id"])
+            assert changed==expected
+            sets.append({x["research_game_id"] for x in now})
+          assert sets[0]==sets[1]==sets[2]
+          _,rows=reader(corrected[2])
+          game_count=Counter(x["game_type"] for x in rows)
+          assert game_count=={"REGULAR_SEASON":2735,"CONFERENCE_TOURNAMENT":85,"POSTSEASON":44,"NCAA_TOURNAMENT":27}
+          regular=[x for x in rows if x["game_type"]=="REGULAR_SEASON"]
+          assert Counter(x["site_type"] for x in regular)=={"HOME":1568,"OPPONENT_HOME":1066,"NEUTRAL":99,"UNKNOWN":2}
+          changed_rows=[x for x in rows if x["research_game_id"] in expected]
+          assert sum(x["site_type"]=="HOME" for x in changed_rows)==4
+          assert sum(x["site_type"]=="OPPONENT_HOME" for x in changed_rows)==4
+          assert all(x["accepted_venue_key"]=="the-pit" and x["curated_venue_name"]=="The Pit"
+                     and x["curated_venue_city"]=="Albuquerque" and x["curated_venue_state"]=="NM"
+                     for x in changed_rows if x["site_type"]=="HOME")
+          assert all(x["source_site_token"]=="at" and not x["accepted_venue_key"]
+                     for x in changed_rows if x["site_type"]=="OPPONENT_HOME")
+          handoff=json.loads((O/"stage3a4-postseason-handoff.json").read_text())
+          assert len(handoff)==156 and len(set(handoff))==156
+          assert set(handoff)=={x["research_game_id"] for x in rows if x["game_type"]!="REGULAR_SEASON"}
+          side=json.loads((O/"stage3a4-opponent-home-outside-responsibility.json").read_text())
+          assert len(side)==1066 and {x["research_game_id"] for x in side}=={
+            x["research_game_id"] for x in regular if x["site_type"]=="OPPONENT_HOME"}
+          _,oldven=reader(P/"stage4-authoring/venues.csv")
+          _,newven=reader(O/"stage4-authoring/venues.csv")
+          assert len(oldven)==len(newven)==26
+          assert [x["venue_key"] for x in oldven]==[x["venue_key"] for x in newven]
+          for a,b in zip(oldven,newven):
+            if a["venue_key"]=="the-pit":
+              assert (a["venue_id"],b["venue_id"],a["games_currently_assigned"],b["games_currently_assigned"])==("VEN-000208","VEN-000208","990","994")
+              assert all(a[k]==b[k] for k in a if k not in ("games_currently_assigned","notes"))
+            else:assert a==b
+          assign=Counter(x["accepted_venue_key"] for x in regular if x["accepted_venue_key"])
+          assert sum(assign.values())==1513
+          assert all(assign[x["venue_key"]]==int(x["games_currently_assigned"]) for x in newven)
+          for file in ("opponents.csv","institutional-scope.json"):
+            assert (O/"stage4-authoring"/file).read_bytes()==(P/"stage4-authoring"/file).read_bytes()
+          sys.path.insert(0,str(Path(".current-main/tools").resolve()))
+          from research_stage3a4_accounting import reconcile_opponent_home_outside_responsibility
+          mem=io.BytesIO()
+          with zipfile.ZipFile(mem,"w") as z:
+            for file in ("stage3a4-opponent-home-outside-responsibility.json","stage3a4-status.json"):
+              z.write(O/file,file)
+          with zipfile.ZipFile(io.BytesIO(mem.getvalue())) as z:
+            reconciled,defects,summary=reconcile_opponent_home_outside_responsibility(
+              z,"",{"files":[{"name":"stage3a4-opponent-home-outside-responsibility.json"},
+                            {"name":"stage3a4-status.json"}]},rows,
+              normalize_game_type=lambda x:x,normalize_site=lambda x:x,
+              project_game_id=lambda x:x.get("research_game_id",""))
+          assert not defects and summary["reconciled"] and summary["sidecar_rows"]==1066,(defects[:5],summary)
+          assert summary["material_literal_source_gap_rows"]==0
+          assert status["stage3b_site_research_started"] is False and status["protected_main_mutated"] is False
+          print("INDEPENDENT_EIGHT_MW_MVC_CORRECTION_PASSED",sorted(expected),dict(game_count),summary)
+          PY
+      - name: Upload immutable audit-ready complete correction checkpoint
+        uses: actions/upload-artifact@v4
+        with:
+          name: new-mexico-approved-mwmvc-correction-0022
+          path: research/new-mexico/checkpoints/0022-owner-approved-mw-mvc-correction
+          retention-days: 3
+          if-no-files-found: error
+      - name: Commit exact checkpoint only to transport branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "New Mexico MW/MVC Correction Research CI"
+          git config user.email "new-mexico-mwmvc-research-ci@users.noreply.github.com"
+          git add research/new-mexico/checkpoints/0022-owner-approved-mw-mvc-correction
+          git diff --cached --quiet && exit 1
+          git commit -m "Generate owner-approved New Mexico 8 MW MVC game-type corrections checkpoint 0022"
+          git push origin HEAD:refs/heads/research/new-mexico-mw-mvc-approved-correction-transport
