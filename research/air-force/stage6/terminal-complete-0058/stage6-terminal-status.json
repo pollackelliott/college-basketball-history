@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "kind": "AIR_FORCE_STAGE6_ADVERSARIAL_SELF_CHALLENGE_TERMINAL",
+  "school_key": "air-force",
+  "stage": "STAGE_6",
+  "status": "COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS",
+  "self_challenge": "PRE-FREEZE SELF-CHALLENGE: PASS",
+  "research_frozen": false,
+  "stage7_started": false,
+  "implementation_authorized": false,
+  "immovable_research_base_sha": "3f5a15458aa468347e56e669327d6fe4c9c6ee69",
+  "protected_main_exact_at_closeout": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
+  "primary_research_branch_head": "5ff856c7a394ee07ea2457de622b33fe630a7aaf",
+  "parent_transport_sha": "3cf4ea0fcb99cc698500d9e81963a85df07e261c",
+  "stage5_non_d1_approval": {
+    "status": "APPROVED_AS_PRESENTED",
+    "identities": 47,
+    "games": 251,
+    "owner_flags": 0,
+    "checkpoint": "research/air-force/stage5/owner-non-d1-disposition-0053.json"
+  },
+  "stage4_accepted_parent": {
+    "checkpoint_zip_sha256": "1b962a19b1b1572cc4656b8238fba4f72f0ea0a67fba2f808afe8ad9d8455d09",
+    "package_zip_sha256": "c95ebe6b6fa64a3fdff8d6e19f0fa2cd52b6c1b0071cea08dde0a16c4613a0cb",
+    "unchanged_immutable_evidence": true
+  },
+  "stage6_results": {
+    "source_games": 1928,
+    "season_count": 70,
+    "required_completed_season_cutoff": "2025-26",
+    "game_types": {
+      "REGULAR_SEASON": 1866,
+      "CONFERENCE_TOURNAMENT": 50,
+      "POSTSEASON": 8,
+      "NCAA_TOURNAMENT": 4
+    },
+    "site_types": {
+      "SOURCE_PROGRAM_HOME": 979,
+      "OPPONENT_HOME": 792,
+      "NEUTRAL": 157
+    },
+    "unresolved_opponent_identities": 0,
+    "current_D1_opponent_key_splits_known": 0,
+    "ambiguous_current_program_identity_matches": 0,
+    "unknown_HAN": 0,
+    "unknown_dates": 0,
+    "unknown_scores": 0,
+    "home": {
+      "populated_exact_venue_games": 960,
+      "permanent_chronology_check_games": 960,
+      "chronology_conflicts": 0,
+      "researched_early_home_venue_blanks": 19,
+      "blank_seasons": {
+        "1956-57": 9,
+        "1957-58": 10
+      },
+      "publication_blockers": 0,
+      "classification": "TERMINAL_RESEARCHED_DEBT"
+    },
+    "neutral_regular": {
+      "modern_1996_97_plus_exact_venue_blanks": 0,
+      "historical_1995_96_and_earlier_building_blanks": 50,
+      "foreign_tokyo_games_with_supported_city_country": 2,
+      "domestic_historical_localities_supported": 48,
+      "classification": "HISTORICAL_LOCATION_FIRST_TERMINAL_DEBT",
+      "modern_exact_buildings_recovered": [
+        {
+          "id": "AF-1996-97-008",
+          "venue": "Worthington Arena",
+          "registry_id": "VEN-000447"
+        },
+        {
+          "id": "AF-1998-99-008",
+          "venue": "Brown County Arena",
+          "registry_id": "VEN-000462",
+          "physical_city": "Ashwaubenon",
+          "source_event_city": "Green Bay"
+        }
+      ]
+    },
+    "postseason": {
+      "rows": 62,
+      "exact_US_site_gaps": 0
+    },
+    "venues": {
+      "local_rows": 54,
+      "existing_physical_reuse_rows": 50,
+      "genuinely_new_physical_candidates": 4,
+      "ambiguous_physical_identity_matches": 0,
+      "verified_venue_summary_group_checks": 53,
+      "venue_summary_mismatches": 0,
+      "venue_summary_refresh_changes": 0,
+      "global_shared_venue_mutations": 0,
+      "provisional_current_main_rebase_required": true,
+      "shared_reference_observation": "Two DePaul Alumni Hall global venue IDs exist; local accepted exact 1960 NCAA site pinned to original physical VEN-000006; potential global duplicate VEN-001028 is not modified or decided by this Research lane. This may require Integration adjudication if real shared blocker appears."
+    },
+    "ncaa_rounds": {
+      "reviewed": 4,
+      "populated": 4,
+      "blank": 0,
+      "accepted": {
+        "AF-1959-60-006": "R32",
+        "AF-1961-62-023": "R32",
+        "AF-2003-04-029": "R64",
+        "AF-2005-06-031": "R64"
+      },
+      "owner_historical_conflicts": 0
+    },
+    "bounded_repairs": {
+      "historically_material_changes": 6,
+      "provenance_stringification_reference_repairs": 14,
+      "unrelated_game_semantics_modified": 0,
+      "source_game_population_changed": 0,
+      "original_source_literals_changed": 0,
+      "owner_depaul_AWAY_ruling_preserved": true
+    },
+    "research_acceptance": {
+      "status": "PASS",
+      "errors": 0,
+      "warnings": 0,
+      "home_chronology_conflicts": 0,
+      "home_publication_blockers": 0,
+      "unaccounted_material_site_gaps": 0,
+      "venue_summary_mismatches": 0
+    }
+  },
+  "exact_six_file_package": {
+    "manifest_path": "research/air-force/stage6/terminal-complete-0058/stage6-exact-zip-manifest.json",
+    "zip_sha256": "28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a",
+    "zip_bytes": 714526,
+    "package_directory": "research/air-force/stage6/venue-round-validation-0056/package/",
+    "committed_source_data_sha": "9250e0b447ca4dade5c5cdd4561643fee997cc03",
+    "proof_workflow_run_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/46336248591",
+    "proof_workflow_head_sha": "fb3cd8e7de2cfcbae13ea986f2e8bbeaeb2c28bb"
+  },
+  "self_challenge_source": "research/air-force/stage6/self-challenge-class-audit-0057.json",
+  "required_next_boundary": "STOP. Stage 6 is complete and independently verified. Stage 7 (immutable Research Freeze) may begin only on a separate owner Proceed. At that time authenticate current main, use the manifest, verify exact six-file zip and its hash, and preserve all accepted Stage 6 owner and historical authority. Do not begin Implementation or mutate protected main."
+}

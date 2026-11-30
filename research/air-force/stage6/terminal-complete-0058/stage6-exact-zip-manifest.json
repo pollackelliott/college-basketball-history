@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "kind": "AIR_FORCE_STAGE6_TERMINAL_EXACT_SIX_FILE_MANIFEST",
+  "school_key": "air-force",
+  "status": "PASS",
+  "accepted_research_base_sha": "3f5a15458aa468347e56e669327d6fe4c9c6ee69",
+  "validated_protected_main_tool_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
+  "six_file_package_git_source": {
+    "commit": "9250e0b447ca4dade5c5cdd4561643fee997cc03",
+    "dir": "research/air-force/stage6/venue-round-validation-0056/package/",
+    "workflow_commit": "fb3cd8e7de2cfcbae13ea986f2e8bbeaeb2c28bb",
+    "identical_blobs_validated_on_workflow_commit": true
+  },
+  "actual_six_file_zip": {
+    "sha256": "28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a",
+    "bytes": 714526,
+    "member_count": 6,
+    "flat_required_filenames": [
+      "conferences.csv",
+      "notes.md",
+      "opponents.csv",
+      "source-games.csv",
+      "source-notes.md",
+      "venues.csv"
+    ],
+    "compression": "ZIP_STORED",
+    "archive_time": "1980-01-01T00:00:00",
+    "permissions": "0o100644",
+    "zip_file_name": "air-force-stage6-successor-0056.zip",
+    "file_persistence": "GitHub Actions 14-day validation artifact; constituent six files and this exact hash are durably committed in the Research transport branch. Regenerate deterministically at Stage7; verify the SHA-256 before reuse."
+  },
+  "members": {
+    "conferences.csv": {
+      "git_blob_sha": "c3af370460850d541def9a81c8f708f0fdb14651",
+      "sha256": "63ff694ac08bcb26d2fd9e02ae21b2473f5cd3cc7471771e93f59148135130cd",
+      "path": "research/air-force/stage6/venue-round-validation-0056/package/conferences.csv"
+    },
+    "notes.md": {
+      "git_blob_sha": "a8df518895720e3ba8fca97f6903f392e6858ee1",
+      "sha256": "7555c1ed7172b3f5d9ee3e91a3ca8b90ba08f73ea7d6298ca8d95b654f2cf2c6",
+      "path": "research/air-force/stage6/venue-round-validation-0056/package/notes.md"
+    },
+    "opponents.csv": {
+      "git_blob_sha": "9448e7c25b34a08dab54127961fd5f3587abfe8f",
+      "sha256": "22c17b1767f4b51b0da4222133f295cee335c2ca393cbbca8380cc59b66ef84a",
+      "path": "research/air-force/stage6/venue-round-validation-0056/package/opponents.csv"
+    },
+    "source-games.csv": {
+      "git_blob_sha": "33148874555c7369b9f59ebe011ce74aeff0f933",
+      "sha256": "ad70cdc991309514f28a0ab48625bea672eaf6757a1d92e296cc9c03cb995a73",
+      "path": "research/air-force/stage6/venue-round-validation-0056/package/source-games.csv"
+    },
+    "source-notes.md": {
+      "git_blob_sha": "b3fe095c79afd65f8ecc94be97230f0221322418",
+      "sha256": "3577dbd62d3e37685da0d3c69f56b7dc329a4837dc9f032af167374ac167779f",
+      "path": "research/air-force/stage6/venue-round-validation-0056/package/source-notes.md"
+    },
+    "venues.csv": {
+      "git_blob_sha": "9d1b370dcf6d364c07c9508458aad201fdc26b8e",
+      "sha256": "d36cd8791505e474a947bfa1f8a1f0a3dce110b5f70d351c94c7ec8976277098",
+      "path": "research/air-force/stage6/venue-round-validation-0056/package/venues.csv"
+    }
+  },
+  "verified_research_acceptance": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "source_games": 1928,
+    "opponent_rows": 745,
+    "venue_rows": 54,
+    "conference_rows": 3,
+    "unknown_site_type": 0,
+    "unknown_dates": 0,
+    "unknown_scores": 0,
+    "unresolved_opponents": 0,
+    "postseason_exact_venue_blanks": 0,
+    "modern_neutral_exact_venue_blanks": 0,
+    "home_chronology_checked": 960,
+    "home_chronology_conflicts": 0,
+    "venue_summary_groups_checked": 53,
+    "venue_summary_mismatches": 0,
+    "venue_summary_refresh_changes": 0
+  },
+  "proof": {
+    "workflow_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/46336248591",
+    "run_id": 46336248591,
+    "exact_head_sha": "fb3cd8e7de2cfcbae13ea986f2e8bbeaeb2c28bb",
+    "conclusion": "success",
+    "artifact_id": 15340002921,
+    "artifact_name": "air-force-stage6-permanent-acceptance-0056",
+    "artifact_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/46336248591/artifacts/15340002921",
+    "artifact_contains": [
+      "permanent-research-check.log",
+      "stage6-permanent-validation.json",
+      "air-force-stage6-successor-0056.zip"
+    ],
+    "artifact_retention_days": 14,
+    "independent_artifact_recheck": {
+      "zip_bytes": 714526,
+      "sha256_matches": true,
+      "member_shas_all_match": true,
+      "six_flat_members_only": true,
+      "permanent_status_pass": true,
+      "errors": 0,
+      "warnings": 0
+    }
+  },
+  "repack_contract": "At the next separately authorized Research Freeze boundary, reconstruct exact bytes by reading each of the six Git-tracked source files at data commit 9250e0b447ca4dade5c5cdd4561643fee997cc03; create ZIP in sorted filename order, each ZipInfo date_time=(1980,1,1,0,0,0), compress_type=ZIP_STORED, external_attr=(0o100644 << 16); compare ZIP SHA256 to the above before accepting. Do not infer unknown bytes from memory."
+}
