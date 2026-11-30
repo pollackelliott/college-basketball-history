@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-jose-state-phase0-0001",
+  "school_key": "san-jose-state",
+  "operation": "PHASE0",
+  "expected_protected_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "target_branch": "data/san-jose-state-onboarding",
+  "research_checkpoint": {
+    "sha256": "360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21",
+    "research_base_sha": "e7706912f5b7988d48faae47f33a48bd6a8abc62",
+    "transport": {
+      "kind": "git_gzip_base64_parts",
+      "commit_sha": "90e8de3c2f6a286760377a7550dd5fe76105f3a3",
+      "path_prefix": ".remote-implementation/transports/san-jose-state/san-jose-state-stage1-0001/part-",
+      "part_count": 8
+    }
+  },
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-stage1-0002/checkpoint-manifest.json",
+    "sha256": "b2e396889f5609c00f38fe96ee59c6358b2072e42aacfd20e8a23b2bf10c9295"
+  },
+  "venue_reconciliation": {
+    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-stage1-0002/venue-reconciliation.json",
+    "sha256": "73401d52a2d283c212188039cf0aec6cd351ebbb22874ef7deca9fa8633f68de"
+  },
+  "conference_reconciliation": {
+    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-stage1-0002/conference-reconciliation.json",
+    "sha256": "fd7b9c08466b0f84af0e380407f85d38de59c51eede78dfe6ec81704ba9fa0ca"
+  },
+  "history_scope": {
+    "start_season": "1937-1938",
+    "basis": "TOP_LEVEL_INTERVALS",
+    "intervals": "1937-38..1938-39|1950-51+",
+    "notes": "The owner-accepted ordinary complete-institutional San José State Research Freeze establishes recognized varsity inception 1909-10 and preserves 2,813 competitive games from 1909-10 through completed 2025-26. The top-level/Division I-equivalent classification interval is 1937-38..1938-39|1950-51+, superseding the old reusable 1952-53+ reference row. This compatibility history_scope field and start_season identify the first top-level interval, NOT the institutional inception or a publication filter. The Phase 0 package must preserve all 2,813 accepted historical source games, including 1909-10 through 1936-37 and 1939-40 through 1949-50; retain source and evidence without silent clipping. The historical NON_D1 owner scan approved 155 identities and 478 games."
+  },
+  "creation_provenance": {
+    "origin": "Same serialized San José State ordinary complete-institutional Implementation lane; authenticated Stage 1 PASS at checkpoint san-jose-state-stage1-0002 against protected main 9cffca5cc3d0ca14c6fd202197acd21f16870fff, with 0 ambiguous, 0 blocker, 0 other/global maintenance. Owner requested Continue. The previous Control Center explicitly authorized deterministic continuation under the permanent guarded workflow after the separately approved Raleigh maintenance merge PR #747.",
+    "authorization": "Advance one bounded ordinary PHASE0/INTEGRATION_FROZEN transaction using the unchanged owner-designated frozen ZIP (SHA-256 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21), original research_base_sha e7706912f5b7988d48faae47f33a48bd6a8abc62, hash-bound current-main Stage 1 PASS and accepted venue/conference reconciliation sidecars. Stage1 confirmed 44 safe physical venue reuses, 5 new physical venue registrations, 2 new conference registrations preserving the exact ten frozen conference-history rows, and no ambiguous or maintenance blockers. The accepted top-level scope 1937-38..1938-39|1950-51+ supersedes the stale target row only, and accepted institutional inception is 1909-10. The guarded transaction may create one target onboarding branch data/san-jose-state-onboarding, establish the Integration Freeze and stable Phase 0, retain the original 2,813 source games, register ordinary target-school reference additions, use write-ahead/CAS, release the global lock and require independent fresh verification. No Research reopening, no new global/published maintenance PR, no unrelated school mutation, Stage 2, owner gate, Preview, release, merge or direct protected-main mutation."
+  },
+  "authority": {
+    "phase0": true,
+    "expansion_phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_presentation_refresh": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "release": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false
+  }
+}
