@@ -1,0 +1,40 @@
+{
+  "accepted_played_rows": 2676,
+  "assertions": {
+    "all_seven_institutional_identities_distinct": true,
+    "all_unresolved_remaining_in_queues": true,
+    "full_game_population_preserved": true,
+    "no_added_games": true,
+    "no_new_site_classification": true,
+    "no_stage1_changed": true,
+    "stage1_source_provenance_preserved": true
+  },
+  "current_D1_at_research_base_confirmed_for_new": false,
+  "games_resolved_in_this_tranche": 217,
+  "historical_identity_status_counts": {
+    "PROVISIONAL_SYSTEMATIC_MATCH": 2175,
+    "RESEARCHED_NON_D1_IDENTITY_ACCEPTED": 217,
+    "UNRESOLVED_RESEARCH_QUEUED": 284
+  },
+  "kind": "UTEP_STAGE2_HISTORICAL_TRANCHE_INDEPENDENT_AUDIT_V1",
+  "literal_label_status_counts": {
+    "PROVISIONAL_SYSTEMATIC_MATCH": 692,
+    "RESEARCHED_NON_D1_IDENTITY_ACCEPTED": 24,
+    "UNRESOLVED_RESEARCH_QUEUED": 151
+  },
+  "parent_stage2_checkpoint_sha256": "9301ad2ea879549eb2b786a305f0e9b5c88886bc7278e55afb004acf39d9471c",
+  "parent_stage2_research_sha": "53927f9ffb6e44e5766233685f2b92480a948cf2",
+  "result": "PASS_SAME_STAGE_NOT_STAGE2_COMPLETE",
+  "series_aggregate_not_used_to_generate_game_rows": true,
+  "source_series_aggregate_contradiction_groups": 4,
+  "source_series_aggregate_unidentified_excess_wins": 11,
+  "source_site_type_changed": 0,
+  "stage1_facts_changed": 0,
+  "stage2_complete": false,
+  "stage4_authoring_opponents_completed": false,
+  "unclassified_game_types": 0,
+  "unique_game_ids": 2676,
+  "unresolved_family_rows": 138,
+  "unresolved_label_rows": 151,
+  "unresolved_played_rows": 284
+}

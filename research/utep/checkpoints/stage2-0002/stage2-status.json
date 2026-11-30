@@ -1,0 +1,43 @@
+{
+  "accepted_family_evidence_member": "stage2-accepted-identity-families.csv",
+  "accepted_played_games": 2676,
+  "by_status_games": {
+    "PROVISIONAL_SYSTEMATIC_MATCH": 2175,
+    "RESEARCHED_NON_D1_IDENTITY_ACCEPTED": 217,
+    "UNRESOLVED_RESEARCH_QUEUED": 284
+  },
+  "by_status_labels": {
+    "PROVISIONAL_SYSTEMATIC_MATCH": 692,
+    "RESEARCHED_NON_D1_IDENTITY_ACCEPTED": 24,
+    "UNRESOLVED_RESEARCH_QUEUED": 151
+  },
+  "exact_remaining_families_member": "stage2-unresolved-families.csv",
+  "exact_remaining_labels_member": "stage2-unresolved-labels.csv",
+  "historical_aggregate_caveat": "UTEP series aggregates for Hardin-Simmons, Sul Ross State, Western New Mexico and Eastern New Mexico exceed identified Year-by-Year played W totals by 1,4,4,2 respectively; totals preserved and explicitly queued as series-level contradictions, no game added or Stage 1 reopened.",
+  "kind": "UTEP_STAGE2_HISTORICAL_IDENTITY_TRANCHE_0002_V1",
+  "literal_source_labels": 867,
+  "next_bounded_unit": "Continue same Stage 2 with grouped institutional/historical evidence for the remaining 138 normalized opponent families (284 games), starting recurring Bankers/Chihuahua/DeMolays/New Mexico Military and other defensible distinct non-D1 identities; do not infer identity from locality alone.",
+  "next_stage_authorized": false,
+  "owner_top_level_scope": "INCEPTION+",
+  "parent_checkpoint_zip_sha256": "9301ad2ea879549eb2b786a305f0e9b5c88886bc7278e55afb004acf39d9471c",
+  "parent_research_commit_sha": "53927f9ffb6e44e5766233685f2b92480a948cf2",
+  "protected_main_sha_at_start": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "resolved_new_historical_families": 7,
+  "resolved_new_historical_games": 217,
+  "resolved_new_historical_labels": 24,
+  "school_key": "utep",
+  "source_label_mapping_member": "stage2-opponent-label-census.csv",
+  "source_pdf_sha256": "372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532",
+  "stage": "STAGE_2",
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "stage3_started": false,
+  "stage4_authoring_opponents_pending": true,
+  "status": "BOUND_SEVEN_FAMILY_RESEARCH_ACCEPTED_STAGE2_IN_PROGRESS",
+  "structured_stage2_ledger_member": "structured-stage2-ledger.csv",
+  "target_source_series_crosscheck_member": "stage2-target-series-crosscheck.csv",
+  "unresolved_games": 284,
+  "unresolved_labels": 151,
+  "unresolved_normalized_families": 138
+}
