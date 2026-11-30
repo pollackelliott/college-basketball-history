@@ -1,0 +1,41 @@
+{
+  "branch": "remote-stage2-census/grand-canyon-80987917f9fa",
+  "capability_census": {
+    "path": ".onboarding/grand-canyon/implementation-stage2-capability-census.json",
+    "status": "CENSUS_CAPTURED",
+    "topology_group_count": 0
+  },
+  "head_sha": "80987917f9fa33b3a772cfdf59c43564840677fb",
+  "integration_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "integration_semantic_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+  "next_action": "Review the durable capability census, complete the bounded deterministic/adversarial review and supported historical recommendations, then write one compact recommendation map and rerun this command with --map <path>. Do not merge the first generic tooling repair until the complete currently detected repair scope is classified.",
+  "origin_main_sha_at_integration_freeze": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "publication": 1
+    },
+    "decision_count": 2,
+    "decision_universe_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 111,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 2036,
+    "plan_path": ".onboarding/grand-canyon/plan.json",
+    "review_path": ".onboarding/grand-canyon/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "36b8e829e7e5ffde7390ec7ef00816cda3d7f663",
+  "schema_version": 1,
+  "school_key": "grand-canyon",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "CAPABILITY_CENSUS_READY"
+}
