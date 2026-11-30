@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-jose-state-stage1-0002",
+  "school_key": "san-jose-state",
+  "operation": "STAGE1_INVENTORY",
+  "expected_protected_main_sha": "6aac49adfeddaf74db80e2099d170868834c9d66",
+  "research_checkpoint": {
+    "sha256": "360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21",
+    "research_base_sha": "e7706912f5b7988d48faae47f33a48bd6a8abc62",
+    "transport": {
+      "kind": "git_gzip_base64_parts",
+      "commit_sha": "90e8de3c2f6a286760377a7550dd5fe76105f3a3",
+      "path_prefix": ".remote-implementation/transports/san-jose-state/san-jose-state-stage1-0001/part-",
+      "part_count": 8
+    }
+  },
+  "venue_reconciliation": {
+    "path": ".remote-implementation/requests/san-jose-state/san-jose-state-stage1-0002/venue-reconciliation.json",
+    "sha256": "73401d52a2d283c212188039cf0aec6cd351ebbb22874ef7deca9fa8633f68de"
+  },
+  "conference_reconciliation": {
+    "path": ".remote-implementation/requests/san-jose-state/san-jose-state-stage1-0002/conference-reconciliation.json",
+    "sha256": "fd7b9c08466b0f84af0e380407f85d38de59c51eede78dfe6ec81704ba9fa0ca"
+  },
+  "creation_provenance": {
+    "origin": "Same ordinary San Jose State serialized Implementation lane; original owner-designated immutable six-file RESEARCH_FROZEN zip (sha256 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21) and research_base_sha e7706912f5b7988d48faae47f33a48bd6a8abc62 preserved. Control Center authorized Raleigh single-venue shared-reference maintenance via issue #745; independently verified PR #747 merged into protected main commit 6aac49adfeddaf74db80e2099d170868834c9d66.",
+    "authorization": "Owner and Control Center authorize a COMPLETE read-only Stage 1 inventory after exact merged-main rebase, with the two ordinary school-local schema-v1 reconciliations: Burns Arena reuse VEN-001147, Raleigh retired VEN-001094 -> survivor VEN-000110, and registration of frozen two missing conference keys non-d1 and northern-california while preserving all 10 frozen membership rows and accepted scope 1937-38..1938-39|1950-51+. Read-only Stage 1 only; no Phase 0, Stage 2, owner gate or unrelated shared mutation."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "phase0_scope_supersession": false
+  }
+}
