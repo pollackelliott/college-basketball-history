@@ -1,0 +1,123 @@
+{
+  "kind": "SDSU_STAGE3A1_0070_WARTIME_25_ROW_CONVERGENCE_V1",
+  "school_key": "san-diego-state",
+  "immutable_research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "protected_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "parent_research_head": "ad04666f780d49a3cc0ae0a4c9fe7308c7895d3e",
+  "parent_checkpoint": "0069-stage3a1-1928-29-six-forced-home-four-unresolved",
+  "stage": "STAGE_3A1",
+  "authority": [
+    {
+      "tier": "ACCEPTED_PROJECT",
+      "source": "0069 ledger, accepted site decisions, contradiction register",
+      "findings": "Exact site and result counts for four seasons authenticated; three earlier Fresno research conflicts 1941-42 and 1946-47 excluded from reclassification."
+    },
+    {
+      "tier": "TARGET_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+      "printed_page": 146,
+      "pdf_page_index": 3,
+      "findings": "Official historical home/away/neutral season totals and score lines established; 1941-42 and 1946-47 non-home capacity exhausted, while 1943-44 and 1945-46 source totals inconsistent with already accepted at-marked road population."
+    },
+    {
+      "tier": "TARGET_ALL_TIME_SERIES",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+      "printed_page": 165,
+      "pdf_page_index": 22,
+      "findings": "1946-47 Jan 20 Pacific L 52-65 documented in San Diego (AG), corroborating opponent/score/locality but HOME authority comes from away-exhaustion not geography alone."
+    },
+    {
+      "tier": "OBVIOUS_OPPONENT_INSTITUTIONAL",
+      "source_family": "Bounded official historical-source discovery Chico State, Occidental, Pacific; military and touring team sources assessed at class level",
+      "findings": "No additional date-score matched H/A/N evidence for 16 unresolved 1943-44 and 1945-46 rows."
+    },
+    {
+      "tier": "FALLBACK",
+      "source_family": "Known SDSU historical archives and student-newspaper collection catalogs",
+      "findings": "No identified accessible high-yield 1943-46 exact site source; stop after bounded systematic discovery rather than newspaper-by-newspaper archaeology."
+    }
+  ],
+  "accounting": {
+    "1941-42": {
+      "official_HOME": "10-6",
+      "official_AWAY": "2-2",
+      "official_NEUTRAL": "1-1",
+      "retained_regular": 19,
+      "retained_postseason": 2,
+      "excluded_alumni": "L 34-37",
+      "accepted_AWAY": "2-2",
+      "postseason_neutral": "1-1",
+      "new_HOME": 4,
+      "previous_fresno_terminal": 1
+    },
+    "1943-44": {
+      "official_HOME": "4-7",
+      "official_AWAY": "2-3",
+      "retained_regular": 15,
+      "excluded_alumni": "L 18-39",
+      "accepted_AWAY": "2-4",
+      "new_RESEARCHED_UNRESOLVED": 7,
+      "warning": "Accepted 4 at-marked road losses exceed season published 3 away losses"
+    },
+    "1945-46": {
+      "official_HOME": "14-6",
+      "official_AWAY": "4-3",
+      "retained_regular": 25,
+      "excluded_alumni": "W 41-31",
+      "accepted_AWAY": "5-3",
+      "new_RESEARCHED_UNRESOLVED": 9,
+      "warning": "Accepted 5 at-marked road wins exceed published 4; site summary total also differs by one loss from 18-8 overall"
+    },
+    "1946-47": {
+      "official_HOME": "12-7",
+      "official_AWAY": "1-8",
+      "retained_regular": 26,
+      "excluded_alumni": [
+        "W 42-34",
+        "L 49-50"
+      ],
+      "accepted_AWAY": "1-8",
+      "new_HOME": 5,
+      "previous_fresno_terminal": 2
+    }
+  },
+  "supported_game_ids": [
+    "SDSU-EXP-S1-1941-42-0002",
+    "SDSU-EXP-S1-1941-42-0003",
+    "SDSU-EXP-S1-1941-42-0009",
+    "SDSU-EXP-S1-1941-42-0010",
+    "SDSU-EXP-S1-1946-47-0002",
+    "SDSU-EXP-S1-1946-47-0005",
+    "SDSU-EXP-S1-1946-47-0006",
+    "SDSU-EXP-S1-1946-47-0013",
+    "SDSU-EXP-S1-1946-47-0016"
+  ],
+  "researched_unresolved_game_ids": [
+    "SDSU-EXP-S1-1943-44-0002",
+    "SDSU-EXP-S1-1943-44-0003",
+    "SDSU-EXP-S1-1943-44-0006",
+    "SDSU-EXP-S1-1943-44-0007",
+    "SDSU-EXP-S1-1943-44-0009",
+    "SDSU-EXP-S1-1943-44-0015",
+    "SDSU-EXP-S1-1943-44-0016",
+    "SDSU-EXP-S1-1945-46-0013",
+    "SDSU-EXP-S1-1945-46-0014",
+    "SDSU-EXP-S1-1945-46-0015",
+    "SDSU-EXP-S1-1945-46-0019",
+    "SDSU-EXP-S1-1945-46-0020",
+    "SDSU-EXP-S1-1945-46-0023",
+    "SDSU-EXP-S1-1945-46-0024",
+    "SDSU-EXP-S1-1945-46-0025",
+    "SDSU-EXP-S1-1945-46-0026"
+  ],
+  "prior_fresno_conflicts_preserved": [
+    "SDSU-EXP-S1-1941-42-0011",
+    "SDSU-EXP-S1-1946-47-0020",
+    "SDSU-EXP-S1-1946-47-0021"
+  ],
+  "season_level_source_tally_warnings_not_added_to_game_conflict_register": 2,
+  "game_universe_and_core_facts_unchanged": true,
+  "postseason_preserved": 43,
+  "no_inference_from_blank_site_token": true,
+  "no_geo_inference": true
+}

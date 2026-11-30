@@ -1,0 +1,72 @@
+{
+  "kind": "SDSU_STAGE3A1_0069_1928_29_SIX_HOME_FOUR_UNRESOLVED_V1",
+  "school_key": "san-diego-state",
+  "stage": "STAGE_3A1",
+  "immutable_research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "protected_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "parent_research_head": "8d1c1cb510a2c8b44b77acda2524ef789b9472e5",
+  "parent_checkpoint": "0068-stage3a1-1921-22-1924-25-24-ancient-residual-convergence",
+  "sources": [
+    {
+      "tier": "ALREADY_ACCEPTED_PROJECT",
+      "source": "0068 authenticated accepted ledger and site decisions",
+      "finding": "15 competitive rows 7-8; four accepted AWAY 1-3, Chapman accepted HOME 0-1; separate Alumni (D) excluded"
+    },
+    {
+      "tier": "TARGET_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+      "printed_page": 144,
+      "finding": "1928-29 overall 8-8, HOME 7-3, AWAY 1-5; one road victory already matched; F.9 Cal Tech 33-29 is correctly W"
+    },
+    {
+      "tier": "OBVIOUS_OPPONENT_INSTITUTIONAL",
+      "finding": "Bounded official-source discovery for La Verne, Redlands, Pomona and Caltech did not provide exact date/score H/A/N matches for outstanding losses"
+    },
+    {
+      "tier": "AUTHORITATIVE_FALLBACK",
+      "finding": "Institutional archive and student-paper inventories identified; no specific accessible high-yield 1928-29 game-site archive. No broad arbitrary newspapers or untrusted aggregator research"
+    }
+  ],
+  "proof": {
+    "official_home": {
+      "W": 7,
+      "L": 3
+    },
+    "official_away": {
+      "W": 1,
+      "L": 5
+    },
+    "retained_competitive_rows": 15,
+    "excluded_alumni_D": 1,
+    "accepted_away": {
+      "W": 1,
+      "L": 3
+    },
+    "accepted_home_before": {
+      "W": 0,
+      "L": 1
+    },
+    "new_supported_home_wins": 6,
+    "remaining_unknown_losses": 4,
+    "remaining_required_home_losses": 2,
+    "remaining_required_away_losses": 2
+  },
+  "supported_game_ids": [
+    "SDSU-EXP-S1-1928-29-0001",
+    "SDSU-EXP-S1-1928-29-0002",
+    "SDSU-EXP-S1-1928-29-0007",
+    "SDSU-EXP-S1-1928-29-0008",
+    "SDSU-EXP-S1-1928-29-0010",
+    "SDSU-EXP-S1-1928-29-0013"
+  ],
+  "terminal_unknown_game_ids": [
+    "SDSU-EXP-S1-1928-29-0003",
+    "SDSU-EXP-S1-1928-29-0009",
+    "SDSU-EXP-S1-1928-29-0015",
+    "SDSU-EXP-S1-1928-29-0016"
+  ],
+  "game_universe_and_non_site_facts_preserved": true,
+  "no_blank_at_inference": true,
+  "no_geography_inference": true,
+  "postseason_preserved": 43
+}
