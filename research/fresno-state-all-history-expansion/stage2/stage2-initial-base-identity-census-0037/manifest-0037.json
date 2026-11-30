@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE2_INITIAL_IMMUTABLE_BASE_IDENTITY_CENSUS_V1",
+  "school_key": "fresno-state",
+  "stage": "STAGE_2",
+  "status": "IN_PROGRESS",
+  "stage2_complete": false,
+  "stage3a_authorized": false,
+  "checkpoint_path": "research/fresno-state-all-history-expansion/stage2/stage2-initial-base-identity-census-0037/",
+  "research_parent_commit_sha": "da53042c963d2a25873345fdba18c7b8c906c0d2",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "protected_main_consulted_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "stage1_source_0035_accepted_game_ledger_git_blob_sha": "d51e78e88295e1abc8c89d13651c914adbad2c7a",
+  "stage1_complete_0036_manifest_blob_sha": "4c7cd404380cf9e5adfe861dccea8098ec6179e5",
+  "stage1_closeout_zip_sha256": "1c21a940a2cb246fa66765d700b742136e58edc4e40fec44db0d6eadc48812f9",
+  "stage1_verified_handoff_sha256": "9abf426fe707bcc63459f2108cf6e3f4802afe6b878a88d27e31ebc9ab52abb0",
+  "immutable_reference": {
+    "programs_csv_git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+    "published_fresno_opponents_csv_git_blob_sha": "6e1dc65f7de5f20dda746f9e4d6c18a50effa08e"
+  },
+  "accepted_games": 1011,
+  "accepted_record": {
+    "wins": 532,
+    "losses": 479
+  },
+  "source_representations": 1036,
+  "mechanical_identity": {
+    "source_labels": 221,
+    "normalized_families": 180,
+    "resolved_families": 72,
+    "resolved_games": 813,
+    "unresolved_families": 108,
+    "unresolved_games": 198
+  },
+  "unverified_stage2_site_type_count": 1011,
+  "stage1_core_game_changes": 0,
+  "stage4_season_coverage_carried_exactly": true,
+  "members": {
+    "README.md": {
+      "git_blob_sha": "e13a2d54620686562d451848042a2cb3f42fe581",
+      "bytes": 1942
+    },
+    "stage2-label-identity-census-0037.csv": {
+      "git_blob_sha": "df6dd956793c67483af464a17208d2b2f67e9e11",
+      "bytes": 69262
+    },
+    "stage2-residual-identity-queue-0037.csv": {
+      "git_blob_sha": "8ccc381ff5470ded53268d4af56e8f44b8aa429a",
+      "bytes": 29624
+    },
+    "stage2-status-0037.json": {
+      "git_blob_sha": "07797c6fd1370bac2d2bd51d9337da896c01be64",
+      "bytes": 1742
+    },
+    "stage4-authoring/opponents.csv": {
+      "git_blob_sha": "54228cd0a19cb9a5499cfbaccbbbb3a2be16ae1f",
+      "bytes": 29871
+    },
+    "stage4-authoring/season-coverage.json": {
+      "git_blob_sha": "050775547740911ab4ac035d70fe74eb3b21b697",
+      "bytes": 1380
+    },
+    "structured-stage2-ledger.csv": {
+      "git_blob_sha": "d72966c14472110fedf4f0be9db3e8b3835d67f2",
+      "bytes": 449978
+    }
+  }
+}
