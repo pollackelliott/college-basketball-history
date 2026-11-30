@@ -1,0 +1,94 @@
+{
+  "allowed_paths": [
+    "data/canonical/games.csv",
+    "data/evidence/game-assertions.csv",
+    "data/evidence/ncaa-tournament-sites.csv",
+    "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/fordham/venues.csv"
+  ],
+  "apply_result": {
+    "assertion_rows_updated": 0,
+    "canonical_geography_rows_updated": 0,
+    "canonical_identity_rows_updated": 2,
+    "canonical_rows_updated": 2,
+    "ncaa_evidence_rows_updated": 0,
+    "plan_sha256": "4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd",
+    "provenance_markers_updated": 2,
+    "school_geography_rows_updated": 0,
+    "school_identity_rows_updated": 1,
+    "school_rows_updated": 1,
+    "site_files_refreshed": 1,
+    "venue_geography_corrections": 0,
+    "venue_name_rows_reassigned": 1,
+    "venues_retired": 1
+  },
+  "changed_file_sha256": {
+    "data/canonical/games.csv": "5dbeedf23f7e42c8b9fc8f2fffa72b2bb5bc7912051c98cd5be3874b54bf2679",
+    "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80",
+    "data/reference/venue-names.csv": "48a8f94d23db51f003069c3e67ed16a30d8547fe13a8da8c2a38c4376fa1d0c5",
+    "data/reference/venues.csv": "3a456ff92e7a46131486d1b81e6a137f77fe4b5a38ae77639651dc2c7292d8f5",
+    "schools/fordham/venues.csv": "1495b8d88df228cfcc60a37b4422b52aa41f5de7500b11b0780af88bd35171c9",
+    "site/data/teams/fordham.json": "8d8412d0b7454421c1d76dd0494f9f1dd34c5c1dc7887fb09507fca09e23b162"
+  },
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/fordham/venues.csv",
+    "site/data/teams/fordham.json"
+  ],
+  "commit_message": "Reconcile shared venue references for san-jose-state",
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": null,
+  "global_lock_commit": "6ab3c652261782f3ed1a873eb8940cd93e91d3e1",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "plan_merges": [
+    {
+      "absorbed_venue_id": "VEN-001094",
+      "absorbed_venue_key": "entertainment-and-sports-arena",
+      "assertion_rows": 0,
+      "canonical_rows": 2,
+      "city": "Raleigh",
+      "expected_canonical_rows": null,
+      "expected_school_rows": 1,
+      "ncaa_evidence_rows": 0,
+      "provenance_markers": 2,
+      "resolution_basis": "Protected main VEN-000110 (Lenovo Center, Raleigh NC) already registers historical aliases Raleigh Entertainment & Sports Arena / Raleigh Entertainment and Sports Arena / ESA. VEN-001094 (Entertainment and Sports Arena, Raleigh NC), registered during Fordham onboarding, cites NC State's official original Entertainment and Sports Arena opening history. The two IDs represent the same physical arena; preserve VEN-000110 and transfer VEN-001094 registered aliases, Fordham venue row, canonical/evidence identities and derived site outputs through the permanent sealed transaction. No historical game facts or H/A/N changes.",
+      "school_files": [
+        {
+          "path": "schools/fordham/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 1,
+      "state": "NC",
+      "survivor_venue_id": "VEN-000110",
+      "survivor_venue_key": "lenovo-center",
+      "venue_name_rows": 1
+    }
+  ],
+  "plan_sha256": "4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd",
+  "prepared_commit_sha": "e0d12afdab5f95e7a3ca888aacc98c406df884e4",
+  "prepared_parent_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "prepared_tree_sha": "1d4e04548ca84d4c99fb45ef8dfd7b5ce1c838da",
+  "protected_main_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json",
+  "repository_spec_sha256": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80",
+  "repository_validation": "PASS",
+  "request_id": "san-jose-state-raleigh-venue-maintenance-0002",
+  "request_sha256": "afb53b098d702994c0ff226cfe7efca9d5f3fc48fd2953cb75f2ef55e74c7414",
+  "schema_version": 1,
+  "school_key": "san-jose-state",
+  "sidecars": {
+    "apply-result.json": "72352a9b77e64737cc36a4603703b224b0834393f5651da07e7c2b6f48cb6e2b",
+    "transaction-plan.json": "661765527775cd86f37f0db9b367bc04f25887601490e510142f6813b0c45bd8",
+    "venue-maintenance-spec.json": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80"
+  },
+  "site_data_freshness": "PASS",
+  "target_branch": "maintenance/san-jose-state-raleigh-identity-merge"
+}

@@ -1,0 +1,42 @@
+{
+  "blockers": [],
+  "fingerprints": {
+    "data/canonical/games.csv": "79fea4a59d86184d2f000c544b8c7c1acd4bb6ee89bb821d23ac7ef2ecc44874",
+    "data/evidence/game-assertions.csv": "36f75a73d7656ebb23f76767ab854f55eb97f3c90f55eedcb752594dad0d0e03",
+    "data/evidence/ncaa-tournament-sites.csv": "eb462cba0e44bc87bcedb6b95aa0aa690a917bf4010263db156b281763851135",
+    "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80",
+    "data/reference/venue-names.csv": "4f369047c690fd359f3fd8991e4419f6eeb98c72ecc1f20a96b494ce312587e2",
+    "data/reference/venues.csv": "d0c20b11f0a82f15cef1e113a57ea550ab35dbe4ef1eeb3503a6a6629944a902",
+    "schools/fordham/venues.csv": "44b13d4c96e202ad5cea68a102e37d862805a1122ec6ee2be29e7092ddd3eddd"
+  },
+  "geography_corrections": [],
+  "git_head": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "merges": [
+    {
+      "absorbed_venue_id": "VEN-001094",
+      "absorbed_venue_key": "entertainment-and-sports-arena",
+      "assertion_rows": 0,
+      "canonical_rows": 2,
+      "city": "Raleigh",
+      "expected_canonical_rows": null,
+      "expected_school_rows": 1,
+      "ncaa_evidence_rows": 0,
+      "provenance_markers": 2,
+      "resolution_basis": "Protected main VEN-000110 (Lenovo Center, Raleigh NC) already registers historical aliases Raleigh Entertainment & Sports Arena / Raleigh Entertainment and Sports Arena / ESA. VEN-001094 (Entertainment and Sports Arena, Raleigh NC), registered during Fordham onboarding, cites NC State's official original Entertainment and Sports Arena opening history. The two IDs represent the same physical arena; preserve VEN-000110 and transfer VEN-001094 registered aliases, Fordham venue row, canonical/evidence identities and derived site outputs through the permanent sealed transaction. No historical game facts or H/A/N changes.",
+      "school_files": [
+        {
+          "path": "schools/fordham/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 1,
+      "state": "NC",
+      "survivor_venue_id": "VEN-000110",
+      "survivor_venue_key": "lenovo-center",
+      "venue_name_rows": 1
+    }
+  ],
+  "plan_sha256": "4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd",
+  "schema_version": 1,
+  "spec": "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json"
+}

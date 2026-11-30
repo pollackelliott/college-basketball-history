@@ -875,15 +875,15 @@
   "active_lock_commit": "6ab3c652261782f3ed1a873eb8940cd93e91d3e1",
   "active_lock_owner": "github-actions:46437385614:1",
   "active_operation": "VENUE_IDENTITY_MAINTENANCE",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "e0d12afdab5f95e7a3ca888aacc98c406df884e4",
+  "active_prepared_tree_sha": "1d4e04548ca84d4c99fb45ef8dfd7b5ce1c838da",
   "active_request_id": "san-jose-state-raleigh-venue-maintenance-0002",
   "active_request_sha256": "afb53b098d702994c0ff226cfe7efca9d5f3fc48fd2953cb75f2ef55e74c7414",
   "active_school_key": "san-jose-state",
   "active_target_branch": "maintenance/san-jose-state-raleigh-identity-merge",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/san-jose-state/san-jose-state-raleigh-venue-maintenance-0002/writeahead-manifest.json",
+  "active_writeahead_sha256": "afc05813f1fe5191cf8c591253f32b6a3cd91e7ac4d622ab692bb1e08a4e7ea6",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -1739,5 +1739,5 @@
   "lock_acquisition_request_commit": "f2045e24ff49ba2928d3fbfed3fd4ad20e0c284b",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
