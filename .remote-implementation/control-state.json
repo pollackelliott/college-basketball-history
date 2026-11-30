@@ -866,18 +866,19 @@
     "grand-canyon-release-preview-verify-0001",
     "grand-canyon-release-gate2-approval-0001",
     "grand-canyon-release-production-proof-0001",
-    "san-jose-state-stage1-0001"
+    "san-jose-state-stage1-0001",
+    "san-jose-state-raleigh-venue-maintenance-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "4ad6652375b0cd366925789ebb833fb90538ba5a",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:46435320372:1",
+  "active_operation": "VENUE_IDENTITY_MAINTENANCE",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "san-jose-state-raleigh-venue-maintenance-0001",
+  "active_request_sha256": "6138d8d1883caad4c6b2985d49428164ce70b0e3c62849795cfa6841aa8fdacd",
+  "active_school_key": "san-jose-state",
+  "active_target_branch": "maintenance/san-jose-state-raleigh-identity-merge",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1723,8 +1724,11 @@
     "stage1_reconciliation_sha256": "3c16d22e3163a1d85f4255fad7503aed1a80a5fd16d1a39ed2f5135c9703ab5c",
     "stage1_status": "BLOCKED"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46435320372",
+  "lock_acquisition_request_commit": "701e060d6701d7d4ce39369e1c1b17a2f20f3836",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "LOCKED"
 }
