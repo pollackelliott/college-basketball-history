@@ -1,0 +1,114 @@
+name: New Mexico Stage 3A-4 mechanical site closeout checkpoint 0020
+on:
+  push:
+    branches: [research/new-mexico-stage3a4-closeout-transport]
+    paths:
+      - .github/workflows/new-mexico-stage3a4-closeout.yml
+      - research/new-mexico/.transport-stage3a4-closeout.py
+permissions:
+  contents: write
+jobs:
+  stage3a4:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout disposable exact Research branch
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Checkout authenticated permanent Stage 3A-4 accounting implementation
+        uses: actions/checkout@v4
+        with:
+          repository: pollackelliott/college-basketball-history
+          ref: e93cb113fed2255e3cf0904fc8fbbeda92802868
+          path: .current-main
+          persist-credentials: false
+      - name: Authenticate protected-main accountant and exact Research parent, execute mechanical closeout
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C .current-main rev-parse HEAD)" = "e93cb113fed2255e3cf0904fc8fbbeda92802868"
+          test "$(git ls-remote origin refs/heads/research/new-mexico | cut -f1)" = "54f5c548c2bc0e8eec4ad6281a3f9306b6a19f09"
+          python research/new-mexico/.transport-stage3a4-closeout.py
+      - name: Independent full-population, hash, manifest, site accounting, and capsule parity verifier
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          from pathlib import Path
+          import csv,json,hashlib
+          from collections import Counter
+          B=Path("research/new-mexico/checkpoints")
+          P=B/"0019-stage3a3-tier4-historical-location-complete"
+          O=B/"0020-stage3a4-regular-season-closeout"
+          m=json.loads((O/"checkpoint-content-hashes.json").read_text())
+          ma=json.loads((O/"manifest.json").read_text())
+          st=json.loads((O/"stage3a4-status.json").read_text())
+          assert m["kind"]=="NEW_MEXICO_STAGE3A4_COMPLETE_CHECKPOINT_V1"
+          assert st["state"]=="STAGE_3A4_COMPLETE_STAGE3B_NOT_STARTED"
+          assert st["parent_research_commit_sha"]=="54f5c548c2bc0e8eec4ad6281a3f9306b6a19f09"
+          assert st["immutable_research_base_sha"]=="242370fc551fd749c157c74d92917ddfafbe40e0"
+          assert st["verified_policy_main_sha"]=="e93cb113fed2255e3cf0904fc8fbbeda92802868"
+          assert m["parent_research_commit_sha"]==st["parent_research_commit_sha"]
+          for item in m["files"]:
+              b=(O/item["path"]).read_bytes()
+              assert len(b)==item["bytes"] and hashlib.sha256(b).hexdigest()==item["sha256"],item["path"]
+          assert all(any(x["name"]==z["path"] and x["sha256"]==z["sha256"] for x in ma["files"]) for z in m["files"] if z["path"]!="manifest.json")
+          def csvrows(p):
+              with p.open(encoding="utf-8",newline="") as f:return list(csv.DictReader(f))
+          old=csvrows(P/"stage3a3-tier4-working-ledger.csv")
+          new=csvrows(O/"stage3a4-final-game-ledger.csv")
+          assert len(old)==len(new)==2891
+          for a,b in zip(old,new):
+              assert a["research_game_id"]==b["research_game_id"]
+              assert all(a[k]==b[k] for k in a),(a["research_game_id"],"history_mutation")
+          regular=[x for x in new if x["game_type"]=="REGULAR_SEASON"]
+          deferred=[x for x in new if x["game_type"]!="REGULAR_SEASON"]
+          assert len(regular)==2727 and len(deferred)==164
+          assert Counter(x["site_type"] for x in regular)=={"HOME":1564,"OPPONENT_HOME":1062,"NEUTRAL":99,"UNKNOWN":2}
+          assert all(x["stage3a_final_population"]=="REGULAR_SEASON" and x["stage3a_final_site_type"]==x["site_type"] for x in regular)
+          assert all(x["stage3a_final_population"]=="POSTSEASON_DEFERRED" and x["stage3a_final_site_disposition"]=="STAGE3B_POSTSEASON_SITE_RESEARCH_REQUIRED" for x in deferred)
+          assert all(x["curated_venue_city"] and x["curated_venue_state"] for x in regular if x["site_type"]=="HOME")
+          neutral=[x for x in regular if x["site_type"]=="NEUTRAL"]
+          assert len([x for x in neutral if int(x["season"][:4])>=1996])==57
+          hist=[x for x in neutral if int(x["season"][:4])<=1995]
+          assert len(hist)==42
+          assert sum(x["stage3a_final_site_disposition"]=="HISTORICAL_TERMINAL_RESEARCHED_UNKNOWN_LOCALITY" for x in hist)==5
+          assert sum(x["stage3a_final_site_disposition"]=="HISTORICAL_LOCALITY_SUFFICIENT_BUILDING_DEBT" for x in hist)==34
+          assert sum(x["stage3a_final_site_disposition"]=="HISTORICAL_EXACT_VENUE_COMPLETE" for x in hist)==3
+          assert sum(x["stage3a_final_site_disposition"]=="HOME_RESEARCHED_UNRESOLVED_BUILDING" for x in regular)==113
+          assert sum(x["stage3a_final_site_disposition"]=="HAN_RESEARCHED_UNRESOLVED_PRIOR_STAGE3A1" for x in regular)==2
+          side=json.loads((O/"stage3a4-opponent-home-outside-responsibility.json").read_text())
+          assert len(side)==1062 and len({x["research_game_id"] for x in side})==1062
+          assert {x["research_game_id"] for x in side}=={x["research_game_id"] for x in regular if x["site_type"]=="OPPONENT_HOME"}
+          keys=Counter(x["accepted_venue_key"] for x in regular if x["accepted_venue_key"])
+          v=csvrows(O/"stage4-authoring/venues.csv")
+          assert len(v)==26 and {x["venue_key"] for x in v}==set(keys)
+          assert all(int(x["games_currently_assigned"])==keys[x["venue_key"]] for x in v)
+          assert sum(keys.values())==1509
+          for f in ("venues.csv","opponents.csv","institutional-scope.json"):
+              assert (O/"stage4-authoring"/f).read_bytes()==(P/"stage4-authoring"/f).read_bytes()
+          qa=json.loads((O/"stage3a4-qa-report.json").read_text())
+          assert qa["opponent_home_sidecar_reconciler"]["reconciled"]
+          assert qa["opponent_home_sidecar_reconciler"]["sidecar_rows"]==1062
+          assert qa["stage1_game_id_set_reconciled"] and qa["stage1_literal_source_fields_reconciled"]
+          assert st["stage3b_started"] is False and st["current_main_mutated"] is False
+          print("NEW_MEXICO_STAGE3A4_INDEPENDENT_FULL_POPULATION_QA_PASSED",len(new),len(side))
+          PY
+      - name: Upload independently inspectable Stage 3A-4 checkpoint
+        uses: actions/upload-artifact@v4
+        with:
+          name: new-mexico-stage3a4-complete-0020
+          path: research/new-mexico/checkpoints/0020-stage3a4-regular-season-closeout
+          if-no-files-found: error
+          retention-days: 3
+      - name: Commit validated checkpoint only to disposable transport branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "New Mexico Stage3A4 Research CI"
+          git config user.email "new-mexico-stage3a4-ci@users.noreply.github.com"
+          git add research/new-mexico/checkpoints/0020-stage3a4-regular-season-closeout
+          git diff --cached --quiet && exit 1
+          git commit -m "Generate New Mexico Stage 3A-4 complete checkpoint 0020"
+          git push origin HEAD:refs/heads/research/new-mexico-stage3a4-closeout-transport
