@@ -1,0 +1,121 @@
+name: New Mexico Stage 3A-3 Tier 4 historical neutral location closeout checkpoint 0019
+on:
+  push:
+    branches: [research/new-mexico-stage3a3-tier4-transport]
+    paths: [.github/workflows/new-mexico-stage3a3-tier4.yml]
+permissions:
+  contents: write
+jobs:
+  tier4-historical:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout bounded New Mexico Research transport
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: Checkout immutable research-base physical venue registry
+        uses: actions/checkout@v4
+        with:
+          repository: pollackelliott/college-basketball-history
+          ref: 242370fc551fd749c157c74d92917ddfafbe40e0
+          path: .exact-main
+          persist-credentials: false
+      - name: Authenticate accepted Research branch and execute historical source-location pass
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git -C .exact-main rev-parse HEAD)" = "242370fc551fd749c157c74d92917ddfafbe40e0"
+          test "$(git ls-remote origin refs/heads/research/new-mexico | cut -f1)" = "e85224a6bc74ae15d49eb1c278e191356c527adc"
+          python research/new-mexico/.transport-stage3a3-tier4.py
+      - name: Independently verify all 42 historical dispositions and exact field parity
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import csv,hashlib,json
+          from pathlib import Path
+          R=Path("research/new-mexico/checkpoints")
+          P=R/"0018-stage3a3-tier3-modern-oneoffs-complete"
+          O=R/"0019-stage3a3-tier4-historical-location-complete"
+          s=json.loads((O/"stage3a3-tier4-status.json").read_text())
+          manifest=json.loads((O/"checkpoint-content-hashes.json").read_text())
+          assert s["state"]=="TIER4_COMPLETE_STAGE3A3_SCOPE_CLOSED_WITH_RESEARCHED_UNKNOWNS"
+          assert s["parent_research_commit_sha"]=="e85224a6bc74ae15d49eb1c278e191356c527adc"
+          assert s["immutable_research_base_sha"]=="242370fc551fd749c157c74d92917ddfafbe40e0"
+          assert (s["accepted_games"],s["regular_season_neutral"])==(2891,99)
+          assert (s["modern_site_complete"],s["modern_exact_physical_venue"],s["modern_outside_us_locality_only"])==(57,55,2)
+          assert (s["historical_population"],s["historical_locality_supported"],s["historical_exact_physical_venue"],s["historical_locality_only_building_blank"])==(42,37,3,34)
+          assert (s["historical_terminal_researched_unknown_locality"],s["remaining_undisposed_historical"],s["remaining_site_unknown_historical"])==(5,0,5)
+          assert (s["total_neutral_site_complete"],s["total_neutral_researched_unknown"])==(94,5)
+          assert (s["preserved_home"],s["preserved_postseason"],s["preserved_regular_season_unknown_han"])==(1564,164,2)
+          assert (s["new_global_venue_keys"],s["new_source_program_venue_capsule_rows"],s["stage4_venues_total"])==(0,1,26)
+          assert not (s["stage3a4_started"] or s["stage3b_started"] or s["protected_main_modified"])
+          assert manifest["kind"]=="NEW_MEXICO_STAGE3A3_TIER4_CLOSEOUT_CHECKPOINT_V1"
+          assert manifest["parent_research_commit_sha"]==s["parent_research_commit_sha"]
+          for item in manifest["files"]:
+              b=(O/item["path"]).read_bytes()
+              assert len(b)==item["bytes"] and hashlib.sha256(b).hexdigest()==item["sha256"],item["path"]
+          def rd(p):
+              with p.open(encoding="utf-8",newline="") as f:return list(csv.DictReader(f))
+          old=rd(P/"stage3a3-tier3-working-ledger.csv")
+          new=rd(O/"stage3a3-tier4-working-ledger.csv")
+          assert len(old)==len(new)==2891
+          loc={"curated_venue_city","curated_venue_state","curated_venue_country","curation_provenance"}
+          exact=loc|{"curated_venue_name","accepted_venue_key"}
+          counts={"exact":0,"locality":0,"unchanged":0}
+          for a,b in zip(old,new):
+              assert a["research_game_id"]==b["research_game_id"]
+              changed={k for k in a if a[k]!=b[k]}
+              if changed==exact:
+                  assert b["curated_venue_name"]=="War Memorial Gymnasium"
+                  assert b["curated_venue_city"]=="Wailuku" and b["curated_venue_state"]=="HI"
+                  assert b["accepted_venue_key"]=="war-memorial-gymnasium-wailuku"
+                  counts["exact"]+=1
+              elif changed==loc:
+                  assert b["curated_venue_city"] and b["curated_venue_state"]
+                  assert not b["curated_venue_name"] and not b["accepted_venue_key"]
+                  counts["locality"]+=1
+              else:
+                  assert not changed
+                  counts["unchanged"]+=1
+              assert (bool(b["stage3a3_tier4_historical_research_note"]) ==
+                      (changed in (loc,exact) or a["research_game_id"] in {
+                          "NM-1940-41-0005","NM-1940-41-0006",
+                          "NM-1941-42-0002","NM-1941-42-0003","NM-1941-42-0004"
+                      }))
+          assert counts=={"exact":3,"locality":34,"unchanged":2854},counts
+          residual=json.loads((O/"remaining-neutral-queue.json").read_text())
+          assert len(residual)==5 and {x["research_game_id"] for x in residual}=={
+              "NM-1940-41-0005","NM-1940-41-0006","NM-1941-42-0002","NM-1941-42-0003","NM-1941-42-0004"}
+          decisions=json.loads((O/"historical-neutral-tier4-dispositions.json").read_text())
+          assert len(decisions)==42 and len({x["research_game_id"] for x in decisions})==42
+          assert sum(x["venue_status"]=="EXACT_PHYSICAL_VENUE" for x in decisions)==3
+          assert sum(x["venue_status"]=="HISTORICAL_LOCALITY_SUFFICIENT" for x in decisions)==34
+          assert sum(x["venue_status"]=="RESEARCHED_UNKNOWN_LOCALITY" for x in decisions)==5
+          v=rd(O/"stage4-authoring/venues.csv")
+          v0=rd(P/"stage4-authoring/venues.csv")
+          assert len(v)==26 and len(v0)==25 and v[:25]==v0
+          assert v[-1]["venue_key"]=="war-memorial-gymnasium-wailuku"
+          assert v[-1]["venue_id"]=="VEN-001125" and v[-1]["games_currently_assigned"]=="3"
+          for name in ["institutional-scope.json","opponents.csv"]:
+              assert (P/"stage4-authoring"/name).read_bytes()==(O/"stage4-authoring"/name).read_bytes()
+          print("NEW_MEXICO_TIER4_FULL_HISTORICAL_LOCATION_AUDIT_SUCCESS",counts)
+          PY
+      - name: Upload independently inspectable Tier 4 checkpoint artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: new-mexico-stage3a3-tier4-location-complete-0019
+          path: research/new-mexico/checkpoints/0019-stage3a3-tier4-historical-location-complete
+          if-no-files-found: error
+          retention-days: 3
+      - name: Commit generated checkpoint only to disposable transport branch
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "New Mexico Research Tier4 CI"
+          git config user.email "new-mexico-tier4-ci@users.noreply.github.com"
+          git add research/new-mexico/checkpoints/0019-stage3a3-tier4-historical-location-complete
+          git diff --cached --quiet && exit 1
+          git commit -m "Generate New Mexico Stage 3A-3 Tier 4 historical location complete checkpoint 0019"
+          git push origin HEAD:refs/heads/research/new-mexico-stage3a3-tier4-transport
