@@ -225,6 +225,9 @@ s=dict(schema_version=1,kind="NEW_MEXICO_APPROVED_MW_MVC_CORRECTION_V1",
     protected_main_mutated=False,
     next_bounded_assignment="Stage 3B site research on exact 156 deferred NCAA/conference/other postseason games; owner shared conference-tournament reference first")
 dump(OUT/"correction-status.json",s)
+dump(OUT/"stage3a4-status.json",{**s,
+ "opponent_home_rows_outside_source_school_building_responsibility":1066,
+ "state":"STAGE_3A4_OWNER_APPROVED_CORRECTION_COMPLETE_STAGE3B_NOT_STARTED"})
 cap=OUT/"stage4-authoring"
 cap.mkdir()
 wr(cap/"venues.csv",vcols,venues)
