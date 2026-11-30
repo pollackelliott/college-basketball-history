@@ -1,0 +1,2304 @@
+{
+  "ambiguous_stop_count": 0,
+  "blocker_count": 0,
+  "conference": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NEW_GLOBAL_IDENTITY": 2,
+      "REUSE_CURRENT_IDENTITY": 5
+    },
+    "row_count": 7,
+    "rows": [
+      {
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "conference_key": "non-d1",
+        "conference_name": "Non-D1",
+        "issues": []
+      },
+      {
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "conference_key": "northern-california",
+        "conference_name": "Northern California Conference",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "wcc",
+        "conference_name": "California Basketball Association",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "big-west",
+        "conference_name": "Pacific Coast Athletic Association",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "wac",
+        "conference_name": "Western Athletic Conference",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "mountain-west",
+        "conference_name": "Mountain West",
+        "issues": []
+      }
+    ],
+    "schema_version": 1
+  },
+  "conference_reconciliation": {
+    "frozen_conferences_sha256": "bd91db2a8366d573881f8d6bb6cfaa5f981ae8d5bc3a502326e003fcfc9911a2",
+    "owner_approval_basis": "Owner-designated accepted San Jose State RESEARCH_FROZEN six-file ZIP (SHA-256 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21), including owner-settled 1937-38..1938-39|1950-51+ top-level intervals and complete-institutional scope; mechanical registration of the existing ten frozen membership-history rows only. Full-name tournament_label values are nonassertive display fallbacks and establish no tournament occurrence.",
+    "registration_count": 2,
+    "registrations": [
+      {
+        "conference_key": "non-d1",
+        "conference_name": "Non-D1",
+        "notes": "Synthetic non-top-level publication classification only under complete-institutional Research policy; NOT a historical basketball conference and NOT evidence of conference tournament play. Non-D1 is solely a nonassertive display fallback.",
+        "status": "nonconference",
+        "tournament_label": "Non-D1"
+      },
+      {
+        "conference_key": "northern-california",
+        "conference_name": "Northern California Conference",
+        "notes": "San Jose State frozen institutional research establishes 1937-38 through 1938-39 Northern California Conference membership; source-era alternate Northern California Intercollegiate Conference/NCIC preserved in evidence. Full name is a nonassertive display fallback only; no tournament asserted.",
+        "status": "historical",
+        "tournament_label": "Northern California Conference"
+      }
+    ],
+    "replacement_history": [
+      {
+        "basis": "Owner-settled top-level scope 1937-38..1938-39|1950-51+ plus complete-institutional Research protocol: recognized varsity seasons before 1937-38 are outside accepted top-level classification.",
+        "conference_key": "non-d1",
+        "conference_name": "Non-D1",
+        "end_season": "1936-1937",
+        "membership_type": "synthetic_non_d1",
+        "notes": "Publication classification only. This synthetic Non-D1 interval does not deny or replace lower-level historical conference facts preserved elsewhere in Research evidence.",
+        "ongoing": "false",
+        "source_program_key": "san-jose-state",
+        "start_season": "1909-1910"
+      },
+      {
+        "basis": "San Jose State historical men’s basketball media guide labels 1937-38 NORTHERN CALIFORNIA CONFERENCE CHAMPION; Pacific official 1938-39 results mark both San Jose State games as Northern California Intercollegiate Conference contests.",
+        "conference_key": "northern-california",
+        "conference_name": "Northern California Conference",
+        "end_season": "1938-1939",
+        "membership_type": "conference",
+        "notes": "Target display follows San Jose State wording “Northern California Conference”; contemporary opponent sources also use Northern California Intercollegiate Conference / NCIC. Both seasons are inside the owner-settled top-level interval.",
+        "ongoing": "false",
+        "source_program_key": "san-jose-state",
+        "start_season": "1937-1938"
+      },
+      {
+        "basis": "Owner-settled top-level scope explicitly classifies 1939-40 through 1949-50 as NON_D1; complete-institutional Research preserves all recognized varsity games while publishing this synthetic classification.",
+        "conference_key": "non-d1",
+        "conference_name": "Non-D1",
+        "end_season": "1949-1950",
+        "membership_type": "synthetic_non_d1",
+        "notes": "Synthetic Non-D1 is the package classification for this owner-settled non-top-level interval; literal lower-level conference/tournament evidence remains preserved at game/source level.",
+        "ongoing": "false",
+        "source_program_key": "san-jose-state",
+        "start_season": "1939-1940"
+      },
+      {
+        "basis": "SJSU institutional affiliation history records the 1950 major-college commitment and says men’s basketball later joined the WCAC lineage; WCC official history begins the California Basketball Association with San Jose State in 1952-53. 1950-51 and 1951-52 are independently cross-checked as Independent seasons.",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "end_season": "1951-1952",
+        "membership_type": "independent",
+        "notes": "Top-level classification begins again in 1950-51. This two-season interval precedes the 1952-53 CBA formation.",
+        "ongoing": "false",
+        "source_program_key": "san-jose-state",
+        "start_season": "1950-1951"
+      },
+      {
+        "basis": "West Coast Conference official history: league began in 1952-53 as the California Basketball Association with College of the Pacific, Saint Mary’s, San Francisco, San Jose State, and Santa Clara.",
+        "conference_key": "wcc",
+        "conference_name": "California Basketball Association",
+        "end_season": "1955-1956",
+        "membership_type": "conference",
+        "notes": "Historical naming era of the present WCC lineage.",
+        "ongoing": "false",
+        "source_program_key": "san-jose-state",
+        "start_season": "1952-1953"
+      },
+      {
+        "basis": "West Coast Conference official history: when Loyola Marymount, Pepperdine, and Fresno State joined for 1956-57, the California Basketball Association name changed to West Coast Athletic Conference; SJSU remained until becoming a PCAA founder in 1969.",
+        "conference_key": "wcc",
+        "conference_name": "West Coast Athletic Conference",
+        "end_season": "1968-1969",
+        "membership_type": "conference",
+        "notes": "Historical WCAC naming era of the present WCC lineage; SJSU’s 1969 transition is confirmed by its institutional affiliation history.",
+        "ongoing": "false",
+        "source_program_key": "san-jose-state",
+        "start_season": "1956-1957"
+      },
+      {
+        "basis": "SJSU institutional conference-affiliation history: San Jose State was a founding member of the Pacific Coast Athletic Association in 1969; official SJSU 1969-70 season history shows 0-10 PCAA.",
+        "conference_key": "big-west",
+        "conference_name": "Pacific Coast Athletic Association",
+        "end_season": "1987-1988",
+        "membership_type": "conference",
+        "notes": "Research uses current Big West lineage key with historical PCAA display, matching repository precedent for the PCAA naming era.",
+        "ongoing": "false",
+        "source_program_key": "san-jose-state",
+        "start_season": "1969-1970"
+      },
+      {
+        "basis": "SJSU institutional conference-affiliation history: the PCAA changed its name to the Big West Conference in 1988; San Jose State remained until joining the WAC July 1, 1996.",
+        "conference_key": "big-west",
+        "conference_name": "Big West Conference",
+        "end_season": "1995-1996",
+        "membership_type": "conference",
+        "notes": "1995-96 is the final Big West basketball season and includes San Jose State’s conference-tournament championship/NCAA berth.",
+        "ongoing": "false",
+        "source_program_key": "san-jose-state",
+        "start_season": "1988-1989"
+      },
+      {
+        "basis": "SJSU institutional conference-affiliation history: San Jose State joined the Western Athletic Conference on July 1, 1996 and exited for the Mountain West after 2012-13; Mountain West record book labels 2012-13 as WAC.",
+        "conference_key": "wac",
+        "conference_name": "Western Athletic Conference",
+        "end_season": "2012-2013",
+        "membership_type": "conference",
+        "notes": "Academic-season interval runs 1996-97 through 2012-13.",
+        "ongoing": "false",
+        "source_program_key": "san-jose-state",
+        "start_season": "1996-1997"
+      },
+      {
+        "basis": "SJSU accepted Mountain West membership effective July 1, 2013; Mountain West men’s basketball record book labels 2013-14 and later SJSU seasons MW.",
+        "conference_key": "mountain-west",
+        "conference_name": "Mountain West",
+        "end_season": "2025-2026",
+        "membership_type": "conference",
+        "notes": "Research coverage ends with completed 2025-26. The row stops at the Research cutoff and makes no assertion about later publication seasons.",
+        "ongoing": "false",
+        "source_program_key": "san-jose-state",
+        "start_season": "2013-2014"
+      }
+    ],
+    "replacement_row_count": 10,
+    "spec_path": "/tmp/remote-stage1-inputs-frppx19w/conference-reconciliation.json",
+    "spec_sha256": "fd7b9c08466b0f84af0e380407f85d38de59c51eede78dfe6ec81704ba9fa0ca"
+  },
+  "integration_base_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "maintenance_required_count": 0,
+  "origin_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "program_alias": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NO_CURRENT_VERIFIED_ALIAS": 169
+    },
+    "row_count": 169,
+    "rows": [
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Puget Sound",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "puget-sound",
+        "source_opponent_label": "#Puget Sound"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "(#15) Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "2nd Armored Division",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "2nd-armored-division",
+        "source_opponent_label": "2nd Armored Division"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Alameda Coast Guard",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "alameda-coast-guard",
+        "source_opponent_label": "Alameda Coast Guard"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Alameda Naval Air Station",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "alameda-naval-air-station",
+        "source_opponent_label": "Alameda Naval Air Station"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Alameda Navy",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "alameda-navy",
+        "source_opponent_label": "Alameda Navy"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Alaska Anchorage",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "alaska-anchorage",
+        "source_opponent_label": "Alaska Anchorage"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Alaska Anchorage",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "alaska-anchorage",
+        "source_opponent_label": "Alaska-Anchorage"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Amblers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "amblers",
+        "source_opponent_label": "Amblers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Antelope Valley",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "antelope-valley",
+        "source_opponent_label": "Antelope Valley"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Athens Club",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "athens-club",
+        "source_opponent_label": "Athens Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "BYU-Hawaii",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "byu-hawaii",
+        "source_opponent_label": "BYU-Hawaii"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "BYU-Hawaii",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "byu-hawaii",
+        "source_opponent_label": "BYU-Hawai’i"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Beloit",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "beloit",
+        "source_opponent_label": "Beloit"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Benedictine Mesa",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "benedictine-mesa",
+        "source_opponent_label": "Benedictine Mesa"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Bethesda (CA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "bethesda-california",
+        "source_opponent_label": "Bethesda"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Borlo Athletic Club",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "borlo-athletic-club",
+        "source_opponent_label": "Borlo Athletic Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal State Dominguez Hills",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-state-dominguez-hills",
+        "source_opponent_label": "CS Dominguez Hills"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal State East Bay",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-state-east-bay",
+        "source_opponent_label": "CS Hayward"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal State Los Angeles",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-state-los-angeles",
+        "source_opponent_label": "CS Los Angeles"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal State Monterey Bay",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-state-monterey-bay",
+        "source_opponent_label": "CS Monterey Bay"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal State Los Angeles",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-state-los-angeles",
+        "source_opponent_label": "CS-Los Angeles"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal Poly Pomona",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-poly-pomona",
+        "source_opponent_label": "Cal Poly Pomona"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal Maritime",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-maritime",
+        "source_opponent_label": "California Maritime"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chaminade",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chaminade",
+        "source_opponent_label": "Chaminade"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chapel of Oaks",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chapel-of-oaks",
+        "source_opponent_label": "Chapel of Oaks"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chico State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chico-state",
+        "source_opponent_label": "Chico State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Montana State Billings",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "montana-state-billings",
+        "source_opponent_label": "Eastern Montana"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fairfield-Suisun",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fairfield-suisun",
+        "source_opponent_label": "Fairfield-Suisun"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fleet City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fleet-city",
+        "source_opponent_label": "Fleet City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fort Ord",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fort-ord",
+        "source_opponent_label": "Fort Ord"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fresno Athletic Club",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fresno-athletic-club",
+        "source_opponent_label": "Fresno Athletic Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fresno Mid-Valley AAU",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fresno-mid-valley-aau",
+        "source_opponent_label": "Fresno Mid Valley AAU"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fresno Mid-Valley AAU",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fresno-mid-valley-aau",
+        "source_opponent_label": "Fresno Mid-Valley AAU"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fresno Pacific",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fresno-pacific",
+        "source_opponent_label": "Fresno Pacific"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Gilroy Packers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "gilroy-packers",
+        "source_opponent_label": "Gilroy Packers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Golden State (Oakland)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "golden-state-oakland",
+        "source_opponent_label": "Golden State (Oakland)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hamilton Field",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hamilton-field",
+        "source_opponent_label": "Hamilton Field"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hamline",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hamline",
+        "source_opponent_label": "Hamline"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hawaii All Stars",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hawaii-all-stars",
+        "source_opponent_label": "Hawaii All Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hayward S&H",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hayward-s-and-h",
+        "source_opponent_label": "Hayward S&H"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hickam Field",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hickam-field",
+        "source_opponent_label": "Hickam Field"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Holy Names",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "holy-names",
+        "source_opponent_label": "Holy Names"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal Poly Humboldt",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-poly-humboldt",
+        "source_opponent_label": "Humboldt State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "L.A. Young Co.",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "l-a-young-co",
+        "source_opponent_label": "L.A. Young Co."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lawrence Tech",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lawrence-tech",
+        "source_opponent_label": "Lawrence Tech"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Life Pacific",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "life-pacific",
+        "source_opponent_label": "Life Pacific"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Life Pacific",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "life-pacific",
+        "source_opponent_label": "Life Pacific College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lincoln University (CA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lincoln-california",
+        "source_opponent_label": "Lincoln"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Livermore Naval Air Station",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "livermore-naval-air-station",
+        "source_opponent_label": "Livermore NAS"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Livermore Naval Air Station",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "livermore-naval-air-station",
+        "source_opponent_label": "Livermore Naval Air"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Mare Island",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mare-island",
+        "source_opponent_label": "Mare Island"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Mare Island Shipyard",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mare-island-shipyard",
+        "source_opponent_label": "Mare Island Shipyard"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Mare Island Veterans",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mare-island-veterans",
+        "source_opponent_label": "Mare Island Veterans"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Mather Field",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mather-field",
+        "source_opponent_label": "Mather Field"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Menlo College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "menlo",
+        "source_opponent_label": "Menlo College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Merchant Marine",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "merchant-marine",
+        "source_opponent_label": "Merchant Marine"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Missouri Western",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "missouri-western",
+        "source_opponent_label": "Missouri Western"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Modesto Owls",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "modesto-owls",
+        "source_opponent_label": "Modesto Owls"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Moffett Field",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "moffett-field",
+        "source_opponent_label": "Moffett Field"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Moffett Field Flyers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "moffett-field-flyers",
+        "source_opponent_label": "Moffett Field Flyers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Notre Dame de Namur",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "notre-dame-de-namur",
+        "source_opponent_label": "Notre Dame (Calif.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Notre Dame de Namur",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "notre-dame-de-namur",
+        "source_opponent_label": "Notre Dame de Namur"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oakland Bittners",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oakland-bittners",
+        "source_opponent_label": "Oakland Bittners"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oakland Chapel of Oaks",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oakland-chapel-of-oaks",
+        "source_opponent_label": "Oakland Chapel of Oaks"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oakland Independent Iron Works",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oakland-independent-iron-works",
+        "source_opponent_label": "Oakland Independent Iron Works"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oakland Naval Reserve)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oakland-naval-reserve",
+        "source_opponent_label": "Oakland Naval Reserve )"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oakland Owen Illinois",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oakland-owen-illinois",
+        "source_opponent_label": "Oakland Owen Illinois"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pacifica",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pacifica",
+        "source_opponent_label": "Pacifica"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Puget Sound",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "puget-sound",
+        "source_opponent_label": "Puget Sound"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Redlands",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "redlands",
+        "source_opponent_label": "Redlands"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Redwood City Shamrocks",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "redwood-city-shamrocks",
+        "source_opponent_label": "Redwood City Shamrocks"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "S.F. Athletic Club",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "s-f-athletic-club",
+        "source_opponent_label": "S.F. Athletic Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sacramento Senators",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sacramento-senators",
+        "source_opponent_label": "Sacramento Senators"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Salinas Army Air Base",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "salinas-army-air-base",
+        "source_opponent_label": "Salinas Army Air Base"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Dimas",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-dimas",
+        "source_opponent_label": "San Dimas"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Francisco Elks Club",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-francisco-elks-club",
+        "source_opponent_label": "San Francisco Elks Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Francisco National Guard",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-francisco-national-guard",
+        "source_opponent_label": "San Francisco National Guard"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Francisco State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-francisco-state",
+        "source_opponent_label": "San Francisco St."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Francisco State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-francisco-state",
+        "source_opponent_label": "San Francisco State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Francisco YMI",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-francisco-ymi",
+        "source_opponent_label": "San Francisco YMI"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Jose Mal Suns",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-jose-mal-suns",
+        "source_opponent_label": "San Jose Mal Suns"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Simpson (CA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "simpson-california",
+        "source_opponent_label": "Simpson (CA)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sonoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sonoma-state",
+        "source_opponent_label": "Sonoma State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Francis (N.Y.)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-francis-brooklyn",
+        "source_opponent_label": "St. Francis"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Katherine",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "saint-katherine",
+        "source_opponent_label": "St. Katherine"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Mary’s Pre-Flight",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-marys-pre-flight",
+        "source_opponent_label": "St. Mary’s Pre-Flight"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Stewart Chevrolet",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "stewart-chevrolet",
+        "source_opponent_label": "Stewart Chevrolet"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Stockton Amblers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "stockton-amblers",
+        "source_opponent_label": "Stockton Amblers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Stockton YMI",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "stockton-ymi",
+        "source_opponent_label": "Stockton YMI"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Tanforan Navy Center",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "tanforan-navy-center",
+        "source_opponent_label": "Tanforan Navy Center"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "The Wardrobe",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "the-wardrobe",
+        "source_opponent_label": "The Wardrobe"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Treasure Island Coast Guard",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "treasure-island-coast-guard",
+        "source_opponent_label": "Treasure Island Coast Guard"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Treasure Island Guard",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "treasure-island-guard",
+        "source_opponent_label": "Treasure Island Guard"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "U.S. International",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "u-s-international",
+        "source_opponent_label": "U.S. International"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "UC Santa Cruz",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "uc-santa-cruz",
+        "source_opponent_label": "UC Santa Cruz"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Union Printers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "union-printers",
+        "source_opponent_label": "Union Printers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Antelope Valley",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "antelope-valley",
+        "source_opponent_label": "Univ. Antelope Valley"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Universal Motors",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "universal-motors",
+        "source_opponent_label": "Universal Motors"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Vanguard",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "vanguard",
+        "source_opponent_label": "Vanguard"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Warner Pacific",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "warner-pacific",
+        "source_opponent_label": "Warner Pacific"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Washington U.",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "washington-u",
+        "source_opponent_label": "Washington U."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Coast Baptist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-coast-baptist",
+        "source_opponent_label": "West Coast Baptist"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Virginia State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-virginia-state",
+        "source_opponent_label": "West Virginia State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Westminster (Utah)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "westminster-utah",
+        "source_opponent_label": "Westminster"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wheaton",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wheaton",
+        "source_opponent_label": "Wheaton"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Willamette",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "willamette",
+        "source_opponent_label": "Willamette"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "William Jessup",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "william-jessup",
+        "source_opponent_label": "William Jessup"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "YMI",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "ymi",
+        "source_opponent_label": "YMI"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Arcata Firemen",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "arcata-firemen",
+        "source_opponent_label": "Arcata Firemen"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Argentian Club",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "argentian-club",
+        "source_opponent_label": "Argentian Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Bakersfield College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "bakersfield-college",
+        "source_opponent_label": "Bakersfield JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Belmont Academy",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "belmont-academy",
+        "source_opponent_label": "Belmont Academy"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "California 145s",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "california-145s",
+        "source_opponent_label": "Cal 145s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "California 145s",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "california-145s",
+        "source_opponent_label": "California 145s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "California Frosh",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "california-frosh",
+        "source_opponent_label": "California Frosh"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "California Reserves",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "california-reserves",
+        "source_opponent_label": "California Reserves"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Campbell High",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "campbell-high",
+        "source_opponent_label": "Campbell HS"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Campbell High",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "campbell-high",
+        "source_opponent_label": "Campbell High"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cardinal Athletic Club",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cardinal-athletic-club",
+        "source_opponent_label": "Cardinal Athletic Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Davis & Elkins",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "davis-elkins",
+        "source_opponent_label": "Davis & Elkins"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Eureka Legion",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "eureka-legion",
+        "source_opponent_label": "Eureka Legion"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Gilroy High",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "gilroy-high",
+        "source_opponent_label": "Gilroy High"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hollister High",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hollister-high",
+        "source_opponent_label": "Hollister High"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Leon Jacobs Clothiers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "leon-jacobs-clothiers",
+        "source_opponent_label": "Leon Jacobs Clothiers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Livermore High",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "livermore-high",
+        "source_opponent_label": "Livermore High"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Long Beach City College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "long-beach-city-college",
+        "source_opponent_label": "Long Beach JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "College of Marin",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "college-of-marin",
+        "source_opponent_label": "Marin JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Yuba College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "yuba-college",
+        "source_opponent_label": "Marysville JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Menlo College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "menlo",
+        "source_opponent_label": "Menlo JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Modesto Junior College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "modesto-junior-college",
+        "source_opponent_label": "Modesto JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Monterey High",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "monterey-high",
+        "source_opponent_label": "Monterey High"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Mountain View High",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mountain-view-high",
+        "source_opponent_label": "Mountain View High"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Mt. Tamalpais Military",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mt-tamalpais-military",
+        "source_opponent_label": "Mt. Tamalpais Military"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "National Guard",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "national-guard",
+        "source_opponent_label": "National Guard"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "National Guard Co. B",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "national-guard-co-b",
+        "source_opponent_label": "National Guard Co. B"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "National Guard Co. M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "national-guard-co-m",
+        "source_opponent_label": "National Guard Co. M"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Occidental",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "occidental",
+        "source_opponent_label": "Occidental"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Olympic Club",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "olympic-club",
+        "source_opponent_label": "Olympic Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pacific Academy",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pacific-academy",
+        "source_opponent_label": "Pacific Academy"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pacific Grove High",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pacific-grove-high",
+        "source_opponent_label": "Pacific Grove High"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Palo Alto Armory Co. L",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "palo-alto-armory-co-l",
+        "source_opponent_label": "Palo Alto Armory Co. L"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Palo Alto Club",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "palo-alto-club",
+        "source_opponent_label": "Palo Alto Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Red & White Grocers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "red-white-grocers",
+        "source_opponent_label": "Red & White Grocers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sacramento City College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sacramento-city-college",
+        "source_opponent_label": "Sacramento JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Gavilan College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "gavilan-college",
+        "source_opponent_label": "San Benito JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Francisco Eagles",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-francisco-eagles",
+        "source_opponent_label": "San Francisco Eagles"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Jose Hercules",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-jose-hercules",
+        "source_opponent_label": "San Jose Hercules"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Jose High",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-jose-high",
+        "source_opponent_label": "San Jose High"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Jose YMCA",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-jose-ymca",
+        "source_opponent_label": "San Jose YMCA"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Jose YMCA 145s",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-jose-ymca-145s",
+        "source_opponent_label": "San Jose YMCA 145s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Jose YMCA Alerts",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-jose-ymca-alerts",
+        "source_opponent_label": "San Jose YMCA Alerts"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "College of San Mateo",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "college-of-san-mateo",
+        "source_opponent_label": "San Mateo JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Pablo Athletic Club",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-pablo-athletic-club",
+        "source_opponent_label": "San Pablo Athletic Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Santa Barbara Junior College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "santa-barbara-city-college",
+        "source_opponent_label": "Santa Barbara JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Santa Clara High",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "santa-clara-high",
+        "source_opponent_label": "Santa Clara High"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Santa Cruz High",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "santa-cruz-high",
+        "source_opponent_label": "Santa Cruz High"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Santa Cruz Huskies",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "santa-cruz-huskies",
+        "source_opponent_label": "Santa Cruz Huskies"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Santa Cruz YMCA",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "santa-cruz-ymca",
+        "source_opponent_label": "Santa Cruz YMCA"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Allan Hancock College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "allan-hancock-college",
+        "source_opponent_label": "Santa Maria JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Santa Rosa Junior College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "santa-rosa-junior-college",
+        "source_opponent_label": "Santa Rosa JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sport Shop Golds",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sport-shop-golds",
+        "source_opponent_label": "Sport Shop Golds"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Matthew’s Academy",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-matthews-academy",
+        "source_opponent_label": "St. Matthew’s Academy"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Stanford Frosh",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "stanford-frosh",
+        "source_opponent_label": "Stanford Frosh"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Stanford Sophs",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "stanford-sophs",
+        "source_opponent_label": "Stanford Sophs"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Watsonville Falcons",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "watsonville-falcons",
+        "source_opponent_label": "Watsonville Falcons"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Watsonville High",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "watsonville-high",
+        "source_opponent_label": "Watsonville High"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Watsonville YMCA",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "watsonville-ymca",
+        "source_opponent_label": "Watsonville YMCA"
+      }
+    ],
+    "schema_version": 1
+  },
+  "research_base_sha": "e7706912f5b7988d48faae47f33a48bd6a8abc62",
+  "research_zip_sha256": "360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21",
+  "schema_version": 2,
+  "school_key": "san-jose-state",
+  "status": "PASS",
+  "venue": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NEW_GLOBAL_IDENTITY": 5,
+      "SAFE_REPRESENTATION_REUSE": 44
+    },
+    "rows": [
+      {
+        "candidate_venue_ids": [
+          "VEN-000973"
+        ],
+        "canonical_name": "Ability360 Sports and Fitness Center",
+        "chronology_conflicts": [],
+        "city": "Phoenix",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Ability 360 Sport and Fitness Center",
+          "Ability 360 Sports & Fitness Center",
+          "Ability 360 Sport & Recreation Center"
+        ],
+        "research_venue_id": "VEN-000973",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AZ",
+        "target_venue_id": "VEN-000973",
+        "target_venue_key": "ability360-sports-and-fitness-center",
+        "venue_key": "ability360-sports-and-fitness-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000242"
+        ],
+        "canonical_name": "Acrisure Arena",
+        "chronology_conflicts": [],
+        "city": "Palm Desert",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000242",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000242",
+        "target_venue_key": "acrisure-arena",
+        "venue_key": "acrisure-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000567"
+        ],
+        "canonical_name": "Alaska Airlines Center",
+        "chronology_conflicts": [],
+        "city": "Anchorage",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000567",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AK",
+        "target_venue_id": "VEN-000567",
+        "target_venue_key": "alaska-airlines-center",
+        "venue_key": "alaska-airlines-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000386"
+        ],
+        "canonical_name": "Anaheim Convention Center",
+        "chronology_conflicts": [],
+        "city": "Anaheim",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000386",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000386",
+        "target_venue_key": "anaheim-convention-center",
+        "venue_key": "anaheim-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000267"
+        ],
+        "canonical_name": "Baha Mar Convention Center",
+        "chronology_conflicts": [],
+        "city": "Nassau",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000267",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "BS",
+        "target_venue_id": "VEN-000267",
+        "target_venue_key": "baha-mar-convention-center",
+        "venue_key": "baha-mar-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000023"
+        ],
+        "canonical_name": "Bob Devaney Sports Center",
+        "chronology_conflicts": [],
+        "city": "Lincoln",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000023",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NE",
+        "target_venue_id": "VEN-000023",
+        "target_venue_key": "bob-devaney-sports-center",
+        "venue_key": "bob-devaney-sports-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001147"
+        ],
+        "canonical_name": "Burns Arena",
+        "chronology_conflicts": [],
+        "city": "St. George",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Burns Arena at Dixie State University"
+        ],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXPLICIT_RECONCILIATION",
+        "state": "UT",
+        "target_venue_id": "VEN-001147",
+        "target_venue_key": "burns-arena-st-george",
+        "venue_key": "burns-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000389"
+        ],
+        "canonical_name": "Cannon Activities Center",
+        "chronology_conflicts": [],
+        "city": "Laie",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000389",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "HI",
+        "target_venue_id": "VEN-000389",
+        "target_venue_key": "cannon-activities-center",
+        "venue_key": "cannon-activities-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000043"
+        ],
+        "canonical_name": "CHI Health Center Omaha",
+        "chronology_conflicts": [],
+        "city": "Omaha",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000043",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NE",
+        "target_venue_id": "VEN-000043",
+        "target_venue_key": "chi-health-center",
+        "venue_key": "chi-health-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000289"
+        ],
+        "canonical_name": "Cow Palace",
+        "chronology_conflicts": [],
+        "city": "Daly City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "San Francisco Cow Palace"
+        ],
+        "research_venue_id": "VEN-000289",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000289",
+        "target_venue_key": "cow-palace",
+        "venue_key": "cow-palace"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000325"
+        ],
+        "canonical_name": "Don Haskins Center",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000325",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000325",
+        "target_venue_key": "don-haskins-center",
+        "venue_key": "don-haskins-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000110"
+        ],
+        "canonical_name": "Entertainment and Sports Arena",
+        "chronology_conflicts": [],
+        "city": "Raleigh",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-001094",
+        "resolution": "REUSE_EXPLICIT_RECONCILIATION",
+        "state": "NC",
+        "target_venue_id": "VEN-000110",
+        "target_venue_key": "lenovo-center",
+        "venue_key": "entertainment-and-sports-arena"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Gateway Christian Academy Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Bimini",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "BS",
+        "target_venue_id": "",
+        "target_venue_key": "gateway-christian-academy-gymnasium",
+        "venue_key": "gateway-christian-academy-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000975"
+        ],
+        "canonical_name": "GCU Arena",
+        "chronology_conflicts": [],
+        "city": "Phoenix",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000975",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AZ",
+        "target_venue_id": "VEN-000975",
+        "target_venue_key": "gcu-arena",
+        "venue_key": "gcu-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000079"
+        ],
+        "canonical_name": "Hilton Coliseum",
+        "chronology_conflicts": [],
+        "city": "Ames",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000079",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "IA",
+        "target_venue_id": "VEN-000079",
+        "target_venue_key": "hilton-coliseum",
+        "venue_key": "hilton-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000082"
+        ],
+        "canonical_name": "Honda Center",
+        "chronology_conflicts": [],
+        "city": "Anaheim",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000082",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000082",
+        "target_venue_key": "honda-center",
+        "venue_key": "honda-center"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Independence High School",
+        "chronology_conflicts": [],
+        "city": "San Jose",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "CA",
+        "target_venue_id": "",
+        "target_venue_key": "independence-high-school-san-jose",
+        "venue_key": "independence-high-school-san-jose"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000397"
+        ],
+        "canonical_name": "Kaiser Permanente Arena",
+        "chronology_conflicts": [],
+        "city": "Santa Cruz",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000397",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000397",
+        "target_venue_key": "kaiser-permanente-arena",
+        "venue_key": "kaiser-permanente-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000102"
+        ],
+        "canonical_name": "KeyArena",
+        "chronology_conflicts": [],
+        "city": "Seattle",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000102",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "WA",
+        "target_venue_id": "VEN-000102",
+        "target_venue_key": "keyarena",
+        "venue_key": "keyarena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000579"
+        ],
+        "canonical_name": "Lawlor Events Center",
+        "chronology_conflicts": [],
+        "city": "Reno",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000579",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000579",
+        "target_venue_key": "lawlor-events-center",
+        "venue_key": "lawlor-events-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000399"
+        ],
+        "canonical_name": "Lee's Family Forum",
+        "chronology_conflicts": [],
+        "city": "Henderson",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000399",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000399",
+        "target_venue_key": "lees-family-forum",
+        "venue_key": "lees-family-forum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000117"
+        ],
+        "canonical_name": "Long Beach Arena",
+        "chronology_conflicts": [],
+        "city": "Long Beach",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000117",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000117",
+        "target_venue_key": "long-beach-arena",
+        "venue_key": "long-beach-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000542"
+        ],
+        "canonical_name": "Maples Pavilion",
+        "chronology_conflicts": [],
+        "city": "Stanford",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000542",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000542",
+        "target_venue_key": "maples-pavilion",
+        "venue_key": "maples-pavilion"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000133"
+        ],
+        "canonical_name": "MGM Grand Garden Arena",
+        "chronology_conflicts": [],
+        "city": "Las Vegas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000133",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000133",
+        "target_venue_key": "mgm-grand-garden-arena",
+        "venue_key": "mgm-grand-garden-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000143"
+        ],
+        "canonical_name": "Municipal Auditorium",
+        "chronology_conflicts": [],
+        "city": "Kansas City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000143",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000143",
+        "target_venue_key": "municipal-auditorium-kc",
+        "venue_key": "municipal-auditorium-kc"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000144"
+        ],
+        "canonical_name": "Murphy Center",
+        "chronology_conflicts": [],
+        "city": "Murfreesboro",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000144",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000144",
+        "target_venue_key": "murphy-center",
+        "venue_key": "murphy-center"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "NIU Convocation Center",
+        "chronology_conflicts": [],
+        "city": "DeKalb",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "IL",
+        "target_venue_id": "",
+        "target_venue_key": "niu-convocation-center",
+        "venue_key": "niu-convocation-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000482"
+        ],
+        "canonical_name": "Ocean Center",
+        "chronology_conflicts": [],
+        "city": "Daytona Beach",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000482",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000482",
+        "target_venue_key": "ocean-center",
+        "venue_key": "ocean-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000356"
+        ],
+        "canonical_name": "Orleans Arena",
+        "chronology_conflicts": [],
+        "city": "Las Vegas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000356",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000356",
+        "target_venue_key": "orleans-arena",
+        "venue_key": "orleans-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000322"
+        ],
+        "canonical_name": "Pan American Center",
+        "chronology_conflicts": [],
+        "city": "Las Cruces",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000322",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NM",
+        "target_venue_id": "VEN-000322",
+        "target_venue_key": "pan-american-center",
+        "venue_key": "pan-american-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001036"
+        ],
+        "canonical_name": "Provident Credit Union Event Center",
+        "chronology_conflicts": [],
+        "city": "San Jose",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "The Event Center",
+          "Event Center",
+          "Recreation and Event Center",
+          "Walt McPherson Court"
+        ],
+        "research_venue_id": "VEN-001036",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-001036",
+        "target_venue_key": "provident-credit-union-event-center",
+        "venue_key": "provident-credit-union-event-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000173"
+        ],
+        "canonical_name": "Reunion Arena",
+        "chronology_conflicts": [],
+        "city": "Dallas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000173",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000173",
+        "target_venue_key": "reunion-arena",
+        "venue_key": "reunion-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000583"
+        ],
+        "canonical_name": "Reynolds Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000583",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000583",
+        "target_venue_key": "reynolds-center",
+        "venue_key": "reynolds-center"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "San Jose Civic Auditorium",
+        "chronology_conflicts": [],
+        "city": "San Jose",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "CA",
+        "target_venue_id": "",
+        "target_venue_key": "san-jose-civic-auditorium",
+        "venue_key": "san-jose-civic-auditorium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000183"
+        ],
+        "canonical_name": "SAP Center",
+        "chronology_conflicts": [],
+        "city": "San Jose",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000183",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000183",
+        "target_venue_key": "sap-center",
+        "venue_key": "sap-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000798"
+        ],
+        "canonical_name": "Save Mart Center",
+        "chronology_conflicts": [],
+        "city": "Fresno",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000798",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000798",
+        "target_venue_key": "save-mart-center",
+        "venue_key": "save-mart-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000374"
+        ],
+        "canonical_name": "Selland Arena",
+        "chronology_conflicts": [],
+        "city": "Fresno",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000374",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000374",
+        "target_venue_key": "selland-arena",
+        "venue_key": "selland-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000626"
+        ],
+        "canonical_name": "Spartan Gym",
+        "chronology_conflicts": [],
+        "city": "San Jose",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Men's Gymnasium",
+          "Yoshihiro Uchida Hall",
+          "Yosh Uchida Hall"
+        ],
+        "research_venue_id": "VEN-000626",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000626",
+        "target_venue_key": "spartan-gym-san-jose-state",
+        "venue_key": "spartan-gym-san-jose-state"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000191"
+        ],
+        "canonical_name": "Sports and Fitness Center",
+        "chronology_conflicts": [],
+        "city": "St. Thomas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "University of Virgin Island Sports and Fitness Center"
+        ],
+        "research_venue_id": "VEN-000191",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VI",
+        "target_venue_id": "VEN-000191",
+        "target_venue_key": "sports-and-fitness-center",
+        "venue_key": "sports-and-fitness-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000194"
+        ],
+        "canonical_name": "Stan Sheriff Center",
+        "chronology_conflicts": [],
+        "city": "Honolulu",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000194",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "HI",
+        "target_venue_id": "VEN-000194",
+        "target_venue_key": "stan-sheriff-center",
+        "venue_key": "stan-sheriff-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001000"
+        ],
+        "canonical_name": "Stockton Memorial Civic Auditorium",
+        "chronology_conflicts": [],
+        "city": "Stockton",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-001000",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-001000",
+        "target_venue_key": "stockton-memorial-civic-auditorium",
+        "venue_key": "stockton-memorial-civic-auditorium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000376"
+        ],
+        "canonical_name": "The Forum",
+        "chronology_conflicts": [],
+        "city": "Inglewood",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000376",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000376",
+        "target_venue_key": "the-forum",
+        "venue_key": "the-forum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000377"
+        ],
+        "canonical_name": "Thomas & Mack Center",
+        "chronology_conflicts": [],
+        "city": "Las Vegas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000377",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000377",
+        "target_venue_key": "thomas-and-mack-center",
+        "venue_key": "thomas-and-mack-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000212"
+        ],
+        "canonical_name": "Titan Gym",
+        "chronology_conflicts": [],
+        "city": "Fullerton",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000212",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000212",
+        "target_venue_key": "titan-gym",
+        "venue_key": "titan-gym"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000218"
+        ],
+        "canonical_name": "United Supermarkets Arena",
+        "chronology_conflicts": [],
+        "city": "Lubbock",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000218",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000218",
+        "target_venue_key": "united-supermarkets-arena",
+        "venue_key": "united-supermarkets-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000449"
+        ],
+        "canonical_name": "University Credit Union Pavilion",
+        "chronology_conflicts": [],
+        "city": "Moraga",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000449",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000449",
+        "target_venue_key": "university-credit-union-pavilion",
+        "venue_key": "university-credit-union-pavilion"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000297"
+        ],
+        "canonical_name": "Veterans Memorial Coliseum",
+        "chronology_conflicts": [],
+        "city": "Portland",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000297",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OR",
+        "target_venue_id": "VEN-000297",
+        "target_venue_key": "veterans-memorial-coliseum-portland",
+        "venue_key": "veterans-memorial-coliseum-portland"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000447"
+        ],
+        "canonical_name": "Worthington Arena",
+        "chronology_conflicts": [],
+        "city": "Bozeman",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_REGISTERED_ALIAS",
+        "state": "MT",
+        "target_venue_id": "VEN-000447",
+        "target_venue_key": "brick-breeden-fieldhouse",
+        "venue_key": "worthington-arena"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "College Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Chico",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "CA",
+        "target_venue_id": "",
+        "target_venue_key": "chico-state-college-gymnasium-1927",
+        "venue_key": "chico-state-college-gymnasium-1927"
+      }
+    ],
+    "schema_version": 1,
+    "venue_count": 49
+  },
+  "venue_reconciliation": {
+    "frozen_venues_sha256": "69b9140b90aae030e60bd997bf2aeff562b98c84089862f930f3204372c3a5dd",
+    "mappings": [
+      {
+        "action": "REUSE_CURRENT_IDENTITY",
+        "allow_locality_variant": false,
+        "expected_global_city": "St. George",
+        "expected_global_state": "UT",
+        "expected_local_city": "St. George",
+        "expected_local_name": "Burns Arena",
+        "expected_local_state": "UT",
+        "global_venue_id": "VEN-001147",
+        "global_venue_key": "burns-arena-st-george",
+        "local_venue_key": "burns-arena",
+        "local_venue_row_index": "",
+        "locality_variant_basis": "",
+        "preserve_local_representation": false,
+        "resolution_basis": "The exact accepted San Jose State Jan 21 and Jan 23 2021 Burns Arena games on the Dixie State campus in St. George are the existing physical Burns Arena registered by UNLV Stage 1 as VEN-001147/burns-arena-st-george. Reuse venue ID without changing the two source-game facts or neutral classifications."
+      },
+      {
+        "action": "REUSE_CURRENT_IDENTITY",
+        "allow_locality_variant": false,
+        "expected_global_city": "Raleigh",
+        "expected_global_state": "NC",
+        "expected_local_city": "Raleigh",
+        "expected_local_name": "Entertainment and Sports Arena",
+        "expected_local_state": "NC",
+        "global_venue_id": "VEN-000110",
+        "global_venue_key": "lenovo-center",
+        "local_venue_key": "entertainment-and-sports-arena",
+        "local_venue_row_index": "",
+        "locality_variant_basis": "",
+        "preserve_local_representation": false,
+        "resolution_basis": "Contingent on separate Control Center-authorized and merged VEN-001094 -> VEN-000110 physical-identity consolidation. The frozen 2001-11-14 San Jose State game was played at Raleigh Entertainment and Sports Arena, the same physical arena represented by the existing Raleigh Lenovo Center identity and its existing historical Raleigh Entertainment aliases. Preserve the source spelling, venue evidence, game date, and accepted NEUTRAL classification. Do not run until duplicate retired and Stage 1 inventory reauthenticated."
+      }
+    ],
+    "owner_approval_basis": "Owner-designated accepted San Jose State RESEARCH_FROZEN six-file ZIP (SHA-256 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21); already-settled frozen site/conference authority, no new historical assertion or owner gate. The Raleigh registry merge requires separate Control Center authorization and a merged, freshly authenticated protected main before this mapping is executable.",
+    "research_zip_sha256": "360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21",
+    "schema_version": 1,
+    "spec_path": "/tmp/remote-stage1-inputs-frppx19w/venue-reconciliation.json",
+    "spec_sha256": "73401d52a2d283c212188039cf0aec6cd351ebbb22874ef7deca9fa8633f68de"
+  }
+}
