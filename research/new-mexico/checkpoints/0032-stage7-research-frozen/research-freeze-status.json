@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "kind": "ORDINARY_COMPLETE_INSTITUTIONAL_RESEARCH_FREEZE_V1",
+  "school_key": "new-mexico",
+  "school_name": "New Mexico",
+  "canonical_program": "New Mexico",
+  "stage": "STAGE_7",
+  "status": "RESEARCH_FROZEN",
+  "research_frozen": true,
+  "stage7_completed": true,
+  "research_lane": "research/new-mexico",
+  "parent_research_sha": "7d533df124958836419d6a9a7345280bc3ca6521",
+  "immutable_research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "protected_main_sha_at_freeze": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "scope": {
+    "research_type": "NEW_COMPLETE_INSTITUTIONAL_RESEARCH",
+    "publication_universe": "INCEPTION_THROUGH_PRESENT",
+    "program_inception_season": "1899-00",
+    "accepted_top_level_scope": "INCEPTION+",
+    "scope_baseline_disposition": "SUPERSEDED",
+    "former_repository_scope_baseline": "1950-51+",
+    "scope_basis": "Final owner ruling supplied with NEW MEXICO original-school Research instruction, 2026-11-28; owner explicitly accepted INCEPTION+ over 1950-51+",
+    "primary_source_historical_cutoff": "2025-2026",
+    "required_completed_season_cutoff": "2025-2026"
+  },
+  "package": {
+    "filename": "new-mexico-research-frozen-six-files.zip",
+    "sha256": "72392219e7adb8298dd79787040d2a266826f3dee9be124a499b63a1b582510f",
+    "bytes": 1000402,
+    "format": "FLAT_SIX_FILE_RESEARCH_PACKAGE",
+    "required_members": [
+      "source-games.csv",
+      "opponents.csv",
+      "venues.csv",
+      "conferences.csv",
+      "notes.md",
+      "source-notes.md"
+    ],
+    "transport_manifest": "package-transport.json",
+    "reuses_exact_stage6_package_bytes": true
+  },
+  "counts": {
+    "games": 2891,
+    "wins": 1667,
+    "losses": 1224,
+    "ties": 0,
+    "opponent_labels": 986,
+    "venue_rows": 61,
+    "conference_intervals": 5,
+    "game_types": {
+      "REGULAR_SEASON": 2735,
+      "CONFERENCE_TOURNAMENT": 85,
+      "POSTSEASON": 44,
+      "NCAA_TOURNAMENT": 27
+    },
+    "han": {
+      "SOURCE_PROGRAM_HOME": 1605,
+      "OPPONENT_HOME": 1082,
+      "NEUTRAL": 202,
+      "UNKNOWN": 2
+    },
+    "unknown_exact_dates": 1,
+    "unknown_played_scores": 1,
+    "researched_unresolved_home_venue": 113,
+    "home_missing_location": 0,
+    "home_chronology_conflicts": 0,
+    "home_publication_blockers": 0,
+    "regular_season_historical_neutral_missing_building": 39,
+    "regular_season_modern_neutral_missing_building": 0,
+    "historical_neutral_missing_location": 5,
+    "postseason_missing_exact_venue": 0,
+    "ncaa_site_gaps": 0,
+    "researched_material_site_gaps": 154,
+    "unaccounted_material_site_gaps": 0,
+    "unresolved_opponent_identities": 0,
+    "known_current_program_key_splits": 0,
+    "ambiguous_current_program_matches": 0,
+    "ambiguous_physical_venue_matches": 0,
+    "ncaa_round_classified": 25,
+    "ncaa_consolation_round_correctly_blank": 2,
+    "provisional_local_venue_candidates": 2
+  },
+  "accepted_debt": {
+    "undated_and_unscored_game_id": "NM-1933-34-0001",
+    "unknown_han_game_ids": [
+      "NM-1919-20-0002",
+      "NM-1919-20-0003"
+    ],
+    "provisional_venues": [
+      "Johnson Gymnasium, Albuquerque, NM",
+      "Moon Palace Resort, Cancun, Quintana Roo, Mexico"
+    ]
+  },
+  "gates": {
+    "stage3b": "COMPLETE",
+    "stage4": "COMPLETE",
+    "stage5_non_d1_owner_scan": "APPROVED_ALL_93_IDENTITIES_373_GAMES",
+    "stage6_pre_freeze_self_challenge": "PASS",
+    "stage7_permanent_research_check": "PASS",
+    "research_acceptance_errors": 0,
+    "research_acceptance_warnings": 0,
+    "parent_semantic_mismatches": 0,
+    "package_qa": "PASS"
+  },
+  "implementation": {
+    "authorized": false,
+    "integration_frozen": false,
+    "tracked_phase0_authorized": false,
+    "current_main_rebase_required_before_tracked_phase0": true,
+    "one_active_implementation_lock_untouched": true
+  },
+  "authority": {
+    "stage3b_checkpoint": "0027-stage3b-complete-permanent-preflight",
+    "stage5_owner_approval_checkpoint": "0030-stage5-approved-stage6-date-projection-audit",
+    "stage6_terminal_checkpoint": "0031-stage6-complete-pre-freeze-self-challenge-pass",
+    "owner_decision": "Proceed (authorize Stage 7 Research Freeze)",
+    "source_scope_artifact": "accepted-institutional-scope.json"
+  },
+  "next_boundary": "CONTROL_CENTER_HOLSTER_INVENTORY_AND_LATER_SERIALIZED_IMPLEMENTATION_OWNER_AUTHORIZATION"
+}

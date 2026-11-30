@@ -1,0 +1,23 @@
+{
+  "kind": "STAGE7_FREEZE_FRESH_VERIFICATION_V1",
+  "school_key": "new-mexico",
+  "repository_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "stage6_research_sha": "7d533df124958836419d6a9a7345280bc3ca6521",
+  "stage6_checkpoint_member_hashes_verified": 12,
+  "stage6_package_transport_sha256_verified": true,
+  "flat_exact_six_file_archive_verified": true,
+  "validated_six_file_archive_sha256": "72392219e7adb8298dd79787040d2a266826f3dee9be124a499b63a1b582510f",
+  "permanent_command": "python3 tools/onboarding_hardening.py research-check new-mexico exact-package",
+  "permanent_command_exit_code": 0,
+  "permanent_command_result": "PASS",
+  "permanent_stage6_parent_semantic_check": "PASS_ZERO_MISMATCHES",
+  "permanent_stage6_package_qa": "PASS_ZERO_ERRORS_ZERO_WARNINGS",
+  "owner_scan_93_identities_373_games": "APPROVED",
+  "stage6_pre_freeze_self_challenge": "PASS",
+  "scope_override_verified_at_research_base": true,
+  "scope_owner_ruling_date": "2026-11-28",
+  "source_notes_contain_full_scope_disposition_and_owner_basis": true,
+  "no_school_data_mutation": true,
+  "no_protected_main_mutation": true,
+  "no_implementation_authorization": true
+}
