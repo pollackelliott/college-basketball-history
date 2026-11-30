@@ -1,35 +1,28 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "grand-canyon-stage2-census-0003",
+  "request_id": "grand-canyon-stage2-proposal-0001",
   "school_key": "grand-canyon",
-  "operation": "STAGE2_CENSUS",
-  "previous_control_state_commit": "39efee760a896ce9b48df5e202b33a71cdd1282d",
-  "previous_control_state_sha256": "8fe5116770b28a3232714dc0a76d851e52f0a3e7337c4fa47cfc0cb7cafd00e3",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "7da9a5664aa84667beb3ba5bfebaf777284b7070",
+  "previous_control_state_sha256": "3c465e7f47366d90f31ecc31bb626726b85702c7862a6492a417e81a5971b708",
   "expected_protected_main_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
   "target_branch": "data/grand-canyon-onboarding",
   "target_sha": "80987917f9fa33b3a772cfdf59c43564840677fb",
-  "phase0_successor": {
-    "path": ".remote-implementation/successors/grand-canyon/grand-canyon-phase0-0001/successor-manifest.json",
-    "sha256": "a730d3508dafea48e6cfd33825e9803afc9cc03b54fd9e63662a8c52d4efcbb8"
-  },
-  "stage2_current_program_key_rebase_successor": {
-    "path": ".remote-implementation/successors/grand-canyon/grand-canyon-stage2-current-program-key-rebase-0001/successor-manifest.json",
-    "sha256": "b7f6e0df8534a077db7f5430ba6027db3391c04aa9abf6b7f89911e594f5f280"
-  },
-  "stage2_opponent_display_successor": {
-    "path": ".remote-implementation/successors/grand-canyon/grand-canyon-stage2-opponent-display-normalize-0001/successor-manifest.json",
-    "sha256": "371f561d3af7cbdb29ba9ffed86568fb6e77b0e84fa1e462db170abaad6e57d6"
-  },
-  "stage2_current_main_refresh_successor": {
-    "path": ".remote-implementation/successors/grand-canyon/grand-canyon-stage2-current-main-refresh-0001/successor-manifest.json",
-    "sha256": "156c411cf7628b2e03d2e0c53f5ac992a0660e0430c4a1a9f418231268d7efc8"
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-stage2-census-0003/checkpoint-manifest.json",
+    "sha256": "d3be2cf0cf7aca6fa71ddde21c2063ae5c5c75c2807d18bff5c357c16eb2c211"
   },
   "integration_freeze_sha256": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
   "semantic_snapshot_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+  "decision_universe_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
+  "recommendation_map": {
+    "path": ".remote-implementation/requests/grand-canyon-stage2-proposal-0001/recommendation-map.json",
+    "sha256": "2ecf21d2c7829ec6d808ef6a56c93f461e31a8d73cfeea1b9c971336d923c559"
+  },
   "creation_provenance": {
-    "origin": "Grand Canyon SAME serialized Implementation Stage 2; owner Continue following independently verified current-main refresh 0001 after PR #741.",
-    "authorization": "One ordinary tracked-read-only Stage 2 capability census against exact refreshed Grand Canyon head 80987917f9fa33b3a772cfdf59c43564840677fb and current protected main 5a6b621a8c3367e931610cf7a421aa4a60b04587. Authenticate Phase 0, registered-key rebase, display normalization and fresh-verified refresh successors, preserve immutable Integration Freeze/semantic snapshot, run the permanent Stage 2 coordinator, and checkpoint full blocker and decision-universe population. No stale hash assertion or recommendation map, no historical meaning adjustment, tracked basketball mutation, Gate 1 authority/approval, seal/apply, Preview, release, or Production."
+    "origin": "Grand Canyon same serialized Implementation Stage 2, owner Proceed to complete bounded two-decision recommendation and exact-map rehearsal, using independently verified census grand-canyon-stage2-census-0003.",
+    "authorization": "One read-only exact recommendation-map Stage 2 proposal rehearsal, grounded in official Grand Canyon University Athletics historical championships and NCAA tournament record, selecting VERIFY_REFERENCE_VALUES for existing accomplishment values (2 regular-season titles, 4 tournament titles, 4 NCAA D-I appearances, Round of 32 in 2024, 0 NCAA D-I national titles/Final Fours, NAIA titles separately identified) and ENABLE_PUBLIC_PAGE as a future gated publication recommendation for the complete 2,147-game institutional history. Source census has exactly two decisions, zero blockers/warnings, stable decision universe 6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978. The existing immutable research/integration/canonical history must not be modified. This request does not approve Owner Gate 1 or grant fill, seal, apply, Preview, Owner Gate 2, publication, merge, Production, recovery, shared/global historical mutation or another school lane."
   },
   "authority": {
     "owner_gate_1": false,
@@ -42,14 +35,14 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_current_program_key_rebase": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false,
