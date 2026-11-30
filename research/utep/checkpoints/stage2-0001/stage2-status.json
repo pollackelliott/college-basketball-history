@@ -1,0 +1,48 @@
+{
+  "all_source_rows": 2677,
+  "by_status_games": {
+    "PROVISIONAL_SYSTEMATIC_MATCH": 2175,
+    "UNRESOLVED_RESEARCH_QUEUED": 501
+  },
+  "by_status_labels": {
+    "PROVISIONAL_SYSTEMATIC_MATCH": 692,
+    "UNRESOLVED_RESEARCH_QUEUED": 175
+  },
+  "current_D1_base_programs": 365,
+  "current_D1_base_reference_blob_sha": "442ac7422197e7571f63f69cc4f61e14d86965be",
+  "distinct_literal_labels": 867,
+  "exact_unresolved_families_member": "stage2-unresolved-families.csv",
+  "included_game_type_distribution": {
+    "CONFERENCE_TOURNAMENT": 78,
+    "NCAA": 30,
+    "NIT": 17,
+    "POSTSEASON": 13,
+    "REGULAR_SEASON": 2538
+  },
+  "included_played_games": 2676,
+  "kind": "UTEP_STAGE2_OPPONENT_IDENTITY_CENSUS_V1",
+  "mapping_policy": "Source-literal preserved; annotations and site tokens stripped only for identity matching; provisional matches not acceptance; historical campus ambiguity unmerged; source-game type and H/A/N remain unchanged.",
+  "next_bounded_research": "Group-level historical opponent identification: West Texas A&M (55), Hardin\u2013Simmons (46), Sul Ross (36), Western New Mexico (31), New Mexico Mines (20), El Paso High (17), Eastern New Mexico (12), and remaining grouped residuals; use source context and obvious institutional/reciprocal evidence.",
+  "next_bounded_unit": "Institutional / reciprocal evidence pass for historical predecessor aliases and exact unresolved identity families; classify valid historical NON_D1 opponents explicitly, then independent whole-population Stage 2 audit.",
+  "next_stage_authorized": false,
+  "normalized_distinct_names": 419,
+  "owner_top_level_scope": "INCEPTION+",
+  "parent_research_commit_sha": "70184c3790c8112d595e50365d8027d34d70afe9",
+  "protected_main_sha_at_start": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "provisional_matches_games": 2175,
+  "provisional_matches_labels": 692,
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "school_key": "utep",
+  "source_pdf_sha256": "372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532",
+  "source_site_type_policy": "UNKNOWN for all 2676 because original source token at/vs is preserved without a documented global notation convention; later Stage3 resolves by evidence, no geo-inference.",
+  "stage": "STAGE_2",
+  "stage2_complete": false,
+  "stage2_independent_audit_member": "stage2-independent-audit.json",
+  "stage2_required_capsule_member": "stage4-authoring/opponents.csv will be authored only after all identity labels adjudicated, not manufactured from provisional matches.",
+  "stage2_started": true,
+  "stage3_started": false,
+  "status": "SYSTEMATIC_BASELINE_PENDING_HISTORICAL_ADJUDICATION",
+  "unresolved_games": 501,
+  "unresolved_labels": 175,
+  "unresolved_normalized_families": 145
+}
