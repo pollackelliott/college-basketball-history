@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE3B_INTAKE_GAME_TYPE_CONTRADICTION_V1",
+  "state": "STAGE3B_INTAKE_PAUSED_PRIOR_STAGE_HISTORICAL_CLASSIFICATION_GATE",
+  "school_key": "new-mexico",
+  "parent_research_head": "b35a54c8821076c62170a36a4fe76b2e58ac69b1",
+  "policy_main_sha": "e93cb113fed2255e3cf0904fc8fbbeda92802868",
+  "immutable_research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "authoritative_parent_checkpoint": "0020-stage3a4-regular-season-closeout",
+  "parent_stage3a4_status_blob_sha": "9545997196104d37216171d9122e18d9b952e3e0",
+  "stage1_accepted_source_games_blob_sha": "63490b3398c94193da324911b1d002aafcac2d06",
+  "accepted_games": 2891,
+  "stage3a_complete": true,
+  "stage3b_completed": false,
+  "stage3b_site_research_started": false,
+  "accepted_game_type_counts": {
+    "REGULAR_SEASON": 2727,
+    "CONFERENCE_TOURNAMENT": 93,
+    "POSTSEASON": 44,
+    "NCAA_TOURNAMENT": 27
+  },
+  "accepted_postseason_handoff_count": 164,
+  "suspected_invalid_conference_tournament_rows": 8,
+  "suspected_invalid_labels": {
+    "MW/MVC": "Mountain West–Missouri Valley Challenge Series"
+  },
+  "diagnosis": "Accepted Stage 1 SOURCE_MW_WAC_MARCH_TAG treated source literal MW/MVC Challenge as conference tournament; official MVC organizer identifies annual interconference head-to-head games in November/December hosted by teams, not postseason tournaments.",
+  "official_institutional_source_urls": [
+    "https://mvc-sports.com/news/2017/6/5/MBB_0605170816.aspx",
+    "https://mvc-sports.com/news/2018/5/3/mens-basketball-mvc-mountain-west-announce-challenge-series-dates-pairings.aspx",
+    "https://bradleybraves.com/news/2018/11/30/mens-basketball-braves-host-new-mexico-in-mvc-mountain-west-challenge.aspx?path=mbball"
+  ],
+  "exact_affected_game_ids": [
+    "NM-2009-10-0012",
+    "NM-2010-11-0006",
+    "NM-2011-12-0008",
+    "NM-2012-13-0008",
+    "NM-2015-16-0003",
+    "NM-2016-17-0008",
+    "NM-2017-18-0007",
+    "NM-2018-19-0005"
+  ],
+  "proposed_corrected_counts_if_owner_authorizes": {
+    "REGULAR_SEASON": 2735,
+    "CONFERENCE_TOURNAMENT": 85,
+    "POSTSEASON": 44,
+    "NCAA_TOURNAMENT": 27,
+    "postseason_handoff": 156
+  },
+  "required_boundary": "Explicit narrow historical game-type correction authority needed; reconcile accepted Stage 1 classification and downstream Stage 3A full-ledger/partition, then reauthenticate and resume Stage 3B. No games added/removed, no scores changed, no H/A/N or venues inferred.",
+  "protected_main_mutated": false,
+  "accepted_research_state_mutated": false,
+  "stop_boundary": "NO_STAGE3B_POSTSEASON_SITE_WRITE_THROUGH_UNTIL_CLASSIFICATION_CORRECTION",
+  "next_owner_decision": "Approve changing exactly these 8 MW/MVC Challenge games from CONFERENCE_TOURNAMENT to REGULAR_SEASON, with same game IDs and untouched source facts, before bounded downstream ledger reconciliation"
+}
