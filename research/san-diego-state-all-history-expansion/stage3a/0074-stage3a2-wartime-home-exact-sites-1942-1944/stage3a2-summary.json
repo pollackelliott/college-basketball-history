@@ -1,0 +1,48 @@
+{
+  "kind": "SDSU_STAGE3A2_0074_WARTIME_18_GAME_VENUE_TRANCHE_V1",
+  "school_key": "san-diego-state",
+  "stage": "STAGE_3A2",
+  "status": "IN_PROGRESS",
+  "immutable_research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "protected_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "parent_checkpoint": "research/san-diego-state-all-history-expansion/stage3a/0073-stage3a2-postwar-aztec-gym-1944-1961",
+  "parent_research_head": "0879288304c1c905185b5faad88d1482b5f9c355",
+  "parent_manifest_sha256": "07e4725e0db3623a6f6ee600359fbdba7c0f3ab2bd4ae30dba67fb858388f609",
+  "home_total": 557,
+  "new_venue_resolved": 6,
+  "new_home_geography_written_through": 18,
+  "cumulative_home_venue": 335,
+  "cumulative_home_geography": 356,
+  "home_venue_remaining": 222,
+  "home_geography_remaining": 201,
+  "winter_1942_44_home_total": 18,
+  "wartime_exact_Aztec_Gym": 2,
+  "wartime_exact_San_Diego_High_School_Gym": 4,
+  "wartime_building_pending": 12,
+  "preserved_census": {
+    "HOME": 557,
+    "OPPONENT_HOME": 412,
+    "NEUTRAL": 2,
+    "UNKNOWN": 72,
+    "POSTSEASON": 43
+  },
+  "preserved_parent_329_venues": true,
+  "accepted_stage3a1_fields_unchanged": true,
+  "no_unproven_wartime_default": true,
+  "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+  "source_pages": [
+    146,
+    164,
+    165,
+    168
+  ],
+  "independent_row_level_adjudications": 6,
+  "next_bounded_assignment": "Continue Stage 3A-2: evaluate remaining pre-1933 early facilities (89), 1933-34 transition (8), post-1961 Peterson/Sports Arena (112), 1958 Poinsettia (1), and 12 wartime building holds. Do not automatically begin Stage 3A-3.",
+  "research_execution_pilot": {
+    "chat_successions": "NOT_VERIFIABLE",
+    "owner_mechanical_relays": 0,
+    "new_school_specific_workflow_files": 0,
+    "remote_workflow_runs": 0,
+    "acceptance": "PENDING_INDEPENDENT_POSTCOMMIT_VERIFICATION"
+  }
+}
