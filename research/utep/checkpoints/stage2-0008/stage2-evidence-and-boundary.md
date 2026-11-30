@@ -1,0 +1,24 @@
+# UTEP Stage 2 — regional colleges and historical local basketball clubs, checkpoint 0008
+
+## Authority
+Protected main exact SHA `af9df1c789ed77ca96f8e42460923f4adb1d3dd5`; original UTEP research_base_sha `0e5da26f5d8144c172e12984ace82161ee6462ad`; preceding Research HEAD `d31c9f96ae04328b9cd96c2322979d8fc09ff52f`; preceding checkpoint 0007 manifest SHA256 `92fe1ea60c72c7d570e4bf1a7f446402e30e6e83129749d90fc320a482dce521`. Original UTEP 2026–27 media guide PDF SHA256 `372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532`. Final owner-approved **INCEPTION+** from 1914-15 unchanged.
+
+## Bounded identity decisions
+Resolved exactly **25 games in 14 historical opponent families and 14 source-literal labels**, one coherent class of regional historical colleges, sponsor teams, community athletic clubs, and one high-school opponent. Primary UTEP year-by-year pp.125–133 supplied exact game identities and source score W/L. Outside evidence, aliases, separate-school boundaries, caveats, source institutional pages and canonical keys are durable in `stage2-tranche-0008-identity-decisions.csv`.
+
+Specific identity protections:
+- Three UTEP 1954, 1961, 1964 `St. Michaels` / `St. Michael’s` labels are the period St. Michael's College in Santa Fe NM, renamed **College of Santa Fe** in 1966, not modern St. Michael's High School or Vermont's separate Saint Michael's College. Original 1961 UTEP scoring records expressly call the opponent `St. Michael’s College`; period southwest press documents the Santa Fe collegiate basketball team.
+- UTEP 1995-96 `So. California College` is **Vanguard University**, officially named Southern California College through 1999, not D1 USC; `Western State` in 1982-83 is continuing Western Colorado University (Western State College Mountaineers), not another Western State.
+- Original 1995-12-09 `St. Francis` W 89-53 independently matched **St. Francis (Illinois)** in season-index records. UTEP's own 2006 game notes distinguish the separate 1995 St Francis from later Brooklyn Terriers; never merge with currently D1 Saint Francis Pennsylvania.
+- UTEP 1976-77 `Mesa College` is the Colorado Grand Junction institution now **Colorado Mesa University**, institution's official history confirms exact 1976 Mesa name and independent 1976-77 Grand Canyon opponent schedule shows Mesa College active then; not Mesa Community College AZ.
+- Independent 1916 El Paso High School basketball record confirms **Walz Company (El Paso)** was an opponent of that era; UTEP three Walz games in 1915-18 preserved as one sponsor name, no roster continuity assertion.
+- Contemporaneous 1933 El Paso Herald-Post basketball report independently identifies **McNutt Oilers** opposing the Texas Miners, preserving two original 1932-33 ledger scores and not reopening accepted Stage1 even if reported newspaper score differs.
+- UTEP's `Block Clothiers` (two 1929-30 games) is retained as the exact era-specific sponsor; New Mexico State independently lists 1929-30 `Bloch’s Clothiers` in El Paso City League, but **no Block = Bloch's identity merge** is asserted without reciprocal proof.
+- Three `Jarvis Clothiers` games are 1930-32 source-exact historical sponsored basketball team; 1932 local news refers to **Jarvis Freiden** city-league opponent but exact sponsor continuity is unproved and not claimed.
+- Local El Paso 1932 contemporary basketball league reports name a **Community Center** team, supporting UTEP's three source-name 1930-32 local club games; do not confuse facility names with other city organizations.
+- `Marfa All Stars` two 1923-24 UTEP source games are a distinct community composite team, not a college. Two `at Chihuahua Dorados` 1947-48 games are named historic Dorados basketball team, **distinct from generic Chihuahua** and not presumed same continuous modern professional franchise. `Breckenridge H.S.` 1927-28 is literal pre-college high-school opponent; no unsourced roster/physical school-campus assignment.
+
+## Whole-universe and stopping
+2,676 distinct accepted original competitive games and 867 original literal opponent labels preserved. Exactly 25 game rows changed only `stage2_opponent_key` and `stage2_opponent_resolution_status`; zero dates, scores, results, season, source notes, game_type, site_type, source_site_token, inclusion, or immutable base altered, no games added/deleted. Historical series aggregate source contradictions remain in accepted status but are not reason to manufacture games. Entire inherited Stage1/source evidence retained by original Git blob and manifest checksum.
+
+Exact residual is **52 games, 21 families, 22 source labels**, including genuine historic Bankers, Chihuahua, Popular and generic Fort Bliss uncertainties. Stage2 remains IN PROGRESS; package-ready `stage4-authoring/opponents.csv` deferred; no Stage3, Implementation, protected main, owner-gate or shared registry mutation.
