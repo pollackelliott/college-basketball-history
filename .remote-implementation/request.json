@@ -1,48 +1,49 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "san-jose-state-stage1-0001",
-  "school_key": "san-jose-state",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "90e8de3c2f6a286760377a7550dd5fe76105f3a3",
-  "previous_control_state_sha256": "9f2b568c071f0fd2fa8f751d18898ba03c238d8f86317185f50e2c8ba5b13321",
-  "expected_protected_main_sha": "4ad6652375b0cd366925789ebb833fb90538ba5a",
-  "research_checkpoint": {
-    "sha256": "360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21",
-    "research_base_sha": "e7706912f5b7988d48faae47f33a48bd6a8abc62",
-    "transport": {
-      "kind": "git_gzip_base64_parts",
-      "commit_sha": "90e8de3c2f6a286760377a7550dd5fe76105f3a3",
-      "path_prefix": ".remote-implementation/transports/san-jose-state/san-jose-state-stage1-0001/part-",
-      "part_count": 8
-    }
-  },
-  "venue_reconciliation": null,
-  "conference_reconciliation": null,
-  "creation_provenance": {
-    "origin": "San Jose State original ordinary-school serialized Implementation, owner-designated six-file RESEARCH_FROZEN ZIP, 2026-11-29. Exact six files, 2,813 source games, accepted 1909-10 inception, frozen accepted top-level 1937-38..1938-39|1950-51+, NON_D1 owner-approved 155 identities/478 games, Stage 6 pre-freeze self-challenge PASS, ZIP checksum independently computed and transported losslessly in immutable control Git parts.",
-    "authorization": "Owner explicitly authorized San Jose State original-school Implementation Stage 1 intake/current-main reconciliation/Integration Freeze only. Run exact current-main permanent Research acceptance and full-population READ-ONLY Stage 1 inventory; classify venue, program, conference, site, scope, schema and shared/global reconciliation without fail-fast partial discovery. Do not mutate tracked basketball state, alter frozen Research, perform Phase 0, Stage 2, any Owner Gate, release, PR merge, or shared/global maintenance. Stage 1 target-school scope correction is settled authority but is not authorized in this read-only operation."
-  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
     "phase0": false,
+    "phase0_scope_supersession": false,
     "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": false,
-    "release_preview_verify": false,
-    "release_gate2_approval": false,
-    "release_production_proof": false,
-    "venue_identity_maintenance": false,
-    "phase0_scope_supersession": false
+    "venue_identity_maintenance": true
+  },
+  "creation_provenance": {
+    "authorization": "CONTROL_CENTER_EXPLICIT exact venue identity maintenance only. One physical arena, VEN-001094 absorbed by VEN-000110, Fordham one school venue representation, no geographic corrections; complete permanent planner exact plan SHA 51cd33282544bc8dbcaa9206d5e7cd420e0144dfabebbf0a930bc10b5e133896, zero blockers. Guarded lock, write-ahead, CAS, independent exact-tree replay, then separate reviewed protected-main PR. Do not extend to Stage 2, Phase 0 or any owner gate.",
+    "origin": "San Jose State ordinary serialized Implementation Stage 1, immutable Research Freeze 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21. Raleigh venue duplicate validated against protected main 4ad6652375b0cd366925789ebb833fb90538ba5a; issue #745 binding Control Center ruling."
+  },
+  "expected_plan_sha256": "51cd33282544bc8dbcaa9206d5e7cd420e0144dfabebbf0a930bc10b5e133896",
+  "expected_protected_main_sha": "4ad6652375b0cd366925789ebb833fb90538ba5a",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "maintenance_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "authorization_basis": "Binding owner/Control Center explicit ruling https://github.com/pollackelliott/college-basketball-history/issues/745#issuecomment-7280216190 ; only approved VEN-001094 -> VEN-000110; one Fordham venue row, no geography correction. Permanent plan exact SHA from run https://github.com/pollackelliott/college-basketball-history/actions/runs/46434711659 .",
+    "spec_sha256": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80"
+  },
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "previous_control_state_commit": "32a87f0f14220cca16ca731e8b25a3bb200a7d4d",
+  "previous_control_state_sha256": "f5f6e5b957b3d2c70894cf67bdd10269d0c9f4348252eecff693eccdd52ac5b3",
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json",
+  "request_id": "san-jose-state-raleigh-venue-maintenance-0001",
+  "schema_version": 1,
+  "school_key": "san-jose-state",
+  "target_branch": "maintenance/san-jose-state-raleigh-identity-merge",
+  "venue_maintenance_spec": {
+    "path": ".remote-implementation/requests/san-jose-state/san-jose-state-raleigh-venue-maintenance-0001/venue-maintenance-spec.json",
+    "sha256": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80"
   }
 }
