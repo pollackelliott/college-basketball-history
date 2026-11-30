@@ -1,0 +1,61 @@
+{
+  "files": [
+    {
+      "bytes": 1381,
+      "path": "README.md",
+      "sha256": "c9046feed54c8a3a0f7985cd9deb0b610dff55370bfe3791e444f0a970eb6e7f"
+    },
+    {
+      "bytes": 36769,
+      "path": "historical-location-enrichment-debt.json",
+      "sha256": "4da1aacf89f943599caaace13177332b47d7becbde5eb4ccaf98cbb7791e245d"
+    },
+    {
+      "bytes": 38446,
+      "path": "historical-neutral-tier4-dispositions.json",
+      "sha256": "60fe488e8fcec26e304c68eb9f8689a9ae36ddfc85ac6317b6b10135aed51b34"
+    },
+    {
+      "bytes": 9867,
+      "path": "remaining-neutral-queue.json",
+      "sha256": "d9ab88cccea2c4b8f91645aee75fc7434039986f22f9d9c12da80390a65961a2"
+    },
+    {
+      "bytes": 1172,
+      "path": "source-family-audit.json",
+      "sha256": "d702a98f0019c23c9a3a37ede51400aa2bf7e459a8dd57af15e479b5bdabf29b"
+    },
+    {
+      "bytes": 1550,
+      "path": "stage3a3-tier4-status.json",
+      "sha256": "ec613118fb0f1581a14550c6e90358b0f9d412115213153bc79760db7170ffbc"
+    },
+    {
+      "bytes": 1812842,
+      "path": "stage3a3-tier4-working-ledger.csv",
+      "sha256": "cf6f5e4f2d6687f477fca3a0a9d64f8f26cd8a3fd7ffc0c8ebd6b07f0b757744"
+    },
+    {
+      "bytes": 840,
+      "path": "stage4-authoring/institutional-scope.json",
+      "sha256": "0a2f5f57442c13ab3fe39aca572ac006be2d508bf279eccd5ef00c87657d125e"
+    },
+    {
+      "bytes": 242748,
+      "path": "stage4-authoring/opponents.csv",
+      "sha256": "3f13c990306abe2b856cda74e768ecf3d3adf65b091c3ec80df60a1bd09efc44"
+    },
+    {
+      "bytes": 14941,
+      "path": "stage4-authoring/venues.csv",
+      "sha256": "df77f910131658ec3febc8e39edb1f1f192cda82953edf53f241da367b60a0d1"
+    }
+  ],
+  "kind": "NEW_MEXICO_STAGE3A3_TIER4_CLOSEOUT_CHECKPOINT_V1",
+  "parent_checkpoint": "0018-stage3a3-tier3-modern-oneoffs-complete",
+  "parent_ledger_sha256": "0059f01449f410ec139eb1eb7d0262596b983ca1a5019bc63a26d236f6214efd",
+  "parent_research_commit_sha": "e85224a6bc74ae15d49eb1c278e191356c527adc",
+  "research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "schema_version": 1,
+  "state": "TIER4_COMPLETE_STAGE3A3_SCOPE_CLOSED_WITH_RESEARCHED_UNKNOWNS"
+}
