@@ -2,7 +2,7 @@ name: New Mexico Stage 3A-3 Tier 4 historical neutral location closeout checkpoi
 on:
   push:
     branches: [research/new-mexico-stage3a3-tier4-transport]
-    paths: [.github/workflows/new-mexico-stage3a3-tier4.yml]
+    paths: [.github/workflows/new-mexico-stage3a3-tier4.yml, research/new-mexico/.transport-stage3a3-tier4.py]
 permissions:
   contents: write
 jobs:
