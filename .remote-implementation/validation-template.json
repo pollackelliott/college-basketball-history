@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-jose-state-stage2-current-main-refresh-0001",
+  "school_key": "san-jose-state",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "expected_protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "target_branch": "data/san-jose-state-onboarding",
+  "target_sha": "25007f7df4c5dbb31ee35c434fa7f71e09a834a8",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/san-jose-state/san-jose-state-phase0-0001/successor-manifest.json",
+    "sha256": "c286d2dbab10f8ac96efb40b1610864b236505ec4d90ba6200399e0d9749b936"
+  },
+  "integration_freeze_sha256": "7beb2c01977ceee0ca354aa6f8d4714b87370f470bdce61da102a2de7791e3b0",
+  "semantic_snapshot_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "Owner's explicit 2026-11-30 Continue preserves already-authorized San José State Stage 2. Independently fresh-verified Phase 0 target 25007f7df4c5dbb31ee35c434fa7f71e09a834a8 is exactly one child of common base 9cffca5cc3d0ca14c6fd202197acd21f16870fff and changes exactly eleven paths: five target-school/global reference registrations and six schools/san-jose-state frozen package members. Current protected main af9df1c789ed77ca96f8e42460923f4adb1d3dd5 is a linear four-commit advance from that common base; its six modified paths are exclusively Fresno Research Stage 1 governance, docs, tests, tool, and workflow. Exact Git comparisons prove zero changed-path intersection, zero schools/san-jose-state/ intervening main changes, zero other game/venue/conference/published changes. Delegated fail-closed refresh only, preserving exact six Research Freeze package files, Integration Freeze and semantic snapshot. No historical/shared authority change."
+  },
+  "creation_provenance": {
+    "origin": "Same serialized San José State ordinary Implementation Stage 2 lane, after initial capability-census validator #46464278386 PASS on old main but before its request was published. Main then advanced linearly by four commits exclusively on unrelated Fresno Research governance/tooling paths.",
+    "authorization": "Owner's Stage 2 Proceed/Continue continues for a deterministic current-main refresh. Apply one guarded STAGE2_CURRENT_MAIN_REFRESH to exact Phase 0 target 25007f7df4c5dbb31ee35c434fa7f71e09a834a8 against protected main af9df1c789ed77ca96f8e42460923f4adb1d3dd5, using the permanent disjoint-path proof. Publish only the expected-target predecessor CAS, durable global mutation lock/writeahead, and independent fresh exact-tree verification. Stage 2 census is a separate subsequent read-only request after independent PASS, with new exact target SHA; do not submit old-main census. No Phase 0 replay, Research reopening, arbitrary historical correction, Owner Gate 1/2 approval, release, Preview, direct main mutation, or any other school's changed data."
+  },
+  "authority": {
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": true,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false
+  }
+}
