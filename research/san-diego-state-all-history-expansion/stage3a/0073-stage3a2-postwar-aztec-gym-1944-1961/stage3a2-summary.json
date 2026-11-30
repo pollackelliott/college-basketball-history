@@ -1,0 +1,46 @@
+{
+  "kind": "SDSU_STAGE3A2_0073_POSTWAR_AZTEC_GYM_TRANCHE_V1",
+  "school_key": "san-diego-state",
+  "stage": "STAGE_3A2",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "immutable_research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "parent_research_head": "3c1c3a0d0891610824bd68dd3c909e6318d0ee64",
+  "parent_checkpoint": "research/san-diego-state-all-history-expansion/stage3a/0072-stage3a2-aztec-gym-1934-1942",
+  "parent_checkpoint_manifest_sha256": "2bce4cfdde52644305fae5646f897f72a6f4ab4bab4ffd9f611ba6b8c912be21",
+  "home_total": 557,
+  "parent_home_venue_supported": 134,
+  "new_home_venue_supported": 195,
+  "cumulative_home_venue_supported": 329,
+  "new_home_geography": 196,
+  "cumulative_home_geography": 338,
+  "home_venue_remaining": 228,
+  "home_geography_remaining": 219,
+  "held_poinsettia_row": "SDSU-EXP-S1-1958-59-0005",
+  "parent_1933_34_transition_hold_untouched": 8,
+  "remaining_1942_44_wartime_home_games": 18,
+  "other_site_types_unchanged": {
+    "HOME": 557,
+    "OPPONENT_HOME": 412,
+    "NEUTRAL": 2,
+    "UNKNOWN": 72,
+    "POSTSEASON": 43
+  },
+  "original_48_field_values_identical": true,
+  "parent_134_venue_assignments_untouched": true,
+  "independent_row_adjudications": 1,
+  "conflicting_sjsu_1958_neutral_marker_preserved_without_HAN_change": true,
+  "source_evidence": [
+    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+    "https://ens.sdsu.edu/history/1935-1972",
+    "https://storage.googleapis.com/san-jose-state-prod/2023/06/28/44GWVSzhDsLLj4IY58Z68gBSZz0E3sSVj6fjmYww.pdf"
+  ],
+  "next_boundary": "Continue Stage 3A-2: adjudicate 1942-44 HS/AG exception class, pre-1933 home venues, 1933-34 transition, post-1961 Peterson/Sports Arena, and 1958 Poinsettia building; do not reopen Stage 3A-1",
+  "research_execution_pilot": {
+    "chat_successions": "NOT_VERIFIABLE",
+    "owner_mechanical_relays_this_unit": 0,
+    "workflow_runs_this_unit": 0,
+    "new_school_specific_workflows_this_unit": 0,
+    "accepted_checks": "PENDING_FRESH_READBACK"
+  }
+}
