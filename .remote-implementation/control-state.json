@@ -873,18 +873,19 @@
     "san-jose-state-stage1-0002",
     "san-jose-state-phase0-0001",
     "san-jose-state-stage2-current-main-refresh-0001",
-    "san-jose-state-stage2-census-0002"
+    "san-jose-state-stage2-census-0002",
+    "san-jose-state-stage2-opponent-display-normalize-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:46492532323:1",
+  "active_operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "san-jose-state-stage2-opponent-display-normalize-0001",
+  "active_request_sha256": "5989c0f893cb6d83487f29030fce80da8df84899e5ae10ea15b72f157d2cc071",
+  "active_school_key": "san-jose-state",
+  "active_target_branch": "data/san-jose-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1741,8 +1742,11 @@
     "target_branch": "data/san-jose-state-onboarding",
     "target_sha": "7398c3f6027aeb37915761a2b92392f57e974a10"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46492532323",
+  "lock_acquisition_request_commit": "f149bd37b2655aee2e84589ef8f69e9b971e484c",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
