@@ -1,0 +1,37 @@
+{
+  "compressed_bytes": 78356,
+  "compressed_sha256": "fa7d3fcf1646ee89de89849d8fa2cdfa50a3560f82cb3d17189f9dd13d306200",
+  "compressor": "xz/lzma2",
+  "kind": "STAGE6_SIX_FILE_PACKAGE_XZ_V1",
+  "original_zip_bytes": 1000402,
+  "original_zip_name": "new-mexico-stage6-six-file-package.zip",
+  "original_zip_sha256": "72392219e7adb8298dd79787040d2a266826f3dee9be124a499b63a1b582510f",
+  "parts_ordered": [
+    {
+      "bytes": 20520,
+      "git_blob_sha": "5039cb5167b5cfcb8cab4d25477addbc696c3cb0",
+      "path": "package-parts/new-mexico-stage6-six-file.zip.xz.part001",
+      "sha256": "b2056bce58492eb4bc0db1d24871973419f22110460a63324bbd3024a47b4acc"
+    },
+    {
+      "bytes": 20520,
+      "git_blob_sha": "26af0d97aa97e3a0b31dd42785fd50c02b3efb3c",
+      "path": "package-parts/new-mexico-stage6-six-file.zip.xz.part002",
+      "sha256": "c77f0c48eccfdfd94a5e36013bc2297f61a7c174b491e3a5d1deb8c12d82b79a"
+    },
+    {
+      "bytes": 20520,
+      "git_blob_sha": "311bbc1c53f85bc64c605b09f9cbb29b12f169b3",
+      "path": "package-parts/new-mexico-stage6-six-file.zip.xz.part003",
+      "sha256": "ac51f3c5d1bb78e6510e91e08722a29113211ee3cad50e5ed3a649d8111ce4aa"
+    },
+    {
+      "bytes": 16796,
+      "git_blob_sha": "d1ac638ab2449ec9d063ae26ef0043d207f4dfd4",
+      "path": "package-parts/new-mexico-stage6-six-file.zip.xz.part004",
+      "sha256": "a30286588e8aa1ad963a20510b0874a7e3945c0da8d09330eb43a085e32022d2"
+    }
+  ],
+  "reassembly": "cat package-parts/*.part* | xz -dc > new-mexico-stage6-six-file-package.zip",
+  "school_key": "new-mexico"
+}

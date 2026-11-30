@@ -1,0 +1,139 @@
+{
+  "counts": {
+    "competitive_games": 2891,
+    "conference_rows": 5,
+    "coverage": {
+      "latest_package_season": "2025-2026",
+      "legacy_coverage_declaration_missing": false,
+      "primary_source_historical_cutoff": "2025-2026",
+      "required_completed_season_cutoff": "2025-2026",
+      "required_season_rows": 37
+    },
+    "game_types": {
+      "CONFERENCE_TOURNAMENT": 85,
+      "NCAA_TOURNAMENT": 27,
+      "POSTSEASON": 44,
+      "REGULAR_SEASON": 2735
+    },
+    "home_chronology": {
+      "approved_frozen_home_exception_rows": 0,
+      "chronology_rows": 3,
+      "home_chronology_conflicts": 0,
+      "home_rows_checked": 1492
+    },
+    "ncaa_rows": 27,
+    "opponent_rows": 986,
+    "site_completeness": {
+      "home_missing_venue": 113,
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 154,
+      "neutral_missing_location": 5,
+      "neutral_missing_venue": 39,
+      "researched_gap_rows": 154,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 113,
+      "unaccounted_gap_rows": 0,
+      "unknown_site_type": 2
+    },
+    "site_gap_decades": {
+      "home_missing_venue": {
+        "1890s": 1,
+        "1900s": 20,
+        "1910s": 38,
+        "1920s": 54
+      },
+      "neutral_missing_location": {
+        "1940s": 5
+      },
+      "neutral_missing_venue": {
+        "1930s": 1,
+        "1940s": 13,
+        "1950s": 12,
+        "1960s": 4,
+        "1970s": 5,
+        "1980s": 4
+      },
+      "unknown_site_type": {
+        "1910s": 2
+      }
+    },
+    "site_gap_seasons": {
+      "home_missing_venue": {
+        "1899-1900": 1,
+        "1901-1902": 2,
+        "1902-1903": 3,
+        "1905-1906": 4,
+        "1907-1908": 6,
+        "1908-1909": 1,
+        "1909-1910": 4,
+        "1910-1911": 4,
+        "1911-1912": 2,
+        "1912-1913": 5,
+        "1914-1915": 7,
+        "1915-1916": 11,
+        "1916-1917": 4,
+        "1918-1919": 4,
+        "1919-1920": 1,
+        "1921-1922": 2,
+        "1922-1923": 4,
+        "1923-1924": 4,
+        "1924-1925": 9,
+        "1925-1926": 8,
+        "1926-1927": 11,
+        "1927-1928": 16
+      },
+      "neutral_missing_location": {
+        "1940-1941": 2,
+        "1941-1942": 3
+      },
+      "neutral_missing_venue": {
+        "1938-1939": 1,
+        "1940-1941": 2,
+        "1941-1942": 3,
+        "1942-1943": 1,
+        "1948-1949": 4,
+        "1949-1950": 3,
+        "1950-1951": 3,
+        "1952-1953": 2,
+        "1955-1956": 2,
+        "1956-1957": 2,
+        "1958-1959": 1,
+        "1959-1960": 2,
+        "1961-1962": 1,
+        "1964-1965": 1,
+        "1969-1970": 2,
+        "1971-1972": 3,
+        "1974-1975": 1,
+        "1978-1979": 1,
+        "1983-1984": 2,
+        "1987-1988": 2
+      },
+      "unknown_site_type": {
+        "1919-1920": 2
+      }
+    },
+    "site_types": {
+      "NEUTRAL": 202,
+      "OPPONENT_HOME": 1082,
+      "SOURCE_PROGRAM_HOME": 1605,
+      "UNKNOWN": 2
+    },
+    "unknown_exact_dates": 1,
+    "unknown_played_scores": 1,
+    "unresolved_opponents": 0,
+    "venue_rows": 61,
+    "venue_summary_consistency": {
+      "ambiguous_game_count": 0,
+      "ambiguous_game_examples": [],
+      "checked_groups": 61,
+      "mismatch_groups": 0,
+      "status": "PASS"
+    }
+  },
+  "errors": [],
+  "package": "stage6-ncaa-closeout/stage4-research-package.zip",
+  "school_key": "new-mexico",
+  "status": "PASS",
+  "warnings": [],
+  "zip_sha256": "72392219e7adb8298dd79787040d2a266826f3dee9be124a499b63a1b582510f"
+}

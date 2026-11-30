@@ -1,0 +1,87 @@
+{
+  "files": [
+    {
+      "bytes": 1299,
+      "git_blob_sha": "20b90775bcf8074e57c9d837590ae23dbee2929f",
+      "name": "README.md",
+      "sha256": "d47c9c3e2905e6978ee1fc61fb650291f15463cb44922387e974aafbe3d1282e"
+    },
+    {
+      "bytes": 4637,
+      "git_blob_sha": "032fa904e026e1e55149ac8779c1ca29257c5458",
+      "name": "ncaa-round-audit.csv",
+      "sha256": "8b7f04a8f96b55894f0b0fa165a46644c72fd3b17bb1b36ef1e2a4af28236834"
+    },
+    {
+      "bytes": 20520,
+      "git_blob_sha": "5039cb5167b5cfcb8cab4d25477addbc696c3cb0",
+      "name": "package-parts/new-mexico-stage6-six-file.zip.xz.part001",
+      "sha256": "b2056bce58492eb4bc0db1d24871973419f22110460a63324bbd3024a47b4acc"
+    },
+    {
+      "bytes": 20520,
+      "git_blob_sha": "26af0d97aa97e3a0b31dd42785fd50c02b3efb3c",
+      "name": "package-parts/new-mexico-stage6-six-file.zip.xz.part002",
+      "sha256": "c77f0c48eccfdfd94a5e36013bc2297f61a7c174b491e3a5d1deb8c12d82b79a"
+    },
+    {
+      "bytes": 20520,
+      "git_blob_sha": "311bbc1c53f85bc64c605b09f9cbb29b12f169b3",
+      "name": "package-parts/new-mexico-stage6-six-file.zip.xz.part003",
+      "sha256": "ac51f3c5d1bb78e6510e91e08722a29113211ee3cad50e5ed3a649d8111ce4aa"
+    },
+    {
+      "bytes": 16796,
+      "git_blob_sha": "d1ac638ab2449ec9d063ae26ef0043d207f4dfd4",
+      "name": "package-parts/new-mexico-stage6-six-file.zip.xz.part004",
+      "sha256": "a30286588e8aa1ad963a20510b0874a7e3945c0da8d09330eb43a085e32022d2"
+    },
+    {
+      "bytes": 1563,
+      "git_blob_sha": "2d9d7ffb6650b328a03f2796dbb066df6f032bd6",
+      "name": "package-transport.json",
+      "sha256": "0d92483df18bdfdd19d258cf3e2be76b5a68a7b964c383b0ea7d47cb82ecebbd"
+    },
+    {
+      "bytes": 1405,
+      "git_blob_sha": "c6f53a0f523e99bb8d97aa00981ffe387b4e1e69",
+      "name": "stage6-package-qa.json",
+      "sha256": "28ff2e9ecbd1ef9145b70906702689475a3a6e3793fa10e6a64da0a2d656abf1"
+    },
+    {
+      "bytes": 1041,
+      "git_blob_sha": "6ab083cd44d315e93b28091ffa1dec95e3bd6db5",
+      "name": "stage6-parent-sanity-check.json",
+      "sha256": "3a743e57c6c0d05bac4bf524ea612bc17a160e6e9761f726d3e66c421c38df03"
+    },
+    {
+      "bytes": 3508,
+      "git_blob_sha": "1d163d005468ad2cfd8e0e27237103615ab6ea36",
+      "name": "stage6-research-check.json",
+      "sha256": "c34e5ed50a72696559ea82aa127b9b1ecb06d481f0d6d1a1d3a2f4606675f528"
+    },
+    {
+      "bytes": 7710,
+      "git_blob_sha": "720b5236142cdcac954a2700d9342494bf197181",
+      "name": "stage6-self-challenge.md",
+      "sha256": "ed1cdc75af49bcfaa01256cdb7af0b66657b4bfe08659e5195d83e573594fe31"
+    },
+    {
+      "bytes": 2825,
+      "git_blob_sha": "3274e642e7ad57b2b7e9e4ff42349fee629a4070",
+      "name": "stage6-status.json",
+      "sha256": "4093e32d8571a43da44b7b80041728e19eb1c44749f5f710731288e0998b2c4b"
+    }
+  ],
+  "kind": "NEW_MEXICO_STAGE6_COMPLETE_IMMUTABLE_CHECKPOINT_V1",
+  "next_boundary": "STAGE7_OWNER_PROCEED_REQUIRED",
+  "owner_scan_approval_checkpoint": "0030",
+  "parent_research_sha": "ef57e5f4110424980274872a29b17c95b0f8b7ad",
+  "protected_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "six_file_package_zip_sha256": "72392219e7adb8298dd79787040d2a266826f3dee9be124a499b63a1b582510f",
+  "stage": "STAGE_6",
+  "status": "COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS"
+}
