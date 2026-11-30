@@ -1,0 +1,18 @@
+{
+  "approved_plan_hash": "6e9dba73a67a620416afec43de891cb252353caf4be3f52abd5543e09336e14b",
+  "authority_statement": "Exact connector-owned PR creation packet after fresh release readiness. The school Implementation lane may create or reuse only this exact head/base/body PR (using new_pr_title when creating a new PR), then queue the bound Preview verification request. This packet grants no Owner Gate 2, merge, Production, or tracked mutation authority.",
+  "base_branch": "main",
+  "body_checkpoint_path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-release-readiness-0001/pr-body.md",
+  "body_sha256": "c59a24dcfd0ce5fe2f9e9aa805ac20ec97866e3f09791eb16690eaa53c9f9de3",
+  "head_branch": "data/grand-canyon-onboarding",
+  "head_sha": "b67ca863a1e59794e336e5dc29000d35abf38f39",
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_PR_PACKET",
+  "new_pr_title": "Ingest and publish Grand Canyon history",
+  "owner_gate_2": false,
+  "pr_created_by_runner": false,
+  "preview_request_id": "grand-canyon-release-preview-verify-0001",
+  "readiness_request_id": "grand-canyon-release-readiness-0001",
+  "release_manifest_sha256": "7bf51cd4a0a5b4d1ee4f27a40061e232096fa9a68865023f83d7d0533a879123",
+  "schema_version": 1,
+  "school_key": "grand-canyon"
+}
