@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "1bf1ce861f22a522fff6f1ca2ded10e3a439a5bec6bd242ae782103b4083f587",
+    "implementation-stage2-status.json": "e337c1a6ff818c97b690aacb5844935c466cde13dfc48996cdd18b85e61d2991",
+    "plan.json": "3f34c71a3fa792406d8590f6d58449ce95f0e186c40060ee98c1c5d904444271",
+    "review.csv": "82a7eb7700beb019995cdd40a9ab220f03166b30b1da29b8579e15fa394b8d3e",
+    "review.md": "73dd3741d959f0b15ea231c6bac81c6ae0b75fe737ad5ff33827682319602175"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "1bf1ce861f22a522fff6f1ca2ded10e3a439a5bec6bd242ae782103b4083f587",
+    "implementation-stage2-status.json": "7d9804c5ab46798f08cdc69974bd06250cebf34c3b4cce4ec9b9c59c8bd4d597",
+    "plan.json": "87022af9e150097bfc5e180b0c2b0298f88452016fd226cf143a51f388eea317",
+    "review.csv": "82a7eb7700beb019995cdd40a9ab220f03166b30b1da29b8579e15fa394b8d3e",
+    "review.md": "db1724b9d9d21ca1e2d09516507fd69b7a4c60903f0133942bd9bb4a09193c51"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "grand-canyon-stage2-census-0003",
+  "schema_version": 1,
+  "school_key": "grand-canyon",
+  "semantic_snapshot_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/grand-canyon-onboarding",
+  "target_sha": "80987917f9fa33b3a772cfdf59c43564840677fb",
+  "target_tree_sha": "7bbc581ff11726f71c719dc3e43fd22ed5c6ce88",
+  "tracked_stage2_mutation": "NONE"
+}
