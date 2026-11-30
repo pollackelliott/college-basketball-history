@@ -112,11 +112,14 @@ for gid,city,state,line_a,line_b in SITE:
  assert int(row["season"][:4])<1996
  assert row["curated_venue_city"]==row["curated_venue_state"]==row["curated_venue_country"]==""
  assert row["curated_venue_name"]==row["accepted_venue_key"]==""
- assert not row["curation_provenance"]
+ prior_provenance=row["curation_provenance"]
+ assert (not prior_provenance or
+         (gid=="NM-1956-57-0010" and
+          prior_provenance.startswith("UNM 2026-27 official record book PDF p124;"))),gid
  exact=gid in VENUE1986
  source=GUIDE+(" | "+MAUI if exact else "")
  row.update(curated_venue_city=city,curated_venue_state=state,curated_venue_country="USA",
-            curation_provenance=source)
+            curation_provenance=(prior_provenance+" | " if prior_provenance else "")+source)
  if exact:
   row["curated_venue_name"]=ref[key]["display_name"]
   row["accepted_venue_key"]=key
