@@ -1,49 +1,48 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "grand-canyon-release-production-proof-0001",
-  "school_key": "grand-canyon",
-  "operation": "RELEASE_PRODUCTION_PROOF",
-  "previous_control_state_commit": "034d5f37c87e7512be0deacbd58ea24638317d96",
-  "previous_control_state_sha256": "158b526001f5a3f78775f4f99362a4bbabff44148c3ad4a638c3122390930e51",
+  "request_id": "san-jose-state-stage1-0001",
+  "school_key": "san-jose-state",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "90e8de3c2f6a286760377a7550dd5fe76105f3a3",
+  "previous_control_state_sha256": "9f2b568c071f0fd2fa8f751d18898ba03c238d8f86317185f50e2c8ba5b13321",
   "expected_protected_main_sha": "4ad6652375b0cd366925789ebb833fb90538ba5a",
-  "target_branch": "data/grand-canyon-onboarding",
-  "target_sha": "b67ca863a1e59794e336e5dc29000d35abf38f39",
-  "pr_number": 743,
-  "merge_sha": "4ad6652375b0cd366925789ebb833fb90538ba5a",
-  "owner_gate_2_checkpoint": {
-    "path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-release-gate2-approval-0001/checkpoint-manifest.json",
-    "sha256": "925a86fae380a6d44cbad7a2a9642057d78ae3e019e09a7857631202f8ace933"
+  "research_checkpoint": {
+    "sha256": "360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21",
+    "research_base_sha": "e7706912f5b7988d48faae47f33a48bd6a8abc62",
+    "transport": {
+      "kind": "git_gzip_base64_parts",
+      "commit_sha": "90e8de3c2f6a286760377a7550dd5fe76105f3a3",
+      "path_prefix": ".remote-implementation/transports/san-jose-state/san-jose-state-stage1-0001/part-",
+      "part_count": 8
+    }
   },
-  "owner_gate_2_verification": {
-    "path": ".remote-implementation/verifications/grand-canyon/grand-canyon-release-gate2-approval-0001/gate2-approval-verification.json",
-    "sha256": "ecd829e3894b7a3a416c7ee09d0f275b14cd7f324e9c6d661afdc9f642c7e50d"
-  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null,
   "creation_provenance": {
-    "origin": "Grand Canyon same serialized Implementation final release phase, owner explicitly approved PR #743 exact Preview; independently verified Gate 2 merge packet was executed via GitHub connector with expected head CAS and GitHub returned merged commit 4ad6652375b0cd366925789ebb833fb90538ba5a.",
-    "authorization": "Authorize only one read-only exact-SHA RELEASE_PRODUCTION_PROOF on the already-merged PR #743. Require exact two-parent merged protected main (e93cb113fed2255e3cf0904fc8fbbeda92802868, b67ca863a1e59794e336e5dc29000d35abf38f39), permanent merged-main repository gates, successful Vercel Production deployment of this exact commit, complete target + every affected generated public JSON equivalence, and independent fresh verification. No further tracked mutation, extra merge, unapproved Preview/release, or premature COMPLETE declaration."
+    "origin": "San Jose State original ordinary-school serialized Implementation, owner-designated six-file RESEARCH_FROZEN ZIP, 2026-11-29. Exact six files, 2,813 source games, accepted 1909-10 inception, frozen accepted top-level 1937-38..1938-39|1950-51+, NON_D1 owner-approved 155 identities/478 games, Stage 6 pre-freeze self-challenge PASS, ZIP checksum independently computed and transported losslessly in immutable control Git parts.",
+    "authorization": "Owner explicitly authorized San Jose State original-school Implementation Stage 1 intake/current-main reconciliation/Integration Freeze only. Run exact current-main permanent Research acceptance and full-population READ-ONLY Stage 1 inventory; classify venue, program, conference, site, scope, schema and shared/global reconciliation without fail-fast partial discovery. Do not mutate tracked basketball state, alter frozen Research, perform Phase 0, Stage 2, any Owner Gate, release, PR merge, or shared/global maintenance. Stage 1 target-school scope correction is settled authority but is not authorized in this read-only operation."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": false,
-    "phase0_scope_supersession": false,
-    "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_presentation_refresh": false,
-    "release_preview_verify": false,
-    "release_production_proof": true,
-    "release_readiness": false,
+    "phase0": false,
+    "recovery": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "phase0_scope_supersession": false
   }
 }
