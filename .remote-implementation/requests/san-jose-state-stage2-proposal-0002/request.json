@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-jose-state-stage2-proposal-0002",
+  "school_key": "san-jose-state",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "6211b9f73627a9f23a1d00355c179052735dde5c",
+  "previous_control_state_sha256": "7802a6e9d2b23df036daa24d225c440e4027368959ac06c5dfecba79dc91d29f",
+  "expected_protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "target_branch": "data/san-jose-state-onboarding",
+  "target_sha": "ce84837229ee0fdd4fa2db8cc1c9fd4f26493464",
+  "stage2_authority": {
+    "path": ".remote-implementation/successors/san-jose-state/san-jose-state-stage2-opponent-display-normalize-0001/successor-manifest.json",
+    "sha256": "a61378efe890e1619f0e299d77c9294a8e7b1e38a9eefdfffd2978dea9818958"
+  },
+  "integration_freeze_sha256": "7beb2c01977ceee0ca354aa6f8d4714b87370f470bdce61da102a2de7791e3b0",
+  "semantic_snapshot_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
+  "decision_universe_sha256": "335f7bd484eb2ecbd09136514f45ce898641d33866d596af07b8cc05a492ab74",
+  "recommendation_map": {
+    "path": ".remote-implementation/requests/san-jose-state-stage2-proposal-0002/recommendation-map.json",
+    "sha256": "ee824f55ed9252a2a2eaf6bcfdb92dbbb7e6857cc306902fcd89967788fc45d6"
+  },
+  "creation_provenance": {
+    "origin": "Same serialized SJSU Implementation school lane / GitHub connector",
+    "authorization": "Owner Continue persists within authorized Stage 2. Exact proposal 0001 independently verified BLOCKED solely for two strict HOME-site missing-locality cases CBBG-0216039 and CBBG-0216040 (1933-01-26/27 Nevada). Exactly two site-type recommendations revised LEAVE_UNRESOLVED to USE_SOURCE using SJSU's explicit repeated game-specific opponent-home notation; later official Nevada site-unspecified table and independent site-unspecified compilation, with older conflicting Nevada raw retained for owner Gate 1. Remaining 136 actions, all 138 decisions, 9 cardinality constraints, accepted source and frozen Integration authority intact. Only read-only permanent rehearsal and fresh verification are authorized; no owner approval, tracked basketball mutation, seal, apply, merge, release, Preview or publication."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  }
+}
