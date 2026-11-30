@@ -53,7 +53,7 @@ jobs:
           from onboarding_hardening import research_portfolio_report, venue_summary_consistency_report, refresh_venue_assignment_summaries
           root=Path('candidate/research/air-force')
           old=root/'stage4/owner-road-stage4-0052-result/package'
-          new=root/'stage6/venue-round-repair-0055/package'
+          new=root/'stage6/venue-round-validation-0056/package'
           output=Path('output')
           output.mkdir(exist_ok=True)
           names=('source-games.csv','opponents.csv','venues.csv','conferences.csv','notes.md','source-notes.md')
