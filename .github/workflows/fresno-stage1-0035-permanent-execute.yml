@@ -1,0 +1,39 @@
+name: Fresno Stage 1 exact-0035 permanent-tool execution transport
+
+on:
+  push:
+    branches:
+      - execution/fresno-stage1-0035-verified-closeout
+
+permissions:
+  contents: write
+
+jobs:
+  exact-parent-verified-closeout:
+    if: github.ref == 'refs/heads/execution/fresno-stage1-0035-verified-closeout'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - name: Checkout disposable execution-only commit (not Research branch)
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Prepare Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact merged-main and checkpoint 0035 permanent audit through independent handoff
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          python tools/_fresno_stage1_execution_transport_0035.py
+      - name: Publish exact verified outputs as recovery artifact
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: fresno-stage1-0036-verified-exact-af9df1c7
+          path: ${{ runner.temp }}/fresno-stage1-0036/files/
+          if-no-files-found: error
+          retention-days: 14
