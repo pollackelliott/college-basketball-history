@@ -1,0 +1,16 @@
+# Fresno State Stage 2 checkpoint 0043 — exact reciprocals and named historical non-D-I squads
+
+Status: STAGE_2 IN_PROGRESS. Same Research lane, parent checkpoint 0042 at 209451afc830dc38afe1bae2834ea2c3bca4004d, protected main consulted af9df1c789ed77ca96f8e42460923f4adb1d3dd5, immutable research_base_sha 087ac5dedc65780b65b7ae8d61e239d2033e2eea.
+
+This bounded unit resolves 13 mechanically pending family labels / 17 games from the parent exact 38-family / 44-game residual queue, using authenticated accepted Fresno Stage1 match evidence combined with dated official reciprocals, archived basketball records and carefully limited non-DI team identity. See source-named-opponent-reciprocal-evidence-0043.csv for exact opponent families, source labels, all 17 research game IDs, evidence URLs, and anti-merge limits.
+
+- Wheaton: Wheaton College Illinois official 1958-59 calendar has at Fresno Dec 16 1958 L 81-96; exact reciprocal Fresno W 96-81.
+- Washington University: WashU in St Louis official 1951-52 basketball record book lists Fresno State W 47-36; exact reciprocal Fresno L 36-47, not Washington (current D-I).
+- Albuquerque University (1): historic University of Albuquerque, an extinct Catholic school whose Albuquerque Dons independently appeared as 1966 basketball opponents of Houston; distinguish from University of New Mexico. Raw '(1)' remains uninterpreted.
+- Oakland Bittners: independently documented AAU club, 1947 national runner-up, with contemporary 1947-48 coverage.
+- YMI (two Fresno games): USF and SF State accepted-era 1948-49 schedules independently name a YMI basketball club; Young Men's Institute fraternal organization exists, but no exact chapter or roster continuity between schools is claimed.
+- Exides (three games), Monrovia Lions (two), Long Beach Elks, DeMolay, Sacramento YMCA, Coalinga Oilers, Sports Equipment, Stockton Ramblers: dated original Fresno games and independent basketball-result or historically documented club/team sources support uniquely named non-DI identities. No guessed exact sponsor, franchise continuity, lodge/chapter, university linkage or arena is asserted. YMI is distinct from YMCA.
+
+New cumulative Stage2 155/180 source-mechanical opponent identity families and 984/1011 accepted games mapped. Residual 25 families / 27 games is exact and durable in stage2-residual-identity-queue-0043.csv; the mapping table in stage4-authoring/opponents.csv remains PARTIAL (196 distinct mapped literal labels). All 221 original raw source labels, 1011 accepted games, source scores, stage1 inclusion/game types and result tokens survive. All 1011 H/A/N site_type remain UNKNOWN, and no 'at'/'vs' token was interpreted without documented source convention.
+
+Convergence/uncertainty: leave Tahoe College actual institutional genealogy, historical 'Hawaiian All-Stars' 1922 vs 1946 gap, generic Marines, foreign 'Mexico University/Ecuador University,' and ambiguous commercial/local teams pending. This unit makes no owner gate or Stage3A claim. The independently authoritative Stage1 accounting remains: two Clowns exhibition exclusions, 1926-27 two UC Davis games vs four unassigned score claims, and 1965-66 reported 29 games (21-8) vs identified 28 games (21-7), possible unidentified loss. stage4-authoring/season-coverage.json is byte-identical to parent and inherited Stage1 authority.
