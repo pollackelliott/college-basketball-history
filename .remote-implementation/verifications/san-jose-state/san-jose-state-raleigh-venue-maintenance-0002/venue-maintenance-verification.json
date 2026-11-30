@@ -1,0 +1,25 @@
+{
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/fordham/venues.csv",
+    "site/data/teams/fordham.json"
+  ],
+  "exact_replay_tree": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_VENUE_IDENTITY_MAINTENANCE_VERIFICATION",
+  "plan_sha256": "4a8bf8720e2bc6772cd98d2907f20865804ef173233240c1ba946a778c4a25fd",
+  "protected_main_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "remote_venue_maintenance_equivalence": "PASS",
+  "repository_spec_sha256": "2a9c5d8023f0a692b805f0e375686f0dac40319d7bab4038aefcbae741a18f80",
+  "repository_validation": "PASS",
+  "request_id": "san-jose-state-raleigh-venue-maintenance-0002",
+  "schema_version": 1,
+  "school_key": "san-jose-state",
+  "site_data_freshness": "PASS",
+  "target_branch": "maintenance/san-jose-state-raleigh-identity-merge",
+  "target_predecessor_sha": null,
+  "target_sha": "e0d12afdab5f95e7a3ca888aacc98c406df884e4",
+  "target_tree_sha": "1d4e04548ca84d4c99fb45ef8dfd7b5ce1c838da"
+}
