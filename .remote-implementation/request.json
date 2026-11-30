@@ -1,5 +1,6 @@
 {
-  "approved_plan_hash_preview": "218442bbb9a8f26005ec98b15ca63e0d7253b570f8405647d2d56975cdc4705c",
+  "approved_plan_hash": "6e9dba73a67a620416afec43de891cb252353caf4be3f52abd5543e09336e14b",
+  "approved_plan_sha256": "aabbebaa4706b1b4cce00814232362f18ea6643042b260ab85c3f734860778b6",
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -14,47 +15,40 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": true,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
+    "stage2_sealed_apply": true,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from grand-canyon-stage2-preseal-0001",
+    "authorization": "phase-persistent owner/Control Center authority inherited from grand-canyon-stage2-gate1-seal-0001",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "0587a43e19030ce4bde1a500fd2eb599d5119fd60b5f054908edd33cd64ffb7b",
   "decision_universe_sha256": "6ee2339ff9439166676c112f4f5a0e507de7da82ec796aba056b0c6271d16978",
-  "equivalence_sha256": "3045bf3861768f5c03dd5a0662d01eacadc1ca402a10c2d239427e97453f8907",
   "expected_protected_main_sha": "5a6b621a8c3367e931610cf7a421aa4a60b04587",
   "filled_review_sha256": "696d5773453a19a13687aa050ec101e3c0235172948f55caeffa673e7f3828d7",
   "integration_freeze_sha256": "2d4063679b27c109d94f88ea09c58d9046063d5f22f03ef0de23b61d5e7b608d",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_GATE1_SEAL",
+  "operation": "STAGE2_SEALED_APPLY",
   "owner_gate_1_approval_sha256": "08f394a4ab7667dd98c20197f97d809a0b1395df5f5dee3a347d4c468a11622f",
-  "phase_continuation": {
-    "apply_request_id": "grand-canyon-stage2-sealed-apply-0001",
-    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
-    "preseal_request_id": "grand-canyon-stage2-preseal-0001",
-    "seal_request_id": "grand-canyon-stage2-gate1-seal-0001"
-  },
-  "previous_control_state_commit": "65d10debb6e491f413166c546418019989899467",
-  "previous_control_state_sha256": "cef4bb9f156b3be3ef10c29260c6f146226ae4cbda5d6d1174235db8afe7c4ee",
+  "previous_control_state_commit": "cab319cffc1914f185e9c7749f3019dfbdafe25d",
+  "previous_control_state_sha256": "9b53341beaa87cffb53c71f5ffb4d1c14771597fbe5329cbea9bdec1f5b96585",
   "recommendation_map_sha256": "2ecf21d2c7829ec6d808ef6a56c93f461e31a8d73cfeea1b9c971336d923c559",
-  "request_id": "grand-canyon-stage2-gate1-seal-0001",
+  "request_id": "grand-canyon-stage2-sealed-apply-0001",
   "schema_version": 1,
   "school_key": "grand-canyon",
   "semantic_snapshot_sha256": "e9424df1a55f68fcab755f11a920259ee3759ff0cb92e9a0f74bce28e4905319",
-  "stage2_preseal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-stage2-preseal-0001/checkpoint-manifest.json",
-    "sha256": "9ae1b9ec1a6e5f311c30a5de492d51af2058f30f808f43dffb9dfca4bb14c12e"
+  "stage2_gate1_seal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/grand-canyon/grand-canyon-stage2-gate1-seal-0001/checkpoint-manifest.json",
+    "sha256": "7a18775e113823cd37642dd27356ad3354db4c5caa1ae453b16079f2b2a3351b"
   },
-  "stage2_preseal_verification": {
-    "path": ".remote-implementation/verifications/grand-canyon/grand-canyon-stage2-preseal-0001/stage2-preseal-rehearsal-verification.json",
-    "sha256": "a704671343317183910dc20262fa12683f90b89de50aadacf1129c4b897d6762"
+  "stage2_gate1_seal_verification": {
+    "path": ".remote-implementation/verifications/grand-canyon/grand-canyon-stage2-gate1-seal-0001/stage2-gate1-seal-verification.json",
+    "sha256": "45d0f227c6c5065785cda8528777a0b6d542fd8af2d33c5ecd950691e7ec3a4b"
   },
   "target_branch": "data/grand-canyon-onboarding",
   "target_sha": "80987917f9fa33b3a772cfdf59c43564840677fb"
