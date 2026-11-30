@@ -230,3 +230,116 @@ rehearsal ref; it transports genuine protected-main objects for maintenance
 pre-merge testing but is not protected-main merge or historical acceptance
 certification. Ordinary production requests require identical workflow/tool
 bytes from the bound protected-main commit.
+
+## Research execution efficiency and bounded transport (owner-approved 2026-11-29)
+
+This section governs **execution selection and mechanical failure recovery**, not
+historical adjudication, Research acceptance criteria, or existing stage boundaries.
+It applies prospectively to ordinary and All-History Expansion Research lanes;
+accepted checkpoints, pinned `research_base_sha` values, and previously verified
+school executions remain authoritative.
+
+### Default execution order
+
+1. Authenticate the authoritative Research checkpoint, immutable Research base,
+   and exact protected-main tool/policy SHA. Choose the permanent repository
+   operation prescribed for the current stage.
+2. Prefer an already available verified exact-state runnable environment. For
+   checkpoint-only operations, prefer the minimal exact-tool-file transport.
+   For stages requiring project evidence, use the approved exact-SHA snapshot.
+3. If direct execution is unavailable, use the **existing generic** exact-SHA
+   artifact/workflow fallback prescribed earlier in this contract, including
+   manifest/hash verification. An existing generic Git-object transport request,
+   where specifically required by Stage 4 expansion, remains permitted.
+4. If all prescribed transports are demonstrably unavailable, preserve the
+   checkpoint and report the exact execution blocker. **Do not treat a new
+   school-specific GitHub Actions workflow as the routine next fallback.**
+
+No owner-operated Codespace, hand-reimplemented permanent algorithm, moving-main
+snapshot, reconstructed source data, or relaxed validation is introduced by this
+preference order. A school's existing accepted school-specific workflow/result
+does not need to be rerun, deleted, or retroactively migrated.
+
+### New school-specific Research Actions exception
+
+Do not create a **new** school-specific GitHub Actions execution workflow merely
+to run a permanent Research tool, preserve a checkpoint, or avoid an inconvenient
+existing transport. Such a workflow is exceptional and requires a documented
+Control Center scope decision establishing all of:
+
+- the exact current Research operation/checkpoint and why its prescribed direct
+  and reusable transports cannot safely execute;
+- why an existing repository-owned generic operation/artifact cannot cover it;
+- the minimal temporary or reusable workflow scope, authenticated input/output
+  hashes and parent identity, and absence of unauthorized shared/main mutation;
+- a pre-dispatch contract review of the entire job: exact paths and artifact
+  availability, Git history/checkout depth, accepted schema and count
+  assertions, output field names, eligibility and branch guards, and required
+  success/failure handling;
+- a bounded exit/recovery checkpoint and, for a reusable generic defect, a plan
+  to fix the generic capability rather than repeatedly create per-school copies.
+
+This requirement governs **new bespoke execution workflows**, not authorized
+narrow generic-tool regression repairs under `AGENTS.md`. It does not revoke
+existing valid workflows or the special exact-Git Stage 4 transport described
+above. A Control Center exception is authorization to attempt a bounded
+transport, not approval of historical facts or a protected-main basketball write.
+
+### Failure classification and anti-loop boundary
+
+Before rerunning a failed mechanical Research operation, classify the entire
+reachable failure population from the checkpoint, permanent tool, candidate
+inputs, and job logs:
+
+- **HISTORICAL/DATA:** a genuine source, game-universe, opponent identity,
+  classification, site, or provenance acceptance problem. Preserve the exact
+  affected rows and resolve only under the controlling Research stage.
+- **MECHANICAL/TOOLING:** a permanent-tool or workflow contract error, including
+  incorrect schema/count assumptions or an incompatible guard.
+- **TRANSPORT/ENVIRONMENT:** missing or incorrectly materialized input,
+  unavailable Git ancestry, artifact/permission failure, or execution runtime
+  fault. Do not reinterpret this as historical uncertainty.
+
+For tooling/transport faults, classify all mechanically observable assertions
+and dependency surfaces **before** changing the workflow. Validate the full
+known failure family with available local/pre-dispatch checks. Prefer one
+coherent deterministic correction over detect-patch-dispatch loops.
+
+Within one Research turn allow no more than **one failed remote
+candidate-validation cycle plus one corrected replacement cycle**. If the
+replacement still fails, the same topology repeats unchanged, or a materially
+new family appears, preserve exact checkpoint/branch/commit/run identities,
+failure counts and causes, and yield at a recoverable same-stage boundary.
+Do not silently bypass a check, weaken immutable-source validation, manufacture
+evidence, poll repeatedly, or expand the turn into unrelated maintenance.
+A failed execution is not permission to reopen accepted Research stages.
+
+Internal deterministic checkpoints, CI results, and tooling repairs are not
+additional owner gates. Owner interaction remains meaningful Research stage
+result -> `Proceed` -> next stage, except for genuine historical-authority
+decisions or existing explicit owner checkpoints.
+
+### Three-school efficiency pilot
+
+Apply this standard to the **next three eligible active Research-school
+continuations**, selected by Control Center when they first require mechanical
+execution after this rule becomes effective. Do not restart or interrupt an
+already successful stage to enroll a school. Count each school once; no new
+repository tracker schema or owner approval gate is required.
+
+At each selected school's next ordinary durable stage report, include a
+compact cumulative `RESEARCH_EXECUTION_PILOT` line or section with:
+Research stage and accepted game/decision progress; count of Research chat
+successions; count of owner relays for purely mechanical steps; exact remote
+workflow runs and failures by the three classifications above; count of newly
+created school-specific workflow files; and whether required acceptance checks
+passed. Use durable repo evidence where available; mark unavailable historical
+chat metrics as `NOT_VERIFIABLE` instead of inventing them.
+
+Control Center compares the three results with the recorded November 28
+Air Force/San Diego State workflow baseline and reviews exceptions after the
+third school. Targets are **zero new bespoke school workflows by default,
+zero unchecked repeated failure topology, fewer purely mechanical owner
+relays/chat successions, and zero acceptance regressions**. No pilot target
+waives a required substantive Research check or automatically triggers a
+second maintenance campaign.
