@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "reference_source_scope": "owner-authorized conference-tournament-sites.csv.gz.b64 on exact main",
+  "scope_check": "43 exact WAC / Mountain West season/conference keys, each one COMPLETE reference entry with Entire Tournament at Shared Venue=Yes",
+  "reference_years_covered": 43,
+  "reference_matches_per_game": 85,
+  "accepted_shared_matches": 83,
+  "accepted_exception_games": [
+    "NM-1983-84-0032",
+    "NM-1984-85-0029"
+  ],
+  "exceptions": [
+    {
+      "id": "NM-1983-84-0032",
+      "original_shared_source_row": 1267,
+      "reference_assertion": "All rounds at Don Haskins Center, El Paso, TX",
+      "exception": "New Mexico defeated Utah 56-45 in campus-hosted second round at Albuquerque; accepted The Pit facility chronology supplies exact physical site",
+      "official_source": "https://s3.amazonaws.com/wacsports.com/documents/2024/3/12/202324WACMBBReleaseWACTournament.pdf",
+      "date_discrepancy": "Accepted 1984-03-07; WAC 1984-03-08; preserve source date pending separate reconciliation"
+    },
+    {
+      "id": "NM-1984-85-0029",
+      "original_shared_source_row": 1242,
+      "reference_assertion": "All rounds at Don Haskins Center, El Paso, TX",
+      "exception": "New Mexico defeated Colorado State 62-56 in campus-hosted earlier round at Albuquerque; accepted The Pit chronology identifies building",
+      "official_source": "https://s3.amazonaws.com/wacsports.com/documents/2024/3/12/202324WACMBBReleaseWACTournament.pdf",
+      "contemporary_source": "https://www.latimes.com/archives/la-xpm-1985-03-08-sp-32437-story.html"
+    }
+  ],
+  "deferred": "No postseason H/A/N inference from site; no conference/site reference rewrite; era-correct venue alias display review to follow physical-site evidence registration.",
+  "reference_locality_misspelling": "Albuqueruqe in owner normalized reference, normalized to Albuquerque only for the accepted exact The Pit venue; raw literal preserved per row.",
+  "accepted_home_existing_physical_venue_id": "VEN-000208",
+  "date_diagnostic_not_classification_change": true,
+  "main_policy_main_sha": "e93cb113fed2255e3cf0904fc8fbbeda92802868"
+}
