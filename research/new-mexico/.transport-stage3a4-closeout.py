@@ -134,7 +134,7 @@ for oldrow in old:
  pop="REGULAR_SEASON" if row["game_type"]=="REGULAR_SEASON" else "POSTSEASON_DEFERRED"
  row["stage3a_final_population"]=pop
  if pop=="POSTSEASON_DEFERRED":
-  row["stage3a_final_site_type"]="DEFERRED"
+  row["stage3a_final_site_type"]=""
   row["stage3a_final_site_disposition"]="STAGE3B_POSTSEASON_SITE_RESEARCH_REQUIRED"
   postseason_ids.append(row["research_game_id"])
  else:
@@ -168,14 +168,14 @@ for oldrow in old:
      existing_status=row["site_research_status"],basis=row["site_research_basis"]))
   else:
    assert site=="NEUTRAL"
-   if row in foreign:
+   if row["research_game_id"] in {x["research_game_id"] for x in foreign}:
     row["stage3a_final_site_disposition"]="MODERN_OUTSIDE_US_RESEARCH_SUFFICIENT_LOCALITY"
-   elif row in n_mod:
+   elif int(row["season"][:4])>=1996:
     assert row["accepted_venue_key"]
     row["stage3a_final_site_disposition"]="MODERN_EXACT_VENUE_COMPLETE"
-   elif row in exact_hist:
+   elif row["research_game_id"] in {x["research_game_id"] for x in exact_hist}:
     row["stage3a_final_site_disposition"]="HISTORICAL_EXACT_VENUE_COMPLETE"
-   elif row in local_hist:
+   elif row["research_game_id"] in {x["research_game_id"] for x in local_hist}:
     row["stage3a_final_site_disposition"]="HISTORICAL_LOCALITY_SUFFICIENT_BUILDING_DEBT"
     row["stage3a_site_research_status"]="RESEARCHED_PARTIAL"
     row["stage3a_site_research_basis"]=row["stage3a3_tier4_historical_research_note"]
@@ -184,7 +184,7 @@ for oldrow in old:
       city=row["curated_venue_city"],state=row["curated_venue_state"],
       source=row["curation_provenance"],basis=row["stage3a3_tier4_historical_research_note"]))
    else:
-    assert row in unknown_hist
+    assert row["research_game_id"] in unknown_ids
     row["stage3a_final_site_disposition"]="HISTORICAL_TERMINAL_RESEARCHED_UNKNOWN_LOCALITY"
     row["stage3a_site_research_status"]="RESEARCHED_UNRESOLVED"
     row["stage3a_site_research_basis"]=row["stage3a3_tier4_historical_research_note"]
