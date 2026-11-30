@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "school_key": "san-jose-state",
+  "owner_approval_basis": "Owner-designated accepted San Jose State RESEARCH_FROZEN six-file ZIP (SHA-256 360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21); already-settled frozen site/conference authority, no new historical assertion or owner gate. The Raleigh registry merge requires separate Control Center authorization and a merged, freshly authenticated protected main before this mapping is executable.",
+  "expected_research_zip_sha256": "360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21",
+  "expected_venues_sha256": "69b9140b90aae030e60bd997bf2aeff562b98c84089862f930f3204372c3a5dd",
+  "mappings": [
+    {
+      "action": "REUSE_CURRENT_IDENTITY",
+      "local_venue_key": "burns-arena",
+      "expected_local_name": "Burns Arena",
+      "expected_local_city": "St. George",
+      "expected_local_state": "UT",
+      "global_venue_id": "VEN-001147",
+      "global_venue_key": "burns-arena-st-george",
+      "expected_global_city": "St. George",
+      "expected_global_state": "UT",
+      "resolution_basis": "The exact accepted San Jose State Jan 21 and Jan 23 2021 Burns Arena games on the Dixie State campus in St. George are the existing physical Burns Arena registered by UNLV Stage 1 as VEN-001147/burns-arena-st-george. Reuse venue ID without changing the two source-game facts or neutral classifications."
+    },
+    {
+      "action": "REUSE_CURRENT_IDENTITY",
+      "local_venue_key": "entertainment-and-sports-arena",
+      "expected_local_name": "Entertainment and Sports Arena",
+      "expected_local_city": "Raleigh",
+      "expected_local_state": "NC",
+      "global_venue_id": "VEN-000110",
+      "global_venue_key": "lenovo-center",
+      "expected_global_city": "Raleigh",
+      "expected_global_state": "NC",
+      "resolution_basis": "Contingent on separate Control Center-authorized and merged VEN-001094 -> VEN-000110 physical-identity consolidation. The frozen 2001-11-14 San Jose State game was played at Raleigh Entertainment and Sports Arena, the same physical arena represented by the existing Raleigh Lenovo Center identity and its existing historical Raleigh Entertainment aliases. Preserve the source spelling, venue evidence, game date, and accepted NEUTRAL classification. Do not run until duplicate retired and Stage 1 inventory reauthenticated."
+    }
+  ]
+}

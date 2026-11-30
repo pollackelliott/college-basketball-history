@@ -1,0 +1,22 @@
+{
+  "kind": "REMOTE_IMPLEMENTATION_PHASE0_INPUTS",
+  "protected_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "request_id": "san-jose-state-phase0-0001",
+  "research_checkpoint_sha256": "360c30609940c5a571e2c3bfe518ae4e9ac09e054d4562d8aff6d62f240ebe21",
+  "research_member_sha256": {
+    "conferences.csv": "bd91db2a8366d573881f8d6bb6cfaa5f981ae8d5bc3a502326e003fcfc9911a2",
+    "notes.md": "1af9e8c19d5121f30637f3452dd508ceab24703aa7101305d524c44292917fb0",
+    "opponents.csv": "8d08171ab46bb34268b4faf0972a84aa5832d5c906fb5d6173d2e2178816733c",
+    "source-games.csv": "569d1da3440e52337aca77bb4a6ffda5ba460d2caa40fd83b4b05ddd720cf51e",
+    "source-notes.md": "22b2393abcc688f67175e2600294bf01fa0b018dbb1e3e4ed9a991b352b3cd5e",
+    "venues.csv": "69b9140b90aae030e60bd997bf2aeff562b98c84089862f930f3204372c3a5dd"
+  },
+  "schema_version": 1,
+  "school_key": "san-jose-state",
+  "sidecars": {
+    "conference-reconciliation.json": "fd7b9c08466b0f84af0e380407f85d38de59c51eede78dfe6ec81704ba9fa0ca",
+    "stage1-reconciliation.json": "20ac4639aedf8cef38167f9dfd1b82150e3fd6f4868774f058e62ab541d01ccc",
+    "venue-reconciliation.json": "73401d52a2d283c212188039cf0aec6cd351ebbb22874ef7deca9fa8633f68de"
+  },
+  "stage1_status": "PASS"
+}
