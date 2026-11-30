@@ -1,0 +1,60 @@
+{
+  "accepted_stage2_ledger_sha256": "2809b2b619255eaa5b5d637254b850cd7811d1e922f6fdee2b6dda2447d53d95",
+  "cumulative_documented_discrepancies": 12,
+  "cumulative_site_census": {
+    "HOME": 479,
+    "OPPONENT_HOME": 412,
+    "NEUTRAL": 2,
+    "UNKNOWN": 150
+  },
+  "cumulative_supported_site_decisions": 893,
+  "cumulative_terminal_researched_unresolved_han": 9,
+  "cumulative_unknown_regular": 150,
+  "historical_game_facts_modified": false,
+  "immutable_research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "kind": "SDSU_STAGE3A1_0063_UCSB_SAN_JOSE_COMPLETE_OFFICIAL_SERIES_EXACT_PARITY_V1",
+  "new_individual_row_level_adjudications": 22,
+  "new_supported_HOME": 22,
+  "next_bounded_assignment": "Continue Stage 3A-1 on remaining 150 UNKNOWN with coherent authoritative whole-series or season evidence; preserve 9 researched-unresolved contradictions, 43 postseason and separate three 1921-22 coverage-debt games.",
+  "no_blind_unmarked_home": true,
+  "no_geography_only_inference": true,
+  "parent_checkpoint": "0062-stage3a1-two-first-party-all-time-series-parity",
+  "parent_research_head": "7606917bae59347296fd3b427f72390a18f440f6",
+  "protected_main_sha": "e93cb113fed2255e3cf0904fc8fbbeda92802868",
+  "regular_season_games": 1043,
+  "school_key": "san-diego-state",
+  "source_authority": {
+    "official_2008_09_sdsu_history_guide": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+    "printed_pages": [
+      166,
+      167
+    ],
+    "series_home_away_neutral": "UCSB 31-14,22-20,1-0; San Jose State 22-9,7-24,1-1",
+    "exact_row_proof": "22 row opponent/date/score/result matches (13 UCSB, 9 San Jose State)",
+    "protected_contradictions_unchanged": 9
+  },
+  "source_reconciled_seasons": [
+    "1941-42",
+    "1943-44",
+    "1945-46",
+    "1946-47",
+    "1950-51",
+    "1952-53",
+    "1953-54",
+    "1955-56",
+    "1956-57",
+    "1958-59",
+    "1959-60",
+    "1960-61",
+    "1961-62",
+    "1968-69"
+  ],
+  "stage": "STAGE_3A1",
+  "stage3a1_complete": false,
+  "stage3a2_started": false,
+  "stage3a3_started": false,
+  "stage3b_postseason_untouched": 43,
+  "status": "IN_PROGRESS",
+  "total_games": 1086,
+  "new_supported_OPPONENT_HOME": 0
+}
