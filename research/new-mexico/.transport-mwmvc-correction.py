@@ -66,7 +66,7 @@ baseorder=[x["research_game_id"] for x in ledgers[0][1]]
 assert all([x["research_game_id"] for x in rows]==baseorder for _,rows in ledgers)
 originals=[{x["research_game_id"]:dict(x) for x in rows} for _,rows in ledgers]
 for i in range(3):
- assert {x["research_game_id"] for x in ledgers[i][1] if x["source_opponent_annotation"]=="MW/MVC"}==IDSET
+ assert {x["research_game_id"] for x in ledgers[i][1] if "MW/MVC" in x["source_row_literal"]}==IDSET
  for row in ledgers[i][1]:
   if row["research_game_id"] in IDSET:
    assert row["game_type"]=="CONFERENCE_TOURNAMENT" and row["game_type_basis"]=="SOURCE_MW_WAC_MARCH_TAG"
