@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE2_LOCAL_CLUB_AND_HIGH_SCHOOL_IDENTITY_TRANCHE_V1",
+  "school_key": "fresno-state",
+  "stage": "STAGE_2",
+  "status": "IN_PROGRESS",
+  "stage2_complete": false,
+  "stage3a_authorized": false,
+  "checkpoint_path": "research/fresno-state-all-history-expansion/stage2/stage2-local-club-secondary-identities-0042/",
+  "parent_checkpoint_path": "research/fresno-state-all-history-expansion/stage2/stage2-noncollegiate-service-club-identities-0041/",
+  "parent_checkpoint_commit_sha": "b9cc63b9bd2d44a2e88e078c0d350f866b2fb286",
+  "parent_checkpoint_manifest_blob_sha": "91dfea57381d6d8cbbcceb7b159a80d516d69599",
+  "stage1_complete_commit_sha": "da53042c963d2a25873345fdba18c7b8c906c0d2",
+  "stage1_complete_manifest_blob_sha": "4c7cd404380cf9e5adfe861dccea8098ec6179e5",
+  "stage1_game_ledger_blob_sha": "d51e78e88295e1abc8c89d13651c914adbad2c7a",
+  "stage1_verified_handoff_sha256": "9abf426fe707bcc63459f2108cf6e3f4802afe6b878a88d27e31ebc9ab52abb0",
+  "stage1_closeout_zip_sha256": "1c21a940a2cb246fa66765d700b742136e58edc4e40fec44db0d6eadc48812f9",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "protected_main_consulted_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "accepted_games": 1011,
+  "accepted_wins": 532,
+  "accepted_losses": 479,
+  "source_literal_opponent_labels": 221,
+  "mechanical_identity_families": 180,
+  "prior_resolved_families": 129,
+  "prior_resolved_games": 946,
+  "added_resolved_families": 13,
+  "added_resolved_games": 21,
+  "resolved_families": 142,
+  "resolved_games": 967,
+  "unresolved_families": 38,
+  "unresolved_games": 44,
+  "site_type_unknown_games": 1011,
+  "stage1_core_changes": 0,
+  "stage4_season_coverage_git_blob_sha": "050775547740911ab4ac035d70fe74eb3b21b697",
+  "stage4_opponents_table_partial": true,
+  "reported_1965_66": {
+    "games": 29,
+    "wins": 21,
+    "losses": 8
+  },
+  "identified_1965_66": {
+    "games": 28,
+    "wins": 21,
+    "losses": 7
+  },
+  "possible_unidentified_loss_preserved": true,
+  "members": {
+    "README.md": {
+      "git_blob_sha": "24729d1663a771c86b756748f64043a12e1110ad",
+      "bytes": 3215
+    },
+    "stage2-status-0042.json": {
+      "git_blob_sha": "4d3d8e7eaf51fc11b68987cccb90a136a71d6097",
+      "bytes": 2168
+    },
+    "stage2-label-identity-census-0042.csv": {
+      "git_blob_sha": "e21bba241e32212bb2eca1b54f21a8ba082ab178",
+      "bytes": 96276
+    },
+    "stage2-residual-identity-queue-0042.csv": {
+      "git_blob_sha": "d5388154c56633d8fa0d003e779ad6194761956f",
+      "bytes": 9771
+    },
+    "historical-local-club-school-evidence-0042.csv": {
+      "git_blob_sha": "9d5c1b0503333d9cc9ca3f1dbb8fbb2304bfc08d",
+      "bytes": 7557
+    },
+    "structured-stage2-ledger.csv": {
+      "git_blob_sha": "1db0a7ddbbbd682a9ef7b2ef258d088bca5f1363",
+      "bytes": 458833
+    },
+    "stage4-authoring/opponents.csv": {
+      "git_blob_sha": "d87e0054777f077c9c3e7b4aa7367c6436c62309",
+      "bytes": 70651
+    },
+    "stage4-authoring/season-coverage.json": {
+      "git_blob_sha": "050775547740911ab4ac035d70fe74eb3b21b697",
+      "bytes": 1380
+    }
+  }
+}
