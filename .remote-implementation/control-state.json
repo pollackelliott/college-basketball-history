@@ -865,17 +865,18 @@
     "grand-canyon-release-readiness-0001",
     "grand-canyon-release-preview-verify-0001",
     "grand-canyon-release-gate2-approval-0001",
-    "grand-canyon-release-production-proof-0001"
+    "grand-canyon-release-production-proof-0001",
+    "san-jose-state-stage1-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "4ad6652375b0cd366925789ebb833fb90538ba5a",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "san-jose-state-stage1-0001",
+  "active_request_sha256": "7262115c490be2d776c0512dcf16133a2dab28f82cc6637d94ef37b58564632f",
+  "active_school_key": "san-jose-state",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -1728,8 +1729,11 @@
     "request_id": "grand-canyon-release-production-proof-0001",
     "school_key": "grand-canyon"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46355646306",
+  "lock_acquisition_request_commit": "3b390bb051de48d2aed2a57a2cbb902279b92e2e",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE1_RUNNING"
 }
