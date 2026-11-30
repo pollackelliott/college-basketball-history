@@ -1,0 +1,61 @@
+name: San Jose State Raleigh read-only venue plan
+on:
+  push:
+    branches:
+      - 'maintenance/san-jose-state-raleigh-plan-only'
+    paths:
+      - '.github/workflows/san-jose-state-raleigh-plan.yml'
+      - 'data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json'
+permissions:
+  contents: read
+jobs:
+  exact-main-permanent-plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Checkout exact protected-main runtime
+        uses: actions/checkout@v4
+        with:
+          ref: 4ad6652375b0cd366925789ebb833fb90538ba5a
+          path: exact-main
+          persist-credentials: false
+      - name: Checkout issue proposal
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: issue-proposal
+          persist-credentials: false
+      - name: Execute unchanged permanent plan only
+        working-directory: exact-main
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "4ad6652375b0cd366925789ebb833fb90538ba5a"
+          mkdir -p data/reconciliation/venue-identity-maintenance
+          cp "../issue-proposal/data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json" "data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json"
+          python - <<'PY'
+          import json,hashlib
+          from pathlib import Path
+          p=Path("data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json")
+          s=json.loads(p.read_text())
+          assert s["schema_version"]==1 and len(s["merges"])==1 and not s["geography_corrections"]
+          assert s["merges"][0]["survivor_venue_id"]=="VEN-000110" and s["merges"][0]["absorbed_venue_id"]=="VEN-001094"
+          assert s["merges"][0]["expected_school_rows"]==1
+          print("SPEC_SHA256",hashlib.sha256(p.read_bytes()).hexdigest())
+          PY
+          python tools/venue_identity_transaction.py plan data/reconciliation/venue-identity-maintenance/san-jose-state-raleigh.json --output "$RUNNER_TEMP/venue-plan.json"
+          cat "$RUNNER_TEMP/venue-plan.json"
+          python - <<'PY'
+          import json,os
+          p=json.load(open(os.environ["RUNNER_TEMP"]+"/venue-plan.json"))
+          print("EXACT_PLAN_SHA256",p["plan_sha256"])
+          print("PLAN_BLOCKERS",len(p["blockers"]))
+          for r in p["merges"]:
+              print("DERIVED_POPULATION",json.dumps(r,sort_keys=True))
+          assert not p["blockers"],p["blockers"]
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: san-jose-state-raleigh-permanent-plan
+          path: ${{ runner.temp }}/venue-plan.json
+          if-no-files-found: error
