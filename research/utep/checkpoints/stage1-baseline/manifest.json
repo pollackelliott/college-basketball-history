@@ -1,0 +1,60 @@
+{
+  "kind": "UTEP_STAGE1_BASELINE_MANIFEST_V1",
+  "member_count": 10,
+  "members": [
+    {
+      "path": "excluded-non-games.csv",
+      "sha256": "929f1fb5666a584ec907263e5ee7a696164965c33239ef0d7728c180d77d83e1",
+      "size_bytes": 1237
+    },
+    {
+      "path": "initial-game-ledger.csv",
+      "sha256": "112831ec03e72dd40cd6d092e488a0567c1f0c7ebe1e5a3b6ed86f992143d56b",
+      "size_bytes": 563603
+    },
+    {
+      "path": "initial-season-census.csv",
+      "sha256": "2d5128e14984326c747f095f6f80e4869602506cd443550b8c877387b02ce1a5",
+      "size_bytes": 19705
+    },
+    {
+      "path": "owner-scope-ruling.json",
+      "sha256": "fca9d1207f67db45d23f81b968072b2515c3835fa3d1a6fa2f00a82bdaa1fb52",
+      "size_bytes": 878
+    },
+    {
+      "path": "source-important-footnotes.txt",
+      "sha256": "d77cf2f13123baeb61c9926cca432015b218c51bcb2cdfc6d4a2f1801facdeb5",
+      "size_bytes": 393
+    },
+    {
+      "path": "source-inventory.json",
+      "sha256": "36c37bcca2bb4bbf1799ae9dc76121c38134448f4d2da44976b6d4c36147dfe3",
+      "size_bytes": 2025
+    },
+    {
+      "path": "stage1-residuals.csv",
+      "sha256": "5a15a7402aed5f9a626fa3620ecded8cefe476289a30f20af2afe2453bcb3b77",
+      "size_bytes": 3851
+    },
+    {
+      "path": "stage1-status.json",
+      "sha256": "d701ef3c0a7c82e5832b6fd38ec596c64777e17662128763b474bf4c32c334b8",
+      "size_bytes": 1480
+    },
+    {
+      "path": "stage4-authoring/institutional-scope.json",
+      "sha256": "bc34f533593fe7fda54bd3e88b58dbe5b19ef8b23d0620c845c774231b3da75f",
+      "size_bytes": 420
+    },
+    {
+      "path": "year-by-year-source-transcription.txt",
+      "sha256": "cfc95a230abb7317bf32f10148638ebaaa823a69b09807ea06ace14a9cb7f9f5",
+      "size_bytes": 101169
+    }
+  ],
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "school_key": "utep",
+  "source_sha256": "372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532",
+  "stage1_complete": false
+}
