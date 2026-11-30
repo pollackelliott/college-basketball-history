@@ -863,18 +863,19 @@
     "grand-canyon-stage2-sealed-apply-0001",
     "grand-canyon-stage2-sealed-apply-0002",
     "grand-canyon-release-readiness-0001",
-    "grand-canyon-release-preview-verify-0001"
+    "grand-canyon-release-preview-verify-0001",
+    "grand-canyon-release-gate2-approval-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "e93cb113fed2255e3cf0904fc8fbbeda92802868",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_GATE2_APPROVAL",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "grand-canyon-release-gate2-approval-0001",
+  "active_request_sha256": "838238da5c20293ff7588ebc212abb7c3d1abe288f2de7cfa96c9edc59b231d9",
+  "active_school_key": "grand-canyon",
+  "active_target_branch": "data/grand-canyon-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1725,8 +1726,11 @@
     "target_branch": "data/grand-canyon-onboarding",
     "target_sha": "b67ca863a1e59794e336e5dc29000d35abf38f39"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46350493711",
+  "lock_acquisition_request_commit": "2cf5fcb34c48e2654a7e0ce54c2cb7579446c575",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_GATE2_RUNNING"
 }
