@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "air-force-stage1-0001",
+  "request_id": "air-force-stage1-0002",
   "school_key": "air-force",
   "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "56e59b1c9a7e8891a60dc5fc732de13c04c05d5a",
-  "previous_control_state_sha256": "1821bdc34c09670b47a800af21190da6ed6d0474d58c4270d605bcbbcf21ffd1",
+  "previous_control_state_commit": "7c0c488e853e916f34864afc34f24d2e7c92db33",
+  "previous_control_state_sha256": "7be011dd9ba254f8d60a089d02582b59b68e4d6e080e7acfab5646168d5f3f03",
   "expected_protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
   "research_checkpoint": {
     "sha256": "28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a",
@@ -17,11 +17,14 @@
       "part_count": 16
     }
   },
-  "venue_reconciliation": null,
+  "venue_reconciliation": {
+    "path": ".remote-implementation/inputs/air-force-stage1-0002/venue-reconciliation.json",
+    "sha256": "0d2fe446d4a57e742f5667346a7efbecf1c90867bb3948c93c794c69a52a75e8"
+  },
   "conference_reconciliation": null,
   "creation_provenance": {
-    "origin": "Owner-designated Air Force original complete-institutional RESEARCH_FROZEN Stage 7 checkpoint 0059; exact ZIP SHA-256 28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a and original research Git blob 742114145724f40f3dc5e4ca39b27ff1594b287d. 1928 games, 1956-57 inception, 1957-58+ accepted top-level scope, NON_D1 owner scan APPROVED, Stage 6 self-challenge PASS. Exact base64 ZIP Git-parts transport committed immediately before this request.",
-    "authorization": "Owner explicitly designated Air Force the sole serialized Implementation lane and authorized ordinary-school Stage 1 frozen intake, full current-main read-only reconciliation inventory, and Integration Freeze preparation only. Run the permanent current-main Stage 1 inventory and preserve complete detected program/opponent/venue/conference/site/scope and shared-reference population. Preserve binding 1960-03-07 DePaul HOME Air Force ROAD ruling; treat VEN-000006 / VEN-001028 as an observation, not shared mutation authority. No Phase 0, Stage 2, owner gates, global maintenance, protected-main mutation, preview, merge, or release."
+    "origin": "Air Force same serialized Stage 1. Bounded deterministic current-main venue reconciliation of 28 exact-name, exact-geography single-candidate physical venue matches classified in durable Stage 1 request air-force-stage1-0001; 1 DePaul global duplicate remains outside scope.",
+    "authorization": "Original owner's explicit Air Force Stage 1 authority covers mechanically safe target-school representation cleanup. Apply exactly the hash-bound 28-entry reconciliation map against frozen Research/current main and rerun complete read-only permanent Stage 1 inventory. Do not merge global venues VEN-000006/VEN-001028, change frozen games, modify shared/published basketball state, run Phase 0, Stage 2, owner gates or any release. Stop at the durable Stage 1 classification."
   },
   "authority": {
     "owner_gate_1": false,
