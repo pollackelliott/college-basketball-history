@@ -675,7 +675,7 @@ async function loadData() {
   DB.venueNamePeriods = namingDocument.venues;
 
   // Exact primary-home tenure relationships from accepted school venue ledgers.
-  const primaryHomeDocument = await fetchJSON("data/primary-home-history.json");
+  const primaryHomeDocument = await fetchJSON(`data/${manifest.files?.primary_home_history || "primary-home-history.json"}`);
   if (primaryHomeDocument.schema_version !== 1 || !primaryHomeDocument.teams) {
     throw new Error("Missing or unsupported primary-home history index");
   }
