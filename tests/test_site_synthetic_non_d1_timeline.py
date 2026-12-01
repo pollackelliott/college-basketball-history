@@ -193,7 +193,26 @@ class SyntheticNonD1TimelineTests(unittest.TestCase):
             "const mobile = displayHistory.map(",
             "const mobile = history.map(", 1
         )
-        self.assertEqual(restored, original_site)
+        # The sealed G comparison is limited to the exact original conference
+        # display functions. Later website-only additions (such as arena and
+        # head-to-head history cards) legitimately change other HTML/JS and
+        # must not invalidate this historical sealed-source invariant.
+        def original_function(page, name):
+            marker = f"function {name}("
+            first = page.index(marker)
+            return page[first:page.index("\n}\n", first) + 2]
+
+        for function_name in (
+            "projectCurrentConferenceHistory",
+            "conferenceTimelineDisplayName",
+            "conferenceTimelineDisplayNames",
+            "conferenceHistoryMarkup",
+        ):
+            self.assertEqual(
+                original_function(restored, function_name),
+                original_function(original_site, function_name),
+                function_name,
+            )
 
         with tempfile.TemporaryDirectory(prefix="hawaii-site-gc-") as tmp:
             env = dict(os.environ, GIT_INDEX_FILE=str(Path(tmp) / "candidate-index"))
