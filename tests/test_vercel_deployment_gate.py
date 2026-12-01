@@ -21,6 +21,20 @@ def test_maintenance_publication_branch_always_deploys():
     ) is False
 
 
+def test_only_exact_owner_approved_history_cards_preview_branch_builds():
+    assert should_skip(
+        ref="feature/history-cards-prototype-2026-11-30",
+        parent_available=False,
+        site_diff_returncode=2,
+    ) is False
+    for other in (
+        "feature/history-cards-prototype-2026-11-30-copy",
+        "feature/history-cards-prototype-2026-11-3",
+        "feature/site-change",
+    ):
+        assert should_skip(ref=other, parent_available=True, site_diff_returncode=1) is True
+
+
 def test_non_publication_branches_always_skip():
     for ref in (
         "control/remote-implementation",
