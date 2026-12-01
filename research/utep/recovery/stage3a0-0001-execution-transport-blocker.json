@@ -1,0 +1,72 @@
+{
+  "kind": "UTEP_RESEARCH_STAGE3A0_PORTABLE_EXECUTION_RECOVERY_V1",
+  "school_key": "utep",
+  "research_lane": "research/utep",
+  "stage": "STAGE_3A-0",
+  "status": "STAGE_3A0_EXECUTION_ENVIRONMENT_UNAVAILABLE",
+  "category": "TRANSPORT_ENVIRONMENT",
+  "owner_authorized_stage": "STAGE_3A-0 ONLY",
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "research_head_before_recovery": "07e37d0331253c8836bd0091601b5873283718a5",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "stage2_checkpoint": {
+    "path": "research/utep/checkpoints/stage2-0015",
+    "commit_sha": "4788d400021122f94d6460dd9d028cb4c4445f05",
+    "manifest_sha256": "dbc1e64063276a6cad59266cb60b1c15301f1da30e8e9bdf03c725d484e90834",
+    "stage2_complete": true,
+    "stage1_games": 2676
+  },
+  "authoritative_input": {
+    "path": "research/utep/checkpoints/stage2-0015/structured-stage2-ledger.csv",
+    "git_blob_sha": "bf65d838a3821af21b9547f69c55a0fafa0eb5b4",
+    "sha256": "8f22d4b1e4597942e675b08c2629f342e2e6e7e24a92410da35f536ad513c5b3",
+    "size_bytes": 1434917,
+    "available_via_authenticated_GitHub_connector": true,
+    "available_as_local_file_for_permanent_Python_command": false
+  },
+  "permanent_tool": {
+    "path": "tools/research_stage3a0.py",
+    "source_ref": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+    "sha256": "a80646a81cc0be0da3ab4b7445a5131c3110dd9d1b22145fa4bc20adb2b779dc",
+    "size_bytes": 24284
+  },
+  "portable_tool_artifact": {
+    "workflow": "Research Stage 3A-0 portable tool",
+    "workflow_run_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/46559223412",
+    "run_id": 46559223412,
+    "artifact_id": 15445770100,
+    "artifact_name": "research-stage3a0-tool-ee0cf100ea4a634a72dd03c564864f7039770e7f",
+    "artifact_zip_sha256": "b87a2855320b9b8a5573dd038bb2129defe5330ad9c301f3bae2cf57faf2525f",
+    "artifact_expires_at": "2026-12-08T02:12:28Z",
+    "portable_manifest_verified": true,
+    "verification_command": "python tools/research_stage3a0_portable.py verify . --main-sha ee0cf100ea4a634a72dd03c564864f7039770e7f",
+    "verification_result": "COMPLETE; defects=[]; file_count=3",
+    "temporary_filesystem_and_Python_available": true
+  },
+  "mechanical_blocker": "The authenticated GitHub connector can read the authoritative 1,434,917-byte Stage 2 ledger as a text response but does not offer an attached/raw-file materialization path to the current Python filesystem. Direct network download was unavailable. The authorized exact-SHA portable artifact provides only code/dependency/manifest, by design, not the school ledger. Therefore the unchanged permanent tool cannot be invoked against the original byte-exact ledger in this session.",
+  "attempted_transport": [
+    "Existing exact checkout: unavailable in the session filesystem",
+    "Authenticated exact-SHA permanent tool: successfully obtained via matching protected-main Actions artifact and verified",
+    "Input ledger via existing local attached files/project files: unavailable",
+    "Direct pinned raw file download: unavailable due to transport restrictions",
+    "No school-specific workflow introduced; no codeload/clone/archive; no hand-reimplementation of census",
+    "No historical/venue research performed"
+  ],
+  "work_completed": [
+    "Reauthenticated protected main and read controlling AGENTS.md, Stage3A-0 contract, Stage3A standard, bounded execution and portable execution",
+    "Reauthenticated UTEP Stage2 COMPLETE checkpoint and Research branch",
+    "Authenticated and verified exact tool artifact for protected main",
+    "Precisely isolated missing source-ledger-to-execution-filesystem transfer"
+  ],
+  "outputs_not_generated": [
+    "stage3a0-summary.json",
+    "stage3a0-status.json from permanent tool",
+    "HOME/OPPONENT_HOME/UNKNOWN/NEUTRAL/postseason partition queues",
+    "stage3a0 output manifest"
+  ],
+  "next_bounded_assignment": "Materialize the exact Stage 2 ledger file in an execution filesystem, verify SHA256 8f22d4b1e4597942e675b08c2629f342e2e6e7e24a92410da35f536ad513c5b3, run the already-verified exact-SHA research_stage3a0.py with --main-sha ee0cf100ea4a634a72dd03c564864f7039770e7f, then checkpoint permanent outputs and stop before Stage3A-1.",
+  "owner_decision_required": false,
+  "stage3a1_started": false,
+  "external_historical_research_used": false,
+  "implementation_started": false
+}
