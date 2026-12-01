@@ -39,6 +39,7 @@ from program_history import (
     publication_history_start,
     publication_conference_timeline,
 )
+from primary_home_history import build_payload as build_primary_home_history
 from venue_reference import (
     canonical_venue_geography_errors,
     load_global_venue_reference,
@@ -1296,6 +1297,7 @@ def main() -> int:
             "programs": "programs.json",
             "display_labels": "program-display-labels.json",
             "venue_name_periods": "venue-name-periods.json",
+            "primary_home_history": "primary-home-history.json",
             "teams_root": "teams/",
         },
     }
@@ -1311,6 +1313,9 @@ def main() -> int:
         repo_root / "site" / "data" / "programs.json": json_text(programs_payload),
         repo_root / "site" / "data" / "program-display-labels.json": json_text(display_labels),
         repo_root / "site" / "data" / "venue-name-periods.json": json_text(venue_naming_periods),
+        repo_root / "site" / "data" / "primary-home-history.json": json_text(
+            build_primary_home_history(repo_root, enabled_keys)
+        ),
     }
     for program_key, payload in team_payloads.items():
         planned[

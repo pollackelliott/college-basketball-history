@@ -36,6 +36,22 @@ button,input,select{font:inherit}button{touch-action:manipulation}.college{font-
 .team-hero{border-radius:11px;overflow:hidden;background:white;border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:18px}.team-strip{height:10px;background:var(--team)}
 .team-head{text-align:center;padding:24px;display:flex;flex-direction:column;align-items:center;gap:10px}.team-head h1{font-family:Graduate,"Arial Black",serif;text-transform:uppercase;font-size:35px;line-height:1.2;margin:0}.team-head h1+.kicker{margin-top:8px}.team-head .logo-disc{width:76px;height:76px;font-size:25px}
 .metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:16px 0}.metric{min-width:0;min-height:82px;text-align:center;background:#fff;border:1px solid var(--line);border-radius:9px;padding:12px 10px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px}.metric.champion-finish{border-color:#C9A227}.metric b{font-size:23px;line-height:1.1;display:block;overflow-wrap:anywhere}.metric span{display:block;margin:0;font-size:12px;line-height:1.28;font-weight:600;color:#526174}
+
+/* Two companion editorial history cards; retain the existing mobile dots/rails. */
+.history-cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0;align-items:start}
+.history-cards>.panel{margin:0;min-width:0}
+.history-cards .conference-timeline-grid{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}
+.home-era-alias{color:var(--muted);font-size:10px;line-height:1.4;margin-top:5px}
+.home-era-role{color:var(--muted);font-size:10px;line-height:1.4;margin-top:4px;font-weight:650}
+.shared-history-panel{margin:16px 0}
+.shared-history-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
+.shared-history-metrics>div{padding:13px 14px;text-align:center}
+.shared-history-metrics>div+div{border-left:1px solid var(--line)}
+.shared-history-metrics strong{display:block;font-size:22px;color:var(--ink)}
+.shared-history-metrics span{display:block;color:var(--muted);font-size:11px;margin-top:4px;line-height:1.35;font-weight:600}
+@media(max-width:850px){.history-cards{grid-template-columns:1fr}}
+@media(max-width:720px){.shared-history-metrics strong{font-size:19px}.home-era-alias{font-size:11px}}
+
 .conference-history-panel{margin:16px 0}.conference-timeline{padding:16px}.conference-timeline-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.conference-era{position:relative;min-width:0;min-height:88px;padding:15px 12px 13px;text-align:center;border:1px solid var(--line);border-radius:8px;background:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center}.conference-era.current{border-top:4px solid var(--team);padding-top:12px}.conference-era-name{font-weight:800;font-size:13px;line-height:1.25;overflow-wrap:anywhere}.conference-era-seasons{margin-top:6px;color:var(--muted);font-size:11px;line-height:1.3}.conference-era-dot{width:7px;height:7px;border-radius:50%;background:#8b98a8;margin-top:9px}.conference-era.current .conference-era-dot{background:var(--team)}.conference-timeline-mobile{display:none}
 .btn{background:var(--nav);color:white;border:0;border-radius:6px;padding:8px 10px;cursor:pointer;font-size:12px}.btn:hover{opacity:.9}.btn:disabled{opacity:.4;cursor:not-allowed}
 .mobile-filter-toggle{display:none;width:100%;min-height:46px;border:0;border-bottom:1px solid var(--line);background:#f8fafc;color:var(--ink);padding:11px 14px;font-weight:800;justify-content:space-between;align-items:center;cursor:pointer}.mobile-filter-toggle span:last-child{font-size:11px;color:var(--muted);font-weight:600}
@@ -169,6 +185,7 @@ const DB = {
   conferenceTournamentLabels: {},
   displayLabels: {},
   venueNamePeriods: {},
+  primaryHomeHistory: {},
   pairs: {},
 };
 
@@ -656,6 +673,13 @@ async function loadData() {
     throw new Error("Unsupported or missing official venue naming-period data");
   }
   DB.venueNamePeriods = namingDocument.venues;
+
+  // Exact primary-home tenure relationships from accepted school venue ledgers.
+  const primaryHomeDocument = await fetchJSON(`data/${manifest.files?.primary_home_history || "primary-home-history.json"}`);
+  if (primaryHomeDocument.schema_version !== 1 || !primaryHomeDocument.teams) {
+    throw new Error("Missing or unsupported primary-home history index");
+  }
+  DB.primaryHomeHistory = primaryHomeDocument.teams;
 
   const displayLabelsPath = manifest.files?.display_labels || "program-display-labels.json";
   const displayLabelsDocument = await fetchJSON(`data/${displayLabelsPath}`);
@@ -1384,6 +1408,214 @@ function conferenceHistoryMarkup(key) {
   return `<div class="panel conference-history-panel"><div class="panel-title">Conference History</div><div class="conference-timeline"><div class="conference-timeline-grid">${desktop}</div><div class="conference-timeline-mobile">${mobile}</div></div></div>`;
 }
 
+
+// Presentation-only prototype: conservative primary HOME venue eras from
+// regular-season game evidence. Never infer a historical home relationship
+// from arena geography, an isolated alternate game, or missing seasons.
+function historySeasonStart(season) {
+  const match = String(season || "").match(/^(\d{4})-(\d{4})$/);
+  return match && Number(match[2]) === Number(match[1]) + 1 ? Number(match[1]) : null;
+}
+
+function inferredHomeArenaEras(key) {
+  const bySeason = new Map();
+  for (const game of DB.games[key] || []) {
+    if (game.site !== "HOME" || game.gameType !== "REGULAR_SEASON") continue;
+    const year = historySeasonStart(game.season);
+    if (year === null) continue;
+    if (!bySeason.has(year)) bySeason.set(year, { total: 0, venues: new Map() });
+    const season = bySeason.get(year);
+    season.total++;
+    const id = game.venueId || (game.venueKey ? "key:" + game.venueKey : "");
+    if (!id) continue;
+    if (!season.venues.has(id)) {
+      season.venues.set(id, { id, venueId: game.venueId, label: aggregateVenueLabel(game), count: 0 });
+    }
+    season.venues.get(id).count++;
+  }
+
+  const supported = [];
+  for (const [year, season] of bySeason) {
+    const candidates = [...season.venues.values()].sort((a, b) => b.count - a.count);
+    const primary = candidates[0];
+    // Require two exact-site HOME games and a strict majority of the
+    // season's full documented regular-season HOME population.
+    if (!primary || primary.count < 2 || primary.count * 2 <= season.total) continue;
+    supported.push({ year, id: primary.id, venueId: primary.venueId, label: primary.label });
+  }
+  supported.sort((a, b) => a.year - b.year);
+
+  const eras = [];
+  for (const item of supported) {
+    const previous = eras[eras.length - 1];
+    if (previous && previous.id === item.id && previous.end + 1 === item.year) {
+      previous.end = item.year;
+      continue;
+    }
+    eras.push({ id: item.id, venueId: item.venueId, name: item.label, start: item.year, end: item.year });
+  }
+  return eras.map((era) => {
+    const names = (DB.venueNamePeriods[era.venueId] || [])
+      .map((period) => period.venue_name)
+      .filter((name) => name && name !== era.name);
+    return { ...era, formerNames: [...new Set(names)].slice(0, 2) };
+  });
+}
+
+
+function homeRelationshipYear(label, endBoundary) {
+  const value = String(label || "").trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value)) return Number(value.slice(0, 4));
+  const longSeason = value.match(/^(\d{4})-(\d{4})(?:\s+season)?$/i);
+  if (longSeason) return Number(longSeason[endBoundary ? 2 : 1]);
+  const shortSeason = value.match(/^(\d{4})-(\d{2})(?:\s+season)?$/i);
+  if (shortSeason) {
+    const start = Number(shortSeason[1]);
+    const shortEnd = Number(shortSeason[2]);
+    const end = Math.floor(start / 100) * 100 + shortEnd + (shortEnd < start % 100 ? 100 : 0);
+    return endBoundary ? end : start;
+  }
+  const anyYear = value.match(/\b(?:18|19|20)\d{2}\b/);
+  return anyYear ? Number(anyYear[0]) : null;
+}
+
+function homeArenaEras(key) {
+  const primaryRows = DB.primaryHomeHistory?.[key] || [];
+  if (!primaryRows.length) return inferredHomeArenaEras(key);
+  const firstPublishedSeason = (DB.seasons?.[key] || [])
+    .map((row) => historySeasonStart(row.season_label))
+    .filter((year) => year !== null)
+    .sort((a, b) => a - b)[0] ?? null;
+
+  const eras = [];
+  for (const row of primaryRows) {
+    // Explicit, bounded display decisions are encoded by the deterministic
+    // published index. Dates here never mutate the source venue ledger.
+    if (typeof row.display_years === "string" && row.display_years) {
+      const name = String(row.canonical_name || "").trim();
+      const year = Number(row.display_start_year);
+      if (!name || !row.venue_id || !Number.isInteger(year)) continue;
+      eras.push({
+        id: row.venue_id, venueId: row.venue_id, name,
+        start: year, end: null,
+        displayYears: row.display_years,
+        ongoing: row.display_years.endsWith("Present"),
+        authoritative: true, concurrent: row.display_role === "concurrent",
+        formerNames: Array.isArray(row.former_names) ? row.former_names : [],
+      });
+      continue;
+    }
+    const earliestGameYear = homeRelationshipYear(row.first_assigned_game, false);
+    const beginningOfProgram = /program beginning/i.test(row.relationship_start || "");
+    const start = beginningOfProgram && firstPublishedSeason !== null
+      ? firstPublishedSeason
+      : (homeRelationshipYear(row.relationship_start, false) ?? earliestGameYear);
+    const endText = String(row.relationship_end || "").trim();
+    const ongoing = !endText || /^present$/i.test(endText);
+    const end = ongoing ? null
+      : (homeRelationshipYear(endText, true) ?? homeRelationshipYear(row.last_assigned_game, false));
+    if (start === null || (!ongoing && (end === null || end < start))) continue;
+    const name = String(row.canonical_name || "").trim();
+    if (!name || !row.venue_id) continue;
+    const formerNames = [...new Set((DB.venueNamePeriods[row.venue_id] || [])
+      .map((period) => period.venue_name)
+      .filter((candidate) => candidate && candidate !== name))].slice(0, 2);
+    eras.push({
+      id: row.venue_id, venueId: row.venue_id, name,
+      start, end, ongoing, authoritative: true,
+      concurrent: row.display_role === "concurrent", formerNames,
+    });
+  }
+  eras.sort((a, b) => a.start - b.start || (a.end ?? 9999) - (b.end ?? 9999));
+  return eras;
+}
+
+function homeArenaHistoryMarkup(key) {
+  const eras = homeArenaEras(key);
+  if (!eras.length) return "";
+  const team = DB.teams[key];
+  const latestReference = historySeasonStart(DB.referenceSeason);
+  const rows = (mobile) => eras.map((era, index) => {
+    const current = era.ongoing === true || (
+      !era.authoritative && index === eras.length - 1 && latestReference !== null && era.end >= latestReference - 1
+    );
+    const years = era.displayYears || (String(era.start) + "–" + (current ? "Present" : String(era.authoritative ? era.end : era.end + 1)));
+    const role = era.concurrent ? '<div class="home-era-role">Additional home venue</div>' : "";
+    const alias = era.formerNames.length
+      ? `<div class="home-era-alias">Formerly ${esc(era.formerNames.join(" / "))}</div>` : "";
+    return mobile
+      ? `<div class="conference-era-mobile${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(era.name)}</div><div class="conference-era-mobile-seasons">${years}</div>${role}${alias}</div>`
+      : `<div class="conference-era${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-name">${esc(era.name)}</div><div class="conference-era-seasons">${years}</div>${role}${alias}<div class="conference-era-dot" aria-hidden="true"></div></div>`;
+  }).join("");
+  return `<div class="panel conference-history-panel home-arena-panel"><div class="panel-title">Home Arena History</div><div class="conference-timeline"><div class="conference-timeline-grid">${rows(false)}</div><div class="conference-timeline-mobile">${rows(true)}</div></div></div>`;
+}
+
+function teamHistoryCardsMarkup(key) {
+  const conferences = conferenceHistoryMarkup(key);
+  const arenas = homeArenaHistoryMarkup(key);
+  if (!arenas) return conferences;
+  return `<div class="history-cards">${conferences}${arenas}</div>`;
+}
+
+function sharedConferenceEras(teamA, teamB) {
+  const left = DB.conferenceHistory[teamA] || [];
+  const right = DB.conferenceHistory[teamB] || [];
+  if (!left.length || !right.length) return [];
+  const reference = historySeasonStart(DB.referenceSeason);
+  const eligible = (row) => {
+    const key = String(row.conference_key || "");
+    return key && key !== "independent" && key !== "non-d1"
+      && row.membership_type !== "classification"
+      && row.classification !== "NON_D1_CLASSIFICATION";
+  };
+  const result = [];
+  for (const a of left.filter(eligible)) for (const b of right.filter(eligible)) {
+    if (a.conference_key !== b.conference_key) continue;
+    const startA = historySeasonStart(a.start_season);
+    const startB = historySeasonStart(b.start_season);
+    const endA = a.end_season ? historySeasonStart(a.end_season) : reference;
+    const endB = b.end_season ? historySeasonStart(b.end_season) : reference;
+    if ([startA, startB, endA, endB].some((value) => value === null)) continue;
+    const start = Math.max(startA, startB);
+    const end = Math.min(endA, endB);
+    if (end < start) continue;
+    result.push({ key: a.conference_key, name: conferenceTimelineDisplayName(teamA, a), start, end,
+      ongoing: !a.end_season && !b.end_season && reference !== null && end === reference });
+  }
+  result.sort((a, b) => a.start - b.start || a.end - b.end);
+  const merged = [];
+  for (const row of result) {
+    const prior = merged[merged.length - 1];
+    if (prior && prior.key === row.key && prior.name === row.name && row.start <= prior.end + 1) {
+      prior.end = Math.max(prior.end, row.end);
+      prior.ongoing = prior.ongoing || row.ongoing;
+    } else {
+      merged.push({ ...row });
+    }
+  }
+  return merged;
+}
+
+function sharedConferenceHistoryMarkup(teamA, teamB, games) {
+  const eras = sharedConferenceEras(teamA, teamB);
+  if (!eras.length) return "";
+  const team = DB.teams[teamA];
+  const seasons = new Set();
+  for (const era of eras) for (let year = era.start; year <= era.end; year++) seasons.add(year);
+  let wins = 0, losses = 0, ties = 0;
+  for (const game of games) {
+    if (!seasons.has(historySeasonStart(game.season))) continue;
+    const result = game.results?.[teamA];
+    if (result === "W") wins++;
+    else if (result === "L") losses++;
+    else if (result === "T") ties++;
+  }
+  const record = String(wins) + "–" + String(losses) + (ties ? "–" + ties : "");
+  const desktop = eras.map((era) => `<div class="conference-era" style="--team:${team.primary}"><div class="conference-era-name">${esc(era.name)}</div><div class="conference-era-seasons">${era.start}–${era.ongoing ? "Present" : era.end + 1}</div><div class="conference-era-dot" aria-hidden="true"></div></div>`).join("");
+  const mobile = eras.map((era) => `<div class="conference-era-mobile" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(era.name)}</div><div class="conference-era-mobile-seasons">${era.start}–${era.ongoing ? "Present" : era.end + 1}</div></div>`).join("");
+  return `<div class="panel shared-history-panel"><div class="panel-title">Shared Conference History</div><div class="conference-timeline"><div class="conference-timeline-grid">${desktop}</div><div class="conference-timeline-mobile">${mobile}</div></div><div class="shared-history-metrics"><div><strong>${fmtNum(seasons.size)}</strong><span>Seasons as conference mates</span></div><div><strong>${record}</strong><span>${esc(team.name)} record during shared membership</span></div></div></div>`;
+}
+
 function teamView(key) {
   const team = DB.teams[key];
   const summary = DB.summaries[key];
@@ -1400,7 +1632,7 @@ function teamView(key) {
   const seasonOptions = seasonsFor(key).map((season) => `<option value="${esc(season)}">${esc(season)}</option>`).join("");
   const venueOptions = venueOptionsForGames(DB.games[key]).map((option) => `<option value="${esc(option.label)}"></option>`).join("");
   const locationOptions = locationOptionsForGames(DB.games[key]).map((option) => `<option value="${esc(option.label)}"></option>`).join("");
-  return `<button type="button" class="back" onclick="goHome()">← All programs</button><section class="team-hero" style="--team:${team.primary}"><div class="team-strip"></div><div class="team-head">${teamLogo(key)}<div><h1 id="teamPageTitle">${esc(team.name)} ${esc(team.nickname)}</h1><div class="kicker" style="color:${team.primary}">${esc(team.conference)} • ${esc(team.location || "Location not listed")} • ${esc(teamHistoryLabel(team))}</div></div></div></section><div class="metrics"><div class="metric"><b>${fmtRecord(summary.wins, summary.losses, summary.ties)}</b><span>${coverageSeasons.length ? "Documented On-Court Record" : "On-Court Record"}</span></div><div class="metric"><b>${fmtOptionalNum(team.conferenceRegularSeasonChampionships)}</b><span>Conference Regular Season Championships</span></div><div class="metric"><b>${fmtOptionalNum(team.conferenceTournamentChampionships)}</b><span>Conference Tournament Championships</span></div><div class="metric"><b>${fmtOptionalNum(team.ncaaTournamentAppearances)}</b><span>NCAA Tournament Appearances</span></div><div class="metric"><b>${fmtOptionalNum(team.finalFourAppearances)}</b><span>Final Fours</span></div><div class="metric"><b>${fmtOptionalNum(team.nationalChampionships)}</b><span>National Championships</span></div><div class="metric${team.bestFinishKey === "NATIONAL_CHAMPION" ? " champion-finish" : ""}"><b>${esc(bestFinishLabel(team.bestFinishKey))}</b><span>Best Finish</span></div><div class="metric"><b>${fmtOptionalYear(team.bestFinishYear)}</b><span>Best Finish Year</span></div></div>${conferenceHistoryMarkup(key)}<div class="panel opponent-breakdown"><div class="panel-title">All Time Record by Opponent</div><div class="opponent-breakdown-controls"><label class="opponent-breakdown-control"><span>Group by conference</span><span class="toggle-switch"><input id="groupByConference" type="checkbox" checked onchange="updateOpponentBreakdown('${key}')"><span class="toggle-slider" aria-hidden="true"></span></span></label><label class="opponent-breakdown-control"><span>Sort by</span><select id="opponentSort" onchange="updateOpponentBreakdown('${key}')"><option value="games" selected>Games played</option><option value="alpha">Alphabetical</option><option value="wins">Wins</option></select></label></div><div id="opponentBreakdownBody">${opponentBreakdown(key)}</div></div>${coverageNotice}<div class="panel history-panel"><div class="panel-title">${coverageSeasons.length ? "Documented Game History" : "Complete Game History"}</div><button type="button" id="mobileFilterToggle" class="mobile-filter-toggle" onclick="toggleTeamFilters()" aria-controls="teamFilters" aria-expanded="false"><span>Filters</span><span id="filterToggleStatus">All games</span></button><div id="teamFilters" class="filters"><div class="filter-field"><label for="seasonFilter">Season</label><select id="seasonFilter" onchange="updateTeamGames('${key}',0,true)"><option value="">All seasons</option>${seasonOptions}</select></div><div class="filter-field opponent-field"><label for="oppFilter">Opponent</label><div class="opponent-combobox"><div class="opponent-input-wrap"><div id="opponentChips" class="filter-chips"></div><input id="oppFilter" placeholder="Type to match or select teams…" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="oppSuggestions" aria-expanded="false" oninput="onOpponentFilterInput('${key}')" onkeydown="handleOpponentFilterKeydown(event,'${key}')"></div><div id="oppSuggestions" class="opponent-suggestions" role="listbox"></div></div></div><div class="filter-field"><label for="siteFilter">Site</label><select id="siteFilter" onchange="updateTeamGames('${key}',0,true)"><option value="all">All sites</option><option value="home">Home</option><option value="road">Road</option><option value="neutral">Neutral</option><option value="unknown">Unknown</option></select></div><div class="filter-field searchable-field"><label for="venueFilter">Venue</label><div class="searchable-filter-shell"><input id="venueFilter" list="venueFilterOptions" placeholder="All venues" autocomplete="off" onfocus="this.select()" oninput="updateTeamGames('${key}',0,true)"><button type="button" id="venueFilterClear" class="search-filter-clear" hidden onclick="clearTeamSearchFilter('${key}','venueFilter')" aria-label="Clear venue filter">×</button></div><datalist id="venueFilterOptions">${venueOptions}</datalist></div><div class="filter-field searchable-field"><label for="locationFilter">Location</label><div class="searchable-filter-shell"><input id="locationFilter" list="locationFilterOptions" placeholder="All locations" autocomplete="off" onfocus="this.select()" oninput="updateTeamGames('${key}',0,true)"><button type="button" id="locationFilterClear" class="search-filter-clear" hidden onclick="clearTeamSearchFilter('${key}','locationFilter')" aria-label="Clear location filter">×</button></div><datalist id="locationFilterOptions">${locationOptions}</datalist></div><div class="filter-field"><label for="typeFilter">Type</label><select id="typeFilter" onchange="updateTeamGames('${key}',0,true)"><option value="all">All Types</option><option value="REGULAR_SEASON">Regular Season</option><option value="CONFERENCE_TOURNAMENT">Conference Tournament</option><option value="NCAA_TOURNAMENT">NCAA Tournament</option><option value="NIT">NIT</option><option value="POSTSEASON">Postseason</option></select></div><button type="button" class="filter-clear" onclick="clearTeamFilters('${key}')">Clear filters</button></div><div id="seasonSummary" class="season-summary"></div><div id="teamGamesTable"></div></div>`;
+  return `<button type="button" class="back" onclick="goHome()">← All programs</button><section class="team-hero" style="--team:${team.primary}"><div class="team-strip"></div><div class="team-head">${teamLogo(key)}<div><h1 id="teamPageTitle">${esc(team.name)} ${esc(team.nickname)}</h1><div class="kicker" style="color:${team.primary}">${esc(team.conference)} • ${esc(team.location || "Location not listed")} • ${esc(teamHistoryLabel(team))}</div></div></div></section><div class="metrics"><div class="metric"><b>${fmtRecord(summary.wins, summary.losses, summary.ties)}</b><span>${coverageSeasons.length ? "Documented On-Court Record" : "On-Court Record"}</span></div><div class="metric"><b>${fmtOptionalNum(team.conferenceRegularSeasonChampionships)}</b><span>Conference Regular Season Championships</span></div><div class="metric"><b>${fmtOptionalNum(team.conferenceTournamentChampionships)}</b><span>Conference Tournament Championships</span></div><div class="metric"><b>${fmtOptionalNum(team.ncaaTournamentAppearances)}</b><span>NCAA Tournament Appearances</span></div><div class="metric"><b>${fmtOptionalNum(team.finalFourAppearances)}</b><span>Final Fours</span></div><div class="metric"><b>${fmtOptionalNum(team.nationalChampionships)}</b><span>National Championships</span></div><div class="metric${team.bestFinishKey === "NATIONAL_CHAMPION" ? " champion-finish" : ""}"><b>${esc(bestFinishLabel(team.bestFinishKey))}</b><span>Best Finish</span></div><div class="metric"><b>${fmtOptionalYear(team.bestFinishYear)}</b><span>Best Finish Year</span></div></div>${teamHistoryCardsMarkup(key)}<div class="panel opponent-breakdown"><div class="panel-title">All Time Record by Opponent</div><div class="opponent-breakdown-controls"><label class="opponent-breakdown-control"><span>Group by conference</span><span class="toggle-switch"><input id="groupByConference" type="checkbox" checked onchange="updateOpponentBreakdown('${key}')"><span class="toggle-slider" aria-hidden="true"></span></span></label><label class="opponent-breakdown-control"><span>Sort by</span><select id="opponentSort" onchange="updateOpponentBreakdown('${key}')"><option value="games" selected>Games played</option><option value="alpha">Alphabetical</option><option value="wins">Wins</option></select></label></div><div id="opponentBreakdownBody">${opponentBreakdown(key)}</div></div>${coverageNotice}<div class="panel history-panel"><div class="panel-title">${coverageSeasons.length ? "Documented Game History" : "Complete Game History"}</div><button type="button" id="mobileFilterToggle" class="mobile-filter-toggle" onclick="toggleTeamFilters()" aria-controls="teamFilters" aria-expanded="false"><span>Filters</span><span id="filterToggleStatus">All games</span></button><div id="teamFilters" class="filters"><div class="filter-field"><label for="seasonFilter">Season</label><select id="seasonFilter" onchange="updateTeamGames('${key}',0,true)"><option value="">All seasons</option>${seasonOptions}</select></div><div class="filter-field opponent-field"><label for="oppFilter">Opponent</label><div class="opponent-combobox"><div class="opponent-input-wrap"><div id="opponentChips" class="filter-chips"></div><input id="oppFilter" placeholder="Type to match or select teams…" autocomplete="off" role="combobox" aria-autocomplete="list" aria-controls="oppSuggestions" aria-expanded="false" oninput="onOpponentFilterInput('${key}')" onkeydown="handleOpponentFilterKeydown(event,'${key}')"></div><div id="oppSuggestions" class="opponent-suggestions" role="listbox"></div></div></div><div class="filter-field"><label for="siteFilter">Site</label><select id="siteFilter" onchange="updateTeamGames('${key}',0,true)"><option value="all">All sites</option><option value="home">Home</option><option value="road">Road</option><option value="neutral">Neutral</option><option value="unknown">Unknown</option></select></div><div class="filter-field searchable-field"><label for="venueFilter">Venue</label><div class="searchable-filter-shell"><input id="venueFilter" list="venueFilterOptions" placeholder="All venues" autocomplete="off" onfocus="this.select()" oninput="updateTeamGames('${key}',0,true)"><button type="button" id="venueFilterClear" class="search-filter-clear" hidden onclick="clearTeamSearchFilter('${key}','venueFilter')" aria-label="Clear venue filter">×</button></div><datalist id="venueFilterOptions">${venueOptions}</datalist></div><div class="filter-field searchable-field"><label for="locationFilter">Location</label><div class="searchable-filter-shell"><input id="locationFilter" list="locationFilterOptions" placeholder="All locations" autocomplete="off" onfocus="this.select()" oninput="updateTeamGames('${key}',0,true)"><button type="button" id="locationFilterClear" class="search-filter-clear" hidden onclick="clearTeamSearchFilter('${key}','locationFilter')" aria-label="Clear location filter">×</button></div><datalist id="locationFilterOptions">${locationOptions}</datalist></div><div class="filter-field"><label for="typeFilter">Type</label><select id="typeFilter" onchange="updateTeamGames('${key}',0,true)"><option value="all">All Types</option><option value="REGULAR_SEASON">Regular Season</option><option value="CONFERENCE_TOURNAMENT">Conference Tournament</option><option value="NCAA_TOURNAMENT">NCAA Tournament</option><option value="NIT">NIT</option><option value="POSTSEASON">Postseason</option></select></div><button type="button" class="filter-clear" onclick="clearTeamFilters('${key}')">Clear filters</button></div><div id="seasonSummary" class="season-summary"></div><div id="teamGamesTable"></div></div>`;
 }
 
 function toggleTeamFilters(force) {
@@ -1910,7 +2142,7 @@ function matchupView(teamA, teamB) {
   const teamALargestText = victoryScore(teamALargest, teamA, teamB);
   const teamBLargestText = victoryScore(teamBLargest, teamB, teamA);
 
-  return `<button type="button" class="back" onclick="goTeam('${teamA}')">← ${esc(teamAProgram.name)} history</button><div class="match-head"><div class="side-team">${teamLogo(teamAProgram)}<div><h2>${matchupTeamName(teamAProgram)}</h2><div class="kicker" style="color:${teamAProgram.primary}">${esc(teamAProgram.conference)}</div></div></div><div class="vs">VS.</div><div class="side-team right">${teamLogo(teamBProgram)}<div><h2>${matchupTeamName(teamBProgram)}</h2><div class="kicker" style="color:${teamBProgram.primary}">${esc(teamBProgram.conference)}</div></div></div></div><div class="series-score">${fmtRecord(teamAWins, teamBWins, ties)}</div><div class="series-caption">${esc(teamAProgram.name)} record vs. ${esc(teamBProgram.name)} · ${fmtNum(games.length)} meetings</div>${administrativeCount ? `<div class="notice">${fmtNum(administrativeCount)} game${administrativeCount === 1 ? "" : "s"} carries administrative metadata. Records shown use on-court results.</div>` : ""}<div class="match-metrics"><div class="metric"><b>${streakText(games, teamA, teamB)}</b><span>Current Streak<small>${esc(currentStreakSpanText(games, teamA, teamB))}</small></span></div><div class="metric"><b>${teamAStreak.length ? `${fmtNum(teamAStreak.length)} wins` : "—"}</b><span>Longest ${esc(teamAProgram.name)} Streak<small>${esc(longestStreakSpanText(teamAStreak))}</small></span></div><div class="metric"><b>${teamBStreak.length ? `${fmtNum(teamBStreak.length)} wins` : "—"}</b><span>Longest ${esc(teamBProgram.name)} Streak<small>${esc(longestStreakSpanText(teamBStreak))}</small></span></div><div class="metric"><b>${esc(teamALargestText)}</b><span>${esc(teamAProgram.name)} Largest Victory<small>${teamALargest ? esc(formatGameDate(teamALargest)) : "—"}</small></span></div><div class="metric"><b>${esc(teamBLargestText)}</b><span>${esc(teamBProgram.name)} Largest Victory<small>${teamBLargest ? esc(formatGameDate(teamBLargest)) : "—"}</small></span></div><div class="metric"><b>${fmtRecord(ncaaAWins, ncaaBWins, ncaaTies)}</b><span>NCAA Tournament Games<small>${esc(teamAProgram.name)} record vs. ${esc(teamBProgram.name)}</small></span></div></div><div class="subgrid">${miniPanel("Record by Site", sites, teamA)}${miniPanel("Record by Decade", decades, teamA)}${miniPanel("Most-Used Venues", venues, teamA)}</div><div class="panel history-panel" style="margin-top:14px"><div class="panel-title">Complete Series History</div><div class="filters series-filters"><div class="filter-field"><label for="matchupSiteFilter">Site</label><select id="matchupSiteFilter" onchange="updateMatchupHistory('${teamA}','${teamB}')"><option value="all">All sites</option><option value="${esc(teamASite)}">${esc(teamASite)}</option><option value="${esc(teamBSite)}">${esc(teamBSite)}</option><option value="Neutral">Neutral</option><option value="Unknown">Unknown</option></select></div><div class="filter-field searchable-field"><label for="matchupVenueFilter">Venue</label><div class="searchable-filter-shell"><input id="matchupVenueFilter" list="matchupVenueOptions" placeholder="All venues" autocomplete="off" onfocus="this.select()" oninput="updateMatchupHistory('${teamA}','${teamB}')"><button type="button" id="matchupVenueFilterClear" class="search-filter-clear" hidden onclick="clearMatchupSearchFilter('${teamA}','${teamB}','matchupVenueFilter')" aria-label="Clear venue filter">×</button></div><datalist id="matchupVenueOptions">${venueOptions}</datalist></div><div class="filter-field searchable-field"><label for="matchupLocationFilter">Location</label><div class="searchable-filter-shell"><input id="matchupLocationFilter" list="matchupLocationOptions" placeholder="All locations" autocomplete="off" onfocus="this.select()" oninput="updateMatchupHistory('${teamA}','${teamB}')"><button type="button" id="matchupLocationFilterClear" class="search-filter-clear" hidden onclick="clearMatchupSearchFilter('${teamA}','${teamB}','matchupLocationFilter')" aria-label="Clear location filter">×</button></div><datalist id="matchupLocationOptions">${locationOptions}</datalist></div><div class="filter-field"><label for="matchupTypeFilter">Type</label><select id="matchupTypeFilter" onchange="updateMatchupHistory('${teamA}','${teamB}')"><option value="all">All Types</option><option value="REGULAR_SEASON">Regular Season</option><option value="CONFERENCE_TOURNAMENT">Conference Tournament</option><option value="NCAA_TOURNAMENT">NCAA Tournament</option><option value="NIT">NIT</option><option value="POSTSEASON">Postseason</option></select></div><button type="button" class="filter-clear" onclick="clearMatchupFilters('${teamA}','${teamB}')">Clear filters</button></div><div id="matchupHistorySummary" class="series-history-summary">${fmtNum(games.length)} of ${fmtNum(games.length)} meetings shown</div><div id="matchupHistoryResults">${history}</div></div>`;
+  return `<button type="button" class="back" onclick="goTeam('${teamA}')">← ${esc(teamAProgram.name)} history</button><div class="match-head"><div class="side-team">${teamLogo(teamAProgram)}<div><h2>${matchupTeamName(teamAProgram)}</h2><div class="kicker" style="color:${teamAProgram.primary}">${esc(teamAProgram.conference)}</div></div></div><div class="vs">VS.</div><div class="side-team right">${teamLogo(teamBProgram)}<div><h2>${matchupTeamName(teamBProgram)}</h2><div class="kicker" style="color:${teamBProgram.primary}">${esc(teamBProgram.conference)}</div></div></div></div><div class="series-score">${fmtRecord(teamAWins, teamBWins, ties)}</div><div class="series-caption">${esc(teamAProgram.name)} record vs. ${esc(teamBProgram.name)} · ${fmtNum(games.length)} meetings</div>${administrativeCount ? `<div class="notice">${fmtNum(administrativeCount)} game${administrativeCount === 1 ? "" : "s"} carries administrative metadata. Records shown use on-court results.</div>` : ""}${sharedConferenceHistoryMarkup(teamA, teamB, games)}<div class="match-metrics"><div class="metric"><b>${streakText(games, teamA, teamB)}</b><span>Current Streak<small>${esc(currentStreakSpanText(games, teamA, teamB))}</small></span></div><div class="metric"><b>${teamAStreak.length ? `${fmtNum(teamAStreak.length)} wins` : "—"}</b><span>Longest ${esc(teamAProgram.name)} Streak<small>${esc(longestStreakSpanText(teamAStreak))}</small></span></div><div class="metric"><b>${teamBStreak.length ? `${fmtNum(teamBStreak.length)} wins` : "—"}</b><span>Longest ${esc(teamBProgram.name)} Streak<small>${esc(longestStreakSpanText(teamBStreak))}</small></span></div><div class="metric"><b>${esc(teamALargestText)}</b><span>${esc(teamAProgram.name)} Largest Victory<small>${teamALargest ? esc(formatGameDate(teamALargest)) : "—"}</small></span></div><div class="metric"><b>${esc(teamBLargestText)}</b><span>${esc(teamBProgram.name)} Largest Victory<small>${teamBLargest ? esc(formatGameDate(teamBLargest)) : "—"}</small></span></div><div class="metric"><b>${fmtRecord(ncaaAWins, ncaaBWins, ncaaTies)}</b><span>NCAA Tournament Games<small>${esc(teamAProgram.name)} record vs. ${esc(teamBProgram.name)}</small></span></div></div><div class="subgrid">${miniPanel("Record by Site", sites, teamA)}${miniPanel("Record by Decade", decades, teamA)}${miniPanel("Most-Used Venues", venues, teamA)}</div><div class="panel history-panel" style="margin-top:14px"><div class="panel-title">Complete Series History</div><div class="filters series-filters"><div class="filter-field"><label for="matchupSiteFilter">Site</label><select id="matchupSiteFilter" onchange="updateMatchupHistory('${teamA}','${teamB}')"><option value="all">All sites</option><option value="${esc(teamASite)}">${esc(teamASite)}</option><option value="${esc(teamBSite)}">${esc(teamBSite)}</option><option value="Neutral">Neutral</option><option value="Unknown">Unknown</option></select></div><div class="filter-field searchable-field"><label for="matchupVenueFilter">Venue</label><div class="searchable-filter-shell"><input id="matchupVenueFilter" list="matchupVenueOptions" placeholder="All venues" autocomplete="off" onfocus="this.select()" oninput="updateMatchupHistory('${teamA}','${teamB}')"><button type="button" id="matchupVenueFilterClear" class="search-filter-clear" hidden onclick="clearMatchupSearchFilter('${teamA}','${teamB}','matchupVenueFilter')" aria-label="Clear venue filter">×</button></div><datalist id="matchupVenueOptions">${venueOptions}</datalist></div><div class="filter-field searchable-field"><label for="matchupLocationFilter">Location</label><div class="searchable-filter-shell"><input id="matchupLocationFilter" list="matchupLocationOptions" placeholder="All locations" autocomplete="off" onfocus="this.select()" oninput="updateMatchupHistory('${teamA}','${teamB}')"><button type="button" id="matchupLocationFilterClear" class="search-filter-clear" hidden onclick="clearMatchupSearchFilter('${teamA}','${teamB}','matchupLocationFilter')" aria-label="Clear location filter">×</button></div><datalist id="matchupLocationOptions">${locationOptions}</datalist></div><div class="filter-field"><label for="matchupTypeFilter">Type</label><select id="matchupTypeFilter" onchange="updateMatchupHistory('${teamA}','${teamB}')"><option value="all">All Types</option><option value="REGULAR_SEASON">Regular Season</option><option value="CONFERENCE_TOURNAMENT">Conference Tournament</option><option value="NCAA_TOURNAMENT">NCAA Tournament</option><option value="NIT">NIT</option><option value="POSTSEASON">Postseason</option></select></div><button type="button" class="filter-clear" onclick="clearMatchupFilters('${teamA}','${teamB}')">Clear filters</button></div><div id="matchupHistorySummary" class="series-history-summary">${fmtNum(games.length)} of ${fmtNum(games.length)} meetings shown</div><div id="matchupHistoryResults">${history}</div></div>`;
 }
 
 function render() {
