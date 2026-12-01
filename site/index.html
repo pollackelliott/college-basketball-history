@@ -42,6 +42,7 @@ button,input,select{font:inherit}button{touch-action:manipulation}.college{font-
 .history-cards>.panel{margin:0;min-width:0}
 .history-cards .conference-timeline-grid{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}
 .home-era-alias{color:var(--muted);font-size:10px;line-height:1.4;margin-top:5px}
+.home-era-role{color:var(--muted);font-size:10px;line-height:1.4;margin-top:4px;font-weight:650}
 .home-era-note{padding:0 16px 15px;color:var(--muted);font-size:10px;line-height:1.5}
 .shared-history-panel{margin:16px 0}
 .shared-history-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
@@ -1506,7 +1507,8 @@ function homeArenaEras(key) {
       .filter((candidate) => candidate && candidate !== name))].slice(0, 2);
     eras.push({
       id: row.venue_id, venueId: row.venue_id, name,
-      start, end, ongoing, authoritative: true, formerNames,
+      start, end, ongoing, authoritative: true,
+      concurrent: row.display_role === "concurrent", formerNames,
     });
   }
   eras.sort((a, b) => a.start - b.start || (a.end ?? 9999) - (b.end ?? 9999));
@@ -1522,14 +1524,18 @@ function homeArenaHistoryMarkup(key) {
     const current = era.ongoing === true || (
       !era.authoritative && index === eras.length - 1 && latestReference !== null && era.end >= latestReference - 1
     );
-    const years = String(era.start) + "–" + (current ? "Present" : String(era.end + 1));
+    const years = String(era.start) + "–" + (current ? "Present" : String(era.authoritative ? era.end : era.end + 1));
+    const role = era.concurrent ? '<div class="home-era-role">Additional home venue</div>' : "";
     const alias = era.formerNames.length
       ? `<div class="home-era-alias">Formerly ${esc(era.formerNames.join(" / "))}</div>` : "";
     return mobile
-      ? `<div class="conference-era-mobile${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(era.name)}</div><div class="conference-era-mobile-seasons">${years}</div>${alias}</div>`
-      : `<div class="conference-era${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-name">${esc(era.name)}</div><div class="conference-era-seasons">${years}</div>${alias}<div class="conference-era-dot" aria-hidden="true"></div></div>`;
+      ? `<div class="conference-era-mobile${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(era.name)}</div><div class="conference-era-mobile-seasons">${years}</div>${role}${alias}</div>`
+      : `<div class="conference-era${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-name">${esc(era.name)}</div><div class="conference-era-seasons">${years}</div>${role}${alias}<div class="conference-era-dot" aria-hidden="true"></div></div>`;
   }).join("");
-  return `<div class="panel conference-history-panel home-arena-panel"><div class="panel-title">Home Arena History</div><div class="conference-timeline"><div class="conference-timeline-grid">${rows(false)}</div><div class="conference-timeline-mobile">${rows(true)}</div></div><div class="home-era-note">Primary home venues from documented institutional relationships where available; alternates omitted.</div></div>`;
+  const sourceNote = eras.some((era) => era.concurrent)
+    ? "Principal and owner-approved additional home venues. Overlapping years indicate documented use, not necessarily every game."
+    : "Primary home venues from documented institutional relationships where available; alternates omitted.";
+  return `<div class="panel conference-history-panel home-arena-panel"><div class="panel-title">Home Arena History</div><div class="conference-timeline"><div class="conference-timeline-grid">${rows(false)}</div><div class="conference-timeline-mobile">${rows(true)}</div></div><div class="home-era-note">${sourceNote}</div></div>`;
 }
 
 function teamHistoryCardsMarkup(key) {
