@@ -1448,8 +1448,17 @@ function inferredHomeArenaEras(key) {
   const eras = [];
   for (const item of supported) {
     const previous = eras[eras.length - 1];
-    if (previous && previous.id === item.id && previous.end + 1 === item.year) {
-      previous.end = item.year;
+    if (previous && previous.id === item.id) {
+      if (previous.end + 1 === item.year) {
+        previous.end = item.year;
+        if (previous.stints) previous.stints[previous.stints.length - 1].end = item.year;
+      } else {
+        // A gap without a supported season stays visible, never backfilled.
+        // Another supported primary facility still breaks this card.
+        if (!previous.stints) previous.stints = [{ start: previous.start, end: previous.end }];
+        previous.stints.push({ start: item.year, end: item.year });
+        previous.end = item.year;
+      }
       continue;
     }
     eras.push({ id: item.id, venueId: item.venueId, name: item.label, start: item.year, end: item.year });
@@ -1481,7 +1490,21 @@ function homeRelationshipYear(label, endBoundary) {
 
 function homeArenaEras(key) {
   const primaryRows = DB.primaryHomeHistory?.[key] || [];
-  if (!primaryRows.length) return inferredHomeArenaEras(key);
+  if (!primaryRows.length) {
+    const inferred = inferredHomeArenaEras(key);
+    if (key !== "depaul") return inferred;
+    // Settled owner physical-building authority: DePaul Alumni Hall's
+    // principal tenure is 1956–1980. Later exact HOME game assignments cannot
+    // enlarge that principal tenure. Loyola Alumni Gym (VEN-000800) is distinct;
+    // the proposed VEN-001028 duplicate repair is NOT performed here.
+    const historical = inferred.filter((era) => era.venueId !== "VEN-000006");
+    historical.push({
+      id: "VEN-000006", venueId: "VEN-000006", name: "Alumni Hall",
+      start: 1956, end: 1980, displayYears: "1956–1980",
+      ongoing: false, authoritative: true, concurrent: false, formerNames: [],
+    });
+    return historical.sort((a, b) => a.start - b.start || (a.end ?? 9999) - (b.end ?? 9999));
+  }
   const firstPublishedSeason = (DB.seasons?.[key] || [])
     .map((row) => historySeasonStart(row.season_label))
     .filter((year) => year !== null)
@@ -1539,7 +1562,12 @@ function homeArenaHistoryMarkup(key) {
     const current = era.ongoing === true || (
       !era.authoritative && index === eras.length - 1 && latestReference !== null && era.end >= latestReference - 1
     );
-    const years = era.displayYears || (String(era.start) + "–" + (current ? "Present" : String(era.authoritative ? era.end : era.end + 1)));
+    const distinctStints = Array.isArray(era.stints) && era.stints.length > 1
+      ? era.stints.map((span, stintIndex) => String(span.start) + "–" +
+          (current && stintIndex === era.stints.length - 1 ? "Present" : String(span.end + 1)))
+        .join("; ")
+      : null;
+    const years = era.displayYears || distinctStints || (String(era.start) + "–" + (current ? "Present" : String(era.authoritative ? era.end : era.end + 1)));
     const role = era.concurrent ? '<div class="home-era-role">Additional home venue</div>' : "";
     const alias = era.formerNames.length
       ? `<div class="home-era-alias">Formerly ${esc(era.formerNames.join(" / "))}</div>` : "";
