@@ -884,17 +884,18 @@
     "san-jose-state-release-readiness-0001",
     "san-jose-state-release-preview-0001",
     "san-jose-state-release-gate2-approval-0001",
-    "san-jose-state-release-production-proof-0001"
+    "san-jose-state-release-production-proof-0001",
+    "air-force-stage1-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "air-force-stage1-0001",
+  "active_request_sha256": "042eb634d2f7738e403bdc0270a1b167f2de7736b6310e7efb597c6282e75fcf",
+  "active_school_key": "air-force",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -1765,8 +1766,11 @@
     "request_id": "san-jose-state-release-production-proof-0001",
     "school_key": "san-jose-state"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46564533076",
+  "lock_acquisition_request_commit": "a4b4cf677d4cefd02340dcdcd15c42ccbbdc8d73",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE1_RUNNING"
 }
