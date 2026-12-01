@@ -1,0 +1,25 @@
+{
+  "authority_statement": "Durable remote Stage 1 checkpoint only. A new bounded PHASE0 request is required before tracked mutation.",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE1_CHECKPOINT",
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "request_id": "air-force-stage1-0002",
+  "research_base_sha": "3f5a15458aa468347e56e669327d6fe4c9c6ee69",
+  "research_checkpoint_sha256": "28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a",
+  "research_member_sha256": {
+    "conferences.csv": "63ff694ac08bcb26d2fd9e02ae21b2473f5cd3cc7471771e93f59148135130cd",
+    "notes.md": "7555c1ed7172b3f5d9ee3e91a3ca8b90ba08f73ea7d6298ca8d95b654f2cf2c6",
+    "opponents.csv": "22c17b1767f4b51b0da4222133f295cee335c2ca393cbbca8380cc59b66ef84a",
+    "source-games.csv": "ad70cdc991309514f28a0ab48625bea672eaf6757a1d92e296cc9c03cb995a73",
+    "source-notes.md": "3577dbd62d3e37685da0d3c69f56b7dc329a4837dc9f032af167374ac167779f",
+    "venues.csv": "d36cd8791505e474a947bfa1f8a1f0a3dce110b5f70d351c94c7ec8976277098"
+  },
+  "schema_version": 1,
+  "school_key": "air-force",
+  "sidecars": {
+    "request.json": "840ee89321d801bc790f02b667aaacca373fe62a91026846ffe89fb953aa5e12",
+    "stage1-reconciliation.json": "d9761ac79c3b1b1e9a007809e0db1005168f0ac27b11e712cc024db6677c0b97",
+    "venue-reconciliation.json": "0d2fe446d4a57e742f5667346a7efbecf1c90867bb3948c93c794c69a52a75e8"
+  },
+  "stage1_blocker_count": 1,
+  "stage1_status": "BLOCKED"
+}
