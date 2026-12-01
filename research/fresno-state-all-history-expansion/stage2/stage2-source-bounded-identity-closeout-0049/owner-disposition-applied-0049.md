@@ -1,0 +1,5 @@
+# Owner's 2026-11-30 historical disposition — applied to checkpoint 0049
+
+The owner expressly accepted source-era-bounded records for the 1922-23 and 1946-47 Fresno opponent games labeled identically `Hawaiian All-Stars`, with neither proven continuity nor proven discontinuity. The same disposition accepted a strictly source-game-bounded unidentified 1937-38 `All-Stars` record. These are representations of documented opposition in Fresno's varsity results, *not* newly claimed institutions, school affiliations, or real-world organizational genealogies.
+
+The precise three game keys and their one-game source scope are in `source-bounded-game-disposition-0049.csv`. Each retains the literal source game, score, season, ID, existing evidence, and any raw token. The separate pair-key rows in `stage4-authoring/opponents.csv` are not inferred by manipulating display names; they use the permanent author's existing literal/key contract. `stage2-full-population-audit-0049.json` establishes no effect on the accepted Stage 1 game universe or shared registry. No need for a new season-qualified global schema.

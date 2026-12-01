@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE2_FULL_POPULATION_IDENTITY_AUDIT_V1",
+  "status": "PASS",
+  "test_method": "Exact-authenticated parent CSV plus deterministic targeted three-row transformation, read back and audited over 1011 rows/222 authoring pairs",
+  "parent_commit_sha": "0a309a587ca64514b8ada9e524f1758fbaf077eb",
+  "main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "games": 1011,
+  "wins": 532,
+  "losses": 479,
+  "unique_game_ids": 1011,
+  "source_literals": 221,
+  "normalized_families": 180,
+  "families_accepted": 180,
+  "game_opponents_accepted": 1011,
+  "unresolved_games": 0,
+  "authoring_rows": 222,
+  "unique_literal_canonical_key_pairs": 222,
+  "authoring_pair_count_mismatches": 0,
+  "authoring_pair_season_scope_mismatches": 0,
+  "opponent_key_name_conflicts": 0,
+  "accepted_stage1_result_changes": 0,
+  "accepted_source_literal_changes": 0,
+  "unrelated_stage2_game_changes": 0,
+  "changed_stage2_game_ids": [
+    "FRESNO-EXP-CAND-1922-23-008",
+    "FRESNO-EXP-CAND-1937-38-002",
+    "FRESNO-EXP-CAND-1946-47-002"
+  ],
+  "site_type_unknown_unchanged": 1011,
+  "historical_mapping_scope": "Each source game remains tied to an unlinked, narrow historical source record; no Hawaiian organizational sameness or difference asserted",
+  "regression_cases": [
+    {
+      "name": "same literal, two Hawaiian era-specific canonical keys",
+      "expected": "one game per distinct label/key pair",
+      "actual": "PASS"
+    },
+    {
+      "name": "same canonical key maps to inconsistent canonical display names",
+      "expected": "rejected",
+      "actual": "PASS: no conflicts"
+    },
+    {
+      "name": "all original 219 mappings match their prior source-game populations",
+      "expected": "zero mismatches",
+      "actual": "PASS"
+    },
+    {
+      "name": "one new label/key pair missing",
+      "expected": "exact unmatched source-game ID",
+      "actual": "PASS: FRESNO-EXP-CAND-1922-23-008 in negative case"
+    },
+    {
+      "name": "forced single Hawaiian key",
+      "expected": "collapses owner-approved source-era representation",
+      "actual": "PASS: detected as invalid historical representation"
+    },
+    {
+      "name": "raw label, Stage1 results, counts and site types unchanged",
+      "expected": "zero changed non-opponent fields",
+      "actual": "PASS"
+    }
+  ],
+  "reported_1965_66": {
+    "games": 29,
+    "wins": 21,
+    "losses": 8
+  },
+  "identified_1965_66": {
+    "games": 28,
+    "wins": 21,
+    "losses": 7
+  },
+  "possible_unidentified_loss_preserved": true,
+  "stage4_season_coverage_inherited_git_blob_sha": "050775547740911ab4ac035d70fe74eb3b21b697",
+  "permanent_python_unittest_suite_executed": false,
+  "limitation": "This was the full-population identity/authoring static contract audit, not the separate repository Python unittest suite; Stage4 preflight is a later Stage3B boundary."
+}
