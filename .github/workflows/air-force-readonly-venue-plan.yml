@@ -12,13 +12,13 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: 513b61742c97b5445b4b9279213bd495afeb6fd1
+          ref: c2efafbf3352202b26761b9f6108a3b18a78acd1
           persist-credentials: false
       - name: Authenticate and execute permanent read-only planner
         shell: bash
         run: |
           set -euo pipefail
-          main=513b61742c97b5445b4b9279213bd495afeb6fd1
+          main=c2efafbf3352202b26761b9f6108a3b18a78acd1
           test "$(git rev-parse HEAD)" = "$main"
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$main"
           test -z "$(git status --porcelain --untracked-files=all)"
@@ -45,7 +45,7 @@ jobs:
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: air-force-depaul-venue-plan-513b6174
+          name: air-force-depaul-venue-plan-c2efafbf
           path: ${{ runner.temp }}/air-force-venue-plan/
           if-no-files-found: error
           retention-days: 14
