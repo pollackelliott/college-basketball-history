@@ -1,38 +1,54 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "san-jose-state-release-preview-0001",
+  "request_id": "san-jose-state-release-gate2-approval-0001",
   "school_key": "san-jose-state",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "9c5ad82975e3370b97ecb4269d1fa610aa1ffddc",
-  "previous_control_state_sha256": "3c65d1bf1fdb9c184878a347b4bae21329623dfd49f83f162b451e8a0f6cb5a3",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "previous_control_state_commit": "d4a20c220865e2a6e4e9d51bd08de1e3e11b9547",
+  "previous_control_state_sha256": "d0afdb7e8da3960296af2738521631bf54ebb0235c3e8d80cd2e6f9021fc4afc",
   "expected_protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
   "target_branch": "data/san-jose-state-onboarding",
   "target_sha": "889ca790bd211ebb59e25a67f2f9be3a91267b71",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-release-readiness-0001/checkpoint-manifest.json",
-    "sha256": "b8c4ae3cebf714acee241125ce33033aacc986e07877a38c8f7c5b3f6df62bdd"
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-release-preview-0001/checkpoint-manifest.json",
+    "sha256": "f768c30aab6fb71d3f44225aa93a6191f11cd98c6a08f8e232af7ae5014f2faf"
   },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/san-jose-state/san-jose-state-release-readiness-0001/release-readiness-verification.json",
-    "sha256": "0a2cbac8474ce9c86bfe84c4b8f43fd3db5994b292f86b7f0876b05a66c52635"
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/san-jose-state/san-jose-state-release-preview-0001/release-preview-verification.json",
+    "sha256": "cbd0974d1aaa9e5fe25db70a8d2ae30fe34e944dee8df38ce2db3e62e2776d9e"
   },
   "approved_plan_hash": "4c8d82aafb0feccb581dd70130787ba1988e2afbde9d50c4f9ea249255869f81",
   "release_manifest_sha256": "d62cc48f9a6e9a2d89afa437eee840254b2343ce7a57898e64827011de2f5f4f",
   "pr_number": 749,
+  "preview_deployment_id": 8181749790,
+  "preview_url": "https://college-basketball-history-jd7zvgmq6-elliott-pollacks-projects.vercel.app",
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly stated 'I APPROVE owner gate two' to the exact San Jose State OWNER_GATE_2_READY Preview packet, and the explicit owner decision is durably recorded at https://github.com/pollackelliott/college-basketball-history/issues/748#issuecomment-7297583096. Approval is exact-binding only: PR #749 head 889ca790bd211ebb59e25a67f2f9be3a91267b71, Preview Vercel deployment 8181749790 at https://college-basketball-history-jd7zvgmq6-elliott-pollacks-projects.vercel.app, verified Preview checkpoint SHA-256 f768c30aab6fb71d3f44225aa93a6191f11cd98c6a08f8e232af7ae5014f2faf, independent verification PASS. Owner authorized the one guarded final phase through independent Gate 2 verification, connector-only exact merge packet, and exact Production proof, with no unrelated mutation or changed identity.",
+    "pr_number": 749,
+    "pr_head_sha": "889ca790bd211ebb59e25a67f2f9be3a91267b71",
+    "preview_deployment_id": 8181749790,
+    "preview_url": "https://college-basketball-history-jd7zvgmq6-elliott-pollacks-projects.vercel.app",
+    "preview_checkpoint_sha256": "f768c30aab6fb71d3f44225aa93a6191f11cd98c6a08f8e232af7ae5014f2faf",
+    "preview_verification_sha256": "cbd0974d1aaa9e5fe25db70a8d2ae30fe34e944dee8df38ce2db3e62e2776d9e"
+  },
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "san-jose-state-release-production-proof-0001"
+  },
   "creation_provenance": {
-    "origin": "Same serialized San Jose State Implementation lane, repository-owned release PR packet and GitHub connector",
-    "authorization": "Owner's ordinary 'Proceed' authorized Stage 4 release preparation through exact independent Owner Gate 2 readiness. Readiness request san-jose-state-release-readiness-0001 fresh-verified PASS; exact packet-bound PR #749 non-draft created with unchanged head/base/body. This request is read-only CI/mergeability/exact-head Vercel Preview verification; no Owner Gate 2 approval, merge, protected main modification or Production."
+    "origin": "Same serialized San Jose State Implementation lane; explicit owner Gate 2 approval relayed in Control Center and durably recorded in GitHub issue #748 comment 7297583096",
+    "authorization": "One read-only RELEASE_GATE2_APPROVAL against the precise independently fresh-verified OWNER_GATE_2_READY checkpoint and exact Preview/PR #749, with deterministic RELEASE_GATE2_TO_PRODUCTION_V1 connector merge packet and separately gated Production proof request. No direct merge before fresh PASS, no modified PR/Preview identity, no unrelated basketball/main mutation, no other Implementation lane."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": false,
+    "owner_gate_2": true,
     "phase0": false,
     "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": true,
+    "release_gate2_approval": true,
+    "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
     "stage2_census": false,
@@ -44,6 +60,7 @@
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
+    "venue_identity_maintenance": false,
+    "release_presentation_refresh": false
   }
 }
