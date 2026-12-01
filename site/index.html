@@ -1461,7 +1461,7 @@ function homeArenaHistoryMarkup(key) {
   const latestReference = historySeasonStart(DB.referenceSeason);
   const rows = (mobile) => eras.map((era, index) => {
     const current = index === eras.length - 1 && latestReference !== null && era.end >= latestReference - 1;
-    const years = ${era.start}–${era.end + 1};
+    const years = String(era.start) + "–" + String(era.end + 1);
     const alias = era.formerNames.length
       ? `<div class="home-era-alias">Formerly ${esc(era.formerNames.join(" / "))}</div>` : "";
     return mobile
@@ -1529,7 +1529,7 @@ function sharedConferenceHistoryMarkup(teamA, teamB, games) {
     else if (result === "L") losses++;
     else if (result === "T") ties++;
   }
-  const record = ${wins}–${losses}${ties ? "–" + ties : ""};
+  const record = String(wins) + "–" + String(losses) + (ties ? "–" + ties : "");
   const desktop = eras.map((era) => `<div class="conference-era" style="--team:${team.primary}"><div class="conference-era-name">${esc(era.name)}</div><div class="conference-era-seasons">${era.start}–${era.end + 1}</div><div class="conference-era-dot" aria-hidden="true"></div></div>`).join("");
   const mobile = eras.map((era) => `<div class="conference-era-mobile" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(era.name)}</div><div class="conference-era-mobile-seasons">${era.start}–${era.end + 1}</div></div>`).join("");
   return `<div class="panel shared-history-panel"><div class="panel-title">Shared Conference History</div><div class="conference-timeline"><div class="conference-timeline-grid">${desktop}</div><div class="conference-timeline-mobile">${mobile}</div></div><div class="shared-history-metrics"><div><strong>${fmtNum(seasons.size)}</strong><span>Seasons as conference mates</span></div><div><strong>${record}</strong><span>${esc(team.name)} record during shared membership</span></div></div></div>`;
