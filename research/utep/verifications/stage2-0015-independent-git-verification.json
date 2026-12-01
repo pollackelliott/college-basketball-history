@@ -1,0 +1,53 @@
+{
+  "kind": "UTEP_STAGE2_0015_INDEPENDENT_FRESH_GIT_VERIFICATION_V1",
+  "school_key": "utep",
+  "research_lane": "research/utep",
+  "verified_checkpoint_commit_sha": "4788d400021122f94d6460dd9d028cb4c4445f05",
+  "checkpoint_path": "research/utep/checkpoints/stage2-0015",
+  "checkpoint_manifest_sha256": "dbc1e64063276a6cad59266cb60b1c15301f1da30e8e9bdf03c725d484e90834",
+  "checkpoint_manifest_git_blob_sha": "4ab740eaad31c04bae885daceebbc4dee0090816",
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "immutable_research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "accepted_owner_authority_commit_sha": "1d4fd8528c6edc1b2a795e9aadcabad34319e862",
+  "result": "PASS_STAGE2_COMPLETE",
+  "methods": [
+    "Independently refetched exact checkpoint Git commit, protected main, branch ref and checkpoint directory files",
+    "Confirmed full manifest 51 members plus manifest itself, 39 unchanged inherited Git objects, 12 changed/new Git objects",
+    "Recomputed SHA-256 and size of all 12 changed/new files against the checkpoint manifest",
+    "Reparsed original and successor 2676-game ledgers; compared every original source/game/site field and each game-level identity key",
+    "Matched exactly 22 owner-authorized source-era identity assignments and exactly two existing Breece-Carr canonical spelling rekeys; no other game identity changed",
+    "Reparsed 877 package-ready source-label/key mappings and proved every one of 2676 games has an exact authorized opponent pair",
+    "Checked 12 accepted owner cohort decisions, 25 convergence dispositions, original 3 accepted singleton entries and zero remaining Stage2 unresolved queues",
+    "Verified preserved original 867 distinct literal source labels and identical game universe",
+    "Confirmed Stage2 status COMPLETE and Stage3 authorization remains false"
+  ],
+  "results": {
+    "checkpoint_members": 51,
+    "inherited_files_unchanged": 39,
+    "changed_or_added_files_sha256_verified": 12,
+    "game_rows": 2676,
+    "unique_game_ids": 2676,
+    "original_literal_opponent_labels": 867,
+    "package_ready_opponent_rows": 877,
+    "owner_approved_historical_opponent_groups": 12,
+    "owner_approved_game_identities_changed": 22,
+    "previously_accepted_representation_key_spelling_fixes": 2,
+    "original_stage1_game_facts_changed": 0,
+    "other_accepted_game_identity_keys_changed": 0,
+    "game_rows_added_or_removed": 0,
+    "researched_non_d1_games": 487,
+    "researched_current_d1_games": 14,
+    "provisional_current_d1_games": 2175,
+    "unresolved_opponent_games": 0,
+    "unresolved_label_queue_rows": 0,
+    "unresolved_family_queue_rows": 0,
+    "stage2_complete": true,
+    "stage3_started": false
+  },
+  "scope_limitations": [
+    "This verification covers committed Git/checkpoint byte continuity, opponent mapping, row preservation and Stage2 completeness. It is not a Stage3A-0 invocation or Stage4 author/research-check acceptance.",
+    "No Stage3, Stage4, Implementation, shared reference or protected-main mutation authorization was exercised.",
+    "No repository-wide source completeness assessment beyond inherited Stage1 authority was reopened."
+  ],
+  "next_authority_boundary": "Owner may separately authorize Stage 3A-0; no automatic stage advance."
+}
