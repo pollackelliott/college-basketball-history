@@ -883,18 +883,19 @@
     "san-jose-state-stage2-sealed-apply-0001",
     "san-jose-state-release-readiness-0001",
     "san-jose-state-release-preview-0001",
-    "san-jose-state-release-gate2-approval-0001"
+    "san-jose-state-release-gate2-approval-0001",
+    "san-jose-state-release-production-proof-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_PRODUCTION_PROOF",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "san-jose-state-release-production-proof-0001",
+  "active_request_sha256": "43c94d7d65a91f7a928830c59c46270c2e34521bbbfa0f967021534f867ef9e5",
+  "active_school_key": "san-jose-state",
+  "active_target_branch": "data/san-jose-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1764,8 +1765,11 @@
     "target_branch": "data/san-jose-state-onboarding",
     "target_sha": "889ca790bd211ebb59e25a67f2f9be3a91267b71"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46559328933",
+  "lock_acquisition_request_commit": "bb221781e87f9d8e96aa48d4f2da08f41b57e535",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_PRODUCTION_RUNNING"
 }
