@@ -1489,6 +1489,22 @@ function homeArenaEras(key) {
 
   const eras = [];
   for (const row of primaryRows) {
+    // Explicit, bounded display decisions are encoded by the deterministic
+    // published index. Dates here never mutate the source venue ledger.
+    if (typeof row.display_years === "string" && row.display_years) {
+      const name = String(row.canonical_name || "").trim();
+      const year = Number(row.display_start_year);
+      if (!name || !row.venue_id || !Number.isInteger(year)) continue;
+      eras.push({
+        id: row.venue_id, venueId: row.venue_id, name,
+        start: year, end: null,
+        displayYears: row.display_years,
+        ongoing: row.display_years.endsWith("Present"),
+        authoritative: true, concurrent: row.display_role === "concurrent",
+        formerNames: Array.isArray(row.former_names) ? row.former_names : [],
+      });
+      continue;
+    }
     const earliestGameYear = homeRelationshipYear(row.first_assigned_game, false);
     const beginningOfProgram = /program beginning/i.test(row.relationship_start || "");
     const start = beginningOfProgram && firstPublishedSeason !== null
@@ -1523,7 +1539,7 @@ function homeArenaHistoryMarkup(key) {
     const current = era.ongoing === true || (
       !era.authoritative && index === eras.length - 1 && latestReference !== null && era.end >= latestReference - 1
     );
-    const years = String(era.start) + "–" + (current ? "Present" : String(era.authoritative ? era.end : era.end + 1));
+    const years = era.displayYears || (String(era.start) + "–" + (current ? "Present" : String(era.authoritative ? era.end : era.end + 1)));
     const role = era.concurrent ? '<div class="home-era-role">Additional home venue</div>' : "";
     const alias = era.formerNames.length
       ? `<div class="home-era-alias">Formerly ${esc(era.formerNames.join(" / "))}</div>` : "";
