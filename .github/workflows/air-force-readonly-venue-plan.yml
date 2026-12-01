@@ -1,0 +1,51 @@
+name: Air Force one-time read-only venue plan
+on:
+  push:
+    branches: [transport/air-force-venue-plan-20261201]
+    paths: [.github/workflows/air-force-readonly-venue-plan.yml]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 513b61742c97b5445b4b9279213bd495afeb6fd1
+          persist-credentials: false
+      - name: Authenticate and execute permanent read-only planner
+        shell: bash
+        run: |
+          set -euo pipefail
+          main=513b61742c97b5445b4b9279213bd495afeb6fd1
+          test "$(git rev-parse HEAD)" = "$main"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$main"
+          test -z "$(git status --porcelain --untracked-files=all)"
+          spec=data/reconciliation/venue-identity-maintenance/air-force-depaul-alumni-hall.json
+          test ! -e "$spec"
+          mkdir -p "$(dirname "$spec")" "$RUNNER_TEMP/air-force-venue-plan"
+          printf '%s' 'ewogICJzY2hlbWFfdmVyc2lvbiI6IDEsCiAgIm1lcmdlcyI6IFsKICAgIHsKICAgICAgInN1cnZpdm9yX3ZlbnVlX2lkIjogIlZFTi0wMDAwMDYiLAogICAgICAiYWJzb3JiZWRfdmVudWVfaWQiOiAiVkVOLTAwMTAyOCIsCiAgICAgICJyZXNvbHV0aW9uX2Jhc2lzIjogIkNvbnRyb2wgQ2VudGVyLWRlc2lnbmF0ZWQgc2FtZSBwaHlzaWNhbCBBbHVtbmkgSGFsbCAvIERlUGF1bCBBbHVtbmkgSGFsbCwgQ2hpY2FnbywgSWxsaW5vaXM7IHJldGFpbiBWRU4tMDAwMDA2LCBwcmVzZXJ2ZSBib3RoIG5hbWVzLCBhbmQgcHJlc2VydmUgZXhpc3RpbmcgaGlzdG9yaWNhbCBnYW1lIGZhY3RzIGFuZCBzb3VyY2UgZXZpZGVuY2UuIgogICAgfQogIF0sCiAgImdlb2dyYXBoeV9jb3JyZWN0aW9ucyI6IFtdCn0K' | base64 -d > "$spec"
+          echo "5f2b73e3b68d16bc57bca4f8c398ce09108016637b58a341430f80ee10a9853c  $spec" | sha256sum -c -
+          cp "$spec" "$RUNNER_TEMP/air-force-venue-plan/spec.json"
+          sha256sum tools/venue_identity_transaction.py | tee "$RUNNER_TEMP/air-force-venue-plan/planner-tool-sha256.txt"
+          set +e
+          python3 tools/venue_identity_transaction.py plan "$spec" --output "$RUNNER_TEMP/air-force-venue-plan/plan.json" 2>&1 | tee "$RUNNER_TEMP/air-force-venue-plan/planner.log"
+          result=${PIPESTATUS[0]}
+          set -e
+          if test -f "$RUNNER_TEMP/air-force-venue-plan/plan.json"; then
+            cat "$RUNNER_TEMP/air-force-venue-plan/plan.json"
+            sha256sum "$RUNNER_TEMP/air-force-venue-plan/plan.json"
+          fi
+          test "$(git rev-parse HEAD)" = "$main"
+          git diff --exit-code HEAD --
+          test "$(git status --porcelain --untracked-files=all)" = "?? $spec"
+          exit "$result"
+      - name: Preserve read-only plan evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: air-force-depaul-venue-plan-513b6174
+          path: ${{ runner.temp }}/air-force-venue-plan/
+          if-no-files-found: error
+          retention-days: 14
