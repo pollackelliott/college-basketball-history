@@ -122,6 +122,117 @@ def validate_candidate_scope(paths: list[str]) -> None:
         )
 
 
+def candidate_pr_idle_route(state: dict[str, Any]) -> bool:
+    """True only for a read-only Stage 1 checkpoint; other routes still need
+    their existing operation-specific Stage 2 or recovery authority checks."""
+    from remote_implementation_control import validate_control_state
+
+    validate_control_state(state)
+    if (
+        state.get("lifecycle_state") != "IDLE"
+        or state.get("recovery_required") is not False
+        or any(value is not None for key, value in state.items() if key.startswith("active_"))
+    ):
+        raise Stop("CANDIDATE_RUNTIME_CONTROL_NOT_SAFELY_IDLE")
+    last = state.get("last_operation") or {}
+    tx = state.get("transaction_state")
+    if tx == "IDLE" and last.get("operation") == "STAGE1_INVENTORY":
+        return True
+    if tx == "COMPLETE" or (
+        tx in {"ABANDONED_PREPARED_NOT_PUBLISHED", "ABANDONED_NOT_ATTEMPTED"}
+        and last.get("operation") == "RECOVER"
+    ):
+        return False
+    raise Stop("CANDIDATE_RUNTIME_UNSUPPORTED_IDLE_TRANSACTION")
+
+
+def authenticate_stage1_candidate_route(
+    state: dict[str, Any], control: Path, candidate_repo: Path,
+    candidate_sha: str, pr_base_sha: str,
+) -> tuple[str, str]:
+    """Bind a consumed read-only Stage 1 request and exact current tooling delta."""
+    import re
+
+    def require(condition: bool, reason: str) -> None:
+        if not condition:
+            raise Stop("CANDIDATE_STAGE1_" + reason)
+
+    def sha(value: Any, length: int) -> bool:
+        return isinstance(value, str) and bool(re.fullmatch(r"[0-9a-f]{%d}" % length, value))
+
+    require(candidate_pr_idle_route(state), "NOT_READ_ONLY_STAGE1")
+    last = state["last_operation"]
+    school, rid = last.get("school_key"), last.get("request_id")
+    require(all(isinstance(x, str) and re.fullmatch(r"[a-z0-9][a-z0-9-]*", x)
+                for x in (school, rid)), "INVALID_REQUEST_IDENTITY")
+    require(rid in state["accepted_request_ids"] and rid in state["consumed_request_ids"]
+            and rid not in state["abandoned_request_ids"], "REQUEST_NOT_CONSUMED")
+    checkpoint = f".remote-implementation/checkpoints/{school}/{rid}/checkpoint-manifest.json"
+    require(last.get("checkpoint_manifest_path") == checkpoint, "CHECKPOINT_PATH_MISMATCH")
+    raw = (control / checkpoint).read_bytes()
+    require(sha256_bytes(raw) == last.get("checkpoint_manifest_sha256"), "CHECKPOINT_HASH_MISMATCH")
+    manifest = json.loads(raw)
+    base = last.get("protected_main_sha")
+    status = last.get("stage1_status")
+    count = manifest.get("stage1_blocker_count")
+    require(
+        manifest.get("schema_version") == 1
+        and manifest.get("kind") == "REMOTE_IMPLEMENTATION_STAGE1_CHECKPOINT"
+        and manifest.get("school_key") == school and manifest.get("request_id") == rid
+        and sha(base, 40) and manifest.get("protected_main_sha") == base
+        and status in {"PASS", "BLOCKED"} and manifest.get("stage1_status") == status
+        and type(count) is int and (count == 0 if status == "PASS" else count > 0)
+        and sha(manifest.get("research_base_sha"), 40)
+        and sha(manifest.get("research_checkpoint_sha256"), 64),
+        "CHECKPOINT_AUTHORITY_MISMATCH",
+    )
+    sidecars = manifest.get("sidecars")
+    require(isinstance(sidecars, dict)
+            and {"request.json", "stage1-reconciliation.json"} <= sidecars.keys()
+            and sidecars["stage1-reconciliation.json"] == last.get("stage1_reconciliation_sha256"),
+            "SIDECAR_AUTHORITY_MISMATCH")
+    directory = (control / checkpoint).parent
+    for name, digest in sidecars.items():
+        require(name in {"request.json", "stage1-reconciliation.json",
+                         "venue-reconciliation.json", "conference-reconciliation.json"}
+                and sha(digest, 64), "SIDECAR_INVALID")
+        require(sha256_bytes((directory / name).read_bytes()) == digest, "SIDECAR_HASH_MISMATCH")
+    request_raw = (directory / "request.json").read_bytes()
+    request = json.loads(request_raw)
+    live_request = control / ".remote-implementation/request.json"
+    require(live_request.is_file() and live_request.read_bytes() == request_raw,
+            "LIVE_REQUEST_CHANGED")
+    authority = request.get("authority")
+    research = request.get("research_checkpoint") or {}
+    require(
+        request.get("kind") == "REMOTE_IMPLEMENTATION_REQUEST"
+        and request.get("schema_version") == 1
+        and request.get("operation") == "STAGE1_INVENTORY"
+        and request.get("request_id") == rid and request.get("school_key") == school
+        and request.get("expected_protected_main_sha") == base
+        and research.get("sha256") == manifest.get("research_checkpoint_sha256")
+        and research.get("research_base_sha") == manifest.get("research_base_sha")
+        and isinstance(authority, dict) and bool(authority)
+        and all(value is False for value in authority.values()),
+        "REQUEST_AUTHORITY_MISMATCH",
+    )
+    report = json.loads((directory / "stage1-reconciliation.json").read_bytes())
+    require(report.get("school_key") == school and report.get("status") == status
+            and report.get("blocker_count") == count
+            and report.get("research_zip_sha256") == research.get("sha256")
+            and report.get("research_base_sha") == research.get("research_base_sha"),
+            "RECONCILIATION_MISMATCH")
+    require(sha(candidate_sha, 40) and sha(pr_base_sha, 40), "INVALID_PR_SHA")
+    paths, current_main = candidate_changed_paths(candidate_repo, base, candidate_sha)
+    require(current_main == pr_base_sha and bool(paths), "PR_BASE_OR_SCOPE_MISMATCH")
+    validate_candidate_scope(paths)
+    # Include both sides of a rename in the scope census.
+    exact_paths = _run_git(candidate_repo, "diff", "--no-renames", "--name-only",
+                           f"{current_main}..{candidate_sha}").stdout.splitlines()
+    validate_candidate_scope(exact_paths)
+    return checkpoint, current_main
+
+
 SITE_BLOCKER_KEYS = (
     "strict_home_gap_rows",
     "strict_ncaa_gap_rows",

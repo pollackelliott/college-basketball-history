@@ -1,3 +1,5 @@
+import hashlib
+import json
 import subprocess
 import sys
 import tempfile
@@ -9,6 +11,8 @@ sys.path.insert(0, str(ROOT / "tools"))
 
 from remote_implementation_io import Stop  # noqa: E402
 from stage2_candidate_runtime_rehearsal import (  # noqa: E402
+    authenticate_stage1_candidate_route,
+    candidate_pr_idle_route,
     candidate_changed_paths,
     candidate_census_decision_universe,
     classify_candidate_result,
@@ -80,6 +84,128 @@ class CandidateRuntimeLiveMainScopeTests(unittest.TestCase):
             self.git(repo, "commit", "-qm", "stale candidate")
             with self.assertRaisesRegex(Stop, "NOT_BASED_ON_CURRENT_MAIN"):
                 candidate_changed_paths(repo, old, self.git(repo, "rev-parse", "HEAD"))
+
+
+    def test_read_only_stage1_route_authenticates_both_terminal_statuses(self):
+        for status, count in (("PASS", 0), ("BLOCKED", 1)):
+            with self.subTest(status=status), tempfile.TemporaryDirectory() as tmp:
+                root = Path(tmp)
+                repo, old, main, head = self.prepare(root)
+                state, control = self.stage1_fixture(root, old, status, count)
+                checkpoint, scoped_main = authenticate_stage1_candidate_route(
+                    state, control, repo, head, main)
+                self.assertEqual(checkpoint, state["last_operation"]["checkpoint_manifest_path"])
+                self.assertEqual(scoped_main, main)
+
+    def stage1_fixture(self, root, base, status="BLOCKED", count=1):
+        from remote_implementation_control import initial_control_state
+        state = initial_control_state()
+        rid, school = "example-stage1-0001", "example"
+        control = root / "control"
+        path = f".remote-implementation/checkpoints/{school}/{rid}/checkpoint-manifest.json"
+        directory = (control / path).parent
+        directory.mkdir(parents=True)
+        def write(name, payload):
+            raw = (json.dumps(payload, sort_keys=True) + "\n").encode()
+            (directory / name).write_bytes(raw)
+            return hashlib.sha256(raw).hexdigest()
+        request = {
+            "schema_version": 1, "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+            "request_id": rid, "school_key": school, "operation": "STAGE1_INVENTORY",
+            "expected_protected_main_sha": base, "authority": {"phase0": False, "owner_gate_1": False},
+            "research_checkpoint": {"sha256": "a" * 64, "research_base_sha": "b" * 40},
+        }
+        sidecars = {
+            "request.json": write("request.json", request),
+            "stage1-reconciliation.json": write("stage1-reconciliation.json", {
+                "school_key": school, "status": status, "blocker_count": count,
+                "research_zip_sha256": "a" * 64, "research_base_sha": "b" * 40,
+            }),
+        }
+        digest = write("checkpoint-manifest.json", {
+            "schema_version": 1, "kind": "REMOTE_IMPLEMENTATION_STAGE1_CHECKPOINT",
+            "request_id": rid, "school_key": school, "protected_main_sha": base,
+            "research_checkpoint_sha256": "a" * 64, "research_base_sha": "b" * 40,
+            "stage1_status": status, "stage1_blocker_count": count, "sidecars": sidecars,
+        })
+        (control / ".remote-implementation/request.json").write_bytes(
+            (directory / "request.json").read_bytes())
+        state.update(current_sequence=1, accepted_request_ids=[rid], consumed_request_ids=[rid],
+                     last_operation={"operation": "STAGE1_INVENTORY", "request_id": rid,
+                                     "school_key": school, "protected_main_sha": base,
+                                     "stage1_status": status, "checkpoint_manifest_path": path,
+                                     "checkpoint_manifest_sha256": digest,
+                                     "stage1_reconciliation_sha256": sidecars["stage1-reconciliation.json"]})
+        return state, control
+
+    def test_stage1_route_rejects_tampered_checkpoint_and_pending_request(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            repo, old, main, head = self.prepare(root)
+            state, control = self.stage1_fixture(root, old)
+            checkpoint = control / state["last_operation"]["checkpoint_manifest_path"]
+            original = checkpoint.read_bytes()
+            checkpoint.write_bytes(original + b" ")
+            with self.assertRaisesRegex(Stop, "CHECKPOINT_HASH_MISMATCH"):
+                authenticate_stage1_candidate_route(state, control, repo, head, main)
+            checkpoint.write_bytes(original)
+            report = checkpoint.parent / "stage1-reconciliation.json"
+            original_report = report.read_bytes()
+            report.write_bytes(original_report + b" ")
+            with self.assertRaisesRegex(Stop, "SIDECAR_HASH_MISMATCH"):
+                authenticate_stage1_candidate_route(state, control, repo, head, main)
+            report.write_bytes(original_report)
+            (control / ".remote-implementation/request.json").write_text("{}")
+            with self.assertRaisesRegex(Stop, "LIVE_REQUEST_CHANGED"):
+                authenticate_stage1_candidate_route(state, control, repo, head, main)
+
+    def test_stage1_route_rejects_non_tooling_delta_and_stale_pr_base(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            repo, old, main, head = self.prepare(root)
+            state, control = self.stage1_fixture(root, old)
+            with self.assertRaisesRegex(Stop, "PR_BASE_OR_SCOPE_MISMATCH"):
+                authenticate_stage1_candidate_route(state, control, repo, head, old)
+            (repo / "data/reference/example.csv").write_text("forbidden edit\n")
+            self.git(repo, "add", ".")
+            self.git(repo, "commit", "-qm", "data edit")
+            with self.assertRaisesRegex(Stop, "NON_TOOLING_PATHS"):
+                authenticate_stage1_candidate_route(state, control, repo,
+                                                    self.git(repo, "rev-parse", "HEAD"), main)
+
+    def test_idle_route_preserves_stage2_and_rejects_unsafe_authority(self):
+        from remote_implementation_control import initial_control_state, RemoteImplementationError
+        from copy import deepcopy
+        with tempfile.TemporaryDirectory() as tmp:
+            state, _ = self.stage1_fixture(Path(tmp), "a" * 40)
+            self.assertTrue(candidate_pr_idle_route(state))
+            for field, value in (("recovery_required", True), ("active_lock_owner", "other"),
+                                 ("active_request_id", "other"), ("active_lock_commit", "c" * 40),
+                                 ("transaction_state", "STAGE2_CENSUS_RUNNING")):
+                with self.subTest(field=field):
+                    unsafe = deepcopy(state)
+                    unsafe[field] = value
+                    with self.assertRaises((Stop, RemoteImplementationError)):
+                        candidate_pr_idle_route(unsafe)
+            ambiguous = deepcopy(state)
+            ambiguous["last_operation"]["operation"] = "STAGE2_CENSUS"
+            with self.assertRaisesRegex(Stop, "UNSUPPORTED_IDLE_TRANSACTION"):
+                candidate_pr_idle_route(ambiguous)
+            for operation in ("STAGE2_CENSUS", "STAGE2_PROPOSAL_REHEARSAL",
+                              "STAGE2_PRESEAL_REHEARSAL", "PHASE0"):
+                complete = initial_control_state()
+                complete.update(transaction_state="COMPLETE", last_operation={"operation": operation})
+                self.assertFalse(candidate_pr_idle_route(complete))
+
+    def test_stage1_workflow_route_preserves_explicit_dispatch(self):
+        workflow = (ROOT / ".github/workflows/stage2-candidate-runtime-rehearsal.yml").read_text()
+        self.assertIn("if candidate_pr_idle_route(state):", workflow)
+        self.assertIn("mode = 'READ_ONLY_STAGE1'", workflow)
+        self.assertIn("authenticate_stage1_candidate_route(", workflow)
+        self.assertIn('elif [[ "$AUTHORITY_MODE" == "READ_ONLY_STAGE1" ]]; then', workflow)
+        self.assertIn("elif event == 'workflow_dispatch':", workflow)
+        self.assertIn("checkpoint = os.environ['INPUT_CHECKPOINT_PATH']", workflow)
+        self.assertIn("mode = 'BLOCKED_PROPOSAL'", workflow)
 
 
 class CandidateRuntimeScopeTests(unittest.TestCase):

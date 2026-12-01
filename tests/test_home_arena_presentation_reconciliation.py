@@ -105,33 +105,101 @@ class ReconciledHomeArenaTests(unittest.TestCase):
         for school, ids in HELD.items():
             self.assertTrue(ids.isdisjoint({r["venue_id"] for r in index.get(school, [])}), school)
 
-    def test_concise_formerly_and_no_identity_merge(self):
+    def test_concise_formerly(self):
         index = payload()
         centre = next(r for r in index["saint-louis"] if r["venue_id"] == "VEN-000060")
         self.assertEqual(centre["former_names"], ["Kiel Center", "Savvis Center"])
         self.assertNotIn("(same physical building", str(index["saint-louis"]))
         self.assertNotIn("depaul", index)
+
+    def registered_depaul_hall_id(self):
+        """Validate exactly the two permitted registry states, not a loose ID fallback."""
         registry = rows(ROOT / "data/reference/venues.csv")
         keys = {r["venue_id"]: r["venue_key"] for r in registry}
         self.assertEqual(keys["VEN-000006"], "alumni-hall-depaul")
-        self.assertEqual(keys["VEN-001028"], "depaul-alumni-hall")
         self.assertEqual(keys["VEN-000800"], "alumni-gym-chicago")
-        self.assertEqual(len({keys[x] for x in ("VEN-000006", "VEN-001028", "VEN-000800")}), 3)
+        self.assertNotEqual(keys["VEN-000006"], keys["VEN-000800"])
+        names = rows(ROOT / "data/reference/venue-names.csv")
+        alumni = [r for r in names if r["venue_name"] == "Alumni Hall"
+                  and r["venue_id"] == "VEN-000006"]
+        self.assertTrue(any(r["name_type"] == "PROJECT_DISPLAY" for r in alumni))
+        depaul_names = [r for r in names if r["venue_name"] == "DePaul Alumni Hall"]
+        if "VEN-001028" in keys:
+            self.assertEqual(keys["VEN-001028"], "depaul-alumni-hall")
+            self.assertEqual(len({keys[x] for x in ("VEN-000006", "VEN-001028", "VEN-000800")}), 3)
+            self.assertEqual({r["venue_id"] for r in depaul_names}, {"VEN-001028"})
+            self.assertTrue(any(r["name_type"] == "PROJECT_DISPLAY" for r in depaul_names))
+            return "VEN-001028"
+        self.assertNotIn("depaul-alumni-hall", keys.values())
+        self.assertFalse(any(r["venue_id"] == "VEN-001028" for r in names))
+        self.assertEqual({r["venue_id"] for r in depaul_names}, {"VEN-000006"})
+        self.assertTrue(any(r["name_type"] == "HISTORICAL_OR_ALIAS" for r in depaul_names))
+        return "VEN-000006"
 
     def test_accepted_loyola_1984_85_assignments_unchanged(self):
+        hall_id = self.registered_depaul_hall_id()
         venues = rows(ROOT / "schools/loyola-chicago/venues.csv")
-        hall = next(v for v in venues if v["venue_id"] == "VEN-001028")
+        halls = [v for v in venues if v["venue_id"] == hall_id]
+        self.assertEqual(len(halls), 1)
+        hall = halls[0]
+        self.assertEqual(hall["venue_key"], {"VEN-001028": "depaul-alumni-hall",
+                                            "VEN-000006": "alumni-hall-depaul"}[hall_id])
+        self.assertEqual(hall["canonical_name"], "DePaul Alumni Hall")
+        self.assertEqual((hall["city"], hall["state"]), ("Chicago", "IL"))
+        self.assertEqual(hall["relationship_type"], "ACCEPTED_EXACT_HOME_GAME_ASSIGNMENTS")
+        self.assertEqual(hall["games_currently_assigned"], "10")
+        if hall_id == "VEN-000006":
+            self.assertFalse(any(v["venue_id"] == "VEN-001028" for v in venues))
+        gym = [v for v in venues if v["venue_id"] == "VEN-000800"]
+        self.assertEqual(len(gym), 1)
+        self.assertEqual(gym[0]["venue_key"], "alumni-gym-chicago")
+        self.assertEqual(gym[0]["canonical_name"], "Alumni Gym")
+        expected = {
+            "LOY-STG1-01447": "1984-12-01", "LOY-STG1-01450": "1984-12-13",
+            "LOY-STG1-01452": "1984-12-18", "LOY-STG1-01459": "1985-01-19",
+            "LOY-STG1-01460": "1985-01-21", "LOY-STG1-01463": "1985-02-02",
+            "LOY-STG1-01464": "1985-02-04", "LOY-STG1-01465": "1985-02-09",
+            "LOY-STG1-01469": "1985-02-23", "LOY-STG1-01470": "1985-02-25",
+        }
         accepted_ids = hall["accepted_home_game_ids"].split(";")
         self.assertEqual(len(accepted_ids), 10)
-        self.assertEqual(len(set(accepted_ids)), 10)
+        self.assertEqual(set(accepted_ids), set(expected))
+        self.assertEqual(hall["accepted_home_game_dates"].split(";"), list(expected.values()))
         self.assertEqual(hall["first_assigned_game"], "1984-12-01")
         self.assertEqual(hall["last_assigned_game"], "1985-02-25")
+        self.assertTrue(set(accepted_ids).isdisjoint(gym[0]["accepted_home_game_ids"].split(";")))
         by_id = {r["source_game_id"]: r for r in rows(ROOT / "schools/loyola-chicago/source-games.csv")}
-        for game_id in accepted_ids:
-            game = by_id[game_id]
+        for game_id, date in expected.items():
+            with self.subTest(game_id=game_id):
+                game = by_id[game_id]
+                self.assertEqual(game["game_date"], date)
+                self.assertEqual(game["season_label"], "1984-1985")
+                self.assertEqual(game["source_site_candidate"], "")
+                self.assertEqual(game["source_venue_name"], "")
+                self.assertEqual(game["curated_site_type"], "SOURCE_PROGRAM_HOME")
+                self.assertEqual(game["curated_venue_name"], "DePaul Alumni Hall")
+        # The ten exact dates must also remain competitive Loyola HOME games
+        # at the registered identity, not just unchanged source-ledger rows.
+        with (ROOT / "data/canonical/games.csv").open(encoding="utf-8-sig", newline="") as source:
+            canonical = [r for r in csv.DictReader(source)
+                         if r["designated_home_team_key"] == "loyola-chicago"
+                         and r["game_date"] in expected.values()]
+        self.assertEqual(len(canonical), 10)
+        self.assertEqual({r["game_date"] for r in canonical}, set(expected.values()))
+        for game in canonical:
             self.assertEqual(game["season_label"], "1984-1985")
-            self.assertEqual(game["curated_site_type"], "SOURCE_PROGRAM_HOME")
-            self.assertEqual(game["curated_venue_name"], "DePaul Alumni Hall")
+            self.assertNotIn(game["site_type"], {"NEUTRAL", "UNKNOWN", ""})
+            self.assertEqual(game["venue_id"], hall_id)
+
+    def test_northwestern_temporary_depaul_relocation_preserved(self):
+        from home_arena_annotation_overrides import build_annotation_overrides
+        overrides = build_annotation_overrides(
+            "northwestern", rows(ROOT / "schools/northwestern/venues.csv")
+        )
+        relocation = next(r for r in overrides if r["venue_id"] == "VEN-000006")
+        self.assertEqual(relocation["role"], "temporary")
+        self.assertEqual(relocation["display_years"], "1982–1983")
+        self.assertEqual(relocation["name"], "Alumni Hall (DePaul)")
 
     @unittest.skipUnless(shutil.which("node"), "Node.js required for browser helper tests")
     def test_stints_are_separate_and_depaul_tenure_is_bounded(self):
@@ -162,17 +230,25 @@ process.stdout.write(JSON.stringify({
  depaulLateYearsUnpublishedAsPrincipal:!homeArenaHistoryMarkup("depaul").includes("1999–2000"),
 }));
 """
-        run = subprocess.run(["node", "-"], input=fixture, text=True, capture_output=True, timeout=20)
-        self.assertEqual(run.returncode, 0, run.stderr)
-        facts = json.loads(run.stdout)
-        self.assertEqual(facts["grouped"], 1)
-        self.assertEqual(facts["stints"], [{"start": 2019, "end": 2019}, {"start": 2021, "end": 2021}])
-        self.assertEqual(facts["genuinelyDifferent"], 3)
-        self.assertTrue(facts["gapMarkup"])
-        self.assertEqual(len(facts["depaul"]), 1)
-        self.assertEqual(facts["depaul"][0]["displayYears"], "1956–1980")
-        self.assertTrue(facts["depaulLateYearsUnpublishedAsPrincipal"])
-        self.assertEqual(facts["loyolaIds"], ["VEN-000800", "VEN-001028"])
+        for hall_id, hall_name in (("VEN-001028", "DePaul Alumni Hall"),
+                                   ("VEN-000006", "Alumni Hall")):
+            with self.subTest(hall_id=hall_id):
+                candidate = fixture.replace(
+                    'pair("1984-1985","VEN-001028","DePaul Alumni Hall")',
+                    f'pair("1984-1985","{hall_id}","{hall_name}")',
+                )
+                run = subprocess.run(["node", "-"], input=candidate, text=True,
+                                     capture_output=True, timeout=20)
+                self.assertEqual(run.returncode, 0, run.stderr)
+                facts = json.loads(run.stdout)
+                self.assertEqual(facts["grouped"], 1)
+                self.assertEqual(facts["stints"], [{"start": 2019, "end": 2019}, {"start": 2021, "end": 2021}])
+                self.assertEqual(facts["genuinelyDifferent"], 3)
+                self.assertTrue(facts["gapMarkup"])
+                self.assertEqual(len(facts["depaul"]), 1)
+                self.assertEqual(facts["depaul"][0]["displayYears"], "1956–1980")
+                self.assertTrue(facts["depaulLateYearsUnpublishedAsPrincipal"])
+                self.assertEqual(facts["loyolaIds"], sorted(["VEN-000800", hall_id]))
 
 
 if __name__ == "__main__":
