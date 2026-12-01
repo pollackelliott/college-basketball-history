@@ -191,6 +191,7 @@ DB.games.a=[
  home("2021-2022","VEN-1","Arena A"),home("2022-2023","VEN-1","Arena A")];
 """ + HELPERS + r"""
 const history=homeArenaEras("a"), overlap=sharedConferenceEras("a","b");
+const inferredAliasMarkup = homeArenaHistoryMarkup("a");
 const leagueCard=sharedConferenceHistoryMarkup("a","b",[
  {season:"1975-1976",results:{a:"W"}},
  {season:"1982-1983",results:{a:"W"}},
@@ -217,7 +218,7 @@ process.stdout.write(JSON.stringify({
  overlap:overlap.map(x=>[x.start,x.end,x.name]),
  WL:leagueCard.includes("2–1"), noIndependent:!leagueCard.includes("Independent"),
  noCard:sharedConferenceHistoryMarkup("a","absent",[])==="",
- alias:homeArenaHistoryMarkup("a").includes("Formerly Old Fieldhouse")
+ alias:inferredAliasMarkup.includes("Formerly Old Fieldhouse")
 }));
 """
         run = subprocess.run(["node", "-"], input=fixture, text=True, capture_output=True, timeout=20)
