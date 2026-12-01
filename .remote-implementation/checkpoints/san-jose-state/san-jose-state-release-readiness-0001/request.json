@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-jose-state-release-readiness-0001",
+  "school_key": "san-jose-state",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "884bc27e8a3c3300a367563c5fdc4e1fd477be0c",
+  "previous_control_state_sha256": "bc7445344d702bdf2901eba3b8f09b999d03aaa8bc86d6144244c72cfd8c2609",
+  "expected_protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "target_branch": "data/san-jose-state-onboarding",
+  "target_sha": "889ca790bd211ebb59e25a67f2f9be3a91267b71",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/san-jose-state/san-jose-state-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "9785aebad71e2f24675a80b2dd6cf6f2ac52ea2be7464e9e73cc5f7984a69805"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/san-jose-state/san-jose-state-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "36cf0a85368f41aaab33d5d9abdc465557059d1b63cbc60d5daad0edc83cb709"
+  },
+  "approved_plan_hash": "4c8d82aafb0feccb581dd70130787ba1988e2afbde9d50c4f9ea249255869f81",
+  "release_manifest_sha256": "d62cc48f9a6e9a2d89afa437eee840254b2343ce7a57898e64827011de2f5f4f",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "san-jose-state-release-preview-0001"
+  },
+  "creation_provenance": {
+    "origin": "SJSU same serialized Implementation school lane via GitHub connector",
+    "authorization": "Owner said 'Proceed' to start San Jose State Stage 4 release preparation in this conversation, after independently verified sealed apply and durable Stage 3 closeout. Authorizes guarded read-only release readiness with repository-owned exact packet continuation to connector PR creation and independent exact PR-head Vercel Preview verification; stops for explicit Owner Gate 2. No merge, Gate 2 approval, protected main mutation or Production authorization."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": true,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  }
+}
