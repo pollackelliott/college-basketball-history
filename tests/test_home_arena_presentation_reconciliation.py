@@ -124,8 +124,8 @@ class ReconciledHomeArenaTests(unittest.TestCase):
         accepted_ids = hall["accepted_home_game_ids"].split(";")
         self.assertEqual(len(accepted_ids), 10)
         self.assertEqual(len(set(accepted_ids)), 10)
-        self.assertEqual(hall["relationship_start"], "1984-12-01")
-        self.assertEqual(hall["relationship_end"], "1985-02-25")
+        self.assertEqual(hall["first_assigned_game"], "1984-12-01")
+        self.assertEqual(hall["last_assigned_game"], "1985-02-25")
         by_id = {r["source_game_id"]: r for r in rows(ROOT / "schools/loyola-chicago/source-games.csv")}
         for game_id in accepted_ids:
             game = by_id[game_id]
