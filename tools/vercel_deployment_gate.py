@@ -13,6 +13,8 @@ import os
 
 
 PUBLICATION_BRANCH_PREFIXES = ("data/", "maintenance/")
+# Owner-approved exact-branch Preview exception; must be removed before merge.
+PREVIEW_PROTOTYPE_BRANCH = "feature/history-cards-prototype-2026-11-30"
 
 
 def should_skip(*, ref: str, parent_available: bool, site_diff_returncode: int) -> bool:
@@ -24,7 +26,7 @@ def should_skip(*, ref: str, parent_available: bool, site_diff_returncode: int) 
     else is non-deployable.
     """
     del parent_available, site_diff_returncode
-    if ref == "main":
+    if ref == "main" or ref == PREVIEW_PROTOTYPE_BRANCH:
         return False
     if ref.startswith(PUBLICATION_BRANCH_PREFIXES):
         return False
