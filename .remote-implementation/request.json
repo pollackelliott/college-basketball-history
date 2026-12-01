@@ -1,6 +1,32 @@
 {
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-jose-state-release-readiness-0001",
+  "school_key": "san-jose-state",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "884bc27e8a3c3300a367563c5fdc4e1fd477be0c",
+  "previous_control_state_sha256": "bc7445344d702bdf2901eba3b8f09b999d03aaa8bc86d6144244c72cfd8c2609",
+  "expected_protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
+  "target_branch": "data/san-jose-state-onboarding",
+  "target_sha": "889ca790bd211ebb59e25a67f2f9be3a91267b71",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/san-jose-state/san-jose-state-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "9785aebad71e2f24675a80b2dd6cf6f2ac52ea2be7464e9e73cc5f7984a69805"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/san-jose-state/san-jose-state-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "36cf0a85368f41aaab33d5d9abdc465557059d1b63cbc60d5daad0edc83cb709"
+  },
   "approved_plan_hash": "4c8d82aafb0feccb581dd70130787ba1988e2afbde9d50c4f9ea249255869f81",
-  "approved_plan_sha256": "f2a6dd80092ff4e32ab3f6e9ef064d68320d232bb2668fed5f969bcde4aa9641",
+  "release_manifest_sha256": "d62cc48f9a6e9a2d89afa437eee840254b2343ce7a57898e64827011de2f5f4f",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "san-jose-state-release-preview-0001"
+  },
+  "creation_provenance": {
+    "origin": "SJSU same serialized Implementation school lane via GitHub connector",
+    "authorization": "Owner said 'Proceed' to start San Jose State Stage 4 release preparation in this conversation, after independently verified sealed apply and durable Stage 3 closeout. Authorizes guarded read-only release readiness with repository-owned exact packet continuation to connector PR creation and independent exact PR-head Vercel Preview verification; stops for explicit Owner Gate 2. No merge, Gate 2 approval, protected main mutation or Production authorization."
+  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -11,7 +37,7 @@
     "release_gate2_approval": false,
     "release_preview_verify": false,
     "release_production_proof": false,
-    "release_readiness": false,
+    "release_readiness": true,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
@@ -20,36 +46,7 @@
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": true,
+    "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
-  },
-  "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from san-jose-state-stage2-gate1-seal-0001",
-    "origin": "repository-owned Stage 2 phase continuation"
-  },
-  "decision_id_set_sha256": "bd4aeffe723f858ae6d3edea80033fa773a2b03fc425ab959e71edbcb1a28218",
-  "decision_universe_sha256": "335f7bd484eb2ecbd09136514f45ce898641d33866d596af07b8cc05a492ab74",
-  "expected_protected_main_sha": "af9df1c789ed77ca96f8e42460923f4adb1d3dd5",
-  "filled_review_sha256": "cefd2f550d454e505068a17d94f2d9a6238746cfd80d53676adc950e7bfa5365",
-  "integration_freeze_sha256": "7beb2c01977ceee0ca354aa6f8d4714b87370f470bdce61da102a2de7791e3b0",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_SEALED_APPLY",
-  "owner_gate_1_approval_sha256": "44d2f514bdf3c9eb86124571f14940a862316742f52fcdda8931f1c880b96bb8",
-  "previous_control_state_commit": "09c752bd63ed31408dedd1d89a6c2895a7e4662a",
-  "previous_control_state_sha256": "21cdebc376e829a61e8297176a6f9b2d521f582b73e2f03185be4e69d30ded53",
-  "recommendation_map_sha256": "ee824f55ed9252a2a2eaf6bcfdb92dbbb7e6857cc306902fcd89967788fc45d6",
-  "request_id": "san-jose-state-stage2-sealed-apply-0001",
-  "schema_version": 1,
-  "school_key": "san-jose-state",
-  "semantic_snapshot_sha256": "72b0ec173d87b3b3ed1af90ecd53259072ca18731b218e41b303394e1256393b",
-  "stage2_gate1_seal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-stage2-gate1-seal-0001/checkpoint-manifest.json",
-    "sha256": "2db276f296929e90ce96fee195e9d756edb0e2c1313646dc5272a575909941a1"
-  },
-  "stage2_gate1_seal_verification": {
-    "path": ".remote-implementation/verifications/san-jose-state/san-jose-state-stage2-gate1-seal-0001/stage2-gate1-seal-verification.json",
-    "sha256": "c29b06f4c6f0a2b6fed7aded0bc68316f5d719ad112750987b9e113c6f9a175d"
-  },
-  "target_branch": "data/san-jose-state-onboarding",
-  "target_sha": "ce84837229ee0fdd4fa2db8cc1c9fd4f26493464"
+  }
 }
