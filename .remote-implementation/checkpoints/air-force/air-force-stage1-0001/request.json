@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "air-force-stage1-0001",
+  "school_key": "air-force",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "56e59b1c9a7e8891a60dc5fc732de13c04c05d5a",
+  "previous_control_state_sha256": "1821bdc34c09670b47a800af21190da6ed6d0474d58c4270d605bcbbcf21ffd1",
+  "expected_protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "research_checkpoint": {
+    "sha256": "28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a",
+    "research_base_sha": "3f5a15458aa468347e56e669327d6fe4c9c6ee69",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "56e59b1c9a7e8891a60dc5fc732de13c04c05d5a",
+      "path_prefix": ".remote-implementation/transports/air-force/air-force-stage1-0001/part-",
+      "part_count": 16
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null,
+  "creation_provenance": {
+    "origin": "Owner-designated Air Force original complete-institutional RESEARCH_FROZEN Stage 7 checkpoint 0059; exact ZIP SHA-256 28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a and original research Git blob 742114145724f40f3dc5e4ca39b27ff1594b287d. 1928 games, 1956-57 inception, 1957-58+ accepted top-level scope, NON_D1 owner scan APPROVED, Stage 6 self-challenge PASS. Exact base64 ZIP Git-parts transport committed immediately before this request.",
+    "authorization": "Owner explicitly designated Air Force the sole serialized Implementation lane and authorized ordinary-school Stage 1 frozen intake, full current-main read-only reconciliation inventory, and Integration Freeze preparation only. Run the permanent current-main Stage 1 inventory and preserve complete detected program/opponent/venue/conference/site/scope and shared-reference population. Preserve binding 1960-03-07 DePaul HOME Air Force ROAD ruling; treat VEN-000006 / VEN-001028 as an observation, not shared mutation authority. No Phase 0, Stage 2, owner gates, global maintenance, protected-main mutation, preview, merge, or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "phase0_scope_supersession": false,
+    "release_presentation_refresh": false
+  }
+}
