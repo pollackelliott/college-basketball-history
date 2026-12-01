@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A1_OFFICIAL_SERIES_TRANCHE_0052_PARTITIONED_CHECKPOINT_V1",
+  "school_key": "fresno-state",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "research_parent_sha": "d84c4cb6d362c07addf49f8799d1505189af34df",
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "checkpoint_path": "research/fresno-state-all-history-expansion/stage3a1/stage3a1-official-series-reconciliation-0052/",
+  "parent_stage3a0_checkpoint": "research/fresno-state-all-history-expansion/stage3a0/stage3a0-census-complete-0051/",
+  "parent_stage3a0_zip_sha256": "37bced4c6db4389e4d4f9bf8e3564a5e82e9b89ead26c32b5b522efe97d4b57c",
+  "stage2_ledger_git_blob_sha": "af6384edd83f9885f27b85b30f8863fab313e2e2",
+  "source_pdf_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gobulldogs.com/documents/2025/11/5/NEW_25-26_MBB_Media_Guide_V2.pdf?timestamp=20251105032632",
+  "source_pdf_sha256": "2cd8314dfbf8b4ddbc136c447cc25d0f221559436b412bdd30156afbd2a80d4e",
+  "source_series_families": [
+    "Nevada",
+    "Pacific",
+    "San Jose State",
+    "UC Davis"
+  ],
+  "census": {
+    "accepted_games": 1011,
+    "regular_season": 994,
+    "postseason": 17,
+    "supported_new_home": 123,
+    "supported_new_opponent_home": 89,
+    "supported_new_neutral": 0,
+    "total_accepted_new_site_classifications": 212,
+    "regular_season_unknown_remaining": 782,
+    "source_family_unresearched": 734,
+    "unmatched_exact_official_series_row": 23,
+    "current_main_canonical_conflict": 22,
+    "source_at_token_conflict": 3
+  },
+  "full_zip_filename": "fresno-stage3a1-working-0052.zip",
+  "full_zip_bytes": 70452,
+  "full_zip_sha256": "29440c2a88910a61463a8d1f4976af64d9b570717696d514fb9a1b289ffe6e26",
+  "parts": [
+    {
+      "filename": "parts/part-00.bin",
+      "git_blob_sha": "44f338650a4ba6aab59c551e9c0ac15733b38225",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-01.bin",
+      "git_blob_sha": "d24ae61d7689860c4401515eb93a8455eb532f21",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-02.bin",
+      "git_blob_sha": "5aba9c748b831826781fe010e459e015a90c3c99",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-03.bin",
+      "git_blob_sha": "b6081a055b2fc9c2a1799b55767c5febfc1cd83e",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-04.bin",
+      "git_blob_sha": "0d40e6f3ecde18a0c3c7177b75619b181c2ffcae",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-05.bin",
+      "git_blob_sha": "4090c49b2037b770f8e0ec22a1d863f3f8c35302",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-06.bin",
+      "git_blob_sha": "488a5de4478cb791d6fcc74384d9bf3816995896",
+      "bytes": 5652
+    }
+  ],
+  "reassembly": "Concatenate numbered parts as raw bytes and compare ZIP SHA256, then verify each member against manifest-0052.json inside the ZIP.",
+  "external_historical_research_used": true,
+  "canonical_project_evidence_consulted": true,
+  "site_inference_from_geography": false,
+  "stage3a2_started": false,
+  "stage3a3_started": false
+}
