@@ -30,18 +30,6 @@ class VercelDeploymentGateTests(unittest.TestCase):
                 ref,
             )
 
-    def test_exact_owner_approved_prototype_is_allowed_for_preview_only(self):
-        self.assertFalse(gate.should_skip(
-            ref="feature/history-cards-prototype-2026-11-30",
-            parent_available=False,
-            site_diff_returncode=2,
-        ))
-        self.assertTrue(gate.should_skip(
-            ref="feature/history-cards-prototype-2026-11-30-other",
-            parent_available=False,
-            site_diff_returncode=2,
-        ))
-
     def test_non_publication_branch_families_always_skip(self):
         for ref in (
             "control/remote-implementation",
@@ -79,8 +67,6 @@ class VercelDeploymentGateTests(unittest.TestCase):
                 "main": True,
                 "data/**": True,
                 "maintenance/**": True,
-                # Exact owner-approved Preview exception, removed before merge.
-                "feature/history-cards-prototype-2026-11-30": True,
             },
         )
 
