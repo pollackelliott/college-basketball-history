@@ -91,7 +91,7 @@ process.stdout.write(JSON.stringify({
  authoritative:authoritative.map(x=>[x.name,x.start,x.end,x.ongoing]),
  authorityPresent:authorityMarkup.includes("1968–Present"),
  leaguePresent:currentLeague.includes("2024–Present"),
- leagueSeasonCount:currentLeague.includes(">2</strong>"),
+ leagueSeasonCount:currentLeague.includes(">3</strong>"),
  history:history.map(x=>[x.start,x.end,x.name]),
  overlap:overlap.map(x=>[x.start,x.end,x.name]),
  WL:leagueCard.includes("2–1"), noIndependent:!leagueCard.includes("Independent"),
