@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A0_TRANSPORT_BLOCKED_CHECKPOINT_V1",
+  "stage": "STAGE_3A_0",
+  "status": "STAGE_3A0_EXECUTION_ENVIRONMENT_UNAVAILABLE",
+  "stage3a0_complete": false,
+  "school_key": "fresno-state",
+  "checkpoint_path": "research/fresno-state-all-history-expansion/stage3a0/stage3a0-input-transport-blocked-0050/",
+  "parent_research_sha": "375ebde4952758bbbd594462fef739ed4bd799a6",
+  "parent_stage2_complete_checkpoint": "research/fresno-state-all-history-expansion/stage2/stage2-source-bounded-identity-closeout-0049/",
+  "parent_stage2_manifest_git_blob_sha": "5617eae6d229d61ac0c3e3256270edc6e0a84707",
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "input_ledger_git_blob_sha": "af6384edd83f9885f27b85b30f8863fab313e2e2",
+  "input_ledger_bytes": 462146,
+  "permanent_tool_exact_artifact_verified": true,
+  "census_executed": false,
+  "queues_emitted": false,
+  "external_historical_research_used": false,
+  "members": {
+    "README.md": {
+      "git_blob_sha": "104e59f8b045fadcaefb39cea767965450318e82",
+      "bytes": 2380
+    },
+    "stage3a0-status-blocked.json": {
+      "git_blob_sha": "81e1661cc25aa7e0cab5776876055d3649dd5de5",
+      "bytes": 2824
+    }
+  }
+}
