@@ -185,6 +185,7 @@ const DB = {
   conferenceTournamentLabels: {},
   displayLabels: {},
   venueNamePeriods: {},
+  primaryHomeHistory: {},
   pairs: {},
 };
 
@@ -672,6 +673,13 @@ async function loadData() {
     throw new Error("Unsupported or missing official venue naming-period data");
   }
   DB.venueNamePeriods = namingDocument.venues;
+
+  // Exact primary-home tenure relationships from accepted school venue ledgers.
+  const primaryHomeDocument = await fetchJSON("data/primary-home-history.json");
+  if (primaryHomeDocument.schema_version !== 1 || !primaryHomeDocument.teams) {
+    throw new Error("Missing or unsupported primary-home history index");
+  }
+  DB.primaryHomeHistory = primaryHomeDocument.teams;
 
   const displayLabelsPath = manifest.files?.display_labels || "program-display-labels.json";
   const displayLabelsDocument = await fetchJSON(`data/${displayLabelsPath}`);
@@ -1409,7 +1417,7 @@ function historySeasonStart(season) {
   return match && Number(match[2]) === Number(match[1]) + 1 ? Number(match[1]) : null;
 }
 
-function homeArenaEras(key) {
+function inferredHomeArenaEras(key) {
   const bySeason = new Map();
   for (const game of DB.games[key] || []) {
     if (game.site !== "HOME" || game.gameType !== "REGULAR_SEASON") continue;
@@ -1454,21 +1462,74 @@ function homeArenaEras(key) {
   });
 }
 
+
+function homeRelationshipYear(label, endBoundary) {
+  const value = String(label || "").trim();
+  if (/^\d{4}-\d{2}-\d{2}$/.test(value)) return Number(value.slice(0, 4));
+  const longSeason = value.match(/^(\d{4})-(\d{4})(?:\s+season)?$/i);
+  if (longSeason) return Number(longSeason[endBoundary ? 2 : 1]);
+  const shortSeason = value.match(/^(\d{4})-(\d{2})(?:\s+season)?$/i);
+  if (shortSeason) {
+    const start = Number(shortSeason[1]);
+    const shortEnd = Number(shortSeason[2]);
+    const end = Math.floor(start / 100) * 100 + shortEnd + (shortEnd < start % 100 ? 100 : 0);
+    return endBoundary ? end : start;
+  }
+  const anyYear = value.match(/\b(?:18|19|20)\d{2}\b/);
+  return anyYear ? Number(anyYear[0]) : null;
+}
+
+function homeArenaEras(key) {
+  const primaryRows = DB.primaryHomeHistory?.[key] || [];
+  if (!primaryRows.length) return inferredHomeArenaEras(key);
+  const firstPublishedSeason = (DB.seasons[key] || [])
+    .map((row) => historySeasonStart(row.season_label))
+    .filter((year) => year !== null)
+    .sort((a, b) => a - b)[0] ?? null;
+
+  const eras = [];
+  for (const row of primaryRows) {
+    const earliestGameYear = homeRelationshipYear(row.first_assigned_game, false);
+    const beginningOfProgram = /program beginning/i.test(row.relationship_start || "");
+    const start = beginningOfProgram && firstPublishedSeason !== null
+      ? firstPublishedSeason
+      : (homeRelationshipYear(row.relationship_start, false) ?? earliestGameYear);
+    const endText = String(row.relationship_end || "").trim();
+    const ongoing = !endText || /^present$/i.test(endText);
+    const end = ongoing ? null
+      : (homeRelationshipYear(endText, true) ?? homeRelationshipYear(row.last_assigned_game, false));
+    if (start === null || (!ongoing && (end === null || end < start))) continue;
+    const name = String(row.canonical_name || "").trim();
+    if (!name || !row.venue_id) continue;
+    const formerNames = [...new Set((DB.venueNamePeriods[row.venue_id] || [])
+      .map((period) => period.venue_name)
+      .filter((candidate) => candidate && candidate !== name))].slice(0, 2);
+    eras.push({
+      id: row.venue_id, venueId: row.venue_id, name,
+      start, end, ongoing, authoritative: true, formerNames,
+    });
+  }
+  eras.sort((a, b) => a.start - b.start || (a.end ?? 9999) - (b.end ?? 9999));
+  return eras;
+}
+
 function homeArenaHistoryMarkup(key) {
   const eras = homeArenaEras(key);
   if (!eras.length) return "";
   const team = DB.teams[key];
   const latestReference = historySeasonStart(DB.referenceSeason);
   const rows = (mobile) => eras.map((era, index) => {
-    const current = index === eras.length - 1 && latestReference !== null && era.end >= latestReference - 1;
-    const years = String(era.start) + "–" + String(era.end + 1);
+    const current = era.ongoing === true || (
+      !era.authoritative && index === eras.length - 1 && latestReference !== null && era.end >= latestReference - 1
+    );
+    const years = String(era.start) + "–" + (current ? "Present" : String(era.end + 1));
     const alias = era.formerNames.length
       ? `<div class="home-era-alias">Formerly ${esc(era.formerNames.join(" / "))}</div>` : "";
     return mobile
       ? `<div class="conference-era-mobile${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(era.name)}</div><div class="conference-era-mobile-seasons">${years}</div>${alias}</div>`
       : `<div class="conference-era${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-name">${esc(era.name)}</div><div class="conference-era-seasons">${years}</div>${alias}<div class="conference-era-dot" aria-hidden="true"></div></div>`;
   }).join("");
-  return `<div class="panel conference-history-panel home-arena-panel"><div class="panel-title">Home Arena History</div><div class="conference-timeline"><div class="conference-timeline-grid">${rows(false)}</div><div class="conference-timeline-mobile">${rows(true)}</div></div><div class="home-era-note">Documented primary regular-season home sites; alternates and uncertain years omitted.</div></div>`;
+  return `<div class="panel conference-history-panel home-arena-panel"><div class="panel-title">Home Arena History</div><div class="conference-timeline"><div class="conference-timeline-grid">${rows(false)}</div><div class="conference-timeline-mobile">${rows(true)}</div></div><div class="home-era-note">Primary home venues from documented institutional relationships where available; alternates omitted.</div></div>`;
 }
 
 function teamHistoryCardsMarkup(key) {
@@ -1500,7 +1561,8 @@ function sharedConferenceEras(teamA, teamB) {
     const start = Math.max(startA, startB);
     const end = Math.min(endA, endB);
     if (end < start) continue;
-    result.push({ key: a.conference_key, name: conferenceTimelineDisplayName(teamA, a), start, end });
+    result.push({ key: a.conference_key, name: conferenceTimelineDisplayName(teamA, a), start, end,
+      ongoing: !a.end_season && !b.end_season && reference !== null && end === reference });
   }
   result.sort((a, b) => a.start - b.start || a.end - b.end);
   const merged = [];
@@ -1508,6 +1570,7 @@ function sharedConferenceEras(teamA, teamB) {
     const prior = merged[merged.length - 1];
     if (prior && prior.key === row.key && prior.name === row.name && row.start <= prior.end + 1) {
       prior.end = Math.max(prior.end, row.end);
+      prior.ongoing = prior.ongoing || row.ongoing;
     } else {
       merged.push({ ...row });
     }
@@ -1530,8 +1593,8 @@ function sharedConferenceHistoryMarkup(teamA, teamB, games) {
     else if (result === "T") ties++;
   }
   const record = String(wins) + "–" + String(losses) + (ties ? "–" + ties : "");
-  const desktop = eras.map((era) => `<div class="conference-era" style="--team:${team.primary}"><div class="conference-era-name">${esc(era.name)}</div><div class="conference-era-seasons">${era.start}–${era.end + 1}</div><div class="conference-era-dot" aria-hidden="true"></div></div>`).join("");
-  const mobile = eras.map((era) => `<div class="conference-era-mobile" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(era.name)}</div><div class="conference-era-mobile-seasons">${era.start}–${era.end + 1}</div></div>`).join("");
+  const desktop = eras.map((era) => `<div class="conference-era" style="--team:${team.primary}"><div class="conference-era-name">${esc(era.name)}</div><div class="conference-era-seasons">${era.start}–${era.ongoing ? "Present" : era.end + 1}</div><div class="conference-era-dot" aria-hidden="true"></div></div>`).join("");
+  const mobile = eras.map((era) => `<div class="conference-era-mobile" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(era.name)}</div><div class="conference-era-mobile-seasons">${era.start}–${era.ongoing ? "Present" : era.end + 1}</div></div>`).join("");
   return `<div class="panel shared-history-panel"><div class="panel-title">Shared Conference History</div><div class="conference-timeline"><div class="conference-timeline-grid">${desktop}</div><div class="conference-timeline-mobile">${mobile}</div></div><div class="shared-history-metrics"><div><strong>${fmtNum(seasons.size)}</strong><span>Seasons as conference mates</span></div><div><strong>${record}</strong><span>${esc(team.name)} record during shared membership</span></div></div></div>`;
 }
 
