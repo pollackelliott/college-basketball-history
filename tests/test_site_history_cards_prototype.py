@@ -11,7 +11,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 from primary_home_history import (build_payload, CONCURRENT_HOME_EXCEPTIONS)
 
 SITE = (Path(__file__).resolve().parents[1] / "site" / "index.html").read_text(encoding="utf-8")
-HELPERS = SITE.split("// Presentation-only prototype:", 1)[1].split("\nfunction teamView(key) {", 1)[0]
+HELPERS = "// Presentation-only prototype:" + SITE.split("// Presentation-only prototype:", 1)[1].split("\nfunction teamView(key) {", 1)[0]
 
 
 def published_keys():
