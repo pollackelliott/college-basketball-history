@@ -1,0 +1,113 @@
+{
+  "kind": "SDSU_STAGE3B_0082_NCAA_SIX_EVIDENCE_V1",
+  "scope": "Six mandatory NCAA sites in 1957, 1967 and 1968 only",
+  "parent_head": "02a0a51d38accbd0049b2858db47879fc0a8be66",
+  "parent_ledger_blob_sha": "ad0c3a854c278e7cd7a5e5208e90b71eb4b2953d",
+  "new_ledger_blob_sha": "79e919cb45b79fec2549a1a41897be9f31c7ccc7",
+  "source_hierarchy": "Original accepted SDSU source transcription; institutional SDSU and opponent/host materials; edition-specific NCAA tournament histories as corroboration",
+  "caution": "UCI tertiary 1967-68 season schedule lists March 7 while SDSU original date and SDSU official postseason history say March 8 1968; preserve March 8. H/A/N never inferred solely from geography.",
+  "accepted_games": [
+    {
+      "id": "SDSU-EXP-S1-1956-57-0025",
+      "date": "1957-03-02",
+      "opponent": "Chapman",
+      "site": "SOURCE_PROGRAM_HOME",
+      "venue": "Aztec Gym",
+      "city": "San Diego",
+      "state": "CA",
+      "basis": "SDSU original exact (Aztec Gym) game; contemporaneous accepted Aztec campus HOME chronology; not Peterson.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf"
+      ]
+    },
+    {
+      "id": "SDSU-EXP-S1-1956-57-0026",
+      "date": "1957-03-09",
+      "opponent": "Regis (Colorado)",
+      "site": "OPPONENT_HOME",
+      "venue": "Denver Civic Auditorium",
+      "city": "Denver",
+      "state": "CO",
+      "basis": "SDSU first-party 'at Regis' and explicit Denver Civic Auditorium; source at is host/visitor relationship, not geography.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf"
+      ]
+    },
+    {
+      "id": "SDSU-EXP-S1-1956-57-0027",
+      "date": "1957-03-13",
+      "opponent": "Cal State Los Angeles",
+      "site": "NEUTRAL",
+      "venue": "Roberts Municipal Stadium",
+      "city": "Evansville",
+      "state": "IN",
+      "basis": "SDSU first-party 'vs.' Evansville; Evansville institution confirms Roberts hosted every DII finals 1957-77.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+        "https://gopurpleaces.com/sports/2007/10/22/BB_1022072808.aspx"
+      ]
+    },
+    {
+      "id": "SDSU-EXP-S1-1966-67-0027",
+      "date": "1967-03-10",
+      "opponent": "Portland State",
+      "site": "SOURCE_PROGRAM_HOME",
+      "venue": "Peterson Gym",
+      "city": "San Diego",
+      "state": "CA",
+      "basis": "SDSU host, 1967 NCAA College Division Pacific Coast regional Peterson Gym; game-matched home designation, SDSU official arena chronology.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+        "https://goaztecs.com/peterson-gym",
+        "https://en.wikipedia.org/wiki/1967_NCAA_College_Division_basketball_tournament",
+        "https://mcubed.net/ncaab/yearly/sandst/1967.shtml"
+      ]
+    },
+    {
+      "id": "SDSU-EXP-S1-1966-67-0029",
+      "date": "1967-03-15",
+      "opponent": "Illinois State",
+      "site": "NEUTRAL",
+      "venue": "Roberts Municipal Stadium",
+      "city": "Evansville",
+      "state": "IN",
+      "basis": "SDSU first-party 'vs.' Illinois State; Evansville host institution Roberts stadium all NCAA DII finals 1957-77.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+        "https://gopurpleaces.com/sports/2007/10/22/BB_1022072808.aspx"
+      ]
+    },
+    {
+      "id": "SDSU-EXP-S1-1967-68-0026",
+      "date": "1968-03-08",
+      "opponent": "UC Irvine",
+      "site": "SOURCE_PROGRAM_HOME",
+      "venue": "Peterson Gym",
+      "city": "San Diego",
+      "state": "CA",
+      "basis": "SDSU official NCAA regional date/score; UCI institutional result; documented 1968 NCAA Peterson venue, opponent-side 'at SDSU'; secondary UCI table March 7 conflict not accepted.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+        "https://goaztecs.com/peterson-gym",
+        "https://ucirvinesports.com/sports/2017/5/26/inside-uci-history-50-Years-Strong",
+        "https://en.wikipedia.org/wiki/1968_NCAA_College_Division_basketball_tournament",
+        "https://en.wikipedia.org/wiki/1967%E2%80%9368_UC_Irvine_Anteaters_men%27s_basketball_team"
+      ]
+    }
+  ],
+  "qa": {
+    "universe": 1086,
+    "regular": 1043,
+    "postseason": 43,
+    "previous_ncaa_supported": 2,
+    "new_ncaa_supported": 6,
+    "total_ncaa_supported": 8,
+    "ncaa_mandatory_site_missing": 0,
+    "non_ncaa_open": 35,
+    "other_rows_byte_identical": 1080
+  },
+  "unmodified_accepted_reciprocal_ids": [
+    "SDSU-EXP-S1-1966-67-0028",
+    "SDSU-EXP-S1-1967-68-0027"
+  ]
+}
