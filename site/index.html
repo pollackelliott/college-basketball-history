@@ -1482,7 +1482,7 @@ function homeRelationshipYear(label, endBoundary) {
 function homeArenaEras(key) {
   const primaryRows = DB.primaryHomeHistory?.[key] || [];
   if (!primaryRows.length) return inferredHomeArenaEras(key);
-  const firstPublishedSeason = (DB.seasons[key] || [])
+  const firstPublishedSeason = (DB.seasons?.[key] || [])
     .map((row) => historySeasonStart(row.season_label))
     .filter((year) => year !== null)
     .sort((a, b) => a - b)[0] ?? null;
