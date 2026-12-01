@@ -1,0 +1,51 @@
+{
+  "kind": "UTEP_STAGE3A0_0001_INDEPENDENT_PUBLISHED_ARTIFACT_VERIFICATION_V1",
+  "school_key": "utep",
+  "research_branch": "research/utep",
+  "stage": "STAGE_3A0",
+  "verification": "PASS_STAGE3A0_COMPLETE",
+  "checkpoint_commit_sha": "8c6bcc2c5644998a433664c50142cbdff34283e5",
+  "checkpoint_path": "research/utep/checkpoints/stage3a0-0001",
+  "checkpoint_manifest_blob_sha": "49a45e803e4afdab763a1065133419d22a2b2395",
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "immutable_research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "stage2_parent_checkpoint_commit_sha": "4788d400021122f94d6460dd9d028cb4c4445f05",
+  "stage2_parent_research_head": "83d9e47fd51076fcec8459db0c2415339e480a4e",
+  "source_stage2_ledger_sha256": "8f22d4b1e4597942e675b08c2629f342e2e6e7e24a92410da35f536ad513c5b3",
+  "exact_permanent_tool": {
+    "artifact_workflow_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/46559223412",
+    "artifact_id": 15445770100,
+    "tool_sha256": "a80646a81cc0be0da3ab4b7445a5131c3110dd9d1b22145fa4bc20adb2b779dc",
+    "portable_verifier_result": "COMPLETE",
+    "execution_status_result": "COMPLETE"
+  },
+  "validation": {
+    "branch_and_commit_parent_fresh_readback": "PASS",
+    "checkpoint_file_tree_count": 64,
+    "manifest_member_count": 63,
+    "checkpoint_git_blobs_equal_manifest": 63,
+    "stage2_inherited_members_preserved": 52,
+    "stage4_authoring_files_preserved_byte_identical": 2,
+    "exact_permanent_tool_output_files": 11,
+    "all_tool_outputs_SHA256_bound": true,
+    "local_permanent_tool_exit_success": true,
+    "full_game_count": 2676,
+    "regular_season": 2538,
+    "postseason": 138,
+    "regular_season_UNKNOWN": 2538,
+    "regular_season_HOME": 0,
+    "regular_season_OPPONENT_HOME": 0,
+    "regular_season_NEUTRAL": 0,
+    "external_historical_research_used": false,
+    "stage3a1_started": false,
+    "tool_output_readiness_defects": 0,
+    "unclassified_game_types": 0
+  },
+  "queue_sha256": {
+    "unknown_han": "b5247de3ecd73284199960eeec7a6cc18c05794e37bbb17d40dbeb7d7cfdb721",
+    "postseason_handoff": "c82c279bd88a694313a0f4e3e1d57e2af9fa60e56f6fd5b2103488eb4a9cdcd3",
+    "exact_tool_status": "f86a0cb2c831cfcb94015e1250dcec9dbdbb263277e469be088c6f11ba15dbe8",
+    "exact_tool_manifest": "3f6644b5cf186755207851d3a7ed5f278c3722a96a854b024ff7e0cba56910fd"
+  },
+  "next_boundary": "STOP_AT_STAGE_3A0_COMPLETE; Await owner authorization for Stage 3A-1 H/A/N completion"
+}
