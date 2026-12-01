@@ -1,0 +1,30 @@
+{
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/reconciliation/venue-identity-maintenance/air-force-depaul-alumni-hall.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/loyola-chicago/venues.csv",
+    "site/data/teams/butler.json",
+    "site/data/teams/long-island-university.json",
+    "site/data/teams/loyola-chicago.json",
+    "site/data/teams/northwestern.json",
+    "site/data/teams/saint-louis.json",
+    "site/data/teams/xavier.json"
+  ],
+  "exact_replay_tree": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_VENUE_IDENTITY_MAINTENANCE_VERIFICATION",
+  "plan_sha256": "c92451b8c2620645d11ed5421e2bd0240bfb5f8b7d2b2244d109e21525e2001a",
+  "protected_main_sha": "c2efafbf3352202b26761b9f6108a3b18a78acd1",
+  "remote_venue_maintenance_equivalence": "PASS",
+  "repository_spec_sha256": "5f2b73e3b68d16bc57bca4f8c398ce09108016637b58a341430f80ee10a9853c",
+  "repository_validation": "PASS",
+  "request_id": "air-force-venue-maintenance-0001",
+  "schema_version": 1,
+  "school_key": "air-force",
+  "site_data_freshness": "PASS",
+  "target_branch": "maintenance/air-force-depaul-alumni-hall",
+  "target_predecessor_sha": null,
+  "target_sha": "ea5ffdfe817f49965d5ff57400d6b52f1f27b90e",
+  "target_tree_sha": "eaaecb8d7daa70d220fd87664a75b25d2d54f6cc"
+}
