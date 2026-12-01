@@ -8,15 +8,19 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from build_primary_home_history_preview import (build_payload, CONCURRENT_HOME_EXCEPTIONS)
+from primary_home_history import (build_payload, CONCURRENT_HOME_EXCEPTIONS)
 
 SITE = (Path(__file__).resolve().parents[1] / "site" / "index.html").read_text(encoding="utf-8")
 HELPERS = SITE.split("// Presentation-only prototype:", 1)[1].split("\nfunction teamView(key) {", 1)[0]
 
 
+def published_keys():
+    return sorted(p.stem for p in (ROOT / "site" / "data" / "teams").glob("*.json"))
+
+
 class HistoryCardTests(unittest.TestCase):
     def test_authoritative_primary_home_index_preserves_full_school_eras(self):
-        index = build_payload(ROOT)["teams"]
+        index = build_payload(ROOT, published_keys())["teams"]
         alabama = index["alabama"]
         missouri = index["missouri"]
         self.assertEqual(
@@ -45,7 +49,7 @@ class HistoryCardTests(unittest.TestCase):
         self.assertIn("@media(max-width:850px){.history-cards{grid-template-columns:1fr}}", SITE)
 
     def test_only_three_owner_exception_schools_have_concurrent_home_venues(self):
-        indexed = build_payload(ROOT)["teams"]
+        indexed = build_payload(ROOT, published_keys())["teams"]
         self.assertEqual(
             set(CONCURRENT_HOME_EXCEPTIONS),
             {"st-john-s", "villanova", "uconn"},
