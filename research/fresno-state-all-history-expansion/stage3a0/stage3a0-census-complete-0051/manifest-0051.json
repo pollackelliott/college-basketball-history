@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A0_COMPLETE_PORTABLE_PARTITIONED_CHECKPOINT_V1",
+  "school_key": "fresno-state",
+  "stage": "STAGE_3A_0",
+  "status": "COMPLETE",
+  "stage3a0_complete": true,
+  "stage3a1_authorized": false,
+  "checkpoint_path": "research/fresno-state-all-history-expansion/stage3a0/stage3a0-census-complete-0051/",
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "research_parent_sha": "e57089b005c60b83529efb35c02ffec5a426fd77",
+  "stage2_complete_parent_commit": "375ebde4952758bbbd594462fef739ed4bd799a6",
+  "source_checkpoint_manifest_git_sha": "5617eae6d229d61ac0c3e3256270edc6e0a84707",
+  "permanent_tool_git_sha": "17afe677c8a107935afb72f86b0eb0023f2ad76b",
+  "permanent_runtime_dependency_git_sha": "98874d4ca599887eb5535af27fec5d6c0c8c4973",
+  "stage2_input_git_blobs_verified": 12,
+  "stage2_input_manifest_character_count_vs_utf8_size_discrepancies": 5,
+  "permanent_tool_exit_code": 0,
+  "tool_output_status": "COMPLETE",
+  "census": {
+    "accepted_games": 1011,
+    "regular_season_games": 994,
+    "postseason_games": 17,
+    "unclassified": 0,
+    "home": 0,
+    "opponent_home": 0,
+    "neutral": 0,
+    "unknown_han": 994,
+    "modern_neutral": 0,
+    "historical_neutral": 0
+  },
+  "authoring_capsule_carried": [
+    "opponents.csv",
+    "season-coverage.json"
+  ],
+  "external_historical_research_used": false,
+  "reassembled_zip_filename": "fresno-stage3a0-complete-0051.zip",
+  "reassembled_zip_sha256": "37bced4c6db4389e4d4f9bf8e3564a5e82e9b89ead26c32b5b522efe97d4b57c",
+  "reassembled_zip_bytes": 99219,
+  "parts": [
+    {
+      "filename": "parts/part-00.bin",
+      "git_blob_sha": "8bb87fe4ef3d136a52aa2fd6f23e4a0470fe4394",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-01.bin",
+      "git_blob_sha": "68b56f00edf9fd374f9c56fad10bf2a92777fd2c",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-02.bin",
+      "git_blob_sha": "20fdb809ea2feb96bb19462709bc1287d2cd54ad",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-03.bin",
+      "git_blob_sha": "9ea7088fec3a85ed075661935382fd867bfca7dd",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-04.bin",
+      "git_blob_sha": "68e376eeffef4fe92e63b10db9efd98b8d45f432",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-05.bin",
+      "git_blob_sha": "d03ca264db1fc98ee7f34994cc8ea0cbcad46be2",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-06.bin",
+      "git_blob_sha": "4e2a843b539074eda1a837dfafff5a7969b71273",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-07.bin",
+      "git_blob_sha": "9260472976cf44a1dbd2ec4dac9329a204496a1d",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-08.bin",
+      "git_blob_sha": "b19a800149287d85dbe91cfa69ce818aa2caec1b",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-09.bin",
+      "git_blob_sha": "92909ce83047120cc0898230ea8cf4fc556cf7c2",
+      "bytes": 2019
+    }
+  ],
+  "reassembly": "Concatenate the ten parts in index order as exact raw bytes; verify reassembled_zip_sha256 and extract. This is a lossless split of the unchanged permanent-tool output. See reassemble.py."
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A0_RESULT_SUMMARY_V1",
+  "status": "COMPLETE",
+  "school_key": "fresno-state",
+  "stage3a1_started": false,
+  "tool_verification": "PASS",
+  "stage2_parent_sha": "375ebde4952758bbbd594462fef739ed4bd799a6",
+  "full_population_census": {
+    "accepted_games": 1011,
+    "regular_season_games": 994,
+    "postseason_games": 17,
+    "unclassified": 0,
+    "home": 0,
+    "opponent_home": 0,
+    "neutral": 0,
+    "unknown_han": 994,
+    "modern_neutral": 0,
+    "historical_neutral": 0
+  },
+  "original_tool_status_member": "stage3a0-status.json inside reconstructed ZIP",
+  "original_tool_manifest_member": "manifest.json inside reconstructed ZIP",
+  "unknown_han_queue_member": "stage3a1-unknown-han-queue.json inside reconstructed ZIP",
+  "postseason_queue_member": "stage3b-postseason-handoff.json inside reconstructed ZIP",
+  "authoring_capsule_preserved": true,
+  "source_research_performed": false
+}
