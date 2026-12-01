@@ -3212,6 +3212,12 @@
     ],
     "la-salle": [
       {
+        "venue_id": "VEN-000209",
+        "name": "CoreStates Spectrum",
+        "role": "primary",
+        "rename": "CoreStates Spectrum"
+      },
+      {
         "venue_id": "VEN-000563",
         "name": "Philadelphia Civic Center",
         "role": "primary",
@@ -3306,7 +3312,10 @@
         "name": "The Hazell Center",
         "role": "primary",
         "display_years": "2025–Present",
-        "start_year": 2025
+        "start_year": 2025,
+        "former_names": [
+          "Charger Gymnasium"
+        ]
       }
     ],
     "northwestern": [
@@ -3424,6 +3433,24 @@
         ]
       }
     ],
+    "richmond": [
+      {
+        "venue_id": "VEN-001111",
+        "name": "Blues’ Armory",
+        "role": "primary",
+        "rename": "Blues’ Armory",
+        "display_years": "1947–1950",
+        "start_year": 1947
+      },
+      {
+        "venue_id": "VEN-001114",
+        "name": "Grays’ Armory",
+        "role": "primary",
+        "rename": "Grays’ Armory",
+        "display_years": "1950–1951",
+        "start_year": 1950
+      }
+    ],
     "san-jose-state": [
       {
         "venue_id": "VEN-001036",
@@ -3536,8 +3563,8 @@
         "venue_id": "VEN-001008",
         "name": "Strahan Arena at the University Events Center",
         "role": "primary",
-        "display_years": "1984–Present",
-        "start_year": 1984,
+        "display_years": "1982–Present",
+        "start_year": 1982,
         "former_names": [
           "Strahan Coliseum"
         ]
@@ -3581,5 +3608,12 @@
         "coalesce": true
       }
     ]
+  },
+  "annotation_notes": {
+    "duquesne": "No varsity team, 1943–46; shared home courts, 1946–48 (Gardens, local school gyms).",
+    "new-haven": "Home use documented by 2009 (before published coverage).",
+    "providence": "Earlier home games: Harkins Hall (1931–46), Rhode Island Auditorium (1932–53), Mt. Pleasant High (1948–55).",
+    "san-jose-state": "1958–76: mixed home sites, including Civic Auditorium; Spartan Gym documented through 1974.",
+    "vcu": "Coliseum also an alternate home, 1971–1979."
   }
 }

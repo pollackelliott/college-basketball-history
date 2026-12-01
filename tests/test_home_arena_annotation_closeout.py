@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from home_arena_annotation_overrides import ANNOTATION_HOME_OVERRIDES, build_annotation_overrides
+from home_arena_annotation_overrides import ANNOTATION_HOME_OVERRIDES, ANNOTATION_CONTEXT_NOTES, build_annotation_overrides, build_annotation_note
 
 class AnnotationCloseoutTest(unittest.TestCase):
     def rows(self, key):
@@ -36,3 +36,23 @@ class AnnotationCloseoutTest(unittest.TestCase):
 
     def test_unannotated_school_is_unchanged(self):
         self.assertEqual(build_annotation_overrides("alabama", self.rows("alabama")), [])
+
+    def test_final_historical_notes_are_bounded_and_source_guarded(self):
+        self.assertEqual(set(ANNOTATION_CONTEXT_NOTES), {"duquesne", "new-haven", "providence", "san-jose-state", "vcu"})
+        for key in ANNOTATION_CONTEXT_NOTES:
+            note = build_annotation_note(key, self.rows(key))
+            self.assertTrue(note)
+            self.assertLessEqual(len(note), 120)
+            self.assertNotIn("\n", note)
+            with self.assertRaises(ValueError):
+                build_annotation_note(key, [])
+        self.assertEqual(build_annotation_note("alabama", self.rows("alabama")), "")
+
+    def test_final_historical_card_changes(self):
+        richmond = build_annotation_overrides("richmond", self.rows("richmond"))
+        self.assertEqual({x["venue_id"]: x["display_years"] for x in richmond},
+                         {"VEN-001111": "1947–1950", "VEN-001114": "1950–1951"})
+        la_salle = build_annotation_overrides("la-salle", self.rows("la-salle"))
+        self.assertEqual(next(x for x in la_salle if x["venue_id"] == "VEN-000209")["rename"], "CoreStates Spectrum")
+        self.assertEqual(build_annotation_overrides("texas-state", self.rows("texas-state"))[0]["display_years"], "1982–Present")
+        self.assertEqual(build_annotation_overrides("new-haven", self.rows("new-haven"))[0]["former_names"], ["Charger Gymnasium"])

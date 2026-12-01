@@ -52,6 +52,9 @@ ANNOTATION_HOME_OVERRIDES = {
         ("VEN-000907", None, "2020", None, 2020, "temporary", False, {"relationship_type": "TEMPORARY_HOME_PER_GAME_ACCEPTED", "relationship_start": "2020-01-02", "relationship_end": "2020-02-29"}),
     ],
     "la-salle": [
+        # Checkpoint 0013: historical display only, not a formal naming-period registration.
+        # https://www.washingtonpost.com/archive/business/1997/02/21/stadiums-in-overtime/80d7a5f0-210e-48c3-a67f-760e7dae2307/
+        ("VEN-000209", "CoreStates Spectrum", None, None, None, "primary", False, {"relationship_start": "1996-97", "relationship_end": "1997-98", "relationship_type": "PRIMARY_HOME_WITH_PER_GAME_EXCEPTIONS"}),
         ("VEN-000563", "Philadelphia Civic Center", "1989–1996", None, 1989, "primary", False, {"site_rule_contains": "primary HOME under Philadelphia Civic Center season chronology 1989-90 through 1995-96"}),
         ("VEN-000864", "John E. Glaser Arena", "1998–Present", ["Tom Gola Arena"], 1998, "primary", False, {"site_rule_contains": "primary Tom Gola HOME chronology 1998-99 through 2023-24; primary John E. Glaser HOME from 2024-25"}),
     ],
@@ -67,6 +70,10 @@ ANNOTATION_HOME_OVERRIDES = {
         ("VEN-000384", None, "1910–1926", None, 1910, "primary", False, {"first_assigned_game": "1910-02-12", "last_assigned_game": "1926-02-19"}),
         ("VEN-000126", None, "1927–2011", None, 1927, "primary", False, {"first_assigned_game": "1927-01-14", "last_assigned_game": "2011-01-01"}),
         ("VEN-000306", None, "2011–Present", None, 2011, "primary", False, {"first_assigned_game": "2011-01-13", "relationship_end": ""}),
+    ],
+    "richmond": [
+        ("VEN-001111", "Blues’ Armory", "1947–1950", None, 1947, "primary", False, {"relationship_type": "alternate_home", "source_basis_contains": "The 1947-48 and 1948-49 season notes continue Blues"}),
+        ("VEN-001114", "Grays’ Armory", "1950–1951", None, 1950, "primary", False, {"relationship_type": "alternate_home", "source_basis_contains": "Every one of the nine accepted 1950-51 HOME rows is explicitly coded HG"}),
     ],
     "providence": [
         ("VEN-000838", None, "1955–1972; 2020–2021", None, 1955, "primary", False, {"site_rule_contains": "temporary home for every 2020-21 HOME game"}),
@@ -84,7 +91,7 @@ ANNOTATION_HOME_OVERRIDES = {
         ("VEN-000224", "Milwaukee Arena", "1950–1988", None, 1950, "primary", False, {"relationship_start": "1950-11-25", "relationship_end": "1988-03-12"}),
     ],
     "new-haven": [
-        ("VEN-000309", None, "2025–Present", None, 2025, "primary", False, {"relationship_start": "2025-2026", "relationship_end": "2025-2026", "notes_contains": "No alternate New Haven HOME site appears"}),
+        ("VEN-000309", None, "2025–Present", ["Charger Gymnasium"], 2025, "primary", False, {"relationship_start": "2025-2026", "relationship_end": "2025-2026", "notes_contains": "No alternate New Haven HOME site appears"}),
     ],
     "nevada": [
         ("VEN-000579", None, "1983–Present", None, 1983, "primary", False, {"relationship_start": "1983-84", "relationship_end": "2025-26"}),
@@ -112,7 +119,7 @@ ANNOTATION_HOME_OVERRIDES = {
         ("VEN-000028", None, "1981–2007", None, 1981, "primary", False, {"relationship_start": "1981-1982", "relationship_end": "2006-2007"}),
     ],
     "texas-state": [
-        ("VEN-001008", None, "1984–Present", ["Strahan Coliseum"], 1984, "primary", False, {"relationship_start": "1984-1985", "site_rule_contains": "historical label Strahan Coliseum"}),
+        ("VEN-001008", None, "1982–Present", ["Strahan Coliseum"], 1982, "primary", False, {"known_opened": "1982", "relationship_start": "1984-1985", "site_rule_contains": "historical label Strahan Coliseum"}),
     ],
     "wagner": [
         ("VEN-000914", None, "1976–Present", ["Sutter Gymnasium"], 1976, "primary", False, {"relationship_start": "1976-1977", "notes_contains": "Sutter Gymnasium (1951) became expanded Spiro Sports Center in 1999"}),
@@ -174,3 +181,52 @@ def build_annotation_overrides(program_key, rows):
             payload["coalesce"] = True
         result.append(payload)
     return result
+
+
+# Owner-approved historical decision packet 0013. One concise footnote per
+# affected panel; these are context, not new game-level venue assignments.
+# Packet decisions SHA-256: fba4e521f666d8146e9f046f34519cef3bfae720033df90cab7684a86d0346b7
+# Duquesne: https://goduquesne.com/news/2023/11/16/mens-basketball-dukes-close-homestand-by-hosting-rider
+# New Haven: https://newhavenchargers.com/news/2022/6/9/general-former-charger-jeffery-p-hazell-83-10-hon-commits-3-million-for-charger-gym-renovations.aspx
+# Providence: https://friars.com/sports/2018/6/15/facilities-prov-alumnihall-dev-html
+# VCU: https://magazine.vcu.edu/2022-fall/the-franklin-street-gem/
+ANNOTATION_CONTEXT_NOTES = {
+    "duquesne": ("No varsity team, 1943–46; shared home courts, 1946–48 (Gardens, local school gyms).", (
+        ("VEN-001062", "relationship_end", "1942-1943"),
+        ("VEN-001061", "relationship_start", "1948-1949"),
+    )),
+    "new-haven": ("Home use documented by 2009 (before published coverage).", (
+        ("VEN-000309", "aliases_contains", "Charger Gymnasium"),
+    )),
+    "providence": ("Earlier home games: Harkins Hall (1931–46), Rhode Island Auditorium (1932–53), Mt. Pleasant High (1948–55).", (
+        ("VEN-000832", "first_assigned_game", "1931-02-21"),
+        ("VEN-000837", "first_assigned_game", "1932-01-30"),
+        ("VEN-000835", "first_assigned_game", "1948-12-08"),
+    )),
+    "san-jose-state": ("1958–76: mixed home sites, including Civic Auditorium; Spartan Gym documented through 1974.", (
+        ("VEN-000626", "last_assigned_game", "1974-01-05"),
+        ("VEN-001192", "relationship_start", "1979-80"),
+    )),
+    "vcu": ("Coliseum also an alternate home, 1971–1979.", (
+        ("VEN-000175", "relationship_type", "alternate_home_then_primary_home"),
+    )),
+}
+
+
+def build_annotation_note(program_key, rows):
+    spec = ANNOTATION_CONTEXT_NOTES.get(program_key)
+    if spec is None:
+        return ""
+    note, guards = spec
+    if len(note) > 120 or "\n" in note:
+        raise ValueError(f"{program_key}: home-history note exceeds concise presentation limit")
+    for venue_id, field, expected in guards:
+        def matches(row):
+            if row.get("venue_id") != venue_id or row.get("source_program_key") != program_key:
+                return False
+            if field.endswith("_contains"):
+                return expected in (row.get(field[:-9]) or "")
+            return (row.get(field) or "") == expected
+        if not any(matches(row) for row in rows):
+            raise ValueError(f"{program_key}: annotation note evidence changed for {venue_id}")
+    return note

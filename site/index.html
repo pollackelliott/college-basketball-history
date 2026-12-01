@@ -43,6 +43,7 @@ button,input,select{font:inherit}button{touch-action:manipulation}.college{font-
 .history-cards .conference-timeline-grid{grid-template-columns:repeat(auto-fit,minmax(135px,1fr))}
 .home-era-alias{color:var(--muted);font-size:10px;line-height:1.4;margin-top:5px}
 .home-era-role{color:var(--muted);font-size:10px;line-height:1.4;margin-top:4px;font-weight:650}
+.home-arena-note{border-top:1px solid var(--line);color:var(--muted);font-size:11px;line-height:1.45;padding:8px 14px 10px;overflow-wrap:anywhere}
 .shared-history-panel{margin:16px 0}
 .shared-history-metrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:1px solid var(--line)}
 .shared-history-metrics>div{padding:13px 14px;text-align:center}
@@ -187,6 +188,7 @@ const DB = {
   venueNamePeriods: {},
   primaryHomeHistory: {},
   annotationHomeHistory: {},
+  annotationHomeNotes: {},
   pairs: {},
 };
 
@@ -682,6 +684,7 @@ async function loadData() {
   }
   DB.primaryHomeHistory = primaryHomeDocument.teams;
   DB.annotationHomeHistory = primaryHomeDocument.annotation_overrides || {};
+  DB.annotationHomeNotes = primaryHomeDocument.annotation_notes || {};
 
   const displayLabelsPath = manifest.files?.display_labels || "program-display-labels.json";
   const displayLabelsDocument = await fetchJSON(`data/${displayLabelsPath}`);
@@ -1631,7 +1634,9 @@ function homeArenaHistoryMarkup(key) {
       ? `<div class="conference-era-mobile${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(era.name)}</div><div class="conference-era-mobile-seasons">${years}</div>${role}${alias}</div>`
       : `<div class="conference-era${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-name">${esc(era.name)}</div><div class="conference-era-seasons">${years}</div>${role}${alias}<div class="conference-era-dot" aria-hidden="true"></div></div>`;
   }).join("");
-  return `<div class="panel conference-history-panel home-arena-panel"><div class="panel-title">Home Arena History</div><div class="conference-timeline"><div class="conference-timeline-grid">${rows(false)}</div><div class="conference-timeline-mobile">${rows(true)}</div></div></div>`;
+  const note = DB.annotationHomeNotes?.[key];
+  const footer = note ? `<div class="home-arena-note">${esc(note)}</div>` : "";
+  return `<div class="panel conference-history-panel home-arena-panel"><div class="panel-title">Home Arena History</div><div class="conference-timeline"><div class="conference-timeline-grid">${rows(false)}</div><div class="conference-timeline-mobile">${rows(true)}</div></div>${footer}</div>`;
 }
 
 function teamHistoryCardsMarkup(key) {
