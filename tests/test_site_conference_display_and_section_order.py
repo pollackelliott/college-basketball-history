@@ -159,7 +159,12 @@ class SitePresentationTests(unittest.TestCase):
             team.index('id="opponentBreakdownBody"'),
             team.index('id="teamGamesTable"'),
         )
-        self.assertIn("conferenceHistoryMarkup(key)", team)
+        self.assertIn("teamHistoryCardsMarkup(key)", team)
+        wrapper = SITE.split("function teamHistoryCardsMarkup(key) {", 1)[1].split(
+            "\nfunction ", 1
+        )[0]
+        self.assertIn("conferenceHistoryMarkup(key)", wrapper)
+        self.assertIn("homeArenaHistoryMarkup(key)", wrapper)
 
 
 if __name__ == "__main__":
