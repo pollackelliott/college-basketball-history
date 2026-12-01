@@ -3060,5 +3060,526 @@
         "display_role": "primary"
       }
     ]
+  },
+  "annotation_overrides": {
+    "byu": [
+      {
+        "venue_id": "VEN-000599",
+        "name": "BY Academy Training School Men's Gymnasium",
+        "role": "primary",
+        "display_years": "1902–1927",
+        "start_year": 1902
+      },
+      {
+        "venue_id": "VEN-000600",
+        "name": "Ladies Gymnasium (Women's Gymnasium)",
+        "role": "primary",
+        "display_years": "1928–1946",
+        "start_year": 1928
+      }
+    ],
+    "colorado-state": [
+      {
+        "venue_id": "VEN-000481",
+        "name": "Moby Arena",
+        "role": "primary",
+        "display_years": "1966–Present",
+        "start_year": 1966
+      }
+    ],
+    "depaul": [
+      {
+        "venue_id": "VEN-000508",
+        "name": "University Auditorium",
+        "role": "primary",
+        "coalesce": true
+      },
+      {
+        "venue_id": "VEN-000044",
+        "name": "Chicago Stadium",
+        "role": "primary",
+        "coalesce": true
+      }
+    ],
+    "duquesne": [
+      {
+        "venue_id": "VEN-000241",
+        "name": "Civic Arena",
+        "role": "primary",
+        "rename": "Civic Arena",
+        "alternate_names": [
+          "Mellon Arena"
+        ]
+      },
+      {
+        "venue_id": "VEN-000167",
+        "name": "PPG Paints Arena",
+        "role": "temporary",
+        "display_years": "2019–2020",
+        "start_year": 2019
+      },
+      {
+        "venue_id": "VEN-000863",
+        "name": "UPMC Cooper Fieldhouse",
+        "role": "primary",
+        "rename": "UPMC Cooper Fieldhouse",
+        "display_years": "1988–2019; 2021–Present",
+        "start_year": 1988,
+        "former_names": [
+          "A.J. Palumbo Center"
+        ]
+      },
+      {
+        "venue_id": "VEN-001064",
+        "name": "Kerr Fitness Center",
+        "role": "temporary",
+        "display_years": "2019–2021",
+        "start_year": 2019
+      },
+      {
+        "venue_id": "VEN-000907",
+        "name": "UPMC Events Center",
+        "role": "temporary",
+        "display_years": "2020",
+        "start_year": 2020
+      }
+    ],
+    "florida": [
+      {
+        "venue_id": "VEN-000154",
+        "name": "O'Connell Center",
+        "role": "primary",
+        "alternate_names": [
+          "Exactech Arena"
+        ]
+      }
+    ],
+    "george-mason": [
+      {
+        "venue_id": "VEN-000576",
+        "name": "EagleBank Arena",
+        "role": "primary",
+        "display_years": "1985–Present",
+        "start_year": 1985,
+        "former_names": [
+          "Patriot Center"
+        ]
+      }
+    ],
+    "george-washington": [
+      {
+        "venue_id": "VEN-000434",
+        "name": "Charles E. Smith Center",
+        "role": "primary",
+        "display_years": "1975–Present",
+        "start_year": 1975
+      }
+    ],
+    "georgia-tech": [
+      {
+        "venue_id": "VEN-000249",
+        "name": "McCamish Pavilion",
+        "role": "primary",
+        "former_names": [
+          "Alexander Memorial Coliseum"
+        ]
+      }
+    ],
+    "hawai-i": [
+      {
+        "venue_id": "VEN-000194",
+        "name": "Bankoh Arena at Stan Sheriff Center",
+        "role": "primary",
+        "rename": "Bankoh Arena at Stan Sheriff Center",
+        "display_years": "1994–Present",
+        "start_year": 1994,
+        "former_names": [
+          "Special Events Arena",
+          "Stan Sheriff Center",
+          "SimpliFi Arena at Stan Sheriff Center"
+        ]
+      }
+    ],
+    "houston": [
+      {
+        "venue_id": "VEN-000291",
+        "name": "Fertitta Center",
+        "role": "primary",
+        "former_names": [
+          "Hofheinz Pavilion"
+        ]
+      }
+    ],
+    "la-salle": [
+      {
+        "venue_id": "VEN-000563",
+        "name": "Philadelphia Civic Center",
+        "role": "primary",
+        "rename": "Philadelphia Civic Center",
+        "display_years": "1989–1996",
+        "start_year": 1989
+      },
+      {
+        "venue_id": "VEN-000864",
+        "name": "John E. Glaser Arena",
+        "role": "primary",
+        "rename": "John E. Glaser Arena",
+        "display_years": "1998–Present",
+        "start_year": 1998,
+        "former_names": [
+          "Tom Gola Arena"
+        ]
+      }
+    ],
+    "louisville": [
+      {
+        "venue_id": "VEN-000248",
+        "name": "Jefferson County Armory",
+        "role": "primary",
+        "rename": "Jefferson County Armory",
+        "display_years": "1945–1957",
+        "start_year": 1945
+      }
+    ],
+    "loyola-chicago": [
+      {
+        "venue_id": "VEN-000800",
+        "name": "Alumni Gym",
+        "role": "primary",
+        "coalesce": true
+      },
+      {
+        "venue_id": "VEN-000339",
+        "name": "UIC Pavilion",
+        "role": "primary",
+        "rename": "UIC Pavilion",
+        "former_names": []
+      }
+    ],
+    "marquette": [
+      {
+        "venue_id": "VEN-000224",
+        "name": "Milwaukee Arena",
+        "role": "primary",
+        "rename": "Milwaukee Arena",
+        "display_years": "1950–1988",
+        "start_year": 1950
+      }
+    ],
+    "miami": [
+      {
+        "venue_id": "VEN-000722",
+        "name": "Miami Beach Auditorium",
+        "role": "documented",
+        "rename": "Miami Beach Auditorium",
+        "display_years": "Dates not established",
+        "start_year": 0
+      }
+    ],
+    "nebraska": [
+      {
+        "venue_id": "VEN-000310",
+        "name": "Grant Memorial Hall",
+        "role": "primary",
+        "coalesce": true
+      }
+    ],
+    "nevada": [
+      {
+        "venue_id": "VEN-000579",
+        "name": "Lawlor Events Center",
+        "role": "primary",
+        "display_years": "1983–Present",
+        "start_year": 1983
+      },
+      {
+        "venue_id": "VEN-001167",
+        "name": "Centennial Coliseum",
+        "role": "primary",
+        "display_years": "1977–1983",
+        "start_year": 1977
+      }
+    ],
+    "new-haven": [
+      {
+        "venue_id": "VEN-000309",
+        "name": "The Hazell Center",
+        "role": "primary",
+        "display_years": "2025–Present",
+        "start_year": 2025
+      }
+    ],
+    "northwestern": [
+      {
+        "venue_id": "VEN-000160",
+        "name": "Old Patten Gymnasium",
+        "role": "primary",
+        "rename": "Old Patten Gymnasium",
+        "display_years": "1910–1939",
+        "start_year": 1910
+      },
+      {
+        "venue_id": "VEN-000865",
+        "name": "Evanston Township High School",
+        "role": "interim",
+        "display_years": "1940–1952",
+        "start_year": 1940
+      },
+      {
+        "venue_id": "VEN-000044",
+        "name": "Chicago Stadium",
+        "role": "shared_interim",
+        "display_years": "1941–1951",
+        "start_year": 1941
+      },
+      {
+        "venue_id": "VEN-000229",
+        "name": "Welsh-Ryan Arena",
+        "role": "primary",
+        "display_years": "1952–1982; 1983–2017; 2018–Present",
+        "start_year": 1952,
+        "former_names": [
+          "McGaw Hall"
+        ]
+      },
+      {
+        "venue_id": "VEN-000006",
+        "name": "Alumni Hall (DePaul)",
+        "role": "temporary",
+        "rename": "Alumni Hall (DePaul)",
+        "display_years": "1982–1983",
+        "start_year": 1982
+      },
+      {
+        "venue_id": "VEN-000004",
+        "name": "Allstate Arena",
+        "role": "temporary",
+        "display_years": "2017–2018",
+        "start_year": 2017
+      }
+    ],
+    "notre-dame": [
+      {
+        "venue_id": "VEN-000809",
+        "name": "Notre Dame Fieldhouse (original)",
+        "role": "primary",
+        "rename": "Notre Dame Fieldhouse (original)",
+        "display_years": "1899",
+        "start_year": 1899
+      },
+      {
+        "venue_id": "VEN-000810",
+        "name": "Notre Dame Fieldhouse (rebuilt)",
+        "role": "primary",
+        "rename": "Notre Dame Fieldhouse (rebuilt)"
+      },
+      {
+        "venue_id": "VEN-000098",
+        "name": "Joyce Center",
+        "role": "primary",
+        "display_years": "1968–Present",
+        "start_year": 1968
+      }
+    ],
+    "oregon": [
+      {
+        "venue_id": "VEN-000384",
+        "name": "Men's Gymnasium",
+        "role": "primary",
+        "display_years": "1910–1926",
+        "start_year": 1910
+      },
+      {
+        "venue_id": "VEN-000126",
+        "name": "McArthur Court",
+        "role": "primary",
+        "display_years": "1927–2011",
+        "start_year": 1927
+      },
+      {
+        "venue_id": "VEN-000306",
+        "name": "Matthew Knight Arena",
+        "role": "primary",
+        "display_years": "2011–Present",
+        "start_year": 2011
+      }
+    ],
+    "providence": [
+      {
+        "venue_id": "VEN-000838",
+        "name": "Alumni Hall",
+        "role": "primary",
+        "display_years": "1955–1972; 2020–2021",
+        "start_year": 1955
+      },
+      {
+        "venue_id": "VEN-000011",
+        "name": "Amica Mutual Pavilion",
+        "role": "primary",
+        "display_years": "1972–2020; 2021–Present",
+        "start_year": 1972,
+        "former_names": [
+          "Providence Civic Center",
+          "Dunkin’ Donuts Center"
+        ]
+      }
+    ],
+    "san-jose-state": [
+      {
+        "venue_id": "VEN-001036",
+        "name": "Provident Credit Union Event Center",
+        "role": "primary",
+        "display_years": "1989–Present",
+        "start_year": 1989,
+        "former_names": [
+          "The Event Center"
+        ]
+      }
+    ],
+    "seton-hall": [
+      {
+        "venue_id": "VEN-000870",
+        "name": "Alumni Hall",
+        "role": "primary",
+        "coalesce": true
+      },
+      {
+        "venue_id": "VEN-000028",
+        "name": "Brendan Byrne Arena",
+        "role": "primary",
+        "display_years": "1981–2007",
+        "start_year": 1981,
+        "alternate_names": [
+          "Continental Airlines Arena",
+          "Meadowlands Arena",
+          "IZOD Center"
+        ]
+      }
+    ],
+    "stanford": [
+      {
+        "venue_id": "VEN-000422",
+        "name": "Stanford Pavilion",
+        "role": "primary",
+        "display_years": "1922–1968",
+        "start_year": 1922
+      },
+      {
+        "venue_id": "VEN-000542",
+        "name": "Maples Pavilion",
+        "role": "primary",
+        "display_years": "1969–2004; 2005–Present",
+        "start_year": 1969
+      },
+      {
+        "venue_id": "VEN-000606",
+        "name": "Leavey Center",
+        "role": "temporary",
+        "display_years": "Nov–Dec 2004",
+        "start_year": 2004
+      }
+    ],
+    "syracuse": [
+      {
+        "venue_id": "VEN-000750",
+        "name": "Archbold Gymnasium",
+        "role": "primary",
+        "display_years": "1908–1947; 1952–1955",
+        "start_year": 1908
+      },
+      {
+        "venue_id": "VEN-000757",
+        "name": "Onondaga County War Memorial",
+        "role": "primary",
+        "rename": "Onondaga County War Memorial",
+        "display_years": "1951–1952 (documented home games); 1955–1962",
+        "start_year": 1951
+      },
+      {
+        "venue_id": "VEN-000096",
+        "name": "JMA Wireless Dome",
+        "role": "primary",
+        "rename": "JMA Wireless Dome",
+        "display_years": "1980–Present",
+        "start_year": 1980,
+        "former_names": [
+          "Carrier Dome"
+        ]
+      }
+    ],
+    "tcu": [
+      {
+        "venue_id": "VEN-000370",
+        "name": "Schollmaier Arena",
+        "role": "primary",
+        "former_names": [
+          "Daniel-Meyer Coliseum"
+        ],
+        "coalesce": true
+      }
+    ],
+    "tennessee": [
+      {
+        "venue_id": "VEN-000211",
+        "name": "Thompson-Boling Arena at Food City Center",
+        "role": "primary",
+        "rename": "Thompson-Boling Arena at Food City Center",
+        "display_years": "1987–Present",
+        "start_year": 1987,
+        "former_names": [
+          "Thompson-Boling Arena"
+        ]
+      }
+    ],
+    "texas-state": [
+      {
+        "venue_id": "VEN-001008",
+        "name": "Strahan Arena at the University Events Center",
+        "role": "primary",
+        "display_years": "1984–Present",
+        "start_year": 1984,
+        "former_names": [
+          "Strahan Coliseum"
+        ]
+      }
+    ],
+    "vcu": [
+      {
+        "venue_id": "VEN-000175",
+        "name": "Richmond Coliseum",
+        "role": "primary",
+        "display_years": "1979–1999",
+        "start_year": 1979
+      }
+    ],
+    "virginia-tech": [
+      {
+        "venue_id": "VEN-000329",
+        "name": "Cassell Coliseum",
+        "role": "primary",
+        "display_years": "1962–Present",
+        "start_year": 1962
+      }
+    ],
+    "wagner": [
+      {
+        "venue_id": "VEN-000914",
+        "name": "Spiro Sports Center",
+        "role": "primary",
+        "display_years": "1976–Present",
+        "start_year": 1976,
+        "former_names": [
+          "Sutter Gymnasium"
+        ]
+      }
+    ],
+    "xavier": [
+      {
+        "venue_id": "VEN-000685",
+        "name": "Schmidt Fieldhouse",
+        "role": "primary",
+        "coalesce": true
+      }
+    ]
   }
 }
