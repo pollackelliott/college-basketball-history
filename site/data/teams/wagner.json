@@ -27,13 +27,13 @@
     }
   },
   "summary": {
-    "games": 1435,
+    "games": 1436,
     "wins": 685,
-    "losses": 750,
+    "losses": 751,
     "ties": 0,
     "first_season": "1976-1977",
     "last_season": "2025-2026",
-    "opponents": 189
+    "opponents": 190
   },
   "seasons": [
     {
@@ -339,9 +339,9 @@
     },
     {
       "season_label": "1982-1983",
-      "games": 27,
+      "games": 28,
       "wins": 9,
-      "losses": 18,
+      "losses": 19,
       "ties": 0
     },
     {
@@ -2636,6 +2636,22 @@
       "games": 1,
       "wins": 1,
       "losses": 0,
+      "ties": 0
+    },
+    {
+      "opponent_key": "san-jose-state",
+      "opponent_name": "San Jose State",
+      "current_d1": true,
+      "public_page_enabled": true,
+      "current_conference": {
+        "conference_key": "mountain-west",
+        "conference_name": "Mountain West"
+      },
+      "first_season": "1982-1983",
+      "last_season": "1982-1983",
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
       "ties": 0
     },
     {
@@ -7428,6 +7444,31 @@
       "postseason_round": null,
       "administrative_status": null,
       "administrative_note": null
+    },
+    {
+      "canonical_game_id": "CBBG-0220986",
+      "season_label": "1982-1983",
+      "game_date": "1982-12-29",
+      "date_precision": "EXACT",
+      "opponent_key": "san-jose-state",
+      "opponent_name": "San Jose State",
+      "opponent_current_d1": true,
+      "opponent_public_page_enabled": true,
+      "team_score": 67,
+      "opponent_score": 74,
+      "score_known": true,
+      "result": "L",
+      "overtime_periods": 0,
+      "site": "NEUTRAL",
+      "venue_key": null,
+      "venue_id": null,
+      "venue_name": null,
+      "site_city": "Las Vegas",
+      "site_state": "NV",
+      "game_type": "REGULAR_SEASON",
+      "postseason_round": null,
+      "administrative_status": "FORFEIT",
+      "administrative_note": "Source legend marks this played result as administratively forfeited by San José State; played_result remains the on-court result. Stage 4 representation normalization: accepted legacy administrative_status ADMIN_FORFEIT_BY_SOURCE_PROGRAM projected to FORFEIT; on-court played_result=W and score=74-67 unchanged."
     },
     {
       "canonical_game_id": "CBBG-0093392",
