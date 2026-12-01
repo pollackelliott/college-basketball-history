@@ -186,6 +186,7 @@ const DB = {
   displayLabels: {},
   venueNamePeriods: {},
   primaryHomeHistory: {},
+  annotationHomeHistory: {},
   pairs: {},
 };
 
@@ -680,6 +681,7 @@ async function loadData() {
     throw new Error("Missing or unsupported primary-home history index");
   }
   DB.primaryHomeHistory = primaryHomeDocument.teams;
+  DB.annotationHomeHistory = primaryHomeDocument.annotation_overrides || {};
 
   const displayLabelsPath = manifest.files?.display_labels || "program-display-labels.json";
   const displayLabelsDocument = await fetchJSON(`data/${displayLabelsPath}`);
@@ -1488,7 +1490,7 @@ function homeRelationshipYear(label, endBoundary) {
   return anyYear ? Number(anyYear[0]) : null;
 }
 
-function homeArenaEras(key) {
+function baseHomeArenaEras(key) {
   const primaryRows = DB.primaryHomeHistory?.[key] || [];
   if (!primaryRows.length) {
     const inferred = inferredHomeArenaEras(key);
@@ -1553,6 +1555,56 @@ function homeArenaEras(key) {
   return eras;
 }
 
+function homeArenaEras(key) {
+  const base = baseHomeArenaEras(key);
+  const patches = DB.annotationHomeHistory?.[key] || [];
+  if (!patches.length) return base;
+  const reference = historySeasonStart(DB.referenceSeason);
+  // Freeze the exact baseline display intervals before regrouping; a
+  // historical return never fills an intervening gap or changes physical ID.
+  let eras = base.map((era, index) => {
+    const current = era.ongoing === true || (!era.authoritative && index === base.length - 1
+      && reference !== null && era.end >= reference - 1);
+    const spans = Array.isArray(era.stints) && era.stints.length > 1
+      ? era.stints : [{start: era.start, end: era.end}];
+    const years = era.displayYears || spans.map((span, i) => String(span.start) + "–" +
+      (current && i === spans.length - 1 ? "Present" :
+        String(era.authoritative ? span.end : span.end + 1))).join("; ");
+    return {...era, displayYears: years, ongoing: current, authoritative: true};
+  });
+  for (const patch of patches) {
+    const matches = eras.filter(era => era.venueId === patch.venue_id);
+    if (patch.display_years) {
+      const existing = matches[0];
+      eras = eras.filter(era => era.venueId !== patch.venue_id);
+      eras.push({
+        id: patch.venue_id, venueId: patch.venue_id,
+        name: patch.rename || existing?.name || patch.name,
+        start: patch.start_year, end: null, displayYears: patch.display_years,
+        ongoing: patch.display_years.endsWith("Present"), authoritative: true,
+        concurrent: false, annotationRole: patch.role,
+        formerNames: patch.former_names ?? existing?.formerNames ?? [],
+        alternateNames: patch.alternate_names ?? existing?.alternateNames ?? [],
+      });
+    } else if (matches.length) {
+      const apply = era => ({...era, name: patch.rename || era.name,
+        formerNames: patch.former_names ?? era.formerNames,
+        alternateNames: patch.alternate_names ?? era.alternateNames ?? []});
+      if (patch.coalesce && matches.length > 1) {
+        const first = apply(matches[0]);
+        first.displayYears = matches.map(era => era.displayYears).join("; ");
+        first.ongoing = matches.some(era => era.ongoing);
+        eras = eras.filter(era => era.venueId !== patch.venue_id);
+        eras.push(first);
+      } else {
+        eras = eras.map(era => era.venueId === patch.venue_id ? apply(era) : era);
+      }
+    }
+  }
+  return eras.sort((a, b) => a.start - b.start || (a.end ?? 9999) - (b.end ?? 9999));
+}
+
+
 function homeArenaHistoryMarkup(key) {
   const eras = homeArenaEras(key);
   if (!eras.length) return "";
@@ -1568,9 +1620,13 @@ function homeArenaHistoryMarkup(key) {
         .join("; ")
       : null;
     const years = era.displayYears || distinctStints || (String(era.start) + "–" + (current ? "Present" : String(era.authoritative ? era.end : era.end + 1)));
-    const role = era.concurrent ? '<div class="home-era-role">Additional home venue</div>' : "";
-    const alias = era.formerNames.length
-      ? `<div class="home-era-alias">Formerly ${esc(era.formerNames.join(" / "))}</div>` : "";
+    const annotationRole = {temporary: "Temporary home", interim: "Interim home", shared_interim: "Shared interim home", documented: "Documented home games"}[era.annotationRole];
+    const role = annotationRole ? `<div class="home-era-role">${annotationRole}</div>`
+      : era.concurrent ? '<div class="home-era-role">Additional home venue</div>' : "";
+    const alias = (era.formerNames.length
+      ? `<div class="home-era-alias">Formerly ${esc(era.formerNames.join(" / "))}</div>` : "")
+      + (era.alternateNames?.length
+        ? `<div class="home-era-alias">Also known as ${esc(era.alternateNames.join(" / "))}</div>` : "");
     return mobile
       ? `<div class="conference-era-mobile${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(era.name)}</div><div class="conference-era-mobile-seasons">${years}</div>${role}${alias}</div>`
       : `<div class="conference-era${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-name">${esc(era.name)}</div><div class="conference-era-seasons">${years}</div>${role}${alias}<div class="conference-era-dot" aria-hidden="true"></div></div>`;

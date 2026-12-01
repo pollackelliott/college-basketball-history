@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import csv
 from pathlib import Path
+from home_arena_annotation_overrides import build_annotation_overrides
 
 
 
@@ -198,6 +199,7 @@ def curated_primary_home_rows(program_key: str, rows: list[dict[str, str]],
 
 def build_payload(root: Path, published_keys: list[str]) -> dict:
     teams = {}
+    annotation_overrides = {}
     fields = (
         "venue_id",
         "canonical_name",
@@ -214,6 +216,9 @@ def build_payload(root: Path, published_keys: list[str]) -> dict:
             continue
         with ledger_path.open(encoding="utf-8-sig", newline="") as handle:
             rows = list(csv.DictReader(handle))
+        patches = build_annotation_overrides(key, rows)
+        if patches:
+            annotation_overrides[key] = patches
         curated = curated_primary_home_rows(key, rows, fields)
         if curated is not None:
             if curated:
@@ -234,5 +239,8 @@ def build_payload(root: Path, published_keys: list[str]) -> dict:
             })
         if primaries:
             teams[key] = primaries
-    return {"schema_version": 1, "teams": teams}
+    payload = {"schema_version": 1, "teams": teams}
+    if annotation_overrides:
+        payload["annotation_overrides"] = annotation_overrides
+    return payload
 
