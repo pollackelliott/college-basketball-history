@@ -8,7 +8,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from build_primary_home_history_preview import build_payload
+from build_primary_home_history_preview import (build_payload, CONCURRENT_HOME_EXCEPTIONS)
 
 SITE = (Path(__file__).resolve().parents[1] / "site" / "index.html").read_text(encoding="utf-8")
 HELPERS = SITE.split("// Presentation-only prototype:", 1)[1].split("\nfunction teamView(key) {", 1)[0]
@@ -41,6 +41,51 @@ class HistoryCardTests(unittest.TestCase):
         self.assertIn("record during shared membership", SITE)
         self.assertIn(".history-cards{display:grid;grid-template-columns:repeat(2", SITE)
         self.assertIn("@media(max-width:850px){.history-cards{grid-template-columns:1fr}}", SITE)
+
+    def test_only_three_owner_exception_schools_have_concurrent_home_venues(self):
+        indexed = build_payload(ROOT)["teams"]
+        self.assertEqual(
+            set(CONCURRENT_HOME_EXCEPTIONS),
+            {"st-john-s", "villanova", "uconn"},
+        )
+        concurrent_schools = {
+            school for school, rows in indexed.items()
+            if any(row["display_role"] == "concurrent" for row in rows)
+        }
+        self.assertEqual(concurrent_schools, set(CONCURRENT_HOME_EXCEPTIONS))
+        self.assertEqual(
+            {row["venue_id"] for row in indexed["st-john-s"]
+             if row["display_role"] == "concurrent"},
+            {"VEN-000123", "VEN-000124"},
+        )
+        self.assertEqual(
+            {row["venue_id"] for row in indexed["villanova"]
+             if row["display_role"] == "concurrent"},
+            {"VEN-000237"},
+        )
+        self.assertEqual(
+            {row["venue_id"] for row in indexed["uconn"]
+             if row["display_role"] == "concurrent"},
+            {"VEN-000257"},
+        )
+        # St John's transitional temporary gym and scattered per-game venues
+        # are excluded, despite sharing its broad 'primary with exceptions' label.
+        self.assertNotIn(
+            "Martin Van Buren High School",
+            {row["canonical_name"] for row in indexed["st-john-s"]},
+        )
+        # Oklahoma retains the exact end of its primary McCasland era; late
+        # special-game use is not evidence of renewed principal residence.
+        mccasland = next(
+            row for row in indexed["oklahoma"]
+            if row["canonical_name"] == "McCasland Field House"
+        )
+        self.assertEqual(mccasland["display_role"], "primary")
+        self.assertEqual(mccasland["relationship_end"], "1975-11-30")
+        self.assertEqual(
+            {row["canonical_name"] for row in indexed["oklahoma"]},
+            {"OU Gymnasium", "R.O.T.C. Armory", "McCasland Field House", "Lloyd Noble Center"},
+        )
 
     @unittest.skipUnless(shutil.which("node"), "Requires Node to execute browser helpers")
     def test_primary_sites_and_shared_membership_WL(self):
@@ -90,6 +135,7 @@ const currentLeague=sharedConferenceHistoryMarkup("a","b",[]);
 process.stdout.write(JSON.stringify({
  authoritative:authoritative.map(x=>[x.name,x.start,x.end,x.ongoing]),
  authorityPresent:authorityMarkup.includes("1968–Present"),
+ authorityHistorical:authorityMarkup.includes("1915–1939") && authorityMarkup.includes("1939–1968"),
  leaguePresent:currentLeague.includes("2024–Present"),
  leagueSeasonCount:currentLeague.includes(">3</strong>"),
  history:history.map(x=>[x.start,x.end,x.name]),
@@ -112,7 +158,7 @@ process.stdout.write(JSON.stringify({
         ])
         for property_name in (
             "WL", "noIndependent", "noCard", "alias", "authorityPresent",
-            "leaguePresent", "leagueSeasonCount",
+            "leaguePresent", "leagueSeasonCount", "authorityHistorical",
         ):
             self.assertTrue(facts[property_name], property_name)
 
