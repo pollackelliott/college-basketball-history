@@ -266,6 +266,20 @@
     ],
     "california": [
       {
+        "venue_id": "VEN-000635",
+        "canonical_name": "Old Harmon Gymnasium",
+        "aliases": "",
+        "relationship_start": "1908-1909",
+        "relationship_end": "1932-1933",
+        "relationship_date_precision": "SEASON",
+        "first_assigned_game": "",
+        "last_assigned_game": "",
+        "display_role": "primary",
+        "display_years": "1908–1933",
+        "display_start_year": 1908,
+        "former_names": []
+      },
+      {
         "venue_id": "VEN-000393",
         "canonical_name": "Haas Pavilion",
         "aliases": "",
@@ -274,29 +288,13 @@
         "relationship_date_precision": "SEASON",
         "first_assigned_game": "2000-03-15",
         "last_assigned_game": "2017-03-14",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000393",
-        "canonical_name": "Harmon Gym",
-        "aliases": "",
-        "relationship_start": "1932-1933",
-        "relationship_end": "2025-2026",
-        "relationship_date_precision": "SEASON",
-        "first_assigned_game": "1941-01-04",
-        "last_assigned_game": "2026-03-22",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000412",
-        "canonical_name": "Oakland Auditorium",
-        "aliases": "",
-        "relationship_start": "1923-1924",
-        "relationship_end": "1931-1932",
-        "relationship_date_precision": "SEASON",
-        "first_assigned_game": "",
-        "last_assigned_game": "",
-        "display_role": "primary"
+        "display_role": "primary",
+        "display_years": "1933–1997; 1999–Present",
+        "display_start_year": 1933,
+        "former_names": [
+          "Men’s Gym (1933–1959)",
+          "Harmon Gym (1959–1997)"
+        ]
       },
       {
         "venue_id": "VEN-000153",
@@ -307,18 +305,10 @@
         "relationship_date_precision": "SEASON",
         "first_assigned_game": "1974-03-01",
         "last_assigned_game": "2005-12-21",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000635",
-        "canonical_name": "Old Harmon Gymnasium",
-        "aliases": "",
-        "relationship_start": "1908-1909",
-        "relationship_end": "1932-1933",
-        "relationship_date_precision": "SEASON",
-        "first_assigned_game": "",
-        "last_assigned_game": "",
-        "display_role": "primary"
+        "display_role": "primary",
+        "display_years": "1997–1999",
+        "display_start_year": 1997,
+        "former_names": []
       }
     ],
     "central-connecticut": [
@@ -694,18 +684,10 @@
         "relationship_date_precision": "EXACT_START_SEASON_END",
         "first_assigned_game": "1925-01-16",
         "last_assigned_game": "1943-02-20",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000748",
-        "canonical_name": "Rose Hill Gymnasium",
-        "aliases": "Rose Hill Gym",
-        "relationship_start": "1944-1945",
-        "relationship_end": "",
-        "relationship_date_precision": "SEASON_START_OPEN",
-        "first_assigned_game": "",
-        "last_assigned_game": "",
-        "display_role": "primary"
+        "display_role": "primary",
+        "display_years": "1925–Present",
+        "display_start_year": 1925,
+        "former_names": []
       }
     ],
     "george-mason": [
@@ -1204,6 +1186,20 @@
     ],
     "miami": [
       {
+        "venue_id": "VEN-000539",
+        "canonical_name": "James L. Knight Center",
+        "aliases": "Knight Center",
+        "relationship_start": "1985-11-22",
+        "relationship_end": "1988-03-12",
+        "relationship_date_precision": "EXACT_GAME_RANGE",
+        "first_assigned_game": "1985-11-22",
+        "last_assigned_game": "1988-03-12",
+        "display_role": "primary",
+        "display_years": "1985–1988",
+        "display_start_year": 1985,
+        "former_names": []
+      },
+      {
         "venue_id": "VEN-000134",
         "canonical_name": "Miami Arena",
         "aliases": "",
@@ -1212,7 +1208,10 @@
         "relationship_date_precision": "EXACT_GAME_RANGE",
         "first_assigned_game": "1988-11-25",
         "last_assigned_game": "2002-12-30",
-        "display_role": "primary"
+        "display_role": "primary",
+        "display_years": "1988–2003",
+        "display_start_year": 1988,
+        "former_names": []
       },
       {
         "venue_id": "VEN-000457",
@@ -1223,40 +1222,10 @@
         "relationship_date_precision": "EXACT_GAME_RANGE",
         "first_assigned_game": "2003-01-04",
         "last_assigned_game": "2026-03-07",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000539",
-        "canonical_name": "James L. Knight Center",
-        "aliases": "Knight Center",
-        "relationship_start": "1985-11-22",
-        "relationship_end": "1988-03-12",
-        "relationship_date_precision": "EXACT_GAME_RANGE",
-        "first_assigned_game": "1985-11-22",
-        "last_assigned_game": "1988-03-12",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000721",
-        "canonical_name": "Dinner Key Auditorium",
-        "aliases": "",
-        "relationship_start": "1971-02-01",
-        "relationship_end": "1971-03-02",
-        "relationship_date_precision": "EXACT_GAME_RANGE",
-        "first_assigned_game": "1971-02-01",
-        "last_assigned_game": "1971-03-02",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000722",
-        "canonical_name": "Miami Beach Auditorium",
-        "aliases": "",
-        "relationship_start": "",
-        "relationship_end": "",
-        "relationship_date_precision": "",
-        "first_assigned_game": "1960-12-03",
-        "last_assigned_game": "1967-02-14",
-        "display_role": "primary"
+        "display_role": "primary",
+        "display_years": "2003–Present",
+        "display_start_year": 2003,
+        "former_names": []
       }
     ],
     "mississippi-state": [
@@ -1968,37 +1937,18 @@
     ],
     "saint-louis": [
       {
-        "venue_id": "VEN-001014",
-        "canonical_name": "Chaifetz Arena",
-        "aliases": "",
+        "venue_id": "VEN-001022",
+        "canonical_name": "St. Louis Armory",
+        "aliases": "Armory",
         "relationship_start": "",
         "relationship_end": "",
         "relationship_date_precision": "",
-        "first_assigned_game": "2008-11-14",
-        "last_assigned_game": "2026-03-04",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-001015",
-        "canonical_name": "College Hall",
-        "aliases": "",
-        "relationship_start": "",
-        "relationship_end": "",
-        "relationship_date_precision": "",
-        "first_assigned_game": "1921-01-14",
-        "last_assigned_game": "1921-01-22",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000060",
-        "canonical_name": "Enterprise Center",
-        "aliases": "Scottrade Center|Kiel Center",
-        "relationship_start": "",
-        "relationship_end": "",
-        "relationship_date_precision": "",
-        "first_assigned_game": "1994-11-27",
-        "last_assigned_game": "2008-03-01",
-        "display_role": "primary"
+        "first_assigned_game": "1915-01-14",
+        "last_assigned_game": "1924-02-23",
+        "display_role": "primary",
+        "display_years": "1914–1919",
+        "display_start_year": 1914,
+        "former_names": []
       },
       {
         "venue_id": "VEN-001016",
@@ -2009,51 +1959,10 @@
         "relationship_date_precision": "",
         "first_assigned_game": "1925-01-10",
         "last_assigned_game": "1926-01-16",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000500",
-        "canonical_name": "Kiel Auditorium",
-        "aliases": "",
-        "relationship_start": "",
-        "relationship_end": "",
-        "relationship_date_precision": "",
-        "first_assigned_game": "1945-12-01",
-        "last_assigned_game": "1991-02-27",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-001020",
-        "canonical_name": "Muegge Gymnasium",
-        "aliases": "",
-        "relationship_start": "",
-        "relationship_end": "",
-        "relationship_date_precision": "",
-        "first_assigned_game": "1915-01-16",
-        "last_assigned_game": "1919-02-03",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000193",
-        "canonical_name": "St. Louis Arena",
-        "aliases": "",
-        "relationship_start": "",
-        "relationship_end": "",
-        "relationship_date_precision": "",
-        "first_assigned_game": "1968-12-03",
-        "last_assigned_game": "1994-02-23",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-001022",
-        "canonical_name": "St. Louis Armory",
-        "aliases": "Armory",
-        "relationship_start": "",
-        "relationship_end": "",
-        "relationship_date_precision": "",
-        "first_assigned_game": "1915-01-14",
-        "last_assigned_game": "1924-02-23",
-        "display_role": "primary"
+        "display_role": "primary",
+        "display_years": "1920–1925",
+        "display_start_year": 1920,
+        "former_names": []
       },
       {
         "venue_id": "VEN-001026",
@@ -2064,7 +1973,69 @@
         "relationship_date_precision": "",
         "first_assigned_game": "1927-01-01",
         "last_assigned_game": "1984-12-01",
-        "display_role": "primary"
+        "display_role": "primary",
+        "display_years": "1925–1945",
+        "display_start_year": 1925,
+        "former_names": []
+      },
+      {
+        "venue_id": "VEN-000500",
+        "canonical_name": "Kiel Auditorium",
+        "aliases": "",
+        "relationship_start": "",
+        "relationship_end": "",
+        "relationship_date_precision": "",
+        "first_assigned_game": "1945-12-01",
+        "last_assigned_game": "1991-02-27",
+        "display_role": "primary",
+        "display_years": "1945–1968; 1973–1978; 1982–1991",
+        "display_start_year": 1945,
+        "former_names": []
+      },
+      {
+        "venue_id": "VEN-000193",
+        "canonical_name": "St. Louis Arena",
+        "aliases": "",
+        "relationship_start": "",
+        "relationship_end": "",
+        "relationship_date_precision": "",
+        "first_assigned_game": "1968-12-03",
+        "last_assigned_game": "1994-02-23",
+        "display_role": "primary",
+        "display_years": "1968–1973; 1978–1982; 1991–1994",
+        "display_start_year": 1968,
+        "former_names": []
+      },
+      {
+        "venue_id": "VEN-000060",
+        "canonical_name": "Scottrade Center",
+        "aliases": "Scottrade Center|Kiel Center",
+        "relationship_start": "",
+        "relationship_end": "",
+        "relationship_date_precision": "",
+        "first_assigned_game": "1994-11-27",
+        "last_assigned_game": "2008-03-01",
+        "display_role": "primary",
+        "display_years": "1994–2008",
+        "display_start_year": 1994,
+        "former_names": [
+          "Kiel Center",
+          "Savvis Center (same physical building, now Enterprise Center)"
+        ]
+      },
+      {
+        "venue_id": "VEN-001014",
+        "canonical_name": "Chaifetz Arena",
+        "aliases": "",
+        "relationship_start": "",
+        "relationship_end": "",
+        "relationship_date_precision": "",
+        "first_assigned_game": "2008-11-14",
+        "last_assigned_game": "2026-03-04",
+        "display_role": "primary",
+        "display_years": "2008–Present",
+        "display_start_year": 2008,
+        "former_names": []
       }
     ],
     "san-jose-state": [
@@ -2277,37 +2248,18 @@
     ],
     "tennessee": [
       {
-        "venue_id": "VEN-000007",
-        "canonical_name": "Alumni Memorial Auditorium-Gymnasium",
-        "aliases": "Alumni Gymnasium;Alumni Gym",
-        "relationship_start": "1932-12-17",
-        "relationship_end": "1957-1958",
-        "relationship_date_precision": "exact/season",
-        "first_assigned_game": "1932-12-17",
-        "last_assigned_game": "1958-03-01",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000199",
-        "canonical_name": "Armory-Fieldhouse",
-        "aliases": "Armory Fieldhouse",
-        "relationship_start": "1958-12-02",
-        "relationship_end": "1965-1966",
-        "relationship_date_precision": "exact/season",
-        "first_assigned_game": "1958-12-02",
-        "last_assigned_game": "1966-03-05",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000092",
-        "canonical_name": "Jefferson Hall",
+        "venue_id": "VEN-000223",
+        "canonical_name": "UT YMCA Gymnasium",
         "aliases": "",
-        "relationship_start": "1922-1923",
-        "relationship_end": "1932-02-19",
-        "relationship_date_precision": "season/exact",
-        "first_assigned_game": "1923-01-08",
-        "last_assigned_game": "1932-02-19",
-        "display_role": "primary"
+        "relationship_start": "1908-1909",
+        "relationship_end": "1911-1912",
+        "relationship_date_precision": "season",
+        "first_assigned_game": "1909-01-27",
+        "last_assigned_game": "1912-02-26",
+        "display_role": "primary",
+        "display_years": "1908–1912",
+        "display_start_year": 1908,
+        "former_names": []
       },
       {
         "venue_id": "VEN-000106",
@@ -2318,18 +2270,54 @@
         "relationship_date_precision": "season",
         "first_assigned_game": "1912-12-09",
         "last_assigned_game": "1922-02-17",
-        "display_role": "primary"
+        "display_role": "primary",
+        "display_years": "1912–1922",
+        "display_start_year": 1912,
+        "former_names": []
+      },
+      {
+        "venue_id": "VEN-000092",
+        "canonical_name": "Jefferson Hall",
+        "aliases": "",
+        "relationship_start": "1922-1923",
+        "relationship_end": "1932-02-19",
+        "relationship_date_precision": "season/exact",
+        "first_assigned_game": "1923-01-08",
+        "last_assigned_game": "1932-02-19",
+        "display_role": "primary",
+        "display_years": "1922–1932",
+        "display_start_year": 1922,
+        "former_names": []
+      },
+      {
+        "venue_id": "VEN-000007",
+        "canonical_name": "Alumni Memorial Auditorium-Gymnasium",
+        "aliases": "Alumni Gymnasium;Alumni Gym",
+        "relationship_start": "1932-12-17",
+        "relationship_end": "1957-1958",
+        "relationship_date_precision": "exact/season",
+        "first_assigned_game": "1932-12-17",
+        "last_assigned_game": "1958-03-01",
+        "display_role": "primary",
+        "display_years": "1932–1958",
+        "display_start_year": 1932,
+        "former_names": []
       },
       {
         "venue_id": "VEN-000199",
         "canonical_name": "Stokely Athletics Center",
-        "aliases": "Armory-Fieldhouse / Stokely Athletics Center",
-        "relationship_start": "1966-12-01",
-        "relationship_end": "1986-1987",
+        "aliases": "Armory Fieldhouse",
+        "relationship_start": "1958-12-02",
+        "relationship_end": "1965-1966",
         "relationship_date_precision": "exact/season",
-        "first_assigned_game": "1966-12-01",
-        "last_assigned_game": "1987-02-28",
-        "display_role": "primary"
+        "first_assigned_game": "1958-12-02",
+        "last_assigned_game": "1966-03-05",
+        "display_role": "primary",
+        "display_years": "1958–1987",
+        "display_start_year": 1958,
+        "former_names": [
+          "Armory-Fieldhouse (1958–1966)"
+        ]
       },
       {
         "venue_id": "VEN-000211",
@@ -2340,18 +2328,10 @@
         "relationship_date_precision": "exact",
         "first_assigned_game": "1987-12-03",
         "last_assigned_game": "2026-03-07",
-        "display_role": "primary"
-      },
-      {
-        "venue_id": "VEN-000223",
-        "canonical_name": "UT YMCA Gymnasium",
-        "aliases": "",
-        "relationship_start": "1908-1909",
-        "relationship_end": "1911-1912",
-        "relationship_date_precision": "season",
-        "first_assigned_game": "1909-01-27",
-        "last_assigned_game": "1912-02-26",
-        "display_role": "primary"
+        "display_role": "primary",
+        "display_years": "1987–Present",
+        "display_start_year": 1987,
+        "former_names": []
       }
     ],
     "texas-state": [
@@ -2452,13 +2432,51 @@
       {
         "venue_id": "VEN-000691",
         "canonical_name": "Education Gym",
-        "aliases": "FTU Gymnasium (Education Building); FTU Gymnasium in Education Building; Florida Tech Fieldhouse",
+        "aliases": "",
         "relationship_start": "",
         "relationship_end": "",
         "relationship_date_precision": "",
-        "first_assigned_game": "1977-11-30",
-        "last_assigned_game": "1984-02-18",
-        "display_role": "primary"
+        "first_assigned_game": "1985-01-09",
+        "last_assigned_game": "1991-02-23",
+        "display_role": "primary",
+        "display_years": "1976–1991",
+        "display_start_year": 1976,
+        "former_names": [
+          "UCF Gym"
+        ]
+      },
+      {
+        "venue_id": "VEN-000694",
+        "canonical_name": "Original UCF Arena",
+        "aliases": "",
+        "relationship_start": "",
+        "relationship_end": "",
+        "relationship_date_precision": "",
+        "first_assigned_game": "1991-11-30",
+        "last_assigned_game": "2007-03-03",
+        "display_role": "primary",
+        "display_years": "1991–2007",
+        "display_start_year": 1991,
+        "former_names": [
+          "The Venue at UCF"
+        ]
+      },
+      {
+        "venue_id": "VEN-000038",
+        "canonical_name": "Addition Financial Arena",
+        "aliases": "CFE Arena",
+        "relationship_start": "",
+        "relationship_end": "",
+        "relationship_date_precision": "",
+        "first_assigned_game": "2007-11-11",
+        "last_assigned_game": "2026-03-03",
+        "display_role": "primary",
+        "display_years": "2007–Present",
+        "display_start_year": 2007,
+        "former_names": [
+          "New UCF Arena",
+          "CFE Arena"
+        ]
       }
     ],
     "uconn": [
@@ -2528,7 +2546,10 @@
         "relationship_date_precision": "SEASON_ENVELOPE_WITH_DOCUMENTED_NONCONTIGUOUS_USAGE",
         "first_assigned_game": "1911-01-14",
         "last_assigned_game": "1946-03-04",
-        "display_role": "primary"
+        "display_role": "primary",
+        "display_years": "1910–1939",
+        "display_start_year": 1910,
+        "former_names": []
       },
       {
         "venue_id": "VEN-000582",
@@ -2539,7 +2560,10 @@
         "relationship_date_precision": "SEASON_ENVELOPE_WITH_DOCUMENTED_WARTIME_INTERRUPTION",
         "first_assigned_game": "1940-01-09",
         "last_assigned_game": "1969-02-22",
-        "display_role": "primary"
+        "display_role": "primary",
+        "display_years": "1940–1969",
+        "display_start_year": 1940,
+        "former_names": []
       },
       {
         "venue_id": "VEN-000097",
@@ -2550,7 +2574,10 @@
         "relationship_date_precision": "SEASON",
         "first_assigned_game": "1969-12-01",
         "last_assigned_game": "2026-03-03",
-        "display_role": "primary"
+        "display_role": "primary",
+        "display_years": "1969–Present",
+        "display_start_year": 1969,
+        "former_names": []
       }
     ],
     "vanderbilt": [
