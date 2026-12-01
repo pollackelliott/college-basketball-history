@@ -35,6 +35,8 @@ class HistoryCardTests(unittest.TestCase):
 
     def test_wiring_and_mobile_layout(self):
         self.assertIn("Home Arena History", SITE)
+        self.assertNotIn('home-era-note', SITE)
+        self.assertNotIn('sourceNote', SITE)
         self.assertIn("Shared Conference History", SITE)
         self.assertIn("teamHistoryCardsMarkup(key)", SITE)
         self.assertIn("sharedConferenceHistoryMarkup(teamA, teamB, games)", SITE)
