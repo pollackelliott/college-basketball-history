@@ -93,6 +93,75 @@ class HistoryCardTests(unittest.TestCase):
             {"OU Gymnasium", "R.O.T.C. Armory", "McCasland Field House", "Lloyd Noble Center"},
         )
 
+    def test_owner_display_eras_are_exact_without_shared_history_mutation(self):
+        teams = build_payload(ROOT, published_keys())["teams"]
+        expected = {
+            "california": [
+                ("VEN-000635", "1908–1933"),
+                ("VEN-000393", "1933–1997; 1999–Present"),
+                ("VEN-000153", "1997–1999"),
+            ],
+            "utah": [
+                ("VEN-000595", "1910–1939"),
+                ("VEN-000582", "1940–1969"),
+                ("VEN-000097", "1969–Present"),
+            ],
+            "saint-louis": [
+                ("VEN-001022", "1914–1919"),
+                ("VEN-001016", "1920–1925"),
+                ("VEN-001026", "1925–1945"),
+                ("VEN-000500", "1945–1968; 1973–1978; 1982–1991"),
+                ("VEN-000193", "1968–1973; 1978–1982; 1991–1994"),
+                ("VEN-000060", "1994–2008"),
+                ("VEN-001014", "2008–Present"),
+            ],
+            "miami": [
+                ("VEN-000539", "1985–1988"),
+                ("VEN-000134", "1988–2003"),
+                ("VEN-000457", "2003–Present"),
+            ],
+            "ucf": [
+                ("VEN-000691", "1976–1991"),
+                ("VEN-000694", "1991–2007"),
+                ("VEN-000038", "2007–Present"),
+            ],
+            "fordham": [("VEN-000748", "1925–Present")],
+            "tennessee": [
+                ("VEN-000223", "1908–1912"),
+                ("VEN-000106", "1912–1922"),
+                ("VEN-000092", "1922–1932"),
+                ("VEN-000007", "1932–1958"),
+                ("VEN-000199", "1958–1987"),
+                ("VEN-000211", "1987–Present"),
+            ],
+        }
+        for key, specification in expected.items():
+            self.assertEqual(
+                [(r["venue_id"], r["display_years"]) for r in teams[key]],
+                specification,
+                key,
+            )
+            self.assertEqual(
+                len({r["venue_id"] for r in teams[key]}),
+                len(teams[key]),
+                key,
+            )
+        self.assertIn("Men’s Gym", " ".join(teams["california"][1]["former_names"]))
+        self.assertIn("Harmon Gym", " ".join(teams["california"][1]["former_names"]))
+        self.assertEqual(
+            {r["venue_id"] for r in teams["miami"]},
+            {"VEN-000539", "VEN-000134", "VEN-000457"},
+        )
+        self.assertNotIn(
+            "VEN-000412",
+            {r["venue_id"] for r in teams["california"]},
+        )
+        self.assertEqual(
+            {r["venue_id"] for r in teams["tennessee"] if r["venue_id"] == "VEN-000199"},
+            {"VEN-000199"},
+        )
+        self.assertNotIn("home-era-note", SITE)
+
     @unittest.skipUnless(shutil.which("node"), "Requires Node to execute browser helpers")
     def test_primary_sites_and_shared_membership_WL(self):
         fixture = r"""
