@@ -83,6 +83,8 @@ ANNOTATION_HOME_OVERRIDES = {
         ("VEN-001036", None, "1989–Present", ["The Event Center"], 1989, "primary", False, {"relationship_start": "1989-90", "relationship_end": "2025-26"}),
     ],
     "syracuse": [
+        # Owner-approved historical display only; exact sponsorship day unverified.
+        ("VEN-000755", "State Fair Coliseum", "1947–1951", None, 1947, "primary", False, {"relationship_type": "PRIMARY_HOME", "relationship_start": "1947-1948", "relationship_end": "1950-1951", "aliases_contains": "State Fair Coliseum"}),
         ("VEN-000750", None, "1908–1947; 1952–1955", None, 1908, "primary", False, {"relationship_type": "PRIMARY_HOME_NONCONTIGUOUS", "notes_contains": "primary home 1952-53 through 1954-55"}),
         ("VEN-000757", "Onondaga County War Memorial", "1951–1952 (documented home games); 1955–1962", None, 1951, "primary", False, {"relationship_start": "1955-1956", "notes_contains": "Seven documented Syracuse HOME games"}),
         ("VEN-000096", "JMA Wireless Dome", "1980–Present", ["Carrier Dome"], 1980, "primary", False, {"relationship_start": "1980-1981", "aliases_contains": "JMA Wireless Dome"}),

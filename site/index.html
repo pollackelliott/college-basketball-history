@@ -555,6 +555,14 @@ function historicalVenueName(venueId, gameDate, datePrecision, fallback) {
   const latest = periods.length ? periods[periods.length - 1].venue_name : fallback;
   if (!/^\d{4}-\d{2}-\d{2}$/.test(gameDate || "")) return latest;
   if (datePrecision && datePrecision !== "EXACT") return latest;
+  // Owner-approved 2014 display-year convention for this one physical venue.
+  // Historical Syracuse schedules (including 1958-03-08) document State Fair
+  // Coliseum; NY State used Toyota Coliseum by 2014-06-24. Exact sponsorship
+  // transition day is unverified. Do not create an OFFICIAL_NAMING_PERIOD.
+  // A future verified naming-period registry entry takes precedence.
+  if (!periods.length && venueId === "VEN-000755") {
+    return Number(gameDate.slice(0, 4)) < 2014 ? "State Fair Coliseum" : fallback;
+  }
   const match = periods.find((period) =>
     gameDate >= period.valid_from && (!period.valid_to || gameDate <= period.valid_to)
   );
@@ -1181,7 +1189,8 @@ function venueOptionsForGames(games) {
     const periodNames = (DB.venueNamePeriods[game.venueId] || []).map((p) => p.venue_name);
     // Both period names filter to the SAME physical venue ID.
     const venueLabel = game.venue && game.venue !== "—" ? game.venue : "Unknown / unresolved venue";
-    const labels = new Set([venueLabel, ...periodNames]);
+    const displayAliases = game.venueId === "VEN-000755" ? ["State Fair Coliseum", "Toyota Coliseum"] : [];
+    const labels = new Set([venueLabel, ...periodNames, ...displayAliases]);
     for (const label of labels) {
       if (!label) continue;
       const displayed = `${label}${game.location ? ` — ${game.location}` : ""}`;

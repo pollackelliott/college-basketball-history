@@ -522,5 +522,73 @@ assert.equal(aggregateVenueLabel(closed),"Canonical Closed Venue");
         self.assertEqual(result.returncode, 0, result.stderr)
 
 
+    def test_state_fair_coliseum_owner_display_convention(self):
+        """Exact historical game population; no fabricated formal period."""
+        self.assertNotIn("VEN-000755", official_venue_name_periods(ROOT)["venues"])
+        with (ROOT / "data/canonical/games.csv").open(encoding="utf-8-sig", newline="") as fp:
+            rows = [r for r in csv.DictReader(fp) if r["venue_id"] == "VEN-000755"]
+        self.assertEqual(len(rows), 62)
+        self.assertTrue(all(r["date_precision"] == "EXACT" for r in rows))
+        self.assertEqual(min(r["game_date"] for r in rows), "1947-12-05")
+        self.assertEqual(max(r["game_date"] for r in rows), "1958-03-08")
+        docs = []
+        for path in sorted((ROOT / "site/data/teams").glob("*.json")):
+            doc = json.loads(path.read_text(encoding="utf-8"))
+            games = [g for g in doc["games"] if g.get("venue_id") == "VEN-000755"]
+            if games:
+                docs.append(games)
+        self.assertEqual(len(docs), 14)
+        self.assertEqual({g["canonical_game_id"] for games in docs for g in games},
+                         {r["canonical_game_id"] for r in rows})
+        home = json.loads((ROOT / "site/data/primary-home-history.json").read_text())
+        card = next(x for x in home["annotation_overrides"]["syracuse"]
+                    if x["venue_id"] == "VEN-000755")
+        self.assertEqual((card["rename"], card["display_years"]),
+                         ("State Fair Coliseum", "1947–1951"))
+        if not shutil.which("node"):
+            self.skipTest("Node unavailable")
+        def section(start, end):
+            begin = INDEX.index("function " + start + "(")
+            finish = INDEX.index("\nfunction " + end + "(", begin)
+            return INDEX[begin:finish]
+        source = "\n".join([
+            "const assert = require('node:assert/strict');",
+            "const DB = {venueNamePeriods: " + json.dumps(EXPECTED["venues"]) + "};",
+            section("historicalVenueName", "normalizeGame"),
+            section("venueFilterValue", "locationFilterValue"),
+            section("aggregateVenueLabel", "miniPanel"),
+            "const docs = " + json.dumps(docs) + ";",
+            r"""
+const show = (id, date, precision = "EXACT") =>
+    historicalVenueName(id,date,precision,"Toyota Coliseum");
+for (const games of docs) {
+  const normalized = games.map(g => ({
+    venueId:g.venue_id, venueKey:g.venue_key,
+    venue:show(g.venue_id,g.game_date,g.date_precision),
+    venueCanonical:g.venue_name,location:"Syracuse, NY"
+  }));
+  const options = venueOptionsForGames(normalized);
+  for (const game of normalized) {
+    assert.equal(game.venue,"State Fair Coliseum");
+    assert.equal(aggregateVenueLabel(game),"Toyota Coliseum");
+    assert.ok(venueOptionMatchesGame("State Fair Coliseum",game,options));
+    assert.ok(venueOptionMatchesGame("Toyota Coliseum",game,options));
+    assert.equal(venueFilterValue(game).key,"VEN-000755");
+  }
+}
+assert.equal(show("VEN-000755","2013-12-31"),"State Fair Coliseum");
+assert.equal(show("VEN-000755","2014-01-01"),"Toyota Coliseum");
+assert.equal(show("VEN-000755",null,""),"Toyota Coliseum");
+assert.equal(show("VEN-000755","1950","YEAR"),"Toyota Coliseum");
+assert.equal(show("VEN-000754","1950-01-01"),"Toyota Coliseum");
+DB.venueNamePeriods["VEN-000755"] = [{venue_name:"Verified period",
+    valid_from:"1947-12-05",valid_to:"1958-03-08"}];
+assert.equal(show("VEN-000755","1950-01-01"),"Verified period");
+"""
+        ])
+        # Use stdin to avoid platform command-line length limits.
+        subprocess.run(["node"], input=source, text=True, check=True)
+
+
 if __name__ == "__main__":
     unittest.main()
