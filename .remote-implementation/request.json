@@ -1,49 +1,49 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "san-jose-state-release-production-proof-0001",
-  "school_key": "san-jose-state",
-  "operation": "RELEASE_PRODUCTION_PROOF",
-  "previous_control_state_commit": "44fda81879884976f4cf1096c0f80666b7ef1b1c",
-  "previous_control_state_sha256": "1ffc79e583710776422befe6e793d42af468ec77eb1cd8fb8fd6b0053f8652f5",
+  "request_id": "air-force-stage1-0001",
+  "school_key": "air-force",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "56e59b1c9a7e8891a60dc5fc732de13c04c05d5a",
+  "previous_control_state_sha256": "1821bdc34c09670b47a800af21190da6ed6d0474d58c4270d605bcbbcf21ffd1",
   "expected_protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
-  "target_branch": "data/san-jose-state-onboarding",
-  "target_sha": "889ca790bd211ebb59e25a67f2f9be3a91267b71",
-  "pr_number": 749,
-  "merge_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
-  "owner_gate_2_checkpoint": {
-    "path": ".remote-implementation/checkpoints/san-jose-state/san-jose-state-release-gate2-approval-0001/checkpoint-manifest.json",
-    "sha256": "9a816b551a6662c38c165eca44577178ec01cee464c400dfede920ed87385629"
+  "research_checkpoint": {
+    "sha256": "28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a",
+    "research_base_sha": "3f5a15458aa468347e56e669327d6fe4c9c6ee69",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "56e59b1c9a7e8891a60dc5fc732de13c04c05d5a",
+      "path_prefix": ".remote-implementation/transports/air-force/air-force-stage1-0001/part-",
+      "part_count": 16
+    }
   },
-  "owner_gate_2_verification": {
-    "path": ".remote-implementation/verifications/san-jose-state/san-jose-state-release-gate2-approval-0001/gate2-approval-verification.json",
-    "sha256": "1f3e4053fa4acb71100c43f7e4389b50ed71f6da349fefe0f8772b6afa28b17c"
-  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null,
   "creation_provenance": {
-    "origin": "Same serialized San Jose State Implementation lane, owner explicitly approved exact PR #749 and Preview; independent Gate 2 verification passed and the exact connector merge packet was executed by GitHub connector using expected head CAS. GitHub returned two-parent merge ee0cf100ea4a634a72dd03c564864f7039770e7f now protected main.",
-    "authorization": "Authorize exactly one packet-bound read-only RELEASE_PRODUCTION_PROOF for the merged San Jose State PR #749 only. Require exact two-parent merge ee0cf100ea4a634a72dd03c564864f7039770e7f (first parent af9df1c789ed77ca96f8e42460923f4adb1d3dd5, second parent 889ca790bd211ebb59e25a67f2f9be3a91267b71), permanent merged-main validation, successful exact-SHA Vercel Production deployment, complete generated public JSON equivalence for target and every changed JSON document, and independent fresh verification PASS. No new merge, owner gate, tracked mutation, unrelated Implementation lane, or premature COMPLETE."
+    "origin": "Owner-designated Air Force original complete-institutional RESEARCH_FROZEN Stage 7 checkpoint 0059; exact ZIP SHA-256 28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a and original research Git blob 742114145724f40f3dc5e4ca39b27ff1594b287d. 1928 games, 1956-57 inception, 1957-58+ accepted top-level scope, NON_D1 owner scan APPROVED, Stage 6 self-challenge PASS. Exact base64 ZIP Git-parts transport committed immediately before this request.",
+    "authorization": "Owner explicitly designated Air Force the sole serialized Implementation lane and authorized ordinary-school Stage 1 frozen intake, full current-main read-only reconciliation inventory, and Integration Freeze preparation only. Run the permanent current-main Stage 1 inventory and preserve complete detected program/opponent/venue/conference/site/scope and shared-reference population. Preserve binding 1960-03-07 DePaul HOME Air Force ROAD ruling; treat VEN-000006 / VEN-001028 as an observation, not shared mutation authority. No Phase 0, Stage 2, owner gates, global maintenance, protected-main mutation, preview, merge, or release."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": false,
-    "phase0_scope_supersession": false,
-    "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": true,
-    "release_readiness": false,
+    "phase0": false,
+    "recovery": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
     "venue_identity_maintenance": false,
+    "phase0_scope_supersession": false,
     "release_presentation_refresh": false
   }
 }
