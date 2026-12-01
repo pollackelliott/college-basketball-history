@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A1_CHECKPOINT_0053_RECOVERY_V1",
+  "status": "IN_PROGRESS",
+  "school_key": "fresno-state",
+  "verified_parent_research_sha": "e8bef09b4dae5c26cb90fac7412d04fd93255f7b",
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "accepted_new_rows": 327,
+  "accepted_rows_previous": 212,
+  "cumulative_accepted": 539,
+  "home": 283,
+  "opponent_home": 256,
+  "neutral": 0,
+  "unknown": 455,
+  "postseason_untouched": 17,
+  "new_source_families": 27,
+  "held_new_exact_site_evidence_conflicts": 5,
+  "new_guide_exact_match_unavailable": 23,
+  "new_duplicate_official_match": 1,
+  "source_hierarchy": [
+    "accepted_current_main_canonical",
+    "official_Fresno_2025_media_guide_all_time_series"
+  ],
+  "source_pdf_sha256": "2cd8314dfbf8b4ddbc136c447cc25d0f221559436b412bdd30156afbd2a80d4e",
+  "new_venue_work_started": false,
+  "stage3a1_complete": false,
+  "next_bounded_assignment": "Continue Stage 3A-1 from exact 455-row UNKNOWN H/A/N queue in portable ZIP; prioritize remaining coherent historical/non-D1 primary-source and accepted reciprocal classes. Do not reopen accepted 539 site classifications, re-run exhausted guide queries, or initiate Stage 3A-2."
+}

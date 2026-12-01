@@ -1,0 +1,97 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A1_0053_SECOND_OFFICIAL_SERIES_PORTABLE_PARTITION_V1",
+  "school_key": "fresno-state",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "stage3a2_started": false,
+  "branch": "research/fresno-state-all-history-expansion",
+  "parent_research_sha": "e8bef09b4dae5c26cb90fac7412d04fd93255f7b",
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "checkpoint_path": "research/fresno-state-all-history-expansion/stage3a1/stage3a1-second-official-series-reconciliation-0053/",
+  "accepted_parent_checkpoint": "research/fresno-state-all-history-expansion/stage3a1/stage3a1-official-series-reconciliation-0052/",
+  "accepted_parent_zip_sha256": "29440c2a88910a61463a8d1f4976af64d9b570717696d514fb9a1b289ffe6e26",
+  "stage2_source_ledger_blob_sha": "af6384edd83f9885f27b85b30f8863fab313e2e2",
+  "source_pdf_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gobulldogs.com/documents/2025/11/5/NEW_25-26_MBB_Media_Guide_V2.pdf?timestamp=20251105032632",
+  "source_pdf_sha256": "2cd8314dfbf8b4ddbc136c447cc25d0f221559436b412bdd30156afbd2a80d4e",
+  "current_main_canonical_games_blob_sha": "1cd7219a57113ec009ce35bf41673577f0860d3c",
+  "source_families_new": 27,
+  "census": {
+    "accepted_total_games": 1011,
+    "regular_season": 994,
+    "postseason": 17,
+    "new_site_classifications_0053": 327,
+    "new_home_0053": 160,
+    "new_opponent_home_0053": 167,
+    "new_neutral_0053": 0,
+    "cumulative_site_classified": 539,
+    "cumulative_home": 283,
+    "cumulative_opponent_home": 256,
+    "cumulative_neutral": 0,
+    "regular_season_unknown_remaining": 455,
+    "new_individually_unresolved_or_conflicting": 29,
+    "prior_0052_accepted_preserved": 212
+  },
+  "zip_filename": "fresno-stage3a1-working-0053.zip",
+  "zip_size_bytes": 97264,
+  "zip_sha256": "812aa9283383107bbba3d011658eb5f739be56fcdcfd6242f7cd9ece3b6c016d",
+  "parts": [
+    {
+      "filename": "parts/part-00.bin",
+      "git_blob_sha": "a6294b54b5d78ec3bfb52d9beb268bf1d4a7aa1e",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-01.bin",
+      "git_blob_sha": "0f10c477b9ed33429f15a62eeb2040e9e1b3d731",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-02.bin",
+      "git_blob_sha": "d756209468a1d89b49351c815f98d86f9c73cb69",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-03.bin",
+      "git_blob_sha": "7842e9690eb63e1ede03a25a19a060122a3029da",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-04.bin",
+      "git_blob_sha": "9b39ccaf983fbda0e214687e3ba5b49ad0b770f0",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-05.bin",
+      "git_blob_sha": "26d86b5a64f80aa391fbda6cee026412e15dd6d7",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-06.bin",
+      "git_blob_sha": "cab760ce3c6ba6eae70718862e026adce5324fdd",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-07.bin",
+      "git_blob_sha": "3896bf0be367e689baf811b16e21dad6f7f23394",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-08.bin",
+      "git_blob_sha": "f92b9e69793d43a10ed7fd9c2ed2fe786a4c6228",
+      "bytes": 10800
+    },
+    {
+      "filename": "parts/part-09.bin",
+      "git_blob_sha": "b67e62b8812130b4ef22ab27758cf84a724ef562",
+      "bytes": 64
+    }
+  ],
+  "reassembly": "Concatenate the ten parts numerically as raw bytes, verify zip_sha256, then verify all original output members against manifest-0053.json inside ZIP.",
+  "accepted_changes_field": "site_type",
+  "historical_source_mutations": false,
+  "global_shared_mutations": false,
+  "owner_gate_passed": false
+}
