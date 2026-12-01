@@ -13,9 +13,6 @@ import os
 
 
 PUBLICATION_BRANCH_PREFIXES = ("data/", "maintenance/")
-# Temporary owner-approved Preview exception for the exact unmerged design prototype.
-# Remove before merging PR #751; no other feature branch becomes deployable.
-PREVIEW_PROTOTYPE_BRANCH = "feature/history-cards-prototype-2026-11-30"
 
 
 def should_skip(*, ref: str, parent_available: bool, site_diff_returncode: int) -> bool:
@@ -27,7 +24,7 @@ def should_skip(*, ref: str, parent_available: bool, site_diff_returncode: int) 
     else is non-deployable.
     """
     del parent_available, site_diff_returncode
-    if ref == "main" or ref == PREVIEW_PROTOTYPE_BRANCH:
+    if ref == "main":
         return False
     if ref.startswith(PUBLICATION_BRANCH_PREFIXES):
         return False
