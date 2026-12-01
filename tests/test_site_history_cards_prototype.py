@@ -4,12 +4,35 @@ import shutil
 import subprocess
 import unittest
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+from build_primary_home_history_preview import build_payload
 
 SITE = (Path(__file__).resolve().parents[1] / "site" / "index.html").read_text(encoding="utf-8")
 HELPERS = SITE.split("// Presentation-only prototype:", 1)[1].split("\nfunction teamView(key) {", 1)[0]
 
 
 class HistoryCardTests(unittest.TestCase):
+    def test_authoritative_primary_home_index_preserves_full_school_eras(self):
+        index = build_payload(ROOT)["teams"]
+        alabama = index["alabama"]
+        missouri = index["missouri"]
+        self.assertEqual(
+            {row["canonical_name"] for row in alabama},
+            {"Clark Hall", "Little Hall", "Foster Auditorium", "Coleman Coliseum"},
+        )
+        self.assertEqual(len(alabama), 4)
+        little = next(row for row in alabama if row["canonical_name"] == "Little Hall")
+        self.assertEqual((little["relationship_start"], little["relationship_end"]),
+                         ("1915-1916", "1938-1939"))
+        self.assertEqual(len(missouri), 4)
+        self.assertEqual(
+            next(row for row in missouri if row["canonical_name"] == "Mizzou Arena")["relationship_end"].lower(),
+            "present",
+        )
+
     def test_wiring_and_mobile_layout(self):
         self.assertIn("Home Arena History", SITE)
         self.assertIn("Shared Conference History", SITE)
@@ -54,7 +77,21 @@ const leagueCard=sharedConferenceHistoryMarkup("a","b",[
  {season:"1984-1985",results:{a:"L"}},
  {season:"1985-1986",results:{a:"W"}},
  {season:"1990-1991",results:{a:"W"}}]);
+DB.primaryHomeHistory={a:[
+ {venue_id:"VEN-C",canonical_name:"Clark Hall",relationship_start:"1914-1915",relationship_end:"1914-1915"},
+ {venue_id:"VEN-L",canonical_name:"Little Hall",relationship_start:"1915-1916",relationship_end:"1938-1939"},
+ {venue_id:"VEN-F",canonical_name:"Foster Auditorium",relationship_start:"1939-1940",relationship_end:"1968-01-30"},
+ {venue_id:"VEN-X",canonical_name:"Coleman Coliseum",relationship_start:"1968-01-30",relationship_end:""}
+]};
+const authoritative=homeArenaEras("a"), authorityMarkup=homeArenaHistoryMarkup("a");
+DB.conferenceHistory.a.push({conference_key:"sec",conference_name:"SEC",start_season:"2012-2013",end_season:null,membership_type:"primary"});
+DB.conferenceHistory.b.push({conference_key:"sec",conference_name:"SEC",start_season:"2024-2025",end_season:null,membership_type:"primary"});
+const currentLeague=sharedConferenceHistoryMarkup("a","b",[]);
 process.stdout.write(JSON.stringify({
+ authoritative:authoritative.map(x=>[x.name,x.start,x.end,x.ongoing]),
+ authorityPresent:authorityMarkup.includes("1968–Present"),
+ leaguePresent:currentLeague.includes("2024–Present"),
+ leagueSeasonCount:currentLeague.includes(">2</strong>"),
  history:history.map(x=>[x.start,x.end,x.name]),
  overlap:overlap.map(x=>[x.start,x.end,x.name]),
  WL:leagueCard.includes("2–1"), noIndependent:!leagueCard.includes("Independent"),
@@ -67,7 +104,16 @@ process.stdout.write(JSON.stringify({
         facts = json.loads(run.stdout)
         self.assertEqual(facts["history"], [[2019, 2020, "Arena A"], [2021, 2021, "Alternate"]])
         self.assertEqual(facts["overlap"], [[1982, 1984, "Old League"], [1985, 1989, "New League"]])
-        for property_name in ("WL", "noIndependent", "noCard", "alias"):
+        self.assertEqual(facts["authoritative"], [
+            ["Clark Hall", 1914, 1915, False],
+            ["Little Hall", 1915, 1939, False],
+            ["Foster Auditorium", 1939, 1968, False],
+            ["Coleman Coliseum", 1968, None, True],
+        ])
+        for property_name in (
+            "WL", "noIndependent", "noCard", "alias", "authorityPresent",
+            "leaguePresent", "leagueSeasonCount",
+        ):
             self.assertTrue(facts[property_name], property_name)
 
 
