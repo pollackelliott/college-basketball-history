@@ -886,18 +886,19 @@
     "san-jose-state-release-gate2-approval-0001",
     "san-jose-state-release-production-proof-0001",
     "air-force-stage1-0001",
-    "air-force-stage1-0002"
+    "air-force-stage1-0002",
+    "air-force-venue-maintenance-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "c2efafbf3352202b26761b9f6108a3b18a78acd1",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:46763354702:1",
+  "active_operation": "VENUE_IDENTITY_MAINTENANCE",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "air-force-venue-maintenance-0001",
+  "active_request_sha256": "b7194483d5b18517bde00ca711e53c2019fc71d4909ce6dabeb3947a37728205",
+  "active_school_key": "air-force",
+  "active_target_branch": "maintenance/air-force-depaul-alumni-hall",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1762,8 +1763,11 @@
     "stage1_reconciliation_sha256": "d9761ac79c3b1b1e9a007809e0db1005168f0ac27b11e712cc024db6677c0b97",
     "stage1_status": "BLOCKED"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46763354702",
+  "lock_acquisition_request_commit": "f82cecb292540f0ea0896a6ebbbdb1dd8d55e4db",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "LOCKED"
 }
