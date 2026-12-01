@@ -893,15 +893,15 @@
   "active_lock_commit": "d791b4b35518a848ab8c4c54108ee4662dc75c8f",
   "active_lock_owner": "github-actions:46763354702:1",
   "active_operation": "VENUE_IDENTITY_MAINTENANCE",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "ea5ffdfe817f49965d5ff57400d6b52f1f27b90e",
+  "active_prepared_tree_sha": "eaaecb8d7daa70d220fd87664a75b25d2d54f6cc",
   "active_request_id": "air-force-venue-maintenance-0001",
   "active_request_sha256": "b7194483d5b18517bde00ca711e53c2019fc71d4909ce6dabeb3947a37728205",
   "active_school_key": "air-force",
   "active_target_branch": "maintenance/air-force-depaul-alumni-hall",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/air-force/air-force-venue-maintenance-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "b89accb0d146846e46b6767e98a1ef99d9ae2cf8dc0053493380b4cbf966b6ef",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -1769,5 +1769,5 @@
   "lock_acquisition_request_commit": "f82cecb292540f0ea0896a6ebbbdb1dd8d55e4db",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }

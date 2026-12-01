@@ -1,0 +1,42 @@
+{
+  "blockers": [],
+  "fingerprints": {
+    "data/canonical/games.csv": "e61aba7fc306bafdd51f2004adc9f5da281356c55850fcef2e0766a76c43896d",
+    "data/evidence/game-assertions.csv": "36f75a73d7656ebb23f76767ab854f55eb97f3c90f55eedcb752594dad0d0e03",
+    "data/evidence/ncaa-tournament-sites.csv": "eb462cba0e44bc87bcedb6b95aa0aa690a917bf4010263db156b281763851135",
+    "data/reconciliation/venue-identity-maintenance/air-force-depaul-alumni-hall.json": "5f2b73e3b68d16bc57bca4f8c398ce09108016637b58a341430f80ee10a9853c",
+    "data/reference/venue-names.csv": "6957eea21edfbc6f5795b02192ae3744fee9d999d7aacaa15d001d6568015a12",
+    "data/reference/venues.csv": "aa4413559d207b700ef3e954d2819e3312d7fd2dc147076641c6a82945a94f05",
+    "schools/loyola-chicago/venues.csv": "8838051b32508980e522e6991221178d7843d74f556368a5c55a1045a0c04eb4"
+  },
+  "geography_corrections": [],
+  "git_head": "c2efafbf3352202b26761b9f6108a3b18a78acd1",
+  "merges": [
+    {
+      "absorbed_venue_id": "VEN-001028",
+      "absorbed_venue_key": "depaul-alumni-hall",
+      "assertion_rows": 0,
+      "canonical_rows": 10,
+      "city": "Chicago",
+      "expected_canonical_rows": null,
+      "expected_school_rows": null,
+      "ncaa_evidence_rows": 0,
+      "provenance_markers": 10,
+      "resolution_basis": "Control Center-designated same physical Alumni Hall / DePaul Alumni Hall, Chicago, Illinois; retain VEN-000006, preserve both names, and preserve existing historical game facts and source evidence.",
+      "school_files": [
+        {
+          "path": "schools/loyola-chicago/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 1,
+      "state": "IL",
+      "survivor_venue_id": "VEN-000006",
+      "survivor_venue_key": "alumni-hall-depaul",
+      "venue_name_rows": 1
+    }
+  ],
+  "plan_sha256": "c92451b8c2620645d11ed5421e2bd0240bfb5f8b7d2b2244d109e21525e2001a",
+  "schema_version": 1,
+  "spec": "data/reconciliation/venue-identity-maintenance/air-force-depaul-alumni-hall.json"
+}

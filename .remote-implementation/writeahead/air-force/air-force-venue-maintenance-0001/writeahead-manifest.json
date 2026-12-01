@@ -1,0 +1,104 @@
+{
+  "allowed_paths": [
+    "data/canonical/games.csv",
+    "data/evidence/game-assertions.csv",
+    "data/evidence/ncaa-tournament-sites.csv",
+    "data/reconciliation/venue-identity-maintenance/air-force-depaul-alumni-hall.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/loyola-chicago/venues.csv"
+  ],
+  "apply_result": {
+    "assertion_rows_updated": 0,
+    "canonical_geography_rows_updated": 0,
+    "canonical_identity_rows_updated": 10,
+    "canonical_rows_updated": 10,
+    "ncaa_evidence_rows_updated": 0,
+    "plan_sha256": "c92451b8c2620645d11ed5421e2bd0240bfb5f8b7d2b2244d109e21525e2001a",
+    "provenance_markers_updated": 10,
+    "school_geography_rows_updated": 0,
+    "school_identity_rows_updated": 1,
+    "school_rows_updated": 1,
+    "site_files_refreshed": 6,
+    "venue_geography_corrections": 0,
+    "venue_name_rows_reassigned": 1,
+    "venues_retired": 1
+  },
+  "changed_file_sha256": {
+    "data/canonical/games.csv": "31f641822b6661ee3eea33b260c9b9e168ec552cf928b7c2be86281bb7454ba3",
+    "data/reconciliation/venue-identity-maintenance/air-force-depaul-alumni-hall.json": "5f2b73e3b68d16bc57bca4f8c398ce09108016637b58a341430f80ee10a9853c",
+    "data/reference/venue-names.csv": "163c3353aeb6594659ec4135a8f281151dea957fd651aa22b2ff12497543a5b9",
+    "data/reference/venues.csv": "98becadfc33613f0b23805363696e8978abd124e622e8eb428a7b2a44676d758",
+    "schools/loyola-chicago/venues.csv": "d9219dd36369ccb23fdb5d8c789ec63821a6d46d4aa6c3e1ae32804efa4b0d3b",
+    "site/data/teams/butler.json": "9df205aac6d39bb9b11066c9490928137ea499dba3298c157d1b181cbb5086b2",
+    "site/data/teams/long-island-university.json": "38c2d93422239c9d5a9fe8a36c0a6ad208beb05bfd2e87168c06887df3a6a5b0",
+    "site/data/teams/loyola-chicago.json": "7ffbacd7b7e78d06b8ec490aaa8c912d900be3b39d62eb09a5a13f7beefd041c",
+    "site/data/teams/northwestern.json": "2c333132a762f0864958f87dc55def5f06f5aaeccf5b736d9e639bd717c5aee8",
+    "site/data/teams/saint-louis.json": "45efa1da66ae5cbb6d3e749b57509649e8240fafc3f48409dc39be76009046b7",
+    "site/data/teams/xavier.json": "445fa47ea3f4e8a2603fc48d14f5faaf10cdc26240ef45bb684c54a08ffff51e"
+  },
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/reconciliation/venue-identity-maintenance/air-force-depaul-alumni-hall.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/loyola-chicago/venues.csv",
+    "site/data/teams/butler.json",
+    "site/data/teams/long-island-university.json",
+    "site/data/teams/loyola-chicago.json",
+    "site/data/teams/northwestern.json",
+    "site/data/teams/saint-louis.json",
+    "site/data/teams/xavier.json"
+  ],
+  "commit_message": "Reconcile shared venue references for air-force",
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": null,
+  "global_lock_commit": "d791b4b35518a848ab8c4c54108ee4662dc75c8f",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "plan_merges": [
+    {
+      "absorbed_venue_id": "VEN-001028",
+      "absorbed_venue_key": "depaul-alumni-hall",
+      "assertion_rows": 0,
+      "canonical_rows": 10,
+      "city": "Chicago",
+      "expected_canonical_rows": null,
+      "expected_school_rows": null,
+      "ncaa_evidence_rows": 0,
+      "provenance_markers": 10,
+      "resolution_basis": "Control Center-designated same physical Alumni Hall / DePaul Alumni Hall, Chicago, Illinois; retain VEN-000006, preserve both names, and preserve existing historical game facts and source evidence.",
+      "school_files": [
+        {
+          "path": "schools/loyola-chicago/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 1,
+      "state": "IL",
+      "survivor_venue_id": "VEN-000006",
+      "survivor_venue_key": "alumni-hall-depaul",
+      "venue_name_rows": 1
+    }
+  ],
+  "plan_sha256": "c92451b8c2620645d11ed5421e2bd0240bfb5f8b7d2b2244d109e21525e2001a",
+  "prepared_commit_sha": "ea5ffdfe817f49965d5ff57400d6b52f1f27b90e",
+  "prepared_parent_sha": "c2efafbf3352202b26761b9f6108a3b18a78acd1",
+  "prepared_tree_sha": "eaaecb8d7daa70d220fd87664a75b25d2d54f6cc",
+  "protected_main_sha": "c2efafbf3352202b26761b9f6108a3b18a78acd1",
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/air-force-depaul-alumni-hall.json",
+  "repository_spec_sha256": "5f2b73e3b68d16bc57bca4f8c398ce09108016637b58a341430f80ee10a9853c",
+  "repository_validation": "PASS",
+  "request_id": "air-force-venue-maintenance-0001",
+  "request_sha256": "b7194483d5b18517bde00ca711e53c2019fc71d4909ce6dabeb3947a37728205",
+  "schema_version": 1,
+  "school_key": "air-force",
+  "sidecars": {
+    "apply-result.json": "5297befd9170b6c6f942dc7046dd52963518b43a85e654c2005ab2c130bedb9a",
+    "transaction-plan.json": "b62728f0145543155b69d57118fd24abe77e3d192120e72f327865437c3d3f8d",
+    "venue-maintenance-spec.json": "5f2b73e3b68d16bc57bca4f8c398ce09108016637b58a341430f80ee10a9853c"
+  },
+  "site_data_freshness": "PASS",
+  "target_branch": "maintenance/air-force-depaul-alumni-hall"
+}
