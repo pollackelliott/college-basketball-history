@@ -1,23 +1,28 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "air-force-stage2-opponent-display-0001",
+  "request_id": "air-force-stage2-proposal-0001",
   "school_key": "air-force",
-  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
-  "previous_control_state_commit": "029c52384332c5605e9550f471f345617e635074",
-  "previous_control_state_sha256": "c5b4d5bf2aefe3daf6437f4e067b7ad09232128c5ebc161d3ba88617ce94455a",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "475360e7a6ed3fe6d5d395b644ed149d2fc26169",
+  "previous_control_state_sha256": "5a9b07dc03cf310beee7c46fb045590aa19243df4d91e74f8c395b7b597731f0",
   "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
   "target_branch": "data/air-force-onboarding",
-  "target_sha": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
-  "phase0_successor": {
-    "path": ".remote-implementation/successors/air-force/air-force-phase0-0001/successor-manifest.json",
-    "sha256": "63520f161a40ad2c18ad503da94efd710b7cf58d41d8865f9d8c740b9f9b4db9"
+  "target_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b",
+  "stage2_authority": {
+    "path": ".remote-implementation/successors/air-force/air-force-stage2-opponent-display-0001/successor-manifest.json",
+    "sha256": "e5739b25663313405f7397edfa5aa7871470ccf9e8eff7c57e9ef584f7816273"
   },
   "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
   "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+  "decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+  "recommendation_map": {
+    "path": ".remote-implementation/requests/air-force-stage2-proposal-0001/recommendation-map.json",
+    "sha256": "2ec07b79e544845eeb97a716a1fb9e90800cd09cd5dcc8ca1689e9c19f9bc59f"
+  },
   "creation_provenance": {
-    "origin": "Existing owner Stage 2 Proceed; independently fresh-verified air-force-stage2-census-0001, complete detected blocker population consists of three historical opponent display conflicts.",
-    "authorization": "Execute only the permanent census-bound opponent-display normalization for trinity-texas, washington-st-louis, westminster-utah, choosing stable existing project display authority via the permanent normalizer. Require exact dry-run population, no ambiguous identities, only permitted display field changes, unchanged source literals and semantic snapshot, repository validation and independent fresh equivalence. Regenerate Stage 2 using permanent runner. No historical decision, owner gate, sealed apply, release, or unrelated mutation."
+    "origin": "Same serialized Air Force Implementation lane; authenticated checkpoint 0007, Git blob 28fffcf06005afe4b78d6e5856f8c6389e6ce6ec at 4634d424dee84f07313eb42f9e4fbbd3f228315a.",
+    "authorization": "Owner and Control Center confirm persistent Stage 2 authority. Mechanically extract candidate_map without substantive modification; submit exact 73-decision map for permanent read-only proposal rehearsal and independent fresh verification. No historical mutation, owner gate, fill, seal, apply, release, or unrelated repair."
   },
   "authority": {
     "owner_gate_1": false,
@@ -27,8 +32,8 @@
     "recovery": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
-    "stage2_opponent_display_normalize": true,
-    "stage2_proposal_rehearsal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": true,
     "stage2_reconciliation_diagnostic": false,
     "stage2_gate1_fill": false,
     "stage2_preseal_rehearsal": false,
@@ -40,10 +45,7 @@
     "release_production_proof": false,
     "venue_identity_maintenance": false,
     "phase0_scope_supersession": false,
-    "release_presentation_refresh": false
-  },
-  "stage2_census_checkpoint": {
-    "path": ".remote-implementation/checkpoints/air-force/air-force-stage2-census-0001/checkpoint-manifest.json",
-    "sha256": "0e023b5f384e255042ec2c46421f73b794c7bc565f7644ab799953632bb68cf0"
+    "release_presentation_refresh": false,
+    "stage2_current_program_key_rebase": false
   }
 }
