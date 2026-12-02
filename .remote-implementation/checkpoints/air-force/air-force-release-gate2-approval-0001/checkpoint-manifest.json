@@ -1,0 +1,30 @@
+{
+  "approval_proof_sha256": "ae8a1706edf9c633f0f62cc927e7d656c0db50068566530f7bb95ecc36f2c2f1",
+  "approved_plan_hash": "ebe8770dc3f55e19e3e45526a52ca46fdc922174b5e7885af5717c7ef49ea7b1",
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "air-force-release-production-proof-0001"
+  },
+  "gate2_merge_packet_path": ".remote-implementation/checkpoints/air-force/air-force-release-gate2-approval-0001/gate2-merge-packet.json",
+  "gate2_merge_packet_sha256": "233515b7c7a46b49f356c29237a8af43410eaf00ff74ed27e2a5acf4d4e94aee",
+  "kind": "REMOTE_IMPLEMENTATION_OWNER_GATE_2_APPROVED_CHECKPOINT",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "3b512ac11dadb0cb7cc6a940f1566491dd3330f6",
+  "pr_number": 759,
+  "preview_checkpoint_sha256": "3cf375b91c261d4b20265b7c6a315e8f43cdf6b22f5dcfdbfa7da645bd7eb212",
+  "preview_deployment_id": 8236765634,
+  "preview_url": "https://college-basketball-history-cluqj6vif-elliott-pollacks-projects.vercel.app",
+  "preview_verification_sha256": "283ef80d3761b6940b5ab404d8f459e682d78b8a4fa1944ec108bcdeeb0ed949",
+  "production_proof": false,
+  "production_request_id": "air-force-release-production-proof-0001",
+  "protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "release_manifest_sha256": "6556156af7556f32ebff678c7a3577866f7c048a965b59f974d451a50c90de34",
+  "request_id": "air-force-release-gate2-approval-0001",
+  "request_sha256": "5ea975a89171a1ca7beb23dbfe52a3c2c7aaa0bf07037499bf2bc4f7fe62defc",
+  "schema_version": 1,
+  "school_key": "air-force",
+  "status": "OWNER_GATE_2_APPROVED",
+  "target_branch": "data/air-force-onboarding",
+  "target_sha": "3b512ac11dadb0cb7cc6a940f1566491dd3330f6"
+}
