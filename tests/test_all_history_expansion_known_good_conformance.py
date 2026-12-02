@@ -53,6 +53,50 @@ class AllHistoryExpansionKnownGoodConformanceTests(unittest.TestCase):
         self.assertIn("unaccounted_public_gap_rows", conformance.SITE_COUNT_KEYS)
         self.assertIn("target_source_information_loss", conformance.SITE_COUNT_KEYS)
 
+    def test_legacy_projection_compares_all_nonfingerprint_fields_and_exact_input_population(self):
+        from onboarding_plan import canonical_json, sha256_text
+        school = "vcu"
+        head = "a" * 40
+        runtime = conformance.LEGACY_WITNESS_RUNTIMES[school]
+        paths = conformance.LEGACY_PLAN_COMMON_INPUTS | {
+            f"schools/{school}/{name}" for name in (
+                "source-games.csv", "opponents.csv", "venues.csv", "conferences.csv",
+                "notes.md", "source-notes.md",
+            )
+        }
+        files = {path: "b" * 64 for path in paths}
+        def fingerprint(entries):
+            return {"git_head": head, "files": entries, "sha256": sha256_text(canonical_json({
+                "workflow_version": 1, "school_key": school, "git_head": head, "files": entries,
+            }))}
+        legacy = {"school_key": school, "input_fingerprint": fingerprint(files),
+                  "decisions": [{"decision": "KEEP_CANONICAL"}]}
+        expected = sha256_text(canonical_json(legacy))
+        current_files = files | {path: "c" * 64 for path in conformance.CHRONOLOGY_ADDED_INPUTS}
+        current = dict(legacy, input_fingerprint=fingerprint(current_files))
+        def project(payload, **kwargs):
+            sealed = dict(payload, approved_plan_hash=sha256_text(canonical_json(payload)))
+            return conformance.legacy_witness_preview_hash(
+                sealed, school=school, target_sha=head,
+                historical_runtime=kwargs.get("runtime", runtime),
+            )
+        self.assertNotEqual(sha256_text(canonical_json(current)), expected)
+        self.assertEqual(project(current), expected)
+        self.assertNotEqual(project(dict(current, decisions=[{"decision": "USE_SOURCE"}])), expected)
+        self.assertNotEqual(project(dict(current, input_fingerprint=fingerprint(
+            current_files | {"data/canonical/games.csv": "d" * 64}))), expected)
+        with self.assertRaises(Stop):
+            project(dict(current, input_fingerprint=fingerprint(current_files | {"unknown": "e" * 64})))
+        with self.assertRaises(Stop):
+            project(current, runtime="f" * 40)
+        with self.assertRaises(Stop):
+            project(dict(current, principal_chronology_publication_authority={}))
+        with self.assertRaises(Stop):
+            conformance.legacy_witness_preview_hash(
+                dict(current, approved_plan_hash="0" * 64), school=school,
+                target_sha=head, historical_runtime=runtime,
+            )
+
     def test_require_equal_fails_closed(self):
         with self.assertRaises(Stop):
             conformance.require_equal("contract", {"a": 1}, {"a": 2})
