@@ -1,0 +1,61 @@
+{
+  "approved_plan_hash_preview": "ba9cf831221999d23582ce761ca52fcfc7c4c8f4ea7d55cebc48d24791a6f6d5",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": true,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from air-force-stage2-preseal-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_id_set_sha256": "68245ac90edc4d30bec2a84d248c1c80140140af54145ec46e84c686bdcf1cfa",
+  "decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+  "equivalence_sha256": "48660059049a68fbcfd4943b196853243a97a5588f4bf458c2ae449ce5e3c606",
+  "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "filled_review_sha256": "1dfcff18d289866c5bc363a7f54075c2244eb73491df3cd9cb1f0c95df4f5764",
+  "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_GATE1_SEAL",
+  "owner_gate_1_approval_sha256": "35d89d975a70db65edf09378a9aac28625a7e5cc158c1a9adbd0fd2f08d75ebb",
+  "phase_continuation": {
+    "apply_request_id": "air-force-stage2-sealed-apply-0001",
+    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
+    "preseal_request_id": "air-force-stage2-preseal-0001",
+    "seal_request_id": "air-force-stage2-gate1-seal-0001"
+  },
+  "previous_control_state_commit": "c14c702a5d6ff966eece6885fdf251e7d6918fd9",
+  "previous_control_state_sha256": "533dde969c9e1de2dc6ef7a78f425f9f5a3ba9019804fccb5c860ca81dd5a113",
+  "recommendation_map_sha256": "a23e195b9b757f618a1097c575f688e3016de7e2f19236b03cec09f1e53acf79",
+  "request_id": "air-force-stage2-gate1-seal-0001",
+  "schema_version": 1,
+  "school_key": "air-force",
+  "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+  "stage2_preseal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/air-force/air-force-stage2-preseal-0001/checkpoint-manifest.json",
+    "sha256": "0109529fe5b84e37dbcb803c0b8c83a45f306550e440bd7d4db2f0a79879b715"
+  },
+  "stage2_preseal_verification": {
+    "path": ".remote-implementation/verifications/air-force/air-force-stage2-preseal-0001/stage2-preseal-rehearsal-verification.json",
+    "sha256": "81c2e54e942c9da23697d23fb46e6de6a3dc6d5837d7b5c083ec2f7cf673e432"
+  },
+  "target_branch": "data/air-force-onboarding",
+  "target_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b"
+}
