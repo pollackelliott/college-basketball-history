@@ -1,0 +1,150 @@
+{
+  "kind": "UTEP_STAGE2_EXPLICIT_OWNER_SEASON_BOUNDED_SOURCE_ERA_AUTHORITY_V1",
+  "school_key": "utep",
+  "lane": "research/utep",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "protected_main_sha_at_authority": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "research_head_before_authority": "6fd4ea2c82128079bec991c9c98c84136438412e",
+  "parent_checkpoint": "research/utep/checkpoints/stage2-0014",
+  "source_review_path": "research/utep/reviews/stage2-0014-authority-and-representation.md",
+  "source_review_blob_sha": "c22c6ff515679b84caad5da59377b8b1bc763ae1",
+  "owner_decision_date": "2026-11-30",
+  "owner_exact_approval": "Yes. Approved. Proceed",
+  "meaning": "Owner approves treating these precise 12 season-bounded source-era cohorts covering 22 games as qualified canonical opponent identities, explicitly accepting that same-name grouping within a season is an interpretation, not proof of organizational/team continuity.",
+  "cohorts": [
+    {
+      "literal_family": "Bankers",
+      "season": "1924-25",
+      "canonical_key": "bankers-utep-source-team-1924-25",
+      "display": "Bankers (UTEP historical opponent, 1924–25)",
+      "game_ids": [
+        "UTEP-1924-25-005",
+        "UTEP-1924-25-010"
+      ]
+    },
+    {
+      "literal_family": "Bankers",
+      "season": "1925-26",
+      "canonical_key": "bankers-utep-source-team-1925-26",
+      "display": "Bankers (UTEP historical opponent, 1925–26)",
+      "game_ids": [
+        "UTEP-1925-26-003",
+        "UTEP-1925-26-006"
+      ]
+    },
+    {
+      "literal_family": "Bankers",
+      "season": "1927-28",
+      "canonical_key": "bankers-utep-source-team-1927-28",
+      "display": "Bankers (UTEP historical opponent, 1927–28)",
+      "game_ids": [
+        "UTEP-1927-28-009",
+        "UTEP-1927-28-014"
+      ]
+    },
+    {
+      "literal_family": "Bankers",
+      "season": "1928-29",
+      "canonical_key": "bankers-utep-source-team-1928-29",
+      "display": "Bankers (UTEP historical opponent, 1928–29)",
+      "game_ids": [
+        "UTEP-1928-29-002",
+        "UTEP-1928-29-010",
+        "UTEP-1928-29-017"
+      ]
+    },
+    {
+      "literal_family": "Chihuahua",
+      "season": "1937-38",
+      "canonical_key": "chihuahua-utep-source-team-1937-38",
+      "display": "Chihuahua (UTEP historical opponent, 1937–38)",
+      "game_ids": [
+        "UTEP-1937-38-003",
+        "UTEP-1937-38-004",
+        "UTEP-1937-38-005"
+      ]
+    },
+    {
+      "literal_family": "Chihuahua",
+      "season": "1939-40",
+      "canonical_key": "chihuahua-utep-source-team-1939-40",
+      "display": "Chihuahua (UTEP historical opponent, 1939–40)",
+      "game_ids": [
+        "UTEP-1939-40-007",
+        "UTEP-1939-40-008"
+      ]
+    },
+    {
+      "literal_family": "Chihuahua",
+      "season": "1945-46",
+      "canonical_key": "chihuahua-utep-source-team-1945-46",
+      "display": "Chihuahua (UTEP historical opponent, 1945–46)",
+      "game_ids": [
+        "UTEP-1945-46-006",
+        "UTEP-1945-46-007"
+      ]
+    },
+    {
+      "literal_family": "Chihuahua",
+      "season": "1948-49",
+      "canonical_key": "chihuahua-utep-source-team-1948-49",
+      "display": "Chihuahua (UTEP historical opponent, 1948–49)",
+      "game_ids": [
+        "UTEP-1948-49-001",
+        "UTEP-1948-49-002"
+      ]
+    },
+    {
+      "literal_family": "Colonia, Juarez",
+      "season": "1922-23",
+      "canonical_key": "colonia-juarez-utep-source-team-1922-23",
+      "display": "Colonia, Juarez (UTEP historical opponent, 1922–23)",
+      "game_ids": [
+        "UTEP-1922-23-007"
+      ]
+    },
+    {
+      "literal_family": "Colonia, Juarez",
+      "season": "1924-25",
+      "canonical_key": "colonia-juarez-utep-source-team-1924-25",
+      "display": "Colonia, Juarez (UTEP historical opponent, 1924–25)",
+      "game_ids": [
+        "UTEP-1924-25-007"
+      ]
+    },
+    {
+      "literal_family": "Fort Bliss",
+      "season": "1945-46",
+      "canonical_key": "fort-bliss-utep-source-team-1945-46",
+      "display": "Fort Bliss (UTEP historical opponent, 1945–46)",
+      "game_ids": [
+        "UTEP-1945-46-003"
+      ]
+    },
+    {
+      "literal_family": "Fort Bliss",
+      "season": "1947-48",
+      "canonical_key": "fort-bliss-utep-source-team-1947-48",
+      "display": "Fort Bliss (UTEP historical opponent, 1947–48)",
+      "game_ids": [
+        "UTEP-1947-48-010"
+      ]
+    }
+  ],
+  "approved_games_total": 22,
+  "restrictions": [
+    "Never infer one team/organization across different seasons",
+    "Do not merge later Bankers with 1919-20 City League Bankers or name an unproved bank sponsor",
+    "Do not identify generic Chihuahua with Chihuahua Teachers, Dorados, Chihuahuita, C. Hernandez, or a modern team",
+    "Do not infer Juarez Stake Academy, community selection or other institution from Colonia Juarez literal",
+    "Do not infer which Fort Bliss military unit or continuity across seasons",
+    "Preserve all 2676 Stage 1 game identities and all source literals, date/result/score/game_type/site token fields",
+    "Preserve the previously accepted San Jacinto, Grand Saline, and Western Arizona singleton conclusions",
+    "Do not begin Stage 3, Implementation, or modify protected main or shared registries"
+  ],
+  "execution_state": "OWNER_HISTORICAL_AUTHORITY_DURABLY_RECORDED; STAGE2_MECHANICAL_CLOSEOUT_NOT_YET_COMMITTED",
+  "known_mechanical_preflight": "The Stage2 0014 structured ledger has Breese games UTEP-1931-32-009 and UTEP-1931-32-013 keyed breese-carr-el-paso while its accepted family and literal census use breece-carr-el-paso. This is a 2-row existing representation-key spelling inconsistency; reconcile explicitly without changing team identity or source label and audit separately from the 22 new owner-authorized identities.",
+  "next_bounded_assignment": "Use exact owner-approved 12 cohorts to resolve only the 22 Stage2 unresolved games, mechanically reconcile the two accepted Breese key spellings, emit a fully manifested portable Stage2 checkpoint containing structured-stage2-ledger.csv and stage4-authoring/opponents.csv, run exact all-game mapping/preservation validation and independent fresh readback; report Stage2 COMPLETE only after validation.",
+  "external_pending_event": "NONE",
+  "next_stage_authorized": false
+}
