@@ -31,7 +31,7 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from onboarding_hardening import research_portfolio_report
+from onboarding_hardening import chronology_bound_research_report
 from onboarding_plan import WorkflowError
 from stage_research_portfolio import (
     build_stage1_reconciliation_inventory,
@@ -152,10 +152,11 @@ def main() -> int:
             args.research_base,
         )
 
-        acceptance = research_portfolio_report(
+        acceptance = chronology_bound_research_report(
             package,
             school_key=args.school_key,
             expected_sha256=args.expected_sha256,
+            research_base_sha=args.research_base,
             allow_venue_summary_reconciliation=True,
         )
         if acceptance["status"] != "PASS":

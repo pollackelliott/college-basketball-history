@@ -47,7 +47,7 @@ from integration_freeze_guard import (
     semantic_snapshot_sha256,
 )
 from onboarding_hardening import (
-    research_portfolio_report,
+    chronology_bound_research_report,
     venue_summary_consistency_report,
 )
 from onboarding_plan import (
@@ -2472,10 +2472,11 @@ def main() -> int:
             args.research_base,
         )
 
-        acceptance = research_portfolio_report(
+        acceptance = chronology_bound_research_report(
             package,
             school_key=args.school_key,
             expected_sha256=args.expected_sha256,
+            research_base_sha=args.research_base,
             allow_venue_summary_reconciliation=True,
         )
         if acceptance["status"] != "PASS":

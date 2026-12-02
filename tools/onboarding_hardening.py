@@ -36,6 +36,7 @@ from typing import Any
 
 import onboard_school
 from home_chronology_accounting import accounting_report, read_accounting_block
+from home_chronology_applicability import ORDINARY, chronology_applicability
 from administrative_status import administrative_status_errors
 from integration_freeze_guard import (
     assert_no_unapproved_semantic_drift,
@@ -1165,6 +1166,39 @@ def research_portfolio_report(
             temporary.cleanup()
 
 
+def chronology_bound_research_report(
+    package: Path,
+    *,
+    school_key: str,
+    expected_sha256: str = "",
+    research_base_sha: str | None = None,
+    allow_venue_summary_reconciliation: bool = False,
+) -> dict[str, Any]:
+    """Ordinary freeze/intake acceptance with mandatory exact-lineage policy.
+
+    Recompute the actual ZIP digest; a caller-supplied digest alone cannot
+    select a legacy exception. Keep the original acceptance checks in force.
+    """
+    actual_sha = sha256_file(package) if package.is_file() else None
+    if expected_sha256 and actual_sha != expected_sha256.lower():
+        raise WorkflowError("research ZIP SHA-256 mismatch at chronology intake")
+    try:
+        applicability = chronology_applicability(
+            school_key=school_key, workflow_kind=ORDINARY,
+            actual_zip_sha256=actual_sha, research_base_sha=research_base_sha,
+        )
+    except ValueError as exc:
+        raise WorkflowError(str(exc)) from exc
+    report = research_portfolio_report(
+        package, school_key=school_key, expected_sha256=actual_sha or "",
+        allow_venue_summary_reconciliation=allow_venue_summary_reconciliation,
+        require_home_chronology_accounting=applicability["accounting_required"],
+        chronology_research_base_sha=applicability["research_base_sha"],
+    )
+    report["principal_chronology_applicability"] = applicability
+    return report
+
+
 def print_research_report(report: dict[str, Any]) -> None:
     counts = report["counts"]
     print("College Basketball History — research portfolio acceptance")
@@ -1191,6 +1225,9 @@ def print_research_report(report: dict[str, Any]) -> None:
         "HOME chronology:      "
         + json.dumps(counts.get("home_chronology", {}), sort_keys=True)
     )
+    if "principal_chronology_applicability" in report:
+        print("Chronology applicability: " + report["principal_chronology_applicability"]["status"])
+        print("Chronology accounting: " + report["principal_chronology_accounting"]["status"])
     if counts["site_gap_decades"]:
         print(
             "Site gaps by decade: "
@@ -1934,6 +1971,7 @@ def parse_args() -> argparse.Namespace:
     research.add_argument("school_key")
     research.add_argument("package", type=Path)
     research.add_argument("--expected-sha256", default="")
+    research.add_argument("--research-base-sha", default=None)
 
     drift = sub.add_parser(
         "freeze-drift",
@@ -2023,10 +2061,11 @@ def main() -> int:
     args = parse_args()
     try:
         if args.command == "research-check":
-            report = research_portfolio_report(
+            report = chronology_bound_research_report(
                 args.package.resolve(),
                 school_key=args.school_key,
                 expected_sha256=args.expected_sha256,
+                research_base_sha=args.research_base_sha,
             )
             print_research_report(report)
             return 0 if report["status"] == "PASS" else 1
