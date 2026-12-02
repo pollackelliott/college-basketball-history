@@ -1,0 +1,45 @@
+{
+  "entry_mode": "ledger_csv",
+  "external_historical_research_used": false,
+  "input_artifact": "/mnt/data/structured-stage2-ledger.csv",
+  "input_artifact_sha256": "8f22d4b1e4597942e675b08c2629f342e2e6e7e24a92410da35f536ad513c5b3",
+  "input_ledger": "/mnt/data/utep-stage3a0-output/stage3a0-input-ledger.csv",
+  "input_ledger_sha256": "f46cd09fb1e513088b9d2e1d4458f767e770392f2026f96d9a074aab7c817fac",
+  "ledger_rows": 2676,
+  "neutral_era_census": {},
+  "next_action": "STOP_AT_STAGE_3A0_BOUNDARY",
+  "next_bounded_assignment": "Stage 3A-1 \u2014 H/A/N completion",
+  "partition": {
+    "postseason": 138,
+    "regular_season": 2538,
+    "unclassified": 0
+  },
+  "project_evidence_reuse": {
+    "deferred_to": [
+      "STAGE_3A1",
+      "STAGE_3A2",
+      "STAGE_3A3_TIER1"
+    ],
+    "performed_in_stage3a0": false,
+    "reason": "Stage 3A-0 is checkpoint-only census/partition."
+  },
+  "project_evidence_reuse_deferred": true,
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "readiness": {
+    "blocking_defects": {},
+    "date_blank_count": 2676,
+    "ready": true
+  },
+  "regular_season_site_census": {
+    "HOME": 0,
+    "NEUTRAL": 0,
+    "OPPONENT_HOME": 0,
+    "UNKNOWN": 2538
+  },
+  "repository_state_required": false,
+  "schema_version": 5,
+  "school_key": "utep",
+  "site_type_defaulted_to_unknown_count": 0,
+  "source_ledger_sha256": "8f22d4b1e4597942e675b08c2629f342e2e6e7e24a92410da35f536ad513c5b3",
+  "status": "COMPLETE"
+}
