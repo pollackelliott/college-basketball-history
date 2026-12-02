@@ -347,6 +347,8 @@ def fake_report(
     *,
     school_key,
     expected_sha256="",
+    require_home_chronology_accounting=False,
+    chronology_research_base_sha=None,
 ):
     with zipfile.ZipFile(package) as archive:
         games = list(

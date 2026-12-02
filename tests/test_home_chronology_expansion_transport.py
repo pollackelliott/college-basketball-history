@@ -222,6 +222,30 @@ class ExpansionTransportTests(unittest.TestCase):
             with self.assertRaisesRegex(WorkflowError, "preview transport blocked"):
                 copy_repository(self.repo, destination, school_key=self.school)
 
+    def test_exceptional_display_dry_run_requires_and_restores_exact_preview(self):
+        from remote_implementation_stage2_opponent_display import run_normalizer_dry_run
+        freeze, preview = self.raw()
+        diag = self.repo / "diagnostics"
+        with self.assertRaisesRegex(Stop, "TRANSPORT_MISSING"):
+            run_normalizer_dry_run(self.repo, self.school, freeze, [], diag)
+        # Stop immediately after real restoration, before running the unrelated
+        # normalizer. This isolates the repaired transport entry point.
+        with patch("remote_implementation_stage2_opponent_display._require_semantic_pass",
+                   side_effect=Stop("fixture semantic boundary")):
+            with self.assertRaisesRegex(Stop, "fixture semantic boundary"):
+                run_normalizer_dry_run(self.repo, self.school, freeze, [], diag,
+                                       phase0_preview_bytes=preview)
+        self.assertEqual(self.ordinary.freeze.read_bytes(), freeze)
+        self.assertEqual(self.ordinary.freeze.with_name("phase0-preview.json").read_bytes(), preview)
+
+    def test_display_regeneration_threads_authenticated_preview(self):
+        from remote_implementation_stage2_opponent_display import post_repair_stage2_result
+        freeze, preview = self.raw()
+        with patch("remote_implementation_stage2_opponent_display.run_stage2_census_tool") as census:
+            post_repair_stage2_result(self.repo, self.school, freeze, self.repo / "diagnostics",
+                                      phase0_preview_bytes=preview)
+        self.assertEqual(census.call_args.kwargs["phase0_preview_bytes"], preview)
+
     def test_legacy_restore_does_not_require_preview(self):
         raw = b'{"status":"INTEGRATION_FROZEN"}\n'
         self.assertIsNone(authenticated_chronology_preview_bytes("unused", "archive/writeahead.json", {}, raw))

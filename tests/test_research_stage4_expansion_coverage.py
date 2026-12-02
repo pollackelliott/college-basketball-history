@@ -272,10 +272,14 @@ class Stage4ExpansionCloseoutIntegrationTests(unittest.TestCase):
         stage4.write_deterministic_zip(path, members)
 
     @staticmethod
-    def _failed_report(package, *, school_key, expected_sha256=""):
+    def _failed_report(package, *, school_key, expected_sha256="",
+                       require_home_chronology_accounting=False,
+                       chronology_research_base_sha=None):
         import test_research_stage4_closeout as stage4_fixture
         report = stage4_fixture.fake_report(
-            package, school_key=school_key, expected_sha256=expected_sha256
+            package, school_key=school_key, expected_sha256=expected_sha256,
+            require_home_chronology_accounting=require_home_chronology_accounting,
+            chronology_research_base_sha=chronology_research_base_sha,
         )
         report["status"] = "FAIL"
         report["errors"] = [

@@ -1749,6 +1749,7 @@ def verify_stage2_current_main_refresh(
         worktree,
         successor["school_key"],
         freeze_bytes,
+        phase0_preview_bytes=prior.get("phase0_preview_bytes"),
     )
     drift = semantic_drift_report(worktree, successor["school_key"])
     if drift.get("status") != "PASS" or drift.get("changes"):
@@ -1994,6 +1995,7 @@ def verify_stage2_opponent_display_normalization(
         manifest["expected_blocker_keys"],
         DIAG / "opponent-display-dry-run",
         sync_current_d1=bool(manifest.get("sync_current_d1")),
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
     )
     if dry["report_sha256"] != manifest["normalization_report_sha256"]:
         raise Stop("OPPONENT_DISPLAY_FRESH_NORMALIZATION_REPORT_MISMATCH")
@@ -2003,14 +2005,10 @@ def verify_stage2_opponent_display_normalization(
         prepared,
         successor["school_key"],
     )
-    freeze_path = (
-        prepared_tree
-        / ".onboarding"
-        / successor["school_key"]
-        / "integration-freeze.json"
+    restore_integration_freeze(
+        prepared_tree, successor["school_key"], freeze_bytes,
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
     )
-    freeze_path.parent.mkdir(parents=True, exist_ok=True)
-    freeze_path.write_bytes(freeze_bytes)
     drift = semantic_drift_report(
         prepared_tree,
         successor["school_key"],
@@ -2023,6 +2021,7 @@ def verify_stage2_opponent_display_normalization(
         successor["school_key"],
         freeze_bytes,
         DIAG / "opponent-display-stage2",
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
     )
     expected_stage2 = successor.get("post_repair_stage2") or {}
     actual_preflight = result.get("status", {}).get("preflight", {})

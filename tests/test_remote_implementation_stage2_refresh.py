@@ -94,6 +94,7 @@ class CurrentMainRefreshTests(unittest.TestCase):
         authority = {
             "prior_authority": {
                 "freeze_bytes": b'{"status":"INTEGRATION_FROZEN"}\n',
+                "phase0_preview_bytes": b"authenticated preview fixture",
                 "target_authority_kind": "PHASE0_SUCCESSOR",
             },
             "merge_base_sha": base,
@@ -110,7 +111,7 @@ class CurrentMainRefreshTests(unittest.TestCase):
             "semantic_snapshot_sha256": "b" * 64,
         }
         with (
-            patch.object(refresh, "restore_integration_freeze"),
+            patch.object(refresh, "restore_integration_freeze") as restore,
             patch.object(
                 refresh,
                 "semantic_drift_report",
@@ -124,6 +125,10 @@ class CurrentMainRefreshTests(unittest.TestCase):
                 source_repo=repo,
                 diag=repo.parent / "diag",
             )
+        self.assertEqual(restore.call_count, 2)
+        for call in restore.call_args_list:
+            self.assertEqual(call.kwargs["phase0_preview_bytes"],
+                             authority["prior_authority"]["phase0_preview_bytes"])
         self.assertEqual(result["prepared_parents"], [target, main])
         self.assertEqual(result["changed_paths"], ["main-only.txt"])
         self.assertEqual(

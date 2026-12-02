@@ -168,6 +168,7 @@ def prepare_current_main_refresh(
         worktree,
         school,
         authority["prior_authority"]["freeze_bytes"],
+        phase0_preview_bytes=authority["prior_authority"].get("phase0_preview_bytes"),
     )
 
     cp = git(
@@ -245,6 +246,11 @@ def prepare_current_main_refresh(
     if after_package != before_package:
         raise Stop("STAGE2_REFRESH_SCHOOL_PACKAGE_CHANGED")
 
+    # Recheck registered physical identity against the merged registry as well.
+    restore_integration_freeze(
+        worktree, school, authority["prior_authority"]["freeze_bytes"],
+        phase0_preview_bytes=authority["prior_authority"].get("phase0_preview_bytes"),
+    )
     drift = semantic_drift_report(worktree, school)
     if drift.get("status") != "PASS" or drift.get("changes"):
         raise Stop("STAGE2_REFRESH_SEMANTIC_DRIFT")
