@@ -29,6 +29,7 @@ from pathlib import Path, PurePosixPath
 from typing import Any
 
 from onboarding_hardening import research_portfolio_report
+from home_chronology_accounting import checkpoint_accounting, verify_package_accounting
 from expansion_stage4_coverage import (
     ExpansionStage4CoverageError,
     prove_expansion_stage4_coverage,
@@ -1734,6 +1735,16 @@ def closeout(
                 f"expected {school_key!r}, "
                 f"found {parent_status.get('school_key')!r}"
             )
+        chronology_base = parent_status.get("research_base_sha", parent_manifest.get("research_base_sha", ""))
+        chronology = checkpoint_accounting(
+            parent_zip, parent_layout["prefix"], parent_manifest, school_key=school_key,
+            research_base_sha=chronology_base,
+        )
+        if (chronology is not None and parent_status.get("research_base_sha")
+                and parent_manifest.get("research_base_sha")
+                and parent_status["research_base_sha"] != parent_manifest["research_base_sha"]):
+            raise ValueError("Stage 3B chronology Research base conflict")
+        verify_package_accounting((package_dir / "source-notes.md").read_text(encoding="utf-8"), chronology)
         _, parent_rows = read_csv_bytes(
             parent_zip.read(parent_layout["ledger_path"])
         )
@@ -1860,6 +1871,8 @@ def closeout(
         package_zip,
         school_key=school_key,
         expected_sha256=package_sha,
+        require_home_chronology_accounting=chronology is not None,
+        chronology_research_base_sha=chronology_base or None,
     )
     write_json(
         output_dir / "stage4-research-check.json",

@@ -73,5 +73,60 @@ class AccountingTests(unittest.TestCase):
             self.assertEqual((Path(tmp) / "stage4-authoring/home-chronology-accounting.json").read_bytes(), raw)
 
 
+class CheckpointAccountingTests(unittest.TestCase):
+    def read(self, *, payload=None, prefix="", members=None, records=None, required=False, base=BASE):
+        import hashlib
+        import json
+        from home_chronology_accounting import checkpoint_accounting
+        logical = "stage4-authoring/home-chronology-accounting.json"
+        raw = json.dumps(declaration() if payload is None else payload).encode()
+        if members is None:
+            members = [(prefix + logical, raw)]
+        if records is None:
+            records = {logical: {"sha256": hashlib.sha256(raw).hexdigest()}}
+        memory = io.BytesIO()
+        with zipfile.ZipFile(memory, "w") as archive:
+            for name, data in members:
+                archive.writestr(name, data)
+        with zipfile.ZipFile(memory) as archive:
+            return checkpoint_accounting(archive, prefix, {"files": records},
+                school_key="example", research_base_sha=base, required=required)
+
+    def test_exact_manifested_declaration_with_prefix(self):
+        self.assertEqual(self.read(prefix="checkpoint/"), declaration())
+
+    def test_absence_requires_independent_applicability_decision(self):
+        self.assertIsNone(self.read(members=[], records={}))
+        with self.assertRaisesRegex(ValueError, "required checkpoint"):
+            self.read(members=[], records={}, required=True)
+
+    def test_unmanifested_declaration_rejected(self):
+        with self.assertRaisesRegex(ValueError, "absent or ambiguous"):
+            self.read(records={})
+
+    def test_missing_hash_rejected(self):
+        with self.assertRaisesRegex(ValueError, "hash mismatch"):
+            self.read(records={"stage4-authoring/home-chronology-accounting.json": {}})
+
+    def test_duplicate_declaration_rejected(self):
+        with self.assertRaisesRegex(ValueError, "ambiguous"):
+            self.read(members=[("stage4-authoring/home-chronology-accounting.json", b"{}"),
+                               ("other/home-chronology-accounting.json", b"{}")])
+
+    def test_wrong_research_base_rejected(self):
+        with self.assertRaisesRegex(ValueError, "Research base mismatch"):
+            self.read(base="b" * 40)
+
+    def test_package_cannot_replace_omit_or_invent_accounting(self):
+        from home_chronology_accounting import verify_package_accounting
+        value = self.read()
+        self.assertEqual(verify_package_accounting(accounting_block(value), value), value)
+        self.assertIsNone(verify_package_accounting("# Legacy notes", None))
+        for notes, expected in [("# Removed", value), (accounting_block(value), None),
+                                (accounting_block(dict(value, scope_basis="changed")), value)]:
+            with self.assertRaisesRegex(ValueError, "differs from checkpoint"):
+                verify_package_accounting(notes, expected)
+
+
 if __name__ == "__main__":
     unittest.main()

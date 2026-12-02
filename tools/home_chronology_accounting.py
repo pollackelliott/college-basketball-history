@@ -6,6 +6,7 @@ never inferred from a missing declaration or the immutable Research base alone.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 
@@ -118,3 +119,46 @@ def accounting_report(payload, rows, *, school_key, research_base_sha=None,
     report["historical_residual_count"] = len(payload["residuals"])
     report["blocking_historical_residual_count"] = len(blocking)
     return report
+
+
+def checkpoint_accounting(archive, prefix, manifest, *, school_key,
+                          research_base_sha, required=False):
+    """Read exactly one hash-bound declaration at the authoritative capsule path.
+
+    A present but unauthenticated declaration is never a compatibility case.
+    The caller, not the checkpoint, determines whether absence is permitted.
+    """
+    logical = "stage4-authoring/" + ACCOUNTING_FILE
+    member = prefix + logical
+    candidates = [name for name in archive.namelist()
+                  if name.lower().endswith("/" + ACCOUNTING_FILE.lower())
+                  or name.lower() == ACCOUNTING_FILE.lower()]
+    files = manifest.get("files", {})
+    if isinstance(files, dict):
+        records = [files[logical]] if logical in files else []
+    elif isinstance(files, list):
+        records = [r for r in files if isinstance(r, dict) and r.get("name") == logical]
+    else:
+        raise ValueError("invalid checkpoint manifest file records")
+    if not candidates and not records:
+        if required:
+            raise ValueError("required checkpoint chronology accounting absent")
+        return None
+    if candidates != [member] or len(records) != 1 or not isinstance(records[0], dict):
+        raise ValueError("chronology accounting member/manifest absent or ambiguous")
+    raw = archive.read(member)
+    if records[0].get("sha256") != hashlib.sha256(raw).hexdigest():
+        raise ValueError("chronology accounting checkpoint hash mismatch")
+    payload = json.loads(raw)
+    if not research_base_sha:
+        raise ValueError("chronology accounting requires authenticated Research base")
+    validate_accounting(payload, school_key=school_key, research_base_sha=research_base_sha)
+    return payload
+
+
+def verify_package_accounting(source_notes, checkpoint_payload):
+    """Closeout must preserve the independently authored declaration exactly."""
+    actual = read_accounting_block(source_notes)
+    if actual != checkpoint_payload:
+        raise ValueError("package chronology accounting differs from checkpoint authority")
+    return actual
