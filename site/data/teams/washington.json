@@ -27,9 +27,9 @@
     }
   },
   "summary": {
-    "games": 3221,
+    "games": 3222,
     "wins": 1913,
-    "losses": 1307,
+    "losses": 1308,
     "ties": 1,
     "first_season": "1895-1896",
     "last_season": "2025-2026",
@@ -507,9 +507,9 @@
     },
     {
       "season_label": "1958-1959",
-      "games": 26,
+      "games": 27,
       "wins": 18,
-      "losses": 8,
+      "losses": 9,
       "ties": 0
     },
     {
@@ -936,16 +936,16 @@
       "opponent_key": "air-force",
       "opponent_name": "Air Force",
       "current_d1": true,
-      "public_page_enabled": false,
+      "public_page_enabled": true,
       "current_conference": {
         "conference_key": "mountain-west",
         "conference_name": "Mountain West"
       },
-      "first_season": "1961-1962",
+      "first_season": "1958-1959",
       "last_season": "2005-2006",
-      "games": 2,
+      "games": 3,
       "wins": 2,
-      "losses": 0,
+      "losses": 1,
       "ties": 0
     },
     {
@@ -36763,6 +36763,31 @@
       "administrative_note": null
     },
     {
+      "canonical_game_id": "CBBG-0221749",
+      "season_label": "1958-1959",
+      "game_date": "1959-02-21",
+      "date_precision": "EXACT",
+      "opponent_key": "air-force",
+      "opponent_name": "Air Force",
+      "opponent_current_d1": true,
+      "opponent_public_page_enabled": true,
+      "team_score": 42,
+      "opponent_score": 60,
+      "score_known": true,
+      "result": "L",
+      "overtime_periods": 0,
+      "site": "HOME",
+      "venue_key": null,
+      "venue_id": null,
+      "venue_name": null,
+      "site_city": null,
+      "site_state": null,
+      "game_type": "REGULAR_SEASON",
+      "postseason_round": null,
+      "administrative_status": null,
+      "administrative_note": null
+    },
+    {
       "canonical_game_id": "CBBG-0079030",
       "season_label": "1958-1959",
       "game_date": "1959-02-27",
@@ -38195,7 +38220,7 @@
       "opponent_key": "air-force",
       "opponent_name": "Air Force",
       "opponent_current_d1": true,
-      "opponent_public_page_enabled": false,
+      "opponent_public_page_enabled": true,
       "team_score": 60,
       "opponent_score": 50,
       "score_known": true,
@@ -69170,7 +69195,7 @@
       "opponent_key": "air-force",
       "opponent_name": "Air Force",
       "opponent_current_d1": true,
-      "opponent_public_page_enabled": false,
+      "opponent_public_page_enabled": true,
       "team_score": 85,
       "opponent_score": 74,
       "score_known": true,
