@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "air-force-stage2-proposal-0002",
+  "school_key": "air-force",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "d2d7e0e3a8406a1c88ca4a7bebe50086a3c74d44",
+  "previous_control_state_sha256": "a8fcaeaf64d154127eae65cd5ab28bf1725800fba92421220927c037a5ec4fa3",
+  "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "target_branch": "data/air-force-onboarding",
+  "target_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b",
+  "stage2_authority": {
+    "path": ".remote-implementation/successors/air-force/air-force-stage2-opponent-display-0001/successor-manifest.json",
+    "sha256": "e5739b25663313405f7397edfa5aa7871470ccf9e8eff7c57e9ef584f7816273"
+  },
+  "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
+  "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+  "decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+  "recommendation_map": {
+    "path": ".remote-implementation/requests/air-force-stage2-proposal-0002/recommendation-map.json",
+    "sha256": "a23e195b9b757f618a1097c575f688e3016de7e2f19236b03cec09f1e53acf79"
+  },
+  "creation_provenance": {
+    "origin": "Same serialized Air Force Implementation lane; exact independently verified BLOCKED proposal 0001 at d2d7e0e3a8406a1c88ca4a7bebe50086a3c74d44.",
+    "authorization": "Existing owner Stage 2 authority persists; Continue after green workflow. Correct only the unsupported domestic country field in all 11 source patches, with explicit city/state retained. All 73 actions/bases, 20 canonical patches, 11 source patch entries, all other source fields, accepted historical uncertainty and immutable original map remain unchanged. Rehearse using unchanged permanent parser and independent fresh verification. No owner gate or tracked historical mutation, fill/seal/apply/release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "phase0_scope_supersession": false,
+    "release_presentation_refresh": false,
+    "stage2_current_program_key_rebase": false
+  }
+}
