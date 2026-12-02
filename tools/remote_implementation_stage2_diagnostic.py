@@ -147,6 +147,7 @@ def verify_stage2_diagnostic_authority(
         "proposal_request": proposal_request,
         "proposal_authority": proposal_authority,
         "freeze_bytes": proposal_authority["freeze_bytes"],
+        "phase0_preview_bytes": proposal_authority.get("phase0_preview_bytes"),
         "map_bytes": map_bytes,
         "plan_bytes": plan_bytes,
         "review_bytes": review_bytes,
@@ -165,10 +166,11 @@ def run_stage2_reconciliation_diagnostic_tool(
     canonical_game_id: str,
     diag: Path,
     tool_repo: Path | None = None,
+    phase0_preview_bytes: bytes | None = None,
 ) -> dict[str, Any]:
     """Run the permanent diagnostic against one exact disposable target worktree."""
 
-    restore_integration_freeze(repo, school_key, freeze_bytes)
+    restore_integration_freeze(repo, school_key, freeze_bytes, phase0_preview_bytes=phase0_preview_bytes)
     output = repo / ".onboarding" / school_key
     output.mkdir(parents=True, exist_ok=True)
     plan_path = output / SOURCE_PLAN

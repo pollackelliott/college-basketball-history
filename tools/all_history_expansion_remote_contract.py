@@ -247,6 +247,16 @@ def authenticate_intent(
     for name,digest in preview["global_reference_preview_sha256"].items():
         require(sha256((phase0_preview/"references"/Path(name).name).read_bytes())==digest,
                 "EXPANSION_PHASE0_GLOBAL_CANDIDATE_TAMPERED:"+name)
+    if "venue_relationship_contract" in manifest:
+        from home_chronology_publication_authority import validate_expansion_preview_binding, verify_staged_identity_proof, _rows
+        try:
+            proof = validate_expansion_preview_binding(raw, raw_preview, school_key=school)
+            verify_staged_identity_proof(proof, school_key=school, research_base_sha=manifest["research_base_sha"],
+                source_notes_bytes=(phase0_preview/"source-notes.md").read_bytes(),
+                staged_venues_bytes=(phase0_preview/"venues.csv").read_bytes(),
+                registry_rows=_rows((phase0_preview/"references"/"venues.csv").read_bytes()))
+        except (ValueError, KeyError, TypeError, IndexError) as exc:
+            raise IntegrationAuthorityError(f"EXPANSION_CHRONOLOGY_PREVIEW_PROOF_INVALID:{exc}") from exc
     return {
         "schema_version":1,"kind":"EXPANSION_GUARDED_PHASE0_TRANSACTION_INTENT",
         "status":"RECONCILED_PREPARATION_ONLY",

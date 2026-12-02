@@ -249,6 +249,7 @@ def replay(
             school,
             authority["freeze_bytes"],
             diag / school / "census",
+            phase0_preview_bytes=authority.get("phase0_preview_bytes"),
             tool_repo=runtime_repo,
             historical_game_type_challenge_path=challenge_path,
         )
@@ -276,6 +277,7 @@ def replay(
             map_path,
             expected_universe,
             diag / school / "proposal",
+            phase0_preview_bytes=authority.get("phase0_preview_bytes"),
             tool_repo=runtime_repo,
             historical_game_type_challenge_path=challenge_path,
             venue_reconciliation_bytes=authority.get("venue_reconciliation_bytes"),

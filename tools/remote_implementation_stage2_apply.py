@@ -189,6 +189,7 @@ def verify_stage2_sealed_apply_authority(
         "seal_request": seal_request,
         "seal_authority": seal_authority,
         "freeze_bytes": seal_authority["freeze_bytes"],
+        "phase0_preview_bytes": seal_authority.get("phase0_preview_bytes"),
         "venue_reconciliation_bytes": seal_authority.get(
             "venue_reconciliation_bytes"
         ),
@@ -251,6 +252,7 @@ def replay_current_main_preseal(
         repo,
         school_key,
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         plan_bytes=authority["plan_bytes"],
         filled_review_bytes=authority["filled_review_bytes"],
         venue_reconciliation_bytes=authority.get(
@@ -297,7 +299,8 @@ def run_sealed_apply_tool(
     if before["head_sha"] != predecessor_sha or before["status"]:
         raise Stop("STAGE2_SEALED_APPLY_PRECONDITION_MISMATCH")
 
-    restore_integration_freeze(repo, school_key, authority["freeze_bytes"])
+    restore_integration_freeze(repo, school_key, authority["freeze_bytes"],
+                               phase0_preview_bytes=authority.get("phase0_preview_bytes"))
     restore_expansion_venue_reconciliation(
         repo,
         school_key,

@@ -855,6 +855,8 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
             if (validate_relationship_rebase_inputs(manifest) is not None
                     or "principal_chronology_identity_proof" in manifest):
                 paths.append(freeze_path)
+            if "venue_relationship_contract" in manifest:
+                paths.append(freeze_path.with_name("phase0-preview.json"))
         except (ValueError, KeyError, TypeError, IndexError) as exc:
             raise WorkflowError(f"invalid relationship authority for plan fingerprint: {exc}") from exc
     return paths

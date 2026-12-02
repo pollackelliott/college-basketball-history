@@ -208,7 +208,8 @@ class RelationshipPreviewAuthorityTests(unittest.TestCase):
                     target_is_ancestor_of_main=True, freeze=freeze, phase0_preview=preview,
                     original_research_sha256=self.original, accepted_stage1_proof_sha256=self.proof,
                     exact_freeze_manifest_sha256=sha256(raw))
-            self.assertEqual(run()["status"], "RECONCILED_PREPARATION_ONLY")
+            with self.assertRaisesRegex(IntegrationAuthorityError, "CHRONOLOGY_PREVIEW_PROOF_INVALID"):
+                run()
             self.preview["supplemental_relationship_count"] = 1
             with self.assertRaisesRegex(IntegrationAuthorityError, "RELATIONSHIP_PREVIEW_INVALID"):
                 run()

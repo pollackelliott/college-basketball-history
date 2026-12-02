@@ -2780,8 +2780,17 @@ def copy_repository(
         or ordinary_freeze
     )
     runtime_expansion_venue_reconciliation = None
+    runtime_chronology_preview = None
     if expansion_freeze is not None:
         expansion_manifest = json.loads(expansion_freeze)
+        if "venue_relationship_contract" in expansion_manifest:
+            from home_chronology_publication_authority import PREVIEW_NAME, expansion_seal_authority
+            sidecar = source / ".onboarding" / school_key / PREVIEW_NAME
+            try:
+                runtime_chronology_preview = sidecar.read_bytes()
+                expansion_seal_authority(source, school_key, expansion_freeze, runtime_chronology_preview)
+            except (ValueError, TypeError, KeyError, IndexError, OSError) as exc:
+                raise WorkflowError(f"expansion chronology preview transport blocked: {exc}") from exc
         if expansion_manifest.get("venue_reconciliation") is not None:
             expected = str(
                 expansion_manifest.get("venue_reconciliation_sha256") or ""
@@ -2854,6 +2863,10 @@ def copy_repository(
         target = destination / ".onboarding" / school_key / "integration-freeze.json"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(runtime_freeze)
+    if runtime_chronology_preview is not None:
+        target = destination / ".onboarding" / school_key / "phase0-preview.json"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(runtime_chronology_preview)
     if runtime_expansion_venue_reconciliation is not None:
         target = destination / ".onboarding" / school_key / "venue-reconciliation.json"
         target.parent.mkdir(parents=True, exist_ok=True)

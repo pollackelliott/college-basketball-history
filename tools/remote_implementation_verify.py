@@ -241,6 +241,7 @@ def verify_stage2_proposal_rehearsal(
         map_path,
         manifest["decision_universe_sha256"],
         DIAG / "stage2-proposal",
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         tool_repo=runtime_repo,
         historical_game_type_challenge_path=challenge_path,
         venue_reconciliation_bytes=authority.get("venue_reconciliation_bytes"),
@@ -445,6 +446,7 @@ def verify_stage2_gate1_fill(
         worktree,
         manifest["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         map_bytes=authority["map_bytes"],
         plan_bytes=authority["plan_bytes"],
         review_bytes=authority["review_bytes"],
@@ -618,6 +620,7 @@ def verify_stage2_preseal_rehearsal(
         worktree,
         manifest["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         plan_bytes=authority["plan_bytes"],
         filled_review_bytes=authority["filled_review_bytes"],
         venue_reconciliation_bytes=authority.get(
@@ -835,6 +838,7 @@ def verify_stage2_gate1_seal(
         worktree,
         manifest["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         plan_bytes=authority["plan_bytes"],
         filled_review_bytes=authority["filled_review_bytes"],
         venue_reconciliation_bytes=authority.get(
@@ -1286,6 +1290,7 @@ def verify_stage2_reconciliation_diagnostic(
         worktree,
         manifest["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         map_bytes=authority["map_bytes"],
         plan_bytes=authority["plan_bytes"],
         review_bytes=authority["review_bytes"],
@@ -1496,6 +1501,7 @@ def verify_stage2_census(
         manifest["school_key"],
         phase0["freeze_bytes"],
         DIAG,
+        phase0_preview_bytes=phase0.get("phase0_preview_bytes"),
         historical_game_type_challenge_path=challenge_path,
     )
     if result["stage2_status"] != manifest["stage2_status"]:

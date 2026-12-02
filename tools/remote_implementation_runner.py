@@ -603,6 +603,7 @@ def run_read_only_stage2_census(
         request["school_key"],
         phase0_authority["freeze_bytes"],
         DIAG,
+        phase0_preview_bytes=phase0_authority.get("phase0_preview_bytes"),
         historical_game_type_challenge_path=challenge_path,
     )
     assert_protected_main_unchanged(live_main)
@@ -864,6 +865,7 @@ def run_read_only_stage2_proposal(
         map_path,
         request["decision_universe_sha256"],
         DIAG / "stage2-proposal",
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         tool_repo=runtime_repo,
         historical_game_type_challenge_path=challenge_path,
         venue_reconciliation_bytes=authority.get("venue_reconciliation_bytes"),
@@ -1057,6 +1059,7 @@ def run_read_only_stage2_gate1_fill(
         worktree,
         request["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         map_bytes=authority["map_bytes"],
         plan_bytes=authority["plan_bytes"],
         review_bytes=authority["review_bytes"],
@@ -1288,6 +1291,7 @@ def run_read_only_stage2_preseal_rehearsal(
         worktree,
         request["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         plan_bytes=authority["plan_bytes"],
         filled_review_bytes=authority["filled_review_bytes"],
         venue_reconciliation_bytes=authority.get(
@@ -1529,6 +1533,7 @@ def run_read_only_stage2_gate1_seal(
         worktree,
         request["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         plan_bytes=authority["plan_bytes"],
         filled_review_bytes=authority["filled_review_bytes"],
         venue_reconciliation_bytes=authority.get(
@@ -1568,6 +1573,7 @@ def run_read_only_stage2_gate1_seal(
         worktree,
         request["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         plan_bytes=authority["plan_bytes"],
         filled_review_bytes=authority["filled_review_bytes"],
         venue_reconciliation_bytes=authority.get(
@@ -2034,6 +2040,7 @@ def run_read_only_stage2_reconciliation_diagnostic(
         worktree,
         request["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         map_bytes=authority["map_bytes"],
         plan_bytes=authority["plan_bytes"],
         review_bytes=authority["review_bytes"],

@@ -296,6 +296,7 @@ def verify_stage2_preseal_authority(
         "gate1_fill_request": fill_request,
         "gate1_fill_authority": fill_authority,
         "freeze_bytes": fill_authority["freeze_bytes"],
+        "phase0_preview_bytes": fill_authority.get("phase0_preview_bytes"),
         "venue_reconciliation_bytes": fill_authority.get(
             "venue_reconciliation_bytes"
         ),
@@ -319,10 +320,11 @@ def run_stage2_preseal_rehearsal_tool(
     venue_reconciliation_bytes: bytes | None = None,
     diag: Path,
     tool_repo: Path | None = None,
+    phase0_preview_bytes: bytes | None = None,
 ) -> dict[str, Any]:
     """Run the permanent filled-review rehearsal without tracked mutation."""
 
-    restore_integration_freeze(repo, school_key, freeze_bytes)
+    restore_integration_freeze(repo, school_key, freeze_bytes, phase0_preview_bytes=phase0_preview_bytes)
     restore_expansion_venue_reconciliation(
         repo,
         school_key,

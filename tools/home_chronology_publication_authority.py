@@ -198,14 +198,70 @@ SEALED_FIELD = "principal_chronology_publication_authority"
 PROOF_FIELD = "principal_chronology_identity_proof"
 
 
+PREVIEW_NAME = "phase0-preview.json"
+
+
+def validate_expansion_preview_binding(freeze_bytes, preview_bytes, *, school_key):
+    """Check the revised preview envelope; outer caller authenticates archived bytes."""
+    from expansion_venue_phase0_contract import CONTRACT, verify_relationship_preview_counts
+    freeze = json.loads(freeze_bytes)
+    preview = json.loads(preview_bytes)
+    if (not isinstance(freeze, dict) or not isinstance(preview, dict)
+            or freeze.get("kind") != "ALL_HISTORY_EXPANSION_INTEGRATION_FREEZE"
+            or freeze.get("venue_relationship_contract") != CONTRACT
+            or freeze.get("school_key") != school_key
+            or freeze.get("status") != "INTEGRATION_FROZEN"
+            or preview.get("kind") != "ALL_HISTORY_EXPANSION_PHASE0_DISPOSABLE_PREVIEW"
+            or preview.get("status") != "DISPOSABLE_ONLY_NOT_PUBLISHED"
+            or preview.get("school_key") != school_key
+            or preview.get("integration_freeze_sha256") != _sha(freeze_bytes)
+            or preview.get("protected_main_sha") != freeze.get("protected_main_sha")
+            or preview.get("research_base_sha") != freeze.get("research_base_sha")
+            or any(preview.get(field) is not False for field in
+                   ("authorized_live_mutation", "branch_published", "lock_acquired"))):
+        raise ValueError("expansion chronology preview authority mismatch")
+    if verify_relationship_preview_counts(freeze, preview) is None:
+        raise ValueError("revised expansion chronology partition absent")
+    proof = preview.get(PROOF_FIELD)
+    frozen = freeze.get("candidate_member_sha256") or {}
+    staged = preview.get("six_file_preview_sha256") or {}
+    if (not isinstance(proof, dict) or proof.get("kind") != KIND
+            or proof.get("school_key") != school_key
+            or proof.get("research_base_sha") != freeze.get("research_base_sha")
+            or not frozen.get("venues.csv") or proof.get("frozen_venues_sha256") != frozen["venues.csv"]
+            or not frozen.get("source-notes.md") or proof.get("source_notes_sha256") != frozen["source-notes.md"]
+            or proof.get("source_notes_sha256") != staged.get("source-notes.md")
+            or not staged.get("venues.csv") or proof.get("staged_venues_sha256") != staged["venues.csv"]):
+        raise ValueError("expansion chronology preview proof/member binding mismatch")
+    return proof
+
+
+def expansion_seal_authority(repo, school_key, freeze_bytes, preview_bytes):
+    """Consume the already authenticated exact preview in a staged worktree."""
+    proof = validate_expansion_preview_binding(freeze_bytes, preview_bytes, school_key=school_key)
+    freeze = json.loads(freeze_bytes)
+    school = repo / "schools" / school_key
+    verify_staged_identity_proof(proof, school_key=school_key,
+        research_base_sha=freeze["research_base_sha"],
+        source_notes_bytes=(school / "source-notes.md").read_bytes(),
+        staged_venues_bytes=(school / "venues.csv").read_bytes(),
+        registry_rows=_rows((repo / "data/reference/venues.csv").read_bytes()))
+    research_hash = freeze.get("research_freeze_zip_sha256")
+    if not isinstance(research_hash, str) or not re.fullmatch(r"[0-9a-f]{64}", research_hash):
+        raise ValueError("expansion chronology original Research archive binding absent")
+    return {"kind": "HOME_CHRONOLOGY_SEALED_AUTHORITY_V1", "workflow": "ALL_HISTORY_EXPANSION",
+            "integration_freeze_sha256": _sha(freeze_bytes), "research_zip_sha256": research_hash,
+            "phase0_preview_sha256": _sha(preview_bytes), "identity_proof": copy.deepcopy(proof)}
+
+
 def ordinary_seal_authority(repo, school_key):
     """Consume the original ordinary Integration Freeze, not a caller's projection.
 
     The guarded runner authenticates the exact Freeze sidecar and its Phase 0
     transaction. Existing ordinary rehearsal validation independently checks
     its semantic guard. Here bind the proof, raw Freeze and staged members
-    to the seal, including the exact physical mappings. Expansion preview
-    authority is not yet transported by every Stage 2 entrypoint: fail closed.
+    to the seal, including the exact physical mappings. Revised expansion
+    instead requires the separately authenticated original Phase 0 preview.
     """
     school = repo / "schools" / school_key
     notes = school / "source-notes.md"
@@ -217,11 +273,14 @@ def ordinary_seal_authority(repo, school_key):
     if not isinstance(manifest, dict):
         raise ValueError("invalid chronology Integration Freeze object")
     if declaration is None:
-        if PROOF_FIELD in manifest:
+        if PROOF_FIELD in manifest or "venue_relationship_contract" in manifest:
             raise ValueError("chronology proof has no original declaration")
         return None
     if manifest.get("kind") == "ALL_HISTORY_EXPANSION_INTEGRATION_FREEZE":
-        raise ValueError("revised expansion chronology requires authenticated Phase 0 preview transport")
+        preview = path.with_name(PREVIEW_NAME)
+        if not preview.is_file():
+            raise ValueError("revised expansion chronology requires authenticated Phase 0 preview transport")
+        return expansion_seal_authority(repo, school_key, raw, preview.read_bytes())
     if ("kind" in manifest or "workflow_kind" in manifest
             or manifest.get("schema_version") != 2
             or manifest.get("school_key") != school_key
