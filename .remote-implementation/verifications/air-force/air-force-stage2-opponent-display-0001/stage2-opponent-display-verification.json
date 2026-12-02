@@ -1,0 +1,48 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "0ae70e9d0a4a909a0bbdebd557ff742767110e326797a135fb42f7b134b59545",
+    "implementation-stage2-status.json": "6cdb2717b5be3a926010e37093d71bc620f128e4f5111614623b5d87c1e24d8d",
+    "plan.json": "dd1664b0fae23217a659b1a9ca3b3298bf9349f89227d729b5229b4763aa72c2",
+    "review.csv": "b1001169fb000a145608d2759b4045592b36e5f679b3c52a770b9aeb1ed63446",
+    "review.md": "740f0492d091992667e97c6bdc35d38b550348600f1f86585c0c9a21d79961fb"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "0ae70e9d0a4a909a0bbdebd557ff742767110e326797a135fb42f7b134b59545",
+    "implementation-stage2-status.json": "09b5a3b00dbf00b7276c60bbb93bc276363fe1c1a3730792dec05344f4acd04a",
+    "plan.json": "130dcde5c69dc8a28a51f6d8fe0b84772c4e8faf8f4d956c4b93573ed0a43e5e",
+    "review.csv": "b1001169fb000a145608d2759b4045592b36e5f679b3c52a770b9aeb1ed63446",
+    "review.md": "3c7ef1c97a585541065fcfc8ae5d1664d2ce4cebe109cfb7c6436bb9654e7df2"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "changed_paths": [
+    "schools/air-force/opponents.csv",
+    "schools/air-force/source-games.csv"
+  ],
+  "decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+  "expected_blocker_keys": [
+    "trinity-texas",
+    "washington-st-louis",
+    "westminster-utah"
+  ],
+  "field_level_proof_sha256": "d549b0366d56f3d8aa1aa6ad8f0590eac7e739b05bf408e4e6a60a9a815f5f55",
+  "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_VERIFICATION",
+  "normalization_report_sha256": "c5be4be097141d7ff68ee8788140ca3b446cdcd1db483c325247fa54586b5f58",
+  "normalized_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "remote_stage2_opponent_display_equivalence": "PASS",
+  "request_id": "air-force-stage2-opponent-display-0001",
+  "schema_version": 1,
+  "school_key": "air-force",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/air-force-onboarding",
+  "target_predecessor_sha": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
+  "target_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b",
+  "target_tree_sha": "2232dc366fc2021c3f0a8f0cd4051beffa00ed3e",
+  "tracked_stage2_mutation": "NONE"
+}
