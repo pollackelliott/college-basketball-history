@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "air-force-release-preview-0001",
+  "school_key": "air-force",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "3a74c575ae2dc80727538784255c0a30fd4489ea",
+  "previous_control_state_sha256": "0dbf7c7c02ec4aa73d36a38978a2c464ff01f8e8f1515cac80a7f6751489820c",
+  "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "target_branch": "data/air-force-onboarding",
+  "target_sha": "3b512ac11dadb0cb7cc6a940f1566491dd3330f6",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/air-force/air-force-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "0d7b91e9b2b5b78df1736620ca28b8537023671a47736dd022ccf588a390d401"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/air-force/air-force-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "77e807ac08020e96567b8f97041e58eb2242fb27d8f7ee54d18dcde68edbdb04"
+  },
+  "approved_plan_hash": "ebe8770dc3f55e19e3e45526a52ca46fdc922174b5e7885af5717c7ef49ea7b1",
+  "release_manifest_sha256": "6556156af7556f32ebff678c7a3577866f7c048a965b59f974d451a50c90de34",
+  "pr_number": 759,
+  "creation_provenance": {
+    "origin": "Same serialized Air Force Implementation lane via exact fresh-verified readiness PR packet and GitHub connector.",
+    "authorization": "Owner's Proceed authorized release preparation through OWNER_GATE_2_READY. Exact non-draft PR #759 created from authenticated packet; head/base/body verified. Read-only CI, mergeability and exact Vercel Preview verification; preserve accepted arena chronology and verify presentation before Gate 2. No Gate 2 approval, merge, protected-main mutation or Production authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": true,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  }
+}
