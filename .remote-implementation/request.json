@@ -1,6 +1,32 @@
 {
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "air-force-release-readiness-0001",
+  "school_key": "air-force",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "52a9548a5358922aab22631099d721ba67862247",
+  "previous_control_state_sha256": "fb346a90d27dca4c23dabed5ba3ab6a3124f94067ba93975ab49423a9553f27e",
+  "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "target_branch": "data/air-force-onboarding",
+  "target_sha": "3b512ac11dadb0cb7cc6a940f1566491dd3330f6",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/air-force/air-force-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "9efec22b35d49869af0e79f9ecb0c68bc4a33736b5388e1477b984fc781440b4"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/air-force/air-force-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "978920dee3ff97376c51cefdfb42f7013c70a98849685695505e042123e3baaa"
+  },
   "approved_plan_hash": "ebe8770dc3f55e19e3e45526a52ca46fdc922174b5e7885af5717c7ef49ea7b1",
-  "approved_plan_sha256": "f877812f7461f8e1ad1316cbbf511427450de710a75d8b2cf7815d584f3068bc",
+  "release_manifest_sha256": "6556156af7556f32ebff678c7a3577866f7c048a965b59f974d451a50c90de34",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "air-force-release-preview-0001"
+  },
+  "creation_provenance": {
+    "origin": "Same serialized Air Force Implementation lane via GitHub connector.",
+    "authorization": "Owner explicitly said 'Proceed' following independently verified Stage 3 sealed apply closeout. Authorizes read-only release readiness and exact packet-bound PR creation and Preview verification through OWNER_GATE_2_READY, including verification of accepted Cadet Gymnasium and Clune Arena principal chronology and former-name annotations. No new historical decisions, Gate 2 approval, merge, protected-main mutation or Production authorization."
+  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -11,7 +37,7 @@
     "release_gate2_approval": false,
     "release_preview_verify": false,
     "release_production_proof": false,
-    "release_readiness": false,
+    "release_readiness": true,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
@@ -20,36 +46,7 @@
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": true,
+    "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
-  },
-  "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from air-force-stage2-gate1-seal-0001",
-    "origin": "repository-owned Stage 2 phase continuation"
-  },
-  "decision_id_set_sha256": "68245ac90edc4d30bec2a84d248c1c80140140af54145ec46e84c686bdcf1cfa",
-  "decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
-  "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
-  "filled_review_sha256": "1dfcff18d289866c5bc363a7f54075c2244eb73491df3cd9cb1f0c95df4f5764",
-  "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_SEALED_APPLY",
-  "owner_gate_1_approval_sha256": "35d89d975a70db65edf09378a9aac28625a7e5cc158c1a9adbd0fd2f08d75ebb",
-  "previous_control_state_commit": "b9d30716d07ce55e248eff60a48fb422a0e28b3b",
-  "previous_control_state_sha256": "b95a741ff411537f4197104614d05b7f2ebf7fdf16a8709b8d6a154bc1b50a40",
-  "recommendation_map_sha256": "a23e195b9b757f618a1097c575f688e3016de7e2f19236b03cec09f1e53acf79",
-  "request_id": "air-force-stage2-sealed-apply-0001",
-  "schema_version": 1,
-  "school_key": "air-force",
-  "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
-  "stage2_gate1_seal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/air-force/air-force-stage2-gate1-seal-0001/checkpoint-manifest.json",
-    "sha256": "80c57f43c6714afa1d65117f619fc2d45af580a49e97abb8fdc0770c090bd3ba"
-  },
-  "stage2_gate1_seal_verification": {
-    "path": ".remote-implementation/verifications/air-force/air-force-stage2-gate1-seal-0001/stage2-gate1-seal-verification.json",
-    "sha256": "5b03ef917dc07d90e9a7b1acf62968c6d0db35f0e34cf050759701139e69640b"
-  },
-  "target_branch": "data/air-force-onboarding",
-  "target_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b"
+  }
 }
