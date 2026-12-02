@@ -51,6 +51,34 @@ class ChronologyApplicabilityTests(unittest.TestCase):
         self.assertFalse(r["accounting_required"])
         self.assertEqual(r["research_base_sha"], e["research_base_sha"])
 
+    def test_verified_expansion_phase0_census_is_exact_and_digest_scoped(self):
+        entries = [e for e in policy.LEGACY_FREEZES if e["workflow_kind"] == policy.EXPANSION]
+        self.assertEqual(len(entries), 10)
+        self.assertEqual(sum(len(e["phase0_authorities"]) for e in entries), 11)
+        self.assertEqual(len({e["zip_sha256"] for e in policy.LEGACY_FREEZES}),
+                         len(policy.LEGACY_FREEZES))
+        for entry in entries:
+            args = dict(school_key=entry["school_key"], workflow_kind=policy.EXPANSION,
+                        research_base_sha=entry["research_base_sha"],
+                        actual_zip_sha256=entry["zip_sha256"])
+            self.assertFalse(policy.chronology_applicability(**args)["accounting_required"])
+            for digest in (None, "e" * 64):
+                self.assertTrue(policy.chronology_applicability(
+                    **(args | {"actual_zip_sha256": digest}))["accounting_required"])
+            for changes in ({"school_key": "other"}, {"workflow_kind": policy.ORDINARY},
+                            {"research_base_sha": "b" * 40}):
+                with self.assertRaisesRegex(ValueError, "lineage conflict"):
+                    policy.chronology_applicability(**(args | changes))
+            self.assertRegex(entry["control_commit_sha"], r"^[0-9a-f]{40}$")
+            for authority in entry["phase0_authorities"]:
+                self.assertTrue(authority["request_id"].startswith(entry["school_key"] + "-expansion-phase0-"))
+                for key in ("request_blob_sha", "successor_blob_sha", "verification_blob_sha",
+                            "transport_commit_sha"):
+                    self.assertRegex(authority[key], r"^[0-9a-f]{40}$")
+        miami = next(e for e in entries if e["school_key"] == "miami")
+        self.assertEqual({a["request_id"] for a in miami["phase0_authorities"]},
+                         {"miami-expansion-phase0-0005", "miami-expansion-phase0-0006"})
+
     def test_intake_hash_recomputed_not_trusted_from_caller(self):
         with tempfile.TemporaryDirectory() as tmp:
             package = Path(tmp) / "frozen.zip"
