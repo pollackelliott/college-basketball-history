@@ -35,6 +35,7 @@ from pathlib import Path
 from typing import Any
 
 import onboard_school
+from home_chronology_accounting import accounting_report, read_accounting_block
 from administrative_status import administrative_status_errors
 from integration_freeze_guard import (
     assert_no_unapproved_semantic_drift,
@@ -838,6 +839,8 @@ def research_portfolio_report(
     school_key: str,
     expected_sha256: str = "",
     allow_venue_summary_reconciliation: bool = False,
+    require_home_chronology_accounting: bool = False,
+    chronology_research_base_sha: str | None = None,
 ) -> dict[str, Any]:
     """Return the permanent pre-RESEARCH_FROZEN acceptance report."""
 
@@ -876,6 +879,16 @@ def research_portfolio_report(
         warnings.extend(site_completeness["warnings"])
 
         source_notes = (root / "source-notes.md").read_text(encoding="utf-8")
+        try:
+            principal_accounting = accounting_report(
+                read_accounting_block(source_notes), venues, school_key=school_key,
+                research_base_sha=chronology_research_base_sha,
+                required=require_home_chronology_accounting,
+            )
+        except ValueError as exc:
+            principal_accounting = {"status": "BLOCKED", "errors": [str(exc)],
+                                    "historical_source_exhaustion_verified": False}
+        errors.extend(principal_accounting["errors"])
         coverage = _research_coverage_report(source_notes, games)
         errors.extend(coverage["errors"])
         warnings.extend(coverage["warnings"])
@@ -1119,6 +1132,7 @@ def research_portfolio_report(
             "zip_sha256": sha256_file(package) if package.is_file() else "",
             "errors": errors,
             "warnings": warnings,
+            "principal_chronology_accounting": principal_accounting,
             "counts": {
                 "competitive_games": len(games),
                 "opponent_rows": len(opponents),
