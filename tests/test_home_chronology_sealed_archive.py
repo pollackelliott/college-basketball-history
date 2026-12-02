@@ -135,12 +135,112 @@ class OrdinarySealedArchiveTests(unittest.TestCase):
         self.freeze.unlink()
         proof = verify_archived_chronology(self.repo, approved, staged_venues_bytes=staged)
         self.assertEqual(proof["sealed_game_site_additions"], 1)
+        from primary_home_history import build_lifecycle_payload
+        feed = build_lifecycle_payload(self.repo, [self.school])
+        self.assertEqual([row["venue_id"] for row in feed["teams"][self.school]],
+                         ["VEN-000001", "VEN-000002", "VEN-000001"])
         for altered in (applied.replace(b"exact owner-approved site", b"unapproved basis"),
                         applied.replace(b"facility history", b"altered history", 1),
                         applied + b"\n"):
             venues.write_bytes(altered)
             with self.assertRaisesRegex(ValueError, "outside exact sealed"):
                 verify_archived_chronology(self.repo, approved, staged_venues_bytes=staged)
+            with self.assertRaisesRegex(ValueError, "outside exact sealed"):
+                build_lifecycle_payload(self.repo, [self.school])
+
+    def test_lifecycle_generation_and_deployment_proof_without_sidecars(self):
+        from unittest.mock import patch
+        from primary_home_history import FEED_PATH, build_lifecycle_payload, verify_lifecycle_feed
+        import release_school
+        approved, _ = self.approve()
+        staged = (self.repo / "schools" / self.school / "venues.csv").read_bytes()
+        archive = archive_approved_plan(self.repo, approved, chronology_preapply_venues=staged)
+        self.freeze.unlink()
+        feed = build_lifecycle_payload(self.repo, [self.school])
+        self.assertEqual([row["display_years"] for row in feed["teams"][self.school]],
+                         ["1950–1960", "1960–1970", "1970–1980"])
+        self.assertEqual([row["venue_id"] for row in feed["teams"][self.school]],
+                         ["VEN-000001", "VEN-000002", "VEN-000001"])
+        path = self.repo / FEED_PATH
+        path.parent.mkdir(parents=True)
+        path.write_text(json.dumps(feed), encoding="utf-8")
+        self.assertEqual(build_lifecycle_payload(self.repo, [self.school]), feed)
+        self.assertEqual(verify_lifecycle_feed(self.repo, self.school, approved_plan=approved)["status"], "PASS")
+        with patch.object(release_school, "remote_json", return_value=feed) as remote:
+            proof = release_school.preview_chronology_check(self.repo, self.school, "b"*40, "https://preview.example")
+            self.assertEqual(proof["status"], "PASS")
+            remote.assert_called_once_with("https://preview.example/data/primary-home-history.json?release=" + "b"*40)
+        for relative in ("manifest.json", "programs.json", f"teams/{self.school}.json"):
+            target = path.parent / relative
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text("{}")
+        with patch.object(release_school, "remote_json", side_effect=lambda url:
+                          feed if "/primary-home-history.json?" in url else {}):
+            checked = release_school.production_data_check(self.repo, self.school, "b"*40, [])
+            self.assertIn("/data/primary-home-history.json", checked)
+        bad = copy.deepcopy(feed)
+        bad["teams"][self.school].pop()
+        with patch.object(release_school, "remote_json", return_value=bad):
+            with self.assertRaisesRegex(WorkflowError, "Preview.*differs"):
+                release_school.preview_chronology_check(self.repo, self.school, "b"*40, "https://preview.example")
+        with patch.object(release_school, "remote_json", side_effect=lambda url:
+                          bad if "/primary-home-history.json?" in url else {}):
+            with self.assertRaisesRegex(WorkflowError, "production JSON differs"):
+                release_school.production_data_check(self.repo, self.school, "b"*40, [])
+        path.write_text(json.dumps(bad))
+        with self.assertRaisesRegex(ValueError, "differs from authenticated projection"):
+            verify_lifecycle_feed(self.repo, self.school, approved_plan=approved)
+        path.write_text(json.dumps(feed))
+        raw = archive.read_bytes()
+        archive.unlink()
+        with self.assertRaisesRegex(ValueError, "required sealed chronology archive absent"):
+            build_lifecycle_payload(self.repo, [self.school])
+        archive.write_bytes(raw + b"\n")
+        with self.assertRaisesRegex(ValueError, "archive differs"):
+            build_lifecycle_payload(self.repo, [self.school])
+
+    def test_provisional_expansion_retains_exact_inherited_feed(self):
+        from primary_home_history import FEED_PATH, build_lifecycle_payload
+        path = self.repo / FEED_PATH
+        path.parent.mkdir(parents=True)
+        prior = {"schema_version": 1, "teams": {self.school: [{"venue_id": "inherited"}]},
+                 "annotation_overrides": {self.school: [{"name": "accepted display"}]}}
+        path.write_text(json.dumps(prior))
+        self.assertEqual(build_lifecycle_payload(self.repo, [self.school], pending_school=self.school), prior)
+        with self.assertRaisesRegex(ValueError, "required sealed chronology archive absent"):
+            build_lifecycle_payload(self.repo, [self.school])
+
+    def test_legacy_generation_unchanged_without_chronology_archive(self):
+        from primary_home_history import build_payload, build_lifecycle_payload
+        (self.repo / "schools" / self.school / "source-notes.md").write_text("# Legacy")
+        del self.manifest[PROOF_FIELD]
+        approved, _ = self.approve()
+        archive_approved_plan(self.repo, approved)
+        self.assertEqual(build_payload(self.repo, [self.school]), build_lifecycle_payload(self.repo, [self.school]))
+
+    def test_zero_delta_feed_requires_exact_target_only_change(self):
+        import subprocess
+        from primary_home_history import FEED_PATH, build_lifecycle_payload, verify_zero_delta_feed_boundary
+        path = self.repo / FEED_PATH
+        path.parent.mkdir(parents=True)
+        prior = {"schema_version": 1, "teams": {"other": [{"venue_id": "untouched"}]}}
+        path.write_text(json.dumps(prior))
+        def git(*args):
+            return subprocess.check_output(["git", "-C", str(self.repo),
+                "-c", "user.name=Fixture", "-c", "user.email=fixture@example.invalid", *args])
+        git("init", "-q")
+        git("add", FEED_PATH)
+        git("commit", "-qm", "fixture predecessor")
+        approved, _ = self.approve()
+        archive_approved_plan(self.repo, approved)
+        generated = build_lifecycle_payload(self.repo, [self.school])
+        generated["teams"]["other"] = prior["teams"]["other"]
+        path.write_text(json.dumps(generated))
+        verify_zero_delta_feed_boundary(self.repo, self.school, approved)
+        generated["teams"]["other"] = []
+        path.write_text(json.dumps(generated))
+        with self.assertRaisesRegex(ValueError, "changed another school"):
+            verify_zero_delta_feed_boundary(self.repo, self.school, approved)
 
     def test_missing_proof_blocks_approval(self):
         del self.manifest[PROOF_FIELD]

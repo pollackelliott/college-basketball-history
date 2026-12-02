@@ -255,7 +255,7 @@ def _sealed_post_reconciliation_venue_relationship_rows(
     return expected_rows
 
 
-def _venues_match_frozen_plus_sealed_relationships(
+def recover_frozen_venue_bytes(
     repo: Path,
     school_key: str,
     venues_path: Path,
@@ -263,17 +263,17 @@ def _venues_match_frozen_plus_sealed_relationships(
     approved: dict[str, Any] | None,
     *,
     semantic_phase: str,
-) -> bool:
-    """Authenticate exact frozen venue bytes plus exact sealed GAME_SITE additions."""
+) -> bytes | None:
+    """Recover only the hash-authenticated frozen prefix of the applied ledger."""
 
     if (
         not re.fullmatch(r"[0-9a-f]{64}", expected_frozen_hash)
         or not venues_path.is_file()
     ):
-        return False
+        return None
     current_bytes = venues_path.read_bytes()
     if semantic_phase != SEMANTIC_PHASE_POST_RECONCILIATION:
-        return hashlib.sha256(current_bytes).hexdigest() == expected_frozen_hash
+        return current_bytes if hashlib.sha256(current_bytes).hexdigest() == expected_frozen_hash else None
 
     line_ending = "\r\n" if b"\r\n" in current_bytes else "\n"
     with venues_path.open(encoding="utf-8-sig", newline="") as handle:
@@ -281,7 +281,7 @@ def _venues_match_frozen_plus_sealed_relationships(
         fieldnames = list(reader.fieldnames or [])
         list(reader)
     if not fieldnames:
-        return False
+        return None
 
     expected_rows = _sealed_post_reconciliation_venue_relationship_rows(
         repo,
@@ -290,7 +290,7 @@ def _venues_match_frozen_plus_sealed_relationships(
         fieldnames,
     )
     if not expected_rows:
-        return hashlib.sha256(current_bytes).hexdigest() == expected_frozen_hash
+        return current_bytes if hashlib.sha256(current_bytes).hexdigest() == expected_frozen_hash else None
 
     addition_bytes = _csv_rows_bytes(
         fieldnames,
@@ -304,8 +304,19 @@ def _venues_match_frozen_plus_sealed_relationships(
             continue
         frozen_prefix = current_bytes[:-len(suffix)]
         if hashlib.sha256(frozen_prefix).hexdigest() == expected_frozen_hash:
-            return True
-    return False
+            return frozen_prefix
+    return None
+
+
+def _venues_match_frozen_plus_sealed_relationships(
+    repo: Path, school_key: str, venues_path: Path, expected_frozen_hash: str,
+    approved: dict[str, Any] | None, *, semantic_phase: str,
+) -> bool:
+    """Preserve the existing exact frozen-prefix and GAME_SITE suffix gate."""
+    return recover_frozen_venue_bytes(
+        repo, school_key, venues_path, expected_frozen_hash, approved,
+        semantic_phase=semantic_phase,
+    ) is not None
 
 
 PRE_INGEST_SEMANTIC_FIELDS = frozenset({

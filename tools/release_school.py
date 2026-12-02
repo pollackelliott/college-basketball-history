@@ -589,7 +589,9 @@ def prepare(
         "Preview",
         timeout,
     )
+    chronology = preview_chronology_check(repo, school_key, head_sha, deployment.get("environment_url"))
     release_state = {
+        **({"principal_chronology_preview": chronology} if chronology is not None else {}),
         "schema_version": 1,
         "school_key": school_key,
         "approved_plan_hash": approved["approved_plan_hash"],
@@ -637,6 +639,27 @@ def remote_json(url: str) -> Any:
         return json.load(response)
 
 
+def preview_chronology_check(repo: Path, school_key: str, sha: str, url: str | None):
+    """Verify the actual exact Preview feed for an accounted chronology."""
+    from primary_home_history import FEED_PATH, verify_lifecycle_feed
+    try:
+        expected = verify_lifecycle_feed(repo, school_key)
+        if expected is None:
+            return None
+        from urllib.parse import urlsplit
+        parts = urlsplit(url or "")
+        if parts.scheme != "https" or not parts.netloc or parts.query or parts.fragment:
+            raise ValueError("exact Preview URL required for principal chronology")
+        deployed = remote_json(url.rstrip("/") + "/data/primary-home-history.json?release=" + quote(sha))
+        local = json.loads((repo / FEED_PATH).read_text(encoding="utf-8"))
+        if deployed != local:
+            raise ValueError("Preview principal chronology differs from exact local feed")
+        # The local feed was independently verified against sealed authority.
+        return dict(expected, feed_sha256=hashlib.sha256((repo / FEED_PATH).read_bytes()).hexdigest())
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        raise WorkflowError(f"principal chronology Preview verification blocked: {exc}") from exc
+
+
 def production_data_check(
     repo: Path,
     school_key: str,
@@ -653,6 +676,14 @@ def production_data_check(
         "site/data/programs.json",
         f"site/data/teams/{school_key}.json",
     }
+    from primary_home_history import FEED_PATH, verify_lifecycle_feed
+    try:
+        chronology = verify_lifecycle_feed(repo, school_key)
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        raise WorkflowError(f"principal chronology Production verification blocked: {exc}") from exc
+    # Mandatory even if the aggregate feed did not change in this release.
+    if chronology is not None or (repo / FEED_PATH).is_file():
+        required.add(FEED_PATH)
     json_paths = sorted(set(json_paths) | required)
     checked: list[str] = []
     for relative in json_paths:

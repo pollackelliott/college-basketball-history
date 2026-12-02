@@ -3361,6 +3361,7 @@ def run_read_only_release_preview(
         target_branch=authority["target_branch"],
         target_sha=authority["target_sha"],
         exact_pr_body_sha256=authority["pr_body_sha256"],
+        school_key=request["school_key"],
     )
     assert_protected_main_unchanged(live_main)
     if remote_head(ROOT, request["target_branch"]) != request["target_sha"]:

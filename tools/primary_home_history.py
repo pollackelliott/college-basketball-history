@@ -8,6 +8,10 @@ This is *presentation* metadata; no site/H-A-N historical claim is inferred.
 from __future__ import annotations
 
 import csv
+import datetime as dt
+import json
+import re
+import subprocess
 from pathlib import Path
 from home_arena_annotation_overrides import build_annotation_overrides, build_annotation_note
 from home_chronology_accounting import KIND as CHRONOLOGY_CONTRACT, accounting_report
@@ -23,6 +27,7 @@ from home_chronology_contract import (
     PUBLIC_FIELDS,
     project_primary_rows,
     relationship_identity,
+    _tenure_bounds,
 )
 
 
@@ -152,7 +157,15 @@ def project_accounted_team(root: Path, program_key: str, rows: list[dict[str, st
         if (identity not in expected or len(matches) != 1 or len(by_id.get(venue_id, [])) != 1
                 or matches[0]["venue_id"].strip() != venue_id):
             raise ValueError(f"{program_key}: principal relationship lacks exact registered physical identity: {key}")
-    return [dict(row, display_contract=CHRONOLOGY_CONTRACT) for row in report["projection"]]
+    def order(row):
+        start, end = _tenure_bounds(row)
+        return (start[0] if start else dt.date.min, end[1] if end else dt.date.max,
+                relationship_identity(row), row["venue_id"])
+
+    ordered = sorted((row for row in rows if project_primary_rows(
+        program_key, [row], strict=True, require_registered=True)), key=order)
+    return [dict(row, display_contract=CHRONOLOGY_CONTRACT) for row in
+            project_primary_rows(program_key, ordered, strict=True, require_registered=True)]
 
 
 def verify_accounted_team_projection(payload, program_key, expected_rows):
@@ -171,7 +184,66 @@ def verify_accounted_team_projection(payload, program_key, expected_rows):
     return {"status": "PASS", "principal_relationship_count": len(expected_rows)}
 
 
-def build_payload(root: Path, published_keys: list[str], *, authenticated_accounting=None) -> dict:
+def reconcile_accounted_presentation(key, ledger, projected, patches, note, naming_periods):
+    """Carry exact compatible display decisions; never turn them into tenure evidence."""
+    def blocked():
+        raise ValueError(f"{key}: accounted chronology needs owner-presentation compatibility proof")
+
+    by_id = {}
+    for row in projected:
+        by_id.setdefault(row["venue_id"], []).append(row)
+        # Use independently accepted official naming periods, not unordered
+        # aliases or game assignments. Preserve an explicitly empty annotation.
+        periods = naming_periods.get(row["venue_id"], [])
+        name = row["canonical_name"]
+        matching = [period["valid_from"] for period in periods if period["venue_name"] == name]
+        prior = [period["venue_name"] for period in periods
+                 if period["venue_name"] != name and period.get("valid_to")
+                 and (not matching or period["valid_to"] < min(matching))]
+        row["former_names"] = list(dict.fromkeys(prior))[:2]
+    if note:
+        # Existing historical context prose is not new principal authority.
+        # Do not silently delete an owner-approved note or add it to the new card.
+        blocked()
+    curated = curated_primary_home_rows(key, ledger, PUBLIC_FIELDS)
+    if curated is not None:
+        if not curated:
+            blocked()
+        for display in curated:
+            matches = by_id.get(display["venue_id"], [])
+            spans = display["display_years"].split("; ")
+            selected = [row for row in matches if row["display_years"] in spans]
+            if sorted(row["display_years"] for row in selected) != sorted(spans):
+                blocked()
+            if any(row["display_role"] != "primary" for row in selected):
+                blocked()
+            for row in selected:
+                row["canonical_name"] = display["canonical_name"]
+                row["former_names"] = display["former_names"]
+    for patch in patches:
+        matches = by_id.get(patch["venue_id"], [])
+        if not matches:
+            blocked()
+        spans = patch.get("display_years")
+        selected = matches if spans is None else [row for row in matches if row["display_years"] in spans.split("; ")]
+        if spans is not None and sorted(row["display_years"] for row in selected) != sorted(spans.split("; ")):
+            blocked()
+        if any(patch["role"] != row["display_role"] for row in selected):
+            blocked()
+        # Do not coalesce returning intervals. Only carry compatible approved
+        # display names and annotations on the already established intervals.
+        for row in selected:
+            if "rename" in patch:
+                row["canonical_name"] = patch["rename"]
+            if "former_names" in patch:
+                row["former_names"] = patch["former_names"]
+            if "alternate_names" in patch:
+                row["alternate_names"] = patch["alternate_names"]
+    return projected
+
+
+def build_payload(root: Path, published_keys: list[str], *, authenticated_accounting=None,
+                  naming_periods=None) -> dict:
     # Explicit activation only. A lifecycle caller must supply the original
     # Research base and identity-resolved accounting after verifying lineage.
     # Existing published ledgers retain their original presentation semantics.
@@ -200,13 +272,15 @@ def build_payload(root: Path, published_keys: list[str], *, authenticated_accoun
             # Never discard or overwrite an existing exact owner display rule.
             # Reconcile it against the accepted combined chronology before
             # activating this projection for a school carrying such a rule.
-            if key in PRIMARY_HOME_DISPLAY_OVERRIDES or patches or note:
-                raise ValueError(f"{key}: accounted chronology needs owner-presentation compatibility proof")
             authority = authenticated_accounting[key]
             if not isinstance(authority, dict) or set(authority) != {"research_base_sha", "resolved_accounting"}:
                 raise ValueError(f"{key}: invalid accounted chronology projection authority")
-            teams[key] = project_accounted_team(root, key, rows, authority["resolved_accounting"],
+            projected = project_accounted_team(root, key, rows, authority["resolved_accounting"],
                                                research_base_sha=authority["research_base_sha"])
+            teams[key] = reconcile_accounted_presentation(key, rows, projected, patches, note,
+                                                          naming_periods or {})
+            annotation_overrides.pop(key, None)
+            annotation_notes.pop(key, None)
             continue
         curated = curated_primary_home_rows(key, rows, fields)
         if curated is not None:
@@ -223,3 +297,117 @@ def build_payload(root: Path, published_keys: list[str], *, authenticated_accoun
         payload["annotation_notes"] = annotation_notes
     return payload
 
+
+
+FEED_PATH = "site/data/primary-home-history.json"
+
+
+def build_lifecycle_payload(root: Path, published_keys, *, pending_school=None):
+    """Automatic generation from durable sealed authority; legacy stays legacy."""
+    from home_chronology_accounting import read_accounting_block
+    from home_chronology_publication_authority import archived_publication_accounting
+    keys = sorted(set(published_keys))
+    prior_path = root / FEED_PATH
+    prior = json.loads(prior_path.read_text(encoding="utf-8")) if prior_path.is_file() else {}
+    accounting = {}
+    deferred = False
+    for key in keys:
+        authority = archived_publication_accounting(root, key, allow_unsealed=key == pending_school)
+        if authority is not None:
+            accounting[key] = authority
+        else:
+            old_rows = prior.get("teams", {}).get(key)
+            if old_rows == [] or (isinstance(old_rows, list) and any(
+                    row.get("display_contract") == CHRONOLOGY_CONTRACT for row in old_rows)):
+                raise ValueError(f"{key}: previously accounted chronology lost its sealed authority")
+            if key == pending_school:
+                notes = root / "schools" / key / "source-notes.md"
+                deferred = notes.is_file() and read_accounting_block(notes.read_text(encoding="utf-8-sig")) is not None
+    payload = build_payload(root, [key for key in keys if not (deferred and key == pending_school)],
+                            authenticated_accounting=accounting,
+                            naming_periods=registered_naming_periods(root) if accounting else {})
+    if deferred:
+        # Scope-only expansion Phase 0 has no Gate 1 authority yet. Retain the
+        # exact prior public entry and overlays, including their absence.
+        if prior.get("schema_version") != 1 or not isinstance(prior.get("teams"), dict):
+            raise ValueError("invalid inherited principal history feed")
+        for section in ("teams", "annotation_overrides", "annotation_notes"):
+            previous = prior.get(section, {})
+            if not isinstance(previous, dict):
+                raise ValueError("invalid inherited principal history section")
+            if pending_school in previous:
+                payload.setdefault(section, {})[pending_school] = previous[pending_school]
+            if section in payload:
+                payload[section] = dict(sorted(payload[section].items()))
+    return payload
+
+
+def verify_lifecycle_feed(root: Path, school_key, *, approved_plan=None, payload=None):
+    """Independent target verification from the archive, not generated JSON."""
+    from home_chronology_publication_authority import archived_publication_accounting
+    authority = archived_publication_accounting(root, school_key, approved_plan=approved_plan)
+    programs = root / "data/reference/programs.csv"
+    if programs.is_file():
+        with programs.open(encoding="utf-8-sig", newline="") as handle:
+            matches = [row for row in csv.DictReader(handle) if row["program_key"] == school_key]
+        if not matches and authority is None:
+            return None
+        if len(matches) != 1:
+            raise ValueError(f"{school_key}: publication registry identity absent or ambiguous")
+        if matches[0]["public_page_enabled"].strip().casefold() not in {"yes", "true", "1", "y"}:
+            # A sealed KEEP_DISABLED decision does not publish a school.
+            return None
+    if authority is None:
+        # Legacy publication is unchanged. For real published programs verify
+        # the existing deterministic target entry and owner overlays as well.
+        # Do not grant a legacy exemption here; Freeze applicability was
+        # authenticated earlier, independently of the presentation generator.
+        if not programs.is_file():
+            return None
+        expected = build_payload(root, [school_key])
+        if payload is None:
+            payload = json.loads((root / FEED_PATH).read_text(encoding="utf-8"))
+        if not isinstance(payload, dict) or payload.get("schema_version") != 1:
+            raise ValueError(f"{school_key}: invalid legacy principal history feed")
+        for section in ("teams", "annotation_overrides", "annotation_notes"):
+            actual = payload.get(section, {})
+            prior = expected.get(section, {})
+            if (not isinstance(actual, dict)
+                    or (school_key in actual) != (school_key in prior)
+                    or actual.get(school_key) != prior.get(school_key)):
+                raise ValueError(f"{school_key}: public legacy principal chronology differs from deterministic projection")
+        return {"status": "PASS", "mode": "LEGACY_PROJECTION",
+                "principal_relationship_count": len(expected["teams"].get(school_key, []))}
+    expected = build_payload(root, [school_key], authenticated_accounting={school_key: authority},
+                             naming_periods=registered_naming_periods(root))
+    if payload is None:
+        payload = json.loads((root / FEED_PATH).read_text(encoding="utf-8"))
+    result = verify_accounted_team_projection(payload, school_key, expected["teams"][school_key])
+    return dict(result, mode="ACCOUNTED_PROJECTION")
+
+
+def registered_naming_periods(root):
+    from build_site_data import official_venue_name_periods
+    path = root / "data/reference/venue-names.csv"
+    return official_venue_name_periods(root)["venues"] if path.is_file() else {}
+
+
+def verify_zero_delta_feed_boundary(root, school_key, approved_plan):
+    """The existing metadata-only release can change only its own arena entry."""
+    proof = verify_lifecycle_feed(root, school_key, approved_plan=approved_plan)
+    if not proof or proof["mode"] != "ACCOUNTED_PROJECTION":
+        raise ValueError("zero-delta arena feed requires authenticated publication authority")
+    base = approved_plan["input_fingerprint"]["git_head"]
+    if not re.fullmatch(r"[0-9a-f]{40}", base):
+        raise ValueError("zero-delta arena feed requires exact sealed predecessor")
+    before = json.loads(subprocess.check_output(
+        ["git", "show", f"{base}:{FEED_PATH}"], cwd=root))
+    after = json.loads((root / FEED_PATH).read_bytes())
+    for doc in (before, after):
+        for section in ("teams", "annotation_overrides", "annotation_notes"):
+            if section in doc:
+                doc[section].pop(school_key, None)
+                if section != "teams" and not doc[section]:
+                    del doc[section]
+    if before != after:
+        raise ValueError("zero-delta arena feed changed another school or global metadata")

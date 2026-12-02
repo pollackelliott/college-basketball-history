@@ -413,3 +413,33 @@ Production success.
 - A terminal/script failure is inspected before rerunning. Do not use `set -u`, do
   not kill the owner's live shell with an interactive `exit`, and do not let
   expected-negative probes abort a guarded child script accidentally.
+
+## Automatic Home Arena History publication
+
+For chronology-accounted ordinary and All-History Expansion Research, the
+existing sealed-plan archive is the durable publication authority. The site
+builder must recover and authenticate the archived Phase 0 identity proof,
+original source-notes declaration, registered physical keys/IDs and exact
+frozen venue bytes (plus only the existing exact sealed GAME_SITE suffix).
+Do not derive a principal tenure from game assignments, geography, an
+unsealed declaration or the final ledger itself. Retain distinct supported
+relationship intervals, explicit uncertainty and empty accounted histories;
+exclude occasional HOME relationships. Existing accepted display decisions
+may be carried only where compatible with independently supported intervals;
+conflicts block rather than silently alter historical authority. Use concise
+supported former-name annotations, not new explanatory paragraphs.
+
+Authenticated legacy Freezes retain their established projection and immutable
+bytes; missing current-contract authority is not a legacy exemption. A
+provisional expansion Phase 0 projection preserves the inherited public arena
+entry until sealed apply; it cannot publish the staged new chronology. An
+accounted zero-game expansion may alter the aggregate feed only for its own
+school, after the same authority and exact predecessor checks.
+
+The ordinary deterministic site build and shared release gates verify the
+accounted feed against the archived authority, including after copy and on
+merged main. The exact Preview check verifies the deployed JSON before Gate 2;
+Production proof includes the arena-history feed even when its bytes did not
+change. A blocked or inaccessible required feed is not PASS. These are
+mechanical steps in the existing two-owner-gate lifecycle, not a new Research
+stage, owner gate, or recurring owner task.

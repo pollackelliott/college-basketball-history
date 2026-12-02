@@ -99,6 +99,7 @@ def verify_pr_checks_and_preview(
     target_sha: str,
     exact_pr_body_sha256: str,
     timeout_seconds: int = 900,
+    school_key: str | None = None,
 ) -> dict[str, Any]:
     """Reuse permanent release checks/mergeability/Preview, then re-pin PR.
 
@@ -138,6 +139,8 @@ def verify_pr_checks_and_preview(
         isinstance(url, str) and url.startswith("https://"),
         "PREVIEW_DEPLOYMENT_URL_MISSING",
     )
+    chronology = (release_school.preview_chronology_check(repo, school_key, target_sha, url)
+                  if school_key is not None else None)
     # Refuse any exact PR-head or body change during CI/Preview monitoring.
     _require(
         check_pr_identity(
@@ -149,6 +152,7 @@ def verify_pr_checks_and_preview(
         "PREVIEW_PR_CHANGED_DURING_VERIFICATION",
     )
     return {
+        **({"principal_chronology_preview": chronology} if chronology is not None else {}),
         "kind": "REMOTE_IMPLEMENTATION_PR_PREVIEW_VERIFICATION",
         "status": "OWNER_GATE_2_READY",
         **identity,

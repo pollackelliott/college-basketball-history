@@ -130,6 +130,38 @@ class PublicationProjectionTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "owner-presentation compatibility proof"):
                 self.project()
 
+    def test_compatible_owner_names_and_distinct_returning_tenures(self):
+        from unittest.mock import patch
+        self.materialize()
+        specification = {self.school: (
+            ("VEN-000001", "Accepted Arena", "1950–1960; 1970–1980; 1981–Present", "Former Hall"),
+        )}
+        with patch("primary_home_history.PRIMARY_HOME_DISPLAY_OVERRIDES", specification):
+            rows = self.project()["teams"][self.school]
+        returns = [row for row in rows if row["venue_id"] == "VEN-000001"]
+        self.assertEqual(len(returns), 3)
+        self.assertTrue(all(row["canonical_name"] == "Accepted Arena" and
+                            row["former_names"] == ["Former Hall"] for row in returns))
+        with patch("primary_home_history.PRIMARY_HOME_DISPLAY_OVERRIDES",
+                   {self.school: (("VEN-000001", "Accepted Arena", "1950–Present", ""),)}):
+            with self.assertRaisesRegex(ValueError, "owner-presentation compatibility proof"):
+                self.project()
+
+    def test_order_and_supported_former_names(self):
+        self.rows.reverse()
+        self.materialize()
+        authority = {self.school: {"research_base_sha": self.base, "resolved_accounting": self.accounting}}
+        payload = build_payload(self.root, [self.school], authenticated_accounting=authority,
+            naming_periods={"VEN-000001": [
+                {"venue_name": "Old Hall", "valid_from": "1950-01-01", "valid_to": "1970-12-31"},
+                {"venue_name": "Arena-A", "valid_from": "1971-01-01", "valid_to": "1999-12-31"},
+                {"venue_name": "Later Name", "valid_from": "2000-01-01", "valid_to": ""},
+            ]})
+        rows = payload["teams"][self.school]
+        self.assertEqual([row["display_years"] for row in rows],
+                         ["1950–1960", "1960–1970", "1970–1980", "1980–1981", "1981–Present"])
+        self.assertEqual(rows[0]["former_names"], ["Old Hall"])
+
     def test_unpublished_or_missing_accounted_ledger_is_rejected(self):
         authority = {self.school: {"research_base_sha": self.base, "resolved_accounting": self.accounting}}
         with self.assertRaisesRegex(ValueError, "unpublished school"):

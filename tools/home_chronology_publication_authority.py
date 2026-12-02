@@ -417,3 +417,65 @@ def verify_archived_chronology(repo, approved, *, staged_venues_bytes):
         raise ValueError("applied chronology archive differs from exact approved plan")
     proof = verify_applied_chronology(repo, archived, staged_venues_bytes=staged_venues_bytes)
     return dict(proof, archive_path=path.relative_to(repo).as_posix(), archive_sha256=_sha(raw))
+
+
+def archived_publication_accounting(repo, school_key, *, approved_plan=None, allow_unsealed=False):
+    """Recover publication authority from the existing sealed-plan archive.
+
+    The enclosing sealed apply/release or committed repository authenticates the
+    archive's provenance. A self-hash is an integrity check, not a new historical
+    approval. Do not use ignored Phase 0 files or infer expected rows from venues.
+    Legacy packages have neither a declaration nor a chronology-bearing archive.
+    The sole unsealed exception is the existing provisional expansion projection;
+    callers must preserve its inherited public feed rather than project new rows.
+    """
+    from frozen_venue_authority import (
+        SEMANTIC_PHASE_POST_RECONCILIATION, recover_frozen_venue_bytes,
+    )
+    school = repo / "schools" / school_key
+    notes = school / "source-notes.md"
+    declaration = read_accounting_block(notes.read_text(encoding="utf-8-sig")) if notes.is_file() else None
+    directory = repo / "data/reconciliation/onboarding-decisions"
+    pattern = re.compile(re.escape(school_key) + r"-[0-9a-f]{12}\.json")
+    candidates = []
+    for path in sorted(directory.glob(school_key + "-*.json")):
+        if not pattern.fullmatch(path.name):
+            continue
+        raw = path.read_bytes()
+        # Do not reinterpret pre-contract legacy archives. For a declared school,
+        # parse every exact school archive, even if the new field was stripped.
+        if declaration is None and SEALED_FIELD.encode() not in raw:
+            continue
+        plan = json.loads(raw)
+        if not isinstance(plan, dict):
+            raise ValueError(f"{school_key}: malformed chronology archive")
+        if SEALED_FIELD not in plan:
+            continue
+        digest = plan.get("approved_plan_hash")
+        if (plan.get("school_key") != school_key or not isinstance(digest, str)
+                or not re.fullmatch(r"[0-9a-f]{64}", digest)
+                or path.name != f"{school_key}-{digest[:12]}.json"):
+            raise ValueError(f"{school_key}: chronology archive filename or identity mismatch")
+        candidates.append(plan)
+    if not candidates:
+        if approved_plan is not None and SEALED_FIELD in approved_plan:
+            raise ValueError(f"{school_key}: required sealed chronology archive absent")
+        if declaration is not None and not allow_unsealed:
+            raise ValueError(f"{school_key}: required sealed chronology archive absent")
+        return None
+    if len(candidates) != 1 or declaration is None:
+        raise ValueError(f"{school_key}: missing declaration or ambiguous chronology archive")
+    approved = candidates[0]
+    if approved_plan is not None and SEALED_FIELD in approved_plan and approved != approved_plan:
+        raise ValueError(f"{school_key}: chronology archive differs from approved release plan")
+    authority = approved[SEALED_FIELD]
+    proof = authority["identity_proof"]
+    staged = recover_frozen_venue_bytes(
+        repo, school_key, school / "venues.csv", proof["staged_venues_sha256"], approved,
+        semantic_phase=SEMANTIC_PHASE_POST_RECONCILIATION,
+    )
+    if staged is None:
+        raise ValueError(f"{school_key}: applied chronology changed frozen venue bytes outside exact sealed GAME_SITE delta")
+    verify_archived_chronology(repo, approved, staged_venues_bytes=staged)
+    return {"research_base_sha": proof["research_base_sha"],
+            "resolved_accounting": proof["resolved_accounting"]}

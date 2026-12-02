@@ -1547,6 +1547,7 @@ function baseHomeArenaEras(key) {
         ongoing: row.display_years.endsWith("Present"),
         authoritative: true, concurrent: row.display_role === "concurrent",
         ...(accounted && row.annotation_role === "temporary" ? {annotationRole: "temporary"} : {}),
+        ...(Array.isArray(row.alternate_names) ? {alternateNames: row.alternate_names} : {}),
         formerNames: Array.isArray(row.former_names) ? row.former_names : accounted
           ? [...new Set((DB.venueNamePeriods[row.venue_id] || [])
               .map((period) => period.venue_name)

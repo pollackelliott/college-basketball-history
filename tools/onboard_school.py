@@ -453,7 +453,8 @@ def run_gates(
         approved_hash = str((approved_plan or {}).get("approved_plan_hash", "") or zero_delta_approved_plan_hash or "")
         if not re.fullmatch(r"[0-9a-f]{64}", approved_hash):
             raise WorkflowError("zero-delta gate needs exact approved plan hash")
-        _assert_zero_delta_apply_paths(changed, school_key, approved_hash)
+        _assert_zero_delta_apply_paths(changed, school_key, approved_hash,
+                                       repo=repo, approved_plan=approved_plan)
     outputs: dict[str, str] = {}
     if correction_site_proof is not None and expansion_site_proof is not None:
         raise WorkflowError("site gate cannot combine correction and expansion proofs")
@@ -654,6 +655,15 @@ def run_gates(
         print("\n" + outputs["whitespace"])
     if gate_context_temp is not None:
         gate_context_temp.cleanup()
+    # The dry-run validates the inputs but does not compare the emitted feed.
+    # This same gate runs after apply, copied-state, release readiness and merge.
+    from primary_home_history import verify_lifecycle_feed
+    try:
+        chronology = verify_lifecycle_feed(repo, school_key, approved_plan=approved_plan)
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        raise WorkflowError(f"principal chronology publication blocked: {exc}") from exc
+    if chronology is not None:
+        outputs["principal_chronology_publication"] = json.dumps(chronology, sort_keys=True)
     return outputs
 
 
@@ -2094,6 +2104,7 @@ def _assert_zero_delta_apply_paths(
     changed: list[str],
     school_key: str,
     approved_plan_hash: str,
+    *, repo: Path | None = None, approved_plan: dict[str, Any] | None = None,
 ) -> None:
     """Only administrative plan evidence and target-derived JSON may change."""
 
@@ -2107,6 +2118,13 @@ def _assert_zero_delta_apply_paths(
         "site/data/programs.json",
         f"site/data/teams/{school_key}.json",
     }
+    from primary_home_history import FEED_PATH, verify_zero_delta_feed_boundary
+    if FEED_PATH in changed and repo is not None and approved_plan is not None:
+        try:
+            verify_zero_delta_feed_boundary(repo, school_key, approved_plan)
+        except (ValueError, KeyError, TypeError, OSError, subprocess.CalledProcessError) as exc:
+            raise WorkflowError(f"zero-delta principal chronology publication blocked: {exc}") from exc
+        permitted.add(FEED_PATH)
     bad = sorted(set(changed) - permitted)
     if bad:
         raise WorkflowError(

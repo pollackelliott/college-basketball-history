@@ -25,7 +25,7 @@ staging commands, or piecemeal owner questions.
 
 Read these process documents together before onboarding work:
 
-- `docs/school-onboarding-fast-path.md`
+- `docs/school-onboarding-fast-path.md` (including automatic Home Arena History publication and exact feed proof)
 - `docs/onboarding-process-hardening.md`
 - `docs/implementation-lane-bounded-execution.md`
 - `docs/implementation-efficiency-recovery.md`

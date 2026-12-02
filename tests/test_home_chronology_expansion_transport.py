@@ -221,6 +221,15 @@ class ExpansionTransportTests(unittest.TestCase):
         proof = verify_archived_chronology(self.repo, approved, staged_venues_bytes=self.staged_venues)
         self.assertEqual(proof["workflow"], "ALL_HISTORY_EXPANSION")
         self.assertEqual(proof["status"], "PASS")
+        from primary_home_history import build_lifecycle_payload, verify_lifecycle_feed
+        feed = build_lifecycle_payload(self.repo, [self.school])
+        rows = feed["teams"][self.school]
+        self.assertEqual([row["display_years"] for row in rows],
+                         ["1950–1960", "1960–1970", "1970–1980"])
+        self.assertEqual([row["venue_id"] for row in rows],
+                         ["VEN-000001", "VEN-000002", "VEN-000001"])
+        self.assertEqual(verify_lifecycle_feed(self.repo, self.school, approved_plan=approved,
+                                               payload=feed)["status"], "PASS")
 
     def test_nested_copy_preserves_exact_preview_after_existing_freeze_validator(self):
         freeze, preview = self.raw()
