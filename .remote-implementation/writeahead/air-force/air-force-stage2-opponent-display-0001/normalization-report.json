@@ -1,0 +1,108 @@
+{
+  "ambiguous": [],
+  "ambiguous_key_count": 0,
+  "change_key_count": 3,
+  "change_row_count": 5,
+  "changes": [
+    {
+      "authority_names": [
+        "Trinity (TX)"
+      ],
+      "authority_signature": "trinitytx",
+      "canonical_opponent_key": "trinity-texas",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Trinity (Texas)"
+      ],
+      "target_row_count": 1,
+      "to_name": "Trinity (TX)"
+    },
+    {
+      "authority_names": [
+        "Washington (St. Louis)"
+      ],
+      "authority_signature": "washingtonstlouis",
+      "canonical_opponent_key": "washington-st-louis",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Washington University in St. Louis"
+      ],
+      "target_row_count": 3,
+      "to_name": "Washington (St. Louis)"
+    },
+    {
+      "authority_names": [
+        "Westminster"
+      ],
+      "authority_signature": "westminster",
+      "canonical_opponent_key": "westminster-utah",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Westminster (Utah)"
+      ],
+      "target_row_count": 1,
+      "to_name": "Westminster"
+    }
+  ],
+  "schema_version": 1,
+  "school_key": "air-force",
+  "source_game_display_change_keys": 3,
+  "source_game_display_change_rows": 8,
+  "source_game_display_changes": [
+    {
+      "from_name": "Westminster (Utah)",
+      "normalized_opponent_key": "westminster-utah",
+      "source_game_id": "AF-1956-57-001",
+      "to_name": "Westminster"
+    },
+    {
+      "from_name": "Washington University in St. Louis",
+      "normalized_opponent_key": "washington-st-louis",
+      "source_game_id": "AF-1956-57-008",
+      "to_name": "Washington (St. Louis)"
+    },
+    {
+      "from_name": "Westminster (Utah)",
+      "normalized_opponent_key": "westminster-utah",
+      "source_game_id": "AF-1957-58-001",
+      "to_name": "Westminster"
+    },
+    {
+      "from_name": "Washington University in St. Louis",
+      "normalized_opponent_key": "washington-st-louis",
+      "source_game_id": "AF-1957-58-012",
+      "to_name": "Washington (St. Louis)"
+    },
+    {
+      "from_name": "Westminster (Utah)",
+      "normalized_opponent_key": "westminster-utah",
+      "source_game_id": "AF-1958-59-001",
+      "to_name": "Westminster"
+    },
+    {
+      "from_name": "Washington University in St. Louis",
+      "normalized_opponent_key": "washington-st-louis",
+      "source_game_id": "AF-1960-61-009",
+      "to_name": "Washington (St. Louis)"
+    },
+    {
+      "from_name": "Trinity (Texas)",
+      "normalized_opponent_key": "trinity-texas",
+      "source_game_id": "AF-1970-71-013",
+      "to_name": "Trinity (TX)"
+    },
+    {
+      "from_name": "Washington University in St. Louis",
+      "normalized_opponent_key": "washington-st-louis",
+      "source_game_id": "AF-1970-71-014",
+      "to_name": "Washington (St. Louis)"
+    }
+  ],
+  "status": "PASS"
+}

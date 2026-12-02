@@ -897,15 +897,15 @@
   "active_lock_commit": "8b6000311d328a9873c10ab04c04ae1eff35f9e3",
   "active_lock_owner": "github-actions:46915593651:1",
   "active_operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b",
+  "active_prepared_tree_sha": "2232dc366fc2021c3f0a8f0cd4051beffa00ed3e",
   "active_request_id": "air-force-stage2-opponent-display-0001",
   "active_request_sha256": "36772daacb85837382d0cc57f456a1cc8a131660185766fe48b83d4b2db53eb2",
   "active_school_key": "air-force",
   "active_target_branch": "data/air-force-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/air-force/air-force-stage2-opponent-display-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "f2e92a4db06d81eb89f099c7621ae98cca02cf3828c0e03ed521b9f66b50bff5",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -1782,5 +1782,5 @@
   "lock_acquisition_request_commit": "b557db8091c1312a01a1ed7668c4462e865c5875",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }

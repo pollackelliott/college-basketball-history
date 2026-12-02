@@ -1,0 +1,68 @@
+{
+  "allowed_paths": [
+    "schools/air-force/opponents.csv",
+    "schools/air-force/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/air-force/opponents.csv": "bf564e47800842a22c74fbbdd77cf0c440b8e62677549a29d5a2beb20f500d7e",
+    "schools/air-force/source-games.csv": "8002d569a33150b76d52ab7b5a7cb3673ab6ed95110653f453acaf48f0e21207"
+  },
+  "changed_paths": [
+    "schools/air-force/opponents.csv",
+    "schools/air-force/source-games.csv"
+  ],
+  "commit_message": "Normalize air-force historical opponent display representation",
+  "expected_blocker_keys": [
+    "trinity-texas",
+    "washington-st-louis",
+    "westminster-utah"
+  ],
+  "expected_target_predecessor_sha": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
+  "field_level_proof_sha256": "d549b0366d56f3d8aa1aa6ad8f0590eac7e739b05bf408e4e6a60a9a815f5f55",
+  "global_lock_commit": "8b6000311d328a9873c10ab04c04ae1eff35f9e3",
+  "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "c5be4be097141d7ff68ee8788140ca3b446cdcd1db483c325247fa54586b5f58",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b",
+  "prepared_parent_sha": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
+  "prepared_tree_sha": "2232dc366fc2021c3f0a8f0cd4051beffa00ed3e",
+  "protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "repository_validation": "PASS",
+  "request_id": "air-force-stage2-opponent-display-0001",
+  "request_sha256": "36772daacb85837382d0cc57f456a1cc8a131660185766fe48b83d4b2db53eb2",
+  "schema_version": 1,
+  "school_key": "air-force",
+  "semantic_drift_after": {
+    "baseline_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+    "integration_base_sha": "db575b1533f194e83936b330c81ed6967e361106",
+    "school_key": "air-force",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+    "integration_base_sha": "db575b1533f194e83936b330c81ed6967e361106",
+    "school_key": "air-force",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "0e023b5f384e255042ec2c46421f73b794c7bc565f7644ab799953632bb68cf0",
+    "field-level-proof.json": "d549b0366d56f3d8aa1aa6ad8f0590eac7e739b05bf408e4e6a60a9a815f5f55",
+    "integration-freeze.json": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
+    "normalization-report.json": "c5be4be097141d7ff68ee8788140ca3b446cdcd1db483c325247fa54586b5f58",
+    "semantic-drift-proof.json": "c6a4c40156cbabc654f1187387e4e7609c379c600924c0707cf23f621bcc9227"
+  },
+  "source_game_normalized_name_row_count": 8,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/air-force/air-force-stage2-census-0001/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "0e023b5f384e255042ec2c46421f73b794c7bc565f7644ab799953632bb68cf0",
+  "sync_current_d1": false,
+  "target_branch": "data/air-force-onboarding"
+}
