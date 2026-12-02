@@ -1,31 +1,47 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "air-force-stage2-proposal-0002",
+  "request_id": "air-force-stage2-gate1-fill-0001",
   "school_key": "air-force",
-  "operation": "STAGE2_PROPOSAL_REHEARSAL",
-  "previous_control_state_commit": "d2d7e0e3a8406a1c88ca4a7bebe50086a3c74d44",
-  "previous_control_state_sha256": "a8fcaeaf64d154127eae65cd5ab28bf1725800fba92421220927c037a5ec4fa3",
+  "operation": "STAGE2_GATE1_FILL",
+  "previous_control_state_commit": "970cd79f4aff7f0b00e837ade6b3264deb3333ab",
+  "previous_control_state_sha256": "791eb7fc4f31c47375cede8b70c24c9fab237344d513d69af70acb39a52607fc",
   "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
   "target_branch": "data/air-force-onboarding",
   "target_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b",
-  "stage2_authority": {
-    "path": ".remote-implementation/successors/air-force/air-force-stage2-opponent-display-0001/successor-manifest.json",
-    "sha256": "e5739b25663313405f7397edfa5aa7871470ccf9e8eff7c57e9ef584f7816273"
+  "stage2_proposal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/air-force/air-force-stage2-proposal-0002/checkpoint-manifest.json",
+    "sha256": "3fc57741606f87aeea7cd8b07c55dfededa6327ead9a34c46951d912bfc5bdee"
+  },
+  "stage2_proposal_verification": {
+    "path": ".remote-implementation/verifications/air-force/air-force-stage2-proposal-0002/stage2-proposal-rehearsal-verification.json",
+    "sha256": "2eed714e5a847f56bc652ef2dbcd6c5972c3cc7c1431929364418fe38298c52c"
   },
   "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
   "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
   "decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
-  "recommendation_map": {
-    "path": ".remote-implementation/requests/air-force-stage2-proposal-0002/recommendation-map.json",
-    "sha256": "a23e195b9b757f618a1097c575f688e3016de7e2f19236b03cec09f1e53acf79"
+  "recommendation_map_sha256": "a23e195b9b757f618a1097c575f688e3016de7e2f19236b03cec09f1e53acf79",
+  "approved_plan_hash_preview": "ba9cf831221999d23582ce761ca52fcfc7c4c8f4ea7d55cebc48d24791a6f6d5",
+  "owner_gate_1_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly replied 'Approved. Proceed' immediately following the independently verified Air Force Owner Reconciliation Packet in the same serialized Implementation conversation. Approval covers the exact proposal 0002 map of 73 decisions, including five unresolved historical conflicts, three canonical identity matches, eight inapplicable conditional discrepancies, accomplishments and eventual gated publication, all explicit patches and resolution bases. Preserve accepted historical uncertainty and the principal HOME chronology. Approval authorizes only Gate 1 fill, pre-seal rehearsal, cryptographic seal and guarded sealed application with independent verification. No Preview approval, Gate 2, merge or Production authorization.",
+    "proposal_checkpoint_sha256": "3fc57741606f87aeea7cd8b07c55dfededa6327ead9a34c46951d912bfc5bdee",
+    "decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+    "recommendation_map_sha256": "a23e195b9b757f618a1097c575f688e3016de7e2f19236b03cec09f1e53acf79",
+    "approved_plan_hash_preview": "ba9cf831221999d23582ce761ca52fcfc7c4c8f4ea7d55cebc48d24791a6f6d5"
+  },
+  "phase_continuation": {
+    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
+    "preseal_request_id": "air-force-stage2-preseal-0001",
+    "seal_request_id": "air-force-stage2-gate1-seal-0001",
+    "apply_request_id": "air-force-stage2-sealed-apply-0001"
   },
   "creation_provenance": {
-    "origin": "Same serialized Air Force Implementation lane; exact independently verified BLOCKED proposal 0001 at d2d7e0e3a8406a1c88ca4a7bebe50086a3c74d44.",
-    "authorization": "Existing owner Stage 2 authority persists; Continue after green workflow. Correct only the unsupported domestic country field in all 11 source patches, with explicit city/state retained. All 73 actions/bases, 20 canonical patches, 11 source patch entries, all other source fields, accepted historical uncertainty and immutable original map remain unchanged. Rehearse using unchanged permanent parser and independent fresh verification. No owner gate or tracked historical mutation, fill/seal/apply/release."
+    "origin": "Same serialized Air Force Implementation conversation, explicit Owner Gate 1 approval on 2026-12-02 after exact proposal 0002 packet.",
+    "authorization": "Owner 'Approved. Proceed' authorizes the exact hash-bound Gate 1 technical sequence. Use permanent STAGE2_GATE1_FILL_TO_APPLY_V1 continuation; no changed historical recommendations, unrelated repairs, protected-main mutation, release, Preview approval, Gate 2, merge or Production."
   },
   "authority": {
-    "owner_gate_1": false,
+    "owner_gate_1": true,
     "owner_gate_2": false,
     "release": false,
     "phase0": false,
@@ -33,9 +49,9 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_proposal_rehearsal": true,
+    "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": false,
+    "stage2_gate1_fill": true,
     "stage2_preseal_rehearsal": false,
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
