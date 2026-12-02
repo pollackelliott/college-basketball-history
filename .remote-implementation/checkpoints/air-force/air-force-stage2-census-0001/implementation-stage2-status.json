@@ -1,0 +1,43 @@
+{
+  "blockers": [
+    "historical opponent display conflict: trinity-texas: ['Trinity (TX)', 'Trinity (Texas)']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: washington-st-louis: ['Washington (St. Louis)', 'Washington University in St. Louis']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: westminster-utah: ['Westminster', 'Westminster (Utah)']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "branch": "remote-stage2-census/air-force-c1f8780c2f48",
+  "capability_census": {
+    "path": ".onboarding/air-force/implementation-stage2-capability-census.json",
+    "status": "PREFLIGHT_BLOCKED",
+    "topology_group_count": 1
+  },
+  "head_sha": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
+  "integration_base_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "integration_semantic_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+  "next_action": "Classify the complete durable capability census before the first generic tooling repair. Resolve the authoritative preflight blockers as one coherent repair scope where they share a topology, then rerun this same Stage-2 command.",
+  "origin_main_sha_at_integration_freeze": "db575b1533f194e83936b330c81ed6967e361106",
+  "preflight": {
+    "blocker_count": 3,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/air-force/plan.json",
+    "review_path": ".onboarding/air-force/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "3f5a15458aa468347e56e669327d6fe4c9c6ee69",
+  "schema_version": 1,
+  "school_key": "air-force",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "BLOCKED"
+}

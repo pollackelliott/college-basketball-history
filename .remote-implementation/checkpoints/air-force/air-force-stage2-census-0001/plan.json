@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "workflow_version": 1,
+  "school_key": "air-force",
+  "created_at": "2026-12-02T15:26:58.161576+00:00",
+  "input_fingerprint": {
+    "sha256": "a8c58686c08ed68e374f321a1986c62abcebe0267e2095e21bfdfe5bc1db60cf",
+    "git_head": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
+    "files": {
+      "schools/air-force/source-games.csv": "ad70cdc991309514f28a0ab48625bea672eaf6757a1d92e296cc9c03cb995a73",
+      "schools/air-force/opponents.csv": "22c17b1767f4b51b0da4222133f295cee335c2ca393cbbca8380cc59b66ef84a",
+      "schools/air-force/venues.csv": "01df824baa907d196ac057298e61768196d356859eca105ff90451cdd513ef4f",
+      "schools/air-force/conferences.csv": "6669f2bafe56250ef2f9850a99a1bc7299e5b50f4667f6b1668e97c234b177e2",
+      "schools/air-force/notes.md": "ce5bb97f1383a7034ee2fec1308fdf21c2c8344ff841efa3b5382f05b3d32f43",
+      "schools/air-force/source-notes.md": "3577dbd62d3e37685da0d3c69f56b7dc329a4837dc9f032af167374ac167779f",
+      "data/canonical/games.csv": "31f641822b6661ee3eea33b260c9b9e168ec552cf928b7c2be86281bb7454ba3",
+      "data/evidence/game-assertions.csv": "36f75a73d7656ebb23f76767ab854f55eb97f3c90f55eedcb752594dad0d0e03",
+      "data/reconciliation/discrepancies.csv": "48355643aacadac8e3746fea8840cce9f82033b68a9614525269fa908ac15c40",
+      "data/reference/programs.csv": "0abdc46affdc6d57a8a3e07405df82eee94a69fe29cff28bacbe489c5578dbf3",
+      "data/reference/program-names.csv": "61dab03e6dd3f7a8121583837bb90ab2b17d0514a8d73a6e44f106ae30d01367",
+      "data/reference/program-accomplishments.csv": "c60b1e410b7e507cdac3f3cd6b14bfaed911b1f05fef4bf9462cd7df955908b7",
+      "data/reference/conference-membership.csv": "beb2ab5514fa88a7b1a221ea49a66b7c465b36e727d5d98b29f13854e529d2ef",
+      "data/reference/conferences.csv": "1a5e8aa9fb333c2f9fce60fdaf28d145a1813258c018c8f59210d86b261d93a9",
+      "tools/administrative_status.py": "0c33f2963c5b9bcfdd78345b45dfe45a414429a91402f675188420a5f62436a7",
+      "tools/build_site_data.py": "0f24eff3c5e5facc7b1c43a177a451ff0fa8e83b192b1dd4a1bb4fa302474544",
+      "tools/conference_reference.py": "4b53595c9546f023ab87e26e96bd68f3d23093ebd588fb9f659f7c8c07630bbc",
+      "tools/ingest_school.py": "27e44339ca8f7e859ed50c1ded5c79bd9f373d7bb87f43012787752e6f7d47e1",
+      "tools/location_safety.py": "03a9a3a192d3f5e2207e1846e26e4f02ff84e0d5b11436dc78a08dc95bdf5c3c",
+      "tools/ncaa_safety.py": "fdec6a5b252dbf44ef6cd5e0ca1b2e46702bdb37a6437945b413ff925c9ed29f",
+      "tools/onboard_school.py": "100bbf38d2a2dd3fe58cd3c7a9bf4f0cb436fd7013206b115ef7436ec89612e5",
+      "tools/onboarding_plan.py": "84259268fee7068d1d8a733384899ba6f829e974bdf56c2940ae55d55ccbb64f",
+      "tools/program_history.py": "d1b6d69e15a994dcefb628d7078e100f792c671db35e32bd5efef504b6c860da",
+      "tools/validate_data.py": "58a288b964b98af0f6a49a0afc7dfa1c9f7b665f0f03a05de1378d00ee58287b",
+      "tools/verify_program_accomplishments.py": "9b2cd4ec6bafcd9f825fd6d6a1c42a52ecce0497c523f3fbdb48f157aab59dcb"
+    }
+  },
+  "package": {
+    "errors": [
+      "historical opponent display conflict: trinity-texas: ['Trinity (TX)', 'Trinity (Texas)']. Normalize the school opponent display to existing project authority before Gate 1.",
+      "historical opponent display conflict: washington-st-louis: ['Washington (St. Louis)', 'Washington University in St. Louis']. Normalize the school opponent display to existing project authority before Gate 1.",
+      "historical opponent display conflict: westminster-utah: ['Westminster', 'Westminster (Utah)']. Normalize the school opponent display to existing project authority before Gate 1."
+    ],
+    "warnings": [],
+    "source_consistency_issues": [],
+    "counts": {
+      "source_games": 1928,
+      "correction_unchanged_published_rows": 0,
+      "opponents": 745,
+      "venues": 54,
+      "conference_intervals": 3,
+      "source_consistency_issues": 0
+    }
+  },
+  "blockers": [
+    "historical opponent display conflict: trinity-texas: ['Trinity (TX)', 'Trinity (Texas)']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: washington-st-louis: ['Washington (St. Louis)', 'Washington University in St. Louis']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: westminster-utah: ['Westminster', 'Westminster (Utah)']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "warnings": [],
+  "summary": {},
+  "decisions": []
+}

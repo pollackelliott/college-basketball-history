@@ -1,0 +1,95 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "811b32866ec2cfc7b789d1767d78e6a91c8453e578d40cc88b5be1d370e46618",
+    "implementation-stage2-status.json": "5bddecd5d2d71ee012414a6e41e1730cf3af49779b945cccaf4530fd5f188360",
+    "plan.json": "9e5b8382087bf91cdf43076ea6b2a7b6fd5c654e094acad3309c95c23aa047a3",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "5f8434ac94d36eac0c52e782796648bebea7e5675925250781788b5106472f4b"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "811b32866ec2cfc7b789d1767d78e6a91c8453e578d40cc88b5be1d370e46618",
+    "implementation-stage2-status.json": "44ef83a10478be70584c1e82b500297c8c6976d5b3bdd6f094bee04b724aead1",
+    "plan.json": "9ed21a977e7c533a617b5b136a92b802e26fae91e2fb28afcae76d98429c04ac",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "41aeb30ee9c8f28bf20aa77b86d1a87726d18576b70b3f9d628c379c15da7bc7"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "811b32866ec2cfc7b789d1767d78e6a91c8453e578d40cc88b5be1d370e46618",
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "capability_preflight": {
+    "blocker_count": 3,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_fields": {},
+    "site_or_han_review_decision_ids": [],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 3,
+      "topology": "preflight_blockers"
+    }
+  ],
+  "command_exit_code": 1,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "air-force"
+  ],
+  "phase0_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "phase0_successor_path": ".remote-implementation/successors/air-force/air-force-phase0-0001/successor-manifest.json",
+  "phase0_successor_sha256": "63520f161a40ad2c18ad503da94efd710b7cf58d41d8865f9d8c740b9f9b4db9",
+  "preflight": {
+    "blocker_count": 3,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/air-force/plan.json",
+    "review_path": ".onboarding/air-force/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "request_id": "air-force-stage2-census-0001",
+  "schema_version": 1,
+  "school_key": "air-force",
+  "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+  "stage2_current_main_refresh_successor_path": null,
+  "stage2_current_main_refresh_successor_sha256": null,
+  "stage2_current_main_refresh_verification_path": null,
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "BLOCKED",
+  "target_authority_kind": "PHASE0_SUCCESSOR",
+  "target_branch": "data/air-force-onboarding",
+  "target_sha": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
+  "target_tree_sha": "7583b271b40092c481c1249f25c726bf0d6b3d01",
+  "tracked_mutation_proof": {
+    "after_head_sha": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
+    "after_status": "",
+    "after_tree_sha": "7583b271b40092c481c1249f25c726bf0d6b3d01",
+    "before_head_sha": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
+    "before_status": "",
+    "before_tree_sha": "7583b271b40092c481c1249f25c726bf0d6b3d01",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
