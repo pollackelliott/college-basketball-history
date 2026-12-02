@@ -1,0 +1,248 @@
+{
+  "schema_version": 1,
+  "kind": "AIR_FORCE_STAGE2_PARTIAL_RECOMMENDATION_EVIDENCE",
+  "status": "DRAFT_NOT_OWNER_APPROVED_NOT_REHEARSED",
+  "school_key": "air-force",
+  "protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "control_sha": "475360e7a6ed3fe6d5d395b644ed149d2fc26169",
+  "onboarding_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b",
+  "controller_sequence": 851,
+  "phase0_successor": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
+  "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
+  "decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+  "plan_path": ".remote-implementation/successors/air-force/air-force-stage2-opponent-display-0001/plan.json",
+  "plan_git_blob_sha": "f9d39b7b05d510e2cd098353f20a7cf738cc8c7c",
+  "plan_sha256": "60496b540e5e22a29e892e5a9df2c11b585e0d293f8658793b52f9abf15ef31d",
+  "decision_count": 73,
+  "prepared_count": 15,
+  "remaining_count": 58,
+  "remaining_decision_ids": [
+    "DISCREPANCY-AF-1957-58-010-SCORE",
+    "DISCREPANCY-AF-1957-58-010-SITE_TYPE",
+    "DISCREPANCY-AF-1958-59-004-SITE_TYPE",
+    "DISCREPANCY-AF-1958-59-010-SITE_TYPE",
+    "DISCREPANCY-AF-1958-59-020-SCORE",
+    "DISCREPANCY-AF-1959-60-002-SITE_TYPE",
+    "DISCREPANCY-AF-1959-60-019-GAME_DATE",
+    "DISCREPANCY-AF-1960-61-003-SCORE",
+    "DISCREPANCY-AF-1960-61-005-SCORE",
+    "DISCREPANCY-AF-1960-61-007-SITE_TYPE",
+    "DISCREPANCY-AF-1960-61-022-SITE_TYPE",
+    "DISCREPANCY-AF-1961-62-005-GAME_DATE",
+    "DISCREPANCY-AF-1961-62-013-SITE_TYPE",
+    "DISCREPANCY-AF-1961-62-017-GAME_DATE",
+    "DISCREPANCY-AF-1962-63-022-GAME_DATE",
+    "DISCREPANCY-AF-1963-64-023-SCORE",
+    "DISCREPANCY-AF-1965-66-009-GAME_DATE",
+    "DISCREPANCY-AF-1965-66-010-GAME_DATE",
+    "DISCREPANCY-AF-1965-66-012-SITE_TYPE",
+    "DISCREPANCY-AF-1967-68-001-SITE_TYPE",
+    "DISCREPANCY-AF-1967-68-007-SITE_TYPE",
+    "DISCREPANCY-AF-1971-72-007-GAME_DATE",
+    "DISCREPANCY-AF-1971-72-017-SITE_TYPE",
+    "DISCREPANCY-AF-1972-73-022-SCORE",
+    "DISCREPANCY-AF-1974-75-014-SCORE",
+    "DISCREPANCY-AF-1976-77-010-SCORE",
+    "DISCREPANCY-AF-1976-77-018-SCORE",
+    "DISCREPANCY-AF-1977-78-008-SITE_TYPE",
+    "DISCREPANCY-AF-1977-78-022-SITE_TYPE",
+    "DISCREPANCY-AF-1978-79-002-SITE_TYPE",
+    "DISCREPANCY-AF-1979-80-021-SITE_TYPE",
+    "DISCREPANCY-AF-1983-84-007-SITE_TYPE",
+    "DISCREPANCY-AF-1984-85-027-SITE_TYPE",
+    "DISCREPANCY-AF-1990-91-016-GAME_DATE",
+    "DISCREPANCY-AF-1991-92-029-GAME_DATE",
+    "DISCREPANCY-AF-1992-93-008-SITE_TYPE",
+    "DISCREPANCY-AF-1997-98-026-SCORE",
+    "DISCREPANCY-AF-2005-06-012-SITE_TYPE",
+    "DISCREPANCY-AF-2006-07-033-GAME_TYPE",
+    "DISCREPANCY-AF-2006-07-034-GAME_TYPE",
+    "DISCREPANCY-AF-2006-07-035-GAME_TYPE",
+    "DISCREPANCY-AF-2007-08-007-SITE_TYPE",
+    "DISCREPANCY-AF-2007-08-014-SCORE",
+    "DISCREPANCY-AF-2009-10-008-SITE_TYPE",
+    "DISCREPANCY-AF-2010-11-030-GAME_DATE",
+    "DISCREPANCY-AF-2010-11-030-SITE_TYPE",
+    "DISCREPANCY-AF-2011-12-021-SCORE",
+    "DISCREPANCY-AF-2013-14-030-GAME_DATE",
+    "DISCREPANCY-AF-2016-17-021-SCORE",
+    "DISCREPANCY-AF-2017-18-001-SCORE",
+    "DISCREPANCY-AF-2017-18-027-SCORE",
+    "DISCREPANCY-AF-2018-19-023-SCORE",
+    "DISCREPANCY-AF-2020-21-015-SITE_TYPE",
+    "DISCREPANCY-AF-2020-21-016-SITE_TYPE",
+    "DISCREPANCY-AF-2022-23-015-SCORE",
+    "DISCREPANCY-AF-2024-25-020-SITE_TYPE",
+    "ACCOMPLISHMENTS-AIR-FORCE",
+    "PUBLICATION-AIR-FORCE"
+  ],
+  "recommended_entries": [
+    {
+      "decision_id": "IDENTITY-AF-1975-76-005",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0173767",
+      "resolution_basis": "One same-season 51-35 Air Force HOME win; reciprocal GONZAGA-1975-76-005 has exact reversed score and away designation. No separate game supported.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/gonzaga/source-games.csv",
+        "https://goairforcefalcons.com/documents/download/2023/9/22/History.2023-24.pdf#page=53",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gozags.com/documents/2025/3/6/WCC_Tournament_Guide.pdf#page=141"
+      ],
+      "residual_uncertainty": ""
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-AF-1975-76-005-CBBG-0173767-GAME_DATE",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Recommend December 11, 1975: Air Force official schedule gives Gonzaga December 11 and Colorado State December 13; both Sports Reference team schedules give December 11. Gonzaga official guide instead gives Creighton December 11 and Air Force December 13. Same game certain; recommend Air Force date, not a second game.",
+      "evidence_urls": [
+        "https://goairforcefalcons.com/documents/download/2023/9/22/History.2023-24.pdf#page=53",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gozags.com/documents/2025/3/6/WCC_Tournament_Guide.pdf#page=141",
+        "https://www.sports-reference.com/cbb/schools/air-force/men/1976-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/gonzaga/men/1976-schedule.html"
+      ],
+      "residual_uncertainty": "Institutional date conflict remains; secondary schedules may share upstream source. No contemporary newspaper confirmation."
+    },
+    {
+      "decision_id": "IDENTITY-AF-1976-77-001",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0004257",
+      "resolution_basis": "Same unique season game and 54-72 Air Force loss; Arkansas accepted ARKRAW-01251 reversed score, Little Rock. No evidence of second game.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/arkansas/source-games.csv",
+        "https://goairforcefalcons.com/documents/download/2023/9/22/History.2023-24.pdf#page=53",
+        "https://arkansasrazorbacks.com/pdf/mbasketball/1415Guide.pdf#page=182"
+      ],
+      "residual_uncertainty": ""
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-AF-1976-77-001-CBBG-0004257-GAME_DATE",
+      "proposed_action": "KEEP_CANONICAL",
+      "resolution_basis": "Arkansas official schedule explicitly lists November 27, 1976 Air Force 72-54 in Little Rock and November 29 against Cal-Hayward; hogstats corroborates both entries. Air Force official guide and Sports Reference instead list November 29. Prefer detailed host schedule.",
+      "evidence_urls": [
+        "https://arkansasrazorbacks.com/pdf/mbasketball/1415Guide.pdf#page=182",
+        "https://goairforcefalcons.com/documents/download/2023/9/22/History.2023-24.pdf#page=53",
+        "https://www.hogstats.com/schedule.php?season=1976-77",
+        "https://www.sports-reference.com/cbb/schools/air-force/men/1977-schedule.html"
+      ],
+      "residual_uncertainty": "Institutional date dissent remains. Arkansas raw site label Neutral and curated SOURCE_PROGRAM_HOME differ; both accepted curated sources agree Arkansas HOME. Do not silently broaden identity/date recommendation into site change; preserve raw dissent."
+    },
+    {
+      "decision_id": "IDENTITY-AF-1985-86-029",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0210987",
+      "resolution_basis": "Unique 65-67 WAC quarterfinal in Arena-Auditorium, distinct from January 16 53-58 (AF-1985-86-016) and February 15 42-62 (AF-1985-86-025). Wyoming accepted WYO-S1-1985-86-P159C1Y4603 and official postseason guide establish exact matchup.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/wyoming/source-games.csv",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wyoming.sidearmsports.com/documents/2025/3/10/wyombbgamenotes202425CowboyBasketballPostseasonGuide.pdf#page=52",
+        "https://goairforcefalcons.com/sports/mens-basketball/opponent-history/university-of-wyoming/132"
+      ],
+      "residual_uncertainty": ""
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-AF-1985-86-029-CBBG-0210983-GAME_DATE",
+      "proposed_action": "NOT_APPLICABLE",
+      "resolution_basis": "Candidate is an independently matched regular-season game reserved for its own Air Force source row; the proposed tournament identity selects CBBG-0210987. Preserve both cardinality constraints.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/wyoming/source-games.csv"
+      ],
+      "residual_uncertainty": ""
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-AF-1985-86-029-CBBG-0210983-SCORE",
+      "proposed_action": "NOT_APPLICABLE",
+      "resolution_basis": "Candidate is an independently matched regular-season game reserved for its own Air Force source row; the proposed tournament identity selects CBBG-0210987. Preserve both cardinality constraints.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/wyoming/source-games.csv"
+      ],
+      "residual_uncertainty": ""
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-AF-1985-86-029-CBBG-0210983-SITE_TYPE",
+      "proposed_action": "NOT_APPLICABLE",
+      "resolution_basis": "Candidate is an independently matched regular-season game reserved for its own Air Force source row; the proposed tournament identity selects CBBG-0210987. Preserve both cardinality constraints.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/wyoming/source-games.csv"
+      ],
+      "residual_uncertainty": ""
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-AF-1985-86-029-CBBG-0210983-GAME_TYPE",
+      "proposed_action": "NOT_APPLICABLE",
+      "resolution_basis": "Candidate is an independently matched regular-season game reserved for its own Air Force source row; the proposed tournament identity selects CBBG-0210987. Preserve both cardinality constraints.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/wyoming/source-games.csv"
+      ],
+      "residual_uncertainty": ""
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-AF-1985-86-029-CBBG-0210986-GAME_DATE",
+      "proposed_action": "NOT_APPLICABLE",
+      "resolution_basis": "Candidate is an independently matched regular-season game reserved for its own Air Force source row; the proposed tournament identity selects CBBG-0210987. Preserve both cardinality constraints.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/wyoming/source-games.csv"
+      ],
+      "residual_uncertainty": ""
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-AF-1985-86-029-CBBG-0210986-SCORE",
+      "proposed_action": "NOT_APPLICABLE",
+      "resolution_basis": "Candidate is an independently matched regular-season game reserved for its own Air Force source row; the proposed tournament identity selects CBBG-0210987. Preserve both cardinality constraints.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/wyoming/source-games.csv"
+      ],
+      "residual_uncertainty": ""
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-AF-1985-86-029-CBBG-0210986-SITE_TYPE",
+      "proposed_action": "NOT_APPLICABLE",
+      "resolution_basis": "Candidate is an independently matched regular-season game reserved for its own Air Force source row; the proposed tournament identity selects CBBG-0210987. Preserve both cardinality constraints.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/wyoming/source-games.csv"
+      ],
+      "residual_uncertainty": ""
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-AF-1985-86-029-CBBG-0210986-GAME_TYPE",
+      "proposed_action": "NOT_APPLICABLE",
+      "resolution_basis": "Candidate is an independently matched regular-season game reserved for its own Air Force source row; the proposed tournament identity selects CBBG-0210987. Preserve both cardinality constraints.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/wyoming/source-games.csv"
+      ],
+      "residual_uncertainty": ""
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-AF-1985-86-029-CBBG-0210987-GAME_DATE",
+      "proposed_action": "KEEP_CANONICAL",
+      "resolution_basis": "Wyoming accepted year-by-year record and official postseason guide give March 6, 1986 quarterfinal; tournament final was March 8, before Air Force's March 9 date. WAC schedule corroborates March 6.",
+      "evidence_urls": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wyoming.sidearmsports.com/documents/2025/3/10/wyombbgamenotes202425CowboyBasketballPostseasonGuide.pdf#page=52",
+        "https://goairforcefalcons.com/sports/mens-basketball/opponent-history/university-of-wyoming/132",
+        "https://www.sports-reference.com/cbb/conferences/wac/men/1986-schedule.html"
+      ],
+      "residual_uncertainty": ""
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-AF-1985-86-029-CBBG-0210987-SITE_TYPE",
+      "proposed_action": "KEEP_CANONICAL",
+      "resolution_basis": "Wyoming accepted source row explicitly curates SOURCE_PROGRAM_HOME and the institutional year-by-year uppercase home designation; Sports Reference Air Force schedule classifies away, Wyoming schedule home. Air Force institutional series explicitly says Neutral Laramie. Both evidence streams support Arena-Auditorium; recommend preserving Wyoming HOME / Air Force AWAY based on source designation, not venue geography alone; explicit owner review required.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/wyoming/source-games.csv",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wyoming.sidearmsports.com/documents/2025/3/10/wyombbgamenotes202425CowboyBasketballPostseasonGuide.pdf#page=52",
+        "https://goairforcefalcons.com/sports/mens-basketball/opponent-history/university-of-wyoming/132",
+        "https://www.sports-reference.com/cbb/schools/air-force/men/1986-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/wyoming/men/1986-schedule.html"
+      ],
+      "residual_uncertainty": "Material competing institutional H/A/N classifications at centralized conference tournament; no definitive administrative designation established in bounded review. Recommendation is not owner approval."
+    }
+  ],
+  "limitations": "PDF text retrieved and corroborated with exact repository accepted source rows and web schedules; attempted PDF page screenshot access failed. No historical authority created. This is an isolated evidence transport only, not the permanent executable map or a runner request. Remaining 56 unconditional discrepancies plus accomplishments and publication require bounded review, then exact permanent map validation and rehearsal. Do not reopen Research or mutate main/onboarding/control based on this draft.",
+  "release_requirement": "Cadet Gymnasium 1958-1968 and Clune Arena 1968-Present PRIMARY_HOME; preserve 19 early unresolved HOME buildings/locality, concise former names, exclude occasional HOME sites; exact Preview proof before Gate 2."
+}
