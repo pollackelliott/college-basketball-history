@@ -583,6 +583,82 @@ def proof_sha256(proof: dict[str, Any]) -> str:
     return sha256_bytes(data)
 
 
+def verify_scope_successor_chronology_lineage(
+    original_zip: bytes,
+    predecessor_members: dict[str, bytes],
+    candidate_zip: bytes,
+    current_main_venues: bytes,
+    spec: dict[str, Any],
+    *,
+    school_key: str,
+    research_base_sha: str,
+    expected_original_sha256: str,
+    predecessor_commit_sha: str,
+) -> dict[str, Any]:
+    """Prove chronology lineage from inputs already authenticated by the runner.
+
+    This is replay evidence, not authorization or a CLI exemption. The caller
+    must authenticate the predecessor commit, original Freeze and owner scope
+    spec through the guarded transaction before invoking this function.
+    """
+    from home_chronology_applicability import ORDINARY, SHA40, chronology_applicability
+    from home_chronology_accounting import accounting_report, read_accounting_block
+
+    if not SHA40.fullmatch(predecessor_commit_sha):
+        raise Stop("CHRONOLOGY_SUCCESSOR_PREDECESSOR_SHA_INVALID")
+    actual_original = sha256_bytes(original_zip)
+    if actual_original != expected_original_sha256:
+        raise Stop("CHRONOLOGY_SUCCESSOR_ORIGINAL_HASH_MISMATCH")
+    try:
+        applicability = chronology_applicability(
+            school_key=school_key, workflow_kind=ORDINARY,
+            actual_zip_sha256=actual_original, research_base_sha=research_base_sha,
+        )
+        with zipfile.ZipFile(io.BytesIO(original_zip)) as archive:
+            if sorted(archive.namelist()) != sorted(REQUIRED_PACKAGE_FILES):
+                raise Stop("CHRONOLOGY_SUCCESSOR_ORIGINAL_MEMBER_SET_MISMATCH")
+            original_members = {name: archive.read(name) for name in REQUIRED_PACKAGE_FILES}
+        if set(predecessor_members) != set(REQUIRED_PACKAGE_FILES):
+            raise Stop("CHRONOLOGY_SUCCESSOR_PREDECESSOR_MEMBER_SET_MISMATCH")
+        original_ids = set(_semantic_snapshot(original_members["source-games.csv"])["rows"])
+        predecessor_ids = set(_semantic_snapshot(predecessor_members["source-games.csv"])["rows"])
+        if original_ids != predecessor_ids:
+            raise Stop("CHRONOLOGY_SUCCESSOR_PREDECESSOR_SOURCE_ID_DRIFT")
+        rebuilt, proof = build_scope_superseded_package(
+            predecessor_members, current_main_venues, spec, school_key=school_key,
+        )
+        if deterministic_package_zip_bytes(rebuilt) != candidate_zip:
+            raise Stop("CHRONOLOGY_SUCCESSOR_CANDIDATE_REPLAY_MISMATCH")
+        declarations = [read_accounting_block(members["source-notes.md"].decode("utf-8-sig"))
+                        for members in (original_members, predecessor_members, rebuilt)]
+        if declarations[0] != declarations[1] or declarations[1] != declarations[2]:
+            raise Stop("CHRONOLOGY_SUCCESSOR_ACCOUNTING_DRIFT")
+        _, venues = _csv_rows(rebuilt["venues.csv"])
+        report = accounting_report(
+            declarations[2], venues, school_key=school_key,
+            research_base_sha=research_base_sha,
+            required=applicability["accounting_required"],
+        )
+        if report["errors"]:
+            raise Stop("CHRONOLOGY_SUCCESSOR_ACCOUNTING_BLOCKED:" + "; ".join(report["errors"]))
+    except (ValueError, KeyError, zipfile.BadZipFile) as exc:
+        raise Stop("CHRONOLOGY_SUCCESSOR_INVALID:" + str(exc)) from exc
+    return {
+        "kind": "SCOPE_SUCCESSOR_CHRONOLOGY_LINEAGE_V1",
+        "school_key": school_key,
+        "research_base_sha": research_base_sha,
+        "original_zip_sha256": actual_original,
+        "predecessor_commit_sha": predecessor_commit_sha,
+        "predecessor_member_sha256": {name: sha256_bytes(data) for name, data in sorted(predecessor_members.items())},
+        "current_main_venues_sha256": sha256_bytes(current_main_venues),
+        "scope_spec_sha256": proof_sha256(spec),
+        "candidate_zip_sha256": sha256_bytes(candidate_zip),
+        "scope_replay_proof_sha256": proof_sha256(proof),
+        "original_applicability": applicability,
+        "accounting_status": report["status"],
+    }
+
+
 def augment_integration_freeze(
     freeze_bytes: bytes,
     *,
