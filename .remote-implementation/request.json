@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "air-force-stage2-proposal-0001",
+  "request_id": "air-force-stage2-proposal-0002",
   "school_key": "air-force",
   "operation": "STAGE2_PROPOSAL_REHEARSAL",
-  "previous_control_state_commit": "475360e7a6ed3fe6d5d395b644ed149d2fc26169",
-  "previous_control_state_sha256": "5a9b07dc03cf310beee7c46fb045590aa19243df4d91e74f8c395b7b597731f0",
+  "previous_control_state_commit": "d2d7e0e3a8406a1c88ca4a7bebe50086a3c74d44",
+  "previous_control_state_sha256": "a8fcaeaf64d154127eae65cd5ab28bf1725800fba92421220927c037a5ec4fa3",
   "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
   "target_branch": "data/air-force-onboarding",
   "target_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b",
@@ -17,12 +17,12 @@
   "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
   "decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
   "recommendation_map": {
-    "path": ".remote-implementation/requests/air-force-stage2-proposal-0001/recommendation-map.json",
-    "sha256": "2ec07b79e544845eeb97a716a1fb9e90800cd09cd5dcc8ca1689e9c19f9bc59f"
+    "path": ".remote-implementation/requests/air-force-stage2-proposal-0002/recommendation-map.json",
+    "sha256": "a23e195b9b757f618a1097c575f688e3016de7e2f19236b03cec09f1e53acf79"
   },
   "creation_provenance": {
-    "origin": "Same serialized Air Force Implementation lane; authenticated checkpoint 0007, Git blob 28fffcf06005afe4b78d6e5856f8c6389e6ce6ec at 4634d424dee84f07313eb42f9e4fbbd3f228315a.",
-    "authorization": "Owner and Control Center confirm persistent Stage 2 authority. Mechanically extract candidate_map without substantive modification; submit exact 73-decision map for permanent read-only proposal rehearsal and independent fresh verification. No historical mutation, owner gate, fill, seal, apply, release, or unrelated repair."
+    "origin": "Same serialized Air Force Implementation lane; exact independently verified BLOCKED proposal 0001 at d2d7e0e3a8406a1c88ca4a7bebe50086a3c74d44.",
+    "authorization": "Existing owner Stage 2 authority persists; Continue after green workflow. Correct only the unsupported domestic country field in all 11 source patches, with explicit city/state retained. All 73 actions/bases, 20 canonical patches, 11 source patch entries, all other source fields, accepted historical uncertainty and immutable original map remain unchanged. Rehearse using unchanged permanent parser and independent fresh verification. No owner gate or tracked historical mutation, fill/seal/apply/release."
   },
   "authority": {
     "owner_gate_1": false,
