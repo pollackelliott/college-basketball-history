@@ -1,0 +1,397 @@
+{
+  "schema_version": 1,
+  "kind": "UTEP_STAGE3A1_0003_INCOMPLETE_RECIPROCAL_TRANCHE_STATUS",
+  "school_key": "utep",
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "stage3a2_started": false,
+  "stage3a3_started": false,
+  "stage3b_started": false,
+  "protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "research_head_before_tranche": "f2bb204b69615782d838d55eb898895e8335a511",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage3a1-0002",
+  "parent_checkpoint_commit": "f2bb204b69615782d838d55eb898895e8335a511",
+  "accepted_stage2_ledger_sha256": "8f22d4b1e4597942e675b08c2629f342e2e6e7e24a92410da35f536ad513c5b3",
+  "original_competitive_games": 2676,
+  "regular_season_games": 2538,
+  "postseason_deferred_to_stage3b": 138,
+  "regular_season_site_census": {
+    "HOME": 355,
+    "OPPONENT_HOME": 362,
+    "NEUTRAL": 35,
+    "UNKNOWN": 1786
+  },
+  "accepted_project_reciprocal_game_decisions": 752,
+  "accepted_project_reciprocal_school_count": 52,
+  "direct_source_contradictions_held": 7,
+  "unmatched_or_ambiguous_published_peer_games_held": 45,
+  "unknown_games_not_yet_researched": 1706,
+  "accepted_game_universe_added_or_removed": 0,
+  "raw_game_facts_changed": 0,
+  "site_classification_only_changes": 752,
+  "source_notation_applied_as_rule": false,
+  "geography_inference_used": false,
+  "external_web_research_used": false,
+  "target_school_recordbook_reviewed_for_independent_season_census": true,
+  "source_recordbook_sha256": "372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532",
+  "recordbook_home_road_neutral_season_totals": {
+    "pages": [
+      140,
+      141
+    ],
+    "available_from_season": "1947-48",
+    "available_seasons": 79,
+    "seasons_with_at_least_one_accepted_reciprocal": 78,
+    "over_limit_seasons": 0
+  },
+  "provenance_method": "Accepted published current-main reciprocal school source-games.csv exact season+inverse score+date when available+inverse result and mapped site_type; seven conflicting official at-opponent records held.",
+  "working_ledger_member": "cumulative-stage3a1-ledger.csv",
+  "exact_residual_queue_member": "stage3a1-unresolved-han-queue.csv",
+  "accepted_decisions_member": "stage3a1-accepted-reciprocal-decisions-0003.json",
+  "held_conflicts_member": "stage3a1-conflicting-and-unmatched-reciprocals-0003.json",
+  "next_bounded_assignment": "Systematic UTEP institutional source notation: explicit road markers, documented event footnotes, season-specific supported unmarked HOME convention; validate independently against reciprocal evidence, retain contradictions; no forced classifications from season totals, no Stage 3A-2.",
+  "owner_decision_required": false,
+  "aggregate_source_contradictions_held": 2,
+  "prior_accepted_decisions_member": "stage3a1-accepted-reciprocal-decisions-0002.json",
+  "prior_held_conflicts_member": "stage3a1-conflicting-and-unmatched-reciprocals-0002.json",
+  "tranche_reviewed": 105,
+  "tranche_accepted": 49,
+  "tranche_conflict_held": 1,
+  "tranche_no_unique_or_classified_match": 55,
+  "tranche_school_stats": {
+    "baylor": {
+      "reviewed": 4,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 4
+    },
+    "creighton": {
+      "reviewed": 4,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 4
+    },
+    "georgetown": {
+      "reviewed": 4,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 4
+    },
+    "iowa": {
+      "reviewed": 4,
+      "accepted": 4,
+      "held": 0,
+      "unmatched": 0
+    },
+    "kansas": {
+      "reviewed": 4,
+      "accepted": 3,
+      "held": 0,
+      "unmatched": 1
+    },
+    "oklahoma": {
+      "reviewed": 4,
+      "accepted": 4,
+      "held": 0,
+      "unmatched": 0
+    },
+    "texas-state": {
+      "reviewed": 4,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 4
+    },
+    "auburn": {
+      "reviewed": 3,
+      "accepted": 3,
+      "held": 0,
+      "unmatched": 0
+    },
+    "georgia-tech": {
+      "reviewed": 3,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 3
+    },
+    "kansas-state": {
+      "reviewed": 3,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 3
+    },
+    "loyola-chicago": {
+      "reviewed": 3,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 3
+    },
+    "michigan": {
+      "reviewed": 3,
+      "accepted": 2,
+      "held": 1,
+      "unmatched": 0
+    },
+    "oregon": {
+      "reviewed": 3,
+      "accepted": 2,
+      "held": 0,
+      "unmatched": 1
+    },
+    "texas-a-m": {
+      "reviewed": 3,
+      "accepted": 3,
+      "held": 0,
+      "unmatched": 0
+    },
+    "wake-forest": {
+      "reviewed": 3,
+      "accepted": 3,
+      "held": 0,
+      "unmatched": 0
+    },
+    "chicago-state": {
+      "reviewed": 2,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 2
+    },
+    "depaul": {
+      "reviewed": 2,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 2
+    },
+    "iowa-state": {
+      "reviewed": 2,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 1
+    },
+    "lsu": {
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unmatched": 0
+    },
+    "marquette": {
+      "reviewed": 2,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 2
+    },
+    "maryland": {
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unmatched": 0
+    },
+    "ole-miss": {
+      "reviewed": 2,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 1
+    },
+    "oregon-state": {
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unmatched": 0
+    },
+    "purdue": {
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unmatched": 0
+    },
+    "rhode-island": {
+      "reviewed": 2,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 2
+    },
+    "saint-joseph-s": {
+      "reviewed": 2,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 2
+    },
+    "south-carolina": {
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unmatched": 0
+    },
+    "syracuse": {
+      "reviewed": 2,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 2
+    },
+    "tennessee": {
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unmatched": 0
+    },
+    "alabama": {
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 0
+    },
+    "boston-college": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "california": {
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 0
+    },
+    "george-mason": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "george-washington": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "illinois": {
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 0
+    },
+    "la-salle": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "louisville": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "mississippi-state": {
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 0
+    },
+    "nebraska": {
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 0
+    },
+    "northwestern": {
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 0
+    },
+    "ohio-state": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "penn-state": {
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 0
+    },
+    "providence": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "rutgers": {
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 0
+    },
+    "saint-louis": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "seton-hall": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "uc-davis": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "ucla": {
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 0
+    },
+    "usc": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "vanderbilt": {
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 0
+    },
+    "vcu": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "villanova": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    },
+    "wisconsin": {
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unmatched": 0
+    },
+    "xavier": {
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unmatched": 1
+    }
+  },
+  "home_arena_history_requirement": "Deferred to normally authorized Stage 3A-2; principal facility chronology spanning all institutional eras, distinguish PRIMARY_HOME, temporary relocation, occasional HOME, preserve tenure and former names through authoring and Freeze.",
+  "original_evidence_main_sha": "c2efafbf3352202b26761b9f6108a3b18a78acd1",
+  "reciprocal_source_blobs_reauthenticated_on_current_main": true,
+  "season_limit_verification": "All 79 extracted totals independently equal candidate QA inputs; no correction required.",
+  "owner_notation_guidance_member": "stage3a1-recovery-verification-0002.json",
+  "published_reciprocal_school_families_examined": 81,
+  "published_reciprocal_first_pass_complete": true,
+  "unmatched_target_games_across_tranches_0002_0003": 71
+}
