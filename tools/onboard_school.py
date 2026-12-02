@@ -16,6 +16,7 @@ working tree.  A failure leaves the real working tree untouched.
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import json
 import os
@@ -2550,6 +2551,15 @@ def _validated_expansion_freeze_bytes(source: Path, school_key: str) -> bytes | 
         file_sha(source / "schools" / school_key / name) == digest
         for name, digest in candidate_hashes.items()
     )
+    from expansion_venue_phase0_contract import validate_relationship_rebase_inputs
+    try:
+        restoration = validate_relationship_rebase_inputs(manifest)
+        if restoration is not None and current_matches_freeze:
+            with (source / "schools" / school_key / "venues.csv").open(
+                    encoding="utf-8-sig", newline="") as handle:
+                validate_relationship_rebase_inputs(manifest, rows=list(csv.DictReader(handle)))
+    except (ValueError, KeyError, TypeError, IndexError) as exc:
+        raise WorkflowError(f"All-History expansion relationship restoration invalid: {exc}") from exc
     if not current_matches_freeze:
         # The original six-file Freeze is immutable. A guarded, committed
         # Stage-2 historical opponent-display normalization is a later

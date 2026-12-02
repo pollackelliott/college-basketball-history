@@ -7,7 +7,7 @@ import unittest
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
-from expansion_venue_phase0_contract import CONTRACT, ACTIONS, verify_relationship_preview_counts
+from expansion_venue_phase0_contract import CONTRACT, ACTIONS, verify_relationship_preview_counts, frozen_relationship_rebase_inputs
 from all_history_expansion_integration import (
     MANIFEST_NAME, PACKAGE_FILES, STAGE1_REPORT, IntegrationAuthorityError, canonical_bytes, sha256,
 )
@@ -48,6 +48,11 @@ class RelationshipPreviewAuthorityTests(unittest.TestCase):
             "source_preservation": {"combined_count": 3, "inherited_count": 1, "supplemental_count": 2},
             "scope_mutation_authorized": False, "tracked_mutation": "NONE", "release_authority": False,
         }
+        self.venue_rows = [dict(venue_key=key, venue_id="", city="Example", state="VA", notes=note)
+                           for key, note in (("arena-a", "inherited"), ("arena-a", "earlier"),
+                                             ("arena-b", "first"), ("arena-b", "return"))]
+        self.manifest["venue_relationship_rebase_inputs"] = frozen_relationship_rebase_inputs(
+            self.venue_rows, self.manifest["venue_relationship_partition"])
         self.preview = {
             "kind": "ALL_HISTORY_EXPANSION_PHASE0_DISPOSABLE_PREVIEW", "status": "DISPOSABLE_ONLY_NOT_PUBLISHED",
             "school_key": self.school, "protected_main_sha": self.main,
@@ -82,6 +87,16 @@ class RelationshipPreviewAuthorityTests(unittest.TestCase):
             {"physical_anchor_count": 1, "appended_relationship_count": 3, "inherited_reuse_support_count": 1})
         self.stage2()
 
+    def test_stage2_requires_restoration_evidence(self):
+        del self.manifest["venue_relationship_rebase_inputs"]
+        with self.assertRaisesRegex(Stop, "mandatory relationship restoration"):
+            self.stage2()
+
+    def test_stage2_rejects_malformed_or_misindexed_restoration(self):
+        self.manifest["venue_relationship_rebase_inputs"][0]["frozen_row_sha256"] = "unbound"
+        with self.assertRaisesRegex(Stop, "restoration input schema"):
+            self.stage2()
+
     def test_wrong_reuse_total_rejected_by_stage2(self):
         self.manifest["global_venue_reconciliation"]["REUSE_REGISTERED_GLOBAL_VENUE"] = 0
         with self.assertRaisesRegex(Stop, "COUNTS_MISMATCH"):
@@ -97,6 +112,7 @@ class RelationshipPreviewAuthorityTests(unittest.TestCase):
         with self.assertRaisesRegex(Stop, "contract mismatch"):
             self.stage2()
         del self.manifest["venue_relationship_partition"]
+        del self.manifest["venue_relationship_rebase_inputs"]
         with self.assertRaisesRegex(Stop, "unversioned relationship authority"):
             self.stage2()
 
@@ -137,6 +153,7 @@ class RelationshipPreviewAuthorityTests(unittest.TestCase):
         p.update(appended_relationship_count=1, physical_anchor_count=0, physical_anchor_indexes=[],
                  appended_relationships=p["appended_relationships"][:1])
         self.manifest["venue_support_actions"].update(NEW_SUPPLEMENTAL=0, ADD_SUPPLEMENTAL_RELATIONSHIP=0)
+        self.manifest["venue_relationship_rebase_inputs"] = []
         self.manifest["venue_reconciliation_census"].update(venue_count=0, rows=[], classification_counts={})
         self.preview.update(venue_relationship_partition=copy.deepcopy(p), supplemental_relationship_count=1,
             supplemental_venue_rows_rebased=0, rebased_venue_mapping_count=0, global_venue_registration_count=0,
@@ -152,6 +169,7 @@ class RelationshipPreviewAuthorityTests(unittest.TestCase):
         for k in ("venue_relationship_contract", "venue_relationship_partition"):
             del self.manifest[k]; del self.preview[k]
         del self.preview["supplemental_relationship_count"]
+        del self.manifest["venue_relationship_rebase_inputs"]
         self.manifest["venue_support_actions"] = {"NEW_SUPPLEMENTAL": 1, "REUSE_INHERITED": 1, "EXTEND_INHERITED": 0}
         self.assertIsNone(verify_relationship_preview_counts(self.manifest, self.preview))
         self.stage2()
@@ -163,6 +181,8 @@ class RelationshipPreviewAuthorityTests(unittest.TestCase):
             for name in PACKAGE_FILES:
                 (freeze / name).write_bytes(b"frozen " + name.encode())
                 (preview / name).write_bytes(b"preview " + name.encode())
+            from all_history_expansion_display_successor_guard import _csv_bytes
+            (freeze / "venues.csv").write_bytes(_csv_bytes(list(self.venue_rows[0]), self.venue_rows))
             stage1 = canonical_bytes({"census": {"venue_relationship_contract": CONTRACT,
                 "venue_relationship_partition": self.manifest["venue_relationship_partition"]}})
             (freeze / STAGE1_REPORT).write_bytes(stage1)

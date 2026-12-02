@@ -97,7 +97,7 @@ class DisposablePreviewTests(unittest.TestCase):
         from all_history_expansion_freeze import canonical_row_sha256
         from all_history_expansion_phase0_preview import preview_phase0
         from expansion_implementation_stage1 import render_csv
-        from expansion_venue_phase0_contract import ACTIONS, CONTRACT, partition_relationships, registration_anchor_rows, row_hash
+        from expansion_venue_phase0_contract import ACTIONS, CONTRACT, partition_relationships, registration_anchor_rows, row_hash, frozen_relationship_rebase_inputs
         fixture = RebaseRelationshipTests()
         fixture.setUp()
         original = fixture.candidate
@@ -149,6 +149,7 @@ class DisposablePreviewTests(unittest.TestCase):
                         "frozen_program_projection": target, "frozen_scope_projection": scope, "scope_mutation_authorized": False,
                         "opponent_support_actions": {"NEW_SUPPLEMENTAL": 0}, "venue_support_actions": counts,
                         "venue_relationship_contract": CONTRACT, "venue_relationship_partition": partition, "venue_reconciliation": None,
+                        "venue_relationship_rebase_inputs": frozen_relationship_rebase_inputs(original, partition),
                         "venue_reconciliation_sha256": "", "venue_reconciliation_census": census,
                         "source_preservation": {"combined_count": 3, "inherited_count": 0, "supplemental_count": 3},
                         "tracked_mutation": "NONE", "release_authority": False, "required_phase0_guards": [], "manifest_self_fingerprint_sha256": ""}

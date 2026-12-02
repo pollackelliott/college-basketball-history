@@ -7,6 +7,7 @@ physical anchors; it does not allocate IDs or authorize global changes.
 from collections import Counter
 import hashlib
 import json
+import re
 
 CONTRACT = "VENUE_RELATIONSHIP_SUPPORT_V1"
 ACTIONS = ("NEW_SUPPLEMENTAL", "REUSE_INHERITED", "EXTEND_INHERITED",
@@ -144,7 +145,7 @@ def verify_relationship_preview_counts(manifest, preview):
     hashes. This check does not authorize an identity change. Legacy contracts
     retain their original checks and may not carry revised relationship fields.
     """
-    revised_fields = {"venue_relationship_contract", "venue_relationship_partition"}
+    revised_fields = {"venue_relationship_contract", "venue_relationship_partition", "venue_relationship_rebase_inputs"}
     actions = manifest.get("venue_support_actions")
     if not (revised_fields & manifest.keys()):
         if (isinstance(actions, dict) and set(actions) & (set(ACTIONS) - {
@@ -234,6 +235,7 @@ def verify_relationship_preview_counts(manifest, preview):
             or len({row["venue_id"] for row in new_ids}) != registered
             or len({row["venue_key"] for row in new_ids}) != registered):
         raise ValueError("relationship global registration count mismatch")
+    validate_relationship_rebase_inputs(manifest)
     return {"physical_anchor_count": physical, "appended_relationship_count": appended,
             "inherited_reuse_support_count": sum(actions[a] for a in (
                 "REUSE_INHERITED", "EXTEND_INHERITED", "ADD_INHERITED_RELATIONSHIP"))}
@@ -261,6 +263,55 @@ def frozen_relationship_rebase_inputs(rows, partition):
     return result
 
 
+def validate_relationship_rebase_inputs(manifest, *, rows=None):
+    """Require exact restoration evidence for the revised contract, even for zero anchors.
+
+    Archive consumers can check the schema and population without the original
+    venue file; consumers with frozen rows must additionally verify exact bytes.
+    This does not replace the outer authenticated manifest/hash lineage.
+    """
+    markers = {"venue_relationship_contract", "venue_relationship_partition", "venue_relationship_rebase_inputs"}
+    actions = manifest.get("venue_support_actions")
+    revised_actions = isinstance(actions, dict) and bool(set(actions) & (set(ACTIONS) - {
+        "NEW_SUPPLEMENTAL", "REUSE_INHERITED", "EXTEND_INHERITED"}))
+    if not markers.intersection(manifest) and not revised_actions:
+        return None
+    if manifest.get("venue_relationship_contract") != CONTRACT or not markers <= manifest.keys():
+        raise ValueError("mandatory relationship restoration authority missing or unversioned")
+    partition = manifest["venue_relationship_partition"]
+    if not isinstance(partition, dict) or not isinstance(partition.get("appended_relationships"), list):
+        raise ValueError("invalid restoration partition")
+    entries = partition["appended_relationships"]
+    inherited = partition.get("inherited_relationship_count")
+    if (type(inherited) is not int or inherited < 0
+            or type(partition.get("appended_relationship_count")) is not int
+            or partition["appended_relationship_count"] != len(entries)):
+        raise ValueError("invalid restoration relationship population")
+    expected = []
+    for index, entry in enumerate(entries, inherited):
+        if (not isinstance(entry, dict) or type(entry.get("index")) is not int
+                or entry["index"] != index or entry.get("action") not in APPEND
+                or not isinstance(entry.get("venue_key"), str) or not entry["venue_key"].strip()):
+            raise ValueError("invalid restoration relationship index or identity")
+        if entry["action"] != "ADD_INHERITED_RELATIONSHIP":
+            expected.append((index, entry["venue_key"]))
+    inputs = manifest["venue_relationship_rebase_inputs"]
+    if not isinstance(inputs, list) or len(inputs) != len(expected):
+        raise ValueError("restoration input population mismatch")
+    for proof, (index, key) in zip(inputs, expected):
+        if (not isinstance(proof, dict) or set(proof) != {"index", "frozen_row_sha256", "fields"}
+                or type(proof["index"]) is not int or proof["index"] != index
+                or not isinstance(proof["frozen_row_sha256"], str)
+                or re.fullmatch(r"[0-9a-f]{64}", proof["frozen_row_sha256"]) is None
+                or not isinstance(proof["fields"], dict) or set(proof["fields"]) != set(REBASE_FIELDS)
+                or any(not isinstance(value, str) for value in proof["fields"].values())
+                or proof["fields"]["venue_key"] != key):
+            raise ValueError("restoration input schema, index or hash invalid")
+    if rows is not None and inputs != frozen_relationship_rebase_inputs(rows, partition):
+        raise ValueError("restoration inputs differ from frozen rows")
+    return inputs
+
+
 def reverse_relationship_rebase(rows, parent_rows, manifest, registry, parent_registry):
     """Invert only the exact per-tenure identity representation authorized at Freeze.
 
@@ -268,6 +319,7 @@ def reverse_relationship_rebase(rows, parent_rows, manifest, registry, parent_re
     This is not a new historical correction path. The caller must additionally
     require the byte-exact entire frozen member hash after reconstruction.
     """
+    validate_relationship_rebase_inputs(manifest)
     partition = manifest["venue_relationship_partition"]
     actions = manifest["venue_support_actions"]
     census = manifest["venue_reconciliation_census"]

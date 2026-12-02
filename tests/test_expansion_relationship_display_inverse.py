@@ -148,6 +148,42 @@ class DisplayInverseTests(unittest.TestCase):
         manifest["venue_relationship_rebase_inputs"][0]["fields"]["notes"] = "altered"
         with self.assertRaisesRegex(IntegrationAuthorityError, "REBASE_INPUT_DRIFT"):
             check()
+        del manifest["venue_relationship_rebase_inputs"]
+        with self.assertRaisesRegex(IntegrationAuthorityError, "REBASE_INPUT_DRIFT"):
+            check()
+
+    def test_nested_rehearsal_requires_exact_restoration_even_without_rebase(self):
+        from onboard_school import _validated_expansion_freeze_bytes, WorkflowError
+        from integration_freeze_guard import build_source_game_semantic_snapshot, semantic_snapshot_sha256
+        from all_history_expansion_integration import PACKAGE_FILES, canonical_bytes
+        school = self.repo / "schools" / "sample"
+        raw = {name: b"fixture\n" for name in PACKAGE_FILES}
+        raw["venues.csv"] = _csv_bytes(self.fields, self.frozen)
+        raw["source-games.csv"] = b"source_game_id\ng1\n"
+        for name, data in raw.items():
+            (school / name).write_bytes(data)
+        snapshot = build_source_game_semantic_snapshot(school / "source-games.csv")
+        manifest = copy.deepcopy(self.manifest)
+        hashes = {name: sha(data) for name, data in raw.items()}
+        manifest.update(schema_version=1, research_base_sha=self.parent, protected_main_sha=self.parent,
+                        tracked_mutation="NONE", release_authority=False, candidate_member_sha256=hashes,
+                        package_member_sha256=hashes, venue_reconciliation=None, venue_reconciliation_sha256="",
+                        source_game_semantic_guard={"snapshot": snapshot, "snapshot_sha256": semantic_snapshot_sha256(snapshot)})
+        folder = self.repo / ".onboarding" / "sample"
+        folder.mkdir(parents=True)
+        def check():
+            manifest["manifest_self_fingerprint_sha256"] = ""
+            manifest["manifest_self_fingerprint_sha256"] = sha(canonical_bytes(manifest))
+            payload = canonical_bytes(manifest)
+            (folder / "integration-freeze.json").write_bytes(payload)
+            return _validated_expansion_freeze_bytes(self.repo, "sample")
+        self.assertEqual(check(), (folder / "integration-freeze.json").read_bytes())
+        manifest["venue_relationship_rebase_inputs"][0]["fields"]["notes"] = "changed"
+        with self.assertRaisesRegex(WorkflowError, "relationship restoration invalid"):
+            check()
+        del manifest["venue_relationship_rebase_inputs"]
+        with self.assertRaisesRegex(WorkflowError, "relationship restoration invalid"):
+            check()
 
     def test_legacy_no_revised_authority_still_uses_existing_guard(self):
         manifest = copy.deepcopy(self.manifest)

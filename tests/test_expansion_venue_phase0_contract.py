@@ -115,7 +115,18 @@ class IntegrationBindingTests(unittest.TestCase):
             data = b"fixture\n"
             (root / name).write_bytes(data)
             hashes[name] = sha256(data)
-        partition = {"physical_anchor_indexes": [1], "appended_relationship_count": 2}
+        from all_history_expansion_display_successor_guard import _csv_bytes
+        from expansion_venue_phase0_contract import frozen_relationship_rebase_inputs
+        rows = [dict(venue_key=key, venue_id="", city="Example", state="VA", notes="")
+                for key in ("inherited", "new", "new")]
+        venue_bytes = _csv_bytes(list(rows[0]), rows)
+        (root / "venues.csv").write_bytes(venue_bytes)
+        hashes["venues.csv"] = sha256(venue_bytes)
+        partition = {"physical_anchor_indexes": [1], "appended_relationship_count": 2,
+                     "inherited_relationship_count": 1, "physical_anchor_count": 1,
+                     "appended_relationships": [
+                         {"index": 1, "venue_key": "new", "action": "NEW_SUPPLEMENTAL"},
+                         {"index": 2, "venue_key": "new", "action": "ADD_SUPPLEMENTAL_RELATIONSHIP"}]}
         census = ({"venue_relationship_contract": CONTRACT, "venue_relationship_partition": partition}
                   if revised else {})
         data = canonical_bytes({"census": census})
@@ -125,6 +136,7 @@ class IntegrationBindingTests(unittest.TestCase):
                     "tracked_mutation": "NONE", "release_authority": False}
         if revised:
             manifest.update(census)
+            manifest["venue_relationship_rebase_inputs"] = frozen_relationship_rebase_inputs(rows, partition)
         return manifest
 
     def verify(self, root, manifest):

@@ -811,6 +811,8 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
             repo / "data/reference/program-accomplishments.csv",
             repo / "data/reference/conference-membership.csv",
             repo / "data/reference/conferences.csv",
+            repo / "data/reference/venues.csv",
+            repo / "data/reference/venue-names.csv",
             repo / "tools/administrative_status.py",
             repo / "tools/build_site_data.py",
             repo / "tools/conference_reference.py",
@@ -822,8 +824,37 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
             repo / "tools/program_history.py",
             repo / "tools/validate_data.py",
             repo / "tools/verify_program_accomplishments.py",
+            # Chronology publication, acceptance, and exact successor proof
+            # are transitive inputs to newly sealed plans, not mutable notes.
+            repo / "tools/primary_home_history.py",
+            repo / "tools/home_arena_annotation_overrides.py",
+            repo / "tools/home_chronology_contract.py",
+            repo / "tools/home_chronology_accounting.py",
+            repo / "tools/home_chronology_applicability.py",
+            repo / "tools/expansion_venue_phase0_contract.py",
+            repo / "tools/all_history_expansion_display_successor_guard.py",
+            repo / "tools/integration_freeze_guard.py",
+            repo / "tools/site_completeness.py",
+            repo / "tools/plan_home_chronology_remediation.py",
+            repo / "tools/apply_home_chronology_remediation.py",
+            repo / "tools/venue_reference.py",
         ]
     )
+    # The revised expansion inverse is carried in the ignored Integration
+    # Freeze, which is separately authenticated and copied by the guarded
+    # runner. Bind those exact bytes in the new plan as well. Legacy manifests
+    # retain their existing transport rules; never rewrite an archived seal.
+    freeze_path = repo / ".onboarding" / school_key / "integration-freeze.json"
+    if freeze_path.is_file():
+        try:
+            manifest = json.loads(freeze_path.read_bytes())
+            if not isinstance(manifest, dict):
+                raise ValueError("Integration Freeze must be an object")
+            from expansion_venue_phase0_contract import validate_relationship_rebase_inputs
+            if validate_relationship_rebase_inputs(manifest) is not None:
+                paths.append(freeze_path)
+        except (ValueError, KeyError, TypeError, IndexError) as exc:
+            raise WorkflowError(f"invalid relationship authority for plan fingerprint: {exc}") from exc
     return paths
 
 
