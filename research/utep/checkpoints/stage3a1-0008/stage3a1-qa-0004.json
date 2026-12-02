@@ -1,0 +1,202 @@
+{
+  "result": "PASS_MEANINGFUL_INCOMPLETE_TRANCHE",
+  "main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "parent_commit": "59f1eb6543dd4f1bafd40a02b5752ecb76353886",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "accepted_game_universe": 2676,
+  "regular_season": 2538,
+  "postseason": 138,
+  "prior_accepted": 752,
+  "new_accepted": 196,
+  "cumulative_accepted": 948,
+  "site_census": {
+    "HOME": 468,
+    "OPPONENT_HOME": 438,
+    "NEUTRAL": 42,
+    "UNKNOWN": 1590
+  },
+  "site_delta": {
+    "HOME": 113,
+    "OPPONENT_HOME": 76,
+    "NEUTRAL": 7
+  },
+  "residual_status": {
+    "NOT_YET_RESEARCHED": 1581,
+    "RECIPROCAL_CONTRADICTION_HELD": 7,
+    "CONTRADICTORY_SOURCE_EVIDENCE_HELD": 2
+  },
+  "season_checks": {
+    "2019-20": {
+      "published_home_road_neutral_w_l": [
+        13,
+        4,
+        3,
+        9,
+        1,
+        2
+      ],
+      "notation_home_road_neutral_w_l": [
+        13,
+        4,
+        3,
+        9,
+        1,
+        2
+      ],
+      "regular_season": 31,
+      "prior_accepted": 3,
+      "eligible_unknown": 28,
+      "postseason_diagnostic_only": 1,
+      "footnotes": "Sun Bowl ^ is UTEP-hosted; Diamond Head rows use at Hawai'i versus vs. Ball State/Boise State. Event symbol # on game rows differs from printed $ legend; direct prefixes and exact W-L totals control. Conference tournament row excluded from updates."
+    },
+    "2020-21": {
+      "published_home_road_neutral_w_l": [
+        10,
+        2,
+        2,
+        9,
+        0,
+        1
+      ],
+      "notation_home_road_neutral_w_l": [
+        10,
+        2,
+        2,
+        9,
+        0,
+        1
+      ],
+      "regular_season": 23,
+      "prior_accepted": 3,
+      "eligible_unknown": 20,
+      "postseason_diagnostic_only": 1,
+      "footnotes": "Conference * is not a site marker; the single vs. postseason entry is used only in the W-L diagnostic."
+    },
+    "2021-22": {
+      "published_home_road_neutral_w_l": [
+        12,
+        7,
+        7,
+        6,
+        1,
+        1
+      ],
+      "notation_home_road_neutral_w_l": [
+        12,
+        7,
+        7,
+        6,
+        1,
+        1
+      ],
+      "regular_season": 30,
+      "prior_accepted": 1,
+      "eligible_unknown": 29,
+      "postseason_diagnostic_only": 4,
+      "footnotes": "Sun Bowl ^ home; CUSA tournament $ and Basketball Classic & entries are only used in the W-L diagnostic."
+    },
+    "2022-23": {
+      "published_home_road_neutral_w_l": [
+        11,
+        7,
+        3,
+        10,
+        0,
+        1
+      ],
+      "notation_home_road_neutral_w_l": [
+        11,
+        7,
+        3,
+        10,
+        0,
+        1
+      ],
+      "regular_season": 31,
+      "prior_accepted": 1,
+      "eligible_unknown": 30,
+      "postseason_diagnostic_only": 1,
+      "footnotes": "Jim Forbes Classic + and Sun Bowl ^ are home-event entries; conference * is not a site marker."
+    },
+    "2023-24": {
+      "published_home_road_neutral_w_l": [
+        13,
+        5,
+        2,
+        9,
+        3,
+        2
+      ],
+      "notation_home_road_neutral_w_l": [
+        13,
+        5,
+        2,
+        9,
+        3,
+        2
+      ],
+      "regular_season": 31,
+      "prior_accepted": 3,
+      "eligible_unknown": 28,
+      "postseason_diagnostic_only": 3,
+      "footnotes": "SoCal Challenge + includes Austin Peay unprefixed and Cal/Bradley explicitly vs.; Sun Bowl ^ and CUSA/WAC scheduling & do not imply neutrality. The entire W-L vector agrees without reassigning any game."
+    },
+    "2024-25": {
+      "published_home_road_neutral_w_l": [
+        11,
+        5,
+        4,
+        8,
+        3,
+        2
+      ],
+      "notation_home_road_neutral_w_l": [
+        11,
+        5,
+        4,
+        8,
+        3,
+        2
+      ],
+      "regular_season": 31,
+      "prior_accepted": 0,
+      "eligible_unknown": 31,
+      "postseason_diagnostic_only": 2,
+      "footnotes": "CUSA/WAC Challenge & may be home or road (Tarleton State / at Utah Valley); Ball Dawgs Classic $ has explicit vs. and Sun Bowl ^ is home."
+    },
+    "2025-26": {
+      "published_home_road_neutral_w_l": [
+        9,
+        7,
+        2,
+        11,
+        0,
+        2
+      ],
+      "notation_home_road_neutral_w_l": [
+        9,
+        7,
+        2,
+        11,
+        0,
+        2
+      ],
+      "regular_season": 31,
+      "prior_accepted": 1,
+      "eligible_unknown": 30,
+      "postseason_diagnostic_only": 0,
+      "footnotes": "Independent combined team statistics p7 and results/box scores pp9-20 explicitly corroborate 16 home, 13 road, 2 neutral; Jacksonville Classic + neutral, home Sun Bowl % not neutral."
+    }
+  },
+  "source_recordbook_sha256": "372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532",
+  "prior_accepted_rows_byte_preserved": true,
+  "postseason_rows_byte_preserved": true,
+  "only_site_fields_changed": true,
+  "geography_inference": false,
+  "stage3a2_started": false,
+  "published_reciprocal_first_pass_repeated": false,
+  "held_contradictions_untouched": true,
+  "source_season_totals_used_for_validation_not_forced_assignment": true,
+  "parent_manifest_member_tree_sha_verified": "27471ba2f4547108f8ac99c86c69382b48034917",
+  "parent_manifest_members_verified_by_git_blob_and_size": 89
+}
