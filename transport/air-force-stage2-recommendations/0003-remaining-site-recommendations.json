@@ -1,0 +1,322 @@
+{
+  "schema_version": 1,
+  "kind": "AIR_FORCE_STAGE2_PARTIAL_RECOMMENDATION_EVIDENCE",
+  "status": "DRAFT_NOT_OWNER_APPROVED_NOT_REHEARSED",
+  "school_key": "air-force",
+  "protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "control_sha": "475360e7a6ed3fe6d5d395b644ed149d2fc26169",
+  "onboarding_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b",
+  "controller_sequence": 851,
+  "prior_checkpoint_commit": "b8858406ed8289534fd9a5fe2debf44621930832",
+  "prior_checkpoint_path": "transport/air-force-stage2-recommendations/0002-early-site-recommendations.json",
+  "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
+  "decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+  "plan_git_blob_sha": "f9d39b7b05d510e2cd098353f20a7cf738cc8c7c",
+  "plan_sha256": "60496b540e5e22a29e892e5a9df2c11b585e0d293f8658793b52f9abf15ef31d",
+  "decision_count": 73,
+  "prepared_count": 40,
+  "prepared_this_unit": 14,
+  "remaining_count": 33,
+  "remaining_decision_ids": [
+    "DISCREPANCY-AF-1957-58-010-SCORE",
+    "DISCREPANCY-AF-1958-59-020-SCORE",
+    "DISCREPANCY-AF-1959-60-019-GAME_DATE",
+    "DISCREPANCY-AF-1960-61-003-SCORE",
+    "DISCREPANCY-AF-1960-61-005-SCORE",
+    "DISCREPANCY-AF-1961-62-005-GAME_DATE",
+    "DISCREPANCY-AF-1961-62-017-GAME_DATE",
+    "DISCREPANCY-AF-1962-63-022-GAME_DATE",
+    "DISCREPANCY-AF-1963-64-023-SCORE",
+    "DISCREPANCY-AF-1965-66-009-GAME_DATE",
+    "DISCREPANCY-AF-1965-66-010-GAME_DATE",
+    "DISCREPANCY-AF-1971-72-007-GAME_DATE",
+    "DISCREPANCY-AF-1972-73-022-SCORE",
+    "DISCREPANCY-AF-1974-75-014-SCORE",
+    "DISCREPANCY-AF-1976-77-010-SCORE",
+    "DISCREPANCY-AF-1976-77-018-SCORE",
+    "DISCREPANCY-AF-1990-91-016-GAME_DATE",
+    "DISCREPANCY-AF-1991-92-029-GAME_DATE",
+    "DISCREPANCY-AF-1997-98-026-SCORE",
+    "DISCREPANCY-AF-2006-07-033-GAME_TYPE",
+    "DISCREPANCY-AF-2006-07-034-GAME_TYPE",
+    "DISCREPANCY-AF-2006-07-035-GAME_TYPE",
+    "DISCREPANCY-AF-2007-08-014-SCORE",
+    "DISCREPANCY-AF-2010-11-030-GAME_DATE",
+    "DISCREPANCY-AF-2011-12-021-SCORE",
+    "DISCREPANCY-AF-2013-14-030-GAME_DATE",
+    "DISCREPANCY-AF-2016-17-021-SCORE",
+    "DISCREPANCY-AF-2017-18-001-SCORE",
+    "DISCREPANCY-AF-2017-18-027-SCORE",
+    "DISCREPANCY-AF-2018-19-023-SCORE",
+    "DISCREPANCY-AF-2022-23-015-SCORE",
+    "ACCOMPLISHMENTS-AIR-FORCE",
+    "PUBLICATION-AIR-FORCE"
+  ],
+  "recommended_entries": [
+    {
+      "decision_id": "DISCREPANCY-AF-1977-78-008-SITE_TYPE",
+      "canonical_game_id": "CBBG-0026328",
+      "source_game_id": "AF-1977-78-008",
+      "proposed_action": "KEEP_CANONICAL",
+      "proposed_site_type": "TEAM_B_HOME",
+      "source_value": "NEUTRAL",
+      "canonical_value": "TEAM_B_HOME",
+      "resolution_basis": "Minnesota accepted MINRAW-01545 designates SOURCE_PROGRAM_HOME at Williams Arena; mcubed explicitly labels Minnesota HOME in Pillsbury Classic. Minnesota institutional schedule confirms event but lists Bloomington; Air Force frozen neutral and Williams Arena Minneapolis dissent. Recommend reciprocal HOME designation, not based solely on arena geography.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/minnesota/source-games.csv",
+        "https://www.mcubed.net/ncaab/series/mn/af.shtml",
+        "https://gophersports.com/sports/2018/5/29/m-basketball-1977-78-schedule"
+      ],
+      "residual_uncertainty": "Host tournament classification and exact physical site/locality conflict remain; inspect actual canonical site fields; do not promote Bloomington over accepted Williams Arena solely from schedule.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-1977-78-022-SITE_TYPE",
+      "canonical_game_id": "CBBG-0090618",
+      "source_game_id": "AF-1977-78-022",
+      "proposed_action": "KEEP_CANONICAL",
+      "proposed_site_type": "TEAM_A_HOME",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "TEAM_A_HOME",
+      "resolution_basis": "DePaul DEPRAW-01231 explicitly at Air Force; both Sports Reference schedules agree Air Force HOME at Clune Arena, 41-54. Air Force frozen OPPONENT_HOME despite uppercase literal. Recommend Air Force HOME and Clune Arena.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/depaul/source-games.csv",
+        "https://www.sports-reference.com/cbb/schools/depaul/men/1978-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/air-force/men/1978-schedule.html"
+      ],
+      "residual_uncertainty": "Preserve literal source and verify exact canonical and target source fields. No new score adjudication here.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-1978-79-002-SITE_TYPE",
+      "canonical_game_id": "CBBG-0178064",
+      "source_game_id": "AF-1978-79-002",
+      "proposed_action": "USE_SOURCE",
+      "proposed_site_type": "TEAM_B_HOME",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "TEAM_A_HOME",
+      "resolution_basis": "Air Force accepted AWAY and official opponent series Away Fort Collins agree with Sports Reference Air Force schedule at Moby Arena. Colorado State CSU-S1-01286 explicitly at Air Force and its institutional series says Away Colorado Springs. Recommend Air Force away on target plus secondary support, not a settled certainty.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/colorado-state/source-games.csv",
+        "https://csurams.com/sports/mens-basketball/opponent-history/air-force/15",
+        "https://goairforcefalcons.com/sports/mens-basketball/opponent-history/colorado-state-university/55",
+        "https://www.sports-reference.com/cbb/schools/air-force/men/1979-schedule.html"
+      ],
+      "residual_uncertainty": "Genuine conflicting institutional records; no contemporary report located in bounded review. Do not assign building merely from geography. Preserve reciprocal dissent and review exact canonical site.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-1979-80-021-SITE_TYPE",
+      "canonical_game_id": "CBBG-0178099",
+      "source_game_id": "AF-1979-80-021",
+      "proposed_action": "KEEP_CANONICAL",
+      "proposed_site_type": "TEAM_B_HOME",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME",
+      "resolution_basis": "Colorado State CSU-S1-01334 designates home Moby Arena; both Sports Reference schedules give Fort Collins/Moby Arena. Air Force frozen and current official series say Air Force HOME Clune Arena. Recommend Colorado State HOME based on reciprocal exact site plus both secondary schedules.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/colorado-state/source-games.csv",
+        "https://csurams.com/sports/mens-basketball/opponent-history/air-force/15",
+        "https://goairforcefalcons.com/sports/mens-basketball/opponent-history/colorado-state-university/55",
+        "https://www.sports-reference.com/cbb/schools/air-force/men/1980-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/colorado-state/men/1980-schedule.html"
+      ],
+      "residual_uncertainty": "Institutional disagreement remains. Existing target Clune Arena assignment would need explicit approved correction, not silent override; verify exact venue propagation.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-1983-84-007-SITE_TYPE",
+      "canonical_game_id": "CBBG-0023974",
+      "source_game_id": "AF-1983-84-007",
+      "proposed_action": "KEEP_CANONICAL",
+      "proposed_site_type": "NEUTRAL",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "NEUTRAL",
+      "resolution_basis": "Vanderbilt VANRAW-01634 explicit series N and Music City Invitational Nashville support neutral, while Air Force frozen away and mcubed home/away plus Sports Reference Vanderbilt HOME Memorial Gymnasium dissent. Recommend retaining Vanderbilt institutional neutral designation and Nashville locality.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/vanderbilt/source-games.csv",
+        "https://mcubed.net/ncaab/series/af/vandy.shtml",
+        "https://www.sports-reference.com/cbb/schools/vanderbilt/men/1984-schedule.html"
+      ],
+      "residual_uncertainty": "Host event designation unresolved between sources; exact building from secondary schedule needs canonical/reference review. Historical neutral locality sufficient if exact venue remains unsupported.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-1984-85-027-SITE_TYPE",
+      "canonical_game_id": "CBBG-0108113",
+      "source_game_id": "AF-1984-85-027",
+      "proposed_action": "USE_SOURCE",
+      "proposed_site_type": "TEAM_B_HOME",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "NEUTRAL",
+      "resolution_basis": "Air Force frozen away Marriott Center Provo. BYU accepted BYURAW-01822 instead neutral Don Haskins Center El Paso. WAC official record book explicitly places first round game at Provo; contemporary Los Angeles Times March 5 report confirms Provo and opening round; Sports Reference BYU schedule shows home Marriott Center. Recommend BYU HOME / Air Force AWAY and Marriott Center. Later centralized El Paso rounds do not apply.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/byu/source-games.csv",
+        "https://s3.amazonaws.com/wacsports.com/documents/2023/12/6/WAC_2023_24_Men_s_Basketball_Record_Book.pdf#page=36",
+        "https://www.latimes.com/archives/la-xpm-1985-03-05-sp-12563-story.html",
+        "https://www.sports-reference.com/cbb/schools/brigham-young/men/1985-schedule.html"
+      ],
+      "residual_uncertainty": "WAC PDF screenshot retrieval failed; text corroborated by contemporary report and exact-game schedule. Canonical venue must be corrected together with H/A/N; confirm physical identity and patch semantics.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-1992-93-008-SITE_TYPE",
+      "canonical_game_id": "CBBG-0024187",
+      "source_game_id": "AF-1992-93-008",
+      "proposed_action": "KEEP_CANONICAL",
+      "proposed_site_type": "NEUTRAL",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "NEUTRAL",
+      "resolution_basis": "Vanderbilt VANRAW-01915 explicit series N and Music City Invitational Nashville support neutral; Air Force frozen away and mcubed away dissent. Recommend Vanderbilt institutional neutral classification, preserving Nashville.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/vanderbilt/source-games.csv",
+        "https://mcubed.net/ncaab/series/af/vandy.shtml",
+        "https://mcubed.net/ncaab/series/vandy/af.shtml"
+      ],
+      "residual_uncertainty": "Host tournament H/A/N conflict remains. Exact building not established in this bounded review; historical neutral locality-first rule.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-2005-06-012-SITE_TYPE",
+      "canonical_game_id": "CBBG-0133895",
+      "source_game_id": "AF-2005-06-012",
+      "proposed_action": "USE_SOURCE",
+      "proposed_site_type": "TEAM_A_HOME",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "NEUTRAL",
+      "resolution_basis": "Air Force accepted HOME Broadmoor World Arena; contemporary Air Force schedule announcement describes local nonconference schedule including this game at World Arena and subsequent institutional home-win notes support home run; Georgia Tech GT-STG1-002176 explicit n1 neutral at same building. RealGM identifies Georgia Tech away. Recommend Air Force HOME at occasional alternate venue, not principal chronology.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/georgia-tech/source-games.csv",
+        "https://goairforcefalcons.com/news/2005/7/28/Air_Force_Releases_2005_06_Men_s_Basketball_Schedule",
+        "https://goairforcefalcons.com/news/2006/11/7/falcons_open_06_07_season_at_home_vs_arkansas_pine_bluff",
+        "https://basketball.realgm.com/ncaa/conferences/Atlantic-Coast-Conference/1/Georgia-Tech/33/Schedule/2006"
+      ],
+      "residual_uncertainty": "Explicit reciprocal neutral designation remains dissent; do not infer home from location alone. Preserve World Arena as occasional HOME only.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-2007-08-007-SITE_TYPE",
+      "canonical_game_id": "CBBG-0117169",
+      "source_game_id": "AF-2007-08-007",
+      "proposed_action": "KEEP_CANONICAL",
+      "proposed_site_type": "NEUTRAL",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "NEUTRAL",
+      "resolution_basis": "Washington State WSURAW-02736 explicitly curated neutral Spokane Arena; contemporary Air Force account names Cougar Hispanic College Fund Challenge; Sports Reference Air Force and mcubed identify neutral. Recommend neutral Spokane Arena despite Air Force frozen away.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/washington-state/source-games.csv",
+        "https://goairforcefalcons.com/news/2007/11/25/Air_Force_Falls_To_No_9_Washington_State_71_62",
+        "https://www.sports-reference.com/cbb/schools/air-force/men/2008-schedule.html",
+        "https://mcubed.net/ncaab/series/af/wast.shtml"
+      ],
+      "residual_uncertainty": "Confirm canonical Spokane Arena exact global ID and source patch. Distinguish this event from 2009 WSU-hosted game.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-2009-10-008-SITE_TYPE",
+      "canonical_game_id": "CBBG-0117199",
+      "source_game_id": "AF-2009-10-008",
+      "proposed_action": "KEEP_CANONICAL",
+      "proposed_site_type": "TEAM_B_HOME",
+      "source_value": "NEUTRAL",
+      "canonical_value": "TEAM_B_HOME",
+      "resolution_basis": "Washington State WSURAW-02808 specifies home Spokane Arena. Contemporary WSU boxscore expressly designates WSU HOME TEAM and report establishes WSU-operated game at NCAA host venue. Air Force frozen neutral at same arena. Recommend WSU HOME / Air Force AWAY.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/washington-state/source-games.csv",
+        "https://wsucougars.com/air-force-stats-4",
+        "https://wsucougars.com/news/2009/12/12/207875693",
+        "https://wsucougars.com/data-wast-m-baskbl-sched-2009"
+      ],
+      "residual_uncertainty": "Venue same; home designation from explicit boxscore and host evidence, not geographical inference.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-2010-11-030-SITE_TYPE",
+      "canonical_game_id": "CBBG-0212425",
+      "source_game_id": "AF-2010-11-030",
+      "proposed_action": "USE_SOURCE",
+      "proposed_site_type": "NEUTRAL",
+      "source_value": "NEUTRAL",
+      "canonical_value": "TEAM_B_HOME",
+      "resolution_basis": "Air Force frozen neutral Thomas & Mack Center; UNLV accepted unlv-2010-11-031 designates HOME on March 10. Contemporary Las Vegas Sun describes conference officials' intended neutral tournament site; RealGM flags neutral tournament. Recommend neutral, preserving Thomas & Mack. UNLV official preview confirms March 10; date is separate remaining row.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/unlv/source-games.csv",
+        "https://lasvegassun.com/news/2011/mar/10/lackluster-crowd-doesnt-slow-unlv-in-league-tourney-w/",
+        "https://basketball.realgm.com/ncaa/conferences/Mountain-West-Conference/6/UNLV/212/Schedule/2011",
+        "https://unlvrebels.com/news/2011/3/8/MWC_Tournament_Quarterfinal"
+      ],
+      "residual_uncertainty": "Conflicting Air Force raw at UNLV and UNLV institutional HOME remain explicit. Contemporary description supports neutral tournament intent but does not prove formal statistical designation; Gate 1 historical judgment.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-2020-21-015-SITE_TYPE",
+      "canonical_game_id": "CBBG-0221627",
+      "source_game_id": "AF-2020-21-015",
+      "proposed_action": "KEEP_CANONICAL",
+      "proposed_site_type": "NEUTRAL",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "NEUTRAL",
+      "resolution_basis": "San Jose State accepted SJSU-2020-21-015 explicitly (N), NEUTRAL at Ability360 Sports and Fitness Center Phoenix. Both contemporary Air Force and San Jose State reports confirm exact facility. Air Force opponent history says Away Phoenix, target frozen OPPONENT_HOME. Recommend preserve reciprocal neutral designation and exact venue, pending explicit Gate 1 review.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/san-jose-state/source-games.csv",
+        "https://goairforcefalcons.com/news/2021/1/28/mens-basketball-air-force-falls-short-in-59-58-setback-to-san-jos-state",
+        "https://sjsuspartans.com/news/2021/01/29/spartans-hold-on-late-for-second-straight-win",
+        "https://goairforcefalcons.com/sports/mens-basketball/opponent-history/san-jose-state-university/123"
+      ],
+      "residual_uncertainty": "COVID relocated-host designation conflict; no definitive administrative home/neutral ruling found in bounded review. Do not infer neutral from Phoenix alone. Verify canonical exact venue.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-2020-21-016-SITE_TYPE",
+      "canonical_game_id": "CBBG-0221628",
+      "source_game_id": "AF-2020-21-016",
+      "proposed_action": "KEEP_CANONICAL",
+      "proposed_site_type": "NEUTRAL",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "NEUTRAL",
+      "resolution_basis": "San Jose State accepted SJSU-2020-21-016 expressly (N), NEUTRAL Ability360 Phoenix. Air Force contemporary report confirms same facility, institutional game center says at San Jose State and frozen opponent-home. Recommend retaining neutral based on reciprocal explicit designation.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/san-jose-state/source-games.csv",
+        "https://goairforcefalcons.com/news/2021/1/30/mens-basketball-falcons-unable-to-finish-rally-against-san-jos-state",
+        "https://goairforcefalcons.com/game-center/13208",
+        "https://sjsuspartans.com/news/2023/01/23/spartans-face-air-force-tuesday-night-at-home",
+        "https://goairforcefalcons.com/sports/mens-basketball/opponent-history/san-jose-state-university/123"
+      ],
+      "residual_uncertainty": "Same COVID relocated-host ambiguity as January 28; exact venue confirmed. No geography-only inference.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    },
+    {
+      "decision_id": "DISCREPANCY-AF-2024-25-020-SITE_TYPE",
+      "canonical_game_id": "CBBG-0177171",
+      "source_game_id": "AF-2024-25-020",
+      "proposed_action": "USE_SOURCE",
+      "proposed_site_type": "TEAM_A_HOME",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME",
+      "resolution_basis": "Both contemporary institutions explicitly confirm January 25 2025 Utah State road win 87-58 at Clune Arena; Mountain West schedule identifies at Air Force USAF Academy. Utah State accepted UST-S1-02911 incorrectly designates HOME Dee Glen Smith Spectrum; Air Force accepted exact home correct. Recommend correct canonical to Air Force HOME Clune Arena.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/schools/utah-state/source-games.csv",
+        "https://utahstateaggies.com/news/2025/1/25/mens-basketball-aggies-win-big-on-the-road-defeating-air-force-87-58.aspx",
+        "https://goairforcefalcons.com/news/2025/1/25/mens-basketball-air-force-downed-by-utah-state-saturday",
+        "https://themw.com/schedule.aspx?schedule=11445"
+      ],
+      "residual_uncertainty": "High-confidence correction; retain Utah State literal evidence. Check canonical venue replacement; no direct mutation of Utah State package.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_SITE_OUTPUT_VALIDATION"
+    }
+  ],
+  "limitations": "All 25 unconditional site directions now prepared, not final map patches. WAC PDF page screenshot retrieval failed; text corroborated by contemporary report and BYU secondary schedule. Unresolved institutional dissent is explicitly preserved. Minnesota site locality conflict, CSU host disagreements, Vanderbilt event designation, 2005 alternate home and 2011/2021 tournament/relocation designation require exact map review; no ungrounded historical changes. Actual canonical venue/locality and permanent patch semantics remain to verify. Remaining 31 non-site discrepancies plus accomplishments/publication. No protected-main, onboarding or controller mutation."
+}
