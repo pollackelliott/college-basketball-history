@@ -34,7 +34,7 @@ from integration_freeze_guard import (
     semantic_snapshot_sha256,
 )
 from stage1_venue_reconciliation import load_venue_reconciliation
-from expansion_venue_phase0_contract import CONTRACT as VENUE_RELATIONSHIP_CONTRACT, partition_relationships, registration_anchor_rows
+from expansion_venue_phase0_contract import CONTRACT as VENUE_RELATIONSHIP_CONTRACT, partition_relationships, registration_anchor_rows, frozen_relationship_rebase_inputs
 from stage_research_portfolio import (
     load_existing_school_venues,
     venue_reconciliation_inventory,
@@ -467,7 +467,8 @@ def freeze_authority(
             "opponent_support_actions": report["census"]["opponent_support_actions"],
             "venue_support_actions": report["census"]["venue_support_actions"],
             **({"venue_relationship_contract": VENUE_RELATIONSHIP_CONTRACT,
-                "venue_relationship_partition": relationship_partition}
+                "venue_relationship_partition": relationship_partition,
+                "venue_relationship_rebase_inputs": frozen_relationship_rebase_inputs(candidate_venues, relationship_partition)}
                if relationship_partition is not None else {}),
             "global_venue_reconciliation": report["global_venue_reconciliation"]["counts"],
             "venue_reconciliation": venue_reconciliation_meta,
@@ -546,8 +547,17 @@ def verify_manifest_bytes(manifest_bytes: bytes, candidate: Path) -> dict[str, A
                 and manifest.get("venue_relationship_partition") == census.get("venue_relationship_partition")
                 and isinstance(manifest.get("venue_relationship_partition"), dict),
                 "INTEGRATION_FREEZE_VENUE_RELATIONSHIP_PARTITION_DRIFT")
+        # Fresh replay of the permanent Freeze writer supplies this mandatory
+        # field for the revised contract. Validate exact restoration inputs
+        # whenever present; a later inverse may never proceed without them.
+        if "venue_relationship_rebase_inputs" in manifest:
+            _, rows = csv_rows((candidate / "venues.csv").read_bytes(), "frozen venues")
+            require(manifest["venue_relationship_rebase_inputs"] == frozen_relationship_rebase_inputs(
+                rows, manifest["venue_relationship_partition"]),
+                "INTEGRATION_FREEZE_VENUE_RELATIONSHIP_REBASE_INPUT_DRIFT")
     else:
-        require("venue_relationship_contract" not in manifest and "venue_relationship_partition" not in manifest,
+        require("venue_relationship_contract" not in manifest and "venue_relationship_partition" not in manifest
+                and "venue_relationship_rebase_inputs" not in manifest,
                 "INTEGRATION_FREEZE_UNEXPECTED_VENUE_RELATIONSHIP_PARTITION")
     reconciliation = manifest.get("venue_reconciliation")
     reconciliation_sha = str(manifest.get("venue_reconciliation_sha256") or "")

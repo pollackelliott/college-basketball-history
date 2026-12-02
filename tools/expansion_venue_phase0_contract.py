@@ -237,3 +237,128 @@ def verify_relationship_preview_counts(manifest, preview):
     return {"physical_anchor_count": physical, "appended_relationship_count": appended,
             "inherited_reuse_support_count": sum(actions[a] for a in (
                 "REUSE_INHERITED", "EXTEND_INHERITED", "ADD_INHERITED_RELATIONSHIP"))}
+
+
+REBASE_FIELDS = ("venue_key", "venue_id", "city", "state", "notes")
+
+
+def frozen_relationship_rebase_inputs(rows, partition):
+    """Bind only reversible representation fields, separately for every tenure."""
+    entries = partition["appended_relationships"]
+    inherited = partition["inherited_relationship_count"]
+    if len(rows) != inherited + len(entries):
+        raise ValueError("relationship rebase input population mismatch")
+    result = []
+    for index, entry in enumerate(entries, inherited):
+        if (entry["index"] != index or entry["venue_key"] != rows[index]["venue_key"]
+                or entry["action"] not in APPEND):
+            raise ValueError("relationship rebase input index or identity mismatch")
+        if entry["action"] == "ADD_INHERITED_RELATIONSHIP":
+            continue
+        row = rows[index]
+        result.append({"index": index, "frozen_row_sha256": row_hash(row),
+                       "fields": {field: row[field] for field in REBASE_FIELDS}})
+    return result
+
+
+def reverse_relationship_rebase(rows, parent_rows, manifest, registry, parent_registry):
+    """Invert only the exact per-tenure identity representation authorized at Freeze.
+
+    Both registry maps come from the actual Phase 0 commit and its parent.
+    This is not a new historical correction path. The caller must additionally
+    require the byte-exact entire frozen member hash after reconstruction.
+    """
+    partition = manifest["venue_relationship_partition"]
+    actions = manifest["venue_support_actions"]
+    census = manifest["venue_reconciliation_census"]
+    entries = partition["appended_relationships"]
+    inherited_count = partition["inherited_relationship_count"]
+    if inherited_count != len(parent_rows) or len(rows) != inherited_count + len(entries):
+        raise ValueError("relationship reverse population mismatch")
+    # Reuse the existing count contract. The actual preview's independent
+    # hash/identity census is checked at guarded admission, not fabricated here.
+    if set(actions) != set(ACTIONS) or any(type(n) is not int or n < 0 for n in actions.values()):
+        raise ValueError("relationship reverse action counts invalid")
+    if partition["appended_relationship_count"] != len(entries):
+        raise ValueError("relationship reverse appended count mismatch")
+    observed = Counter(entry["action"] for entry in entries)
+    if set(observed) - APPEND or any(observed[a] != actions[a] for a in APPEND):
+        raise ValueError("relationship reverse action population mismatch")
+    anchors = {entry["venue_key"]: entry["index"] for entry in entries
+               if entry["action"] == "NEW_SUPPLEMENTAL"}
+    if (len(anchors) != actions["NEW_SUPPLEMENTAL"] or partition["physical_anchor_count"] != len(anchors)
+            or partition["physical_anchor_indexes"] != sorted(anchors.values())):
+        raise ValueError("relationship reverse anchor partition mismatch")
+    census_rows = census["rows"]
+    by_key = {item["venue_key"]: item for item in census_rows}
+    if (census["blocker_count"] != 0 or census["venue_count"] != len(anchors)
+            or len(census_rows) != len(by_key) or set(by_key) != set(anchors)):
+        raise ValueError("relationship reverse census mismatch")
+    inputs = manifest["venue_relationship_rebase_inputs"]
+    by_index = {item["index"]: item for item in inputs}
+    expected_indexes = {entry["index"] for entry in entries
+                        if entry["action"] != "ADD_INHERITED_RELATIONSHIP"}
+    if len(inputs) != len(by_index) or set(by_index) != expected_indexes:
+        raise ValueError("relationship reverse input population mismatch")
+    restored = [dict(row) for row in rows]
+    old_keys = {row["venue_key"] for row in parent_rows}
+    old_ids = {row["venue_id"] for row in parent_rows if row.get("venue_id")}
+    final_keys, final_ids, final_by_key = set(), set(), {}
+    for key, anchor_index in anchors.items():
+        item = by_key[key]
+        old = by_index[anchor_index]["fields"]
+        classification = item["classification"]
+        target_key = item.get("target_venue_key") or key
+        target = registry.get(target_key)
+        if (classification not in {"NEW_GLOBAL_IDENTITY", "SAFE_REPRESENTATION_REUSE"}
+                or target is None or old["venue_key"] != key
+                or old["venue_id"].strip() != item.get("research_venue_id", "")
+                or old["city"].strip() != item.get("city", "")
+                or old["state"].strip() != item.get("state", "")):
+            raise ValueError("relationship reverse physical anchor authority mismatch")
+        vid = target["venue_id"]
+        if (not vid or target_key in old_keys or vid in old_ids or target_key in final_keys
+                or vid in final_ids):
+            raise ValueError("relationship reverse physical identity collision")
+        if classification == "SAFE_REPRESENTATION_REUSE":
+            if item.get("target_venue_id") != vid or parent_registry.get(target_key) != target:
+                raise ValueError("relationship reverse registered reuse mismatch")
+            city, state = target["city"].strip(), target["state"].strip()
+        else:
+            if (target_key in parent_registry or vid in {r["venue_id"] for r in parent_registry.values()}
+                    or item.get("target_venue_id") not in {"", vid}):
+                raise ValueError("relationship reverse registration mismatch")
+            city = old["city"]
+            state = old["state"] if old["state"].strip() else target["state"].strip()
+            if city.strip() != target["city"].strip() or state.strip() != target["state"].strip():
+                raise ValueError("relationship reverse registration geography mismatch")
+        final_by_key[key] = {"venue_key": target_key, "venue_id": vid, "city": city, "state": state}
+        final_keys.add(target_key)
+        final_ids.add(vid)
+    for index, entry in enumerate(entries, inherited_count):
+        if entry["index"] != index:
+            raise ValueError("relationship reverse index mismatch")
+        key, action = entry["venue_key"], entry["action"]
+        if action == "ADD_INHERITED_RELATIONSHIP":
+            if key not in old_keys or rows[index]["venue_key"] != key:
+                raise ValueError("relationship reverse inherited addition mismatch")
+            continue
+        proof = by_index[index]
+        old = proof["fields"]
+        if set(proof) != {"index", "frozen_row_sha256", "fields"} or set(old) != set(REBASE_FIELDS):
+            raise ValueError("relationship reverse input schema mismatch")
+        if old["venue_key"] != key or key not in final_by_key:
+            raise ValueError("relationship reverse input key mismatch")
+        final = final_by_key[key]
+        notes = old["notes"].strip()
+        expected_notes = notes + (" " if notes else "") + (
+            f"Integration rebase resolved final global venue ID {final['venue_id']}."
+        )
+        if any(rows[index][field] != value for field, value in final.items()) or rows[index]["notes"] != expected_notes:
+            raise ValueError("relationship reverse post-rebase representation mismatch")
+        restored[index].update(old)
+        if row_hash(restored[index]) != proof["frozen_row_sha256"]:
+            raise ValueError("relationship reverse frozen row hash mismatch")
+    if frozen_relationship_rebase_inputs(restored, partition) != inputs:
+        raise ValueError("relationship reverse input proof mismatch")
+    return restored
