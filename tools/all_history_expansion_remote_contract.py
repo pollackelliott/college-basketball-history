@@ -18,6 +18,7 @@ from all_history_expansion_integration import (
     SCOPE_REFERENCE_PATH, canonical_bytes, sha256, verify_manifest_bytes,
 )
 from all_history_expansion_venue_guard import require_clean
+from expansion_venue_phase0_contract import verify_relationship_preview_counts
 from remote_implementation_control import (
     MUTATION_COMPLETE, MUTATION_DIVERGED, MUTATION_NOT_ATTEMPTED,
     MUTATION_PREPARED, MUTATION_PUBLISHED, OP_EXPANSION_PHASE0,
@@ -205,6 +206,10 @@ def authenticate_intent(
     # The pre-registration guard must be rerun before any live transaction.
     # Preview created before the guard existed has no such authority.
     require_clean(preview.get("venue_identity_census",{}))
+    try:
+        verify_relationship_preview_counts(manifest, preview)
+    except (ValueError, KeyError, TypeError) as exc:
+        raise IntegrationAuthorityError(f"EXPANSION_RELATIONSHIP_PREVIEW_INVALID:{exc}") from exc
     require(preview["venue_identity_census"]["new_support_count"]==
             manifest["venue_support_actions"]["NEW_SUPPLEMENTAL"],
             "EXPANSION_NEW_VENUE_POPULATION_CHANGED")

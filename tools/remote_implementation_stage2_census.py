@@ -10,6 +10,7 @@ from pathlib import Path
 from typing import Any
 
 from remote_implementation_control import sha256_bytes, sha256_file
+from expansion_venue_phase0_contract import verify_relationship_preview_counts
 from remote_implementation_io import (
     REQUIRED_PACKAGE_FILES,
     ROOT,
@@ -794,12 +795,15 @@ def _verify_safe_global_venue_reuse(
         raise Stop("STAGE2_PHASE0_SAFE_VENUE_REUSE_COUNTS_INVALID")
 
     try:
+        relationship_counts = verify_relationship_preview_counts(integration, phase0_preview)
         inherited_reuse_count = (
             sum(int(venue_support_actions.get(k, 0)) for k in (
                 "REUSE_INHERITED", "EXTEND_INHERITED",
             ))
             if venue_support_actions is not None else 0
         )
+        if relationship_counts is not None:
+            inherited_reuse_count = relationship_counts["inherited_reuse_support_count"]
         expected_supplemental_count = (
             int(venue_support_actions.get("NEW_SUPPLEMENTAL", -1))
             if venue_support_actions is not None else None
@@ -960,6 +964,21 @@ def _verify_phase0_package_member(
     """
     if not expected:
         raise Stop("STAGE2_PHASE0_PACKAGE_HASH_MISSING:%s" % name)
+    if name == "venues.csv":
+        try:
+            relationship_counts = verify_relationship_preview_counts(integration, phase0_preview)
+        except (ValueError, KeyError, TypeError) as exc:
+            raise Stop(f"STAGE2_PHASE0_RELATIONSHIP_PREVIEW_INVALID:{exc}") from exc
+        if relationship_counts is not None:
+            if (successor.get("operation") != "EXPANSION_PHASE0"
+                    or writeahead.get("operation") != "EXPANSION_PHASE0"
+                    or phase0_preview.get("kind") != "ALL_HISTORY_EXPANSION_PHASE0_DISPOSABLE_PREVIEW"
+                    or phase0_preview.get("status") != "DISPOSABLE_ONLY_NOT_PUBLISHED"
+                    or phase0_preview.get("school_key") != school_key
+                    or phase0_preview.get("integration_freeze_sha256") != successor.get("integration_freeze_sha256")
+                    or phase0_preview.get("protected_main_sha") != successor.get("protected_main_sha")
+                    or (phase0_preview.get("six_file_preview_sha256") or {}).get(name) != actual):
+                raise Stop("STAGE2_PHASE0_RELATIONSHIP_PREVIEW_AUTHORITY_MISMATCH")
     if actual == expected:
         return
     if name != "venues.csv":
