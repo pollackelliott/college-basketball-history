@@ -11,6 +11,7 @@ import csv
 import hashlib
 import io
 import json
+import re
 
 from home_chronology_accounting import accounting_report, read_accounting_block
 from home_chronology_contract import relationship_identity, project_primary_rows
@@ -191,3 +192,71 @@ def verify_staged_identity_proof(proof, *, school_key, research_base_sha,
     if final["status"] != "MECHANICALLY_READY":
         raise ValueError("staged chronology blocked: " + "; ".join(final["errors"]))
     return resolved
+
+
+SEALED_FIELD = "principal_chronology_publication_authority"
+PROOF_FIELD = "principal_chronology_identity_proof"
+
+
+def ordinary_seal_authority(repo, school_key):
+    """Consume the original ordinary Integration Freeze, not a caller's projection.
+
+    The guarded runner authenticates the exact Freeze sidecar and its Phase 0
+    transaction. Existing ordinary rehearsal validation independently checks
+    its semantic guard. Here bind the proof, raw Freeze and staged members
+    to the seal, including the exact physical mappings. Expansion preview
+    authority is not yet transported by every Stage 2 entrypoint: fail closed.
+    """
+    school = repo / "schools" / school_key
+    notes = school / "source-notes.md"
+    notes_bytes = notes.read_bytes() if notes.is_file() else b""
+    declaration = read_accounting_block(notes_bytes.decode("utf-8-sig"))
+    path = repo / ".onboarding" / school_key / "integration-freeze.json"
+    raw = path.read_bytes() if path.is_file() else None
+    manifest = json.loads(raw) if raw is not None else {}
+    if not isinstance(manifest, dict):
+        raise ValueError("invalid chronology Integration Freeze object")
+    if declaration is None:
+        if PROOF_FIELD in manifest:
+            raise ValueError("chronology proof has no original declaration")
+        return None
+    if manifest.get("kind") == "ALL_HISTORY_EXPANSION_INTEGRATION_FREEZE":
+        raise ValueError("revised expansion chronology requires authenticated Phase 0 preview transport")
+    if ("kind" in manifest or "workflow_kind" in manifest
+            or manifest.get("schema_version") != 2
+            or manifest.get("school_key") != school_key
+            or manifest.get("status") != "INTEGRATION_FROZEN"
+            or not isinstance(manifest.get("history_scope"), dict)
+            or manifest["history_scope"].get("history_scope_status") != "OWNER_CONFIRMED"
+            or any(not isinstance(manifest.get(field), str) or not re.fullmatch(pattern, manifest[field])
+                   for field, pattern in (("research_base_sha", r"[0-9a-f]{40}"),
+                       ("integration_base_sha", r"[0-9a-f]{40}"),
+                       ("origin_main_sha", r"[0-9a-f]{40}"),
+                       ("research_zip_sha256", r"[0-9a-f]{64}")))):
+        raise ValueError("accounted chronology requires ordinary Integration Freeze authority")
+    proof = manifest.get(PROOF_FIELD)
+    if not isinstance(proof, dict):
+        raise ValueError("required Phase 0 chronology identity proof absent")
+    venues_bytes = (school / "venues.csv").read_bytes()
+    member_hashes = manifest.get("package_member_sha256")
+    if (not isinstance(member_hashes, dict)
+            or member_hashes.get("source-notes.md") != _sha(notes_bytes)
+            or member_hashes.get("venues.csv") != _sha(venues_bytes)):
+        raise ValueError("chronology Integration Freeze member hash mismatch")
+    registry = _rows((repo / "data/reference/venues.csv").read_bytes())
+    verify_staged_identity_proof(proof, school_key=school_key,
+        research_base_sha=manifest["research_base_sha"], source_notes_bytes=notes_bytes,
+        staged_venues_bytes=venues_bytes, registry_rows=registry)
+    mappings = manifest.get("venue_mapping")
+    if not isinstance(mappings, list):
+        raise ValueError("chronology Integration Freeze venue mapping absent")
+    for binding in proof["physical_bindings"]:
+        key = binding["research_venue_key"]
+        candidates = {(m["research_venue_id"].strip(), m["final_venue_key"].strip(),
+                       m["final_venue_id"].strip()) for m in mappings if m["venue_key"].strip() == key}
+        expected = (binding["research_venue_id"], binding["final_venue_key"], binding["final_venue_id"])
+        if candidates != {expected}:
+            raise ValueError("chronology proof differs from ordinary Phase 0 venue mapping: " + key)
+    return {"kind": "HOME_CHRONOLOGY_SEALED_AUTHORITY_V1", "workflow": "ORDINARY_RESEARCH",
+            "integration_freeze_sha256": _sha(raw), "research_zip_sha256": manifest["research_zip_sha256"],
+            "identity_proof": copy.deepcopy(proof)}

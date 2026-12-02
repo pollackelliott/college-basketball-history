@@ -831,6 +831,7 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
             repo / "tools/home_chronology_contract.py",
             repo / "tools/home_chronology_accounting.py",
             repo / "tools/home_chronology_applicability.py",
+            repo / "tools/home_chronology_publication_authority.py",
             repo / "tools/expansion_venue_phase0_contract.py",
             repo / "tools/all_history_expansion_display_successor_guard.py",
             repo / "tools/integration_freeze_guard.py",
@@ -851,7 +852,8 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
             if not isinstance(manifest, dict):
                 raise ValueError("Integration Freeze must be an object")
             from expansion_venue_phase0_contract import validate_relationship_rebase_inputs
-            if validate_relationship_rebase_inputs(manifest) is not None:
+            if (validate_relationship_rebase_inputs(manifest) is not None
+                    or "principal_chronology_identity_proof" in manifest):
                 paths.append(freeze_path)
         except (ValueError, KeyError, TypeError, IndexError) as exc:
             raise WorkflowError(f"invalid relationship authority for plan fingerprint: {exc}") from exc
@@ -6289,6 +6291,15 @@ def approve_plan(
     }
     if site_gap_provenance:
         approved["site_gap_provenance"] = site_gap_provenance
+    from home_chronology_publication_authority import SEALED_FIELD, ordinary_seal_authority
+    try:
+        chronology = ordinary_seal_authority(repo, plan["school_key"])
+        if SEALED_FIELD in plan:
+            raise ValueError("preflight cannot supply sealed chronology authority")
+        if chronology is not None:
+            approved[SEALED_FIELD] = chronology
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        raise WorkflowError(f"chronology seal blocked: {exc}") from exc
     approved_hash = sha256_text(canonical_json(approved))
     approved["approved_plan_hash"] = approved_hash
     return approved, approved_hash
@@ -6325,6 +6336,17 @@ def verify_approved_plan(
         raise WorkflowError(
             "Repository inputs changed after owner approval; preflight and approval must be repeated"
         )
+    _verify_sealed_chronology(repo, approved)
+
+
+def _verify_sealed_chronology(repo: Path, approved: dict[str, Any]) -> None:
+    from home_chronology_publication_authority import SEALED_FIELD, ordinary_seal_authority
+    try:
+        authority = ordinary_seal_authority(repo, approved["school_key"])
+        if (SEALED_FIELD in approved) != (authority is not None) or approved.get(SEALED_FIELD) != authority:
+            raise ValueError("sealed chronology authority differs from Phase 0 proof")
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        raise WorkflowError(f"chronology seal blocked: {exc}") from exc
 
 
 def canonical_field_value(row: dict[str, str], field_name: str) -> str:
@@ -10221,5 +10243,15 @@ def archive_approved_plan(repo: Path, approved: dict[str, Any]) -> Path:
     name = f"{approved['school_key']}-{approved['approved_plan_hash'][:12]}.json"
     path = directory / name
     payload = dict(approved)
-    path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    from home_chronology_publication_authority import SEALED_FIELD
+    _verify_sealed_chronology(repo, approved)
+    encoded = (json.dumps(payload, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    if SEALED_FIELD in payload:
+        unhashed = dict(payload)
+        stored = unhashed.pop("approved_plan_hash")
+        if sha256_text(canonical_json(unhashed)) != stored:
+            raise WorkflowError("chronology archive does not match approved-plan hash")
+        if path.exists() and path.read_bytes() != encoded:
+            raise WorkflowError("refusing to overwrite sealed chronology archive")
+    path.write_bytes(encoded)
     return path
