@@ -34,6 +34,7 @@ from integration_freeze_guard import (
     semantic_snapshot_sha256,
 )
 from stage1_venue_reconciliation import load_venue_reconciliation
+from expansion_venue_phase0_contract import CONTRACT as VENUE_RELATIONSHIP_CONTRACT, partition_relationships, registration_anchor_rows
 from stage_research_portfolio import (
     load_existing_school_venues,
     venue_reconciliation_inventory,
@@ -282,7 +283,26 @@ def freeze_authority(
             "current global venue names",
         )
         inherited_venue_count = len(baseline["venue_rows"])
-        new_venues = candidate_venues[inherited_venue_count:]
+        relationship_partition = None
+        if report["census"].get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT:
+            # Use the exact current accepted predecessor, not an inferred key map.
+            _, inherited_venues = csv_rows(
+                git_bytes(repo, main_sha, f"schools/{school}/venues.csv"),
+                "current inherited school venues",
+            )
+            try:
+                relationship_partition = partition_relationships(
+                    inherited_venues, candidate_venues,
+                    report["census"]["venue_support_provenance"],
+                    report["census"]["venue_support_actions"],
+                )
+            except (ValueError, KeyError, TypeError) as exc:
+                raise IntegrationAuthorityError(f"EXPANSION_VENUE_RELATIONSHIP_PARTITION_INVALID:{exc}") from exc
+            require(relationship_partition == report["census"].get("venue_relationship_partition"),
+                    "EXPANSION_VENUE_RELATIONSHIP_PARTITION_DRIFT")
+            new_venues = registration_anchor_rows(candidate_venues, relationship_partition)
+        else:
+            new_venues = candidate_venues[inherited_venue_count:]
         if venue_reconciliation_path is not None:
             venue_reconciliation, venue_reconciliation_meta = (
                 load_venue_reconciliation(
@@ -446,6 +466,9 @@ def freeze_authority(
             "canonical_reuses": reuse,
             "opponent_support_actions": report["census"]["opponent_support_actions"],
             "venue_support_actions": report["census"]["venue_support_actions"],
+            **({"venue_relationship_contract": VENUE_RELATIONSHIP_CONTRACT,
+                "venue_relationship_partition": relationship_partition}
+               if relationship_partition is not None else {}),
             "global_venue_reconciliation": report["global_venue_reconciliation"]["counts"],
             "venue_reconciliation": venue_reconciliation_meta,
             "venue_reconciliation_sha256": (
@@ -516,6 +539,16 @@ def verify_manifest_bytes(manifest_bytes: bytes, candidate: Path) -> dict[str, A
     require(sha256((candidate / STAGE1_REPORT).read_bytes()) ==
             manifest["stage1_report_sha256"],
             "INTEGRATION_FREEZE_STAGE1_REPORT_CHANGED")
+    stage1_report = read_json(candidate / STAGE1_REPORT)
+    census = stage1_report.get("census", {})
+    if census.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT:
+        require(manifest.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT
+                and manifest.get("venue_relationship_partition") == census.get("venue_relationship_partition")
+                and isinstance(manifest.get("venue_relationship_partition"), dict),
+                "INTEGRATION_FREEZE_VENUE_RELATIONSHIP_PARTITION_DRIFT")
+    else:
+        require("venue_relationship_contract" not in manifest and "venue_relationship_partition" not in manifest,
+                "INTEGRATION_FREEZE_UNEXPECTED_VENUE_RELATIONSHIP_PARTITION")
     reconciliation = manifest.get("venue_reconciliation")
     reconciliation_sha = str(manifest.get("venue_reconciliation_sha256") or "")
     if reconciliation is not None:
