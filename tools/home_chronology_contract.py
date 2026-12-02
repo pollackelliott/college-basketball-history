@@ -6,6 +6,8 @@ No function here establishes historical evidence or infers game site type.
 """
 from __future__ import annotations
 
+import calendar
+import datetime as dt
 import hashlib
 import json
 import re
@@ -110,8 +112,10 @@ def _field(row: Mapping[str, str], name: str) -> str:
     return (row.get(name) or "").strip()
 
 
-def _bound_token(value: str) -> str:
+def _bound_token(value: str, precision: str = "") -> str:
     """Normalize equivalent season spellings, not uncertain historical dates."""
+    if precision.casefold().startswith("month"):
+        return value.casefold()
     match = re.fullmatch(r"(\d{4})-(\d{2}|\d{4})", value)
     if match:
         start = int(match[1])
@@ -134,10 +138,11 @@ def relationship_identity(row: Mapping[str, str]) -> tuple[str, ...]:
     role = _field(row, "relationship_type").upper()
     if not school or not key or not role:
         raise ValueError("relationship identity requires school, venue key and type")
+    precision = _field(row, "relationship_date_precision").upper()
     return (school, key, role,
-            _bound_token(_field(row, "relationship_start")),
-            _bound_token(_field(row, "relationship_end")),
-            _field(row, "relationship_date_precision").upper())
+            _bound_token(_field(row, "relationship_start"), precision),
+            _bound_token(_field(row, "relationship_end"), precision),
+            precision)
 
 
 def relationship_row_sha256(row: Mapping[str, str]) -> str:
@@ -174,3 +179,154 @@ def require_distinct_relationships(rows: Iterable[Mapping[str, str]]) -> None:
         if identity in seen:
             raise ValueError(f"duplicate institutional venue relationship: {identity!r}")
         seen.add(identity)
+
+
+PUBLIC_FIELDS = (
+    "venue_id", "canonical_name", "aliases", "relationship_start",
+    "relationship_end", "relationship_date_precision", "first_assigned_game",
+    "last_assigned_game",
+)
+
+
+def project_primary_rows(program_key, rows, *, strict=False, require_registered=True):
+    """Project the ledger without deriving tenures from game assignments.
+
+    Legacy output retains its exact shape/order. Strict output is for the
+    new contract only; callers must bind applicability independently.
+    """
+    result = []
+    for row in rows:
+        role = presentation_role(program_key, row)
+        if strict and _field(row, "relationship_type").upper() == "TEMPORARY_PRIMARY_HOME":
+            role = "temporary"
+        if role is None:
+            continue
+        if _field(row, "source_program_key") != program_key:
+            raise ValueError(f"{program_key}: accepted home-venue row belongs to another school")
+        if require_registered and not _field(row, "venue_id"):
+            raise ValueError(f"{program_key}: accepted home-venue record has no physical identity")
+        projected = {field: _field(row, field) for field in PUBLIC_FIELDS}
+        projected["display_role"] = role
+        if strict:
+            start, end = _tenure_bounds(row)
+            first = _field(row, "relationship_start").upper()
+            last = _field(row, "relationship_end").upper()
+            first_label = str(start[0].year) if start else "Unknown"
+            last_label = ("Present" if last == "PRESENT" else
+                          str(end[1].year) if end else "Unknown")
+            projected["display_years"] = ("Dates not established" if first == last == "UNKNOWN"
+                                          else f"{first_label}–{last_label}")
+            projected["display_start_year"] = start[0].year if start else 0
+            if role == "temporary":
+                projected["annotation_role"] = "temporary"
+        result.append(projected)
+    return result
+
+
+def _date_window(token, precision):
+    """Inclusive precision window; season tokens cover July through June."""
+    precision = precision.casefold()
+    if re.fullmatch(r"\d{4}-\d{2}", token):
+        if precision == "season":
+            token = _bound_token(token, precision)
+            if not re.fullmatch(r"\d{4}-\d{4}", token):
+                raise ValueError("invalid short season bound")
+        elif not precision.startswith("month"):
+            raise ValueError("short tenure bound requires explicit season or month precision")
+    if re.fullmatch(r"\d{4}-\d{4}", token):
+        first, last = map(int, token.split("-"))
+        if last == first + 1:
+            return dt.date(first, 7, 1), dt.date(last, 6, 30)
+    if re.fullmatch(r"\d{4}", token):
+        year = int(token)
+        return dt.date(year, 1, 1), dt.date(year, 12, 31)
+    if re.fullmatch(r"\d{4}-\d{2}", token):
+        year, month = map(int, token.split("-"))
+        return dt.date(year, month, 1), dt.date(year, month, calendar.monthrange(year, month)[1])
+    if re.fullmatch(r"\d{4}-\d{2}-\d{2}", token):
+        day = dt.date.fromisoformat(token)
+        return day, day
+    raise ValueError(f"invalid tenure bound: {token!r}")
+
+
+def _tenure_bounds(row):
+    first = _field(row, "relationship_start")
+    last = _field(row, "relationship_end")
+    precision = _field(row, "relationship_date_precision")
+    if not precision:
+        raise ValueError("tenure date precision required")
+    start = None if first.upper() == "UNKNOWN" else _date_window(first, precision)
+    end = (None if last.upper() == "UNKNOWN" else
+           (dt.date.max, dt.date.max) if last.upper() == "PRESENT" else _date_window(last, precision))
+    if start and end and start[0] > end[1]:
+        raise ValueError("tenure end precedes start")
+    if _field(row, "relationship_type").upper() == "TEMPORARY_PRIMARY_HOME" and (not start or not end or last.upper() == "PRESENT"):
+        raise ValueError("temporary principal tenure requires bounded dates")
+    return start, end
+
+
+def principal_chronology_report(program_key, rows, *, expected_relationships,
+                                require_registered=False):
+    """Mechanical readiness against an independently authored relationship list.
+
+    This does not prove historical coverage or source exhaustion. An explicit
+    UNKNOWN bound is counted, not filled from games. Applicability and historical
+    accounting must be authenticated by the calling lifecycle boundary.
+    """
+    rows = list(rows)
+    expected = [tuple(item) for item in expected_relationships]
+    errors = []
+    if len(expected) != len(set(expected)):
+        errors.append("duplicate declared principal relationship")
+    actual, unknown, intervals, uncertain_pairs = [], [], [], []
+    by_key, by_id = {}, {}
+    for row in rows:
+        try:
+            projection = project_primary_rows(program_key, [row], strict=True,
+                                              require_registered=require_registered)
+            if not projection:
+                continue
+            identity = relationship_identity(row)
+            actual.append(identity)
+            if not _field(row, "canonical_name") or not _field(row, "source_basis") or not _field(row, "site_rule"):
+                raise ValueError("principal facility requires name, source basis and site rule")
+            key, venue_id = _field(row, "venue_key"), _field(row, "venue_id")
+            if venue_id:
+                if by_key.setdefault(key, venue_id) != venue_id or by_id.setdefault(venue_id, key) != key:
+                    raise ValueError("conflicting physical venue key/ID")
+            start, end = _tenure_bounds(row)
+            if not start or not end:
+                unknown.append(identity)
+            if projection[0]["display_role"] != "concurrent":
+                intervals.append((identity, start, end))
+        except (ValueError, TypeError) as exc:
+            errors.append(f"{_field(row, 'venue_key')}: {exc}")
+    if len(actual) != len(set(actual)):
+        errors.append("duplicate principal relationship")
+    missing = sorted(set(expected) - set(actual))
+    extra = sorted(set(actual) - set(expected))
+    if missing or extra:
+        errors.append("declared principal relationship population differs from projection")
+    for i, (a, a_start, a_end) in enumerate(intervals):
+        for b, b_start, b_end in intervals[i + 1:]:
+            if (a_end and b_start and a_end[1] < b_start[0]) or (b_end and a_start and b_end[1] < a_start[0]):
+                continue
+            if not all((a_start, a_end, b_start, b_end)):
+                uncertain_pairs.append((a, b))
+                continue  # uncertainty is separately returned, never inferred away
+            # A shared coarse calendar-year boundary can describe a handoff,
+            # not two simultaneously supported seasons. Same-facility duplicates
+            # and exact-day/season overlaps do not receive this exception.
+            handoff = (a[1] != b[1] and
+                       ((a[4] == b[3] and re.fullmatch(r"\d{4}", a[4]) and a[3] < a[4] < b[4]) or
+                        (b[4] == a[3] and re.fullmatch(r"\d{4}", b[4]) and b[3] < b[4] < a[4])))
+            if not handoff:
+                errors.append(f"unsupported principal tenure overlap: {a!r} / {b!r}")
+    return {"status": "BLOCKED" if errors else "MECHANICALLY_READY",
+            "errors": errors, "principal_relationship_count": len(actual),
+            "principal_relationships": sorted(actual),
+            "missing_relationships": missing, "unexpected_relationships": extra,
+            "unknown_bound_relationships": sorted(unknown),
+            "unresolved_overlap_pairs": uncertain_pairs,
+            "projection": [] if errors else project_primary_rows(program_key, rows, strict=True,
+                                                                  require_registered=require_registered)}

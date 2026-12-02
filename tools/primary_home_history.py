@@ -19,6 +19,8 @@ from home_chronology_contract import (
     PRIMARY_RELATIONSHIP_TYPES,
     ST_JOHNS_PRINCIPAL_IDS,
     presentation_role,
+    PUBLIC_FIELDS,
+    project_primary_rows,
 )
 
 
@@ -116,16 +118,7 @@ def build_payload(root: Path, published_keys: list[str]) -> dict:
     teams = {}
     annotation_overrides = {}
     annotation_notes = {}
-    fields = (
-        "venue_id",
-        "canonical_name",
-        "aliases",
-        "relationship_start",
-        "relationship_end",
-        "relationship_date_precision",
-        "first_assigned_game",
-        "last_assigned_game",
-    )
+    fields = PUBLIC_FIELDS
     for key in sorted(set(published_keys)):
         ledger_path = root / "schools" / key / "venues.csv"
         if not ledger_path.exists():
@@ -143,19 +136,7 @@ def build_payload(root: Path, published_keys: list[str]) -> dict:
             if curated:
                 teams[key] = curated
             continue
-        primaries = []
-        for row in rows:
-            role = presentation_role(key, row)
-            if role is None:
-                continue
-            if (row.get("source_program_key") or "").strip() != key:
-                raise ValueError(f"{key}: accepted home-venue row belongs to another school")
-            if not (row.get("venue_id") or "").strip():
-                raise ValueError(f"{key}: accepted home-venue record has no physical identity")
-            primaries.append({
-                **{field: (row.get(field) or "").strip() for field in fields},
-                "display_role": role,
-            })
+        primaries = project_primary_rows(key, rows)
         if primaries:
             teams[key] = primaries
     payload = {"schema_version": 1, "teams": teams}

@@ -7,6 +7,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from home_chronology_contract import (
     bind_inherited_relationship,
     presentation_role,
+    principal_chronology_report,
+    project_primary_rows,
     relationship_identity,
     relationship_row_sha256,
     require_distinct_relationships,
@@ -66,6 +68,87 @@ class HomeChronologyContractTests(unittest.TestCase):
 
     def test_provisional_identity_is_available_before_registration(self):
         self.assertEqual(relationship_identity(row(venue_id="")), relationship_identity(row()))
+
+
+class PrincipalProjectionTests(unittest.TestCase):
+    def principal(self, start="1950", end="1970", **changes):
+        return row(start, end, **{"canonical_name": "Arena A", "site_rule": "principal tenure; documented exceptions only", **changes})
+
+    def report(self, rows, expected=None, registered=False):
+        if expected is None:
+            expected = [relationship_identity(r) for r in rows]
+        return principal_chronology_report("example", rows, expected_relationships=expected,
+                                           require_registered=registered)
+
+    def test_interrupted_tenure_keeps_two_physical_ids_three_intervals(self):
+        rows = [self.principal(), self.principal("1970", "1980", venue_key="arena-b", venue_id="VEN-000002", canonical_name="Arena B"),
+                self.principal("1980", "1990")]
+        report = self.report(rows)
+        self.assertEqual(report["status"], "MECHANICALLY_READY", report)
+        self.assertEqual([p["display_years"] for p in report["projection"]], ["1950–1970", "1970–1980", "1980–1990"])
+        self.assertEqual(len({p["venue_id"] for p in report["projection"]}), 2)
+
+    def test_year_boundaries_do_not_follow_first_last_assigned_games(self):
+        r = self.principal(first_assigned_game="1960-01-01", last_assigned_game="1961-02-02")
+        self.assertEqual(self.report([r])["projection"][0]["display_years"], "1950–1970")
+
+    def test_documented_temporary_principal_not_occasional_home(self):
+        r = self.principal("1971", "1972", relationship_type="TEMPORARY_PRIMARY_HOME")
+        occasional = self.principal("1973", "1974", relationship_type="TEMPORARY_HOME_PER_GAME_ACCEPTED")
+        report = self.report([r, occasional], [relationship_identity(r)])
+        self.assertEqual(report["projection"][0]["display_role"], "temporary")
+        self.assertEqual(len(report["projection"]), 1)
+        self.assertEqual(project_primary_rows("example", [r, occasional]), [])
+
+    def test_explicit_mixed_use_principal_is_supported(self):
+        r = self.principal(relationship_type="PRIMARY_HOME_WITH_DOCUMENTED_ALTERNATES_AND_POSTSEASON")
+        self.assertEqual(self.report([r])["status"], "MECHANICALLY_READY")
+
+    def test_unrecognized_declared_principal_is_blocked_not_silently_omitted(self):
+        r = self.principal(relationship_type="PRIMARY_HOME_WITH_CUSTOM_EXCEPTION")
+        report = self.report([r])
+        self.assertEqual(report["status"], "BLOCKED")
+        self.assertEqual(report["missing_relationships"], [relationship_identity(r)])
+
+    def test_unsupported_overlap_rejected(self):
+        r = self.principal("1960", "1980", venue_key="arena-b", venue_id="VEN-000002")
+        self.assertEqual(self.report([self.principal(), r])["status"], "BLOCKED")
+
+    def test_duplicate_bounds_with_different_precision_rejected(self):
+        self.assertEqual(self.report([self.principal(), self.principal(relationship_date_precision="MIXED")])["status"], "BLOCKED")
+
+    def test_unknown_bounds_do_not_become_present_or_assigned_dates(self):
+        r = self.principal("UNKNOWN", "UNKNOWN", first_assigned_game="1960-01-01")
+        report = self.report([r])
+        self.assertEqual(report["status"], "MECHANICALLY_READY")
+        self.assertEqual(report["projection"][0]["display_years"], "Dates not established")
+        self.assertEqual(report["unknown_bound_relationships"], [relationship_identity(r)])
+
+    def test_blank_bound_and_reverse_bound_rejected(self):
+        for r in [self.principal("1950", ""), self.principal("1980", "1970")]:
+            self.assertEqual(self.report([r])["status"], "BLOCKED")
+
+    def test_explicit_month_does_not_become_season(self):
+        m = self.principal("2000-01", "2000-02", relationship_date_precision="MONTH")
+        s = self.principal("2000-01", "2000-01", relationship_date_precision="SEASON")
+        self.assertEqual(self.report([m])["projection"][0]["display_years"], "2000–2000")
+        self.assertEqual(self.report([s])["projection"][0]["display_years"], "2000–2001")
+        ambiguous = self.principal("2000-01", "2001", relationship_date_precision="MIXED")
+        self.assertEqual(self.report([ambiguous])["status"], "BLOCKED")
+
+    def test_provisional_identity_ready_only_before_registration_boundary(self):
+        r = self.principal(venue_id="")
+        self.assertEqual(self.report([r])["status"], "MECHANICALLY_READY")
+        self.assertEqual(self.report([r], registered=True)["status"], "BLOCKED")
+
+    def test_key_id_conflict_rejected(self):
+        r = self.principal("1980", "1990", venue_id="VEN-000002")
+        self.assertEqual(self.report([self.principal(), r])["status"], "BLOCKED")
+
+    def test_exact_predecessor_hash_uses_existing_canonical_encoding(self):
+        from all_history_expansion_freeze import canonical_row_sha256
+        r = self.principal()
+        self.assertEqual(relationship_row_sha256(r), canonical_row_sha256(r))
 
 
 if __name__ == "__main__":
