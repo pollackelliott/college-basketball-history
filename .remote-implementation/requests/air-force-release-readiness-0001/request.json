@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "air-force-release-readiness-0001",
+  "school_key": "air-force",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "52a9548a5358922aab22631099d721ba67862247",
+  "previous_control_state_sha256": "fb346a90d27dca4c23dabed5ba3ab6a3124f94067ba93975ab49423a9553f27e",
+  "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "target_branch": "data/air-force-onboarding",
+  "target_sha": "3b512ac11dadb0cb7cc6a940f1566491dd3330f6",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/air-force/air-force-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "9efec22b35d49869af0e79f9ecb0c68bc4a33736b5388e1477b984fc781440b4"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/air-force/air-force-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "978920dee3ff97376c51cefdfb42f7013c70a98849685695505e042123e3baaa"
+  },
+  "approved_plan_hash": "ebe8770dc3f55e19e3e45526a52ca46fdc922174b5e7885af5717c7ef49ea7b1",
+  "release_manifest_sha256": "6556156af7556f32ebff678c7a3577866f7c048a965b59f974d451a50c90de34",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "air-force-release-preview-0001"
+  },
+  "creation_provenance": {
+    "origin": "Same serialized Air Force Implementation lane via GitHub connector.",
+    "authorization": "Owner explicitly said 'Proceed' following independently verified Stage 3 sealed apply closeout. Authorizes read-only release readiness and exact packet-bound PR creation and Preview verification through OWNER_GATE_2_READY, including verification of accepted Cadet Gymnasium and Clune Arena principal chronology and former-name annotations. No new historical decisions, Gate 2 approval, merge, protected-main mutation or Production authorization."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": true,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  }
+}
