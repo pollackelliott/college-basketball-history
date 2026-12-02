@@ -1,38 +1,54 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "air-force-release-preview-0001",
+  "request_id": "air-force-release-gate2-approval-0001",
   "school_key": "air-force",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "3a74c575ae2dc80727538784255c0a30fd4489ea",
-  "previous_control_state_sha256": "0dbf7c7c02ec4aa73d36a38978a2c464ff01f8e8f1515cac80a7f6751489820c",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "previous_control_state_commit": "66729fd9da3169fcb3658a4da0e79428e929470c",
+  "previous_control_state_sha256": "c777af57d1eab2153f1d0cc7cb9a1ecc513e85b25455fbe505a1c7c17136dcd7",
   "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
   "target_branch": "data/air-force-onboarding",
   "target_sha": "3b512ac11dadb0cb7cc6a940f1566491dd3330f6",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/air-force/air-force-release-readiness-0001/checkpoint-manifest.json",
-    "sha256": "0d7b91e9b2b5b78df1736620ca28b8537023671a47736dd022ccf588a390d401"
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/air-force/air-force-release-preview-0001/checkpoint-manifest.json",
+    "sha256": "3cf375b91c261d4b20265b7c6a315e8f43cdf6b22f5dcfdbfa7da645bd7eb212"
   },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/air-force/air-force-release-readiness-0001/release-readiness-verification.json",
-    "sha256": "77e807ac08020e96567b8f97041e58eb2242fb27d8f7ee54d18dcde68edbdb04"
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/air-force/air-force-release-preview-0001/release-preview-verification.json",
+    "sha256": "283ef80d3761b6940b5ab404d8f459e682d78b8a4fa1944ec108bcdeeb0ed949"
   },
   "approved_plan_hash": "ebe8770dc3f55e19e3e45526a52ca46fdc922174b5e7885af5717c7ef49ea7b1",
   "release_manifest_sha256": "6556156af7556f32ebff678c7a3577866f7c048a965b59f974d451a50c90de34",
   "pr_number": 759,
+  "preview_deployment_id": 8236765634,
+  "preview_url": "https://college-basketball-history-cluqj6vif-elliott-pollacks-projects.vercel.app",
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "The owner explicitly replied 'Approved. Proceed' in the same serialized Air Force Implementation conversation immediately following the exact OWNER_GATE_2_READY packet for PR #759 and deployment 8236765634, head 3b512ac11dadb0cb7cc6a940f1566491dd3330f6. Control Center explicitly authorized a narrow temporary presentation exception for Clune Arena displaying 1968–2026 instead of 1968–Present and the missing former-name annotation. Both are assigned to the existing Home Arena History standards maintenance campaign for mandatory correction and final Production verification. Preserve the exact sealed Air Force application, immutable Research Freeze, approved historical decisions and release candidate; no historical changes, new tooling PR, or permanent waiver. Owner approves this exact Preview with that disclosed exception and the guarded final phase through independent Gate 2 verification, exact connector merge, and independent Production proof. No unrelated mutation or changed release identity.",
+    "pr_number": 759,
+    "pr_head_sha": "3b512ac11dadb0cb7cc6a940f1566491dd3330f6",
+    "preview_deployment_id": 8236765634,
+    "preview_url": "https://college-basketball-history-cluqj6vif-elliott-pollacks-projects.vercel.app",
+    "preview_checkpoint_sha256": "3cf375b91c261d4b20265b7c6a315e8f43cdf6b22f5dcfdbfa7da645bd7eb212",
+    "preview_verification_sha256": "283ef80d3761b6940b5ab404d8f459e682d78b8a4fa1944ec108bcdeeb0ed949"
+  },
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "air-force-release-production-proof-0001"
+  },
   "creation_provenance": {
-    "origin": "Same serialized Air Force Implementation lane via exact fresh-verified readiness PR packet and GitHub connector.",
-    "authorization": "Owner's Proceed authorized release preparation through OWNER_GATE_2_READY. Exact non-draft PR #759 created from authenticated packet; head/base/body verified. Read-only CI, mergeability and exact Vercel Preview verification; preserve accepted arena chronology and verify presentation before Gate 2. No Gate 2 approval, merge, protected-main mutation or Production authority."
+    "origin": "Same serialized Air Force Implementation lane; explicit owner Gate 2 approval after Control Center presentation disposition and exact Preview packet, 2026-12-02.",
+    "authorization": "One read-only RELEASE_GATE2_APPROVAL for the exact fresh-verified Preview with the explicitly disclosed temporary arena display exception, followed only after fresh PASS by the exact connector merge packet and separately guarded Production proof. Preserve sealed head; no unrelated mutation or other Implementation lane."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": false,
+    "owner_gate_2": true,
     "phase0": false,
     "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": true,
+    "release_gate2_approval": true,
+    "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
     "stage2_census": false,
@@ -44,6 +60,7 @@
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
+    "venue_identity_maintenance": false,
+    "release_presentation_refresh": false
   }
 }
