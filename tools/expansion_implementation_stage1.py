@@ -28,6 +28,8 @@ from all_history_expansion_freeze import (
     authenticate_baseline, canonical_row_sha256, validate_delta_payload,
     verify_expansion,
 )
+from expansion_venue_relationships import CONTRACT as VENUE_RELATIONSHIP_CONTRACT, materialize_venue_relationships
+from home_chronology_accounting import accounting_report, read_accounting_block
 from match_games import (
     CONFIDENT, NEW_GAME, REVIEW, identify_game, ordered_pair, compare_fields,
     scores_match, source_scores_in_canonical_orientation,
@@ -221,11 +223,26 @@ def build_candidate(baseline: Mapping[str, Any], payload: Mapping[str, bytes],
         ("source_opponent_label", "canonical_opponent_key"),
         OPPONENT_EXTENSION_FIELDS, "opponent support",
     )
-    ven, ven_counts, ven_provenance = materialize_support(
-        baseline["venue_rows"], baseline["venue_fields"],
-        validated["venue_support_rows"], ("venue_key",),
-        VENUE_EXTENSION_FIELDS, "venue support",
-    )
+    if validated.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT:
+        try:
+            chronology = read_accounting_block(payload["expansion-source-notes.md"].decode("utf-8"))
+            school = baseline["program"]["program_key"]
+            ven, ven_counts, ven_provenance = materialize_venue_relationships(
+                baseline["venue_rows"], baseline["venue_fields"], validated["venue_support_rows"],
+                VENUE_EXTENSION_FIELDS, school,
+            )
+            report = accounting_report(chronology, ven, school_key=school,
+                                       research_base_sha=baseline["research_base_sha"], required=True)
+            if report["errors"]:
+                raise ValueError("; ".join(report["errors"]))
+        except (ValueError, KeyError, TypeError) as exc:
+            raise Stage1Stop(f"venue relationship support: {exc}") from exc
+    else:
+        ven, ven_counts, ven_provenance = materialize_support(
+            baseline["venue_rows"], baseline["venue_fields"],
+            validated["venue_support_rows"], ("venue_key",),
+            VENUE_EXTENSION_FIELDS, "venue support",
+        )
     original = baseline["package_bytes"]
     def append_notes(name: str, supplement: str) -> bytes:
         inherited = original[name]

@@ -29,6 +29,8 @@ from all_history_expansion_research import (
     expansion_season_disposition,
     validate_expansion_baseline_program,
 )
+from expansion_venue_relationships import CONTRACT as VENUE_RELATIONSHIP_CONTRACT, materialize_venue_relationships
+from home_chronology_accounting import accounting_report, read_accounting_block
 from program_history import (
     parse_history_scope_intervals,
     publication_history_games,
@@ -1392,12 +1394,30 @@ def validate_delta_payload(
     _require_exact_fields(
         venue_fields, VENUE_SUPPORT_FIELDS, "expansion-venues.csv"
     )
-    _validate_venue_support(
-        venue_rows,
-        baseline,
-        school_key,
-        source_rows,
-    )
+    try:
+        chronology = read_accounting_block(payload["expansion-source-notes.md"].decode("utf-8"))
+        if chronology is not None:
+            combined_venues, _, _ = materialize_venue_relationships(
+                baseline["venue_rows"], baseline["venue_fields"], venue_rows,
+                VENUE_EXTENSION_FIELDS, school_key,
+            )
+            names = defaultdict(set)
+            for support_row in venue_rows:
+                candidate = json.loads(support_row["candidate_row_json"])
+                for name in _venue_names(candidate):
+                    names[name].add(candidate["venue_key"])
+            for index, source in enumerate(source_rows, start=2):
+                name = source.get("curated_venue_name", "").strip().casefold()
+                if name and len(names[name]) != 1:
+                    raise ValueError(f"supplemental source row {index} must map to one physical venue key")
+            report = accounting_report(chronology, combined_venues, school_key=school_key,
+                                       research_base_sha=baseline["research_base_sha"], required=True)
+            if report["errors"]:
+                raise ValueError("; ".join(report["errors"]))
+    except (ValueError, KeyError, TypeError) as exc:
+        raise ExpansionFreezeError(f"expansion venue relationship support: {exc}") from exc
+    if chronology is None:
+        _validate_venue_support(venue_rows, baseline, school_key, source_rows)
 
     accounting_fields, accounting_rows = _csv_bytes(
         payload["expansion-season-accounting.csv"],
@@ -1488,6 +1508,7 @@ def validate_delta_payload(
         "correction_question_summary": correction_summary,
         "opponent_support_rows": opponent_rows,
         "venue_support_rows": venue_rows,
+        **({"venue_relationship_contract": VENUE_RELATIONSHIP_CONTRACT} if chronology is not None else {}),
     }
 
 
@@ -1600,6 +1621,8 @@ def build_manifest(
             "supersession is historical authority for later serialized "
             "Implementation only; this freeze never applies it."
         )
+    if validated.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT:
+        manifest["venue_relationship_contract"] = VENUE_RELATIONSHIP_CONTRACT
     manifest["manifest_self_fingerprint_sha256"] = manifest_self_fingerprint(
         manifest
     )
