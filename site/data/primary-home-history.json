@@ -1,6 +1,38 @@
 {
   "schema_version": 1,
   "teams": {
+    "air-force": [
+      {
+        "venue_id": "VEN-001194",
+        "canonical_name": "Cadet Gymnasium",
+        "aliases": "Cadet Gym",
+        "relationship_start": "1958-59",
+        "relationship_end": "1967-68",
+        "relationship_date_precision": "SEASON",
+        "first_assigned_game": "1958-12-03",
+        "last_assigned_game": "1968-02-24",
+        "display_role": "primary",
+        "display_years": "1958–1968",
+        "display_start_year": 1958,
+        "former_names": []
+      },
+      {
+        "venue_id": "VEN-000497",
+        "canonical_name": "Clune Arena",
+        "aliases": "Cadet Field House basketball arena; Cadet Field House",
+        "relationship_start": "1968-11-30",
+        "relationship_end": "2025-26",
+        "relationship_date_precision": "START_EXACT_END_SEASON",
+        "first_assigned_game": "1968-11-30",
+        "last_assigned_game": "2026-03-03",
+        "display_role": "primary",
+        "display_years": "1968–Present",
+        "display_start_year": 1968,
+        "former_names": [
+          "Cadet Field House"
+        ]
+      }
+    ],
     "alabama": [
       {
         "venue_id": "VEN-000046",

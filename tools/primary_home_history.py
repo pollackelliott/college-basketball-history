@@ -39,6 +39,11 @@ from home_chronology_contract import (
 # UCF is corroborated by the 2007 UCF athletics permanent-home retrospective;
 # Miami's earlier home sites are not represented as a continuous primary arena.
 PRIMARY_HOME_DISPLAY_OVERRIDES = {
+    # Accepted Air Force legacy chronology; the frozen ledger and seal stay unchanged.
+    "air-force": (
+        ("VEN-001194", "Cadet Gymnasium", "1958–1968", ""),
+        ("VEN-000497", "Clune Arena", "1968–Present", "Cadet Field House"),
+    ),
     "california": (
         ("VEN-000635", "Old Harmon Gymnasium", "1908–1933", ""),
         ("VEN-000393", "Haas Pavilion", "1933–1997; 1999–Present",

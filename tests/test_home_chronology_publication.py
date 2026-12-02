@@ -169,6 +169,46 @@ class PublicationProjectionTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "ledger absent"):
             build_payload(self.root, [self.school], authenticated_accounting=authority)
 
+    def test_air_force_accepted_legacy_chronology_and_card(self):
+        self.school = "air-force"
+        self.rows = [
+            dict(self.row("cadet-gymnasium-air-force", "VEN-001194", "1958-59", "1967-68"),
+                 canonical_name="Cadet Gymnasium"),
+            dict(self.row("clune-arena", "VEN-000497", "1968-11-30", "2025-26"),
+                 canonical_name="Clune Arena", aliases="Cadet Field House"),
+            self.row("alternate", "VEN-999999", "2005", "2005", role="OCCASIONAL_HOME"),
+        ]
+        self.materialize()
+        payload = build_payload(self.root, ["air-force"])
+        rows = payload["teams"]["air-force"]
+        self.assertEqual(
+            [(row["venue_id"], row["canonical_name"], row["display_years"], row["former_names"])
+             for row in rows],
+            [("VEN-001194", "Cadet Gymnasium", "1958–1968", []),
+             ("VEN-000497", "Clune Arena", "1968–Present", ["Cadet Field House"])],
+        )
+        self.assertNotIn("air-force", payload.get("annotation_notes", {}))
+        self.assertNotIn("air-force", payload.get("annotation_overrides", {}))
+        if shutil.which("node"):
+            site = (Path(__file__).resolve().parents[1] / "site/index.html").read_text(encoding="utf-8")
+            helper = "function baseHomeArenaEras(key) {" + site.split(
+                "function baseHomeArenaEras(key) {", 1)[1].split("\nfunction teamHistoryCardsMarkup(key) {", 1)[0]
+            script = "const DB = " + json.dumps({
+                "primaryHomeHistory": payload["teams"], "seasons": {}, "venueNamePeriods": {},
+                "teams": {"air-force": {"primary": "#000"}},
+            }) + ";\n" + """
+function inferredHomeArenaEras(key) { throw Error("unexpected inferred chronology"); }
+function historySeasonStart(label) { return null; }
+function esc(value) { return value; }
+""" + helper + '\nprocess.stdout.write(homeArenaHistoryMarkup("air-force"));'
+            markup = subprocess.check_output(["node", "-e", script], text=True)
+            for label in ("Cadet Gymnasium", "1958–1968", "Clune Arena", "1968–Present",
+                          "Formerly Cadet Field House"):
+                self.assertEqual(markup.count(label), 2)
+            self.assertNotIn("1968–2026", markup)
+            self.assertNotIn("home-arena-note", markup)
+            self.assertNotIn("Alternate", markup)
+
 
 @unittest.skipUnless(shutil.which("node"), "Node.js required for browser helper tests")
 class BrowserProjectionTests(unittest.TestCase):
