@@ -908,9 +908,17 @@ class ExpansionFreezeTests(unittest.TestCase):
             self._freeze()
 
     def test_28_hash_bound_venue_chronology_extension_is_representable(self):
+        # This is a current-contract extension test, not the legacy archive
+        # exemption test. Model the synthetic unknown end explicitly before
+        # accepting the baseline; never reinterpret a real inherited row.
+        # Other fixtures retain the legacy blank end unchanged.
+        original = dict(venue_row(), relationship_end="UNKNOWN")
+        write_csv(self.repo / "schools/legacy/venues.csv", VENUE_FIELDS, [original])
+        self._recommit_baseline()
         baseline = authenticate_baseline(self.repo, "legacy", self.base)
         inherited = baseline["venue_rows"][0]
         candidate = dict(inherited)
+        self.assertEqual(inherited["relationship_end"], "UNKNOWN")
         candidate["relationship_start"] = "1968"
         candidate["site_rule"] = (
             "HOME relationship from 1968 with accepted earlier HOME "
