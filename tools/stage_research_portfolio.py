@@ -2430,7 +2430,7 @@ def ensure_phase0_state(
     return head, origin_main
 
 
-def parse_args() -> argparse.Namespace:
+def parse_args(argv=None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Guarded current-main staging of one RESEARCH_FROZEN portfolio."
     )
@@ -2447,11 +2447,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--repo", type=Path, default=None)
     parser.add_argument("--apply", action="store_true")
     parser.add_argument("--commit", action="store_true")
-    return parser.parse_args()
+    return parser.parse_args(argv)
 
 
-def main() -> int:
-    args = parse_args()
+def main(argv=None, *, scope_successor_replay=None) -> int:
+    args = parse_args() if argv is None else parse_args(argv)
     repo = args.repo.resolve() if args.repo else Path(__file__).resolve().parents[1]
     package = args.package.resolve()
 
@@ -2478,6 +2478,7 @@ def main() -> int:
             expected_sha256=args.expected_sha256,
             research_base_sha=args.research_base,
             allow_venue_summary_reconciliation=True,
+            scope_successor_replay=scope_successor_replay,
         )
         if acceptance["status"] != "PASS":
             for error in acceptance["errors"]:
@@ -2756,6 +2757,9 @@ def main() -> int:
                     "top_level_scope_reference": scope_reference_result,
                 },
             }
+
+            if scope_successor_replay is not None:
+                manifest["principal_chronology_applicability"] = acceptance["principal_chronology_applicability"]
 
             print("College Basketball History — Phase 0 staging")
             print(f"School:                {args.school_key}")

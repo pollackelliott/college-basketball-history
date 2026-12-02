@@ -1173,6 +1173,7 @@ def chronology_bound_research_report(
     expected_sha256: str = "",
     research_base_sha: str | None = None,
     allow_venue_summary_reconciliation: bool = False,
+    scope_successor_replay: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Ordinary freeze/intake acceptance with mandatory exact-lineage policy.
 
@@ -1189,6 +1190,23 @@ def chronology_bound_research_report(
         )
     except ValueError as exc:
         raise WorkflowError(str(exc)) from exc
+    if scope_successor_replay is not None:
+        if actual_sha is None or research_base_sha is None:
+            raise WorkflowError("scope successor requires an exact archive and Research base")
+        from remote_implementation_scope_supersession import verify_scope_successor_chronology_lineage
+        from remote_implementation_io import Stop
+        try:
+            lineage = verify_scope_successor_chronology_lineage(
+                **scope_successor_replay, candidate_zip=package.read_bytes(),
+                school_key=school_key, research_base_sha=research_base_sha,
+            )
+        except (Stop, TypeError) as exc:
+            raise WorkflowError(str(exc)) from exc
+        if lineage["candidate_zip_sha256"] != actual_sha:
+            raise WorkflowError("scope successor chronology candidate hash changed")
+        applicability = dict(lineage["original_applicability"])
+        applicability["status"] = "AUTHENTICATED_SCOPE_SUCCESSOR"
+        applicability["scope_successor_lineage"] = lineage
     report = research_portfolio_report(
         package, school_key=school_key, expected_sha256=actual_sha or "",
         allow_venue_summary_reconciliation=allow_venue_summary_reconciliation,

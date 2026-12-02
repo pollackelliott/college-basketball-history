@@ -110,7 +110,7 @@ def stage_transport_input_if_needed(
     return staged.resolve(), package
 
 
-def parse_args() -> argparse.Namespace:
+def parse_args(argv=None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Inventory all Stage 1 current-main reconciliation work read-only."
     )
@@ -121,11 +121,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--conference-reconciliation", type=Path, default=None)
     parser.add_argument("--venue-reconciliation", type=Path, default=None)
     parser.add_argument("--repo", type=Path, default=None)
-    return parser.parse_args()
+    return parser.parse_args(argv)
 
 
-def main() -> int:
-    args = parse_args()
+def main(argv=None, *, scope_successor_replay=None) -> int:
+    args = parse_args() if argv is None else parse_args(argv)
     repo = args.repo.resolve() if args.repo else Path(__file__).resolve().parents[1]
     package = args.package.resolve()
 
@@ -158,6 +158,7 @@ def main() -> int:
             expected_sha256=args.expected_sha256,
             research_base_sha=args.research_base,
             allow_venue_summary_reconciliation=True,
+            scope_successor_replay=scope_successor_replay,
         )
         if acceptance["status"] != "PASS":
             raise WorkflowError(
@@ -225,6 +226,8 @@ def main() -> int:
             report["origin_main_sha"] = origin_main
             report["research_base_sha"] = args.research_base
             report["research_zip_sha256"] = actual_sha
+            if scope_successor_replay is not None:
+                report["principal_chronology_applicability"] = acceptance["principal_chronology_applicability"]
 
             output = write_stage1_reconciliation_inventory(
                 repo,

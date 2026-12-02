@@ -42,6 +42,7 @@ from remote_implementation_io import (
     remote_head,
     run,
     run_stage1_tool,
+    run_scope_successor_intake,
     validate_stage1_pass,
     write_json,
 )
@@ -51,6 +52,7 @@ from remote_implementation_scope_supersession import (
     deterministic_package_zip_bytes,
     proof_sha256,
     validate_scope_supersession_spec,
+    verify_scope_successor_chronology_lineage,
 )
 
 
@@ -175,6 +177,7 @@ def verify_scope_supersession_authority(
     ):
         raise Stop("SCOPE_SUPERSESSION_AUTHORIZATION_SPEC_BYTES_MISMATCH")
 
+    _verify_original_freeze_binding(predecessor_commit, phase0, request)
     return {
         "phase0_successor": phase0,
         "phase0_successor_bytes": phase0_bytes,
@@ -185,6 +188,21 @@ def verify_scope_supersession_authority(
         "spec": spec,
         "spec_bytes": spec_bytes,
     }
+
+
+def _verify_original_freeze_binding(control_commit, phase0, request):
+    """Bind the original archive to the authenticated prior Phase 0 writeahead."""
+    writeahead, _ = _read_json_ref(
+        control_commit,
+        {"path": phase0["writeahead_manifest_path"], "sha256": phase0["writeahead_manifest_sha256"]},
+        code="SCOPE_SUCCESSOR_ORIGINAL_PHASE0_WRITEAHEAD",
+    )
+    checkpoint = request["research_checkpoint"]
+    if (writeahead.get("research_checkpoint_sha256") != checkpoint["sha256"]
+            or writeahead.get("research_base_sha") != checkpoint["research_base_sha"]
+            or writeahead.get("school_key") != request["school_key"]
+            or writeahead.get("integration_freeze_sha256") != phase0.get("integration_freeze_sha256")):
+        raise Stop("SCOPE_SUCCESSOR_ORIGINAL_FREEZE_BINDING_MISMATCH")
 
 
 def _predecessor_members(
@@ -299,6 +317,19 @@ def prepare_scope_supersession(
         candidate_sha256=candidate_sha,
     )
 
+    replay = {
+        "original_zip": original_zip.read_bytes(),
+        "predecessor_members": predecessor_members,
+        "current_main_venues": current_main_venues,
+        "spec": authority["spec"],
+        "expected_original_sha256": request["research_checkpoint"]["sha256"],
+        "predecessor_commit_sha": target_sha,
+    }
+    chronology_lineage = verify_scope_successor_chronology_lineage(
+        **replay, candidate_zip=candidate_zip_bytes, school_key=school,
+        research_base_sha=request["research_checkpoint"]["research_base_sha"],
+    )
+    proof["principal_chronology_lineage"] = chronology_lineage
     worktree = add_isolated_worktree(live_main, school)
     report, report_path = run_stage1_tool(
         worktree,
@@ -307,10 +338,14 @@ def prepare_scope_supersession(
         None,
         None,
         diag / "stage1",
+        scope_successor_replay=replay,
     )
     validate_stage1_pass(report)
+    if (report.get("principal_chronology_applicability", {}).get("scope_successor_lineage")
+            != chronology_lineage):
+        raise Stop("SCOPE_SUCCESSOR_STAGE1_CHRONOLOGY_PROOF_MISMATCH")
 
-    phase0_cp = run(
+    phase0_cp = run_scope_successor_intake(
         phase0_command(
             worktree,
             candidate_request,
@@ -318,8 +353,8 @@ def prepare_scope_supersession(
             None,
             None,
         ),
-        cwd=worktree,
-        check=False,
+        worktree=worktree,
+        scope_successor_replay=replay,
     )
     diag.mkdir(parents=True, exist_ok=True)
     (diag / "phase0.log").write_text(phase0_cp.stdout, encoding="utf-8")
@@ -380,6 +415,9 @@ def prepare_scope_supersession(
     )
     freeze_path.write_bytes(freeze_bytes)
     integration = json.loads(freeze_bytes)
+    if (integration.get("principal_chronology_applicability", {}).get("scope_successor_lineage")
+            != chronology_lineage):
+        raise Stop("SCOPE_SUCCESSOR_PHASE0_CHRONOLOGY_PROOF_MISMATCH")
 
     ancestry = run(
         ["git", "merge-base", "--is-ancestor", live_main, target_sha],
@@ -1008,6 +1046,7 @@ def verify_scope_supersession_equivalence(
     ):
         raise Stop("SCOPE_SUPERSESSION_FRESH_SUPERSEDED_AUTHORITY_MISMATCH")
 
+    _verify_original_freeze_binding(control_head, phase0, request)
     rebuilt = prepare_scope_supersession(
         request=request,
         authority={"spec": spec, "spec_bytes": spec_bytes},

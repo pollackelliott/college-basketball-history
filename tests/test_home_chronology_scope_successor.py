@@ -83,6 +83,75 @@ class ScopeSuccessorChronologyTests(unittest.TestCase):
         with self.assertRaisesRegex(Stop, "lineage conflict"):
             self.verify(research_base_sha="b" * 40)
 
+    def replay_inputs(self):
+        return dict(original_zip=self.original, predecessor_members=self.members,
+                    current_main_venues=self.globals, spec=self.spec,
+                    expected_original_sha256=self.original_hash, predecessor_commit_sha="a" * 40)
+
+    def test_derived_archive_requires_internal_replay_at_intake(self):
+        import tempfile
+        import onboarding_hardening as hard
+        with tempfile.TemporaryDirectory() as tmp, patch.object(policy, "LEGACY_FREEZES", (self.legacy,)), patch.object(
+                hard, "research_portfolio_report", return_value={"status": "PASS"}) as gate:
+            path = Path(tmp) / "candidate.zip"
+            path.write_bytes(self.candidate)
+            hard.chronology_bound_research_report(path, school_key=self.school, research_base_sha=self.base)
+            self.assertTrue(gate.call_args.kwargs["require_home_chronology_accounting"])
+            result = hard.chronology_bound_research_report(path, school_key=self.school,
+                research_base_sha=self.base, scope_successor_replay=self.replay_inputs())
+            self.assertFalse(gate.call_args.kwargs["require_home_chronology_accounting"])
+            self.assertEqual(result["principal_chronology_applicability"]["scope_successor_lineage"], self.verify())
+
+    def test_intake_replays_actual_bytes_not_claimed_lineage(self):
+        import tempfile
+        import onboarding_hardening as hard
+        with tempfile.TemporaryDirectory() as tmp, patch.object(policy, "LEGACY_FREEZES", (self.legacy,)):
+            path = Path(tmp) / "candidate.zip"
+            path.write_bytes(self.candidate + b"changed")
+            with self.assertRaisesRegex(hard.WorkflowError, "CANDIDATE_REPLAY_MISMATCH"):
+                hard.chronology_bound_research_report(path, school_key=self.school,
+                    research_base_sha=self.base, scope_successor_replay=self.replay_inputs())
+            path.write_bytes(self.candidate)
+            with self.assertRaises(hard.WorkflowError):
+                hard.chronology_bound_research_report(path, school_key=self.school,
+                    research_base_sha=self.base, scope_successor_replay=self.verify())
+
+    def test_original_freeze_must_match_prior_writeahead(self):
+        import remote_implementation_scope_supersession_transaction as tx
+        request = {"school_key": self.school, "research_checkpoint": {"sha256": self.original_hash, "research_base_sha": self.base}}
+        phase0 = {"writeahead_manifest_path": "writeahead.json", "writeahead_manifest_sha256": "c" * 64,
+                  "integration_freeze_sha256": "d" * 64}
+        writeahead = {"school_key": self.school, "research_checkpoint_sha256": self.original_hash,
+                      "research_base_sha": self.base, "integration_freeze_sha256": "d" * 64}
+        with patch.object(tx, "_read_json_ref", return_value=(writeahead, b"")) as read:
+            tx._verify_original_freeze_binding("a" * 40, phase0, request)
+            self.assertEqual(read.call_args.args[1]["sha256"], "c" * 64)
+            writeahead["research_checkpoint_sha256"] = "e" * 64
+            with self.assertRaisesRegex(Stop, "ORIGINAL_FREEZE_BINDING_MISMATCH"):
+                tx._verify_original_freeze_binding("a" * 40, phase0, request)
+
+    def test_internal_adapter_requires_exact_entrypoint_bytes(self):
+        import tempfile
+        import implementation_stage1_inventory as inventory
+        import stage_research_portfolio as staging
+        from remote_implementation_io import run_scope_successor_intake
+        with tempfile.TemporaryDirectory() as tmp:
+            worktree = Path(tmp)
+            (worktree / "tools").mkdir()
+            for module in (inventory, staging):
+                script = worktree / "tools" / Path(module.__file__).name
+                script.write_bytes(Path(module.__file__).read_bytes())
+                with patch.object(module, "main", return_value=0) as main:
+                    result = run_scope_successor_intake([sys.executable, str(script), "fixture"],
+                        worktree=worktree, scope_successor_replay=self.replay_inputs())
+                    self.assertEqual(result.returncode, 0)
+                    self.assertEqual(main.call_args.args[0], ["fixture"])
+                    self.assertEqual(main.call_args.kwargs["scope_successor_replay"], self.replay_inputs())
+                script.write_bytes(b"changed")
+                with self.assertRaisesRegex(Stop, "INTAKE_RUNTIME_MISMATCH"):
+                    run_scope_successor_intake([sys.executable, str(script), "fixture"],
+                        worktree=worktree, scope_successor_replay=self.replay_inputs())
+
 
 if __name__ == "__main__":
     unittest.main()
