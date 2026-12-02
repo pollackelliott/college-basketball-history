@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "kind": "AIR_FORCE_STAGE2_PARTIAL_RECOMMENDATION_EVIDENCE",
+  "status": "DRAFT_NOT_OWNER_APPROVED_NOT_REHEARSED",
+  "school_key": "air-force",
+  "protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "control_sha": "475360e7a6ed3fe6d5d395b644ed149d2fc26169",
+  "onboarding_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b",
+  "controller_sequence": 851,
+  "prior_checkpoint_commit": "fec2ed5006f6721314da5badf4648e84a49707c1",
+  "prior_checkpoint_path": "transport/air-force-stage2-recommendations/0005-historical-score-date.json",
+  "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
+  "decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+  "plan_git_blob_sha": "f9d39b7b05d510e2cd098353f20a7cf738cc8c7c",
+  "plan_sha256": "60496b540e5e22a29e892e5a9df2c11b585e0d293f8658793b52f9abf15ef31d",
+  "decision_count": 73,
+  "prepared_count": 73,
+  "prepared_this_unit": 2,
+  "remaining_count": 0,
+  "remaining_decision_ids": [],
+  "recommended_entries": [
+    {
+      "decision_id": "ACCOMPLISHMENTS-AIR-FORCE",
+      "proposed_action": "APPLY_ACCOMPLISHMENT_PATCH",
+      "proposed_canonical_patch": {
+        "best_finish_key": "ROUND_OF_32",
+        "best_finish_year": "1962"
+      },
+      "resolution_basis": "Air Force's official 2013 postseason release and 2006 season-opening institutional history identify four NCAA appearances (1960, 1962, 2004, 2006), all first-game losses. Exact frozen source-games rows AF-1959-60-006 and AF-1961-62-023 already classify 1960 and 1962 first rounds as R32, and AF-2003-04-029 and AF-2005-06-031 as R64. ESPN 1962 bracket visually verified: Texas Tech defeated Air Force in opening round before regional semifinals. Canonical plan derives ROUND_OF_32, latest tied year 1962; no game fact change is needed. Air Force 2022 Hall of Fame release identifies 2003-04 as its sole conference championship, corroborated by contemporary March 1 2004 clinching release and March 23 2004 All-America release. Preserve 1 regular-season title, 0 tournament titles, 4 NCAA appearances, 0 Final Fours, 0 national championships. Historical first-round losses do not imply a 1962 NCAA victory. No administrative exception needed.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/db575b1533f194e83936b330c81ed6967e361106/data/reference/program-accomplishments.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/475360e7a6ed3fe6d5d395b644ed149d2fc26169/.remote-implementation/successors/air-force/air-force-stage2-opponent-display-0001/plan.json",
+        "https://goairforcefalcons.com/news/2013/3/17/falcons_accept_bid_to_cit",
+        "https://goairforcefalcons.com/news/2006/11/7/falcons_open_06_07_season_at_home_vs_arkansas_pine_bluff",
+        "https://a.espncdn.com/ncaatourney/brackets/1962Bracket.pdf",
+        "https://goairforcefalcons.com/news/2022/10/26/mens-basketball-air-force-basketball-2003-04-team-inducted-into-colorado-springs-sports-hall-of-fame",
+        "https://goairforcefalcons.com/news/2004/3/1/Falcons_Clinch_First_Ever_Conference_Title_",
+        "https://goairforcefalcons.com/news/2004/3/23/Nick_Welch_Named_Honorable_Mention_All_American_by_Associated_Press"
+      ],
+      "residual_uncertainty": "Recent game-note text has a 2004-05 season-label typo for the only Mountain West title; contemporary release and official Hall of Fame account establish 2003-04. Count unchanged. Round of 32 describes bracket classification, not a first-round win.",
+      "map_status": "DRAFT_PROPOSED_EXACT_ACCOMPLISHMENT_PATCH_REQUIRES_PERMANENT_VALIDATION",
+      "source_value": "{\"best_finish_key\":\"ROUND_OF_64\",\"best_finish_year\":\"2006\",\"conference_regular_season_championships\":\"1\",\"conference_tournament_championships\":\"0\",\"final_four_appearances\":\"0\",\"national_championships\":\"0\",\"ncaa_tournament_appearances\":\"4\"}",
+      "canonical_value": "{\"best_finish_key\":\"ROUND_OF_32\",\"best_finish_year\":1962,\"final_four_appearances\":0,\"national_championships\":0,\"ncaa_tournament_appearances\":4}"
+    },
+    {
+      "decision_id": "PUBLICATION-AIR-FORCE",
+      "proposed_action": "ENABLE_PUBLIC_PAGE",
+      "resolution_basis": "Recommend enabling public page only in eventual approved sealed transaction, subject to all permanent historical reconciliation and publication gates, exact Preview owner approval, merge and independent Production proof. Exact plan counts 1928 eligible games, 1907 top-level games, zero pre-cutoff exclusions, 21 earlier non-top-level games; frozen 1956-57 institutional inception through 2025-26 must be preserved with 1957-58+ top-level classification. Preserve all 1928 source assertions, one canonical game per real game. No publication now. Preserve Cadet Gymnasium 1958-1968 and Clune Arena 1968-Present PRIMARY_HOME, 19 accepted unresolved early HOME building assignments with supported locality, former names concise and occasional HOME sites excluded from principal chronology. Verify exact Preview before Gate 2. Final map site-gap provenance and actual generated history coverage must be established by permanent tools, not assumed.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/data/reference/programs.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/df16febb7799627fa44102fbebfc07c7509a4e7b/schools/air-force/conferences.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/475360e7a6ed3fe6d5d395b644ed149d2fc26169/.remote-implementation/successors/air-force/air-force-stage2-opponent-display-0001/plan.json"
+      ],
+      "residual_uncertainty": "Exact proposal and publication-shape rehearsal outstanding; publication is not currently authorized.",
+      "map_status": "DRAFT_DIRECTION_ONLY_REQUIRES_EXACT_PATCH_AND_OUTPUT_VALIDATION",
+      "source_value": "No",
+      "canonical_value": "Yes"
+    }
+  ],
+  "limitations": "All 73 provisional directions are now checkpointed, including conditional rows whose actual applicability must be established by the permanent parser. No claim of completed executable recommendation map, permanent validation, proposal rehearsal, Gate 1 readiness, owner approval, or historical mutation. Remaining work: verify exact source/canonical/venue relationship patch semantics, exact canonical and source site/locality fields and all applicable identity constraints, site-gap provenance if required, compile full map, run permanent guarded proposal rehearsal and independent fresh verification. The attempt to read schools/air-force/accomplishments.csv returned 404; accomplishments are global reference metadata, verified instead from data/reference/program-accomplishments.csv and exact frozen game ledger. Existing checkpoints were not re-researched."
+}
