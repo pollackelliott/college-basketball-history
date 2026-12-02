@@ -899,18 +899,19 @@
     "air-force-stage2-gate1-seal-0001",
     "air-force-stage2-sealed-apply-0001",
     "air-force-release-readiness-0001",
-    "air-force-release-preview-0001"
+    "air-force-release-preview-0001",
+    "air-force-release-gate2-approval-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_GATE2_APPROVAL",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "air-force-release-gate2-approval-0001",
+  "active_request_sha256": "5ea975a89171a1ca7beb23dbfe52a3c2c7aaa0bf07037499bf2bc4f7fe62defc",
+  "active_school_key": "air-force",
+  "active_target_branch": "data/air-force-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1796,8 +1797,11 @@
     "target_branch": "data/air-force-onboarding",
     "target_sha": "3b512ac11dadb0cb7cc6a940f1566491dd3330f6"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46983836999",
+  "lock_acquisition_request_commit": "353d7f6cbaab8105eacff0b04ac0d9acedbcfe41",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_GATE2_RUNNING"
 }
