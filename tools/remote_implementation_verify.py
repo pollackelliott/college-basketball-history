@@ -1142,6 +1142,10 @@ def verify_stage2_sealed_apply(
         )
     )
     fresh_release = fresh["release_manifest"]
+    durable_chronology = durable_release.get("execution", {}).get("principal_chronology_preservation")
+    fresh_chronology = fresh_release.get("execution", {}).get("principal_chronology_preservation")
+    if durable_chronology != fresh_chronology:
+        raise Stop("STAGE2_SEALED_APPLY_FRESH_CHRONOLOGY_AUTHORITY_MISMATCH")
     for field in (
         "school_key",
         "approved_plan_hash",

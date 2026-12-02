@@ -319,3 +319,101 @@ def ordinary_seal_authority(repo, school_key):
     return {"kind": "HOME_CHRONOLOGY_SEALED_AUTHORITY_V1", "workflow": "ORDINARY_RESEARCH",
             "integration_freeze_sha256": _sha(raw), "research_zip_sha256": manifest["research_zip_sha256"],
             "identity_proof": copy.deepcopy(proof)}
+
+
+def verify_applied_chronology(repo, approved, *, staged_venues_bytes):
+    """Verify the exact sealed chronology after reconciliation, not a new Freeze.
+
+    The caller authenticates the approved plan and its predecessor (or the
+    already checked pre-apply bytes within the disposable transaction).
+    Ignore no historical fields. Reuse the existing exact GAME_SITE suffix
+    verifier for owner-sealed additions; all original venue bytes must survive.
+    No ignored Integration Freeze or preview is needed in the applied tree.
+    """
+    if SEALED_FIELD not in approved:
+        return None
+    from onboarding_plan import canonical_json, sha256_text
+    from frozen_venue_authority import (
+        SEMANTIC_PHASE_POST_RECONCILIATION,
+        _venues_match_frozen_plus_sealed_relationships,
+    )
+    school_key = approved["school_key"]
+    digest = approved.get("approved_plan_hash")
+    unhashed = dict(approved)
+    unhashed.pop("approved_plan_hash", None)
+    if not isinstance(digest, str) or sha256_text(canonical_json(unhashed)) != digest:
+        raise ValueError("applied chronology approved-plan hash mismatch")
+    authority = approved[SEALED_FIELD]
+    fields = {"kind", "workflow", "integration_freeze_sha256",
+              "research_zip_sha256", "identity_proof"}
+    if not isinstance(authority, dict):
+        raise ValueError("invalid applied chronology authority")
+    workflow = authority.get("workflow")
+    if workflow == "ALL_HISTORY_EXPANSION":
+        fields.add("phase0_preview_sha256")
+    if (set(authority) != fields or authority.get("kind") != "HOME_CHRONOLOGY_SEALED_AUTHORITY_V1"
+            or workflow not in {"ORDINARY_RESEARCH", "ALL_HISTORY_EXPANSION"}
+            or any(not isinstance(authority[field], str)
+                   or not re.fullmatch(r"[0-9a-f]{64}", authority[field])
+                   for field in fields if field.endswith("_sha256"))):
+        raise ValueError("invalid applied chronology authority")
+    proof = authority["identity_proof"]
+    school = repo / "schools" / school_key
+    notes = (school / "source-notes.md").read_bytes()
+    venues_path = school / "venues.csv"
+    files = approved["input_fingerprint"]["files"]
+    freeze_path = ".onboarding/" + school_key + "/integration-freeze.json"
+    expected_inputs = {
+        freeze_path: authority["integration_freeze_sha256"],
+        "schools/" + school_key + "/source-notes.md": _sha(notes),
+        "schools/" + school_key + "/venues.csv": _sha(staged_venues_bytes),
+    }
+    if workflow == "ALL_HISTORY_EXPANSION":
+        expected_inputs[".onboarding/" + school_key + "/" + PREVIEW_NAME] = authority["phase0_preview_sha256"]
+    if any(files.get(path) != expected for path, expected in expected_inputs.items()):
+        raise ValueError("applied chronology sealed input binding mismatch")
+
+    resolved = verify_staged_identity_proof(
+        proof, school_key=school_key, research_base_sha=proof["research_base_sha"],
+        source_notes_bytes=notes, staged_venues_bytes=staged_venues_bytes,
+        registry_rows=_rows((repo / "data/reference/venues.csv").read_bytes()),
+    )
+    actual = venues_path.read_bytes()
+    patches = [item for item in approved.get("decisions", []) if item.get("venue_relationship_patch")]
+    if patches:
+        matches = _venues_match_frozen_plus_sealed_relationships(
+            repo, school_key, venues_path, proof["staged_venues_sha256"], approved,
+            semantic_phase=SEMANTIC_PHASE_POST_RECONCILIATION,
+        )
+    else:
+        matches = actual == staged_venues_bytes
+    if not matches:
+        raise ValueError("applied chronology changed frozen venue bytes outside exact sealed GAME_SITE delta")
+    report = accounting_report(
+        resolved, _rows(actual), school_key=school_key,
+        research_base_sha=proof["research_base_sha"], required=True, require_registered=True,
+    )
+    if report["status"] != "MECHANICALLY_READY":
+        raise ValueError("applied chronology accounting blocked: " + "; ".join(report["errors"]))
+    return {"status": "PASS", "approved_plan_hash": digest, "workflow": workflow,
+            "research_zip_sha256": authority["research_zip_sha256"],
+            "integration_freeze_sha256": authority["integration_freeze_sha256"],
+            "staged_venues_sha256": proof["staged_venues_sha256"],
+            "applied_venues_sha256": _sha(actual),
+            "source_notes_sha256": _sha(notes),
+            "sealed_game_site_additions": len(patches)}
+
+
+def verify_archived_chronology(repo, approved, *, staged_venues_bytes):
+    """Read the existing tracked archive, compare exact authority, then verify it."""
+    if SEALED_FIELD not in approved:
+        return None
+    digest = approved["approved_plan_hash"]
+    path = repo / "data/reconciliation/onboarding-decisions" / (
+        approved["school_key"] + "-" + digest[:12] + ".json")
+    raw = path.read_bytes()
+    archived = json.loads(raw)
+    if archived != approved or raw != (json.dumps(approved, indent=2, ensure_ascii=False) + "\n").encode("utf-8"):
+        raise ValueError("applied chronology archive differs from exact approved plan")
+    proof = verify_applied_chronology(repo, archived, staged_venues_bytes=staged_venues_bytes)
+    return dict(proof, archive_path=path.relative_to(repo).as_posix(), archive_sha256=_sha(raw))

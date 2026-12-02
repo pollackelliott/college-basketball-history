@@ -65,6 +65,83 @@ class OrdinarySealedArchiveTests(unittest.TestCase):
         with self.assertRaisesRegex(WorkflowError, 'overwrite sealed chronology archive'):
             archive_approved_plan(self.repo, approved)
 
+    def test_applied_archive_survives_without_ignored_freeze(self):
+        from home_chronology_publication_authority import verify_archived_chronology
+        approved, _ = self.approve()
+        staged = (self.repo / "schools" / self.school / "venues.csv").read_bytes()
+        archive = archive_approved_plan(self.repo, approved, chronology_preapply_venues=staged)
+        self.freeze.unlink()
+        proof = verify_archived_chronology(self.repo, approved, staged_venues_bytes=staged)
+        self.assertEqual(proof["status"], "PASS")
+        self.assertEqual(proof["workflow"], "ORDINARY_RESEARCH")
+        self.assertEqual(proof["archive_sha256"], hashlib.sha256(archive.read_bytes()).hexdigest())
+        venues = self.repo / "schools" / self.school / "venues.csv"
+        venues.write_bytes(staged + b"\n")
+        with self.assertRaisesRegex(ValueError, "outside exact sealed"):
+            verify_archived_chronology(self.repo, approved, staged_venues_bytes=staged)
+        venues.write_bytes(staged)
+        archive.write_text("{}")
+        with self.assertRaisesRegex(ValueError, "differs from exact approved"):
+            verify_archived_chronology(self.repo, approved, staged_venues_bytes=staged)
+
+    def test_exact_owner_sealed_game_site_suffix_preserves_all_original_venues(self):
+        from home_chronology_publication_authority import verify_archived_chronology
+        from onboarding_plan import _apply_sealed_game_site_venue_relationship_patches
+        from venue_reference import REQUIRED_VENUE_COLUMNS, REQUIRED_NAME_COLUMNS, normalized_venue_name
+        f = self.fixture
+        for row in f.frozen + f.staged:
+            row.update(aliases="", city="Example", state="VA",
+                       first_assigned_game="", last_assigned_game="")
+        for row in f.registry:
+            row.update({name: row.get(name, "") for name in REQUIRED_VENUE_COLUMNS})
+            row.update(display_name=row["venue_key"].title(), city="Example", state="VA")
+        new = {name: "" for name in REQUIRED_VENUE_COLUMNS}
+        new.update(venue_key="tournament-hall", venue_id="VEN-000003",
+                   display_name="Tournament Hall", city="Example", state="VA")
+        f.registry.append(new)
+        refs = self.repo / "data/reference"
+        (refs / "venues.csv").write_bytes(render(f.registry))
+        names = []
+        for venue in f.registry:
+            row = {name: "" for name in REQUIRED_NAME_COLUMNS}
+            row.update(venue_id=venue["venue_id"], venue_name=venue["display_name"],
+                       normalized_name=normalized_venue_name(venue["display_name"]),
+                       name_type="PROJECT_DISPLAY")
+            names.append(row)
+        (refs / "venue-names.csv").write_bytes(render(names))
+        venues = self.repo / "schools" / self.school / "venues.csv"
+        staged = render(f.staged)
+        venues.write_bytes(staged)
+        self.manifest["package_member_sha256"]["venues.csv"] = hashlib.sha256(staged).hexdigest()
+        self.manifest[PROOF_FIELD] = f.prove()
+        approved, _ = self.approve()
+        # This synthetic seal represents an already-approved exact game-site
+        # delta. The real appender and independent existing suffix verifier
+        # must agree; the original principal chronology remains untouched.
+        approved["decisions"] = [{
+            "decision_id": "fixture-1", "category": "discrepancy",
+            "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+            "source_game_id": "fixture-game", "source_game_date": "1975-01-01",
+            "resolution_basis": "exact owner-approved site",
+            "source_patch": {"curated_venue_name": "Tournament Hall", "city": "Example", "state": "VA"},
+            "venue_relationship_patch": {"venue_id": "VEN-000003", "venue_key": "tournament-hall"},
+        }]
+        approved.pop("approved_plan_hash")
+        approved["approved_plan_hash"] = sha256_text(canonical_json(approved))
+        self.assertEqual(_apply_sealed_game_site_venue_relationship_patches(self.repo, approved), 1)
+        applied = venues.read_bytes()
+        self.assertTrue(applied.startswith(staged))
+        archive_approved_plan(self.repo, approved, chronology_preapply_venues=staged)
+        self.freeze.unlink()
+        proof = verify_archived_chronology(self.repo, approved, staged_venues_bytes=staged)
+        self.assertEqual(proof["sealed_game_site_additions"], 1)
+        for altered in (applied.replace(b"exact owner-approved site", b"unapproved basis"),
+                        applied.replace(b"facility history", b"altered history", 1),
+                        applied + b"\n"):
+            venues.write_bytes(altered)
+            with self.assertRaisesRegex(ValueError, "outside exact sealed"):
+                verify_archived_chronology(self.repo, approved, staged_venues_bytes=staged)
+
     def test_missing_proof_blocks_approval(self):
         del self.manifest[PROOF_FIELD]
         with self.assertRaisesRegex(WorkflowError, 'identity proof absent'):

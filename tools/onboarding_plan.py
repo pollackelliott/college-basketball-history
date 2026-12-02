@@ -10239,14 +10239,24 @@ def apply_publication_decisions(
     return dict(counts)
 
 
-def archive_approved_plan(repo: Path, approved: dict[str, Any]) -> Path:
+def archive_approved_plan(
+    repo: Path, approved: dict[str, Any], *, chronology_preapply_venues: bytes | None = None,
+) -> Path:
     directory = repo / "data/reconciliation/onboarding-decisions"
     directory.mkdir(parents=True, exist_ok=True)
     name = f"{approved['school_key']}-{approved['approved_plan_hash'][:12]}.json"
     path = directory / name
     payload = dict(approved)
-    from home_chronology_publication_authority import SEALED_FIELD
-    _verify_sealed_chronology(repo, approved)
+    from home_chronology_publication_authority import SEALED_FIELD, verify_applied_chronology
+    if chronology_preapply_venues is None:
+        _verify_sealed_chronology(repo, approved)
+    else:
+        if SEALED_FIELD not in payload:
+            raise WorkflowError("post-apply chronology archive requires sealed authority")
+        try:
+            verify_applied_chronology(repo, approved, staged_venues_bytes=chronology_preapply_venues)
+        except (ValueError, KeyError, TypeError, OSError) as exc:
+            raise WorkflowError(f"chronology archive blocked: {exc}") from exc
     encoded = (json.dumps(payload, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
     if SEALED_FIELD in payload:
         unhashed = dict(payload)

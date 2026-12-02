@@ -258,6 +258,9 @@ class RemoteStage2OpponentDisplayRecoveryTests(unittest.TestCase):
         ), patch.object(
             runner, "git_show_bytes", side_effect=fake_show
         ), patch.object(
+            runner, "verify_census_and_freeze_authority",
+            return_value={"freeze_bytes": freeze, "phase0_preview_bytes": None},
+        ) as authenticate, patch.object(
             runner,
             "finalize_stage2_opponent_display_successor",
             return_value="1" * 40,
@@ -273,8 +276,10 @@ class RemoteStage2OpponentDisplayRecoveryTests(unittest.TestCase):
                 )
             finally:
                 os.chdir(old_cwd)
+        authenticate.assert_called_once_with(json.loads(original_bytes), control_parent)
         finalize.assert_called_once()
         kwargs = finalize.call_args.kwargs
+        self.assertIsNone(kwargs["phase0_preview_bytes"])
         self.assertEqual(
             kwargs["publication_cas"],
             "RECOVERY_ADOPTION_EXACT_MATCH",

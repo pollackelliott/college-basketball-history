@@ -385,9 +385,23 @@ def run_sealed_apply_tool(
     if release.get("base_commit") != predecessor_sha:
         raise Stop("STAGE2_SEALED_APPLY_RELEASE_BASE_MISMATCH")
 
+    from home_chronology_publication_authority import SEALED_FIELD, verify_archived_chronology
+    approved = json.loads(authority["approved_plan_bytes"])
+    chronology_proof = None
+    if SEALED_FIELD in approved:
+        try:
+            staged_venues = git_show_bytes(predecessor_sha, f"schools/{school_key}/venues.csv", cwd=repo)
+            chronology_proof = verify_archived_chronology(repo, approved, staged_venues_bytes=staged_venues)
+        except (ValueError, KeyError, TypeError, OSError) as exc:
+            raise Stop(f"STAGE2_SEALED_APPLY_CHRONOLOGY_ARCHIVE_INVALID:{exc}") from exc
+        if chronology_proof != release.get("execution", {}).get("principal_chronology_preservation"):
+            raise Stop("STAGE2_SEALED_APPLY_CHRONOLOGY_PROOF_MISMATCH")
+
     changed = sorted(str(path) for path in (release.get("changed_paths") or []))
     if not changed:
         raise Stop("STAGE2_SEALED_APPLY_NO_TRACKED_CHANGE")
+    if chronology_proof is not None and chronology_proof["archive_path"] not in changed:
+        raise Stop("STAGE2_SEALED_APPLY_CHRONOLOGY_ARCHIVE_NOT_IN_TRANSACTION")
     if len(changed) != authority["expected_changed_path_count"]:
         raise Stop("STAGE2_SEALED_APPLY_CHANGED_PATH_COUNT_MISMATCH")
 
@@ -483,6 +497,10 @@ def run_sealed_apply_tool(
     )
     if commit_changed != changed:
         raise Stop("STAGE2_SEALED_APPLY_PREPARED_PATH_MISMATCH")
+    if chronology_proof is not None and sha256_bytes(
+        git_show_bytes(prepared, chronology_proof["archive_path"], cwd=repo)
+    ) != chronology_proof["archive_sha256"]:
+        raise Stop("STAGE2_SEALED_APPLY_COMMITTED_CHRONOLOGY_ARCHIVE_MISMATCH")
 
     changed_hashes: dict[str, str] = {}
     deleted_paths: list[str] = []

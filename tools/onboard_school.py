@@ -2211,6 +2211,13 @@ def execute_approved_in_place(
     approved: dict[str, Any],
 ) -> dict[str, Any]:
     school_key = approved["school_key"]
+    from home_chronology_publication_authority import SEALED_FIELD, ordinary_seal_authority, verify_archived_chronology
+    chronology_preapply_venues = None
+    if SEALED_FIELD in approved:
+        # Authenticate the exact staged members before any sealed mutation.
+        if ordinary_seal_authority(repo, school_key) != approved[SEALED_FIELD]:
+            raise WorkflowError("sealed chronology authority differs from Phase 0 proof")
+        chronology_preapply_venues = (repo / "schools" / school_key / "venues.csv").read_bytes()
     correction_kind = approved.get("summary", {}).get(
         "correction_transaction_kind"
     )
@@ -2312,7 +2319,10 @@ def execute_approved_in_place(
         print("\n=== zero-delta inherited historical-state proof ===")
         print(json.dumps(zero_delta_historical_state_proof, sort_keys=True))
 
-    archive = archive_approved_plan(repo, approved)
+    archive = (
+        archive_approved_plan(repo, approved, chronology_preapply_venues=chronology_preapply_venues)
+        if chronology_preapply_venues is not None else archive_approved_plan(repo, approved)
+    )
     print(f"Archived sealed decisions: {archive.relative_to(repo)}")
 
     print("\n=== deterministic site build ===")
@@ -2343,7 +2353,12 @@ def execute_approved_in_place(
             "PASS: All-History expansion site nonregression; inherited full-gate "
             "status: " + expansion_site_nonregression["expanded_site_status"]
         )
+    chronology_proof = (
+        verify_archived_chronology(repo, approved, staged_venues_bytes=chronology_preapply_venues)
+        if chronology_preapply_venues is not None else None
+    )
     return {
+        **({"principal_chronology_preservation": chronology_proof} if chronology_proof is not None else {}),
         "correction_identity_patches": correction_identity_patches,
         "pre_ingest_source_patches": pre_ingest_source_patches,
         "pre_ingest_coverage": pre_ingest_coverage,
@@ -3054,6 +3069,11 @@ def transactional_apply(
     output_dir: Path,
 ) -> dict[str, Any]:
     ensure_clean_worktree(repo)
+    from home_chronology_publication_authority import SEALED_FIELD, verify_archived_chronology
+    chronology_preapply_venues = (
+        (repo / "schools" / approved["school_key"] / "venues.csv").read_bytes()
+        if SEALED_FIELD in approved else None
+    )
     before = tree_hashes(repo)
     with tempfile.TemporaryDirectory(prefix=f"onboard-{approved['school_key']}-") as temporary:
         rehearsal = Path(temporary) / "repository"
@@ -3096,6 +3116,10 @@ def transactional_apply(
         approved_plan=approved,
         **correction_gate_kwargs_from_approved(approved, execution),
     )
+    if chronology_preapply_venues is not None:
+        copied_proof = verify_archived_chronology(repo, approved, staged_venues_bytes=chronology_preapply_venues)
+        if copied_proof != execution.get("principal_chronology_preservation"):
+            raise WorkflowError("copied chronology authority differs from validated rehearsal")
     output_dir.mkdir(parents=True, exist_ok=True)
     manifest = {
         "schema_version": 1,

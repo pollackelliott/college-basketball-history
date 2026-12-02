@@ -205,6 +205,23 @@ class ExpansionTransportTests(unittest.TestCase):
         with self.assertRaisesRegex(WorkflowError, "Repository inputs changed"):
             verify_approved_plan(self.repo, approved, digest)
 
+    def test_applied_expansion_archive_survives_without_ignored_authority(self):
+        from home_chronology_publication_authority import verify_archived_chronology
+        from onboarding_plan import approve_plan, input_fingerprint
+        freeze, preview = self.raw()
+        restore_integration_freeze(self.repo, self.school, freeze, phase0_preview_bytes=preview)
+        plan = {"school_key": self.school, "decisions": [],
+                "input_fingerprint": input_fingerprint(self.repo, self.school)}
+        self.ordinary.plan.write_text(json.dumps(plan))
+        approved, _ = approve_plan(self.repo, self.ordinary.plan, self.ordinary.review,
+                                   "fixture-owner", approved_at="2026-12-02T00:00:00Z")
+        archive_approved_plan(self.repo, approved, chronology_preapply_venues=self.staged_venues)
+        self.ordinary.freeze.unlink()
+        self.ordinary.freeze.with_name("phase0-preview.json").unlink()
+        proof = verify_archived_chronology(self.repo, approved, staged_venues_bytes=self.staged_venues)
+        self.assertEqual(proof["workflow"], "ALL_HISTORY_EXPANSION")
+        self.assertEqual(proof["status"], "PASS")
+
     def test_nested_copy_preserves_exact_preview_after_existing_freeze_validator(self):
         freeze, preview = self.raw()
         restore_integration_freeze(self.repo, self.school, freeze, phase0_preview_bytes=preview)
