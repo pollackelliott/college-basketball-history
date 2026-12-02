@@ -890,18 +890,19 @@
     "air-force-venue-maintenance-0001",
     "air-force-stage1-0003",
     "air-force-phase0-0001",
-    "air-force-stage2-census-0001"
+    "air-force-stage2-census-0001",
+    "air-force-stage2-opponent-display-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:46915593651:1",
+  "active_operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "air-force-stage2-opponent-display-0001",
+  "active_request_sha256": "36772daacb85837382d0cc57f456a1cc8a131660185766fe48b83d4b2db53eb2",
+  "active_school_key": "air-force",
+  "active_target_branch": "data/air-force-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1775,8 +1776,11 @@
     "target_branch": "data/air-force-onboarding",
     "target_sha": "c1f8780c2f481d47780ce6d55cece65fcddbf51d"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46915593651",
+  "lock_acquisition_request_commit": "b557db8091c1312a01a1ed7668c4462e865c5875",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }

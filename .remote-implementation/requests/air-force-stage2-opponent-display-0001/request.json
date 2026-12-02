@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "air-force-stage2-opponent-display-0001",
+  "school_key": "air-force",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "029c52384332c5605e9550f471f345617e635074",
+  "previous_control_state_sha256": "c5b4d5bf2aefe3daf6437f4e067b7ad09232128c5ebc161d3ba88617ce94455a",
+  "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "target_branch": "data/air-force-onboarding",
+  "target_sha": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/air-force/air-force-phase0-0001/successor-manifest.json",
+    "sha256": "63520f161a40ad2c18ad503da94efd710b7cf58d41d8865f9d8c740b9f9b4db9"
+  },
+  "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
+  "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+  "creation_provenance": {
+    "origin": "Existing owner Stage 2 Proceed; independently fresh-verified air-force-stage2-census-0001, complete detected blocker population consists of three historical opponent display conflicts.",
+    "authorization": "Execute only the permanent census-bound opponent-display normalization for trinity-texas, washington-st-louis, westminster-utah, choosing stable existing project display authority via the permanent normalizer. Require exact dry-run population, no ambiguous identities, only permitted display field changes, unchanged source literals and semantic snapshot, repository validation and independent fresh equivalence. Regenerate Stage 2 using permanent runner. No historical decision, owner gate, sealed apply, release, or unrelated mutation."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": true,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "phase0_scope_supersession": false,
+    "release_presentation_refresh": false
+  },
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/air-force/air-force-stage2-census-0001/checkpoint-manifest.json",
+    "sha256": "0e023b5f384e255042ec2c46421f73b794c7bc565f7644ab799953632bb68cf0"
+  }
+}
