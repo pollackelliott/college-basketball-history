@@ -170,13 +170,17 @@ class ExpansionRelationshipTests(unittest.TestCase):
 
     def test_freeze_rejects_new_action_without_accounting(self):
         baseline, payload = self.fixture([self.addition], [], declaration=False)
-        with self.assertRaisesRegex(freeze.ExpansionFreezeError, "invalid support_action"):
+        with self.assertRaisesRegex(freeze.ExpansionFreezeError, "required chronology accounting absent"):
             freeze.validate_delta_payload(payload, baseline, SCHOOL, "1960-1961")
+        with self.assertRaisesRegex(freeze.ExpansionFreezeError, "invalid support_action"):
+            freeze.validate_delta_payload(payload, baseline, SCHOOL, "1960-1961",
+                                          require_chronology_accounting=False)
 
     def test_legacy_freeze_keeps_original_manifest_shape_and_actions(self):
         for v2 in (False, True):
             baseline, payload = self.fixture([], [], declaration=False, v2=v2)
-            validated = freeze.validate_delta_payload(payload, baseline, SCHOOL, "1960-1961")
+            validated = freeze.validate_delta_payload(payload, baseline, SCHOOL, "1960-1961",
+                                                      require_chronology_accounting=False)
             manifest = freeze.build_manifest(baseline, payload, validated, SCHOOL, "1960-1961")
             self.assertNotIn("venue_relationship_contract", manifest)
             _, census = stage1.build_candidate(baseline, payload, validated)

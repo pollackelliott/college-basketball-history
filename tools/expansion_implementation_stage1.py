@@ -1261,12 +1261,17 @@ def stage1(repo: Path, school: str, artifact: Path, expected_sha: str,
     if (verified["school_key"], verified["research_base_sha"]) != (school, research_base):
         raise Stage1Stop("Research Freeze school or immutable research_base_sha mismatch")
     baseline = authenticate_baseline(repo, school, research_base)
-    with zipfile.ZipFile(artifact) as archive:
+    artifact_bytes = artifact.read_bytes()
+    if sha256(artifact_bytes) != verified["zip_sha256"]:
+        raise Stage1Stop("Expansion Research Freeze changed after fresh verification")
+    with zipfile.ZipFile(io.BytesIO(artifact_bytes)) as archive:
         members = {name: archive.read(name) for name in archive.namelist()}
         manifest = json.loads(members["expansion-freeze.json"])
         payload = {name: raw for name, raw in members.items() if name != "expansion-freeze.json"}
-    validated = validate_delta_payload(payload, baseline, school,
-                                      manifest["researched_inception_season"])
+    validated = validate_delta_payload(
+        payload, baseline, school, manifest["researched_inception_season"],
+        require_chronology_accounting=verified["principal_chronology_applicability"]["accounting_required"],
+    )
     materialization_baseline, materialized_validated, current_main_reconciliation, rebase_blockers = (
         prepare_current_main_identity_rebase(
             repo,
