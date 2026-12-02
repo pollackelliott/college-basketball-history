@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "air-force-stage1-0003",
+  "request_id": "air-force-phase0-0001",
   "school_key": "air-force",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "57f458b90bc51b7ce28033d40979b905515ca89c",
-  "previous_control_state_sha256": "ac2431881915715485547de32c7926264f939ee4f3e1103493177eeac1056071",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "347b9a3460e94c407c88d05bd13cfe0bed0f7d94",
+  "previous_control_state_sha256": "73272f6234767711696598b372bda0d212dcadc046f714673318bccff56aa5c0",
   "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
   "research_checkpoint": {
     "sha256": "28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a",
@@ -23,14 +23,14 @@
   },
   "conference_reconciliation": null,
   "creation_provenance": {
-    "origin": "Same Air Force Stage 1: guarded DePaul Alumni Hall shared venue maintenance PR #757 merged with exact Production proof on db575b1533f194e83936b330c81ed6967e361106.",
-    "authorization": "Control Center's explicit maintenance authorization and owner exact Preview approval cover this complete read-only Stage 1 rerun. Preserve original Research Freeze, immutable research base, and exact 28-entry reconciliation map; re-inventory all venue, conference and program references on refreshed main. Do not begin Phase 0 or Integration Freeze. Preserve Air Force Cadet Gymnasium 1958–1968, Clune Arena 1968–Present, both PRIMARY_HOME, and 19 accepted early HOME unresolved-building assignments with locality evidence."
+    "origin": "Owner Proceed after Production-verified shared venue maintenance PR #757 and clean complete Stage 1 checkpoint air-force-stage1-0003.",
+    "authorization": "Ordinary serialized Phase 0 only: establish current-main Integration Freeze and stable Phase 0 with independent fresh verification. Preserve exact original Research Freeze, all 28 mappings, 1960-03-07 DePaul HOME / Air Force ROAD ruling, Cadet Gymnasium 1958-1968 and Clune Arena 1968-Present PRIMARY_HOME, and all 19 accepted early HOME unresolved-building assignments with locality evidence. No Stage 2, owner gates, release or unrelated maintenance."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
-    "phase0": false,
+    "phase0": true,
     "recovery": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
@@ -48,5 +48,16 @@
     "venue_identity_maintenance": false,
     "phase0_scope_supersession": false,
     "release_presentation_refresh": false
+  },
+  "target_branch": "data/air-force-onboarding",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/air-force/air-force-stage1-0003/checkpoint-manifest.json",
+    "sha256": "7583ef4980dca265052ce85cb2bee0cff8262b63276d50d9856970485e885c25"
+  },
+  "history_scope": {
+    "start_season": "1957-1958",
+    "basis": "TOP_LEVEL_INTERVALS",
+    "intervals": "1957-58+",
+    "notes": "Accepted immutable complete-institutional Air Force Research Freeze confirms varsity inception 1956-57 and top-level classification 1957-58+, identical to current reference scope. The compatibility history_start_season field identifies the first top-level interval, not program inception or a publication filter. Preserve all 1,928 frozen competitive games, 1956-57 through completed 2025-26, under INCEPTION_THROUGH_PRESENT; first season NON_D1. Owner-approved NON_D1 scan: 47 identities, 251 games."
   }
 }
