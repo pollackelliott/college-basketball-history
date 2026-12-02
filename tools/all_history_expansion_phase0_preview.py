@@ -288,6 +288,22 @@ def preview_phase0(repo: Path, frozen: Path, output: Path) -> dict:
             "PHASE0_PREVIEW_GLOBAL_REGISTRATION_COUNT_CHANGED")
     candidate={name:(frozen/name).read_bytes() for name in PACKAGE_FILES}
     candidate["venues.csv"]=render_csv(venue_fields,rebased_local)
+    from home_chronology_publication_authority import build_identity_proof, verify_staged_identity_proof
+    try:
+        chronology_identity_proof = build_identity_proof(
+            school_key=school, research_base_sha=manifest["research_base_sha"],
+            source_notes_bytes=candidate["source-notes.md"], frozen_venues_bytes=(frozen/"venues.csv").read_bytes(),
+            staged_venues_bytes=candidate["venues.csv"], registry_rows=rebased_global,
+            venue_mappings=venue_mappings,
+        )
+        if chronology_identity_proof is not None:
+            verify_staged_identity_proof(
+                chronology_identity_proof, school_key=school, research_base_sha=manifest["research_base_sha"],
+                source_notes_bytes=candidate["source-notes.md"], staged_venues_bytes=candidate["venues.csv"],
+                registry_rows=rebased_global,
+            )
+    except (ValueError, KeyError, TypeError) as exc:
+        raise IntegrationAuthorityError(f"PHASE0_PREVIEW_CHRONOLOGY_IDENTITY_PROOF_FAILED:{exc}") from exc
     # These are staged bytes only. Reference CSV serialization is deterministic.
     global_changes={
         "data/reference/programs.csv":render_csv(program_fields,post_programs),
@@ -325,6 +341,8 @@ def preview_phase0(repo: Path, frozen: Path, output: Path) -> dict:
         "new_global_venue_ids_and_keys":[{"venue_id":x["venue_id"],
                     "venue_key":x["venue_key"]} for x in registered],
         "rebased_venue_mapping_count":len(venue_mappings),
+        **({"principal_chronology_identity_proof": chronology_identity_proof}
+           if chronology_identity_proof is not None else {}),
         "inherited_venue_rows_preserved_without_rebase":len(old_venues),
         "supplemental_venue_rows_rebased":len(new_venues),
         **({"venue_relationship_contract": VENUE_RELATIONSHIP_CONTRACT,

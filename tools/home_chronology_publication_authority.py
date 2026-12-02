@@ -1,0 +1,193 @@
+"""Bind immutable Research chronology to authenticated Phase 0 identity mappings.
+
+The caller owns archive and transaction authentication. This helper performs
+no registration, historical adjudication, or publication activation. It never
+rewrites the independently authored source-notes declaration.
+"""
+from __future__ import annotations
+
+import copy
+import csv
+import hashlib
+import io
+import json
+
+from home_chronology_accounting import accounting_report, read_accounting_block
+from home_chronology_contract import relationship_identity, project_primary_rows
+
+KIND = "HOME_CHRONOLOGY_PHASE0_IDENTITY_PROOF_V1"
+
+
+def _sha(data):
+    return hashlib.sha256(data).hexdigest()
+
+
+def _json_sha(value):
+    return _sha((json.dumps(value, ensure_ascii=False, sort_keys=True,
+                            separators=(",", ":")) + "\n").encode("utf-8"))
+
+
+def _rows(data):
+    return list(csv.DictReader(io.StringIO(data.decode("utf-8-sig"), newline="")))
+
+
+def _principal_by_identity(school, rows, *, registered):
+    result = {}
+    for row in rows:
+        if not project_primary_rows(school, [row], strict=True, require_registered=registered):
+            continue
+        identity = relationship_identity(row)
+        if identity in result:
+            raise ValueError("duplicate principal relationship in Phase 0 proof")
+        result[identity] = row
+    return result
+
+
+def build_identity_proof(*, school_key, research_base_sha, source_notes_bytes,
+                         frozen_venues_bytes, staged_venues_bytes, registry_rows,
+                         venue_mappings):
+    """Resolve declared identities only through exact authenticated rebase outputs.
+
+    Ordinary rebase may emit repeated mappings for several tenures. Expansion
+    emits only physical anchors; inherited rows may remain exact and unmapped.
+    Validate all declared relationships before and after the representation
+    transition, including the zero-game and zero-relationship cases.
+    """
+    original = read_accounting_block(source_notes_bytes.decode("utf-8-sig"))
+    if original is None:
+        return None
+    if not research_base_sha:
+        raise ValueError("authenticated chronology Research base required")
+    frozen = _rows(frozen_venues_bytes)
+    staged = _rows(staged_venues_bytes)
+    report = accounting_report(original, frozen, school_key=school_key,
+                               research_base_sha=research_base_sha, required=True)
+    if report["status"] != "MECHANICALLY_READY":
+        raise ValueError("frozen chronology blocked: " + "; ".join(report["errors"]))
+    before = _principal_by_identity(school_key, frozen, registered=False)
+    after = _principal_by_identity(school_key, staged, registered=True)
+    mappings = {}
+    for mapping in venue_mappings:
+        key = mapping["venue_key"].strip()
+        target = (mapping["research_venue_id"].strip(), mapping["final_venue_key"].strip(),
+                  mapping["final_venue_id"].strip())
+        if key and target[1] and target[2]:
+            mappings.setdefault(key, set()).add(target)
+    registered = {}
+    ids = {}
+    for row in registry_rows:
+        key, vid = row["venue_key"].strip(), row["venue_id"].strip()
+        registered.setdefault(key, []).append(vid)
+        ids.setdefault(vid, []).append(key)
+    resolved = copy.deepcopy(original)
+    bindings, final_to_original = {}, {}
+    used = set()
+    for record in resolved["principal_relationships"]:
+        identity = tuple(record["identity"])
+        row = before[identity]
+        key, old_id = identity[1], row["venue_id"].strip()
+        candidates = mappings.get(key, set())
+        if candidates:
+            if len(candidates) != 1:
+                raise ValueError("ambiguous principal physical-key rebase: " + key)
+            research_id, final_key, final_id = next(iter(candidates))
+            if old_id != research_id:
+                raise ValueError("principal rebase research ID mismatch: " + key)
+        else:
+            # Only an exact, already registered inherited identity may have no
+            # mapping. Never select a final building by name or geography.
+            final_key, final_id = key, old_id
+        if not final_id or registered.get(final_key) != [final_id] or ids.get(final_id) != [final_key]:
+            raise ValueError("principal rebase lacks exact registered physical identity: " + key)
+        if final_to_original.setdefault(final_key, key) != key:
+            raise ValueError("principal rebase collapses distinct physical keys")
+        target_identity = (identity[0], final_key, *identity[2:])
+        if target_identity in used or target_identity not in after or after[target_identity]["venue_id"].strip() != final_id:
+            raise ValueError("principal relationship not preserved by identity rebase: " + key)
+        used.add(target_identity)
+        if any(row.get(field, "") != after[target_identity].get(field, "") for field in
+               ("canonical_name", "source_basis", "site_rule", "relationship_type", "relationship_start",
+                "relationship_end", "relationship_date_precision")):
+            raise ValueError("principal historical evidence changed during identity rebase: " + key)
+        binding = {"research_venue_key": key, "research_venue_id": old_id,
+                   "final_venue_key": final_key, "final_venue_id": final_id}
+        if bindings.setdefault(key, binding) != binding:
+            raise ValueError("inconsistent principal physical mapping across tenures")
+        record["identity"] = list(target_identity)
+    if used != set(after):
+        raise ValueError("unaccounted staged principal relationship")
+    final = accounting_report(resolved, staged, school_key=school_key,
+                              research_base_sha=research_base_sha, required=True, require_registered=True)
+    if final["status"] != "MECHANICALLY_READY":
+        raise ValueError("staged chronology blocked: " + "; ".join(final["errors"]))
+    return {"kind": KIND, "school_key": school_key, "research_base_sha": research_base_sha,
+            "source_notes_sha256": _sha(source_notes_bytes),
+            "original_accounting_sha256": _json_sha(original),
+            "frozen_venues_sha256": _sha(frozen_venues_bytes),
+            "staged_venues_sha256": _sha(staged_venues_bytes),
+            "physical_bindings": [bindings[key] for key in sorted(bindings)],
+            "resolved_accounting": resolved}
+
+
+def verify_staged_identity_proof(proof, *, school_key, research_base_sha,
+                                 source_notes_bytes, staged_venues_bytes, registry_rows):
+    """Verify proof already authenticated by its containing transaction/manifest.
+
+    The exact Phase 0 member hashes are checked here. The original archive
+    and frozen venue hash must be authenticated by the outer lifecycle caller;
+    this function is not an alternative to fresh Phase 0 replay.
+    """
+    if not isinstance(proof, dict) or set(proof) != {
+            "kind", "school_key", "research_base_sha", "source_notes_sha256",
+            "original_accounting_sha256", "frozen_venues_sha256", "staged_venues_sha256",
+            "physical_bindings", "resolved_accounting"}:
+        raise ValueError("invalid chronology identity proof schema")
+    import re
+    if (proof["kind"] != KIND or proof["school_key"] != school_key
+            or not research_base_sha or proof["research_base_sha"] != research_base_sha
+            or any(not isinstance(proof[field], str) or not re.fullmatch(r"[0-9a-f]{64}", proof[field])
+                   for field in ("frozen_venues_sha256", "staged_venues_sha256", "original_accounting_sha256", "source_notes_sha256"))
+            or proof["source_notes_sha256"] != _sha(source_notes_bytes)
+            or proof["staged_venues_sha256"] != _sha(staged_venues_bytes)):
+        raise ValueError("chronology identity proof authority or member hash mismatch")
+    original = read_accounting_block(source_notes_bytes.decode("utf-8-sig"))
+    if original is None or _json_sha(original) != proof["original_accounting_sha256"]:
+        raise ValueError("original chronology declaration mismatch")
+    from home_chronology_accounting import validate_accounting
+    identities = validate_accounting(original, school_key=school_key, research_base_sha=research_base_sha)
+    bindings = proof["physical_bindings"]
+    if not isinstance(bindings, list):
+        raise ValueError("invalid chronology physical binding population")
+    mapping = {}
+    used_ids, used_keys = set(), set()
+    for item in bindings:
+        if (not isinstance(item, dict) or set(item) != {"research_venue_key", "research_venue_id", "final_venue_key", "final_venue_id"}
+                or any(not isinstance(v, str) for v in item.values())):
+            raise ValueError("invalid chronology physical binding")
+        key, target, vid = (item[k] for k in ("research_venue_key", "final_venue_key", "final_venue_id"))
+        if not key or not target or not vid or key in mapping or target in used_keys or vid in used_ids:
+            raise ValueError("ambiguous chronology physical binding")
+        if ([r["venue_id"].strip() for r in registry_rows if r["venue_key"].strip() == target] != [vid]
+                or [r["venue_key"].strip() for r in registry_rows if r["venue_id"].strip() == vid] != [target]):
+            raise ValueError("chronology physical binding registry mismatch")
+        mapping[key] = item
+        used_keys.add(target)
+        used_ids.add(vid)
+    if set(mapping) != {identity[1] for identity in identities}:
+        raise ValueError("chronology physical binding population mismatch")
+    resolved = copy.deepcopy(original)
+    staged = _rows(staged_venues_bytes)
+    actual = _principal_by_identity(school_key, staged, registered=True)
+    for record in resolved["principal_relationships"]:
+        identity = record["identity"]
+        item = mapping[identity[1]]
+        identity[1] = item["final_venue_key"]
+        if tuple(identity) not in actual or actual[tuple(identity)]["venue_id"].strip() != item["final_venue_id"]:
+            raise ValueError("chronology staged relationship identity mismatch")
+    if resolved != proof["resolved_accounting"]:
+        raise ValueError("resolved chronology declaration drift")
+    final = accounting_report(resolved, staged, school_key=school_key,
+                              research_base_sha=research_base_sha, required=True, require_registered=True)
+    if final["status"] != "MECHANICALLY_READY":
+        raise ValueError("staged chronology blocked: " + "; ".join(final["errors"]))
+    return resolved

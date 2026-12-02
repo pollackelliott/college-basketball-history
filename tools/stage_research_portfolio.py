@@ -2500,6 +2500,7 @@ def main(argv=None, *, scope_successor_replay=None) -> int:
             package_root.mkdir()
             copy_package(package, package_root)
 
+            frozen_chronology_venues = (package_root / "venues.csv").read_bytes()
             local_fields, local_venues = load_csv(package_root / "venues.csv")
             opponent_fields, local_opponents = load_csv(
                 package_root / "opponents.csv"
@@ -2723,6 +2724,25 @@ def main(argv=None, *, scope_successor_replay=None) -> int:
                 )
             notes_path.write_text(notes, encoding="utf-8")
 
+            from home_chronology_publication_authority import build_identity_proof, verify_staged_identity_proof
+            try:
+                chronology_notes = (package_root / "source-notes.md").read_bytes()
+                chronology_staged = (package_root / "venues.csv").read_bytes()
+                chronology_identity_proof = build_identity_proof(
+                    school_key=args.school_key, research_base_sha=args.research_base,
+                    source_notes_bytes=chronology_notes, frozen_venues_bytes=frozen_chronology_venues,
+                    staged_venues_bytes=chronology_staged, registry_rows=global_venues,
+                    venue_mappings=mappings,
+                )
+                if chronology_identity_proof is not None:
+                    verify_staged_identity_proof(
+                        chronology_identity_proof, school_key=args.school_key,
+                        research_base_sha=args.research_base, source_notes_bytes=chronology_notes,
+                        staged_venues_bytes=chronology_staged, registry_rows=global_venues,
+                    )
+            except (ValueError, KeyError, TypeError) as exc:
+                raise WorkflowError(f"Phase 0 chronology identity proof failed: {exc}") from exc
+
             staged_hashes = {
                 name: sha256_file(package_root / name)
                 for name in REQUIRED_PACKAGE_FILES
@@ -2745,6 +2765,8 @@ def main(argv=None, *, scope_successor_replay=None) -> int:
                     "snapshot": semantic_snapshot,
                 },
                 "venue_mapping": mappings,
+                **({"principal_chronology_identity_proof": chronology_identity_proof}
+                   if chronology_identity_proof is not None else {}),
                 "program_alias_mapping": program_alias_mappings,
                 "conference_mapping": conference_mappings,
                 "conference_reconciliation": conference_meta,
