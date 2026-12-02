@@ -1,28 +1,30 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "air-force-venue-maintenance-0001",
+  "request_id": "air-force-stage1-0003",
   "school_key": "air-force",
-  "operation": "VENUE_IDENTITY_MAINTENANCE",
-  "previous_control_state_commit": "405bc378b2339d1160e74fdb789df778f247cf8f",
-  "previous_control_state_sha256": "a54c9fe1375aecc98c53b4922ffce2831f185ba5b41468aeaad48cd7c25c37da",
-  "expected_protected_main_sha": "c2efafbf3352202b26761b9f6108a3b18a78acd1",
-  "target_branch": "maintenance/air-force-depaul-alumni-hall",
-  "venue_maintenance_spec": {
-    "path": ".remote-implementation/inputs/air-force-venue-maintenance-0001/venue-maintenance-spec.json",
-    "sha256": "5f2b73e3b68d16bc57bca4f8c398ce09108016637b58a341430f80ee10a9853c"
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "57f458b90bc51b7ce28033d40979b905515ca89c",
+  "previous_control_state_sha256": "ac2431881915715485547de32c7926264f939ee4f3e1103493177eeac1056071",
+  "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "research_checkpoint": {
+    "sha256": "28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a",
+    "research_base_sha": "3f5a15458aa468347e56e669327d6fe4c9c6ee69",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "56e59b1c9a7e8891a60dc5fc732de13c04c05d5a",
+      "path_prefix": ".remote-implementation/transports/air-force/air-force-stage1-0001/part-",
+      "part_count": 16
+    }
   },
-  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/air-force-depaul-alumni-hall.json",
-  "expected_plan_sha256": "c92451b8c2620645d11ed5421e2bd0240bfb5f8b7d2b2244d109e21525e2001a",
-  "maintenance_authorization": {
-    "approved": true,
-    "authority_kind": "CONTROL_CENTER_EXPLICIT",
-    "spec_sha256": "5f2b73e3b68d16bc57bca4f8c398ce09108016637b58a341430f80ee10a9853c",
-    "authorization_basis": "2026-12-01 Control Center explicit guarded venue identity maintenance authorization: retain VEN-000006, absorb VEN-001028, preserve both names and all ten accepted Loyola HOME games, literal source evidence and H/A/N; permanently exclude VEN-000800. Exact approved plan: c92451b8c2620645d11ed5421e2bd0240bfb5f8b7d2b2244d109e21525e2001a. Authorized impact: 10 canonical venue references and provenance markers, 1 Loyola venue row, 1 name reassignment, 1 duplicate retirement, zero other school rows, source assertions, NCAA evidence or geography corrections; only deterministic regenerated public JSON consequences."
+  "venue_reconciliation": {
+    "path": ".remote-implementation/inputs/air-force-stage1-0002/venue-reconciliation.json",
+    "sha256": "0d2fe446d4a57e742f5667346a7efbecf1c90867bb3948c93c794c69a52a75e8"
   },
+  "conference_reconciliation": null,
   "creation_provenance": {
-    "origin": "Air Force Stage 1 sole remaining shared-venue identity blocker; accepted permanent read-only planner run 46761808654 after merged tooling PR 755.",
-    "authorization": "Control Center explicitly approved this exact guarded transaction on 2026-12-01. No Phase 0, Stage 2, owner gate, release, recovery or merge authority in this request. Require fresh successor-tree equivalence; inspect exact impact and separately obtain applicable Preview approval before maintenance PR merge."
+    "origin": "Same Air Force Stage 1: guarded DePaul Alumni Hall shared venue maintenance PR #757 merged with exact Production proof on db575b1533f194e83936b330c81ed6967e361106.",
+    "authorization": "Control Center's explicit maintenance authorization and owner exact Preview approval cover this complete read-only Stage 1 rerun. Preserve original Research Freeze, immutable research base, and exact 28-entry reconciliation map; re-inventory all venue, conference and program references on refreshed main. Do not begin Phase 0 or Integration Freeze. Preserve Air Force Cadet Gymnasium 1958–1968, Clune Arena 1968–Present, both PRIMARY_HOME, and 19 accepted early HOME unresolved-building assignments with locality evidence."
   },
   "authority": {
     "owner_gate_1": false,
@@ -43,7 +45,7 @@
     "release_preview_verify": false,
     "release_gate2_approval": false,
     "release_production_proof": false,
-    "venue_identity_maintenance": true,
+    "venue_identity_maintenance": false,
     "phase0_scope_supersession": false,
     "release_presentation_refresh": false
   }
