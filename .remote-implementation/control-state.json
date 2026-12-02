@@ -887,17 +887,18 @@
     "san-jose-state-release-production-proof-0001",
     "air-force-stage1-0001",
     "air-force-stage1-0002",
-    "air-force-venue-maintenance-0001"
+    "air-force-venue-maintenance-0001",
+    "air-force-stage1-0003"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "air-force-stage1-0003",
+  "active_request_sha256": "bdaa9636fa12fa59d0cbdc8014b43a6368ccac1c76c3b17eeb8f89781d71b5bf",
+  "active_school_key": "air-force",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -1772,8 +1773,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/air-force/air-force-venue-maintenance-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "b89accb0d146846e46b6767e98a1ef99d9ae2cf8dc0053493380b4cbf966b6ef"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "46901987273",
+  "lock_acquisition_request_commit": "accda205427fe3be5f01d50ea63e6e233c069f61",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE1_RUNNING"
 }
