@@ -25,6 +25,8 @@ from stage_research_portfolio import (
 )
 from stage1_venue_reconciliation import load_venue_reconciliation
 from expansion_implementation_stage1 import render_csv
+from expansion_venue_phase0_contract import CONTRACT as VENUE_RELATIONSHIP_CONTRACT, partition_relationships, registration_anchor_rows
+from expansion_venue_phase0_rebase import rebase_relationships
 from all_history_expansion_venue_guard import census as venue_identity_census, require_clean as require_venue_identity_clean
 
 
@@ -144,7 +146,21 @@ def preview_phase0(repo: Path, frozen: Path, output: Path) -> dict:
                 (b["source_opponent_label"],b["canonical_opponent_key"])
                 for a,b in zip(opponents[:len(old_opponents)],old_opponents)),
             "PHASE0_PREVIEW_INHERITED_OPPONENT_ORDER_OR_IDENTITY_CHANGED")
-    new_venues=venues[len(old_venues):]
+    relationship_partition = None
+    if manifest.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT:
+        census = json.loads((frozen/STAGE1_REPORT).read_bytes())["census"]
+        require(census.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT,
+                "PHASE0_PREVIEW_VENUE_RELATIONSHIP_CONTRACT_DRIFT")
+        relationship_partition = partition_relationships(
+            old_venues, venues, census["venue_support_provenance"],
+            manifest["venue_support_actions"],
+        )
+        require(relationship_partition == manifest.get("venue_relationship_partition")
+                == census.get("venue_relationship_partition"),
+                "PHASE0_PREVIEW_VENUE_RELATIONSHIP_PARTITION_DRIFT")
+        new_venues = registration_anchor_rows(venues, relationship_partition)
+    else:
+        new_venues=venues[len(old_venues):]
     new_opponents=opponents[len(old_opponents):]
     existing_other_venues=load_existing_school_venues(
         repo,exclude_school_key=school
@@ -231,15 +247,22 @@ def preview_phase0(repo: Path, frozen: Path, output: Path) -> dict:
     # cannot accidentally compare the mutated list against itself.
     original_global_venues=[dict(x) for x in global_venues]
     original_global_names=[dict(x) for x in global_names]
-    rebased_new,rebased_global,rebased_names,venue_mappings = rebase_venues(
-        school,new_venues,global_venues,global_names,
-        existing_school_venues=existing_other_venues,
-        venue_reconciliation=venue_reconciliation,
-        source_games=supplemental_sources,
-    )
-    require(len(rebased_new)==len(new_venues),
-            "PHASE0_PREVIEW_SUPPLEMENTAL_VENUE_POPULATION_CHANGED")
-    rebased_local=venues[:len(old_venues)]+rebased_new
+    if relationship_partition is not None:
+        rebased_local, rebased_global, rebased_names, venue_mappings = rebase_relationships(
+            school, venues, relationship_partition, new_venues, global_venues, global_names,
+            existing_school_venues=existing_other_venues,
+            venue_reconciliation=venue_reconciliation, source_games=sources,
+        )
+    else:
+        rebased_new,rebased_global,rebased_names,venue_mappings = rebase_venues(
+            school,new_venues,global_venues,global_names,
+            existing_school_venues=existing_other_venues,
+            venue_reconciliation=venue_reconciliation,
+            source_games=supplemental_sources,
+        )
+        require(len(rebased_new)==len(new_venues),
+                "PHASE0_PREVIEW_SUPPLEMENTAL_VENUE_POPULATION_CHANGED")
+        rebased_local=venues[:len(old_venues)]+rebased_new
     require(len(rebased_local)==len(venues),
             "PHASE0_PREVIEW_SCHOOL_VENUE_POPULATION_CHANGED")
     before_by_id={v["venue_id"]:v for v in original_global_venues}
@@ -304,6 +327,10 @@ def preview_phase0(repo: Path, frozen: Path, output: Path) -> dict:
         "rebased_venue_mapping_count":len(venue_mappings),
         "inherited_venue_rows_preserved_without_rebase":len(old_venues),
         "supplemental_venue_rows_rebased":len(new_venues),
+        **({"venue_relationship_contract": VENUE_RELATIONSHIP_CONTRACT,
+            "venue_relationship_partition": relationship_partition,
+            "supplemental_relationship_count": relationship_partition["appended_relationship_count"]}
+           if relationship_partition is not None else {}),
         "alias_reconciliation_count":len(alias_actions),
         "six_file_preview_sha256":{n:sha256(data) for n,data in sorted(candidate.items())},
         "global_reference_preview_sha256":{n:sha256(data) for n,data in sorted(global_changes.items())},

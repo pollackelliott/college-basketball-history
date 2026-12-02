@@ -1757,6 +1757,7 @@ def rebase_venues(
     venue_reconciliation: dict[str, dict[str, Any]] | None = None,
     source_games: list[dict[str, str]] | None = None,
     summary_match_rows_out: list[dict[str, str]] | None = None,
+    refresh_assignment_summaries: bool = True,
 ) -> tuple[
     list[dict[str, str]],
     list[dict[str, str]],
@@ -2253,7 +2254,7 @@ def rebase_venues(
             else dict(local)
         )
 
-    if source_games:
+    if source_games and refresh_assignment_summaries:
         refresh_local_venue_assignment_summaries(
             staged_local_rows,
             source_games,
