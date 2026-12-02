@@ -1738,9 +1738,9 @@ def closeout(
         chronology_base = parent_status.get("research_base_sha", parent_manifest.get("research_base_sha", ""))
         chronology = checkpoint_accounting(
             parent_zip, parent_layout["prefix"], parent_manifest, school_key=school_key,
-            research_base_sha=chronology_base,
+            research_base_sha=chronology_base, required=True,
         )
-        if (chronology is not None and parent_status.get("research_base_sha")
+        if (parent_status.get("research_base_sha")
                 and parent_manifest.get("research_base_sha")
                 and parent_status["research_base_sha"] != parent_manifest["research_base_sha"]):
             raise ValueError("Stage 3B chronology Research base conflict")
@@ -1871,7 +1871,7 @@ def closeout(
         package_zip,
         school_key=school_key,
         expected_sha256=package_sha,
-        require_home_chronology_accounting=chronology is not None,
+        require_home_chronology_accounting=True,
         chronology_research_base_sha=chronology_base or None,
     )
     write_json(

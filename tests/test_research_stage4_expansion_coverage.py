@@ -351,7 +351,8 @@ class Stage4ExpansionCloseoutIntegrationTests(unittest.TestCase):
             package = root / "package"
             stage4_fixture.make_package(package)
             (package / "source-notes.md").write_text(
-                "ALL_HISTORY_EXPANSION\n", encoding="utf-8"
+                "ALL_HISTORY_EXPANSION\n" + stage4_fixture.accounting_block(
+                    stage4_fixture.fixture_chronology()), encoding="utf-8"
             )
             parent = root / "parent.zip"
             self._parent(parent, expansion=False)
@@ -381,7 +382,7 @@ class Stage4ExpansionCloseoutIntegrationTests(unittest.TestCase):
                                   side_effect=AssertionError("must not be called"),
                               ):
                 with self.assertRaisesRegex(
-                    ValueError, "research_base_sha/manifest mismatch"
+                    ValueError, "Stage 3B chronology Research base conflict"
                 ):
                     stage4.closeout(
                         "test", package, parent, "c" * 40, root / "output"

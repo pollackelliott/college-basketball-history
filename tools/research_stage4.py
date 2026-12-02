@@ -2051,7 +2051,7 @@ def inspect_checkpoint(
                 raise ValueError("Stage 3B chronology Research base conflict")
             chronology_report = accounting_report(
                 chronology, venues, school_key=school_key,
-                research_base_sha=research_base_sha, required=False,
+                research_base_sha=research_base_sha, required=True,
             )
             result["principal_chronology_accounting"] = chronology_report
             result["defects"].extend(
@@ -2228,7 +2228,7 @@ def author(
         manifest = validate_checkpoint_manifest(archive, layout)
         chronology = checkpoint_accounting(
             archive, layout["prefix"], manifest, school_key=school_key,
-            research_base_sha=preflight["research_base_sha"],
+            research_base_sha=preflight["research_base_sha"], required=True,
         )
         (
             opponent_home_responsibility,
@@ -2352,7 +2352,7 @@ def author(
                 early_history,
                 aggregate_coverage,
                 institutional_scope,
-            ) + (accounting_block(chronology) if chronology is not None else ""),
+            ) + accounting_block(chronology),
             encoding="utf-8",
         )
 
