@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "air-force-stage2-census-0001",
+  "request_id": "air-force-stage2-opponent-display-0001",
   "school_key": "air-force",
-  "operation": "STAGE2_CENSUS",
-  "previous_control_state_commit": "947adfc48f644e08fdb0665999f374a93247a507",
-  "previous_control_state_sha256": "27e82723a63a62b904a5053471a2cdb1164ec48f6ecebaa8b70fda173d4b4b84",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "029c52384332c5605e9550f471f345617e635074",
+  "previous_control_state_sha256": "c5b4d5bf2aefe3daf6437f4e067b7ad09232128c5ebc161d3ba88617ce94455a",
   "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
   "target_branch": "data/air-force-onboarding",
   "target_sha": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
@@ -16,8 +16,8 @@
   "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
   "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
   "creation_provenance": {
-    "origin": "Owner Proceed following independently verified stable Phase 0 air-force-phase0-0001 at sequence 849.",
-    "authorization": "Read-only Stage 2 capability census for the already-authorized ordinary Implementation Stage 2 phase. Invoke unchanged permanent coordinator, preserve entire accepted 1,928-game institutional history, exact Integration Freeze, and all source semantics. No tracked repair, recommendation-map submission, owner gates, sealed apply, release, or other school mutation in this request. Preserve Cadet Gymnasium and Clune Arena PRIMARY_HOME authority, all 19 accepted early unresolved HOME building assignments and locality, and the settled DePaul ruling."
+    "origin": "Existing owner Stage 2 Proceed; independently fresh-verified air-force-stage2-census-0001, complete detected blocker population consists of three historical opponent display conflicts.",
+    "authorization": "Execute only the permanent census-bound opponent-display normalization for trinity-texas, washington-st-louis, westminster-utah, choosing stable existing project display authority via the permanent normalizer. Require exact dry-run population, no ambiguous identities, only permitted display field changes, unchanged source literals and semantic snapshot, repository validation and independent fresh equivalence. Regenerate Stage 2 using permanent runner. No historical decision, owner gate, sealed apply, release, or unrelated mutation."
   },
   "authority": {
     "owner_gate_1": false,
@@ -25,9 +25,9 @@
     "release": false,
     "phase0": false,
     "recovery": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_current_main_refresh": false,
-    "stage2_opponent_display_normalize": false,
+    "stage2_opponent_display_normalize": true,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_gate1_fill": false,
@@ -41,5 +41,9 @@
     "venue_identity_maintenance": false,
     "phase0_scope_supersession": false,
     "release_presentation_refresh": false
+  },
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/air-force/air-force-stage2-census-0001/checkpoint-manifest.json",
+    "sha256": "0e023b5f384e255042ec2c46421f73b794c7bc565f7644ab799953632bb68cf0"
   }
 }
