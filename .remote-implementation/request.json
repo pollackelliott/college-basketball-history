@@ -1,38 +1,31 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "air-force-phase0-0001",
+  "request_id": "air-force-stage2-census-0001",
   "school_key": "air-force",
-  "operation": "PHASE0",
-  "previous_control_state_commit": "347b9a3460e94c407c88d05bd13cfe0bed0f7d94",
-  "previous_control_state_sha256": "73272f6234767711696598b372bda0d212dcadc046f714673318bccff56aa5c0",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "947adfc48f644e08fdb0665999f374a93247a507",
+  "previous_control_state_sha256": "27e82723a63a62b904a5053471a2cdb1164ec48f6ecebaa8b70fda173d4b4b84",
   "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
-  "research_checkpoint": {
-    "sha256": "28e5c2c520358cbf1c3e6dc9cabc996c24d057f63a35cb76f942e315e0f6b76a",
-    "research_base_sha": "3f5a15458aa468347e56e669327d6fe4c9c6ee69",
-    "transport": {
-      "kind": "git_base64_parts",
-      "commit_sha": "56e59b1c9a7e8891a60dc5fc732de13c04c05d5a",
-      "path_prefix": ".remote-implementation/transports/air-force/air-force-stage1-0001/part-",
-      "part_count": 16
-    }
+  "target_branch": "data/air-force-onboarding",
+  "target_sha": "c1f8780c2f481d47780ce6d55cece65fcddbf51d",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/air-force/air-force-phase0-0001/successor-manifest.json",
+    "sha256": "63520f161a40ad2c18ad503da94efd710b7cf58d41d8865f9d8c740b9f9b4db9"
   },
-  "venue_reconciliation": {
-    "path": ".remote-implementation/inputs/air-force-stage1-0002/venue-reconciliation.json",
-    "sha256": "0d2fe446d4a57e742f5667346a7efbecf1c90867bb3948c93c794c69a52a75e8"
-  },
-  "conference_reconciliation": null,
+  "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
+  "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
   "creation_provenance": {
-    "origin": "Owner Proceed after Production-verified shared venue maintenance PR #757 and clean complete Stage 1 checkpoint air-force-stage1-0003.",
-    "authorization": "Ordinary serialized Phase 0 only: establish current-main Integration Freeze and stable Phase 0 with independent fresh verification. Preserve exact original Research Freeze, all 28 mappings, 1960-03-07 DePaul HOME / Air Force ROAD ruling, Cadet Gymnasium 1958-1968 and Clune Arena 1968-Present PRIMARY_HOME, and all 19 accepted early HOME unresolved-building assignments with locality evidence. No Stage 2, owner gates, release or unrelated maintenance."
+    "origin": "Owner Proceed following independently verified stable Phase 0 air-force-phase0-0001 at sequence 849.",
+    "authorization": "Read-only Stage 2 capability census for the already-authorized ordinary Implementation Stage 2 phase. Invoke unchanged permanent coordinator, preserve entire accepted 1,928-game institutional history, exact Integration Freeze, and all source semantics. No tracked repair, recommendation-map submission, owner gates, sealed apply, release, or other school mutation in this request. Preserve Cadet Gymnasium and Clune Arena PRIMARY_HOME authority, all 19 accepted early unresolved HOME building assignments and locality, and the settled DePaul ruling."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
-    "phase0": true,
+    "phase0": false,
     "recovery": false,
-    "stage2_census": false,
+    "stage2_census": true,
     "stage2_current_main_refresh": false,
     "stage2_opponent_display_normalize": false,
     "stage2_proposal_rehearsal": false,
@@ -48,16 +41,5 @@
     "venue_identity_maintenance": false,
     "phase0_scope_supersession": false,
     "release_presentation_refresh": false
-  },
-  "target_branch": "data/air-force-onboarding",
-  "stage1_checkpoint": {
-    "path": ".remote-implementation/checkpoints/air-force/air-force-stage1-0003/checkpoint-manifest.json",
-    "sha256": "7583ef4980dca265052ce85cb2bee0cff8262b63276d50d9856970485e885c25"
-  },
-  "history_scope": {
-    "start_season": "1957-1958",
-    "basis": "TOP_LEVEL_INTERVALS",
-    "intervals": "1957-58+",
-    "notes": "Accepted immutable complete-institutional Air Force Research Freeze confirms varsity inception 1956-57 and top-level classification 1957-58+, identical to current reference scope. The compatibility history_start_season field identifies the first top-level interval, not program inception or a publication filter. Preserve all 1,928 frozen competitive games, 1956-57 through completed 2025-26, under INCEPTION_THROUGH_PRESENT; first season NON_D1. Owner-approved NON_D1 scan: 47 identities, 251 games."
   }
 }
