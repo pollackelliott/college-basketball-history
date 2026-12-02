@@ -10,6 +10,7 @@ from __future__ import annotations
 import csv
 from pathlib import Path
 from home_arena_annotation_overrides import build_annotation_overrides, build_annotation_note
+from home_chronology_accounting import KIND as CHRONOLOGY_CONTRACT, accounting_report
 
 
 
@@ -21,6 +22,7 @@ from home_chronology_contract import (
     presentation_role,
     PUBLIC_FIELDS,
     project_primary_rows,
+    relationship_identity,
 )
 
 
@@ -114,7 +116,68 @@ def curated_primary_home_rows(program_key: str, rows: list[dict[str, str]],
     return result
 
 
-def build_payload(root: Path, published_keys: list[str]) -> dict:
+def project_accounted_team(root: Path, program_key: str, rows: list[dict[str, str]],
+                           resolved_accounting: dict, *, research_base_sha: str) -> list[dict]:
+    """Project an independently authenticated, identity-resolved declaration.
+
+    The caller must verify the frozen Research authority and every physical-key
+    rebase before passing the resolved declaration. This is a publication
+    projection, not a mechanism for authenticating arbitrary declarations or
+    certifying historical source exhaustion. Never derive expected relationships
+    from the final ledger or game assignments.
+    """
+    if not research_base_sha:
+        raise ValueError(f"{program_key}: authenticated chronology Research base required")
+    report = accounting_report(resolved_accounting, rows, school_key=program_key,
+                               research_base_sha=research_base_sha, required=True,
+                               require_registered=True)
+    if report["status"] != "MECHANICALLY_READY" or report["errors"]:
+        raise ValueError(f"{program_key}: principal chronology blocked: " + "; ".join(report["errors"]))
+    expected = set(map(tuple, report["principal_relationships"]))
+    with (root / "data/reference/venues.csv").open(encoding="utf-8-sig", newline="") as handle:
+        registry = list(csv.DictReader(handle))
+    by_key, by_id = {}, {}
+    for registered in registry:
+        key = registered.get("venue_key", "").strip()
+        venue_id = registered.get("venue_id", "").strip()
+        by_key.setdefault(key, []).append(registered)
+        by_id.setdefault(venue_id, []).append(registered)
+    for row in rows:
+        if not project_primary_rows(program_key, [row], strict=True, require_registered=True):
+            continue
+        identity = relationship_identity(row)
+        key = row["venue_key"].strip()
+        venue_id = row["venue_id"].strip()
+        matches = by_key.get(key, [])
+        if (identity not in expected or len(matches) != 1 or len(by_id.get(venue_id, [])) != 1
+                or matches[0]["venue_id"].strip() != venue_id):
+            raise ValueError(f"{program_key}: principal relationship lacks exact registered physical identity: {key}")
+    return [dict(row, display_contract=CHRONOLOGY_CONTRACT) for row in report["projection"]]
+
+
+def verify_accounted_team_projection(payload, program_key, expected_rows):
+    """Require the exact expected feed, including an explicitly empty team.
+
+    This compares generated or deployment JSON to a projection already
+    established from authenticated authority. It never grants release approval.
+    """
+    if (not isinstance(payload, dict) or payload.get("schema_version") != 1
+            or not isinstance(payload.get("teams"), dict)
+            or program_key not in payload["teams"]
+            or payload["teams"][program_key] != expected_rows
+            or program_key in payload.get("annotation_overrides", {})
+            or program_key in payload.get("annotation_notes", {})):
+        raise ValueError(f"{program_key}: public principal chronology differs from authenticated projection")
+    return {"status": "PASS", "principal_relationship_count": len(expected_rows)}
+
+
+def build_payload(root: Path, published_keys: list[str], *, authenticated_accounting=None) -> dict:
+    # Explicit activation only. A lifecycle caller must supply the original
+    # Research base and identity-resolved accounting after verifying lineage.
+    # Existing published ledgers retain their original presentation semantics.
+    authenticated_accounting = {} if authenticated_accounting is None else authenticated_accounting
+    if set(authenticated_accounting) - set(published_keys):
+        raise ValueError("accounted chronology supplied for unpublished school")
     teams = {}
     annotation_overrides = {}
     annotation_notes = {}
@@ -122,6 +185,8 @@ def build_payload(root: Path, published_keys: list[str]) -> dict:
     for key in sorted(set(published_keys)):
         ledger_path = root / "schools" / key / "venues.csv"
         if not ledger_path.exists():
+            if key in authenticated_accounting:
+                raise ValueError(f"{key}: accounted chronology ledger absent")
             continue
         with ledger_path.open(encoding="utf-8-sig", newline="") as handle:
             rows = list(csv.DictReader(handle))
@@ -131,6 +196,18 @@ def build_payload(root: Path, published_keys: list[str]) -> dict:
         patches = build_annotation_overrides(key, rows)
         if patches:
             annotation_overrides[key] = patches
+        if key in authenticated_accounting:
+            # Never discard or overwrite an existing exact owner display rule.
+            # Reconcile it against the accepted combined chronology before
+            # activating this projection for a school carrying such a rule.
+            if key in PRIMARY_HOME_DISPLAY_OVERRIDES or patches or note:
+                raise ValueError(f"{key}: accounted chronology needs owner-presentation compatibility proof")
+            authority = authenticated_accounting[key]
+            if not isinstance(authority, dict) or set(authority) != {"research_base_sha", "resolved_accounting"}:
+                raise ValueError(f"{key}: invalid accounted chronology projection authority")
+            teams[key] = project_accounted_team(root, key, rows, authority["resolved_accounting"],
+                                               research_base_sha=authority["research_base_sha"])
+            continue
         curated = curated_primary_home_rows(key, rows, fields)
         if curated is not None:
             if curated:
