@@ -139,7 +139,9 @@ class OrdinarySealedArchiveTests(unittest.TestCase):
         feed = build_lifecycle_payload(self.repo, [self.school])
         self.assertEqual([row["venue_id"] for row in feed["teams"][self.school]],
                          ["VEN-000001", "VEN-000002", "VEN-000001"])
-        for altered in (applied.replace(b"exact owner-approved site", b"unapproved basis"),
+        # An actual approved addition still requires the complete suffix.
+        # Exact original bytes alone cannot satisfy that approved plan.
+        for altered in (staged, applied.replace(b"exact owner-approved site", b"unapproved basis"),
                         applied.replace(b"facility history", b"altered history", 1),
                         applied + b"\n"):
             venues.write_bytes(altered)
@@ -166,6 +168,14 @@ class OrdinarySealedArchiveTests(unittest.TestCase):
         path.write_text(json.dumps(feed), encoding="utf-8")
         self.assertEqual(build_lifecycle_payload(self.repo, [self.school]), feed)
         self.assertEqual(verify_lifecycle_feed(self.repo, self.school, approved_plan=approved)["status"], "PASS")
+        # No additions: the exact frozen file is sufficient, but even a blank
+        # appended line is not authorized. No extra naming registry required.
+        self.assertFalse((self.repo / "data/reference/venue-names.csv").exists())
+        venues = self.repo / "schools" / self.school / "venues.csv"
+        venues.write_bytes(staged + b"\n")
+        with self.assertRaisesRegex(ValueError, "outside exact sealed"):
+            build_lifecycle_payload(self.repo, [self.school])
+        venues.write_bytes(staged)
         with patch.object(release_school, "remote_json", return_value=feed) as remote:
             proof = release_school.preview_chronology_check(self.repo, self.school, "b"*40, "https://preview.example")
             self.assertEqual(proof["status"], "PASS")

@@ -470,10 +470,20 @@ def archived_publication_accounting(repo, school_key, *, approved_plan=None, all
         raise ValueError(f"{school_key}: chronology archive differs from approved release plan")
     authority = approved[SEALED_FIELD]
     proof = authority["identity_proof"]
-    staged = recover_frozen_venue_bytes(
-        repo, school_key, school / "venues.csv", proof["staged_venues_sha256"], approved,
-        semantic_phase=SEMANTIC_PHASE_POST_RECONCILIATION,
-    )
+    venues_path = school / "venues.csv"
+    # Match the accepted post-apply verifier: derive a GAME_SITE suffix only
+    # when the exact approved plan actually authorizes additions. Otherwise
+    # the entire applied file must equal the hash-bound frozen bytes.
+    # The ordinary identity proof still validates the registered physical IDs.
+    if any(item.get("venue_relationship_patch") for item in approved["decisions"]):
+        staged = recover_frozen_venue_bytes(
+            repo, school_key, venues_path, proof["staged_venues_sha256"], approved,
+            semantic_phase=SEMANTIC_PHASE_POST_RECONCILIATION,
+        )
+    else:
+        staged = venues_path.read_bytes()
+        if _sha(staged) != proof["staged_venues_sha256"]:
+            staged = None
     if staged is None:
         raise ValueError(f"{school_key}: applied chronology changed frozen venue bytes outside exact sealed GAME_SITE delta")
     verify_archived_chronology(repo, approved, staged_venues_bytes=staged)
