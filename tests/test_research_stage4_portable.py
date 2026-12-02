@@ -118,10 +118,14 @@ class ResearchStage4PortableTests(unittest.TestCase):
                     )
                     self.assertEqual(hashlib.sha256(parent.read_bytes()).hexdigest(), before)
                     if include_chronology:
-                        report_path = output / "stage4-research-check.json"
+                        report_path = output / "closeout" / "stage4-research-check.json"
                         diagnostics = report_path.read_text() if report_path.exists() else ""
                         self.assertEqual(run.returncode, 0, run.stdout + run.stderr + diagnostics)
-                        self.assertEqual(json.loads(report_path.read_text())["status"], "PASS")
+                        self.assertTrue(report_path.is_file(), run.stdout + run.stderr)
+                        report = json.loads(report_path.read_text())
+                        self.assertEqual(report["status"], "PASS")
+                        self.assertEqual(report["principal_chronology_accounting"]["status"],
+                                         "MECHANICALLY_READY")
                         notes = (output / "package/source-notes.md").read_text()
                         self.assertEqual(read_accounting_block(notes), fixture_chronology())
                     else:

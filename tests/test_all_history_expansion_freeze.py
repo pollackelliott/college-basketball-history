@@ -913,10 +913,11 @@ class ExpansionFreezeTests(unittest.TestCase):
         candidate = dict(inherited)
         candidate["relationship_start"] = "1968"
         candidate["site_rule"] = (
-            "Primary HOME relationship from 1968 with accepted earlier HOME "
+            "HOME relationship from 1968 with accepted earlier HOME "
             "exception at 1967-12-01."
         )
-        candidate["source_basis"] = "accepted baseline plus supplemental chronology evidence"
+        # Extend, rather than replace, the hash-bound inherited source evidence.
+        candidate["source_basis"] = inherited["source_basis"] + "; supplemental chronology evidence"
         venue_support = {
             "support_id": "VEN-EXT",
             "support_action": "EXTEND_INHERITED",
@@ -933,6 +934,14 @@ class ExpansionFreezeTests(unittest.TestCase):
         manifest = self._manifest()
         self.assertEqual(manifest["expansion"]["venue_support_count"], 1)
         verify_expansion(self.repo, self.output)
+
+        discarded = dict(candidate, source_basis="replacement evidence only")
+        bad_evidence = dict(venue_support, candidate_row_json=json.dumps(
+            discarded, sort_keys=True, separators=(",", ":"),
+        ))
+        self._rewrite("expansion-venues.csv", VENUE_SUPPORT_FIELDS, [bad_evidence])
+        with self.assertRaisesRegex(ExpansionFreezeError, "extension discards accepted evidence"):
+            self._freeze()
 
         forbidden = dict(candidate)
         forbidden["canonical_name"] = "Different Physical Venue"
