@@ -1,0 +1,85 @@
+{
+  "counts": {
+    "home_missing_venue": 19,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "neutral_missing_location": 2,
+    "neutral_missing_venue": 53,
+    "public_gap_rows": 72,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 19,
+    "researched_unresolved_home_venue_rows": 19,
+    "strict_home_gap_rows": 0,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 1929,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0
+  },
+  "errors": [],
+  "examples": {
+    "home_missing_venue": [
+      "CBBG-0148948",
+      "CBBG-0221703",
+      "CBBG-0221705",
+      "CBBG-0221707",
+      "CBBG-0221709",
+      "CBBG-0221711",
+      "CBBG-0221713",
+      "CBBG-0221715",
+      "CBBG-0221716",
+      "CBBG-0221717",
+      "CBBG-0221722",
+      "CBBG-0221724"
+    ],
+    "neutral_missing_location": [
+      "CBBG-0222082",
+      "CBBG-0222083"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0018434",
+      "CBBG-0023974",
+      "CBBG-0024187",
+      "CBBG-0030889",
+      "CBBG-0049410",
+      "CBBG-0054994",
+      "CBBG-0055181",
+      "CBBG-0064374",
+      "CBBG-0066217",
+      "CBBG-0066589",
+      "CBBG-0066711",
+      "CBBG-0071812"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0148948",
+      "CBBG-0221703",
+      "CBBG-0221705",
+      "CBBG-0221707",
+      "CBBG-0221709",
+      "CBBG-0221711",
+      "CBBG-0221713",
+      "CBBG-0221715",
+      "CBBG-0221716",
+      "CBBG-0221717",
+      "CBBG-0221722",
+      "CBBG-0221724"
+    ]
+  },
+  "history_start_season": "1957-1958",
+  "school_key": "air-force",
+  "source_site_counts": {
+    "home_missing_venue": 19,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 72,
+    "neutral_missing_venue": 53,
+    "researched_gap_rows": 72,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 19,
+    "unaccounted_gap_rows": 0
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 1928
+  },
+  "status": "PASS",
+  "warnings": []
+}
