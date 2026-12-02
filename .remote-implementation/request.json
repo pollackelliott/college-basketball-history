@@ -1,55 +1,38 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "air-force-release-gate2-approval-0001",
+  "request_id": "air-force-release-production-proof-0001",
   "school_key": "air-force",
-  "operation": "RELEASE_GATE2_APPROVAL",
-  "previous_control_state_commit": "66729fd9da3169fcb3658a4da0e79428e929470c",
-  "previous_control_state_sha256": "c777af57d1eab2153f1d0cc7cb9a1ecc513e85b25455fbe505a1c7c17136dcd7",
-  "expected_protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "d49b8b44bc3f72c16ad912b67b36e5b7c819c9fc",
+  "previous_control_state_sha256": "db6e24b06cea3757157dd7f50a3cbe0911c88460b56d3a29d36ed8976c5093fd",
+  "expected_protected_main_sha": "8ef5af5f6e5b9eae9933c59e2ccc03d736dd139d",
   "target_branch": "data/air-force-onboarding",
   "target_sha": "3b512ac11dadb0cb7cc6a940f1566491dd3330f6",
-  "release_preview_checkpoint": {
-    "path": ".remote-implementation/checkpoints/air-force/air-force-release-preview-0001/checkpoint-manifest.json",
-    "sha256": "3cf375b91c261d4b20265b7c6a315e8f43cdf6b22f5dcfdbfa7da645bd7eb212"
-  },
-  "release_preview_verification": {
-    "path": ".remote-implementation/verifications/air-force/air-force-release-preview-0001/release-preview-verification.json",
-    "sha256": "283ef80d3761b6940b5ab404d8f459e682d78b8a4fa1944ec108bcdeeb0ed949"
-  },
-  "approved_plan_hash": "ebe8770dc3f55e19e3e45526a52ca46fdc922174b5e7885af5717c7ef49ea7b1",
-  "release_manifest_sha256": "6556156af7556f32ebff678c7a3577866f7c048a965b59f974d451a50c90de34",
   "pr_number": 759,
-  "preview_deployment_id": 8236765634,
-  "preview_url": "https://college-basketball-history-cluqj6vif-elliott-pollacks-projects.vercel.app",
-  "owner_gate_2_approval": {
-    "approved": true,
-    "approval_basis": "The owner explicitly replied 'Approved. Proceed' in the same serialized Air Force Implementation conversation immediately following the exact OWNER_GATE_2_READY packet for PR #759 and deployment 8236765634, head 3b512ac11dadb0cb7cc6a940f1566491dd3330f6. Control Center explicitly authorized a narrow temporary presentation exception for Clune Arena displaying 1968–2026 instead of 1968–Present and the missing former-name annotation. Both are assigned to the existing Home Arena History standards maintenance campaign for mandatory correction and final Production verification. Preserve the exact sealed Air Force application, immutable Research Freeze, approved historical decisions and release candidate; no historical changes, new tooling PR, or permanent waiver. Owner approves this exact Preview with that disclosed exception and the guarded final phase through independent Gate 2 verification, exact connector merge, and independent Production proof. No unrelated mutation or changed release identity.",
-    "pr_number": 759,
-    "pr_head_sha": "3b512ac11dadb0cb7cc6a940f1566491dd3330f6",
-    "preview_deployment_id": 8236765634,
-    "preview_url": "https://college-basketball-history-cluqj6vif-elliott-pollacks-projects.vercel.app",
-    "preview_checkpoint_sha256": "3cf375b91c261d4b20265b7c6a315e8f43cdf6b22f5dcfdbfa7da645bd7eb212",
-    "preview_verification_sha256": "283ef80d3761b6940b5ab404d8f459e682d78b8a4fa1944ec108bcdeeb0ed949"
+  "merge_sha": "8ef5af5f6e5b9eae9933c59e2ccc03d736dd139d",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/air-force/air-force-release-gate2-approval-0001/checkpoint-manifest.json",
+    "sha256": "357bb2d2731b4d1f063730778cc30adead13d7bfcdaf254407ed898a538b3a05"
   },
-  "final_release_continuation": {
-    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
-    "production_request_id": "air-force-release-production-proof-0001"
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/air-force/air-force-release-gate2-approval-0001/gate2-approval-verification.json",
+    "sha256": "208bb6bd5ac6a47f5ec386030e0a47b24f95c2ada648ca72bd6f11c0c9a9ccea"
   },
   "creation_provenance": {
-    "origin": "Same serialized Air Force Implementation lane; explicit owner Gate 2 approval after Control Center presentation disposition and exact Preview packet, 2026-12-02.",
-    "authorization": "One read-only RELEASE_GATE2_APPROVAL for the exact fresh-verified Preview with the explicitly disclosed temporary arena display exception, followed only after fresh PASS by the exact connector merge packet and separately guarded Production proof. Preserve sealed head; no unrelated mutation or other Implementation lane."
+    "origin": "Same serialized Air Force Implementation lane. Explicit owner Gate 2 approval, including the narrowly authorized temporary Home Arena History presentation exception, independently verified PASS. Exact merge packet executed using GitHub connector merge method merge and expected head SHA. Returned merge 8ef5af5f6e5b9eae9933c59e2ccc03d736dd139d independently matched protected main and exact two parents.",
+    "authorization": "Authorize only the packet-bound read-only RELEASE_PRODUCTION_PROOF for PR #759 and exact merge 8ef5af5f6e5b9eae9933c59e2ccc03d736dd139d with first parent db575b1533f194e83936b330c81ed6967e361106 and second parent 3b512ac11dadb0cb7cc6a940f1566491dd3330f6. Require permanent merged-main validation, exact-SHA Vercel Production success, complete target and changed public JSON equivalence, and independent fresh verification. The two temporary arena presentation defects remain mandatory correction and final Production verification obligations of existing maintenance, not a waiver of Production proof. No additional merge, gate, mutation or other Implementation lane."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": true,
+    "owner_gate_2": false,
     "phase0": false,
     "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
-    "release_gate2_approval": true,
+    "release_gate2_approval": false,
     "release_preview_verify": false,
-    "release_production_proof": false,
+    "release_production_proof": true,
     "release_readiness": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
