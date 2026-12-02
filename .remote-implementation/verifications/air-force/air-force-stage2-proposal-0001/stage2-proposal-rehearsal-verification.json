@@ -1,0 +1,47 @@
+{
+  "approved_plan_hash_preview": null,
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "0ae70e9d0a4a909a0bbdebd557ff742767110e326797a135fb42f7b134b59545",
+    "implementation-stage2-status.json": "fb254a0c040523b3ba219908b3b1892e1895f05aee55a58e43d372eaf4cdc631",
+    "plan.json": "dd1664b0fae23217a659b1a9ca3b3298bf9349f89227d729b5229b4763aa72c2",
+    "review.csv": "b1001169fb000a145608d2759b4045592b36e5f679b3c52a770b9aeb1ed63446",
+    "review.md": "740f0492d091992667e97c6bdc35d38b550348600f1f86585c0c9a21d79961fb"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "0ae70e9d0a4a909a0bbdebd557ff742767110e326797a135fb42f7b134b59545",
+    "implementation-stage2-status.json": "5a9b5d7cd6b4a99a4535ef96749d7675cecf1194a2c70ffc1c3d656cd742c722",
+    "plan.json": "946fd3a067df588463f169fe6a7af29c28d083019dc825f71de734b4405d4fb7",
+    "review.csv": "b1001169fb000a145608d2759b4045592b36e5f679b3c52a770b9aeb1ed63446",
+    "review.md": "7d316d65151ba59cd03f5ca5dd09dbb37f579dbc8426550fe25a5d625872c5f1"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+    "runtime_decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "dd7f721950c4d00b434eb329df0e47207fce9d29d0da06a6523d2d1974422fe8",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "recommendation_map_sha256": "2ec07b79e544845eeb97a716a1fb9e90800cd09cd5dcc8ca1689e9c19f9bc59f",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "air-force-stage2-proposal-0001",
+  "runtime_decision_universe_sha256": "842cd979d850e6e29c9d52d183599641c357b182c14f666602d3ec8675093aca",
+  "schema_version": 1,
+  "school_key": "air-force",
+  "semantic_snapshot_sha256": "fca3aeee70d2ac756a6021f21f0cd299f6ce90d498db0842809d848f2f8bb8dc",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/air-force-onboarding",
+  "target_sha": "df16febb7799627fa44102fbebfc07c7509a4e7b",
+  "target_tree_sha": "2232dc366fc2021c3f0a8f0cd4051beffa00ed3e",
+  "tracked_stage2_mutation": "NONE"
+}
