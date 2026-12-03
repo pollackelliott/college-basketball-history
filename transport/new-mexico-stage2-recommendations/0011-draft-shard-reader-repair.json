@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE2_MECHANICAL_REPAIR_DRAFT_CHECKPOINT",
+  "status": "PARTIAL_TOOLING_CANDIDATE_COMMITTED_NOT_VALIDATED_NOT_MERGEABLE",
+  "school_key": "new-mexico",
+  "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "prior_checkpoint": {
+    "commit": "69c7333edfe281407d56203ae9c5f969eff45f93",
+    "path": "transport/new-mexico-stage2-recommendations/0010-overtime-canonical-census-and-repair-scope.json",
+    "blob": "54636952ba5df7d273af19a87a2789d29e9990c3"
+  },
+  "candidate": {
+    "branch": "tooling/stage2-sharded-assertion-and-overtime-review",
+    "head": "e8ae73911ebc5b0beed5f9388a927eaad3bbb406",
+    "base": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+    "files": [
+      "tools/onboarding_plan.py",
+      "tests/test_stage2_reciprocal_only_site_gap_provenance.py"
+    ],
+    "implemented": [
+      "Use shared shard union reader in build_plan and reciprocal-only site gap discovery/validation.",
+      "Bind all numbered shard paths/bytes and game_assertion_store.py in new plan fingerprints.",
+      "Draft regressions for shard-only reciprocal evidence, duplicate assertion IDs, and fingerprint changes."
+    ],
+    "validation": "NOT EXECUTED"
+  },
+  "remaining": [
+    "Finish remaining bounded assessment per checkpoint 0010; no historical campaign restart.",
+    "Design and implement sealed overtime source/canonical review capability for new, confident and conditional identity populations; include precise acceptance/rejection and full transaction regression coverage.",
+    "Assess adjacent correction-only writer and any other assertion-store consumers including write allowlists; do not alter unrelated correction semantics.",
+    "Exercise permanent comprehensive non-destructive sweep and candidate runtime. Current ordinary LIVE_PROPOSAL_AFTER_CENSUS route needs an exact transported proposal request; do not fabricate a BLOCKED checkpoint or bypass checks.",
+    "Open one consolidated tooling PR only when candidate scope mature; no merge before full scope classification, exact-head validation and applicable candidate runtime proof.",
+    "Refresh main and regenerate decision universe only after validated merge; preserve both Freezes and 244 recommendations."
+  ],
+  "limitations": [
+    "Local runtime has no repository checkout and cannot resolve github.com; no execution of permanent sweep or tests in this unit.",
+    "No proposal or remote request submitted; no PR open from this unit; no workflow awaited.",
+    "No historical adjudication, owner approval, main mutation, onboarding mutation, or Freeze change."
+  ]
+}
