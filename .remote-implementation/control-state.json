@@ -902,18 +902,19 @@
     "air-force-release-preview-0001",
     "air-force-release-gate2-approval-0001",
     "air-force-release-production-proof-0001",
-    "new-mexico-stage1-0001"
+    "new-mexico-stage1-0001",
+    "new-mexico-phase0-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:47007430453:1",
+  "active_operation": "PHASE0",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "new-mexico-phase0-0001",
+  "active_request_sha256": "0e7763aaab14335da5221848eef8972af13467e97c5e8bbd2b377ca93f37a342",
+  "active_school_key": "new-mexico",
+  "active_target_branch": "data/new-mexico-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1794,8 +1795,11 @@
     "stage1_reconciliation_sha256": "fd0dd7bc462d7fb5e1148f1c4076b590dd07474e47d4fbd3b2e09fa01658e564",
     "stage1_status": "PASS"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "47007430453",
+  "lock_acquisition_request_commit": "51d4cf4b30076205d556ae31874f8520006fa3dc",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "LOCKED"
 }
