@@ -1,0 +1,233 @@
+{
+  "result": "PASS_MEANINGFUL_INCOMPLETE_TRANCHE",
+  "main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "parent_commit": "8dd933864c64bfcc7db3db57d04ea0c5166df1a9",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "accepted_game_universe": 2676,
+  "regular_season": 2538,
+  "postseason": 138,
+  "prior_accepted": 948,
+  "new_accepted": 198,
+  "cumulative_accepted": 1146,
+  "site_census": {
+    "HOME": 588,
+    "OPPONENT_HOME": 508,
+    "NEUTRAL": 50,
+    "UNKNOWN": 1392
+  },
+  "site_delta": {
+    "HOME": 120,
+    "OPPONENT_HOME": 70,
+    "NEUTRAL": 8
+  },
+  "season_checks": {
+    "2010-11": {
+      "published_home_road_neutral_w_l": [
+        17,
+        2,
+        5,
+        6,
+        3,
+        2
+      ],
+      "notation_home_road_neutral_w_l": [
+        17,
+        2,
+        5,
+        6,
+        3,
+        2
+      ],
+      "regular_season": 31,
+      "prior_accepted": 8,
+      "eligible_unknown": 23,
+      "postseason_diagnostic_only": 4,
+      "footnotes": "Legends Classic + regional rounds El Paso, % championship rounds Atlantic City; % entries Georgia Tech and Michigan are NEUTRAL despite no vs. prefix. Sun Bowl ^ hosted. Conference tournament vs. entries used only for validation."
+    },
+    "2011-12": {
+      "published_home_road_neutral_w_l": [
+        11,
+        5,
+        1,
+        11,
+        3,
+        1
+      ],
+      "notation_home_road_neutral_w_l": [
+        11,
+        5,
+        1,
+        11,
+        3,
+        1
+      ],
+      "regular_season": 30,
+      "prior_accepted": 10,
+      "eligible_unknown": 20,
+      "postseason_diagnostic_only": 2,
+      "footnotes": "Diamond Head Classic + explicit vs.; Sun Bowl ^ El Paso; conference tournament vs. Houston and at Memphis diagnostic only."
+    },
+    "2012-13": {
+      "published_home_road_neutral_w_l": [
+        13,
+        3,
+        4,
+        7,
+        1,
+        4
+      ],
+      "notation_home_road_neutral_w_l": [
+        13,
+        3,
+        4,
+        7,
+        1,
+        4
+      ],
+      "regular_season": 30,
+      "prior_accepted": 12,
+      "eligible_unknown": 18,
+      "postseason_diagnostic_only": 2,
+      "footnotes": "Old Spice Classic + explicit vs. in Orlando; Sun Bowl ^ El Paso; conference tournament ¢ diagnostic only."
+    },
+    "2013-14": {
+      "published_home_road_neutral_w_l": [
+        13,
+        6,
+        8,
+        2,
+        2,
+        3
+      ],
+      "notation_home_road_neutral_w_l": [
+        13,
+        6,
+        8,
+        2,
+        2,
+        3
+      ],
+      "regular_season": 31,
+      "prior_accepted": 5,
+      "eligible_unknown": 26,
+      "postseason_diagnostic_only": 3,
+      "footnotes": "Battle 4 Atlantis + explicit vs.; Sun Bowl ^ El Paso. Conference tournament ¢ East Carolina and Southern Miss counted as neutral solely in the institutional season-total diagnostic (tournament distinct from ordinary regular-season HOME); CBI Fresno State unmarked. No postseason assignment changed."
+    },
+    "2014-15": {
+      "published_home_road_neutral_w_l": [
+        14,
+        2,
+        5,
+        7,
+        3,
+        2
+      ],
+      "notation_home_road_neutral_w_l": [
+        14,
+        2,
+        5,
+        7,
+        3,
+        2
+      ],
+      "regular_season": 30,
+      "prior_accepted": 3,
+      "eligible_unknown": 27,
+      "postseason_diagnostic_only": 3,
+      "footnotes": "Wooden Legacy + explicit vs. Fullerton/Anaheim; Sun Bowl ^ El Paso; CUSA tournament and NIT excluded from updates."
+    },
+    "2015-16": {
+      "published_home_road_neutral_w_l": [
+        14,
+        4,
+        2,
+        9,
+        3,
+        1
+      ],
+      "notation_home_road_neutral_w_l": [
+        14,
+        4,
+        2,
+        9,
+        3,
+        1
+      ],
+      "regular_season": 31,
+      "prior_accepted": 2,
+      "eligible_unknown": 29,
+      "postseason_diagnostic_only": 2,
+      "footnotes": "Suffix @ identifies Corpus Christi Coastal Classic early rounds, not an at-opponent prefix; Alcorn State and Florida A&M are unmarked HOME under the season convention and published totals. Explicit vs. + games in Corpus Christi are neutral; Sun Bowl ^ El Paso. CUSA tournament ¢ Birmingham counted neutral only for validation."
+    },
+    "2016-17": {
+      "published_home_road_neutral_w_l": [
+        8,
+        8,
+        5,
+        6,
+        2,
+        3
+      ],
+      "notation_home_road_neutral_w_l": [
+        8,
+        8,
+        5,
+        6,
+        2,
+        3
+      ],
+      "regular_season": 30,
+      "prior_accepted": 2,
+      "eligible_unknown": 28,
+      "postseason_diagnostic_only": 2,
+      "footnotes": "Charleston Classic + explicit vs.; Sun Bowl ^ El Paso; CUSA tournament ¢ diagnostic only."
+    },
+    "2017-18": {
+      "published_home_road_neutral_w_l": [
+        9,
+        8,
+        2,
+        8,
+        0,
+        4
+      ],
+      "notation_home_road_neutral_w_l": [
+        9,
+        8,
+        2,
+        8,
+        0,
+        4
+      ],
+      "regular_season": 30,
+      "prior_accepted": 3,
+      "eligible_unknown": 27,
+      "postseason_diagnostic_only": 1,
+      "footnotes": "Puerto Rico Tip-Off + explicit vs. Myrtle Beach; Sun Bowl ^ El Paso; CUSA tournament ¢ diagnostic only."
+    }
+  },
+  "prior_accepted_overlap": 45,
+  "source_recordbook_sha256": "372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532",
+  "prior_accepted_rows_byte_preserved": true,
+  "postseason_rows_byte_preserved": true,
+  "only_site_fields_changed": true,
+  "geography_inference": false,
+  "stage3a2_started": false,
+  "published_reciprocal_first_pass_repeated": false,
+  "held_contradictions_untouched": true,
+  "source_season_totals_used_for_validation_not_forced_assignment": true,
+  "parent_manifest_member_tree_sha_verified": "1bbbe4290ae67c7864750671347e6e0f236bfb0d",
+  "parent_manifest_members_verified_by_git_blob_and_size": 93,
+  "new_accepted_row_contradiction": {
+    "game_id": "UTEP-2018-19-011",
+    "season": "2018-19",
+    "raw_source_line": "12/22 Wyoming^ W 76-65",
+    "source_opponent_literal": "Wyoming^",
+    "accepted_site_type": "OPPONENT_HOME",
+    "accepted_site_evidence_ref": "MAIN:ee0cf100ea4a634a72dd03c564864f7039770e7f|wyoming:WYO-S1-2018-19-P164C2Y2508|blob:db8c1ef49288534ce949718ca77d63a18ed56ae5",
+    "accepted_site_research_basis": "Exact season, inverse score, date when available, inverse W/L, published reciprocal site classification",
+    "target_source_evidence": "Record book p137: 12/22 Wyoming^ W 76-65; ^ WestStar Bank Don Haskins Sun Bowl Invitational (El Paso, Texas). p141: HOME 8-8, ROAD 0-13, NEUTRAL 0-0; accepted OPPONENT_HOME win conflicts with institutional totals.",
+    "disposition": "PRESERVE_ACCEPTED_ROW_UNCHANGED_FLAG_FOR_BOUNDED_CONTRADICTION_REVIEW",
+    "season_unknown_held_from_notation_tranche": 27
+  }
+}
