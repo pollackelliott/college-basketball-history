@@ -531,7 +531,7 @@ class ReciprocalOnlySiteGapProvenanceTests(unittest.TestCase):
             root = Path(temporary)
             ImplementationSiteGateTests().make_repo(
                 root, sources=[], canonical=[neutral_game()],
-                assertions=[reciprocal()], discrepancies=[],
+                assertions=[dict(reciprocal(), assertion_id="ASRT-SHARD-WITNESS")], discrepancies=[],
             )
             legacy = root / "data/evidence/game-assertions.csv"
             shard = legacy.with_name("game-assertions-0002.csv")

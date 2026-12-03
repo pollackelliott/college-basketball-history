@@ -15,6 +15,7 @@ from stage2_candidate_runtime_rehearsal import (  # noqa: E402
     candidate_pr_idle_route,
     candidate_changed_paths,
     candidate_census_decision_universe,
+    retain_candidate_census_artifacts,
     classify_candidate_result,
     validate_candidate_scope,
 )
@@ -233,6 +234,30 @@ class CandidateRuntimeScopeTests(unittest.TestCase):
 
 
 class CandidateRuntimeDecisionUniverseTests(unittest.TestCase):
+    def test_changed_universe_artifacts_retained_byte_exact_and_tamper_rejected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            target = root / "target"
+            original = target / ".onboarding" / "example"
+            original.mkdir(parents=True)
+            names = ("plan.json", "implementation-stage2-status.json",
+                     "implementation-stage2-capability-census.json")
+            hashes = {}
+            for name in names:
+                raw = json.dumps({"artifact": name}).encode() + b"\n"
+                (original / name).write_bytes(raw)
+                hashes[name] = hashlib.sha256(raw).hexdigest()
+            result = {"artifact_sha256": hashes}
+            diag = root / "retained"
+            self.assertEqual(retain_candidate_census_artifacts(
+                target, "example", result, diag), hashes)
+            for name in names:
+                self.assertEqual((diag / name).read_bytes(), (original / name).read_bytes())
+            (original / "plan.json").write_bytes(b"changed")
+            with self.assertRaisesRegex(Stop, "ARTIFACT_HASH_MISMATCH"):
+                retain_candidate_census_artifacts(target, "example", result, root / "bad")
+            self.assertFalse((root / "bad").exists())
+
     def test_candidate_census_exposes_recomputed_decision_universe(self):
         value = "a" * 64
         self.assertEqual(

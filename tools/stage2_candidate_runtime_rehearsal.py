@@ -319,6 +319,31 @@ def candidate_census_decision_universe(
     return value
 
 
+def retain_candidate_census_artifacts(
+    target: Path, school_key: str, candidate_result: dict[str, Any], diag: Path,
+) -> dict[str, str]:
+    """Retain authenticated ignored census output for exact map rebinding.
+
+    This is diagnostic evidence only; it grants no proposal or merge authority.
+    """
+    hashes = candidate_result.get("artifact_sha256") or {}
+    names = ("plan.json", "implementation-stage2-status.json",
+             "implementation-stage2-capability-census.json")
+    payloads = {}
+    for name in names:
+        path = target / ".onboarding" / school_key / name
+        if not path.is_file() or name not in hashes:
+            raise Stop("CANDIDATE_REHEARSAL_CENSUS_ARTIFACT_MISSING:" + name)
+        raw = path.read_bytes()
+        if sha256_bytes(raw) != hashes[name]:
+            raise Stop("CANDIDATE_REHEARSAL_CENSUS_ARTIFACT_HASH_MISMATCH:" + name)
+        payloads[name] = raw
+    diag.mkdir(parents=True, exist_ok=True)
+    for name, raw in payloads.items():
+        (diag / name).write_bytes(raw)
+    return {name: hashes[name] for name in names}
+
+
 def _load_json_at(
     source_repo: Path,
     commit: str,
@@ -442,7 +467,13 @@ def run_candidate_rehearsal(
     expected_universe = str(request["decision_universe_sha256"])
     candidate_universe = candidate_census_decision_universe(candidate_census)
 
+    retained_census_artifacts = {}
     if candidate_universe != expected_universe:
+        if candidate_census["stage2_status"] == "CAPABILITY_CENSUS_READY":
+            retained_census_artifacts = retain_candidate_census_artifacts(
+                target, str(request["school_key"]), candidate_census,
+                diag / "changed-universe-census",
+            )
         result = candidate_census
         classification = "ADVANCED_TO_CHANGED_DECISION_UNIVERSE"
         decision_universe_compatibility = {
@@ -485,6 +516,7 @@ def run_candidate_rehearsal(
         "recommendation_map_sha256": map_sha,
         "decision_universe_sha256": request.get("decision_universe_sha256"),
         "candidate_decision_universe_sha256": candidate_universe,
+        "retained_candidate_census_artifact_sha256": retained_census_artifacts,
         "changed_paths": changed_paths,
         "baseline_error": baseline_status.get("last_error"),
         "candidate_stage2_status": result.get("stage2_status"),
