@@ -1,0 +1,71 @@
+{
+  "actual_published_target_sha": "598497358d58868ebb26a8696a1a50bb90cdcb1e",
+  "changed_file_sha256": {
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml": "6d1620df7c7016497022abc724d881b097afb7821b220d3e60e4c0a7d46a26bd",
+    "tests/test_stage2_confident_canonical_collision.py": "ae2bfe4f55e7a11ad3b8f3e54497ca4c79d1ca47296febd97507c91ea640cd38",
+    "tools/onboarding_plan.py": "4bced400eefc3d2691af0acfa204b26bf3e2f949419dbe14c9e2854d507d3d51"
+  },
+  "changed_paths": [
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "tests/test_stage2_confident_canonical_collision.py",
+    "tools/onboarding_plan.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "ed9c50530794051017f147715c0a5fd3bf509218",
+  "final_transaction_state": "COMPLETE",
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "main_changed_paths": [
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "tests/test_stage2_confident_canonical_collision.py",
+    "tools/onboarding_plan.py"
+  ],
+  "merge_base_sha": "d629828f4024ce96d09948602e344134d2282ca9",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "package_member_sha256": {
+    "conferences.csv": "3569f35dbe11c97ad2f31a9115fa90fc7556b36b3889b9b1c008f1324d3e4cb0",
+    "notes.md": "881570806643f16f467eb6e4f810bf6f44d6f666b46133e46c97ccd4d5da7597",
+    "opponents.csv": "4b08111ee6aadf53381c88cad6accaaafe3e7f10e03fb94747539648f7b9468f",
+    "source-games.csv": "f2557ace86f2b17b9edf5199a69b4af0a0a5ec1daf5cc349931d832668ab6db6",
+    "source-notes.md": "2eccaf275edb2a1ac10c001a527b9e47347b6d016bdeb0694a873531638cf906",
+    "venues.csv": "494c03057bf582c87f69c258191bea0c3bd6cce332373575b711ac406dc11167"
+  },
+  "predecessor_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "prepared_commit_sha": "598497358d58868ebb26a8696a1a50bb90cdcb1e",
+  "prepared_main_parent_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "prepared_parent_sha": "ed9c50530794051017f147715c0a5fd3bf509218",
+  "prepared_parents": [
+    "ed9c50530794051017f147715c0a5fd3bf509218",
+    "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066"
+  ],
+  "prepared_tree_sha": "27de274f42be1d7139638432d02b9a446f2f93bd",
+  "prior_refresh_successor_path": ".remote-implementation/successors/new-mexico/new-mexico-stage2-current-main-refresh-0001/successor-manifest.json",
+  "prior_refresh_successor_sha256": "caaa0281afa6658e44ef6d823dbf7a8d17c7925da9da2c4f1d3fd45278c00465",
+  "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "refresh_proof_sha256": "f1c8bf4de151621eb0f5e44f191996cb8c1ac86fd160e9e651a7e811cd051f57",
+  "repository_validation": "PASS",
+  "request_id": "new-mexico-stage2-current-main-refresh-0002",
+  "request_sha256": "0af24377926a65e3893879a97dc1d8e9cba66f6881fc7ac7c63dd2b4d3abcd52",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "target_branch": "data/new-mexico-onboarding",
+  "target_changed_paths": [
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/new-mexico/conferences.csv",
+    "schools/new-mexico/notes.md",
+    "schools/new-mexico/opponents.csv",
+    "schools/new-mexico/source-games.csv",
+    "schools/new-mexico/source-notes.md",
+    "schools/new-mexico/venues.csv"
+  ],
+  "writeahead_commit": "626f8a1c35332bfe75c87a270b8d209c0526488e",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/new-mexico/new-mexico-stage2-current-main-refresh-0002/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "293eb127ff4ebd250be53f5046940d4ba3639a66d1e18b6d4793554ea860c6f9"
+}
