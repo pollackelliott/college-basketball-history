@@ -1,0 +1,48 @@
+{
+  "blockers": [
+    "historical opponent display conflict: cal-state-east-bay: ['Cal State East Bay', 'Cal State Hayward']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: montana-state-billings: ['MSU Billings', 'Montana State Billings', 'Montana State-Billings']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: new-york-university: ['NYU', 'New York University']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: northern-new-mexico: ['Northern New Mexico', 'Northern New Mexico College']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: our-lady-of-the-lake: ['Our Lady of the Lake', 'Our Lady of the Lake University']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: phillips: ['Phillips', 'Phillips University']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: southwestern-oklahoma-state: ['Southwest Oklahoma State', 'Southwestern Oklahoma State']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: washington-university-st-louis: ['Washington Univ-STL', 'Washington University in St. Louis']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "branch": "remote-stage2-census/new-mexico-8824f51686e2",
+  "capability_census": {
+    "path": ".onboarding/new-mexico/implementation-stage2-capability-census.json",
+    "status": "PREFLIGHT_BLOCKED",
+    "topology_group_count": 1
+  },
+  "head_sha": "8824f51686e232f0d765527cce7a2e8c69d26d0b",
+  "integration_base_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "integration_semantic_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "next_action": "Classify the complete durable capability census before the first generic tooling repair. Resolve the authoritative preflight blockers as one coherent repair scope where they share a topology, then rerun this same Stage-2 command.",
+  "origin_main_sha_at_integration_freeze": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "preflight": {
+    "blocker_count": 8,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/new-mexico/plan.json",
+    "review_path": ".onboarding/new-mexico/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "BLOCKED"
+}
