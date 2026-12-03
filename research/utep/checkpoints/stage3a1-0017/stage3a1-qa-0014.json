@@ -1,0 +1,497 @@
+{
+  "result": "PASS_MEANINGFUL_INCOMPLETE_TRANCHE",
+  "main_sha": "8ef5af5f6e5b9eae9933c59e2ccc03d736dd139d",
+  "parent_commit": "998bb3fb52969648749b50a1b58a91e6b9970dde",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "accepted_game_universe": 2676,
+  "regular_season": 2538,
+  "postseason": 138,
+  "prior_accepted": 2222,
+  "new_accepted": 92,
+  "cumulative_accepted": 2314,
+  "site_census": {
+    "HOME": 1283,
+    "OPPONENT_HOME": 940,
+    "NEUTRAL": 91,
+    "UNKNOWN": 224
+  },
+  "reviewed": 109,
+  "results": [
+    {
+      "key": "arizona",
+      "reviewed": 5,
+      "accepted": 5,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "texas",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "depaul",
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unresolved": 1
+    },
+    {
+      "key": "texas-tech",
+      "reviewed": 5,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 3
+    },
+    {
+      "key": "loyola-marymount",
+      "reviewed": 2,
+      "accepted": 0,
+      "held": 0,
+      "unresolved": 2
+    },
+    {
+      "key": "adams-state",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "pepperdine",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "international-petro-1947-48",
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unresolved": 1
+    },
+    {
+      "key": "dorados-chihuahua-1947",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "san-diego-state",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "fort-bliss-utep-source-team-1947-48",
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unresolved": 1
+    },
+    {
+      "key": "sandia-base-team-1949",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "culver-stockton",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "lackland-air-force-base-team-1949",
+      "reviewed": 2,
+      "accepted": 0,
+      "held": 0,
+      "unresolved": 2
+    },
+    {
+      "key": "new-mexico-state",
+      "reviewed": 2,
+      "accepted": 0,
+      "held": 0,
+      "unresolved": 2
+    },
+    {
+      "key": "northern-arizona",
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unresolved": 1
+    },
+    {
+      "key": "mcmurry",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "murray-state",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "wichita-state",
+      "reviewed": 3,
+      "accepted": 3,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "idaho-state",
+      "reviewed": 2,
+      "accepted": 1,
+      "held": 1,
+      "unresolved": 0
+    },
+    {
+      "key": "southwestern-oklahoma-state",
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 1,
+      "unresolved": 0
+    },
+    {
+      "key": "tulane",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "william-mary",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "denver",
+      "reviewed": 3,
+      "accepted": 3,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "ut-rio-grande-valley",
+      "reviewed": 5,
+      "accepted": 5,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "midwestern-state",
+      "reviewed": 3,
+      "accepted": 3,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "utah-state",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "loyola-chicago",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "louisiana",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "saint-joseph-s",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "kent-state",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "evansville",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "ul-monroe",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "creighton",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "wyoming",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "colorado-state",
+      "reviewed": 3,
+      "accepted": 3,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "memphis",
+      "reviewed": 3,
+      "accepted": 3,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "kansas-state",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "east-texas-a-m",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "george-washington",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "hofstra",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "baylor",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "robert-morris",
+      "reviewed": 1,
+      "accepted": 0,
+      "held": 0,
+      "unresolved": 1
+    },
+    {
+      "key": "alabama-state",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "unlv",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "utsa",
+      "reviewed": 3,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 1
+    },
+    {
+      "key": "byu",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "southern",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "alcorn-state",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "western-illinois",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "georgetown",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "texas-state",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "sam-houston",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "texas-a-m-corpus-christi",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "charlotte",
+      "reviewed": 3,
+      "accepted": 3,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "st-francis-brooklyn",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "jackson-state",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "uab",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "east-carolina",
+      "reviewed": 2,
+      "accepted": 2,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "middle-tennessee",
+      "reviewed": 3,
+      "accepted": 3,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "old-dominion",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "western-kentucky",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "florida-atlantic",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    },
+    {
+      "key": "florida-international",
+      "reviewed": 1,
+      "accepted": 1,
+      "held": 0,
+      "unresolved": 0
+    }
+  ],
+  "held": [
+    "UTEP-1959-60-007",
+    "UTEP-1959-60-009"
+  ],
+  "ambiguous": [
+    "UTEP-1929-30-012",
+    "UTEP-1933-34-004",
+    "UTEP-1933-34-015",
+    "UTEP-1942-43-017",
+    "UTEP-1939-40-003",
+    "UTEP-1939-40-004",
+    "UTEP-1947-48-001",
+    "UTEP-1947-48-010",
+    "UTEP-1949-50-005",
+    "UTEP-1949-50-006",
+    "UTEP-1949-50-008",
+    "UTEP-1949-50-021",
+    "UTEP-1949-50-030",
+    "UTEP-1978-79-011",
+    "UTEP-2018-19-013"
+  ],
+  "prior_accepted_changed": 0,
+  "original_game_fields_changed": 0,
+  "early_unknown": 202,
+  "later_unknown": 22,
+  "canonical_reconciliation_performed": false,
+  "external_web_research_used": false,
+  "geography_inference_used": false
+}
