@@ -1515,6 +1515,25 @@ jobs:
           expanded = []
           for key, row in old.items():
               after = new[key]
+              if row['category'] == 'publication':
+                  # Only the generated conditional-discrepancy count may change.
+                  # Keep publication authority, actions, and all other evidence exact.
+                  prior_count = old_plan['summary']['conditional_discrepancies']
+                  next_count = new_plan['summary']['conditional_discrepancies']
+                  added_conditional = sum(
+                      new[k]['category'] == 'conditional_discrepancy'
+                      for k in set(new) - set(old)
+                  )
+                  assert next_count == prior_count + added_conditional
+                  prior_suffix = f'{prior_count:,} conditional discrepancies.'
+                  next_suffix = f'{next_count:,} conditional discrepancies.'
+                  assert row['relevant_evidence'].endswith(prior_suffix), key
+                  expected = dict(row)
+                  expected['relevant_evidence'] = (
+                      row['relevant_evidence'][:-len(prior_suffix)] + next_suffix
+                  )
+                  assert expected == after, 'publication authority changed: ' + key
+                  continue
               if not row.get('confident_collision_canonical_game_id'):
                   assert row == after, 'unrelated decision changed: ' + key
                   continue
