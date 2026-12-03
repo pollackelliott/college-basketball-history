@@ -1,0 +1,104 @@
+{
+  "kind": "UTEP_STAGE3A1_0019_BOUNDED_ARCHIVAL_EVIDENCE",
+  "parent_checkpoint": "research/utep/checkpoints/stage3a1-0018",
+  "parent_checkpoint_commit": "c0b5ed2259f324b9c213aa9952423b0a7dab1a92",
+  "protected_main_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "selected_population": 25,
+  "selected_game_ids": [
+    "UTEP-1919-20-005",
+    "UTEP-1924-25-001",
+    "UTEP-1928-29-006",
+    "UTEP-1928-29-013",
+    "UTEP-1928-29-014",
+    "UTEP-1928-29-016",
+    "UTEP-1929-30-018",
+    "UTEP-1929-30-019",
+    "UTEP-1930-31-009",
+    "UTEP-1930-31-010",
+    "UTEP-1933-34-009",
+    "UTEP-1933-34-010",
+    "UTEP-1933-34-011",
+    "UTEP-1933-34-018",
+    "UTEP-1933-34-019",
+    "UTEP-1936-37-011",
+    "UTEP-1936-37-012",
+    "UTEP-1939-40-005",
+    "UTEP-1939-40-006",
+    "UTEP-1940-41-001",
+    "UTEP-1940-41-002",
+    "UTEP-1940-41-021",
+    "UTEP-1941-42-003",
+    "UTEP-1946-47-008",
+    "UTEP-1946-47-015"
+  ],
+  "accepted_decisions": [
+    {
+      "game_id": "UTEP-1930-31-009",
+      "season": "1930-31",
+      "score": "36-23",
+      "site_type": "OPPONENT_HOME",
+      "basis": "Contemporary NMMI varsity schedule lists two home games versus Texas Miners; exact two-game UTEP season series, no contradictory site evidence; schedule not retrospective; no dates inferred.",
+      "source": "https://econtent.unm.edu/digital/api/collection/p15992coll2/id/1937/download#page=1"
+    },
+    {
+      "game_id": "UTEP-1930-31-010",
+      "season": "1930-31",
+      "score": "26-29",
+      "site_type": "OPPONENT_HOME",
+      "basis": "Contemporary NMMI varsity schedule lists two home games versus Texas Miners; exact two-game UTEP season series, no contradictory site evidence; schedule not retrospective; no dates inferred.",
+      "source": "https://econtent.unm.edu/digital/api/collection/p15992coll2/id/1937/download#page=1"
+    },
+    {
+      "game_id": "UTEP-1936-37-011",
+      "season": "1936-37",
+      "score": "42-25",
+      "site_type": "HOME",
+      "basis": "Contemporary El Paso Herald-Post February 12 1937 p12 explicitly identifies tonight's Mines versus NMMI game at Holliday Hall; exact opponent/date match.",
+      "source": "https://texashistory.unt.edu/ark:/67531/metapth1772203/m1/12/"
+    }
+  ],
+  "unchanged_selected_ids": [
+    "UTEP-1919-20-005",
+    "UTEP-1924-25-001",
+    "UTEP-1928-29-006",
+    "UTEP-1928-29-013",
+    "UTEP-1928-29-014",
+    "UTEP-1928-29-016",
+    "UTEP-1929-30-018",
+    "UTEP-1929-30-019",
+    "UTEP-1933-34-009",
+    "UTEP-1933-34-010",
+    "UTEP-1933-34-011",
+    "UTEP-1933-34-018",
+    "UTEP-1933-34-019",
+    "UTEP-1936-37-012",
+    "UTEP-1939-40-005",
+    "UTEP-1939-40-006",
+    "UTEP-1940-41-001",
+    "UTEP-1940-41-002",
+    "UTEP-1940-41-021",
+    "UTEP-1941-42-003",
+    "UTEP-1946-47-008",
+    "UTEP-1946-47-015"
+  ],
+  "source_attempts": [
+    {
+      "source": "https://cdm17525.contentdm.oclc.org/digital/collection/yearbooks/search",
+      "finding": "Western New Mexico institutional yearbooks indexed; JavaScript viewer prevented game-level retrieval; no exhaustion claim."
+    },
+    {
+      "source": "https://www.nmmi.edu/archives/",
+      "finding": "Institutional archive located; indexed 1930 yearbook and 1936 digest did not establish remaining selected sites."
+    },
+    {
+      "source": "https://econtent.unm.edu/digital/api/collection/p15992coll2/id/1937/download#page=1",
+      "finding": "Pup Tent Jan 23 1931 p1 varsity schedule: Feb 6 Texas Miners here; Feb 7 Texas Miners here; separate N.M. Miners games. Structured PDF text accessible; page screenshot retrieval failed. Two scheduled sites accepted against exact two-game season population, not evidence of exact played dates."
+    },
+    {
+      "source": "https://texashistory.unt.edu/ark:/67531/metapth1772203/m1/12/",
+      "finding": "Feb 12 1937 pregame report explicitly names tonight's NMMI game at Holliday Hall; second game not expressly established; Feb 13 row preserved unknown."
+    }
+  ],
+  "limitations": "No new researched-unresolved dispositions. 22 selected rows unchanged, not claimed exhausted. No geography inference. New Mexico Tech Porphyry institutional yearbook family identified as next distinct source path.",
+  "next_source_locator": "https://www.nmt.edu/alumni-affairs/porphyry/porphyry-1948.pdf#page=67"
+}
