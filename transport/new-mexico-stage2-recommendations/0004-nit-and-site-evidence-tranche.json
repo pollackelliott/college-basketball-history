@@ -1,0 +1,1078 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE2_PARTIAL_RECOMMENDATION_EVIDENCE",
+  "status": "DRAFT_FIELD_TRANCHE_NOT_OWNER_APPROVED_NOT_REHEARSED",
+  "school_key": "new-mexico",
+  "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "control_sha": "f25133f74765ada5ea920d00d9dce21d12e328d3",
+  "onboarding_sha": "598497358d58868ebb26a8696a1a50bb90cdcb1e",
+  "controller_sequence": 869,
+  "decision_universe_sha256": "271f975cba5d781a08cc718342536e894bae6e5281f53da0691a23f8468493b5",
+  "plan_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+  "plan_git_blob_sha": "83b21ea73aa4fd82ddf15563410cfead4e17c9d6",
+  "plan_sha256": "1e923041ca70ca7f0b3fa543d89f48007ae5c515dd60b924cb0c2dd39a517f21",
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "predecessor_evidence": {
+    "commit": "6b94a55db214d2f3767ab5f73f1ee69a86646cff",
+    "blob": "7624d363afa416de7c074568658757d0cc4601f5",
+    "path": "transport/new-mexico-stage2-recommendations/0003-refreshed-identity-applicability.json"
+  },
+  "decision_count": 244,
+  "prior_prepared_count": 83,
+  "new_prepared_count": 40,
+  "cumulative_prepared_count": 123,
+  "action_counts": {
+    "LEAVE_UNRESOLVED": 2,
+    "USE_SOURCE": 10,
+    "NORMALIZE_SOURCE_TO_CANONICAL": 28
+  },
+  "recommended_entries": [
+    {
+      "decision_id": "DISCREPANCY-NM-1919-20-0002-SITE_TYPE",
+      "canonical_game_id": "CBBG-0109306",
+      "field_name": "site_type",
+      "source_value": "UNKNOWN",
+      "canonical_value": "TEAM_A_HOME",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "Accepted New Mexico Stage 3A-1 checkpoint 0010 explicitly records irreconcilable first-party location evidence: UNM Albuquerque HOME vs Arizona Tucson HOME. Arizona same-date same-score reciprocal row claims Herring Hall, Tucson. Retain existing canonical site provisionally under review rather than adjudicate contradictory location claims or normalize the frozen UNKNOWN source. Owner must see explicit uncertainty and predicted publication effect.",
+      "residual_uncertainty": "Genuine conflicting institutional HOME evidence. Published canonical currently Arizona HOME; not certified as historical resolution. Challenge preservation of source uncertainty and site gate before Gate 1.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066/schools/arizona/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "raw_text": "F4 Arizona L 21-40",
+        "site": "UNKNOWN",
+        "research_status": "RESEARCHED_UNRESOLVED",
+        "research_basis": "Accepted Stage 3A-1 checkpoint 0010 records irreconcilable first-party location evidence for February 1920 New Mexico-Arizona games (UNM Albuquerque HOME vs Arizona Tucson HOME). Exact game ID and H/A/N remain UNKNOWN. This is previously settled RESEARCHED_UNRESOLVED historical debt; Stage 3A-2 merely carries the machine-visible research status."
+      },
+      "reciprocal_witness": {
+        "id": "ARIZ-STG1-PRE-00080",
+        "raw_text": "F4 New Mexico W 40-21",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Herring Hall",
+        "city": "Tucson",
+        "state": "AZ"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1919-20-0003-SITE_TYPE",
+      "canonical_game_id": "CBBG-0109307",
+      "field_name": "site_type",
+      "source_value": "UNKNOWN",
+      "canonical_value": "TEAM_A_HOME",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "Accepted New Mexico Stage 3A-1 checkpoint 0010 explicitly records irreconcilable first-party location evidence: UNM Albuquerque HOME vs Arizona Tucson HOME. Arizona same-date same-score reciprocal row claims Herring Hall, Tucson. Retain existing canonical site provisionally under review rather than adjudicate contradictory location claims or normalize the frozen UNKNOWN source. Owner must see explicit uncertainty and predicted publication effect.",
+      "residual_uncertainty": "Genuine conflicting institutional HOME evidence. Published canonical currently Arizona HOME; not certified as historical resolution. Challenge preservation of source uncertainty and site gate before Gate 1.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066/schools/arizona/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "raw_text": "F5 Arizona L 19-51",
+        "site": "UNKNOWN",
+        "research_status": "RESEARCHED_UNRESOLVED",
+        "research_basis": "Accepted Stage 3A-1 checkpoint 0010 records irreconcilable first-party location evidence for February 1920 New Mexico-Arizona games (UNM Albuquerque HOME vs Arizona Tucson HOME). Exact game ID and H/A/N remain UNKNOWN. This is previously settled RESEARCHED_UNRESOLVED historical debt; Stage 3A-2 merely carries the machine-visible research status."
+      },
+      "reciprocal_witness": {
+        "id": "ARIZ-STG1-PRE-00081",
+        "raw_text": "F5 New Mexico W 51-19",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Herring Hall",
+        "city": "Tucson",
+        "state": "AZ"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1951-52-0015-SITE_TYPE",
+      "canonical_game_id": "CBBG-0175457",
+      "field_name": "site_type",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "UNKNOWN",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "New Mexico frozen institutional schedule explicitly says at Utah State; Utah State's same-date reciprocal source explicitly retains researched-unresolved H/A/N rather than contradicting the visiting designation. Recommend OPPONENT_HOME without inventing host building or locality; preserve supported reciprocal venue evidence if any.",
+      "residual_uncertainty": "Opponent-home building not established here; no new host venue archaeology or inference.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066/schools/utah-state/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "raw_text": "F2 at Utah State L 52-68",
+        "source_page": "123",
+        "site": "OPPONENT_HOME",
+        "venue": "",
+        "city": "",
+        "state": ""
+      },
+      "reciprocal_witness": {
+        "id": "UST-S1-00756",
+        "raw_text": "2/2 New Mexico W 68 51",
+        "site": "UNKNOWN",
+        "research_status": "RESEARCHED_UNRESOLVED"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1951-52-0016-SITE_TYPE",
+      "canonical_game_id": "CBBG-0175458",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "UNKNOWN",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "New Mexico frozen institutional schedule marks this as HOME, with supported Carlisle Gymnasium chronology and Albuquerque locality. Utah State's same-date reciprocal source explicitly retains researched-unresolved H/A/N, not a conflicting home claim. Recommend source-backed HOME and synchronized supported venue/locality.",
+      "residual_uncertainty": "No competing specific site claim; permanent publication/site gate still required.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066/schools/utah-state/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "raw_text": "F7 Utah State L 58-62",
+        "source_page": "123",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Carlisle Gymnasium",
+        "city": "Albuquerque",
+        "state": "NM"
+      },
+      "reciprocal_witness": {
+        "id": "UST-S1-00757",
+        "raw_text": "2/7 New Mexico W 62 58",
+        "site": "UNKNOWN",
+        "research_status": "RESEARCHED_UNRESOLVED"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1952-53-0017-SITE_TYPE",
+      "canonical_game_id": "CBBG-0175483",
+      "field_name": "site_type",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "UNKNOWN",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "New Mexico frozen institutional schedule explicitly says at Utah State; Utah State's same-date reciprocal source explicitly retains researched-unresolved H/A/N rather than contradicting the visiting designation. Recommend OPPONENT_HOME without inventing host building or locality; preserve supported reciprocal venue evidence if any.",
+      "residual_uncertainty": "Opponent-home building not established here; no new host venue archaeology or inference.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066/schools/utah-state/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "raw_text": "F7 at Utah State L 70-76",
+        "source_page": "124",
+        "site": "OPPONENT_HOME",
+        "venue": "",
+        "city": "",
+        "state": ""
+      },
+      "reciprocal_witness": {
+        "id": "UST-S1-00791",
+        "raw_text": "2/7 New Mexico W 76 70",
+        "site": "UNKNOWN",
+        "research_status": "RESEARCHED_UNRESOLVED"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1952-53-0020-SITE_TYPE",
+      "canonical_game_id": "CBBG-0175487",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "UNKNOWN",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "New Mexico frozen institutional schedule marks this as HOME, with supported Carlisle Gymnasium chronology and Albuquerque locality. Utah State's same-date reciprocal source explicitly retains researched-unresolved H/A/N, not a conflicting home claim. Recommend source-backed HOME and synchronized supported venue/locality.",
+      "residual_uncertainty": "No competing specific site claim; permanent publication/site gate still required.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066/schools/utah-state/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "raw_text": "F21 Utah State W 99-91",
+        "source_page": "124",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Carlisle Gymnasium",
+        "city": "Albuquerque",
+        "state": "NM"
+      },
+      "reciprocal_witness": {
+        "id": "UST-S1-00795",
+        "raw_text": "2/21 New Mexico L 91 99",
+        "site": "UNKNOWN",
+        "research_status": "RESEARCHED_UNRESOLVED"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1953-54-0014-SITE_TYPE",
+      "canonical_game_id": "CBBG-0175508",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "UNKNOWN",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "New Mexico frozen institutional schedule marks this as HOME, with supported Carlisle Gymnasium chronology and Albuquerque locality. Utah State's same-date reciprocal source explicitly retains researched-unresolved H/A/N, not a conflicting home claim. Recommend source-backed HOME and synchronized supported venue/locality.",
+      "residual_uncertainty": "No competing specific site claim; permanent publication/site gate still required.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066/schools/utah-state/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "raw_text": "F6 Utah State W 97-74",
+        "source_page": "124",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Carlisle Gymnasium",
+        "city": "Albuquerque",
+        "state": "NM"
+      },
+      "reciprocal_witness": {
+        "id": "UST-S1-00821",
+        "raw_text": "2/6 New Mexico L 74 97",
+        "site": "UNKNOWN",
+        "research_status": "RESEARCHED_UNRESOLVED"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1953-54-0018-SITE_TYPE",
+      "canonical_game_id": "CBBG-0175511",
+      "field_name": "site_type",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "UNKNOWN",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "New Mexico frozen institutional schedule explicitly says at Utah State; Utah State's same-date reciprocal source explicitly retains researched-unresolved H/A/N rather than contradicting the visiting designation. Recommend OPPONENT_HOME without inventing host building or locality; preserve supported reciprocal venue evidence if any.",
+      "residual_uncertainty": "Opponent-home building not established here; no new host venue archaeology or inference.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066/schools/utah-state/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "raw_text": "F20 at Utah State L 55-65",
+        "source_page": "124",
+        "site": "OPPONENT_HOME",
+        "venue": "",
+        "city": "",
+        "state": ""
+      },
+      "reciprocal_witness": {
+        "id": "UST-S1-00824",
+        "raw_text": "2/20 New Mexico W 65 55",
+        "site": "UNKNOWN",
+        "research_status": "RESEARCHED_UNRESOLVED"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1954-55-0016-SITE_TYPE",
+      "canonical_game_id": "CBBG-0175521",
+      "field_name": "site_type",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "UNKNOWN",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "New Mexico frozen institutional schedule explicitly says at Utah State; Utah State's same-date reciprocal source explicitly retains researched-unresolved H/A/N rather than contradicting the visiting designation. Recommend OPPONENT_HOME without inventing host building or locality; preserve supported reciprocal venue evidence if any.",
+      "residual_uncertainty": "Opponent-home building not established here; no new host venue archaeology or inference.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066/schools/utah-state/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "raw_text": "F3 at Utah State L 63-89",
+        "source_page": "124",
+        "site": "OPPONENT_HOME",
+        "venue": "",
+        "city": "",
+        "state": ""
+      },
+      "reciprocal_witness": {
+        "id": "UST-S1-00840",
+        "raw_text": "2/3 New Mexico W 89 63",
+        "site": "UNKNOWN",
+        "research_status": "RESEARCHED_UNRESOLVED"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1954-55-0022-SITE_TYPE",
+      "canonical_game_id": "CBBG-0175526",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "UNKNOWN",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "New Mexico frozen institutional schedule marks this as HOME, with supported Carlisle Gymnasium chronology and Albuquerque locality. Utah State's same-date reciprocal source explicitly retains researched-unresolved H/A/N, not a conflicting home claim. Recommend source-backed HOME and synchronized supported venue/locality.",
+      "residual_uncertainty": "No competing specific site claim; permanent publication/site gate still required.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066/schools/utah-state/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "raw_text": "F26 Utah State L 68-79",
+        "source_page": "124",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Carlisle Gymnasium",
+        "city": "Albuquerque",
+        "state": "NM"
+      },
+      "reciprocal_witness": {
+        "id": "UST-S1-00846",
+        "raw_text": "2/26 New Mexico W 79 68",
+        "site": "UNKNOWN",
+        "research_status": "RESEARCHED_UNRESOLVED"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1955-56-0016-SITE_TYPE",
+      "canonical_game_id": "CBBG-0175542",
+      "field_name": "site_type",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "UNKNOWN",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "New Mexico frozen institutional schedule explicitly says at Utah State; Utah State's same-date reciprocal source explicitly retains researched-unresolved H/A/N rather than contradicting the visiting designation. Recommend OPPONENT_HOME without inventing host building or locality; preserve supported reciprocal venue evidence if any.",
+      "residual_uncertainty": "Opponent-home building not established here; no new host venue archaeology or inference.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066/schools/utah-state/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "raw_text": "F4 at Utah State L 62-75",
+        "source_page": "124",
+        "site": "OPPONENT_HOME",
+        "venue": "",
+        "city": "",
+        "state": ""
+      },
+      "reciprocal_witness": {
+        "id": "UST-S1-00866",
+        "raw_text": "2/4 New Mexico W 75 62",
+        "site": "UNKNOWN",
+        "research_status": "RESEARCHED_UNRESOLVED"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1955-56-0022-SITE_TYPE",
+      "canonical_game_id": "CBBG-0175547",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "UNKNOWN",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "New Mexico frozen institutional schedule marks this as HOME, with supported Carlisle Gymnasium chronology and Albuquerque locality. Utah State's same-date reciprocal source explicitly retains researched-unresolved H/A/N, not a conflicting home claim. Recommend source-backed HOME and synchronized supported venue/locality.",
+      "residual_uncertainty": "No competing specific site claim; permanent publication/site gate still required.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066/schools/utah-state/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "raw_text": "M3 Utah State W 74-63",
+        "source_page": "124",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Carlisle Gymnasium",
+        "city": "Albuquerque",
+        "state": "NM"
+      },
+      "reciprocal_witness": {
+        "id": "UST-S1-00873",
+        "raw_text": "3/3 New Mexico L 63 74",
+        "site": "UNKNOWN",
+        "research_status": "RESEARCHED_UNRESOLVED"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1964-65-0027-GAME_TYPE",
+      "canonical_game_id": "CBBG-0159433",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "125",
+        "raw_text": "M15 vs. St. John’s 2 NIT L 54-61",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "st-john-s 1965-03-15: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1966-67-0026-GAME_TYPE",
+      "canonical_game_id": "CBBG-0140440",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "125",
+        "raw_text": "M11 vs. Syracuse 1 NIT W 6-64",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "syracuse 1967-03-11: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1966-67-0027-GAME_TYPE",
+      "canonical_game_id": "CBBG-0076640",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "125",
+        "raw_text": "M14 vs. Rutgers 1 NIT L 60-65",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "rutgers 1967-03-14: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1972-73-0027-GAME_TYPE",
+      "canonical_game_id": "CBBG-0136386",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "126",
+        "raw_text": "M18 vs. Virginia Tech 1 NIT L 63-65",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "virginia-tech 1973-03-18: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1978-79-0029-GAME_TYPE",
+      "canonical_game_id": "CBBG-0066604",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "126",
+        "raw_text": "M8 Texas A&M NIT L 68-79",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "texas-a-m 1979-03-08: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1984-85-0031-GAME_TYPE",
+      "canonical_game_id": "CBBG-0066751",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "M12 Texas A&M NIT W 80-67",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "texas-a-m 1985-03-12: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1984-85-0032-GAME_TYPE",
+      "canonical_game_id": "CBBG-0179501",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "M19 at Fresno State NIT L 55-66",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "fresno-state 1985-03-19: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1985-86-0031-GAME_TYPE",
+      "canonical_game_id": "CBBG-0060236",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "M13 Texas NIT L 66-69",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "texas 1986-03-13: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1986-87-0035-GAME_TYPE",
+      "canonical_game_id": "CBBG-0118337",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "M13 Oregon State NIT L 82-85",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "oregon-state 1987-03-13: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1987-88-0035-GAME_TYPE",
+      "canonical_game_id": "CBBG-0072364",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "M22 Oregon NIT W 78-59",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "oregon 1988-03-22: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1987-88-0036-GAME_TYPE",
+      "canonical_game_id": "CBBG-0046171",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "M25 Ohio State NIT L 65-68",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "ohio-state 1988-03-25: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1988-89-0033-GAME_TYPE",
+      "canonical_game_id": "CBBG-0183786",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "M23 Saint Louis NIT L 65-66",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "saint-louis 1989-03-23: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1989-90-0030-GAME_TYPE",
+      "canonical_game_id": "CBBG-0072414",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "M16 Oregon NIT W 89-78",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "oregon 1990-03-16: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1989-90-0031-GAME_TYPE",
+      "canonical_game_id": "CBBG-0081743",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "M20 Oklahoma State NIT W 90-88",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "oklahoma-state 1990-03-20: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1989-90-0032-GAME_TYPE",
+      "canonical_game_id": "CBBG-0207520",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "M23 Hawai’i NIT W 80-58",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "hawai-i 1990-03-23: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1989-90-0033-GAME_TYPE",
+      "canonical_game_id": "CBBG-0183809",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "M26 vs. Saint Louis 1 NIT L 73-80",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "saint-louis 1990-03-26: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1989-90-0034-GAME_TYPE",
+      "canonical_game_id": "CBBG-0053436",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "M28 vs. Penn State 1 NIT Lot 81-83",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "penn-state 1990-03-28: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1991-92-0032-GAME_TYPE",
+      "canonical_game_id": "CBBG-0117002",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "M23 Washington State NIT W 79-71",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "washington-state 1992-03-23: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1991-92-0033-GAME_TYPE",
+      "canonical_game_id": "CBBG-0126142",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "M27 vs. Virginia 2 NIT L 71-76",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "virginia 1992-03-27: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1999-00-0032-GAME_TYPE",
+      "canonical_game_id": "CBBG-0128282",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "129",
+        "raw_text": "M21 at Wake Forest NIT L 65-72",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "wake-forest 2000-03-21: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2000-01-0032-GAME_TYPE",
+      "canonical_game_id": "CBBG-0100294",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "129",
+        "raw_text": "M14 Baylor NIT W 83-73",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "baylor 2001-03-14: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2001-02-0030-GAME_TYPE",
+      "canonical_game_id": "CBBG-0026973",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "129",
+        "raw_text": "M13 at Minnesota NIT L 62-96",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "minnesota 2002-03-13: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2007-08-0033-GAME_TYPE",
+      "canonical_game_id": "CBBG-0113971",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "130",
+        "raw_text": "M19 at Cal NIT L 66-68",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "california 2008-03-19: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2008-09-0033-GAME_TYPE",
+      "canonical_game_id": "CBBG-0055867",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "130",
+        "raw_text": "M17 Nebraska NIT W 83-71",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "nebraska 2009-03-17: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2008-09-0034-GAME_TYPE",
+      "canonical_game_id": "CBBG-0148107",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "130",
+        "raw_text": "M19 at Notre Dame NIT L 68-70",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "notre-dame 2009-03-19: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2010-11-0035-GAME_TYPE",
+      "canonical_game_id": "CBBG-0029516",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "130",
+        "raw_text": "M21 at Alabama NIT L 67-74",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "alabama 2011-03-21: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2025-26-0035-GAME_TYPE",
+      "canonical_game_id": "CBBG-0205581",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "132",
+        "raw_text": "M22 George Washington NIT W 86-61",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "george-washington 2026-03-22: NIT"
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2025-26-0036-GAME_TYPE",
+      "canonical_game_id": "CBBG-0201957",
+      "field_name": "game_type",
+      "source_value": "POSTSEASON",
+      "canonical_value": "NIT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Frozen New Mexico schedule explicitly identifies NIT in raw text and National Invitation Tournament in event field; same-game reciprocal assertion explicitly classifies NIT. Recommend owner-authorized specific NIT taxonomy normalization; retain raw evidence, accepted game identity, site and separate round accounting.",
+      "residual_uncertainty": "None for tournament identity; other field disputes remain independent.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "source_witness": {
+        "source_page": "132",
+        "raw_text": "M24 Saint Joseph’s NIT W 84-69",
+        "event": "National Invitation Tournament"
+      },
+      "reciprocal_witness": "saint-joseph-s 2026-03-24: NIT"
+    }
+  ],
+  "remaining_count": 121,
+  "remaining_categories": {
+    "score": 51,
+    "game_date": 24,
+    "conditional_discrepancy": 17,
+    "result_winner_team_key": 4,
+    "site_type": 20,
+    "game_type": 3,
+    "accomplishments": 1,
+    "publication": 1
+  },
+  "remaining_decision_ids": [
+    "DISCREPANCY-NM-1922-23-0006-SCORE",
+    "DISCREPANCY-NM-1923-24-0007-GAME_DATE",
+    "DISCREPANCY-NM-1923-24-0008-GAME_DATE",
+    "DISCREPANCY-NM-1924-25-0010-SCORE",
+    "DISCREPANCY-NM-1928-29-0020-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1931-32-0011-CBBG-0209401-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1932-33-0016-CBBG-0209418-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1932-33-0016-CBBG-0209418-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-NM-1934-35-0012-CBBG-0109528-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1934-35-0012-CBBG-0109528-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-NM-1934-35-0013-CBBG-0109529-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1934-35-0013-CBBG-0109529-RESULT_WINNER_TEAM_KEY",
+    "DISCREPANCY-NM-1934-35-0019-SCORE",
+    "DISCREPANCY-NM-1934-35-0019-RESULT_WINNER_TEAM_KEY",
+    "DISCREPANCY-NM-1934-35-0020-SCORE",
+    "DISCREPANCY-NM-1934-35-0020-RESULT_WINNER_TEAM_KEY",
+    "DISCREPANCY-NM-1935-36-0023-GAME_DATE",
+    "DISCREPANCY-NM-1935-36-0024-GAME_DATE",
+    "DISCREPANCY-NM-1937-38-0008-SCORE",
+    "DISCREPANCY-NM-1937-38-0008-RESULT_WINNER_TEAM_KEY",
+    "DISCREPANCY-NM-1937-38-0016-SCORE",
+    "DISCREPANCY-NM-1937-38-0016-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097334-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097334-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097334-RESULT_WINNER_TEAM_KEY",
+    "DISCREPANCY-NM-1938-39-0010-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-NM-1938-39-0024-CBBG-0209484-SCORE",
+    "DISCREPANCY-NM-1940-41-0017-GAME_DATE",
+    "DISCREPANCY-NM-1942-43-0016-GAME_TYPE",
+    "DISCREPANCY-NM-1942-43-0018-GAME_TYPE",
+    "DISCREPANCY-NM-1943-44-0009-SITE_TYPE",
+    "DISCREPANCY-NM-1943-44-0012-SCORE",
+    "DISCREPANCY-NM-1944-45-0016-SCORE",
+    "DISCREPANCY-NM-1945-46-0018-SCORE",
+    "DISCREPANCY-NM-1945-46-0019-SITE_TYPE",
+    "DISCREPANCY-NM-1945-46-0020-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-NM-1945-46-0023-CBBG-0209557-SCORE",
+    "DISCREPANCY-NM-1945-46-0025-GAME_DATE",
+    "DISCREPANCY-NM-1945-46-0025-GAME_TYPE",
+    "DISCREPANCY-NM-1948-49-0017-SCORE",
+    "DISCREPANCY-NM-1950-51-0016-SCORE",
+    "DISCREPANCY-NM-1950-51-0017-SCORE",
+    "DISCREPANCY-NM-1951-52-0015-SCORE",
+    "DISCREPANCY-NM-1952-53-0007-SCORE",
+    "DISCREPANCY-NM-1954-55-0008-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1955-56-0018-CBBG-0104856-GAME_DATE",
+    "DISCREPANCY-NM-1955-56-0020-SCORE",
+    "DISCREPANCY-NM-1956-57-0021-SCORE",
+    "DISCREPANCY-NM-1957-58-0024-SCORE",
+    "DISCREPANCY-NM-1958-59-0014-SCORE",
+    "DISCREPANCY-NM-1959-60-0014-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-NM-1961-62-0001-CBBG-0085662-GAME_DATE",
+    "DISCREPANCY-NM-1961-62-0003-SCORE",
+    "DISCREPANCY-NM-1962-63-0017-GAME_DATE",
+    "DISCREPANCY-NM-1964-65-0012-SCORE",
+    "DISCREPANCY-NM-1964-65-0026-SCORE",
+    "DISCREPANCY-NM-1964-65-0027-SITE_TYPE",
+    "DISCREPANCY-NM-1965-66-0006-SCORE",
+    "DISCREPANCY-NM-1965-66-0019-SCORE",
+    "DISCREPANCY-NM-1967-68-0009-SITE_TYPE",
+    "DISCREPANCY-NM-1970-71-0001-SCORE",
+    "DISCREPANCY-NM-1970-71-0024-GAME_DATE",
+    "DISCREPANCY-NM-1973-74-0010-SITE_TYPE",
+    "DISCREPANCY-NM-1974-75-0022-SCORE",
+    "DISCREPANCY-NM-1978-79-0004-SCORE",
+    "DISCREPANCY-NM-1978-79-0021-SCORE",
+    "DISCREPANCY-NM-1978-79-0023-SCORE",
+    "DISCREPANCY-NM-1980-81-0001-SCORE",
+    "DISCREPANCY-NM-1980-81-0007-SITE_TYPE",
+    "DISCREPANCY-NM-1980-81-0023-SITE_TYPE",
+    "DISCREPANCY-NM-1981-82-0011-SCORE",
+    "DISCREPANCY-NM-1982-83-0020-SCORE",
+    "DISCREPANCY-NM-1984-85-0007-GAME_DATE",
+    "DISCREPANCY-NM-1984-85-0010-GAME_DATE",
+    "DISCREPANCY-NM-1985-86-0013-SCORE",
+    "DISCREPANCY-NM-1985-86-0027-GAME_DATE",
+    "DISCREPANCY-NM-1987-88-0027-GAME_DATE",
+    "DISCREPANCY-NM-1989-90-0022-SITE_TYPE",
+    "DISCREPANCY-NM-1990-91-0024-SCORE",
+    "DISCREPANCY-NM-1991-92-0033-SITE_TYPE",
+    "DISCREPANCY-NM-1992-93-0028-GAME_DATE",
+    "DISCREPANCY-NM-1993-94-0018-SITE_TYPE",
+    "DISCREPANCY-NM-1994-95-0015-SCORE",
+    "DISCREPANCY-NM-1996-97-0027-GAME_DATE",
+    "DISCREPANCY-NM-1999-00-0011-SITE_TYPE",
+    "DISCREPANCY-NM-2000-01-0011-SITE_TYPE",
+    "DISCREPANCY-NM-2001-02-0024-GAME_DATE",
+    "DISCREPANCY-NM-2002-03-0013-SCORE",
+    "DISCREPANCY-NM-2003-04-0024-GAME_DATE",
+    "DISCREPANCY-NM-2004-05-0020-SCORE",
+    "DISCREPANCY-NM-2004-05-0023-SCORE",
+    "DISCREPANCY-NM-2006-07-0018-SITE_TYPE",
+    "DISCREPANCY-NM-2006-07-0025-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-NM-2007-08-0004-CBBG-0194157-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-NM-2007-08-0004-CBBG-0194157-SITE_TYPE",
+    "DISCREPANCY-NM-2007-08-0014-SCORE",
+    "DISCREPANCY-NM-2007-08-0030-SCORE",
+    "DISCREPANCY-NM-2008-09-0023-SCORE",
+    "DISCREPANCY-NM-2010-11-0019-GAME_DATE",
+    "DISCREPANCY-NM-2010-11-0027-SCORE",
+    "DISCREPANCY-NM-2011-12-0029-SCORE",
+    "DISCREPANCY-NM-2012-13-0001-GAME_DATE",
+    "DISCREPANCY-NM-2012-13-0015-SCORE",
+    "DISCREPANCY-NM-2012-13-0033-GAME_DATE",
+    "DISCREPANCY-NM-2012-13-0034-GAME_DATE",
+    "DISCREPANCY-NM-2013-14-0005-SCORE",
+    "DISCREPANCY-NM-2013-14-0009-SITE_TYPE",
+    "DISCREPANCY-NM-2013-14-0031-GAME_DATE",
+    "DISCREPANCY-NM-2014-15-0014-SCORE",
+    "DISCREPANCY-NM-2015-16-0025-SCORE",
+    "DISCREPANCY-NM-2018-19-0016-SCORE",
+    "DISCREPANCY-NM-2018-19-0018-SCORE",
+    "DISCREPANCY-NM-2018-19-0020-SITE_TYPE",
+    "DISCREPANCY-NM-2019-20-0010-GAME_DATE",
+    "DISCREPANCY-NM-2020-21-0017-SITE_TYPE",
+    "DISCREPANCY-NM-2020-21-0018-SITE_TYPE",
+    "DISCREPANCY-NM-2023-24-0024-GAME_DATE",
+    "DISCREPANCY-NM-2023-24-0036-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1932-33-0012-CBBG-0209414-SCORE",
+    "ACCOMPLISHMENTS-NEW-MEXICO",
+    "PUBLICATION-NEW-MEXICO"
+  ],
+  "limitations": [
+    "Draft only; no historical authority, source normalization, canonical mutation or release executed.",
+    "NIT field taxonomy and Utah State site evidence grounded in frozen source and exact census reciprocal assertions. Arizona conflict preserved as unresolved rather than reopened.",
+    "Permanent recommendation-map parser and site/publication challenge still required. Raw plan SHA256 bound to independently verified runner manifest; not recomputed locally this turn."
+  ]
+}
