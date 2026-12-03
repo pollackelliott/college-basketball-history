@@ -24,6 +24,7 @@ from pathlib import Path
 from typing import Any
 
 from research_authoring_capsule import checkpoint_continuity_defects
+from home_chronology_accounting import accounting_block, accounting_report, checkpoint_accounting
 from research_stage3a4_accounting import (
     reconcile_opponent_home_outside_responsibility,
 )
@@ -2039,6 +2040,26 @@ def inspect_checkpoint(
         ) = _opponent_authoring_schema_compatibility(opp_fields, opponents)
         venue_fields, venues = _csv_bytes(archive.read(members["venues.csv"]))
         conf_fields, conferences = _csv_bytes(archive.read(members["conferences.csv"]))
+        try:
+            chronology = checkpoint_accounting(
+                archive, layout["prefix"], manifest, school_key=school_key,
+                research_base_sha=research_base_sha,
+            )
+            if (chronology is not None and status.get("research_base_sha")
+                    and manifest.get("research_base_sha")
+                    and status["research_base_sha"] != manifest["research_base_sha"]):
+                raise ValueError("Stage 3B chronology Research base conflict")
+            chronology_report = accounting_report(
+                chronology, venues, school_key=school_key,
+                research_base_sha=research_base_sha, required=True,
+            )
+            result["principal_chronology_accounting"] = chronology_report
+            result["defects"].extend(
+                {"reason": "PRINCIPAL_CHRONOLOGY_ACCOUNTING_INVALID", "detail": error}
+                for error in chronology_report["errors"]
+            )
+        except ValueError as exc:
+            result["defects"].append({"reason": "PRINCIPAL_CHRONOLOGY_ACCOUNTING_INVALID", "detail": str(exc)})
         games, projection_defects = _projection(
             ledger,
             opponents,
@@ -2205,6 +2226,10 @@ def author(
         status = json.loads(archive.read(layout["status_path"]))
         _, ledger = _csv_bytes(archive.read(layout["ledger_path"]))
         manifest = validate_checkpoint_manifest(archive, layout)
+        chronology = checkpoint_accounting(
+            archive, layout["prefix"], manifest, school_key=school_key,
+            research_base_sha=preflight["research_base_sha"], required=True,
+        )
         (
             opponent_home_responsibility,
             opponent_home_responsibility_defects,
@@ -2327,7 +2352,7 @@ def author(
                 early_history,
                 aggregate_coverage,
                 institutional_scope,
-            ),
+            ) + accounting_block(chronology),
             encoding="utf-8",
         )
 

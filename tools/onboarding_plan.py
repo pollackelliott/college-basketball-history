@@ -811,6 +811,8 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
             repo / "data/reference/program-accomplishments.csv",
             repo / "data/reference/conference-membership.csv",
             repo / "data/reference/conferences.csv",
+            repo / "data/reference/venues.csv",
+            repo / "data/reference/venue-names.csv",
             repo / "tools/administrative_status.py",
             repo / "tools/build_site_data.py",
             repo / "tools/conference_reference.py",
@@ -822,8 +824,41 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
             repo / "tools/program_history.py",
             repo / "tools/validate_data.py",
             repo / "tools/verify_program_accomplishments.py",
+            # Chronology publication, acceptance, and exact successor proof
+            # are transitive inputs to newly sealed plans, not mutable notes.
+            repo / "tools/primary_home_history.py",
+            repo / "tools/home_arena_annotation_overrides.py",
+            repo / "tools/home_chronology_contract.py",
+            repo / "tools/home_chronology_accounting.py",
+            repo / "tools/home_chronology_applicability.py",
+            repo / "tools/home_chronology_publication_authority.py",
+            repo / "tools/expansion_venue_phase0_contract.py",
+            repo / "tools/all_history_expansion_display_successor_guard.py",
+            repo / "tools/integration_freeze_guard.py",
+            repo / "tools/site_completeness.py",
+            repo / "tools/plan_home_chronology_remediation.py",
+            repo / "tools/apply_home_chronology_remediation.py",
+            repo / "tools/venue_reference.py",
         ]
     )
+    # The revised expansion inverse is carried in the ignored Integration
+    # Freeze, which is separately authenticated and copied by the guarded
+    # runner. Bind those exact bytes in the new plan as well. Legacy manifests
+    # retain their existing transport rules; never rewrite an archived seal.
+    freeze_path = repo / ".onboarding" / school_key / "integration-freeze.json"
+    if freeze_path.is_file():
+        try:
+            manifest = json.loads(freeze_path.read_bytes())
+            if not isinstance(manifest, dict):
+                raise ValueError("Integration Freeze must be an object")
+            from expansion_venue_phase0_contract import validate_relationship_rebase_inputs
+            if (validate_relationship_rebase_inputs(manifest) is not None
+                    or "principal_chronology_identity_proof" in manifest):
+                paths.append(freeze_path)
+            if "venue_relationship_contract" in manifest:
+                paths.append(freeze_path.with_name("phase0-preview.json"))
+        except (ValueError, KeyError, TypeError, IndexError) as exc:
+            raise WorkflowError(f"invalid relationship authority for plan fingerprint: {exc}") from exc
     return paths
 
 
@@ -6258,6 +6293,15 @@ def approve_plan(
     }
     if site_gap_provenance:
         approved["site_gap_provenance"] = site_gap_provenance
+    from home_chronology_publication_authority import SEALED_FIELD, ordinary_seal_authority
+    try:
+        chronology = ordinary_seal_authority(repo, plan["school_key"])
+        if SEALED_FIELD in plan:
+            raise ValueError("preflight cannot supply sealed chronology authority")
+        if chronology is not None:
+            approved[SEALED_FIELD] = chronology
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        raise WorkflowError(f"chronology seal blocked: {exc}") from exc
     approved_hash = sha256_text(canonical_json(approved))
     approved["approved_plan_hash"] = approved_hash
     return approved, approved_hash
@@ -6294,6 +6338,17 @@ def verify_approved_plan(
         raise WorkflowError(
             "Repository inputs changed after owner approval; preflight and approval must be repeated"
         )
+    _verify_sealed_chronology(repo, approved)
+
+
+def _verify_sealed_chronology(repo: Path, approved: dict[str, Any]) -> None:
+    from home_chronology_publication_authority import SEALED_FIELD, ordinary_seal_authority
+    try:
+        authority = ordinary_seal_authority(repo, approved["school_key"])
+        if (SEALED_FIELD in approved) != (authority is not None) or approved.get(SEALED_FIELD) != authority:
+            raise ValueError("sealed chronology authority differs from Phase 0 proof")
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        raise WorkflowError(f"chronology seal blocked: {exc}") from exc
 
 
 def canonical_field_value(row: dict[str, str], field_name: str) -> str:
@@ -10184,11 +10239,31 @@ def apply_publication_decisions(
     return dict(counts)
 
 
-def archive_approved_plan(repo: Path, approved: dict[str, Any]) -> Path:
+def archive_approved_plan(
+    repo: Path, approved: dict[str, Any], *, chronology_preapply_venues: bytes | None = None,
+) -> Path:
     directory = repo / "data/reconciliation/onboarding-decisions"
     directory.mkdir(parents=True, exist_ok=True)
     name = f"{approved['school_key']}-{approved['approved_plan_hash'][:12]}.json"
     path = directory / name
     payload = dict(approved)
-    path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+    from home_chronology_publication_authority import SEALED_FIELD, verify_applied_chronology
+    if chronology_preapply_venues is None:
+        _verify_sealed_chronology(repo, approved)
+    else:
+        if SEALED_FIELD not in payload:
+            raise WorkflowError("post-apply chronology archive requires sealed authority")
+        try:
+            verify_applied_chronology(repo, approved, staged_venues_bytes=chronology_preapply_venues)
+        except (ValueError, KeyError, TypeError, OSError) as exc:
+            raise WorkflowError(f"chronology archive blocked: {exc}") from exc
+    encoded = (json.dumps(payload, indent=2, ensure_ascii=False) + "\n").encode("utf-8")
+    if SEALED_FIELD in payload:
+        unhashed = dict(payload)
+        stored = unhashed.pop("approved_plan_hash")
+        if sha256_text(canonical_json(unhashed)) != stored:
+            raise WorkflowError("chronology archive does not match approved-plan hash")
+        if path.exists() and path.read_bytes() != encoded:
+            raise WorkflowError("refusing to overwrite sealed chronology archive")
+    path.write_bytes(encoded)
     return path

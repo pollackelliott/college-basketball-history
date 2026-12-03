@@ -29,6 +29,7 @@ AUTHORING_BASENAMES = frozenset(
         "early-history-uncertainty.json",
         "season-coverage.json",
         "institutional-scope.json",
+        "home-chronology-accounting.json",
     }
 )
 

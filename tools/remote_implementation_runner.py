@@ -603,6 +603,7 @@ def run_read_only_stage2_census(
         request["school_key"],
         phase0_authority["freeze_bytes"],
         DIAG,
+        phase0_preview_bytes=phase0_authority.get("phase0_preview_bytes"),
         historical_game_type_challenge_path=challenge_path,
     )
     assert_protected_main_unchanged(live_main)
@@ -864,6 +865,7 @@ def run_read_only_stage2_proposal(
         map_path,
         request["decision_universe_sha256"],
         DIAG / "stage2-proposal",
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         tool_repo=runtime_repo,
         historical_game_type_challenge_path=challenge_path,
         venue_reconciliation_bytes=authority.get("venue_reconciliation_bytes"),
@@ -1057,6 +1059,7 @@ def run_read_only_stage2_gate1_fill(
         worktree,
         request["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         map_bytes=authority["map_bytes"],
         plan_bytes=authority["plan_bytes"],
         review_bytes=authority["review_bytes"],
@@ -1288,6 +1291,7 @@ def run_read_only_stage2_preseal_rehearsal(
         worktree,
         request["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         plan_bytes=authority["plan_bytes"],
         filled_review_bytes=authority["filled_review_bytes"],
         venue_reconciliation_bytes=authority.get(
@@ -1529,6 +1533,7 @@ def run_read_only_stage2_gate1_seal(
         worktree,
         request["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         plan_bytes=authority["plan_bytes"],
         filled_review_bytes=authority["filled_review_bytes"],
         venue_reconciliation_bytes=authority.get(
@@ -1568,6 +1573,7 @@ def run_read_only_stage2_gate1_seal(
         worktree,
         request["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         plan_bytes=authority["plan_bytes"],
         filled_review_bytes=authority["filled_review_bytes"],
         venue_reconciliation_bytes=authority.get(
@@ -2034,6 +2040,7 @@ def run_read_only_stage2_reconciliation_diagnostic(
         worktree,
         request["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         map_bytes=authority["map_bytes"],
         plan_bytes=authority["plan_bytes"],
         review_bytes=authority["review_bytes"],
@@ -2367,6 +2374,7 @@ def finalize_stage2_opponent_display_successor(
     expected_remote: str,
     freeze_bytes: bytes,
     publication_cas: str,
+    phase0_preview_bytes: bytes | None = None,
     extra_commit_paths: list[Path | str] | None = None,
     recovery_request_id: str | None = None,
     recovery_classification: str | None = None,
@@ -2388,6 +2396,7 @@ def finalize_stage2_opponent_display_successor(
         school,
         freeze_bytes,
         DIAG / "post-repair-stage2",
+        phase0_preview_bytes=phase0_preview_bytes,
     )
     assert_protected_main_unchanged(live_main)
     if remote_head(ROOT, target_branch) != prepared:
@@ -2574,6 +2583,7 @@ def run_stage2_opponent_display_normalize(
         authority["blocker_keys"],
         DIAG / "opponent-display",
         sync_current_d1=authority["sync_current_d1"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
     )
     prepared = apply_and_prepare_repair(
         worktree,
@@ -2584,6 +2594,7 @@ def run_stage2_opponent_display_normalize(
         authority["blocker_keys"],
         DIAG / "opponent-display",
         sync_current_d1=authority["sync_current_d1"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
     )
     assert_protected_main_unchanged(live_main)
     if remote_head(ROOT, target_branch) != target_sha:
@@ -2736,6 +2747,7 @@ def run_stage2_opponent_display_normalize(
         expected_remote=writeahead_bound_commit,
         freeze_bytes=authority["freeze_bytes"],
         publication_cas="EXISTING_REF_CAS_PASS",
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
     )
     print(
         "REMOTE STAGE 2 OPPONENT DISPLAY NORMALIZATION: COMPLETE "
@@ -3349,6 +3361,7 @@ def run_read_only_release_preview(
         target_branch=authority["target_branch"],
         target_sha=authority["target_sha"],
         exact_pr_body_sha256=authority["pr_body_sha256"],
+        school_key=request["school_key"],
     )
     assert_protected_main_unchanged(live_main)
     if remote_head(ROOT, request["target_branch"]) != request["target_sha"]:
@@ -4396,6 +4409,9 @@ def run_recovery(
             if sha256_bytes(original_request_bytes) != state["active_request_sha256"]:
                 raise Stop("RECOVERY_OPPONENT_DISPLAY_REQUEST_HASH_MISMATCH")
             original_request = json.loads(original_request_bytes)
+            authority = verify_census_and_freeze_authority(original_request, predecessor_commit)
+            if authority["freeze_bytes"] != freeze_bytes:
+                raise Stop("RECOVERY_OPPONENT_DISPLAY_FREEZE_AUTHORITY_MISMATCH")
             proof = verify_prepared_commit_field_boundary(
                 ROOT,
                 school_key=request["school_key"],
@@ -4424,6 +4440,7 @@ def run_recovery(
                 expected_remote=request_commit,
                 freeze_bytes=freeze_bytes,
                 publication_cas="RECOVERY_ADOPTION_EXACT_MATCH",
+                phase0_preview_bytes=authority.get("phase0_preview_bytes"),
                 extra_commit_paths=[directory],
                 recovery_request_id=request["request_id"],
                 recovery_classification=classification,

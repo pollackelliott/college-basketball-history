@@ -835,9 +835,12 @@ class Stage1AuthenticatedWorkflowTests(unittest.TestCase):
                 if verify_error:
                     raise ValueError(verify_error)
                 return {"status": "VERIFIED_EXPANSION_RESEARCH_FROZEN",
-                        "school_key": "sample", "research_base_sha": base}
+                        "school_key": "sample", "research_base_sha": base,
+                        "zip_sha256": expected,
+                        "principal_chronology_applicability": {"accounting_required": True}}
 
-            def validated_delta(*_args):
+            def validated_delta(*_args, **kwargs):
+                self.assertTrue(kwargs["require_chronology_accounting"])
                 if accounting_error:
                     raise ValueError(accounting_error)
                 return validated
@@ -970,7 +973,9 @@ class Stage1AuthenticatedWorkflowTests(unittest.TestCase):
                  patch("expansion_implementation_stage1.verify_expansion",
                        return_value={"status":"VERIFIED_EXPANSION_RESEARCH_FROZEN",
                                      "school_key":"sample",
-                                     "research_base_sha":base}), \
+                                     "research_base_sha":base,
+                                     "zip_sha256":sha256(artifact.read_bytes()),
+                                     "principal_chronology_applicability": {"accounting_required": True}}), \
                  patch("expansion_implementation_stage1.authenticate_baseline",
                        return_value=baseline), \
                  patch("expansion_implementation_stage1.validate_delta_payload",

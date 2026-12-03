@@ -16,6 +16,11 @@ TOOLS = ROOT / "tools"
 if str(TOOLS) not in sys.path:
     sys.path.insert(0, str(TOOLS))
 
+from onboarding_hardening import (
+    TECHNICAL_PREVIEW_APPROVED_AT, TECHNICAL_PREVIEW_APPROVED_BY, fill_review_from_map,
+)
+from onboarding_plan import WorkflowError, approve_plan, canonical_json, sha256_text
+from home_chronology_publication_authority import SEALED_FIELD
 from remote_implementation_control import sha256_bytes
 from remote_implementation_io import Stop, git_show_bytes
 from remote_implementation_stage2_census import run_stage2_census_tool
@@ -82,6 +87,78 @@ SITE_COUNT_KEYS = (
     "invalid_home_venue_exception_marker_rows",
     "target_canonical_games",
 )
+
+
+# All four immutable witness proposal runtimes used this exact v1 input set.
+# This projection is solely a historical conformance comparison. Never use it
+# to construct a live plan, verify a seal, or authorize mutation.
+LEGACY_PLAN_COMMON_INPUTS = frozenset({
+    "data/canonical/games.csv", "data/evidence/game-assertions.csv",
+    "data/reconciliation/discrepancies.csv", "data/reference/programs.csv",
+    "data/reference/program-names.csv", "data/reference/program-accomplishments.csv",
+    "data/reference/conference-membership.csv", "data/reference/conferences.csv",
+    "tools/administrative_status.py", "tools/build_site_data.py",
+    "tools/conference_reference.py", "tools/ingest_school.py", "tools/location_safety.py",
+    "tools/ncaa_safety.py", "tools/onboard_school.py", "tools/onboarding_plan.py",
+    "tools/program_history.py", "tools/validate_data.py", "tools/verify_program_accomplishments.py",
+})
+CHRONOLOGY_ADDED_INPUTS = frozenset({
+    "data/reference/venues.csv", "data/reference/venue-names.csv",
+    "tools/primary_home_history.py", "tools/home_arena_annotation_overrides.py",
+    "tools/home_chronology_contract.py", "tools/home_chronology_accounting.py",
+    "tools/home_chronology_applicability.py", "tools/home_chronology_publication_authority.py",
+    "tools/expansion_venue_phase0_contract.py", "tools/all_history_expansion_display_successor_guard.py",
+    "tools/integration_freeze_guard.py", "tools/site_completeness.py",
+    "tools/plan_home_chronology_remediation.py", "tools/apply_home_chronology_remediation.py",
+    "tools/venue_reference.py",
+})
+LEGACY_WITNESS_RUNTIMES = {
+    "vcu": "52991f3aa066f222d8b96a5d0f91df9544abf652",
+    "arizona-state": "fbce880c5d30fe63312330179de9a543bdab8e0a",
+    "houston": "d10252b203206ba75e375b9cb845a662fcb39c85",
+    "ucf": "0bb7ddf194147c28307491e5eb330a37f80d9dd0",
+}
+
+
+def legacy_witness_preview_hash(approved, *, school, target_sha, historical_runtime):
+    """Return only a comparison digest, after authenticating the full current preview.
+
+    All decisions, metadata and other plan fields remain in the hash. The only
+    permitted difference is the precisely enumerated added input fingerprints.
+    The caller must compare this digest to the immutable historical checkpoint.
+    """
+    if school not in LEGACY_WITNESS_RUNTIMES or historical_runtime != LEGACY_WITNESS_RUNTIMES[school]:
+        raise Stop("KNOWN_GOOD_UNSUPPORTED_LEGACY_RUNTIME:" + school)
+    if approved.get("school_key") != school or SEALED_FIELD in approved:
+        raise Stop("KNOWN_GOOD_LEGACY_PROJECTION_NOT_APPLICABLE:" + school)
+    payload = dict(approved)
+    current_hash = payload.pop("approved_plan_hash", None)
+    require_equal(school + ":current-preview-self-hash", current_hash,
+                  sha256_text(canonical_json(payload)))
+    fingerprint = payload["input_fingerprint"]
+    if set(fingerprint) != {"sha256", "git_head", "files"}:
+        raise Stop("KNOWN_GOOD_UNKNOWN_FINGERPRINT_FIELDS:" + school)
+    require_equal(school + ":fingerprint-target", target_sha, fingerprint["git_head"])
+    legacy_paths = LEGACY_PLAN_COMMON_INPUTS | {
+        f"schools/{school}/{name}" for name in (
+            "source-games.csv", "opponents.csv", "venues.csv", "conferences.csv",
+            "notes.md", "source-notes.md",
+        )
+    }
+    files = fingerprint["files"]
+    require_equal(school + ":fingerprint-paths", sorted(legacy_paths | CHRONOLOGY_ADDED_INPUTS),
+                  sorted(files))
+    def digest(entries):
+        return sha256_text(canonical_json({
+            "workflow_version": 1, "school_key": school, "git_head": target_sha,
+            "files": entries,
+        }))
+    require_equal(school + ":current-fingerprint-hash", fingerprint["sha256"], digest(files))
+    legacy_files = {path: files[path] for path in legacy_paths}
+    payload["input_fingerprint"] = {
+        "sha256": digest(legacy_files), "git_head": target_sha, "files": legacy_files,
+    }
+    return sha256_text(canonical_json(payload))
 
 
 def git(repo: Path, *args: str, check: bool = True) -> subprocess.CompletedProcess[str]:
@@ -249,6 +326,7 @@ def replay(
             school,
             authority["freeze_bytes"],
             diag / school / "census",
+            phase0_preview_bytes=authority.get("phase0_preview_bytes"),
             tool_repo=runtime_repo,
             historical_game_type_challenge_path=challenge_path,
         )
@@ -276,6 +354,7 @@ def replay(
             map_path,
             expected_universe,
             diag / school / "proposal",
+            phase0_preview_bytes=authority.get("phase0_preview_bytes"),
             tool_repo=runtime_repo,
             historical_game_type_challenge_path=challenge_path,
             venue_reconciliation_bytes=authority.get("venue_reconciliation_bytes"),
@@ -303,11 +382,32 @@ def replay(
             manifest.get("action_counts") or {},
             (status.get("proposal_rehearsal") or {}).get("action_counts") or {},
         )
-        require_equal(
-            school + ":approved-plan-hash",
-            manifest.get("approved_plan_hash_preview"),
-            (status.get("proposal_rehearsal") or {}).get("approved_plan_hash_preview"),
-        )
+        current_preview_hash = (status.get("proposal_rehearsal") or {}).get("approved_plan_hash_preview")
+        expected_preview_hash = manifest.get("approved_plan_hash_preview")
+        comparison_hash = current_preview_hash
+        comparison_kind = "EXACT_CURRENT_PREVIEW"
+        if current_preview_hash != expected_preview_hash:
+            # Reconstruct the current technical preview using the permanent parser
+            # and the same authenticated map; do not change its actual seal.
+            workdir = worktree / ".onboarding" / school
+            review = scratch / "fingerprint-comparison-review.csv"
+            review.write_bytes((workdir / "review.csv").read_bytes())
+            try:
+                fill_review_from_map(review, map_path)
+                approved, reproduced = approve_plan(
+                    worktree, workdir / "plan.json", review,
+                    TECHNICAL_PREVIEW_APPROVED_BY,
+                    approved_at=TECHNICAL_PREVIEW_APPROVED_AT,
+                )
+            except WorkflowError as exc:
+                raise Stop("KNOWN_GOOD_CURRENT_PREVIEW_RECONSTRUCTION_FAILED:" + str(exc)) from exc
+            require_equal(school + ":current-preview-reconstruction", current_preview_hash, reproduced)
+            comparison_hash = legacy_witness_preview_hash(
+                approved, school=school, target_sha=target_sha,
+                historical_runtime=manifest.get("runtime_commit_sha"),
+            )
+            comparison_kind = "EXACT_LEGACY_FINGERPRINT_PROJECTION"
+        require_equal(school + ":approved-plan-hash", expected_preview_hash, comparison_hash)
 
         expected_site = manifest.get("site_diagnostic") or {}
         actual_site = proposal.get("site_diagnostic") or {}
@@ -326,7 +426,9 @@ def replay(
             "decision_universe_sha256": expected_universe,
             "recommendation_map_sha256": map_sha,
             "action_counts": manifest.get("action_counts") or {},
-            "approved_plan_hash_preview": manifest.get("approved_plan_hash_preview"),
+            "approved_plan_hash_preview": comparison_hash,
+            "runtime_approved_plan_hash_preview": current_preview_hash,
+            "approved_plan_comparison_kind": comparison_kind,
             "site_status": actual_site.get("status"),
             "site_counts": subset(actual_site.get("counts") or {}, SITE_COUNT_KEYS),
             "tracked_stage2_mutation": "NONE",

@@ -8,6 +8,32 @@ from pathlib import Path
 from unittest.mock import patch
 
 import research_stage4_closeout as mod
+from home_chronology_accounting import KIND, accounting_block
+
+CHRONOLOGY_MEMBER = "stage4-authoring/home-chronology-accounting.json"
+
+
+def fixture_chronology():
+    # The synthetic venue rows establish game assignments only. Do not invent
+    # principal tenure dates merely to make the test accounting pass.
+    return {
+        "kind": KIND,
+        "school_key": "test",
+        "research_base_sha": "a" * 40,
+        "scope_basis": "complete synthetic institutional scope",
+        "source_classes_examined": ["fixture schedule and facility evidence"],
+        "principal_relationships": [],
+        "residuals": [{
+            "period": "2000-2001",
+            "issue": "synthetic game-site evidence does not establish principal tenure",
+            "disposition": "NONBLOCKING_RESEARCHED",
+            "evidence_basis": "fixture contains no independent institutional tenure records",
+        }],
+    }
+
+
+def fixture_chronology_bytes():
+    return json.dumps(fixture_chronology(), sort_keys=True).encode()
 
 
 def write_csv(path, fields, rows):
@@ -152,12 +178,12 @@ def make_package(root: Path, ids=("G1",)):
         encoding="utf-8",
     )
     (root / "source-notes.md").write_text(
-        "# sources\n",
+        "# sources\n" + accounting_block(fixture_chronology()),
         encoding="utf-8",
     )
 
 
-def make_parent(path: Path, ids=("G1",)):
+def make_parent(path: Path, ids=("G1",), *, include_chronology=True):
     fields = [
         "research_game_id",
         "source_program_key",
@@ -222,6 +248,8 @@ def make_parent(path: Path, ids=("G1",)):
         "stage3b-working-ledger.csv": ledger,
         "stage3b-status.json": status,
     }
+    if include_chronology:
+        members[CHRONOLOGY_MEMBER] = fixture_chronology_bytes()
     manifest = {
         "files": [
             {
@@ -255,6 +283,7 @@ def make_legacy_parent(
     logical_members = {
         "stage3b-ledger.csv": ledger,
         "stage3b-status.json": status,
+        CHRONOLOGY_MEMBER: fixture_chronology_bytes(),
     }
     manifest = {
         "files": {
@@ -323,6 +352,7 @@ def make_descriptive_parent(
     logical_members = {
         ledger_name: ledger,
         status_name: status,
+        CHRONOLOGY_MEMBER: fixture_chronology_bytes(),
     }
     manifest = {
         "checkpoint_status": "STAGE_3B_COMPLETE",
@@ -347,6 +377,8 @@ def fake_report(
     *,
     school_key,
     expected_sha256="",
+    require_home_chronology_accounting=False,
+    chronology_research_base_sha=None,
 ):
     with zipfile.ZipFile(package) as archive:
         games = list(
@@ -415,6 +447,23 @@ def fake_report(
 
 
 class Stage4CloseoutTests(unittest.TestCase):
+    def test_closeout_requires_independent_checkpoint_chronology_and_exact_notes(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            package = root / "pkg"
+            make_package(package)
+            parent = root / "parent.zip"
+            make_parent(parent, include_chronology=False)
+            with patch.object(mod, "research_portfolio_report") as gate:
+                with self.assertRaisesRegex(ValueError, "required checkpoint chronology accounting absent"):
+                    mod.closeout("test", package, parent, "b" * 40, root / "out")
+                gate.assert_not_called()
+                make_parent(parent)
+                (package / "source-notes.md").write_text("# Removed declaration\n")
+                with self.assertRaisesRegex(ValueError, "package chronology accounting differs"):
+                    mod.closeout("test", package, parent, "b" * 40, root / "out")
+                gate.assert_not_called()
+
     def test_missing_markdown_stops_before_parent_or_qa(self):
         with tempfile.TemporaryDirectory() as temporary:
             root = Path(temporary)

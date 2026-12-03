@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import base64
+import contextlib
 import csv
 import gzip
 import io
@@ -395,6 +396,30 @@ def phase0_command(
     return cmd + ["--apply", "--commit"]
 
 
+def run_scope_successor_intake(cmd, *, worktree, scope_successor_replay):
+    """Invoke the permanent intake entrypoint on the authenticated runtime.
+
+    There is no command-line lineage exemption. Only the guarded scope
+    transaction provides replay inputs, which the acceptance gate recomputes.
+    """
+    import implementation_stage1_inventory
+    import stage_research_portfolio
+
+    modules = {
+        "implementation_stage1_inventory.py": implementation_stage1_inventory,
+        "stage_research_portfolio.py": stage_research_portfolio,
+    }
+    script = Path(cmd[1])
+    module = modules.get(script.name)
+    if (module is None or script.resolve() != (worktree / "tools" / script.name).resolve()
+            or Path(module.__file__).read_bytes() != script.read_bytes()):
+        raise Stop("SCOPE_SUCCESSOR_INTAKE_RUNTIME_MISMATCH")
+    output = io.StringIO()
+    with contextlib.redirect_stdout(output), contextlib.redirect_stderr(output):
+        result = module.main(cmd[2:], scope_successor_replay=scope_successor_replay)
+    return subprocess.CompletedProcess(cmd, result, stdout=output.getvalue())
+
+
 def run_stage1_tool(
     worktree: Path,
     request: dict[str, Any],
@@ -402,12 +427,13 @@ def run_stage1_tool(
     venue_spec: Path | None,
     conference_spec: Path | None,
     diag: Path,
+    *,
+    scope_successor_replay=None,
 ) -> tuple[dict[str, Any], Path]:
-    cp = run(
-        stage1_command(worktree, request, package, venue_spec, conference_spec),
-        cwd=worktree,
-        check=False,
-    )
+    cmd = stage1_command(worktree, request, package, venue_spec, conference_spec)
+    cp = (run(cmd, cwd=worktree, check=False) if scope_successor_replay is None
+          else run_scope_successor_intake(cmd, worktree=worktree,
+                                          scope_successor_replay=scope_successor_replay))
     diag.mkdir(parents=True, exist_ok=True)
     (diag / "stage1.log").write_text(cp.stdout, encoding="utf-8")
     if cp.returncode != 0:

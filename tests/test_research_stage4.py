@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 import research_stage4 as mod
 from research_stage4_closeout import write_deterministic_zip
+from test_research_stage4_closeout import fixture_chronology_bytes, CHRONOLOGY_MEMBER
 
 
 def csv_bytes(fields, rows):
@@ -202,6 +203,7 @@ def make_checkpoint(
     manifest_capsule=True,
     include_coverage=True,
     include_early_history=False,
+    include_chronology=True,
 ):
     ledger = legacy_ledger_bytes() if legacy else current_ledger_bytes()
     status_payload = {
@@ -224,6 +226,8 @@ def make_checkpoint(
         "venues.csv": venue_bytes(),
         "conferences.csv": conference_bytes(),
     }
+    if include_chronology:
+        capsule["home-chronology-accounting.json"] = fixture_chronology_bytes()
     if include_early_history:
         capsule["early-history-uncertainty.json"] = json.dumps(
             {
@@ -370,6 +374,7 @@ def make_descriptive_checkpoint(
         "stage4-authoring/opponents.csv": opponent_bytes(),
         "stage4-authoring/venues.csv": venue_bytes(),
         "stage4-authoring/conferences.csv": conference_bytes(),
+        CHRONOLOGY_MEMBER: fixture_chronology_bytes(),
     }
     if duplicate_terminal:
         duplicate = dict(status_payload)
@@ -401,6 +406,22 @@ def make_descriptive_checkpoint(
 
 
 class Stage4AuthoringTests(unittest.TestCase):
+    def test_missing_chronology_blocks_current_and_legacy_topologies(self):
+        for legacy in (False, True):
+            with tempfile.TemporaryDirectory() as temporary:
+                checkpoint = Path(temporary) / "parent.zip"
+                make_checkpoint(checkpoint, legacy=legacy, include_chronology=False)
+                result = mod.inspect_checkpoint("test", checkpoint)
+                self.assertEqual(result["status"], "STAGE4_AUTHORING_INPUT_INVALID")
+                self.assertIn("required chronology accounting absent",
+                              result["principal_chronology_accounting"]["errors"])
+                out = Path(temporary) / "out"
+                with patch.object(mod, "closeout") as closeout:
+                    result = mod.author("test", checkpoint, "b" * 40, out)
+                    self.assertEqual(result["status"], "STAGE4_AUTHORING_INPUT_INVALID")
+                    closeout.assert_not_called()
+                self.assertFalse((out / "package").exists())
+
     def test_current_checkpoint_preflight_passes(self):
         with tempfile.TemporaryDirectory() as temporary:
             checkpoint = Path(temporary) / "current.zip"
@@ -512,6 +533,7 @@ class Stage4AuthoringTests(unittest.TestCase):
                 "stage4-authoring/opponents.csv": opponent_bytes(),
                 "stage4-authoring/venues.csv": venue_bytes(),
                 "stage4-authoring/conferences.csv": conference_bytes(),
+                CHRONOLOGY_MEMBER: fixture_chronology_bytes(),
             }
             manifest = {
                 "research_base_sha": "a" * 40,

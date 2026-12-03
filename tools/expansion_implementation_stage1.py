@@ -28,6 +28,9 @@ from all_history_expansion_freeze import (
     authenticate_baseline, canonical_row_sha256, validate_delta_payload,
     verify_expansion,
 )
+from expansion_venue_relationships import CONTRACT as VENUE_RELATIONSHIP_CONTRACT, materialize_venue_relationships
+from home_chronology_accounting import accounting_report, read_accounting_block
+from expansion_venue_phase0_contract import partition_relationships, global_census_support_rows
 from match_games import (
     CONFIDENT, NEW_GAME, REVIEW, identify_game, ordered_pair, compare_fields,
     scores_match, source_scores_in_canonical_orientation,
@@ -221,11 +224,30 @@ def build_candidate(baseline: Mapping[str, Any], payload: Mapping[str, bytes],
         ("source_opponent_label", "canonical_opponent_key"),
         OPPONENT_EXTENSION_FIELDS, "opponent support",
     )
-    ven, ven_counts, ven_provenance = materialize_support(
-        baseline["venue_rows"], baseline["venue_fields"],
-        validated["venue_support_rows"], ("venue_key",),
-        VENUE_EXTENSION_FIELDS, "venue support",
-    )
+    relationship_partition = None
+    if validated.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT:
+        try:
+            chronology = read_accounting_block(payload["expansion-source-notes.md"].decode("utf-8"))
+            school = baseline["program"]["program_key"]
+            ven, ven_counts, ven_provenance = materialize_venue_relationships(
+                baseline["venue_rows"], baseline["venue_fields"], validated["venue_support_rows"],
+                VENUE_EXTENSION_FIELDS, school,
+            )
+            relationship_partition = partition_relationships(
+                baseline["venue_rows"], ven, ven_provenance, ven_counts,
+            )
+            report = accounting_report(chronology, ven, school_key=school,
+                                       research_base_sha=baseline["research_base_sha"], required=True)
+            if report["errors"]:
+                raise ValueError("; ".join(report["errors"]))
+        except (ValueError, KeyError, TypeError) as exc:
+            raise Stage1Stop(f"venue relationship support: {exc}") from exc
+    else:
+        ven, ven_counts, ven_provenance = materialize_support(
+            baseline["venue_rows"], baseline["venue_fields"],
+            validated["venue_support_rows"], ("venue_key",),
+            VENUE_EXTENSION_FIELDS, "venue support",
+        )
     original = baseline["package_bytes"]
     def append_notes(name: str, supplement: str) -> bytes:
         inherited = original[name]
@@ -255,6 +277,9 @@ def build_candidate(baseline: Mapping[str, Any], payload: Mapping[str, bytes],
         "venue_support_actions": ven_counts,
         "opponent_support_provenance": opp_provenance,
         "venue_support_provenance": ven_provenance,
+        **({"venue_relationship_partition": relationship_partition,
+            "venue_relationship_contract": VENUE_RELATIONSHIP_CONTRACT}
+           if relationship_partition is not None else {}),
     }
 
 
@@ -1236,12 +1261,17 @@ def stage1(repo: Path, school: str, artifact: Path, expected_sha: str,
     if (verified["school_key"], verified["research_base_sha"]) != (school, research_base):
         raise Stage1Stop("Research Freeze school or immutable research_base_sha mismatch")
     baseline = authenticate_baseline(repo, school, research_base)
-    with zipfile.ZipFile(artifact) as archive:
+    artifact_bytes = artifact.read_bytes()
+    if sha256(artifact_bytes) != verified["zip_sha256"]:
+        raise Stage1Stop("Expansion Research Freeze changed after fresh verification")
+    with zipfile.ZipFile(io.BytesIO(artifact_bytes)) as archive:
         members = {name: archive.read(name) for name in archive.namelist()}
         manifest = json.loads(members["expansion-freeze.json"])
         payload = {name: raw for name, raw in members.items() if name != "expansion-freeze.json"}
-    validated = validate_delta_payload(payload, baseline, school,
-                                      manifest["researched_inception_season"])
+    validated = validate_delta_payload(
+        payload, baseline, school, manifest["researched_inception_season"],
+        require_chronology_accounting=verified["principal_chronology_applicability"]["accounting_required"],
+    )
     materialization_baseline, materialized_validated, current_main_reconciliation, rebase_blockers = (
         prepare_current_main_identity_rebase(
             repo,
@@ -1349,8 +1379,16 @@ def stage1(repo: Path, school: str, artifact: Path, expected_sha: str,
                 "accepted_nonhistorical_enrichment": accepted_enrichment,
             })
     global_venues = read_csv_at_git(repo, main_sha, "data/reference/venues.csv")
+    venue_support_for_global_census = validated["venue_support_rows"]
+    if census.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT:
+        try:
+            venue_support_for_global_census = global_census_support_rows(
+                venue_support_for_global_census, global_venues,
+            )
+        except ValueError as exc:
+            raise Stage1Stop(f"venue relationship global census: {exc}") from exc
     global_venue_reconciliation = reconcile_global_venues(
-        validated["venue_support_rows"], global_venues,
+        venue_support_for_global_census, global_venues,
     )
     blockers.extend(global_venue_reconciliation["blockers"])
     registered_programs = {r["program_key"] for r in read_csv_at_git(

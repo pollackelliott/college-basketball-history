@@ -16,6 +16,7 @@ working tree.  A failure leaves the real working tree untouched.
 from __future__ import annotations
 
 import argparse
+import csv
 import hashlib
 import json
 import os
@@ -452,7 +453,8 @@ def run_gates(
         approved_hash = str((approved_plan or {}).get("approved_plan_hash", "") or zero_delta_approved_plan_hash or "")
         if not re.fullmatch(r"[0-9a-f]{64}", approved_hash):
             raise WorkflowError("zero-delta gate needs exact approved plan hash")
-        _assert_zero_delta_apply_paths(changed, school_key, approved_hash)
+        _assert_zero_delta_apply_paths(changed, school_key, approved_hash,
+                                       repo=repo, approved_plan=approved_plan)
     outputs: dict[str, str] = {}
     if correction_site_proof is not None and expansion_site_proof is not None:
         raise WorkflowError("site gate cannot combine correction and expansion proofs")
@@ -653,6 +655,15 @@ def run_gates(
         print("\n" + outputs["whitespace"])
     if gate_context_temp is not None:
         gate_context_temp.cleanup()
+    # The dry-run validates the inputs but does not compare the emitted feed.
+    # This same gate runs after apply, copied-state, release readiness and merge.
+    from primary_home_history import verify_lifecycle_feed
+    try:
+        chronology = verify_lifecycle_feed(repo, school_key, approved_plan=approved_plan)
+    except (ValueError, KeyError, TypeError, OSError) as exc:
+        raise WorkflowError(f"principal chronology publication blocked: {exc}") from exc
+    if chronology is not None:
+        outputs["principal_chronology_publication"] = json.dumps(chronology, sort_keys=True)
     return outputs
 
 
@@ -2093,6 +2104,7 @@ def _assert_zero_delta_apply_paths(
     changed: list[str],
     school_key: str,
     approved_plan_hash: str,
+    *, repo: Path | None = None, approved_plan: dict[str, Any] | None = None,
 ) -> None:
     """Only administrative plan evidence and target-derived JSON may change."""
 
@@ -2106,6 +2118,13 @@ def _assert_zero_delta_apply_paths(
         "site/data/programs.json",
         f"site/data/teams/{school_key}.json",
     }
+    from primary_home_history import FEED_PATH, verify_zero_delta_feed_boundary
+    if FEED_PATH in changed and repo is not None and approved_plan is not None:
+        try:
+            verify_zero_delta_feed_boundary(repo, school_key, approved_plan)
+        except (ValueError, KeyError, TypeError, OSError, subprocess.CalledProcessError) as exc:
+            raise WorkflowError(f"zero-delta principal chronology publication blocked: {exc}") from exc
+        permitted.add(FEED_PATH)
     bad = sorted(set(changed) - permitted)
     if bad:
         raise WorkflowError(
@@ -2210,6 +2229,13 @@ def execute_approved_in_place(
     approved: dict[str, Any],
 ) -> dict[str, Any]:
     school_key = approved["school_key"]
+    from home_chronology_publication_authority import SEALED_FIELD, ordinary_seal_authority, verify_archived_chronology
+    chronology_preapply_venues = None
+    if SEALED_FIELD in approved:
+        # Authenticate the exact staged members before any sealed mutation.
+        if ordinary_seal_authority(repo, school_key) != approved[SEALED_FIELD]:
+            raise WorkflowError("sealed chronology authority differs from Phase 0 proof")
+        chronology_preapply_venues = (repo / "schools" / school_key / "venues.csv").read_bytes()
     correction_kind = approved.get("summary", {}).get(
         "correction_transaction_kind"
     )
@@ -2311,7 +2337,10 @@ def execute_approved_in_place(
         print("\n=== zero-delta inherited historical-state proof ===")
         print(json.dumps(zero_delta_historical_state_proof, sort_keys=True))
 
-    archive = archive_approved_plan(repo, approved)
+    archive = (
+        archive_approved_plan(repo, approved, chronology_preapply_venues=chronology_preapply_venues)
+        if chronology_preapply_venues is not None else archive_approved_plan(repo, approved)
+    )
     print(f"Archived sealed decisions: {archive.relative_to(repo)}")
 
     print("\n=== deterministic site build ===")
@@ -2342,7 +2371,12 @@ def execute_approved_in_place(
             "PASS: All-History expansion site nonregression; inherited full-gate "
             "status: " + expansion_site_nonregression["expanded_site_status"]
         )
+    chronology_proof = (
+        verify_archived_chronology(repo, approved, staged_venues_bytes=chronology_preapply_venues)
+        if chronology_preapply_venues is not None else None
+    )
     return {
+        **({"principal_chronology_preservation": chronology_proof} if chronology_proof is not None else {}),
         "correction_identity_patches": correction_identity_patches,
         "pre_ingest_source_patches": pre_ingest_source_patches,
         "pre_ingest_coverage": pre_ingest_coverage,
@@ -2550,6 +2584,15 @@ def _validated_expansion_freeze_bytes(source: Path, school_key: str) -> bytes | 
         file_sha(source / "schools" / school_key / name) == digest
         for name, digest in candidate_hashes.items()
     )
+    from expansion_venue_phase0_contract import validate_relationship_rebase_inputs
+    try:
+        restoration = validate_relationship_rebase_inputs(manifest)
+        if restoration is not None and current_matches_freeze:
+            with (source / "schools" / school_key / "venues.csv").open(
+                    encoding="utf-8-sig", newline="") as handle:
+                validate_relationship_rebase_inputs(manifest, rows=list(csv.DictReader(handle)))
+    except (ValueError, KeyError, TypeError, IndexError) as exc:
+        raise WorkflowError(f"All-History expansion relationship restoration invalid: {exc}") from exc
     if not current_matches_freeze:
         # The original six-file Freeze is immutable. A guarded, committed
         # Stage-2 historical opponent-display normalization is a later
@@ -2770,8 +2813,17 @@ def copy_repository(
         or ordinary_freeze
     )
     runtime_expansion_venue_reconciliation = None
+    runtime_chronology_preview = None
     if expansion_freeze is not None:
         expansion_manifest = json.loads(expansion_freeze)
+        if "venue_relationship_contract" in expansion_manifest:
+            from home_chronology_publication_authority import PREVIEW_NAME, expansion_seal_authority
+            sidecar = source / ".onboarding" / school_key / PREVIEW_NAME
+            try:
+                runtime_chronology_preview = sidecar.read_bytes()
+                expansion_seal_authority(source, school_key, expansion_freeze, runtime_chronology_preview)
+            except (ValueError, TypeError, KeyError, IndexError, OSError) as exc:
+                raise WorkflowError(f"expansion chronology preview transport blocked: {exc}") from exc
         if expansion_manifest.get("venue_reconciliation") is not None:
             expected = str(
                 expansion_manifest.get("venue_reconciliation_sha256") or ""
@@ -2844,6 +2896,10 @@ def copy_repository(
         target = destination / ".onboarding" / school_key / "integration-freeze.json"
         target.parent.mkdir(parents=True, exist_ok=True)
         target.write_bytes(runtime_freeze)
+    if runtime_chronology_preview is not None:
+        target = destination / ".onboarding" / school_key / "phase0-preview.json"
+        target.parent.mkdir(parents=True, exist_ok=True)
+        target.write_bytes(runtime_chronology_preview)
     if runtime_expansion_venue_reconciliation is not None:
         target = destination / ".onboarding" / school_key / "venue-reconciliation.json"
         target.parent.mkdir(parents=True, exist_ok=True)
@@ -3031,6 +3087,11 @@ def transactional_apply(
     output_dir: Path,
 ) -> dict[str, Any]:
     ensure_clean_worktree(repo)
+    from home_chronology_publication_authority import SEALED_FIELD, verify_archived_chronology
+    chronology_preapply_venues = (
+        (repo / "schools" / approved["school_key"] / "venues.csv").read_bytes()
+        if SEALED_FIELD in approved else None
+    )
     before = tree_hashes(repo)
     with tempfile.TemporaryDirectory(prefix=f"onboard-{approved['school_key']}-") as temporary:
         rehearsal = Path(temporary) / "repository"
@@ -3073,6 +3134,10 @@ def transactional_apply(
         approved_plan=approved,
         **correction_gate_kwargs_from_approved(approved, execution),
     )
+    if chronology_preapply_venues is not None:
+        copied_proof = verify_archived_chronology(repo, approved, staged_venues_bytes=chronology_preapply_venues)
+        if copied_proof != execution.get("principal_chronology_preservation"):
+            raise WorkflowError("copied chronology authority differs from validated rehearsal")
     output_dir.mkdir(parents=True, exist_ok=True)
     manifest = {
         "schema_version": 1,

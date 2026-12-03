@@ -1505,6 +1505,10 @@ function homeRelationshipYear(label, endBoundary) {
 function baseHomeArenaEras(key) {
   const primaryRows = DB.primaryHomeHistory?.[key] || [];
   if (!primaryRows.length) {
+    // An explicitly accounted empty chronology is not a missing legacy index.
+    // Never infer a principal facility from game assignments in this case.
+    if (Object.prototype.hasOwnProperty.call(DB.primaryHomeHistory || {}, key)
+        && Array.isArray(DB.primaryHomeHistory[key])) return [];
     const inferred = inferredHomeArenaEras(key);
     if (key !== "depaul") return inferred;
     // Settled owner physical-building authority: DePaul Alumni Hall's
@@ -1528,6 +1532,10 @@ function baseHomeArenaEras(key) {
   for (const row of primaryRows) {
     // Explicit, bounded display decisions are encoded by the deterministic
     // published index. Dates here never mutate the source venue ledger.
+    const accounted = row.display_contract === "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1";
+    if (accounted && (typeof row.display_years !== "string" || !row.display_years)) {
+      throw new Error("Accounted principal chronology has no explicit tenure display");
+    }
     if (typeof row.display_years === "string" && row.display_years) {
       const name = String(row.canonical_name || "").trim();
       const year = Number(row.display_start_year);
@@ -1538,7 +1546,13 @@ function baseHomeArenaEras(key) {
         displayYears: row.display_years,
         ongoing: row.display_years.endsWith("Present"),
         authoritative: true, concurrent: row.display_role === "concurrent",
-        formerNames: Array.isArray(row.former_names) ? row.former_names : [],
+        ...(accounted && row.annotation_role === "temporary" ? {annotationRole: "temporary"} : {}),
+        ...(Array.isArray(row.alternate_names) ? {alternateNames: row.alternate_names} : {}),
+        formerNames: Array.isArray(row.former_names) ? row.former_names : accounted
+          ? [...new Set((DB.venueNamePeriods[row.venue_id] || [])
+              .map((period) => period.venue_name)
+              .filter((candidate) => candidate && candidate !== name))].slice(0, 2)
+          : [],
       });
       continue;
     }

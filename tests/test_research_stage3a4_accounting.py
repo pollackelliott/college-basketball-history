@@ -9,6 +9,7 @@ from unittest.mock import patch
 
 import research_stage4 as stage4
 import research_stage4_closeout as closeout
+from home_chronology_accounting import KIND
 from research_stage3a4_accounting import (
     OPPONENT_HOME_RESPONSIBILITY_FILE,
     STAGE3A4_STATUS_FILE,
@@ -159,6 +160,22 @@ def make_checkpoint(
         "stage4-authoring/opponents.csv": opponent_bytes(),
         "stage4-authoring/venues.csv": venue_bytes(),
         "stage4-authoring/conferences.csv": conference_bytes(),
+        # Independently authored fixture accounting: this road-only evidence
+        # does not establish any principal home facility.
+        "stage4-authoring/home-chronology-accounting.json": json.dumps({
+            "kind": KIND,
+            "school_key": "test",
+            "research_base_sha": "a" * 40,
+            "scope_basis": "synthetic 1974-1975 institutional scope",
+            "source_classes_examined": ["fixture road-game ledger"],
+            "principal_relationships": [],
+            "residuals": [{
+                "period": "1974-1975",
+                "issue": "fixture does not establish principal home tenure",
+                "disposition": "NONBLOCKING_RESEARCHED",
+                "evidence_basis": "only synthetic opponent-home records available",
+            }],
+        }, sort_keys=True).encode(),
         OPPONENT_HOME_RESPONSIBILITY_FILE: json.dumps(
             sidecar, sort_keys=True
         ).encode(),

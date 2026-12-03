@@ -177,6 +177,7 @@ def verify_stage2_gate1_seal_authority(
         "preseal_request": preseal_request,
         "preseal_authority": preseal_authority,
         "freeze_bytes": preseal_authority["freeze_bytes"],
+        "phase0_preview_bytes": preseal_authority.get("phase0_preview_bytes"),
         "venue_reconciliation_bytes": preseal_authority.get(
             "venue_reconciliation_bytes"
         ),
@@ -283,10 +284,11 @@ def run_stage2_gate1_seal_tool(
     venue_reconciliation_bytes: bytes | None = None,
     diag: Path,
     tool_repo: Path | None = None,
+    phase0_preview_bytes: bytes | None = None,
 ) -> dict[str, Any]:
     """Invoke permanent --approve, checkpoint exact seal bytes, and prove no mutation."""
 
-    restore_integration_freeze(repo, school_key, freeze_bytes)
+    restore_integration_freeze(repo, school_key, freeze_bytes, phase0_preview_bytes=phase0_preview_bytes)
     restore_expansion_venue_reconciliation(
         repo,
         school_key,

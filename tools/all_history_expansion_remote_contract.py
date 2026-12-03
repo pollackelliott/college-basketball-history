@@ -18,6 +18,7 @@ from all_history_expansion_integration import (
     SCOPE_REFERENCE_PATH, canonical_bytes, sha256, verify_manifest_bytes,
 )
 from all_history_expansion_venue_guard import require_clean
+from expansion_venue_phase0_contract import verify_relationship_preview_counts
 from remote_implementation_control import (
     MUTATION_COMPLETE, MUTATION_DIVERGED, MUTATION_NOT_ATTEMPTED,
     MUTATION_PREPARED, MUTATION_PUBLISHED, OP_EXPANSION_PHASE0,
@@ -205,6 +206,10 @@ def authenticate_intent(
     # The pre-registration guard must be rerun before any live transaction.
     # Preview created before the guard existed has no such authority.
     require_clean(preview.get("venue_identity_census",{}))
+    try:
+        verify_relationship_preview_counts(manifest, preview)
+    except (ValueError, KeyError, TypeError) as exc:
+        raise IntegrationAuthorityError(f"EXPANSION_RELATIONSHIP_PREVIEW_INVALID:{exc}") from exc
     require(preview["venue_identity_census"]["new_support_count"]==
             manifest["venue_support_actions"]["NEW_SUPPLEMENTAL"],
             "EXPANSION_NEW_VENUE_POPULATION_CHANGED")
@@ -242,6 +247,16 @@ def authenticate_intent(
     for name,digest in preview["global_reference_preview_sha256"].items():
         require(sha256((phase0_preview/"references"/Path(name).name).read_bytes())==digest,
                 "EXPANSION_PHASE0_GLOBAL_CANDIDATE_TAMPERED:"+name)
+    if "venue_relationship_contract" in manifest:
+        from home_chronology_publication_authority import validate_expansion_preview_binding, verify_staged_identity_proof, _rows
+        try:
+            proof = validate_expansion_preview_binding(raw, raw_preview, school_key=school)
+            verify_staged_identity_proof(proof, school_key=school, research_base_sha=manifest["research_base_sha"],
+                source_notes_bytes=(phase0_preview/"source-notes.md").read_bytes(),
+                staged_venues_bytes=(phase0_preview/"venues.csv").read_bytes(),
+                registry_rows=_rows((phase0_preview/"references"/"venues.csv").read_bytes()))
+        except (ValueError, KeyError, TypeError, IndexError) as exc:
+            raise IntegrationAuthorityError(f"EXPANSION_CHRONOLOGY_PREVIEW_PROOF_INVALID:{exc}") from exc
     return {
         "schema_version":1,"kind":"EXPANSION_GUARDED_PHASE0_TRANSACTION_INTENT",
         "status":"RECONCILED_PREPARATION_ONLY",

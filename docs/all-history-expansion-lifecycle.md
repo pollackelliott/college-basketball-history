@@ -470,3 +470,13 @@ checkpoint records the exact coverage proof and ends at the separate owner
 NON_D1 sanity-scan boundary. It does not constitute ordinary
 `RESEARCH_FROZEN` or `EXPANSION_RESEARCH_FROZEN`, authorize source-row
 duplication, or begin serialized Implementation.
+
+### Automatic principal arena-history publication
+
+The ordinary automatic Home Arena History contract in
+`docs/school-onboarding-fast-path.md` also governs expansion. Preserve the
+inherited public arena projection through provisional Phase 0; after the
+ordinary sealed apply, consume the exact authenticated expansion identity
+proof from the existing approved-plan archive. No new school-specific
+procedure or historical adjudication is authorized. Zero-game expansion
+publication may change only its own authenticated aggregate-feed entry.

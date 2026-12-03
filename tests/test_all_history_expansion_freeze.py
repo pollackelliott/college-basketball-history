@@ -7,6 +7,7 @@ import tempfile
 import unittest
 import zipfile
 from pathlib import Path
+from unittest.mock import patch
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -14,6 +15,8 @@ TOOLS = ROOT / "tools"
 sys.path.insert(0, str(TOOLS))
 
 import all_history_expansion_freeze as freeze  # noqa: E402
+import home_chronology_applicability as chronology_policy
+from home_chronology_accounting import KIND, accounting_block
 from all_history_expansion_freeze import (  # noqa: E402
     CORRECTION_QUESTION_FIELDS,
     EXCLUSION_FIELDS,
@@ -463,8 +466,23 @@ class ExpansionFreezeTests(unittest.TestCase):
             "Expansion-required seasons were researched from institutional sources.\n",
             encoding="utf-8",
         )
+        # This synthetic baseline uses a generic HOME relationship, not a
+        # documented principal tenure. Explicitly account for that uncertainty
+        # rather than manufacturing a principal classification.
+        declaration = {
+            "kind": KIND, "school_key": "legacy", "research_base_sha": self.base,
+            "scope_basis": "complete synthetic institutional history",
+            "source_classes_examined": ["fixture institutional results and facility records"],
+            "principal_relationships": [],
+            "residuals": [{
+                "period": "1968-1972", "issue": "fixture does not establish principal tenure",
+                "disposition": "NONBLOCKING_RESEARCHED",
+                "evidence_basis": "synthetic records establish generic HOME use only",
+            }],
+        }
         (self.delta / "expansion-source-notes.md").write_text(
-            "Supplemental institutional results and schedule source family.\n",
+            "Supplemental institutional results and schedule source family.\n"
+            + accounting_block(declaration),
             encoding="utf-8",
         )
 
@@ -513,6 +531,44 @@ class ExpansionFreezeTests(unittest.TestCase):
         verified = verify_expansion(self.repo, self.output)
         self.assertEqual(verified["status"], "VERIFIED_EXPANSION_RESEARCH_FROZEN")
         self.assertEqual(verified["supplemental_source_game_count"], 2)
+
+    def test_new_writer_and_unknown_archive_require_accounting(self):
+        (self.delta / "expansion-source-notes.md").write_text("Legacy source notes\n")
+        with self.assertRaisesRegex(ExpansionFreezeError, "required chronology accounting absent"):
+            self._freeze()
+        self.assertFalse(self.output.exists())
+
+        # Construct an exact historical-format fixture using the structural
+        # contract, not a production writer bypass or a caller-supplied flag.
+        baseline = authenticate_baseline(self.repo, "legacy", self.base)
+        payload = freeze._read_delta_dir(self.delta)
+        validated = freeze.validate_delta_payload(
+            payload, baseline, "legacy", "1968-1969", require_chronology_accounting=False,
+        )
+        manifest = freeze.build_manifest(baseline, payload, validated, "legacy", "1968-1969")
+        self.assertNotIn("venue_relationship_contract", manifest)
+        members = dict(payload, **{MANIFEST_MEMBER: canonical_json_bytes(manifest)})
+        write_deterministic_zip(self.output, members)
+        with self.assertRaisesRegex(ExpansionFreezeError, "required chronology accounting absent"):
+            verify_expansion(self.repo, self.output)
+        entry = {
+            "workflow_kind": chronology_policy.EXPANSION, "school_key": "legacy",
+            "research_base_sha": self.base, "zip_sha256": freeze.sha256_file(self.output),
+        }
+        with patch.object(chronology_policy, "LEGACY_FREEZES", (entry,)):
+            result = verify_expansion(self.repo, self.output)
+            self.assertEqual(result["principal_chronology_applicability"]["status"],
+                             "AUTHENTICATED_LEGACY_FREEZE")
+            self.assertEqual(result["zip_sha256"], entry["zip_sha256"])
+            # Even a known legacy school/base cannot emit a new undeclared Freeze.
+            with self.assertRaisesRegex(ExpansionFreezeError, "required chronology accounting absent"):
+                self._freeze(output=self.root / "new.zip")
+            # A second valid legacy-format archive with changed payload is not exempt.
+            payload["expansion-source-notes.md"] += b"Different archive.\n"
+            manifest = freeze.build_manifest(baseline, payload, validated, "legacy", "1968-1969")
+            write_deterministic_zip(self.output, dict(payload, **{MANIFEST_MEMBER: canonical_json_bytes(manifest)}))
+            with self.assertRaisesRegex(ExpansionFreezeError, "required chronology accounting absent"):
+                verify_expansion(self.repo, self.output)
 
     def test_02_identical_inputs_produce_identical_zip(self):
         second = self.root / "freeze-2.zip"
@@ -852,23 +908,31 @@ class ExpansionFreezeTests(unittest.TestCase):
             self._freeze()
 
     def test_28_hash_bound_venue_chronology_extension_is_representable(self):
+        # This is a current-contract extension test, not the legacy archive
+        # exemption test. Model the synthetic unknown end explicitly before
+        # accepting the baseline; never reinterpret a real inherited row.
+        # Other fixtures retain the legacy blank end unchanged.
+        original = dict(venue_row(), relationship_end="UNKNOWN")
+        write_csv(self.repo / "schools/legacy/venues.csv", VENUE_FIELDS, [original])
+        self._recommit_baseline()
         baseline = authenticate_baseline(self.repo, "legacy", self.base)
         inherited = baseline["venue_rows"][0]
         candidate = dict(inherited)
-        candidate["relationship_type"] = "primary_home_with_exceptions"
+        self.assertEqual(inherited["relationship_end"], "UNKNOWN")
         candidate["relationship_start"] = "1968"
         candidate["site_rule"] = (
-            "Primary HOME relationship from 1968 with accepted earlier HOME "
+            "HOME relationship from 1968 with accepted earlier HOME "
             "exception at 1967-12-01."
         )
-        candidate["source_basis"] = "accepted baseline plus supplemental chronology evidence"
+        # Extend, rather than replace, the hash-bound inherited source evidence.
+        candidate["source_basis"] = inherited["source_basis"] + "; supplemental chronology evidence"
         venue_support = {
             "support_id": "VEN-EXT",
             "support_action": "EXTEND_INHERITED",
             "venue_key": "legacy-gym",
             "baseline_row_sha256": canonical_row_sha256(inherited),
             "changed_fields": (
-                "relationship_type;relationship_start;site_rule;source_basis"
+                "relationship_start;site_rule;source_basis"
             ),
             "candidate_row_json": json.dumps(candidate, sort_keys=True, separators=(",", ":")),
             "evidence_basis": "supplemental HOME chronology topology extension",
@@ -878,6 +942,14 @@ class ExpansionFreezeTests(unittest.TestCase):
         manifest = self._manifest()
         self.assertEqual(manifest["expansion"]["venue_support_count"], 1)
         verify_expansion(self.repo, self.output)
+
+        discarded = dict(candidate, source_basis="replacement evidence only")
+        bad_evidence = dict(venue_support, candidate_row_json=json.dumps(
+            discarded, sort_keys=True, separators=(",", ":"),
+        ))
+        self._rewrite("expansion-venues.csv", VENUE_SUPPORT_FIELDS, [bad_evidence])
+        with self.assertRaisesRegex(ExpansionFreezeError, "extension discards accepted evidence"):
+            self._freeze()
 
         forbidden = dict(candidate)
         forbidden["canonical_name"] = "Different Physical Venue"

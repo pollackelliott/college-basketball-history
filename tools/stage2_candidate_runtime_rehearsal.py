@@ -435,6 +435,7 @@ def run_candidate_rehearsal(
         str(request["school_key"]),
         authority["freeze_bytes"],
         diag / "candidate-census",
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         tool_repo=candidate_runtime,
         historical_game_type_challenge_path=challenge_path,
     )
@@ -458,6 +459,7 @@ def run_candidate_rehearsal(
             map_path,
             expected_universe,
             diag,
+            phase0_preview_bytes=authority.get("phase0_preview_bytes"),
             tool_repo=candidate_runtime,
             historical_game_type_challenge_path=challenge_path,
             venue_reconciliation_bytes=authority.get("venue_reconciliation_bytes"),
@@ -599,6 +601,7 @@ def run_candidate_preseal_rehearsal(
         target,
         str(request["school_key"]),
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         plan_bytes=authority["plan_bytes"],
         filled_review_bytes=authority["filled_review_bytes"],
         venue_reconciliation_bytes=authority.get("venue_reconciliation_bytes"),

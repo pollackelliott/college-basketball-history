@@ -408,6 +408,31 @@ def _reconstruct_frozen_venues(
     if registry is None:
         return reject("phase0_global_venue_registry_unavailable")
 
+    # New relationship authority is an exact per-row inverse, not the legacy
+    # one-row-per-physical-key heuristic (or its bounded count-repair search).
+    if any(key in integration_freeze for key in ("venue_relationship_contract",
+            "venue_relationship_partition", "venue_relationship_rebase_inputs")):
+        from expansion_venue_phase0_contract import CONTRACT, reverse_relationship_rebase
+        if integration_freeze.get("venue_relationship_contract") != CONTRACT or legacy_no_sidecar:
+            return reject("phase0_relationship_contract_invalid")
+        def registry_rows(commit):
+            data = _git(root, "show", f"{commit}:data/reference/venues.csv")
+            if data is None:
+                raise ValueError("relationship registry unavailable")
+            _, items = _rows(data)
+            by_key = {row["venue_key"]: row for row in items}
+            if len(by_key) != len(items) or len({row["venue_id"] for row in items}) != len(items):
+                raise ValueError("relationship registry ambiguous")
+            return by_key
+        try:
+            restored = reverse_relationship_rebase(rows, parent_rows, integration_freeze,
+                                                   registry_rows(phase0_commit), registry_rows(integration_base))
+            if _sha(_csv_bytes(fields, restored, bom=phase0_venues.startswith(b"\xef\xbb\xbf"))) != freeze_venue_sha256:
+                return reject("phase0_frozen_venue_bytes_mismatch")
+        except (ValueError, KeyError, TypeError, AttributeError, IndexError) as exc:
+            return reject("phase0_relationship_reverse_invalid:" + str(exc))
+        return True
+
     if legacy_no_sidecar:
         support = integration_freeze.get("venue_support_actions") or {}
         global_counts = integration_freeze.get("global_venue_reconciliation") or {}

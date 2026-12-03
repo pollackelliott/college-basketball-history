@@ -31,6 +31,7 @@ from remote_implementation_io import (
 from remote_implementation_stage2_census import (
     STAGE2_ARTIFACT_NAMES,
     add_existing_onboarding_worktree,
+    authenticated_chronology_preview_bytes,
     restore_integration_freeze,
     run_stage2_census_tool,
     tracked_worktree_state,
@@ -321,6 +322,8 @@ def verify_census_and_freeze_authority(
         "phase0_writeahead": writeahead,
         "freeze_bytes": freeze_bytes,
         "freeze_path": freeze_path,
+        "phase0_preview_bytes": authenticated_chronology_preview_bytes(
+            control_commit, writeahead_path, writeahead, freeze_bytes, source_repo=source_repo),
     }
 
 
@@ -342,8 +345,10 @@ def run_normalizer_dry_run(
     *,
     tool_repo: Path | None = None,
     sync_current_d1: bool = False,
+    phase0_preview_bytes: bytes | None = None,
 ) -> dict[str, Any]:
-    restore_integration_freeze(repo, school_key, freeze_bytes)
+    restore_integration_freeze(repo, school_key, freeze_bytes,
+                               phase0_preview_bytes=phase0_preview_bytes)
     drift = _require_semantic_pass(repo, school_key, "before")
     before = tracked_worktree_state(repo)
     if before["status"]:
@@ -553,6 +558,7 @@ def apply_and_prepare_repair(
     *,
     tool_repo: Path | None = None,
     sync_current_d1: bool = False,
+    phase0_preview_bytes: bytes | None = None,
 ) -> dict[str, Any]:
     before_state = tracked_worktree_state(repo)
     if before_state["head_sha"] != predecessor_sha or before_state["status"]:
@@ -638,7 +644,8 @@ def apply_and_prepare_repair(
     ):
         raise Stop("OPPONENT_DISPLAY_APPLY_SOURCE_ROW_COUNT_MISMATCH")
 
-    restore_integration_freeze(repo, school_key, freeze_bytes)
+    restore_integration_freeze(repo, school_key, freeze_bytes,
+                               phase0_preview_bytes=phase0_preview_bytes)
     drift_after = _require_semantic_pass(repo, school_key, "after")
 
     for path in sorted(changed_worktree):
@@ -729,6 +736,7 @@ def post_repair_stage2_result(
     diag: Path,
     *,
     tool_repo: Path | None = None,
+    phase0_preview_bytes: bytes | None = None,
 ) -> dict[str, Any]:
     return run_stage2_census_tool(
         repo,
@@ -736,6 +744,7 @@ def post_repair_stage2_result(
         freeze_bytes,
         diag,
         tool_repo=(tool_repo or RUNTIME_ROOT),
+        phase0_preview_bytes=phase0_preview_bytes,
     )
 
 

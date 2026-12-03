@@ -10,6 +10,7 @@ from pathlib import Path
 from typing import Any
 
 from remote_implementation_control import sha256_bytes, sha256_file
+from expansion_venue_phase0_contract import verify_relationship_preview_counts
 from remote_implementation_io import (
     REQUIRED_PACKAGE_FILES,
     ROOT,
@@ -794,12 +795,15 @@ def _verify_safe_global_venue_reuse(
         raise Stop("STAGE2_PHASE0_SAFE_VENUE_REUSE_COUNTS_INVALID")
 
     try:
+        relationship_counts = verify_relationship_preview_counts(integration, phase0_preview)
         inherited_reuse_count = (
             sum(int(venue_support_actions.get(k, 0)) for k in (
                 "REUSE_INHERITED", "EXTEND_INHERITED",
             ))
             if venue_support_actions is not None else 0
         )
+        if relationship_counts is not None:
+            inherited_reuse_count = relationship_counts["inherited_reuse_support_count"]
         expected_supplemental_count = (
             int(venue_support_actions.get("NEW_SUPPLEMENTAL", -1))
             if venue_support_actions is not None else None
@@ -960,6 +964,21 @@ def _verify_phase0_package_member(
     """
     if not expected:
         raise Stop("STAGE2_PHASE0_PACKAGE_HASH_MISSING:%s" % name)
+    if name == "venues.csv":
+        try:
+            relationship_counts = verify_relationship_preview_counts(integration, phase0_preview)
+        except (ValueError, KeyError, TypeError) as exc:
+            raise Stop(f"STAGE2_PHASE0_RELATIONSHIP_PREVIEW_INVALID:{exc}") from exc
+        if relationship_counts is not None:
+            if (successor.get("operation") != "EXPANSION_PHASE0"
+                    or writeahead.get("operation") != "EXPANSION_PHASE0"
+                    or phase0_preview.get("kind") != "ALL_HISTORY_EXPANSION_PHASE0_DISPOSABLE_PREVIEW"
+                    or phase0_preview.get("status") != "DISPOSABLE_ONLY_NOT_PUBLISHED"
+                    or phase0_preview.get("school_key") != school_key
+                    or phase0_preview.get("integration_freeze_sha256") != successor.get("integration_freeze_sha256")
+                    or phase0_preview.get("protected_main_sha") != successor.get("protected_main_sha")
+                    or (phase0_preview.get("six_file_preview_sha256") or {}).get(name) != actual):
+                raise Stop("STAGE2_PHASE0_RELATIONSHIP_PREVIEW_AUTHORITY_MISMATCH")
     if actual == expected:
         return
     if name != "venues.csv":
@@ -1273,6 +1292,8 @@ def verify_phase0_authority(
         "freeze_bytes": freeze_bytes,
         "freeze_path": freeze_path,
         "phase0_preview": phase0_preview,
+        "phase0_preview_bytes": authenticated_chronology_preview_bytes(
+            control_commit, writeahead_path, writeahead, freeze_bytes, source_repo=source_repo),
         "phase0_target_sha": phase0_target_sha,
         "phase0_protected_main_sha": successor.get("protected_main_sha"),
         "target_authority_kind": target_authority_kind,
@@ -1281,14 +1302,50 @@ def verify_phase0_authority(
     }
 
 
+def authenticated_chronology_preview_bytes(control_commit, writeahead_path, writeahead,
+                                          freeze_bytes, *, source_repo=ROOT):
+    """Read revised preview bytes from an already hash-authenticated write-ahead."""
+    from home_chronology_publication_authority import validate_expansion_preview_binding
+    freeze = json.loads(freeze_bytes)
+    if "venue_relationship_contract" not in freeze:
+        return None
+    expected = (writeahead.get("sidecars") or {}).get("phase0-preview.json")
+    if not isinstance(expected, str) or not expected:
+        raise Stop("STAGE2_CHRONOLOGY_PREVIEW_SIDECAR_MISSING")
+    path = (Path(writeahead_path).parent / "phase0-preview.json").as_posix()
+    raw = git_show_bytes(control_commit, path, cwd=source_repo)
+    if sha256_bytes(raw) != expected:
+        raise Stop("STAGE2_CHRONOLOGY_PREVIEW_SIDECAR_HASH_MISMATCH")
+    try:
+        validate_expansion_preview_binding(freeze_bytes, raw, school_key=freeze["school_key"])
+    except (ValueError, TypeError, KeyError, IndexError) as exc:
+        raise Stop(f"STAGE2_CHRONOLOGY_PREVIEW_BINDING_INVALID:{exc}") from exc
+    return raw
+
+
 def restore_integration_freeze(
     repo: Path,
     school_key: str,
     freeze_bytes: bytes,
+    *,
+    phase0_preview_bytes: bytes | None = None,
 ) -> Path:
     path = repo / ".onboarding" / school_key / "integration-freeze.json"
+    freeze = json.loads(freeze_bytes)
+    if "venue_relationship_contract" in freeze:
+        if phase0_preview_bytes is None:
+            raise Stop("STAGE2_CHRONOLOGY_PREVIEW_TRANSPORT_MISSING")
+        from home_chronology_publication_authority import expansion_seal_authority
+        try:
+            expansion_seal_authority(repo, school_key, freeze_bytes, phase0_preview_bytes)
+        except (ValueError, TypeError, KeyError, IndexError, OSError) as exc:
+            raise Stop(f"STAGE2_CHRONOLOGY_PREVIEW_TRANSPORT_INVALID:{exc}") from exc
+    elif phase0_preview_bytes is not None:
+        raise Stop("STAGE2_UNEXPECTED_CHRONOLOGY_PREVIEW_TRANSPORT")
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(freeze_bytes)
+    if phase0_preview_bytes is not None:
+        path.with_name("phase0-preview.json").write_bytes(phase0_preview_bytes)
     return path
 
 
@@ -1319,8 +1376,9 @@ def run_stage2_census_tool(
     *,
     tool_repo: Path | None = None,
     historical_game_type_challenge_path: Path | None = None,
+    phase0_preview_bytes: bytes | None = None,
 ) -> dict[str, Any]:
-    restore_integration_freeze(repo, school_key, freeze_bytes)
+    restore_integration_freeze(repo, school_key, freeze_bytes, phase0_preview_bytes=phase0_preview_bytes)
     before = tracked_worktree_state(repo)
     if before["status"]:
         raise Stop("STAGE2_TRACKED_STATE_DIRTY_BEFORE_RUN")

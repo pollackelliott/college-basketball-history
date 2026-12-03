@@ -30,6 +30,7 @@ from remote_implementation_stage2_census import (
     RUNTIME_ROOT,
     normalize_artifact_bytes,
     restore_integration_freeze,
+    authenticated_chronology_preview_bytes,
     tracked_worktree_state,
 )
 from remote_implementation_stage2_opponent_display import (
@@ -501,6 +502,8 @@ def verify_stage2_proposal_authority(
         "authority_kind": kind,
         "target_tree_sha": target_tree_sha,
         "freeze_bytes": freeze_bytes,
+        "phase0_preview_bytes": authenticated_chronology_preview_bytes(
+            control_commit, writeahead_path, writeahead, freeze_bytes, source_repo=source_repo),
         "writeahead": writeahead,
         "venue_reconciliation_bytes": venue_reconciliation_bytes,
         "historical_game_type_challenge": authority_challenge,
@@ -560,10 +563,11 @@ def run_stage2_proposal_tool(
     tool_repo: Path | None = None,
     historical_game_type_challenge_path: Path | None = None,
     venue_reconciliation_bytes: bytes | None = None,
+    phase0_preview_bytes: bytes | None = None,
 ) -> dict[str, Any]:
     """Run the unchanged permanent Stage-2 coordinator with one exact map payload."""
 
-    restore_integration_freeze(repo, school_key, freeze_bytes)
+    restore_integration_freeze(repo, school_key, freeze_bytes, phase0_preview_bytes=phase0_preview_bytes)
     if venue_reconciliation_bytes is not None:
         try:
             freeze = json.loads(freeze_bytes)

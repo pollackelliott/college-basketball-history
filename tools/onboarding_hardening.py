@@ -35,6 +35,8 @@ from pathlib import Path
 from typing import Any
 
 import onboard_school
+from home_chronology_accounting import accounting_report, read_accounting_block
+from home_chronology_applicability import ORDINARY, chronology_applicability
 from administrative_status import administrative_status_errors
 from integration_freeze_guard import (
     assert_no_unapproved_semantic_drift,
@@ -838,6 +840,8 @@ def research_portfolio_report(
     school_key: str,
     expected_sha256: str = "",
     allow_venue_summary_reconciliation: bool = False,
+    require_home_chronology_accounting: bool = False,
+    chronology_research_base_sha: str | None = None,
 ) -> dict[str, Any]:
     """Return the permanent pre-RESEARCH_FROZEN acceptance report."""
 
@@ -876,6 +880,16 @@ def research_portfolio_report(
         warnings.extend(site_completeness["warnings"])
 
         source_notes = (root / "source-notes.md").read_text(encoding="utf-8")
+        try:
+            principal_accounting = accounting_report(
+                read_accounting_block(source_notes), venues, school_key=school_key,
+                research_base_sha=chronology_research_base_sha,
+                required=require_home_chronology_accounting,
+            )
+        except ValueError as exc:
+            principal_accounting = {"status": "BLOCKED", "errors": [str(exc)],
+                                    "historical_source_exhaustion_verified": False}
+        errors.extend(principal_accounting["errors"])
         coverage = _research_coverage_report(source_notes, games)
         errors.extend(coverage["errors"])
         warnings.extend(coverage["warnings"])
@@ -1119,6 +1133,7 @@ def research_portfolio_report(
             "zip_sha256": sha256_file(package) if package.is_file() else "",
             "errors": errors,
             "warnings": warnings,
+            "principal_chronology_accounting": principal_accounting,
             "counts": {
                 "competitive_games": len(games),
                 "opponent_rows": len(opponents),
@@ -1151,6 +1166,57 @@ def research_portfolio_report(
             temporary.cleanup()
 
 
+def chronology_bound_research_report(
+    package: Path,
+    *,
+    school_key: str,
+    expected_sha256: str = "",
+    research_base_sha: str | None = None,
+    allow_venue_summary_reconciliation: bool = False,
+    scope_successor_replay: dict[str, Any] | None = None,
+) -> dict[str, Any]:
+    """Ordinary freeze/intake acceptance with mandatory exact-lineage policy.
+
+    Recompute the actual ZIP digest; a caller-supplied digest alone cannot
+    select a legacy exception. Keep the original acceptance checks in force.
+    """
+    actual_sha = sha256_file(package) if package.is_file() else None
+    if expected_sha256 and actual_sha != expected_sha256.lower():
+        raise WorkflowError("research ZIP SHA-256 mismatch at chronology intake")
+    try:
+        applicability = chronology_applicability(
+            school_key=school_key, workflow_kind=ORDINARY,
+            actual_zip_sha256=actual_sha, research_base_sha=research_base_sha,
+        )
+    except ValueError as exc:
+        raise WorkflowError(str(exc)) from exc
+    if scope_successor_replay is not None:
+        if actual_sha is None or research_base_sha is None:
+            raise WorkflowError("scope successor requires an exact archive and Research base")
+        from remote_implementation_scope_supersession import verify_scope_successor_chronology_lineage
+        from remote_implementation_io import Stop
+        try:
+            lineage = verify_scope_successor_chronology_lineage(
+                **scope_successor_replay, candidate_zip=package.read_bytes(),
+                school_key=school_key, research_base_sha=research_base_sha,
+            )
+        except (Stop, TypeError) as exc:
+            raise WorkflowError(str(exc)) from exc
+        if lineage["candidate_zip_sha256"] != actual_sha:
+            raise WorkflowError("scope successor chronology candidate hash changed")
+        applicability = dict(lineage["original_applicability"])
+        applicability["status"] = "AUTHENTICATED_SCOPE_SUCCESSOR"
+        applicability["scope_successor_lineage"] = lineage
+    report = research_portfolio_report(
+        package, school_key=school_key, expected_sha256=actual_sha or "",
+        allow_venue_summary_reconciliation=allow_venue_summary_reconciliation,
+        require_home_chronology_accounting=applicability["accounting_required"],
+        chronology_research_base_sha=applicability["research_base_sha"],
+    )
+    report["principal_chronology_applicability"] = applicability
+    return report
+
+
 def print_research_report(report: dict[str, Any]) -> None:
     counts = report["counts"]
     print("College Basketball History — research portfolio acceptance")
@@ -1177,6 +1243,9 @@ def print_research_report(report: dict[str, Any]) -> None:
         "HOME chronology:      "
         + json.dumps(counts.get("home_chronology", {}), sort_keys=True)
     )
+    if "principal_chronology_applicability" in report:
+        print("Chronology applicability: " + report["principal_chronology_applicability"]["status"])
+        print("Chronology accounting: " + report["principal_chronology_accounting"]["status"])
     if counts["site_gap_decades"]:
         print(
             "Site gaps by decade: "
@@ -1920,6 +1989,7 @@ def parse_args() -> argparse.Namespace:
     research.add_argument("school_key")
     research.add_argument("package", type=Path)
     research.add_argument("--expected-sha256", default="")
+    research.add_argument("--research-base-sha", default=None)
 
     drift = sub.add_parser(
         "freeze-drift",
@@ -2009,10 +2079,11 @@ def main() -> int:
     args = parse_args()
     try:
         if args.command == "research-check":
-            report = research_portfolio_report(
+            report = chronology_bound_research_report(
                 args.package.resolve(),
                 school_key=args.school_key,
                 expected_sha256=args.expected_sha256,
+                research_base_sha=args.research_base_sha,
             )
             print_research_report(report)
             return 0 if report["status"] == "PASS" else 1

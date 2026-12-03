@@ -241,6 +241,7 @@ def verify_stage2_proposal_rehearsal(
         map_path,
         manifest["decision_universe_sha256"],
         DIAG / "stage2-proposal",
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         tool_repo=runtime_repo,
         historical_game_type_challenge_path=challenge_path,
         venue_reconciliation_bytes=authority.get("venue_reconciliation_bytes"),
@@ -445,6 +446,7 @@ def verify_stage2_gate1_fill(
         worktree,
         manifest["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         map_bytes=authority["map_bytes"],
         plan_bytes=authority["plan_bytes"],
         review_bytes=authority["review_bytes"],
@@ -618,6 +620,7 @@ def verify_stage2_preseal_rehearsal(
         worktree,
         manifest["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         plan_bytes=authority["plan_bytes"],
         filled_review_bytes=authority["filled_review_bytes"],
         venue_reconciliation_bytes=authority.get(
@@ -835,6 +838,7 @@ def verify_stage2_gate1_seal(
         worktree,
         manifest["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         plan_bytes=authority["plan_bytes"],
         filled_review_bytes=authority["filled_review_bytes"],
         venue_reconciliation_bytes=authority.get(
@@ -1138,6 +1142,10 @@ def verify_stage2_sealed_apply(
         )
     )
     fresh_release = fresh["release_manifest"]
+    durable_chronology = durable_release.get("execution", {}).get("principal_chronology_preservation")
+    fresh_chronology = fresh_release.get("execution", {}).get("principal_chronology_preservation")
+    if durable_chronology != fresh_chronology:
+        raise Stop("STAGE2_SEALED_APPLY_FRESH_CHRONOLOGY_AUTHORITY_MISMATCH")
     for field in (
         "school_key",
         "approved_plan_hash",
@@ -1286,6 +1294,7 @@ def verify_stage2_reconciliation_diagnostic(
         worktree,
         manifest["school_key"],
         freeze_bytes=authority["freeze_bytes"],
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         map_bytes=authority["map_bytes"],
         plan_bytes=authority["plan_bytes"],
         review_bytes=authority["review_bytes"],
@@ -1496,6 +1505,7 @@ def verify_stage2_census(
         manifest["school_key"],
         phase0["freeze_bytes"],
         DIAG,
+        phase0_preview_bytes=phase0.get("phase0_preview_bytes"),
         historical_game_type_challenge_path=challenge_path,
     )
     if result["stage2_status"] != manifest["stage2_status"]:
@@ -1743,6 +1753,7 @@ def verify_stage2_current_main_refresh(
         worktree,
         successor["school_key"],
         freeze_bytes,
+        phase0_preview_bytes=prior.get("phase0_preview_bytes"),
     )
     drift = semantic_drift_report(worktree, successor["school_key"])
     if drift.get("status") != "PASS" or drift.get("changes"):
@@ -1988,6 +1999,7 @@ def verify_stage2_opponent_display_normalization(
         manifest["expected_blocker_keys"],
         DIAG / "opponent-display-dry-run",
         sync_current_d1=bool(manifest.get("sync_current_d1")),
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
     )
     if dry["report_sha256"] != manifest["normalization_report_sha256"]:
         raise Stop("OPPONENT_DISPLAY_FRESH_NORMALIZATION_REPORT_MISMATCH")
@@ -1997,14 +2009,10 @@ def verify_stage2_opponent_display_normalization(
         prepared,
         successor["school_key"],
     )
-    freeze_path = (
-        prepared_tree
-        / ".onboarding"
-        / successor["school_key"]
-        / "integration-freeze.json"
+    restore_integration_freeze(
+        prepared_tree, successor["school_key"], freeze_bytes,
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
     )
-    freeze_path.parent.mkdir(parents=True, exist_ok=True)
-    freeze_path.write_bytes(freeze_bytes)
     drift = semantic_drift_report(
         prepared_tree,
         successor["school_key"],
@@ -2017,6 +2025,7 @@ def verify_stage2_opponent_display_normalization(
         successor["school_key"],
         freeze_bytes,
         DIAG / "opponent-display-stage2",
+        phase0_preview_bytes=authority.get("phase0_preview_bytes"),
     )
     expected_stage2 = successor.get("post_repair_stage2") or {}
     actual_preflight = result.get("status", {}).get("preflight", {})
@@ -2517,6 +2526,7 @@ def verify_release_preview(
         target_branch=authority["target_branch"],
         target_sha=authority["target_sha"],
         exact_pr_body_sha256=authority["pr_body_sha256"],
+        school_key=request["school_key"],
     )
     fresh.update({
         "school_key": request["school_key"],

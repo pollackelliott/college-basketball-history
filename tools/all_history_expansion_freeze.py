@@ -29,6 +29,9 @@ from all_history_expansion_research import (
     expansion_season_disposition,
     validate_expansion_baseline_program,
 )
+from expansion_venue_relationships import CONTRACT as VENUE_RELATIONSHIP_CONTRACT, materialize_venue_relationships
+from home_chronology_accounting import accounting_report, read_accounting_block
+from home_chronology_applicability import EXPANSION, chronology_applicability
 from program_history import (
     parse_history_scope_intervals,
     publication_history_games,
@@ -1324,8 +1327,14 @@ def validate_delta_payload(
     baseline: dict[str, Any],
     school_key: str,
     researched_inception_season: str,
+    *,
+    require_chronology_accounting: bool = True,
 ) -> dict[str, Any]:
-    """Validate the complete supplemental artifact payload against baseline authority."""
+    """Validate supplemental payload; legacy mode is structural replay only.
+
+    The writer always requires current accounting. Only the archive verifier
+    may select the historical contract from exact authenticated ZIP identity.
+    """
 
     v2 = set(payload) == set(PAYLOAD_MEMBERS_V2)
     if not v2 and set(payload) != set(PAYLOAD_MEMBERS):
@@ -1392,12 +1401,32 @@ def validate_delta_payload(
     _require_exact_fields(
         venue_fields, VENUE_SUPPORT_FIELDS, "expansion-venues.csv"
     )
-    _validate_venue_support(
-        venue_rows,
-        baseline,
-        school_key,
-        source_rows,
-    )
+    try:
+        chronology = read_accounting_block(payload["expansion-source-notes.md"].decode("utf-8"))
+        if chronology is None and require_chronology_accounting:
+            raise ValueError("required chronology accounting absent")
+        if chronology is not None:
+            combined_venues, _, _ = materialize_venue_relationships(
+                baseline["venue_rows"], baseline["venue_fields"], venue_rows,
+                VENUE_EXTENSION_FIELDS, school_key,
+            )
+            names = defaultdict(set)
+            for support_row in venue_rows:
+                candidate = json.loads(support_row["candidate_row_json"])
+                for name in _venue_names(candidate):
+                    names[name].add(candidate["venue_key"])
+            for index, source in enumerate(source_rows, start=2):
+                name = source.get("curated_venue_name", "").strip().casefold()
+                if name and len(names[name]) != 1:
+                    raise ValueError(f"supplemental source row {index} must map to one physical venue key")
+            report = accounting_report(chronology, combined_venues, school_key=school_key,
+                                       research_base_sha=baseline["research_base_sha"], required=True)
+            if report["errors"]:
+                raise ValueError("; ".join(report["errors"]))
+    except (ValueError, KeyError, TypeError) as exc:
+        raise ExpansionFreezeError(f"expansion venue relationship support: {exc}") from exc
+    if chronology is None:
+        _validate_venue_support(venue_rows, baseline, school_key, source_rows)
 
     accounting_fields, accounting_rows = _csv_bytes(
         payload["expansion-season-accounting.csv"],
@@ -1488,6 +1517,7 @@ def validate_delta_payload(
         "correction_question_summary": correction_summary,
         "opponent_support_rows": opponent_rows,
         "venue_support_rows": venue_rows,
+        **({"venue_relationship_contract": VENUE_RELATIONSHIP_CONTRACT} if chronology is not None else {}),
     }
 
 
@@ -1600,6 +1630,8 @@ def build_manifest(
             "supersession is historical authority for later serialized "
             "Implementation only; this freeze never applies it."
         )
+    if validated.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT:
+        manifest["venue_relationship_contract"] = VENUE_RELATIONSHIP_CONTRACT
     manifest["manifest_self_fingerprint_sha256"] = manifest_self_fingerprint(
         manifest
     )
@@ -1669,7 +1701,7 @@ def freeze_expansion(
     }
 
 
-def _read_frozen_zip(path: Path) -> dict[str, bytes]:
+def _read_frozen_zip(path: Path | io.BytesIO) -> dict[str, bytes]:
     try:
         archive = zipfile.ZipFile(path)
     except (OSError, zipfile.BadZipFile) as exc:
@@ -1703,7 +1735,13 @@ def verify_expansion(repo: Path, artifact: Path) -> dict[str, Any]:
     """Freshly verify ZIP bytes and recompute exact baseline/delta authority."""
 
     artifact = artifact.resolve()
-    members = _read_frozen_zip(artifact)
+    # The bytes used for the exemption and the parsed payload must be identical.
+    try:
+        archive_bytes = artifact.read_bytes()
+    except OSError as exc:
+        raise ExpansionFreezeError(f"invalid expansion freeze ZIP: {exc}") from exc
+    actual_zip_sha256 = sha256_bytes(archive_bytes)
+    members = _read_frozen_zip(io.BytesIO(archive_bytes))
     try:
         manifest = json.loads(members[MANIFEST_MEMBER].decode("utf-8"))
     except (UnicodeError, json.JSONDecodeError) as exc:
@@ -1743,11 +1781,19 @@ def verify_expansion(repo: Path, artifact: Path) -> dict[str, Any]:
     inception = str(manifest.get("researched_inception_season") or "").strip()
     baseline = authenticate_baseline(repo.resolve(), school_key, research_base)
     payload = {name: members[name] for name in payload_members}
+    try:
+        applicability = chronology_applicability(
+            school_key=school_key, workflow_kind=EXPANSION,
+            research_base_sha=research_base, actual_zip_sha256=actual_zip_sha256,
+        )
+    except ValueError as exc:
+        raise ExpansionFreezeError(str(exc)) from exc
     validated = validate_delta_payload(
         payload,
         baseline,
         school_key,
         inception,
+        require_chronology_accounting=applicability["accounting_required"],
     )
     expected_manifest = build_manifest(
         baseline,
@@ -1765,8 +1811,9 @@ def verify_expansion(repo: Path, artifact: Path) -> dict[str, Any]:
         "status": "VERIFIED_EXPANSION_RESEARCH_FROZEN",
         "school_key": school_key,
         "research_base_sha": research_base,
-        "zip_sha256": sha256_file(artifact),
+        "zip_sha256": actual_zip_sha256,
         "manifest_sha256": sha256_bytes(members[MANIFEST_MEMBER]),
+        "principal_chronology_applicability": applicability,
         "baseline_terminal_season": baseline["baseline_terminal_season"],
         "expansion_required_season_count": len(
             validated["expected_expansion_seasons"]

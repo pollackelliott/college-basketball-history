@@ -47,7 +47,7 @@ from integration_freeze_guard import (
     semantic_snapshot_sha256,
 )
 from onboarding_hardening import (
-    research_portfolio_report,
+    chronology_bound_research_report,
     venue_summary_consistency_report,
 )
 from onboarding_plan import (
@@ -1757,6 +1757,7 @@ def rebase_venues(
     venue_reconciliation: dict[str, dict[str, Any]] | None = None,
     source_games: list[dict[str, str]] | None = None,
     summary_match_rows_out: list[dict[str, str]] | None = None,
+    refresh_assignment_summaries: bool = True,
 ) -> tuple[
     list[dict[str, str]],
     list[dict[str, str]],
@@ -2253,7 +2254,7 @@ def rebase_venues(
             else dict(local)
         )
 
-    if source_games:
+    if source_games and refresh_assignment_summaries:
         refresh_local_venue_assignment_summaries(
             staged_local_rows,
             source_games,
@@ -2430,7 +2431,7 @@ def ensure_phase0_state(
     return head, origin_main
 
 
-def parse_args() -> argparse.Namespace:
+def parse_args(argv=None) -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Guarded current-main staging of one RESEARCH_FROZEN portfolio."
     )
@@ -2447,11 +2448,11 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--repo", type=Path, default=None)
     parser.add_argument("--apply", action="store_true")
     parser.add_argument("--commit", action="store_true")
-    return parser.parse_args()
+    return parser.parse_args(argv)
 
 
-def main() -> int:
-    args = parse_args()
+def main(argv=None, *, scope_successor_replay=None) -> int:
+    args = parse_args() if argv is None else parse_args(argv)
     repo = args.repo.resolve() if args.repo else Path(__file__).resolve().parents[1]
     package = args.package.resolve()
 
@@ -2472,11 +2473,13 @@ def main() -> int:
             args.research_base,
         )
 
-        acceptance = research_portfolio_report(
+        acceptance = chronology_bound_research_report(
             package,
             school_key=args.school_key,
             expected_sha256=args.expected_sha256,
+            research_base_sha=args.research_base,
             allow_venue_summary_reconciliation=True,
+            scope_successor_replay=scope_successor_replay,
         )
         if acceptance["status"] != "PASS":
             for error in acceptance["errors"]:
@@ -2497,6 +2500,7 @@ def main() -> int:
             package_root.mkdir()
             copy_package(package, package_root)
 
+            frozen_chronology_venues = (package_root / "venues.csv").read_bytes()
             local_fields, local_venues = load_csv(package_root / "venues.csv")
             opponent_fields, local_opponents = load_csv(
                 package_root / "opponents.csv"
@@ -2720,6 +2724,25 @@ def main() -> int:
                 )
             notes_path.write_text(notes, encoding="utf-8")
 
+            from home_chronology_publication_authority import build_identity_proof, verify_staged_identity_proof
+            try:
+                chronology_notes = (package_root / "source-notes.md").read_bytes()
+                chronology_staged = (package_root / "venues.csv").read_bytes()
+                chronology_identity_proof = build_identity_proof(
+                    school_key=args.school_key, research_base_sha=args.research_base,
+                    source_notes_bytes=chronology_notes, frozen_venues_bytes=frozen_chronology_venues,
+                    staged_venues_bytes=chronology_staged, registry_rows=global_venues,
+                    venue_mappings=mappings,
+                )
+                if chronology_identity_proof is not None:
+                    verify_staged_identity_proof(
+                        chronology_identity_proof, school_key=args.school_key,
+                        research_base_sha=args.research_base, source_notes_bytes=chronology_notes,
+                        staged_venues_bytes=chronology_staged, registry_rows=global_venues,
+                    )
+            except (ValueError, KeyError, TypeError) as exc:
+                raise WorkflowError(f"Phase 0 chronology identity proof failed: {exc}") from exc
+
             staged_hashes = {
                 name: sha256_file(package_root / name)
                 for name in REQUIRED_PACKAGE_FILES
@@ -2742,6 +2765,8 @@ def main() -> int:
                     "snapshot": semantic_snapshot,
                 },
                 "venue_mapping": mappings,
+                **({"principal_chronology_identity_proof": chronology_identity_proof}
+                   if chronology_identity_proof is not None else {}),
                 "program_alias_mapping": program_alias_mappings,
                 "conference_mapping": conference_mappings,
                 "conference_reconciliation": conference_meta,
@@ -2755,6 +2780,9 @@ def main() -> int:
                     "top_level_scope_reference": scope_reference_result,
                 },
             }
+
+            if scope_successor_replay is not None:
+                manifest["principal_chronology_applicability"] = acceptance["principal_chronology_applicability"]
 
             print("College Basketball History — Phase 0 staging")
             print(f"School:                {args.school_key}")
