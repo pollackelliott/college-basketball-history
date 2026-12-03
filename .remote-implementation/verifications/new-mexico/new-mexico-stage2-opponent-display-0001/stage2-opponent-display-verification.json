@@ -1,0 +1,42 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-status.json": "585747098362c0e95caf28789487c17db5d66f2c4c283045c061fdf646057d47"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-status.json": "63144e92a45f2dcb04f682235277bfda570109a03bf47671319f8dc96f84130f"
+  },
+  "capability_census_status": null,
+  "changed_paths": [
+    "schools/new-mexico/opponents.csv",
+    "schools/new-mexico/source-games.csv"
+  ],
+  "decision_universe_sha256": null,
+  "expected_blocker_keys": [
+    "cal-state-east-bay",
+    "montana-state-billings",
+    "new-york-university",
+    "northern-new-mexico",
+    "our-lady-of-the-lake",
+    "phillips",
+    "southwestern-oklahoma-state",
+    "washington-university-st-louis"
+  ],
+  "field_level_proof_sha256": "5b7166b57a3d792f9c466f4ca7d895edcf05adcc6123a271169ca74b8b6f8ba2",
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_VERIFICATION",
+  "normalization_report_sha256": "85e0254c13d4ef3549f2709491099cfb71f91514baa0a5db1671d62b83e3fc50",
+  "normalized_equivalence_artifacts": [],
+  "protected_main_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "remote_stage2_opponent_display_equivalence": "PASS",
+  "request_id": "new-mexico-stage2-opponent-display-0001",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/new-mexico-onboarding",
+  "target_predecessor_sha": "8824f51686e232f0d765527cce7a2e8c69d26d0b",
+  "target_sha": "67b1f4b05b1aee9b38f87d0baffa5438ec9d01dc",
+  "target_tree_sha": "9b711d12c74791b40515e190e4484abf3c125c9c",
+  "tracked_stage2_mutation": "NONE"
+}
