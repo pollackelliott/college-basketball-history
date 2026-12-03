@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "new-mexico-stage1-0001",
+  "school_key": "new-mexico",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "b48e8b748e23c84589ae6b7b8848ab2c8bcab796",
+  "previous_control_state_sha256": "3f02063855591ff2e7f6783995a885b532386b823a8083355a76546724931aea",
+  "expected_protected_main_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "research_checkpoint": {
+    "sha256": "72392219e7adb8298dd79787040d2a266826f3dee9be124a499b63a1b582510f",
+    "research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "b48e8b748e23c84589ae6b7b8848ab2c8bcab796",
+      "path_prefix": ".remote-implementation/transports/new-mexico/new-mexico-stage1-0001/part-",
+      "part_count": 23
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null,
+  "creation_provenance": {
+    "origin": "Owner-designated New Mexico ordinary complete-institutional Stage 7 immutable Research Freeze checkpoint 0032, research HEAD ec2945fd85e6ebded5b3ae2ae1e6edc7fc1834cd. All 14 manifested members and four XZ parts authenticated; original 1,000,402-byte six-file ZIP reconstructed and independently SHA-256 verified. Supported base64 transport roundtrip verified at b48e8b748e23c84589ae6b7b8848ab2c8bcab796. 2891 competitive games; 1899-00 inception, 2025-26 cutoff, INCEPTION+ accepted scope (explicit November 28, 2026 supersession), NON_D1 owner scan APPROVED, Stage 6 self-challenge PASS.",
+    "authorization": "Owner explicitly authorized New Mexico as sole serialized ordinary Complete Institutional Implementation school, with current-main rebase and Stage 1 inventory as first authorized boundary. Perform permanent read-only full reconciliation inventory, preserve frozen historical meaning, accepted scope and legacy Freeze chronology authority. No tracked Phase 0, Stage 2, Gate 1, Gate 2, maintenance, recovery, release, or protected-main mutation in this request."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "phase0_scope_supersession": false,
+    "release_presentation_refresh": false,
+    "expansion_phase0": false,
+    "expansion_rebootstrap_from_freeze": false,
+    "stage2_current_program_key_rebase": false
+  }
+}
