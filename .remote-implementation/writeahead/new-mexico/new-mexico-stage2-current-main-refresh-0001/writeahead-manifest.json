@@ -1,0 +1,64 @@
+{
+  "changed_file_sha256": {
+    "tests/test_program_history_scope.py": "5f7b466bace7387759ffd5faae2083d72e4d34b0b4a60b8549169082a088b691",
+    "tools/onboarding_plan.py": "fd32368df2df3be9021f2d4f6db40b7f2dddc12513db1b1e4afc030f34479856"
+  },
+  "changed_paths": [
+    "tests/test_program_history_scope.py",
+    "tools/onboarding_plan.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "67b1f4b05b1aee9b38f87d0baffa5438ec9d01dc",
+  "global_lock_commit": "30b7b239b117811329f3cbb1c4676e59cdcd97dd",
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "main_changed_paths": [
+    "tests/test_program_history_scope.py",
+    "tools/onboarding_plan.py"
+  ],
+  "merge_base_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "package_member_sha256": {
+    "conferences.csv": "3569f35dbe11c97ad2f31a9115fa90fc7556b36b3889b9b1c008f1324d3e4cb0",
+    "notes.md": "881570806643f16f467eb6e4f810bf6f44d6f666b46133e46c97ccd4d5da7597",
+    "opponents.csv": "4b08111ee6aadf53381c88cad6accaaafe3e7f10e03fb94747539648f7b9468f",
+    "source-games.csv": "f2557ace86f2b17b9edf5199a69b4af0a0a5ec1daf5cc349931d832668ab6db6",
+    "source-notes.md": "2eccaf275edb2a1ac10c001a527b9e47347b6d016bdeb0694a873531638cf906",
+    "venues.csv": "494c03057bf582c87f69c258191bea0c3bd6cce332373575b711ac406dc11167"
+  },
+  "predecessor_authority_kind": "STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "prepared_commit_sha": "ed9c50530794051017f147715c0a5fd3bf509218",
+  "prepared_main_parent_sha": "d629828f4024ce96d09948602e344134d2282ca9",
+  "prepared_parent_sha": "67b1f4b05b1aee9b38f87d0baffa5438ec9d01dc",
+  "prepared_parents": [
+    "67b1f4b05b1aee9b38f87d0baffa5438ec9d01dc",
+    "d629828f4024ce96d09948602e344134d2282ca9"
+  ],
+  "prepared_tree_sha": "afd8dbf238aaea7adea1b3111eb9ee27e9658c5f",
+  "protected_main_sha": "d629828f4024ce96d09948602e344134d2282ca9",
+  "refresh_proof_sha256": "2c910605ce52a04b47114e3525c633e95e4355c88506fe86630756c9d832ca38",
+  "repository_validation": "PASS",
+  "request_id": "new-mexico-stage2-current-main-refresh-0001",
+  "request_sha256": "c3ac4080265bc4845b55d5cda830cd0aff1c2c4b2f902cfa00b1230c57f44655",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "sidecars": {
+    "integration-freeze.json": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+    "refresh-proof.json": "2c910605ce52a04b47114e3525c633e95e4355c88506fe86630756c9d832ca38"
+  },
+  "target_branch": "data/new-mexico-onboarding",
+  "target_changed_paths": [
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/new-mexico/conferences.csv",
+    "schools/new-mexico/notes.md",
+    "schools/new-mexico/opponents.csv",
+    "schools/new-mexico/source-games.csv",
+    "schools/new-mexico/source-notes.md",
+    "schools/new-mexico/venues.csv"
+  ]
+}
