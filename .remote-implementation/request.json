@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "new-mexico-stage2-census-0001",
+  "request_id": "new-mexico-stage2-opponent-display-0001",
   "school_key": "new-mexico",
-  "operation": "STAGE2_CENSUS",
-  "previous_control_state_commit": "ab6cba076855a653a44ea8ba8f3aaee55c90c7c5",
-  "previous_control_state_sha256": "afb151270bedb090a509d5f24033ee3662952691c5e543c9b2421f7d34cb8aac",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "ea47ed8a9fb780a446bd07659ac88dfef8f802b5",
+  "previous_control_state_sha256": "2579aba4333b4b49de4d147f92bf94c48623edf94f4453eaf1d90b7480f99cbf",
   "expected_protected_main_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
   "target_branch": "data/new-mexico-onboarding",
   "target_sha": "8824f51686e232f0d765527cce7a2e8c69d26d0b",
@@ -15,9 +15,13 @@
   },
   "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
   "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0001/checkpoint-manifest.json",
+    "sha256": "bf85b1c43b2f0745468c5814b036264d936123c2b350ef31d4da391b1a26ab90"
+  },
   "creation_provenance": {
-    "origin": "Owner Proceed following independently verified stable New Mexico Phase 0 new-mexico-phase0-0001 at sequence 863.",
-    "authorization": "Read-only Stage 2 capability census for authorized ordinary Implementation Stage 2. Invoke unchanged permanent coordinator, preserve all 2891 games, accepted INCEPTION+ scope, exact Integration Freeze and source semantics. No tracked repair, recommendation-map submission, owner gates, sealed apply, release or unrelated mutation in this request."
+    "origin": "Existing owner Stage 2 Proceed; independently fresh-verified new-mexico-stage2-census-0001, complete blocker population consists of eight historical opponent display conflicts.",
+    "authorization": "Execute only permanent census-bound opponent-display normalization for cal-state-east-bay, montana-state-billings, new-york-university, northern-new-mexico, our-lady-of-the-lake, phillips, southwestern-oklahoma-state, washington-university-st-louis. Choose stable project display authority with the permanent normalizer; require exact dry-run population, zero ambiguity, only permitted display field changes, unchanged literal evidence and semantic snapshot, repository validation, Stage 2 regeneration and independent equivalence. No historical decision, owner gate, sealed apply, release or unrelated mutation."
   },
   "authority": {
     "owner_gate_1": false,
@@ -25,9 +29,9 @@
     "release": false,
     "phase0": false,
     "recovery": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_current_main_refresh": false,
-    "stage2_opponent_display_normalize": false,
+    "stage2_opponent_display_normalize": true,
     "stage2_reconciliation_diagnostic": false,
     "stage2_proposal_rehearsal": false,
     "stage2_gate1_fill": false,
