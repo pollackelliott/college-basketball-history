@@ -9495,7 +9495,46 @@ def apply_reconciliation_decisions(
             )
         )
 
+    # Score application derives the winner as a dependent field. For a sealed,
+    # compatible pair, consume the explicit winner review before the score
+    # review so both original assertion checks still execute. Never bypass
+    # either check or reorder a pair carrying additional field patches.
+    paired_winner_reviews = {}
     for item in reconciliation_items:
+        if (item.get("category") == "discrepancy"
+                and item.get("field_name") == "result_winner_team_key"):
+            key = (item.get("source_game_id"), item.get("canonical_game_id"))
+            paired_winner_reviews.setdefault(key, []).append(item)
+    moved_winners = set()
+    ordered_reconciliation = []
+    for item in reconciliation_items:
+        key = (item.get("source_game_id"), item.get("canonical_game_id"))
+        if (item.get("category") == "discrepancy"
+                and item.get("field_name") == "score"
+                and item.get("decision") in {"USE_SOURCE", "NORMALIZE_SOURCE_TO_CANONICAL"}):
+            winners = paired_winner_reviews.get(key, [])
+            if len(winners) == 1:
+                winner = winners[0]
+                canonical = canonical_by_id.get(key[1], {})
+                def score_winner(value):
+                    parts = value.split("-")
+                    if len(parts) != 2 or not all(v.isdigit() for v in parts):
+                        return None
+                    a, b = map(int, parts)
+                    return canonical.get("team_a_key") if a > b else canonical.get("team_b_key") if b > a else ""
+                if (winner.get("decision") == item.get("decision")
+                        and not any(row.get(field) for row in (item, winner)
+                                    for field in ("source_patch", "canonical_patch", "venue_relationship_patch"))
+                        and score_winner(item.get("source_value", "")) == winner.get("source_value")
+                        and score_winner(item.get("canonical_value", "")) == winner.get("canonical_value")
+                        and winner["decision_id"] not in moved_winners
+                        and winner not in ordered_reconciliation):
+                    ordered_reconciliation.append(winner)
+                    moved_winners.add(winner["decision_id"])
+        if item["decision_id"] not in moved_winners:
+            ordered_reconciliation.append(item)
+
+    for item in ordered_reconciliation:
         game_id = item.get("canonical_game_id", "").strip()
 
         if item.get("category") == "new_game_date_patch":
