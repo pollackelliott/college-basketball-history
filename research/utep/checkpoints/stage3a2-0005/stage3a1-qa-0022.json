@@ -1,0 +1,41 @@
+{
+  "kind": "UTEP_STAGE3A1_0022_FINAL_QA",
+  "parent_checkpoint_commit": "94a9bd99128e7b8d14d23e0e74b851c1d7725317",
+  "protected_main_sha": "d629828f4024ce96d09948602e344134d2282ca9",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "authenticated_parent_members_by_git_blob_and_size": 159,
+  "working_inputs_sha256_rehashed": 3,
+  "unique_game_ids": 2676,
+  "regular_season": 2538,
+  "postseason_deferred": 138,
+  "site_census": {
+    "UNKNOWN": 199,
+    "OPPONENT_HOME": 950,
+    "HOME": 1297,
+    "NEUTRAL": 92
+  },
+  "residual_rows": 199,
+  "residual_research_status_counts": {
+    "RESEARCHED_UNRESOLVED": 181,
+    "RECIPROCAL_CONTRADICTION_HELD": 7,
+    "DIRECT_SOURCE_CONTRADICTION_HELD": 9,
+    "CONTRADICTORY_SOURCE_EVIDENCE_HELD": 2
+  },
+  "changed_dispositions": 137,
+  "changed_site_types": 3,
+  "immutable_fields_changed": 0,
+  "prior_accepted_rows_changed": 0,
+  "prior_contradiction_holds_preserved": 18,
+  "early_history_unknown": 183,
+  "post_1947_unknown": 16,
+  "downstream_exact_counts": {
+    "stage3a2_HOME": 1297,
+    "stage3a3_NEUTRAL_historical": 44,
+    "stage3a3_NEUTRAL_modern": 48,
+    "opponent_home_excluded_from_active_source_school_building_research": 950,
+    "unknown_HAN_terminal_or_held": 199,
+    "postseason_deferred": 138
+  },
+  "source_total_QA": "All three new classifications predate 1947–48 aggregate source totals; prior aggregate QA unchanged.",
+  "stage_complete": true
+}
