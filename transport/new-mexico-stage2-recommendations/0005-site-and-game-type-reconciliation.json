@@ -1,0 +1,792 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE2_PARTIAL_RECOMMENDATION_EVIDENCE",
+  "status": "DRAFT_SITE_AND_GAME_TYPE_TRANCHE_NOT_OWNER_APPROVED_NOT_REHEARSED",
+  "school_key": "new-mexico",
+  "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "control_sha": "f25133f74765ada5ea920d00d9dce21d12e328d3",
+  "onboarding_sha": "598497358d58868ebb26a8696a1a50bb90cdcb1e",
+  "controller_sequence": 869,
+  "decision_universe_sha256": "271f975cba5d781a08cc718342536e894bae6e5281f53da0691a23f8468493b5",
+  "plan_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+  "plan_git_blob_sha": "83b21ea73aa4fd82ddf15563410cfead4e17c9d6",
+  "plan_sha256": "1e923041ca70ca7f0b3fa543d89f48007ae5c515dd60b924cb0c2dd39a517f21",
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "predecessor_evidence": {
+    "commit": "057486084b00c89f295b028abdddbb31faa1194e",
+    "blob": "50f6ccb599fbb3ee164b1856370cc7f0b8093e9b",
+    "path": "transport/new-mexico-stage2-recommendations/0004-nit-and-site-evidence-tranche.json"
+  },
+  "decision_count": 244,
+  "prior_prepared_count": 123,
+  "new_prepared_count": 24,
+  "cumulative_prepared_count": 147,
+  "action_counts": {
+    "USE_SOURCE": 11,
+    "NORMALIZE_SOURCE_TO_CANONICAL": 10,
+    "LEAVE_UNRESOLVED": 3
+  },
+  "recommended_entries": [
+    {
+      "decision_id": "DISCREPANCY-NM-1938-39-0010-SITE_TYPE",
+      "canonical_game_id": "CBBG-0097346",
+      "field_name": "site_type",
+      "source_value": "NEUTRAL",
+      "canonical_value": "TEAM_A_HOME",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Texas Tech 2007-08 media guide printed p86 (visually checked) explicitly calls Feb 4 neutral, corroborating frozen UNM vs marker and Santa Fe locality. Later canonical reciprocal claims Albuquerque HOME; recommend neutral with Santa Fe locality, no invented building.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F4 vs. Texas Tech 1 L 37-56",
+        "site": "NEUTRAL",
+        "venue": "",
+        "city": "Santa Fe",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "texas-tech 1939-02-04: TEAM_A_HOME",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1942-43-0016-GAME_TYPE",
+      "canonical_game_id": "CBBG-0109705",
+      "field_name": "game_type",
+      "source_value": "REGULAR_SEASON",
+      "canonical_value": "CONFERENCE_TOURNAMENT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona reciprocal explicitly classifies Border Conference tournament; Arizona official series records Feb 17 Albuquerque neutral, and historical series explicitly identifies tournament. Normalize game type only; separate site status remains unchanged.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico-state/39",
+        "https://www.mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "F17 Arizona L 40-55",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Carlisle Gymnasium",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "arizona 1943-02-17: CONFERENCE_TOURNAMENT",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1942-43-0018-GAME_TYPE",
+      "canonical_game_id": "CBBG-0109706",
+      "field_name": "game_type",
+      "source_value": "REGULAR_SEASON",
+      "canonical_value": "CONFERENCE_TOURNAMENT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona reciprocal explicitly classifies Border Conference tournament; Arizona official series records Feb 19 Albuquerque neutral, and historical series explicitly identifies tournament. Normalize game type only; separate site status remains unchanged.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico-state/39",
+        "https://www.mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "F19 Arizona L 37-41",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Carlisle Gymnasium",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "arizona 1943-02-19: CONFERENCE_TOURNAMENT",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1943-44-0009-SITE_TYPE",
+      "canonical_game_id": "CBBG-0097459",
+      "field_name": "site_type",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "TEAM_A_HOME",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Texas Tech 2007-08 guide printed p86 explicitly records Jan 22 1944 HOME for Tech, same 44-56 score. Corroborates UNM at Texas Tech. Later reciprocal assigns Albuquerque and secondary series flags uncertainty; recommend road, no unsupported host building.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "J22 at Texas Tech W 56-44",
+        "site": "OPPONENT_HOME",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "texas-tech 1944-01-22: TEAM_A_HOME",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1945-46-0019-SITE_TYPE",
+      "canonical_game_id": "CBBG-0097509",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Texas Tech 2007-08 guide printed p86 records Feb 8 1946 AWAY for Tech, same score. Corroborates UNM HOME and frozen Carlisle chronology. Later reciprocal contradicts; recommend source-backed site.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "F8 Texas Tech W 47-45",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Carlisle Gymnasium",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "texas-tech 1946-02-08: TEAM_B_HOME",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1945-46-0020-SITE_TYPE",
+      "canonical_game_id": "CBBG-0097510",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Texas Tech 2007-08 guide printed p86 records Feb 9 1946 AWAY for Tech, same score. Corroborates UNM HOME and frozen Carlisle chronology. Later reciprocal contradicts; recommend source-backed site.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "F9 Texas Tech L 48-55",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Carlisle Gymnasium",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "texas-tech 1946-02-09: TEAM_B_HOME",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1945-46-0025-GAME_TYPE",
+      "canonical_game_id": "CBBG-0097520",
+      "field_name": "game_type",
+      "source_value": "REGULAR_SEASON",
+      "canonical_value": "CONFERENCE_TOURNAMENT",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Reciprocal identifies Border Conference tournament, corroborated by secondary series listing same score and Albuquerque tournament on March 3. Older Tech guide lists March 2 same score away. Normalize tournament type, separate date dispute still outstanding.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "M2 Texas Tech W 49-44",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Carlisle Gymnasium",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "texas-tech 1946-03-03: CONFERENCE_TOURNAMENT",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1964-65-0027-SITE_TYPE",
+      "canonical_game_id": "CBBG-0159433",
+      "field_name": "site_type",
+      "source_value": "NEUTRAL",
+      "canonical_value": "TEAM_B_HOME",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "St John's official 1964-65 schedule explicitly identifies HOME for this game and Sports Reference lists it as HOME in MSG III, a recurring St John's home venue. NIT event itself does not prove neutral. Recommend retaining canonical HOME for opponent and normalizing source site; preserve MSG III physical identity.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://redstormsports.com/sports/mbball/schedule/text/1964-65",
+        "https://www.sports-reference.com/cbb/schools/st-johns-ny/men/1965-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "125",
+        "raw_text": "M15 vs. St. John’s 2 NIT L 54-61",
+        "site": "NEUTRAL",
+        "venue": "Madison Square Garden III",
+        "city": "New York",
+        "state": "NY",
+        "event": "National Invitation Tournament",
+        "game_type": "POSTSEASON"
+      },
+      "reciprocal_witness": "st-john-s 1965-03-15: TEAM_B_HOME",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1967-68-0009-SITE_TYPE",
+      "canonical_game_id": "CBBG-0220727",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "NEUTRAL",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Frozen UNM identifies HOME Lobo Invitational at The Pit; historical schedule corroborates home designation for Dec 27. No reciprocal assertion contradicts. Recommend source HOME; venue chronology supported.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://mcubed.net/ncaab/yearly/nm/1968.shtml"
+      ],
+      "source_witness": {
+        "source_page": "125",
+        "raw_text": "D27 San Jose State Lobo Inv W 93-75",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "The Pit",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1973-74-0010-SITE_TYPE",
+      "canonical_game_id": "CBBG-0026241",
+      "field_name": "site_type",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "TEAM_A_HOME",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "UNM HOME Lobo Invitational at The Pit corroborated by Sports Reference exact University Arena game and series away for Minnesota. Recommend correcting reciprocal canonical inversion.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1974-schedule.html",
+        "https://www.mcubed.net/ncaab/series/mn/nm.shtml"
+      ],
+      "source_witness": {
+        "source_page": "126",
+        "raw_text": "D29 [17] Minnesota Lobo Inv W 102-68",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "The Pit",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "minnesota 1973-12-29: TEAM_A_HOME",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1980-81-0007-SITE_TYPE",
+      "canonical_game_id": "CBBG-0211915",
+      "field_name": "site_type",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "TEAM_A_HOME",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Frozen at UNLV corroborated by Sports Reference at Las Vegas Convention Center; no reciprocal assertion. Recommend opponent HOME, no new host venue assignment beyond authenticated evidence.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1981-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "D26 at UNLV L 75-87",
+        "site": "OPPONENT_HOME",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1980-81-0023-SITE_TYPE",
+      "canonical_game_id": "CBBG-0211919",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Frozen UNM HOME at The Pit corroborated by Sports Reference University Arena home result. No reciprocal assertion. Recommend source HOME.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1981-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "F27 UNLV L 81-88",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "The Pit",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1989-90-0022-SITE_TYPE",
+      "canonical_game_id": "CBBG-0211049",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Sports Reference exact Feb 10 game is at Wyoming Arena-Auditorium; secondary reciprocal series also records Wyoming HOME. Frozen UNM HOME conflicts. Recommend canonical opponent HOME; site metadata synchronization must retire incorrect Pit assignment.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1990-schedule.html",
+        "https://www.mcubed.net/ncaab/series/nm/wy.shtml"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "F10 Wyoming W 82-79",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "The Pit",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1991-92-0033-SITE_TYPE",
+      "canonical_game_id": "CBBG-0126142",
+      "field_name": "site_type",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "NEUTRAL",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "UNM frozen curated opponent HOME conflicts with raw vs marker and Virginia reciprocal neutral designation; Sports Reference classifies away at Richmond Coliseum. Venue locality is not sufficient to determine H/A/N or designated host. Recommend provisional retention of canonical NEUTRAL under review; keep exact Richmond Coliseum evidence, surface owner uncertainty.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1992-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "M27 vs. Virginia 2 NIT L 71-76",
+        "site": "OPPONENT_HOME",
+        "venue": "Richmond Coliseum",
+        "city": "Richmond",
+        "state": "VA",
+        "event": "National Invitation Tournament",
+        "game_type": "POSTSEASON"
+      },
+      "reciprocal_witness": "virginia 1992-03-27: NEUTRAL",
+      "residual_uncertainty": "Genuine conflicting classifications; no resolved historical site asserted. Gate 1 and predicted publication challenge required."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1993-94-0018-SITE_TYPE",
+      "canonical_game_id": "CBBG-0211102",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "UNM's own online season schedule explicitly identifies Jan 22 at Wyoming in Laramie, and Sports Reference Arena-Auditorium corroborates. Frozen guide HOME erroneous. Recommend canonical opponent HOME and synchronized site metadata.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://golobos.com/sports/mbball/schedule/season/1993-94",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1994-schedule.html",
+        "https://www.mcubed.net/ncaab/series/nm/wy.shtml"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "J22 Wyoming W 77-71",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "The Pit",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1999-00-0011-SITE_TYPE",
+      "canonical_game_id": "CBBG-0110812",
+      "field_name": "site_type",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "TEAM_A_HOME",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Contemporary Arizona athletics release confirms Dec 21 game ended Arizona's 37-game home streak. AP contemporary report corroborates away victory. Frozen guide HOME is wrong. Recommend canonical opponent HOME with correct host metadata, preserve raw guide.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/1999/12/27/207917291",
+        "https://www.cbsnews.com/news/new-mexico-stuns-no-3-arizona/"
+      ],
+      "source_witness": {
+        "source_page": "129",
+        "raw_text": "D21 Arizona (3) W 70-68",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "The Pit",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "arizona 1999-12-21: TEAM_A_HOME",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2000-01-0011-SITE_TYPE",
+      "canonical_game_id": "CBBG-0174393",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "NEUTRAL",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "UNM at Gonzaga and both Sports Reference schedules support Gonzaga HOME; Gonzaga contemporary report explicitly locates game at Spokane Arena, not the Kennel listed by Sports Reference. Recommend opponent HOME with exact Spokane Arena witness; verify canonical venue identity/locality in map rehearsal, not infer from city.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://gozags.com/news/2001/1/3/Gonzaga_Gets_Edged_Out_81_80_By_New_Mexico_In_Overtime",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/2001-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/gonzaga/men/2001-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "129",
+        "raw_text": "J2 at Gonzaga Wot 81-80",
+        "site": "OPPONENT_HOME",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "gonzaga 2001-01-02: NEUTRAL",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2006-07-0018-SITE_TYPE",
+      "canonical_game_id": "CBBG-0222362",
+      "field_name": "site_type",
+      "source_value": "TEAM_B_HOME",
+      "canonical_value": "TEAM_A_HOME",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Air Force contemporary Jan 8 preview explicitly describes hosting New Mexico; Sports Reference exact Jan 9 home Clune Arena. Frozen UNM HOME inverted. Recommend canonical opponent HOME and correct host metadata.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://goairforcefalcons.com/news/2007/1/8/falcons_host_new_mexico_tuesday_night",
+        "https://www.sports-reference.com/cbb/schools/air-force/men/2007-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "130",
+        "raw_text": "J9 Air Force (18) L 57-65",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "The Pit",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2006-07-0025-SITE_TYPE",
+      "canonical_game_id": "CBBG-0222363",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Sports Reference Air Force exact Feb 10 road game at University Arena; paired Jan 9 Air Force HOME establishes frozen sites reversed. Recommend canonical UNM HOME and The Pit; verify home venue sync.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/air-force/men/2007-schedule.html",
+        "https://www.af.mil/News/Article-Display/Article/128031/basketball-falcons-triumph-over-new-mexico-60-51/"
+      ],
+      "source_witness": {
+        "source_page": "130",
+        "raw_text": "F10 at Air Force (15) L 51-60",
+        "site": "OPPONENT_HOME",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-2007-08-0004-CBBG-0194157-SITE_TYPE",
+      "canonical_game_id": "CBBG-0194157",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "NEUTRAL",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Contemporary Loyola Marymount event announcement identifies UNM as BTI Invitational host at The Pit; St Bonaventure Sports Reference exact Nov 17 game at UNM and secondary away series. Recommend UNM HOME; exact date handled separately.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://lmulions.com/news/2007/11/15/Lions_Head_to_BTI_Invite_at_The_Pit.aspx",
+        "https://www.sports-reference.com/cbb/schools/st-bonaventure/men/2008-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "130",
+        "raw_text": "N14 St. Bonaventure Travelers W 81-54",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "The Pit",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "st-bonaventure 2007-11-17: NEUTRAL",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2013-14-0009-SITE_TYPE",
+      "canonical_game_id": "CBBG-0014082",
+      "field_name": "site_type",
+      "source_value": "NEUTRAL",
+      "canonical_value": "TEAM_A_HOME",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Kansas official ticket announcement explicitly includes Sprint Center game as Kansas HOME, part of season ticket package; KU opponent history marks HOME Kansas City. UNM and Sports Reference call neutral. Explicit home administration stronger than venue geography; recommend canonical opponent HOME at existing Sprint Center physical identity. Preserve literal vs and surface conflict.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://kuathletics.com/news/2024/5/8/mens-basketball-single-game-ticket-information-released",
+        "https://kuathletics.com/sports/mbball/opponent-history/new-mexico/3098",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/2014-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "131",
+        "raw_text": "D14 vs. Kansas 2 (13) L 63-80",
+        "site": "NEUTRAL",
+        "venue": "T-Mobile Center",
+        "city": "Kansas City",
+        "state": "MO",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "kansas 2013-12-14: TEAM_A_HOME",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2018-19-0020-SITE_TYPE",
+      "canonical_game_id": "CBBG-0176998",
+      "field_name": "site_type",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Utah State official opponent history explicitly identifies Jan 26 AWAY Albuquerque and exact box score; frozen UNM HOME at The Pit corroborated. Recommend source HOME correcting existing reciprocal site inversion.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://utahstateaggies.com/sports/mens-basketball/opponent-history/-6-new-mexico/93",
+        "https://utahstateaggies.com/sports/mens-basketball/stats/2018-19/new-mexico/boxscore/6270"
+      ],
+      "source_witness": {
+        "source_page": "131",
+        "raw_text": "J26 Utah State L 66-68",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "The Pit",
+        "city": "Albuquerque",
+        "state": "NM",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "utah-state 2019-01-26: TEAM_B_HOME",
+      "residual_uncertainty": "Draft recommendation; exact canonical/source venue and locality synchronization and permanent publication challenge remain to be verified. Preserve competing raw source evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2020-21-0017-SITE_TYPE",
+      "canonical_game_id": "CBBG-0211580",
+      "field_name": "site_type",
+      "source_value": "NEUTRAL",
+      "canonical_value": "TEAM_A_HOME",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "UNM contemporary preview calls the pair its relocated home series, played at Air Force Clune Arena under pandemic restrictions. Frozen UNM NEUTRAL and canonical designated HOME conflict; physical site alone cannot decide treatment. Recommend provisional canonical retention under review, preserving actual Clune Arena and explicit designation distinction for Gate 1.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://golobos.com/news/2021/02/19/game-day-info-new-mexico-vs-wyoming-game-2",
+        "https://gazette.com/2021/02/17/air-force-basketball-sharing-court-with-conference-foes-in-another-odd-wrinkle-from-pandemic-8b14f1a2-717c-11eb-99a9-27b1e08a683b/"
+      ],
+      "source_witness": {
+        "source_page": "132",
+        "raw_text": "F17 vs. Wyoming 4 Lot 74-83",
+        "site": "NEUTRAL",
+        "venue": "Clune Arena",
+        "city": "Colorado Springs",
+        "state": "CO",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Genuine conflicting classifications; no resolved historical site asserted. Gate 1 and predicted publication challenge required."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-2020-21-0018-SITE_TYPE",
+      "canonical_game_id": "CBBG-0211581",
+      "field_name": "site_type",
+      "source_value": "NEUTRAL",
+      "canonical_value": "TEAM_A_HOME",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "UNM contemporary preview calls Feb 19 finale of relocated home series at Air Force Clune Arena; frozen NEUTRAL and canonical designated HOME conflict. Recommend provisional canonical retention under review, preserve Clune Arena and explicit designation distinction for Gate 1.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://golobos.com/news/2021/02/19/game-day-info-new-mexico-vs-wyoming-game-2",
+        "https://gazette.com/2021/02/17/air-force-basketball-sharing-court-with-conference-foes-in-another-odd-wrinkle-from-pandemic-8b14f1a2-717c-11eb-99a9-27b1e08a683b/"
+      ],
+      "source_witness": {
+        "source_page": "132",
+        "raw_text": "F19 vs. Wyoming 4 L 67-79",
+        "site": "NEUTRAL",
+        "venue": "Clune Arena",
+        "city": "Colorado Springs",
+        "state": "CO",
+        "event": "",
+        "game_type": "REGULAR_SEASON"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Genuine conflicting classifications; no resolved historical site asserted. Gate 1 and predicted publication challenge required."
+    }
+  ],
+  "remaining_count": 97,
+  "remaining_categories": {
+    "score": 51,
+    "game_date": 24,
+    "conditional_discrepancy": 16,
+    "result_winner_team_key": 4,
+    "accomplishments": 1,
+    "publication": 1
+  },
+  "remaining_decision_ids": [
+    "DISCREPANCY-NM-1922-23-0006-SCORE",
+    "DISCREPANCY-NM-1923-24-0007-GAME_DATE",
+    "DISCREPANCY-NM-1923-24-0008-GAME_DATE",
+    "DISCREPANCY-NM-1924-25-0010-SCORE",
+    "DISCREPANCY-NM-1928-29-0020-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1931-32-0011-CBBG-0209401-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1932-33-0016-CBBG-0209418-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1932-33-0016-CBBG-0209418-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-NM-1934-35-0012-CBBG-0109528-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1934-35-0012-CBBG-0109528-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-NM-1934-35-0013-CBBG-0109529-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1934-35-0013-CBBG-0109529-RESULT_WINNER_TEAM_KEY",
+    "DISCREPANCY-NM-1934-35-0019-SCORE",
+    "DISCREPANCY-NM-1934-35-0019-RESULT_WINNER_TEAM_KEY",
+    "DISCREPANCY-NM-1934-35-0020-SCORE",
+    "DISCREPANCY-NM-1934-35-0020-RESULT_WINNER_TEAM_KEY",
+    "DISCREPANCY-NM-1935-36-0023-GAME_DATE",
+    "DISCREPANCY-NM-1935-36-0024-GAME_DATE",
+    "DISCREPANCY-NM-1937-38-0008-SCORE",
+    "DISCREPANCY-NM-1937-38-0008-RESULT_WINNER_TEAM_KEY",
+    "DISCREPANCY-NM-1937-38-0016-SCORE",
+    "DISCREPANCY-NM-1937-38-0016-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097334-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097334-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097334-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-NM-1938-39-0024-CBBG-0209484-SCORE",
+    "DISCREPANCY-NM-1940-41-0017-GAME_DATE",
+    "DISCREPANCY-NM-1943-44-0012-SCORE",
+    "DISCREPANCY-NM-1944-45-0016-SCORE",
+    "DISCREPANCY-NM-1945-46-0018-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1945-46-0023-CBBG-0209557-SCORE",
+    "DISCREPANCY-NM-1945-46-0025-GAME_DATE",
+    "DISCREPANCY-NM-1948-49-0017-SCORE",
+    "DISCREPANCY-NM-1950-51-0016-SCORE",
+    "DISCREPANCY-NM-1950-51-0017-SCORE",
+    "DISCREPANCY-NM-1951-52-0015-SCORE",
+    "DISCREPANCY-NM-1952-53-0007-SCORE",
+    "DISCREPANCY-NM-1954-55-0008-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1955-56-0018-CBBG-0104856-GAME_DATE",
+    "DISCREPANCY-NM-1955-56-0020-SCORE",
+    "DISCREPANCY-NM-1956-57-0021-SCORE",
+    "DISCREPANCY-NM-1957-58-0024-SCORE",
+    "DISCREPANCY-NM-1958-59-0014-SCORE",
+    "DISCREPANCY-NM-1959-60-0014-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-NM-1961-62-0001-CBBG-0085662-GAME_DATE",
+    "DISCREPANCY-NM-1961-62-0003-SCORE",
+    "DISCREPANCY-NM-1962-63-0017-GAME_DATE",
+    "DISCREPANCY-NM-1964-65-0012-SCORE",
+    "DISCREPANCY-NM-1964-65-0026-SCORE",
+    "DISCREPANCY-NM-1965-66-0006-SCORE",
+    "DISCREPANCY-NM-1965-66-0019-SCORE",
+    "DISCREPANCY-NM-1970-71-0001-SCORE",
+    "DISCREPANCY-NM-1970-71-0024-GAME_DATE",
+    "DISCREPANCY-NM-1974-75-0022-SCORE",
+    "DISCREPANCY-NM-1978-79-0004-SCORE",
+    "DISCREPANCY-NM-1978-79-0021-SCORE",
+    "DISCREPANCY-NM-1978-79-0023-SCORE",
+    "DISCREPANCY-NM-1980-81-0001-SCORE",
+    "DISCREPANCY-NM-1981-82-0011-SCORE",
+    "DISCREPANCY-NM-1982-83-0020-SCORE",
+    "DISCREPANCY-NM-1984-85-0007-GAME_DATE",
+    "DISCREPANCY-NM-1984-85-0010-GAME_DATE",
+    "DISCREPANCY-NM-1985-86-0013-SCORE",
+    "DISCREPANCY-NM-1985-86-0027-GAME_DATE",
+    "DISCREPANCY-NM-1987-88-0027-GAME_DATE",
+    "DISCREPANCY-NM-1990-91-0024-SCORE",
+    "DISCREPANCY-NM-1992-93-0028-GAME_DATE",
+    "DISCREPANCY-NM-1994-95-0015-SCORE",
+    "DISCREPANCY-NM-1996-97-0027-GAME_DATE",
+    "DISCREPANCY-NM-2001-02-0024-GAME_DATE",
+    "DISCREPANCY-NM-2002-03-0013-SCORE",
+    "DISCREPANCY-NM-2003-04-0024-GAME_DATE",
+    "DISCREPANCY-NM-2004-05-0020-SCORE",
+    "DISCREPANCY-NM-2004-05-0023-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-2007-08-0004-CBBG-0194157-GAME_DATE",
+    "DISCREPANCY-NM-2007-08-0014-SCORE",
+    "DISCREPANCY-NM-2007-08-0030-SCORE",
+    "DISCREPANCY-NM-2008-09-0023-SCORE",
+    "DISCREPANCY-NM-2010-11-0019-GAME_DATE",
+    "DISCREPANCY-NM-2010-11-0027-SCORE",
+    "DISCREPANCY-NM-2011-12-0029-SCORE",
+    "DISCREPANCY-NM-2012-13-0001-GAME_DATE",
+    "DISCREPANCY-NM-2012-13-0015-SCORE",
+    "DISCREPANCY-NM-2012-13-0033-GAME_DATE",
+    "DISCREPANCY-NM-2012-13-0034-GAME_DATE",
+    "DISCREPANCY-NM-2013-14-0005-SCORE",
+    "DISCREPANCY-NM-2013-14-0031-GAME_DATE",
+    "DISCREPANCY-NM-2014-15-0014-SCORE",
+    "DISCREPANCY-NM-2015-16-0025-SCORE",
+    "DISCREPANCY-NM-2018-19-0016-SCORE",
+    "DISCREPANCY-NM-2018-19-0018-SCORE",
+    "DISCREPANCY-NM-2019-20-0010-GAME_DATE",
+    "DISCREPANCY-NM-2023-24-0024-GAME_DATE",
+    "DISCREPANCY-NM-2023-24-0036-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1932-33-0012-CBBG-0209414-SCORE",
+    "ACCOMPLISHMENTS-NEW-MEXICO",
+    "PUBLICATION-NEW-MEXICO"
+  ],
+  "limitations": [
+    "Draft recommendations only; no source/canonical edits, owner approval or release.",
+    "Site metadata synchronization, exact candidate canonical venue/locality witness, source patches where required, full deterministic sweep and permanent map parser/rehearsal outstanding. In particular inspect Gonzaga Spokane Arena, source-normalized host metadata and relocated 2021 games before map finalization; do not certify venue from conflicting venue listing.",
+    "1943 Arizona tournament classification is separately supported but official opponent history neutral designation is competing site evidence; check against predicted publication and existing historical authority before Gate 1, do not silently reopen frozen HOME.",
+    "Raw plan hash bound to runner-certified manifest, not recomputed locally."
+  ]
+}
