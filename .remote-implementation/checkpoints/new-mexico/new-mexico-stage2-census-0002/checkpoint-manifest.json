@@ -1,0 +1,365 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "6fec50a43d03f4851ad1b9af1ff6a8cffd4542070c4bea4ff0ff122880b99220",
+    "implementation-stage2-status.json": "55a15e7580a39935a7ad30245218ddefa7f662327e46b69da82acc6054caaaec",
+    "plan.json": "23ef9d12b1dac493055423643cd7254b74ccecca004c897a11c7849dc76fa5ce",
+    "review.csv": "ebd4bc9c1bc34dec710a41eb0a458118d2e4dc4a6f187bc24bac18b6f6e5f8bc",
+    "review.md": "4111e344b99f5b416d9dd695a463841b3f64544a6b690e21a0610ad3353291f8"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "6fec50a43d03f4851ad1b9af1ff6a8cffd4542070c4bea4ff0ff122880b99220",
+    "implementation-stage2-status.json": "461293414e57a9649d4d50b9f375c4387dc7f8c4f2a499e6eafb817377f78899",
+    "plan.json": "c1961bb440d6be9958586be0bd6a08e98210bf694aced9a1b96ec322319df082",
+    "review.csv": "ebd4bc9c1bc34dec710a41eb0a458118d2e4dc4a6f187bc24bac18b6f6e5f8bc",
+    "review.md": "a9f9769f8e70eb397a1cdadc501efbef459eee9edb0e2571095c306b9e6bbc94"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "6fec50a43d03f4851ad1b9af1ff6a8cffd4542070c4bea4ff0ff122880b99220",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 71,
+      "discrepancy": 142,
+      "identity": 15,
+      "publication": 1
+    },
+    "decision_count": 230,
+    "decision_fields": {
+      "game_date": 40,
+      "game_identity": 15,
+      "game_type": 31,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 17,
+      "score": 79,
+      "site_type": 46
+    },
+    "site_or_han_review_decision_ids": [
+      "CONDITIONAL-DISCREPANCY-NM-1932-33-0016-CBBG-0209414-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1932-33-0016-CBBG-0209415-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1934-35-0012-CBBG-0109540-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1934-35-0012-CBBG-0109541-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1934-35-0013-CBBG-0109540-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1934-35-0013-CBBG-0109541-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097326-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097327-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1938-39-0024-CBBG-0209480-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1938-39-0024-CBBG-0209481-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1955-56-0018-CBBG-0104848-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1968-69-0016-CBBG-0107735-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1968-69-0017-CBBG-0105179-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-2007-08-0004-CBBG-0194157-SITE_TYPE",
+      "DISCREPANCY-NM-1919-20-0002-SITE_TYPE",
+      "DISCREPANCY-NM-1919-20-0003-SITE_TYPE",
+      "DISCREPANCY-NM-1938-39-0010-SITE_TYPE",
+      "DISCREPANCY-NM-1943-44-0009-SITE_TYPE",
+      "DISCREPANCY-NM-1945-46-0019-SITE_TYPE",
+      "DISCREPANCY-NM-1945-46-0020-SITE_TYPE",
+      "DISCREPANCY-NM-1951-52-0015-SITE_TYPE",
+      "DISCREPANCY-NM-1951-52-0016-SITE_TYPE",
+      "DISCREPANCY-NM-1952-53-0017-SITE_TYPE",
+      "DISCREPANCY-NM-1952-53-0020-SITE_TYPE",
+      "DISCREPANCY-NM-1953-54-0014-SITE_TYPE",
+      "DISCREPANCY-NM-1953-54-0018-SITE_TYPE",
+      "DISCREPANCY-NM-1954-55-0016-SITE_TYPE",
+      "DISCREPANCY-NM-1954-55-0022-SITE_TYPE",
+      "DISCREPANCY-NM-1955-56-0016-SITE_TYPE",
+      "DISCREPANCY-NM-1955-56-0022-SITE_TYPE",
+      "DISCREPANCY-NM-1964-65-0027-SITE_TYPE",
+      "DISCREPANCY-NM-1967-68-0009-SITE_TYPE",
+      "DISCREPANCY-NM-1973-74-0010-SITE_TYPE",
+      "DISCREPANCY-NM-1980-81-0007-SITE_TYPE",
+      "DISCREPANCY-NM-1980-81-0023-SITE_TYPE",
+      "DISCREPANCY-NM-1989-90-0022-SITE_TYPE",
+      "DISCREPANCY-NM-1991-92-0033-SITE_TYPE",
+      "DISCREPANCY-NM-1993-94-0018-SITE_TYPE",
+      "DISCREPANCY-NM-1999-00-0011-SITE_TYPE",
+      "DISCREPANCY-NM-2000-01-0011-SITE_TYPE",
+      "DISCREPANCY-NM-2006-07-0018-SITE_TYPE",
+      "DISCREPANCY-NM-2006-07-0025-SITE_TYPE",
+      "DISCREPANCY-NM-2013-14-0009-SITE_TYPE",
+      "DISCREPANCY-NM-2018-19-0020-SITE_TYPE",
+      "DISCREPANCY-NM-2020-21-0017-SITE_TYPE",
+      "DISCREPANCY-NM-2020-21-0018-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 46,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "REPRESENTED_BY_COUPLED_IDENTITY_REVIEW",
+      "count": 1,
+      "groups": [
+        {
+          "canonical_game_id": "CBBG-0209415",
+          "representation": "COUPLED_IDENTITY_REVIEW",
+          "required_existing_canonical_matches": 1,
+          "source_game_ids": [
+            "NM-1932-33-0012",
+            "NM-1932-33-0013"
+          ]
+        }
+      ],
+      "source_row_count": 2,
+      "topology": "confident_many_to_one_canonical_identity_collision"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0209415",
+          "fixed_confident_source_game_ids": [],
+          "reason": "CONFIDENT_CANONICAL_COLLISION",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1932-33-0012",
+            "NM-1932-33-0013",
+            "NM-1932-33-0016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0097326",
+          "fixed_confident_source_game_ids": [
+            "NM-1937-38-0008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1937-38-0017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0097327",
+          "fixed_confident_source_game_ids": [
+            "NM-1937-38-0009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1937-38-0017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0097335",
+          "fixed_confident_source_game_ids": [
+            "NM-1937-38-0016"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1937-38-0017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0104848",
+          "fixed_confident_source_game_ids": [
+            "NM-1955-56-0012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1955-56-0018"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0105179",
+          "fixed_confident_source_game_ids": [
+            "NM-1968-69-0026"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1968-69-0017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0107735",
+          "fixed_confident_source_game_ids": [
+            "NM-1968-69-0025"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1968-69-0016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0109540",
+          "fixed_confident_source_game_ids": [
+            "NM-1934-35-0019"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1934-35-0012",
+            "NM-1934-35-0013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0109541",
+          "fixed_confident_source_game_ids": [
+            "NM-1934-35-0020"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1934-35-0012",
+            "NM-1934-35-0013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209402",
+          "fixed_confident_source_game_ids": [
+            "NM-1931-32-0012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1931-32-0011"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209421",
+          "fixed_confident_source_game_ids": [
+            "NM-1932-33-0017"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1932-33-0016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209480",
+          "fixed_confident_source_game_ids": [
+            "NM-1938-39-0017"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1938-39-0024"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209481",
+          "fixed_confident_source_game_ids": [
+            "NM-1938-39-0018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1938-39-0024"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209485",
+          "fixed_confident_source_game_ids": [
+            "NM-1938-39-0025"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1938-39-0024"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209558",
+          "fixed_confident_source_game_ids": [
+            "NM-1945-46-0005"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1945-46-0023"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209559",
+          "fixed_confident_source_game_ids": [
+            "NM-1945-46-0006"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1945-46-0023"
+          ]
+        }
+      ],
+      "count": 16,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "command_exit_code": 0,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "f09d4027565f08009608e67a16193bfffc4a8d3fcb1826b4d59fa459b78c7902",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "new-mexico"
+  ],
+  "phase0_protected_main_sha": "d629828f4024ce96d09948602e344134d2282ca9",
+  "phase0_successor_path": ".remote-implementation/successors/new-mexico/new-mexico-phase0-0001/successor-manifest.json",
+  "phase0_successor_sha256": "d3ee4d7ca76c400fbf5b9ea289449953a5a71ce9e2a891647a8d34a8ae0ff830",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 71,
+    "confident_collision_groups": 1,
+    "confident_collision_source_rows": 2,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 71,
+      "discrepancy": 142,
+      "identity": 15,
+      "publication": 1
+    },
+    "decision_count": 230,
+    "decision_universe_sha256": "f09d4027565f08009608e67a16193bfffc4a8d3fcb1826b4d59fa459b78c7902",
+    "discrepancies_to_add": 142,
+    "existing_game_matches": 1621,
+    "identity_cardinality_constraints": 16,
+    "new_canonical_games": 1255,
+    "plan_path": ".onboarding/new-mexico/plan.json",
+    "review_path": ".onboarding/new-mexico/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "d629828f4024ce96d09948602e344134d2282ca9",
+  "request_id": "new-mexico-stage2-census-0002",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "stage2_current_main_refresh_successor_path": ".remote-implementation/successors/new-mexico/new-mexico-stage2-current-main-refresh-0001/successor-manifest.json",
+  "stage2_current_main_refresh_successor_sha256": "caaa0281afa6658e44ef6d823dbf7a8d17c7925da9da2c4f1d3fd45278c00465",
+  "stage2_current_main_refresh_verification_path": ".remote-implementation/verifications/new-mexico/new-mexico-stage2-current-main-refresh-0001/stage2-current-main-refresh-verification.json",
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": ".remote-implementation/successors/new-mexico/new-mexico-stage2-opponent-display-0001/successor-manifest.json",
+  "stage2_opponent_display_successor_sha256": "2af7a3a290fec1bc283d101cc1d51f3852ba1ea064fa302b61ea57832b849274",
+  "stage2_opponent_display_verification_path": ".remote-implementation/verifications/new-mexico/new-mexico-stage2-opponent-display-0001/stage2-opponent-display-verification.json",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "target_branch": "data/new-mexico-onboarding",
+  "target_sha": "ed9c50530794051017f147715c0a5fd3bf509218",
+  "target_tree_sha": "afd8dbf238aaea7adea1b3111eb9ee27e9658c5f",
+  "tracked_mutation_proof": {
+    "after_head_sha": "ed9c50530794051017f147715c0a5fd3bf509218",
+    "after_status": "",
+    "after_tree_sha": "afd8dbf238aaea7adea1b3111eb9ee27e9658c5f",
+    "before_head_sha": "ed9c50530794051017f147715c0a5fd3bf509218",
+    "before_status": "",
+    "before_tree_sha": "afd8dbf238aaea7adea1b3111eb9ee27e9658c5f",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
