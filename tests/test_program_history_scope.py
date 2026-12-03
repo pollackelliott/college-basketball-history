@@ -437,6 +437,64 @@ class ProgramHistoryScopeTests(unittest.TestCase):
         self.assertEqual(unpublished, [before])
         self.assertEqual(top_level_rows, [inception, current])
 
+    def test_frozen_inception_scope_matches_always_top_level_basis(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            complete_institutional_scope_repo(
+                repo, inception="1899-1900", top_level_scope="INCEPTION+",
+            )
+            program = {
+                "program_key": "program-a",
+                "public_page_enabled": "No",
+                "program_inception_season": "",
+                "history_coverage_status": "UNMIGRATED",
+                "history_start_season": "1899-1900",
+                "history_scope_status": "OWNER_CONFIRMED",
+                "history_scope_basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+                "history_scope_intervals": "",
+            }
+            planning = stage2_program_for_planning(repo, "program-a", program)
+            self.assertEqual(planning["program_inception_season"], "1899-1900")
+            self.assertEqual(planning["history_coverage_status"], "COMPLETE_INSTITUTIONAL")
+            self.assertEqual(program["history_coverage_status"], "UNMIGRATED")
+            self.assertEqual(program["program_inception_season"], "")
+            self.assertTrue(prepare_publication_coverage_transition(
+                program, repo=repo, school_key="program-a",
+            ))
+            self.assertEqual(program["history_coverage_status"], "COMPLETE_INSTITUTIONAL")
+            self.assertEqual(program["program_inception_season"], "1899-1900")
+
+    def test_frozen_inception_scope_does_not_accept_dated_or_explicit_conflict(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            complete_institutional_scope_repo(
+                repo, inception="1899-1900", top_level_scope="INCEPTION+",
+            )
+            program = {
+                "program_key": "program-a",
+                "public_page_enabled": "No",
+                "program_inception_season": "",
+                "history_coverage_status": "UNMIGRATED",
+                "history_start_season": "1899-1900",
+                "history_scope_status": "OWNER_CONFIRMED",
+                "history_scope_basis": "FIRST_TOP_LEVEL_SEASON",
+                "history_scope_intervals": "",
+            }
+            for overrides in (
+                {},
+                {"history_scope_basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+                 "history_scope_intervals": "1899-00+"},
+                {"history_scope_basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+                 "history_start_season": "invalid"},
+            ):
+                with self.subTest(overrides=overrides):
+                    with self.assertRaisesRegex(
+                        WorkflowError, "top-level scope conflicts with accepted program scope",
+                    ):
+                        stage2_program_for_planning(
+                            repo, "program-a", {**program, **overrides},
+                        )
+
     def test_stage2_unmigrated_non_inception_scope_uses_frozen_complete_authority(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
