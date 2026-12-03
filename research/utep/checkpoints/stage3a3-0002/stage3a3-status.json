@@ -1,0 +1,23 @@
+{
+  "kind": "UTEP_STAGE3A3_0002_MODERN_FAMILY_TRANCHE",
+  "school_key": "utep",
+  "stage": "STAGE_3A3",
+  "status": "IN_PROGRESS",
+  "tier1_complete": true,
+  "stage3a1_complete": true,
+  "stage3a2_complete": true,
+  "stage3a3_complete": false,
+  "parent_checkpoint": "research/utep/checkpoints/stage3a3-0001",
+  "parent_checkpoint_commit": "645b84cad1311947292185763d1ff3bbceab2d59",
+  "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "working_ledger_member": "stage3a3-working-ledger.csv",
+  "tier1_status_member": "tier1/stage3a3-tier1-status.json",
+  "remaining_modern": 10,
+  "remaining_historical": 34,
+  "remaining_modern_member": "stage3a3-modern-neutral-residual-0002.json",
+  "remaining_historical_member": "stage3a3-historical-neutral-residual-0001.json",
+  "owner_decision_required": false,
+  "next_bounded_assignment": "Finish remaining modern tournament/event families, then stop before independent one-off tier if applicable.",
+  "next_tier_started": true
+}
