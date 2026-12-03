@@ -1,0 +1,73 @@
+{
+  "allowed_paths": [
+    "schools/new-mexico/opponents.csv",
+    "schools/new-mexico/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/new-mexico/opponents.csv": "4b08111ee6aadf53381c88cad6accaaafe3e7f10e03fb94747539648f7b9468f",
+    "schools/new-mexico/source-games.csv": "f2557ace86f2b17b9edf5199a69b4af0a0a5ec1daf5cc349931d832668ab6db6"
+  },
+  "changed_paths": [
+    "schools/new-mexico/opponents.csv",
+    "schools/new-mexico/source-games.csv"
+  ],
+  "commit_message": "Normalize new-mexico historical opponent display representation",
+  "expected_blocker_keys": [
+    "cal-state-east-bay",
+    "montana-state-billings",
+    "new-york-university",
+    "northern-new-mexico",
+    "our-lady-of-the-lake",
+    "phillips",
+    "southwestern-oklahoma-state",
+    "washington-university-st-louis"
+  ],
+  "expected_target_predecessor_sha": "8824f51686e232f0d765527cce7a2e8c69d26d0b",
+  "field_level_proof_sha256": "5b7166b57a3d792f9c466f4ca7d895edcf05adcc6123a271169ca74b8b6f8ba2",
+  "global_lock_commit": "7411913baef6918b1d13a2e98ecdeb35592dae88",
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "85e0254c13d4ef3549f2709491099cfb71f91514baa0a5db1671d62b83e3fc50",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "67b1f4b05b1aee9b38f87d0baffa5438ec9d01dc",
+  "prepared_parent_sha": "8824f51686e232f0d765527cce7a2e8c69d26d0b",
+  "prepared_tree_sha": "9b711d12c74791b40515e190e4484abf3c125c9c",
+  "protected_main_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "repository_validation": "PASS",
+  "request_id": "new-mexico-stage2-opponent-display-0001",
+  "request_sha256": "dc2e8d795bc4faaba069f231a177f05977339ab1673efe74d096f1726c2a7c0b",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_drift_after": {
+    "baseline_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+    "integration_base_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+    "school_key": "new-mexico",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+    "integration_base_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+    "school_key": "new-mexico",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "bf85b1c43b2f0745468c5814b036264d936123c2b350ef31d4da391b1a26ab90",
+    "field-level-proof.json": "5b7166b57a3d792f9c466f4ca7d895edcf05adcc6123a271169ca74b8b6f8ba2",
+    "integration-freeze.json": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+    "normalization-report.json": "85e0254c13d4ef3549f2709491099cfb71f91514baa0a5db1671d62b83e3fc50",
+    "semantic-drift-proof.json": "7154398ec6363b380fd44854db87ce993adb155eefc3421c303981179238bb3e"
+  },
+  "source_game_normalized_name_row_count": 11,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0001/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "bf85b1c43b2f0745468c5814b036264d936123c2b350ef31d4da391b1a26ab90",
+  "sync_current_d1": false,
+  "target_branch": "data/new-mexico-onboarding"
+}

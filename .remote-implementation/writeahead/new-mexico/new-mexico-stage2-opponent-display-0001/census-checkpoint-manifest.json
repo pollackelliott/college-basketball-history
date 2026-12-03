@@ -1,0 +1,95 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "a9e6f7d3723312a9672b1c700d5f03887e8016a9f4ac253c4d8e6640859bf196",
+    "implementation-stage2-status.json": "e50a0916de3e1d99f29c12872d253408d06e48a6e66fde1978010db3a5dadcbb",
+    "plan.json": "0c518b81ac227c5f6ffcbc7e763d2b367c948014944a2fc7d60abceaf55e262d",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "d533355c8b80a58d4143ebd9c8a38b8c09c40ff37c2100a13debf00842aae40a"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "a9e6f7d3723312a9672b1c700d5f03887e8016a9f4ac253c4d8e6640859bf196",
+    "implementation-stage2-status.json": "a89756fa97ccd143731c98f26adb9d85dee966dd7d413b20595f034501f06c1a",
+    "plan.json": "fddbdfa64176e73f80f8e692ef56322c78573f0c11b7e316a0269d85d1da8ecd",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "25567c870379a618d597769a0b60a57b75643c2b10962ec4fe0376ce3291172f"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "a9e6f7d3723312a9672b1c700d5f03887e8016a9f4ac253c4d8e6640859bf196",
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "capability_preflight": {
+    "blocker_count": 8,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_fields": {},
+    "site_or_han_review_decision_ids": [],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 8,
+      "topology": "preflight_blockers"
+    }
+  ],
+  "command_exit_code": 1,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "new-mexico"
+  ],
+  "phase0_protected_main_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "phase0_successor_path": ".remote-implementation/successors/new-mexico/new-mexico-phase0-0001/successor-manifest.json",
+  "phase0_successor_sha256": "d3ee4d7ca76c400fbf5b9ea289449953a5a71ce9e2a891647a8d34a8ae0ff830",
+  "preflight": {
+    "blocker_count": 8,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/new-mexico/plan.json",
+    "review_path": ".onboarding/new-mexico/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "request_id": "new-mexico-stage2-census-0001",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "stage2_current_main_refresh_successor_path": null,
+  "stage2_current_main_refresh_successor_sha256": null,
+  "stage2_current_main_refresh_verification_path": null,
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "BLOCKED",
+  "target_authority_kind": "PHASE0_SUCCESSOR",
+  "target_branch": "data/new-mexico-onboarding",
+  "target_sha": "8824f51686e232f0d765527cce7a2e8c69d26d0b",
+  "target_tree_sha": "b0e8a1e983e662ddf9272238a965f544c63a7a26",
+  "tracked_mutation_proof": {
+    "after_head_sha": "8824f51686e232f0d765527cce7a2e8c69d26d0b",
+    "after_status": "",
+    "after_tree_sha": "b0e8a1e983e662ddf9272238a965f544c63a7a26",
+    "before_head_sha": "8824f51686e232f0d765527cce7a2e8c69d26d0b",
+    "before_status": "",
+    "before_tree_sha": "b0e8a1e983e662ddf9272238a965f544c63a7a26",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
