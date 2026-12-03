@@ -903,18 +903,19 @@
     "air-force-release-gate2-approval-0001",
     "air-force-release-production-proof-0001",
     "new-mexico-stage1-0001",
-    "new-mexico-phase0-0001"
+    "new-mexico-phase0-0001",
+    "new-mexico-stage2-census-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "new-mexico-stage2-census-0001",
+  "active_request_sha256": "153aa8bfd3433a3f2fe37e0526292271549aa19a203008e56ffa928c32362593",
+  "active_school_key": "new-mexico",
+  "active_target_branch": "data/new-mexico-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1801,8 +1802,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/new-mexico/new-mexico-phase0-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "0e98b345b0c41b07c4353d2ac237af163abaa42984e5a5d053256bc07199511d"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "47010379275",
+  "lock_acquisition_request_commit": "f69deb832548ddc79ae404cef74e38fd4ff1a051",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }

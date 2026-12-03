@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "new-mexico-stage2-census-0001",
+  "school_key": "new-mexico",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "ab6cba076855a653a44ea8ba8f3aaee55c90c7c5",
+  "previous_control_state_sha256": "afb151270bedb090a509d5f24033ee3662952691c5e543c9b2421f7d34cb8aac",
+  "expected_protected_main_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "target_branch": "data/new-mexico-onboarding",
+  "target_sha": "8824f51686e232f0d765527cce7a2e8c69d26d0b",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/new-mexico/new-mexico-phase0-0001/successor-manifest.json",
+    "sha256": "d3ee4d7ca76c400fbf5b9ea289449953a5a71ce9e2a891647a8d34a8ae0ff830"
+  },
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "creation_provenance": {
+    "origin": "Owner Proceed following independently verified stable New Mexico Phase 0 new-mexico-phase0-0001 at sequence 863.",
+    "authorization": "Read-only Stage 2 capability census for authorized ordinary Implementation Stage 2. Invoke unchanged permanent coordinator, preserve all 2891 games, accepted INCEPTION+ scope, exact Integration Freeze and source semantics. No tracked repair, recommendation-map submission, owner gates, sealed apply, release or unrelated mutation in this request."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "phase0_scope_supersession": false,
+    "release_presentation_refresh": false,
+    "stage2_current_program_key_rebase": false,
+    "expansion_phase0": false,
+    "expansion_rebootstrap_from_freeze": false
+  }
+}
