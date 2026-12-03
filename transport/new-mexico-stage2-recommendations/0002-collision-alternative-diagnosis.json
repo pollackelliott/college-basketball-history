@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE2_TECHNICAL_DIAGNOSIS",
+  "status": "CONFIRMED_GENERIC_PLANNER_REPRESENTATION_DEFECT_REPAIR_NOT_YET_VALIDATED",
+  "school_key": "new-mexico",
+  "protected_main_sha": "d629828f4024ce96d09948602e344134d2282ca9",
+  "controller_sha": "7ca872f1f90705d7b64ce3c1c962255b79da38b3",
+  "controller_sequence": 867,
+  "onboarding_sha": "ed9c50530794051017f147715c0a5fd3bf509218",
+  "prior_evidence_head": "4a17686ad986ba378aa272cafb4500065ba3fb84",
+  "prior_evidence_blob": "4afaf25653ec93a8edefd3b2c169401c87c910f6",
+  "research_freeze_sha256": "72392219e7adb8298dd79787040d2a266826f3dee9be124a499b63a1b582510f",
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "decision_universe_sha256": "f09d4027565f08009608e67a16193bfffc4a8d3fcb1826b4d59fa459b78c7902",
+  "census_sha256": "6fec50a43d03f4851ad1b9af1ff6a8cffd4542070c4bea4ff0ff122880b99220",
+  "plan_git_blob_sha": "6e94464bfa302f1ef10e7b20402520a622dbb95d",
+  "census_git_blob_sha": "659c16c134827f4dd042b09f94c2adf6d0faffa0",
+  "authority_readback": {
+    "main_protected": true,
+    "controller_idle": true,
+    "census_fresh_equivalence": "PASS",
+    "branch_heads_match": true,
+    "hash_limitation": "Git object identities and stored manifest/verification SHA-256 bindings inspected; no independent raw SHA-256 or Freeze archive reconstruction performed in this diagnosis."
+  },
+  "population": {
+    "identity_reviews": 15,
+    "ordinary_identity_reviews": 13,
+    "collision_groups": 1,
+    "collision_source_rows": 2,
+    "identity_cardinality_constraints": 16,
+    "missing_supported_alternative_group_count": 1,
+    "known_held_identity_count": 1,
+    "discrepancies": 142,
+    "conditional_discrepancies": 71,
+    "total_decisions": 230,
+    "prepared_drafts": 14,
+    "remaining": 216,
+    "scope": "Complete currently serialized confident-collision topology population in census/plan; not an executable full predicted-publication or pre-Gate sweep."
+  },
+  "evidence": {
+    "source_rows": [
+      {
+        "id": "NM-1932-33-0012",
+        "date": "1933-02-13",
+        "score": "36-31",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Carlisle Gymnasium",
+        "raw": "F13 Arizona State W 36-31"
+      },
+      {
+        "id": "NM-1932-33-0013",
+        "date": "1933-02-14",
+        "score": "36-31",
+        "site": "SOURCE_PROGRAM_HOME",
+        "venue": "Carlisle Gymnasium",
+        "raw": "F14 Arizona State W 36-31"
+      }
+    ],
+    "reciprocal_rows": [
+      {
+        "id": "ASU-STG2-PRE1950-1932-33-011",
+        "date": null,
+        "score_asu": "25-36",
+        "site": "OPPONENT_HOME",
+        "city": "Albuquerque",
+        "raw": "L 25 New Mexico 36"
+      },
+      {
+        "id": "ASU-STG2-PRE1950-1932-33-012",
+        "date": null,
+        "score_asu": "31-36",
+        "site": "OPPONENT_HOME",
+        "city": "Albuquerque",
+        "raw": "L 31 New Mexico 36"
+      }
+    ],
+    "both_rows_allowed": [
+      "MATCH_CANONICAL:CBBG-0209415",
+      "FORCE_NEW"
+    ],
+    "missing_alternative": "MATCH_CANONICAL:CBBG-0209414",
+    "existing_candidate_elsewhere": {
+      "decision_id": "IDENTITY-NM-1932-33-0016",
+      "date": "1933-02-20",
+      "candidate_ids": [
+        "CBBG-0209414",
+        "CBBG-0209415",
+        "CBBG-0209418",
+        "CBBG-0209421"
+      ],
+      "candidate_0209414": "1932-1933 [unknown] 25-36 sources=arizona-state"
+    },
+    "historical_uncertainty": "Reciprocal rows have blank dates; Feb 13/14 assignment is supported by sequence and prior secondary series evidence, not proven by exact reciprocal dates; score authority remains Gate 1. No new historical disposition approved.",
+    "links": [
+      "https://github.com/pollackelliott/college-basketball-history/blob/ed9c50530794051017f147715c0a5fd3bf509218/schools/new-mexico/source-games.csv",
+      "https://github.com/pollackelliott/college-basketball-history/blob/d629828f4024ce96d09948602e344134d2282ca9/schools/arizona-state/source-games.csv",
+      "https://github.com/pollackelliott/college-basketball-history/blob/7ca872f1f90705d7b64ce3c1c962255b79da38b3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0002/plan.json",
+      "https://github.com/pollackelliott/college-basketball-history/blob/4a17686ad986ba378aa272cafb4500065ba3fb84/transport/new-mexico-stage2-recommendations/0001-identity-review.json"
+    ]
+  },
+  "root_cause": {
+    "file": "tools/onboarding_plan.py",
+    "function": "_represent_confident_identity_collisions",
+    "lines": "1913-2101",
+    "description": "Collision conversion builds _identity_candidates([canonical]) and allowed_actions=[match_action, FORCE_NEW], adds only the collided canonical to candidate_identity_source_ids_by_canonical, converts only pre-existing discrepancies against that canonical; other eligible same-pair/season existing alternatives cannot survive conversion. Normal identity review emits conditional discrepancies per offered candidate (4453ff).",
+    "classification": "MISSING_PLANNER_ALTERNATIVES / COLLISION_REVIEW_REPRESENTATION. Not evidence of missing real game; no demonstrated independent cardinality validator defect."
+  },
+  "repair_scope": {
+    "status": "PROPOSED_NOT_IMPLEMENTED",
+    "requirements": [
+      "Preserve explicit durable identity authority and mixed durable/heuristic fail-closed handling.",
+      "Generate eligible same-pair/season alternatives for collision review using permanent matching/candidate policy; do not hard-code New Mexico or widen automatic confident matches.",
+      "Ensure each offered candidate has appropriate conditional discrepancy coverage and candidate-cardinality registration; preserve any fixed confident claim and exactly-one original collision constraint.",
+      "Regression must demonstrate two distinct existing games can be assigned without FORCE_NEW, duplicate assignment rejected, selected conditional discrepancy applicability and non-selected NOT_APPLICABLE behavior, and genuine new game still possible.",
+      "Exercise complete deterministic permanent pre-Gate detection surfaces before merge; exact target-school runtime validation when applicable. Existing candidate-runtime blocked-proposal workflow requires an actual blocked proposal/map, which does not exist yet; do not fabricate one. Determine supported census-level candidate validation or exact-head regression path under current policy.",
+      "After valid tooling merge, authenticate main, perform guarded current-main refresh and regenerate census; invalidate stale technical fingerprints and re-evaluate draft recommendation meanings and conditional applicability."
+    ]
+  },
+  "continuation": {
+    "next": "Implement bounded generic tooling repair with regression and exact candidate validation; do not build recommendations against missing alternative.",
+    "controller_active_request": null,
+    "owner_gate1": false,
+    "owner_gate2": false,
+    "automatic_continuation": "No active workflow. STAGE2_REFRESH_CENSUS_PROPOSAL_V1 is not eligible before a valid repair and exact map. No owner historical decision required."
+  },
+  "mutation_boundary": "Evidence transport checkpoint only. No protected main, controller, school onboarding, Research Freeze, Integration Freeze, historical decision, or published state mutation."
+}
