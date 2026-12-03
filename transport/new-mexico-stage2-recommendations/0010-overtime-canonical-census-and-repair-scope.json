@@ -1,0 +1,2578 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE2_MECHANICAL_REPAIR_SCOPE_CHECKPOINT",
+  "status": "OVERTIME_CANONICAL_CENSUS_COMPLETE_CONSOLIDATED_REPAIR_SCOPE_NOT_YET_COMPLETE",
+  "school_key": "new-mexico",
+  "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "control_sha": "f25133f74765ada5ea920d00d9dce21d12e328d3",
+  "controller_sequence": 869,
+  "onboarding_sha": "598497358d58868ebb26a8696a1a50bb90cdcb1e",
+  "research_freeze_head": "ec2945fd85e6ebded5b3ae2ae1e6edc7fc1834cd",
+  "research_freeze_head_verification": "carried forward; not independently reverified in this unit",
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "decision_universe_sha256": "271f975cba5d781a08cc718342536e894bae6e5281f53da0691a23f8468493b5",
+  "prior_checkpoint": {
+    "commit": "d7a6101ca9da526d5256a8f185107f9cd9d2b841",
+    "path": "transport/new-mexico-stage2-recommendations/0009-consolidated-map-and-pre-gate-evidence-audit.json",
+    "blob": "3fab2aa69ae156927893e6b49ebaca07922747d3"
+  },
+  "authority": {
+    "control_state_blob": "9c00cbabba177d0e889be8c9cda4b0d5ffe89566",
+    "last_operation": {
+      "capability_census_sha256": "601d365b96256642ea44a913d1fdf4c330d7b4c2c08391bd913a787dac148dbc",
+      "checkpoint_manifest_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/checkpoint-manifest.json",
+      "checkpoint_manifest_sha256": "67e6a07fcc827671bfc64010598897365653dd221a03bfb4f9e9b2789093d33d",
+      "decision_universe_sha256": "271f975cba5d781a08cc718342536e894bae6e5281f53da0691a23f8468493b5",
+      "fresh_runner_verification": "PASS",
+      "operation": "STAGE2_CENSUS",
+      "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+      "remote_stage2_census_equivalence": "PASS",
+      "request_id": "new-mexico-stage2-census-0003",
+      "school_key": "new-mexico",
+      "stage2_status": "CAPABILITY_CENSUS_READY",
+      "target_branch": "data/new-mexico-onboarding",
+      "target_sha": "598497358d58868ebb26a8696a1a50bb90cdcb1e"
+    },
+    "plan_blob": "83b21ea73aa4fd82ddf15563410cfead4e17c9d6",
+    "source_blob": "23769dac47c2220e95e0fd6fd0aa0eda9af13e34",
+    "canonical_blob": "6f176cdc06b46d6ca422f2aab861a72fdb5ff4b7"
+  },
+  "overtime_census": {
+    "method": "Exact program/opponent/season/date and oriented score join over canonical CSV; fallback candidates only, not permanent planner identity resolution. All 111 raw markers rechecked against frozen source-game rows.",
+    "source_rows": 2891,
+    "target_canonical_rows": 1642,
+    "counts": {
+      "no_same_season_opponent_canonical": 37,
+      "score_match_other_or_unknown_date": 1,
+      "exact_canonical_blank": 36,
+      "exact_canonical_correct": 31,
+      "exact_canonical_conflict": 5,
+      "same_season_opponent_no_exact_score": 1
+    },
+    "rows": [
+      {
+        "source_game_id": "NM-1926-27-0008",
+        "season": "1926-1927",
+        "source_date": "1927-02-12",
+        "opponent": "montezuma",
+        "score": [
+          "35",
+          "34"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1933-34-0003",
+        "season": "1933-1934",
+        "source_date": "1933-12-02",
+        "opponent": "new-mexico-state",
+        "score": [
+          "37",
+          "36"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1935-36-0002",
+        "season": "1935-1936",
+        "source_date": "1935-12-28",
+        "opponent": "colorado-college",
+        "score": [
+          "37",
+          "36"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1936-37-0014",
+        "season": "1936-1937",
+        "source_date": "1937-02-02",
+        "opponent": "arizona",
+        "score": [
+          "32",
+          "30"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "score_match_other_or_unknown_date",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0109567",
+            "game_date": "",
+            "team_a_key": "arizona",
+            "team_b_key": "new-mexico",
+            "team_a_score": "30",
+            "team_b_score": "32",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1940-41-0011",
+        "season": "1940-1941",
+        "source_date": "1941-01-27",
+        "opponent": "new-mexico-tech",
+        "score": [
+          "41",
+          "40"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1942-43-0014",
+        "season": "1942-1943",
+        "source_date": "1943-02-12",
+        "opponent": "utep",
+        "score": [
+          "53",
+          "57"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1943-44-0004",
+        "season": "1943-1944",
+        "source_date": "1943-12-17",
+        "opponent": "kirtland-afb",
+        "score": [
+          "39",
+          "40"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1949-50-0015",
+        "season": "1949-1950",
+        "source_date": "1950-02-01",
+        "opponent": "new-mexico-state",
+        "score": [
+          "53",
+          "54"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1952-53-0023",
+        "season": "1952-1953",
+        "source_date": "1953-03-02",
+        "opponent": "new-mexico-state",
+        "score": [
+          "69",
+          "72"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1955-56-0004",
+        "season": "1955-1956",
+        "source_date": "1955-12-17",
+        "opponent": "kentucky-wesleyan",
+        "score": [
+          "69",
+          "73"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1955-56-0007",
+        "season": "1955-1956",
+        "source_date": "1955-12-30",
+        "opponent": "utep",
+        "score": [
+          "93",
+          "85"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1956-57-0011",
+        "season": "1956-1957",
+        "source_date": "1956-12-29",
+        "opponent": "west-texas-a-m",
+        "score": [
+          "88",
+          "78"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1956-57-0013",
+        "season": "1956-1957",
+        "source_date": "1957-01-05",
+        "opponent": "colorado-state",
+        "score": [
+          "70",
+          "62"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0177736",
+            "game_date": "1957-01-05",
+            "team_a_key": "colorado-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "62",
+            "team_b_score": "70",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1959-60-0003",
+        "season": "1959-1960",
+        "source_date": "1959-12-10",
+        "opponent": "utep",
+        "score": [
+          "77",
+          "81"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1959-60-0012",
+        "season": "1959-1960",
+        "source_date": "1960-01-16",
+        "opponent": "montana",
+        "score": [
+          "77",
+          "69"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1961-62-0010",
+        "season": "1961-1962",
+        "source_date": "1961-12-28",
+        "opponent": "new-mexico-state",
+        "score": [
+          "80",
+          "76"
+        ],
+        "literal_token": "W2ot",
+        "expected_overtime": "2",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1965-66-0015",
+        "season": "1965-1966",
+        "source_date": "1966-02-04",
+        "opponent": "arizona",
+        "score": [
+          "77",
+          "83"
+        ],
+        "literal_token": "L2ot",
+        "expected_overtime": "2",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0110186",
+            "game_date": "1966-02-04",
+            "team_a_key": "arizona",
+            "team_b_key": "new-mexico",
+            "team_a_score": "83",
+            "team_b_score": "77",
+            "overtime_periods": "2"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1965-66-0018",
+        "season": "1965-1966",
+        "source_date": "1966-02-12",
+        "opponent": "utep",
+        "score": [
+          "64",
+          "67"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1966-67-0006",
+        "season": "1966-1967",
+        "source_date": "1966-12-17",
+        "opponent": "new-mexico-state",
+        "score": [
+          "61",
+          "62"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1966-67-0020",
+        "season": "1966-1967",
+        "source_date": "1967-02-11",
+        "opponent": "air-force",
+        "score": [
+          "73",
+          "64"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0221834",
+            "game_date": "1967-02-11",
+            "team_a_key": "air-force",
+            "team_b_key": "new-mexico",
+            "team_a_score": "64",
+            "team_b_score": "73",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1968-69-0011",
+        "season": "1968-1969",
+        "source_date": "1968-12-30",
+        "opponent": "butler",
+        "score": [
+          "80",
+          "81"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0083517",
+            "game_date": "1968-12-30",
+            "team_a_key": "butler",
+            "team_b_key": "new-mexico",
+            "team_a_score": "81",
+            "team_b_score": "80",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1968-69-0024",
+        "season": "1968-1969",
+        "source_date": "1969-02-22",
+        "opponent": "arizona-state",
+        "score": [
+          "84",
+          "75"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_conflict",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0111693",
+            "game_date": "1969-02-22",
+            "team_a_key": "arizona-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "75",
+            "team_b_score": "84",
+            "overtime_periods": "0"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1968-69-0025",
+        "season": "1968-1969",
+        "source_date": "1969-02-27",
+        "opponent": "byu",
+        "score": [
+          "71",
+          "77"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0107735",
+            "game_date": "1969-02-27",
+            "team_a_key": "byu",
+            "team_b_key": "new-mexico",
+            "team_a_score": "77",
+            "team_b_score": "71",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1970-71-0007",
+        "season": "1970-1971",
+        "source_date": "1970-12-14",
+        "opponent": "texas-tech",
+        "score": [
+          "73",
+          "72"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0097956",
+            "game_date": "1970-12-14",
+            "team_a_key": "new-mexico",
+            "team_b_key": "texas-tech",
+            "team_a_score": "73",
+            "team_b_score": "72",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1971-72-0004",
+        "season": "1971-1972",
+        "source_date": "1971-12-09",
+        "opponent": "oklahoma-christian",
+        "score": [
+          "88",
+          "81"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1971-72-0021",
+        "season": "1971-1972",
+        "source_date": "1972-02-12",
+        "opponent": "colorado-state",
+        "score": [
+          "77",
+          "75"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0177981",
+            "game_date": "1972-02-12",
+            "team_a_key": "colorado-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "75",
+            "team_b_score": "77",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1972-73-0002",
+        "season": "1972-1973",
+        "source_date": "1972-12-02",
+        "opponent": "oregon-state",
+        "score": [
+          "84",
+          "79"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0118203",
+            "game_date": "1972-12-02",
+            "team_a_key": "new-mexico",
+            "team_b_key": "oregon-state",
+            "team_a_score": "84",
+            "team_b_score": "79",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1972-73-0004",
+        "season": "1972-1973",
+        "source_date": "1972-12-09",
+        "opponent": "texas-tech",
+        "score": [
+          "72",
+          "69"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0097991",
+            "game_date": "1972-12-09",
+            "team_a_key": "new-mexico",
+            "team_b_key": "texas-tech",
+            "team_a_score": "72",
+            "team_b_score": "69",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1974-75-0017",
+        "season": "1974-1975",
+        "source_date": "1975-01-27",
+        "opponent": "florida-state",
+        "score": [
+          "84",
+          "78"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0130807",
+            "game_date": "1975-01-27",
+            "team_a_key": "florida-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "78",
+            "team_b_score": "84",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1974-75-0024",
+        "season": "1974-1975",
+        "source_date": "1975-02-28",
+        "opponent": "byu",
+        "score": [
+          "77",
+          "72"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0107867",
+            "game_date": "1975-02-28",
+            "team_a_key": "byu",
+            "team_b_key": "new-mexico",
+            "team_a_score": "72",
+            "team_b_score": "77",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1975-76-0004",
+        "season": "1975-1976",
+        "source_date": "1975-12-06",
+        "opponent": "illinois",
+        "score": [
+          "66",
+          "67"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_conflict",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0007219",
+            "game_date": "1975-12-06",
+            "team_a_key": "illinois",
+            "team_b_key": "new-mexico",
+            "team_a_score": "67",
+            "team_b_score": "66",
+            "overtime_periods": "0"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1975-76-0014",
+        "season": "1975-1976",
+        "source_date": "1976-01-10",
+        "opponent": "wyoming",
+        "score": [
+          "54",
+          "53"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0210841",
+            "game_date": "1976-01-10",
+            "team_a_key": "new-mexico",
+            "team_b_key": "wyoming",
+            "team_a_score": "54",
+            "team_b_score": "53",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1975-76-0023",
+        "season": "1975-1976",
+        "source_date": "1976-02-20",
+        "opponent": "arizona",
+        "score": [
+          "65",
+          "67"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0110372",
+            "game_date": "1976-02-20",
+            "team_a_key": "arizona",
+            "team_b_key": "new-mexico",
+            "team_a_score": "67",
+            "team_b_score": "65",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1976-77-0024",
+        "season": "1976-1977",
+        "source_date": "1977-02-11",
+        "opponent": "arizona-state",
+        "score": [
+          "91",
+          "84"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_conflict",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0111835",
+            "game_date": "1977-02-11",
+            "team_a_key": "arizona-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "84",
+            "team_b_score": "91",
+            "overtime_periods": "0"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1979-80-0006",
+        "season": "1979-1980",
+        "source_date": "1979-12-15",
+        "opponent": "houston",
+        "score": [
+          "80",
+          "83"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0101247",
+            "game_date": "1979-12-15",
+            "team_a_key": "houston",
+            "team_b_key": "new-mexico",
+            "team_a_score": "83",
+            "team_b_score": "80",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1979-80-0023",
+        "season": "1979-1980",
+        "source_date": "1980-02-07",
+        "opponent": "colorado-state",
+        "score": [
+          "80",
+          "79"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0178096",
+            "game_date": "1980-02-07",
+            "team_a_key": "colorado-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "79",
+            "team_b_score": "80",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1980-81-0004",
+        "season": "1980-1981",
+        "source_date": "1980-12-13",
+        "opponent": "arizona-state",
+        "score": [
+          "83",
+          "86"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_conflict",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0111884",
+            "game_date": "1980-12-13",
+            "team_a_key": "arizona-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "86",
+            "team_b_score": "83",
+            "overtime_periods": "0"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1980-81-0014",
+        "season": "1980-1981",
+        "source_date": "1981-01-17",
+        "opponent": "utah",
+        "score": [
+          "76",
+          "82"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0105469",
+            "game_date": "1981-01-17",
+            "team_a_key": "new-mexico",
+            "team_b_key": "utah",
+            "team_a_score": "76",
+            "team_b_score": "82",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1981-82-0023",
+        "season": "1981-1982",
+        "source_date": "1982-02-18",
+        "opponent": "hawai-i",
+        "score": [
+          "78",
+          "77"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0207394",
+            "game_date": "1982-02-18",
+            "team_a_key": "hawai-i",
+            "team_b_key": "new-mexico",
+            "team_a_score": "77",
+            "team_b_score": "78",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1982-83-0008",
+        "season": "1982-1983",
+        "source_date": "1982-12-23",
+        "opponent": "new-mexico-state",
+        "score": [
+          "78",
+          "74"
+        ],
+        "literal_token": "W2ot",
+        "expected_overtime": "2",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1982-83-0028",
+        "season": "1982-1983",
+        "source_date": "1983-03-03",
+        "opponent": "hawai-i",
+        "score": [
+          "63",
+          "61"
+        ],
+        "literal_token": "W4ot",
+        "expected_overtime": "4",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0207409",
+            "game_date": "1983-03-03",
+            "team_a_key": "hawai-i",
+            "team_b_key": "new-mexico",
+            "team_a_score": "61",
+            "team_b_score": "63",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1983-84-0024",
+        "season": "1983-1984",
+        "source_date": "1984-02-09",
+        "opponent": "hawai-i",
+        "score": [
+          "46",
+          "44"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0207425",
+            "game_date": "1984-02-09",
+            "team_a_key": "hawai-i",
+            "team_b_key": "new-mexico",
+            "team_a_score": "44",
+            "team_b_score": "46",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1983-84-0030",
+        "season": "1983-1984",
+        "source_date": "1984-03-01",
+        "opponent": "utah",
+        "score": [
+          "45",
+          "44"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_conflict",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0105558",
+            "game_date": "1984-03-01",
+            "team_a_key": "new-mexico",
+            "team_b_key": "utah",
+            "team_a_score": "45",
+            "team_b_score": "44",
+            "overtime_periods": "0"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1985-86-0020",
+        "season": "1985-1986",
+        "source_date": "1986-01-25",
+        "opponent": "utep",
+        "score": [
+          "70",
+          "71"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1985-86-0028",
+        "season": "1985-1986",
+        "source_date": "1986-03-01",
+        "opponent": "san-diego-state",
+        "score": [
+          "95",
+          "92"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0180773",
+            "game_date": "1986-03-01",
+            "team_a_key": "new-mexico",
+            "team_b_key": "san-diego-state",
+            "team_a_score": "95",
+            "team_b_score": "92",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1986-87-0002",
+        "season": "1986-1987",
+        "source_date": "1986-11-29",
+        "opponent": "long-beach-state",
+        "score": [
+          "92",
+          "88"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1988-89-0016",
+        "season": "1988-1989",
+        "source_date": "1989-01-26",
+        "opponent": "colorado-state",
+        "score": [
+          "65",
+          "62"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0178282",
+            "game_date": "1989-01-26",
+            "team_a_key": "colorado-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "62",
+            "team_b_score": "65",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1989-90-0005",
+        "season": "1989-1990",
+        "source_date": "1989-12-05",
+        "opponent": "tennessee",
+        "score": [
+          "85",
+          "96"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0021678",
+            "game_date": "1989-12-05",
+            "team_a_key": "new-mexico",
+            "team_b_key": "tennessee",
+            "team_a_score": "85",
+            "team_b_score": "96",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1989-90-0013",
+        "season": "1989-1990",
+        "source_date": "1990-01-04",
+        "opponent": "wyoming",
+        "score": [
+          "87",
+          "89"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0211046",
+            "game_date": "1990-01-04",
+            "team_a_key": "new-mexico",
+            "team_b_key": "wyoming",
+            "team_a_score": "87",
+            "team_b_score": "89",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1989-90-0020",
+        "season": "1989-1990",
+        "source_date": "1990-01-30",
+        "opponent": "utep",
+        "score": [
+          "80",
+          "82"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1989-90-0034",
+        "season": "1989-1990",
+        "source_date": "1990-03-28",
+        "opponent": "penn-state",
+        "score": [
+          "81",
+          "83"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0053436",
+            "game_date": "1990-03-28",
+            "team_a_key": "new-mexico",
+            "team_b_key": "penn-state",
+            "team_a_score": "81",
+            "team_b_score": "83",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": [
+          {
+            "decision_id": "DISCREPANCY-NM-1989-90-0034-GAME_TYPE",
+            "category": "discrepancy",
+            "field_name": "game_type"
+          }
+        ]
+      },
+      {
+        "source_game_id": "NM-1990-91-0024",
+        "season": "1990-1991",
+        "source_date": "1991-02-09",
+        "opponent": "wyoming",
+        "score": [
+          "85",
+          "82"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "same_season_opponent_no_exact_score",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0211061",
+            "game_date": "1991-01-05",
+            "team_a_key": "new-mexico",
+            "team_b_key": "wyoming",
+            "team_a_score": "79",
+            "team_b_score": "92",
+            "overtime_periods": ""
+          },
+          {
+            "canonical_game_id": "CBBG-0211064",
+            "game_date": "1991-02-09",
+            "team_a_key": "new-mexico",
+            "team_b_key": "wyoming",
+            "team_a_score": "85",
+            "team_b_score": "83",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": [
+          {
+            "decision_id": "DISCREPANCY-NM-1990-91-0024-SCORE",
+            "category": "discrepancy",
+            "field_name": "score"
+          }
+        ]
+      },
+      {
+        "source_game_id": "NM-1990-91-0028",
+        "season": "1990-1991",
+        "source_date": "1991-03-02",
+        "opponent": "utep",
+        "score": [
+          "72",
+          "70"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1991-92-0025",
+        "season": "1991-1992",
+        "source_date": "1992-02-22",
+        "opponent": "byu",
+        "score": [
+          "95",
+          "84"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0108296",
+            "game_date": "1992-02-22",
+            "team_a_key": "byu",
+            "team_b_key": "new-mexico",
+            "team_a_score": "84",
+            "team_b_score": "95",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1992-93-0015",
+        "season": "1992-1993",
+        "source_date": "1993-01-21",
+        "opponent": "colorado-state",
+        "score": [
+          "65",
+          "67"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0178370",
+            "game_date": "1993-01-21",
+            "team_a_key": "colorado-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "67",
+            "team_b_score": "65",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1993-94-0006",
+        "season": "1993-1994",
+        "source_date": "1993-12-11",
+        "opponent": "new-mexico-state",
+        "score": [
+          "104",
+          "112"
+        ],
+        "literal_token": "L2ot",
+        "expected_overtime": "2",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1993-94-0020",
+        "season": "1993-1994",
+        "source_date": "1994-02-05",
+        "opponent": "utep",
+        "score": [
+          "80",
+          "78"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1993-94-0027",
+        "season": "1993-1994",
+        "source_date": "1994-03-03",
+        "opponent": "byu",
+        "score": [
+          "84",
+          "82"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0108349",
+            "game_date": "1994-03-03",
+            "team_a_key": "byu",
+            "team_b_key": "new-mexico",
+            "team_a_score": "82",
+            "team_b_score": "84",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1994-95-0010",
+        "season": "1994-1995",
+        "source_date": "1994-12-29",
+        "opponent": "charlotte",
+        "score": [
+          "75",
+          "78"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1994-95-0014",
+        "season": "1994-1995",
+        "source_date": "1995-01-09",
+        "opponent": "san-diego-state",
+        "score": [
+          "69",
+          "72"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0180936",
+            "game_date": "1995-01-09",
+            "team_a_key": "new-mexico",
+            "team_b_key": "san-diego-state",
+            "team_a_score": "69",
+            "team_b_score": "72",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1994-95-0017",
+        "season": "1994-1995",
+        "source_date": "1995-01-21",
+        "opponent": "utep",
+        "score": [
+          "66",
+          "63"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1994-95-0020",
+        "season": "1994-1995",
+        "source_date": "1995-02-02",
+        "opponent": "utah",
+        "score": [
+          "91",
+          "95"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0105868",
+            "game_date": "1995-02-02",
+            "team_a_key": "new-mexico",
+            "team_b_key": "utah",
+            "team_a_score": "91",
+            "team_b_score": "95",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1995-96-0030",
+        "season": "1995-1996",
+        "source_date": "1996-03-08",
+        "opponent": "fresno-state",
+        "score": [
+          "104",
+          "99"
+        ],
+        "literal_token": "W3ot",
+        "expected_overtime": "3",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0179759",
+            "game_date": "1996-03-08",
+            "team_a_key": "fresno-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "99",
+            "team_b_score": "104",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1996-97-0008",
+        "season": "1996-1997",
+        "source_date": "1996-12-13",
+        "opponent": "new-mexico-state",
+        "score": [
+          "84",
+          "82"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1998-99-0017",
+        "season": "1998-1999",
+        "source_date": "1999-01-13",
+        "opponent": "san-jose-state",
+        "score": [
+          "82",
+          "81"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0221260",
+            "game_date": "1999-01-13",
+            "team_a_key": "new-mexico",
+            "team_b_key": "san-jose-state",
+            "team_a_score": "82",
+            "team_b_score": "81",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-1998-99-0023",
+        "season": "1998-1999",
+        "source_date": "1999-02-06",
+        "opponent": "hawai-i",
+        "score": [
+          "68",
+          "72"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0207648",
+            "game_date": "1999-02-06",
+            "team_a_key": "hawai-i",
+            "team_b_key": "new-mexico",
+            "team_a_score": "72",
+            "team_b_score": "68",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2000-01-0006",
+        "season": "2000-2001",
+        "source_date": "2000-12-07",
+        "opponent": "new-mexico-state",
+        "score": [
+          "68",
+          "65"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2000-01-0011",
+        "season": "2000-2001",
+        "source_date": "2001-01-02",
+        "opponent": "gonzaga",
+        "score": [
+          "81",
+          "80"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0174393",
+            "game_date": "2001-01-02",
+            "team_a_key": "gonzaga",
+            "team_b_key": "new-mexico",
+            "team_a_score": "80",
+            "team_b_score": "81",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": [
+          {
+            "decision_id": "DISCREPANCY-NM-2000-01-0011-SITE_TYPE",
+            "category": "discrepancy",
+            "field_name": "site_type"
+          }
+        ]
+      },
+      {
+        "source_game_id": "NM-2000-01-0012",
+        "season": "2000-2001",
+        "source_date": "2001-01-06",
+        "opponent": "new-mexico-state",
+        "score": [
+          "68",
+          "79"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2000-01-0017",
+        "season": "2000-2001",
+        "source_date": "2001-01-27",
+        "opponent": "colorado-state",
+        "score": [
+          "72",
+          "71"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0178535",
+            "game_date": "2001-01-27",
+            "team_a_key": "colorado-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "71",
+            "team_b_score": "72",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2001-02-0014",
+        "season": "2001-2002",
+        "source_date": "2002-01-07",
+        "opponent": "gonzaga",
+        "score": [
+          "90",
+          "95"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0174422",
+            "game_date": "2002-01-07",
+            "team_a_key": "gonzaga",
+            "team_b_key": "new-mexico",
+            "team_a_score": "95",
+            "team_b_score": "90",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2001-02-0021",
+        "season": "2001-2002",
+        "source_date": "2002-02-05",
+        "opponent": "unlv",
+        "score": [
+          "84",
+          "81"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0212308",
+            "game_date": "2002-02-05",
+            "team_a_key": "new-mexico",
+            "team_b_key": "unlv",
+            "team_a_score": "84",
+            "team_b_score": "81",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2001-02-0029",
+        "season": "2001-2002",
+        "source_date": "2002-03-07",
+        "opponent": "unlv",
+        "score": [
+          "117",
+          "120"
+        ],
+        "literal_token": "L2ot",
+        "expected_overtime": "2",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0212312",
+            "game_date": "2002-03-07",
+            "team_a_key": "new-mexico",
+            "team_b_key": "unlv",
+            "team_a_score": "117",
+            "team_b_score": "120",
+            "overtime_periods": "2"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2002-03-0014",
+        "season": "2002-2003",
+        "source_date": "2003-01-18",
+        "opponent": "wyoming",
+        "score": [
+          "81",
+          "85"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0211237",
+            "game_date": "2003-01-18",
+            "team_a_key": "new-mexico",
+            "team_b_key": "wyoming",
+            "team_a_score": "81",
+            "team_b_score": "85",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2005-06-0008",
+        "season": "2005-2006",
+        "source_date": "2005-12-13",
+        "opponent": "new-mexico-state",
+        "score": [
+          "71",
+          "68"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2006-07-0019",
+        "season": "2006-2007",
+        "source_date": "2007-01-13",
+        "opponent": "utah",
+        "score": [
+          "86",
+          "82"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0106211",
+            "game_date": "2007-01-13",
+            "team_a_key": "new-mexico",
+            "team_b_key": "utah",
+            "team_a_score": "86",
+            "team_b_score": "82",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2006-07-0022",
+        "season": "2006-2007",
+        "source_date": "2007-01-27",
+        "opponent": "unlv",
+        "score": [
+          "72",
+          "76"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0212368",
+            "game_date": "2007-01-27",
+            "team_a_key": "new-mexico",
+            "team_b_key": "unlv",
+            "team_a_score": "72",
+            "team_b_score": "76",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2006-07-0028",
+        "season": "2006-2007",
+        "source_date": "2007-02-20",
+        "opponent": "san-diego-state",
+        "score": [
+          "74",
+          "81"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0181169",
+            "game_date": "2007-02-20",
+            "team_a_key": "new-mexico",
+            "team_b_key": "san-diego-state",
+            "team_a_score": "74",
+            "team_b_score": "81",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2006-07-0029",
+        "season": "2006-2007",
+        "source_date": "2007-02-24",
+        "opponent": "utah",
+        "score": [
+          "91",
+          "93"
+        ],
+        "literal_token": "L2ot",
+        "expected_overtime": "2",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0106220",
+            "game_date": "2007-02-24",
+            "team_a_key": "new-mexico",
+            "team_b_key": "utah",
+            "team_a_score": "91",
+            "team_b_score": "93",
+            "overtime_periods": "2"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2007-08-0015",
+        "season": "2007-2008",
+        "source_date": "2008-01-02",
+        "opponent": "utep",
+        "score": [
+          "86",
+          "85"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2007-08-0016",
+        "season": "2007-2008",
+        "source_date": "2008-01-05",
+        "opponent": "wyoming",
+        "score": [
+          "99",
+          "92"
+        ],
+        "literal_token": "W2ot",
+        "expected_overtime": "2",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0211320",
+            "game_date": "2008-01-05",
+            "team_a_key": "new-mexico",
+            "team_b_key": "wyoming",
+            "team_a_score": "99",
+            "team_b_score": "92",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2007-08-0020",
+        "season": "2007-2008",
+        "source_date": "2008-01-22",
+        "opponent": "utah",
+        "score": [
+          "77",
+          "67"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0106238",
+            "game_date": "2008-01-22",
+            "team_a_key": "new-mexico",
+            "team_b_key": "utah",
+            "team_a_score": "77",
+            "team_b_score": "67",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2007-08-0029",
+        "season": "2007-2008",
+        "source_date": "2008-02-26",
+        "opponent": "byu",
+        "score": [
+          "69",
+          "70"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0108707",
+            "game_date": "2008-02-26",
+            "team_a_key": "byu",
+            "team_b_key": "new-mexico",
+            "team_a_score": "70",
+            "team_b_score": "69",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2007-08-0032",
+        "season": "2007-2008",
+        "source_date": "2008-03-13",
+        "opponent": "utah",
+        "score": [
+          "80",
+          "82"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0106249",
+            "game_date": "2008-03-13",
+            "team_a_key": "new-mexico",
+            "team_b_key": "utah",
+            "team_a_score": "80",
+            "team_b_score": "82",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2008-09-0024",
+        "season": "2008-2009",
+        "source_date": "2009-02-07",
+        "opponent": "unlv",
+        "score": [
+          "73",
+          "69"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0212397",
+            "game_date": "2009-02-07",
+            "team_a_key": "new-mexico",
+            "team_b_key": "unlv",
+            "team_a_score": "73",
+            "team_b_score": "69",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2008-09-0029",
+        "season": "2008-2009",
+        "source_date": "2009-02-28",
+        "opponent": "colorado-state",
+        "score": [
+          "81",
+          "79"
+        ],
+        "literal_token": "W2ot",
+        "expected_overtime": "2",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0178708",
+            "game_date": "2009-02-28",
+            "team_a_key": "colorado-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "79",
+            "team_b_score": "81",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2009-10-0024",
+        "season": "2009-2010",
+        "source_date": "2010-02-06",
+        "opponent": "san-diego-state",
+        "score": [
+          "88",
+          "86"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0181227",
+            "game_date": "2010-02-06",
+            "team_a_key": "new-mexico",
+            "team_b_key": "san-diego-state",
+            "team_a_score": "88",
+            "team_b_score": "86",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2009-10-0026",
+        "season": "2009-2010",
+        "source_date": "2010-02-13",
+        "opponent": "utah",
+        "score": [
+          "68",
+          "65"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0106296",
+            "game_date": "2010-02-13",
+            "team_a_key": "new-mexico",
+            "team_b_key": "utah",
+            "team_a_score": "68",
+            "team_b_score": "65",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2010-11-0007",
+        "season": "2010-2011",
+        "source_date": "2010-12-04",
+        "opponent": "new-mexico-state",
+        "score": [
+          "84",
+          "78"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2010-11-0014",
+        "season": "2010-2011",
+        "source_date": "2011-01-01",
+        "opponent": "dayton",
+        "score": [
+          "73",
+          "76"
+        ],
+        "literal_token": "L2ot",
+        "expected_overtime": "2",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0188316",
+            "game_date": "2011-01-01",
+            "team_a_key": "dayton",
+            "team_b_key": "new-mexico",
+            "team_a_score": "76",
+            "team_b_score": "73",
+            "overtime_periods": "2"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2010-11-0028",
+        "season": "2010-2011",
+        "source_date": "2011-02-23",
+        "opponent": "unlv",
+        "score": [
+          "74",
+          "77"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0212424",
+            "game_date": "2011-02-23",
+            "team_a_key": "new-mexico",
+            "team_b_key": "unlv",
+            "team_a_score": "74",
+            "team_b_score": "77",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2011-12-0004",
+        "season": "2011-2012",
+        "source_date": "2011-11-24",
+        "opponent": "santa-clara",
+        "score": [
+          "76",
+          "79"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2012-13-0008",
+        "season": "2012-2013",
+        "source_date": "2012-12-01",
+        "opponent": "indiana-state",
+        "score": [
+          "77",
+          "68"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2012-13-0018",
+        "season": "2012-2013",
+        "source_date": "2013-01-16",
+        "opponent": "boise-state",
+        "score": [
+          "79",
+          "74"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0172991",
+            "game_date": "2013-01-16",
+            "team_a_key": "boise-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "74",
+            "team_b_score": "79",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2013-14-0003",
+        "season": "2013-2014",
+        "source_date": "2013-11-21",
+        "opponent": "uab",
+        "score": [
+          "97",
+          "94"
+        ],
+        "literal_token": "W2ot",
+        "expected_overtime": "2",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2013-14-0014",
+        "season": "2013-2014",
+        "source_date": "2014-01-08",
+        "opponent": "wyoming",
+        "score": [
+          "72",
+          "69"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0211440",
+            "game_date": "2014-01-08",
+            "team_a_key": "new-mexico",
+            "team_b_key": "wyoming",
+            "team_a_score": "72",
+            "team_b_score": "69",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2013-14-0022",
+        "season": "2013-2014",
+        "source_date": "2014-02-05",
+        "opponent": "wyoming",
+        "score": [
+          "66",
+          "61"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0211444",
+            "game_date": "2014-02-05",
+            "team_a_key": "new-mexico",
+            "team_b_key": "wyoming",
+            "team_a_score": "66",
+            "team_b_score": "61",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2014-15-0020",
+        "season": "2014-2015",
+        "source_date": "2015-01-24",
+        "opponent": "wyoming",
+        "score": [
+          "62",
+          "63"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0211461",
+            "game_date": "2015-01-24",
+            "team_a_key": "new-mexico",
+            "team_b_key": "wyoming",
+            "team_a_score": "62",
+            "team_b_score": "63",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2014-15-0025",
+        "season": "2014-2015",
+        "source_date": "2015-02-14",
+        "opponent": "nevada",
+        "score": [
+          "63",
+          "66"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0217572",
+            "game_date": "2015-02-14",
+            "team_a_key": "nevada",
+            "team_b_key": "new-mexico",
+            "team_a_score": "66",
+            "team_b_score": "63",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2014-15-0030",
+        "season": "2014-2015",
+        "source_date": "2015-03-07",
+        "opponent": "wyoming",
+        "score": [
+          "52",
+          "49"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0211467",
+            "game_date": "2015-03-07",
+            "team_a_key": "new-mexico",
+            "team_b_key": "wyoming",
+            "team_a_score": "52",
+            "team_b_score": "49",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2015-16-0023",
+        "season": "2015-2016",
+        "source_date": "2016-02-06",
+        "opponent": "san-diego-state",
+        "score": [
+          "71",
+          "78"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0181352",
+            "game_date": "2016-02-06",
+            "team_a_key": "new-mexico",
+            "team_b_key": "san-diego-state",
+            "team_a_score": "71",
+            "team_b_score": "78",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2016-17-0016",
+        "season": "2016-2017",
+        "source_date": "2017-01-07",
+        "opponent": "nevada",
+        "score": [
+          "104",
+          "105"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0217609",
+            "game_date": "2017-01-07",
+            "team_a_key": "nevada",
+            "team_b_key": "new-mexico",
+            "team_a_score": "105",
+            "team_b_score": "104",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2017-18-0031",
+        "season": "2017-2018",
+        "source_date": "2018-03-03",
+        "opponent": "fresno-state",
+        "score": [
+          "95",
+          "86"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0180283",
+            "game_date": "2018-03-03",
+            "team_a_key": "fresno-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "86",
+            "team_b_score": "95",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2020-21-0015",
+        "season": "2020-2021",
+        "source_date": "2021-01-28",
+        "opponent": "fresno-state",
+        "score": [
+          "62",
+          "64"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0180337",
+            "game_date": "2021-01-28",
+            "team_a_key": "fresno-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "64",
+            "team_b_score": "62",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2020-21-0017",
+        "season": "2020-2021",
+        "source_date": "2021-02-17",
+        "opponent": "wyoming",
+        "score": [
+          "74",
+          "83"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0211580",
+            "game_date": "2021-02-17",
+            "team_a_key": "new-mexico",
+            "team_b_key": "wyoming",
+            "team_a_score": "74",
+            "team_b_score": "83",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": [
+          {
+            "decision_id": "DISCREPANCY-NM-2020-21-0017-SITE_TYPE",
+            "category": "discrepancy",
+            "field_name": "site_type"
+          }
+        ]
+      },
+      {
+        "source_game_id": "NM-2021-22-0009",
+        "season": "2021-2022",
+        "source_date": "2021-12-06",
+        "opponent": "new-mexico-state",
+        "score": [
+          "76",
+          "78"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2021-22-0015",
+        "season": "2021-2022",
+        "source_date": "2022-01-08",
+        "opponent": "utah-state",
+        "score": [
+          "87",
+          "90"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_correct",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0177077",
+            "game_date": "2022-01-08",
+            "team_a_key": "new-mexico",
+            "team_b_key": "utah-state",
+            "team_a_score": "87",
+            "team_b_score": "90",
+            "overtime_periods": "1"
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2022-23-0020",
+        "season": "2022-2023",
+        "source_date": "2023-01-20",
+        "opponent": "boise-state",
+        "score": [
+          "81",
+          "79"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0173285",
+            "game_date": "2023-01-20",
+            "team_a_key": "boise-state",
+            "team_b_key": "new-mexico",
+            "team_a_score": "79",
+            "team_b_score": "81",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2022-23-0021",
+        "season": "2022-2023",
+        "source_date": "2023-01-23",
+        "opponent": "nevada",
+        "score": [
+          "94",
+          "97"
+        ],
+        "literal_token": "L2ot",
+        "expected_overtime": "2",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0217688",
+            "game_date": "2023-01-23",
+            "team_a_key": "nevada",
+            "team_b_key": "new-mexico",
+            "team_a_score": "97",
+            "team_b_score": "94",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2024-25-0010",
+        "season": "2024-2025",
+        "source_date": "2024-12-07",
+        "opponent": "new-mexico-state",
+        "score": [
+          "83",
+          "89"
+        ],
+        "literal_token": "Lot",
+        "expected_overtime": "1",
+        "classification": "no_same_season_opponent_canonical",
+        "canonical_candidates": [],
+        "decision_rows": []
+      },
+      {
+        "source_game_id": "NM-2024-25-0015",
+        "season": "2024-2025",
+        "source_date": "2025-01-03",
+        "opponent": "nevada",
+        "score": [
+          "82",
+          "81"
+        ],
+        "literal_token": "Wot",
+        "expected_overtime": "1",
+        "classification": "exact_canonical_blank",
+        "canonical_candidates": [
+          {
+            "canonical_game_id": "CBBG-0217713",
+            "game_date": "2025-01-03",
+            "team_a_key": "nevada",
+            "team_b_key": "new-mexico",
+            "team_a_score": "81",
+            "team_b_score": "82",
+            "overtime_periods": ""
+          }
+        ],
+        "decision_rows": []
+      }
+    ],
+    "interpretation": "31 canonical values already agree; all source values blank. 36 exact canonical values blank; 37 have no same-season opponent canonical match; 5 exact matches show explicit canonical 0 vs source token 1; 2 require identity comparison. Do not infer 0 for unmarked games. Canonical correction and source normalization remain sealed Gate 1 authority; no claim that reciprocal evidence confirms or refutes conflicts. Existing decisions not presumed to authorize arbitrary overtime patches."
+  },
+  "assertion_reader_scope": {
+    "prior_diagnostic": {
+      "planner_blob_sha": "853dfd7ff629165a4fb1edb77bd45c5c9e671216",
+      "store_blob_sha": "83a44187d6cc4cc06954db645e56ebcd01148024",
+      "observed_read_sites": [
+        "tools/onboarding_plan.py:4091 build_plan reads only data/evidence/game-assertions.csv via single-file read_csv",
+        "tools/onboarding_plan.py:7322 and :7355 reciprocal-only site-gap validator/discovery read only legacy file"
+      ],
+      "fingerprint": "plan_input_paths lines 802-846 includes legacy assertion path, not numbered shards or game_assertion_store.py. Exact input fingerprint cannot independently bind shard bytes.",
+      "existing_permanent_contract": "tools/game_assertion_store.py assertion_paths/read_game_assertions consume legacy plus numbered shards; rewrite_game_assertions preserves membership. tools/ingest_school.py ingestion already consumes shared reader. No new execution infrastructure necessary.",
+      "other_observation": "onboarding_plan.py:3518-3595 correction identity path directly reads/writes legacy file; inventory applicability before any repair; not automatically authorized unrelated correction mutation."
+    },
+    "confirmed_current_planner_consumers": [
+      "plan_input_paths: legacy-only fingerprint; bind all shard bytes and shared reader module",
+      "build_plan: legacy-only read",
+      "_validate_reciprocal_only_site_gap_provenance: legacy-only read",
+      "_discover_reciprocal_only_site_gap_provenance: legacy-only read"
+    ],
+    "adjacent_correction_only_consumer": "apply_pre_ingest_correction_identity_patches uses read_csv_table/write_csv_preserving_format on legacy assertion path; correction_identity_patch category only; not executed in this ordinary onboarding. Record as adjacent topology; assess generic repair scope and regression independently before merge, preserve assertion identities and shard membership.",
+    "reconciliation_writer": "ordinary reconciliation apply already calls read_game_assertions; do not confuse its unused legacy path variable with legacy-only read."
+  },
+  "additional_patch_candidates": [
+    {
+      "source_game_ids": [
+        "NM-1934-35-0012",
+        "NM-1934-35-0013"
+      ],
+      "proposed_dates": [
+        "1935-02-05",
+        "1935-02-06"
+      ],
+      "evidence_url": "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+      "basis": "Official Arizona opponent history gives exact two Tucson dates and scores; reciprocal canonical dates were unknown, so prior score/winner recommendations alone may carry wrong frozen dates. Encode explicit paired source/canonical date patches only against refreshed authority."
+    },
+    {
+      "source_game_ids": [
+        "NM-1978-79-0023"
+      ],
+      "candidate_source_and_canonical_patch": {
+        "overtime_periods": "1"
+      },
+      "basis": "Wyoming 2005-06 official guide printed p106, PDF page 14 visually checked, explicitly 66-63(ot), supports overtime even though both frozen raw source lines omit OT. Separate new evidence, not counted among 111 literal markers.",
+      "evidence_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wyoming.sidearmsports.com/documents/2017/8/24/05_06_mbb_media_guide_pt6.pdf#page=14"
+    },
+    {
+      "source_game_ids": [
+        "NM-2000-01-0011"
+      ],
+      "basis": "Gonzaga contemporary report and 2024 institutional arena history identify Spokane Arena, existing registry VEN-000152 numerica-veterans-arena. Gonzaga frozen reciprocal NEUTRAL and official schedule vs designation compete with frozen UNM at. Do not infer H/A/N from arena or overwrite exact site metadata. Reassess prior USE_SOURCE recommendation after refreshed census.",
+      "evidence_urls": [
+        "https://gozags.com/news/2001/1/3/Gonzaga_Gets_Edged_Out_81_80_By_New_Mexico_In_Overtime",
+        "https://gozags.com/sports/mens-basketball/schedule/2000-01",
+        "https://gozags.com/news/2024/11/1/mens-basketball-mbb-tips-off-season-with-top-10-showdown"
+      ]
+    },
+    {
+      "source_game_ids": [
+        "NM-1945-46-0023"
+      ],
+      "basis": "Secondary series explicitly reports Feb 28 Border Conference Tournament, but frozen UNM and ASU both REGULAR_SEASON. Record as competing evidence; no additional patch authorized without narrow mature recommendation; do not treat two orientations of same series as independent.",
+      "evidence_url": "https://www.mcubed.net/ncaab/series/nm/azst.shtml"
+    },
+    {
+      "source_game_ids": [
+        "NM-1967-68-0009",
+        "NM-2020-21-0017",
+        "NM-2020-21-0018"
+      ],
+      "basis": "Exact omitted shard witnesses provide competing site evidence; revisit only after full-reader census. San Jose State frozen neutral and New Mexico HOME Lobo Invitational; Wyoming curated opponent HOME relocated series with New Mexico frozen NEUTRAL and exact Clune location."
+    }
+  ],
+  "policy_boundary": "docs/implementation-gate1-authority-boundary.md explicitly covers overtime and requires sealed review patches or a specific permanent machine rule with tests for deterministic historical normalization. No ad hoc freeze edits or historical approval. Prefer generic owner-gated correction representation; classify actual canonical conflicts and conditional identity applicability before map update.",
+  "remaining": [
+    "Inspect exact reciprocal assertion evidence for five explicit-zero matches and two identity residuals, and support all 111 source normalization proposals without editing either Freeze.",
+    "Complete permanent-tool deterministic candidate sweep and inventory all presently detectable relevant normalization/display/site/reciprocal/predicted-publication defects; no claim of completed sweep.",
+    "Design coherent generic multi-shard reader/fingerprint and sealed overtime review capability; determine how to represent additional patch candidates without hardcoding school values. Add acceptance and rejection regressions.",
+    "Use existing exact candidate-runtime validation appropriate to pre-rehearsal census authority; blocked-proposal replay is not yet available because no permanent proposal has been submitted. No new infrastructure.",
+    "Only after validated tooling repair, refresh protected main and regenerate Stage 2; carry forward unaffected recommendations, rebind exact map, permanent parser, exact disposable rehearsal and releaseability challenge."
+  ],
+  "limitations": [
+    "No permanent parser, proposal rehearsal, or permanent full candidate sweep executed in this unit.",
+    "No generic tooling PR, canonical or source mutation, owner approval, control request, or Freeze modification.",
+    "Canonical exact join is diagnostic not a certified permanent planner applicability result. Current status remains CAPABILITY_CENSUS_READY."
+  ]
+}
