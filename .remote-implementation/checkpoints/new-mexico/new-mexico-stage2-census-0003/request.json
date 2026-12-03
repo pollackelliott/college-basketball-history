@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "new-mexico-stage2-census-0003",
+  "school_key": "new-mexico",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "37727fa86219d40d4bb459fdf2865c750cec9890",
+  "previous_control_state_sha256": "da54016a772d920ed7b37d11995d5f6787435efeb9119c091fa0a3ec01611677",
+  "expected_protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "target_branch": "data/new-mexico-onboarding",
+  "target_sha": "598497358d58868ebb26a8696a1a50bb90cdcb1e",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/new-mexico/new-mexico-phase0-0001/successor-manifest.json",
+    "sha256": "d3ee4d7ca76c400fbf5b9ea289449953a5a71ce9e2a891647a8d34a8ae0ff830"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/new-mexico/new-mexico-stage2-opponent-display-0001/successor-manifest.json",
+    "sha256": "2af7a3a290fec1bc283d101cc1d51f3852ba1ea064fa302b61ea57832b849274"
+  },
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/new-mexico/new-mexico-stage2-current-main-refresh-0002/successor-manifest.json",
+    "sha256": "30173c2e10c14245d1f53b6bbd3e0ef71aee7834a7099397a311c4a542f76c28"
+  },
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "creation_provenance": {
+    "origin": "Existing owner Stage 2 authority; independently verified current-main refresh sequence 868 after exact tooling-only PR #761 merge.",
+    "authorization": "Read-only full permanent Stage 2 census regeneration on exact fresh-verified refreshed successor. Preserve both Freezes, INCEPTION+ scope, 2891 accepted games and prior display normalization. No tracked repair, recommendation map, owner gate, sealed apply or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "phase0_scope_supersession": false,
+    "release_presentation_refresh": false,
+    "stage2_current_program_key_rebase": false,
+    "expansion_phase0": false,
+    "expansion_rebootstrap_from_freeze": false
+  }
+}
