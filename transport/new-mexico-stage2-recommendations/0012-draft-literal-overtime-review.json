@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE2_MECHANICAL_REPAIR_DRAFT_CHECKPOINT",
+  "status": "DRAFT_TOOLING_CANDIDATE_NOT_VALIDATED_NOT_MERGEABLE",
+  "school_key": "new-mexico",
+  "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "prior_checkpoint": {
+    "commit": "81705e0150de5fb2f0843d437271fc8d758bf368",
+    "path": "transport/new-mexico-stage2-recommendations/0011-draft-shard-reader-repair.json"
+  },
+  "candidate": {
+    "branch": "tooling/stage2-sharded-assertion-and-overtime-review",
+    "head": "cddfb80cfd8ae5a71cfd741a72270f2d4539a433",
+    "base": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+    "prior": "e8ae73911ebc5b0beed5f9388a927eaad3bbb406",
+    "files": [
+      "tools/onboarding_plan.py",
+      "tests/test_stage2_reciprocal_only_site_gap_provenance.py",
+      "tests/test_stage2_literal_overtime_review.py"
+    ],
+    "implemented": [
+      "Existing draft assertion shard union and fingerprint changes preserved.",
+      "Draft literal overtime recognition requires unique result/score-bound positive OT token, blank normalized source, conservative maximum 10.",
+      "Draft owner-reviewed paired exact source/canonical overtime patches with selected identity and predecessor checks, reciprocal discrepancy recording via existing reconciliation machinery.",
+      "Added helper-level positive and negative regression cases for confident, conditional and new identity, wrong candidate, FORCE_NEW, raw drift, canonical drift, invalid patch and nonmutating unresolved action."
+    ],
+    "validation": "NOT EXECUTED; programmatic regex population match on frozen source: 2891 total, 111 matches (98/11/1/1)."
+  },
+  "remaining": [
+    "Complete exact permanent deterministic sweep and candidate-runtime execution; use actual repository-owned baseline proposal rehearsal when valid rather than fabricate blocked state.",
+    "Audit transaction-level implications: simultaneous source score patches, exact new-game identity proof, reciprocal discrepancy closure, full transaction regressions, correction-only writer/allowlists, and implausible normalized overtime outliers outside narrow literal pattern.",
+    "Assess five zero canonical matches and two identity residuals using preserved reciprocal evidence only; do not reopen campaign. Unmarked historical OT candidate NM-1978-79-0023 requires separate score/identity check (frozen source 66-73; prior checkpoint describes external 66-63). Do not apply candidate on mismatched score merely because opponent/date resemble.",
+    "Only after validated consolidated tooling repair, refresh and regenerate exact universe, rebind unaffected 244 recommendations, run permanent parser and rehearsal."
+  ],
+  "limitations": [
+    "No tests or permanent candidate sweep executed. Recognition population check is not regression certification.",
+    "No PR, remote request, main or onboarding mutation. No owner authority created."
+  ]
+}
