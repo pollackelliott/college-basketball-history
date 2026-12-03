@@ -23,7 +23,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 import ingest_school
-from game_assertion_store import read_game_assertions, rewrite_game_assertions
+from game_assertion_store import assertion_paths, read_game_assertions, rewrite_game_assertions
 from frozen_venue_authority import (
     FrozenVenueSplitAuthorityError,
     load_frozen_venue_split_authority as load_shared_frozen_venue_split_authority,
@@ -806,7 +806,6 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
     paths.extend(
         [
             repo / "data/canonical/games.csv",
-            repo / "data/evidence/game-assertions.csv",
             repo / "data/reconciliation/discrepancies.csv",
             repo / "data/reference/programs.csv",
             repo / "data/reference/program-names.csv",
@@ -818,6 +817,7 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
             repo / "tools/administrative_status.py",
             repo / "tools/build_site_data.py",
             repo / "tools/conference_reference.py",
+            repo / "tools/game_assertion_store.py",
             repo / "tools/ingest_school.py",
             repo / "tools/location_safety.py",
             repo / "tools/ncaa_safety.py",
@@ -843,6 +843,13 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
             repo / "tools/venue_reference.py",
         ]
     )
+    # Bind the complete assertion-store population, not only the historical
+    # monolithic file. Preserve the legacy MISSING fingerprint for absent stores.
+    legacy_assertions = repo / "data/evidence/game-assertions.csv"
+    if legacy_assertions.is_file():
+        paths.extend(repo / path.relative_to(repo.resolve()) for path in assertion_paths(repo))
+    else:
+        paths.append(legacy_assertions)
     # The revised expansion inverse is carried in the ignored Integration
     # Freeze, which is separately authenticated and copied by the guarded
     # runner. Bind those exact bytes in the new plan as well. Legacy manifests
@@ -4088,7 +4095,7 @@ def build_plan(
         if item.get("source_game_id", "")
     }
     canonical = read_csv(repo / "data/canonical/games.csv")
-    assertions = read_csv(repo / "data/evidence/game-assertions.csv")
+    _, assertions = read_game_assertions(repo)
     discrepancies = read_csv(repo / "data/reconciliation/discrepancies.csv")
     accomplishments = read_csv(repo / "data/reference/program-accomplishments.csv")
     accomplishment = next(
@@ -7319,7 +7326,7 @@ def _validate_reciprocal_only_site_gap_provenance(
     if not school_key:
         raise WorkflowError("site-gap provenance requires a target school key")
     canonical_rows = read_csv(repo / "data/canonical/games.csv")
-    assertion_rows = read_csv(repo / "data/evidence/game-assertions.csv")
+    _, assertion_rows = read_game_assertions(repo)
     source_rows = read_csv(repo / "schools" / school_key / "source-games.csv")
     discrepancy_rows = read_csv(repo / "data/reconciliation/discrepancies.csv")
     return _validate_reciprocal_only_site_gap_provenance_rows(
@@ -7352,7 +7359,7 @@ def _discover_reciprocal_only_site_gap_provenance(
         return []
 
     canonical_rows = read_csv(repo / "data/canonical/games.csv")
-    assertion_rows = read_csv(repo / "data/evidence/game-assertions.csv")
+    _, assertion_rows = read_game_assertions(repo)
     source_rows = read_csv(repo / "schools" / school_key / "source-games.csv")
     discrepancy_rows = read_csv(repo / "data/reconciliation/discrepancies.csv")
     assertions_by_game: dict[str, list[dict[str, str]]] = defaultdict(list)

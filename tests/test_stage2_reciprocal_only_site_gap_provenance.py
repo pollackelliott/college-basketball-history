@@ -22,6 +22,8 @@ from onboarding_plan import (  # noqa: E402
     _discover_reciprocal_only_site_gap_provenance,
     _record_reciprocal_only_site_gap_provenance,
     _validate_reciprocal_only_site_gap_provenance_rows,
+    _validate_reciprocal_only_site_gap_provenance,
+    input_fingerprint,
     write_preflight_artifacts,
 )
 from test_implementation_site_gate import (  # noqa: E402
@@ -523,6 +525,55 @@ class ReciprocalOnlySiteGapProvenanceTests(unittest.TestCase):
         out_of_scope_plan["summary"]["history_start_season"] = "2030-2031"
         with self.assertRaisesRegex(WorkflowError, "public history scope"):
             validate(plan_value=out_of_scope_plan)
+
+    def test_shard_only_reciprocal_witness_is_discovered_and_validated(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            ImplementationSiteGateTests().make_repo(
+                root, sources=[], canonical=[neutral_game()],
+                assertions=[reciprocal()], discrepancies=[],
+            )
+            legacy = root / "data/evidence/game-assertions.csv"
+            shard = legacy.with_name("game-assertions-0002.csv")
+            shard.write_bytes(legacy.read_bytes())
+            with legacy.open(newline="", encoding="utf-8") as handle:
+                fields = next(csv.reader(handle))
+            with legacy.open("w", newline="", encoding="utf-8") as handle:
+                csv.writer(handle).writerow(fields)
+            base_plan = plan()
+            found = _discover_reciprocal_only_site_gap_provenance(root, base_plan)
+            self.assertEqual(len(found), 1)
+            self.assertEqual(found[0]["canonical_game_id"], "CBBG-0000001")
+            self.assertEqual(
+                _validate_reciprocal_only_site_gap_provenance(root, base_plan, found),
+                found,
+            )
+            # A duplicate assertion identifier in a second shard must fail closed.
+            shard.with_name("game-assertions-0003.csv").write_bytes(shard.read_bytes())
+            with self.assertRaisesRegex(ValueError, "duplicate assertion_id"):
+                _discover_reciprocal_only_site_gap_provenance(root, base_plan)
+
+    def test_plan_fingerprint_binds_assertion_shards_and_reader(self):
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            ImplementationSiteGateTests().make_repo(
+                root, sources=[], canonical=[neutral_game()],
+                assertions=[reciprocal()], discrepancies=[],
+            )
+            reader = root / "tools/game_assertion_store.py"
+            reader.parent.mkdir()
+            reader.write_text("# first reader version\n", encoding="utf-8")
+            before = input_fingerprint(root, "test")["sha256"]
+            legacy = root / "data/evidence/game-assertions.csv"
+            shard = legacy.with_name("game-assertions-0002.csv")
+            shard.write_bytes(legacy.read_bytes().splitlines(keepends=True)[0])
+            added = input_fingerprint(root, "test")["sha256"]
+            self.assertNotEqual(before, added)
+            shard.write_bytes(shard.read_bytes() + b"\n")
+            changed = input_fingerprint(root, "test")["sha256"]
+            self.assertNotEqual(added, changed)
+            reader.write_text("# second reader version\n", encoding="utf-8")
+            self.assertNotEqual(changed, input_fingerprint(root, "test")["sha256"])
 
     def test_14_exact_legacy_map_preserves_auto_discovered_provenance(self):
         with tempfile.TemporaryDirectory() as temporary:
