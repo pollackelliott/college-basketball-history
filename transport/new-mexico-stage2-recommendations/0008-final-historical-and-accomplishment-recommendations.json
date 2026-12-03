@@ -1,0 +1,765 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE2_PARTIAL_RECOMMENDATION_EVIDENCE",
+  "status": "ALL_CENSUS_ROWS_HAVE_DRAFT_RECOMMENDATIONS_NOT_OWNER_APPROVED_NOT_REHEARSED",
+  "school_key": "new-mexico",
+  "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "control_sha": "f25133f74765ada5ea920d00d9dce21d12e328d3",
+  "onboarding_sha": "598497358d58868ebb26a8696a1a50bb90cdcb1e",
+  "controller_sequence": 869,
+  "decision_universe_sha256": "271f975cba5d781a08cc718342536e894bae6e5281f53da0691a23f8468493b5",
+  "plan_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+  "plan_git_blob_sha": "83b21ea73aa4fd82ddf15563410cfead4e17c9d6",
+  "plan_sha256": "1e923041ca70ca7f0b3fa543d89f48007ae5c515dd60b924cb0c2dd39a517f21",
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "predecessor_evidence": {
+    "commit": "cb3766022c01fb3769ddfce51d1d5a1b2678f9b0",
+    "blob": "f9fd814c22c3c1f7fc1794c14593117571e3042d",
+    "path": "transport/new-mexico-stage2-recommendations/0007-modern-score-date-reconciliation.json"
+  },
+  "decision_count": 244,
+  "prior_prepared_count": 215,
+  "new_prepared_count": 29,
+  "cumulative_prepared_count": 244,
+  "action_counts": {
+    "USE_SOURCE": 7,
+    "NORMALIZE_SOURCE_TO_CANONICAL": 18,
+    "LEAVE_UNRESOLVED": 2,
+    "VERIFY_REFERENCE_VALUES": 1,
+    "ENABLE_PUBLIC_PAGE": 1
+  },
+  "recommended_entries": [
+    {
+      "decision_id": "DISCREPANCY-NM-1951-52-0015-SCORE",
+      "canonical_game_id": "CBBG-0175457",
+      "field_name": "score",
+      "source_value": "52-68",
+      "canonical_value": "51-68",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Both Sports Reference schedules and dated series agree 68-52 Utah State win; reciprocal guide has 68-51. Recommend source with version conflict preserved.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1952-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/utah-state/men/1952-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/utst.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "F2 at Utah State L 52-68",
+        "game_date": "1952-02-02",
+        "team_score": "52",
+        "opponent_score": "68",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "utah-state 1952-02-02: 51-68",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1955-56-0018-CBBG-0104856-GAME_DATE",
+      "canonical_game_id": "CBBG-0104856",
+      "field_name": "game_date",
+      "source_value": "1956-02-16",
+      "canonical_value": "1956-02-11",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Mountain States conference schedule, UNM schedule and secondary dated series agree Feb 16 101-74 Utah win; Feb 11 was Utah vs BYU. Recommend source date.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1956-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/ut.shtml",
+        "https://www.sports-reference.com/cbb/conferences/mountain-states/men/1956-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "124",
+        "raw_text": "F16 at Utah L 74-101",
+        "game_date": "1956-02-16",
+        "team_score": "74",
+        "opponent_score": "101",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "utah 1956-02-11: 1956-02-11",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1955-56-0020-SCORE",
+      "canonical_game_id": "CBBG-0210609",
+      "field_name": "score",
+      "source_value": "36-69",
+      "canonical_value": "36-60",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Both Sports Reference schedules and secondary series confirm Wyoming 60-36 on Feb 25; recommend canonical score.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1956-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/wyoming/men/1956-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/wy.shtml"
+      ],
+      "source_witness": {
+        "source_page": "124",
+        "raw_text": "F25 Wyoming L 36-69",
+        "game_date": "1956-02-25",
+        "team_score": "36",
+        "opponent_score": "69",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1956-57-0021-SCORE",
+      "canonical_game_id": "CBBG-0104881",
+      "field_name": "score",
+      "source_value": "39-57",
+      "canonical_value": "82-107",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "Both Sports Reference schedules give Utah 107-82; frozen UNM and secondary series give 57-39. Very large substantive score conflict, same date and winner; retain canonical provisionally under review, no contemporary report authenticated.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1957-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/utah/men/1957-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/ut.shtml"
+      ],
+      "source_witness": {
+        "source_page": "124",
+        "raw_text": "F14 Utah L 39-57",
+        "game_date": "1957-02-14",
+        "team_score": "39",
+        "opponent_score": "57",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "utah 1957-02-14: 82-107",
+      "residual_uncertainty": "Conflicting historical evidence; retain under review pending owner decision."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1957-58-0024-SCORE",
+      "canonical_game_id": "CBBG-0107523",
+      "field_name": "score",
+      "source_value": "77-55",
+      "canonical_value": "77-54",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Both Sports Reference schedules and secondary series confirm BYU 77-55, not 77-54. Recommend frozen source.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1958-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/brigham-young/men/1958-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/byu.shtml"
+      ],
+      "source_witness": {
+        "source_page": "124",
+        "raw_text": "M8 BYU L 55-77",
+        "game_date": "1958-03-08",
+        "team_score": "55",
+        "opponent_score": "77",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "byu 1958-03-08: 77-54",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1958-59-0014-SCORE",
+      "canonical_game_id": "CBBG-0175598",
+      "field_name": "score",
+      "source_value": "72-87",
+      "canonical_value": "72-81",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Secondary dated series agrees with Utah State reciprocal 81-72; frozen 87-72 differs. Recommend canonical, with secondary dependency caveat.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://mcubed.net/ncaab/series/nm/utst.shtml",
+        "https://utahstateaggies.com/sports/mens-basketball/opponent-history/new-mexico/93"
+      ],
+      "source_witness": {
+        "source_page": "124",
+        "raw_text": "F7 Utah State L 72-87",
+        "game_date": "1959-02-07",
+        "team_score": "72",
+        "opponent_score": "87",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "utah-state 1959-02-07: 72-81",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1959-60-0014-GAME_DATE",
+      "canonical_game_id": "CBBG-0221759",
+      "field_name": "game_date",
+      "source_value": "1960-01-29",
+      "canonical_value": "1960-01-30",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "Air Force official game center and secondary series give Jan 30, but Sports Reference Air Force schedule and frozen UNM say Jan 29. Retain canonical date provisionally under review; no contemporary report authenticated.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://goairforcefalcons.com/game-center/18186",
+        "https://www.sports-reference.com/cbb/schools/air-force/men/1960-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/af.shtml"
+      ],
+      "source_witness": {
+        "source_page": "124",
+        "raw_text": "J29 vs. Air Force 2 L 66-70",
+        "game_date": "1960-01-29",
+        "team_score": "66",
+        "opponent_score": "70",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Conflicting historical evidence; retain under review pending owner decision."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1961-62-0001-CBBG-0085662-GAME_DATE",
+      "canonical_game_id": "CBBG-0085662",
+      "field_name": "game_date",
+      "source_value": "1961-12-02",
+      "canonical_value": "1961-11-28",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Kansas State official game center and opponent history place 94-52 game on Nov 28. Recommend canonical date rather than Dec 2.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.kstatesports.com/game-center/6073",
+        "https://www.kstatesports.com/sports/mbball/opponent-history/new-mexico/107"
+      ],
+      "source_witness": {
+        "source_page": "124",
+        "raw_text": "D2 at Kansas State (6) L 52-94",
+        "game_date": "1961-12-02",
+        "team_score": "52",
+        "opponent_score": "94",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "kansas-state 1961-11-28: 1961-11-28",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1961-62-0003-SCORE",
+      "canonical_game_id": "CBBG-0071710",
+      "field_name": "score",
+      "source_value": "56-46",
+      "canonical_value": "56-45",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Contemporary Oregon Statesman Dec 9 1961 report and Roseburg News-Review scoreboard confirm Friday Dec 8 56-46 UNM victory, matching frozen source and secondary series. Recommend source over later 56-45 reciprocal guide.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1961-12-09/ed-1/seq-9/ocr/",
+        "https://oregonnews.uoregon.edu/lccn/2003260229/1961-12-09/ed-1/seq-7/",
+        "https://mcubed.net/ncaab/series/nm/or.shtml"
+      ],
+      "source_witness": {
+        "source_page": "124",
+        "raw_text": "D8 Oregon W 56-46",
+        "game_date": "1961-12-08",
+        "team_score": "56",
+        "opponent_score": "46",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "oregon 1961-12-08: 56-45",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1964-65-0026-SCORE",
+      "canonical_game_id": "CBBG-0107652",
+      "field_name": "score",
+      "source_value": "69-68",
+      "canonical_value": "70-67",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Both Sports Reference schedules and conference schedule give BYU 70-67; frozen and secondary series 69-68. Recommend canonical reciprocal score, preserve competing version.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1965-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/brigham-young/men/1965-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/byu.shtml"
+      ],
+      "source_witness": {
+        "source_page": "125",
+        "raw_text": "M6 at BYU (10) L 68-69",
+        "game_date": "1965-03-06",
+        "team_score": "68",
+        "opponent_score": "69",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "byu 1965-03-06: 70-67",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1965-66-0006-SCORE",
+      "canonical_game_id": "CBBG-0213873",
+      "field_name": "score",
+      "source_value": "41-72",
+      "canonical_value": "42-72",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Dated secondary series gives 72-42 UNM, agrees with canonical. No reciprocal assertion; recommend canonical provisionally, secondary dataset independence not established.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://mcubed.net/ncaab/series/nm/hawaii.shtml"
+      ],
+      "source_witness": {
+        "source_page": "125",
+        "raw_text": "D17 at Hawai’i W 72-41",
+        "game_date": "1965-12-17",
+        "team_score": "72",
+        "opponent_score": "41",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1965-66-0019-SCORE",
+      "canonical_game_id": "CBBG-0210727",
+      "field_name": "score",
+      "source_value": "64-104",
+      "canonical_value": "85-104",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Sports Reference UNM schedule and dated series give Wyoming 104-85, matching canonical. Recommend normalization of 64-104.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1966-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/wy.shtml"
+      ],
+      "source_witness": {
+        "source_page": "125",
+        "raw_text": "F18 at Wyoming L 64-104",
+        "game_date": "1966-02-18",
+        "team_score": "64",
+        "opponent_score": "104",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1970-71-0001-SCORE",
+      "canonical_game_id": "CBBG-0087463",
+      "field_name": "score",
+      "source_value": "53-66",
+      "canonical_value": "63-66",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Colorado official opponent history and season schedule plus secondary series agree 66-63 UNM. Normalize 66-53.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://cubuffs.com/sports/mens-basketball/opponent-history/new-mexico/30",
+        "https://cubuffs.com/sports/mens-basketball/schedule/1970-71",
+        "https://mcubed.net/ncaab/series/nm/co.shtml"
+      ],
+      "source_witness": {
+        "source_page": "125",
+        "raw_text": "D1 at Colorado W 66-53",
+        "game_date": "1970-12-01",
+        "team_score": "66",
+        "opponent_score": "53",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "colorado 1970-12-01: 63-66",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1970-71-0024-GAME_DATE",
+      "canonical_game_id": "CBBG-0210783",
+      "field_name": "game_date",
+      "source_value": "1971-02-27",
+      "canonical_value": "1971-02-26",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Dated series gives Feb 26 91-80 Wyoming win. Canonical agrees; recommend canonical provisionally, no direct reciprocal assertion or contemporary source authenticated.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://mcubed.net/ncaab/series/nm/wy.shtml"
+      ],
+      "source_witness": {
+        "source_page": "125",
+        "raw_text": "F27 Wyoming L 80-91",
+        "game_date": "1971-02-27",
+        "team_score": "80",
+        "opponent_score": "91",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1978-79-0021-SCORE",
+      "canonical_game_id": "CBBG-0107959",
+      "field_name": "score",
+      "source_value": "55-66",
+      "canonical_value": "65-66",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Both Sports Reference schedules and secondary series give UNM 66-65. Normalize 66-55.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1979-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/brigham-young/men/1979-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/byu.shtml"
+      ],
+      "source_witness": {
+        "source_page": "126",
+        "raw_text": "F9 BYU W 66-55",
+        "game_date": "1979-02-09",
+        "team_score": "66",
+        "opponent_score": "55",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "byu 1979-02-09: 65-66",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1978-79-0023-SCORE",
+      "canonical_game_id": "CBBG-0210889",
+      "field_name": "score",
+      "source_value": "66-73",
+      "canonical_value": "63-66",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Both Sports Reference schedules and secondary series give Wyoming 66-63. Secondary identifies overtime; do not change OT solely from score decision; flag for outlier/current evidence challenge.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1979-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/wyoming/men/1979-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/wy.shtml"
+      ],
+      "source_witness": {
+        "source_page": "126",
+        "raw_text": "F15 at Wyoming L 66-73",
+        "game_date": "1979-02-15",
+        "team_score": "66",
+        "opponent_score": "73",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1980-81-0001-SCORE",
+      "canonical_game_id": "CBBG-0087574",
+      "field_name": "score",
+      "source_value": "75-65",
+      "canonical_value": "77-65",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Colorado official opponent history and both Sports Reference schedules give 77-65; secondary agrees with frozen 75-65. Recommend canonical, preserve conflicting secondary version.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://cubuffs.com/sports/mens-basketball/opponent-history/new-mexico/30",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1981-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/colorado/men/1981-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/co.shtml"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "N28 Colorado L 65-75",
+        "game_date": "1980-11-28",
+        "team_score": "65",
+        "opponent_score": "75",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "colorado 1980-11-28: 77-65",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1981-82-0011-SCORE",
+      "canonical_game_id": "CBBG-0105493",
+      "field_name": "score",
+      "source_value": "65-71",
+      "canonical_value": "65-76",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Both Sports Reference schedules and secondary series agree Utah 71-65, not canonical 76-65. Recommend source.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1982-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/utah/men/1982-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/ut.shtml"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "J2 at Utah L 65-71",
+        "game_date": "1982-01-02",
+        "team_score": "65",
+        "opponent_score": "71",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "utah 1982-01-02: 65-76",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1982-83-0020-SCORE",
+      "canonical_game_id": "CBBG-0207406",
+      "field_name": "score",
+      "source_value": "81-90",
+      "canonical_value": "83-90",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Dated secondary series agrees with Hawaii reciprocal 90-83 UNM win; recommend canonical, preserving frozen 90-81.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://mcubed.net/ncaab/series/nm/hawaii.shtml",
+        "https://hawaiiathletics.com/sports/mens-basketball/opponent-history/university-of-new-mexico/69"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "F5 Hawai’i W 90-81",
+        "game_date": "1983-02-05",
+        "team_score": "90",
+        "opponent_score": "81",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "hawai-i 1983-02-05: 83-90",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1984-85-0010-GAME_DATE",
+      "canonical_game_id": "CBBG-0051060",
+      "field_name": "game_date",
+      "source_value": "1984-12-30",
+      "canonical_value": "1984-12-29",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Both Sports Reference schedules place Wisconsin 83-74 win Dec 29. Recommend canonical date.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1985-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/wisconsin/men/1985-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "D30 Wisconsin Lobo Inv L 74-83",
+        "game_date": "1984-12-30",
+        "team_score": "74",
+        "opponent_score": "83",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "wisconsin 1984-12-29: 1984-12-29",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1985-86-0013-SCORE",
+      "canonical_game_id": "CBBG-0105598",
+      "field_name": "score",
+      "source_value": "71-68",
+      "canonical_value": "71-58",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Both Sports Reference schedules and secondary series confirm UNM 71-58; recommend canonical.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1986-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/utah/men/1986-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/ut.shtml"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "J2 Utah W 71-68",
+        "game_date": "1986-01-02",
+        "team_score": "71",
+        "opponent_score": "68",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "utah 1986-01-02: 71-58",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1985-86-0027-GAME_DATE",
+      "canonical_game_id": "CBBG-0207456",
+      "field_name": "game_date",
+      "source_value": "1986-02-27",
+      "canonical_value": "1986-02-28",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "UNM Sports Reference schedule, WAC schedule and secondary dated series agree Feb 27 65-64. Hawaii official schedule and opponent history give Feb 28. Recommend frozen source date with competing official version retained.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1986-schedule.html",
+        "https://www.sports-reference.com/cbb/conferences/wac/men/1986-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/hawaii.shtml",
+        "https://hawaiiathletics.com/sports/mens-basketball/schedule/1985-1986"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "F27 Hawai’i W 65-64",
+        "game_date": "1986-02-27",
+        "team_score": "65",
+        "opponent_score": "64",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "hawai-i 1986-02-28: 1986-02-28",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1987-88-0027-GAME_DATE",
+      "canonical_game_id": "CBBG-0207485",
+      "field_name": "game_date",
+      "source_value": "1988-02-14",
+      "canonical_value": "1988-02-13",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Both Sports Reference schedules and WAC schedule date UNM 71-50 win Feb 13. Recommend canonical.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1988-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/hawaii/men/1988-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "F14 Hawai’i W 71-50",
+        "game_date": "1988-02-14",
+        "team_score": "71",
+        "opponent_score": "50",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "hawai-i 1988-02-13: 1988-02-13",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1990-91-0024-SCORE",
+      "canonical_game_id": "CBBG-0211064",
+      "field_name": "score",
+      "source_value": "85-82",
+      "canonical_value": "85-83",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Both Sports Reference schedules and secondary series give UNM 85-83, not 85-82. Wyoming older media-guide search excerpt corroborates OT, as frozen source already indicates; no OT change.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1991-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/wyoming/men/1991-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/wy.shtml"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "F9 at Wyoming Wot 85-82",
+        "game_date": "1991-02-09",
+        "team_score": "85",
+        "opponent_score": "82",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "No reciprocal assertion is yet available.",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1992-93-0028-GAME_DATE",
+      "canonical_game_id": "CBBG-0179696",
+      "field_name": "game_date",
+      "source_value": "1993-03-11",
+      "canonical_value": "1993-03-10",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Both Sports Reference schedules give March 11 WAC tournament game 72-48, not March 10. Recommend source date.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1993-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/fresno-state/men/1993-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "M11 vs. Fresno State 1 WAC W 72-48",
+        "game_date": "1993-03-11",
+        "team_score": "72",
+        "opponent_score": "48",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "fresno-state 1993-03-10: 1993-03-10",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1994-95-0015-SCORE",
+      "canonical_game_id": "CBBG-0178412",
+      "field_name": "score",
+      "source_value": "66-71",
+      "canonical_value": "68-71",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "UNM Sports Reference and WAC schedule give 71-68, agreeing with CSU reciprocal. Normalize 71-66.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1995-schedule.html",
+        "https://www.sports-reference.com/cbb/conferences/wac/men/1995-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "128",
+        "raw_text": "J12 Colorado State W 71-66",
+        "game_date": "1995-01-12",
+        "team_score": "71",
+        "opponent_score": "66",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "colorado-state 1995-01-12: 68-71",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1996-97-0027-GAME_DATE",
+      "canonical_game_id": "CBBG-0108422",
+      "field_name": "game_date",
+      "source_value": "1997-02-28",
+      "canonical_value": "1997-02-27",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Both Sports Reference schedules and dated series give Feb 27 90-48 UNM win. Recommend canonical date.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1997-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/brigham-young/men/1997-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/byu.shtml"
+      ],
+      "source_witness": {
+        "source_page": "129",
+        "raw_text": "F28 [11] at BYU W 90-48",
+        "game_date": "1997-02-28",
+        "team_score": "90",
+        "opponent_score": "48",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "byu 1997-02-27: 1997-02-27",
+      "residual_uncertainty": "Draft recommendation; preserve competing source evidence. Secondary dataset orientations not independent; permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "ACCOMPLISHMENTS-NEW-MEXICO",
+      "field_name": "program_accomplishments",
+      "source_value": "{\"best_finish_key\":\"SWEET_SIXTEEN\",\"best_finish_year\":\"1974\",\"conference_regular_season_championships\":\"12\",\"conference_tournament_championships\":\"7\",\"final_four_appearances\":\"0\",\"national_championships\":\"0\",\"ncaa_tournament_appearances\":\"17\"}",
+      "canonical_value": "{\"best_finish_key\":\"SWEET_SIXTEEN\",\"best_finish_year\":1974,\"final_four_appearances\":0,\"national_championships\":0,\"ncaa_tournament_appearances\":17}",
+      "proposed_action": "VERIFY_REFERENCE_VALUES",
+      "resolution_basis": "Recommend existing frozen accomplishments through 2025-26: 17 NCAA appearances (UNM March 16 2025 official preview), zero national championships and Final Fours, best finish Sweet Sixteen 1974 (existing canonical and frozen agreement; NCAA historical stage accounting preserved). Seven conference tournament titles: WAC 1993/1996 (UNM 2008 official preview) and MW 2005/2012/2013/2014/2024 (UNM March 16 2024 official recap). Twelve regular-season titles: five WAC, five MW (UNM March 4 2025 contemporary release counts ten across these two leagues only), plus 1943-44 and 1944-45 Border Conference titles (UNM official Hall of Honor articles for Blanco White and Woody Clements explicitly establish championship and first place respectively). The modern release's '10th overall' conflicts with all-history inclusion of early Border championships; recommend 12 under accepted INCEPTION+ scope, retain explicit source distinction. 2025-26 ended NIT semifinal, no additional title.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://golobos.com/news/2025/03/16/new-mexico-to-meet-marquette-in-cleveland-in-ncaa-first-round",
+        "https://golobos.com/news/2008/03/10/209061418",
+        "https://golobos.com/news/2024/03/16/new-mexico-wins-mountain-west-championship-with-68-61-win-over-san-diego-state",
+        "https://golobos.com/news/2025/03/4/lobos-earn-mountain-west-regular-season-title-with-71-67-win-at-nevada",
+        "https://golobos.com/news/2014/01/01/gen-20140101128",
+        "https://golobos.com/news/2013/12/31/gen-20140101185",
+        "https://golobos.com/news/2026/04/3/lobos-nit-run-ends-in-semifinal-loss-to-tulsa"
+      ],
+      "residual_uncertainty": "Modern institutional headline count excludes two independently attested Border titles; all-history convention recommended. Existing best-finish and zero values carried from frozen and canonical agreement, not independent NCAA bracket reconstruction this turn."
+    },
+    {
+      "decision_id": "PUBLICATION-NEW-MEXICO",
+      "field_name": "public_page_enabled",
+      "source_value": "No",
+      "canonical_value": "Yes",
+      "proposed_action": "ENABLE_PUBLIC_PAGE",
+      "resolution_basis": "Recommend ordinary publication of accepted INCEPTION+ 2,891 source games only after exact recommendation rehearsal, explicit Gate 1, sealed apply, independent verification, exact Preview Gate 2 approval and Production proof. This recommendation creates no publication authority.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json"
+      ],
+      "residual_uncertainty": "All ordinary gates and historical review remain mandatory."
+    }
+  ],
+  "remaining_count": 0,
+  "remaining_decision_ids": [],
+  "limitations": [
+    "Coverage only, not mature recommendation-map readiness. Prior tranche patch audit, complete deterministic challenge and actual permanent map parser/rehearsal required.",
+    "Two historical fields recommended LEAVE_UNRESOLVED. Secondary-source dependencies and source/canonical competing versions preserved.",
+    "2026-27 record book PDF retrieval and Oregon PDF screenshot failed; relied on accessible contemporary reports and HTML sources, not claimed visual PDF verification. Oregon contemporary report overrides later reciprocal score.",
+    "Existing frozen and canonical NCAA best finish/zero values carried forward; no independent historical bracket reconstruction this turn. Modern official total 10 vs all-history 12 explained with two first-party wartime witnesses.",
+    "Raw plan SHA256 bound to runner manifest but not locally recomputed. No historical mutations, gate approvals or release."
+  ]
+}
