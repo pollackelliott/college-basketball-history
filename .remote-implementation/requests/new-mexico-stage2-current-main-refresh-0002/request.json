@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "new-mexico-stage2-current-main-refresh-0002",
+  "school_key": "new-mexico",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "previous_control_state_commit": "7ca872f1f90705d7b64ce3c1c962255b79da38b3",
+  "previous_control_state_sha256": "b6e823dc8134800854448232ea86811b4b1fbe26dbb27517ab75bdf5ec7d4214",
+  "expected_protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "target_branch": "data/new-mexico-onboarding",
+  "target_sha": "ed9c50530794051017f147715c0a5fd3bf509218",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/new-mexico/new-mexico-phase0-0001/successor-manifest.json",
+    "sha256": "d3ee4d7ca76c400fbf5b9ea289449953a5a71ce9e2a891647a8d34a8ae0ff830"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/new-mexico/new-mexico-stage2-opponent-display-0001/successor-manifest.json",
+    "sha256": "2af7a3a290fec1bc283d101cc1d51f3852ba1ea064fa302b61ea57832b849274"
+  },
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/new-mexico/new-mexico-stage2-current-main-refresh-0001/successor-manifest.json",
+    "sha256": "caaa0281afa6658e44ef6d823dbf7a8d17c7925da9da2c4f1d3fd45278c00465"
+  },
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "creation_provenance": {
+    "origin": "New Mexico same-phase Stage 2 continuation after PR #761 exact candidate runtime and authenticated merge parents.",
+    "authorization": "One guarded disjoint current-main refresh, preserve exact six-file package, INCEPTION+ scope, immutable Freezes and semantic snapshot; require independent fresh verification. No phase continuation because the decision universe changed; no proposal, owner gates, sealed apply or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": true,
+    "stage2_opponent_display_normalize": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "phase0_scope_supersession": false,
+    "release_presentation_refresh": false,
+    "stage2_current_program_key_rebase": false,
+    "expansion_phase0": false,
+    "expansion_rebootstrap_from_freeze": false
+  },
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "Existing owner-authorized Stage 2; exact-head validated tooling-only PR #761 merged. Three main-only tooling paths and ten target-only paths disjoint at common base d629828f4024ce96d09948602e344134d2282ca9. Require permanent exact disjoint-path proof."
+  }
+}
