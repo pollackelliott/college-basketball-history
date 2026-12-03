@@ -1,49 +1,52 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "air-force-release-production-proof-0001",
-  "school_key": "air-force",
-  "operation": "RELEASE_PRODUCTION_PROOF",
-  "previous_control_state_commit": "d49b8b44bc3f72c16ad912b67b36e5b7c819c9fc",
-  "previous_control_state_sha256": "db6e24b06cea3757157dd7f50a3cbe0911c88460b56d3a29d36ed8976c5093fd",
-  "expected_protected_main_sha": "8ef5af5f6e5b9eae9933c59e2ccc03d736dd139d",
-  "target_branch": "data/air-force-onboarding",
-  "target_sha": "3b512ac11dadb0cb7cc6a940f1566491dd3330f6",
-  "pr_number": 759,
-  "merge_sha": "8ef5af5f6e5b9eae9933c59e2ccc03d736dd139d",
-  "owner_gate_2_checkpoint": {
-    "path": ".remote-implementation/checkpoints/air-force/air-force-release-gate2-approval-0001/checkpoint-manifest.json",
-    "sha256": "357bb2d2731b4d1f063730778cc30adead13d7bfcdaf254407ed898a538b3a05"
+  "request_id": "new-mexico-stage1-0001",
+  "school_key": "new-mexico",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "b48e8b748e23c84589ae6b7b8848ab2c8bcab796",
+  "previous_control_state_sha256": "3f02063855591ff2e7f6783995a885b532386b823a8083355a76546724931aea",
+  "expected_protected_main_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "research_checkpoint": {
+    "sha256": "72392219e7adb8298dd79787040d2a266826f3dee9be124a499b63a1b582510f",
+    "research_base_sha": "242370fc551fd749c157c74d92917ddfafbe40e0",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "b48e8b748e23c84589ae6b7b8848ab2c8bcab796",
+      "path_prefix": ".remote-implementation/transports/new-mexico/new-mexico-stage1-0001/part-",
+      "part_count": 23
+    }
   },
-  "owner_gate_2_verification": {
-    "path": ".remote-implementation/verifications/air-force/air-force-release-gate2-approval-0001/gate2-approval-verification.json",
-    "sha256": "208bb6bd5ac6a47f5ec386030e0a47b24f95c2ada648ca72bd6f11c0c9a9ccea"
-  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null,
   "creation_provenance": {
-    "origin": "Same serialized Air Force Implementation lane. Explicit owner Gate 2 approval, including the narrowly authorized temporary Home Arena History presentation exception, independently verified PASS. Exact merge packet executed using GitHub connector merge method merge and expected head SHA. Returned merge 8ef5af5f6e5b9eae9933c59e2ccc03d736dd139d independently matched protected main and exact two parents.",
-    "authorization": "Authorize only the packet-bound read-only RELEASE_PRODUCTION_PROOF for PR #759 and exact merge 8ef5af5f6e5b9eae9933c59e2ccc03d736dd139d with first parent db575b1533f194e83936b330c81ed6967e361106 and second parent 3b512ac11dadb0cb7cc6a940f1566491dd3330f6. Require permanent merged-main validation, exact-SHA Vercel Production success, complete target and changed public JSON equivalence, and independent fresh verification. The two temporary arena presentation defects remain mandatory correction and final Production verification obligations of existing maintenance, not a waiver of Production proof. No additional merge, gate, mutation or other Implementation lane."
+    "origin": "Owner-designated New Mexico ordinary complete-institutional Stage 7 immutable Research Freeze checkpoint 0032, research HEAD ec2945fd85e6ebded5b3ae2ae1e6edc7fc1834cd. All 14 manifested members and four XZ parts authenticated; original 1,000,402-byte six-file ZIP reconstructed and independently SHA-256 verified. Supported base64 transport roundtrip verified at b48e8b748e23c84589ae6b7b8848ab2c8bcab796. 2891 competitive games; 1899-00 inception, 2025-26 cutoff, INCEPTION+ accepted scope (explicit November 28, 2026 supersession), NON_D1 owner scan APPROVED, Stage 6 self-challenge PASS.",
+    "authorization": "Owner explicitly authorized New Mexico as sole serialized ordinary Complete Institutional Implementation school, with current-main rebase and Stage 1 inventory as first authorized boundary. Perform permanent read-only full reconciliation inventory, preserve frozen historical meaning, accepted scope and legacy Freeze chronology authority. No tracked Phase 0, Stage 2, Gate 1, Gate 2, maintenance, recovery, release, or protected-main mutation in this request."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": false,
-    "phase0_scope_supersession": false,
-    "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": true,
-    "release_readiness": false,
+    "phase0": false,
+    "recovery": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
     "venue_identity_maintenance": false,
-    "release_presentation_refresh": false
+    "phase0_scope_supersession": false,
+    "release_presentation_refresh": false,
+    "expansion_phase0": false,
+    "expansion_rebootstrap_from_freeze": false,
+    "stage2_current_program_key_rebase": false
   }
 }
