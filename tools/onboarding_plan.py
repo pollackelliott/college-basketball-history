@@ -1910,6 +1910,91 @@ def _durable_duplicate_identity_authority(method: str) -> bool:
     )
 
 
+def _conditional_identity_discrepancies(
+    *,
+    school_key: str,
+    season: str,
+    source: dict[str, str],
+    candidate: dict[str, str],
+    assertions_by_game: dict[str, list[dict[str, str]]],
+    existing_discrepancy_keys: set[tuple[str, str, str]],
+) -> list[dict[str, Any]]:
+    """Use the same field review contract for every offered canonical identity."""
+    candidate_id = candidate["canonical_game_id"]
+    rows: list[dict[str, Any]] = []
+    for (
+        field_name,
+        source_value,
+        canonical_value,
+    ) in ingest_school.discrepancy_candidates(
+        source,
+        candidate,
+    ):
+        key = (candidate_id, field_name, school_key)
+        if key in existing_discrepancy_keys:
+            continue
+        competing = []
+        agreement_count = 0
+        for assertion in assertions_by_game.get(candidate_id, []):
+            if assertion.get("source_program_key") == school_key:
+                continue
+            value = _assertion_value(assertion, candidate, field_name)
+            assertion_date = assertion.get("game_date", "") or "[unknown]"
+            competing.append(
+                f"{assertion.get('source_program_key','?')} "
+                f"{assertion_date}: {value or '[blank]'}"
+            )
+            if value == canonical_value:
+                agreement_count += 1
+        recommended = (
+            "KEEP_CANONICAL" if agreement_count else "LEAVE_UNRESOLVED"
+        )
+        rows.append(
+            {
+                "decision_id": _decision_id(
+                    "CONDITIONAL-DISCREPANCY",
+                    source.get("source_game_id", ""),
+                    candidate_id,
+                    field_name,
+                ),
+                "category": "conditional_discrepancy",
+                "applies_if_identity_decision": (
+                    f"MATCH_CANONICAL:{candidate_id}"
+                ),
+                "source_game_id": source.get("source_game_id", ""),
+                "canonical_game_id": candidate_id,
+                "season_label": season,
+                **_date_fields(
+                    source.get("game_date", ""),
+                    candidate.get("game_date", ""),
+                ),
+                "matchup": (
+                    f"{candidate['team_a_key']} vs {candidate['team_b_key']}"
+                ),
+                "field_name": field_name,
+                "source_value": source_value,
+                "canonical_value": canonical_value,
+                "relevant_evidence": (
+                    "; ".join(competing)
+                    or "No reciprocal assertion is yet available."
+                ),
+                "recommended_action": recommended,
+                "allowed_actions": sorted(
+                    DISCREPANCY_ACTIONS | {"NOT_APPLICABLE"}
+                ),
+                "decision": "PENDING",
+                "resolution_basis": "",
+                "canonical_patch_json": "{}",
+                "source_patch_json": "{}",
+                "notes": (
+                    "Applies only if the owner selects this canonical "
+                    "identity; otherwise approval seals it NOT_APPLICABLE."
+                ),
+            }
+        )
+    return rows
+
+
 def _represent_confident_identity_collisions(
     *,
     school_key: str,
@@ -1920,7 +2005,9 @@ def _represent_confident_identity_collisions(
     assertions_by_game: dict[str, list[dict[str, str]]],
     planned_target_canonical_ids: set[str],
     candidate_identity_source_ids_by_canonical: dict[str, set[str]],
-) -> tuple[list[dict[str, Any]], list[dict[str, Any]], int]:
+    canonical_index: dict[tuple[str, str, str], list[dict[str, str]]],
+    existing_discrepancy_keys: set[tuple[str, str, str]],
+) -> tuple[list[dict[str, Any]], list[dict[str, Any]], int, int]:
     """Turn unsafe many-to-one CONFIDENT target matches into coupled identity review.
 
     Existing durable target-assertion / curated assertion-link authority is preserved
@@ -1931,6 +2018,7 @@ def _represent_confident_identity_collisions(
     collision_groups: list[dict[str, Any]] = []
     blockers: list[dict[str, Any]] = []
     converted_discrepancies = 0
+    additional_discrepancies = 0
 
     for canonical_game_id, raw_members in sorted(confident_matches_by_canonical.items()):
         members_by_source = {
@@ -1987,10 +2075,7 @@ def _represent_confident_identity_collisions(
                 )
             )
 
-        candidate_ids, candidate_dates, evidence = _identity_candidates(
-            [canonical],
-            assertions_by_game,
-        )
+        _, _, evidence = _identity_candidates([canonical], assertions_by_game)
         match_action = f"MATCH_CANONICAL:{canonical_game_id}"
         collision_evidence = (
             "Unsafe confident many-to-one target identity collision. Distinct target "
@@ -2007,7 +2092,34 @@ def _represent_confident_identity_collisions(
 
         for source_id in source_ids:
             source = sources_by_id[source_id]
-            candidate_identity_source_ids_by_canonical[canonical_game_id].add(source_id)
+            team_a, team_b = ingest_school.ordered_pair(
+                school_key, source.get("normalized_opponent_key", "").strip()
+            )
+            season = source.get("season_label", "").strip()
+            # Preserve the ordinary same-pair/season review universe when
+            # demoting a heuristic confident match to coupled review.
+            candidates_by_id = {canonical_game_id: canonical}
+            for candidate in canonical_index.get((team_a, team_b, season), []):
+                candidates_by_id.setdefault(candidate["canonical_game_id"], candidate)
+            alternatives = list(candidates_by_id.values())
+            candidate_ids, candidate_dates, alternative_evidence = _identity_candidates(
+                alternatives, assertions_by_game
+            )
+            for candidate in alternatives:
+                candidate_id = candidate["canonical_game_id"]
+                candidate_identity_source_ids_by_canonical[candidate_id].add(source_id)
+                if candidate_id == canonical_game_id:
+                    continue
+                rows = _conditional_identity_discrepancies(
+                    school_key=school_key,
+                    season=season,
+                    source=source,
+                    candidate=candidate,
+                    assertions_by_game=assertions_by_game,
+                    existing_discrepancy_keys=existing_discrepancy_keys,
+                )
+                decisions.extend(rows)
+                additional_discrepancies += len(rows)
             decisions.append(
                 {
                     "decision_id": _decision_id("IDENTITY", source_id),
@@ -2026,9 +2138,15 @@ def _represent_confident_identity_collisions(
                         f"{source.get('opponent_score','')}"
                     ),
                     "canonical_value": candidate_ids,
-                    "relevant_evidence": collision_evidence,
+                    "relevant_evidence": collision_evidence + (
+                        "; Eligible existing alternatives: " + alternative_evidence
+                        if len(alternatives) > 1 else ""
+                    ),
                     "recommended_action": "REVIEW_REQUIRED",
-                    "allowed_actions": [match_action, "FORCE_NEW"],
+                    "allowed_actions": [
+                        f"MATCH_CANONICAL:{candidate_id}"
+                        for candidate_id in candidates_by_id
+                    ] + ["FORCE_NEW"],
                     "decision": "PENDING",
                     "resolution_basis": "",
                     "canonical_patch_json": "{}",
@@ -2050,7 +2168,7 @@ def _represent_confident_identity_collisions(
                     "notes": (
                         "Generated by the generic confident-collision fail-closed path. "
                         "Exactly one coupled target identity may retain the existing "
-                        "canonical game; the other distinct row(s) must split. If this "
+                        "canonical game; the other distinct row(s) must select an eligible alternative or split. If this "
                         "row retains the canonical identity, conditional discrepancies "
                         "and their canonical_patch_json authority may repair hybrid "
                         "canonical fields supported by the source evidence. Do not invent "
@@ -2098,7 +2216,7 @@ def _represent_confident_identity_collisions(
             }
         )
 
-    return collision_groups, blockers, converted_discrepancies
+    return collision_groups, blockers, converted_discrepancies, additional_discrepancies
 
 
 def _identity_cardinality_constraints(
@@ -4473,77 +4591,16 @@ def build_plan(
                 if projected_patch:
                     projected_source = dict(source)
                     projected_source.update(projected_patch)
-                for (
-                    field_name,
-                    source_value,
-                    canonical_value,
-                ) in ingest_school.discrepancy_candidates(
-                    projected_source,
-                    candidate,
-                ):
-                    key = (candidate_id, field_name, school_key)
-                    if key in existing_discrepancy_keys:
-                        continue
-                    conditional_conflicts += 1
-                    competing = []
-                    agreement_count = 0
-                    for assertion in assertions_by_game.get(candidate_id, []):
-                        if assertion.get("source_program_key") == school_key:
-                            continue
-                        value = _assertion_value(assertion, candidate, field_name)
-                        assertion_date = assertion.get("game_date", "") or "[unknown]"
-                        competing.append(
-                            f"{assertion.get('source_program_key','?')} "
-                            f"{assertion_date}: {value or '[blank]'}"
-                        )
-                        if value == canonical_value:
-                            agreement_count += 1
-                    recommended = (
-                        "KEEP_CANONICAL" if agreement_count else "LEAVE_UNRESOLVED"
-                    )
-                    decisions.append(
-                        {
-                            "decision_id": _decision_id(
-                                "CONDITIONAL-DISCREPANCY",
-                                source.get("source_game_id", ""),
-                                candidate_id,
-                                field_name,
-                            ),
-                            "category": "conditional_discrepancy",
-                            "applies_if_identity_decision": (
-                                f"MATCH_CANONICAL:{candidate_id}"
-                            ),
-                            "source_game_id": source.get("source_game_id", ""),
-                            "canonical_game_id": candidate_id,
-                            "season_label": season,
-                            **_date_fields(
-                                source.get("game_date", ""),
-                                candidate.get("game_date", ""),
-                            ),
-                            "matchup": (
-                                f"{candidate['team_a_key']} vs {candidate['team_b_key']}"
-                            ),
-                            "field_name": field_name,
-                            "source_value": source_value,
-                            "canonical_value": canonical_value,
-                            "relevant_evidence": (
-                                "; ".join(competing)
-                                or "No reciprocal assertion is yet available."
-                            ),
-                            "recommended_action": recommended,
-                            "allowed_actions": sorted(
-                                DISCREPANCY_ACTIONS | {"NOT_APPLICABLE"}
-                            ),
-                            "decision": "PENDING",
-                            "resolution_basis": "",
-                            "canonical_patch_json": "{}",
-                            "source_patch_json": "{}",
-                            "notes": (
-                                "Applies only if the owner selects this canonical "
-                                "identity; otherwise approval seals it NOT_APPLICABLE."
-                            ),
-                        }
-                    )
+                candidate_discrepancies = _conditional_identity_discrepancies(
+                    school_key=school_key,
+                    season=season,
+                    source=projected_source,
+                    candidate=candidate,
+                    assertions_by_game=assertions_by_game,
+                    existing_discrepancy_keys=existing_discrepancy_keys,
+                )
+                decisions.extend(candidate_discrepancies)
+                conditional_conflicts += len(candidate_discrepancies)
             continue
 
         if status == ingest_school.NEW_GAME:
@@ -4619,6 +4676,7 @@ def build_plan(
         identity_collision_groups,
         identity_collision_blockers,
         converted_collision_discrepancies,
+        additional_collision_discrepancies,
     ) = _represent_confident_identity_collisions(
         school_key=school_key,
         decisions=decisions,
@@ -4630,6 +4688,8 @@ def build_plan(
         candidate_identity_source_ids_by_canonical=(
             candidate_identity_source_ids_by_canonical
         ),
+        canonical_index=canonical_index,
+        existing_discrepancy_keys=existing_discrepancy_keys,
     )
     if identity_collision_blockers:
         blockers.extend(
@@ -4645,7 +4705,9 @@ def build_plan(
         identity_counts[ingest_school.CONFIDENT] -= converted_collision_source_count
         identity_counts[ingest_school.REVIEW] += converted_collision_source_count
         predicted_conflicts -= converted_collision_discrepancies
-        conditional_conflicts += converted_collision_discrepancies
+        conditional_conflicts += (
+            converted_collision_discrepancies + additional_collision_discrepancies
+        )
 
     identity_cardinality_constraints = _identity_cardinality_constraints(
         confident_matches_by_canonical=confident_matches_by_canonical,

@@ -317,6 +317,61 @@ jobs:
               elif (last.get('operation') == 'STAGE2_CENSUS'
                     and last.get('stage2_status') == 'CAPABILITY_CENSUS_READY'
                     and last.get('fresh_runner_verification') == 'PASS'
+                    and last.get('remote_stage2_census_equivalence') == 'PASS'
+                    and os.environ['PR_HEAD_REF'].startswith(
+                        'tooling/stage2-collision-alternatives-')):
+                  # A missing allowed action is visible before a valid map exists.
+                  # Authenticate a completed census, not a manufactured blocked proposal.
+                  mode = 'VERIFIED_COLLISION_CENSUS'
+                  checkpoint = str(last.get('checkpoint_manifest_path') or '')
+                  school = str(last.get('school_key') or '')
+                  expected_main = str(last.get('protected_main_sha') or '')
+                  request = json.loads(
+                      Path('control/.remote-implementation/request.json').read_text()
+                  )
+                  if (state.get('lifecycle_state') != 'IDLE'
+                          or state.get('transaction_state') != 'COMPLETE'
+                          or state.get('recovery_required') is not False
+                          or not re.fullmatch(r'[a-z0-9][a-z0-9-]*', school)
+                          or not valid_sha(expected_main)
+                          or checkpoint != '.remote-implementation/checkpoints/'
+                              + school + '/' + str(last.get('request_id') or '')
+                              + '/checkpoint-manifest.json'
+                          or '..' in Path(checkpoint).parts
+                          or request.get('operation') != 'STAGE2_CENSUS'
+                          or request.get('request_id') != last.get('request_id')
+                          or request.get('request_id') not in state.get('accepted_request_ids', [])
+                          or request.get('school_key') != school
+                          or request.get('target_branch') != last.get('target_branch')
+                          or request.get('target_sha') != last.get('target_sha')
+                          or request.get('expected_protected_main_sha') != expected_main
+                          or (request.get('authority') or {}).get('stage2_census') is not True
+                          or (request.get('authority') or {}).get('owner_gate_1') is not False
+                          or (request.get('authority') or {}).get('owner_gate_2') is not False):
+                      fail('collision replay requires exact completed census authority')
+                  raw = (Path('control') / checkpoint).read_bytes()
+                  if hashlib.sha256(raw).hexdigest() != last.get('checkpoint_manifest_sha256'):
+                      fail('collision census manifest hash mismatch')
+                  manifest = json.loads(raw)
+                  if (manifest.get('kind') != 'REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT'
+                          or manifest.get('stage2_status') != 'CAPABILITY_CENSUS_READY'
+                          or any(manifest.get(k) != last.get(k) for k in (
+                              'request_id', 'school_key', 'target_branch', 'target_sha',
+                              'protected_main_sha', 'decision_universe_sha256',
+                              'capability_census_sha256'))
+                          or manifest.get('integration_freeze_sha256')
+                              != request.get('integration_freeze_sha256')
+                          or (manifest.get('preflight') or {}).get('blocker_count') != 0):
+                      fail('collision census manifest does not bind verified operation')
+                  plan_raw = (Path('control') / checkpoint).with_name('plan.json').read_bytes()
+                  if hashlib.sha256(plan_raw).hexdigest() != (
+                          manifest.get('artifact_sha256') or {}).get('plan.json'):
+                      fail('collision census plan hash mismatch')
+                  if not json.loads(plan_raw).get('identity_collision_groups'):
+                      fail('collision-specific candidate route requires an actual collision group')
+              elif (last.get('operation') == 'STAGE2_CENSUS'
+                    and last.get('stage2_status') == 'CAPABILITY_CENSUS_READY'
+                    and last.get('fresh_runner_verification') == 'PASS'
                     and last.get('remote_stage2_census_equivalence') == 'PASS'):
                   mode = 'LIVE_PROPOSAL_AFTER_CENSUS'
                   checkpoint = str(last.get('checkpoint_manifest_path') or '')
@@ -1393,6 +1448,128 @@ jobs:
           print('TRACKED_STAGE2_MUTATION=NONE')
           PY
 
+      - name: Replay exact verified collision census with candidate tooling
+        if: >-
+          github.event_name == 'pull_request' &&
+          steps.authority.outputs.mode == 'VERIFIED_COLLISION_CENSUS'
+        shell: bash
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import json
+          import subprocess
+          import sys
+          from pathlib import Path
+
+          candidate = Path('candidate').resolve()
+          control = Path('control').resolve()
+          sys.path.insert(0, str(candidate / 'tools'))
+          from remote_implementation_stage2_census import (
+              add_existing_onboarding_worktree, run_stage2_census_tool,
+              verify_phase0_authority,
+          )
+          from stage2_candidate_runtime_rehearsal import (
+              candidate_changed_paths, validate_candidate_scope,
+          )
+
+          request = json.loads(
+              (control / '.remote-implementation/request.json').read_text()
+          )
+          manifest_path = control / '${{ steps.authority.outputs.proposal_checkpoint_path }}'
+          manifest = json.loads(manifest_path.read_text())
+          old_plan = json.loads(manifest_path.with_name('plan.json').read_text())
+          candidate_sha = '${{ steps.authority.outputs.candidate_sha }}'
+          control_commit = '${{ steps.authority.outputs.control_commit }}'
+          paths, scoped_main = candidate_changed_paths(
+              candidate, request['expected_protected_main_sha'], candidate_sha,
+          )
+          validate_candidate_scope(paths)
+          assert scoped_main == request['expected_protected_main_sha']
+          authority = verify_phase0_authority(request, control_commit, source_repo=control)
+          assert authority['phase0_target_sha'] == request['target_sha']
+          worktree = add_existing_onboarding_worktree(
+              request['target_branch'], request['target_sha'], request['school_key'],
+              source_repo=candidate,
+          )
+          out = Path('/tmp/stage2-candidate-runtime-rehearsal')
+          try:
+              result = run_stage2_census_tool(
+                  worktree, request['school_key'], authority['freeze_bytes'], out,
+                  tool_repo=candidate,
+                  phase0_preview_bytes=authority.get('phase0_preview_bytes'),
+              )
+              new_plan = json.loads((worktree / '.onboarding' / request['school_key']
+                                     / 'plan.json').read_text())
+          finally:
+              subprocess.run(['git', '-C', str(candidate), 'worktree', 'remove',
+                              '--force', str(worktree)], check=True)
+          assert result['stage2_status'] == 'CAPABILITY_CENSUS_READY'
+          proof = result['tracked_mutation_proof']
+          assert proof['tracked_stage2_mutation'] == 'NONE'
+          assert proof['before_head_sha'] == proof['after_head_sha'] == request['target_sha']
+          assert proof['before_tree_sha'] == proof['after_tree_sha'] == manifest['target_tree_sha']
+          assert new_plan['identity_collision_groups'] == old_plan['identity_collision_groups']
+          old = {r['decision_id']: r for r in old_plan['decisions']}
+          new = {r['decision_id']: r for r in new_plan['decisions']}
+          assert set(old) <= set(new), 'candidate removed an existing decision'
+          expanded = []
+          for key, row in old.items():
+              after = new[key]
+              if row['category'] == 'publication':
+                  # Only the generated conditional-discrepancy count may change.
+                  # Keep publication authority, actions, and all other evidence exact.
+                  prior_count = old_plan['summary']['conditional_discrepancies']
+                  next_count = new_plan['summary']['conditional_discrepancies']
+                  added_conditional = sum(
+                      new[k]['category'] == 'conditional_discrepancy'
+                      for k in set(new) - set(old)
+                  )
+                  assert next_count == prior_count + added_conditional
+                  prior_suffix = f'{prior_count:,} conditional discrepancies.'
+                  next_suffix = f'{next_count:,} conditional discrepancies.'
+                  assert row['relevant_evidence'].endswith(prior_suffix), key
+                  expected = dict(row)
+                  expected['relevant_evidence'] = (
+                      row['relevant_evidence'][:-len(prior_suffix)] + next_suffix
+                  )
+                  assert expected == after, 'publication authority changed: ' + key
+                  continue
+              if not row.get('confident_collision_canonical_game_id'):
+                  assert row == after, 'unrelated decision changed: ' + key
+                  continue
+              before_actions = set(row['allowed_actions'])
+              after_actions = set(after['allowed_actions'])
+              assert before_actions <= after_actions, key
+              added = sorted(after_actions - before_actions)
+              assert all(a.startswith('MATCH_CANONICAL:') for a in added), key
+              if added:
+                  expanded.append({'decision_id': key, 'added_actions': added})
+          assert expanded, 'candidate did not expand collision identity alternatives'
+          for key in set(new) - set(old):
+              row = new[key]
+              assert row['category'] == 'conditional_discrepancy', key
+              assert any(
+                  item['decision_id'] == 'IDENTITY-' + row['source_game_id']
+                  and row['applies_if_identity_decision'] in item['added_actions']
+                  for item in expanded
+              ), key
+          summary = {
+              'kind': 'VERIFIED_COLLISION_CENSUS_CANDIDATE_REPLAY',
+              'candidate_sha': candidate_sha, 'control_commit': control_commit,
+              'target_branch': request['target_branch'], 'target_sha': request['target_sha'],
+              'expected_protected_main_sha': scoped_main,
+              'changed_paths': paths, 'expanded_identity_choices': expanded,
+              'old_decision_count': len(old), 'new_decision_count': len(new),
+              'stage2_status': result['stage2_status'],
+              'tracked_stage2_mutation': proof['tracked_stage2_mutation'],
+          }
+          (out / 'verified-collision-census-summary.json').write_text(
+              json.dumps(summary, indent=2, sort_keys=True) + '\n'
+          )
+          print(json.dumps(summary, sort_keys=True))
+          print('EXACT_COLLISION_CENSUS_CANDIDATE_REPLAY=PASS')
+          PY
+
       - name: Replay live census after opponent-display normalization
         if: >-
           github.event_name == 'pull_request' &&
@@ -1670,6 +1847,21 @@ jobs:
           )"
           elif [[ "$AUTHORITY_MODE" == "LIVE_CENSUS_AFTER_PHASE0" ]]; then
             scoped_main="$EXPECTED_MAIN_SHA"
+          elif [[ "$AUTHORITY_MODE" == "VERIFIED_COLLISION_CENSUS" ]]; then
+            scoped_main="$EXPECTED_MAIN_SHA"
+            python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          proof = json.loads(Path(
+              '/tmp/stage2-candidate-runtime-rehearsal/verified-collision-census-summary.json'
+          ).read_text())
+          ref = 'refs/heads/' + proof['target_branch']
+          live = subprocess.check_output(
+              ['git', '-C', 'candidate', 'ls-remote', 'origin', ref], text=True,
+          ).split()
+          assert live == [proof['target_sha'], ref]
+          print('EXACT_COLLISION_TARGET_HEAD_STABILITY=PASS')
+          PY
           elif [[ "$AUTHORITY_MODE" == "LIVE_CENSUS_AFTER_REFRESH" ]]; then
             scoped_main="$EXPECTED_MAIN_SHA"
           elif [[ "$AUTHORITY_MODE" == "LIVE_CENSUS_AFTER_OPPONENT_DISPLAY" ]]; then
