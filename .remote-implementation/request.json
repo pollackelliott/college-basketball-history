@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "new-mexico-stage1-0001",
+  "request_id": "new-mexico-phase0-0001",
   "school_key": "new-mexico",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "b48e8b748e23c84589ae6b7b8848ab2c8bcab796",
-  "previous_control_state_sha256": "3f02063855591ff2e7f6783995a885b532386b823a8083355a76546724931aea",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "aa49d3d3b3e1f2fe8b82a342d04de3edc50a9f88",
+  "previous_control_state_sha256": "45c202725bebc349ed187e0ec49d9438751ca814550f0e2f7a00da0fefa828bd",
   "expected_protected_main_sha": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
   "research_checkpoint": {
     "sha256": "72392219e7adb8298dd79787040d2a266826f3dee9be124a499b63a1b582510f",
@@ -20,14 +20,14 @@
   "venue_reconciliation": null,
   "conference_reconciliation": null,
   "creation_provenance": {
-    "origin": "Owner-designated New Mexico ordinary complete-institutional Stage 7 immutable Research Freeze checkpoint 0032, research HEAD ec2945fd85e6ebded5b3ae2ae1e6edc7fc1834cd. All 14 manifested members and four XZ parts authenticated; original 1,000,402-byte six-file ZIP reconstructed and independently SHA-256 verified. Supported base64 transport roundtrip verified at b48e8b748e23c84589ae6b7b8848ab2c8bcab796. 2891 competitive games; 1899-00 inception, 2025-26 cutoff, INCEPTION+ accepted scope (explicit November 28, 2026 supersession), NON_D1 owner scan APPROVED, Stage 6 self-challenge PASS.",
-    "authorization": "Owner explicitly authorized New Mexico as sole serialized ordinary Complete Institutional Implementation school, with current-main rebase and Stage 1 inventory as first authorized boundary. Perform permanent read-only full reconciliation inventory, preserve frozen historical meaning, accepted scope and legacy Freeze chronology authority. No tracked Phase 0, Stage 2, Gate 1, Gate 2, maintenance, recovery, release, or protected-main mutation in this request."
+    "origin": "Owner Proceed following permanent Stage 1 PASS, zero blockers, request new-mexico-stage1-0001. Exact immutable Research Freeze and authenticated legacy applicability entry preserved.",
+    "authorization": "Ordinary guarded Phase 0 only: current-main Integration Freeze, stable Phase 0 and independent fresh verification. Preserve accepted scope and principal HOME chronology Carlisle Gymnasium 1928-1957, Johnson Gymnasium 1957-1966, The Pit 1966-Present; preserve accepted residuals and immutable Research Freeze. No Stage 2, owner gates, release, or unrelated maintenance."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
-    "phase0": false,
+    "phase0": true,
     "recovery": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
@@ -48,5 +48,16 @@
     "expansion_phase0": false,
     "expansion_rebootstrap_from_freeze": false,
     "stage2_current_program_key_rebase": false
+  },
+  "target_branch": "data/new-mexico-onboarding",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-stage1-0001/checkpoint-manifest.json",
+    "sha256": "2446e12450a3dce70d08bc9061a27d84cef39bc7f6e2de69799940e908d30bf7"
+  },
+  "history_scope": {
+    "start_season": "1899-1900",
+    "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+    "intervals": "",
+    "notes": "Accepted immutable New Mexico ordinary complete-institutional Research Freeze explicitly supersedes the former 1950-51+ reference with INCEPTION+ by owner ruling November 28, 2026. Preserve all 2891 competitive games from 1899-00 through 2025-26 and reconcile the target scope row only. NON_D1 owner scan approved 93 identities, 373 games."
   }
 }
