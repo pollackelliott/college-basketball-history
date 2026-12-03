@@ -430,6 +430,8 @@ def accepted_top_level_scope_expression(program: dict[str, str]) -> str:
     start = program.get("history_start_season", "").strip()
     if not valid_season_label(start):
         return ""
+    if program.get("history_scope_basis", "").strip() == "ALWAYS_TOP_LEVEL_FROM_INCEPTION":
+        return "INCEPTION+"
     return f"{start[:5]}{start[7:9]}+"
 
 
