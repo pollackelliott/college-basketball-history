@@ -1,0 +1,1173 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE2_PARTIAL_RECOMMENDATION_EVIDENCE",
+  "status": "DRAFT_BORDER_CONFERENCE_SCORE_DATE_WINNER_TRANCHE_NOT_OWNER_APPROVED_NOT_REHEARSED",
+  "school_key": "new-mexico",
+  "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "control_sha": "f25133f74765ada5ea920d00d9dce21d12e328d3",
+  "onboarding_sha": "598497358d58868ebb26a8696a1a50bb90cdcb1e",
+  "controller_sequence": 869,
+  "decision_universe_sha256": "271f975cba5d781a08cc718342536e894bae6e5281f53da0691a23f8468493b5",
+  "plan_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+  "plan_git_blob_sha": "83b21ea73aa4fd82ddf15563410cfead4e17c9d6",
+  "plan_sha256": "1e923041ca70ca7f0b3fa543d89f48007ae5c515dd60b924cb0c2dd39a517f21",
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "predecessor_evidence": {
+    "commit": "5154d5ee800436e44a596b180dbd9e3b9f9cb2c0",
+    "blob": "f0f7788657a784e01c59b24a33f940d007331a52",
+    "path": "transport/new-mexico-stage2-recommendations/0005-site-and-game-type-reconciliation.json"
+  },
+  "decision_count": 244,
+  "prior_prepared_count": 147,
+  "new_prepared_count": 43,
+  "cumulative_prepared_count": 190,
+  "action_counts": {
+    "NORMALIZE_SOURCE_TO_CANONICAL": 18,
+    "LEAVE_UNRESOLVED": 6,
+    "USE_SOURCE": 19
+  },
+  "recommended_entries": [
+    {
+      "decision_id": "DISCREPANCY-NM-1922-23-0006-SCORE",
+      "canonical_game_id": "CBBG-0109337",
+      "field_name": "score",
+      "source_value": "69-13",
+      "canonical_value": "59-13",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official series and secondary dated series agree on Arizona 59, UNM 13 on Feb 12; frozen 69 differs. Recommend normalize to 59-13.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "121",
+        "raw_text": "F12 at Arizona L 13-69",
+        "game_date": "1923-02-12",
+        "team_score": "13",
+        "opponent_score": "69",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona 1923-02-12: 59-13",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1923-24-0007-GAME_DATE",
+      "canonical_game_id": "CBBG-0109353",
+      "field_name": "game_date",
+      "source_value": "1924-02-29",
+      "canonical_value": "1924-03-01",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Paired Feb 29/Mar 1 scores identify the same two games; Arizona official and secondary series assign 37-21 to March 1, 34-15 to Feb 29. Recommend simultaneous source-date transposition, not new games.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "121",
+        "raw_text": "F29 Arizona L 21-37",
+        "game_date": "1924-02-29",
+        "team_score": "21",
+        "opponent_score": "37",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona 1924-03-01: 1924-03-01",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1923-24-0008-GAME_DATE",
+      "canonical_game_id": "CBBG-0109352",
+      "field_name": "game_date",
+      "source_value": "1924-03-01",
+      "canonical_value": "1924-02-29",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Paired Feb 29/Mar 1 scores identify the same two games; Arizona official and secondary series assign 34-15 to Feb 29, 37-21 to March 1. Recommend simultaneous source-date transposition.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "121",
+        "raw_text": "M1 Arizona L 15-34",
+        "game_date": "1924-03-01",
+        "team_score": "15",
+        "opponent_score": "34",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona 1924-02-29: 1924-02-29",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1924-25-0010-SCORE",
+      "canonical_game_id": "CBBG-0109361",
+      "field_name": "score",
+      "source_value": "20-31",
+      "canonical_value": "30-31",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official and secondary series agree Feb 27 UNM won 31-30, against frozen 31-20. Recommend canonical score.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "121",
+        "raw_text": "F27 at Arizona W 31-20",
+        "game_date": "1925-02-27",
+        "team_score": "31",
+        "opponent_score": "20",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona 1925-02-27: 30-31",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1928-29-0020-SCORE",
+      "canonical_game_id": "CBBG-0109425",
+      "field_name": "score",
+      "source_value": "33-29",
+      "canonical_value": "36-29",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "Arizona official 36-29 differs from UNM 33-29, which secondary dated series corroborates. Winner agrees; secondary may depend on UNM source. Preserve both, retain canonical provisionally under review.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "121",
+        "raw_text": "F23 at Arizona L 29-33",
+        "game_date": "1929-02-23",
+        "team_score": "29",
+        "opponent_score": "33",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona 1929-02-23: 36-29",
+      "residual_uncertainty": "Genuine competing historical evidence; provisionally retain canonical value under review. Owner choice and rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1931-32-0011-CBBG-0209401-SCORE",
+      "canonical_game_id": "CBBG-0209401",
+      "field_name": "score",
+      "source_value": "36-50",
+      "canonical_value": "33-50",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "Three different losing scores for same Feb 12 game: frozen 36, ASU 33, secondary 38; all agree on UNM 50 and win. No contemporary source verified; retain canonical provisionally under review.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.mcubed.net/ncaab/series/nm/azst.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F12 Arizona State W 50-36",
+        "game_date": "1932-02-12",
+        "team_score": "50",
+        "opponent_score": "36",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona-state [unknown]: 33-50",
+      "residual_uncertainty": "Genuine competing historical evidence; provisionally retain canonical value under review. Owner choice and rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1932-33-0016-CBBG-0209418-SCORE",
+      "canonical_game_id": "CBBG-0209418",
+      "field_name": "score",
+      "source_value": "23-25",
+      "canonical_value": "25-23",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Frozen UNM and secondary dated series agree on UNM 25-23 win Feb 20, ASU reciprocal reverses winner. Paired Feb 20/21 road sequence and already prepared identity map support one game each. Recommend source score and winner together; competing ASU result remains explicit.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.mcubed.net/ncaab/series/nm/azst.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F20 at Arizona State W 25-23",
+        "game_date": "1933-02-20",
+        "team_score": "25",
+        "opponent_score": "23",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona-state [unknown]: 25-23",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1932-33-0016-CBBG-0209418-RESULT_WINNER_TEAM_KEY",
+      "canonical_game_id": "CBBG-0209418",
+      "field_name": "result_winner_team_key",
+      "source_value": "new-mexico",
+      "canonical_value": "arizona-state",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Frozen UNM and secondary dated series agree on UNM 25-23 win Feb 20, ASU reciprocal reverses winner. Paired Feb 20/21 road sequence and already prepared identity map support one game each. Recommend source score and winner together; competing ASU result remains explicit.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.mcubed.net/ncaab/series/nm/azst.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F20 at Arizona State W 25-23",
+        "game_date": "1933-02-20",
+        "team_score": "25",
+        "opponent_score": "23",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona-state [unknown]: arizona-state",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1934-35-0012-CBBG-0109528-SCORE",
+      "canonical_game_id": "CBBG-0109528",
+      "field_name": "score",
+      "source_value": "15-38",
+      "canonical_value": "38-37",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official and secondary series agree first Tucson game Feb 5 Arizona 38-37; UNM road score 38-15 belongs to first Albuquerque game. Four-game paired transposition, normalize score and winner together. Road date Feb 5 is separately supported, but undated canonical row may inherit frozen Feb 4; inspect explicit date patch at map finalization.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F4 at Arizona W 38-15",
+        "game_date": "1935-02-04",
+        "team_score": "38",
+        "opponent_score": "15",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona [unknown]: 38-37",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1934-35-0012-CBBG-0109528-RESULT_WINNER_TEAM_KEY",
+      "canonical_game_id": "CBBG-0109528",
+      "field_name": "result_winner_team_key",
+      "source_value": "new-mexico",
+      "canonical_value": "arizona",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official and secondary series agree first Tucson game Feb 5 Arizona 38-37; UNM road score 38-15 belongs to first Albuquerque game. Four-game paired transposition, normalize score and winner together. Road date Feb 5 is separately supported, but undated canonical row may inherit frozen Feb 4; inspect explicit date patch at map finalization.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F4 at Arizona W 38-15",
+        "game_date": "1935-02-04",
+        "team_score": "38",
+        "opponent_score": "15",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona [unknown]: arizona",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1934-35-0013-CBBG-0109529-SCORE",
+      "canonical_game_id": "CBBG-0109529",
+      "field_name": "score",
+      "source_value": "28-43",
+      "canonical_value": "41-38",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official and secondary series agree second Tucson game Feb 6 Arizona 41-38; UNM road score 43-28 belongs to second Albuquerque game. Normalize score and winner together. Supported date Feb 6 may require explicit date patch because canonical is undated.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F5 at Arizona W 43-28",
+        "game_date": "1935-02-05",
+        "team_score": "43",
+        "opponent_score": "28",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona [unknown]: 41-38",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1934-35-0013-CBBG-0109529-RESULT_WINNER_TEAM_KEY",
+      "canonical_game_id": "CBBG-0109529",
+      "field_name": "result_winner_team_key",
+      "source_value": "new-mexico",
+      "canonical_value": "arizona",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official and secondary series agree second Tucson game Feb 6 Arizona 41-38; UNM road score 43-28 belongs to second Albuquerque game. Normalize score and winner together. Supported date Feb 6 may require explicit date patch because canonical is undated.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F5 at Arizona W 43-28",
+        "game_date": "1935-02-05",
+        "team_score": "43",
+        "opponent_score": "28",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona [unknown]: arizona",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1934-35-0019-SCORE",
+      "canonical_game_id": "CBBG-0109540",
+      "field_name": "score",
+      "source_value": "41-38",
+      "canonical_value": "15-38",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official and secondary series agree Feb 26 Albuquerque UNM 38-15 win; frozen 38-41 loss belongs to Tucson trip. Normalize score and winner together.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F26 Arizona L 38-41",
+        "game_date": "1935-02-26",
+        "team_score": "38",
+        "opponent_score": "41",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona 1935-02-26: 15-38",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1934-35-0019-RESULT_WINNER_TEAM_KEY",
+      "canonical_game_id": "CBBG-0109540",
+      "field_name": "result_winner_team_key",
+      "source_value": "arizona",
+      "canonical_value": "new-mexico",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official and secondary series agree Feb 26 Albuquerque UNM 38-15 win; frozen 38-41 loss belongs to Tucson trip. Normalize score and winner together.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F26 Arizona L 38-41",
+        "game_date": "1935-02-26",
+        "team_score": "38",
+        "opponent_score": "41",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona 1935-02-26: new-mexico",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1934-35-0020-SCORE",
+      "canonical_game_id": "CBBG-0109541",
+      "field_name": "score",
+      "source_value": "38-37",
+      "canonical_value": "28-43",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official and secondary series agree Feb 27 Albuquerque UNM 43-28 win; frozen 37-38 loss belongs to Tucson trip. Normalize score and winner together.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F27 Arizona L 37-38",
+        "game_date": "1935-02-27",
+        "team_score": "37",
+        "opponent_score": "38",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona 1935-02-27: 28-43",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1934-35-0020-RESULT_WINNER_TEAM_KEY",
+      "canonical_game_id": "CBBG-0109541",
+      "field_name": "result_winner_team_key",
+      "source_value": "arizona",
+      "canonical_value": "new-mexico",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official and secondary series agree Feb 27 Albuquerque UNM 43-28 win; frozen 37-38 loss belongs to Tucson trip. Normalize score and winner together.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F27 Arizona L 37-38",
+        "game_date": "1935-02-27",
+        "team_score": "37",
+        "opponent_score": "38",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona 1935-02-27: new-mexico",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1935-36-0023-GAME_DATE",
+      "canonical_game_id": "CBBG-0109561",
+      "field_name": "game_date",
+      "source_value": "1936-02-28",
+      "canonical_value": "1936-02-27",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official and secondary series agree Feb 27 Tucson loss 25-41; frozen Feb 28 shifted by one day. Paired next-day game supports date correction.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F28 at Arizona L 25-41",
+        "game_date": "1936-02-28",
+        "team_score": "25",
+        "opponent_score": "41",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona 1936-02-27: 1936-02-27",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1935-36-0024-GAME_DATE",
+      "canonical_game_id": "CBBG-0109562",
+      "field_name": "game_date",
+      "source_value": "1936-02-29",
+      "canonical_value": "1936-02-28",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official and secondary series agree Feb 28 Tucson win 40-27; frozen Feb 29 shifted by one day. Preserve linked date sequence.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F29 at Arizona W 40-27",
+        "game_date": "1936-02-29",
+        "team_score": "40",
+        "opponent_score": "27",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona 1936-02-28: 1936-02-28",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1937-38-0008-SCORE",
+      "canonical_game_id": "CBBG-0097326",
+      "field_name": "score",
+      "source_value": "50-40",
+      "canonical_value": "40-50",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Texas Tech 2007-08 official guide printed p86 gives Jan 14 Tech home loss 40-50, exactly matching frozen UNM. Later reciprocal reverses score/winner, secondary lists both disputed records. Older official counterpart supports source; recommend linked score and winner.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "J14 at Texas Tech W 50-40",
+        "game_date": "1938-01-14",
+        "team_score": "50",
+        "opponent_score": "40",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "texas-tech 1938-01-14: 40-50",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1937-38-0008-RESULT_WINNER_TEAM_KEY",
+      "canonical_game_id": "CBBG-0097326",
+      "field_name": "result_winner_team_key",
+      "source_value": "new-mexico",
+      "canonical_value": "texas-tech",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Texas Tech 2007-08 official guide printed p86 gives Jan 14 Tech home loss 40-50, exactly matching frozen UNM. Later reciprocal reverses score/winner, secondary lists both disputed records. Older official counterpart supports source; recommend linked score and winner.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "J14 at Texas Tech W 50-40",
+        "game_date": "1938-01-14",
+        "team_score": "50",
+        "opponent_score": "40",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "texas-tech 1938-01-14: texas-tech",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1937-38-0016-SCORE",
+      "canonical_game_id": "CBBG-0097335",
+      "field_name": "score",
+      "source_value": "39-51",
+      "canonical_value": "51-39",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Texas Tech 2007-08 official guide p86 gives Feb 9 Tech away win 51-39, matching frozen UNM. Later reciprocal reverses result; secondary lists both. Recommend linked score and winner.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F9 Texas Tech L 39-51",
+        "game_date": "1938-02-09",
+        "team_score": "39",
+        "opponent_score": "51",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "texas-tech 1938-02-09: 51-39",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1937-38-0016-RESULT_WINNER_TEAM_KEY",
+      "canonical_game_id": "CBBG-0097335",
+      "field_name": "result_winner_team_key",
+      "source_value": "texas-tech",
+      "canonical_value": "new-mexico",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Texas Tech 2007-08 official guide p86 gives Feb 9 Tech away win 51-39, matching frozen UNM. Later reciprocal reverses result; secondary lists both. Recommend linked score and winner.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F9 Texas Tech L 39-51",
+        "game_date": "1938-02-09",
+        "team_score": "39",
+        "opponent_score": "51",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "texas-tech 1938-02-09: new-mexico",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097334-GAME_DATE",
+      "canonical_game_id": "CBBG-0097334",
+      "field_name": "game_date",
+      "source_value": "1938-02-10",
+      "canonical_value": "1938-02-08",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Texas Tech 2007-08 guide p86 explicitly lists Feb 10 Tech away win 39-26, agreeing with UNM. Later record instead has Feb 8 30-34 Tech loss; secondary lists conflicting versions. Under existing moderate-confidence four-game identity recommendation, use source date, score and winner together. Keep current-guide contradiction visible; exact map rehearsal must challenge identity/count.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F10 Texas Tech L 26-39",
+        "game_date": "1938-02-10",
+        "team_score": "26",
+        "opponent_score": "39",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "texas-tech 1938-02-08: 1938-02-08",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097334-SCORE",
+      "canonical_game_id": "CBBG-0097334",
+      "field_name": "score",
+      "source_value": "26-39",
+      "canonical_value": "34-30",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Texas Tech 2007-08 guide p86 explicitly lists Feb 10 Tech away win 39-26, agreeing with UNM. Later record instead has Feb 8 30-34 Tech loss; secondary lists conflicting versions. Under existing moderate-confidence four-game identity recommendation, use source date, score and winner together. Keep current-guide contradiction visible; exact map rehearsal must challenge identity/count.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F10 Texas Tech L 26-39",
+        "game_date": "1938-02-10",
+        "team_score": "26",
+        "opponent_score": "39",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "texas-tech 1938-02-08: 34-30",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097334-RESULT_WINNER_TEAM_KEY",
+      "canonical_game_id": "CBBG-0097334",
+      "field_name": "result_winner_team_key",
+      "source_value": "texas-tech",
+      "canonical_value": "new-mexico",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Texas Tech 2007-08 guide p86 explicitly lists Feb 10 Tech away win 39-26, agreeing with UNM. Later record instead has Feb 8 30-34 Tech loss; secondary lists conflicting versions. Under existing moderate-confidence four-game identity recommendation, use source date, score and winner together. Keep current-guide contradiction visible; exact map rehearsal must challenge identity/count.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F10 Texas Tech L 26-39",
+        "game_date": "1938-02-10",
+        "team_score": "26",
+        "opponent_score": "39",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "texas-tech 1938-02-08: new-mexico",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1938-39-0024-CBBG-0209484-SCORE",
+      "canonical_game_id": "CBBG-0209484",
+      "field_name": "score",
+      "source_value": "54-65",
+      "canonical_value": "54-64",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Secondary dated series agrees with UNM 65-54 on Mar 6; undated ASU reciprocal gives 64-54. Recommend source score with modest residual uncertainty.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.mcubed.net/ncaab/series/nm/azst.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "M6 Arizona State W 65-54",
+        "game_date": "1939-03-06",
+        "team_score": "65",
+        "opponent_score": "54",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona-state [unknown]: 54-64",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1940-41-0017-GAME_DATE",
+      "canonical_game_id": "CBBG-0209508",
+      "field_name": "game_date",
+      "source_value": "1941-02-14",
+      "canonical_value": "1941-02-15",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Secondary series agrees Feb 14 exact 51-46 UNM win; ASU reciprocal says Feb 15. Secondary also lists ambiguous undated 1940 record with same score; retain that caveat, recommend source date for established 1940-41 identity.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.mcubed.net/ncaab/series/nm/azst.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F14 at Arizona State W 51-46",
+        "game_date": "1941-02-14",
+        "team_score": "51",
+        "opponent_score": "46",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona-state 1941-02-15: 1941-02-15",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1943-44-0012-SCORE",
+      "canonical_game_id": "CBBG-0097463",
+      "field_name": "score",
+      "source_value": "51-36",
+      "canonical_value": "61-36",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Older Texas Tech official guide p86 gives Tech loss 36-61 on Feb 4, matching later reciprocal and secondary. Normalize frozen 51-36 to 61-36.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "F4 Texas Tech W 51-36",
+        "game_date": "1944-02-04",
+        "team_score": "51",
+        "opponent_score": "36",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "texas-tech 1944-02-04: 61-36",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1944-45-0016-SCORE",
+      "canonical_game_id": "CBBG-0097488",
+      "field_name": "score",
+      "source_value": "42-38",
+      "canonical_value": "42-39",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Texas Tech 2007-08 official guide p86 gives home loss 38-42, corroborating frozen UNM. Later Tech reciprocal and secondary say 39-42; recommend source score, preserve version conflict.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "F10 at Texas Tech W 42-38",
+        "game_date": "1945-02-10",
+        "team_score": "42",
+        "opponent_score": "38",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "texas-tech 1945-02-10: 42-39",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1945-46-0018-SCORE",
+      "canonical_game_id": "CBBG-0109759",
+      "field_name": "score",
+      "source_value": "73-42",
+      "canonical_value": "75-42",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "Arizona reciprocal gives 75-42 while secondary dated series agrees with UNM 73-42. Same winner; no primary contemporary adjudication; retain canonical score provisionally under review.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "F2 at Arizona L 42-73",
+        "game_date": "1946-02-02",
+        "team_score": "42",
+        "opponent_score": "73",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona 1946-02-02: 75-42",
+      "residual_uncertainty": "Genuine competing historical evidence; provisionally retain canonical value under review. Owner choice and rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1945-46-0023-CBBG-0209557-SCORE",
+      "canonical_game_id": "CBBG-0209557",
+      "field_name": "score",
+      "source_value": "32-34",
+      "canonical_value": "32-44",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Secondary series explicitly dates Feb 28 Border Conference tournament and supports UNM 34-32. ASU undated reciprocal gives 44-32. Recommend source score; tournament type is a separate potential post-enrichment issue to challenge, not silently change.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.mcubed.net/ncaab/series/nm/azst.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "F28 Arizona State W 34-32",
+        "game_date": "1946-02-28",
+        "team_score": "34",
+        "opponent_score": "32",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona-state [unknown]: 32-44",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1945-46-0025-GAME_DATE",
+      "canonical_game_id": "CBBG-0097520",
+      "field_name": "game_date",
+      "source_value": "1946-03-02",
+      "canonical_value": "1946-03-03",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "Older Texas Tech official guide p86 agrees with frozen March 2 49-44; later reciprocal and secondary say March 3. Same tournament game; retain canonical date provisionally under review, no extra game.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "M2 Texas Tech W 49-44",
+        "game_date": "1946-03-02",
+        "team_score": "49",
+        "opponent_score": "44",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "texas-tech 1946-03-03: 1946-03-03",
+      "residual_uncertainty": "Genuine competing historical evidence; provisionally retain canonical value under review. Owner choice and rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1948-49-0017-SCORE",
+      "canonical_game_id": "CBBG-0209623",
+      "field_name": "score",
+      "source_value": "38-41",
+      "canonical_value": "33-41",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Secondary dated series agrees with frozen UNM 41-38; ASU reciprocal has 41-33. Recommend source score with residual uncertainty.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.mcubed.net/ncaab/series/nm/azst.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "F9 Arizona State W 41-38",
+        "game_date": "1949-02-09",
+        "team_score": "41",
+        "opponent_score": "38",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona-state 1949-02-09: 33-41",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1950-51-0016-SCORE",
+      "canonical_game_id": "CBBG-0097641",
+      "field_name": "score",
+      "source_value": "53-62",
+      "canonical_value": "53-63",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Older Texas Tech official guide p86 gives Tech away win 62-53 and secondary agrees with frozen source; later Tech reciprocal 63-53. Recommend source score.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "F10 Texas Tech L 53-62",
+        "game_date": "1951-02-10",
+        "team_score": "53",
+        "opponent_score": "62",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "texas-tech 1951-02-10: 53-63",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1950-51-0017-SCORE",
+      "canonical_game_id": "CBBG-0109882",
+      "field_name": "score",
+      "source_value": "77-53",
+      "canonical_value": "77-54",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official series and secondary agree Arizona 77-54 on Feb 12. Recommend canonical score over frozen 77-53.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "123",
+        "raw_text": "F12 Arizona (16) L 53-77",
+        "game_date": "1951-02-12",
+        "team_score": "53",
+        "opponent_score": "77",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona 1951-02-12: 77-54",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1952-53-0007-SCORE",
+      "canonical_game_id": "CBBG-0097680",
+      "field_name": "score",
+      "source_value": "67-75",
+      "canonical_value": "67-76",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Older Texas Tech guide p86 explicitly lists Dec 29 neutral win 75-67 and secondary agrees; later reciprocal 76-67. Recommend frozen source score.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://texastech.com/documents/download/2007/11/15/5TTUOpponents07.pdf#page=8",
+        "https://www.mcubed.net/ncaab/series/nm/txtech.shtml"
+      ],
+      "source_witness": {
+        "source_page": "124",
+        "raw_text": "D29 vs. Texas Tech 1 West Texas L 67-75",
+        "game_date": "1952-12-29",
+        "team_score": "67",
+        "opponent_score": "75",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "texas-tech 1952-12-29: 67-76",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1954-55-0008-SCORE",
+      "canonical_game_id": "CBBG-0109950",
+      "field_name": "score",
+      "source_value": "64-83",
+      "canonical_value": "65-71",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "Arizona official and secondary series agree Jan 1 UNM 71-65, not frozen 83-64. Recommend canonical score, same winner.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "124",
+        "raw_text": "J1 Arizona W 83-64",
+        "game_date": "1955-01-01",
+        "team_score": "83",
+        "opponent_score": "64",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona 1955-01-01: 65-71",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1962-63-0017-GAME_DATE",
+      "canonical_game_id": "CBBG-0110129",
+      "field_name": "game_date",
+      "source_value": "1963-01-19",
+      "canonical_value": "1963-01-18",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "Arizona official game center dates 59-48 UNM win Jan 18, secondary agrees; WAC Sports Reference schedule and UNM frozen record say Jan 19. Retain canonical date provisionally under review. Official opponent-history page also lists Tucson despite other evidence of Albuquerque; inspect site witness during pre-Gate challenge, not assume from date.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://arizonawildcats.com/game-center/28381",
+        "https://www.sports-reference.com/cbb/conferences/wac/men/1963-schedule.html",
+        "https://mcubed.net/ncaab/series/nm/az.shtml"
+      ],
+      "source_witness": {
+        "source_page": "125",
+        "raw_text": "J19 Arizona W 59-48",
+        "game_date": "1963-01-19",
+        "team_score": "59",
+        "opponent_score": "48",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona 1963-01-18: 1963-01-18",
+      "residual_uncertainty": "Genuine competing historical evidence; provisionally retain canonical value under review. Owner choice and rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1964-65-0012-SCORE",
+      "canonical_game_id": "CBBG-0111619",
+      "field_name": "score",
+      "source_value": "48-49",
+      "canonical_value": "48-69",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Secondary dated series agrees with UNM 49-48 on Jan 7; ASU reciprocal 69-48. Recommend source score, preserve competing evidence.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.mcubed.net/ncaab/series/nm/azst.shtml"
+      ],
+      "source_witness": {
+        "source_page": "125",
+        "raw_text": "J7 Arizona State W 49-48",
+        "game_date": "1965-01-07",
+        "team_score": "49",
+        "opponent_score": "48",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona-state 1965-01-07: 48-69",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1974-75-0022-SCORE",
+      "canonical_game_id": "CBBG-0111799",
+      "field_name": "score",
+      "source_value": "76-69",
+      "canonical_value": "99-69",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Both schools' Sports Reference schedules and WAC results agree 76-69 ASU victory; secondary series likewise. Recommend frozen source rather than reciprocal 99-69.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.mcubed.net/ncaab/series/nm/azst.shtml",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1975-schedule.html",
+        "https://www.sports-reference.com/cbb/schools/arizona-state/men/1975-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "126",
+        "raw_text": "F21 Arizona State (8) L 69-76",
+        "game_date": "1975-02-21",
+        "team_score": "69",
+        "opponent_score": "76",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona-state 1975-02-21: 99-69",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1978-79-0004-SCORE",
+      "canonical_game_id": "CBBG-0111856",
+      "field_name": "score",
+      "source_value": "104-100",
+      "canonical_value": "104-102",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Sports Reference UNM schedule agrees 104-100 ASU win; ASU reciprocal and secondary give 104-102. Recommend source score, acknowledge conflicting records.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.mcubed.net/ncaab/series/nm/azst.shtml",
+        "https://www.sports-reference.com/cbb/schools/new-mexico/men/1979-schedule.html"
+      ],
+      "source_witness": {
+        "source_page": "126",
+        "raw_text": "D2 at Arizona State Fiesta L 100-104",
+        "game_date": "1978-12-02",
+        "team_score": "100",
+        "opponent_score": "104",
+        "played_result": "L"
+      },
+      "reciprocal_witness": "arizona-state 1978-12-02: 104-102",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    },
+    {
+      "decision_id": "DISCREPANCY-NM-1984-85-0007-GAME_DATE",
+      "canonical_game_id": "CBBG-0110528",
+      "field_name": "game_date",
+      "source_value": "1984-12-21",
+      "canonical_value": "1984-12-20",
+      "proposed_action": "LEAVE_UNRESOLVED",
+      "resolution_basis": "Arizona official game center and schedule date exact 59-58 game Dec 20; UNM frozen and secondary date Dec 21. Retain existing canonical date provisionally under review; no contemporary source verified.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://arizonawildcats.com/sports/mbball/opponent-history/new-mexico/39",
+        "https://mcubed.net/ncaab/series/nm/az.shtml",
+        "https://arizonawildcats.com/game-center/27226",
+        "https://arizonawildcats.com/sports/mens-basketball/schedule/text/1984-85"
+      ],
+      "source_witness": {
+        "source_page": "127",
+        "raw_text": "D21 Arizona W 59-58",
+        "game_date": "1984-12-21",
+        "team_score": "59",
+        "opponent_score": "58",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona 1984-12-20: 1984-12-20",
+      "residual_uncertainty": "Genuine competing historical evidence; provisionally retain canonical value under review. Owner choice and rehearsal outstanding."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-NM-1932-33-0012-CBBG-0209414-SCORE",
+      "canonical_game_id": "CBBG-0209414",
+      "field_name": "score",
+      "source_value": "31-36",
+      "canonical_value": "25-36",
+      "proposed_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "resolution_basis": "ASU reciprocal 25-36 and secondary dated series independently distinguish Feb 13 UNM 36-25 from Feb 14 UNM 36-31. Frozen first score duplicates next game. Recommend normalize first score to existing alternate identity 0209414; no new canonical game.",
+      "evidence_urls": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/598497358d58868ebb26a8696a1a50bb90cdcb1e/schools/new-mexico/source-games.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/f25133f74765ada5ea920d00d9dce21d12e328d3/.remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0003/plan.json",
+        "https://www.mcubed.net/ncaab/series/nm/azst.shtml"
+      ],
+      "source_witness": {
+        "source_page": "122",
+        "raw_text": "F13 Arizona State W 36-31",
+        "game_date": "1933-02-13",
+        "team_score": "36",
+        "opponent_score": "31",
+        "played_result": "W"
+      },
+      "reciprocal_witness": "arizona-state [unknown]: 25-36",
+      "residual_uncertainty": "Draft recommendation grounded in cited corroboration; raw source evidence and disagreement preserved. Owner decision and permanent map rehearsal outstanding."
+    }
+  ],
+  "remaining_count": 54,
+  "remaining_categories": {
+    "score": 33,
+    "conditional_discrepancy": 3,
+    "game_date": 16,
+    "accomplishments": 1,
+    "publication": 1
+  },
+  "remaining_decision_ids": [
+    "DISCREPANCY-NM-1951-52-0015-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-1955-56-0018-CBBG-0104856-GAME_DATE",
+    "DISCREPANCY-NM-1955-56-0020-SCORE",
+    "DISCREPANCY-NM-1956-57-0021-SCORE",
+    "DISCREPANCY-NM-1957-58-0024-SCORE",
+    "DISCREPANCY-NM-1958-59-0014-SCORE",
+    "DISCREPANCY-NM-1959-60-0014-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-NM-1961-62-0001-CBBG-0085662-GAME_DATE",
+    "DISCREPANCY-NM-1961-62-0003-SCORE",
+    "DISCREPANCY-NM-1964-65-0026-SCORE",
+    "DISCREPANCY-NM-1965-66-0006-SCORE",
+    "DISCREPANCY-NM-1965-66-0019-SCORE",
+    "DISCREPANCY-NM-1970-71-0001-SCORE",
+    "DISCREPANCY-NM-1970-71-0024-GAME_DATE",
+    "DISCREPANCY-NM-1978-79-0021-SCORE",
+    "DISCREPANCY-NM-1978-79-0023-SCORE",
+    "DISCREPANCY-NM-1980-81-0001-SCORE",
+    "DISCREPANCY-NM-1981-82-0011-SCORE",
+    "DISCREPANCY-NM-1982-83-0020-SCORE",
+    "DISCREPANCY-NM-1984-85-0010-GAME_DATE",
+    "DISCREPANCY-NM-1985-86-0013-SCORE",
+    "DISCREPANCY-NM-1985-86-0027-GAME_DATE",
+    "DISCREPANCY-NM-1987-88-0027-GAME_DATE",
+    "DISCREPANCY-NM-1990-91-0024-SCORE",
+    "DISCREPANCY-NM-1992-93-0028-GAME_DATE",
+    "DISCREPANCY-NM-1994-95-0015-SCORE",
+    "DISCREPANCY-NM-1996-97-0027-GAME_DATE",
+    "DISCREPANCY-NM-2001-02-0024-GAME_DATE",
+    "DISCREPANCY-NM-2002-03-0013-SCORE",
+    "DISCREPANCY-NM-2003-04-0024-GAME_DATE",
+    "DISCREPANCY-NM-2004-05-0020-SCORE",
+    "DISCREPANCY-NM-2004-05-0023-SCORE",
+    "CONDITIONAL-DISCREPANCY-NM-2007-08-0004-CBBG-0194157-GAME_DATE",
+    "DISCREPANCY-NM-2007-08-0014-SCORE",
+    "DISCREPANCY-NM-2007-08-0030-SCORE",
+    "DISCREPANCY-NM-2008-09-0023-SCORE",
+    "DISCREPANCY-NM-2010-11-0019-GAME_DATE",
+    "DISCREPANCY-NM-2010-11-0027-SCORE",
+    "DISCREPANCY-NM-2011-12-0029-SCORE",
+    "DISCREPANCY-NM-2012-13-0001-GAME_DATE",
+    "DISCREPANCY-NM-2012-13-0015-SCORE",
+    "DISCREPANCY-NM-2012-13-0033-GAME_DATE",
+    "DISCREPANCY-NM-2012-13-0034-GAME_DATE",
+    "DISCREPANCY-NM-2013-14-0005-SCORE",
+    "DISCREPANCY-NM-2013-14-0031-GAME_DATE",
+    "DISCREPANCY-NM-2014-15-0014-SCORE",
+    "DISCREPANCY-NM-2015-16-0025-SCORE",
+    "DISCREPANCY-NM-2018-19-0016-SCORE",
+    "DISCREPANCY-NM-2018-19-0018-SCORE",
+    "DISCREPANCY-NM-2019-20-0010-GAME_DATE",
+    "DISCREPANCY-NM-2023-24-0024-GAME_DATE",
+    "DISCREPANCY-NM-2023-24-0036-SCORE",
+    "ACCOMPLISHMENTS-NEW-MEXICO",
+    "PUBLICATION-NEW-MEXICO"
+  ],
+  "limitations": [
+    "No historical mutations or owner approval; recommendations only.",
+    "Secondary series corroboration not assumed fully independent of school guides; preserve contradictions, including 6 unresolved fields.",
+    "Texas Tech 2007-08 guide printed p86 PDF page 8 visually inspected; Arizona institutional series and secondary dated series rechecked. No contemporary newspaper verification performed this tranche.",
+    "Map finalization must handle linked score/winner/date corrections atomically and evaluate explicit Feb 5/6 1935 road date patches (canonical rows undated), 1946 ASU tournament classification, and 1963 Arizona site witness through permanent challenge; no ad hoc unrepresented historical changes.",
+    "Prior site tranche remains draft; permanent deterministic sweep and map rehearsal still outstanding. Runner-certified plan hash retained, raw hash not locally recomputed."
+  ]
+}
