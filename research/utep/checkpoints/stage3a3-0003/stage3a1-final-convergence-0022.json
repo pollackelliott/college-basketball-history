@@ -1,0 +1,1783 @@
+{
+  "kind": "UTEP_STAGE3A1_0022_FINAL_CONVERGENCE",
+  "school_key": "utep",
+  "protected_main_sha": "d629828f4024ce96d09948602e344134d2282ca9",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage3a1-0021",
+  "parent_checkpoint_commit": "94a9bd99128e7b8d14d23e0e74b851c1d7725317",
+  "policy": [
+    "docs/stage3a-regular-season-site-research.md §4.2",
+    "docs/stage3a1-source-fanout-contract.md §§2,5,6,9",
+    "docs/research-convergence-and-stopping.md §4"
+  ],
+  "owner_authority": "Control Center final Stage 3A-1 convergence and closeout authorization; same research lane, no Stage 3A-2 or Implementation.",
+  "common_prior_basis": "Prior project reciprocal pass completed (82 published families); target UTEP year-by-year, season notation and institutional direct series passes 0004–0014; institutional archive transport limitations and coherent newspaper family attempts 0015–0021; Stage 2 accepted identity evidence retained. Population-level ancient/non-D1 convergence under §4.2, not exhaustion of every archival holding.",
+  "group_counts": {
+    "commercial_amateur": 73,
+    "early_high_school": 19,
+    "military": 11,
+    "border": 10,
+    "junior_college": 2,
+    "supported_reciprocal": 3,
+    "new_mexico": 1,
+    "tech": 2,
+    "sul_ross": 2,
+    "lmu": 2,
+    "hardin": 9,
+    "enmu": 1,
+    "later": 2
+  },
+  "groups": {
+    "early_high_school": {
+      "basis": "Early historical scholastic population. Prior target recordbook and local identity research; UTEP ScholarWorks February 1916 Prospector indexed, PDF inaccessible; EPHS Alumni Museum yearbook embed inaccessible. Nova spring 1969 p8 confirms early EPHS games but not host. Other one-off historical scholastic labels lack an established continuing high-yield opponent game archive. No assumption of HOME.",
+      "sources": [
+        "https://scholarworks.utep.edu/prospector/394/",
+        "https://scholarworks.utep.edu/cgi/viewcontent.cgi?article=1398&context=prospector",
+        "https://www.elpasohighschoolalumnimuseum.com/yearbook",
+        "https://books.yearbookscanning.com/bookcase/qvdxo",
+        "https://texashistory.unt.edu/ark:/67531/metapth1753019/m1/10/",
+        "stage3a1-external-evidence-0015.json",
+        "stage2-evidence-and-boundary.md"
+      ]
+    },
+    "commercial_amateur": {
+      "basis": "Early city-league, commercial, athletic club and visiting amateur teams. Nova spring 1969 p8 confirms early Popular Dry Goods games and Peterson Lumbermen 27–21 win without game host. Prior stage2 local context and stage3a1 source-family evidence; sampled target Prospector and Flowsheet downloads inaccessible. Defunct sponsors and ambiguous historical teams have no established continuing collegiate opponent records. No local HOME assumption; population convergence after shared prior passes.",
+      "sources": [
+        "https://texashistory.unt.edu/ark:/67531/metapth1753019/m1/10/",
+        "https://scholarworks.utep.edu/prospector/394/",
+        "stage2-evidence-and-boundary.md",
+        "stage2-tranche-0012-residual-review.csv",
+        "stage3a1-external-evidence-0015.json",
+        "stage3a1-external-evidence-0016.json",
+        "stage3a1-wnmu-nmmi-convergence-0021.json"
+      ]
+    },
+    "border": {
+      "basis": "Season-bounded historical Mexican/border team labels. Stage 2 target series, LMU official historical context, Juarez institutional history and newspaper reports did not supply exact-game sites or establish a single reciprocal institution. Shared prior UTEP source family and fallback attempted; no host inference from city or country. Physical archives not certified inspected.",
+      "sources": [
+        "stage2-evidence-and-boundary.md",
+        "stage2-tranche-0012-residual-review.csv",
+        "stage2-convergence-0014-dispositions.csv",
+        "stage2-convergence-0015-dispositions.csv",
+        "stage3a1-external-evidence-0015.json",
+        "stage3a1-external-evidence-0016.json"
+      ]
+    },
+    "military": {
+      "basis": "Disbanded/season-bounded military and hospital teams. Stage 2 target series shows Fort Bliss umbrella spans distinct numbered squads, not common host. Prior guide and archived yearbook/newspaper paths include other resolved military games but no exact sites for this residual class; no obvious continuing unit athletics schedule established. No common-base inference; physical records remain uninspected.",
+      "sources": [
+        "stage2-evidence-and-boundary.md",
+        "stage2-tranche-0012-residual-review.csv",
+        "stage3a1-external-evidence-0015.json",
+        "stage3a1-external-evidence-0016.json",
+        "stage3a1-wnmu-nmmi-convergence-0021.json"
+      ]
+    },
+    "junior_college": {
+      "basis": "Two 1925–26 Junior College games; accepted historical identity, target guide and prior early local source-family pass. No accessible continuing game-level history established for historical institution; archive transport limitation. No assumption of HOME.",
+      "sources": [
+        "stage2-accepted-identity-families.csv",
+        "stage2-evidence-and-boundary.md",
+        "stage3a1-external-evidence-0015.json",
+        "https://scholarworks.utep.edu/prospector/index.10.html"
+      ]
+    },
+    "later": {
+      "basis": "International Petro 12/2 W66–60 no exact site-bearing target series match; Fort Bliss 1/6 W75–41 exact series blank site (0014). 0016 and 0021 targeted newspaper attempts for both yielded no matched report. UTEP 1948 Flowsheet indexed but athletics content not authenticated; archive limitation. No continuing identifiable opponent schedule or allocation using season totals. Terminal after bounded source attempts.",
+      "sources": [
+        "stage3a1-institutional-direct-series-0014.json",
+        "stage3a1-external-evidence-0016.json",
+        "stage3a1-wnmu-nmmi-convergence-0021.json",
+        "https://scholarworks.utep.edu/yr_books/index.2.html",
+        "stage2-evidence-and-boundary.md"
+      ]
+    },
+    "hardin": {
+      "basis": "Nine target direct series matches 0013 have blank site; December 5 1941 raw at preserved without validated season rule. Official HSU year-by-year provides only season records; opponent history index does not supply relevant early Mines schedule. Prior target institutional archive and shared fallback attempted; no further bespoke archaeology.",
+      "sources": [
+        "stage3a1-institutional-direct-series-0013.json",
+        "https://hsuathletics.com/sports/2023/10/30/year-by-year-results.aspx",
+        "https://hsuathletics.com/sports/mens-basketball/opponent-history",
+        "stage3a1-external-evidence-0015.json"
+      ]
+    },
+    "tech": {
+      "basis": "Two 1933–34 identical UTEP L20–34 rows; UTEP series 0014 gives H and A, no unique match. Texas Tech 2024–25 p93 lists Jan17 W34–20 El Paso then Feb22 W40–19 and Feb23 W36–18 Lubbock. Preserve discrepancy; no assignment to duplicate by order or arithmetic.",
+      "sources": [
+        "stage3a1-institutional-direct-series-0014.json",
+        "https://texastech.com/documents/download/2024/8/20/Record_Book_-_2024-25.pdf#page=93",
+        "https://texastech.com/sports/2016/6/9/sports-m-baskbl-archive-text-m-baskbl-a-pastres-html"
+      ]
+    },
+    "new_mexico": {
+      "basis": "UTEP 1930–31 L26–49; target series 0013 has 1930 not 1931 L26–49 A; New Mexico checkpoint 0010 working-ledger blob 31bbcd8ca4d6bde395d2aa3313f4818c001c5d34 records NM-1929-30-0017 Feb24 1930 UTEP W49–26 HOME. Different season; no unique same-season match. Preserve discrepancy without formal reconciliation.",
+      "sources": [
+        "stage3a1-institutional-direct-series-0013.json",
+        "https://github.com/pollackelliott/college-basketball-history/blob/ec2945fd85e6ebded5b3ae2ae1e6edc7fc1834cd/research/new-mexico/checkpoints/0010-stage3a1-closeout-founding-era/stage3a1-working-ledger.csv"
+      ]
+    },
+    "sul_ross": {
+      "basis": "Two 1933–34 identical L27–33 rows; UTEP series 0013 one H one A, no unique match. Sul Ross official opponent history index provides no accessible exact early match. No order/aggregate allocation.",
+      "sources": [
+        "stage3a1-institutional-direct-series-0013.json",
+        "https://srlobos.com/sports/mens-basketball/opponent-history"
+      ]
+    },
+    "lmu": {
+      "basis": "1939–40 W49–47 and W35–28 target direct series p120 site blank (0014). Official LMU period schedule path inaccessible; prior institutional historical context and shared archive fallback do not identify hosts.",
+      "sources": [
+        "stage3a1-institutional-direct-series-0014.json",
+        "stage2-evidence-and-boundary.md",
+        "https://lmulions.com/sports/mens-basketball/schedule/1939-40",
+        "stage3a1-external-evidence-0015.json"
+      ]
+    },
+    "enmu": {
+      "basis": "UTEP W43–36 target series exact score site blank (0013); ENMU schedule Feb5 away L37–43 matches other UTEP row; Feb19 home L37–41 does not match this row. Preserve score discrepancy, no forced match.",
+      "sources": [
+        "stage3a1-institutional-direct-series-0013.json",
+        "https://goeasternathletics.com/sports/mens-basketball/schedule/1944-45?grid=true"
+      ]
+    }
+  },
+  "new_accepted_reciprocal": {
+    "UTEP-1929-30-012": {
+      "site": "HOME",
+      "basis": "DePaul 2016–17 guide printed p155 physical p45, 1929–30 Texas Mines A W38–29; exact reciprocal season opponent score and explicit DePaul away. UTEP HOME.",
+      "ref": "https://depaulbluedemons.com/documents/download/2016/12/15/_depa_m_baskbl_2016_17_misc_non_event__1617historyrecords.pdf#page=45"
+    },
+    "UTEP-1944-45-017": {
+      "site": "HOME",
+      "basis": "ENMU official 1944–45 schedule Feb5 1945 Away Texas Mines El Paso L37–43. Unique exact reciprocal season/opponent/score; UTEP HOME.",
+      "ref": "https://goeasternathletics.com/sports/mens-basketball/schedule/1944-45?grid=true"
+    },
+    "UTEP-1942-43-017": {
+      "site": "NEUTRAL",
+      "basis": "Texas Tech 2024–25 record book printed and physical p93 named UTEP series 02/18/1943 L 53–46 Tucson Ariz [N]. Series uses winner-first score (L29–26, L66–43 examples); exact UTEP W53–46 with explicit neutral marker. Older official year-by-year lists L46–53 to West Texas, not exact UTEP match; preserve competing opponent attribution, prefer named UTEP series matching independent UTEP score. No game-type/date/building change.",
+      "ref": "https://texastech.com/documents/download/2024/8/20/Record_Book_-_2024-25.pdf#page=93",
+      "city": "Tucson",
+      "state": "AZ",
+      "competing_source": "https://texastech.com/sports/2016/6/9/sports-m-baskbl-archive-text-m-baskbl-a-pastres-html"
+    }
+  },
+  "dispositions": [
+    {
+      "game_id": "UTEP-1914-15-001",
+      "season": "1914-15",
+      "opponent_key": "ymca-el-paso-1914",
+      "source_literal": "YMCA L 12-54",
+      "source_score": "12-54",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1914-15-002",
+      "season": "1914-15",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 23-24",
+      "source_score": "23-24",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1914-15-003",
+      "season": "1914-15",
+      "opponent_key": "cactus-club-utep-1914-16",
+      "source_literal": "Cactus Club W 31-25",
+      "source_score": "31-25",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1914-15-004",
+      "season": "1914-15",
+      "opponent_key": "ymca-el-paso-1914",
+      "source_literal": "YMCA L 8-37",
+      "source_score": "8-37",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1914-15-005",
+      "season": "1914-15",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 20-26",
+      "source_score": "20-26",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1914-15-007",
+      "season": "1914-15",
+      "opponent_key": "ymca-el-paso-1914",
+      "source_literal": "xYMCA L 15-57",
+      "source_score": "15-57",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1914-15-008",
+      "season": "1914-15",
+      "opponent_key": "cactus-club-utep-1914-16",
+      "source_literal": "Cactus Club W 26-18",
+      "source_score": "26-18",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1915-16-001",
+      "season": "1915-16",
+      "opponent_key": "cactus-club-utep-1914-16",
+      "source_literal": "Cactus Club L 12-59",
+      "source_score": "12-59",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1915-16-002",
+      "season": "1915-16",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 22-32",
+      "source_score": "22-32",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1915-16-003",
+      "season": "1915-16",
+      "opponent_key": "millers-el-paso-1915-16",
+      "source_literal": "Millers W 22-18",
+      "source_score": "22-18",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1915-16-004",
+      "season": "1915-16",
+      "opponent_key": "walz-company-el-paso-1910s",
+      "source_literal": "Walz L 10-59",
+      "source_score": "10-59",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1915-16-005",
+      "season": "1915-16",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 14-29",
+      "source_score": "14-29",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1915-16-006",
+      "season": "1915-16",
+      "opponent_key": "cactus-club-utep-1914-16",
+      "source_literal": "Cactus Club L 12-48",
+      "source_score": "12-48",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1915-16-007",
+      "season": "1915-16",
+      "opponent_key": "millers-el-paso-1915-16",
+      "source_literal": "Millers W 24-14",
+      "source_score": "24-14",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1915-16-008",
+      "season": "1915-16",
+      "opponent_key": "feldman-club-el-paso-1910s",
+      "source_literal": "Feldman’s L 14-22",
+      "source_score": "14-22",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1917-18-001",
+      "season": "1917-18",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High W 35-18",
+      "source_score": "35-18",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1917-18-002",
+      "season": "1917-18",
+      "opponent_key": "walz-company-el-paso-1910s",
+      "source_literal": "Walz W 25-11",
+      "source_score": "25-11",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1917-18-003",
+      "season": "1917-18",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 14-25",
+      "source_score": "14-25",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1917-18-004",
+      "season": "1917-18",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 6-39",
+      "source_score": "6-39",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1917-18-005",
+      "season": "1917-18",
+      "opponent_key": "feldman-club-el-paso-1910s",
+      "source_literal": "Feldman’s L 16-20",
+      "source_score": "16-20",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1917-18-006",
+      "season": "1917-18",
+      "opponent_key": "feldman-club-el-paso-1910s",
+      "source_literal": "Feldman’s L 15-17",
+      "source_score": "15-17",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1917-18-007",
+      "season": "1917-18",
+      "opponent_key": "walz-company-el-paso-1910s",
+      "source_literal": "Walz L 15-31",
+      "source_score": "15-31",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1919-20-001",
+      "season": "1919-20",
+      "opponent_key": "el-paso-bankers-city-league-1919-20",
+      "source_literal": "Bankers L 15-18",
+      "source_score": "15-18",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1919-20-003",
+      "season": "1919-20",
+      "opponent_key": "popular-dry-goods-el-paso",
+      "source_literal": "Popular L 15-19",
+      "source_score": "15-19",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1919-20-004",
+      "season": "1919-20",
+      "opponent_key": "myers-el-paso-city-league-1919-20",
+      "source_literal": "Myers W 27-17",
+      "source_score": "27-17",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1919-20-006",
+      "season": "1919-20",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 11-26",
+      "source_score": "11-26",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1919-20-008",
+      "season": "1919-20",
+      "opponent_key": "myers-el-paso-city-league-1919-20",
+      "source_literal": "Myers W 27-11",
+      "source_score": "27-11",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1919-20-009",
+      "season": "1919-20",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 22-34",
+      "source_score": "22-34",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1919-20-010",
+      "season": "1919-20",
+      "opponent_key": "el-paso-bankers-city-league-1919-20",
+      "source_literal": "Bankers W 22-15",
+      "source_score": "22-15",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1919-20-011",
+      "season": "1919-20",
+      "opponent_key": "popular-dry-goods-el-paso",
+      "source_literal": "Popular W 22-12",
+      "source_score": "22-12",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1919-20-012",
+      "season": "1919-20",
+      "opponent_key": "seventh-signal-corps-1919",
+      "source_literal": "7th Signal Corps W 50-21",
+      "source_score": "50-21",
+      "source_site_token": "",
+      "group": "military",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1922-23-001",
+      "season": "1922-23",
+      "opponent_key": "popular-dry-goods-el-paso",
+      "source_literal": "Popular L 13-16",
+      "source_score": "13-16",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1922-23-002",
+      "season": "1922-23",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 16-22",
+      "source_score": "16-22",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1922-23-003",
+      "season": "1922-23",
+      "opponent_key": "popular-dry-goods-el-paso",
+      "source_literal": "Popular L 18-20",
+      "source_score": "18-20",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1922-23-004",
+      "season": "1922-23",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 11-24",
+      "source_score": "11-24",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1922-23-007",
+      "season": "1922-23",
+      "opponent_key": "colonia-juarez-utep-source-team-1922-23",
+      "source_literal": "Colonia, Juarez L 19-25",
+      "source_score": "19-25",
+      "source_site_token": "",
+      "group": "border",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1923-24-003",
+      "season": "1923-24",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 18-38",
+      "source_score": "18-38",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1923-24-005",
+      "season": "1923-24",
+      "opponent_key": "popular-dry-goods-el-paso",
+      "source_literal": "Popular L 14-38",
+      "source_score": "14-38",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1923-24-006",
+      "season": "1923-24",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 9-32",
+      "source_score": "9-32",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1923-24-007",
+      "season": "1923-24",
+      "opponent_key": "popular-dry-goods-el-paso",
+      "source_literal": "Popular L 24-32",
+      "source_score": "24-32",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1923-24-008",
+      "season": "1923-24",
+      "opponent_key": "marfa-all-stars-1923",
+      "source_literal": "Marfa All Stars W 19-5",
+      "source_score": "19-5",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1923-24-009",
+      "season": "1923-24",
+      "opponent_key": "marfa-all-stars-1923",
+      "source_literal": "Marfa All Stars W 32-3",
+      "source_score": "32-3",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1924-25-002",
+      "season": "1924-25",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 11-21",
+      "source_score": "11-21",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1924-25-005",
+      "season": "1924-25",
+      "opponent_key": "bankers-utep-source-team-1924-25",
+      "source_literal": "Bankers L 17-24",
+      "source_score": "17-24",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1924-25-007",
+      "season": "1924-25",
+      "opponent_key": "colonia-juarez-utep-source-team-1924-25",
+      "source_literal": "Colonia, Juarez W 28-21",
+      "source_score": "28-21",
+      "source_site_token": "",
+      "group": "border",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1924-25-008",
+      "season": "1924-25",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 23-45",
+      "source_score": "23-45",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1924-25-010",
+      "season": "1924-25",
+      "opponent_key": "bankers-utep-source-team-1924-25",
+      "source_literal": "Bankers W 17-11",
+      "source_score": "17-11",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1925-26-001",
+      "season": "1925-26",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High L 24-35",
+      "source_score": "24-35",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1925-26-002",
+      "season": "1925-26",
+      "opponent_key": "san-jacinto-utep-source-team-1925-26",
+      "source_literal": "San Jacinto L 27-41",
+      "source_score": "27-41",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1925-26-003",
+      "season": "1925-26",
+      "opponent_key": "bankers-utep-source-team-1925-26",
+      "source_literal": "Bankers L 14-22",
+      "source_score": "14-22",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1925-26-004",
+      "season": "1925-26",
+      "opponent_key": "el-paso-junior-college",
+      "source_literal": "Junior College W 28-24",
+      "source_score": "28-24",
+      "source_site_token": "",
+      "group": "junior_college",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1925-26-005",
+      "season": "1925-26",
+      "opponent_key": "feldman-club-el-paso-1910s",
+      "source_literal": "Feldmans L 21-27",
+      "source_score": "21-27",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1925-26-006",
+      "season": "1925-26",
+      "opponent_key": "bankers-utep-source-team-1925-26",
+      "source_literal": "Bankers W 24-14",
+      "source_score": "24-14",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1925-26-007",
+      "season": "1925-26",
+      "opponent_key": "el-paso-high-school",
+      "source_literal": "El Paso High W 33-20",
+      "source_score": "33-20",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1925-26-008",
+      "season": "1925-26",
+      "opponent_key": "el-paso-junior-college",
+      "source_literal": "Junior College L 14-32",
+      "source_score": "14-32",
+      "source_site_token": "",
+      "group": "junior_college",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1927-28-001",
+      "season": "1927-28",
+      "opponent_key": "breckenridge-hs-1927",
+      "source_literal": "Breckenridge H.S. L 17-30",
+      "source_score": "17-30",
+      "source_site_token": "",
+      "group": "early_high_school",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1927-28-002",
+      "season": "1927-28",
+      "opponent_key": "san-antonio-reemers-1927-28",
+      "source_literal": "San Antonio Reemers W 30-17",
+      "source_score": "30-17",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1927-28-003",
+      "season": "1927-28",
+      "opponent_key": "austin-athletic-club-1927",
+      "source_literal": "Austin Athletic Club L 20-22",
+      "source_score": "20-22",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1927-28-004",
+      "season": "1927-28",
+      "opponent_key": "austin-athletic-club-1927",
+      "source_literal": "Austin Athletic Club W 21-15",
+      "source_score": "21-15",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1927-28-005",
+      "season": "1927-28",
+      "opponent_key": "austin-athletic-club-1927",
+      "source_literal": "Austin Athletic Club W 17-16",
+      "source_score": "17-16",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1927-28-006",
+      "season": "1927-28",
+      "opponent_key": "houston-triangles",
+      "source_literal": "Houston Triangles L 27-32",
+      "source_score": "27-32",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1927-28-008",
+      "season": "1927-28",
+      "opponent_key": "grand-saline-utep-source-team-1927-28",
+      "source_literal": "Grand Saline L 25-58",
+      "source_score": "25-58",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1927-28-009",
+      "season": "1927-28",
+      "opponent_key": "bankers-utep-source-team-1927-28",
+      "source_literal": "Bankers L 14-28",
+      "source_score": "14-28",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1927-28-014",
+      "season": "1927-28",
+      "opponent_key": "bankers-utep-source-team-1927-28",
+      "source_literal": "Bankers L 32-43",
+      "source_score": "32-43",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1928-29-001",
+      "season": "1928-29",
+      "opponent_key": "peterson-lumber-1928-31",
+      "source_literal": "Peterson Lumber L 16-21",
+      "source_score": "16-21",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1928-29-002",
+      "season": "1928-29",
+      "opponent_key": "bankers-utep-source-team-1928-29",
+      "source_literal": "Bankers W 22-16",
+      "source_score": "22-16",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1928-29-005",
+      "season": "1928-29",
+      "opponent_key": "el-paso-demolays",
+      "source_literal": "DeMolays L 15-30",
+      "source_score": "15-30",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1928-29-009",
+      "season": "1928-29",
+      "opponent_key": "peterson-lumber-1928-31",
+      "source_literal": "Peterson Lumber L 27-35",
+      "source_score": "27-35",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1928-29-010",
+      "season": "1928-29",
+      "opponent_key": "bankers-utep-source-team-1928-29",
+      "source_literal": "Bankers L 21-27",
+      "source_score": "21-27",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1928-29-011",
+      "season": "1928-29",
+      "opponent_key": "el-paso-demolays",
+      "source_literal": "DeMolays L 14-25",
+      "source_score": "14-25",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1928-29-015",
+      "season": "1928-29",
+      "opponent_key": "peterson-lumber-1928-31",
+      "source_literal": "Peterson Lumber L 26-33",
+      "source_score": "26-33",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1928-29-017",
+      "season": "1928-29",
+      "opponent_key": "bankers-utep-source-team-1928-29",
+      "source_literal": "Bankers L 18-25",
+      "source_score": "18-25",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1928-29-018",
+      "season": "1928-29",
+      "opponent_key": "el-paso-demolays",
+      "source_literal": "DeMolays L 26-32",
+      "source_score": "26-32",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1929-30-001",
+      "season": "1929-30",
+      "opponent_key": "peterson-lumber-1928-31",
+      "source_literal": "Peterson Lumber W 30-20",
+      "source_score": "30-20",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1929-30-002",
+      "season": "1929-30",
+      "opponent_key": "el-paso-demolays",
+      "source_literal": "DeMolays W 42-33",
+      "source_score": "42-33",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1929-30-003",
+      "season": "1929-30",
+      "opponent_key": "block-clothiers-el-paso-1929",
+      "source_literal": "Block Clothiers W 34-31",
+      "source_score": "34-31",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1929-30-004",
+      "season": "1929-30",
+      "opponent_key": "block-clothiers-el-paso-1929",
+      "source_literal": "Block Clothiers W 28-27",
+      "source_score": "28-27",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1929-30-005",
+      "season": "1929-30",
+      "opponent_key": "peterson-lumber-1928-31",
+      "source_literal": "Peterson Lumber W 48-29",
+      "source_score": "48-29",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1929-30-012",
+      "season": "1929-30",
+      "opponent_key": "depaul",
+      "source_literal": "DePaul L 29-38",
+      "source_score": "29-38",
+      "source_site_token": "",
+      "group": "supported_reciprocal",
+      "site_type": "HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL"
+    },
+    {
+      "game_id": "UTEP-1930-31-001",
+      "season": "1930-31",
+      "opponent_key": "peterson-lumber-1928-31",
+      "source_literal": "Peterson Lumber W 27-21",
+      "source_score": "27-21",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1930-31-005",
+      "season": "1930-31",
+      "opponent_key": "el-paso-demolays",
+      "source_literal": "DeMolays W 55-19",
+      "source_score": "55-19",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1930-31-008",
+      "season": "1930-31",
+      "opponent_key": "jarvis-clothiers-1930s",
+      "source_literal": "Jarvis Clothiers L 34-37",
+      "source_score": "34-37",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1930-31-011",
+      "season": "1930-31",
+      "opponent_key": "community-center-el-paso-1930s",
+      "source_literal": "Community Center W 33-17",
+      "source_score": "33-17",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1930-31-014",
+      "season": "1930-31",
+      "opponent_key": "new-mexico",
+      "source_literal": "New Mexico L 26-49",
+      "source_score": "26-49",
+      "source_site_token": "",
+      "group": "new_mexico",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1931-32-001",
+      "season": "1931-32",
+      "opponent_key": "jarvis-clothiers-1930s",
+      "source_literal": "Jarvis Clothiers W 36-22",
+      "source_score": "36-22",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1931-32-002",
+      "season": "1931-32",
+      "opponent_key": "national-guard-utep-1931-32",
+      "source_literal": "National Guard W 45-15",
+      "source_score": "45-15",
+      "source_site_token": "",
+      "group": "military",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1931-32-003",
+      "season": "1931-32",
+      "opponent_key": "national-guard-utep-1931-32",
+      "source_literal": "National Guard W 46-10",
+      "source_score": "46-10",
+      "source_site_token": "",
+      "group": "military",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1931-32-006",
+      "season": "1931-32",
+      "opponent_key": "el-paso-demolays",
+      "source_literal": "DeMolays L 32-42",
+      "source_score": "32-42",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1931-32-007",
+      "season": "1931-32",
+      "opponent_key": "community-center-el-paso-1930s",
+      "source_literal": "Community Center W 44-31",
+      "source_score": "44-31",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1931-32-008",
+      "season": "1931-32",
+      "opponent_key": "jarvis-clothiers-1930s",
+      "source_literal": "Jarvis Clothiers W 31-22",
+      "source_score": "31-22",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1931-32-009",
+      "season": "1931-32",
+      "opponent_key": "breece-carr-el-paso",
+      "source_literal": "Breese L 6-35",
+      "source_score": "6-35",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1931-32-011",
+      "season": "1931-32",
+      "opponent_key": "el-paso-demolays",
+      "source_literal": "DeMolays W 50-30",
+      "source_score": "50-30",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1931-32-012",
+      "season": "1931-32",
+      "opponent_key": "community-center-el-paso-1930s",
+      "source_literal": "Community Center L 33-39",
+      "source_score": "33-39",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1931-32-013",
+      "season": "1931-32",
+      "opponent_key": "breece-carr-el-paso",
+      "source_literal": "Breese L 3-45",
+      "source_score": "3-45",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1932-33-003",
+      "season": "1932-33",
+      "opponent_key": "mcnutt-oilers-el-paso-1932",
+      "source_literal": "McNutt Oil L 35-53",
+      "source_score": "35-53",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1932-33-004",
+      "season": "1932-33",
+      "opponent_key": "utzinger-historical-basketball-1932-33",
+      "source_literal": "Utzinger L 45-46",
+      "source_score": "45-46",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1932-33-005",
+      "season": "1932-33",
+      "opponent_key": "el-paso-demolays",
+      "source_literal": "DeMolays W 36-35",
+      "source_score": "36-35",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1932-33-006",
+      "season": "1932-33",
+      "opponent_key": "johnson-floormen-1932-33",
+      "source_literal": "Johnson Floormen L 24-66",
+      "source_score": "24-66",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1932-33-007",
+      "season": "1932-33",
+      "opponent_key": "el-paso-demolays",
+      "source_literal": "DeMolays L 25-34",
+      "source_score": "25-34",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1932-33-008",
+      "season": "1932-33",
+      "opponent_key": "eighth-cavalry-fort-bliss",
+      "source_literal": "8th Calvary L 32-37",
+      "source_score": "32-37",
+      "source_site_token": "",
+      "group": "military",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1932-33-009",
+      "season": "1932-33",
+      "opponent_key": "mcnutt-oilers-el-paso-1932",
+      "source_literal": "McNutt Oil L 39-54",
+      "source_score": "39-54",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1932-33-010",
+      "season": "1932-33",
+      "opponent_key": "el-paso-demolays",
+      "source_literal": "DeMolays L 44-52",
+      "source_score": "44-52",
+      "source_site_token": "",
+      "group": "commercial_amateur",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1933-34-004",
+      "season": "1933-34",
+      "opponent_key": "texas-tech",
+      "source_literal": "Texas Tech L 20-34",
+      "source_score": "20-34",
+      "source_site_token": "",
+      "group": "tech",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1933-34-006",
+      "season": "1933-34",
+      "opponent_key": "sul-ross-state",
+      "source_literal": "Sul Ross L 27-33",
+      "source_score": "27-33",
+      "source_site_token": "",
+      "group": "sul_ross",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1933-34-012",
+      "season": "1933-34",
+      "opponent_key": "sul-ross-state",
+      "source_literal": "Sul Ross L 27-33",
+      "source_score": "27-33",
+      "source_site_token": "",
+      "group": "sul_ross",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1933-34-015",
+      "season": "1933-34",
+      "opponent_key": "texas-tech",
+      "source_literal": "Texas Tech L 20-34",
+      "source_score": "20-34",
+      "source_site_token": "",
+      "group": "tech",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1937-38-003",
+      "season": "1937-38",
+      "opponent_key": "chihuahua-utep-source-team-1937-38",
+      "source_literal": "12/28 Chihuahua L 33-45",
+      "source_score": "33-45",
+      "source_site_token": "",
+      "group": "border",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1937-38-004",
+      "season": "1937-38",
+      "opponent_key": "chihuahua-utep-source-team-1937-38",
+      "source_literal": "12/29 Chihuahua L 27-38",
+      "source_score": "27-38",
+      "source_site_token": "",
+      "group": "border",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1937-38-005",
+      "season": "1937-38",
+      "opponent_key": "chihuahua-utep-source-team-1937-38",
+      "source_literal": "12/30 Chihuahua L 50-52",
+      "source_score": "50-52",
+      "source_site_token": "",
+      "group": "border",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1939-40-003",
+      "season": "1939-40",
+      "opponent_key": "loyola-marymount",
+      "source_literal": "Loyola of California W 49-47",
+      "source_score": "49-47",
+      "source_site_token": "",
+      "group": "lmu",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1939-40-004",
+      "season": "1939-40",
+      "opponent_key": "loyola-marymount",
+      "source_literal": "Loyola of California W 35-28",
+      "source_score": "35-28",
+      "source_site_token": "",
+      "group": "lmu",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1939-40-007",
+      "season": "1939-40",
+      "opponent_key": "chihuahua-utep-source-team-1939-40",
+      "source_literal": "Chihuahua L 36-49",
+      "source_score": "36-49",
+      "source_site_token": "",
+      "group": "border",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1939-40-008",
+      "season": "1939-40",
+      "opponent_key": "chihuahua-utep-source-team-1939-40",
+      "source_literal": "Chihuahua W 51-43",
+      "source_score": "51-43",
+      "source_site_token": "",
+      "group": "border",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1941-42-006",
+      "season": "1941-42",
+      "opponent_key": "hardin-simmons",
+      "source_literal": "12/5 at Hardin-Simmons* W 60-39",
+      "source_score": "60-39",
+      "source_site_token": "at",
+      "group": "hardin",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1941-42-017",
+      "season": "1941-42",
+      "opponent_key": "hardin-simmons",
+      "source_literal": "Hardin-Simmons W 70-47",
+      "source_score": "70-47",
+      "source_site_token": "",
+      "group": "hardin",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1941-42-020",
+      "season": "1941-42",
+      "opponent_key": "eighth-cavalry-fort-bliss",
+      "source_literal": "8th Cavalry W 53-43",
+      "source_score": "53-43",
+      "source_site_token": "",
+      "group": "military",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1942-43-013",
+      "season": "1942-43",
+      "opponent_key": "hardin-simmons",
+      "source_literal": "Hardin-Simmons W 85-44",
+      "source_score": "85-44",
+      "source_site_token": "",
+      "group": "hardin",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1942-43-015",
+      "season": "1942-43",
+      "opponent_key": "hardin-simmons",
+      "source_literal": "Hardin-Simmons W 43-42",
+      "source_score": "43-42",
+      "source_site_token": "",
+      "group": "hardin",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1942-43-017",
+      "season": "1942-43",
+      "opponent_key": "texas-tech",
+      "source_literal": "Texas Tech W 53-46",
+      "source_score": "53-46",
+      "source_site_token": "",
+      "group": "supported_reciprocal",
+      "site_type": "NEUTRAL",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL"
+    },
+    {
+      "game_id": "UTEP-1944-45-001",
+      "season": "1944-45",
+      "opponent_key": "hardin-simmons",
+      "source_literal": "Hardin-Simmons W 59-36",
+      "source_score": "59-36",
+      "source_site_token": "",
+      "group": "hardin",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1944-45-002",
+      "season": "1944-45",
+      "opponent_key": "hardin-simmons",
+      "source_literal": "Hardin-Simmons L 31-35 (ot)",
+      "source_score": "31-35 (ot)",
+      "source_site_token": "",
+      "group": "hardin",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1944-45-003",
+      "season": "1944-45",
+      "opponent_key": "fort-bliss-326-aa-1944",
+      "source_literal": "326 AA Fort Bliss L 41-51",
+      "source_score": "41-51",
+      "source_site_token": "",
+      "group": "military",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1944-45-007",
+      "season": "1944-45",
+      "opponent_key": "fort-bliss-643-aa-1944",
+      "source_literal": "643 AA Ft. Bliss W 49-45",
+      "source_score": "49-45",
+      "source_site_token": "",
+      "group": "military",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1944-45-008",
+      "season": "1944-45",
+      "opponent_key": "eastern-new-mexico",
+      "source_literal": "Eastern New Mexico W 43-36",
+      "source_score": "43-36",
+      "source_site_token": "",
+      "group": "enmu",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1944-45-012",
+      "season": "1944-45",
+      "opponent_key": "hardin-simmons",
+      "source_literal": "Hardin-Simmons W 42-34",
+      "source_score": "42-34",
+      "source_site_token": "",
+      "group": "hardin",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1944-45-013",
+      "season": "1944-45",
+      "opponent_key": "hardin-simmons",
+      "source_literal": "Hardin-Simmons L 35-37",
+      "source_score": "35-37",
+      "source_site_token": "",
+      "group": "hardin",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1944-45-017",
+      "season": "1944-45",
+      "opponent_key": "eastern-new-mexico",
+      "source_literal": "Eastern New Mexico W 43-37",
+      "source_score": "43-37",
+      "source_site_token": "",
+      "group": "supported_reciprocal",
+      "site_type": "HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL"
+    },
+    {
+      "game_id": "UTEP-1944-45-018",
+      "season": "1944-45",
+      "opponent_key": "fort-bliss-75-aa-1944",
+      "source_literal": "75 AA Fort Bliss W 58-14",
+      "source_score": "58-14",
+      "source_site_token": "",
+      "group": "military",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1944-45-019",
+      "season": "1944-45",
+      "opponent_key": "fort-bliss-643-aa-1944",
+      "source_literal": "643 AA Fort Bliss L 40-44",
+      "source_score": "40-44",
+      "source_site_token": "",
+      "group": "military",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1944-45-020",
+      "season": "1944-45",
+      "opponent_key": "c-hernandez-chihuahua-1944-45",
+      "source_literal": "C. Hernandez (Chihuahua) W 57-35",
+      "source_score": "57-35",
+      "source_site_token": "",
+      "group": "border",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1944-45-021",
+      "season": "1944-45",
+      "opponent_key": "william-beaumont-general-hospital-1944",
+      "source_literal": "Beaumont Hospital W 60-50",
+      "source_score": "60-50",
+      "source_site_token": "",
+      "group": "military",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1945-46-003",
+      "season": "1945-46",
+      "opponent_key": "fort-bliss-utep-source-team-1945-46",
+      "source_literal": "Fort Bliss L 56-89",
+      "source_score": "56-89",
+      "source_site_token": "",
+      "group": "military",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1945-46-006",
+      "season": "1945-46",
+      "opponent_key": "chihuahua-utep-source-team-1945-46",
+      "source_literal": "at Chihuahua L 60-70",
+      "source_score": "60-70",
+      "source_site_token": "at",
+      "group": "border",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1945-46-007",
+      "season": "1945-46",
+      "opponent_key": "chihuahua-utep-source-team-1945-46",
+      "source_literal": "Chihuahua L 32-56",
+      "source_score": "32-56",
+      "source_site_token": "",
+      "group": "border",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1945-46-008",
+      "season": "1945-46",
+      "opponent_key": "hardin-simmons",
+      "source_literal": "Hardin-Simmons W 45-33",
+      "source_score": "45-33",
+      "source_site_token": "",
+      "group": "hardin",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1947-48-001",
+      "season": "1947-48",
+      "opponent_key": "international-petro-1947-48",
+      "source_literal": "12/2 International Petro W 66-60",
+      "source_score": "66-60",
+      "source_site_token": "",
+      "group": "later",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "game_id": "UTEP-1947-48-010",
+      "season": "1947-48",
+      "opponent_key": "fort-bliss-utep-source-team-1947-48",
+      "source_literal": "1/6 Fort Bliss W 75-41",
+      "source_score": "75-41",
+      "source_site_token": "",
+      "group": "later",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    }
+  ],
+  "contradiction_holds_preserved": [
+    {
+      "game_id": "UTEP-1937-38-014",
+      "status": "RECIPROCAL_CONTRADICTION_HELD",
+      "basis": "UTEP record book explicit at opponent vs reciprocal source explicit at UTEP; no automatic choice",
+      "evidence": "MAIN:ee0cf100ea4a634a72dd03c564864f7039770e7f|arizona:ARIZ-STG1-PRE-00415|blob:8d9847cf49d06030692be05da50327db373348b7"
+    },
+    {
+      "game_id": "UTEP-1937-38-015",
+      "status": "RECIPROCAL_CONTRADICTION_HELD",
+      "basis": "UTEP record book explicit at opponent vs reciprocal source explicit at UTEP; no automatic choice",
+      "evidence": "MAIN:ee0cf100ea4a634a72dd03c564864f7039770e7f|arizona:ARIZ-STG1-PRE-00416|blob:8d9847cf49d06030692be05da50327db373348b7"
+    },
+    {
+      "game_id": "UTEP-1937-38-016",
+      "status": "DIRECT_SOURCE_CONTRADICTION_HELD",
+      "basis": "Target record book year-by-year explicit notation conflicts with its individual series history H; UNKNOWN preserved.",
+      "evidence": "UTEP 2026-27 Men's Basketball Record Book SHA256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; individual series histories p117, Arizona State, 1938, L35-50H; year-by-year score p126 col 1; stage3a1-institutional-direct-series-0013.json"
+    },
+    {
+      "game_id": "UTEP-1937-38-017",
+      "status": "DIRECT_SOURCE_CONTRADICTION_HELD",
+      "basis": "Target record book year-by-year explicit notation conflicts with its individual series history H; UNKNOWN preserved.",
+      "evidence": "UTEP 2026-27 Men's Basketball Record Book SHA256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; individual series histories p117, Arizona State, 1938, W40-38H; year-by-year score p126 col 1; stage3a1-institutional-direct-series-0013.json"
+    },
+    {
+      "game_id": "UTEP-1947-48-013",
+      "status": "DIRECT_SOURCE_CONTRADICTION_HELD",
+      "basis": "Target record book year-by-year explicit notation conflicts with its individual series history H; UNKNOWN preserved.",
+      "evidence": "UTEP 2026-27 Men's Basketball Record Book SHA256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; series histories p120, New Mexico, 1948, W72-42H; year-by-year score p127 col 1; stage3a1-institutional-direct-series-0012.json"
+    },
+    {
+      "game_id": "UTEP-1947-48-023",
+      "status": "RECIPROCAL_CONTRADICTION_HELD",
+      "basis": "UTEP record book explicit at opponent vs reciprocal source explicit at UTEP; no automatic choice",
+      "evidence": "MAIN:ee0cf100ea4a634a72dd03c564864f7039770e7f|arizona:ARIZ-STG1-00024|blob:8d9847cf49d06030692be05da50327db373348b7"
+    },
+    {
+      "game_id": "UTEP-1949-50-002",
+      "status": "DIRECT_SOURCE_CONTRADICTION_HELD",
+      "basis": "Target record book year-by-year explicit notation conflicts with its individual series history H; UNKNOWN preserved.",
+      "evidence": "UTEP 2026-27 Men's Basketball Record Book SHA256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; individual series histories p124, Western New Mexico, 1950, W62-53H; year-by-year score p127 col 2; stage3a1-institutional-direct-series-0013.json"
+    },
+    {
+      "game_id": "UTEP-1949-50-008",
+      "status": "DIRECT_SOURCE_CONTRADICTION_HELD",
+      "basis": "UTEP Dec 21 at New Mexico State; NMSU exact date inverse score/result marks Away in year-by-year and series. Preserve competing site evidence; no site or other original fact changed.",
+      "evidence": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf; stage3a1-nmsu-institutional-convergence-0017.json"
+    },
+    {
+      "game_id": "UTEP-1959-60-007",
+      "status": "DIRECT_SOURCE_CONTRADICTION_HELD",
+      "basis": "Target record book year-by-year explicit notation conflicts with its individual series history A; UNKNOWN preserved.",
+      "evidence": "UTEP 2026-27 Men's Basketball Record Book SHA256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; individual series histories p119, Idaho State, 1960, L71-74A; year-by-year score p128 col 2; stage3a1-institutional-direct-series-0014.json"
+    },
+    {
+      "game_id": "UTEP-1959-60-009",
+      "status": "DIRECT_SOURCE_CONTRADICTION_HELD",
+      "basis": "Target record book year-by-year explicit notation conflicts with its individual series history A; UNKNOWN preserved.",
+      "evidence": "UTEP 2026-27 Men's Basketball Record Book SHA256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; individual series histories p122, Southwestern Oklahoma, 1960, W63-57A; year-by-year score p128 col 2; stage3a1-institutional-direct-series-0014.json"
+    },
+    {
+      "game_id": "UTEP-1960-61-009",
+      "status": "DIRECT_SOURCE_CONTRADICTION_HELD",
+      "basis": "Target record book year-by-year explicit notation conflicts with its individual series history A; UNKNOWN preserved.",
+      "evidence": "UTEP 2026-27 Men's Basketball Record Book SHA256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; individual series histories p118, Centenary, 1961, L71-94A; year-by-year score p128 col 3; stage3a1-institutional-direct-series-0013.json"
+    },
+    {
+      "game_id": "UTEP-1960-61-010",
+      "status": "DIRECT_SOURCE_CONTRADICTION_HELD",
+      "basis": "Target record book year-by-year explicit notation conflicts with its individual series history A; UNKNOWN preserved.",
+      "evidence": "UTEP 2026-27 Men's Basketball Record Book SHA256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; individual series histories p119-120, Louisiana Tech, 1961, L76-81A; year-by-year score p128 col 3; stage3a1-institutional-direct-series-0013.json"
+    },
+    {
+      "game_id": "UTEP-1965-66-017",
+      "status": "RECIPROCAL_CONTRADICTION_HELD",
+      "basis": "UTEP record book explicit at opponent vs reciprocal source explicit at UTEP; no automatic choice",
+      "evidence": "MAIN:ee0cf100ea4a634a72dd03c564864f7039770e7f|arizona:ARIZ-STG1-00433|blob:8d9847cf49d06030692be05da50327db373348b7"
+    },
+    {
+      "game_id": "UTEP-1973-74-016",
+      "status": "RECIPROCAL_CONTRADICTION_HELD",
+      "basis": "UTEP record book explicit at opponent vs reciprocal source explicit at UTEP; no automatic choice",
+      "evidence": "MAIN:ee0cf100ea4a634a72dd03c564864f7039770e7f|colorado-state:CSU-S1-01169|blob:58692503ea49508890f27c306145c17ce3a08507"
+    },
+    {
+      "game_id": "UTEP-1973-74-017",
+      "status": "RECIPROCAL_CONTRADICTION_HELD",
+      "basis": "UTEP record book explicit at opponent vs reciprocal source explicit at UTEP; no automatic choice",
+      "evidence": "MAIN:ee0cf100ea4a634a72dd03c564864f7039770e7f|wyoming:WYO-S1-1973-74-P157C2Y5348|blob:db8c1ef49288534ce949718ca77d63a18ed56ae5"
+    },
+    {
+      "game_id": "UTEP-1982-83-010",
+      "status": "CONTRADICTORY_SOURCE_EVIDENCE_HELD",
+      "basis": "Reciprocal proposes NEUTRAL; UTEP institutional season record pp140–141 reports 0 total in this category. Hold all newly implicated candidates; no classification inferred from aggregate.",
+      "evidence": "MAIN:c2efafbf3352202b26761b9f6108a3b18a78acd1|clemson:CLEM-R-1982-011|blob:af66d96ddaadabc481d457da29ff6d67cd084d98"
+    },
+    {
+      "game_id": "UTEP-1983-84-009",
+      "status": "CONTRADICTORY_SOURCE_EVIDENCE_HELD",
+      "basis": "Reciprocal proposes NEUTRAL; UTEP institutional season record pp140–141 reports 1 total in this category. Hold all newly implicated candidates; no classification inferred from aggregate.",
+      "evidence": "MAIN:db575b1533f194e83936b330c81ed6967e361106|michigan:MICHRAW-01468|blob:f0b97e367941fbf31ce3a1887623b070de9cc8da"
+    },
+    {
+      "game_id": "UTEP-1991-92-024",
+      "status": "RECIPROCAL_CONTRADICTION_HELD",
+      "basis": "UTEP record book explicit at opponent vs reciprocal source explicit at UTEP; no automatic choice",
+      "evidence": "MAIN:ee0cf100ea4a634a72dd03c564864f7039770e7f|wyoming:WYO-S1-1991-92-P160C1Y3403|blob:db8c1ef49288534ce949718ca77d63a18ed56ae5"
+    }
+  ],
+  "limitations": "Proportionate convergence, not inspection of every physical/digital holding. Archive transport unavailable in part; season totals QA only. No other programs, raw dates/scores, accepted historical classifications, game identity/type or source fields changed. Incidental discrepancies preserved for later Implementation."
+}
