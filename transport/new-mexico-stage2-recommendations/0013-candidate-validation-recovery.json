@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE2_CANDIDATE_VALIDATION_RECOVERY",
+  "status": "REPLACEMENT_VALIDATION_FAILED_CHANGED_UNIVERSE_RECOVERED_NOT_MERGEABLE",
+  "school_key": "new-mexico",
+  "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "prior_checkpoint": {
+    "commit": "7262ad79cf37e058152bf977135983756d7555f7",
+    "path": "transport/new-mexico-stage2-recommendations/0012-draft-literal-overtime-review.json"
+  },
+  "control": {
+    "commit": "dce56bca691df89a6322a6667b5d503118c86a05",
+    "sequence": 870,
+    "lifecycle": "IDLE",
+    "transaction": "COMPLETE",
+    "recovery_required": false,
+    "proposal": "new-mexico-stage2-proposal-0001",
+    "status": "BLOCKED",
+    "fresh_verification": "PASS",
+    "manifest_sha256": "71ec8716c01200ce94f0c03ba6787deba302ed96d857d7029e7b93be8613c6cb",
+    "baseline_error": "CONDITIONAL-DISCREPANCY-NM-1934-35-0012-CBBG-0109528-RESULT_WINNER_TEAM_KEY: ingested source assertion value changed"
+  },
+  "candidate": {
+    "pr": 762,
+    "head": "b1aa60b125bc9afc7e9052c4b293be20f9d4dc59",
+    "previous": "cb84cbf198ca014ea7272ef82a5f400eadfdd55f",
+    "runs": {
+      "candidate": 47142431560,
+      "full_tests": 47142431423,
+      "known_good": 47142431441
+    },
+    "status": "FAIL"
+  },
+  "recovered_census": {
+    "artifact_id": 15743913478,
+    "archive_sha256": "01ab71694984575076e9283d31d5917f4add64b68121803269249361d46b8700",
+    "plan_path": "changed-universe-census/plan.json",
+    "plan_sha256": "a9ec6f24eb636cb34075a443c47f3076d368c1ac9de431338a44b6e9587c4dda",
+    "status_sha256": "2c2ecf36084de9fdc62ff89b3daec7a8eeabdf5fbf19164e60286a365bec5f88",
+    "capability_census_sha256": "571902fd7a0b248ec62ecf874fd4f68fb98416e76843574c6a592f4bd5c302ef",
+    "decision_universe_sha256": "c88fa838c96d654986dc793fddefc7e11066a8cad6d663beaaf0434703f5c617",
+    "decision_count": 355,
+    "categories": {
+      "discrepancy": 142,
+      "conditional_discrepancy": 85,
+      "identity": 15,
+      "literal_overtime_patch": 111,
+      "accomplishments": 1,
+      "publication": 1
+    },
+    "stage2_status": "CAPABILITY_CENSUS_READY",
+    "tracked_mutation": "NONE",
+    "independent_verification": "ZIP downloaded; all three retained artifact SHA256 and recomputed sorted decision universe match summary. Counts alone do not prove all existing decision contents unchanged."
+  },
+  "failure_classification": [
+    {
+      "family": "REGRESSION_FIXTURE",
+      "tests": 2532,
+      "errors": 1,
+      "detail": "test_shard_only_reciprocal_witness_is_discovered_and_validated uses assertion_id not present in test_implementation_site_gate.ASSERTION_FIELDS. Correct fixture by using full assertion schema or append explicit ID field to both legacy/shard CSV headers using csv.DictWriter. Do not modify production duplicate check."
+    },
+    {
+      "family": "CHANGED_DECISION_UNIVERSE_VALIDATION_BOUNDARY",
+      "detail": "Existing blocked-proposal candidate workflow requires exact old universe and OWNER_GATE_1_READY. Candidate reaches 355-row census; old map cannot be reused. Retained exact plan now available. Require validated exact candidate map on new universe, preserved unaffected authority, permanent proposal and downstream gates; do not weaken existing gate."
+    },
+    {
+      "family": "KNOWN_GOOD_CONFORMANCE",
+      "detail": "All four witness artifacts downloaded and inspected. Each reached proposal and failed unit_tests due to same fixture. UCF, VCU, Arizona State site diagnostic PASS; Houston site diagnostic FAIL (not adjudicated here, may be preexisting expected witness topology; verify after fixture correction).",
+      "artifacts": {
+        "ucf": 15745343697,
+        "vcu": 15743824705,
+        "arizona_state": 15743819651,
+        "houston": 15743534793
+      }
+    }
+  ],
+  "next": [
+    "Stop this bounded failed replacement cycle; no further PR edits or checks in this turn.",
+    "Fix exact fixture schema issue; avoid repeated candidate runs that cannot validate new universe.",
+    "Recover artifact 15743913478 (14-day retention; downloaded copy also supplied in conversation). Compare exact new plan with old plan and rebind unaffected recommendations; resolve bounded literal OT identity/score cases, maintain source raw evidence.",
+    "Use existing candidate-runtime pathway or narrowly justified fail-closed extension for exact changed-universe proposal with authenticated new map and full permanent rehearsal; no generic waiver or acceptance of failed checks.",
+    "Revalidate all required exact-head checks and complete deterministic sweep before merge. Both Freezes and both owner gates remain unchanged."
+  ],
+  "limitations": [
+    "No merge, no new candidate commit, no tracked basketball mutation. Full candidate proposal not executed due stale map boundary. No owner gate authorized."
+  ]
+}
