@@ -351,6 +351,57 @@ class ConfidentCanonicalCollisionTests(unittest.TestCase):
         self.assertEqual(len(represented), 1)
         self.assertEqual(represented[0]["classification"], "REPRESENTED_BY_COUPLED_IDENTITY_REVIEW")
 
+    def test_collision_preserves_existing_alternative_and_conditional_fields(self):
+        repo, _ = self.make_repo()
+        a = source_a()
+        a["game_date"] = "1933-02-13"
+        a["season_label"] = "1932-1933"
+        b = dict(a, source_game_id=source_b()["source_game_id"], game_date="1933-02-14")
+        canonical = dict(
+            hybrid_canonical(), season_label="1932-1933", game_date="",
+            date_precision="", site_type="TEAM_B_HOME",
+            designated_home_team_key="example-school", game_type="REGULAR_SEASON",
+        )
+        alternate = dict(canonical, canonical_game_id="CBBG-0000002", team_a_score="59")
+        write_csv(repo / "schools/example-school/source-games.csv", SOURCE_FIELDS, [a, b])
+        write_csv(repo / "data/canonical/games.csv", CANONICAL_FIELDS, [canonical, alternate])
+        plan = self.build(repo)
+        self.assertEqual(plan["blockers"], [])
+        self.assertEqual(plan["summary"]["confident_collision_groups"], 1)
+        for row in self.identity_rows(plan).values():
+            self.assertEqual(row["allowed_actions"], [
+                "MATCH_CANONICAL:CBBG-0000001", "MATCH_CANONICAL:CBBG-0000002", "FORCE_NEW",
+            ])
+        for source in (a, b):
+            rows = self.conditional_rows(plan, source["source_game_id"])
+            self.assertTrue(any(
+                row["canonical_game_id"] == "CBBG-0000002"
+                and row["field_name"] == "score" for row in rows
+            ))
+        approved = self.seal_map(repo, plan, {
+            a["source_game_id"]: "MATCH_CANONICAL:CBBG-0000002",
+            b["source_game_id"]: "MATCH_CANONICAL:CBBG-0000001",
+        })
+        selected = [
+            row for row in approved["decisions"]
+            if row.get("category") == "discrepancy" and row.get("field_name") == "score"
+        ]
+        self.assertTrue(any(row["source_game_id"] == a["source_game_id"]
+                            and row["canonical_game_id"] == "CBBG-0000002"
+                            for row in selected))
+        self.assertFalse(any(row["source_game_id"] == b["source_game_id"]
+                             and row["canonical_game_id"] == "CBBG-0000002"
+                             for row in selected))
+        with self.assertRaisesRegex(onboarding_plan.WorkflowError, "same canonical identity"):
+            onboarding_plan._validate_identity_cardinality(plan, {
+                a["source_game_id"]: "MATCH_CANONICAL:CBBG-0000002",
+                b["source_game_id"]: "MATCH_CANONICAL:CBBG-0000002",
+            })
+        self.assertEqual(ingest_school.resolve_sealed_identity_decision(
+            a, "MATCH_CANONICAL:CBBG-0000002", [canonical, alternate],
+            {"CBBG-0000001": canonical, "CBBG-0000002": alternate},
+        )[:2], (ingest_school.CONFIDENT, "CBBG-0000002"))
+
     def test_map_contract_rejects_double_match_and_zero_match(self):
         repo, _ = self.make_repo()
         plan = self.build(repo)
