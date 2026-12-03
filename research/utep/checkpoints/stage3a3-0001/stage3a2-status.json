@@ -1,0 +1,50 @@
+{
+  "kind": "UTEP_STAGE3A2_0005_COMPLETE",
+  "school_key": "utep",
+  "stage": "STAGE_3A2",
+  "status": "COMPLETE",
+  "stage3a1_complete": true,
+  "stage3a2_complete": true,
+  "stage3a3_started": false,
+  "stage3b_started": false,
+  "parent_checkpoint": "research/utep/checkpoints/stage3a2-0004",
+  "parent_checkpoint_commit": "4cf4a4d7d37ff9a054f08abc0dfa503a4909347e",
+  "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "competitive_games": 2676,
+  "regular_season": 2538,
+  "postseason_deferred": 138,
+  "accepted_regular_season_HAN": {
+    "HOME": 1297,
+    "OPPONENT_HOME": 950,
+    "NEUTRAL": 92,
+    "UNKNOWN": 199
+  },
+  "home_total": 1297,
+  "home_exact_venue_assigned": 1210,
+  "home_venue_pending": 0,
+  "home_researched_unresolved": 87,
+  "venue_counts": {
+    "holliday": 54,
+    "memorial": 230,
+    "coliseum": 109,
+    "haskins": 817
+  },
+  "remaining_queue_counts": {
+    "PRE_HOLLIDAY": 0,
+    "HOLLIDAY_COLISEUM_TRANSITION": 0,
+    "MEMORIAL_COLISEUM_EXCEPTIONS": 0
+  },
+  "home_geography_complete_assigned": 1210,
+  "home_geography_pending": 0,
+  "working_ledger_member": "stage3a2-working-ledger.csv",
+  "exact_remaining_queue": "stage3a2-home-residual-0005.csv",
+  "authoring_venues_member": "stage4-authoring/venues.csv",
+  "facility_audit": "stage3a2-facility-source-audit-0005.json",
+  "owner_decision_required": false,
+  "next_bounded_assignment": "Stage 3A-3 neutral venues Tier 1, only after explicit owner Proceed",
+  "home_geography_complete_total": 1297,
+  "terminal_home_exceptions": "stage3a2-terminal-home-venue-exceptions-0005.csv",
+  "chronology_accounting": "stage4-authoring/home-chronology-accounting.json",
+  "next_stage_authorized": false
+}
