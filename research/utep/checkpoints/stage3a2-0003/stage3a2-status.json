@@ -1,0 +1,47 @@
+{
+  "kind": "UTEP_STAGE3A2_0003_HOLLIDAY_COLISEUM_BRACKET",
+  "school_key": "utep",
+  "stage": "STAGE_3A2",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": true,
+  "stage3a2_complete": false,
+  "stage3a3_started": false,
+  "stage3b_started": false,
+  "parent_checkpoint": "research/utep/checkpoints/stage3a2-0002",
+  "parent_checkpoint_commit": "6796625ad4d2a4e94e057692e2928b173eabcee5",
+  "protected_main_sha": "d629828f4024ce96d09948602e344134d2282ca9",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "competitive_games": 2676,
+  "regular_season": 2538,
+  "postseason_deferred": 138,
+  "accepted_regular_season_HAN": {
+    "HOME": 1297,
+    "OPPONENT_HOME": 950,
+    "NEUTRAL": 92,
+    "UNKNOWN": 199
+  },
+  "home_total": 1297,
+  "home_exact_venue_assigned": 1209,
+  "home_venue_pending": 88,
+  "home_researched_unresolved": 0,
+  "venue_counts": {
+    "holliday": 54,
+    "memorial": 230,
+    "coliseum": 108,
+    "haskins": 817
+  },
+  "remaining_queue_counts": {
+    "PRE_HOLLIDAY": 20,
+    "HOLLIDAY_COLISEUM_TRANSITION": 67,
+    "MEMORIAL_COLISEUM_EXCEPTIONS": 1
+  },
+  "home_geography_complete_assigned": 1209,
+  "home_geography_pending": 20,
+  "working_ledger_member": "stage3a2-working-ledger.csv",
+  "exact_remaining_queue": "stage3a2-home-residual-0003.csv",
+  "authoring_venues_member": "stage4-authoring/venues.csv",
+  "facility_audit": "stage3a2-facility-source-audit-0003.json",
+  "owner_decision_required": false,
+  "next_bounded_assignment": "Focused convergence on 1942-43 through 1950-51 transition (67 rows), pre-1933 locality and facility (20), 1971 exact building conflict (1). No reopening Stage 3A-1.",
+  "home_geography_complete_total": 1277
+}
