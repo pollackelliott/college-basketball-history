@@ -1913,6 +1913,7 @@ def _durable_duplicate_identity_authority(method: str) -> bool:
 def _conditional_identity_discrepancies(
     *,
     school_key: str,
+    season: str,
     source: dict[str, str],
     candidate: dict[str, str],
     assertions_by_game: dict[str, list[dict[str, str]]],
@@ -1920,7 +1921,6 @@ def _conditional_identity_discrepancies(
 ) -> list[dict[str, Any]]:
     """Use the same field review contract for every offered canonical identity."""
     candidate_id = candidate["canonical_game_id"]
-    season = source.get("season_label", "").strip()
     rows: list[dict[str, Any]] = []
     for (
         field_name,
@@ -2112,6 +2112,7 @@ def _represent_confident_identity_collisions(
                     continue
                 rows = _conditional_identity_discrepancies(
                     school_key=school_key,
+                    season=season,
                     source=source,
                     candidate=candidate,
                     assertions_by_game=assertions_by_game,
@@ -4592,6 +4593,7 @@ def build_plan(
                     projected_source.update(projected_patch)
                 candidate_discrepancies = _conditional_identity_discrepancies(
                     school_key=school_key,
+                    season=season,
                     source=projected_source,
                     candidate=candidate,
                     assertions_by_game=assertions_by_game,
