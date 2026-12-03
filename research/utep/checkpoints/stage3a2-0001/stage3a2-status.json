@@ -1,0 +1,46 @@
+{
+  "kind": "UTEP_STAGE3A2_0001_HOME_CHRONOLOGY_AND_HASKINS_TRANCHE",
+  "school_key": "utep",
+  "stage": "STAGE_3A2",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": true,
+  "stage3a2_complete": false,
+  "stage3a3_started": false,
+  "stage3b_started": false,
+  "parent_checkpoint": "research/utep/checkpoints/stage3a1-0022",
+  "parent_checkpoint_commit": "cf47242ddf49f538639f9f494209cf1bff11d81e",
+  "protected_main_sha": "d629828f4024ce96d09948602e344134d2282ca9",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "competitive_games": 2676,
+  "regular_season": 2538,
+  "postseason_deferred": 138,
+  "accepted_regular_season_HAN": {
+    "HOME": 1297,
+    "OPPONENT_HOME": 950,
+    "NEUTRAL": 92,
+    "UNKNOWN": 199
+  },
+  "home_total": 1297,
+  "home_exact_venue_assigned": 828,
+  "home_venue_pending": 469,
+  "home_researched_unresolved": 0,
+  "venue_counts": {
+    "holliday": 9,
+    "memorial": 1,
+    "coliseum": 1,
+    "haskins": 817
+  },
+  "remaining_queue_counts": {
+    "PRE_HOLLIDAY": 20,
+    "HOLLIDAY_COLISEUM_TRANSITION": 219,
+    "MEMORIAL_COLISEUM_EXCEPTIONS": 230
+  },
+  "home_geography_complete_assigned": 828,
+  "home_geography_pending": 469,
+  "working_ledger_member": "stage3a2-working-ledger.csv",
+  "exact_remaining_queue": "stage3a2-home-residual-0001.csv",
+  "authoring_venues_member": "stage4-authoring/venues.csv",
+  "facility_audit": "stage3a2-facility-source-audit-0001.json",
+  "owner_decision_required": false,
+  "next_bounded_assignment": "Close the three remaining early/pre-1977 HOME classes using documented facility boundaries and specific Memorial Gym/Coliseum exceptions. Do not reopen H/A/N, start neutral or postseason work, or create venue registry mutations."
+}
