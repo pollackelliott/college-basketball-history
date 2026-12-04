@@ -237,6 +237,55 @@ class CandidateRuntimeScopeTests(unittest.TestCase):
 
 
 class CandidateRuntimeDecisionUniverseTests(unittest.TestCase):
+    def test_rebound_site_metadata_preserves_actions_and_fails_closed(self):
+        for action in ("NORMALIZE_SOURCE_TO_CANONICAL", "LEAVE_UNRESOLVED"):
+            row = {"decision_id": "S1", "category": "discrepancy", "field_name": "site_type",
+                   "source_value": "NEUTRAL", "canonical_value": "TEAM_A_HOME",
+                   "relevant_evidence": "No reciprocal assertion is yet available.",
+                   "recommended_action": "LEAVE_UNRESOLVED",
+                   "allowed_actions": ["NORMALIZE_SOURCE_TO_CANONICAL", "LEAVE_UNRESOLVED"]}
+            old = {"decisions": [row]}
+            new = {"decisions": [dict(row, relevant_evidence="beta: TEAM_A_HOME")]}
+            old_map = {"decisions": {"S1": action}, "basis_by_decision": {"S1": "Prior evidence"},
+                       "source_patch_by_decision": {}, "canonical_patch_by_decision": {}}
+            rebound = copy.deepcopy(old_map)
+            rebound["basis_by_decision"]["S1"] += " | Physical site evidence"
+            rebound["canonical_patch_by_decision"]["S1"] = {
+                "venue_key": "example-arena", "venue_id": "VEN-000001",
+                "site_city": "Example", "site_state": "NM"}
+            if action == "NORMALIZE_SOURCE_TO_CANONICAL":
+                rebound["source_patch_by_decision"]["S1"] = {
+                    "curated_venue_name": "Example Arena", "city": "Example", "state": "NM"}
+            packet = {"kind": "STAGE2_LITERAL_OVERTIME_SHARD_REBOUND_MAP_V1",
+                      "schema_version": 1,
+                      "baseline_decision_universe_sha256": _rebound_decision_universe(old),
+                      "candidate_decision_universe_sha256": _rebound_decision_universe(new),
+                      "reassessed_decision_ids": ["S1"], "recommendation_map": rebound}
+            self.assertEqual(validate_literal_overtime_shard_rebound(old, new, old_map, packet), rebound)
+            for defect in ("partial", "site_type", "action", "source", "score"):
+                with self.subTest(action=action, defect=defect):
+                    bad = copy.deepcopy(packet)
+                    before, after = copy.deepcopy(old), copy.deepcopy(new)
+                    m = bad["recommendation_map"]
+                    if defect == "partial":
+                        m["canonical_patch_by_decision"]["S1"].pop("venue_id")
+                    elif defect == "site_type":
+                        m["canonical_patch_by_decision"]["S1"]["site_type"] = "NEUTRAL"
+                    elif defect == "action":
+                        m["decisions"]["S1"] = (
+                            "LEAVE_UNRESOLVED" if action == "NORMALIZE_SOURCE_TO_CANONICAL"
+                            else "NORMALIZE_SOURCE_TO_CANONICAL")
+                    elif defect == "source":
+                        m["source_patch_by_decision"]["S1"] = {
+                            "curated_venue_name": "Example Arena", "city": "Wrong", "state": "NM"}
+                    else:
+                        before["decisions"][0]["field_name"] = "score"
+                        after["decisions"][0]["field_name"] = "score"
+                        bad["baseline_decision_universe_sha256"] = _rebound_decision_universe(before)
+                        bad["candidate_decision_universe_sha256"] = _rebound_decision_universe(after)
+                    with self.assertRaises(Stop):
+                        validate_literal_overtime_shard_rebound(before, after, old_map, bad)
+
     def test_literal_overtime_shard_rebound_preserves_exact_baseline_and_fails_closed(self):
         row = {"decision_id": "D1", "category": "discrepancy", "field_name": "score",
                "source_value": "71-70", "canonical_value": "72-70",

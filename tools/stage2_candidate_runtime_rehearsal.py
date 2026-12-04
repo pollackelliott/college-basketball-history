@@ -439,6 +439,38 @@ def validate_literal_overtime_shard_rebound(
             or set(old_map["decisions"]) != set(old)
             or set(old_map["basis_by_decision"]) != set(old)):
         stop("MAP_POPULATION")
+    # Explicit site metadata on a reassessed site discrepancy may repair
+    # a newly reachable completeness failure without changing the sealed H/A/N
+    # recommendation. Only a full registered venue/locality pair is admitted;
+    # the permanent proposal remains responsible for registry and site validation.
+    physical_site_patch_ids = set()
+    for key in changed:
+        source = rebound["source_patch_by_decision"].get(key, {})
+        canonical = rebound["canonical_patch_by_decision"].get(key, {})
+        if (source == old_map["source_patch_by_decision"].get(key, {})
+                and canonical == old_map["canonical_patch_by_decision"].get(key, {})):
+            continue
+        action = rebound["decisions"][key]
+        if (new[key].get("field_name") != "site_type"
+                or action != old_map["decisions"][key]
+                or action not in {"NORMALIZE_SOURCE_TO_CANONICAL", "LEAVE_UNRESOLVED"}
+                or old_map["source_patch_by_decision"].get(key)
+                or old_map["canonical_patch_by_decision"].get(key)
+                or not isinstance(canonical, dict)
+                or set(canonical) != {"venue_key", "venue_id", "site_city", "site_state"}
+                or not all(isinstance(v, str) and v.strip() for v in canonical.values())):
+            stop("UNSUPPORTED_SITE_METADATA_PATCH:" + key)
+        if action == "LEAVE_UNRESOLVED":
+            if source:
+                stop("UNRESOLVED_SITE_SOURCE_PATCH:" + key)
+        elif (not isinstance(source, dict)
+                or set(source) != {"curated_venue_name", "city", "state"}
+                or not all(isinstance(v, str) and v.strip() for v in source.values())
+                or source["city"] != canonical["site_city"]
+                or source["state"] != canonical["site_state"]):
+            stop("SITE_METADATA_PAIR_MISMATCH:" + key)
+        physical_site_patch_ids.add(key)
+
     for key in old:
         for field in fields:
             before = old_map[field].get(key)
@@ -449,6 +481,11 @@ def validate_literal_overtime_shard_rebound(
             elif key in changed and field == "decisions":
                 if after not in new[key]["allowed_actions"]:
                     stop("REASSESSED_ACTION_NOT_ALLOWED:" + key)
+            elif key in physical_site_patch_ids and field in {
+                "source_patch_by_decision", "canonical_patch_by_decision"
+            }:
+                # All fields and unchanged historical actions validated above.
+                continue
             elif before != after:
                 stop("UNAUTHORIZED_BASELINE_MAP_CHANGE:" + key)
     for field in ("source_patch_by_decision", "canonical_patch_by_decision"):
