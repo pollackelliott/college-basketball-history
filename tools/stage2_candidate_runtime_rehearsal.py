@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 import subprocess
 import tempfile
 from pathlib import Path
@@ -374,6 +375,104 @@ def _materialize(
     return destination
 
 
+def _rebound_decision_universe(plan: dict[str, Any]) -> str:
+    return sha256_bytes(json.dumps(
+        sorted(plan["decisions"], key=lambda row: row["decision_id"]),
+        ensure_ascii=False, sort_keys=True, separators=(",", ":"),
+    ).encode("utf-8"))
+
+
+def validate_literal_overtime_shard_rebound(
+    old_plan: dict[str, Any], new_plan: dict[str, Any],
+    old_map: dict[str, Any], packet: dict[str, Any],
+) -> dict[str, Any]:
+    """Exact, narrow proposal rebinding; no approval or tracked mutation authority.
+
+    This route admits only newly visible reciprocal evidence on an existing
+    discrepancy and new literal-overtime review rows. Other eligibility or
+    historical changes still stop and require a separate supported authority.
+    """
+    def stop(reason):
+        raise Stop("CANDIDATE_REBOUND_" + reason)
+
+    if packet.get("kind") != "STAGE2_LITERAL_OVERTIME_SHARD_REBOUND_MAP_V1" or packet.get("schema_version") != 1:
+        stop("KIND_INVALID")
+    if (_rebound_decision_universe(old_plan) != packet.get("baseline_decision_universe_sha256")
+            or _rebound_decision_universe(new_plan) != packet.get("candidate_decision_universe_sha256")):
+        stop("UNIVERSE_MISMATCH")
+    old = {row["decision_id"]: row for row in old_plan["decisions"]}
+    new = {row["decision_id"]: row for row in new_plan["decisions"]}
+    if (len(old) != len(old_plan["decisions"]) or len(new) != len(new_plan["decisions"])
+            or not set(old) <= set(new)):
+        stop("EXISTING_DECISION_REMOVED_OR_DUPLICATED")
+    changed = set()
+    for key, row in old.items():
+        after = new[key]
+        if row == after:
+            continue
+        if (row.get("category") != "discrepancy"
+                or row.get("relevant_evidence") != "No reciprocal assertion is yet available."
+                or not after.get("relevant_evidence")
+                or after.get("relevant_evidence") == row["relevant_evidence"]
+                or {k: v for k, v in row.items() if k not in {"relevant_evidence", "recommended_action"}}
+                != {k: v for k, v in after.items() if k not in {"relevant_evidence", "recommended_action"}}):
+            stop("UNSUPPORTED_EXISTING_DECISION_CHANGE:" + key)
+        changed.add(key)
+    if sorted(changed) != packet.get("reassessed_decision_ids"):
+        stop("REASSESSED_POPULATION_MISMATCH")
+    added = set(new) - set(old)
+    if not added and not changed:
+        stop("NO_CHANGED_UNIVERSE")
+    if any(new[key].get("category") != "literal_overtime_patch"
+           or new[key].get("field_name") != "overtime_periods" for key in added):
+        stop("UNSUPPORTED_NEW_DECISION")
+    rebound = packet.get("recommendation_map")
+    fields = {"decisions", "basis_by_decision", "source_patch_by_decision",
+              "canonical_patch_by_decision"}
+    if (not isinstance(rebound, dict) or set(rebound) != fields
+            or set(old_map) != fields
+            or any(not isinstance(rebound[k], dict) or not isinstance(old_map[k], dict)
+                   for k in fields)):
+        stop("MAP_SCHEMA")
+    if (set(rebound["decisions"]) != set(new)
+            or set(rebound["basis_by_decision"]) != set(new)
+            or set(old_map["decisions"]) != set(old)
+            or set(old_map["basis_by_decision"]) != set(old)):
+        stop("MAP_POPULATION")
+    for key in old:
+        for field in fields:
+            before = old_map[field].get(key)
+            after = rebound[field].get(key)
+            if key in changed and field == "basis_by_decision":
+                if not isinstance(before, str) or not isinstance(after, str) or not after.startswith(before + " | "):
+                    stop("ORIGINAL_RECOMMENDATION_EVIDENCE_NOT_PRESERVED:" + key)
+            elif key in changed and field == "decisions":
+                if after not in new[key]["allowed_actions"]:
+                    stop("REASSESSED_ACTION_NOT_ALLOWED:" + key)
+            elif before != after:
+                stop("UNAUTHORIZED_BASELINE_MAP_CHANGE:" + key)
+    for field in ("source_patch_by_decision", "canonical_patch_by_decision"):
+        if not set(rebound[field]) <= set(new):
+            stop("PATCH_POPULATION")
+    for key in added:
+        action = rebound["decisions"][key]
+        expected = str(new[key].get("literal_overtime_expected", ""))
+        if (action not in new[key]["allowed_actions"]
+                or not isinstance(rebound["basis_by_decision"][key], str)
+                or not rebound["basis_by_decision"][key].strip()):
+            stop("NEW_REVIEW_INVALID:" + key)
+        source = rebound["source_patch_by_decision"].get(key, {})
+        canonical = rebound["canonical_patch_by_decision"].get(key, {})
+        if action == "APPLY_LITERAL_OVERTIME_PATCH":
+            if (not re.fullmatch(r"(?:[1-9]|10)", expected)
+                    or source != {"overtime_periods": expected}
+                    or canonical != {"overtime_periods": expected}):
+                stop("LITERAL_PATCH_INVALID:" + key)
+        elif action != "LEAVE_UNRESOLVED" or source or canonical:
+            stop("UNRESOLVED_PATCH_INVALID:" + key)
+    return rebound
+
+
 def run_candidate_rehearsal(
     *,
     source_repo: Path,
@@ -382,6 +481,7 @@ def run_candidate_rehearsal(
     control_commit: str,
     proposal_checkpoint_path: str,
     diag: Path,
+    rebound_map_reference: str = "",
 ) -> dict[str, Any]:
     actual_candidate = _run_git(candidate_runtime, "rev-parse", "HEAD").stdout.strip()
     if actual_candidate != candidate_sha:
@@ -468,6 +568,10 @@ def run_candidate_rehearsal(
     candidate_universe = candidate_census_decision_universe(candidate_census)
 
     retained_census_artifacts = {}
+    rebound_proof = None
+    effective_universe = expected_universe
+    if rebound_map_reference and candidate_universe == expected_universe:
+        raise Stop("CANDIDATE_REBOUND_REQUIRES_CHANGED_UNIVERSE")
     if candidate_universe != expected_universe:
         if candidate_census["stage2_status"] == "CAPABILITY_CENSUS_READY":
             retained_census_artifacts = retain_candidate_census_artifacts(
@@ -482,13 +586,65 @@ def run_candidate_rehearsal(
             "authority_decision_universe_sha256": expected_universe,
             "runtime_decision_universe_sha256": candidate_universe,
         }
-    else:
+    if rebound_map_reference:
+        # The PR reference transports recommendations only. The blocked
+        # checkpoint, exact target, both freeze bindings and fresh census
+        # remain authoritative. Never evaluate shell text from the reference.
+        match = re.fullmatch(
+            r"([0-9a-f]{40}):(transport/[a-zA-Z0-9_./-]+\.json):([0-9a-f]{64})",
+            rebound_map_reference,
+        )
+        if (not match or ".." in Path(match.group(2)).parts
+                or candidate_census["stage2_status"] != "CAPABILITY_CENSUS_READY"):
+            raise Stop("CANDIDATE_REBOUND_REFERENCE_OR_CENSUS_INVALID")
+        transport_commit, transport_path, transport_hash = match.groups()
+        packet, packet_bytes = _load_json_at(source_repo, transport_commit, transport_path)
+        if sha256_bytes(packet_bytes) != transport_hash:
+            raise Stop("CANDIDATE_REBOUND_PACKET_HASH_MISMATCH")
+        bindings = {
+            "school_key": request["school_key"],
+            "request_id": request["request_id"],
+            "target_sha": request["target_sha"],
+            "control_commit": control_commit,
+            "baseline_decision_universe_sha256": expected_universe,
+            "baseline_map_sha256": map_sha,
+            "candidate_decision_universe_sha256": candidate_universe,
+        }
+        if any(packet.get(key) != value for key, value in bindings.items()):
+            raise Stop("CANDIDATE_REBOUND_AUTHORITY_MISMATCH")
+        baseline_plan, baseline_bytes = _load_json_at(
+            source_repo, control_commit, (directory / "plan.json").as_posix(),
+        )
+        if sha256_bytes(baseline_bytes) != (manifest.get("artifact_sha256") or {}).get("plan.json"):
+            raise Stop("CANDIDATE_REBOUND_BASELINE_PLAN_HASH_MISMATCH")
+        new_plan = json.loads((diag / "changed-universe-census" / "plan.json").read_bytes())
+        old_map = json.loads(map_path.read_bytes())
+        rebound = validate_literal_overtime_shard_rebound(
+            baseline_plan, new_plan, old_map, packet,
+        )
+        map_path = scratch / "rebound-recommendation-map.json"
+        map_path.write_bytes((json.dumps(
+            rebound, ensure_ascii=False, sort_keys=True, indent=2,
+        ) + "\n").encode("utf-8"))
+        effective_universe = candidate_universe
+        rebound_proof = {
+            "kind": packet["kind"], "transport_commit": transport_commit,
+            "transport_path": transport_path, "transport_sha256": transport_hash,
+            "baseline_universe_sha256": expected_universe,
+            "candidate_universe_sha256": candidate_universe,
+            "recommendation_map_sha256": sha256_bytes(map_path.read_bytes()),
+            "reassessed_decision_ids": packet["reassessed_decision_ids"],
+            "preserved_baseline_decision_count": len(baseline_plan["decisions"]),
+            "rebound_decision_count": len(new_plan["decisions"]),
+        }
+        (diag / "rebound-recommendation-map.json").write_bytes(map_path.read_bytes())
+    if candidate_universe == expected_universe or rebound_proof is not None:
         result = run_stage2_proposal_tool(
             target,
             str(request["school_key"]),
             authority["freeze_bytes"],
             map_path,
-            expected_universe,
+            effective_universe,
             diag,
             phase0_preview_bytes=authority.get("phase0_preview_bytes"),
             tool_repo=candidate_runtime,
@@ -517,6 +673,7 @@ def run_candidate_rehearsal(
         "decision_universe_sha256": request.get("decision_universe_sha256"),
         "candidate_decision_universe_sha256": candidate_universe,
         "retained_candidate_census_artifact_sha256": retained_census_artifacts,
+        "rebound_map_proof": rebound_proof,
         "changed_paths": changed_paths,
         "baseline_error": baseline_status.get("last_error"),
         "candidate_stage2_status": result.get("stage2_status"),
@@ -714,6 +871,7 @@ def parse_args() -> argparse.Namespace:
     checkpoint = parser.add_mutually_exclusive_group(required=True)
     checkpoint.add_argument("--proposal-checkpoint-path")
     checkpoint.add_argument("--preseal-checkpoint-path")
+    parser.add_argument("--rebound-map-reference", default="")
     parser.add_argument(
         "--diag",
         type=Path,
@@ -726,6 +884,8 @@ def main() -> int:
     args = parse_args()
     try:
         if args.preseal_checkpoint_path:
+            if args.rebound_map_reference:
+                raise Stop("CANDIDATE_REBOUND_FORBIDDEN_AFTER_GATE1")
             summary = run_candidate_preseal_rehearsal(
                 source_repo=args.source_repo.resolve(),
                 candidate_runtime=args.candidate_runtime.resolve(),
@@ -742,6 +902,7 @@ def main() -> int:
                 control_commit=args.control_commit,
                 proposal_checkpoint_path=args.proposal_checkpoint_path,
                 diag=args.diag.resolve(),
+                rebound_map_reference=args.rebound_map_reference,
             )
     except Stop as exc:
         print(f"FAIL: {exc}")

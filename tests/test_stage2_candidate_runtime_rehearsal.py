@@ -1,3 +1,4 @@
+import copy
 import hashlib
 import json
 import subprocess
@@ -16,6 +17,8 @@ from stage2_candidate_runtime_rehearsal import (  # noqa: E402
     candidate_changed_paths,
     candidate_census_decision_universe,
     retain_candidate_census_artifacts,
+    _rebound_decision_universe,
+    validate_literal_overtime_shard_rebound,
     classify_candidate_result,
     validate_candidate_scope,
 )
@@ -234,6 +237,62 @@ class CandidateRuntimeScopeTests(unittest.TestCase):
 
 
 class CandidateRuntimeDecisionUniverseTests(unittest.TestCase):
+    def test_literal_overtime_shard_rebound_preserves_exact_baseline_and_fails_closed(self):
+        row = {"decision_id": "D1", "category": "discrepancy", "field_name": "score",
+               "source_value": "71-70", "canonical_value": "72-70",
+               "relevant_evidence": "No reciprocal assertion is yet available.",
+               "recommended_action": "LEAVE_UNRESOLVED",
+               "allowed_actions": ["LEAVE_UNRESOLVED", "KEEP_CANONICAL"]}
+        unchanged = {"decision_id": "P1", "category": "publication",
+                     "allowed_actions": ["ENABLE_PUBLIC_PAGE"]}
+        ot = {"decision_id": "OT1", "category": "literal_overtime_patch",
+              "field_name": "overtime_periods", "literal_overtime_expected": "2",
+              "allowed_actions": ["APPLY_LITERAL_OVERTIME_PATCH", "LEAVE_UNRESOLVED"]}
+        old = {"decisions": [row, unchanged]}
+        new = {"decisions": [dict(row, relevant_evidence="beta: 72-70",
+                                  recommended_action="KEEP_CANONICAL"), unchanged, ot]}
+        old_map = {"decisions": {"D1": "LEAVE_UNRESOLVED", "P1": "ENABLE_PUBLIC_PAGE"},
+                   "basis_by_decision": {"D1": "Prior evidence", "P1": "Publication review"},
+                   "source_patch_by_decision": {}, "canonical_patch_by_decision": {}}
+        rebound = copy.deepcopy(old_map)
+        rebound["decisions"].update(D1="KEEP_CANONICAL", OT1="APPLY_LITERAL_OVERTIME_PATCH")
+        rebound["basis_by_decision"].update(D1="Prior evidence | reciprocal witness",
+                                           OT1="Explicit literal 2OT")
+        for field in ("source_patch_by_decision", "canonical_patch_by_decision"):
+            rebound[field]["OT1"] = {"overtime_periods": "2"}
+        packet = {"kind": "STAGE2_LITERAL_OVERTIME_SHARD_REBOUND_MAP_V1", "schema_version": 1,
+                  "baseline_decision_universe_sha256": _rebound_decision_universe(old),
+                  "candidate_decision_universe_sha256": _rebound_decision_universe(new),
+                  "reassessed_decision_ids": ["D1"], "recommendation_map": rebound}
+        self.assertEqual(validate_literal_overtime_shard_rebound(old, new, old_map, packet), rebound)
+        for defect in ("removed", "changed_field", "new_category", "missing_map",
+                       "old_action", "old_basis", "wrong_ot", "wrong_population", "wrong_hash"):
+            with self.subTest(defect=defect):
+                proposed = copy.deepcopy(new)
+                bad = copy.deepcopy(packet)
+                if defect == "removed":
+                    proposed["decisions"].pop(1)
+                elif defect == "changed_field":
+                    proposed["decisions"][0]["canonical_value"] = "73-70"
+                elif defect == "new_category":
+                    proposed["decisions"][2]["category"] = "identity"
+                elif defect == "missing_map":
+                    bad["recommendation_map"]["decisions"].pop("OT1")
+                elif defect == "old_action":
+                    bad["recommendation_map"]["decisions"]["P1"] = "KEEP_DISABLED"
+                elif defect == "old_basis":
+                    bad["recommendation_map"]["basis_by_decision"]["D1"] = "Replaced"
+                elif defect == "wrong_ot":
+                    bad["recommendation_map"]["source_patch_by_decision"]["OT1"]["overtime_periods"] = "1"
+                elif defect == "wrong_population":
+                    bad["reassessed_decision_ids"] = []
+                if defect == "wrong_hash":
+                    bad["candidate_decision_universe_sha256"] = "0" * 64
+                else:
+                    bad["candidate_decision_universe_sha256"] = _rebound_decision_universe(proposed)
+                with self.assertRaises(Stop):
+                    validate_literal_overtime_shard_rebound(old, proposed, old_map, bad)
+
     def test_changed_universe_artifacts_retained_byte_exact_and_tamper_rejected(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

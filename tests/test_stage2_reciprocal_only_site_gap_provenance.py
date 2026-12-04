@@ -531,13 +531,21 @@ class ReciprocalOnlySiteGapProvenanceTests(unittest.TestCase):
             root = Path(temporary)
             ImplementationSiteGateTests().make_repo(
                 root, sources=[], canonical=[neutral_game()],
-                assertions=[dict(reciprocal(), assertion_id="ASRT-SHARD-WITNESS")], discrepancies=[],
+                assertions=[reciprocal()], discrepancies=[],
             )
             legacy = root / "data/evidence/game-assertions.csv"
             shard = legacy.with_name("game-assertions-0002.csv")
-            shard.write_bytes(legacy.read_bytes())
             with legacy.open(newline="", encoding="utf-8") as handle:
-                fields = next(csv.reader(handle))
+                reader = csv.DictReader(handle)
+                fields = list(reader.fieldnames)
+                witness, = list(reader)
+            if "assertion_id" not in fields:
+                fields.append("assertion_id")
+            witness["assertion_id"] = "ASRT-SHARD-WITNESS"
+            with shard.open("w", newline="", encoding="utf-8") as handle:
+                writer = csv.DictWriter(handle, fieldnames=fields)
+                writer.writeheader()
+                writer.writerow(witness)
             with legacy.open("w", newline="", encoding="utf-8") as handle:
                 csv.writer(handle).writerow(fields)
             base_plan = plan()
