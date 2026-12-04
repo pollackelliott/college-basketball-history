@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_STAGE2_CANDIDATE_SITE_GATE_RECOVERY",
+  "status": "REBOUND_MAP_EXECUTED_SITE_GATE_BLOCKED",
+  "prior_commit": "d1c8d6939231d9177f9623415dbf7013dc3632f8",
+  "protected_main_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "candidate_sha": "1b350764010a8b482137a3d21269d688e3fcf9b9",
+  "control_commit": "dce56bca691df89a6322a6667b5d503118c86a05",
+  "run_ids": {
+    "full_tooling": 47427904428,
+    "candidate": 47427904429,
+    "known_good": 47427904511
+  },
+  "candidate_artifact_id": 15890382373,
+  "validated_decisions": 355,
+  "decision_universe_sha256": "c88fa838c96d654986dc793fddefc7e11066a8cad6d663beaaf0434703f5c617",
+  "permanent_result": "BLOCKED",
+  "passed": [
+    "Exact rebound map binding and permanent parser",
+    "Reconciliation and disposable integrated data structural validation",
+    "Deterministic 125-file site build",
+    "Target ingestion no-op: 2891 matches, zero new games/assertions/discrepancies",
+    "Full repository tooling validation"
+  ],
+  "tracked_mutation": "NONE",
+  "site_gate": {
+    "strict_home_canonical_ids": [
+      "CBBG-0211580",
+      "CBBG-0211581",
+      "CBBG-0222363"
+    ],
+    "unaccounted_source_id": "NM-2006-07-0025",
+    "source_information_loss": 0,
+    "strict_ncaa_gap_rows": 0
+  },
+  "known_good": "All four reached exact fingerprint path comparison; sole reported difference is tools/game_assertion_store.py, newly mandatory fingerprint dependency. Historical previews not yet certified.",
+  "next_map": "transport/new-mexico-stage2-recommendations/0015-candidate-rebound-site-patches.json",
+  "proposed_site_patches": [
+    "DISCREPANCY-NM-2006-07-0025-SITE_TYPE",
+    "DISCREPANCY-NM-2020-21-0017-SITE_TYPE",
+    "DISCREPANCY-NM-2020-21-0018-SITE_TYPE"
+  ],
+  "notes": "Same exact decision universe; no action changes or new historical research. Preserve original evidence, propose complete physical metadata on already reviewed H/A/N discrepancies. Requires narrow rebound guard support and exact permanent rehearsal. Candidate archive did not retain full post-proposal site JSON, only complete site-gate text/counts; no claim all release gates pass."
+}
