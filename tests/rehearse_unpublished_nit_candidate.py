@@ -12,6 +12,7 @@ import subprocess
 import sys
 import tempfile
 from pathlib import Path
+from contextlib import contextmanager
 
 RUNTIME = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RUNTIME / "tools"))
@@ -35,6 +36,23 @@ def require(ok, reason):
 
 def git(repo, *args):
     return subprocess.check_output(["git", "-C", str(repo), *args], text=True).strip()
+
+
+@contextmanager
+def isolated_preapply_worktree(repo, target, predecessor):
+    """Local-only named branch at the authenticated predecessor, never the live ref."""
+    branch = "unpublished-nit-rehearsal/" + target.parent.name
+    git(repo, "worktree", "add", "-b", branch, str(target), predecessor)
+    try:
+        state = tracked_worktree_state(target)
+        require(state["head_sha"] == predecessor and not state["status"]
+                and git(target, "branch", "--show-current") == branch,
+                "PREAPPLY_WORKTREE_AUTHORITY")
+        onboard_school.ensure_package_checkpoint(target)
+        yield target
+    finally:
+        git(repo, "worktree", "remove", "--force", str(target))
+        git(repo, "branch", "-D", branch)
 
 
 def remote_sha(repo, branch):
@@ -166,14 +184,17 @@ def main():
     with tempfile.TemporaryDirectory(prefix="unpublished-nit-candidate-") as scratch:
         root = Path(scratch)
         target = root / "preapply"
-        git(control, "worktree", "add", "--detach", str(target), p)
-        try:
+        with isolated_preapply_worktree(control, target, p):
             before = tracked_worktree_state(target)
             census = run_stage2_census_tool(target, school, authority["freeze_bytes"], diag / "census",
                 tool_repo=RUNTIME, historical_game_type_challenge_path=challenge_path,
                 phase0_preview_bytes=authority.get("phase0_preview_bytes"))
-            require(census["stage2_status"] == "CAPABILITY_CENSUS_READY", "CENSUS_BLOCKED")
             artifacts = target / ".onboarding" / school
+            for name in ("implementation-stage2-status.json",
+                         "implementation-stage2-capability-census.json", "plan.json"):
+                if (artifacts / name).is_file():
+                    shutil.copy2(artifacts / name, diag / "census" / name)
+            require(census["stage2_status"] == "CAPABILITY_CENSUS_READY", "CENSUS_BLOCKED")
             plan_path = artifacts / "plan.json"
             plan = json.loads(plan_path.read_bytes())
             old = keyed(old_plan["decisions"], lambda row: row["decision_id"])
@@ -267,8 +288,6 @@ def main():
                 "tracked_mutation": "NONE", "owner_gate_1_supplemental_approved": False, "owner_gate_2": False}
             (diag / "unpublished-nit-candidate-summary.json").write_text(json.dumps(summary, sort_keys=True, indent=2) + "\n")
             print("EXACT_UNPUBLISHED_NIT_CORRECTION_CANDIDATE=PASS")
-        finally:
-            git(control, "worktree", "remove", "--force", str(target))
 
 
 if __name__ == "__main__":

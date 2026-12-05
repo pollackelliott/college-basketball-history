@@ -3,6 +3,7 @@ import io
 import os
 import sys
 import unittest
+import tempfile
 from pathlib import Path
 from unittest.mock import patch, MagicMock
 ROOT = Path(__file__).resolve().parents[1]
@@ -57,3 +58,47 @@ class PitAnnotationTests(unittest.TestCase):
                         dict(row, venue_id="VEN-000001")):
             with self.assertRaises(ValueError):
                 build_annotation_overrides("new-mexico", [changed])
+
+
+class UnpublishedPreapplyWorktreeTests(unittest.TestCase):
+    def test_named_disposable_predecessor_preserves_sealed_head_and_cleans_up(self):
+        from rehearse_unpublished_nit_candidate import isolated_preapply_worktree, git
+        import onboard_school
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            repo = root / "repo"
+            repo.mkdir()
+            git(repo, "init", "-b", "data/example-onboarding")
+            git(repo, "config", "user.name", "Test")
+            git(repo, "config", "user.email", "test@example.invalid")
+            (repo / "history.txt").write_text("predecessor")
+            git(repo, "add", "history.txt")
+            git(repo, "commit", "-m", "predecessor")
+            predecessor = git(repo, "rev-parse", "HEAD")
+            (repo / "history.txt").write_text("sealed")
+            git(repo, "add", "history.txt")
+            git(repo, "commit", "-m", "sealed")
+            sealed = git(repo, "rev-parse", "HEAD")
+            scratch = root / "scratch"
+            scratch.mkdir()
+            target = scratch / "preapply"
+            for fail in (False, True):
+                with self.subTest(fail=fail):
+                    def rehearse():
+                        with isolated_preapply_worktree(repo, target, predecessor):
+                            onboard_school.ensure_package_checkpoint(target)
+                            self.assertEqual(git(target, "rev-parse", "HEAD"), predecessor)
+                            self.assertEqual((target / "history.txt").read_text(), "predecessor")
+                            self.assertEqual(git(repo, "rev-parse", "HEAD"), sealed)
+                            if fail:
+                                raise RuntimeError("expected rehearsal failure")
+                    if fail:
+                        with self.assertRaisesRegex(RuntimeError, "expected rehearsal failure"):
+                            rehearse()
+                    else:
+                        rehearse()
+                    self.assertFalse(target.exists())
+                    self.assertEqual(git(repo, "branch", "--list", "unpublished-nit-rehearsal/*"), "")
+                    self.assertEqual(git(repo, "rev-parse", "HEAD"), sealed)
+                    self.assertEqual(git(repo, "status", "--porcelain"), "")
+                    self.assertEqual((repo / "history.txt").read_text(), "sealed")
