@@ -15,7 +15,8 @@ from pathlib import Path
 
 RUNTIME = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RUNTIME / "tools"))
-from remote_implementation_io import git_show_bytes, sha256_bytes, tracked_worktree_state
+from remote_implementation_io import git_show_bytes, sha256_bytes
+from remote_implementation_stage2_census import tracked_worktree_state
 from remote_implementation_release_readiness import verify_release_readiness_authority
 from remote_implementation_stage2_proposal import verify_stage2_proposal_authority, run_stage2_proposal_tool
 from remote_implementation_stage2_census import run_stage2_census_tool

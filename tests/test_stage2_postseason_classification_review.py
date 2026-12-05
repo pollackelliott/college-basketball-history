@@ -305,7 +305,7 @@ class LiteralNITChallengeTests(HistoricalGameTypeChallengeTests):
                         dict(source, event_or_tournament="Unknown"),
                         dict(source, curated_postseason_round="Championship")):
             item = dict(challenge, source_row_sha256=row_fingerprint(changed))
-            with self.assertRaisesRegex(ValueError, "literal NIT evidence"):
+            with self.assertRaisesRegex(ValueError, "literal NIT challenge lacks exact frozen NIT evidence"):
                 build_historical_game_type_challenge_review("school",
                     {"source": changed, "planned_identity_status": "NEW_GAME"},
                     item, self.expected_identity())
