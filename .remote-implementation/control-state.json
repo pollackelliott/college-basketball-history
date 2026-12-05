@@ -38,7 +38,8 @@
     "nevada-phase0-0001",
     "nevada-stage2-preseal-0001",
     "grand-canyon-stage2-sealed-apply-0001",
-    "san-jose-state-raleigh-venue-maintenance-0001"
+    "san-jose-state-raleigh-venue-maintenance-0001",
+    "new-mexico-release-preview-0001"
   ],
   "accepted_request_ids": [
     "liu-stage1-0001",
@@ -921,16 +922,16 @@
     "new-mexico-release-readiness-0001",
     "new-mexico-release-preview-0001"
   ],
-  "active_expected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
+  "active_expected_main_sha": null,
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": "RELEASE_PREVIEW_VERIFY",
+  "active_operation": null,
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": "new-mexico-release-preview-0001",
-  "active_request_sha256": "2cd10edf994595a1191adaae83fcc1f322c5b39bb45fc98edb257f6b61d3ee84",
-  "active_school_key": "new-mexico",
-  "active_target_branch": "data/new-mexico-onboarding",
+  "active_request_id": null,
+  "active_request_sha256": null,
+  "active_school_key": null,
+  "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1813,31 +1814,29 @@
     "new-mexico-stage2-preseal-0001",
     "new-mexico-stage2-gate1-seal-0001",
     "new-mexico-stage2-sealed-apply-0001",
-    "new-mexico-release-readiness-0001"
+    "new-mexico-release-readiness-0001",
+    "new-mexico-release-preview-recovery-0001"
   ],
-  "current_sequence": 878,
+  "current_sequence": 879,
   "kind": "REMOTE_IMPLEMENTATION_GLOBAL_CONTROL",
   "last_operation": {
-    "checkpoint_manifest_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-release-readiness-0001/checkpoint-manifest.json",
-    "checkpoint_manifest_sha256": "9f8f0dd51a544d5ee1f57682f94761718d9d1cb1f91d24ed071d5d9eb68b486c",
-    "fresh_runner_verification": "PASS",
-    "operation": "RELEASE_READINESS",
-    "preview_request_id": "new-mexico-release-preview-0001",
-    "protected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
-    "readiness_status": "RELEASE_READINESS_PASS",
-    "release_pr_packet_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-release-readiness-0001/release-pr-packet.json",
-    "release_pr_packet_sha256": "626d56617c0a2318acfeb974b40f1bdfe9c58f8e482759d7a351d6c0d485f617",
-    "remote_release_readiness_equivalence": "PASS",
-    "request_id": "new-mexico-release-readiness-0001",
-    "school_key": "new-mexico",
-    "target_branch": "data/new-mexico-onboarding",
-    "target_sha": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d"
+    "disposition": "ABANDONED_NOT_ATTEMPTED",
+    "operation": "RECOVER",
+    "recovered_request_id": "new-mexico-release-preview-0001",
+    "recovery_manifest": {
+      "actual_target_sha": null,
+      "kind": "REMOTE_IMPLEMENTATION_RECOVERY",
+      "lock_commit": null,
+      "mutation_classification": "NOT_ATTEMPTED",
+      "protected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
+      "recovered_request_id": "new-mexico-release-preview-0001",
+      "request_id": "new-mexico-release-preview-recovery-0001",
+      "schema_version": 1,
+      "target_branch": null
+    }
   },
-  "lifecycle_state": "READ_ONLY_ACTIVE",
-  "lock_acquired_run_attempt": "1",
-  "lock_acquired_run_id": "47489056687",
-  "lock_acquisition_request_commit": "59ba87bbd9d3bb8bda84bbb31e118228cacb8f50",
-  "recovery_required": true,
+  "lifecycle_state": "IDLE",
+  "recovery_required": false,
   "schema_version": 1,
-  "transaction_state": "RELEASE_PREVIEW_RUNNING"
+  "transaction_state": "ABANDONED_NOT_ATTEMPTED"
 }
