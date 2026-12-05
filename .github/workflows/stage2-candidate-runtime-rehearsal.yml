@@ -1782,7 +1782,8 @@ jobs:
       - name: Rehearse exact unpublished NIT correction from sealed predecessor
         if: >-
           github.event_name == 'pull_request' &&
-          startsWith(github.event.pull_request.head.ref, 'tooling/unpublished-seal-nit-')
+          startsWith(github.event.pull_request.head.ref, 'tooling/unpublished-seal-nit-') &&
+          github.event.pull_request.head.ref != 'tooling/unpublished-seal-nit-supersession'
         shell: bash
         env:
           PR_BODY: ${{ github.event.pull_request.body }}
@@ -1797,6 +1798,26 @@ jobs:
           python candidate/tests/rehearse_unpublished_nit_candidate.py \
             --control control --candidate-sha "$PR_HEAD" --control-commit "$CONTROL_COMMIT" \
             --packet-reference "$reference" --diag /tmp/stage2-candidate-runtime-rehearsal/unpublished-nit
+
+      - name: Rehearse exact owner-approved unpublished sealed preparation
+        if: >-
+          github.event_name == 'pull_request' &&
+          github.event.pull_request.head.ref == 'tooling/unpublished-seal-nit-supersession'
+        shell: bash
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+          PR_HEAD: ${{ steps.authority.outputs.candidate_sha }}
+          CONTROL_COMMIT: ${{ steps.authority.outputs.control_commit }}
+          AUTHORITY_MODE: ${{ steps.authority.outputs.mode }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          test "$AUTHORITY_MODE" = RECOVERED_IDLE
+          reference="$(printf '%s\n' "$PR_BODY" | sed -n 's/^CBB_UNPUBLISHED_SEAL_APPROVAL=//p')"
+          test -n "$reference"
+          python candidate/tools/remote_implementation_unpublished_seal_prepare.py \
+            --control control --candidate-sha "$PR_HEAD" --control-commit "$CONTROL_COMMIT" \
+            --expected-main "$PR_BASE_SHA" --approval-reference "$reference" --diag /tmp/stage2-candidate-runtime-rehearsal/unpublished-seal-preparation
 
       - name: Require control and actual PR head remained fixed
         if: >-
@@ -1934,8 +1955,25 @@ jobs:
             test "$scoped_main" = "$PR_BASE_SHA"
             echo 'AUTHENTICATED_READ_ONLY_STAGE1_NO_STAGE2_REPLAY_REQUIRED=PASS'
           elif [[ "$AUTHORITY_MODE" == "RECOVERED_IDLE" ]]; then
-            scoped_main="$EXPECTED_MAIN_SHA"
-            echo 'RECOVERED_IDLE_NO_HISTORICAL_REPLAY_REQUIRED=PASS'
+            if [[ "$PR_HEAD_REF" == "tooling/unpublished-seal-nit-supersession" ]]; then
+              scoped_main="$(python - <<'PY'
+          import json, os
+          from pathlib import Path
+          proof = json.loads(Path('/tmp/stage2-candidate-runtime-rehearsal/unpublished-seal-preparation/approved-preparation-summary.json').read_text())
+          assert proof['kind'] == 'UNPUBLISHED_SEAL_APPROVED_PREPARATION_CANDIDATE'
+          assert proof['candidate_sha'] == os.environ['SELECTED_CANDIDATE']
+          assert proof['control_commit'] == os.environ['SELECTED_CONTROL']
+          assert proof['protected_main_sha'] == os.environ['PR_BASE_SHA']
+          assert proof['fresh_apply_tree_equivalence'] == 'PASS'
+          assert proof['tracked_remote_mutation'] == 'NONE'
+          assert proof['live_publication'] is False and proof['candidate_seal_not_live_authority'] is True
+          print(proof['protected_main_sha'])
+          PY
+          )"
+            else
+              scoped_main="$EXPECTED_MAIN_SHA"
+              echo 'RECOVERED_IDLE_NO_HISTORICAL_REPLAY_REQUIRED=PASS'
+            fi
           else
             echo "Unsupported authority mode: $AUTHORITY_MODE" >&2
             exit 1
