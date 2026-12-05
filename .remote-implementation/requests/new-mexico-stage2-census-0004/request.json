@@ -1,0 +1,62 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from new-mexico-stage2-current-main-refresh-0003",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "expected_protected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/new-mexico/new-mexico-phase0-0001/successor-manifest.json",
+    "sha256": "d3ee4d7ca76c400fbf5b9ea289449953a5a71ce9e2a891647a8d34a8ae0ff830"
+  },
+  "phase_continuation": {
+    "census_request_id": "new-mexico-stage2-census-0004",
+    "expected_decision_universe_sha256": "c88fa838c96d654986dc793fddefc7e11066a8cad6d663beaaf0434703f5c617",
+    "kind": "STAGE2_REFRESH_CENSUS_PROPOSAL_V1",
+    "proposal_request_id": "new-mexico-stage2-proposal-0002",
+    "recommendation_map": {
+      "path": ".remote-implementation/payloads/new-mexico/new-mexico-stage2-current-main-refresh-0003/recommendation-map.json",
+      "sha256": "c1c55603365f37745abbfb47eab349904f84695406b460a5cb90c077332382bf"
+    }
+  },
+  "previous_control_state_commit": "9809fb7b4145144877c116bfe76ff422ce471d80",
+  "previous_control_state_sha256": "810d7803b9170442b3446fbc233842c3f1d18587b9bcbe01e9b92b670da5a57c",
+  "request_id": "new-mexico-stage2-census-0004",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/new-mexico/new-mexico-stage2-current-main-refresh-0003/successor-manifest.json",
+    "sha256": "93e00cda5d52da8e7b98eb03b5cd8097c6a27042f9dac515491f53ce8546e824"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/new-mexico/new-mexico-stage2-opponent-display-0001/successor-manifest.json",
+    "sha256": "2af7a3a290fec1bc283d101cc1d51f3852ba1ea064fa302b61ea57832b849274"
+  },
+  "target_branch": "data/new-mexico-onboarding",
+  "target_sha": "6d40ef574ec034a1517a4b72e637c225cade82ae"
+}
