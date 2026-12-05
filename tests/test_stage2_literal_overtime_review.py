@@ -2,12 +2,18 @@
 import copy
 import sys
 import unittest
+import tempfile
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 from onboarding_plan import (
     WorkflowError, _literal_overtime_periods, _literal_overtime_review_decisions,
     _validate_literal_overtime_review, _apply_literal_overtime_review,
+)
+from frozen_venue_authority import (
+    FrozenVenueSplitAuthorityError,
+    sealed_pre_ingest_semantic_delta,
+    sealed_post_reconciliation_semantic_delta,
 )
 
 class LiteralOvertimeReviewTests(unittest.TestCase):
@@ -83,6 +89,43 @@ class LiteralOvertimeReviewTests(unittest.TestCase):
         before = copy.deepcopy((source, assertion, canonical))
         self.assertFalse(_apply_literal_overtime_review(item, source, assertion, canonical, ""))
         self.assertEqual((source, assertion, canonical), before)
+
+    def test_final_semantic_projection_accepts_only_exact_late_overtime_delta(self):
+        item, _, _, _ = self.fixture()
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            canonical = repo / "data/canonical/games.csv"
+            canonical.parent.mkdir(parents=True)
+            canonical.write_text("canonical_game_id,overtime_periods,game_type\nG1,2,NIT\n", encoding="utf-8")
+            nit = dict(decision_id="NIT-S2", category="postseason_classification",
+                       decision="APPLY_POSTSEASON_CLASSIFICATION_PATCH",
+                       source_game_id="S2", source_patch={"curated_game_type": "NIT"})
+            approved = dict(school_key="alpha", approved_plan_hash="a" * 64,
+                            decisions=[item, nit])
+            self.assertEqual(sealed_pre_ingest_semantic_delta(approved),
+                             {"S2": {"curated_game_type": "NIT"}})
+            self.assertEqual(sealed_post_reconciliation_semantic_delta(repo, "alpha", approved),
+                             {"S1": {"overtime_periods": "2"}, "S2": {"curated_game_type": "NIT"}})
+            unresolved = dict(item, decision="LEAVE_UNRESOLVED", source_patch={}, canonical_patch={})
+            self.assertEqual(sealed_post_reconciliation_semantic_delta(
+                repo, "alpha", dict(approved, decisions=[unresolved])), {})
+            for changed in (
+                dict(item, source_patch={"overtime_periods": "3"}),
+                dict(item, canonical_patch={"overtime_periods": "3"}),
+                dict(item, source_patch={"overtime_periods": "2", "raw_text": "altered"}),
+                dict(item, canonical_patch={"overtime_periods": "2", "game_date": "2001-02-01"}),
+                dict(item, venue_relationship_patch={"venue_id": "V1"}),
+                dict(item, literal_overtime_frozen_raw="W3ot 71-70"),
+                dict(item, literal_overtime_frozen_raw="W2ot 71-70 Wot 71-70"),
+                dict(item, literal_overtime_expected="0"),
+                dict(item, decision="LEAVE_UNRESOLVED"),
+                dict(item, decision="USE_SOURCE"),
+                dict(item, source_game_id=""),
+            ):
+                with self.subTest(changed=changed), self.assertRaises(FrozenVenueSplitAuthorityError):
+                    sealed_post_reconciliation_semantic_delta(repo, "alpha", dict(approved, decisions=[changed]))
+            with self.assertRaises(FrozenVenueSplitAuthorityError):
+                sealed_post_reconciliation_semantic_delta(repo, "alpha", dict(approved, decisions=[item, item]))
 
 if __name__ == "__main__":
     unittest.main()

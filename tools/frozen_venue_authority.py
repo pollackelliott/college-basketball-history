@@ -674,6 +674,7 @@ def sealed_post_reconciliation_semantic_delta(
 
     venue_names = _venue_names_by_key(repo_root)
     source_consistency_items: list[dict[str, Any]] = []
+    literal_overtime_items: list[dict[str, Any]] = []
 
     def apply_exact_patch(
         item: dict[str, Any],
@@ -717,6 +718,9 @@ def sealed_post_reconciliation_semantic_delta(
 
         if category == "source_consistency":
             source_consistency_items.append(item)
+            continue
+        if category == "literal_overtime_patch":
+            literal_overtime_items.append(item)
             continue
 
         if action == "NORMALIZE_SOURCE_TO_CANONICAL":
@@ -847,6 +851,57 @@ def sealed_post_reconciliation_semantic_delta(
                 f"{decision_id}: source-consistency patch remains contradictory"
             )
         apply_exact_patch(item, patch)
+
+    # The sealed transaction applies literal overtime reviews after source
+    # consistency. Mirror only its exact paired positive-count mutation; do
+    # not add overtime to the pre-ingest authority or general patch allowlist.
+    overtime_sources: set[str] = set()
+    for item in literal_overtime_items:
+        decision_id = str(item.get("decision_id", ""))
+        source_id = str(item.get("source_game_id", "")).strip()
+        action = item.get("decision")
+        source_patch = item.get("source_patch", {})
+        canonical_patch = item.get("canonical_patch", {})
+        venue_patch = item.get("venue_relationship_patch", {})
+        if (
+            not source_id
+            or source_id in overtime_sources
+            or item.get("field_name") != "overtime_periods"
+            or not isinstance(source_patch, dict)
+            or not isinstance(canonical_patch, dict)
+            or venue_patch != {}
+        ):
+            raise FrozenVenueSplitAuthorityError(
+                f"{decision_id}: invalid sealed literal overtime review"
+            )
+        overtime_sources.add(source_id)
+        if action == "LEAVE_UNRESOLVED":
+            if source_patch or canonical_patch:
+                raise FrozenVenueSplitAuthorityError(
+                    f"{decision_id}: unresolved literal overtime review cannot carry patches"
+                )
+            continue
+        expected = item.get("literal_overtime_expected")
+        raw = item.get("literal_overtime_frozen_raw")
+        matches = list(re.finditer(
+            r"\b([WL])([1-9]\d*)?ot\s+(\d+)\s*[-–]\s*(\d+)\b",
+            raw if isinstance(raw, str) else "",
+            re.IGNORECASE,
+        ))
+        if (
+            action != "APPLY_LITERAL_OVERTIME_PATCH"
+            or not isinstance(expected, str)
+            or not re.fullmatch(r"(?:[1-9]|10)", expected)
+            or len(matches) != 1
+            or (matches[0].group(2) or "1") != expected
+            or source_patch != {"overtime_periods": expected}
+            or canonical_patch != {"overtime_periods": expected}
+            or result.get(source_id, {}).get("overtime_periods", "") != ""
+        ):
+            raise FrozenVenueSplitAuthorityError(
+                f"{decision_id}: invalid sealed literal overtime delta"
+            )
+        apply_exact_patch(item, source_patch)
 
     return result
 

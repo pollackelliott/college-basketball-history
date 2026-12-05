@@ -15,7 +15,16 @@ class AnnotationCloseoutTest(unittest.TestCase):
             return list(csv.DictReader(f))
 
     def test_every_overlay_resolves_exact_accepted_identity(self):
+        with (ROOT / "data/reference/programs.csv").open(newline="", encoding="utf-8-sig") as f:
+            programs = {row["program_key"]: row for row in csv.DictReader(f)}
         for key in ANNOTATION_HOME_OVERRIDES:
+            # An explicitly pending onboarding annotation is tested against a
+            # synthetic exact ledger and the candidate rehearsal until publication.
+            # Every published ledger must still exist and satisfy its guard.
+            if key == "new-mexico" and not (ROOT / "schools" / key / "venues.csv").is_file():
+                self.assertEqual(programs[key]["public_page_enabled"], "No")
+                self.assertNotIn(key, json.loads((ROOT / "site/data/primary-home-history.json").read_text())["teams"])
+                continue
             rows = self.rows(key)
             out = build_annotation_overrides(key, rows)
             self.assertEqual(len(out), len(ANNOTATION_HOME_OVERRIDES[key]))

@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 from typing import Any
 
 REVIEW_TYPES = frozenset({
@@ -27,6 +28,7 @@ REVIEW_SITES = frozenset({
 
 HISTORICAL_CHALLENGE_KIND = "STAGE2_HISTORICAL_GAME_TYPE_CHALLENGES"
 HISTORICAL_CHALLENGE_LEGACY_TYPE = "REGULAR_TO_NCAA_TOURNAMENT"
+HISTORICAL_CHALLENGE_LITERAL_NIT_TYPE = "LITERAL_POSTSEASON_TO_NIT"
 HISTORICAL_CHALLENGE_NONAPPEARANCE_TYPE = "NCAA_NON_APPEARANCE_QUALIFIER"
 HISTORICAL_CHALLENGE_SOURCE_TYPE = "REGULAR_SEASON"
 HISTORICAL_CHALLENGE_TARGET_TYPE = "NCAA_TOURNAMENT"
@@ -47,6 +49,32 @@ HISTORICAL_CHALLENGE_CANONICAL_IDENTITY_FIELDS = (
     "site_city",
     "site_state",
 )
+
+
+def literal_nit_evidence(source: dict[str, str]) -> bool:
+    """Only explicit frozen NIT rows; never infer a tournament from dates/sites."""
+    return (
+        source.get("curated_game_type", "").strip() == "POSTSEASON"
+        and not source.get("curated_postseason_round", "").strip()
+        and source.get("event_or_tournament", "").strip().casefold()
+        == "national invitation tournament"
+        and re.search(r"\bNIT\b", source.get("raw_text", ""), re.IGNORECASE) is not None
+    )
+
+
+def historical_challenge_type_pair(item: dict[str, Any]) -> tuple[str, str]:
+    """Return the narrow sealed type pair, rejecting an altered literal binding."""
+    if item.get("literal_nit_challenge") is True:
+        if (
+            item.get("historical_game_type_challenge") is not True
+            or item.get("source_value") != "POSTSEASON"
+            or item.get("proposed_game_type") != "NIT"
+            or not isinstance(item.get("frozen_source_row"), dict)
+            or not literal_nit_evidence(item["frozen_source_row"])
+        ):
+            raise ValueError("literal NIT challenge binding changed")
+        return "POSTSEASON", "NIT"
+    return HISTORICAL_CHALLENGE_SOURCE_TYPE, HISTORICAL_CHALLENGE_TARGET_TYPE
 
 
 def row_fingerprint(source: dict[str, str]) -> str:
@@ -105,6 +133,10 @@ def validate_historical_game_type_challenges(
         raw_fields = set(raw)
         if raw_fields == legacy_required:
             challenge_type = HISTORICAL_CHALLENGE_LEGACY_TYPE
+        elif raw_fields == legacy_required | {"challenge_type"}:
+            challenge_type = str(raw.get("challenge_type", "")).strip()
+            if challenge_type != HISTORICAL_CHALLENGE_LITERAL_NIT_TYPE:
+                raise ValueError("literal postseason challenge_type is unsupported")
         elif raw_fields == qualifier_required:
             challenge_type = str(raw.get("challenge_type", "")).strip()
             if challenge_type != HISTORICAL_CHALLENGE_NONAPPEARANCE_TYPE:
@@ -139,6 +171,9 @@ def validate_historical_game_type_challenges(
                     f"{source_id}: challenge may only propose "
                     f"{HISTORICAL_CHALLENGE_TARGET_TYPE}"
                 )
+        elif challenge_type == HISTORICAL_CHALLENGE_LITERAL_NIT_TYPE:
+            if (expected, proposed) != ("POSTSEASON", "NIT"):
+                raise ValueError(f"{source_id}: literal NIT challenge requires POSTSEASON to NIT")
         else:
             if (
                 expected != "NCAA_TOURNAMENT"
@@ -215,6 +250,9 @@ def build_historical_game_type_challenge_review(
             raise ValueError(
                 f"{source_id}: historical qualifier challenge source round changed"
             )
+    if challenge_type == HISTORICAL_CHALLENGE_LITERAL_NIT_TYPE:
+        if (challenge["expected_source_game_type"], challenge["proposed_source_game_type"]) != ("POSTSEASON", "NIT") or not literal_nit_evidence(source):
+            raise ValueError(f"{source_id}: literal NIT challenge lacks exact frozen NIT evidence")
     if candidate.get("planned_identity_status") != "NEW_GAME":
         raise ValueError(
             f"{source_id}: historical game-type challenge currently requires NEW_GAME identity"
@@ -276,7 +314,7 @@ def build_historical_game_type_challenge_review(
         }
 
     return {
-        "decision_id": "HISTORICAL-GAME-TYPE-" + source_id,
+        "decision_id": ("POSTSEASON-CLASSIFICATION-" if challenge_type == HISTORICAL_CHALLENGE_LITERAL_NIT_TYPE else "HISTORICAL-GAME-TYPE-") + source_id,
         "category": "postseason_classification",
         "source_game_id": source_id,
         "canonical_game_id": "",
@@ -295,6 +333,7 @@ def build_historical_game_type_challenge_review(
         "expected_canonical_identity": dict(expected_canonical_identity),
         "planned_identity_status": "NEW_GAME",
         "historical_game_type_challenge": True,
+        **({"literal_nit_challenge": True} if challenge_type == HISTORICAL_CHALLENGE_LITERAL_NIT_TYPE else {}),
         "proposed_game_type": challenge["proposed_source_game_type"],
         "original_site_type": source.get("curated_site_type", "").strip(),
         "relevant_evidence": (

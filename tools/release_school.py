@@ -24,8 +24,8 @@ import tempfile
 import time
 from pathlib import Path
 from typing import Any
-from urllib.parse import quote
-from urllib.request import Request, urlopen
+from urllib.parse import quote, urlsplit
+from urllib.request import HTTPRedirectHandler, Request, build_opener, urlopen
 
 from frozen_venue_authority import (
     FrozenVenueSplitAuthorityError,
@@ -639,6 +639,42 @@ def remote_json(url: str) -> Any:
         return json.load(response)
 
 
+PREVIEW_AUTH_ENV = "CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET"
+
+
+class _RejectPreviewRedirect(HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        # Never propagate an automation credential to a redirect destination,
+        # including an unexpected same-host path.
+        raise ValueError("authenticated Preview redirect refused")
+
+
+def preview_remote_json(url: str) -> Any:
+    credential = os.environ.get(PREVIEW_AUTH_ENV, "")
+    if not credential:
+        return remote_json(url)
+    parts = urlsplit(url)
+    # The caller already verifies the deployment identity. This guard restricts
+    # the credential to an exact Vercel deployment HTTPS origin and one feed.
+    if (
+        parts.scheme != "https"
+        or not re.fullmatch(r"college-basketball-history-[a-z0-9-]+-elliott-pollacks-projects\.vercel\.app", parts.netloc)
+        or parts.path != "/data/primary-home-history.json"
+        or not re.fullmatch(r"release=[0-9a-f]{40}", parts.query)
+        or parts.fragment
+    ):
+        raise ValueError("authenticated Preview origin or feed path refused")
+    if not credential.strip() or any(ord(ch) < 33 or ord(ch) > 126 for ch in credential):
+        raise ValueError("invalid Preview automation credential format")
+    request = Request(url, headers={
+        "Cache-Control": "no-cache",
+        "User-Agent": "college-basketball-history-release-check",
+    })
+    request.add_unredirected_header("x-vercel-protection-bypass", credential)
+    with build_opener(_RejectPreviewRedirect()).open(request, timeout=30) as response:
+        return json.load(response)
+
+
 def preview_chronology_check(repo: Path, school_key: str, sha: str, url: str | None):
     """Verify the actual exact Preview feed for an accounted chronology."""
     from primary_home_history import FEED_PATH, verify_lifecycle_feed
@@ -650,7 +686,7 @@ def preview_chronology_check(repo: Path, school_key: str, sha: str, url: str | N
         parts = urlsplit(url or "")
         if parts.scheme != "https" or not parts.netloc or parts.query or parts.fragment:
             raise ValueError("exact Preview URL required for principal chronology")
-        deployed = remote_json(url.rstrip("/") + "/data/primary-home-history.json?release=" + quote(sha))
+        deployed = preview_remote_json(url.rstrip("/") + "/data/primary-home-history.json?release=" + quote(sha))
         local = json.loads((repo / FEED_PATH).read_text(encoding="utf-8"))
         if deployed != local:
             raise ValueError("Preview principal chronology differs from exact local feed")

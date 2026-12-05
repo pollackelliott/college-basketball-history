@@ -52,6 +52,7 @@ class RemoteImplementationWorkflowRuntimeAuthorityTests(unittest.TestCase):
             'working-directory: control\n'
             "        env:\n"
             "          GH_TOKEN: ${{ github.token }}\n"
+            "          CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET: ${{ (steps.detect.outputs.operation == 'RELEASE_PREVIEW_VERIFY' || steps.detect.outputs.operation == 'RELEASE_GATE2_APPROVAL') && secrets.CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET || '' }}\n"
             '        run: python "$GITHUB_WORKSPACE/runtime/tools/remote_implementation_runner.py"',
             text,
         )
