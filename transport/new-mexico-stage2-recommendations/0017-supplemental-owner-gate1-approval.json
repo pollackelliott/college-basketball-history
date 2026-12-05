@@ -1,0 +1,133 @@
+{
+  "authority": {
+    "controller_sequence": 879,
+    "controller_sha": "470f7e975fd29bc8a5beb53f3372fac5d9d40af5",
+    "exclusive_implementation_owner": "new-mexico",
+    "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+    "original_seal_sha256": "1e422f57bfc1fcb0400104522a5b1860bc680b87bac3e2ed3470eb89c5066a21",
+    "original_sealed_successor": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+    "preapply_predecessor": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+    "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+    "research_freeze_commit": "ec2945fd85e6ebded5b3ae2ae1e6edc7fc1834cd",
+    "scope_checkpoint_commit": "2cfb3a4457e70bd3040fd81a7a7902271cdd58db",
+    "scope_checkpoint_sha256": "7929ee178742f9f615c1102f5919a995006352153c7ed987ca2036093a8d7e51"
+  },
+  "kind": "NEW_MEXICO_SUPPLEMENTAL_OWNER_GATE_1_APPROVAL_RECOVERY",
+  "live_gate1_seal_created": false,
+  "live_publication": false,
+  "owner_approval": {
+    "approved_packet_url": "https://github.com/pollackelliott/college-basketball-history/pull/764#issuecomment-7443539529",
+    "date": "2026-12-05",
+    "decisions": [
+      {
+        "action": "APPLY_POSTSEASON_CLASSIFICATION_PATCH",
+        "category": "postseason_classification",
+        "date": "2026-03-18",
+        "decision_id": "POSTSEASON-CLASSIFICATION-NM-2025-26-0034",
+        "event": "National Invitation Tournament",
+        "opponent": "sam-houston",
+        "preserve": "All other source fields, exact game identity, scores, site, venue, raw source evidence; derived canonical game_type NIT.",
+        "prior": "POSTSEASON",
+        "proposed": "NIT",
+        "raw_text": "M18 Sam Houston NIT W 107-83",
+        "scores": [
+          107,
+          83
+        ],
+        "sealed_canonical_game_id": "CBBG-0223862",
+        "site": "SOURCE_PROGRAM_HOME",
+        "source_game_id": "NM-2025-26-0034",
+        "source_patch": {
+          "curated_game_type": "NIT"
+        }
+      },
+      {
+        "action": "APPLY_POSTSEASON_CLASSIFICATION_PATCH",
+        "category": "postseason_classification",
+        "date": "2026-04-02",
+        "decision_id": "POSTSEASON-CLASSIFICATION-NM-2025-26-0037",
+        "event": "National Invitation Tournament",
+        "opponent": "tulsa",
+        "preserve": "All other source fields, exact game identity, scores, site, venue, raw source evidence; derived canonical game_type NIT.",
+        "prior": "POSTSEASON",
+        "proposed": "NIT",
+        "raw_text": "A2 vs. Tulsa 3 NIT L 69-74",
+        "scores": [
+          69,
+          74
+        ],
+        "sealed_canonical_game_id": "CBBG-0223863",
+        "site": "NEUTRAL",
+        "source_game_id": "NM-2025-26-0037",
+        "source_patch": {
+          "curated_game_type": "NIT"
+        }
+      }
+    ],
+    "scope": "Only the two supplemental POSTSEASON to NIT decisions. Continue authorized corrective implementation; no Gate 2 approval.",
+    "verbatim": "Approved. Proceed"
+  },
+  "owner_gate_2": false,
+  "release_pr": 763,
+  "remaining": [
+    "Implement and validate narrow unpublished-sealed successor transaction; preserve original seal and original exact G with authenticated durable audit authority; use exact preapply predecessor and permanent fill/preseal/seal/apply tooling; independent candidate and final publication equivalence; expected-predecessor guarded CAS; no reset or unguarded force push.",
+    "Synchronize control workflow to authenticated main before new requests.",
+    "Verify availability of scoped Preview authentication without credential disclosure or protection changes.",
+    "Exact Preview and explicit Gate 2; merge and independent Production proof."
+  ],
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "status": "SUPPLEMENTAL_HISTORICAL_AUTHORITY_APPROVED_GUARDED_SUPERSESSION_NOT_YET_AVAILABLE",
+  "validation": {
+    "arena_overlay": {
+      "accepted_ledger_alias": "University Arena",
+      "canonical_name": "The Pit",
+      "existing_annotation_override": null,
+      "other_principal_venues_unchanged": [
+        "VEN-000613",
+        "VEN-001197"
+      ],
+      "proposed_existing_overlay_contract": {
+        "file": "tools/home_arena_annotation_overrides.py",
+        "former_names": [
+          "University Arena"
+        ],
+        "guard": {
+          "aliases_contains": "University Arena",
+          "canonical_name": "The Pit",
+          "relationship_end": "",
+          "relationship_start": "1966-12-01"
+        },
+        "no_tenure_or_identity_change": true,
+        "role": "primary"
+      },
+      "relationship_end": "",
+      "relationship_start": "1966-12-01",
+      "relationship_type": "PRIMARY_HOME",
+      "required_display_years": "1966–Present",
+      "required_former_names": [
+        "University Arena"
+      ],
+      "venue_id": "VEN-000208"
+    },
+    "artifact_digest": "sha256:7fceb690954094ee97c0542bc6a96e0b27dbc175dffddcc96ab8d7a1aba82e7c",
+    "artifact_id": 15940091690,
+    "assertion_type_changes": 2,
+    "candidate_sha": "ee8954cac3193cf17b5552aba6445e1712cfad05",
+    "canonical_type_changes": 2,
+    "challenge_git_blob": "d7f526ae71a46961ea1378c60be3680e7c88af14",
+    "challenge_sha256": "0f22124932d1a243801af0da084a11207667a416e4226dbaa35de1c268e44639",
+    "decision_universe_sha256": "d89f1e4d7739ac75ff52ee6be044be4625dfe59bd531c17f5a841436c6972c6a",
+    "merge_sha": "78327c95d6e88608696f0976494497485d29499a",
+    "merged_pr": 764,
+    "original_decisions_preserved": 355,
+    "recommendation_map_git_blob": "02d67e8475117a3931928e39164815365aac4e38",
+    "recommendation_map_sha256": "870b37c4db554276b9953301022fe2b9b124a52d418b0fae9e764e407fed811b",
+    "run_id": 47536433183,
+    "source_type_changes": 2,
+    "supplemental_decisions": 2,
+    "technical_preview_not_owner_seal": true,
+    "technical_preview_plan_hash": "4c5f445a158a064a5df1b6f94506c0e703e930959cab431d7913be12ee021175",
+    "tracked_mutation": "NONE"
+  }
+}
