@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "new-mexico-release-preview-0001",
+  "school_key": "new-mexico",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "1b0ca99e99f1cdb2273e2f525fdbcb922f3255c7",
+  "previous_control_state_sha256": "9ac0f72bc7561b01cb2e7e42528003c04223ebbf5e8376a2df36866e4daa8800",
+  "expected_protected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
+  "target_branch": "data/new-mexico-onboarding",
+  "target_sha": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "9f8f0dd51a544d5ee1f57682f94761718d9d1cb1f91d24ed071d5d9eb68b486c"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/new-mexico/new-mexico-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "325d96c51fd686c5f9c90d78bbf6373494c6d7a290ea35a04f7b29bef75f0fff"
+  },
+  "approved_plan_hash": "1e422f57bfc1fcb0400104522a5b1860bc680b87bac3e2ed3470eb89c5066a21",
+  "release_manifest_sha256": "4f1073273a3a922039cbd8fabc2d3ddb6b74dfff51d6a115cd0a6b71007f9716",
+  "pr_number": 763,
+  "creation_provenance": {
+    "origin": "Fresh-verified release readiness sequence 878 and exact connector-owned PR packet. Created or reused matching release PR with verified exact body.",
+    "authorization": "Existing owner-authorized release preparation; read-only exact PR/CI/Vercel Preview verification. No Gate 2 approval, merge or Production authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": true,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  }
+}

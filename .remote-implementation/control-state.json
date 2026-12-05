@@ -918,18 +918,19 @@
     "new-mexico-stage2-preseal-0001",
     "new-mexico-stage2-gate1-seal-0001",
     "new-mexico-stage2-sealed-apply-0001",
-    "new-mexico-release-readiness-0001"
+    "new-mexico-release-readiness-0001",
+    "new-mexico-release-preview-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_PREVIEW_VERIFY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "new-mexico-release-preview-0001",
+  "active_request_sha256": "2cd10edf994595a1191adaae83fcc1f322c5b39bb45fc98edb257f6b61d3ee84",
+  "active_school_key": "new-mexico",
+  "active_target_branch": "data/new-mexico-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1832,8 +1833,11 @@
     "target_branch": "data/new-mexico-onboarding",
     "target_sha": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "47489056687",
+  "lock_acquisition_request_commit": "59ba87bbd9d3bb8bda84bbb31e118228cacb8f50",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_PREVIEW_RUNNING"
 }
