@@ -49,6 +49,8 @@ from ncaa_safety import canonical_ncaa_errors
 from postseason_classification_review import (
     HISTORICAL_CHALLENGE_CANONICAL_IDENTITY_FIELDS,
     HISTORICAL_CHALLENGE_LEGACY_TYPE,
+    HISTORICAL_CHALLENGE_LITERAL_NIT_TYPE,
+    historical_challenge_type_pair,
     HISTORICAL_CHALLENGE_NONAPPEARANCE_TYPE,
     HISTORICAL_CHALLENGE_SOURCE_TYPE,
     HISTORICAL_CHALLENGE_TARGET_TYPE,
@@ -4562,7 +4564,10 @@ def build_plan(
                 expected_canonical_identity,
             )
             historical_challenge_decisions.append(challenge_decision)
-            if source_is_top_level:
+            if challenge_decision.get("literal_nit_challenge"):
+                # Explicit, hash-bound NIT review is independent of NCAA totals.
+                decisions.append(challenge_decision)
+            elif source_is_top_level:
                 historical_challenge_candidates.append(candidate)
             else:
                 decisions.append(challenge_decision)
@@ -4581,7 +4586,8 @@ def build_plan(
                 ),
             )
             accomplishment_crosscheck_games.append(accomplishment_candidate)
-            if source.get("curated_game_type", "").strip() == "POSTSEASON":
+            if (source.get("curated_game_type", "").strip() == "POSTSEASON"
+                    and not (challenge or {}).get("challenge_type") == HISTORICAL_CHALLENGE_LITERAL_NIT_TYPE):
                 generic_postseason_candidates.append({
                     "source": source,
                     "canonical_game_id": game_id if status == ingest_school.CONFIDENT else "",
@@ -5022,7 +5028,7 @@ def build_plan(
                     for decision in historical_challenge_decisions
                     if not decision.get(
                         "historical_ncaa_nonappearance_qualifier_challenge"
-                    )
+                    ) and not decision.get("literal_nit_challenge")
                 )
                 decisions.extend(classification_review_decisions)
             elif qualifier_reviewable:
@@ -6088,17 +6094,21 @@ def approve_plan(
                         "carry a direct canonical patch"
                     )
                 if game_type_challenge:
+                    try:
+                        expected_type, target_type = historical_challenge_type_pair(item)
+                    except ValueError as exc:
+                        raise WorkflowError(f"{decision_id}: {exc}") from exc
                     if source_patch != {
-                        "curated_game_type": HISTORICAL_CHALLENGE_TARGET_TYPE
+                        "curated_game_type": target_type
                     }:
                         raise WorkflowError(
                             f"{decision_id}: historical game-type challenge may change "
-                            "only curated_game_type to NCAA_TOURNAMENT"
+                            f"only curated_game_type to {target_type}"
                         )
-                    if item.get("source_value") != HISTORICAL_CHALLENGE_SOURCE_TYPE:
+                    if item.get("source_value") != expected_type:
                         raise WorkflowError(
                             f"{decision_id}: historical game-type challenge source "
-                            "classification is no longer REGULAR_SEASON"
+                            f"classification is no longer {expected_type}"
                         )
                 else:
                     if source_patch != {
@@ -8722,6 +8732,10 @@ def apply_pre_ingest_source_patches(
             item.get("historical_ncaa_nonappearance_qualifier_challenge")
         )
         historical_challenge = game_type_challenge or qualifier_challenge
+        try:
+            challenge_source_type, challenge_target_type = historical_challenge_type_pair(item)
+        except ValueError as exc:
+            raise WorkflowError(f"{decision_id}: {exc}") from exc
         expected_source_type = (
             str(item.get("source_game_type", "")).strip()
             if qualifier_challenge
@@ -8748,7 +8762,7 @@ def apply_pre_ingest_source_patches(
                 or frozen_source != source
                 or (
                     game_type_challenge
-                    and expected_source_type != HISTORICAL_CHALLENGE_SOURCE_TYPE
+                    and expected_source_type != challenge_source_type
                 )
                 or (
                     qualifier_challenge
@@ -8818,7 +8832,7 @@ def apply_pre_ingest_source_patches(
                     f"{decision_id}: invalid or redundant historical H/A/N patch"
                 )
         if game_type_challenge and patch != {
-            "curated_game_type": HISTORICAL_CHALLENGE_TARGET_TYPE
+            "curated_game_type": challenge_target_type
         }:
             raise WorkflowError(
                 f"{decision_id}: historical game-type challenge source delta widened"
@@ -9312,7 +9326,11 @@ def apply_reconciliation_decisions(
                     f"{item['decision_id']}: historical challenge canonical identity "
                     "changed after ingestion"
                 )
-            if canonical.get("game_type", "").strip() != HISTORICAL_CHALLENGE_TARGET_TYPE:
+            try:
+                _, challenge_target_type = historical_challenge_type_pair(item)
+            except ValueError as exc:
+                raise WorkflowError(f"{item['decision_id']}: {exc}") from exc
+            if canonical.get("game_type", "").strip() != challenge_target_type:
                 raise WorkflowError(
                     f"{item['decision_id']}: historical challenge canonical game type "
                     "did not persist through ingestion"

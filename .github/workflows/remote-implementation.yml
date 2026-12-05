@@ -176,6 +176,7 @@ jobs:
         working-directory: control
         env:
           GH_TOKEN: ${{ github.token }}
+          CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET: ${{ (steps.detect.outputs.operation == 'RELEASE_PREVIEW_VERIFY' || steps.detect.outputs.operation == 'RELEASE_GATE2_APPROVAL') && secrets.CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET || '' }}
         run: python "$GITHUB_WORKSPACE/runtime/tools/remote_implementation_runner.py"
 
       - name: Upload request diagnostics
@@ -215,6 +216,7 @@ jobs:
         working-directory: control
         env:
           GH_TOKEN: ${{ github.token }}
+          CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET: ${{ (needs.process-request.outputs.pending_operation == 'RELEASE_PREVIEW_VERIFY' || needs.process-request.outputs.pending_operation == 'RELEASE_GATE2_APPROVAL') && secrets.CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET || '' }}
         run: python "$GITHUB_WORKSPACE/runtime/tools/remote_implementation_verify.py"
 
       - name: Resume any authorized Stage 2 phase continuation
@@ -258,6 +260,7 @@ jobs:
         working-directory: control
         env:
           GH_TOKEN: ${{ github.token }}
+          CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET: ${{ secrets.CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET }}
         run: python "$GITHUB_WORKSPACE/runtime/tools/remote_implementation_verify.py"
       - name: Upload Gate 2 verification diagnostics
         if: always()
@@ -333,6 +336,7 @@ jobs:
         working-directory: control
         env:
           GH_TOKEN: ${{ github.token }}
+          CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET: ${{ secrets.CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET }}
         run: python "$GITHUB_WORKSPACE/runtime/tools/remote_implementation_verify.py"
 
       - name: Upload release Preview verification diagnostics

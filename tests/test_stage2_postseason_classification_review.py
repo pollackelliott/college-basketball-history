@@ -264,6 +264,53 @@ class HistoricalGameTypeChallengeTests(unittest.TestCase):
                 self.assertEqual(final[field], value, field)
 
 
+class LiteralNITChallengeTests(HistoricalGameTypeChallengeTests):
+    def test_explicit_nit_review_and_exact_sealed_source_delta(self):
+        source = sample_source()
+        source.update(event_or_tournament="National Invitation Tournament",
+                      raw_text="Mar 18 Opponent NIT W 75-60")
+        challenge = self.challenge(source)
+        challenge.update(challenge_type="LITERAL_POSTSEASON_TO_NIT",
+                         expected_source_game_type="POSTSEASON",
+                         proposed_source_game_type="NIT")
+        doc = {"schema_version": 1, "kind": "STAGE2_HISTORICAL_GAME_TYPE_CHALLENGES",
+               "school_key": "school", "authority_basis": "Exact owner correction",
+               "challenges": [challenge]}
+        parsed = validate_historical_game_type_challenges(doc, "school")
+        decision = build_historical_game_type_challenge_review(
+            "school", {"source": source, "planned_identity_status": "NEW_GAME"},
+            parsed[source["source_game_id"]], self.expected_identity())
+        self.assertTrue(decision["literal_nit_challenge"])
+        self.assertEqual(decision["decision_id"], "POSTSEASON-CLASSIFICATION-" + source["source_game_id"])
+        self.assertEqual(decision["decision"], "PENDING")
+        decision.update(decision="APPLY_POSTSEASON_CLASSIFICATION_PATCH",
+                        resolution_basis="Exact owner approval",
+                        source_patch={"curated_game_type": "NIT"}, canonical_patch={})
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            source_path = make_source_repo(repo, source)
+            apply_pre_ingest_source_patches(repo, {"school_key": "school", "decisions": [decision]})
+            self.assertEqual(read_csv(source_path)[0], dict(source, curated_game_type="NIT"))
+        for bad_patch in ({"curated_game_type": "NCAA_TOURNAMENT"},
+                          {"curated_game_type": "NIT", "curated_site_type": "NEUTRAL"},
+                          {"curated_game_type": "NIT", "curated_postseason_round": "Championship"}):
+            with tempfile.TemporaryDirectory() as tmp:
+                repo = Path(tmp)
+                source_path = make_source_repo(repo, source)
+                with self.assertRaises(WorkflowError):
+                    apply_pre_ingest_source_patches(repo, {"school_key": "school",
+                        "decisions": [dict(decision, source_patch=bad_patch)]})
+                self.assertEqual(read_csv(source_path)[0], source)
+        for changed in (dict(source, raw_text="Mar 18 W 75-60"),
+                        dict(source, event_or_tournament="Unknown"),
+                        dict(source, curated_postseason_round="Championship")):
+            item = dict(challenge, source_row_sha256=row_fingerprint(changed))
+            with self.assertRaisesRegex(ValueError, "literal NIT evidence"):
+                build_historical_game_type_challenge_review("school",
+                    {"source": changed, "planned_identity_status": "NEW_GAME"},
+                    item, self.expected_identity())
+
+
 class HistoricalNonappearanceQualifierChallengeTests(unittest.TestCase):
     def qualifier_source(self):
         row = sample_source()

@@ -6,6 +6,10 @@
 # role, merge disjoint stints of this ID, accepted-ledger guard.
 # A source guard is an exact field comparison, or a substring of notes/site_rule.
 ANNOTATION_HOME_OVERRIDES = {
+    # Owner-approved former name, bound to the accepted physical ledger only.
+    "new-mexico": [
+        ("VEN-000208", None, "1966–Present", ["University Arena"], 1966, "primary", False, {"canonical_name": "The Pit", "relationship_type": "PRIMARY_HOME", "relationship_start": "1966-12-01", "relationship_end": "", "aliases_contains": "University Arena"}),
+    ],
     "byu": [
         ("VEN-000599", None, "1902–1927", None, 1902, "primary", False, {"relationship_start": "1902-1903", "relationship_end": "1927-1928", "last_assigned_game": "1927-12-22"}),
         ("VEN-000600", None, "1928–1946", None, 1928, "primary", False, {"first_assigned_game": "1928-01-07", "relationship_end": "1945-1946"}),
