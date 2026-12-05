@@ -658,7 +658,7 @@ def preview_remote_json(url: str) -> Any:
     # the credential to an exact Vercel deployment HTTPS origin and one feed.
     if (
         parts.scheme != "https"
-        or not re.fullmatch(r"[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.vercel\.app", parts.netloc)
+        or not re.fullmatch(r"college-basketball-history-[a-z0-9-]+-elliott-pollacks-projects\.vercel\.app", parts.netloc)
         or parts.path != "/data/primary-home-history.json"
         or not re.fullmatch(r"release=[0-9a-f]{40}", parts.query)
         or parts.fragment

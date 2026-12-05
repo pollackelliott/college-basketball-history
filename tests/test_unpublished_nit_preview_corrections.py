@@ -12,7 +12,7 @@ from home_arena_annotation_overrides import build_annotation_overrides
 
 
 class PreviewAuthenticationTests(unittest.TestCase):
-    url = "https://example-deploy.vercel.app/data/primary-home-history.json?release=" + "a" * 40
+    url = "https://college-basketball-history-example-deploy-elliott-pollacks-projects.vercel.app/data/primary-home-history.json?release=" + "a" * 40
 
     def test_authenticated_request_has_only_exact_scoped_unredirected_header(self):
         response = MagicMock()
@@ -31,6 +31,7 @@ class PreviewAuthenticationTests(unittest.TestCase):
             for url in (self.url.replace(".vercel.app", ".vercel.app.evil.invalid"),
                         self.url.replace("https:", "http:"),
                         self.url.replace("example-deploy", "user@example-deploy"),
+                        self.url.replace("college-basketball-history-", "unrelated-project-"),
                         self.url.replace("primary-home-history.json", "manifest.json"),
                         self.url + "&token=other"):
                 with self.subTest(url=url), self.assertRaises(ValueError):

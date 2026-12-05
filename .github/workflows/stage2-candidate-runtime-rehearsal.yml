@@ -1779,6 +1779,25 @@ jobs:
           print('TRACKED_STAGE2_MUTATION=NONE')
           PY
 
+      - name: Rehearse exact unpublished NIT correction from sealed predecessor
+        if: >-
+          github.event_name == 'pull_request' &&
+          startsWith(github.event.pull_request.head.ref, 'tooling/unpublished-seal-nit-')
+        shell: bash
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+          PR_HEAD: ${{ steps.authority.outputs.candidate_sha }}
+          CONTROL_COMMIT: ${{ steps.authority.outputs.control_commit }}
+          AUTHORITY_MODE: ${{ steps.authority.outputs.mode }}
+        run: |
+          set -euo pipefail
+          test "$AUTHORITY_MODE" = RECOVERED_IDLE
+          reference="$(printf '%s\n' "$PR_BODY" | sed -n 's/^CBB_UNPUBLISHED_NIT_REHEARSAL=//p')"
+          test -n "$reference"
+          python candidate/tests/rehearse_unpublished_nit_candidate.py \
+            --control control --candidate-sha "$PR_HEAD" --control-commit "$CONTROL_COMMIT" \
+            --packet-reference "$reference" --diag /tmp/stage2-candidate-runtime-rehearsal/unpublished-nit
+
       - name: Require control and actual PR head remained fixed
         if: >-
           github.event_name == 'pull_request' &&
