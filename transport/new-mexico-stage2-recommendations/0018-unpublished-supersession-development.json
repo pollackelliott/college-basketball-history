@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_UNPUBLISHED_SUPERSESSION_DEVELOPMENT_CHECKPOINT",
+  "status": "LOCAL_DUAL_BOUNDARY_PRIMITIVES_DRAFTED_NOT_VALIDATED_OR_EXECUTABLE",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "controller_sha": "470f7e975fd29bc8a5beb53f3372fac5d9d40af5",
+  "controller_sequence": 879,
+  "exclusive_implementation_owner": "new-mexico",
+  "release_pr": 763,
+  "original_sealed_successor": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+  "preapply_predecessor": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "owner_approval_checkpoint": "03ca31788585f0215de9b701e22718764b42564f",
+  "owner_approval_blob": "aabf59a54b36ec993ab6085198661c58f041af3c",
+  "tooling_branch": "tooling/unpublished-seal-nit-supersession",
+  "tooling_draft_sha": "5f618e065fa26085639c5877bac9242f96be12dc",
+  "development_note": "docs/unpublished-seal-supersession-development-checkpoint.md",
+  "design": "P->G original ordinary apply; P->S corrected ordinary apply; publication envelope C ordered parents [G,S], exact S tree, expected-G CAS. Retain G and its original archived seal as direct ancestry; corrected tree has corrected seal. No force-reset, no historical reapproval.",
+  "completed": [
+    "Local-only dual boundary helper; exact preserved decision checks; synthetic regression source for wrong tree, reversed or missing parents, wrong archive, extra mutation, changed original decisions."
+  ],
+  "remaining": [
+    "Complete checkpoint-bound corrected permanent fill/preseal/seal/apply preparation and independent exact semantic and tree replay.",
+    "Integrate request validation, lock, write-ahead, CAS, recovery, fresh verification and release authority adapters.",
+    "Run exact runtime and regression checks, then merge tooling only under delegated authority."
+  ],
+  "validation": "NOT_RUN",
+  "live_school_mutation": false,
+  "live_gate1_seal_created": false,
+  "live_request_dispatched": false,
+  "owner_gate_2": false
+}
