@@ -1,0 +1,74 @@
+{
+  "kind": "UTEP_STAGE3B_RECOVERY_V1",
+  "school_key": "utep",
+  "stage": "STAGE_3B",
+  "status": "REFERENCE_EXECUTION_TRANSPORT_BLOCKED",
+  "historical_stage3b_complete": false,
+  "stage4_started": false,
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "authoritative_parent_checkpoint": "research/utep/checkpoints/stage3a4-0001",
+  "authoritative_parent_commit": "9036d4efc519a2fa014a272fa79665b49e266e61",
+  "checkpoint_manifest_git_blob_sha": "7d4ea8146b56f1d7a3e2da01b8ad8a4bf24dbb40",
+  "parent_members_authenticated_by_git_identity_and_size": 238,
+  "parent_member_mismatches": 0,
+  "postseason_handoff": {
+    "path": "stage3a4-postseason-handoff.json",
+    "git_blob_sha": "88768c4195fab955857144a4401c14a5d4d27092",
+    "unique_game_ids": 139,
+    "types": {
+      "CONFERENCE_TOURNAMENT": 79,
+      "NCAA": 30,
+      "NIT": 17,
+      "POSTSEASON": 13
+    },
+    "site_types": {
+      "UNKNOWN": 138,
+      "NEUTRAL": 1
+    }
+  },
+  "reference": {
+    "tool": {
+      "path": "tools/conference_tournament_reference.py",
+      "git_blob_sha": "8be74ad81a10643a2d855daa44a5ae4bb6122369"
+    },
+    "snapshot": {
+      "path": "data/reference/conference-tournament-sites.csv.gz.b64",
+      "git_blob_sha": "efa131053d3a5e34e67169a1048fda7f403e297e"
+    },
+    "metadata": {
+      "path": "data/reference/conference-tournament-sites.meta.json",
+      "git_blob_sha": "c95861fd26162bfdfe9f3d660845b97f443c57b0",
+      "source_filename": "ct venues(8).xlsm",
+      "source_sha256": "156a88311c2d76159dd22edd22c13a2b6cb422ec626745d6f9e183200fed80e0",
+      "source_rows": 1533,
+      "reference_status_counts": {
+        "COMPLETE": 1373,
+        "PARTIAL": 22,
+        "UNCERTAIN": 40,
+        "UNRESOLVED": 98
+      }
+    },
+    "coverage": {
+      "path": "data/reference/conference-tournament-site-coverage.csv",
+      "git_blob_sha": "7290b50a143155e8fc512c92e3d7ed92c773fe62"
+    },
+    "git_objects_read": true,
+    "permanent_tool_execution": "NOT_RUN",
+    "reference_games_consumed": 0
+  },
+  "failure_classification": "TRANSPORT/ENVIRONMENT",
+  "observations": [
+    "No runnable exact-state checkout in execution filesystem.",
+    "Pinned codeload HTTPS and raw.githubusercontent.com direct HTTPS failed DNS resolution.",
+    "Authenticated connector can return exact text, but a context-conserving direct materialization path to Python was not available; attempted container download could not retrieve exact raw tool URL.",
+    "Current workflow inventory contains Stage 3A-0, Stage 3A-3 Tier 1, and Stage 4 portable workflows, no dedicated conference-reference portable data bundle identified."
+  ],
+  "accepted_historical_changes": 0,
+  "external_historical_research_started": false,
+  "remaining_postseason_rows": 139,
+  "remaining_conference_reference_rows": 79,
+  "pending_score_challenge": "UTEP-2007-08-002; preserve pending challenge under parent stage3a3-cross-field-challenges-0006.json",
+  "authoring_authority": "Authoritative Stage 3A-4 parent remains unchanged; no successor ledger or authoring table is certified by this recovery-only record.",
+  "next": "Execute unchanged authenticated conference_tournament_reference.py with exact reference data, check integrity, then systematically match established conference tournament games by conference/season/date/round. Preserve site-only provenance and do not infer H/A/N. Resume remaining Stage 3B tranches. No new owner historical decision."
+}
