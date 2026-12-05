@@ -1,3 +1,4 @@
+import copy
 import hashlib
 import json
 import subprocess
@@ -15,6 +16,9 @@ from stage2_candidate_runtime_rehearsal import (  # noqa: E402
     candidate_pr_idle_route,
     candidate_changed_paths,
     candidate_census_decision_universe,
+    retain_candidate_census_artifacts,
+    _rebound_decision_universe,
+    validate_literal_overtime_shard_rebound,
     classify_candidate_result,
     validate_candidate_scope,
 )
@@ -233,6 +237,135 @@ class CandidateRuntimeScopeTests(unittest.TestCase):
 
 
 class CandidateRuntimeDecisionUniverseTests(unittest.TestCase):
+    def test_rebound_site_metadata_preserves_actions_and_fails_closed(self):
+        for action in ("NORMALIZE_SOURCE_TO_CANONICAL", "LEAVE_UNRESOLVED"):
+            row = {"decision_id": "S1", "category": "discrepancy", "field_name": "site_type",
+                   "source_value": "NEUTRAL", "canonical_value": "TEAM_A_HOME",
+                   "relevant_evidence": "No reciprocal assertion is yet available.",
+                   "recommended_action": "LEAVE_UNRESOLVED",
+                   "allowed_actions": ["NORMALIZE_SOURCE_TO_CANONICAL", "LEAVE_UNRESOLVED"]}
+            old = {"decisions": [row]}
+            new = {"decisions": [dict(row, relevant_evidence="beta: TEAM_A_HOME")]}
+            old_map = {"decisions": {"S1": action}, "basis_by_decision": {"S1": "Prior evidence"},
+                       "source_patch_by_decision": {}, "canonical_patch_by_decision": {}}
+            rebound = copy.deepcopy(old_map)
+            rebound["basis_by_decision"]["S1"] += " | Physical site evidence"
+            rebound["canonical_patch_by_decision"]["S1"] = {
+                "venue_key": "example-arena", "venue_id": "VEN-000001",
+                "site_city": "Example", "site_state": "NM"}
+            if action == "NORMALIZE_SOURCE_TO_CANONICAL":
+                rebound["source_patch_by_decision"]["S1"] = {
+                    "curated_venue_name": "Example Arena", "city": "Example", "state": "NM"}
+            packet = {"kind": "STAGE2_LITERAL_OVERTIME_SHARD_REBOUND_MAP_V1",
+                      "schema_version": 1,
+                      "baseline_decision_universe_sha256": _rebound_decision_universe(old),
+                      "candidate_decision_universe_sha256": _rebound_decision_universe(new),
+                      "reassessed_decision_ids": ["S1"], "recommendation_map": rebound}
+            self.assertEqual(validate_literal_overtime_shard_rebound(old, new, old_map, packet), rebound)
+            for defect in ("partial", "site_type", "action", "source", "score"):
+                with self.subTest(action=action, defect=defect):
+                    bad = copy.deepcopy(packet)
+                    before, after = copy.deepcopy(old), copy.deepcopy(new)
+                    m = bad["recommendation_map"]
+                    if defect == "partial":
+                        m["canonical_patch_by_decision"]["S1"].pop("venue_id")
+                    elif defect == "site_type":
+                        m["canonical_patch_by_decision"]["S1"]["site_type"] = "NEUTRAL"
+                    elif defect == "action":
+                        m["decisions"]["S1"] = (
+                            "LEAVE_UNRESOLVED" if action == "NORMALIZE_SOURCE_TO_CANONICAL"
+                            else "NORMALIZE_SOURCE_TO_CANONICAL")
+                    elif defect == "source":
+                        m["source_patch_by_decision"]["S1"] = {
+                            "curated_venue_name": "Example Arena", "city": "Wrong", "state": "NM"}
+                    else:
+                        before["decisions"][0]["field_name"] = "score"
+                        after["decisions"][0]["field_name"] = "score"
+                        bad["baseline_decision_universe_sha256"] = _rebound_decision_universe(before)
+                        bad["candidate_decision_universe_sha256"] = _rebound_decision_universe(after)
+                    with self.assertRaises(Stop):
+                        validate_literal_overtime_shard_rebound(before, after, old_map, bad)
+
+    def test_literal_overtime_shard_rebound_preserves_exact_baseline_and_fails_closed(self):
+        row = {"decision_id": "D1", "category": "discrepancy", "field_name": "score",
+               "source_value": "71-70", "canonical_value": "72-70",
+               "relevant_evidence": "No reciprocal assertion is yet available.",
+               "recommended_action": "LEAVE_UNRESOLVED",
+               "allowed_actions": ["LEAVE_UNRESOLVED", "KEEP_CANONICAL"]}
+        unchanged = {"decision_id": "P1", "category": "publication",
+                     "allowed_actions": ["ENABLE_PUBLIC_PAGE"]}
+        ot = {"decision_id": "OT1", "category": "literal_overtime_patch",
+              "field_name": "overtime_periods", "literal_overtime_expected": "2",
+              "allowed_actions": ["APPLY_LITERAL_OVERTIME_PATCH", "LEAVE_UNRESOLVED"]}
+        old = {"decisions": [row, unchanged]}
+        new = {"decisions": [dict(row, relevant_evidence="beta: 72-70",
+                                  recommended_action="KEEP_CANONICAL"), unchanged, ot]}
+        old_map = {"decisions": {"D1": "LEAVE_UNRESOLVED", "P1": "ENABLE_PUBLIC_PAGE"},
+                   "basis_by_decision": {"D1": "Prior evidence", "P1": "Publication review"},
+                   "source_patch_by_decision": {}, "canonical_patch_by_decision": {}}
+        rebound = copy.deepcopy(old_map)
+        rebound["decisions"].update(D1="KEEP_CANONICAL", OT1="APPLY_LITERAL_OVERTIME_PATCH")
+        rebound["basis_by_decision"].update(D1="Prior evidence | reciprocal witness",
+                                           OT1="Explicit literal 2OT")
+        for field in ("source_patch_by_decision", "canonical_patch_by_decision"):
+            rebound[field]["OT1"] = {"overtime_periods": "2"}
+        packet = {"kind": "STAGE2_LITERAL_OVERTIME_SHARD_REBOUND_MAP_V1", "schema_version": 1,
+                  "baseline_decision_universe_sha256": _rebound_decision_universe(old),
+                  "candidate_decision_universe_sha256": _rebound_decision_universe(new),
+                  "reassessed_decision_ids": ["D1"], "recommendation_map": rebound}
+        self.assertEqual(validate_literal_overtime_shard_rebound(old, new, old_map, packet), rebound)
+        for defect in ("removed", "changed_field", "new_category", "missing_map",
+                       "old_action", "old_basis", "wrong_ot", "wrong_population", "wrong_hash"):
+            with self.subTest(defect=defect):
+                proposed = copy.deepcopy(new)
+                bad = copy.deepcopy(packet)
+                if defect == "removed":
+                    proposed["decisions"].pop(1)
+                elif defect == "changed_field":
+                    proposed["decisions"][0]["canonical_value"] = "73-70"
+                elif defect == "new_category":
+                    proposed["decisions"][2]["category"] = "identity"
+                elif defect == "missing_map":
+                    bad["recommendation_map"]["decisions"].pop("OT1")
+                elif defect == "old_action":
+                    bad["recommendation_map"]["decisions"]["P1"] = "KEEP_DISABLED"
+                elif defect == "old_basis":
+                    bad["recommendation_map"]["basis_by_decision"]["D1"] = "Replaced"
+                elif defect == "wrong_ot":
+                    bad["recommendation_map"]["source_patch_by_decision"]["OT1"]["overtime_periods"] = "1"
+                elif defect == "wrong_population":
+                    bad["reassessed_decision_ids"] = []
+                if defect == "wrong_hash":
+                    bad["candidate_decision_universe_sha256"] = "0" * 64
+                else:
+                    bad["candidate_decision_universe_sha256"] = _rebound_decision_universe(proposed)
+                with self.assertRaises(Stop):
+                    validate_literal_overtime_shard_rebound(old, proposed, old_map, bad)
+
+    def test_changed_universe_artifacts_retained_byte_exact_and_tamper_rejected(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            target = root / "target"
+            original = target / ".onboarding" / "example"
+            original.mkdir(parents=True)
+            names = ("plan.json", "implementation-stage2-status.json",
+                     "implementation-stage2-capability-census.json")
+            hashes = {}
+            for name in names:
+                raw = json.dumps({"artifact": name}).encode() + b"\n"
+                (original / name).write_bytes(raw)
+                hashes[name] = hashlib.sha256(raw).hexdigest()
+            result = {"artifact_sha256": hashes}
+            diag = root / "retained"
+            self.assertEqual(retain_candidate_census_artifacts(
+                target, "example", result, diag), hashes)
+            for name in names:
+                self.assertEqual((diag / name).read_bytes(), (original / name).read_bytes())
+            (original / "plan.json").write_bytes(b"changed")
+            with self.assertRaisesRegex(Stop, "ARTIFACT_HASH_MISMATCH"):
+                retain_candidate_census_artifacts(target, "example", result, root / "bad")
+            self.assertFalse((root / "bad").exists())
+
     def test_candidate_census_exposes_recomputed_decision_universe(self):
         value = "a" * 64
         self.assertEqual(

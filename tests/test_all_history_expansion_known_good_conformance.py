@@ -82,6 +82,14 @@ class AllHistoryExpansionKnownGoodConformanceTests(unittest.TestCase):
             )
         self.assertNotEqual(sha256_text(canonical_json(current)), expected)
         self.assertEqual(project(current), expected)
+        self.assertIn("tools/game_assertion_store.py", current_files)
+        without_reader = dict(current_files)
+        without_reader.pop("tools/game_assertion_store.py")
+        with self.assertRaises(Stop):
+            project(dict(current, input_fingerprint=fingerprint(without_reader)))
+        with self.assertRaises(Stop):
+            project(dict(current, input_fingerprint=fingerprint(
+                current_files | {"data/evidence/game-assertions-0002.csv": "e" * 64})))
         self.assertNotEqual(project(dict(current, decisions=[{"decision": "USE_SOURCE"}])), expected)
         self.assertNotEqual(project(dict(current, input_fingerprint=fingerprint(
             current_files | {"data/canonical/games.csv": "d" * 64}))), expected)

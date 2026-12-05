@@ -111,6 +111,10 @@ CHRONOLOGY_ADDED_INPUTS = frozenset({
     "tools/integration_freeze_guard.py", "tools/site_completeness.py",
     "tools/plan_home_chronology_remediation.py", "tools/apply_home_chronology_remediation.py",
     "tools/venue_reference.py",
+    # The planner now consumes the complete assertion store via this reader.
+    # Permit exactly this additional fingerprint dependency, not arbitrary
+    # path additions or changes to any historical decision content.
+    "tools/game_assertion_store.py",
 })
 LEGACY_WITNESS_RUNTIMES = {
     "vcu": "52991f3aa066f222d8b96a5d0f91df9544abf652",
