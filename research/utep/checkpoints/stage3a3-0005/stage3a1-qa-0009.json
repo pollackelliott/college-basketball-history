@@ -1,0 +1,94 @@
+{
+  "result": "PASS_MEANINGFUL_INCOMPLETE_TRANCHE",
+  "main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "parent_commit": "178d8de0da0a8de54dfc42077342d0d8af8cbb0a",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "accepted_game_universe": 2676,
+  "regular_season": 2538,
+  "postseason": 138,
+  "prior_accepted": 1700,
+  "new_accepted": 30,
+  "cumulative_accepted": 1730,
+  "site_census": {
+    "HOME": 953,
+    "OPPONENT_HOME": 713,
+    "NEUTRAL": 64,
+    "UNKNOWN": 808
+  },
+  "site_delta": {
+    "HOME": 18,
+    "OPPONENT_HOME": 9,
+    "NEUTRAL": 3
+  },
+  "season_checks": {
+    "1965-66": {
+      "published_home_road_neutral_w_l": [
+        14,
+        0,
+        7,
+        1,
+        7,
+        0
+      ],
+      "notation_home_road_neutral_w_l": [
+        14,
+        0,
+        7,
+        1,
+        7,
+        0
+      ],
+      "prior_accepted": 5,
+      "eligible_unknown": 18,
+      "held_ids": [
+        "UTEP-1965-66-017"
+      ],
+      "postseason_diagnostic_only": 5,
+      "footnotes": "^ Rock Island Tournament (Rock Island, Ill.) on 12/21 and 12/22: neutral tournament against South Dakota and Nevada; dagger Sun Carnival Classic home, corroborated by Iowa reciprocal. at road and unmarked home. Five postseason games diagnostic neutral only. Arizona 2/10 remains held, its at token used only in season diagnostic."
+    },
+    "1976-77": {
+      "published_home_road_neutral_w_l": [
+        9,
+        6,
+        2,
+        8,
+        0,
+        1
+      ],
+      "notation_home_road_neutral_w_l": [
+        9,
+        6,
+        2,
+        8,
+        0,
+        1
+      ],
+      "prior_accepted": 14,
+      "eligible_unknown": 12,
+      "held_ids": [],
+      "postseason_diagnostic_only": 0,
+      "footnotes": "Delta San Diego Classic: San Diego State is accepted opponent-home from published reciprocal; Washington in the same event is neutral (event host is not Washington). Dagger Sun Carnival Classic home, corroborated by Missouri reciprocal. at road and unmarked home."
+    }
+  },
+  "early_unknown": 354,
+  "later_unknown": 454,
+  "prior_classifications_changed": 0,
+  "original_game_fields_changed": 0,
+  "held_arizona_preserved": true,
+  "michigan_and_1968_69_preserved": true,
+  "geography_inference_used": false,
+  "external_web_research_used": false,
+  "unresolved_1963_64": {
+    "candidate": [
+      16,
+      0,
+      5,
+      2,
+      4,
+      1
+    ],
+    "reason": "Arkansas State Tournament % entries and NCAA diagnostic neutral resolve event token but remaining one win HOME versus OPPONENT_HOME discrepancy prevents full-season rule acceptance; no changes made."
+  },
+  "parent_manifest_git_blob": "22b700a5d539e716e90dfe6277a90456a3e41036",
+  "parent_members_git_identity_verification": 113
+}
