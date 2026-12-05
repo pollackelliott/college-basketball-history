@@ -17,7 +17,7 @@ from contextlib import contextmanager
 
 RUNTIME = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(RUNTIME / "tools"))
-from remote_implementation_io import git_show_bytes, sha256_bytes
+from remote_implementation_io import git_show_bytes, sha256_bytes, Stop
 from remote_implementation_stage2_census import tracked_worktree_state
 from remote_implementation_release_readiness import verify_release_readiness_authority
 from remote_implementation_stage2_proposal import verify_stage2_proposal_authority, run_stage2_proposal_tool
@@ -36,7 +36,7 @@ import onboard_school
 
 def require(ok, reason):
     if not ok:
-        raise RuntimeError("UNPUBLISHED_NIT_CANDIDATE:" + reason)
+        raise Stop("UNPUBLISHED_NIT_CANDIDATE:" + reason)
 
 
 def git(repo, *args):
@@ -123,6 +123,11 @@ def main():
     parser.add_argument("--expected-main", required=True)
     parser.add_argument("--diag", type=Path, required=True)
     args = parser.parse_args()
+    prepare(args)
+
+
+def prepare(args):
+    """Prepare local Git objects; caller owns the independently checked control lock."""
     control = args.control.resolve()
     diag = args.diag.resolve()
     diag.mkdir(parents=True, exist_ok=True)
@@ -147,13 +152,13 @@ def main():
     require(packet["kind"] == "NEW_MEXICO_FINAL_PREVIEW_CORRECTIVE_SCOPE_RECOVERY"
             and owner["decisions"] == packet["supplemental_proposed_decisions"]
             and packet["arena"] == validation["arena_overlay"]
-            and binding["controller_sha"] == packet["control_commit"] == args.control_commit
+            and binding["controller_sha"] == packet["control_commit"]
             and binding["original_sealed_successor"] == packet["sealed_apply_successor"]
             and binding["preapply_predecessor"] == packet["preapply_predecessor"]
             and binding["original_seal_sha256"] == packet["approved_plan_hash"]
             and binding["integration_freeze_sha256"] == packet["integration_freeze_sha256"]
             and binding["research_freeze_commit"] == packet["research_freeze_commit"]
-            and binding["protected_main_sha"] == validation["merge_sha"] == args.expected_main,
+            and binding["protected_main_sha"] == validation["merge_sha"],
             "APPROVED_SCOPE_BINDING_CHANGED")
     approved_map_bytes = git_show_bytes(match[1], prefix + "0017-supplemental-recommendation-map.json", cwd=control)
     approved_challenge_bytes = git_show_bytes(match[1], prefix + "0017-historical-game-type-challenge.json", cwd=control)
@@ -164,9 +169,19 @@ def main():
     main_sha, g, p = args.expected_main, packet["sealed_apply_successor"], packet["preapply_predecessor"]
     git(control, "merge-base", "--is-ancestor", packet["protected_main_sha"], main_sha)
     branch = "data/" + school + "-onboarding"
-    state = doc(control, args.control_commit, ".remote-implementation/control-state.json")
+    authority_control = binding["controller_sha"]
+    predecessor_control = getattr(args, "predecessor_control", args.control_commit)
+    git(control, "merge-base", "--is-ancestor", authority_control, predecessor_control)
+    git(control, "merge-base", "--is-ancestor", predecessor_control, args.control_commit)
+    git(control, "merge-base", "--is-ancestor", binding["protected_main_sha"], main_sha)
+    validate_candidate_scope(git(control, "diff", "--name-only", binding["protected_main_sha"], main_sha).splitlines())
+    state = doc(control, authority_control, ".remote-implementation/control-state.json")
+    require(doc(control, predecessor_control, ".remote-implementation/control-state.json") == state,
+            "PREDECESSOR_CONTROLLER_STATE_CHANGED")
+    require(getattr(args, "expected_target", g) == g
+            and getattr(args, "expected_preapply", p) == p, "REQUEST_TARGET_BINDING_CHANGED")
     validate_control_state(state)
-    require(git(control, "rev-parse", "HEAD") == args.control_commit == packet["control_commit"]
+    require(git(control, "rev-parse", "HEAD") == args.control_commit
             and state["current_sequence"] == packet["controller_sequence"]
             and state["lifecycle_state"] == "IDLE" and not state["recovery_required"]
             and state["transaction_state"] == "ABANDONED_NOT_ATTEMPTED"
@@ -182,25 +197,25 @@ def main():
     # Use the original fully guarded readiness proof, not the transport packet
     # alone, to authenticate the old sealed tree and all durable sidecars.
     ready_request_path = ".remote-implementation/requests/" + school + "-release-readiness-0001/request.json"
-    ready_request = doc(control, args.control_commit, ready_request_path)
+    ready_request = doc(control, authority_control, ready_request_path)
     require(ready_request["target_sha"] == g and ready_request["approved_plan_hash"] == packet["approved_plan_hash"],
             "SEALED_READINESS_BINDING")
-    release = verify_release_readiness_authority(ready_request, args.control_commit, source_repo=control)
+    release = verify_release_readiness_authority(ready_request, authority_control, source_repo=control)
     require(release["manifest"]["base_commit"] == p, "SEALED_RELEASE_BASE")
-    original_proof = doc(control, args.control_commit, ready_request["stage2_apply_successor"]["path"], ready_request["stage2_apply_successor"]["sha256"])
+    original_proof = doc(control, authority_control, ready_request["stage2_apply_successor"]["path"], ready_request["stage2_apply_successor"]["sha256"])
     original_proof["release_manifest"] = release["manifest"]
     original = verify_apply_boundary(control, school_key=school, predecessor_sha=p, applied_sha=g, proof=original_proof, approved_bytes=release["sidecars"]["approved-plan.json"])
     proposal_dir = ".remote-implementation/checkpoints/" + school + "/" + school + "-stage2-proposal-0002/"
-    manifest = doc(control, args.control_commit, proposal_dir + "checkpoint-manifest.json")
+    manifest = doc(control, authority_control, proposal_dir + "checkpoint-manifest.json")
     require(manifest["stage2_status"] == "OWNER_GATE_1_READY" and manifest["target_sha"] == p
             and manifest["recommendation_map_sha256"] == packet["recommendation_map_sha256"]
             and manifest["decision_universe_sha256"] == packet["decision_universe_sha256"]
             and manifest["integration_freeze_sha256"] == packet["integration_freeze_sha256"],
             "OLD_PROPOSAL_BINDING")
-    proposal = doc(control, args.control_commit, proposal_dir + "request.json", manifest["request_sha256"])
-    authority = verify_stage2_proposal_authority(proposal, args.control_commit, source_repo=control)
-    old_plan = doc(control, args.control_commit, proposal_dir + "plan.json", manifest["artifact_sha256"]["plan.json"])
-    old_map = doc(control, args.control_commit, proposal_dir + "recommendation-map.json", manifest["recommendation_map_sha256"])
+    proposal = doc(control, authority_control, proposal_dir + "request.json", manifest["request_sha256"])
+    authority = verify_stage2_proposal_authority(proposal, authority_control, source_repo=control)
+    old_plan = doc(control, authority_control, proposal_dir + "plan.json", manifest["artifact_sha256"]["plan.json"])
+    old_map = doc(control, authority_control, proposal_dir + "recommendation-map.json", manifest["recommendation_map_sha256"])
     require(len(old_map["decisions"]) == len(old_plan["decisions"]) == 355, "OLD_DECISION_COUNT")
     source_path = "schools/" + school + "/source-games.csv"
     old_source = keyed(csv_at(control, p, source_path), lambda row: row["source_game_id"])
@@ -396,6 +411,20 @@ def main():
             proof = {"original_boundary": original, "corrected_boundary": corrected, "envelope": envelope,
                      "decision_proof": decision_proof, "fresh_apply_tree_equivalence": "PASS",
                      "changed_paths": sorted(changed), "live_publication": False}
+            proof["preseal"] = {key: preseal[key] for key in (
+                "preseal_status", "approved_plan_hash_preview", "changed_path_count",
+                "site_gate_normalized_sha256")}
+            proof["approval_reference"] = args.approval_reference
+            proof["protected_main_sha"] = main_sha
+            proof["control_commit"] = args.control_commit
+            proof["historical_control_commit"] = authority_control
+            proof["predecessor_control_commit"] = predecessor_control
+            (diag / "owner-approval.json").write_bytes(git_show_bytes(match[1], match[2], cwd=control))
+            (diag / "original-approved-plan.json").write_bytes(release["sidecars"]["approved-plan.json"])
+            for name, key in (("phase0-preview.json", "phase0_preview_bytes"),
+                              ("venue-reconciliation.json", "venue_reconciliation_bytes")):
+                if authority.get(key) is not None:
+                    (diag / name).write_bytes(authority[key])
             (diag / "prepared-proof.json").write_text(json.dumps(proof, sort_keys=True, indent=2) + "\n")
             require(remote_sha(control, branch) == g and remote_sha(control, "main") == main_sha
                     and remote_sha(control, "control/remote-implementation") == args.control_commit,
@@ -413,7 +442,14 @@ def main():
                 "exact_assertion_type_changes": assertion_changes, "arena_overlay": overlay,
                 "tracked_mutation": "NONE", "owner_gate_1_supplemental_approved": True, "owner_gate_2": False}
             (diag / "approved-preparation-summary.json").write_text(json.dumps(summary, sort_keys=True, indent=2) + "\n")
+            from remote_implementation_unpublished_seal_intent import verify_prepared_bundle
+            bundle = verify_prepared_bundle(control, diag, expected_main=main_sha,
+                                            expected_target=g, expected_preapply=p,
+                                            approval_reference=args.approval_reference)
+            (diag / "prepared-bundle-verification.json").write_text(
+                json.dumps(bundle, sort_keys=True, indent=2) + "\n")
             print("EXACT_UNPUBLISHED_SEAL_APPROVED_PREPARATION=PASS")
+            return bundle
 
 
 if __name__ == "__main__":
