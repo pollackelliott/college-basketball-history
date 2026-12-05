@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_FINAL_PREVIEW_CORRECTIVE_SCOPE_RECOVERY",
+  "status": "EXACT_CORRECTIONS_AUTHENTICATED_UNPUBLISHED_SEAL_SUPERSESSION_AND_RUNNER_AUTH_REQUIRED",
+  "protected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
+  "control_commit": "470f7e975fd29bc8a5beb53f3372fac5d9d40af5",
+  "controller_sequence": 879,
+  "controller_state": "IDLE / ABANDONED_NOT_ATTEMPTED",
+  "exclusive_implementation_owner": "new-mexico",
+  "pr_number": 763,
+  "sealed_apply_successor": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+  "preapply_predecessor": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "approved_plan_hash": "1e422f57bfc1fcb0400104522a5b1860bc680b87bac3e2ed3470eb89c5066a21",
+  "recommendation_map_sha256": "c1c55603365f37745abbfb47eab349904f84695406b460a5cb90c077332382bf",
+  "decision_universe_sha256": "c88fa838c96d654986dc793fddefc7e11066a8cad6d663beaaf0434703f5c617",
+  "research_freeze_commit": "ec2945fd85e6ebded5b3ae2ae1e6edc7fc1834cd",
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "authority": "Control Center expressly authorized limited authenticated Preview, former-name display, and two exact source-supported NIT corrections. No Gate 2 approval; no merge; preserve both immutable Freezes and all unaffected approved decisions.",
+  "evidence": {
+    "sealed_source_blob": "8a5435f0f5d38eb0b993edc1920d4120c8c65d38",
+    "preapply_source_blob": "23769dac47c2220e95e0fd6fd0aa0eda9af13e34",
+    "sealed_public_team_blob": "c687bbd1ca3a2799002ea25a844c602e74985d3a",
+    "sealed_venues_blob": "bbc49ac47ffa0d987af9bb4c5ff842a756bffbe2",
+    "sealed_principal_feed_blob": "f7a158082a055118905766677e064af187bc802d"
+  },
+  "supplemental_proposed_decisions": [
+    {
+      "decision_id": "POSTSEASON-CLASSIFICATION-NM-2025-26-0034",
+      "category": "postseason_classification",
+      "source_game_id": "NM-2025-26-0034",
+      "sealed_canonical_game_id": "CBBG-0223862",
+      "date": "2026-03-18",
+      "opponent": "sam-houston",
+      "prior": "POSTSEASON",
+      "proposed": "NIT",
+      "action": "APPLY_POSTSEASON_CLASSIFICATION_PATCH",
+      "source_patch": {
+        "curated_game_type": "NIT"
+      },
+      "raw_text": "M18 Sam Houston NIT W 107-83",
+      "event": "National Invitation Tournament",
+      "site": "SOURCE_PROGRAM_HOME",
+      "scores": [
+        107,
+        83
+      ],
+      "preserve": "All other source fields, exact game identity, scores, site, venue, raw source evidence; derived canonical game_type NIT."
+    },
+    {
+      "decision_id": "POSTSEASON-CLASSIFICATION-NM-2025-26-0037",
+      "category": "postseason_classification",
+      "source_game_id": "NM-2025-26-0037",
+      "sealed_canonical_game_id": "CBBG-0223863",
+      "date": "2026-04-02",
+      "opponent": "tulsa",
+      "prior": "POSTSEASON",
+      "proposed": "NIT",
+      "action": "APPLY_POSTSEASON_CLASSIFICATION_PATCH",
+      "source_patch": {
+        "curated_game_type": "NIT"
+      },
+      "raw_text": "A2 vs. Tulsa 3 NIT L 69-74",
+      "event": "National Invitation Tournament",
+      "site": "NEUTRAL",
+      "scores": [
+        69,
+        74
+      ],
+      "preserve": "All other source fields, exact game identity, scores, site, venue, raw source evidence; derived canonical game_type NIT."
+    }
+  ],
+  "unaffected_nit": [
+    {
+      "source_game_id": "NM-2025-26-0035",
+      "canonical_game_id": "CBBG-0205581",
+      "opponent": "george-washington",
+      "date": "2026-03-22",
+      "type": "NIT"
+    },
+    {
+      "source_game_id": "NM-2025-26-0036",
+      "canonical_game_id": "CBBG-0201957",
+      "opponent": "saint-joseph-s",
+      "date": "2026-03-24",
+      "type": "NIT"
+    }
+  ],
+  "arena": {
+    "venue_id": "VEN-000208",
+    "canonical_name": "The Pit",
+    "accepted_ledger_alias": "University Arena",
+    "relationship_type": "PRIMARY_HOME",
+    "relationship_start": "1966-12-01",
+    "relationship_end": "",
+    "required_display_years": "1966–Present",
+    "required_former_names": [
+      "University Arena"
+    ],
+    "other_principal_venues_unchanged": [
+      "VEN-000613",
+      "VEN-001197"
+    ],
+    "existing_annotation_override": null,
+    "proposed_existing_overlay_contract": {
+      "file": "tools/home_arena_annotation_overrides.py",
+      "guard": {
+        "canonical_name": "The Pit",
+        "relationship_start": "1966-12-01",
+        "relationship_end": "",
+        "aliases_contains": "University Arena"
+      },
+      "former_names": [
+        "University Arena"
+      ],
+      "role": "primary",
+      "no_tenure_or_identity_change": true
+    }
+  },
+  "preview": {
+    "failed_run": 47489056687,
+    "failed_request": "new-mexico-release-preview-0001",
+    "recovery": "new-mexico-release-preview-recovery-0001",
+    "deployment_id": "dpl_EoTXXmAzWvGhAVDbLxJTS2MYHPCY",
+    "deployment_url": "https://college-basketball-history-pnsmaon0g-elliott-pollacks-projects.vercel.app",
+    "deployment_sha": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+    "ready_state": "READY",
+    "existing_connector_auth_result": {
+      "http_status": 200,
+      "complete_parsed_feed_equal": true,
+      "team_count": 77,
+      "scope": "Supplemental diagnostic only; existing authenticated Vercel connector access. Connector may create/reuse short-lived share link; no link secret retained or exposed. No project security-setting change."
+    },
+    "runner_blocker": "Vercel SSO protection enabled for deployment URLs; remote release_school.remote_json sends no Vercel authentication; remote workflow only GH_TOKEN. Existing connector auth is not automatically available to fresh GitHub runners. Original response body not preserved; authenticated response matches all local JSON.",
+    "proposed_minimal_runner_path": "Use existing authorized scoped Vercel automation-bypass secret if present; inject through GitHub Actions secret reference into only Preview-verification jobs, use only on exact validated Vercel deployment host, refuse redirects that forward auth, preserve mandatory JSON equality and independent replay, add fail-closed regressions. If no existing valid secret, owner must provision one through Vercel/GitHub settings; never paste into chat/control artifacts. No security setting changed."
+  },
+  "execution_blockers": [
+    {
+      "kind": "UNPUBLISHED_SEALED_SUCCESSOR_AUTHORITY_GAP",
+      "evidence": [
+        "docs/post-publication-correction-lifecycle.md §1 requires already-published school on protected main; New Mexico not published.",
+        "docs/remote-implementation-runner.md guarded post-seal presentation successor permits only one site/index.html path; explicitly forbids school-data corrections.",
+        "tools/remote_implementation_control.py has no ordinary unpublished sealed historical supersession operation; target branch shapes restricted to data/<school>-onboarding and data/<school>-correction.",
+        "tools/remote_implementation_stage2_census.py requires exact prior Phase0/display/refresh authority target; live target is already sealed apply G."
+      ],
+      "proposed_route": "Explicit Control Center-approved narrow unpublished-seal supersession from authenticated preapply predecessor P, preserving old seal/G and PR as audit evidence. Replay existing permanent Stage 2, new exact two-row review, carry all unaffected 355 decisions, independently rehearse, obtain supplemental Gate 1 authority if required, reseal and transactionally publish exact corrected candidate with fail-closed expected predecessor and fresh proof. Do not reset branch or reinterpret the published correction workflow without controlling authorization."
+    },
+    {
+      "kind": "PRE_GATE_REVIEW_COVERAGE_GAP",
+      "evidence": [
+        "tools/onboarding_plan.py only emits generic POSTSEASON classification review when NCAA accomplishment mismatch makes it reviewable; the two NIT-only new games were not in original universe.",
+        "tools/postseason_classification_review.py existing build_review_rows and APPLY_POSTSEASON_CLASSIFICATION_PATCH support NIT; explicit historical game type challenge input presently limited to NCAA cases."
+      ],
+      "proposed_route": "Narrow explicit review eligibility for two literal NIT POSTSEASON rows through existing category, not automatic mutation or generalized historical review."
+    }
+  ],
+  "scope_guard": "No tracked school or basketball state mutation, no new branch or PR for tooling, no credential or deployment protection change, no Gate 1 readiness claim for supplemental packet, no Gate 2. Old G remains exact."
+}
