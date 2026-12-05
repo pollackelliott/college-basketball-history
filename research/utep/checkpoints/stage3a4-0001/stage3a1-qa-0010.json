@@ -1,0 +1,70 @@
+{
+  "result": "PASS_MEANINGFUL_INCOMPLETE_TRANCHE",
+  "main_sha": "8ef5af5f6e5b9eae9933c59e2ccc03d736dd139d",
+  "parent_commit": "faa17f59a4dbe3c894a5178fd7213ee7775542fb",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "accepted_game_universe": 2676,
+  "regular_season": 2538,
+  "postseason": 138,
+  "prior_accepted": 1730,
+  "new_accepted": 106,
+  "cumulative_accepted": 1836,
+  "site_census": {
+    "HOME": 1041,
+    "OPPONENT_HOME": 725,
+    "NEUTRAL": 70,
+    "UNKNOWN": 702
+  },
+  "site_delta": {
+    "HOME": 88,
+    "OPPONENT_HOME": 12,
+    "NEUTRAL": 6
+  },
+  "series_families_reviewed": 103,
+  "series_families_with_accepted_rows": 86,
+  "series_candidates": 112,
+  "rejected_families": [
+    "jackson-state",
+    "centenary",
+    "murray-state",
+    "texas-state"
+  ],
+  "season_rejections": {
+    "1978-79": {
+      "published": [
+        9,
+        6,
+        1,
+        8,
+        1,
+        1
+      ],
+      "prior_regular_accepted": [
+        4,
+        3,
+        0,
+        6,
+        0,
+        1
+      ],
+      "proposed_delta": [
+        3,
+        0,
+        0,
+        1,
+        1,
+        1
+      ],
+      "reason": "Would exceed published season site/result ceiling; all proposed rows in season deferred rather than arbitrarily selecting a subset."
+    }
+  },
+  "early_unknown": 354,
+  "later_unknown": 348,
+  "prior_classifications_changed": 0,
+  "original_game_fields_changed": 0,
+  "held_contradictions_preserved": true,
+  "geography_inference_used": false,
+  "external_web_research_used": false,
+  "parent_manifest_git_blob": "f670917d1694c5b21300a72fc9bf2c4439baec9d",
+  "parent_members_previous_exact_tree_verification": 117
+}
