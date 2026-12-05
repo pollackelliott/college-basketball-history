@@ -917,18 +917,19 @@
     "new-mexico-stage2-gate1-fill-0001",
     "new-mexico-stage2-preseal-0001",
     "new-mexico-stage2-gate1-seal-0001",
-    "new-mexico-stage2-sealed-apply-0001"
+    "new-mexico-stage2-sealed-apply-0001",
+    "new-mexico-release-readiness-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "new-mexico-release-readiness-0001",
+  "active_request_sha256": "051e50452e77cace83eb076950e7afe45193b76f8ca20b4308eab2122ddab804",
+  "active_school_key": "new-mexico",
+  "active_target_branch": "data/new-mexico-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1835,8 +1836,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/new-mexico/new-mexico-stage2-sealed-apply-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "a414f377f44a54cd8839db251a2ee3fdfcb66186cbf2b43c007e05bcd6a30157"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "47486164635",
+  "lock_acquisition_request_commit": "711cb57c06a44441767406e06f01e0f013e0c8cb",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
