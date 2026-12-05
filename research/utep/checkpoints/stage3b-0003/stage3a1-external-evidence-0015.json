@@ -1,0 +1,93 @@
+{
+  "kind": "UTEP_STAGE3A1_BOUNDED_EXTERNAL_SOURCE_TRANCHE",
+  "parent": "60436ba1748197535a83407940f72a95b9a85dbc",
+  "main": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "base": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "decisions": [
+    {
+      "game_id": "UTEP-1935-36-001",
+      "site_type": "OPPONENT_HOME",
+      "opponent": "New Mexico Mines",
+      "score": "23-30",
+      "basis": "Contemporary pregame identifies season-opening Friday/Saturday series at opponent New Mexico Mines in Socorro; Jan 9 retrospective confirms both losses there; exactly two New Mexico Mines games in accepted season ledger. No exact date added.",
+      "source_kind": "CONTEMPORARY_NEWSPAPER",
+      "sources": [
+        "https://texashistory.unt.edu/ark:/67531/metapth1739880/m1/8/",
+        "https://texashistory.unt.edu/ark:/67531/metapth1739887/m1/7/"
+      ],
+      "evidence": "Jan 1 1936: season opens at New Mexico Mines, Socorro, Friday and Saturday; Jan 9: dropped a pair of games last week to New Mexico Miners at Socorro."
+    },
+    {
+      "game_id": "UTEP-1935-36-002",
+      "site_type": "OPPONENT_HOME",
+      "opponent": "New Mexico Mines",
+      "score": "18-39",
+      "basis": "Same documented two-game season-opening opponent-hosted series; both accepted game rows uniquely constitute the pair; no exact date added.",
+      "source_kind": "CONTEMPORARY_NEWSPAPER",
+      "sources": [
+        "https://texashistory.unt.edu/ark:/67531/metapth1739880/m1/8/",
+        "https://texashistory.unt.edu/ark:/67531/metapth1739887/m1/7/"
+      ],
+      "evidence": "Jan 1 preview and Jan 9 retrospective establish both games at New Mexico Mines in Socorro."
+    },
+    {
+      "game_id": "UTEP-1978-79-011",
+      "site_type": "HOME",
+      "opponent": "Robert Morris",
+      "score": "77-59",
+      "basis": "Opponent institutional schedule uniquely matches January 4 1979 and reversed score 59-77, explicitly Away at UTEP.",
+      "source_kind": "OPPONENT_INSTITUTIONAL",
+      "sources": [
+        "https://rmucolonials.com/sports/mens-basketball/schedule/1978-79?grid=true"
+      ],
+      "evidence": "January 4 1979 | Away | UTEP | El Paso, Texas | L, 59-77."
+    },
+    {
+      "game_id": "UTEP-2018-19-013",
+      "site_type": "HOME",
+      "opponent": "UTSA*",
+      "score": "63-67",
+      "basis": "Target institutional recap and opponent history uniquely match date and score; history explicitly Home and recap identifies Don Haskins Center.",
+      "source_kind": "TARGET_INSTITUTIONAL",
+      "sources": [
+        "https://utepminers.com/sports/mens-basketball/opponent-history/utsa/119",
+        "https://utepminers.com/news/2019/1/5/mens-basketball-inconsistent-second-half-dooms-miners-utsa-comes-out-on-top-67-63.aspx"
+      ],
+      "evidence": "January 5 2019 | Home El Paso, Texas | L 63-67; recap names Don Haskins Center."
+    }
+  ],
+  "source_limitations": [
+    {
+      "family": "UTEP ScholarWorks Flowsheet institutional yearbooks",
+      "attempted": [
+        "https://scholarworks.utep.edu/yr_books/1/",
+        "https://scholarworks.utep.edu/yr_books/52/",
+        "https://scholarworks.utep.edu/yr_books/10/"
+      ],
+      "athletics_downloads": [
+        "https://scholarworks.utep.edu/cgi/viewcontent.cgi?article=1000&context=yr_books&filename=4&type=additional",
+        "https://scholarworks.utep.edu/cgi/viewcontent.cgi?article=1051&context=yr_books&filename=3&type=additional",
+        "https://scholarworks.utep.edu/cgi/viewcontent.cgi?article=1009&context=yr_books&filename=2&type=additional"
+      ],
+      "disposition": "Indexed, athletics PDFs inaccessible via web retrieval; NOT exhausted; no row classifications from index."
+    },
+    {
+      "family": "New Mexico State official UTEP series history",
+      "source": "https://nmstatesports.com/sports/mens-basketball/opponent-history/utep/91",
+      "disposition": "1949 absent from accessible page; two duplicate 59-51 rows remain unresolved; no assignment based on score or aggregate."
+    },
+    {
+      "family": "Western New Mexico official opponent history",
+      "source": "https://wnmumustangs.com/sports/mens-basketball/opponent-history",
+      "disposition": "Discovery returned modern records, not matching early rows; no row disposition or claim of exhaustion."
+    },
+    {
+      "family": "UNT Portal to Texas History El Paso Herald-Post",
+      "disposition": "Bounded initial discovery; exact 1935-36 pair accepted. Other discovery hits did not establish additional exact games. Do not repeat same queries; use targeted coherent series only."
+    }
+  ],
+  "prior_contradiction_holds": 17,
+  "prior_holds_changed": 0,
+  "terminalized_unknown": 0,
+  "aggregate_qa_note": "Season recordbook aggregate totals are QA only; direct exact game evidence controls classifications. Prior aggregate disagreements are not reconciled or reopened."
+}
