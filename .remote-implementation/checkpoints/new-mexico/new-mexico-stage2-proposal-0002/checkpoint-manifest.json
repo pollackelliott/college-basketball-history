@@ -1,0 +1,495 @@
+{
+  "action_counts": {
+    "APPLY_LITERAL_OVERTIME_PATCH": 110,
+    "ENABLE_PUBLIC_PAGE": 1,
+    "LEAVE_UNRESOLVED": 15,
+    "MATCH_CANONICAL:CBBG-0085662": 1,
+    "MATCH_CANONICAL:CBBG-0097216": 1,
+    "MATCH_CANONICAL:CBBG-0097334": 1,
+    "MATCH_CANONICAL:CBBG-0104856": 1,
+    "MATCH_CANONICAL:CBBG-0105167": 1,
+    "MATCH_CANONICAL:CBBG-0107728": 1,
+    "MATCH_CANONICAL:CBBG-0109528": 1,
+    "MATCH_CANONICAL:CBBG-0109529": 1,
+    "MATCH_CANONICAL:CBBG-0194157": 1,
+    "MATCH_CANONICAL:CBBG-0209401": 1,
+    "MATCH_CANONICAL:CBBG-0209414": 1,
+    "MATCH_CANONICAL:CBBG-0209415": 1,
+    "MATCH_CANONICAL:CBBG-0209418": 1,
+    "MATCH_CANONICAL:CBBG-0209484": 1,
+    "MATCH_CANONICAL:CBBG-0209557": 1,
+    "NORMALIZE_SOURCE_TO_CANONICAL": 91,
+    "NOT_APPLICABLE": 68,
+    "USE_SOURCE": 54,
+    "VERIFY_REFERENCE_VALUES": 1
+  },
+  "approved_plan_hash_preview": "d15d42aeaac77d4f7c428718f65078d2dd301ccfd53b36e7e885c9cab9f8fce1",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "ec2a04d1335ff414936d0736f0ac1592968305d73f745648a9acd8ed1677982d",
+    "implementation-stage2-status.json": "30b9cf3214bb23bec9010ca3d9a74224b9154109fee90480c11618e80fa4f555",
+    "last-rehearsal-site-gate.json": "989ebdd1906919d0aa19c06817007763743e0d74e82ebf020bdb0d3f80116dd2",
+    "plan.json": "da100d795c52a25bf10b012849a7097536b8264b10fb475b33c8b58f2757d03a",
+    "review.csv": "ab9cdd0063f6e13ccbcbaca68741a07a00ba1e1865d11f609d4c4f8f73f12094",
+    "review.md": "04cd2b5b8a9e59a8345189e3dc1f8fa8866f830d17a35d9c7b5975ddbc3a042b"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "ec2a04d1335ff414936d0736f0ac1592968305d73f745648a9acd8ed1677982d",
+    "implementation-stage2-status.json": "44cc17119fd4c3992aa5b4208a61f60cebb538e058d6d0b77abeb387bd1b7249",
+    "last-rehearsal-site-gate.json": "989ebdd1906919d0aa19c06817007763743e0d74e82ebf020bdb0d3f80116dd2",
+    "plan.json": "97bd6f6ebb354e93ba885c3fd8c99a4d7aee1019ad6f2945f8fa23ef79de6ec9",
+    "review.csv": "ab9cdd0063f6e13ccbcbaca68741a07a00ba1e1865d11f609d4c4f8f73f12094",
+    "review.md": "c5e61e4215077e738219339d2051434747430a749b8133db954fb1812c1df6d8"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "PASS",
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 50,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "REPRESENTED_BY_COUPLED_IDENTITY_REVIEW",
+      "count": 1,
+      "groups": [
+        {
+          "canonical_game_id": "CBBG-0209415",
+          "representation": "COUPLED_IDENTITY_REVIEW",
+          "required_existing_canonical_matches": 1,
+          "source_game_ids": [
+            "NM-1932-33-0012",
+            "NM-1932-33-0013"
+          ]
+        }
+      ],
+      "source_row_count": 2,
+      "topology": "confident_many_to_one_canonical_identity_collision"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0209415",
+          "fixed_confident_source_game_ids": [],
+          "reason": "CONFIDENT_CANONICAL_COLLISION",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1932-33-0012",
+            "NM-1932-33-0013",
+            "NM-1932-33-0016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0097326",
+          "fixed_confident_source_game_ids": [
+            "NM-1937-38-0008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1937-38-0017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0097327",
+          "fixed_confident_source_game_ids": [
+            "NM-1937-38-0009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1937-38-0017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0097335",
+          "fixed_confident_source_game_ids": [
+            "NM-1937-38-0016"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1937-38-0017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0104848",
+          "fixed_confident_source_game_ids": [
+            "NM-1955-56-0012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1955-56-0018"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0105179",
+          "fixed_confident_source_game_ids": [
+            "NM-1968-69-0026"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1968-69-0017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0107735",
+          "fixed_confident_source_game_ids": [
+            "NM-1968-69-0025"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1968-69-0016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0109540",
+          "fixed_confident_source_game_ids": [
+            "NM-1934-35-0019"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1934-35-0012",
+            "NM-1934-35-0013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0109541",
+          "fixed_confident_source_game_ids": [
+            "NM-1934-35-0020"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1934-35-0012",
+            "NM-1934-35-0013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209402",
+          "fixed_confident_source_game_ids": [
+            "NM-1931-32-0012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1931-32-0011"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209421",
+          "fixed_confident_source_game_ids": [
+            "NM-1932-33-0017"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1932-33-0012",
+            "NM-1932-33-0013",
+            "NM-1932-33-0016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209480",
+          "fixed_confident_source_game_ids": [
+            "NM-1938-39-0017"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1938-39-0024"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209481",
+          "fixed_confident_source_game_ids": [
+            "NM-1938-39-0018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1938-39-0024"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209485",
+          "fixed_confident_source_game_ids": [
+            "NM-1938-39-0025"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1938-39-0024"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209558",
+          "fixed_confident_source_game_ids": [
+            "NM-1945-46-0005"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1945-46-0023"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209559",
+          "fixed_confident_source_game_ids": [
+            "NM-1945-46-0006"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1945-46-0023"
+          ]
+        }
+      ],
+      "count": 16,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "changed_path_count": 108,
+  "command_exit_code": 0,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "c88fa838c96d654986dc793fddefc7e11066a8cad6d663beaaf0434703f5c617",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "c88fa838c96d654986dc793fddefc7e11066a8cad6d663beaaf0434703f5c617",
+    "runtime_decision_universe_sha256": "c88fa838c96d654986dc793fddefc7e11066a8cad6d663beaaf0434703f5c617",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "c88fa838c96d654986dc793fddefc7e11066a8cad6d663beaaf0434703f5c617",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "new-mexico",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 85,
+    "confident_collision_groups": 1,
+    "confident_collision_source_rows": 2,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 85,
+      "discrepancy": 142,
+      "identity": 15,
+      "literal_overtime_patch": 111,
+      "publication": 1
+    },
+    "decision_count": 355,
+    "decision_universe_sha256": "c88fa838c96d654986dc793fddefc7e11066a8cad6d663beaaf0434703f5c617",
+    "discrepancies_to_add": 142,
+    "existing_game_matches": 1621,
+    "identity_cardinality_constraints": 16,
+    "new_canonical_games": 1255,
+    "plan_path": ".onboarding/new-mexico/plan.json",
+    "review_path": ".onboarding/new-mexico/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "APPLY_LITERAL_OVERTIME_PATCH": 110,
+      "ENABLE_PUBLIC_PAGE": 1,
+      "LEAVE_UNRESOLVED": 15,
+      "MATCH_CANONICAL:CBBG-0085662": 1,
+      "MATCH_CANONICAL:CBBG-0097216": 1,
+      "MATCH_CANONICAL:CBBG-0097334": 1,
+      "MATCH_CANONICAL:CBBG-0104856": 1,
+      "MATCH_CANONICAL:CBBG-0105167": 1,
+      "MATCH_CANONICAL:CBBG-0107728": 1,
+      "MATCH_CANONICAL:CBBG-0109528": 1,
+      "MATCH_CANONICAL:CBBG-0109529": 1,
+      "MATCH_CANONICAL:CBBG-0194157": 1,
+      "MATCH_CANONICAL:CBBG-0209401": 1,
+      "MATCH_CANONICAL:CBBG-0209414": 1,
+      "MATCH_CANONICAL:CBBG-0209415": 1,
+      "MATCH_CANONICAL:CBBG-0209418": 1,
+      "MATCH_CANONICAL:CBBG-0209484": 1,
+      "MATCH_CANONICAL:CBBG-0209557": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 91,
+      "NOT_APPLICABLE": 68,
+      "USE_SOURCE": 54,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "d15d42aeaac77d4f7c428718f65078d2dd301ccfd53b36e7e885c9cab9f8fce1",
+    "changed_path_count": 108
+  },
+  "protected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
+  "recommendation_map": {
+    "action_counts": {
+      "APPLY_LITERAL_OVERTIME_PATCH": 110,
+      "ENABLE_PUBLIC_PAGE": 1,
+      "LEAVE_UNRESOLVED": 15,
+      "MATCH_CANONICAL:CBBG-0085662": 1,
+      "MATCH_CANONICAL:CBBG-0097216": 1,
+      "MATCH_CANONICAL:CBBG-0097334": 1,
+      "MATCH_CANONICAL:CBBG-0104856": 1,
+      "MATCH_CANONICAL:CBBG-0105167": 1,
+      "MATCH_CANONICAL:CBBG-0107728": 1,
+      "MATCH_CANONICAL:CBBG-0109528": 1,
+      "MATCH_CANONICAL:CBBG-0109529": 1,
+      "MATCH_CANONICAL:CBBG-0194157": 1,
+      "MATCH_CANONICAL:CBBG-0209401": 1,
+      "MATCH_CANONICAL:CBBG-0209414": 1,
+      "MATCH_CANONICAL:CBBG-0209415": 1,
+      "MATCH_CANONICAL:CBBG-0209418": 1,
+      "MATCH_CANONICAL:CBBG-0209484": 1,
+      "MATCH_CANONICAL:CBBG-0209557": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 91,
+      "NOT_APPLICABLE": 68,
+      "USE_SOURCE": 54,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "d15d42aeaac77d4f7c428718f65078d2dd301ccfd53b36e7e885c9cab9f8fce1",
+    "decision_count": 355,
+    "path": "/tmp/remote-stage2-proposal-map-a2jxcnnr/recommendation-map.json",
+    "sha256": "c1c55603365f37745abbfb47eab349904f84695406b460a5cb90c077332382bf"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-stage2-proposal-0002/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/payloads/new-mexico/new-mexico-stage2-current-main-refresh-0003/recommendation-map.json",
+  "recommendation_map_sha256": "c1c55603365f37745abbfb47eab349904f84695406b460a5cb90c077332382bf",
+  "request_id": "new-mexico-stage2-proposal-0002",
+  "request_sha256": "34c3261d9dc091722351086354b5aa3181534920750b40335d10cbe053dd3370",
+  "runtime_commit_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
+  "runtime_decision_universe_sha256": "c88fa838c96d654986dc793fddefc7e11066a8cad6d663beaaf0434703f5c617",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "8cdcbb5a0f4a6dd1feeb23e292a9e9a7c46dfa407735b0b2e23994e0198718d3",
+    "tools/onboarding_hardening.py": "cc5134c0ca7356d3e435113fea65550f34a8280e7118d88de0334710af01c69c",
+    "tools/onboarding_plan.py": "39e9cebdbcd724e1eda13dcf519240d6883b468add512daa4c9fe9dbea469e92",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 113,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_location": 4,
+      "neutral_missing_venue": 34,
+      "public_gap_rows": 148,
+      "reciprocal_only_unknown_site_provenance": 1,
+      "reciprocal_research_accounted_gap": 2,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 113,
+      "researched_unresolved_home_venue_rows": 113,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2897,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 1
+    },
+    "errors": [],
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0109279",
+        "CBBG-0109322",
+        "CBBG-0109323",
+        "CBBG-0109352",
+        "CBBG-0109353",
+        "CBBG-0109369",
+        "CBBG-0109370",
+        "CBBG-0109400",
+        "CBBG-0109401",
+        "CBBG-0222609",
+        "CBBG-0222610",
+        "CBBG-0222611"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0222928",
+        "CBBG-0222937",
+        "CBBG-0222938",
+        "CBBG-0222939"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0064436",
+        "CBBG-0069199",
+        "CBBG-0071947",
+        "CBBG-0097346",
+        "CBBG-0097680",
+        "CBBG-0102947",
+        "CBBG-0107363",
+        "CBBG-0109841",
+        "CBBG-0177505",
+        "CBBG-0220727",
+        "CBBG-0222928",
+        "CBBG-0222937"
+      ],
+      "reciprocal_only_unknown_site_provenance": [
+        "CBBG-0111379"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0111379",
+        "CBBG-0220727"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0109279",
+        "CBBG-0109322",
+        "CBBG-0109323",
+        "CBBG-0109352",
+        "CBBG-0109353",
+        "CBBG-0109369",
+        "CBBG-0109370",
+        "CBBG-0109400",
+        "CBBG-0109401",
+        "CBBG-0222609",
+        "CBBG-0222610",
+        "CBBG-0222611"
+      ],
+      "unknown_site_type": [
+        "CBBG-0111379"
+      ]
+    },
+    "history_start_season": "1899-1900",
+    "school_key": "new-mexico",
+    "source_site_counts": {
+      "home_missing_venue": 113,
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 154,
+      "neutral_missing_location": 5,
+      "neutral_missing_venue": 39,
+      "researched_gap_rows": 154,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 113,
+      "unaccounted_gap_rows": 0,
+      "unknown_site_type": 2
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 2891
+    },
+    "status": "PASS",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-stage2-census-0004/checkpoint-manifest.json",
+  "stage2_authority_sha256": "4c3533ce490b8b13f6dcf864f6a608e211aee8ca82868a2c80eb535d384de14d",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/new-mexico-onboarding",
+  "target_sha": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "target_tree_sha": "a4fdbad87c26ebd87e04a3ac8170182acf8a7a37",
+  "tracked_mutation_proof": {
+    "after_head_sha": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+    "after_status": "",
+    "after_tree_sha": "a4fdbad87c26ebd87e04a3ac8170182acf8a7a37",
+    "before_head_sha": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+    "before_status": "",
+    "before_tree_sha": "a4fdbad87c26ebd87e04a3ac8170182acf8a7a37",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
