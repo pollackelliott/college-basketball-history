@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_UNPUBLISHED_SUPERSESSION_PREPARATION_CANDIDATE",
+  "status": "DRAFT_PREPARATION_CANDIDATE_VALIDATION_DISPATCHED",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "controller_sha": "470f7e975fd29bc8a5beb53f3372fac5d9d40af5",
+  "controller_sequence": 879,
+  "exclusive_implementation_owner": "new-mexico",
+  "original_sealed_successor": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+  "preapply_predecessor": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "owner_approval_checkpoint": "03ca31788585f0215de9b701e22718764b42564f",
+  "owner_approval_blob": "aabf59a54b36ec993ab6085198661c58f041af3c",
+  "tooling_branch": "tooling/unpublished-seal-nit-supersession",
+  "tooling_candidate": "aa1719e68dd086e5737e876a38b2574900704f39",
+  "tooling_pr": 765,
+  "draft": true,
+  "release_pr": 763,
+  "validation_runs": [
+    {
+      "id": 47573428029,
+      "name": "Stage 2 candidate runtime rehearsal",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47573428091,
+      "name": "Opponent identity tooling validation",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47573428060,
+      "name": "All-History expansion known-good conformance",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "scope": "Local disposable preparation: original guarded apply/proposal and owner map/challenge bytes authenticated; permanent fill/preseal/real seal/apply; original sealed decisions and exact NIT/public/whole changed path scope; independent apply tree replay and two-parent envelope. No publication.",
+  "remaining": [
+    "Authenticate exact candidate workflow artifacts and fix any demonstrated blocker within bounded policy.",
+    "Complete guarded request, lock, write-ahead, expected-G CAS, recovery and independent fresh verifier, downstream release binding before PR ready/merge.",
+    "Reauthenticate current protected main and synchronize control workflow; then execute exact guarded transaction and Preview with separate Gate 2."
+  ],
+  "live_school_mutation": false,
+  "live_gate1_seal_created": false,
+  "live_request_dispatched": false,
+  "owner_gate_2": false
+}
