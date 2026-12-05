@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "571902fd7a0b248ec62ecf874fd4f68fb98416e76843574c6a592f4bd5c302ef",
+    "implementation-stage2-status.json": "75fff33786d049cd5e115d4a2ee4572c11719a09ee44d53b4c4c292f813531d8",
+    "plan.json": "da100d795c52a25bf10b012849a7097536b8264b10fb475b33c8b58f2757d03a",
+    "review.csv": "ab9cdd0063f6e13ccbcbaca68741a07a00ba1e1865d11f609d4c4f8f73f12094",
+    "review.md": "04cd2b5b8a9e59a8345189e3dc1f8fa8866f830d17a35d9c7b5975ddbc3a042b"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "571902fd7a0b248ec62ecf874fd4f68fb98416e76843574c6a592f4bd5c302ef",
+    "implementation-stage2-status.json": "776948c20c3e2be0c2fd88fbca03d32d83f480a8bf5b5ee3637e797ae57c1a53",
+    "plan.json": "eb31c757d2653e5ce72fa6bf60094c4790d7eaa5227cc894315bac88a240332f",
+    "review.csv": "ab9cdd0063f6e13ccbcbaca68741a07a00ba1e1865d11f609d4c4f8f73f12094",
+    "review.md": "586754b81d38dce066c0446f5daca2dce294d2d15fabf0ce5b194a09c0b5d417"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_sha256": "c88fa838c96d654986dc793fddefc7e11066a8cad6d663beaaf0434703f5c617",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "new-mexico-stage2-census-0004",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/new-mexico-onboarding",
+  "target_sha": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "target_tree_sha": "a4fdbad87c26ebd87e04a3ac8170182acf8a7a37",
+  "tracked_stage2_mutation": "NONE"
+}
