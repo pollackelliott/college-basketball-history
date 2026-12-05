@@ -23,7 +23,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 import ingest_school
-from game_assertion_store import read_game_assertions, rewrite_game_assertions
+from game_assertion_store import assertion_paths, read_game_assertions, rewrite_game_assertions
 from frozen_venue_authority import (
     FrozenVenueSplitAuthorityError,
     load_frozen_venue_split_authority as load_shared_frozen_venue_split_authority,
@@ -208,6 +208,7 @@ PATCH_CAPABLE_DECISION_CATEGORIES = {
     "new_game_site_patch",
     "new_game_date_patch",
     "source_consistency",
+    "literal_overtime_patch",
     "postseason_classification",
     "accomplishments",
 }
@@ -806,7 +807,6 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
     paths.extend(
         [
             repo / "data/canonical/games.csv",
-            repo / "data/evidence/game-assertions.csv",
             repo / "data/reconciliation/discrepancies.csv",
             repo / "data/reference/programs.csv",
             repo / "data/reference/program-names.csv",
@@ -818,6 +818,7 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
             repo / "tools/administrative_status.py",
             repo / "tools/build_site_data.py",
             repo / "tools/conference_reference.py",
+            repo / "tools/game_assertion_store.py",
             repo / "tools/ingest_school.py",
             repo / "tools/location_safety.py",
             repo / "tools/ncaa_safety.py",
@@ -843,6 +844,13 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
             repo / "tools/venue_reference.py",
         ]
     )
+    # Bind the complete assertion-store population, not only the historical
+    # monolithic file. Preserve the legacy MISSING fingerprint for absent stores.
+    legacy_assertions = repo / "data/evidence/game-assertions.csv"
+    if legacy_assertions.is_file():
+        paths.extend(repo / path.relative_to(repo.resolve()) for path in assertion_paths(repo))
+    else:
+        paths.append(legacy_assertions)
     # The revised expansion inverse is carried in the ignored Integration
     # Freeze, which is separately authenticated and copied by the guarded
     # runner. Bind those exact bytes in the new plan as well. Legacy manifests
@@ -1830,6 +1838,152 @@ def validate_package(repo: Path, school_key: str) -> dict[str, Any]:
 def _decision_id(category: str, *parts: str) -> str:
     raw = "-".join((category, *parts)).upper()
     return re.sub(r"[^A-Z0-9._-]+", "-", raw).strip("-")
+
+
+def _literal_overtime_periods(source: dict[str, str]) -> str:
+    """Recognize only a unique result-token OT annotation bound to the score."""
+    matches = list(re.finditer(
+        r"\b([WL])([1-9]\d*)?ot\s+(\d+)\s*[-–]\s*(\d+)\b",
+        source.get("raw_text", ""), re.IGNORECASE,
+    ))
+    if len(matches) != 1:
+        return ""
+    result, periods, team_score, opponent_score = matches[0].groups()
+    if (
+        result.upper() != source.get("played_result", "").strip().upper()
+        or team_score != source.get("team_score", "").strip()
+        or opponent_score != source.get("opponent_score", "").strip()
+        or len(periods or "1") > 2
+        or int(periods or "1") > 10
+    ):
+        return ""
+    return periods or "1"
+
+
+def _literal_overtime_review_decisions(
+    school_key, sources, decisions, confident_matches_by_canonical,
+    canonical_by_id, assertions_by_game,
+):
+    """Expose missing structured overtime as review, never as freeze mutation."""
+    choices = {d["source_game_id"]: d for d in decisions if d.get("category") == "identity"}
+    confident = {
+        member["source_game_id"]: game_id
+        for game_id, members in confident_matches_by_canonical.items()
+        for member in members
+    }
+    result = []
+    for source in sources:
+        expected = _literal_overtime_periods(source)
+        if not expected or source.get("overtime_periods", "").strip():
+            continue
+        sid = source["source_game_id"]
+        identity = choices.get(sid)
+        if identity is not None:
+            ids = sorted({
+                action.split(":", 1)[1] for action in identity["allowed_actions"]
+                if action.startswith("MATCH_CANONICAL:")
+            })
+        else:
+            ids = [confident[sid]] if sid in confident else []
+        values = {gid: canonical_by_id[gid].get("overtime_periods", "") for gid in ids}
+        evidence = [
+            f"{gid}: {a.get('source_program_key', '')}/{a.get('source_game_id', '')}"
+            f" overtime={a.get('overtime_periods', '') or '[blank]'};"
+            f" raw={a.get('raw_text', '')}"
+            for gid in ids for a in assertions_by_game.get(gid, [])
+            if a.get("source_program_key") != school_key
+        ]
+        result.append({
+            "decision_id": _decision_id("LITERAL-OVERTIME", sid),
+            "category": "literal_overtime_patch",
+            "source_game_id": sid,
+            "canonical_game_id": ids[0] if identity is None and ids else "",
+            "season_label": source.get("season_label", ""),
+            **_date_fields(
+                source.get("game_date", ""),
+                "; ".join(canonical_by_id[gid].get("game_date", "") or "[unknown]" for gid in ids),
+            ),
+            "matchup": f"{school_key} vs {source.get('normalized_opponent_key', '')}",
+            "field_name": "overtime_periods",
+            "source_value": f"[blank]; literal overtime={expected}",
+            "canonical_value": "; ".join(f"{gid}={value or '[blank]'}" for gid, value in values.items()),
+            "relevant_evidence": source.get("raw_text", "") + " | " + " | ".join(evidence),
+            "recommended_action": "REVIEW_REQUIRED",
+            "allowed_actions": ["APPLY_LITERAL_OVERTIME_PATCH", "LEAVE_UNRESOLVED"],
+            "decision": "PENDING",
+            "resolution_basis": "",
+            "canonical_patch_json": "{}",
+            "source_patch_json": "{}",
+            "literal_overtime_expected": expected,
+            "literal_overtime_frozen_raw": source.get("raw_text", ""),
+            "literal_overtime_canonical_values": values,
+            "literal_overtime_identity_review": identity is not None,
+            "notes": "The selected identity controls applicability. Raw source and reciprocal evidence remain unchanged.",
+        })
+    return result
+
+
+def _validate_literal_overtime_review(item, decision, source_patch, canonical_patch, venue_patch):
+    expected = item.get("literal_overtime_expected", "")
+    if venue_patch:
+        raise WorkflowError("literal overtime review forbids venue patches")
+    if decision == "LEAVE_UNRESOLVED":
+        if source_patch or canonical_patch:
+            raise WorkflowError("unresolved literal overtime review forbids patches")
+        return
+    if (
+        decision != "APPLY_LITERAL_OVERTIME_PATCH"
+        or not re.fullmatch(r"(?:[1-9]|10)", expected)
+        or source_patch != {"overtime_periods": expected}
+        or canonical_patch != {"overtime_periods": expected}
+    ):
+        raise WorkflowError("literal overtime review requires exact paired supported overtime patches")
+
+
+def _apply_literal_overtime_review(item, source, assertion, canonical, identity_choice):
+    """Validate the chosen identity and original values before a sealed write."""
+    action = item.get("decision", "")
+    _validate_literal_overtime_review(
+        item, action, item.get("source_patch", {}), item.get("canonical_patch", {}),
+        item.get("venue_relationship_patch", {}),
+    )
+    if action == "LEAVE_UNRESOLVED":
+        return False
+    gid = canonical.get("canonical_game_id", "")
+    values = item["literal_overtime_canonical_values"]
+    if item["literal_overtime_identity_review"]:
+        if identity_choice == "FORCE_NEW":
+            prior = ""
+            if gid in values:
+                raise WorkflowError("literal overtime FORCE_NEW unexpectedly reused a candidate")
+        elif identity_choice == f"MATCH_CANONICAL:{gid}" and gid in values:
+            prior = values[gid]
+        else:
+            raise WorkflowError("literal overtime selected identity changed")
+    elif item.get("canonical_game_id"):
+        if gid != item["canonical_game_id"] or gid not in values or identity_choice:
+            raise WorkflowError("literal overtime confident identity changed")
+        prior = values[gid]
+    else:
+        if gid in values or identity_choice:
+            raise WorkflowError("literal overtime new identity changed")
+        prior = ""
+    expected = item["literal_overtime_expected"]
+    if (
+        not gid or assertion.get("canonical_game_id") != gid
+        or assertion.get("source_game_id") != source.get("source_game_id")
+        or assertion.get("source_program_key") != source.get("source_program_key")
+        or source.get("raw_text", "") != item["literal_overtime_frozen_raw"]
+        or assertion.get("raw_text", "") != source.get("raw_text", "")
+        or source.get("overtime_periods", "") or assertion.get("overtime_periods", "")
+        or canonical.get("overtime_periods", "") != prior
+        or _literal_overtime_periods(source) != expected
+    ):
+        raise WorkflowError("literal overtime frozen evidence or canonical predecessor changed")
+    source["overtime_periods"] = expected
+    assertion["overtime_periods"] = expected
+    canonical["overtime_periods"] = expected
+    return True
 
 
 def _canonical_value(row: dict[str, str], field_name: str) -> str:
@@ -4088,7 +4242,7 @@ def build_plan(
         if item.get("source_game_id", "")
     }
     canonical = read_csv(repo / "data/canonical/games.csv")
-    assertions = read_csv(repo / "data/evidence/game-assertions.csv")
+    _, assertions = read_game_assertions(repo)
     discrepancies = read_csv(repo / "data/reconciliation/discrepancies.csv")
     accomplishments = read_csv(repo / "data/reference/program-accomplishments.csv")
     accomplishment = next(
@@ -4716,6 +4870,11 @@ def build_plan(
         ),
         collision_groups=identity_collision_groups,
     )
+
+    decisions.extend(_literal_overtime_review_decisions(
+        school_key, sources, decisions, confident_matches_by_canonical,
+        canonical_by_id, assertions_by_game,
+    ))
 
     correction_identity_decisions, post_identity_canonical = (
         _post_publication_identity_review_decisions(
@@ -6103,6 +6262,10 @@ def approve_plan(
                 raise WorkflowError(
                     f"{decision_id}: unsupported accomplishment decision {decision!r}"
                 )
+        if item.get("category") == "literal_overtime_patch":
+            _validate_literal_overtime_review(
+                item, decision, source_patch, canonical_patch, venue_relationship_patch,
+            )
         if item.get("category") == "source_consistency":
             if decision != "APPLY_SOURCE_CONSISTENCY_PATCH":
                 raise WorkflowError(
@@ -7319,7 +7482,7 @@ def _validate_reciprocal_only_site_gap_provenance(
     if not school_key:
         raise WorkflowError("site-gap provenance requires a target school key")
     canonical_rows = read_csv(repo / "data/canonical/games.csv")
-    assertion_rows = read_csv(repo / "data/evidence/game-assertions.csv")
+    _, assertion_rows = read_game_assertions(repo)
     source_rows = read_csv(repo / "schools" / school_key / "source-games.csv")
     discrepancy_rows = read_csv(repo / "data/reconciliation/discrepancies.csv")
     return _validate_reciprocal_only_site_gap_provenance_rows(
@@ -7352,7 +7515,7 @@ def _discover_reciprocal_only_site_gap_provenance(
         return []
 
     canonical_rows = read_csv(repo / "data/canonical/games.csv")
-    assertion_rows = read_csv(repo / "data/evidence/game-assertions.csv")
+    _, assertion_rows = read_game_assertions(repo)
     source_rows = read_csv(repo / "schools" / school_key / "source-games.csv")
     discrepancy_rows = read_csv(repo / "data/reconciliation/discrepancies.csv")
     assertions_by_game: dict[str, list[dict[str, str]]] = defaultdict(list)
@@ -9031,11 +9194,16 @@ def apply_reconciliation_decisions(
         item for item in approved.get("decisions", [])
         if item.get("category") == "postseason_classification"
     ]
+    literal_overtime_items = [
+        item for item in approved.get("decisions", [])
+        if item.get("category") == "literal_overtime_patch"
+    ]
     site_gap_provenance = list(approved.get("site_gap_provenance", []))
     if (
         not reconciliation_items
         and not source_consistency_items
         and not classification_items
+        and not literal_overtime_items
         and not site_gap_provenance
     ):
         return {}
@@ -9327,7 +9495,46 @@ def apply_reconciliation_decisions(
             )
         )
 
+    # Score application derives the winner as a dependent field. For a sealed,
+    # compatible pair, consume the explicit winner review before the score
+    # review so both original assertion checks still execute. Never bypass
+    # either check or reorder a pair carrying additional field patches.
+    paired_winner_reviews = {}
     for item in reconciliation_items:
+        if (item.get("category") == "discrepancy"
+                and item.get("field_name") == "result_winner_team_key"):
+            key = (item.get("source_game_id"), item.get("canonical_game_id"))
+            paired_winner_reviews.setdefault(key, []).append(item)
+    moved_winners = set()
+    ordered_reconciliation = []
+    for item in reconciliation_items:
+        key = (item.get("source_game_id"), item.get("canonical_game_id"))
+        if (item.get("category") == "discrepancy"
+                and item.get("field_name") == "score"
+                and item.get("decision") in {"USE_SOURCE", "NORMALIZE_SOURCE_TO_CANONICAL"}):
+            winners = paired_winner_reviews.get(key, [])
+            if len(winners) == 1:
+                winner = winners[0]
+                canonical = canonical_by_id.get(key[1], {})
+                def score_winner(value):
+                    parts = value.split("-")
+                    if len(parts) != 2 or not all(v.isdigit() for v in parts):
+                        return None
+                    a, b = map(int, parts)
+                    return canonical.get("team_a_key") if a > b else canonical.get("team_b_key") if b > a else ""
+                if (winner.get("decision") == item.get("decision")
+                        and not any(row.get(field) for row in (item, winner)
+                                    for field in ("source_patch", "canonical_patch", "venue_relationship_patch"))
+                        and score_winner(item.get("source_value", "")) == winner.get("source_value")
+                        and score_winner(item.get("canonical_value", "")) == winner.get("canonical_value")
+                        and winner["decision_id"] not in moved_winners
+                        and winner not in ordered_reconciliation):
+                    ordered_reconciliation.append(winner)
+                    moved_winners.add(winner["decision_id"])
+        if item["decision_id"] not in moved_winners:
+            ordered_reconciliation.append(item)
+
+    for item in ordered_reconciliation:
         game_id = item.get("canonical_game_id", "").strip()
 
         if item.get("category") == "new_game_date_patch":
@@ -10067,6 +10274,25 @@ def apply_reconciliation_decisions(
         touched_source_ids.add(source_game_id)
         touched_canonical_ids.add(actual_game_id)
         counts["source_consistency_patches"] += 1
+
+    for item in literal_overtime_items:
+        sid = item["source_game_id"]
+        source = source_by_id.get(sid)
+        linked = assertion_by_source.get((school_key, sid), [])
+        if source is None or len(linked) != 1:
+            raise WorkflowError(f"{sid}: literal overtime requires one target assertion")
+        assertion = linked[0]
+        gid = assertion.get("canonical_game_id", "")
+        canonical = canonical_by_id.get(gid)
+        if canonical is None:
+            raise WorkflowError(f"{sid}: literal overtime canonical game is missing")
+        if _apply_literal_overtime_review(
+            item, source, assertion, canonical, identity_choices.get(sid, ""),
+        ):
+            changed_field_bases[(gid, "overtime_periods")] = item["resolution_basis"]
+            touched_source_ids.add(sid)
+            touched_canonical_ids.add(gid)
+            counts["literal_overtime_patches"] += 1
 
     # Location integrity is a property of the completed reconciliation
     # transaction, not of an arbitrary intermediate decision ordering.

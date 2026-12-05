@@ -1282,9 +1282,23 @@ jobs:
            steps.authority.outputs.mode == 'BLOCKED_PROPOSAL' &&
            !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-'))
         shell: bash
+        env:
+          PR_BODY: ${{ github.event.pull_request.body || '' }}
         run: |
           set -euo pipefail
+          rebound="$(python - <<'PY'
+          import os
+          marker = 'CBB_STAGE2_REBOUND_MAP='
+          rows = [line[len(marker):] for line in os.environ['PR_BODY'].splitlines()
+                  if line.startswith(marker)]
+          assert len(rows) <= 1, 'ambiguous candidate rebound map reference'
+          if rows:
+              assert rows[0], 'empty candidate rebound map reference'
+              print(rows[0])
+          PY
+          )"
           python candidate/tools/stage2_candidate_runtime_rehearsal.py \
+            --rebound-map-reference "$rebound" \
             --source-repo control \
             --candidate-runtime candidate \
             --candidate-sha "${{ steps.authority.outputs.candidate_sha }}" \
@@ -1292,7 +1306,7 @@ jobs:
             --proposal-checkpoint-path "${{ steps.authority.outputs.proposal_checkpoint_path }}" \
             --diag /tmp/stage2-candidate-runtime-rehearsal
 
-      - name: Require resolved proposal, unchanged decision universe, and no tracked mutation
+      - name: Require resolved proposal, exact decision universe authority, and no tracked mutation
         if: >-
           github.event_name == 'workflow_dispatch' ||
           (github.event_name == 'pull_request' &&
@@ -1306,11 +1320,26 @@ jobs:
           summary = json.loads(Path('/tmp/stage2-candidate-runtime-rehearsal/candidate-rehearsal-summary.json').read_text())
           assert summary['classification'] == 'RESOLVED_TO_GATE1', summary['classification']
           assert summary['candidate_stage2_status'] == 'OWNER_GATE_1_READY'
-          assert summary['candidate_decision_universe_sha256'] == summary['decision_universe_sha256']
+          rebound = summary.get('rebound_map_proof')
+          if rebound is None:
+              assert summary['candidate_decision_universe_sha256'] == summary['decision_universe_sha256']
+              print('UNCHANGED_HISTORICAL_DECISION_UNIVERSE=PASS')
+          else:
+              assert rebound['kind'] == 'STAGE2_LITERAL_OVERTIME_SHARD_REBOUND_MAP_V1'
+              assert rebound['baseline_universe_sha256'] == summary['decision_universe_sha256']
+              assert rebound['candidate_universe_sha256'] == summary['candidate_decision_universe_sha256']
+              compat = summary['decision_universe_compatibility']
+              assert compat['status'] == 'EXACT'
+              assert compat['runtime_decision_universe_sha256'] == rebound['candidate_universe_sha256']
+              import hashlib
+              map_bytes = Path('/tmp/stage2-candidate-runtime-rehearsal/rebound-recommendation-map.json').read_bytes()
+              assert hashlib.sha256(map_bytes).hexdigest() == rebound['recommendation_map_sha256']
+              print('EXACT_REBOUND_HISTORICAL_DECISION_UNIVERSE=PASS')
           proof = summary.get('tracked_mutation_proof') or {}
           assert proof.get('tracked_stage2_mutation') == 'NONE', proof
+          assert proof['before_head_sha'] == proof['after_head_sha'] == summary['target_sha']
+          assert proof['before_tree_sha'] == proof['after_tree_sha']
           print('EXACT_STAGE2_CANDIDATE_REPLAY=PASS')
-          print('UNCHANGED_HISTORICAL_DECISION_UNIVERSE=PASS')
           PY
 
       - name: Replay exact blocked pre-seal with candidate tooling
