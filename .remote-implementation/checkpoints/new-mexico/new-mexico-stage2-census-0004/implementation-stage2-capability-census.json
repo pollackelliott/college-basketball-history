@@ -1,0 +1,298 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 85,
+      "discrepancy": 142,
+      "identity": 15,
+      "literal_overtime_patch": 111,
+      "publication": 1
+    },
+    "decision_count": 355,
+    "decision_fields": {
+      "game_date": 40,
+      "game_identity": 15,
+      "game_type": 31,
+      "overtime_periods": 111,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 21,
+      "score": 85,
+      "site_type": 50
+    },
+    "site_or_han_review_decision_ids": [
+      "CONDITIONAL-DISCREPANCY-NM-1932-33-0012-CBBG-0209418-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1932-33-0012-CBBG-0209421-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1932-33-0013-CBBG-0209418-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1932-33-0013-CBBG-0209421-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1932-33-0016-CBBG-0209414-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1932-33-0016-CBBG-0209415-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1934-35-0012-CBBG-0109540-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1934-35-0012-CBBG-0109541-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1934-35-0013-CBBG-0109540-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1934-35-0013-CBBG-0109541-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097326-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1937-38-0017-CBBG-0097327-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1938-39-0024-CBBG-0209480-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1938-39-0024-CBBG-0209481-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1955-56-0018-CBBG-0104848-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1968-69-0016-CBBG-0107735-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-1968-69-0017-CBBG-0105179-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-NM-2007-08-0004-CBBG-0194157-SITE_TYPE",
+      "DISCREPANCY-NM-1919-20-0002-SITE_TYPE",
+      "DISCREPANCY-NM-1919-20-0003-SITE_TYPE",
+      "DISCREPANCY-NM-1938-39-0010-SITE_TYPE",
+      "DISCREPANCY-NM-1943-44-0009-SITE_TYPE",
+      "DISCREPANCY-NM-1945-46-0019-SITE_TYPE",
+      "DISCREPANCY-NM-1945-46-0020-SITE_TYPE",
+      "DISCREPANCY-NM-1951-52-0015-SITE_TYPE",
+      "DISCREPANCY-NM-1951-52-0016-SITE_TYPE",
+      "DISCREPANCY-NM-1952-53-0017-SITE_TYPE",
+      "DISCREPANCY-NM-1952-53-0020-SITE_TYPE",
+      "DISCREPANCY-NM-1953-54-0014-SITE_TYPE",
+      "DISCREPANCY-NM-1953-54-0018-SITE_TYPE",
+      "DISCREPANCY-NM-1954-55-0016-SITE_TYPE",
+      "DISCREPANCY-NM-1954-55-0022-SITE_TYPE",
+      "DISCREPANCY-NM-1955-56-0016-SITE_TYPE",
+      "DISCREPANCY-NM-1955-56-0022-SITE_TYPE",
+      "DISCREPANCY-NM-1964-65-0027-SITE_TYPE",
+      "DISCREPANCY-NM-1967-68-0009-SITE_TYPE",
+      "DISCREPANCY-NM-1973-74-0010-SITE_TYPE",
+      "DISCREPANCY-NM-1980-81-0007-SITE_TYPE",
+      "DISCREPANCY-NM-1980-81-0023-SITE_TYPE",
+      "DISCREPANCY-NM-1989-90-0022-SITE_TYPE",
+      "DISCREPANCY-NM-1991-92-0033-SITE_TYPE",
+      "DISCREPANCY-NM-1993-94-0018-SITE_TYPE",
+      "DISCREPANCY-NM-1999-00-0011-SITE_TYPE",
+      "DISCREPANCY-NM-2000-01-0011-SITE_TYPE",
+      "DISCREPANCY-NM-2006-07-0018-SITE_TYPE",
+      "DISCREPANCY-NM-2006-07-0025-SITE_TYPE",
+      "DISCREPANCY-NM-2013-14-0009-SITE_TYPE",
+      "DISCREPANCY-NM-2018-19-0020-SITE_TYPE",
+      "DISCREPANCY-NM-2020-21-0017-SITE_TYPE",
+      "DISCREPANCY-NM-2020-21-0018-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {},
+    "examples": {},
+    "status": ""
+  },
+  "status": "CENSUS_CAPTURED",
+  "topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 50,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "REPRESENTED_BY_COUPLED_IDENTITY_REVIEW",
+      "count": 1,
+      "groups": [
+        {
+          "canonical_game_id": "CBBG-0209415",
+          "representation": "COUPLED_IDENTITY_REVIEW",
+          "required_existing_canonical_matches": 1,
+          "source_game_ids": [
+            "NM-1932-33-0012",
+            "NM-1932-33-0013"
+          ]
+        }
+      ],
+      "source_row_count": 2,
+      "topology": "confident_many_to_one_canonical_identity_collision"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0209415",
+          "fixed_confident_source_game_ids": [],
+          "reason": "CONFIDENT_CANONICAL_COLLISION",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1932-33-0012",
+            "NM-1932-33-0013",
+            "NM-1932-33-0016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0097326",
+          "fixed_confident_source_game_ids": [
+            "NM-1937-38-0008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1937-38-0017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0097327",
+          "fixed_confident_source_game_ids": [
+            "NM-1937-38-0009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1937-38-0017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0097335",
+          "fixed_confident_source_game_ids": [
+            "NM-1937-38-0016"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1937-38-0017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0104848",
+          "fixed_confident_source_game_ids": [
+            "NM-1955-56-0012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1955-56-0018"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0105179",
+          "fixed_confident_source_game_ids": [
+            "NM-1968-69-0026"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1968-69-0017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0107735",
+          "fixed_confident_source_game_ids": [
+            "NM-1968-69-0025"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1968-69-0016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0109540",
+          "fixed_confident_source_game_ids": [
+            "NM-1934-35-0019"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1934-35-0012",
+            "NM-1934-35-0013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0109541",
+          "fixed_confident_source_game_ids": [
+            "NM-1934-35-0020"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1934-35-0012",
+            "NM-1934-35-0013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209402",
+          "fixed_confident_source_game_ids": [
+            "NM-1931-32-0012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1931-32-0011"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209421",
+          "fixed_confident_source_game_ids": [
+            "NM-1932-33-0017"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1932-33-0012",
+            "NM-1932-33-0013",
+            "NM-1932-33-0016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209480",
+          "fixed_confident_source_game_ids": [
+            "NM-1938-39-0017"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1938-39-0024"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209481",
+          "fixed_confident_source_game_ids": [
+            "NM-1938-39-0018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1938-39-0024"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209485",
+          "fixed_confident_source_game_ids": [
+            "NM-1938-39-0025"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1938-39-0024"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209558",
+          "fixed_confident_source_game_ids": [
+            "NM-1945-46-0005"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1945-46-0023"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209559",
+          "fixed_confident_source_game_ids": [
+            "NM-1945-46-0006"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "NM-1945-46-0023"
+          ]
+        }
+      ],
+      "count": 16,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ]
+}
