@@ -1,0 +1,82 @@
+{
+  "kind": "UTEP_STAGE3A1_0002_RECOVERY_VERIFICATION",
+  "main_sha": "db575b1533f194e83936b330c81ed6967e361106",
+  "original_evidence_main_sha": "c2efafbf3352202b26761b9f6108a3b18a78acd1",
+  "parent_commit": "dbb586a87f24a379ec5178a2025cc09ca0058e61",
+  "source_blob_identity_reauthenticated": true,
+  "source_families": [
+    {
+      "key": "clemson",
+      "blob": "af66d96ddaadabc481d457da29ff6d67cd084d98"
+    },
+    {
+      "key": "colorado",
+      "blob": "3beb2a8bc1a5436454bd238d1c1d145c6905784a"
+    },
+    {
+      "key": "indiana",
+      "blob": "c768ed38fbb578b484280e57a157c1525b2b139f"
+    },
+    {
+      "key": "missouri",
+      "blob": "9e20eabb64fd9c7ef123dcc64019a10eba68f3bb"
+    },
+    {
+      "key": "oklahoma-state",
+      "blob": "da7699bfac8a7edb4424238c83da4c67d0f35b14"
+    },
+    {
+      "key": "tcu",
+      "blob": "f82b011ba43551a747b5b2b8bcdc06b7e3ab87bd"
+    },
+    {
+      "key": "texas",
+      "blob": "6216b763277e171889672e53b4978901f2e14313"
+    },
+    {
+      "key": "ucf",
+      "blob": "d1a1529e5b7dcee7d0b94cea0781d524a66662d1"
+    },
+    {
+      "key": "utah-state",
+      "blob": "fac694d3d74c844d936d12ed2492268d1ffee0ae"
+    },
+    {
+      "key": "washington-state",
+      "blob": "a7ce1f6bd9706fc1155baec4da7851a1a3d3c922"
+    },
+    {
+      "key": "washington",
+      "blob": "7c0de6fedd81a8eb45ac8576f86828653f1c9b8f"
+    }
+  ],
+  "source_record_book_sha256": "372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532",
+  "season_limits_extracted_from_pdf_pages": [
+    140,
+    141
+  ],
+  "season_limits_count": 79,
+  "prior_qa_limits_equal_pdf": true,
+  "over_limit_accepted_seasons": 0,
+  "game_universe": 2676,
+  "postseason": 138,
+  "census": {
+    "HOME": 337,
+    "OPPONENT_HOME": 349,
+    "NEUTRAL": 17,
+    "UNKNOWN": 1835
+  },
+  "accepted_new": 58,
+  "prior_accepted_preserved": 645,
+  "aggregate_conflict_held": "UTEP-1982-83-010",
+  "unmatched": 16,
+  "exact_queue": 1835,
+  "ledger_blob": "9a8e49f3f8f5b96a0b03ef550e4a24bb4ca2d646",
+  "queue_blob": "e0d4f70611cfd1cb0779692ad5bd8a2a258085f6",
+  "decisions_blob": "32c15afcafd1a578834e4fbba1ae3be518ba9d4c",
+  "no_stage3a2": true,
+  "owner_notation_guidance": {
+    "literal": "Reminder to use at or @ to conclude a road game, vs or footnotes are almost always neutral. And for seasons in which the aforementioned are utilized, a game with neither is likely home.",
+    "disposition": "Use as source-reading guidance in next systematic institutional pass; explicit at/@ and clearly identified neutral footnotes assessed in season context; neither bare vs nor unspecified footnote nor missing marker automatically proves site. Preserve genuine contradictions and corroborate season-specific conventions. No new classification under this guidance in recovery-only tranche."
+  }
+}

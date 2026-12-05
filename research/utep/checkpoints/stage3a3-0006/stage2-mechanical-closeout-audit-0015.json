@@ -1,0 +1,41 @@
+{
+  "kind": "UTEP_STAGE2_0015_FULL_GAME_OPPONENT_IDENTITY_CLOSEOUT_AUDIT_V1",
+  "school_key": "utep",
+  "result": "BOUNDED_ROW_LEVEL_RECONCILIATION_PASS; PENDING_INDEPENDENT_POST_COMMIT_READBACK",
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "immutable_research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage2-0014",
+  "parent_checkpoint_manifest_sha256": "28cfcd626659a0ec8935f0de7e7bd61df435610b164cdb3fa7c54e153637134f",
+  "owner_authority_git_blob_sha": "eb5e9ad8dd71a5c9299ec99130ebc0ffd6dc9613",
+  "owner_approval_date": "2026-11-30",
+  "stage1_game_count": 2676,
+  "stage2_game_count": 2676,
+  "unique_game_ids": 2676,
+  "original_literal_source_labels": 867,
+  "distinct_game_label_key_pairs": 877,
+  "full_stage4_opponent_mapping_pairs": 877,
+  "owner_approved_cohorts": 12,
+  "owner_approved_game_identities_changed": 22,
+  "previously_accepted_identity_key_spelling_corrections": 2,
+  "mechanical_rekey": {
+    "game_ids": [
+      "UTEP-1931-32-009",
+      "UTEP-1931-32-013"
+    ],
+    "source_literal": "Breese",
+    "old_ledger_key": "breese-carr-el-paso",
+    "original_accepted_census_family_key": "breece-carr-el-paso",
+    "historical_team_identity_unchanged": true
+  },
+  "source_fields_results_scores_game_types_site_tokens_modified": 0,
+  "previously_accepted_historical_identity_changes": 0,
+  "competitive_games_added_or_removed": 0,
+  "research_base_unchanged": true,
+  "accepted_scope_preserved": "INCEPTION+",
+  "all_parent_stage1_and_unrelated_members_copied_by_git_blob": true,
+  "authoring_all_ledger_pairs_covered": true,
+  "unresolved_game_opponents": 0,
+  "current_d1_ambiguous_opponents_from_approved_population": 0,
+  "next_stage_authorized": false,
+  "execution_note": "Git object checkpoint plus manifest, source-ledger comparisons and authoring pair checks. Does not claim permanent Stage 3/4 preflight or Research Freeze acceptance."
+}
