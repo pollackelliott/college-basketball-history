@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_UNPUBLISHED_SUPERSESSION_WRITEAHEAD_INTENT_CANDIDATE",
+  "status": "PREPARATION_REPLAY_PASS_INTENT_VALIDATION_DISPATCHED",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "controller_sha": "470f7e975fd29bc8a5beb53f3372fac5d9d40af5",
+  "controller_sequence": 879,
+  "exclusive_implementation_owner": "new-mexico",
+  "release_pr": 763,
+  "original_sealed_successor": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+  "preapply_predecessor": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "owner_approval_checkpoint": "03ca31788585f0215de9b701e22718764b42564f",
+  "owner_approval_blob": "aabf59a54b36ec993ab6085198661c58f041af3c",
+  "verified_preparation": {
+    "candidate": "aa1719e68dd086e5737e876a38b2574900704f39",
+    "run_id": 47573428029,
+    "artifact_id": 15956278349,
+    "artifact_sha256": "b9082be57ce95f8602978fb0ca5d1ec8332172a90ed9c70f9973f2d444108d4f",
+    "disposable_seal": "8443513c0a77d1f220760db91d791f3936223c9cddcdd3310036acc06fa1c3e0",
+    "corrected_tree": "ea44032030559fbedfadc1f50a7af1d5065b2331",
+    "independent_replay": "PASS",
+    "original_decisions": 355,
+    "supplemental_decisions": 2,
+    "publication_diff_path_count": 8,
+    "live_authority": false
+  },
+  "tooling_branch": "tooling/unpublished-seal-nit-supersession",
+  "tooling_pr": 765,
+  "tooling_candidate": "3a6e2e762ee8a5cc4b739c0e6a0dad95408928f3",
+  "draft": true,
+  "validation_runs": [
+    {
+      "id": 47582940553,
+      "name": "Stage 2 candidate runtime rehearsal",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47582940534,
+      "name": "All-History expansion known-good conformance",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47582940599,
+      "name": "Opponent identity tooling validation",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "completed": [
+    "Reauthenticated passing preparation artifact and exact SHA256.",
+    "Refactored preparation for original historical and later current-main/control identities; retain exact owner and original sealed sidecars.",
+    "Added exact prepared-bundle, immutable write-ahead intent and recovery-classification validators and unit regression source; candidate rehearsal invokes full bundle validation."
+  ],
+  "remaining": [
+    "Authenticate latest candidate workflow artifacts; address only actual failures.",
+    "Wire validated preparation and intent to the actual controller request and operation, lock, durable write-ahead, existing CAS, recovery finalizer and independent fresh replay. No live dispatch until all are connected and validated.",
+    "Wire downstream release binding to the corrected seal and two-parent envelope, including Preview/Gate2/Production, without bypassing any release checks.",
+    "After complete exact candidate validation, merge tooling only, synchronize workflow, execute transaction and obtain exact Preview approval."
+  ],
+  "live_school_mutation": false,
+  "live_gate1_seal_created": false,
+  "live_request_dispatched": false,
+  "owner_gate_2": false
+}
