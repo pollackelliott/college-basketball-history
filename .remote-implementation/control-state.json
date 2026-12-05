@@ -917,15 +917,15 @@
   "active_lock_commit": "38a74e2aee356e6c3502b48af308117483b8cf4e",
   "active_lock_owner": "github-actions:47457965528:1",
   "active_operation": "STAGE2_CURRENT_MAIN_REFRESH",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "active_prepared_tree_sha": "a4fdbad87c26ebd87e04a3ac8170182acf8a7a37",
   "active_request_id": "new-mexico-stage2-current-main-refresh-0003",
   "active_request_sha256": "e5b5fb3a5201d95b5994d2e5109467ea4ff2479775001b1d178f7d1091c60051",
   "active_school_key": "new-mexico",
   "active_target_branch": "data/new-mexico-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/new-mexico/new-mexico-stage2-current-main-refresh-0003/writeahead-manifest.json",
+  "active_writeahead_sha256": "b877b17b0ba7cd48b5cd0094f81b05220a838bc44dbafdfdc72e2b48a2a7f55c",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -1832,5 +1832,5 @@
   "lock_acquisition_request_commit": "30a2e019388de547a3241c8e1d7d435da65e42ec",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
