@@ -14,45 +14,47 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
+    "stage2_gate1_seal": true,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": true,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from new-mexico-stage2-gate1-fill-0001",
+    "authorization": "phase-persistent owner/Control Center authority inherited from new-mexico-stage2-preseal-0001",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "18850ef3a2199470d0c1cdfe32b3427be39d0e7ba8684ea0f5517009287de630",
   "decision_universe_sha256": "c88fa838c96d654986dc793fddefc7e11066a8cad6d663beaaf0434703f5c617",
+  "equivalence_sha256": "ad05e7edade7d4db55ad713d5ded8e0bc8b545c3d8946d2f008de518a66f3e8e",
   "expected_protected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
   "filled_review_sha256": "f69daeafedc3cd2a0c7faee135c894fb755fbf9e94235a9bde47a9215578ea04",
   "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_PRESEAL_REHEARSAL",
+  "operation": "STAGE2_GATE1_SEAL",
+  "owner_gate_1_approval_sha256": "8588aead259889216eae42bfa8c26f39cfb4cab9f4a7fa9443c9b051790de08d",
   "phase_continuation": {
     "apply_request_id": "new-mexico-stage2-sealed-apply-0001",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "new-mexico-stage2-preseal-0001",
     "seal_request_id": "new-mexico-stage2-gate1-seal-0001"
   },
-  "previous_control_state_commit": "065a7b96159ca626df38306a41c4cf528bf60545",
-  "previous_control_state_sha256": "2803f854aa35b4800a884b5beca34d02c50170060c359f42a93ef7bc0f908a4f",
+  "previous_control_state_commit": "b6c64ad779de0dd40c1a8d1a7f9a6b0d045a0bab",
+  "previous_control_state_sha256": "d5e57ae56b64c5715c51d5fcb3adfa2555c719c0f8d4b601e1e27eb1abebe36f",
   "recommendation_map_sha256": "c1c55603365f37745abbfb47eab349904f84695406b460a5cb90c077332382bf",
-  "request_id": "new-mexico-stage2-preseal-0001",
+  "request_id": "new-mexico-stage2-gate1-seal-0001",
   "schema_version": 1,
   "school_key": "new-mexico",
   "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
-  "stage2_gate1_fill_checkpoint": {
-    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-stage2-gate1-fill-0001/checkpoint-manifest.json",
-    "sha256": "e716c1f3c17a0336145693d2e881f1609f57a5942cf6901488065ded950d84d0"
+  "stage2_preseal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-stage2-preseal-0001/checkpoint-manifest.json",
+    "sha256": "403688e3339ffb50a08cfa0dbfa5ebdd50a6ddb98ade537a532ac78bd6f20415"
   },
-  "stage2_gate1_fill_verification": {
-    "path": ".remote-implementation/verifications/new-mexico/new-mexico-stage2-gate1-fill-0001/stage2-gate1-fill-verification.json",
-    "sha256": "87b1cf8be05d2c932a7bcabf128038c61814e0c56e57eda7fdbcd54bd927246c"
+  "stage2_preseal_verification": {
+    "path": ".remote-implementation/verifications/new-mexico/new-mexico-stage2-preseal-0001/stage2-preseal-rehearsal-verification.json",
+    "sha256": "c1c69e9efc56cf96f60664cea40624c41854defc2d9ad0a44349a65917c6e0bc"
   },
   "target_branch": "data/new-mexico-onboarding",
   "target_sha": "6d40ef574ec034a1517a4b72e637c225cade82ae"
