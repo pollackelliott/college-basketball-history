@@ -1,0 +1,54 @@
+{
+  "changed_file_sha256": {
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml": "0c72ee12ca1d75b243b130c5a034d44fabbda7b460a8c93233baa58fef8987f5",
+    "tests/test_all_history_expansion_known_good_conformance.py": "437442ce613d8eb5e8d9474c65a55c3669b0a24117dbd57003918287310593b3",
+    "tests/test_stage2_candidate_runtime_rehearsal.py": "727aeac2171dcd5b70f0948c6da8f4eccfea322c76837604843f775084410af7",
+    "tests/test_stage2_coupled_transaction.py": "45ebced10ab8f5e0ae5fada5f2a26eb9e599593913b4feea9e39c4cc32567ac9",
+    "tests/test_stage2_literal_overtime_review.py": "a1fe2c2d7c15b5974c253892783224216ae8d2fcc21879dfae47a1e450b6280f",
+    "tests/test_stage2_reciprocal_only_site_gap_provenance.py": "63ba79db1dbff17cdd753103f8621d5c151246a9c2c63b888291e6cc7a2f4f5e",
+    "tools/all_history_expansion_known_good_conformance.py": "eb58158fba4f484293d3d7da71d996bc5fbe5c85772bc75729d1eda55dcfb1bd",
+    "tools/onboarding_plan.py": "39e9cebdbcd724e1eda13dcf519240d6883b468add512daa4c9fe9dbea469e92",
+    "tools/stage2_candidate_runtime_rehearsal.py": "9889c75d8bb62ef73e47c9f37bf643c489ad584bd37d7a87752c49016c8ca752"
+  },
+  "changed_paths": [
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "tests/test_all_history_expansion_known_good_conformance.py",
+    "tests/test_stage2_candidate_runtime_rehearsal.py",
+    "tests/test_stage2_coupled_transaction.py",
+    "tests/test_stage2_literal_overtime_review.py",
+    "tests/test_stage2_reciprocal_only_site_gap_provenance.py",
+    "tools/all_history_expansion_known_good_conformance.py",
+    "tools/onboarding_plan.py",
+    "tools/stage2_candidate_runtime_rehearsal.py"
+  ],
+  "deleted_paths": [],
+  "integration_freeze_sha256": "374dda3183282893f4af3b661c48061f1ea1715f7dcdf32a7be88a8ee750fb48",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CURRENT_MAIN_REFRESH_VERIFICATION",
+  "merge_base_sha": "dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066",
+  "observed_live_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
+  "package_member_sha256": {
+    "conferences.csv": "3569f35dbe11c97ad2f31a9115fa90fc7556b36b3889b9b1c008f1324d3e4cb0",
+    "notes.md": "881570806643f16f467eb6e4f810bf6f44d6f666b46133e46c97ccd4d5da7597",
+    "opponents.csv": "4b08111ee6aadf53381c88cad6accaaafe3e7f10e03fb94747539648f7b9468f",
+    "source-games.csv": "f2557ace86f2b17b9edf5199a69b4af0a0a5ec1daf5cc349931d832668ab6db6",
+    "source-notes.md": "2eccaf275edb2a1ac10c001a527b9e47347b6d016bdeb0694a873531638cf906",
+    "venues.csv": "494c03057bf582c87f69c258191bea0c3bd6cce332373575b711ac406dc11167"
+  },
+  "prepared_parents": [
+    "598497358d58868ebb26a8696a1a50bb90cdcb1e",
+    "156a92ed1ff87a9384470c1162155585f28e7adc"
+  ],
+  "protected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
+  "remote_stage2_current_main_refresh_equivalence": "PASS",
+  "repository_validation": "PASS",
+  "request_id": "new-mexico-stage2-current-main-refresh-0003",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "ef807c225646328bc8a974ec848749280dcde7934de1eefe395f2528cf452586",
+  "target_branch": "data/new-mexico-onboarding",
+  "target_predecessor_sha": "598497358d58868ebb26a8696a1a50bb90cdcb1e",
+  "target_sha": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "target_tree_sha": "a4fdbad87c26ebd87e04a3ac8170182acf8a7a37",
+  "tracked_stage2_mutation": "EXACT_CURRENT_MAIN_REFRESH_SUCCESSOR"
+}
