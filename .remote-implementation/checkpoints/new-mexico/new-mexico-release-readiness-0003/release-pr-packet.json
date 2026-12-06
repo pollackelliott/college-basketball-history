@@ -1,0 +1,18 @@
+{
+  "approved_plan_hash": "81ea3e820d14c1a5efc6f17b08709a626e5d431f759ef2b9ff17f7682a9d9693",
+  "authority_statement": "Exact connector-owned PR creation packet after fresh release readiness. The school Implementation lane may create or reuse only this exact head/base/body PR (using new_pr_title when creating a new PR), then queue the bound Preview verification request. This packet grants no Owner Gate 2, merge, Production, or tracked mutation authority.",
+  "base_branch": "main",
+  "body_checkpoint_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-release-readiness-0003/pr-body.md",
+  "body_sha256": "4f8a83465ef184348f7cd3530eeafeef203ae2504d0fbc511bf54e5c3736eec3",
+  "head_branch": "data/new-mexico-onboarding",
+  "head_sha": "4c23efc7eea51bda9e3c2feb5499a0284137495f",
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_PR_PACKET",
+  "new_pr_title": "Ingest and publish New Mexico history",
+  "owner_gate_2": false,
+  "pr_created_by_runner": false,
+  "preview_request_id": "new-mexico-release-preview-0003",
+  "readiness_request_id": "new-mexico-release-readiness-0003",
+  "release_manifest_sha256": "e438414748abed28c3ca7679b90b068f085ffd3359f24fa797e2a665a9c9a196",
+  "schema_version": 1,
+  "school_key": "new-mexico"
+}
