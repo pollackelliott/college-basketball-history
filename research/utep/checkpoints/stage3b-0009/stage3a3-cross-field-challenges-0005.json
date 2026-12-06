@@ -1,0 +1,42 @@
+[
+  {
+    "game_id": "UTEP-2001-02-011",
+    "field": "site_type",
+    "accepted": "NEUTRAL",
+    "new_evidence": "Ole Miss final season statistics explicitly at UTEP; exact box score Don Haskins Center; hosted SunClassic final. Explicit reciprocal road wording, not geography alone.",
+    "source_refs": [
+      "https://olemisssports.com/sports/mens-basketball/stats/2001-02/utep/boxscore/2065",
+      "https://olemisssports.com/news/2001/12/19/Ole_Miss_Men_s_Basketball_Game_Notes",
+      "https://olemisssports.com/sports/2018/7/20/sports-m-baskbl-spec-rel-ole-m-baskbl-cumulativestats-html"
+    ],
+    "disposition": "PENDING_NARROW_HAN_CHALLENGE_BEFORE_STAGE3A_CLOSEOUT",
+    "venue_resolved": true
+  },
+  {
+    "game_id": "UTEP-2007-08-002",
+    "field": "score",
+    "accepted_literal": "54-52",
+    "new_evidence": "77-62 UTEP win in exact Nov 13 target recap and opponent box score. Unique event/date/opponent supports same game, not a new game.",
+    "source_refs": [
+      "https://www.southland.org/news/2007/8/2/22517.aspx?path=mbball",
+      "https://utepminers.com/news/2007/11/13/Miners_Advance_to_NIT_Season_Tip_Off_South_Region_Championship.aspx",
+      "https://goislanders.com/sports/mens-basketball/stats/2007-08/texas-el-paso/boxscore/805"
+    ],
+    "disposition": "PENDING_NARROW_SCORE_REPAIR_BEFORE_FREEZE",
+    "venue_resolved": true
+  },
+  {
+    "game_id": "UTEP-1942-43-016",
+    "field": "game_type",
+    "accepted": "REGULAR_SEASON",
+    "new_evidence": "Arizona official media guide p164 (PDF p36) explicitly places Feb 19, 1943 Arizona 60–51 UTEP in 1942-43 Border Conference Tournament at Albuquerque, N.M.; exact official opponent series and schedule confirm date, neutral and locality. UTEP target top-level authority 1950-51+; if confirmed as postseason, route under outside-top-level POSTSEASON taxonomy. Preserve source date literal blank and existing game type pending narrow boundary adjudication; no venue shortcut.",
+    "source_refs": [
+      "https://arizonawildcats.com/sports/mens-basketball/opponent-history/utep/165",
+      "https://arizonawildcats.com/sports/mens-basketball/schedule/1942-43",
+      "https://static.arizonawildcats.com/old_site/pdf/m-baskbl/media-guide-129-188.pdf?db_oem_id=30700#page=36"
+    ],
+    "disposition": "PENDING_NARROW_GAME_TYPE_PARTITION_CHALLENGE_BEFORE_STAGE3A_CLOSEOUT",
+    "venue_resolved": false,
+    "locality_resolved": true
+  }
+]
