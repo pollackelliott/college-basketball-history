@@ -929,17 +929,18 @@
     "new-mexico-release-preview-0003",
     "new-mexico-release-gate2-0001",
     "new-mexico-release-production-0001",
-    "utep-stage1-0001"
+    "utep-stage1-0001",
+    "utep-stage1-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "utep-stage1-0002",
+  "active_request_sha256": "8ef0036972b01575ce007d6b05f36ce0b59a7956abf26f7059032484260de239",
+  "active_school_key": "utep",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -1846,8 +1847,11 @@
     "stage1_reconciliation_sha256": "45892193cf3163b320cc51dfb01b4894f019c0d26278b3b3123b6055eb442538",
     "stage1_status": "MAINTENANCE_REQUIRED"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "47708746340",
+  "lock_acquisition_request_commit": "32cc1966cce81dee9479ed5cc2f2e9e11db6965b",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "STAGE1_RUNNING"
 }
