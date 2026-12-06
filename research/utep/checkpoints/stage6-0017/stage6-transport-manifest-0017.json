@@ -1,0 +1,114 @@
+{
+  "encoding": "Concatenate ordered parts; base64 decode; gzip decompress ZIP_STORED member archive",
+  "parts": [
+    {
+      "path": "stage6-exact-output-bundle.b64.part01",
+      "bytes": 84000,
+      "sha256": "92e69598e6130e5dfe48c9a0a33b3b705a294935d7ffb2545a7d42e9aac4e923",
+      "git_blob_sha": "5a4dad19e074dc9e1ffe82b2e2c1a78b17128e19"
+    },
+    {
+      "path": "stage6-exact-output-bundle.b64.part02",
+      "bytes": 84000,
+      "sha256": "aa3570f006da41befcf91d2c49c39991f61dc7010e6b720e4146d4eb505c02d0",
+      "git_blob_sha": "6d53e74c7431b3f2561cf81bc30bfb3cfddd3277"
+    },
+    {
+      "path": "stage6-exact-output-bundle.b64.part03",
+      "bytes": 17812,
+      "sha256": "8d59233375af24488c4b217e33fe225055f6480fc7b3fcce92e837a5ace64dda",
+      "git_blob_sha": "2183eb5b1dcf9c10045c795657a4441cb8cd3e3f"
+    }
+  ],
+  "encoded_bundle": {
+    "bytes": 185812,
+    "sha256": "376109141f71755f2d7ac15c3447ef290022eb855ff6d63a4871c7b828fcd6e2",
+    "git_blob_sha": "8e59d22bddbd5f40ef4a0e0428e3e2346e9552db"
+  },
+  "bundle_members": {
+    "package/notes.md": {
+      "bytes": 1828,
+      "sha256": "62227565f92453281268a45a39c598f1a50161c44f1ac2b039b937727e21b418",
+      "git_blob_sha": "7377fc775cd59dabc38c6492d63f16e0658f833c"
+    },
+    "package/source-games.csv": {
+      "bytes": 894629,
+      "sha256": "12b7ff643849abcfa4f2d9a95d082eada5fa5d02cd723208117ae60de35d933a",
+      "git_blob_sha": "8c7940057176cc7f91b1c5377173ad27afd2976f"
+    },
+    "package/source-notes.md": {
+      "bytes": 7768,
+      "sha256": "17703a6516a34735073033f663e900afc1dbb4f4ad06588381d0f736ea376cd5",
+      "git_blob_sha": "b4a247c835c247760c1cdd396785357dee0dfa84"
+    },
+    "audit/stage6-cross-package-challenges-0017.json": {
+      "bytes": 172801,
+      "sha256": "81e6b1732f6182e0a2e7c209bcfb2e728ff85f6e65beca6ded47e2ff5f226723",
+      "git_blob_sha": "9bfc7c19ee2aa23c81b4c03ca31bf28f75a69a05"
+    },
+    "audit/stage6-class-dispositions-0017.json": {
+      "bytes": 93042,
+      "sha256": "82d15a321d7f6eca1ec3faf9834ec0fcc04a01b7cac4b76ac9f9e373be6b6d3f",
+      "git_blob_sha": "93073b251f4bd2c93cd0139285ff289fec75671d"
+    },
+    "audit/stage6-field-repair-0017.json": {
+      "bytes": 47943,
+      "sha256": "8a832b10515267bc5a1e63305f7a77c7a642fd2b17a09e94d13f3275ffbc26b2",
+      "git_blob_sha": "75595c307214ab263e79c7faaeebfbf56dbafa91"
+    },
+    "audit/stage6-venue-summary-refresh-0017.json": {
+      "bytes": 284,
+      "sha256": "a5a44781f577960f6d34c0640f4cb92d72117355c6b5d7736b6c54e430da6cca",
+      "git_blob_sha": "10ece1952bec7b2ab36451542661ae019015f399"
+    },
+    "audit/stage6-research-check-0017.json": {
+      "bytes": 7610,
+      "sha256": "a77bed8f1f69393513b10863a69041725f084de8d6ed14ce2ff54e2f73262fdf",
+      "git_blob_sha": "04f84851334f87eac0b928b4551c593bc1f394ed"
+    }
+  },
+  "parent_package_sha256": "71febdec76c25c6f67e49f14f37641274bc9dc02f4f4b57c01abcc79cf45194f",
+  "candidate_package": {
+    "bytes": 1202577,
+    "sha256": "f9114285c864e7440948e5b3dda8b96c567a4daa5ac532bc34682496e85ebd2b",
+    "git_blob_sha": "53a1469d6ffc589687c02c83750136bda6e756c5"
+  },
+  "candidate_package_members": {
+    "conferences.csv": {
+      "bytes": 1921,
+      "sha256": "4acf23ec864cfefb77d7ad2d919ee6ed6a2ef0bd40ffbd5d116d0758b26d9980",
+      "git_blob_sha": "2e3252c53d077b6fc3930dfa2e8315ad6791113f"
+    },
+    "notes.md": {
+      "bytes": 1828,
+      "sha256": "62227565f92453281268a45a39c598f1a50161c44f1ac2b039b937727e21b418",
+      "git_blob_sha": "7377fc775cd59dabc38c6492d63f16e0658f833c"
+    },
+    "opponents.csv": {
+      "bytes": 267680,
+      "sha256": "6d3fd8ca4bf28934c02a3026c90903b5099cbc162d2114887034cb39eb079204",
+      "git_blob_sha": "7bdbc7bf76f4325d09ec78f195b47ed18101337e"
+    },
+    "source-games.csv": {
+      "bytes": 894629,
+      "sha256": "12b7ff643849abcfa4f2d9a95d082eada5fa5d02cd723208117ae60de35d933a",
+      "git_blob_sha": "8c7940057176cc7f91b1c5377173ad27afd2976f"
+    },
+    "source-notes.md": {
+      "bytes": 7768,
+      "sha256": "17703a6516a34735073033f663e900afc1dbb4f4ad06588381d0f736ea376cd5",
+      "git_blob_sha": "b4a247c835c247760c1cdd396785357dee0dfa84"
+    },
+    "venues.csv": {
+      "bytes": 28119,
+      "sha256": "f3076e7539a60109d5ac2781d740aa1e08f1b7b021596a2fd2d24c413da65697",
+      "git_blob_sha": "b4e78e5a652d4b56428e6c4d214dff9fee3ebb50"
+    }
+  },
+  "unchanged_members": [
+    "conferences.csv",
+    "opponents.csv",
+    "venues.csv"
+  ],
+  "reconstruction": "Use exact Stage 4 package members for unchanged_members, replace changed members with exact bundle package/ members. Permanent write_deterministic_zip sorts lexicographically; ZIP_STORED, date 1980-01-01, external_attr=0o100644<<16, create_system=3. Verify candidate SHA-256 before use."
+}

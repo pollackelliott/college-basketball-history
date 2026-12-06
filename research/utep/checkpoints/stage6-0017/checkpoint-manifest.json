@@ -1,0 +1,86 @@
+{
+  "kind": "UTEP_STAGE6_0017_REPAIRED_CANDIDATE",
+  "school_key": "utep",
+  "stage": "STAGE_6",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
+  "parent_commit": "946e916c0417352dce810274ba59b50a96ad7879",
+  "parent_checkpoint": "research/utep/checkpoints/stage6-0016",
+  "parent_manifest_git_blob_sha": "f65d16463e440eeefc5432f273b34c6cbd2f07e1",
+  "member_count": 6,
+  "members": [
+    {
+      "path": "stage6-exact-output-bundle.b64.part01",
+      "git_blob_sha": "5a4dad19e074dc9e1ffe82b2e2c1a78b17128e19",
+      "sha256": "92e69598e6130e5dfe48c9a0a33b3b705a294935d7ffb2545a7d42e9aac4e923",
+      "size_bytes": 84000
+    },
+    {
+      "path": "stage6-exact-output-bundle.b64.part02",
+      "git_blob_sha": "6d53e74c7431b3f2561cf81bc30bfb3cfddd3277",
+      "sha256": "aa3570f006da41befcf91d2c49c39991f61dc7010e6b720e4146d4eb505c02d0",
+      "size_bytes": 84000
+    },
+    {
+      "path": "stage6-exact-output-bundle.b64.part03",
+      "git_blob_sha": "2183eb5b1dcf9c10045c795657a4441cb8cd3e3f",
+      "sha256": "8d59233375af24488c4b217e33fe225055f6480fc7b3fcce92e837a5ace64dda",
+      "size_bytes": 17812
+    },
+    {
+      "path": "stage6-transport-manifest-0017.json",
+      "git_blob_sha": "6ba4152e895e79a4941eebac3c32fcf1ac883e7f",
+      "sha256": "d659d27c71f17bda9e71a8aed40fc0f1de142cc4613112ca22d93de4fea6f2f4",
+      "size_bytes": 4759
+    },
+    {
+      "path": "stage6-repair-summary-0017.json",
+      "git_blob_sha": "2b76d4e70e98c126b199e4d69444cb1e7dfa537b",
+      "sha256": "d9f0c174df0a6d31120aa98f63a16c5694ebd8575b24dd2fc91457968ba4e554",
+      "size_bytes": 3995
+    },
+    {
+      "path": "stage6-status.json",
+      "git_blob_sha": "0db207e6488f43ef6cb58489005994113f0983cc",
+      "sha256": "56ee91a18d1f78d4d681693442363bd020ef10174c076f67412bc58ce4af0c1f",
+      "size_bytes": 2547
+    }
+  ],
+  "files": {
+    "stage6-exact-output-bundle.b64.part01": {
+      "sha256": "92e69598e6130e5dfe48c9a0a33b3b705a294935d7ffb2545a7d42e9aac4e923",
+      "size_bytes": 84000,
+      "git_blob_sha": "5a4dad19e074dc9e1ffe82b2e2c1a78b17128e19"
+    },
+    "stage6-exact-output-bundle.b64.part02": {
+      "sha256": "aa3570f006da41befcf91d2c49c39991f61dc7010e6b720e4146d4eb505c02d0",
+      "size_bytes": 84000,
+      "git_blob_sha": "6d53e74c7431b3f2561cf81bc30bfb3cfddd3277"
+    },
+    "stage6-exact-output-bundle.b64.part03": {
+      "sha256": "8d59233375af24488c4b217e33fe225055f6480fc7b3fcce92e837a5ace64dda",
+      "size_bytes": 17812,
+      "git_blob_sha": "2183eb5b1dcf9c10045c795657a4441cb8cd3e3f"
+    },
+    "stage6-transport-manifest-0017.json": {
+      "sha256": "d659d27c71f17bda9e71a8aed40fc0f1de142cc4613112ca22d93de4fea6f2f4",
+      "size_bytes": 4759,
+      "git_blob_sha": "6ba4152e895e79a4941eebac3c32fcf1ac883e7f"
+    },
+    "stage6-repair-summary-0017.json": {
+      "sha256": "d9f0c174df0a6d31120aa98f63a16c5694ebd8575b24dd2fc91457968ba4e554",
+      "size_bytes": 3995,
+      "git_blob_sha": "2b76d4e70e98c126b199e4d69444cb1e7dfa537b"
+    },
+    "stage6-status.json": {
+      "sha256": "56ee91a18d1f78d4d681693442363bd020ef10174c076f67412bc58ce4af0c1f",
+      "size_bytes": 2547,
+      "git_blob_sha": "0db207e6488f43ef6cb58489005994113f0983cc"
+    }
+  },
+  "stage5_complete": true,
+  "stage6_complete": false,
+  "current_working_package_sha256": "f9114285c864e7440948e5b3dda8b96c567a4daa5ac532bc34682496e85ebd2b",
+  "source_six_file_package_sha256": "71febdec76c25c6f67e49f14f37641274bc9dc02f4f4b57c01abcc79cf45194f"
+}
