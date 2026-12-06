@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_UNPUBLISHED_SUPERSESSION_RELEASE_ADAPTER_CANDIDATE",
+  "status": "CONTROLLER_INTENT_REHEARSAL_PASS_LOCAL_TRANSACTION_RELEASE_VALIDATION_DISPATCHED",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "controller_sha": "470f7e975fd29bc8a5beb53f3372fac5d9d40af5",
+  "controller_sequence": 879,
+  "exclusive_implementation_owner": "new-mexico",
+  "release_pr": 763,
+  "original_sealed_successor": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+  "preapply_predecessor": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "owner_approval_checkpoint": "03ca31788585f0215de9b701e22718764b42564f",
+  "owner_approval_blob": "aabf59a54b36ec993ab6085198661c58f041af3c",
+  "verified_controller_intent": {
+    "candidate": "9fe269df5c3f644876ec8db7ecaa417b1ed90313",
+    "run_id": 47599373354,
+    "artifact_id": 15968030821,
+    "artifact_sha256": "24e9f50d3d230297d536fc02e2a8bc0a7f6c8b91bbc4df9b14d9560231b807b4",
+    "corrected_tree": "450c86707d64e0ddcf8d40d02f6383fbd7415fea",
+    "request_validation": "PASS",
+    "in_memory_lock_binding": "PASS",
+    "exact_writeahead_reconstruction": "PASS",
+    "recovery_classification": "PASS",
+    "independent_replay": "PASS",
+    "original_decisions": 355,
+    "supplemental_decisions": 2,
+    "live_authority": false
+  },
+  "tooling_branch": "tooling/unpublished-seal-nit-supersession",
+  "tooling_pr": 765,
+  "tooling_candidate": "379d28925c394d56248604a54751fd93b679a836",
+  "draft": true,
+  "validation_runs": [
+    {
+      "id": 47606073205,
+      "name": "Grand Canyon guarded registered-key capability — candidate proof",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47606073125,
+      "name": "Opponent identity tooling validation",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47606073126,
+      "name": "Stage 2 candidate runtime rehearsal",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47606073075,
+      "name": "All-History expansion known-good conformance",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47606073144,
+      "name": "All-History expansion Stage 1 foundation",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "completed": [
+    "Downloaded and SHA256-authenticated exact controller rehearsal artifact; all five workflows passed.",
+    "Added corrected-seal release readiness adapter using existing exact apply successor and verification references with distinct successor kind; validates committed owner packet, lock ancestry, intent, fresh replay, complete C tree and corrected P->S manifest. Existing Preview/Gate2/Production chain retains its authority checks.",
+    "Added exact candidate integration harness using isolated local bare Git origin, actual controller write-ahead and CAS, simulated interruption after CAS, guarded recovery, independent fresh replay and permanent release gates with tamper probes. GitHub PR identity mocked and previously executed preparation reused only in test; no live GitHub publication."
+  ],
+  "remaining": [
+    "Authenticate exact candidate validation and repair only demonstrated blockers within bounded scope.",
+    "Require complete local transaction/recovery/fresh/readiness artifact, inspect downstream authority chain and exact-head checks before tooling merge.",
+    "After validated tooling merge, synchronize control workflow and submit guarded live supersession request; fresh verification and release readiness, corrected PR and authenticated Preview; separate explicit Gate 2 and exact Production proof."
+  ],
+  "live_school_mutation": false,
+  "live_gate1_seal_created": false,
+  "live_request_dispatched": false,
+  "owner_gate_2": false
+}
