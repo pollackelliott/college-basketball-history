@@ -1,0 +1,455 @@
+{
+  "kind": "UTEP_STAGE3B_CONFERENCE_HAN_TRANCHE_V3",
+  "school_key": "utep",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage3b-0004",
+  "parent_commit": "a4e51d4ed285402908e4926b61b26d6c20ccd520",
+  "prior_overlay_git_blob_sha": "3ef395d710c5d0982c2a90b3b0ce81197dae07ec",
+  "reviewed_count": 19,
+  "counts": {
+    "HOME": 3,
+    "NEUTRAL": 12,
+    "OPPONENT_HOME": 3,
+    "UNKNOWN": 1
+  },
+  "rows": [
+    {
+      "game_id": "UTEP-1983-84-029",
+      "season": "1983-84",
+      "opponent_key": "wyoming",
+      "source_literal": "3/9 $Wyoming W 62-55",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://embed-rech-01.dialog.cm/aander59/docs/2025-26_wyoming_cowboys_basketball_media_guide",
+        "observed_facts": "1983-84 season results M9 at UTEP, L 55-62; Wyoming explicitly away.",
+        "corroboration": [],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-1984-85-029",
+      "season": "1984-85",
+      "opponent_key": "utah",
+      "source_literal": "3/8 $Utah W 82-73 (ot)",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "SECONDARY_WITH_TARGET_CORROBORATION",
+        "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1985-schedule.html",
+        "observed_facts": "Tournament UTEP W 82-73 OT explicitly home in secondary schedule (March 6, not inherited March 8).",
+        "corroboration": [
+          "https://utepminers.com/story.aspx?file_date=3/16/2005&filename=UTEP_NCAA_Tournament_Notes"
+        ],
+        "qualification": "Target 2005 notes identify only 1966 and 1993 as prior neutral games with Utah; inherited tournament locality agrees. Date contradiction retained.",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-1984-85-030",
+      "season": "1984-85",
+      "opponent_key": "san-diego-state",
+      "source_literal": "3/9 $San Diego State L 81-87",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "SECONDARY_WITH_RECIPROCAL_CORROBORATION",
+        "url": "https://www.sports-reference.com/cbb/schools/san-diego-state/men/1985-schedule.html",
+        "observed_facts": "SDSU at UTEP W 87-81, March 7; exact game confirmed by SDSU 2001 notes.",
+        "corroboration": [
+          "https://goaztecs.com/news/2001/03/07/mens-basketball-faces-wyoming-in-mwc-tournament",
+          "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1985-schedule.html"
+        ],
+        "qualification": "Inherited March 9 retained as date challenge.",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-1985-86-031",
+      "season": "1985-86",
+      "opponent_key": "san-diego-state",
+      "source_literal": "3/7 $San Diego State W 78-76",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "SECONDARY_BOTH_PARTICIPANTS",
+        "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1986-schedule.html",
+        "observed_facts": "March 7, UTEP W 78-76, N; reciprocal schedule March 7 SDSU L 76-78 N.",
+        "corroboration": [
+          "https://www.sports-reference.com/cbb/schools/san-diego-state/men/1986-schedule.html"
+        ],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-1985-86-032",
+      "season": "1985-86",
+      "opponent_key": "wyoming",
+      "source_literal": "3/8 $Wyoming W 65-64",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://embed-rech-01.dialog.cm/aander59/docs/2025-26_wyoming_cowboys_basketball_media_guide",
+        "observed_facts": "M8 UTEP L 64-65 in Wyoming home schedule format; other tournament road games use at, neutral games use vs.",
+        "corroboration": [
+          "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1986-schedule.html",
+          "https://utepminers.com/news/2023/12/21/mens-basketball-utep-to-play-for-championship-vs-old-wac-rival-wyoming-in-weststar-don-haskins-sun-bowl-invitational.aspx"
+        ],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-1986-87-029",
+      "season": "1986-87",
+      "opponent_key": "san-diego-state",
+      "source_literal": "3/5 $San Diego State W 85-65",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "SECONDARY_WITH_CONTEMPORARY_CORROBORATION",
+        "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1987-schedule.html",
+        "observed_facts": "Exact W 85-65 N; secondary date March 6 differs from source March 5; LA Times March 6 report says Thursday night, supporting inherited March 5.",
+        "corroboration": [
+          "https://www.latimes.com/archives/la-xpm-1987-03-06-sp-5029-story.html"
+        ],
+        "qualification": "No date change.",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-1986-87-030",
+      "season": "1986-87",
+      "opponent_key": "wyoming",
+      "source_literal": "3/6 $Wyoming L 74-77",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://embed-rech-01.dialog.cm/aander59/docs/2025-26_wyoming_cowboys_basketball_media_guide",
+        "observed_facts": "M6 vs. UTEP W 77-74 in Wyoming season results; schedule format uses vs for neutral, at for away, unprefixed caps for home.",
+        "corroboration": [],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-1987-88-031",
+      "season": "1987-88",
+      "opponent_key": "byu",
+      "source_literal": "3/11 $[17] BYU W 66-63",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "SECONDARY_BOTH_PARTICIPANTS",
+        "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1988-schedule.html",
+        "observed_facts": "March 11 UTEP at BYU W 66-63; reciprocal BYU home L 63-66.",
+        "corroboration": [
+          "https://www.sports-reference.com/cbb/schools/brigham-young/men/1988-schedule.html"
+        ],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-1987-88-032",
+      "season": "1987-88",
+      "opponent_key": "wyoming",
+      "source_literal": "3/12 $[14] Wyoming L 75-79",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://embed-rech-01.dialog.cm/aander59/docs/2025-26_wyoming_cowboys_basketball_media_guide",
+        "observed_facts": "M12 vs. UTEP W 79-75; neutral schedule notation.",
+        "corroboration": [],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-1988-89-029",
+      "season": "1988-89",
+      "opponent_key": "wyoming",
+      "source_literal": "3/9 $Wyoming W 88-81 (2ot)",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://embed-rech-01.dialog.cm/aander59/docs/2025-26_wyoming_cowboys_basketball_media_guide",
+        "observed_facts": "3/9/89 UTEP N L 81-88 (2ot), explicit N in Wyoming overtime history.",
+        "corroboration": [],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-1990-91-029",
+      "season": "1990-91",
+      "opponent_key": "wyoming",
+      "source_literal": "3/7 $Wyoming L 67-71",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://embed-rech-01.dialog.cm/aander59/docs/2025-26_wyoming_cowboys_basketball_media_guide",
+        "observed_facts": "M7 UTEP W 71-67; unprefixed home format, distinct from at and vs; tournament footnote Laramie.",
+        "corroboration": [],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-1993-94-030",
+      "season": "1993-94",
+      "opponent_key": "fresno-state",
+      "source_literal": "3/10 $Fresno State L 66-88",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "SECONDARY_EXACT_GAME",
+        "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1994-schedule.html",
+        "observed_facts": "March 10 N Fresno State L 66-88; WAC conference results corroborate score/date.",
+        "corroboration": [
+          "https://www.sports-reference.com/cbb/conferences/wac/men/1994-schedule.html"
+        ],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-1998-99-028",
+      "season": "1998-99",
+      "opponent_key": "smu",
+      "source_literal": "3/2 $SMU L 64-65",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://smumustangs.com/documents/download/2026/10/27/057-134_Results_26x-2026-27_Layout_1-Web.pdf#page=51",
+        "observed_facts": "SMU 1998-99 M2 N, W 65-64; official 2001 preview corroborates first-round win.",
+        "corroboration": [
+          "https://smumustangs.com/news/2001/3/5/SMU_WAC_Tournament_No_6_Seed_Face_No_3_UTEP"
+        ],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-2000-01-029",
+      "season": "2000-01",
+      "opponent_key": "smu",
+      "source_literal": "3/8 $SMU W 74-70",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://smumustangs.com/documents/download/2026/10/27/057-134_Results_26x-2026-27_Layout_1-Web.pdf#page=51",
+        "observed_facts": "SMU M8 N, L 70-74; reciprocal secondary schedule exactly agrees.",
+        "corroboration": [
+          "https://www.sports-reference.com/cbb/schools/southern-methodist/men/2001-schedule.html",
+          "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/2001-schedule.html"
+        ],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-2001-02-032",
+      "season": "2001-02",
+      "opponent_key": "boise-state",
+      "source_literal": "3/5 $Boise State L 72-73 (ot)",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://broncosports.com/documents/download/2018/7/17/Men_s_Basketball_Record_Book_5_4_18_.pdf#page=50",
+        "observed_facts": "2002 M5 UTEP N W 73-72 OT, Boise State conference tournament history.",
+        "corroboration": [],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-2002-03-029",
+      "season": "2002-03",
+      "opponent_key": "san-jose-state",
+      "source_literal": "3/11 $San Jose State W 86-80",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "SECONDARY_BOTH_PARTICIPANTS",
+        "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/2003-schedule.html",
+        "observed_facts": "March 11 N San Jose State W 86-80; reciprocal schedule N L 80-86.",
+        "corroboration": [
+          "https://www.sports-reference.com/cbb/schools/san-jose-state/men/2003-schedule.html"
+        ],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-2003-04-030",
+      "season": "2003-04",
+      "opponent_key": "boise-state",
+      "source_literal": "3/12 $Boise State W 85-73",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://broncosports.com/documents/download/2018/7/17/Men_s_Basketball_Record_Book_5_4_18_.pdf#page=50",
+        "observed_facts": "2004 M12 UTEP N L 73-85, Boise State conference tournament history.",
+        "corroboration": [
+          "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/2004-schedule.html"
+        ],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-2003-04-031",
+      "season": "2003-04",
+      "opponent_key": "nevada",
+      "source_literal": "3/13 $Nevada L 60-66",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://nevadawolfpack.com/sports/mens-basketball/opponent-history/university-of-texas-at-el-paso/91",
+        "observed_facts": "March 13 2004 Neutral Fresno W 66-60.",
+        "corroboration": [],
+        "qualification": "",
+        "retrieval": "Institutional HTML or indexed PDF text and/or explicitly identified secondary schedule. PDF screenshot retrieval failed; no image-level verification claimed."
+      }
+    },
+    {
+      "game_id": "UTEP-2004-05-034",
+      "season": "2004-05",
+      "opponent_key": "boise-state",
+      "source_literal": "3/12 \u00a2vs. Boise State W 91-78",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_CONTRADICTION",
+      "evidence": null
+    }
+  ],
+  "method": "Same season, exact opponent and score plus explicit site designation; target and reciprocal authority separated from secondary schedules. Date discrepancies isolated rather than overwriting accepted dates. No geography-only inference.",
+  "review_items": [
+    {
+      "game_id": "UTEP-1991-92-029",
+      "status": "ACTIVE_CONCRETE_CONTRADICTION",
+      "inherited_site_type": "NEUTRAL",
+      "evidence": [
+        {
+          "url": "https://csurams.com/sports/mbball/opponent-history/utep/78",
+          "observed": "March 12 1992 Home Fort Collins L 65-66."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1992-schedule.html",
+          "observed": "March 11 UTEP at Colorado State W 66-65."
+        },
+        {
+          "url": "https://csurams.com/news/2015/11/28/MBB_Notes_CSU_to_take_on_UTEP_in_Corpus_Christi_Championship_Nov_28",
+          "observed": "1991-92 vs UTEP WAC L 65-66; same notation used for 1986, 1989 and 1993 tournament losses; aggregate neutral 0-4."
+        }
+      ],
+      "disposition": "Explicit institutional sources conflict. Retain prior assignment under challenge rather than force a change. New evidence favors OPPONENT_HOME but target exact classification remains unverified."
+    },
+    {
+      "game_id": "UTEP-2004-05-034",
+      "status": "ACTIVE_CONCRETE_CONTRADICTION",
+      "inherited_site_type": "UNKNOWN",
+      "evidence": [
+        {
+          "url": "https://utepminers.com/sports/mens-basketball/opponent-history/boise-state/225",
+          "observed": "March 12 2005 Home Reno W 91-78."
+        },
+        {
+          "url": "https://broncosports.com/documents/download/2018/7/17/Men_s_Basketball_Record_Book_5_4_18_.pdf#page=50",
+          "observed": "2005 M12 UTEP A L 78-91 in tournament table."
+        },
+        {
+          "url": "https://broncosports.com/documents/download/2019/4/16/Record_Book_4_16_19_.pdf#page=43",
+          "observed": "2004-05 year-by-year results M12 UTEP N L 78-91."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/2005-schedule.html",
+          "observed": "N Boise State W 91-78."
+        },
+        {
+          "url": "https://utepminers.com/story.aspx?file_date=3/16/2005&filename=UTEP_NCAA_Tournament_Notes",
+          "observed": "Contemporaneous aggregate 7-4 road, 4-1 neutral, not a game-specific designation."
+        }
+      ],
+      "disposition": "Keep unknown pending target season site-count reconciliation or explicit primary game designation."
+    }
+  ],
+  "date_challenges": [
+    {
+      "game_id": "UTEP-1984-85-029",
+      "inherited": "1985-03-08",
+      "competing": "1985-03-06",
+      "source": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1985-schedule.html"
+    },
+    {
+      "game_id": "UTEP-1984-85-030",
+      "inherited": "1985-03-09",
+      "competing": "1985-03-07",
+      "source": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1985-schedule.html"
+    },
+    {
+      "game_id": "UTEP-1986-87-029",
+      "inherited": "1987-03-05",
+      "competing": "1987-03-06",
+      "source": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1987-schedule.html",
+      "contemporary_support_inherited": "https://www.latimes.com/archives/la-xpm-1987-03-06-sp-5029-story.html"
+    },
+    {
+      "game_id": "UTEP-1991-92-029",
+      "inherited": "1992-03-12",
+      "competing": "1992-03-11",
+      "source": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1992-schedule.html"
+    },
+    {
+      "game_id": "UTEP-1991-92-030",
+      "inherited": "1992-03-13",
+      "competing": "1992-03-12",
+      "source": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1992-schedule.html"
+    }
+  ],
+  "remaining_1943_building": {
+    "game_id": "UTEP-1942-43-016",
+    "status": "ACTIVE_EXACT_BUILDING_RESEARCH",
+    "new_lead": "https://newspapers.swco.ttu.edu/bitstream/handle/20.500.12255/9077/The_Big_Spring_Daily_Herald__1943-02-19.pdf?isAllowed=y&sequence=3#page=5",
+    "observed": "Indexed historical newspaper result; no exact building established. Not fully examined.",
+    "disposition": "No exhaustion certification; preserve known Albuquerque neutral locality."
+  },
+  "limitations": [
+    "Several PDF opens and screenshot calls failed, so indexed text only is used and identified.",
+    "Six assignments use explicit secondary schedules with varying corroboration; do not describe these as new primary institutional findings.",
+    "Date conflicts preserved for bounded historical challenge, not silently altered. No score, opponent, game type, venue or shared reference changes."
+  ]
+}

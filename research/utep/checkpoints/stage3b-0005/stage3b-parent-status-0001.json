@@ -1,0 +1,88 @@
+{
+  "kind": "UTEP_STAGE3B_0001_IN_PROGRESS",
+  "school_key": "utep",
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage3a4-0001",
+  "parent_checkpoint_commit": "9036d4efc519a2fa014a272fa79665b49e266e61",
+  "predecessor_research_head": "fc5f207de4ce24bb85308518157cfaf27fc24e00",
+  "authoritative_base_ledger": "stage3a4-working-ledger.csv",
+  "authoritative_base_ledger_git_blob_sha": "ebdf2a710624996e0bdaf96be2d839cf5a073f68",
+  "stage3a_complete": true,
+  "stage3b_started": true,
+  "stage3b_complete": false,
+  "stage4_started": false,
+  "postseason_games": 139,
+  "conference_tournament_games": 79,
+  "conference_reference_games_evaluated": 79,
+  "conference_reference_site_supported": 71,
+  "conference_reference_site_residual": 8,
+  "postseason_site_residual": 68,
+  "site_type_changes": 0,
+  "postseason_han_pending": 138,
+  "remaining_site_research": {
+    "CONFERENCE_TOURNAMENT": 8,
+    "NCAA": 30,
+    "NIT": 17,
+    "POSTSEASON": 13
+  },
+  "reference_overlay": {
+    "member": "stage3b-conference-reference-results.json.gz.b64",
+    "encoding": "base64(gzip(UTF-8 JSON))",
+    "decoded_sha256": "49e93de431c3b180b5b4c017fdaa443d98799fad7b5fca466b4ac789a7058307",
+    "decoded_bytes": 42648,
+    "encoded_sha256": "d616e079481bd45afaf20d12281ef2f578204838d63dbd63a1442ba60cdb7ca9",
+    "family_count": 40,
+    "site_only": true,
+    "counts": {
+      "REFERENCE_SITE_SUPPORTED": 71,
+      "CONTRADICTORY_LOCALITY": 7,
+      "NO_REFERENCE_ROW": 1
+    },
+    "residual_families": [
+      [
+        "1942-43",
+        1,
+        "NO_REFERENCE_ROW"
+      ],
+      [
+        "1991-92",
+        3,
+        "CONTRADICTORY_LOCALITY"
+      ],
+      [
+        "1994-95",
+        1,
+        "CONTRADICTORY_LOCALITY"
+      ],
+      [
+        "2023-24",
+        3,
+        "CONTRADICTORY_LOCALITY"
+      ]
+    ]
+  },
+  "reference_authority": {
+    "tool_git_blob_sha": "8be74ad81a10643a2d855daa44a5ae4bb6122369",
+    "snapshot_git_blob_sha": "efa131053d3a5e34e67169a1048fda7f403e297e",
+    "metadata_git_blob_sha": "c95861fd26162bfdfe9f3d660845b97f443c57b0",
+    "coverage_git_blob_sha": "7290b50a143155e8fc512c92e3d7ed92c773fe62",
+    "permanent_check": "PASS",
+    "queries": [
+      "wac",
+      "conference-usa",
+      "border"
+    ],
+    "source_note_comparison": "Exact authenticated institutional transcription; preserve raw reference venue and locality values. Albuquerque spelling-only comparison normalized; no shared mutation or H/A/N inference.",
+    "session_id": "sbx_2ojGuCSJhdOhorPIqBUzX3tBoH5f",
+    "integrity_command_id": "cmd_c32e5a2731ac47a08a544acbd94b",
+    "comparison_command_id": "cmd_ab23ce965f50468b9c590de39f2b"
+  },
+  "pending_score_challenge_member": "stage3a3-cross-field-challenges-0006.json",
+  "authoring_capsule_carried": true,
+  "ledger_overlay_only": true,
+  "stage4_preflight": "NOT_RUN",
+  "next": "Resolve eight reference exceptions and independent postseason H/A/N using systematic institutional evidence; NCAA, NIT, other postseason tranches; write through accepted overlays and venue/conference authoring before Stage 3B closeout."
+}

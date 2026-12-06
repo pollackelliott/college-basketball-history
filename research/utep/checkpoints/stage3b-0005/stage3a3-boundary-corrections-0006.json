@@ -1,0 +1,105 @@
+{
+  "kind": "UTEP_STAGE3A3_EXACT_BOUNDARY_CORRECTIONS_V1",
+  "parent_checkpoint": "research/utep/checkpoints/stage3a3-0005",
+  "parent_commit": "09642e31523742451369981b9249612f78daec13",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "protected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
+  "owner_scope_authority": "owner-scope-ruling.json: FINAL_OWNER_SUPERSESSION INCEPTION+",
+  "unchanged_game_ids": 2676,
+  "decisions": [
+    {
+      "game_id": "UTEP-2001-02-011",
+      "date": "2001-12-22",
+      "field": "site_type",
+      "before": "NEUTRAL",
+      "after": "HOME",
+      "basis": "Narrow accepted boundary correction: NEUTRAL -> HOME. UTEP record book p120 expressly identifies 2002 L58-68 H. Ole Miss 2001-02 final cumulative results explicitly distinguish vs IUPUI from at UTEP; exact 12/22 box score 68-58 confirms Don Haskins Center. UTEP p141 H/R/N totals reconcile when the one separately deferred conference tournament loss is neutral (diagnostic only; not adjudicated here). Direct H/A/N evidence, not geography or arithmetic. Former reciprocal published NEUTRAL retained as contradictory source evidence; no global change.",
+      "sources": [
+        "https://olemisssports.com/sports/mens-basketball/stats/2001-02/utep/boxscore/2065",
+        "https://olemisssports.com/sports/2018/7/20/sports-m-baskbl-spec-rel-ole-m-baskbl-cumulativestats-html",
+        "UTEP Athletics 2026-27 Men's Basketball Record Book, exact uploaded SHA-256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; p120 Mississippi series: 2002 L58-68 H; p134 12/22 SunClassic; p141 9-7 H, 0-12 A, 1-3 N."
+      ]
+    },
+    {
+      "game_id": "UTEP-1942-43-016",
+      "date": "1943-02-19",
+      "field": "game_type",
+      "before": "REGULAR_SEASON",
+      "after": "CONFERENCE_TOURNAMENT",
+      "basis": "Narrow accepted boundary correction: REGULAR_SEASON -> CONFERENCE_TOURNAMENT. Arizona official record book printed p164/PDF p36, Other Postseason Results, identifies Feb 19 1943 Arizona 60 UTEP 51 in 1942-43 Border Conference Tournament at Albuquerque; official Arizona schedule and exact series agree. Owner FINAL_OWNER_SUPERSESSION INCEPTION+ controls classification despite older main reference 1950-51+. Original target date literal blank remains preserved; accepted reciprocal date 1943-02-19 must be carried to Stage 3B/authoring with explicit provenance. No new game, score, opponent or site change. Exact building remains an active Stage 3B obligation.",
+      "sources": [
+        "https://static.arizonawildcats.com/old_site/pdf/m-baskbl/media-guide-129-188.pdf?db_oem_id=30700#page=36",
+        "https://arizonawildcats.com/sports/mens-basketball/schedule/1942-43",
+        "https://arizonawildcats.com/sports/mens-basketball/opponent-history/utep/165",
+        "owner-scope-ruling.json; FINAL_OWNER_SUPERSESSION INCEPTION+",
+        "stage4-authoring/institutional-scope.json"
+      ]
+    }
+  ],
+  "row_field_diffs": [
+    {
+      "game_id": "UTEP-1942-43-016",
+      "changed_fields": [
+        "game_type",
+        "game_type_basis",
+        "game_type_source_pages",
+        "game_type_special_note",
+        "site_research_basis",
+        "site_evidence_ref"
+      ],
+      "old_values": {
+        "game_type": "REGULAR_SEASON",
+        "game_type_basis": "Season game-list entry not marked as a postseason event; checked year-specific footnote key and institutional postseason tables pp79,88,94",
+        "game_type_source_pages": "126",
+        "game_type_special_note": "",
+        "site_research_basis": "UTEP individual series history explicitly labels unique same season-ending year/result/score meeting N; maps to NEUTRAL, no explicit target notation contradiction. | Stage 3A-3 historical locality: Arizona official series and schedule exact 1942-43 W60-51, Feb 19, neutral Albuquerque; Arizona media guide printed p164/PDF p36 explicitly lists same game in Other Postseason Results. Preserve new game_type challenge; no date or type change in this tier. Classification challenge pending; exact building remains active if postseason confirmed.",
+        "site_evidence_ref": "UTEP 2026-27 Men's Basketball Record Book SHA256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; individual series histories p117, Arizona, 1943, L51-60N; year-by-year score p126 col 3; stage3a1-institutional-direct-series-0014.json | https://arizonawildcats.com/sports/mens-basketball/opponent-history/utep/165 | https://arizonawildcats.com/sports/mens-basketball/schedule/1942-43 | https://static.arizonawildcats.com/old_site/pdf/m-baskbl/media-guide-129-188.pdf?db_oem_id=30700#page=36 | stage3a3-historical-locality-evidence-0005.json#UTEP-1942-43-016"
+      },
+      "new_values": {
+        "game_type": "CONFERENCE_TOURNAMENT",
+        "game_type_basis": "Season game-list entry not marked as a postseason event; checked year-specific footnote key and institutional postseason tables pp79,88,94 | Narrow accepted boundary correction: REGULAR_SEASON -> CONFERENCE_TOURNAMENT. Arizona official record book printed p164/PDF p36, Other Postseason Results, identifies Feb 19 1943 Arizona 60 UTEP 51 in 1942-43 Border Conference Tournament at Albuquerque; official Arizona schedule and exact series agree. Owner FINAL_OWNER_SUPERSESSION INCEPTION+ controls classification despite older main reference 1950-51+. Original target date literal blank remains preserved; accepted reciprocal date 1943-02-19 must be carried to Stage 3B/authoring with explicit provenance. No new game, score, opponent or site change. Exact building remains an active Stage 3B obligation.",
+        "game_type_source_pages": "126; Arizona official record book printed p164 (PDF p36)",
+        "game_type_special_note": "1942-43 Border Conference Tournament; accepted reciprocal exact date 1943-02-19; target literal blank preserved. Stage 3B exact U.S. venue research required. Owner accepted INCEPTION+.",
+        "site_research_basis": "UTEP individual series history explicitly labels unique same season-ending year/result/score meeting N; maps to NEUTRAL, no explicit target notation contradiction. | Stage 3A-3 historical locality: Arizona official series and schedule exact 1942-43 W60-51, Feb 19, neutral Albuquerque; Arizona media guide printed p164/PDF p36 explicitly lists same game in Other Postseason Results. Preserve new game_type challenge; no date or type change in this tier. Classification challenge pending; exact building remains active if postseason confirmed. | Narrow accepted boundary correction: REGULAR_SEASON -> CONFERENCE_TOURNAMENT. Arizona official record book printed p164/PDF p36, Other Postseason Results, identifies Feb 19 1943 Arizona 60 UTEP 51 in 1942-43 Border Conference Tournament at Albuquerque; official Arizona schedule and exact series agree. Owner FINAL_OWNER_SUPERSESSION INCEPTION+ controls classification despite older main reference 1950-51+. Original target date literal blank remains preserved; accepted reciprocal date 1943-02-19 must be carried to Stage 3B/authoring with explicit provenance. No new game, score, opponent or site change. Exact building remains an active Stage 3B obligation.",
+        "site_evidence_ref": "UTEP 2026-27 Men's Basketball Record Book SHA256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; individual series histories p117, Arizona, 1943, L51-60N; year-by-year score p126 col 3; stage3a1-institutional-direct-series-0014.json | https://arizonawildcats.com/sports/mens-basketball/opponent-history/utep/165 | https://arizonawildcats.com/sports/mens-basketball/schedule/1942-43 | https://static.arizonawildcats.com/old_site/pdf/m-baskbl/media-guide-129-188.pdf?db_oem_id=30700#page=36 | stage3a3-historical-locality-evidence-0005.json#UTEP-1942-43-016 | https://static.arizonawildcats.com/old_site/pdf/m-baskbl/media-guide-129-188.pdf?db_oem_id=30700#page=36 | https://arizonawildcats.com/sports/mens-basketball/schedule/1942-43 | https://arizonawildcats.com/sports/mens-basketball/opponent-history/utep/165 | owner-scope-ruling.json; FINAL_OWNER_SUPERSESSION INCEPTION+ | stage4-authoring/institutional-scope.json | stage3a3-boundary-corrections-0006.json#UTEP-1942-43-016"
+      }
+    },
+    {
+      "game_id": "UTEP-2001-02-011",
+      "changed_fields": [
+        "site_type",
+        "site_research_basis",
+        "site_evidence_ref",
+        "home_venue_research_status",
+        "home_venue_research_basis",
+        "home_venue_evidence_ref"
+      ],
+      "old_values": {
+        "site_type": "NEUTRAL",
+        "site_research_basis": "Exact season, inverse score, date when available, inverse W/L, published reciprocal site classification | Stage 3A-3 modern tournament edition: 2001 SunClassic. Exact reciprocal box score gives 68-58 and Don Haskins Center, El Paso. Opponent final cumulative statistics expressly say at UTEP, conflicting with previously accepted neutral assertion; retain literal H/A/N and isolate a narrow historical challenge before Stage 3A closeout.",
+        "site_evidence_ref": "MAIN:db575b1533f194e83936b330c81ed6967e361106|ole-miss:OMRAW-02049|blob:37e5884745de11cc4301b7ca9a08bb8486ea83a0 | https://olemisssports.com/sports/mens-basketball/stats/2001-02/utep/boxscore/2065 | https://olemisssports.com/news/2001/12/19/Ole_Miss_Men_s_Basketball_Game_Notes | https://olemisssports.com/sports/2018/7/20/sports-m-baskbl-spec-rel-ole-m-baskbl-cumulativestats-html | stage3a3-modern-family-evidence-0003.json#UTEP-2001-02-011",
+        "home_venue_research_status": "",
+        "home_venue_research_basis": "",
+        "home_venue_evidence_ref": ""
+      },
+      "new_values": {
+        "site_type": "HOME",
+        "site_research_basis": "Exact season, inverse score, date when available, inverse W/L, published reciprocal site classification | Stage 3A-3 modern tournament edition: 2001 SunClassic. Exact reciprocal box score gives 68-58 and Don Haskins Center, El Paso. Opponent final cumulative statistics expressly say at UTEP, conflicting with previously accepted neutral assertion; retain literal H/A/N and isolate a narrow historical challenge before Stage 3A closeout. | Narrow accepted boundary correction: NEUTRAL -> HOME. UTEP record book p120 expressly identifies 2002 L58-68 H. Ole Miss 2001-02 final cumulative results explicitly distinguish vs IUPUI from at UTEP; exact 12/22 box score 68-58 confirms Don Haskins Center. UTEP p141 H/R/N totals reconcile when the one separately deferred conference tournament loss is neutral (diagnostic only; not adjudicated here). Direct H/A/N evidence, not geography or arithmetic. Former reciprocal published NEUTRAL retained as contradictory source evidence; no global change.",
+        "site_evidence_ref": "MAIN:db575b1533f194e83936b330c81ed6967e361106|ole-miss:OMRAW-02049|blob:37e5884745de11cc4301b7ca9a08bb8486ea83a0 | https://olemisssports.com/sports/mens-basketball/stats/2001-02/utep/boxscore/2065 | https://olemisssports.com/news/2001/12/19/Ole_Miss_Men_s_Basketball_Game_Notes | https://olemisssports.com/sports/2018/7/20/sports-m-baskbl-spec-rel-ole-m-baskbl-cumulativestats-html | stage3a3-modern-family-evidence-0003.json#UTEP-2001-02-011 | https://olemisssports.com/sports/mens-basketball/stats/2001-02/utep/boxscore/2065 | https://olemisssports.com/sports/2018/7/20/sports-m-baskbl-spec-rel-ole-m-baskbl-cumulativestats-html | UTEP Athletics 2026-27 Men's Basketball Record Book, exact uploaded SHA-256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; p120 Mississippi series: 2002 L58-68 H; p134 12/22 SunClassic; p141 9-7 H, 0-12 A, 1-3 N. | stage3a3-boundary-corrections-0006.json#UTEP-2001-02-011",
+        "home_venue_research_status": "RESEARCHED_COMPLETE",
+        "home_venue_research_basis": "Direct exact box score identifies Don Haskins Center; same independently established principal HOME tenure in the accepted chronology; no alternate-site exception.",
+        "home_venue_evidence_ref": "https://olemisssports.com/sports/mens-basketball/stats/2001-02/utep/boxscore/2065 | https://olemisssports.com/sports/2018/7/20/sports-m-baskbl-spec-rel-ole-m-baskbl-cumulativestats-html | UTEP Athletics 2026-27 Men's Basketball Record Book, exact uploaded SHA-256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; p120 Mississippi series: 2002 L58-68 H; p134 12/22 SunClassic; p141 9-7 H, 0-12 A, 1-3 N. | stage4-authoring/home-chronology-accounting.json"
+      }
+    }
+  ],
+  "partition_delta": {
+    "regular_season": -1,
+    "conference_tournament": 1
+  },
+  "han_delta": {
+    "HOME": 1,
+    "NEUTRAL": -2
+  },
+  "stage1_immutable_parent_preserved": true,
+  "pending_score_challenge": "UTEP-2007-08-002"
+}
