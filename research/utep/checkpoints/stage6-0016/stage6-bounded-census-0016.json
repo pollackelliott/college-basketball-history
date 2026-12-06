@@ -1,0 +1,913 @@
+{
+  "kind": "UTEP_STAGE6_BOUNDED_CENSUS",
+  "source_package_sha256": "71febdec76c25c6f67e49f14f37641274bc9dc02f4f4b57c01abcc79cf45194f",
+  "source_stage4_commit": "b81280acb616f8b17ada810a61d8ad806032adf3",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
+  "home_unresolved": {
+    "count": 87,
+    "decades": {
+      "1910": 1,
+      "1920": 14,
+      "1930": 5,
+      "1940": 55,
+      "1950": 11,
+      "1970": 1
+    },
+    "opponent_counts": {
+      "new-mexico-state": 24,
+      "new-mexico": 9,
+      "arizona": 8,
+      "sul-ross-state": 7,
+      "arizona-state": 7,
+      "west-texas-a-m": 6,
+      "texas-tech": 6,
+      "hardin-simmons": 5,
+      "northern-arizona": 5,
+      "western-new-mexico": 2,
+      "lackland-air-force-base-team-1949": 2,
+      "depaul": 1,
+      "eastern-new-mexico": 1,
+      "sandia-base-team-1949": 1,
+      "culver-stockton": 1,
+      "southern-miss": 1,
+      "wayland-baptist": 1
+    },
+    "unaccounted": 0
+  },
+  "home_exact_count": 1233,
+  "home_relationship_mismatch_candidates": [],
+  "unknown_han": {
+    "count": 200,
+    "decades": {
+      "1910": 34,
+      "1920": 57,
+      "1930": 59,
+      "1940": 40,
+      "1950": 2,
+      "1960": 3,
+      "1970": 2,
+      "1980": 2,
+      "1990": 1
+    },
+    "opponent_counts": {
+      "new-mexico-tech": 18,
+      "el-paso-high-school": 17,
+      "western-new-mexico": 16,
+      "el-paso-demolays": 10,
+      "hardin-simmons": 9,
+      "new-mexico-state": 8,
+      "new-mexico-military-institute": 7,
+      "popular-dry-goods-el-paso": 6,
+      "peterson-lumber-1928-31": 6,
+      "cactus-club-utep-1914-16": 4,
+      "feldman-club-el-paso-1910s": 4,
+      "arizona": 4,
+      "ymca-el-paso-1914": 3,
+      "walz-company-el-paso-1910s": 3,
+      "austin-athletic-club-1927": 3,
+      "bankers-utep-source-team-1928-29": 3,
+      "jarvis-clothiers-1930s": 3,
+      "community-center-el-paso-1930s": 3,
+      "chihuahua-utep-source-team-1937-38": 3,
+      "millers-el-paso-1915-16": 2,
+      "el-paso-bankers-city-league-1919-20": 2,
+      "myers-el-paso-city-league-1919-20": 2,
+      "marfa-all-stars-1923": 2,
+      "bankers-utep-source-team-1924-25": 2,
+      "bankers-utep-source-team-1925-26": 2,
+      "el-paso-junior-college": 2,
+      "bankers-utep-source-team-1927-28": 2,
+      "block-clothiers-el-paso-1929": 2,
+      "new-mexico": 2,
+      "national-guard-utep-1931-32": 2,
+      "breece-carr-el-paso": 2,
+      "mcnutt-oilers-el-paso-1932": 2,
+      "eighth-cavalry-fort-bliss": 2,
+      "texas-tech": 2,
+      "sul-ross-state": 2,
+      "arizona-state": 2,
+      "loyola-marymount": 2,
+      "chihuahua-utep-source-team-1939-40": 2,
+      "fort-bliss-643-aa-1944": 2,
+      "chihuahua-utep-source-team-1945-46": 2,
+      "wyoming": 2,
+      "seventh-signal-corps-1919": 1,
+      "colonia-juarez-utep-source-team-1922-23": 1,
+      "colonia-juarez-utep-source-team-1924-25": 1,
+      "san-jacinto-utep-source-team-1925-26": 1,
+      "breckenridge-hs-1927": 1,
+      "san-antonio-reemers-1927-28": 1,
+      "houston-triangles": 1,
+      "grand-saline-utep-source-team-1927-28": 1,
+      "utzinger-historical-basketball-1932-33": 1,
+      "johnson-floormen-1932-33": 1,
+      "seventh-cavalry-fort-bliss": 1,
+      "fort-bliss-326-aa-1944": 1,
+      "eastern-new-mexico": 1,
+      "fort-bliss-75-aa-1944": 1,
+      "c-hernandez-chihuahua-1944-45": 1,
+      "william-beaumont-general-hospital-1944": 1,
+      "fort-bliss-utep-source-team-1945-46": 1,
+      "international-petro-1947-48": 1,
+      "fort-bliss-utep-source-team-1947-48": 1,
+      "idaho-state": 1,
+      "southwestern-oklahoma-state": 1,
+      "centenary": 1,
+      "louisiana-tech": 1,
+      "colorado-state": 1,
+      "clemson": 1,
+      "michigan": 1
+    },
+    "unaccounted": 0
+  },
+  "blank_exact_dates": {
+    "count": 369,
+    "decades": {
+      "1910": 36,
+      "1920": 90,
+      "1930": 127,
+      "1940": 114,
+      "1950": 2
+    },
+    "opponent_counts": {
+      "new-mexico-state": 59,
+      "new-mexico": 31,
+      "arizona-state": 25,
+      "arizona": 23,
+      "texas-tech": 21,
+      "western-new-mexico": 18,
+      "new-mexico-tech": 18,
+      "el-paso-high-school": 17,
+      "sul-ross-state": 14,
+      "northern-arizona": 11,
+      "el-paso-demolays": 10,
+      "hardin-simmons": 10,
+      "new-mexico-military-institute": 8,
+      "west-texas-a-m": 7,
+      "popular-dry-goods-el-paso": 6,
+      "peterson-lumber-1928-31": 6,
+      "cactus-club-utep-1914-16": 4,
+      "feldman-club-el-paso-1910s": 4,
+      "ymca-el-paso-1914": 3,
+      "walz-company-el-paso-1910s": 3,
+      "austin-athletic-club-1927": 3,
+      "bankers-utep-source-team-1928-29": 3,
+      "jarvis-clothiers-1930s": 3,
+      "community-center-el-paso-1930s": 3,
+      "millers-el-paso-1915-16": 2,
+      "el-paso-bankers-city-league-1919-20": 2,
+      "myers-el-paso-city-league-1919-20": 2,
+      "texas": 2,
+      "marfa-all-stars-1923": 2,
+      "bankers-utep-source-team-1924-25": 2,
+      "bankers-utep-source-team-1925-26": 2,
+      "el-paso-junior-college": 2,
+      "bankers-utep-source-team-1927-28": 2,
+      "block-clothiers-el-paso-1929": 2,
+      "national-guard-utep-1931-32": 2,
+      "breece-carr-el-paso": 2,
+      "mcnutt-oilers-el-paso-1932": 2,
+      "eighth-cavalry-fort-bliss": 2,
+      "loyola-marymount": 2,
+      "chihuahua-utep-source-team-1939-40": 2,
+      "fort-bliss-643-aa-1944": 2,
+      "eastern-new-mexico": 2,
+      "chihuahua-utep-source-team-1945-46": 2,
+      "seventh-signal-corps-1919": 1,
+      "colonia-juarez-utep-source-team-1922-23": 1,
+      "colonia-juarez-utep-source-team-1924-25": 1,
+      "san-jacinto-utep-source-team-1925-26": 1,
+      "breckenridge-hs-1927": 1,
+      "san-antonio-reemers-1927-28": 1,
+      "houston-triangles": 1,
+      "smu": 1,
+      "grand-saline-utep-source-team-1927-28": 1,
+      "depaul": 1,
+      "utzinger-historical-basketball-1932-33": 1,
+      "johnson-floormen-1932-33": 1,
+      "adams-state": 1,
+      "culver-stockton": 1,
+      "pepperdine": 1,
+      "fort-bliss-326-aa-1944": 1,
+      "fort-bliss-75-aa-1944": 1,
+      "c-hernandez-chihuahua-1944-45": 1,
+      "william-beaumont-general-hospital-1944": 1,
+      "fort-bliss-utep-source-team-1945-46": 1,
+      "east-texas-a-m": 1
+    },
+    "unaccounted": 149
+  },
+  "modern_neutral_building_blanks": {
+    "count": 3,
+    "decades": {
+      "2010": 3
+    },
+    "opponent_counts": {
+      "tennessee": 1,
+      "iowa": 1,
+      "kansas": 1
+    },
+    "unaccounted": 0
+  },
+  "modern_neutral_residuals": [
+    {
+      "source_game_id": "UTEP-2013-14-006",
+      "city": "Paradise Island",
+      "state": "",
+      "country": "Bahamas",
+      "site_research_status": "RESEARCHED_PARTIAL",
+      "site_research_basis": "Exact season, inverse score, date when available, inverse W/L, published reciprocal site classification | Permanent Stage 3A-3 Tier 1 exact-game reciprocal evidence at MAIN:dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066|tennessee:TENRAW-02510; preserved accepted H/A/N. Source reports Paradise Island. Partial evidence; missing state, venue_name remains active. | Stage 3A-3 modern tournament edition: 2013 Battle 4 Atlantis. Target schedule explicitly gives Paradise Island, Bahamas for all three games with exact dates and scores. International regular-season neutral locality satisfies obligation; no unsupported administrative subdivision or building inferred."
+    },
+    {
+      "source_game_id": "UTEP-2013-14-007",
+      "city": "Paradise Island",
+      "state": "",
+      "country": "Bahamas",
+      "site_research_status": "RESEARCHED_PARTIAL",
+      "site_research_basis": "Exact season, inverse score, date when available, inverse W/L, published reciprocal site classification | Stage 3A-3 modern tournament edition: 2013 Battle 4 Atlantis. Target schedule explicitly gives Paradise Island, Bahamas for all three games with exact dates and scores. International regular-season neutral locality satisfies obligation; no unsupported administrative subdivision or building inferred."
+    },
+    {
+      "source_game_id": "UTEP-2013-14-008",
+      "city": "Paradise Island",
+      "state": "",
+      "country": "Bahamas",
+      "site_research_status": "RESEARCHED_PARTIAL",
+      "site_research_basis": "Exact season, inverse score, date when available, inverse W/L, published reciprocal site classification | Permanent Stage 3A-3 Tier 1 exact-game reciprocal evidence at MAIN:dfa3cd5e03d3d01a7a5b92e4ead1b39897c5e066|kansas:KURAW-02919; preserved accepted H/A/N. Source reports Paradise Island. Partial evidence; missing state, venue_name remains active. | Stage 3A-3 modern tournament edition: 2013 Battle 4 Atlantis. Target schedule explicitly gives Paradise Island, Bahamas for all three games with exact dates and scores. International regular-season neutral locality satisfies obligation; no unsupported administrative subdivision or building inferred."
+    }
+  ],
+  "historical_neutral_building_blanks": {
+    "count": 42,
+    "decades": {
+      "1940": 4,
+      "1950": 3,
+      "1960": 16,
+      "1970": 14,
+      "1980": 5
+    },
+    "opponent_counts": {
+      "arizona": 2,
+      "sul-ross-state": 2,
+      "byu": 2,
+      "washington": 2,
+      "texas-tech": 1,
+      "northern-arizona": 1,
+      "west-texas-a-m": 1,
+      "mcmurry": 1,
+      "new-mexico-state": 1,
+      "tulane": 1,
+      "william-mary": 1,
+      "murray-state": 1,
+      "washington-state": 1,
+      "south-dakota": 1,
+      "nevada": 1,
+      "kansas": 1,
+      "illinois": 1,
+      "denver": 1,
+      "tulsa": 1,
+      "montana-state": 1,
+      "western-kentucky": 1,
+      "smu": 1,
+      "long-beach-state": 1,
+      "ut-rio-grande-valley": 1,
+      "marshall": 1,
+      "saint-joseph-s": 1,
+      "indiana": 1,
+      "kent-state": 1,
+      "north-texas": 1,
+      "texas-a-m": 1,
+      "northwestern": 1,
+      "george-washington": 1,
+      "hofstra": 1,
+      "michigan": 1,
+      "seton-hall": 1,
+      "south-alabama": 1,
+      "western-illinois": 1,
+      "morehead-state": 1
+    },
+    "unaccounted": 0
+  },
+  "historical_neutral_locality_gaps": 0,
+  "postseason_exact_site_residuals": [
+    {
+      "source_game_id": "UTEP-1937-38-018",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "site_research_status": "RESEARCHED_PARTIAL",
+      "site_research_basis": "Existing target and Loyola event evidence supports El Paso; actual tournament program not retrieved, UNT newspaper pages return access-verification interstitial. No independent H/A/N or exact physical building established. Preserve accepted identity and contrary 8th Cavalry label."
+    },
+    {
+      "source_game_id": "UTEP-1937-38-019",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "site_research_status": "RESEARCHED_PARTIAL",
+      "site_research_basis": "Accepted Loyola reciprocal N and event locality; target score 23-50 and reciprocal 33-50 contradiction preserved. Tournament program not retrieved; UNT newspaper pages blocked. No exact building."
+    },
+    {
+      "source_game_id": "UTEP-1942-43-016",
+      "city": "Albuquerque",
+      "state": "NM",
+      "country": "USA",
+      "site_research_status": "RESEARCHED_PARTIAL",
+      "site_research_basis": "Accepted Arizona exact reciprocal and contemporaneous tournament locality; UNM host February 19 and 26 issue metadata verified but both PDF downloads HTTP 403. No physical building, no Carlisle Gym inference."
+    }
+  ],
+  "opponent_registry_flag_conflicts": [],
+  "exact_name_and_verified_alias_other_key_candidates": {},
+  "modern_non_d1_keys": [
+    "arkansas-monticello",
+    "benedictine-mesa",
+    "east-central-oklahoma",
+    "eastern-new-mexico",
+    "louisiana-christian",
+    "loyola-new-orleans",
+    "mcmurry",
+    "new-mexico-highlands",
+    "northern-new-mexico",
+    "occidental",
+    "oklahoma-panhandle-state",
+    "science-and-arts-oklahoma",
+    "st-francis-brooklyn",
+    "st-thomas-texas",
+    "sul-ross-state",
+    "ut-permian-basin",
+    "west-alabama",
+    "western-new-mexico"
+  ],
+  "physical_venue_key_count": 64,
+  "physical_venue_authoring_row_count": 67,
+  "physical_registry_key_reuses": 59,
+  "physical_identity_census": {
+    "don-haskins-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "don-haskins-center"
+      ],
+      "name": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX"
+    },
+    "provisional-holliday-hall-el-paso": {
+      "existing_key": false,
+      "same_name_locality_keys": [],
+      "name": "Holliday Hall",
+      "city": "El Paso",
+      "state": "TX"
+    },
+    "memorial-gymnasium-el-paso": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "memorial-gymnasium-el-paso"
+      ],
+      "name": "Memorial Gymnasium",
+      "city": "El Paso",
+      "state": "TX"
+    },
+    "provisional-el-paso-county-coliseum": {
+      "existing_key": false,
+      "same_name_locality_keys": [],
+      "name": "El Paso County Coliseum",
+      "city": "El Paso",
+      "state": "TX"
+    },
+    "gadsden-high-school-gym": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "gadsden-high-school-gym"
+      ],
+      "name": "Gadsden High School Gym",
+      "city": "Anthony",
+      "state": "NM"
+    },
+    "hilton-coliseum": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "hilton-coliseum"
+      ],
+      "name": "Hilton Coliseum",
+      "city": "Ames",
+      "state": "IA"
+    },
+    "valley-high-school-las-vegas": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "valley-high-school-las-vegas"
+      ],
+      "name": "Valley High School",
+      "city": "Las Vegas",
+      "state": "NV"
+    },
+    "anaheim-convention-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "anaheim-convention-center"
+      ],
+      "name": "Anaheim Convention Center",
+      "city": "Anaheim",
+      "state": "CA"
+    },
+    "boardwalk-hall": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "boardwalk-hall"
+      ],
+      "name": "Boardwalk Hall",
+      "city": "Atlantic City",
+      "state": "NJ"
+    },
+    "stan-sheriff-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "stan-sheriff-center"
+      ],
+      "name": "Stan Sheriff Center",
+      "city": "Honolulu",
+      "state": "HI"
+    },
+    "hp-field-house": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "hp-field-house"
+      ],
+      "name": "HP Field House",
+      "city": "Kissimmee",
+      "state": "FL"
+    },
+    "titan-gym": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "titan-gym"
+      ],
+      "name": "Titan Gym",
+      "city": "Fullerton",
+      "state": "CA"
+    },
+    "american-bank-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "american-bank-center"
+      ],
+      "name": "American Bank Center",
+      "city": "Corpus Christi",
+      "state": "TX"
+    },
+    "td-arena": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "td-arena"
+      ],
+      "name": "TD Arena",
+      "city": "Charleston",
+      "state": "SC"
+    },
+    "htc-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "htc-center"
+      ],
+      "name": "HTC Center",
+      "city": "Conway",
+      "state": "SC"
+    },
+    "jserra-pavilion": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "jserra-pavilion"
+      ],
+      "name": "JSerra Pavilion",
+      "city": "San Juan Capistrano",
+      "state": "CA"
+    },
+    "lees-family-forum": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "lees-family-forum"
+      ],
+      "name": "Lee\u2019s Family Forum",
+      "city": "Henderson",
+      "state": "NV"
+    },
+    "honda-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "honda-center"
+      ],
+      "name": "Honda Center",
+      "city": "Anaheim",
+      "state": "CA"
+    },
+    "jma-wireless-dome": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "jma-wireless-dome"
+      ],
+      "name": "Carrier Dome",
+      "city": "Syracuse",
+      "state": "NY"
+    },
+    "reed-arena": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "reed-arena"
+      ],
+      "name": "Reed Arena",
+      "city": "College Station",
+      "state": "TX"
+    },
+    "leavey-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "leavey-center"
+      ],
+      "name": "Leavey Center",
+      "city": "Santa Clara",
+      "state": "CA"
+    },
+    "paycom-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "paycom-center"
+      ],
+      "name": "Paycom Center",
+      "city": "Oklahoma City",
+      "state": "OK"
+    },
+    "provisional-adams-jenkins-complex-jacksonville": {
+      "existing_key": false,
+      "same_name_locality_keys": [],
+      "name": "Adams-Jenkins Community Sports & Music Complex",
+      "city": "Jacksonville",
+      "state": "FL"
+    },
+    "landers-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "landers-center"
+      ],
+      "name": "Landers Center",
+      "city": "Southaven",
+      "state": "MS"
+    },
+    "municipal-auditorium-kc": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "municipal-auditorium-kc"
+      ],
+      "name": "Municipal Auditorium",
+      "city": "Kansas City",
+      "state": "MO"
+    },
+    "lubbock-municipal-coliseum": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "lubbock-municipal-coliseum"
+      ],
+      "name": "Lubbock Municipal Coliseum",
+      "city": "Lubbock",
+      "state": "TX"
+    },
+    "moody-coliseum": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "moody-coliseum"
+      ],
+      "name": "Moody Coliseum",
+      "city": "Dallas",
+      "state": "TX"
+    },
+    "charles-koch-arena": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "charles-koch-arena"
+      ],
+      "name": "Charles Koch Arena",
+      "city": "Wichita",
+      "state": "KS"
+    },
+    "madison-square-garden-1925": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "madison-square-garden-1925",
+        "madison-square-garden-1968"
+      ],
+      "name": "Madison Square Garden",
+      "city": "New York",
+      "state": "NY"
+    },
+    "cole-field-house": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "cole-field-house"
+      ],
+      "name": "Cole Field House",
+      "city": "College Park",
+      "state": "MD"
+    },
+    "moby-arena": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "moby-arena"
+      ],
+      "name": "Moby Arena",
+      "city": "Fort Collins",
+      "state": "CO"
+    },
+    "gill-coliseum": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "gill-coliseum"
+      ],
+      "name": "Gill Coliseum",
+      "city": "Corvallis",
+      "state": "OR"
+    },
+    "smith-fieldhouse": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "smith-fieldhouse"
+      ],
+      "name": "Smith Fieldhouse",
+      "city": "Provo",
+      "state": "UT"
+    },
+    "memorial-coliseum-kentucky": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "memorial-coliseum-kentucky"
+      ],
+      "name": "Memorial Coliseum",
+      "city": "Lexington",
+      "state": "KY"
+    },
+    "crisler-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "crisler-center"
+      ],
+      "name": "Crisler Center",
+      "city": "Ann Arbor",
+      "state": "MI"
+    },
+    "mabee-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "mabee-center"
+      ],
+      "name": "Mabee Center",
+      "city": "Tulsa",
+      "state": "OK"
+    },
+    "selland-arena": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "selland-arena"
+      ],
+      "name": "Selland Arena",
+      "city": "Fresno",
+      "state": "CA"
+    },
+    "jon-m-huntsman-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "jon-m-huntsman-center"
+      ],
+      "name": "Jon M. Huntsman Center",
+      "city": "Salt Lake City",
+      "state": "UT"
+    },
+    "the-pit": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "the-pit"
+      ],
+      "name": "The Pit",
+      "city": "Albuquerque",
+      "state": "NM"
+    },
+    "arena-auditorium": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "arena-auditorium"
+      ],
+      "name": "Arena-Auditorium",
+      "city": "Laramie",
+      "state": "WY"
+    },
+    "dee-events-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "dee-events-center"
+      ],
+      "name": "Dee Events Center",
+      "city": "Ogden",
+      "state": "UT"
+    },
+    "mckale-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "mckale-center"
+      ],
+      "name": "McKale Center",
+      "city": "Tucson",
+      "state": "AZ"
+    },
+    "pauley-pavilion": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "pauley-pavilion"
+      ],
+      "name": "Pauley Pavilion",
+      "city": "Los Angeles",
+      "state": "CA"
+    },
+    "richmond-coliseum": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "richmond-coliseum"
+      ],
+      "name": "Richmond Coliseum",
+      "city": "Richmond",
+      "state": "VA"
+    },
+    "university-of-dayton-arena": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "university-of-dayton-arena"
+      ],
+      "name": "University of Dayton Arena",
+      "city": "Dayton",
+      "state": "OH"
+    },
+    "kemper-arena": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "kemper-arena"
+      ],
+      "name": "Kemper Arena",
+      "city": "Kansas City",
+      "state": "MO"
+    },
+    "delta-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "delta-center"
+      ],
+      "name": "Delta Center",
+      "city": "Salt Lake City",
+      "state": "UT"
+    },
+    "mcdonough-arena": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "mcdonough-arena"
+      ],
+      "name": "McDonough Arena",
+      "city": "Washington",
+      "state": "DC"
+    },
+    "thomas-and-mack-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "thomas-and-mack-center"
+      ],
+      "name": "Thomas & Mack Center",
+      "city": "Las Vegas",
+      "state": "NV"
+    },
+    "reynolds-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "reynolds-center"
+      ],
+      "name": "Reynolds Center",
+      "city": "Tulsa",
+      "state": "OK"
+    },
+    "memphis-pyramid": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "memphis-pyramid"
+      ],
+      "name": "Memphis Pyramid",
+      "city": "Memphis",
+      "state": "TN"
+    },
+    "save-mart-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "save-mart-center"
+      ],
+      "name": "Save Mart Center",
+      "city": "Fresno",
+      "state": "CA"
+    },
+    "ball-arena": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "ball-arena"
+      ],
+      "name": "Ball Arena",
+      "city": "Denver",
+      "state": "CO"
+    },
+    "lawlor-events-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "lawlor-events-center"
+      ],
+      "name": "Lawlor Events Center",
+      "city": "Reno",
+      "state": "NV"
+    },
+    "fedexforum": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "fedexforum"
+      ],
+      "name": "FedExForum",
+      "city": "Memphis",
+      "state": "TN"
+    },
+    "robins-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "robins-center"
+      ],
+      "name": "Robins Center",
+      "city": "Richmond",
+      "state": "VA"
+    },
+    "bok-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "bok-center"
+      ],
+      "name": "BOK Center",
+      "city": "Tulsa",
+      "state": "OK"
+    },
+    "sap-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "sap-center"
+      ],
+      "name": "SAP Center",
+      "city": "San Jose",
+      "state": "CA"
+    },
+    "legacy-arena": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "legacy-arena"
+      ],
+      "name": "Legacy Arena",
+      "city": "Birmingham",
+      "state": "AL"
+    },
+    "madison-square-garden-1968": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "madison-square-garden-1925",
+        "madison-square-garden-1968"
+      ],
+      "name": "Madison Square Garden",
+      "city": "New York",
+      "state": "NY"
+    },
+    "marriott-center": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "marriott-center"
+      ],
+      "name": "Marriott Center",
+      "city": "Provo",
+      "state": "UT"
+    },
+    "propst-arena": {
+      "existing_key": true,
+      "same_name_locality_keys": [
+        "propst-arena"
+      ],
+      "name": "Propst Arena",
+      "city": "Huntsville",
+      "state": "AL"
+    },
+    "provisional-ford-center-at-the-star-frisco": {
+      "existing_key": false,
+      "same_name_locality_keys": [],
+      "name": "Ford Center at The Star",
+      "city": "Frisco",
+      "state": "TX"
+    },
+    "cfsb-center": {
+      "existing_key": false,
+      "same_name_locality_keys": [],
+      "name": "CFSB Center",
+      "city": "Murray",
+      "state": "KY"
+    }
+  },
+  "limitations": "Exact current registry and verified alias comparison completed; cross-package alias and reciprocal evidence audit not yet complete. Same-name physical venue collision requires exact chronology/alias challenge. Exact date evidence class review pending. No terminal self-challenge PASS claimed."
+}

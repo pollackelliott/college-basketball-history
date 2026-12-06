@@ -1,0 +1,63 @@
+{
+  "kind": "UTEP_STAGE6_0016_IN_PROGRESS",
+  "school_key": "utep",
+  "stage": "STAGE_6",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
+  "parent_commit": "b81280acb616f8b17ada810a61d8ad806032adf3",
+  "parent_checkpoint": "research/utep/checkpoints/stage4-0015",
+  "parent_manifest_git_blob_sha": "9ea32834f1ce3c3c90451e612b57fcebb91cda50",
+  "member_count": 4,
+  "members": [
+    {
+      "path": "stage6-bounded-census-0016.json",
+      "git_blob_sha": "890f044ab0ae35d68d5fd85e976b6bc0b6f844a4",
+      "sha256": "40967d51dd989c9dd7ad59ad16203fcfea7582740ec2f234732661113e19d504",
+      "size_bytes": 26160
+    },
+    {
+      "path": "stage6-ncaa-round-review-0016.json",
+      "git_blob_sha": "ca5042d92c325606f838683f4710bbbf60cc9204",
+      "sha256": "3553557808cb9e96d67a88fb3e14123a7225d05e7a43f76fc8a1d5840c8dfa7f",
+      "size_bytes": 15480
+    },
+    {
+      "path": "stage5-owner-approval.json",
+      "git_blob_sha": "e8bd7cf979e131836a51d5f436e064f4c3a20a43",
+      "sha256": "4c3ede03950745336e7b5dabaf6968edeb3b4fdfa3112ada51428baa580befed",
+      "size_bytes": 758
+    },
+    {
+      "path": "stage6-status.json",
+      "git_blob_sha": "ce681d52917872dccdd98e24dd13d13748a06648",
+      "sha256": "28bf2f2dec35f731478ccad672ca413d68f5709fb26d2a06fba0ed05d7a1f661",
+      "size_bytes": 1451
+    }
+  ],
+  "files": {
+    "stage6-bounded-census-0016.json": {
+      "sha256": "40967d51dd989c9dd7ad59ad16203fcfea7582740ec2f234732661113e19d504",
+      "size_bytes": 26160,
+      "git_blob_sha": "890f044ab0ae35d68d5fd85e976b6bc0b6f844a4"
+    },
+    "stage6-ncaa-round-review-0016.json": {
+      "sha256": "3553557808cb9e96d67a88fb3e14123a7225d05e7a43f76fc8a1d5840c8dfa7f",
+      "size_bytes": 15480,
+      "git_blob_sha": "ca5042d92c325606f838683f4710bbbf60cc9204"
+    },
+    "stage5-owner-approval.json": {
+      "sha256": "4c3ede03950745336e7b5dabaf6968edeb3b4fdfa3112ada51428baa580befed",
+      "size_bytes": 758,
+      "git_blob_sha": "e8bd7cf979e131836a51d5f436e064f4c3a20a43"
+    },
+    "stage6-status.json": {
+      "sha256": "28bf2f2dec35f731478ccad672ca413d68f5709fb26d2a06fba0ed05d7a1f661",
+      "size_bytes": 1451,
+      "git_blob_sha": "ce681d52917872dccdd98e24dd13d13748a06648"
+    }
+  },
+  "stage5_complete": true,
+  "stage6_complete": false,
+  "source_six_file_package_sha256": "71febdec76c25c6f67e49f14f37641274bc9dc02f4f4b57c01abcc79cf45194f"
+}
