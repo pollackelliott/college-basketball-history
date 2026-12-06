@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A1_CHECKPOINT_0054_PARTITIONED",
+  "school_key": "fresno-state",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "research_parent_sha": "71db816b386fc23d48c5ea2c8813994a688f99ca",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "checkpoint_path": "research/fresno-state-all-history-expansion/stage3a1/stage3a1-nond1-series-reconciliation-0054/",
+  "parent_zip_sha256": "812aa9283383107bbba3d011658eb5f739be56fcdcfd6242f7cd9ece3b6c016d",
+  "source_pdf_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gobulldogs.com/documents/2025/11/5/NEW_25-26_MBB_Media_Guide_V2.pdf?timestamp=20251105032632",
+  "source_pdf_sha256": "2cd8314dfbf8b4ddbc136c447cc25d0f221559436b412bdd30156afbd2a80d4e",
+  "source_pdf_pages_1based": [
+    72,
+    73
+  ],
+  "canonical_games_git_blob_sha": "6f176cdc06b46d6ca422f2aab861a72fdb5ff4b7",
+  "assertions_git_blob_sha": "d3c20205133e66d83e9747e8998d5e974504dde0",
+  "zip_filename": "fresno-stage3a1-working-0054.zip",
+  "zip_sha256": "5d41788a0f7a7f45d4d1a9f71a6a7a836c0b63909463495cc873a3224c1eed12",
+  "zip_bytes": 103410,
+  "parts": [
+    {
+      "filename": "parts/part-00.bin",
+      "bytes": 10800,
+      "git_blob_sha": "c63f72946d31f4c3ab301c238d6763273077a20d"
+    },
+    {
+      "filename": "parts/part-01.bin",
+      "bytes": 10800,
+      "git_blob_sha": "8140f591d14852e7eeb96efada384d5dee40d0bc"
+    },
+    {
+      "filename": "parts/part-02.bin",
+      "bytes": 10800,
+      "git_blob_sha": "71b691db7415e1a97e0efd7b4b85f2dba8f73317"
+    },
+    {
+      "filename": "parts/part-03.bin",
+      "bytes": 10800,
+      "git_blob_sha": "b060fc7dc60202e7ad7485904175b56f16e8f5db"
+    },
+    {
+      "filename": "parts/part-04.bin",
+      "bytes": 10800,
+      "git_blob_sha": "a06fef79cfd87224fc507fb8b4a0d5872345bc1c"
+    },
+    {
+      "filename": "parts/part-05.bin",
+      "bytes": 10800,
+      "git_blob_sha": "e3824290e1fdde234fc3999c83370d9488901cad"
+    },
+    {
+      "filename": "parts/part-06.bin",
+      "bytes": 10800,
+      "git_blob_sha": "1192a8f9c9b5894f614ca57a2903fc4c13de95d8"
+    },
+    {
+      "filename": "parts/part-07.bin",
+      "bytes": 10800,
+      "git_blob_sha": "5fa050a3b6dd1105cee0a8b168432aa630f5c583"
+    },
+    {
+      "filename": "parts/part-08.bin",
+      "bytes": 10800,
+      "git_blob_sha": "5dc500f92f67aa525cb64a0b7ef3ac1904e0c9d8"
+    },
+    {
+      "filename": "parts/part-09.bin",
+      "bytes": 6210,
+      "git_blob_sha": "d660478bd116eea74de899d6464e1166f390ecba"
+    }
+  ],
+  "census": {
+    "games": 1011,
+    "regular_season": 994,
+    "postseason_unchanged": 17,
+    "previous_accepted": 539,
+    "new_accepted": 214,
+    "cumulative_accepted": 753,
+    "home": 411,
+    "opponent_home": 342,
+    "neutral": 0,
+    "unknown": 241,
+    "prior_reviews_remaining": 77,
+    "new_reviews": 19,
+    "not_yet_processed_other_source_families": 145
+  },
+  "home_arena_requirement": "Owner/Control Center directive 2026-12-01: Stage 3A-2 must establish complete principal institutional HOME facility chronology including earlier arenas and inherited Selland Arena and Save Mart Center; preserve inherited authority; distinguish occasional HOME sites and temporary relocations; identify venue relationship representations necessary for Home Arena History and carry through supplemental authoring/Freeze. Do not mutate main or inherited published records. Deferred to Stage 3A-2; no venue work performed.",
+  "stage3a1_complete": false,
+  "stage3a2_started": false
+}
