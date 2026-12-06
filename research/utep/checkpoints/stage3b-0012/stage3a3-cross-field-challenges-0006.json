@@ -1,0 +1,51 @@
+[
+  {
+    "game_id": "UTEP-2001-02-011",
+    "field": "site_type",
+    "accepted": "NEUTRAL",
+    "new_evidence": "Ole Miss final season statistics explicitly at UTEP; exact box score Don Haskins Center; hosted SunClassic final. Explicit reciprocal road wording, not geography alone.",
+    "source_refs": [
+      "https://olemisssports.com/sports/mens-basketball/stats/2001-02/utep/boxscore/2065",
+      "https://olemisssports.com/sports/2018/7/20/sports-m-baskbl-spec-rel-ole-m-baskbl-cumulativestats-html",
+      "UTEP Athletics 2026-27 Men's Basketball Record Book, exact uploaded SHA-256 372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532; p120 Mississippi series: 2002 L58-68 H; p134 12/22 SunClassic; p141 9-7 H, 0-12 A, 1-3 N."
+    ],
+    "disposition": "RESOLVED_ACCEPTED_HOME_BOUNDARY_CORRECTION",
+    "venue_resolved": true,
+    "accepted_new": "HOME",
+    "evidence_basis": "Narrow accepted boundary correction: NEUTRAL -> HOME. UTEP record book p120 expressly identifies 2002 L58-68 H. Ole Miss 2001-02 final cumulative results explicitly distinguish vs IUPUI from at UTEP; exact 12/22 box score 68-58 confirms Don Haskins Center. UTEP p141 H/R/N totals reconcile when the one separately deferred conference tournament loss is neutral (diagnostic only; not adjudicated here). Direct H/A/N evidence, not geography or arithmetic. Former reciprocal published NEUTRAL retained as contradictory source evidence; no global change."
+  },
+  {
+    "game_id": "UTEP-2007-08-002",
+    "field": "score",
+    "accepted_literal": "54-52",
+    "new_evidence": "77-62 UTEP win in exact Nov 13 target recap and opponent box score. Unique event/date/opponent supports same game, not a new game.",
+    "source_refs": [
+      "https://www.southland.org/news/2007/8/2/22517.aspx?path=mbball",
+      "https://utepminers.com/news/2007/11/13/Miners_Advance_to_NIT_Season_Tip_Off_South_Region_Championship.aspx",
+      "https://goislanders.com/sports/mens-basketball/stats/2007-08/texas-el-paso/boxscore/805"
+    ],
+    "disposition": "PENDING_NARROW_SCORE_REPAIR_BEFORE_FREEZE",
+    "venue_resolved": true
+  },
+  {
+    "game_id": "UTEP-1942-43-016",
+    "field": "game_type",
+    "accepted": "REGULAR_SEASON",
+    "new_evidence": "Arizona official media guide p164 (PDF p36) explicitly places Feb 19, 1943 Arizona 60–51 UTEP in 1942-43 Border Conference Tournament at Albuquerque, N.M.; exact official opponent series and schedule confirm date, neutral and locality. UTEP target top-level authority 1950-51+; if confirmed as postseason, route under outside-top-level POSTSEASON taxonomy. Preserve source date literal blank and existing game type pending narrow boundary adjudication; no venue shortcut.",
+    "source_refs": [
+      "https://static.arizonawildcats.com/old_site/pdf/m-baskbl/media-guide-129-188.pdf?db_oem_id=30700#page=36",
+      "https://arizonawildcats.com/sports/mens-basketball/schedule/1942-43",
+      "https://arizonawildcats.com/sports/mens-basketball/opponent-history/utep/165",
+      "owner-scope-ruling.json; FINAL_OWNER_SUPERSESSION INCEPTION+",
+      "stage4-authoring/institutional-scope.json"
+    ],
+    "disposition": "RESOLVED_ACCEPTED_CONFERENCE_TOURNAMENT_BOUNDARY_CORRECTION",
+    "venue_resolved": false,
+    "locality_resolved": true,
+    "accepted_new": "CONFERENCE_TOURNAMENT",
+    "accepted_exact_game_date": "1943-02-19",
+    "evidence_basis": "Narrow accepted boundary correction: REGULAR_SEASON -> CONFERENCE_TOURNAMENT. Arizona official record book printed p164/PDF p36, Other Postseason Results, identifies Feb 19 1943 Arizona 60 UTEP 51 in 1942-43 Border Conference Tournament at Albuquerque; official Arizona schedule and exact series agree. Owner FINAL_OWNER_SUPERSESSION INCEPTION+ controls classification despite older main reference 1950-51+. Original target date literal blank remains preserved; accepted reciprocal date 1943-02-19 must be carried to Stage 3B/authoring with explicit provenance. No new game, score, opponent or site change. Exact building remains an active Stage 3B obligation.",
+    "stage3b_active": true,
+    "prior_proposed_taxonomy_superseded": "POSTSEASON proposal incorrectly used unsuperseded protected-main scope; owner-scope-ruling.json controls INCEPTION+"
+  }
+]

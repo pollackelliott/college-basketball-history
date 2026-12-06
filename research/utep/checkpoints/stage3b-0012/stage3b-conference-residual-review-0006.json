@@ -1,0 +1,174 @@
+{
+  "kind": "UTEP_STAGE3B_CONFERENCE_RESIDUAL_REVIEW_V1",
+  "school_key": "utep",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage3b-0005",
+  "parent_commit": "72e0d617ccedfa9f5a8468990f37f373a1e01309",
+  "prior_overlay_git_blob_sha": "4eb2beec9826f0df1345d2a3834626da3e3e9669",
+  "prior_site_exception_overlay_git_blob_sha": "8925f2e64ae8ea9ebf4e1f3898f126848addf401",
+  "site_type_decisions": [
+    {
+      "game_id": "UTEP-2004-05-034",
+      "date": "2005-03-12",
+      "opponent_key": "boise-state",
+      "score": "91-78",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "status": "ADJUDICATED",
+      "basis": "Contemporaneous target season-count delta uniquely identifies both remaining tournament wins as neutral: March 11 pre-Rice notes show overall 25-7 and neutral 2-1; March 16 pre-NCAA notes show overall 27-7, neutral 4-1, identify Rice and Boise State wins. No intervening game. Thus exactly two additional neutral wins; the target later series Home Reno label and reciprocal later tournament A label are outweighed by contemporaneous target accounting. Independent reciprocal contemporary stats use vs for this game, distinguishing at Nevada and unprefixed home entries. No geography inference.",
+      "sources": [
+        {
+          "url": "https://utepminers.com/news/2005/3/11/UTEP_Basketball_Notes_Versus_Rice",
+          "observed": "March 11, 2005: 25-7, neutral 2-1, Rice semifinal upcoming; winner advances to Saturday final."
+        },
+        {
+          "url": "https://utepminers.com/story.aspx?file_date=3/16/2005&filename=UTEP_NCAA_Tournament_Notes",
+          "observed": "March 16: 27 wins before NCAA game, 7-4 road, 4-1 neutral, 91-78 Boise State win and 85-77 Rice win."
+        },
+        {
+          "url": "https://boisest_ftp.sidearmsports.com/custompages/sports/m-baskbl/stats/2004-2005/teamcume.htm",
+          "observed": "March 12 vs UTEP 78-91; March 10 at Nevada and March 11 vs Fresno State."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/schools/boise-state/men/2005-schedule.html",
+          "observed": "March 12 N UTEP 78-91."
+        }
+      ],
+      "contrary_evidence_preserved_in": "stage3b-conference-han-0005.json"
+    },
+    {
+      "game_id": "UTEP-1991-92-029",
+      "date": "1992-03-12",
+      "opponent_key": "colorado-state",
+      "score": "66-65",
+      "prior_site_type": "NEUTRAL",
+      "accepted_site_type": "OPPONENT_HOME",
+      "status": "ADJUDICATED_CONTRARY_EVIDENCE_PRESERVED",
+      "basis": "Exact reciprocal institution's current dated opponent history explicitly identifies CSU Home for 65-66 loss March 12, agreeing with inherited target date; 2016-17 reciprocal guide Home label previously recorded. Both participants' secondary schedules corroborate road/home competitive classification but have a one-day date discrepancy. Exact row-level current reciprocal Home evidence is preferred over earlier neutral designation and 2015 aggregate/notation. UTEP's retrospective road record 7-4 is supportive but not used as a unique allocation proof because inherited regular-season Wyoming 74-72 classification is unresolved and NCAA H/A/N still pending. No geometry-only inference; exact Moby Arena site unchanged.",
+      "sources": [
+        {
+          "url": "https://csurams.com/sports/mens-basketball/opponent-history/university-of-texas-at-el-paso/78",
+          "observed": "March 12, 1992 Home Fort Collins L 65-66."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1992-schedule.html",
+          "observed": "UTEP at CSU W 66-65 (date differs)."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/schools/colorado-state/men/1992-schedule.html",
+          "observed": "CSU home UTEP L 65-66 (date differs)."
+        },
+        {
+          "url": "https://utepminers.com/story.aspx?file_date=3/16/2005&filename=UTEP_NCAA_Tournament_Notes",
+          "observed": "UTEP 1991-92 road record 7-4."
+        }
+      ],
+      "contrary_evidence_preserved_in": [
+        "stage3b-conference-exceptions-0002.json",
+        "stage3b-conference-han-0004.json",
+        "stage3b-conference-han-0005.json"
+      ]
+    }
+  ],
+  "date_challenge_dispositions": [
+    {
+      "game_id": "UTEP-1984-85-029",
+      "accepted_date": "1985-03-08",
+      "competing_date": "1985-03-06",
+      "disposition": "RETAIN_ACCEPTED_DATE",
+      "basis": "March 9 contemporary Los Angeles Times says Friday night semifinal 82-73 OT; Utah 2003 historical record independently March 8.",
+      "sources": [
+        "https://www.latimes.com/archives/la-xpm-1985-03-09-sp-23523-story.html",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utahutes.com/documents/2003/11/15/mbb72.pdf?timestamp=20160610020319#page=11"
+      ]
+    },
+    {
+      "game_id": "UTEP-1984-85-030",
+      "accepted_date": "1985-03-09",
+      "competing_date": "1985-03-07",
+      "disposition": "RETAIN_ACCEPTED_DATE",
+      "basis": "March 9 contemporary preview identifies Saturday afternoon championship; March 11 retrospective confirms Saturday 87-81 final. SDSU 2004-05 notes identify March 9.",
+      "sources": [
+        "https://www.latimes.com/archives/la-xpm-1985-03-09-sp-23523-story.html",
+        "https://www.latimes.com/archives/la-xpm-1985-03-11-sp-34038-story.html",
+        "https://storage.googleapis.com/sdsu-prod/2024/06/21/CMcZod6MVOT9rjlb6mQazQZw5KglaiJzF9FI924o.pdf#page=29"
+      ]
+    },
+    {
+      "game_id": "UTEP-1986-87-029",
+      "accepted_date": "1987-03-05",
+      "competing_date": "1987-03-06",
+      "disposition": "RETAIN_ACCEPTED_DATE",
+      "basis": "March 6 contemporary LA Times describes Thursday night 85-65 game; March 5 preview says game that evening.",
+      "sources": [
+        "https://www.latimes.com/archives/la-xpm-1987-03-06-sp-5029-story.html",
+        "https://www.latimes.com/archives/la-xpm-1987-03-05-sp-7928-story.html"
+      ]
+    },
+    {
+      "game_id": "UTEP-1991-92-029",
+      "accepted_date": "1992-03-12",
+      "competing_date": "1992-03-11",
+      "disposition": "RETAIN_ACCEPTED_DATE",
+      "basis": "Exact reciprocal CSU series agrees March 12; independent BYU historical March 14 championship and March 15 contemporary recap support inherited tournament timeline.",
+      "sources": [
+        "https://csurams.com/sports/mens-basketball/opponent-history/university-of-texas-at-el-paso/78",
+        "https://nyc3.digitaloceanspaces.com/sportsarchive-documents/prod/65fa55e83f907/BYU%20Cougars%20MBB%20media%20guide%202001-02.pdf#page=107",
+        "https://www.latimes.com/archives/la-xpm-1992-03-15-sp-6633-story.html"
+      ]
+    },
+    {
+      "game_id": "UTEP-1991-92-030",
+      "accepted_date": "1992-03-13",
+      "competing_date": "1992-03-12",
+      "disposition": "RETAIN_ACCEPTED_DATE",
+      "basis": "Exact reciprocal New Mexico media guide UTEP 83-72 March 13; March 14 championship corroborated by contemporary March 15 recap.",
+      "sources": [
+        "https://storage.googleapis.com/golobos-prod/2019/01/1e58f842-2016_17_media_guide.pdf#page=148",
+        "https://www.latimes.com/archives/la-xpm-1992-03-15-sp-6633-story.html"
+      ]
+    }
+  ],
+  "remaining_1943_building": {
+    "game_id": "UTEP-1942-43-016",
+    "status": "ACTIVE_EXACT_BUILDING_RESEARCH_RETRIEVAL_LIMITATION",
+    "city": "Albuquerque",
+    "state": "NM",
+    "venue": "",
+    "site_type": "NEUTRAL",
+    "new_source_family": "University of New Mexico host student newspaper archive",
+    "sources": [
+      {
+        "url": "https://digitalrepository.unm.edu/daily_lobo_1943/",
+        "observed": "Indexed archive lists New Mexico Lobo volume 045 no. 23 February 19, 1943."
+      },
+      {
+        "url": "https://digitalrepository.unm.edu/daily_lobo_1943/6/",
+        "observed": "Indexed February 12 issue metadata."
+      },
+      {
+        "url": "https://digitalrepository.unm.edu/daily_lobo_1943/7/",
+        "observed": "Direct retrieval attempt failed; expected sequential issue locator, contents not verified."
+      },
+      {
+        "url": "https://digitalrepository.unm.edu/daily_lobo_1943/8/",
+        "observed": "Direct retrieval attempt failed; expected sequential issue locator, contents not verified."
+      },
+      {
+        "url": "https://newspapers.swco.ttu.edu/bitstreams/b2465b47-7bb3-47b9-bd99-4afd8bb21332/download#page=3",
+        "observed": "Previously identified contemporaneous Texas Tech newspaper confirms Albuquerque tournament, not building."
+      },
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wtamu.internetconsult.com/documents/2023/11/1/2023-24_MBB_Record_Book.pdf#page=66",
+        "observed": "Indexed West Texas A&M participant record confirms Albuquerque tournament; no building established."
+      }
+    ],
+    "disposition": "Do not infer Carlisle Gym from normal UNM home chronology. No exhaustion certificate while credible host-archive retrieval remains unresolved. Defer single active archival residual until final postseason residual review; proceed to NCAA tranche next bounded turn."
+  },
+  "limitations": [
+    "Utah PDF screenshot attempt failed; indexed/text evidence corroborates contemporary HTML source. Other PDFs cited only for indexed text, not image-level verification. Host archive direct access failed.",
+    "1992 CSU competing earlier neutral evidence retained; accepted correction is a narrow evidence-weight decision, not a claim of unanimous sources. No regular-season Wyoming row reopened.",
+    "No change to exact sites, dates, scores, opponent identities, game type or shared registry. Prior evidence overlays immutable. 2007 score challenge preserved."
+  ]
+}
