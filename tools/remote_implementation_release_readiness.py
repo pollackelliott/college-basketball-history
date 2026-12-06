@@ -295,7 +295,7 @@ def verify_release_readiness_authority(
     # apply kind, not an ordinary single-parent apply or a presentation patch.
     apply_document, _ = _bound_json(
         control_commit, request["stage2_apply_successor"],
-        source_repo=source_repo, label="APPLY_SUCCESSOR_KIND",
+        source_repo=source_repo, label="SUCCESSOR",
     )
     from remote_implementation_unpublished_seal_transaction import SUCCESSOR_KIND as SUPERSESSION_KIND
     if apply_document.get("kind") == SUPERSESSION_KIND:
