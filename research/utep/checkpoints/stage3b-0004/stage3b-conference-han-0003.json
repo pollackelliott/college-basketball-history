@@ -1,0 +1,1616 @@
+{
+  "kind": "UTEP_STAGE3B_CONFERENCE_HAN_TRANCHE_V1",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage3b-0002",
+  "parent_commit": "62bb9fdef0bd9dfe8967afd3d00a2ad722d163b9",
+  "stage2_ledger_git_blob_sha": "bf65d838a3821af21b9547f69c55a0fafa0eb5b4",
+  "source_handoff_git_blob_sha": "94a7d242ba60d6c6e08c89e945f5756db1506e67",
+  "source_book_sha256": "372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532",
+  "method": "Exact same season-ending year, opponent identity, on-court W/L, numeric score matched uniquely against the complete competitive Stage 2 ledger; explicit institutional series H/A/N only. Where no series match, exact dated institutional schedule/series or reciprocal designation used. Source vs alone never interpreted as neutral. No inference from venue geography.",
+  "counts": {
+    "UNKNOWN": 36,
+    "HOME": 3,
+    "NEUTRAL": 29,
+    "OPPONENT_HOME": 4
+  },
+  "reviewed_count": 72,
+  "series_matched_count": 22,
+  "external_only_count": 14,
+  "rows": [
+    {
+      "game_id": "UTEP-1983-84-029",
+      "season": "1983-84",
+      "opponent_key": "wyoming",
+      "source_literal": "3/9 $Wyoming W 62-55",
+      "source_result": "W",
+      "source_score_literal": "62-55",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1983-84-029"
+      ],
+      "series_year": 1984,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1983-84-030",
+      "season": "1983-84",
+      "opponent_key": "new-mexico",
+      "source_literal": "3/10 $New Mexico W 44-38",
+      "source_result": "W",
+      "source_score_literal": "44-38",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1983-84-030"
+      ],
+      "series_year": 1984,
+      "series_candidates": [
+        {
+          "year": 1984,
+          "result": "W",
+          "score": "44-38",
+          "token": "H",
+          "raw": "W44-38H",
+          "key": "new-mexico",
+          "page": 120,
+          "member": "stage3a1-institutional-direct-series-0012.json",
+          "member_git_blob_sha": "61f4b7d20616677dc4e48cba1bcdb7c33014baa1"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-1984-85-029",
+      "season": "1984-85",
+      "opponent_key": "utah",
+      "source_literal": "3/8 $Utah W 82-73 (ot)",
+      "source_result": "W",
+      "source_score_literal": "82-73 (ot)",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1984-85-029"
+      ],
+      "series_year": 1985,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1984-85-030",
+      "season": "1984-85",
+      "opponent_key": "san-diego-state",
+      "source_literal": "3/9 $San Diego State L 81-87",
+      "source_result": "L",
+      "source_score_literal": "81-87",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1984-85-030"
+      ],
+      "series_year": 1985,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1985-86-030",
+      "season": "1985-86",
+      "opponent_key": "colorado-state",
+      "source_literal": "3/6 $Colorado State W 58-50",
+      "source_result": "W",
+      "source_score_literal": "58-50",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1985-86-030"
+      ],
+      "series_year": 1986,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1985-86-031",
+      "season": "1985-86",
+      "opponent_key": "san-diego-state",
+      "source_literal": "3/7 $San Diego State W 78-76",
+      "source_result": "W",
+      "source_score_literal": "78-76",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1985-86-031"
+      ],
+      "series_year": 1986,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1985-86-032",
+      "season": "1985-86",
+      "opponent_key": "wyoming",
+      "source_literal": "3/8 $Wyoming W 65-64",
+      "source_result": "W",
+      "source_score_literal": "65-64",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1985-86-032"
+      ],
+      "series_year": 1986,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1986-87-029",
+      "season": "1986-87",
+      "opponent_key": "san-diego-state",
+      "source_literal": "3/5 $San Diego State W 85-65",
+      "source_result": "W",
+      "source_score_literal": "85-65",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1986-87-029"
+      ],
+      "series_year": 1987,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1986-87-030",
+      "season": "1986-87",
+      "opponent_key": "wyoming",
+      "source_literal": "3/6 $Wyoming L 74-77",
+      "source_result": "L",
+      "source_score_literal": "74-77",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1986-87-030"
+      ],
+      "series_year": 1987,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1987-88-030",
+      "season": "1987-88",
+      "opponent_key": "new-mexico",
+      "source_literal": "3/10 $New Mexico W 74-61",
+      "source_result": "W",
+      "source_score_literal": "74-61",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1987-88-030"
+      ],
+      "series_year": 1988,
+      "series_candidates": [
+        {
+          "year": 1988,
+          "result": "W",
+          "score": "74-61",
+          "token": "N",
+          "raw": "W74-61N",
+          "key": "new-mexico",
+          "page": 120,
+          "member": "stage3a1-institutional-direct-series-0012.json",
+          "member_git_blob_sha": "61f4b7d20616677dc4e48cba1bcdb7c33014baa1"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-1987-88-031",
+      "season": "1987-88",
+      "opponent_key": "byu",
+      "source_literal": "3/11 $[17] BYU W 66-63",
+      "source_result": "W",
+      "source_score_literal": "66-63",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1987-88-031"
+      ],
+      "series_year": 1988,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1987-88-032",
+      "season": "1987-88",
+      "opponent_key": "wyoming",
+      "source_literal": "3/12 $[14] Wyoming L 75-79",
+      "source_result": "L",
+      "source_score_literal": "75-79",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1987-88-032"
+      ],
+      "series_year": 1988,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1988-89-029",
+      "season": "1988-89",
+      "opponent_key": "wyoming",
+      "source_literal": "3/9 $Wyoming W 88-81 (2ot)",
+      "source_result": "W",
+      "source_score_literal": "88-81 (2ot)",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1988-89-029"
+      ],
+      "series_year": 1989,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1988-89-030",
+      "season": "1988-89",
+      "opponent_key": "new-mexico",
+      "source_literal": "3/10 $New Mexico W 89-57",
+      "source_result": "W",
+      "source_score_literal": "89-57",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1988-89-030"
+      ],
+      "series_year": 1989,
+      "series_candidates": [
+        {
+          "year": 1989,
+          "result": "W",
+          "score": "89-57",
+          "token": "N",
+          "raw": "W89-57N",
+          "key": "new-mexico",
+          "page": 120,
+          "member": "stage3a1-institutional-direct-series-0012.json",
+          "member_git_blob_sha": "61f4b7d20616677dc4e48cba1bcdb7c33014baa1"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-1988-89-031",
+      "season": "1988-89",
+      "opponent_key": "colorado-state",
+      "source_literal": "3/11 $Colorado State W 73-60",
+      "source_result": "W",
+      "source_score_literal": "73-60",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1988-89-031"
+      ],
+      "series_year": 1989,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1989-90-029",
+      "season": "1989-90",
+      "opponent_key": "new-mexico",
+      "source_literal": "3/8 $New Mexico W 78-61",
+      "source_result": "W",
+      "source_score_literal": "78-61",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1989-90-029"
+      ],
+      "series_year": 1990,
+      "series_candidates": [
+        {
+          "year": 1990,
+          "result": "W",
+          "score": "78-61",
+          "token": "H",
+          "raw": "W78-61H",
+          "key": "new-mexico",
+          "page": 120,
+          "member": "stage3a1-institutional-direct-series-0012.json",
+          "member_git_blob_sha": "61f4b7d20616677dc4e48cba1bcdb7c33014baa1"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-1989-90-030",
+      "season": "1989-90",
+      "opponent_key": "air-force",
+      "source_literal": "3/9 $Air Force W 57-54",
+      "source_result": "W",
+      "source_score_literal": "57-54",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1989-90-030"
+      ],
+      "series_year": 1990,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1989-90-031",
+      "season": "1989-90",
+      "opponent_key": "hawai-i",
+      "source_literal": "3/10 $Hawaii W 75-58",
+      "source_result": "W",
+      "source_score_literal": "75-58",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1989-90-031"
+      ],
+      "series_year": 1990,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1990-91-029",
+      "season": "1990-91",
+      "opponent_key": "wyoming",
+      "source_literal": "3/7 $Wyoming L 67-71",
+      "source_result": "L",
+      "source_score_literal": "67-71",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1990-91-029"
+      ],
+      "series_year": 1991,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1991-92-030",
+      "season": "1991-92",
+      "opponent_key": "new-mexico",
+      "source_literal": "3/13 $New Mexico W 83-72",
+      "source_result": "W",
+      "source_score_literal": "83-72",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1991-92-030"
+      ],
+      "series_year": 1992,
+      "series_candidates": [
+        {
+          "year": 1992,
+          "result": "W",
+          "score": "83-72",
+          "token": "N",
+          "raw": "W83-72N",
+          "key": "new-mexico",
+          "page": 120,
+          "member": "stage3a1-institutional-direct-series-0012.json",
+          "member_git_blob_sha": "61f4b7d20616677dc4e48cba1bcdb7c33014baa1"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-1992-93-030",
+      "season": "1992-93",
+      "opponent_key": "colorado-state",
+      "source_literal": "3/11 $Colorado State W 70-65",
+      "source_result": "W",
+      "source_score_literal": "70-65",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1992-93-030"
+      ],
+      "series_year": 1993,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1992-93-031",
+      "season": "1992-93",
+      "opponent_key": "utah",
+      "source_literal": "3/12 $[15] Utah W 90-85 (ot)",
+      "source_result": "W",
+      "source_score_literal": "90-85 (ot)",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1992-93-031"
+      ],
+      "series_year": 1993,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1992-93-032",
+      "season": "1992-93",
+      "opponent_key": "new-mexico",
+      "source_literal": "3/13 $New Mexico L 65-76",
+      "source_result": "L",
+      "source_score_literal": "65-76",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1992-93-032"
+      ],
+      "series_year": 1993,
+      "series_candidates": [
+        {
+          "year": 1993,
+          "result": "L",
+          "score": "65-76",
+          "token": "N",
+          "raw": "L65-76N",
+          "key": "new-mexico",
+          "page": 120,
+          "member": "stage3a1-institutional-direct-series-0012.json",
+          "member_git_blob_sha": "61f4b7d20616677dc4e48cba1bcdb7c33014baa1"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-1993-94-029",
+      "season": "1993-94",
+      "opponent_key": "air-force",
+      "source_literal": "3/9 $Air Force W 72-58",
+      "source_result": "W",
+      "source_score_literal": "72-58",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1993-94-029"
+      ],
+      "series_year": 1994,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1993-94-030",
+      "season": "1993-94",
+      "opponent_key": "fresno-state",
+      "source_literal": "3/10 $Fresno State L 66-88",
+      "source_result": "L",
+      "source_score_literal": "66-88",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1993-94-030"
+      ],
+      "series_year": 1994,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1995-96-028",
+      "season": "1995-96",
+      "opponent_key": "hawai-i",
+      "source_literal": "3/6 $Hawaii !W 77-69",
+      "source_result": "W",
+      "source_score_literal": "77-69",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1995-96-028"
+      ],
+      "series_year": 1996,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1998-99-028",
+      "season": "1998-99",
+      "opponent_key": "smu",
+      "source_literal": "3/2 $SMU L 64-65",
+      "source_result": "L",
+      "source_score_literal": "64-65",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1998-99-028"
+      ],
+      "series_year": 1999,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-1999-00-028",
+      "season": "1999-00",
+      "opponent_key": "fresno-state",
+      "source_literal": "3/9 $at Fresno State L 70-79",
+      "source_result": "L",
+      "source_score_literal": "70-79",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-1999-00-028"
+      ],
+      "series_year": 2000,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "OPPONENT_HOME",
+        "url": "https://gobulldogs.com/sports/mens-basketball/schedule/text/1999-00",
+        "observed_excerpt": "March 9, 2000 | Home | UTEP | Fresno, Calif. (WAC Tournament) | W 79-70; reciprocal exact Home plus UTEP literal at Fresno State.",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "OPPONENT_HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2000-01-029",
+      "season": "2000-01",
+      "opponent_key": "smu",
+      "source_literal": "3/8 $SMU W 74-70",
+      "source_result": "W",
+      "source_score_literal": "74-70",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2000-01-029"
+      ],
+      "series_year": 2001,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2000-01-030",
+      "season": "2000-01",
+      "opponent_key": "tulsa",
+      "source_literal": "3/9 $at Tulsa L 56-59",
+      "source_result": "L",
+      "source_score_literal": "56-59",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2000-01-030"
+      ],
+      "series_year": 2001,
+      "series_candidates": [
+        {
+          "year": 2001,
+          "result": "L",
+          "score": "56-59",
+          "token": "A",
+          "raw": "L56-59A",
+          "key": "tulsa",
+          "page": "123",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "OPPONENT_HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2001-02-032",
+      "season": "2001-02",
+      "opponent_key": "boise-state",
+      "source_literal": "3/5 $Boise State L 72-73 (ot)",
+      "source_result": "L",
+      "source_score_literal": "72-73 (ot)",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2001-02-032"
+      ],
+      "series_year": 2002,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2002-03-029",
+      "season": "2002-03",
+      "opponent_key": "san-jose-state",
+      "source_literal": "3/11 $San Jose State W 86-80",
+      "source_result": "W",
+      "source_score_literal": "86-80",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2002-03-029"
+      ],
+      "series_year": 2003,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2002-03-030",
+      "season": "2002-03",
+      "opponent_key": "tulsa",
+      "source_literal": "3/13 $at Tulsa L 47-81",
+      "source_result": "L",
+      "source_score_literal": "47-81",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2002-03-030"
+      ],
+      "series_year": 2003,
+      "series_candidates": [
+        {
+          "year": 2003,
+          "result": "L",
+          "score": "47-81",
+          "token": "A",
+          "raw": "L47-81A",
+          "key": "tulsa",
+          "page": "123",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "OPPONENT_HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2003-04-029",
+      "season": "2003-04",
+      "opponent_key": "louisiana-tech",
+      "source_literal": "3/11 $Louisiana Tech W 62-55",
+      "source_result": "W",
+      "source_score_literal": "62-55",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2003-04-029"
+      ],
+      "series_year": 2004,
+      "series_candidates": [
+        {
+          "year": 2004,
+          "result": "W",
+          "score": "62-55",
+          "token": "N",
+          "raw": "W62-55N",
+          "key": "louisiana-tech",
+          "page": "119-120",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2003-04-030",
+      "season": "2003-04",
+      "opponent_key": "boise-state",
+      "source_literal": "3/12 $Boise State W 85-73",
+      "source_result": "W",
+      "source_score_literal": "85-73",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2003-04-030"
+      ],
+      "series_year": 2004,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2003-04-031",
+      "season": "2003-04",
+      "opponent_key": "nevada",
+      "source_literal": "3/13 $Nevada L 60-66",
+      "source_result": "L",
+      "source_score_literal": "60-66",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2003-04-031"
+      ],
+      "series_year": 2004,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2004-05-032",
+      "season": "2004-05",
+      "opponent_key": "hawai-i",
+      "source_literal": "3/10 \u00a2vs. Hawaii W 80-62",
+      "source_result": "W",
+      "source_score_literal": "80-62",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2004-05-032"
+      ],
+      "series_year": 2005,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2004-05-033",
+      "season": "2004-05",
+      "opponent_key": "rice",
+      "source_literal": "3/11 \u00a2vs. Rice W 85-77",
+      "source_result": "W",
+      "source_score_literal": "85-77",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2004-05-033"
+      ],
+      "series_year": 2005,
+      "series_candidates": [
+        {
+          "year": 2005,
+          "result": "W",
+          "score": "85-77",
+          "token": "N",
+          "raw": "W85-77N",
+          "key": "rice",
+          "page": "122",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2004-05-034",
+      "season": "2004-05",
+      "opponent_key": "boise-state",
+      "source_literal": "3/12 \u00a2vs. Boise State W 91-78",
+      "source_result": "W",
+      "source_score_literal": "91-78",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2004-05-034"
+      ],
+      "series_year": 2005,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2005-06-028",
+      "season": "2005-06",
+      "opponent_key": "southern-miss",
+      "source_literal": "3/9 \u00a2vs. Southern Miss W 66-47",
+      "source_result": "W",
+      "source_score_literal": "66-47",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2005-06-028"
+      ],
+      "series_year": 2006,
+      "series_candidates": [
+        {
+          "year": 2006,
+          "result": "W",
+          "score": "66-47",
+          "token": "N",
+          "raw": "W66-47N",
+          "key": "southern-miss",
+          "page": "122",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2005-06-029",
+      "season": "2005-06",
+      "opponent_key": "uab",
+      "source_literal": "3/10 \u00a2vs. UAB L 60-63",
+      "source_result": "L",
+      "source_score_literal": "60-63",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2005-06-029"
+      ],
+      "series_year": 2006,
+      "series_candidates": [
+        {
+          "year": 2006,
+          "result": "L",
+          "score": "60-63",
+          "token": "N",
+          "raw": "L60-63N",
+          "key": "uab",
+          "page": "123",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2006-07-031",
+      "season": "2006-07",
+      "opponent_key": "rice",
+      "source_literal": "3/7 vs. Rice\u00a2 L 74-77",
+      "source_result": "L",
+      "source_score_literal": "74-77",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2006-07-031"
+      ],
+      "series_year": 2007,
+      "series_candidates": [
+        {
+          "year": 2007,
+          "result": "L",
+          "score": "74-77",
+          "token": "N",
+          "raw": "L74-77N",
+          "key": "rice",
+          "page": "122",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2007-08-030",
+      "season": "2007-08",
+      "opponent_key": "smu",
+      "source_literal": "3/12 vs. SMU\u00a2 W 71-49",
+      "source_result": "W",
+      "source_score_literal": "71-49",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2007-08-030"
+      ],
+      "series_year": 2008,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2007-08-031",
+      "season": "2007-08",
+      "opponent_key": "houston",
+      "source_literal": "3/13 vs. Houston\u00a2 W 80-77",
+      "source_result": "W",
+      "source_score_literal": "80-77",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2007-08-031"
+      ],
+      "series_year": 2008,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2007-08-032",
+      "season": "2007-08",
+      "opponent_key": "tulsa",
+      "source_literal": "3/14 vs. Tulsa\u00a2 L 62-64 (ot)",
+      "source_result": "L",
+      "source_score_literal": "62-64 (ot)",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2007-08-032"
+      ],
+      "series_year": 2008,
+      "series_candidates": [
+        {
+          "year": 2008,
+          "result": "L",
+          "score": "62-64",
+          "token": "N",
+          "raw": "L62-64N",
+          "key": "tulsa",
+          "page": "123",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2008-09-031",
+      "season": "2008-09",
+      "opponent_key": "houston",
+      "source_literal": "3/12 vs. Houston\u00a2 L 85-89 (ot)",
+      "source_result": "L",
+      "source_score_literal": "85-89 (ot)",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2008-09-031"
+      ],
+      "series_year": 2009,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2009-10-030",
+      "season": "2009-10",
+      "opponent_key": "ucf",
+      "source_literal": "3/11 vs. UCF\u00a2 W 76-54",
+      "source_result": "W",
+      "source_score_literal": "76-54",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2009-10-030"
+      ],
+      "series_year": 2010,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/schedule/2009-10?grid=true",
+        "observed_excerpt": "March 11, 2010 | Neutral | UCF | Tulsa, Okla.",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2009-10-031",
+      "season": "2009-10",
+      "opponent_key": "tulsa",
+      "source_literal": "3/12 vs. Tulsa\u00a2 W 75-61",
+      "source_result": "W",
+      "source_score_literal": "75-61",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2009-10-031"
+      ],
+      "series_year": 2010,
+      "series_candidates": [
+        {
+          "year": 2010,
+          "result": "W",
+          "score": "75-61",
+          "token": "N",
+          "raw": "W75-61N",
+          "key": "tulsa",
+          "page": "123",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/schedule/2009-10?grid=true",
+        "observed_excerpt": "March 12, 2010 | Neutral | Tulsa | Tulsa, Okla.",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2009-10-032",
+      "season": "2009-10",
+      "opponent_key": "houston",
+      "source_literal": "3/13 vs. Houston\u00a2 L 73-81",
+      "source_result": "L",
+      "source_score_literal": "73-81",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2009-10-032"
+      ],
+      "series_year": 2010,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2010-11-032",
+      "season": "2010-11",
+      "opponent_key": "marshall",
+      "source_literal": "3/10 vs. Marshall\u00a2 W 77-65",
+      "source_result": "W",
+      "source_score_literal": "77-65",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2010-11-032"
+      ],
+      "series_year": 2011,
+      "series_candidates": [
+        {
+          "year": 2011,
+          "result": "W",
+          "score": "77-65",
+          "token": "N",
+          "raw": "W77-65N",
+          "key": "marshall",
+          "page": "120",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/marshall-university/70",
+        "observed_excerpt": "March 10, 2011 | Neutral El Paso, Texas | W 77-65; exact explicit designation confirms N even though UTEP hosted tournament.",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2010-11-033",
+      "season": "2010-11",
+      "opponent_key": "tulsa",
+      "source_literal": "3/11 vs. Tulsa\u00a2 W 66-54",
+      "source_result": "W",
+      "source_score_literal": "66-54",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2010-11-033"
+      ],
+      "series_year": 2011,
+      "series_candidates": [
+        {
+          "year": 2011,
+          "result": "W",
+          "score": "66-54",
+          "token": "H",
+          "raw": "W66-54H",
+          "key": "tulsa",
+          "page": "123",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2010-11-034",
+      "season": "2010-11",
+      "opponent_key": "memphis",
+      "source_literal": "3/12 vs. Memphis\u00a2 L 66-67",
+      "source_result": "L",
+      "source_score_literal": "66-67",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2010-11-034"
+      ],
+      "series_year": 2011,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2011-12-031",
+      "season": "2011-12",
+      "opponent_key": "houston",
+      "source_literal": "3/7 vs. Houston\u00a2 W 67-62 (ot)",
+      "source_result": "W",
+      "source_score_literal": "67-62 (ot)",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2011-12-031"
+      ],
+      "series_year": 2012,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/houston/54",
+        "observed_excerpt": "March 7, 2012 | Neutral Memphis, Tenn.",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2011-12-032",
+      "season": "2011-12",
+      "opponent_key": "memphis",
+      "source_literal": "3/8 at Memphis\u00a2 L 47-65",
+      "source_result": "L",
+      "source_score_literal": "47-65",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2011-12-032"
+      ],
+      "series_year": 2012,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "OPPONENT_HOME",
+        "url": "https://conferenceusa.com/stats.aspx?path=mbball&year=2011",
+        "observed_excerpt": "03/08/2012 | at Memphis | L 47-65; target literal at Memphis; UTEP tournament preview confirms Memphis host.",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "OPPONENT_HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2012-13-031",
+      "season": "2012-13",
+      "opponent_key": "houston",
+      "source_literal": "3/14 vs. Houston\u00a2 W 80-69",
+      "source_result": "W",
+      "source_score_literal": "80-69",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2012-13-031"
+      ],
+      "series_year": 2013,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2012-13-032",
+      "season": "2012-13",
+      "opponent_key": "southern-miss",
+      "source_literal": "3/15 vs. Southern Miss\u00a2 L 67-85",
+      "source_result": "L",
+      "source_score_literal": "67-85",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2012-13-032"
+      ],
+      "series_year": 2013,
+      "series_candidates": [
+        {
+          "year": 2013,
+          "result": "L",
+          "score": "67-85",
+          "token": "N",
+          "raw": "L67-85N",
+          "key": "southern-miss",
+          "page": "122",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2013-14-032",
+      "season": "2013-14",
+      "opponent_key": "east-carolina",
+      "source_literal": "3/12 East Carolina\u00a2 W 77-68",
+      "source_result": "W",
+      "source_score_literal": "77-68",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2013-14-032"
+      ],
+      "series_year": 2014,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/schedule/2013-14?grid=true",
+        "observed_excerpt": "March 12, 2014 | Neutral | East Carolina | Don Haskins Center | W, 77-68",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2013-14-033",
+      "season": "2013-14",
+      "opponent_key": "southern-miss",
+      "source_literal": "3/13 Southern Miss\u00a2 L 56-64",
+      "source_result": "L",
+      "source_score_literal": "56-64",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2013-14-033"
+      ],
+      "series_year": 2014,
+      "series_candidates": [
+        {
+          "year": 2014,
+          "result": "L",
+          "score": "56-64",
+          "token": "N",
+          "raw": "L56-64N",
+          "key": "southern-miss",
+          "page": "122",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/southern-miss/133",
+        "observed_excerpt": "March 13, 2014 | Neutral Don Haskins Center | L 56-64",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2014-15-031",
+      "season": "2014-15",
+      "opponent_key": "florida-international",
+      "source_literal": "3/12 vs. FIU\u00a2 W 83-71",
+      "source_result": "W",
+      "source_score_literal": "83-71",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2014-15-031"
+      ],
+      "series_year": 2015,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/schedule/2014-15?grid=true",
+        "observed_excerpt": "March 12, 2015 | Neutral | FIU (Conference USA Quarterfinals) | Birmingham, Ala.",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2014-15-032",
+      "season": "2014-15",
+      "opponent_key": "middle-tennessee",
+      "source_literal": "3/13 vs. Middle Tennessee\u00a2 L 50-53",
+      "source_result": "L",
+      "source_score_literal": "50-53",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2014-15-032"
+      ],
+      "series_year": 2015,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2015-16-032",
+      "season": "2015-16",
+      "opponent_key": "florida-international",
+      "source_literal": "3/9 FIU\u00a2 W 85-77",
+      "source_result": "W",
+      "source_score_literal": "85-77",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2015-16-032"
+      ],
+      "series_year": 2016,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/fiu/214",
+        "observed_excerpt": "March 9, 2016 | Neutral Birmingham, Ala.",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2015-16-033",
+      "season": "2015-16",
+      "opponent_key": "marshall",
+      "source_literal": "3/10 Marshall\u00a2 L 85-87",
+      "source_result": "L",
+      "source_score_literal": "85-87",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2015-16-033"
+      ],
+      "series_year": 2016,
+      "series_candidates": [
+        {
+          "year": 2016,
+          "result": "L",
+          "score": "85-87",
+          "token": "N",
+          "raw": "L85-87N",
+          "key": "marshall",
+          "page": "120",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2016-17-031",
+      "season": "2016-17",
+      "opponent_key": "rice",
+      "source_literal": "3/9 vs. Rice\u00a2 W 86-76",
+      "source_result": "W",
+      "source_score_literal": "86-76",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2016-17-031"
+      ],
+      "series_year": 2017,
+      "series_candidates": [
+        {
+          "year": 2017,
+          "result": "W",
+          "score": "86-76",
+          "token": "N",
+          "raw": "W86-76N",
+          "key": "rice",
+          "page": "122",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2016-17-032",
+      "season": "2016-17",
+      "opponent_key": "middle-tennessee",
+      "source_literal": "3/10 vs. Middle Tennessee\u00a2 L 56-82",
+      "source_result": "L",
+      "source_score_literal": "56-82",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2016-17-032"
+      ],
+      "series_year": 2017,
+      "series_candidates": [],
+      "external_evidence": null,
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH"
+    },
+    {
+      "game_id": "UTEP-2017-18-031",
+      "season": "2017-18",
+      "opponent_key": "utsa",
+      "source_literal": "3/7 vs. UTSA\u00a2 L 58-71",
+      "source_result": "L",
+      "source_score_literal": "58-71",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2017-18-031"
+      ],
+      "series_year": 2018,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/schedule/2017-18?grid=true",
+        "observed_excerpt": "March 7, 2018 | Neutral | UTSA | Frisco, TX | L, 58-71",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2019-20-032",
+      "season": "2019-20",
+      "opponent_key": "marshall",
+      "source_literal": "3/11 vs. Marshall $ L 78-86",
+      "source_result": "L",
+      "source_score_literal": "78-86",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2019-20-032"
+      ],
+      "series_year": 2020,
+      "series_candidates": [
+        {
+          "year": 2020,
+          "result": "L",
+          "score": "78-86",
+          "token": "N",
+          "raw": "L78-86N",
+          "key": "marshall",
+          "page": "120",
+          "member": "stage3a1-institutional-direct-series-0013.json",
+          "member_git_blob_sha": "341fac3ab4625b593b2f262cb54a5813d65c614b"
+        }
+      ],
+      "external_evidence": null,
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2020-21-024",
+      "season": "2020-21",
+      "opponent_key": "florida-atlantic",
+      "source_literal": "3/10 vs. Florida Atlantic $ L 70-76",
+      "source_result": "L",
+      "source_score_literal": "70-76",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2020-21-024"
+      ],
+      "series_year": 2021,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/florida-atlantic-university/215",
+        "observed_excerpt": "March 10, 2021 | Neutral Frisco, Texas | L 70-76",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2021-22-031",
+      "season": "2021-22",
+      "opponent_key": "old-dominion",
+      "source_literal": "3/9 vs. Old Dominion$ W 74-64",
+      "source_result": "W",
+      "source_score_literal": "74-64",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2021-22-031"
+      ],
+      "series_year": 2022,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/old-dominion-university/234",
+        "observed_excerpt": "March 9, 2022 | Neutral Frisco, Texas | W 74-64",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2021-22-032",
+      "season": "2021-22",
+      "opponent_key": "middle-tennessee",
+      "source_literal": "3/10 vs. Middle Tennessee$ L 59-66 (ot)",
+      "source_result": "L",
+      "source_score_literal": "59-66 (ot)",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2021-22-032"
+      ],
+      "series_year": 2022,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/middle-tennessee/92",
+        "observed_excerpt": "March 10, 2022 | Neutral Frisco, Texas | L 59-66",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2022-23-032",
+      "season": "2022-23",
+      "opponent_key": "western-kentucky",
+      "source_literal": "3/8 vs. WKU$ L 67-73",
+      "source_result": "L",
+      "source_score_literal": "67-73",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2022-23-032"
+      ],
+      "series_year": 2023,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/schedule/2022-23?grid=true",
+        "observed_excerpt": "March 8, 2023 | Neutral | WKU | Frisco, Texas | L, 67-73",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2024-25-032",
+      "season": "2024-25",
+      "opponent_key": "sam-houston",
+      "source_literal": "3/11 vs. Sam Houston # W 79-65",
+      "source_result": "W",
+      "source_score_literal": "79-65",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2024-25-032"
+      ],
+      "series_year": 2025,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/schedule/2024-25?grid=true",
+        "observed_excerpt": "March 11, 2025 | Neutral | Sam Houston | Huntsville, Ala.; official recap 79-65 confirms game.",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    },
+    {
+      "game_id": "UTEP-2024-25-033",
+      "season": "2024-25",
+      "opponent_key": "liberty",
+      "source_literal": "3/12 vs. Liberty # L 60-81",
+      "source_result": "L",
+      "source_score_literal": "60-81",
+      "inherited_site_type": "UNKNOWN",
+      "target_score_match_game_ids": [
+        "UTEP-2024-25-033"
+      ],
+      "series_year": 2025,
+      "series_candidates": [],
+      "external_evidence": {
+        "site_type": "NEUTRAL",
+        "url": "https://utepminers.com/sports/mens-basketball/schedule/2024-25?grid=true",
+        "observed_excerpt": "March 12, 2025 | Neutral | Liberty | Huntsville, Ala.",
+        "retrieval": "indexed institutional source text; direct page retrieval unavailable for some"
+      },
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN"
+    }
+  ],
+  "unchanged_fields": [
+    "game_type",
+    "score",
+    "date",
+    "opponent",
+    "exact site"
+  ],
+  "remaining_1943_building": {
+    "game_id": "UTEP-1942-43-016",
+    "status": "ACTIVE_EXACT_BUILDING_RESEARCH",
+    "searches": [
+      "1943 February 19 Arizona Texas Mines Border conference basketball tournament Albuquerque gym venue",
+      "Border Conference tournament Albuquerque 1943 gym basketball February",
+      "Texas Mines Arizona Albuquerque 1943 basketball tournament gymnasium"
+    ],
+    "leads": [
+      "https://newspaperarchive.com/lubbock-avalanche-journal-dec-01-1942-p-5/",
+      "https://newspapers.swco.ttu.edu/bitstreams/b2465b47-7bb3-47b9-bd99-4afd8bb21332/download#page=3"
+    ],
+    "disposition": "No reliable exact building found; newspaper PDF search hit only, not treated as examined or authoritative building evidence. No exhaustion certification."
+  }
+}
