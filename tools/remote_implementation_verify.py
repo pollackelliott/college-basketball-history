@@ -27,6 +27,7 @@ from remote_implementation_control import (
     OP_STAGE2_SEALED_APPLY,
     OP_RELEASE_READINESS,
     OP_RELEASE_PRESENTATION_REFRESH,
+    OP_UNPUBLISHED_SEAL_SUPERSESSION,
     OP_RELEASE_PREVIEW_VERIFY,
     OP_RELEASE_GATE2_APPROVAL,
     OP_RELEASE_PRODUCTION_PROOF,
@@ -2856,6 +2857,9 @@ def main() -> int:
             return verify_exact_production(live_main, control_head, state)
         if last.get("operation") == OP_RELEASE_PREVIEW_VERIFY:
             return verify_release_preview(live_main, control_head, state)
+        if last.get("operation") == OP_UNPUBLISHED_SEAL_SUPERSESSION:
+            from remote_implementation_unpublished_seal_transaction import fresh_verify
+            return fresh_verify(live_main, control_head, state, diag=DIAG / "unpublished-seal")
         if last.get("operation") == OP_RELEASE_PRESENTATION_REFRESH:
             return verify_presentation_refresh_equivalence(
                 live_main, control_head, state,
