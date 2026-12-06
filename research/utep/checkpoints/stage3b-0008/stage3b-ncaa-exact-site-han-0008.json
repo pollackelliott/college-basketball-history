@@ -1,0 +1,814 @@
+{
+  "kind": "UTEP_STAGE3B_NCAA_EXACT_SITE_HAN_0008",
+  "school_key": "utep",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage3b-0007",
+  "parent_commit": "fb9ac57d3ca8ca1304d28992443a9d0fb747be1e",
+  "authoritative_handoff_git_blob_sha": "88768c4195fab955857144a4401c14a5d4d27092",
+  "scope": "All remaining 16 NCAA games 1984–2010. Prior 14-game overlay and 79 conference-tournament decisions preserved.",
+  "site_and_han_decisions": [
+    {
+      "game_id": "UTEP-1983-84-031",
+      "game_type": "NCAA",
+      "date": "1984-03-17",
+      "opponent_key": "unlv",
+      "score": "60-73",
+      "source_date_literal": "3/17",
+      "source_opponent_literal": "^[13] UNLV",
+      "source_page": "131",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "jon-m-huntsman-center",
+      "venue_id": "VEN-000097",
+      "venue": "Jon M. Huntsman Center",
+      "city": "Salt Lake City",
+      "state": "UT",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact published reciprocal NEUTRAL, matched by canonical opponent/date/inverted score.",
+      "venue_basis": "Exact accepted reciprocal site plus target NCAA edition/date/score/locality.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/unlv/source-games.csv",
+        "git_blob_sha": "45841286ad5f9644b7ef8d349e7f360b56e8f840",
+        "source_game_id": "unlv-1983-84-034",
+        "observed_raw_text_excerpt": "M 7 UTEP (4) W 73- 60",
+        "date": "1984-03-17",
+        "site_type": "NEUTRAL",
+        "venue": "Jon M. Huntsman Center",
+        "city": "Salt Lake City",
+        "state": "UT",
+        "team_score": 73,
+        "opponent_score": 60
+      }
+    },
+    {
+      "game_id": "UTEP-1984-85-031",
+      "game_type": "NCAA",
+      "date": "1985-03-15",
+      "opponent_key": "tulsa",
+      "score": "79-75",
+      "source_date_literal": "3/15",
+      "source_opponent_literal": "^[18] Tulsa",
+      "source_page": "132",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "the-pit",
+      "venue_id": "VEN-000208",
+      "venue": "The Pit",
+      "city": "Albuquerque",
+      "state": "NM",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Explicit target institutional neutral classification in 2006 Tulsa notes.",
+      "venue_basis": "Same NCAA edition/region/locality and contiguous first/second-round pod supported by exact NC State reciprocal and exact Tulsa game arena corroboration.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        },
+        {
+          "url": "https://utepminers.com/story.aspx?file_date=3-8-2006&filename=Miners_Begin_C_USA_Title_Quest_on_Thursday",
+          "observed": "Target institutional notes explicitly describe the 1985 NCAA Tulsa win as neutral."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1985-schedule.html",
+          "observed": "Exact date/result at University Arena; corroborates same edition and site as NC State next round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1984-85-032",
+      "game_type": "NCAA",
+      "date": "1985-03-17",
+      "opponent_key": "nc-state",
+      "score": "73-86",
+      "source_date_literal": "3/17",
+      "source_opponent_literal": "^[16] North Carolina St.",
+      "source_page": "132",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "the-pit",
+      "venue_id": "VEN-000208",
+      "venue": "The Pit",
+      "city": "Albuquerque",
+      "state": "NM",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact published reciprocal NEUTRAL, matched by canonical opponent/date/inverted score.",
+      "venue_basis": "Exact accepted reciprocal site plus target NCAA edition/date/score/locality.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/nc-state/source-games.csv",
+        "git_blob_sha": "ecdd47b9cdd1057cfc8d014c4c615b750001e16a",
+        "source_game_id": "NCS-STG1-01710",
+        "observed_raw_text_excerpt": "3/17/85 vs. UTEP (16,NR) W , 86-73",
+        "date": "1985-03-17",
+        "site_type": "NEUTRAL",
+        "venue": "The Pit",
+        "city": "Albuquerque",
+        "state": "NM",
+        "team_score": 86,
+        "opponent_score": 73
+      }
+    },
+    {
+      "game_id": "UTEP-1985-86-033",
+      "game_type": "NCAA",
+      "date": "1986-03-13",
+      "opponent_key": "bradley",
+      "score": "65-83",
+      "source_date_literal": "3/13",
+      "source_opponent_literal": "^[14] Bradley",
+      "source_page": "132",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "dee-events-center",
+      "venue_id": "VEN-000054",
+      "venue": "Dee Events Center",
+      "city": "Ogden",
+      "state": "UT",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Bradley official season record distinguishes vs from home and at; neutral totals; exact match.",
+      "venue_basis": "Target NCAA results + host facility 1986 first/second-round evidence.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        },
+        {
+          "url": "https://static.bradleybraves.com/custompages/pdf9/958739.pdf?atclid=205718687&db_lang=c&db_oem_id=3400&spid=1498&spsid=608647#page=198",
+          "observed": "Visually verified p198 exact reciprocal 3/13/1986 vs UTEP W83-65, Ogden; season notation and neutral totals independently distinguish vs from at and home."
+        },
+        {
+          "url": "https://static.weberstatesports.com/custompages/facilities/dee-events-center.html",
+          "observed": "Host facility history specifically identifies Dee Events Center as 1986 first/second-round host."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1986-87-031",
+      "game_type": "NCAA",
+      "date": "1987-03-13",
+      "opponent_key": "arizona",
+      "score": "98-91 (ot)",
+      "source_date_literal": "3/13",
+      "source_opponent_literal": "^at Arizona",
+      "source_page": "132",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "mckale-center",
+      "venue_id": "VEN-000127",
+      "venue": "McKale Center",
+      "city": "Tucson",
+      "state": "AZ",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact reciprocal SOURCE_PROGRAM_HOME plus explicit target retrospective Arizona home court; target literal at Arizona.",
+      "venue_basis": "Exact accepted reciprocal site plus target NCAA edition/date/score/locality.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        },
+        {
+          "url": "https://utepminers.com/news/2020/4/17/general-gecu-presents-jon-teichers-top-10-moments",
+          "observed": "Target institutional retrospective explicitly describes Arizona home court."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/arizona/source-games.csv",
+        "git_blob_sha": "8d9847cf49d06030692be05da50327db373348b7",
+        "source_game_id": "ARIZ-STG1-01017",
+        "observed_raw_text_excerpt": "M13 UTEP (4) (ot) L 91-98",
+        "date": "1987-03-13",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "venue": "McKale Center",
+        "city": "Tucson",
+        "state": "AZ",
+        "team_score": 91,
+        "opponent_score": 98
+      }
+    },
+    {
+      "game_id": "UTEP-1986-87-032",
+      "game_type": "NCAA",
+      "date": "1987-03-15",
+      "opponent_key": "iowa",
+      "score": "82-84",
+      "source_date_literal": "3/15",
+      "source_opponent_literal": "^[6] Iowa",
+      "source_page": "132",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "mckale-center",
+      "venue_id": "VEN-000127",
+      "venue": "McKale Center",
+      "city": "Tucson",
+      "state": "AZ",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact published reciprocal NEUTRAL, matched by canonical opponent/date/inverted score.",
+      "venue_basis": "Exact accepted reciprocal site plus target NCAA edition/date/score/locality.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/iowa/source-games.csv",
+        "git_blob_sha": "0085e8a0a0142b598015440952c3422f4e10c1dd",
+        "source_game_id": "IOWARAW-01774",
+        "observed_raw_text_excerpt": "3/15 6/-- vs. UTEP (n) W, 84-82",
+        "date": "1987-03-15",
+        "site_type": "NEUTRAL",
+        "venue": "McKale Center",
+        "city": "Tucson",
+        "state": "AZ",
+        "team_score": 84,
+        "opponent_score": 82
+      }
+    },
+    {
+      "game_id": "UTEP-1987-88-033",
+      "game_type": "NCAA",
+      "date": "1988-03-18",
+      "opponent_key": "seton-hall",
+      "score": "64-80",
+      "source_date_literal": "3/18",
+      "source_opponent_literal": "^Seton Hall",
+      "source_page": "132",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "pauley-pavilion",
+      "venue_id": "VEN-000161",
+      "venue": "Pauley Pavilion",
+      "city": "Los Angeles",
+      "state": "CA",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact published reciprocal NEUTRAL, matched by canonical opponent/date/inverted score.",
+      "venue_basis": "Exact accepted reciprocal site plus target NCAA edition/date/score/locality.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/seton-hall/source-games.csv",
+        "git_blob_sha": "30298fe6b1d826777de724d493ad1bcaa4cd7a69",
+        "source_game_id": "SHU-S1-01610",
+        "observed_raw_text_excerpt": "3/18 vs. UTEP & W 80-64",
+        "date": "1988-03-18",
+        "site_type": "NEUTRAL",
+        "venue": "Pauley Pavilion",
+        "city": "Los Angeles",
+        "state": "CA",
+        "team_score": 80,
+        "opponent_score": 64
+      }
+    },
+    {
+      "game_id": "UTEP-1988-89-032",
+      "game_type": "NCAA",
+      "date": "1989-03-17",
+      "opponent_key": "lsu",
+      "score": "85-74",
+      "source_date_literal": "3/17",
+      "source_opponent_literal": "^LSU",
+      "source_page": "132",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "mckale-center",
+      "venue_id": "VEN-000127",
+      "venue": "McKale Center",
+      "city": "Tucson",
+      "state": "AZ",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact published reciprocal NEUTRAL, matched by canonical opponent/date/inverted score.",
+      "venue_basis": "Exact accepted reciprocal site plus target NCAA edition/date/score/locality.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/lsu/source-games.csv",
+        "git_blob_sha": "9a0c782d896e3fc8d5bf649457df4033c6dbb75e",
+        "source_game_id": "LSURAW-01808",
+        "observed_raw_text_excerpt": "3-17 UTEP-80 N L, 74-85",
+        "date": "1989-03-17",
+        "site_type": "NEUTRAL",
+        "venue": "McKale Center",
+        "city": "Tucson",
+        "state": "AZ",
+        "team_score": 74,
+        "opponent_score": 85
+      }
+    },
+    {
+      "game_id": "UTEP-1988-89-033",
+      "game_type": "NCAA",
+      "date": "1989-03-19",
+      "opponent_key": "indiana",
+      "score": "69-92",
+      "source_date_literal": "3/19",
+      "source_opponent_literal": "^[8] Indiana",
+      "source_page": "132",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "mckale-center",
+      "venue_id": "VEN-000127",
+      "venue": "McKale Center",
+      "city": "Tucson",
+      "state": "AZ",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact published reciprocal NEUTRAL, matched by canonical opponent/date/inverted score.",
+      "venue_basis": "Exact accepted reciprocal site plus target NCAA edition/date/score/locality.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/indiana/source-games.csv",
+        "git_blob_sha": "c768ed38fbb578b484280e57a157c1525b2b139f",
+        "source_game_id": "IURAW-01907",
+        "observed_raw_text_excerpt": "M. 19 vs.Texas-El Paso # W 92-69",
+        "date": "1989-03-19",
+        "site_type": "NEUTRAL",
+        "venue": "McKale Center",
+        "city": "Tucson",
+        "state": "AZ",
+        "team_score": 92,
+        "opponent_score": 69
+      }
+    },
+    {
+      "game_id": "UTEP-1989-90-032",
+      "game_type": "NCAA",
+      "date": "1990-03-16",
+      "opponent_key": "minnesota",
+      "score": "61-64 (ot)",
+      "source_date_literal": "3/16",
+      "source_opponent_literal": "^[20] Minnesota",
+      "source_page": "132",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "richmond-coliseum",
+      "venue_id": "VEN-000175",
+      "venue": "Richmond Coliseum",
+      "city": "Richmond",
+      "state": "VA",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact reciprocal official schedule Neutral and accepted published reciprocal NEUTRAL; conflicting building overridden by official box score.",
+      "venue_basis": "Exact official reciprocal box score overrides inconsistent curated reciprocal site.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        },
+        {
+          "url": "https://gophersports.com/documents/download/2018/5/21/_minn_m_baskbl_2012_13_release__release_20130323aaa.pdf#page=12",
+          "observed": "Visually verified exact March 16 1990 NCAA first-round box score heading Richmond Coliseum, Richmond VA, 64-61 OT."
+        },
+        {
+          "url": "https://gophersports.com/sports/mens-basketball/schedule/text/1989-90",
+          "observed": "Official reciprocal schedule explicitly neutral, March 16, Richmond VA."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/minnesota/source-games.csv",
+        "git_blob_sha": "548ec6ad59b35b32fced661da5684b97ba65a5c8",
+        "source_game_id": "MINRAW-01915",
+        "observed_raw_text_excerpt": "3/16 W 64-61 (OT) Texas-El Paso# 20/-",
+        "date": "1990-03-16",
+        "site_type": "NEUTRAL",
+        "venue": "Williams Arena",
+        "city": "Minneapolis",
+        "state": "MN",
+        "team_score": 64,
+        "opponent_score": 61
+      }
+    },
+    {
+      "game_id": "UTEP-1991-92-032",
+      "game_type": "NCAA",
+      "date": "1992-03-20",
+      "opponent_key": "evansville",
+      "score": "55-50",
+      "source_date_literal": "3/20",
+      "source_opponent_literal": "^Evansville",
+      "source_page": "133",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "university-of-dayton-arena",
+      "venue_id": "VEN-000221",
+      "venue": "University of Dayton Arena",
+      "city": "Dayton",
+      "state": "OH",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target opponent-series exact 1992 W55-50 N.",
+      "venue_basis": "Target edition/round/date/locality, NCAA site register and exact game arena corroboration.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf",
+          "observed": "Individual series Evansville: 1992 W55-50 N."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf#page=11",
+          "observed": "NCAA Ohio tournament facility register University of Dayton Arena."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1992-schedule.html",
+          "observed": "Exact March 20 and March 22 tournament games at University of Dayton Arena, neutral."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1991-92-033",
+      "game_type": "NCAA",
+      "date": "1992-03-22",
+      "opponent_key": "kansas",
+      "score": "66-60",
+      "source_date_literal": "3/22",
+      "source_opponent_literal": "^[2] Kansas",
+      "source_page": "133",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "university-of-dayton-arena",
+      "venue_id": "VEN-000221",
+      "venue": "University of Dayton Arena",
+      "city": "Dayton",
+      "state": "OH",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact published reciprocal NEUTRAL, matched by canonical opponent/date/inverted score.",
+      "venue_basis": "Target edition/round/date/locality, NCAA site register and exact game arena corroboration.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf#page=11",
+          "observed": "NCAA Ohio tournament facility register University of Dayton Arena."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1992-schedule.html",
+          "observed": "Exact March 22 Kansas game at University of Dayton Arena, neutral."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/kansas/source-games.csv",
+        "git_blob_sha": "0ea0407411ad5d0b62d1a2f92fdcc4e45ab3157c",
+        "source_game_id": "KURAW-02167",
+        "observed_raw_text_excerpt": "M22 #2 UTEP . . . . . . . . . . . . . . . Dayton, Ohio . . . . . . . . . . . . . . . . L . . . . . 60-66 29-7 | BIG EIGHT CHAMPIONS | NCAA MIDWEST REGION CHAMPIONS",
+        "date": "1992-03-22",
+        "site_type": "NEUTRAL",
+        "venue": "",
+        "city": "Dayton",
+        "state": "OH",
+        "team_score": 60,
+        "opponent_score": 66
+      }
+    },
+    {
+      "game_id": "UTEP-1991-92-034",
+      "game_type": "NCAA",
+      "date": "1992-03-27",
+      "opponent_key": "cincinnati",
+      "score": "67-69",
+      "source_date_literal": "3/27",
+      "source_opponent_literal": "+[12] Cincinnati",
+      "source_page": "133",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "kemper-arena",
+      "venue_id": "VEN-000099",
+      "venue": "Kemper Arena",
+      "city": "Kansas City",
+      "state": "MO",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact published reciprocal NEUTRAL, matched by canonical opponent/date/inverted score.",
+      "venue_basis": "Exact accepted reciprocal site plus target NCAA edition/date/score/locality.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/cincinnati/source-games.csv",
+        "git_blob_sha": "bdd29b77340fed68ad20d7ef5aab36a329563be8",
+        "source_game_id": "CIN-STG1-01924",
+        "observed_raw_text_excerpt": "27 Texas-El Paso W 69-67 N - 12",
+        "date": "1992-03-27",
+        "site_type": "NEUTRAL",
+        "venue": "Kemper Arena",
+        "city": "Kansas City",
+        "state": "MO",
+        "team_score": 69,
+        "opponent_score": 67
+      }
+    },
+    {
+      "game_id": "UTEP-2003-04-032",
+      "game_type": "NCAA",
+      "date": "2004-03-18",
+      "opponent_key": "maryland",
+      "score": "83-86",
+      "source_date_literal": "3/18",
+      "source_opponent_literal": "^Maryland",
+      "source_page": "135",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "ball-arena",
+      "venue_id": "VEN-000018",
+      "venue": "Ball Arena",
+      "city": "Denver",
+      "state": "CO",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact published reciprocal NEUTRAL, matched by canonical opponent/date/inverted score.",
+      "venue_basis": "Exact accepted reciprocal site plus target NCAA edition/date/score/locality.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        },
+        {
+          "url": "https://www.ballarena.com/arena-information/about-ball-arena/",
+          "observed": "Official operator establishes Pepsi Center opened 1999 and renamed Ball Arena in 2020."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/maryland/source-games.csv",
+        "git_blob_sha": "415ac089f39211f70de6c5248733a6e321db2d14",
+        "source_game_id": "MDRAW-02138",
+        "observed_raw_text_excerpt": "M18 [19] UTEP 4 W 86-83",
+        "date": "2004-03-18",
+        "site_type": "NEUTRAL",
+        "venue": "Ball Arena",
+        "city": "Denver",
+        "state": "CO",
+        "team_score": 86,
+        "opponent_score": 83
+      }
+    },
+    {
+      "game_id": "UTEP-2004-05-035",
+      "game_type": "NCAA",
+      "date": "2005-03-17",
+      "opponent_key": "utah",
+      "score": "54-60",
+      "source_date_literal": "3/17",
+      "source_opponent_literal": "#vs. [18] Utah",
+      "source_page": "135",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "mckale-center",
+      "venue_id": "VEN-000127",
+      "venue": "McKale Center",
+      "city": "Tucson",
+      "state": "AZ",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact published reciprocal NEUTRAL, matched by canonical opponent/date/inverted score.",
+      "venue_basis": "Exact accepted reciprocal site plus target NCAA edition/date/score/locality.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/utah/source-games.csv",
+        "git_blob_sha": "49705d1eb85171019b0d66cb9095bd523e3e0f5a",
+        "source_game_id": "UTA-S1-02370",
+        "observed_raw_text_excerpt": "03/17 vs . UTEP W 60-54",
+        "date": "2005-03-17",
+        "site_type": "NEUTRAL",
+        "venue": "McKale Center",
+        "city": "Tucson",
+        "state": "AZ",
+        "team_score": 60,
+        "opponent_score": 54
+      }
+    },
+    {
+      "game_id": "UTEP-2009-10-033",
+      "game_type": "NCAA",
+      "date": "2010-03-18",
+      "opponent_key": "butler",
+      "score": "59-77",
+      "source_date_literal": "3/18",
+      "source_opponent_literal": "vs. Butler#",
+      "source_page": "136",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "sap-center",
+      "venue_id": "VEN-000183",
+      "venue": "SAP Center",
+      "city": "San Jose",
+      "state": "CA",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact published reciprocal NEUTRAL, matched by canonical opponent/date/inverted score.",
+      "venue_basis": "Exact reciprocal HP Pavilion; operator confirms same physical identity as SAP Center.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77",
+          "observed": "Target NCAA results exact date/score/opponent and round locality."
+        },
+        {
+          "url": "https://butlersports.com/news/2010/3/23/3_23_2010_1851.aspx?path=mbball",
+          "observed": "Contemporaneous Butler NCAA notes establish first round UTEP game at HP Pavilion."
+        },
+        {
+          "url": "https://www.nhl.com/sharks/news/25-years-of-sap-center-300278130",
+          "observed": "Official operator history establishes HP Pavilion and SAP Center as successive names of same arena."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/butler/source-games.csv",
+        "git_blob_sha": "ae51fe3c5c16697bf1d26893b3a3a093082c87a8",
+        "source_game_id": "BUTRAW-02429",
+        "observed_raw_text_excerpt": "M18  vs. #25 UTEP&             W, 77-59",
+        "date": "2010-03-18",
+        "site_type": "NEUTRAL",
+        "venue": "HP Pavilion",
+        "city": "San Jose",
+        "state": "CA",
+        "team_score": 77,
+        "opponent_score": 59
+      }
+    }
+  ],
+  "remaining_ncaa_game_ids": [],
+  "cross_field_challenges": [
+    {
+      "game_id": "UTEP-1989-90-032",
+      "field": "venue/locality",
+      "prior_reciprocal": "Williams Arena, Minneapolis, MN",
+      "accepted": "Richmond Coliseum, Richmond, VA",
+      "status": "TARGET_RESEARCH_ADJUDICATED",
+      "basis": "Target NCAA results and exact Minnesota official box score and neutral schedule agree; preserve conflicting published source row; no cross-school mutation.",
+      "sources": [
+        "https://gophersports.com/documents/download/2018/5/21/_minn_m_baskbl_2012_13_release__release_20130323aaa.pdf#page=12",
+        "https://gophersports.com/sports/mens-basketball/schedule/text/1989-90",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2023/11/1/2023-24MBB_RecordBook.pdf#page=77"
+      ]
+    },
+    {
+      "game_id": "UTEP-1983-84-031",
+      "field": "date",
+      "prior": "1984-03-17",
+      "reciprocal_raw": "M 7",
+      "status": "RETAIN_ACCEPTED",
+      "basis": "Target official NCAA table exact date March 17; reciprocal curated date March 17 matches. Preserve raw literal rather than interpreting it as new date."
+    }
+  ],
+  "limitations": [
+    "Screenshot retrieval succeeded for Minnesota box score and Bradley record book; unavailable for UTEP record book and NCAA site register, indexed text used.",
+    "NCAA site and H/A/N evidence complete across two overlays; final ledger write-through, authoring tables and permanent Stage 4 preflight pending.",
+    "Inherited 1966 Oklahoma City date challenge, 2007 Texas A&M-Corpus Christi score challenge, Arizona 1943 building residual unchanged."
+  ]
+}

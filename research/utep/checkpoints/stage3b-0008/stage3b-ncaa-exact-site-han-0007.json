@@ -1,0 +1,863 @@
+{
+  "kind": "UTEP_STAGE3B_NCAA_EXACT_SITE_HAN_0007",
+  "school_key": "utep",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage3b-0006",
+  "parent_commit": "387ff5b8200120ec95e884630364c280132be1b5",
+  "authoritative_handoff_git_blob_sha": "88768c4195fab955857144a4401c14a5d4d27092",
+  "scope": "First 14 NCAA games, 1963–1975, including all five 1966 title-run games; conference decisions unchanged.",
+  "site_and_han_decisions": [
+    {
+      "game_id": "UTEP-1962-63-026",
+      "date": "1963-03-09",
+      "opponent_key": "texas",
+      "score": "47-65",
+      "source_date_literal": "3/9",
+      "source_opponent_literal": "^Texas",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "lubbock-municipal-coliseum",
+      "venue_id": "VEN-000119",
+      "venue": "Lubbock Municipal Coliseum",
+      "city": "Lubbock",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. Published reciprocal curated NEUTRAL agrees.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1963 Midwest first round; 1966 Midwest regional at Lubbock Memorial Coliseum"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Lubbock Memorial Coliseum"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "texas 1962-63 47-65",
+        "classification": "N"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/texas/source-games.csv",
+        "git_blob_sha": "6216b763277e171889672e53b4978901f2e14313",
+        "source_game_id": "TEXRAW-01166",
+        "observed_raw_text_excerpt": "3/9 vs. Texas Western W 65-47",
+        "date": "1963-03-09",
+        "site_type": "NEUTRAL",
+        "venue": "Lubbock Municipal Coliseum",
+        "city": "Lubbock",
+        "state": "TX"
+      }
+    },
+    {
+      "game_id": "UTEP-1963-64-026",
+      "date": "1964-03-09",
+      "opponent_key": "texas-a-m",
+      "score": "68-62",
+      "source_date_literal": "3/9",
+      "source_opponent_literal": "^Texas A&M",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "moody-coliseum",
+      "venue_id": "VEN-000141",
+      "venue": "Moody Coliseum",
+      "city": "Dallas",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. Published reciprocal curated NEUTRAL agrees.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1964 Midwest first round at Moody Coliseum"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Moody Coliseum"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "texas-a-m 1963-64 68-62",
+        "classification": "N"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/texas-a-m/source-games.csv",
+        "git_blob_sha": "98c463e67fe2575b68db76b56a9d1a403221f1c9",
+        "source_game_id": "TAMRAW-01071",
+        "observed_raw_text_excerpt": "M9 vs Texas Western L 62-68 18-7",
+        "date": "1964-03-09",
+        "site_type": "NEUTRAL",
+        "venue": "Moody Coliseum",
+        "city": "Dallas",
+        "state": "TX"
+      }
+    },
+    {
+      "game_id": "UTEP-1963-64-027",
+      "date": "1964-03-13",
+      "opponent_key": "kansas-state",
+      "score": "60-64",
+      "source_date_literal": "3/13",
+      "source_opponent_literal": "+Kansas State",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "charles-koch-arena",
+      "venue_id": "VEN-000039",
+      "venue": "Charles Koch Arena",
+      "city": "Wichita",
+      "state": "KS",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. Published reciprocal curated NEUTRAL agrees.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1964 Midwest regional; 1966 Midwest first round at Levitt Arena / WSU Fieldhouse"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Levitt Arena / WSU Fieldhouse"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "kansas-state 1963-64 60-64",
+        "classification": "N"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/kansas-state/source-games.csv",
+        "git_blob_sha": "5ed3739443449338220334ebb5d75a6e19b821c2",
+        "source_game_id": "kansas-state-1147",
+        "observed_raw_text_excerpt": "M13 | — — vs. UTEP | W | 64-60 | NCAA Midwest Regional - Wichita, Kan.",
+        "date": "1964-03-13",
+        "site_type": "NEUTRAL",
+        "venue": "Charles Koch Arena",
+        "city": "Wichita",
+        "state": "KS"
+      }
+    },
+    {
+      "game_id": "UTEP-1963-64-028",
+      "date": "1964-03-14",
+      "opponent_key": "creighton",
+      "score": "63-52",
+      "source_date_literal": "3/14",
+      "source_opponent_literal": "+Creighton",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "charles-koch-arena",
+      "venue_id": "VEN-000039",
+      "venue": "Charles Koch Arena",
+      "city": "Wichita",
+      "state": "KS",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact reciprocal Creighton published row explicitly N; official Creighton 1964 NCAA history corroborates. No geography inference.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1964 Midwest regional; 1966 Midwest first round at Levitt Arena / WSU Fieldhouse"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        },
+        {
+          "url": "https://static.gocreighton.com/custompages/m-basketball/MBBNCAA/ncaa64c.htm",
+          "observed": "Exact game box score, Levitt Arena."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Levitt Arena / WSU Fieldhouse"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "creighton 1963-64 63-52",
+        "classification": "reciprocal explicit N relied upon"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/creighton/source-games.csv",
+        "git_blob_sha": "cb231877508f2ddb6b4e61b69439e9c79bc06c0c",
+        "source_game_id": "CREIGHTON-STG1-00969",
+        "observed_raw_text_excerpt": "03/14 n UTEP L 52-63",
+        "date": "1964-03-14",
+        "site_type": "NEUTRAL",
+        "venue": "Charles Koch Arena",
+        "city": "Wichita",
+        "state": "KS"
+      }
+    },
+    {
+      "game_id": "UTEP-1965-66-025",
+      "date": "1966-03-06",
+      "opponent_key": "oklahoma-city",
+      "score": "89-74",
+      "source_date_literal": "3/6",
+      "source_opponent_literal": "+Oklahoma City",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "charles-koch-arena",
+      "venue_id": "VEN-000039",
+      "venue": "Charles Koch Arena",
+      "city": "Wichita",
+      "state": "KS",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. No published reciprocal relied on.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1964 Midwest regional; 1966 Midwest first round at Levitt Arena / WSU Fieldhouse"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2021/10/25/2021_22_MBB_Fact_Book_web.pdf#page=137",
+          "observed": "March 7, WSU Fieldhouse (now Charles Koch Arena), Texas Western defeated Oklahoma City."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Levitt Arena / WSU Fieldhouse"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "oklahoma-city 1965-66 89-74",
+        "classification": "N"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1965-66-026",
+      "date": "1966-03-11",
+      "opponent_key": "cincinnati",
+      "score": "78-76 (ot)",
+      "source_date_literal": "3/11",
+      "source_opponent_literal": "% [7] Cincinnati",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "lubbock-municipal-coliseum",
+      "venue_id": "VEN-000119",
+      "venue": "Lubbock Municipal Coliseum",
+      "city": "Lubbock",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. Published reciprocal curated NEUTRAL agrees.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1963 Midwest first round; 1966 Midwest regional at Lubbock Memorial Coliseum"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Lubbock Memorial Coliseum"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "cincinnati 1965-66 78-76 (ot)",
+        "classification": "N"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/cincinnati/source-games.csv",
+        "git_blob_sha": "bdd29b77340fed68ad20d7ef5aab36a329563be8",
+        "source_game_id": "CIN-STG1-01191",
+        "observed_raw_text_excerpt": "11 Texas-El Paso Lot 76-78 N 3 7",
+        "date": "1966-03-11",
+        "site_type": "NEUTRAL",
+        "venue": "Lubbock Municipal Coliseum",
+        "city": "Lubbock",
+        "state": "TX"
+      }
+    },
+    {
+      "game_id": "UTEP-1965-66-027",
+      "date": "1966-03-12",
+      "opponent_key": "kansas",
+      "score": "81-80 (2ot)",
+      "source_date_literal": "3/12",
+      "source_opponent_literal": "% [4] Kansas",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "lubbock-municipal-coliseum",
+      "venue_id": "VEN-000119",
+      "venue": "Lubbock Municipal Coliseum",
+      "city": "Lubbock",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. Published reciprocal curated NEUTRAL agrees.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1963 Midwest first round; 1966 Midwest regional at Lubbock Memorial Coliseum"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Lubbock Memorial Coliseum"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "kansas 1965-66 81-80 (2ot)",
+        "classification": "N"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/kansas/source-games.csv",
+        "git_blob_sha": "0ea0407411ad5d0b62d1a2f92fdcc4e45ab3157c",
+        "source_game_id": "KURAW-01377",
+        "observed_raw_text_excerpt": "M12 #4 #3 UTEP ... Lubbock, Texas ... L 2OT ... 80-81",
+        "date": "1966-03-12",
+        "site_type": "NEUTRAL",
+        "venue": "",
+        "city": "Lubbock",
+        "state": "TX"
+      }
+    },
+    {
+      "game_id": "UTEP-1965-66-028",
+      "date": "1966-03-18",
+      "opponent_key": "utah",
+      "score": "85-78",
+      "source_date_literal": "3/18",
+      "source_opponent_literal": "^Utah",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "cole-field-house",
+      "venue_id": "VEN-000047",
+      "venue": "Cole Field House",
+      "city": "College Park",
+      "state": "MD",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. Published reciprocal curated NEUTRAL agrees.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1966 Final Four at Cole Field House"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Cole Field House"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "utah 1965-66 85-78",
+        "classification": "N"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/utah/source-games.csv",
+        "git_blob_sha": "49705d1eb85171019b0d66cb9095bd523e3e0f5a",
+        "source_game_id": "UTA-S1-01194",
+        "observed_raw_text_excerpt": "03/18 vs . [3] UTEP L 78-85",
+        "date": "1966-03-18",
+        "site_type": "NEUTRAL",
+        "venue": "Cole Field House",
+        "city": "College Park",
+        "state": "MD"
+      }
+    },
+    {
+      "game_id": "UTEP-1965-66-029",
+      "date": "1966-03-19",
+      "opponent_key": "kentucky",
+      "score": "72-65",
+      "source_date_literal": "3/19",
+      "source_opponent_literal": "^ [1] Kentucky",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "cole-field-house",
+      "venue_id": "VEN-000047",
+      "venue": "Cole Field House",
+      "city": "College Park",
+      "state": "MD",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. Published reciprocal curated NEUTRAL agrees.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1966 Final Four at Cole Field House"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Cole Field House"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "kentucky 1965-66 72-65",
+        "classification": "N"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/kentucky/source-games.csv",
+        "git_blob_sha": "e9c7404d17cae6069642b617c3a1c02570f6e686",
+        "source_game_id": "KYRAW-01253",
+        "observed_raw_text_excerpt": "Mar. 19 4 vs. UTEP 1/3 65-72 L",
+        "date": "1966-03-19",
+        "site_type": "NEUTRAL",
+        "venue": "",
+        "city": "",
+        "state": ""
+      }
+    },
+    {
+      "game_id": "UTEP-1966-67-026",
+      "date": "1967-03-11",
+      "opponent_key": "seattle-u",
+      "score": "62-54",
+      "source_date_literal": "3/11",
+      "source_opponent_literal": "^Seattle",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "moby-arena",
+      "venue_id": "VEN-000481",
+      "venue": "Moby Arena",
+      "city": "Fort Collins",
+      "state": "CO",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. No published reciprocal relied on.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1967 West first round at Moby Arena"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Moby Arena"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "seattle-u 1966-67 62-54",
+        "classification": "N"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1966-67-027",
+      "date": "1967-03-17",
+      "opponent_key": "pacific",
+      "score": "63-72",
+      "source_date_literal": "3/17",
+      "source_opponent_literal": "+Pacific",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "gill-coliseum",
+      "venue_id": "VEN-000373",
+      "venue": "Gill Coliseum",
+      "city": "Corvallis",
+      "state": "OR",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. No published reciprocal relied on.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1967 West regional at Gill Coliseum"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Gill Coliseum"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "pacific 1966-67 63-72",
+        "classification": "N"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1966-67-028",
+      "date": "1967-03-18",
+      "opponent_key": "wyoming",
+      "score": "69-67",
+      "source_date_literal": "3/18",
+      "source_opponent_literal": "+Wyoming",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "gill-coliseum",
+      "venue_id": "VEN-000373",
+      "venue": "Gill Coliseum",
+      "city": "Corvallis",
+      "state": "OR",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. Published reciprocal curated NEUTRAL agrees.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1967 West regional at Gill Coliseum"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Gill Coliseum"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "wyoming 1966-67 69-67",
+        "classification": "N"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/wyoming/source-games.csv",
+        "git_blob_sha": "db8c1ef49288534ce949718ca77d63a18ed56ae5",
+        "source_game_id": "WYO-S1-1966-67-P156C3Y2476",
+        "observed_raw_text_excerpt": "M19 vs. #10 UTEP+ L 67-69",
+        "date": "1967-03-19",
+        "site_type": "NEUTRAL",
+        "venue": "Gill Coliseum",
+        "city": "Corvallis",
+        "state": "OR"
+      }
+    },
+    {
+      "game_id": "UTEP-1969-70-025",
+      "date": "1970-03-07",
+      "opponent_key": "utah-state",
+      "score": "81-91",
+      "source_date_literal": "3/7",
+      "source_opponent_literal": "^[18] Utah State",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "smith-fieldhouse",
+      "venue_id": "VEN-000382",
+      "venue": "Smith Fieldhouse",
+      "city": "Provo",
+      "state": "UT",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. Published reciprocal curated NEUTRAL agrees.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1970 West first round at George Albert Smith Field House"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "George Albert Smith Field House"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "utah-state 1969-70 81-91",
+        "classification": "N"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/utah-state/source-games.csv",
+        "git_blob_sha": "fac694d3d74c844d936d12ed2492268d1ffee0ae",
+        "source_game_id": "UST-S1-01242",
+        "observed_raw_text_excerpt": "3/7 UTEP NCAA N2 W 91 81",
+        "date": "1970-03-07",
+        "site_type": "NEUTRAL",
+        "venue": "Smith Fieldhouse",
+        "city": "Provo",
+        "state": "UT"
+      }
+    },
+    {
+      "game_id": "UTEP-1974-75-026",
+      "date": "1975-03-15",
+      "opponent_key": "indiana",
+      "score": "53-78",
+      "source_date_literal": "3/15",
+      "source_opponent_literal": "^[1] Indiana",
+      "source_page": "130",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "memorial-coliseum-kentucky",
+      "venue_id": "VEN-000129",
+      "venue": "Memorial Coliseum",
+      "city": "Lexington",
+      "state": "KY",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target UTEP record book opponent-series row explicitly N for matching opponent/year/score; independent of venue or city. Published reciprocal curated NEUTRAL agrees.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+          "observed": "Exact opponent/score and tournament round locality."
+        },
+        {
+          "url": "https://fs.ncaa.org/Docs/stats/m_final4/2011/AttendanceAndSites.pdf",
+          "observed": "1975 Midwest first round at Memorial Coliseum"
+        },
+        {
+          "url": "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf",
+          "observed": "Matching NCAA edition, participants, score and round."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Memorial Coliseum"
+      },
+      "target_han_evidence": {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+        "section": "Individual opponent series results",
+        "match": "indiana 1974-75 53-78",
+        "classification": "N"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/indiana/source-games.csv",
+        "git_blob_sha": "c768ed38fbb578b484280e57a157c1525b2b139f",
+        "source_game_id": "IURAW-01470",
+        "observed_raw_text_excerpt": "M. 15 vs.Texas-El Paso # (17) W 78-52",
+        "date": "1975-03-15",
+        "site_type": "NEUTRAL",
+        "venue": "Memorial Coliseum",
+        "city": "Lexington",
+        "state": "KY"
+      }
+    }
+  ],
+  "remaining_ncaa_game_ids": [
+    "UTEP-1983-84-031",
+    "UTEP-1984-85-031",
+    "UTEP-1984-85-032",
+    "UTEP-1985-86-033",
+    "UTEP-1986-87-031",
+    "UTEP-1986-87-032",
+    "UTEP-1987-88-033",
+    "UTEP-1988-89-032",
+    "UTEP-1988-89-033",
+    "UTEP-1989-90-032",
+    "UTEP-1991-92-032",
+    "UTEP-1991-92-033",
+    "UTEP-1991-92-034",
+    "UTEP-2003-04-032",
+    "UTEP-2004-05-035",
+    "UTEP-2009-10-033"
+  ],
+  "cross_field_challenges": [
+    {
+      "game_id": "UTEP-1965-66-025",
+      "field": "date",
+      "prior": "1966-03-06",
+      "contrary": "1966-03-07",
+      "status": "ACTIVE_NARROW_REVIEW_BEFORE_FREEZE",
+      "recommended": "1966-03-07",
+      "basis": "Target record book repeats March 6; NCAA official bracket and Wichita State host fact book independently report March 7. Preserve existing date pending narrow review.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+        "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf#page=21",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2021/10/25/2021_22_MBB_Fact_Book_web.pdf#page=137"
+      ]
+    },
+    {
+      "game_id": "UTEP-1966-67-028",
+      "field": "date",
+      "prior": "1967-03-18",
+      "contrary": "1967-03-19",
+      "status": "RETAIN_ACCEPTED",
+      "basis": "UTEP agrees with NCAA 1967 bracket March 18 regional consolation schedule. Preserve reciprocal Wyoming March 19.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+        "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf#page=22"
+      ]
+    },
+    {
+      "game_id": "UTEP-1974-75-026",
+      "field": "score",
+      "prior": "53-78",
+      "contrary": "52-78",
+      "status": "RETAIN_ACCEPTED",
+      "basis": "UTEP and NCAA bracket match 53-78; Indiana curated score 78-53; preserve reciprocal literal 78-52.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=77",
+        "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf"
+      ]
+    }
+  ],
+  "identity_note": "Lubbock Municipal Coliseum VEN-000119 reused from exact reciprocal evidence. Inherited VEN-000580 Lubbock Coliseum potential alias/duplicate for later identity reconciliation; no shared mutation.",
+  "limitations": [
+    "PDF screenshot retrieval unavailable; indexed PDF text and institutional evidence used.",
+    "Final ledger write-through, authoring tables and permanent preflight pending.",
+    "2007 score challenge and Arizona 1943 residual unchanged."
+  ]
+}
