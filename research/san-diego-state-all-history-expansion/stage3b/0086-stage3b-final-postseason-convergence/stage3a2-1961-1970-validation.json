@@ -1,0 +1,47 @@
+{
+  "kind": "SDSU_STAGE3A2_0075_LEDGER_EXACT_INVARIANTS_V1",
+  "parent_checkpoint": "research/san-diego-state-all-history-expansion/stage3a/0074-stage3a2-wartime-home-exact-sites-1942-1944",
+  "source_full_ledger_sha256": "7b5e8e79b223c1dc236a0b0aafaf670722ae9d10ddc60ac17a245715e585122f",
+  "new_full_ledger_sha256": "0f6fe107340e3c9bbd1c66631b29a4abd487130a08abc08434003f7ff8c63dae",
+  "total_rows": 1086,
+  "home_rows": 557,
+  "other_site_rows": 529,
+  "changed_ids_count": 112,
+  "allowed_changed_fields": [
+    "curated_venue_name",
+    "city",
+    "state",
+    "venue_research_status",
+    "venue_research_basis",
+    "venue_source_references"
+  ],
+  "unchanged_rows": 974,
+  "nonvenue_columns_invariant": true,
+  "source_literals_invariant": true,
+  "game_identity_and_scores_invariant": true,
+  "stage3a1_invariant": true,
+  "postseason_rows_invariant": true,
+  "all_54_columns_preserved": true,
+  "accepted_parent_venues": 335,
+  "new_exact_or_default_venues": 107,
+  "home_venue_complete": 442,
+  "home_geography_complete": 468,
+  "home_venue_remaining": 115,
+  "home_geography_remaining": 89,
+  "event_site_holds": [
+    "SDSU-EXP-S1-1961-62-0011",
+    "SDSU-EXP-S1-1961-62-0012",
+    "SDSU-EXP-S1-1962-63-0010",
+    "SDSU-EXP-S1-1962-63-0011",
+    "SDSU-EXP-S1-1962-63-0012"
+  ],
+  "queue_count": 115,
+  "queue_reason_counts": {
+    "PRE_1933_EARLY_HOME_COURTS": 89,
+    "1933_34_OPENING_TRANSITION": 8,
+    "1942_44_WARTIME_ALTERNATE_SITE_UNCONFIRMED": 12,
+    "1958_POINSETTIA_BUILDING_AND_SITE_CONFLICT": 1,
+    "PETERSON_1961_1963_KIWANIS_EVENT_SITE_UNCONFIRMED": 5
+  },
+  "status": "LOCAL_PREPUBLICATION_PASS"
+}
