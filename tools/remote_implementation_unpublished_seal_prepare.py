@@ -453,6 +453,11 @@ def prepare(args):
                 dry = rehearse_control_intent(control, diag, bundle, state, predecessor_control)
                 (diag / "control-intent-rehearsal.json").write_text(
                     json.dumps(dry, sort_keys=True, indent=2) + "\n")
+                sys.path.insert(0, str(RUNTIME / "tests"))
+                from rehearse_unpublished_seal_local_transaction import rehearse
+                local = rehearse(control, diag, bundle, state, predecessor_control)
+                (diag / "local-transaction-release-rehearsal.json").write_text(
+                    json.dumps(local, sort_keys=True, indent=2) + "\n")
             print("EXACT_UNPUBLISHED_SEAL_APPROVED_PREPARATION=PASS")
             return bundle
 

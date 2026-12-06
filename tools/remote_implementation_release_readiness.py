@@ -291,6 +291,20 @@ def verify_release_readiness_authority(
         (succ_ref is None) == (fresh_ref is None),
         "RELEASE_PRESENTATION_REFERENCES_MUST_BE_PAIRED",
     )
+    # The corrected unpublished-seal envelope is a different authenticated
+    # apply kind, not an ordinary single-parent apply or a presentation patch.
+    apply_document, _ = _bound_json(
+        control_commit, request["stage2_apply_successor"],
+        source_repo=source_repo, label="APPLY_SUCCESSOR_KIND",
+    )
+    from remote_implementation_unpublished_seal_transaction import SUCCESSOR_KIND as SUPERSESSION_KIND
+    if apply_document.get("kind") == SUPERSESSION_KIND:
+        _require(succ_ref is None and fresh_ref is None,
+                 "RELEASE_SUPERSESSION_PRESENTATION_OVERLAY_FORBIDDEN")
+        from remote_implementation_unpublished_seal_release import verify_unpublished_release_authority
+        return verify_unpublished_release_authority(
+            request, control_commit, source_repo=source_repo,
+        )
     if succ_ref is None:
         return _verify_sealed_release_readiness_authority(
             request, control_commit, source_repo=source_repo,
@@ -506,7 +520,13 @@ def run_permanent_release_readiness(
     ):
         (artifact_dir / name).write_bytes(authority["sidecars"][name])
     presentation = authority.get("presentation_refresh")
-    if presentation is None:
+    supersession = authority.get("unpublished_seal_supersession")
+    _require(presentation is None or supersession is None, "RELEASE_DUAL_AUTHORITY_CONFLICT")
+    if supersession is not None:
+        from remote_implementation_unpublished_seal_release import verify_unpublished_release_boundary
+        dual_boundary = verify_unpublished_release_boundary(worktree, authority)
+        paths = dual_boundary["full_rehearsal_changed_paths"]
+    elif presentation is None:
         paths = release_school.verify_committed_change_boundary(
             worktree, manifest, target
         )
@@ -538,7 +558,10 @@ def run_permanent_release_readiness(
         approved_plan=authority["approved"],
         **release_school.correction_gate_kwargs_from_manifest(manifest, school),
     )
-    if presentation is None:
+    if supersession is not None:
+        _require(verify_unpublished_release_boundary(worktree, authority) == dual_boundary,
+                 "RELEASE_SUPERSESSION_GATE_REPLAY_DRIFT")
+    elif presentation is None:
         release_school.verify_committed_change_boundary(worktree, manifest, target)
     else:
         second_proof = verify_presentation_dual_release_boundary(
@@ -578,6 +601,10 @@ def run_permanent_release_readiness(
         **(
             {"presentation_dual_boundary": dual_boundary}
             if presentation is not None else {}
+        ),
+        **(
+            {"unpublished_seal_dual_boundary": dual_boundary}
+            if supersession is not None else {}
         ),
         "permanent_release_gates": "PASS",
         "tracked_mutation": "NONE",

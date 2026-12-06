@@ -200,8 +200,10 @@ def run_supersession(state, request, request_bytes, request_commit, predecessor_
         expected_target=request["target_sha"], expected_preapply=request["preapply_predecessor_sha"],
         approval_reference=request["approval_reference"], diag=diag,
     ))
-    require(bundle["sidecars"]["owner-approval.json"] == request["owner_approval_sha256"],
-            "OWNER_APPROVAL_REQUEST_HASH_CHANGED")
+    require(bundle["sidecars"]["owner-approval.json"] == request["owner_approval_sha256"]
+            and bundle["control_commit"] == request_commit
+            and bundle["predecessor_control_commit"] == predecessor_commit,
+            "OWNER_APPROVAL_OR_PREPARATION_REQUEST_BINDING_CHANGED")
     same_control(repo, request_commit)
     exact_main_and_target(repo, live_main, request["target_branch"], request["target_sha"])
     check_unpublished_pr(request, request["target_sha"], repo=repo)
