@@ -1,6 +1,10 @@
 """Controller request and prepared-state safety for unpublished supersession."""
 import copy
+import tempfile
 import unittest
+from pathlib import Path
+from remote_implementation_io import git, configure_git
+from rehearse_unpublished_seal_local_transaction import checkout_exact_predecessor
 from remote_implementation_control import (
     OP_UNPUBLISHED_SEAL_SUPERSESSION, RemoteImplementationError,
     validate_request, begin_request, bind_lock_commit,
@@ -67,3 +71,25 @@ class UnpublishedSealTransactionTests(unittest.TestCase):
                                     recovery_request_id="recovery", recovery_classification="PUBLISHED")
         self.assertEqual(result["actual_published_target_sha"], intent["prepared_commit_sha"])
         self.assertEqual(result["final_transaction_state"], "COMPLETE")
+
+class UnpublishedSealCloneCheckoutTests(unittest.TestCase):
+    def test_shared_clone_already_has_control_branch(self):
+        with tempfile.TemporaryDirectory() as scratch:
+            root = Path(scratch)
+            source, clone = root / "source", root / "clone"
+            source.mkdir()
+            git("init", "-b", "control/remote-implementation", cwd=source)
+            configure_git(source)
+            (source / "state.json").write_text("original")
+            git("add", "state.json", cwd=source)
+            git("commit", "-m", "original", cwd=source)
+            predecessor = git("rev-parse", "HEAD", cwd=source).stdout.strip()
+            git("clone", "--shared", "--no-checkout", str(source), str(clone), cwd=root)
+            refs_before = git("show-ref", cwd=clone).stdout
+            self.assertIn("refs/heads/control/remote-implementation", refs_before)
+            checkout_exact_predecessor(clone, predecessor)
+            self.assertEqual(git("rev-parse", "HEAD", cwd=clone).stdout.strip(), predecessor)
+            self.assertEqual(git("branch", "--show-current", cwd=clone).stdout.strip(), "")
+            self.assertEqual(git("show-ref", cwd=clone).stdout, refs_before)
+            self.assertEqual(git("status", "--porcelain", cwd=clone).stdout.strip(), "")
+            self.assertEqual(git("rev-parse", "HEAD", cwd=source).stdout.strip(), predecessor)

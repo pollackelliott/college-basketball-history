@@ -67,6 +67,14 @@ def common_request(repo, previous, state_bytes, request_id, operation, main, sch
     }
 
 
+def checkout_exact_predecessor(clone, predecessor):
+    """The shared clone may already have the control branch; preserve its refs."""
+    git("switch", "--detach", predecessor, cwd=clone)
+    require(git("rev-parse", "HEAD", cwd=clone).stdout.strip() == predecessor
+            and not git("status", "--porcelain", "--untracked-files=all", cwd=clone).stdout.strip(),
+            "LOCAL_CANDIDATE_CHECKOUT_NOT_EXACT_CLEAN")
+
+
 def rehearse(control, diag, bundle, state, predecessor):
     school, target, main = bundle["school_key"], bundle["original_sealed_sha"], bundle["protected_main_sha"]
     branch = "data/" + school + "-onboarding"
@@ -84,7 +92,7 @@ def rehearse(control, diag, bundle, state, predecessor):
         # Seed only the required refs in the temporary local bare origin.
         git("push", "origin", main + ":refs/heads/main", predecessor + ":refs/heads/control/remote-implementation",
             target + ":refs/heads/" + branch, approval_commit + ":refs/heads/" + transport_ref, cwd=clone)
-        git("switch", "-c", "control/remote-implementation", predecessor, cwd=clone)
+        checkout_exact_predecessor(clone, predecessor)
         with cwd(clone):
             state_bytes = git_show_bytes(predecessor, STATE_PATH.as_posix(), cwd=clone)
             require(json.loads(state_bytes) == state, "LOCAL_CANDIDATE_PREDECESSOR_CHANGED")
