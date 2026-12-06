@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_UNPUBLISHED_SUPERSESSION_TOOLING_MERGED",
+  "status": "TOOLING_MERGED_LIVE_SUPERSESSION_NOT_DISPATCHED",
+  "protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
+  "previous_protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "tooling_pr": 765,
+  "tooling_candidate": "5e8732c582525745dae58d7c701d4ca64b07dfc0",
+  "merged_tree_sha": "5dff8ed2cfac8e4f2c34c1638cc4f19ce02ef65d",
+  "controller_sha": "470f7e975fd29bc8a5beb53f3372fac5d9d40af5",
+  "controller_sequence": 879,
+  "exclusive_implementation_owner": "new-mexico",
+  "release_pr": 763,
+  "original_sealed_successor": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+  "preapply_predecessor": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "owner_approval_checkpoint": "03ca31788585f0215de9b701e22718764b42564f",
+  "owner_approval_blob": "aabf59a54b36ec993ab6085198661c58f041af3c",
+  "validation": {
+    "run_ids": [
+      47613050033,
+      47613050035,
+      47613050032,
+      47613050040,
+      47613050045
+    ],
+    "all": "PASS",
+    "artifact_id": 15974980095,
+    "artifact_sha256": "513c090b9e030877bb7401f8b165889298923dbdec4bfe7b8fcef66d278301b1",
+    "disposable_corrected_tree": "48497bb751953b1c811ba21f2f8f8bf32dfc51c5",
+    "disposable_seal": "a4a659d03c566a0f6e91c42cd7c77123e0c0791979604e168177e7a4ca6fb62c",
+    "real_local_lock": "PASS",
+    "real_local_writeahead": "PASS",
+    "real_local_cas": "PASS",
+    "interrupted_after_cas_recovery": "PASS",
+    "independent_sealed_apply_replay": "PASS",
+    "permanent_release_readiness": "PASS",
+    "release_tamper_rejection": "PASS",
+    "original_decisions_preserved": 355,
+    "supplemental_decisions": 2,
+    "github_pr_metadata_mocked": true,
+    "live_authority": false
+  },
+  "remaining": [
+    "Reauthenticate merged main and controlling policies. Sync only control workflow snapshot to exact merged main bytes, preserve IDLE sequence and controller state bytes. Verify sync and no unintended dispatch.",
+    "Submit exact guarded UNPUBLISHED_SEAL_SUPERSESSION request against fresh controller predecessor and main, live original G, original P, exact owner approval reference and SHA256, PR 763; require actual live transaction and independent fresh verification. Do not reuse disposable candidate seal or commit.",
+    "Release readiness using new successor/verification refs; exact corrected PR body/head and authenticated Preview; separate explicit Owner Gate 2; exact merge and Production proof."
+  ],
+  "live_school_mutation": false,
+  "live_gate1_seal_created": false,
+  "live_request_dispatched": false,
+  "owner_gate_2": false
+}
