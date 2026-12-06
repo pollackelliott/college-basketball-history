@@ -1,0 +1,219 @@
+{
+  "encoding": "concatenate parts in listed order; base64 decode; gzip decompress to ZIP_STORED member bundle",
+  "parts": [
+    {
+      "path": "stage4-exact-output-bundle.b64.part01",
+      "bytes": 84000,
+      "sha256": "38b6690183cba8aa9663b24ef90dfe8c76909c6f9cfc4e7c25368daaf12f866c",
+      "git_blob_sha": "820ae42e61959fb1f5d2a4b8afd5bd32672eb635"
+    },
+    {
+      "path": "stage4-exact-output-bundle.b64.part02",
+      "bytes": 69104,
+      "sha256": "132a84f3c7a482b3068cf5bbb2a1e344bbd61a6f42f17aabfefa7af27f833929",
+      "git_blob_sha": "1d36ab8f3b191fb053cbb9e2349761c3d73b638d"
+    }
+  ],
+  "encoded_bundle": {
+    "bytes": 153104,
+    "sha256": "e0eca489412f93b46f91c595e07576b849c0c85222436715ee8fb932a77ed9a5",
+    "git_blob_sha": "a3b17996764710707744fece31e963d9b8c6eb9e"
+  },
+  "bundle_members": {
+    "README.txt": {
+      "bytes": 206,
+      "sha256": "fee9da5691b189b4bfc1d9a246f516d47bc5a9ded663ed22f08b3d555c651de8",
+      "git_blob_sha": "70b1f1bca1374087c4a1467ef91a37f6f1a85e66"
+    },
+    "checkpoint-manifest.json": {
+      "bytes": 2768,
+      "sha256": "10684ec10611a3368e756a4ff16c58f642ef2915b5662d958323c497859d7473",
+      "git_blob_sha": "f03d74906bab21a7e2b6851ba2e5a291fbc70cfb"
+    },
+    "notes.md": {
+      "bytes": 1170,
+      "sha256": "437e48a9cc43e25f9401082d0d55a1ab8e557cb065501794242e3b0b8eae9a87",
+      "git_blob_sha": "a0c39712ac5b19c6b54c622a8c4bca490b520408"
+    },
+    "source-games.csv": {
+      "bytes": 893766,
+      "sha256": "87e44f4d2df9fc6ecf5158104b3b778424c44bae72c8b3de90a859530c72f2db",
+      "git_blob_sha": "a62f67ee11d674ecab6cbd8235bee8a72fdd935e"
+    },
+    "source-notes.md": {
+      "bytes": 6920,
+      "sha256": "bc68fee9b0a0db5b6e7e4234b5f9b18422cf8184db1752a3b42aee9cd90cf7e1",
+      "git_blob_sha": "a6a743deff982e252572396cc03eaee85a4029c9"
+    },
+    "stage4-package-qa.json": {
+      "bytes": 1406,
+      "sha256": "d420a9907bf8a50cc63910c26a7d8babbf16157d1e6006680a7506adca7387d5",
+      "git_blob_sha": "64d740c9e1e6916b9631b8dc6c05accb8ade18e5"
+    },
+    "stage4-parent-sanity-check.json": {
+      "bytes": 1038,
+      "sha256": "ddaed2299323fc526a0c90f09870c40a14fb0224ea92a7290d4343fed8d3fcac",
+      "git_blob_sha": "16e0a785713e3d22da2d69eb36ef0322ea176bd4"
+    },
+    "stage4-research-check.json": {
+      "bytes": 7633,
+      "sha256": "36303f25cfa6c7d9a47ba2849bb77f751c456cbd331ec078729051811374e8c2",
+      "git_blob_sha": "fbd2032808c57326adcb1e9db2a2bd8465f8bdb1"
+    },
+    "stage4-status.json": {
+      "bytes": 1635,
+      "sha256": "f17605085936a0adfdc54abcde6835c5d41a4c4ea88e4cb3b59aa9ec39efd936",
+      "git_blob_sha": "5704fad84537cd31342ccf02b5ca6a787e8e698f"
+    },
+    "venues.csv": {
+      "bytes": 28119,
+      "sha256": "f3076e7539a60109d5ac2781d740aa1e08f1b7b021596a2fd2d24c413da65697",
+      "git_blob_sha": "b4e78e5a652d4b56428e6c4d214dff9fee3ebb50"
+    },
+    "authoring-output/stage4-status.json": {
+      "bytes": 3573,
+      "sha256": "9e0a26b05e5d88ffa7312ea9b8df00bf7aad2bb6cd4e678327244c4be35f097c",
+      "git_blob_sha": "fd0bf86198038180974e7b55145a9852efd9cc7b"
+    },
+    "authoring-output/stage4-authoring-preflight.json": {
+      "bytes": 4888,
+      "sha256": "d6457af181d610206c857f901a85ab597b580f9895606a6c4636a93dd588607d",
+      "git_blob_sha": "126ed4d681e498a12d94e847af42fb7890e5ec64"
+    },
+    "authoring-output/stage4-venue-summary-refresh.json": {
+      "bytes": 998,
+      "sha256": "62666522e05a1ac41891e2be365302db6350eecb02a867e0459dc14a68609858",
+      "git_blob_sha": "987042b0a32e399db9ac8a599d8ae6b13d00aecf"
+    },
+    "authoring-output/closeout-status-file.json": {
+      "bytes": 1817,
+      "sha256": "d13cb5611b0bc96ad2b944f2f2f8726c8e74d4fc7ff862d4450d0e08a4c9a22e",
+      "git_blob_sha": "849fb49728cedbd528624572b7148eb3f8a408d3"
+    }
+  },
+  "stage4_closeout_members": {
+    "README.txt": {
+      "bytes": 206,
+      "sha256": "fee9da5691b189b4bfc1d9a246f516d47bc5a9ded663ed22f08b3d555c651de8",
+      "git_blob_sha": "70b1f1bca1374087c4a1467ef91a37f6f1a85e66"
+    },
+    "checkpoint-manifest.json": {
+      "bytes": 2768,
+      "sha256": "10684ec10611a3368e756a4ff16c58f642ef2915b5662d958323c497859d7473",
+      "git_blob_sha": "f03d74906bab21a7e2b6851ba2e5a291fbc70cfb"
+    },
+    "conferences.csv": {
+      "bytes": 1921,
+      "sha256": "4acf23ec864cfefb77d7ad2d919ee6ed6a2ef0bd40ffbd5d116d0758b26d9980",
+      "git_blob_sha": "2e3252c53d077b6fc3930dfa2e8315ad6791113f"
+    },
+    "non-d1-owner-scan.csv": {
+      "bytes": 18725,
+      "sha256": "7afa7518b87158dc84627e0a2746f7cffb871aa69e9765a6c2c3f8541dce56d9",
+      "git_blob_sha": "6535365067c66f16c747a17ed7da22d217ac8314"
+    },
+    "non-d1-owner-scan.md": {
+      "bytes": 19637,
+      "sha256": "e95040b083d88cef70e0c031e711cdf86ce49f94f79422bcaa212955487f1e3e",
+      "git_blob_sha": "59a3b1f9ccecbe0a45516f0775cad965a32a7a62"
+    },
+    "notes.md": {
+      "bytes": 1170,
+      "sha256": "437e48a9cc43e25f9401082d0d55a1ab8e557cb065501794242e3b0b8eae9a87",
+      "git_blob_sha": "a0c39712ac5b19c6b54c622a8c4bca490b520408"
+    },
+    "opponents.csv": {
+      "bytes": 267680,
+      "sha256": "6d3fd8ca4bf28934c02a3026c90903b5099cbc162d2114887034cb39eb079204",
+      "git_blob_sha": "7bdbc7bf76f4325d09ec78f195b47ed18101337e"
+    },
+    "source-games.csv": {
+      "bytes": 893766,
+      "sha256": "87e44f4d2df9fc6ecf5158104b3b778424c44bae72c8b3de90a859530c72f2db",
+      "git_blob_sha": "a62f67ee11d674ecab6cbd8235bee8a72fdd935e"
+    },
+    "source-notes.md": {
+      "bytes": 6920,
+      "sha256": "bc68fee9b0a0db5b6e7e4234b5f9b18422cf8184db1752a3b42aee9cd90cf7e1",
+      "git_blob_sha": "a6a743deff982e252572396cc03eaee85a4029c9"
+    },
+    "stage3b-complete-checkpoint.zip": {
+      "bytes": 2842680,
+      "sha256": "a9f179e23b69ca978cb275148ed8f3d86acb8c4d61c70e1a4e8c77a8af757c2b",
+      "git_blob_sha": "be596590cd61326e275cbd3a11e3418d04a16b5b"
+    },
+    "stage4-package-qa.json": {
+      "bytes": 1406,
+      "sha256": "d420a9907bf8a50cc63910c26a7d8babbf16157d1e6006680a7506adca7387d5",
+      "git_blob_sha": "64d740c9e1e6916b9631b8dc6c05accb8ade18e5"
+    },
+    "stage4-parent-sanity-check.json": {
+      "bytes": 1038,
+      "sha256": "ddaed2299323fc526a0c90f09870c40a14fb0224ea92a7290d4343fed8d3fcac",
+      "git_blob_sha": "16e0a785713e3d22da2d69eb36ef0322ea176bd4"
+    },
+    "stage4-research-check.json": {
+      "bytes": 7633,
+      "sha256": "36303f25cfa6c7d9a47ba2849bb77f751c456cbd331ec078729051811374e8c2",
+      "git_blob_sha": "fbd2032808c57326adcb1e9db2a2bd8465f8bdb1"
+    },
+    "stage4-research-package.zip": {
+      "bytes": 1200208,
+      "sha256": "71febdec76c25c6f67e49f14f37641274bc9dc02f4f4b57c01abcc79cf45194f",
+      "git_blob_sha": "59e1d22e5866b5e77e0a0fb3327079205a699402"
+    },
+    "stage4-status.json": {
+      "bytes": 1635,
+      "sha256": "f17605085936a0adfdc54abcde6835c5d41a4c4ea88e4cb3b59aa9ec39efd936",
+      "git_blob_sha": "5704fad84537cd31342ccf02b5ca6a787e8e698f"
+    },
+    "venues.csv": {
+      "bytes": 28119,
+      "sha256": "f3076e7539a60109d5ac2781d740aa1e08f1b7b021596a2fd2d24c413da65697",
+      "git_blob_sha": "b4e78e5a652d4b56428e6c4d214dff9fee3ebb50"
+    }
+  },
+  "six_file_package_members": {
+    "conferences.csv": {
+      "bytes": 1921,
+      "sha256": "4acf23ec864cfefb77d7ad2d919ee6ed6a2ef0bd40ffbd5d116d0758b26d9980",
+      "git_blob_sha": "2e3252c53d077b6fc3930dfa2e8315ad6791113f"
+    },
+    "notes.md": {
+      "bytes": 1170,
+      "sha256": "437e48a9cc43e25f9401082d0d55a1ab8e557cb065501794242e3b0b8eae9a87",
+      "git_blob_sha": "a0c39712ac5b19c6b54c622a8c4bca490b520408"
+    },
+    "opponents.csv": {
+      "bytes": 267680,
+      "sha256": "6d3fd8ca4bf28934c02a3026c90903b5099cbc162d2114887034cb39eb079204",
+      "git_blob_sha": "7bdbc7bf76f4325d09ec78f195b47ed18101337e"
+    },
+    "source-games.csv": {
+      "bytes": 893766,
+      "sha256": "87e44f4d2df9fc6ecf5158104b3b778424c44bae72c8b3de90a859530c72f2db",
+      "git_blob_sha": "a62f67ee11d674ecab6cbd8235bee8a72fdd935e"
+    },
+    "source-notes.md": {
+      "bytes": 6920,
+      "sha256": "bc68fee9b0a0db5b6e7e4234b5f9b18422cf8184db1752a3b42aee9cd90cf7e1",
+      "git_blob_sha": "a6a743deff982e252572396cc03eaee85a4029c9"
+    },
+    "venues.csv": {
+      "bytes": 28119,
+      "sha256": "f3076e7539a60109d5ac2781d740aa1e08f1b7b021596a2fd2d24c413da65697",
+      "git_blob_sha": "b4e78e5a652d4b56428e6c4d214dff9fee3ebb50"
+    }
+  },
+  "closeout_zip": {
+    "bytes": 5297364,
+    "sha256": "8ce98eaeaca7822340b64b9d84d0473a05f7f667b77357df57ee091ad27ea546",
+    "git_blob_sha": "9ff0cd3d7200d10edfe2ce6ab29374b77ce976f4"
+  },
+  "package_zip": {
+    "bytes": 1200208,
+    "sha256": "71febdec76c25c6f67e49f14f37641274bc9dc02f4f4b57c01abcc79cf45194f",
+    "git_blob_sha": "59e1d22e5866b5e77e0a0fb3327079205a699402"
+  },
+  "reconstruction": "Use exact Stage 3B 0014 parent ZIP, opponents.csv and conferences.csv from parent authoring capsule, scan files from Stage 4 checkpoint, and bundle root members. Reconstruct package ZIP from six package members, then closeout ZIP from exact listed members. Sort lexicographically, ZIP_STORED, fixed timestamp 1980-01-01, create_system=3, external_attr=2175008768. Both reconstructed ZIPs were verified byte-for-byte against permanent tool outputs. Authoring-output/ members are auxiliary, not included in either original ZIP."
+}

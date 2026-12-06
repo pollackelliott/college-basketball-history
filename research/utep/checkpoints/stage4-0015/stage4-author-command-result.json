@@ -1,0 +1,98 @@
+{
+  "closeout": {
+    "checkpoint_path": ".research/utep/stage4/closeout/utep-stage4-complete-checkpoint.zip",
+    "checkpoint_sha256": "8ce98eaeaca7822340b64b9d84d0473a05f7f667b77357df57ee091ad27ea546",
+    "conference_rows": 6,
+    "expansion_coverage_proof": "NOT_APPLICABLE",
+    "home_chronology_conflicts": 0,
+    "home_publication_blocker_rows": 0,
+    "material_site_gap_rows": 334,
+    "mechanical_stage4_csv_repairs_applied": 0,
+    "ncaa_rows": 30,
+    "next_bounded_assignment": "Stage 5 only after a new owner continuation: present the complete NON_D1 owner-scan population and stop for actual owner disposition. Do not begin Stage 6 automatically.",
+    "non_d1_owner_scan_distinct_identities": 128,
+    "non_d1_owner_scan_games": 487,
+    "opponent_rows": 877,
+    "owner_non_d1_scan_approved": false,
+    "owner_non_d1_scan_ready": true,
+    "package_qa": "PASS",
+    "primary_source_historical_cutoff": "2025-2026",
+    "protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
+    "repository_mutations": 0,
+    "required_completed_season_cutoff": "2025-2026",
+    "research_acceptance_contract_qa": "PASS",
+    "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+    "researched_site_gap_rows": 334,
+    "schema_version": 1,
+    "school_key": "utep",
+    "six_file_package_sha256": "71febdec76c25c6f67e49f14f37641274bc9dc02f4f4b57c01abcc79cf45194f",
+    "source_games_rows": 2676,
+    "source_stage3b_complete_checkpoint_sha256": "a9f179e23b69ca978cb275148ed8f3d86acb8c4d61c70e1a4e8c77a8af757c2b",
+    "stage": "STAGE_4",
+    "stage5_started": false,
+    "status": "COMPLETE_OWNER_NON_D1_SANITY_SCAN_READY",
+    "terminal_label": "STAGE 4: COMPLETE \u2014 OWNER NON_D1 SANITY SCAN READY",
+    "unaccounted_site_gap_rows": 0,
+    "unknown_han_rows": 200,
+    "unresolved_opponent_identities": 0,
+    "venue_rows": 67,
+    "workflow_kind": "ORDINARY_SCHOOL_RESEARCH"
+  },
+  "coverage": {
+    "primary_source_historical_cutoff": "2025-2026",
+    "required_completed_season_cutoff": "2025-2026"
+  },
+  "early_history_uncertainty": {
+    "present": false
+  },
+  "package_dir": ".research/utep/stage4/package",
+  "repository_mutations": 0,
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "schema_version": 1,
+  "school_key": "utep",
+  "stage": "STAGE_4",
+  "stage3b_checkpoint_sha256": "a9f179e23b69ca978cb275148ed8f3d86acb8c4d61c70e1a4e8c77a8af757c2b",
+  "status": "COMPLETE_OWNER_NON_D1_SANITY_SCAN_READY",
+  "venue_summary_refresh": {
+    "ambiguous_game_count": 0,
+    "changed_group_count": 3,
+    "changed_groups": [
+      {
+        "canonical_name": "Don Haskins Center",
+        "city": "El Paso",
+        "first_assigned_game": "1977-02-03",
+        "games_currently_assigned": 844,
+        "last_assigned_game": "2026-03-07",
+        "state": "TX",
+        "venue_rows": 2
+      },
+      {
+        "canonical_name": "El Paso County Coliseum",
+        "city": "El Paso",
+        "first_assigned_game": "",
+        "games_currently_assigned": 109,
+        "last_assigned_game": "",
+        "state": "TX",
+        "venue_rows": 3
+      },
+      {
+        "canonical_name": "Holliday Hall",
+        "city": "El Paso",
+        "first_assigned_game": "",
+        "games_currently_assigned": 54,
+        "last_assigned_game": "",
+        "state": "TX",
+        "venue_rows": 1
+      }
+    ],
+    "changed_row_count": 5,
+    "game_rows": 2676,
+    "refreshed_fields": [
+      "first_assigned_game",
+      "games_currently_assigned",
+      "last_assigned_game"
+    ],
+    "status": "PASS",
+    "venue_rows": 67
+  }
+}
