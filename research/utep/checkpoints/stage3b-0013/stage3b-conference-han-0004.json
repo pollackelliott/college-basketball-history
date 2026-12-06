@@ -1,0 +1,505 @@
+{
+  "kind": "UTEP_STAGE3B_CONFERENCE_HAN_TRANCHE_V2",
+  "school_key": "utep",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage3b-0003",
+  "parent_commit": "8d13364240ae0c440ead387bb00a7f8b5336ce94",
+  "prior_overlay_git_blob_sha": "8396d95ba36916621f939a84fcd402a8a230f3d4",
+  "method": "Exact opponent/date/result/score institutional series or schedule designation. Reciprocal Home/Away mapped to inverse for UTEP; Neutral preserved. No reliance on venue geography. Prior classifications not silently overwritten.",
+  "reviewed_count": 36,
+  "counts": {
+    "UNKNOWN": 19,
+    "NEUTRAL": 14,
+    "HOME": 3
+  },
+  "rows": [
+    {
+      "game_id": "UTEP-1983-84-029",
+      "season": "1983-84",
+      "opponent_key": "wyoming",
+      "source_literal": "3/9 $Wyoming W 62-55",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-1984-85-029",
+      "season": "1984-85",
+      "opponent_key": "utah",
+      "source_literal": "3/8 $Utah W 82-73 (ot)",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-1984-85-030",
+      "season": "1984-85",
+      "opponent_key": "san-diego-state",
+      "source_literal": "3/9 $San Diego State L 81-87",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-1985-86-030",
+      "season": "1985-86",
+      "opponent_key": "colorado-state",
+      "source_literal": "3/6 $Colorado State W 58-50",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://csurams.com/sports/mens-basketball/opponent-history/university-of-texas-at-el-paso/78",
+        "observed_facts": "1986-03-06: Neutral, Laramie; CSU loss 50-58.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-1985-86-031",
+      "season": "1985-86",
+      "opponent_key": "san-diego-state",
+      "source_literal": "3/7 $San Diego State W 78-76",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-1985-86-032",
+      "season": "1985-86",
+      "opponent_key": "wyoming",
+      "source_literal": "3/8 $Wyoming W 65-64",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-1986-87-029",
+      "season": "1986-87",
+      "opponent_key": "san-diego-state",
+      "source_literal": "3/5 $San Diego State W 85-65",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-1986-87-030",
+      "season": "1986-87",
+      "opponent_key": "wyoming",
+      "source_literal": "3/6 $Wyoming L 74-77",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-1987-88-031",
+      "season": "1987-88",
+      "opponent_key": "byu",
+      "source_literal": "3/11 $[17] BYU W 66-63",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-1987-88-032",
+      "season": "1987-88",
+      "opponent_key": "wyoming",
+      "source_literal": "3/12 $[14] Wyoming L 75-79",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-1988-89-029",
+      "season": "1988-89",
+      "opponent_key": "wyoming",
+      "source_literal": "3/9 $Wyoming W 88-81 (2ot)",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-1988-89-031",
+      "season": "1988-89",
+      "opponent_key": "colorado-state",
+      "source_literal": "3/11 $Colorado State W 73-60",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://csurams.com/sports/mens-basketball/opponent-history/university-of-texas-at-el-paso/78",
+        "observed_facts": "1989-03-11: Neutral, Salt Lake City, Huntsman Center; CSU loss 60-73.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-1989-90-030",
+      "season": "1989-90",
+      "opponent_key": "air-force",
+      "source_literal": "3/9 $Air Force W 57-54",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://goairforcefalcons.com/sports/mbball/opponent-history/university-of-texas-at-el-paso/125",
+        "observed_facts": "1990-03-09: Air Force Away, El Paso; loss 54-57.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-1989-90-031",
+      "season": "1989-90",
+      "opponent_key": "hawai-i",
+      "source_literal": "3/10 $Hawaii W 75-58",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://hawaiiathletics.com/sports/mens-basketball/opponent-history/university-of-texas-at-el-paso/28",
+        "observed_facts": "1990-03-10: Hawaii Away El Paso; loss 58-75.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-1990-91-029",
+      "season": "1990-91",
+      "opponent_key": "wyoming",
+      "source_literal": "3/7 $Wyoming L 67-71",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-1992-93-030",
+      "season": "1992-93",
+      "opponent_key": "colorado-state",
+      "source_literal": "3/11 $Colorado State W 70-65",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://csurams.com/sports/mens-basketball/opponent-history/university-of-texas-at-el-paso/78",
+        "observed_facts": "1993-03-11: Neutral, Salt Lake City, Delta Center; CSU loss 65-70.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-1992-93-031",
+      "season": "1992-93",
+      "opponent_key": "utah",
+      "source_literal": "3/12 $[15] Utah W 90-85 (ot)",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "TARGET",
+        "url": "https://utepminers.com/story.aspx?file_date=3%2F16%2F2005&filename=UTEP_NCAA_Tournament_Notes",
+        "observed_facts": "UTEP 2005 NCAA notes explicitly describe 1993 WAC tournament 90-85 OT Utah game at Delta Center as neutral.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-1993-94-029",
+      "season": "1993-94",
+      "opponent_key": "air-force",
+      "source_literal": "3/9 $Air Force W 72-58",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://goairforcefalcons.com/sports/mbball/opponent-history/university-of-texas-at-el-paso/125",
+        "observed_facts": "1994-03-09: Neutral Salt Lake City; Air Force loss 58-72.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-1993-94-030",
+      "season": "1993-94",
+      "opponent_key": "fresno-state",
+      "source_literal": "3/10 $Fresno State L 66-88",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-1995-96-028",
+      "season": "1995-96",
+      "opponent_key": "hawai-i",
+      "source_literal": "3/6 $Hawaii !W 77-69",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://hawaiiathletics.com/sports/mens-basketball/opponent-history/university-of-texas-at-el-paso/28",
+        "observed_facts": "1996-03-06: Neutral Albuquerque; Hawaii on-court loss 69-77. Administrative forfeit preserved.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-1998-99-028",
+      "season": "1998-99",
+      "opponent_key": "smu",
+      "source_literal": "3/2 $SMU L 64-65",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-2000-01-029",
+      "season": "2000-01",
+      "opponent_key": "smu",
+      "source_literal": "3/8 $SMU W 74-70",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-2001-02-032",
+      "season": "2001-02",
+      "opponent_key": "boise-state",
+      "source_literal": "3/5 $Boise State L 72-73 (ot)",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-2002-03-029",
+      "season": "2002-03",
+      "opponent_key": "san-jose-state",
+      "source_literal": "3/11 $San Jose State W 86-80",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-2003-04-030",
+      "season": "2003-04",
+      "opponent_key": "boise-state",
+      "source_literal": "3/12 $Boise State W 85-73",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-2003-04-031",
+      "season": "2003-04",
+      "opponent_key": "nevada",
+      "source_literal": "3/13 $Nevada L 60-66",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-2004-05-032",
+      "season": "2004-05",
+      "opponent_key": "hawai-i",
+      "source_literal": "3/10 \u00a2vs. Hawaii W 80-62",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://hawaiiathletics.com/sports/mens-basketball/opponent-history/university-of-texas-at-el-paso/28",
+        "observed_facts": "2005-03-10: Neutral Reno; Hawaii loss 62-80.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-2004-05-034",
+      "season": "2004-05",
+      "opponent_key": "boise-state",
+      "source_literal": "3/12 \u00a2vs. Boise State W 91-78",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "disposition": "ACTIVE_HAN_RESEARCH",
+      "evidence": null
+    },
+    {
+      "game_id": "UTEP-2007-08-030",
+      "season": "2007-08",
+      "opponent_key": "smu",
+      "source_literal": "3/12 vs. SMU\u00a2 W 71-49",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "TARGET",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/southern-methodist-university/136",
+        "observed_facts": "2008-03-12: Neutral Memphis, matched target W 71-49.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-2007-08-031",
+      "season": "2007-08",
+      "opponent_key": "houston",
+      "source_literal": "3/13 vs. Houston\u00a2 W 80-77",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "TARGET",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/houston/54",
+        "observed_facts": "2008-03-13: Neutral Memphis; W 80-77.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-2008-09-031",
+      "season": "2008-09",
+      "opponent_key": "houston",
+      "source_literal": "3/12 vs. Houston\u00a2 L 85-89 (ot)",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "TARGET",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/houston/54",
+        "observed_facts": "2009-03-12: Neutral Memphis; OT L 85-89.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-2009-10-032",
+      "season": "2009-10",
+      "opponent_key": "houston",
+      "source_literal": "3/13 vs. Houston\u00a2 L 73-81",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "TARGET",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/houston/54",
+        "observed_facts": "2010-03-13: Neutral Tulsa; L 73-81.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-2010-11-034",
+      "season": "2010-11",
+      "opponent_key": "memphis",
+      "source_literal": "3/12 vs. Memphis\u00a2 L 66-67",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "RECIPROCAL",
+        "url": "https://gotigersgo.com/sports/mens-basketball/opponent-history/university-of-texas-at-el-paso/30",
+        "observed_facts": "2011-03-12: Memphis Away El Paso, W 67-66; UTEP contemporary recap identifies the game in its home-win accounting.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-2012-13-031",
+      "season": "2012-13",
+      "opponent_key": "houston",
+      "source_literal": "3/14 vs. Houston\u00a2 W 80-69",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "TARGET",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/houston/54",
+        "observed_facts": "2013-03-14: Neutral Tulsa; W 80-69.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-2014-15-032",
+      "season": "2014-15",
+      "opponent_key": "middle-tennessee",
+      "source_literal": "3/13 vs. Middle Tennessee\u00a2 L 50-53",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "TARGET",
+        "url": "https://utepminers.com/sports/mens-basketball/schedule/2014-15?grid=true",
+        "observed_facts": "2015-03-13: Neutral, Middle Tennessee, Birmingham, C-USA semifinal; UTEP L 50-53 in contemporary recap.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    },
+    {
+      "game_id": "UTEP-2016-17-032",
+      "season": "2016-17",
+      "opponent_key": "middle-tennessee",
+      "source_literal": "3/10 vs. Middle Tennessee\u00a2 L 56-82",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "disposition": "SUPPORTED_EXPLICIT_HAN",
+      "evidence": {
+        "side": "TARGET",
+        "url": "https://utepminers.com/sports/mens-basketball/opponent-history/middle-tennessee/92",
+        "observed_facts": "2017-03-10: Neutral Birmingham, exact date and opponent.",
+        "retrieval": "Institutional HTML text or indexed institutional source; no inference from venue geography."
+      }
+    }
+  ],
+  "review_items": [
+    {
+      "game_id": "UTEP-1991-92-029",
+      "status": "ACTIVE_CONCRETE_CONTRADICTION",
+      "prior_accepted": "NEUTRAL",
+      "prior_evidence": "Reciprocal CSU institutional guide labels exact 65-66 WAC loss N-WAC; text retrieval only, screenshot unavailable.",
+      "competing_evidence": [
+        {
+          "url": "https://csurams.com/sports/mens-basketball/opponent-history/university-of-texas-at-el-paso/78",
+          "observed": "1992-03-12, CSU Home Fort Collins, loss 65-66; explicit reciprocal designation supports UTEP OPPONENT_HOME."
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/csurams.com/documents/2017/6/21/2016_17CSUMBBMediaGuide.pdf?timestamp=20170621080847#page=134",
+          "observed": "2016-17 CSU guide text lists Home L 65-66. Screenshot retrieval failed; corroborated by direct HTML."
+        }
+      ],
+      "disposition": "Preserve prior overlay pending targeted adjudication against exact target series/primary evidence. No change to exact venue Moby Arena."
+    },
+    {
+      "game_id": "UTEP-2004-05-034",
+      "status": "ACTIVE_HAN_RESEARCH",
+      "competing_evidence": [
+        {
+          "url": "https://utepminers.com/sports/mens-basketball/opponent-history/boise-state/225",
+          "observed": "2005-03-12 Home Reno, Nev. label; exact UTEP 91-78 win."
+        },
+        {
+          "url": "https://broncosports.com/sports/2018/6/18/_m_baskbl_stats_2004_2005_teamstat_htm",
+          "observed": "Exact 2005-03-12 matchup at Lawlor Events Center Reno; location only."
+        }
+      ],
+      "disposition": "Do not accept potentially nominal home label from series without explicit competitive classification corroboration. Retain UNKNOWN."
+    }
+  ],
+  "remaining_1943_building": {
+    "game_id": "UTEP-1942-43-016",
+    "status": "ACTIVE_EXACT_BUILDING_RESEARCH",
+    "new_lead": "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/141def7e-71f9-4a75-bda1-05c783a33877/content#page=8",
+    "observed": "February 18 1943 newspaper indexed text mentions Arizona/New Mexico and Texas Mines/Hardin-Simmons tournament games, not a building. Not fully examined; no exact site established.",
+    "disposition": "Preserve Albuquerque and neutral; no exhaustion finding. Further investigation should use new archival/host leads rather than repeat same queries."
+  },
+  "preservation": "No score/date/opponent/type/exact-site changes. 2007 score challenge inherited."
+}

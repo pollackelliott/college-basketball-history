@@ -1,0 +1,114 @@
+{
+  "kind": "UTEP_STAGE3B_BOUNDED_ARCHIVE_CONVERGENCE_AND_MECHANICAL_RECOVERY_0012",
+  "school_key": "utep",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "parent_checkpoint": "research/utep/checkpoints/stage3b-0011",
+  "parent_commit": "c09789b4d4834b71cbe3dc5c1f25598d580414de",
+  "parent_manifest_git_blob_sha": "dad926ce781da1ac500fd008c3b9c728b77b0e6e",
+  "scope": "Final bounded accessible archive review only; no Stage 4 or Implementation. Preserve prior accepted overlay decisions and source literals.",
+  "archive_access": {
+    "direct_http_test": {
+      "session_id": "sbx_Oaih2HCu5w2Pwq3jlWDQe3ASf8x6",
+      "command_id": "cmd_c78adf60130049708c7bb4f5e222",
+      "unm_pdf_requests": [
+        {
+          "url": "https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1006&context=daily_lobo_1943",
+          "result": "HTTP 403 Forbidden"
+        },
+        {
+          "url": "https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1007&context=daily_lobo_1943",
+          "result": "HTTP 403 Forbidden"
+        }
+      ],
+      "el_paso_requests": [
+        {
+          "url": "https://texashistory.unt.edu/ark:/67531/metapth1816405/m1/8/",
+          "result": "HTTP 200, 3470-byte HTML access-verification interstitial titled DAM, not newspaper content"
+        },
+        {
+          "url": "https://texashistory.unt.edu/ark:/67531/metapth1816406/m1/8/",
+          "result": "HTTP 200, 3470-byte HTML access-verification interstitial titled DAM, not newspaper content"
+        },
+        {
+          "url": "https://texashistory.unt.edu/ark:/67531/metapth1816408/m1/8/",
+          "result": "HTTP 200, 3470-byte HTML access-verification interstitial titled DAM, not newspaper content"
+        }
+      ],
+      "archive_contents_examined": false
+    },
+    "web_access": "Direct UNM full-text links and exact El Paso page URLs inaccessible. Indexed host/participant and contemporary newspaper searches yielded no supported exact venue. No access-control bypass attempted.",
+    "additional_reciprocal": {
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/lmulions.com/documents/2026/2/4/2025-26_MBB_Media_Almanac.pdf#page=31",
+      "observed": "Indexed text of current LMU institutional timeline confirms El Paso Southwestern AAU event and reciprocal 50-33 score; screenshot failed. Same institutional source family as inherited reciprocal evidence, not independent corroboration. Preserve target 23-50 and contradiction."
+    },
+    "disposition": "No further reasonable accessible source path identified after bounded web and independent direct HTTP attempts. Retain explicit access-limited uncertainty; do not claim the unexamined archive contents are exhausted or establish a venue."
+  },
+  "residuals": [
+    {
+      "game_id": "UTEP-1937-38-018",
+      "date": "1938-02-28",
+      "opponent": "7th Cavalry",
+      "city": "El Paso",
+      "state": "TX",
+      "venue": "",
+      "site_type": "UNKNOWN",
+      "proposed_research_status": "RESEARCHED_PARTIAL",
+      "basis": "Existing target and Loyola event evidence supports El Paso; actual tournament program not retrieved, UNT newspaper pages return access-verification interstitial. No independent H/A/N or exact physical building established. Preserve accepted identity and contrary 8th Cavalry label."
+    },
+    {
+      "game_id": "UTEP-1937-38-019",
+      "date": "1938-03-02",
+      "opponent": "Loyola of California",
+      "city": "El Paso",
+      "state": "TX",
+      "venue": "",
+      "site_type": "NEUTRAL",
+      "proposed_research_status": "RESEARCHED_PARTIAL",
+      "basis": "Accepted Loyola reciprocal N and event locality; target score 23-50 and reciprocal 33-50 contradiction preserved. Tournament program not retrieved; UNT newspaper pages blocked. No exact building."
+    },
+    {
+      "game_id": "UTEP-1942-43-016",
+      "date": "1943-02-19",
+      "opponent": "Arizona",
+      "city": "Albuquerque",
+      "state": "NM",
+      "venue": "",
+      "site_type": "NEUTRAL",
+      "proposed_research_status": "RESEARCHED_PARTIAL",
+      "basis": "Accepted Arizona exact reciprocal and contemporaneous tournament locality; UNM host February 19 and 26 issue metadata verified but both PDF downloads HTTP 403. No physical building, no Carlisle Gym inference."
+    }
+  ],
+  "mechanical_recovery": {
+    "classification": "TRANSPORT_ENVIRONMENT",
+    "verified_base_ledger": "stage3a4-working-ledger.csv",
+    "verified_base_ledger_git_blob_sha": "ebdf2a710624996e0bdaf96be2d839cf5a073f68",
+    "observed_rows": 2676,
+    "unique_game_count": 2676,
+    "observed_game_types": {
+      "REGULAR_SEASON": 2537,
+      "CONFERENCE_TOURNAMENT": 79,
+      "NCAA": 30,
+      "NIT": 17,
+      "POSTSEASON": 13
+    },
+    "observed_on_court_record": {
+      "wins": 1499,
+      "losses": 1177
+    },
+    "all_source_score_tokens_mechanically_parseable": true,
+    "score_orientation_mismatches": 0,
+    "compressed_reference_decoded_sha256_verified": "49e93de431c3b180b5b4c017fdaa443d98799fad7b5fca466b4ac789a7058307",
+    "reference_site_supported": 71,
+    "reference_families": 36,
+    "failures": [
+      "Temporary sandbox output truncated when transferring decoded reference; sandbox later expired.",
+      "Subsequent in-process large write-through attempt returned HTTP/2 connection-body error, no successful result or branch advance authenticated."
+    ],
+    "ledger_write_through_committed": false,
+    "stage4_preflight": "NOT_RUN",
+    "remaining_work": "Use exact existing overlay and verified source ledger; process programmatically with a durable execution surface, preserve raw score/date, write three accepted corrections (1966-03-07, 1993-03-23, 77-62), serialize full site/HAN overlay, complete venue and conference tables, validate counts and run permanent preflight. Do not restart archive searches absent a concrete new accessible authoritative path."
+  },
+  "stage3b_complete": false,
+  "stage4_started": false
+}

@@ -1,0 +1,138 @@
+{
+  "kind": "UTEP_STAGE3A1_0018_NAU_INSTITUTIONAL",
+  "parent": "c4dfe70f99552837100101f68595f6106b119240",
+  "main": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "source": {
+    "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nau.sidearmsports.com/documents/2023/10/31/2023-24_MBB_Record_Book.pdf",
+    "title": "2022-23 Northern Arizona Men's Basketball Record Book (as printed; hosted filename 2023-24)",
+    "printed_pages": [
+      60,
+      61
+    ],
+    "page_image_verification": "Both original PDF page images inspected. Home opponents uppercase, away explicitly at, neutral vs. 1938-39 64-54 and 1941-42 49-57/37-35 verified from images where structured text omitted rows."
+  },
+  "target_authority": [
+    "stage3a1-institutional-direct-series-0013.json",
+    "stage3a1-institutional-direct-series-0014.json",
+    "cumulative-stage3a1-ledger.csv"
+  ],
+  "decisions": [
+    {
+      "game_id": "UTEP-1938-39-015",
+      "score": "32-59",
+      "site_type": "OPPONENT_HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nau.sidearmsports.com/documents/2023/10/31/2023-24_MBB_Record_Book.pdf#page=60",
+      "printed_page": 60,
+      "source_literal": "N/A UTEP* W 59 32",
+      "basis": "NAU official all-time results, screenshot verified, unique same-season inverse score/result match. Source opponent unprefixed uppercase UTEP in home notation; target site notation does not contradict."
+    },
+    {
+      "game_id": "UTEP-1938-39-016",
+      "score": "56-64",
+      "site_type": "OPPONENT_HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nau.sidearmsports.com/documents/2023/10/31/2023-24_MBB_Record_Book.pdf#page=60",
+      "printed_page": 60,
+      "source_literal": "N/A UTEP* W 64 54",
+      "basis": "UTEP explicitly says at Northern Arizona; opponent record has exactly two 1938-39 home wins versus UTEP, first uniquely score-matched 59-32, second 64-54 versus UTEP 56-64. Complete two-game family and agreeing explicit target away token establish site independently of disputed two-point score; preserve target score and document reciprocal discrepancy for Implementation. No geography inference."
+    },
+    {
+      "game_id": "UTEP-1939-40-013",
+      "score": "75-52",
+      "site_type": "HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nau.sidearmsports.com/documents/2023/10/31/2023-24_MBB_Record_Book.pdf#page=60",
+      "printed_page": 60,
+      "source_literal": "N/A at UTEP* L 52 75",
+      "basis": "NAU official all-time results, screenshot verified, unique same-season inverse score/result match. Source opponent at UTEP; target site notation does not contradict."
+    },
+    {
+      "game_id": "UTEP-1939-40-014",
+      "score": "63-32",
+      "site_type": "HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nau.sidearmsports.com/documents/2023/10/31/2023-24_MBB_Record_Book.pdf#page=60",
+      "printed_page": 60,
+      "source_literal": "N/A at UTEP* L 32 63",
+      "basis": "NAU official all-time results, screenshot verified, unique same-season inverse score/result match. Source opponent at UTEP; target site notation does not contradict."
+    },
+    {
+      "game_id": "UTEP-1940-41-010",
+      "score": "52-56",
+      "site_type": "OPPONENT_HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nau.sidearmsports.com/documents/2023/10/31/2023-24_MBB_Record_Book.pdf#page=60",
+      "printed_page": 60,
+      "source_literal": "N/A UTEP* W 56 52",
+      "basis": "NAU official all-time results, screenshot verified, unique same-season inverse score/result match. Source opponent unprefixed uppercase UTEP in home notation; target site notation does not contradict."
+    },
+    {
+      "game_id": "UTEP-1940-41-011",
+      "score": "51-38",
+      "site_type": "OPPONENT_HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nau.sidearmsports.com/documents/2023/10/31/2023-24_MBB_Record_Book.pdf#page=60",
+      "printed_page": 60,
+      "source_literal": "N/A UTEP* L 38 51",
+      "basis": "NAU official all-time results, screenshot verified, unique same-season inverse score/result match. Source opponent unprefixed uppercase UTEP in home notation; target site notation does not contradict."
+    },
+    {
+      "game_id": "UTEP-1940-41-015",
+      "score": "57-44",
+      "site_type": "HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nau.sidearmsports.com/documents/2023/10/31/2023-24_MBB_Record_Book.pdf#page=60",
+      "printed_page": 60,
+      "source_literal": "N/A at UTEP* L 44 57",
+      "basis": "NAU official all-time results, screenshot verified, unique same-season inverse score/result match. Source opponent at UTEP; target site notation does not contradict."
+    },
+    {
+      "game_id": "UTEP-1941-42-010",
+      "score": "57-49",
+      "site_type": "HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nau.sidearmsports.com/documents/2023/10/31/2023-24_MBB_Record_Book.pdf#page=60",
+      "printed_page": 60,
+      "source_literal": "N/A at UTEP* L 49 57",
+      "basis": "NAU official all-time results, screenshot verified, unique same-season inverse score/result match. Source opponent at UTEP; target site notation does not contradict."
+    },
+    {
+      "game_id": "UTEP-1941-42-014",
+      "score": "35-37",
+      "site_type": "OPPONENT_HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nau.sidearmsports.com/documents/2023/10/31/2023-24_MBB_Record_Book.pdf#page=60",
+      "printed_page": 60,
+      "source_literal": "N/A UTEP* W 37 35",
+      "basis": "NAU official all-time results, screenshot verified, unique same-season inverse score/result match. Source opponent unprefixed uppercase UTEP in home notation; target site notation does not contradict."
+    },
+    {
+      "game_id": "UTEP-1949-50-030",
+      "score": "88-47",
+      "site_type": "HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nau.sidearmsports.com/documents/2023/10/31/2023-24_MBB_Record_Book.pdf#page=61",
+      "printed_page": 61,
+      "source_literal": "M4 at UTEP* L 47 88",
+      "basis": "NAU official all-time results, screenshot verified, unique same-season inverse score/result match and exact March 4 date. Source opponent at UTEP; target site notation does not contradict."
+    }
+  ],
+  "incidental_score_discrepancy": {
+    "game_id": "UTEP-1938-39-016",
+    "target_score": "56-64",
+    "opponent_inverse_score": "54-64",
+    "site_agreement": true,
+    "disposition": "Preserve source game facts; site only accepted from explicit target at and coherent opponent home series; defer score reconciliation to Implementation."
+  },
+  "other_discovery": [
+    {
+      "url": "https://hsuathletics.com/sports/2023/10/30/year-by-year-results.aspx",
+      "finding": "Official HSU men's basketball page gives annual W/L only, not individual sites. Other official results/series search hits were football, not accepted. Limited contemporary newspaper search returned irrelevant articles. HSU yearbook collection exists; no exhaustion or terminalization claimed.",
+      "next_source": "https://texashistory.unt.edu/explore/collections/HSUY/dates/"
+    }
+  ],
+  "prior_holds_preserved": 18,
+  "prior_researched_unresolved_preserved": 7
+}

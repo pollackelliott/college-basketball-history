@@ -1,0 +1,84 @@
+{
+  "kind": "UTEP_STAGE3A2_0001_FACILITY_SOURCE_AUDIT",
+  "parent_commit": "cf47242ddf49f538639f9f494209cf1bff11d81e",
+  "protected_main_sha": "d629828f4024ce96d09948602e344134d2282ca9",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "chronology": [
+    {
+      "facility": "Pre-1933 facilities",
+      "status": "OPEN",
+      "basis": "Institutional campus history documents original Fort Bliss site, relocation 1917; local YMCA practice does not establish varsity game venue.",
+      "sources": [
+        "https://libguides.utep.edu/c.php?g=430047&p=2932201",
+        "https://www.elpasohistory.com/wp-content/uploads/2017/01/1974-19-1.pdf#page=13"
+      ]
+    },
+    {
+      "facility": "Holliday Hall",
+      "opened_year": 1933,
+      "confirmed_primary_season": "1940-41",
+      "status": "EARLIER_AND_LATER_BOUNDARIES_OPEN",
+      "sources": [
+        "https://utepminers.com/news/2020/4/10/mens-basketball-gecu-presents-the-1941-border-conference-champions-the-miners-first-ever-in-basketball-program-history",
+        "https://www.utep.edu/catalogs/1967-2000/graduate%20studies%201989-1991.pdf#page=4",
+        "https://www.henrytrost.org/buildings/university-of-texas-at-el-paso-holliday-hall/"
+      ]
+    },
+    {
+      "facility": "El Paso County Coliseum",
+      "opened": "1942-05-21",
+      "confirmed_use_by": "1949-12",
+      "predecessor_to_memorial": true,
+      "primary_start": "UNRESOLVED",
+      "later_home_exception": "1970-02-28 Utah; additional 1971 Jan23 NMSU advance report requires exact confirmation",
+      "sources": [
+        "https://www.epsportscommission.com/facilities",
+        "https://texashistory.unt.edu/ark:/67531/metapth1803282/m1/17/",
+        "https://www.aol.com/articles/don-haskins-utep-volleyball-memorial-140107000.html",
+        "https://utepminers.com/news/2007/4/25/UTEP_s_NCAA_Tournament_Teams",
+        "https://wsmrhistoric.com/files/1971%20Missile%20Ranger%20V21%20Issue%2043.pdf#page=5"
+      ]
+    },
+    {
+      "facility": "Memorial Gymnasium",
+      "primary_tenure": "1961-1977",
+      "exact_competitive_transition_pending": true,
+      "alternate_coliseum_confirmed": true,
+      "sources": [
+        "https://utepminers.com/news/2026/2/27/womens-volleyball-1-million-gift-to-utep-volleyball-program-makes-memorial-gym-renovation-a-reality.aspx | stage3a1-accepted-reciprocal-decisions-0003.json#UTEP-1967-68-006",
+        "https://utepminers.com/news/2007/4/25/UTEP_s_NCAA_Tournament_Teams"
+      ]
+    },
+    {
+      "facility": "Don Haskins Center",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "primary_start": "1977-02-03",
+      "primary_end": "",
+      "former_name": "Special Events Center",
+      "renamed_1997": true,
+      "new_sponsored_name": "GECU Arena at the Don Haskins Center",
+      "sponsorship_announcement": "2026-09-28",
+      "sources": [
+        "https://utepminers.com/news/2024/2/2/mens-basketball-2003-04-ncaa-tournament-team-returns-as-utep-mens-basketball-battles-liberty-saturday-night.aspx | https://utepminers.com/news/2026/10/19/mens-basketball-utep-basketball-single-game-tickets-on-sale-as-miners-celebrate-50th-anniversary-of-gecu-arena-at-the-don-haskins-center.aspx | https://utepminers.com/sports/2017/6/7/sports-facilities-spec-rel-haskins-html.aspx",
+        "https://libguides.utep.edu/c.php?g=430047&p=2932201",
+        "https://utepminers.com/news/2026/9/28/general-gecu-makes-29-1-million-gift-to-support-don-haskins-center-utep-athletics.aspx"
+      ]
+    }
+  ],
+  "reuse": {
+    "haskins": "VEN-000325",
+    "memorial": "VEN-000319",
+    "verified_in_immutable_base_and_current_main": true
+  },
+  "reciprocal_census": {
+    "accepted_0001_0002_0003_home": 355,
+    "with_venue_or_locality": 7,
+    "exact_venue": 4,
+    "matching_haskins_aliases": 3,
+    "matching_memorial": 1,
+    "other_locality_only": 3,
+    "alternate_haskins_signal": 0
+  },
+  "limitations": "The source recordbook venue-free game labels do not rule out all historical special sites; systematic default applies only where institutional chronology established and no affirmative contrary signal. Pre-1977 era except 11 supported rows is left active, not terminalized. Coliseum primary starting boundary and later exceptions require focused next tranche. No global registry mutation. No exact historical dates inferred from construction or from first/last game."
+}

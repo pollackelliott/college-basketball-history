@@ -1,0 +1,180 @@
+{
+  "kind": "UTEP_STAGE3A1_0017_NMSU_INSTITUTIONAL_CONVERGENCE",
+  "parent": "fb666dd4c0f099a0b44a2f0a8080da6e12d95777",
+  "main": "4f7b3e05f0c709d4197c3a5b959f4720b9f26cf4",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "source": {
+    "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf",
+    "title": "2020-21 NMSU men's basketball media guide",
+    "sections": "Year-by-year results and UTEP individual series records",
+    "screenshot_limit": "Web screenshot request failed; accessible structured PDF text from two sections cross-checked where available.",
+    "source_records": [
+      [
+        "1915-02-10",
+        "Away",
+        "W32-28"
+      ],
+      [
+        "1940-02-17",
+        "Away",
+        "W62-60"
+      ],
+      [
+        "1940-02-19",
+        "Home",
+        "W62-60"
+      ],
+      [
+        "1941-01-11",
+        "Away",
+        "L37-45"
+      ],
+      [
+        "1945-01-08",
+        "Home",
+        "L33-34"
+      ],
+      [
+        "1945-01-09",
+        "Home",
+        "L32-34"
+      ],
+      [
+        "1945-01-25",
+        "Away",
+        "W39-32"
+      ],
+      [
+        "1945-01-26",
+        "Home",
+        "W25-23"
+      ],
+      [
+        "1949-12-21",
+        "Away",
+        "L51-59"
+      ],
+      [
+        "1950-02-06",
+        "Away",
+        "L51-59 OT"
+      ]
+    ]
+  },
+  "target_authority": [
+    "stage3a1-institutional-direct-series-0013.json",
+    "stage3a1-institutional-direct-series-0014.json",
+    "cumulative-stage3a1-ledger.csv"
+  ],
+  "decisions": [
+    {
+      "game_id": "UTEP-1940-41-008",
+      "score": "45-37",
+      "site_type": "HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "basis": "NMSU year-by-year and series record Jan 11 1941, Away, L 37-45; unique inverse score/result within UTEP season. UTEP year-by-year W 45-37 controls; UTEP individual series has inconsistent L 45-37 NA; no competing H/A/N. Preserve all original facts.",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf"
+    },
+    {
+      "game_id": "UTEP-1944-45-010",
+      "score": "23-25",
+      "site_type": "OPPONENT_HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "basis": "NMSU series Jan 26 1945 Home W 25-23 uniquely matches inverse score/result in UTEP season; UTEP individual series L23-25NA gives no contrary site.",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf"
+    },
+    {
+      "game_id": "UTEP-1949-50-021",
+      "score": "59-51",
+      "site_type": "HOME",
+      "disposition": "ACCEPTED_OPPONENT_INSTITUTIONAL",
+      "basis": "NMSU year-by-year and series Feb 6 1950 Away L51-59 (OT); exact date distinguishes same-score December game. UTEP unmarked year-by-year and H series token consistent. OT difference recorded incidentally, not changed.",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf"
+    },
+    {
+      "game_id": "UTEP-1949-50-008",
+      "score": "59-51",
+      "site_type": "UNKNOWN",
+      "disposition": "DIRECT_SOURCE_CONTRADICTION_HELD",
+      "basis": "UTEP Dec 21 at New Mexico State; NMSU exact date inverse score/result marks Away in year-by-year and series. Preserve competing site evidence; no site or other original fact changed.",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf"
+    },
+    {
+      "game_id": "UTEP-1914-15-006",
+      "score": "28-32",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Two indistinguishable undated UTEP 28-32 losses; UTEP series H and blank; NMSU series one Feb 10 1915 Away W32-28. Feb 11 El Paso Morning Times confirms visitors versus local Mines at YMCA, but cannot uniquely associate either accepted ledger row. No duplicate assignment or universe change. Project, target series, opponent series and newspaper family exhausted proportionately.",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf"
+    },
+    {
+      "game_id": "UTEP-1914-15-009",
+      "score": "28-32",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Two indistinguishable undated UTEP 28-32 losses; UTEP series H and blank; NMSU series one Feb 10 1915 Away W32-28. Feb 11 El Paso Morning Times confirms visitors versus local Mines at YMCA, but cannot uniquely associate either accepted ledger row. No duplicate assignment or universe change. Project, target series, opponent series and newspaper family exhausted proportionately.",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf"
+    },
+    {
+      "game_id": "UTEP-1939-40-019",
+      "score": "60-62",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "UTEP undated identical losses; UTEP series H and A; NMSU Feb 17 1940 Away W62-60 and Feb 19 Home W62-60. Pair sites supported but no unique row-level key; ordering alone not used. Project and both institutional paths exhausted; no specific decisive additional source identified; no bespoke duplicate archaeology.",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf"
+    },
+    {
+      "game_id": "UTEP-1939-40-020",
+      "score": "60-62",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "UTEP undated identical losses; UTEP series H and A; NMSU Feb 17 1940 Away W62-60 and Feb 19 Home W62-60. Pair sites supported but no unique row-level key; ordering alone not used. Project and both institutional paths exhausted; no specific decisive additional source identified; no bespoke duplicate archaeology.",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf"
+    },
+    {
+      "game_id": "UTEP-1944-45-006",
+      "score": "34-39",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "UTEP year results and series L34-39NA; NMSU series Jan 25 1945 Away W39-32, incompatible score; no exact match for this row. No score correction or match inferred. Project and both institutional paths exhausted proportionately; no specific decisive additional source identified.",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf"
+    },
+    {
+      "game_id": "UTEP-1944-45-011",
+      "score": "34-32",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Two UTEP undated W34-32 entries, both series NA; NMSU one Jan 9 1945 Home L32-34. Cannot assign either accepted UTEP row uniquely. Project and both institutional paths exhausted proportionately; no specific decisive additional source identified; no bespoke duplicate archaeology.",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf"
+    },
+    {
+      "game_id": "UTEP-1944-45-022",
+      "score": "34-32",
+      "site_type": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Two UTEP undated W34-32 entries, both series NA; NMSU one Jan 9 1945 Home L32-34. Cannot assign either accepted UTEP row uniquely. Project and both institutional paths exhausted proportionately; no specific decisive additional source identified; no bespoke duplicate archaeology.",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nmsu.sidearmsports.com/documents/2020/11/27/2020_21_MBB_Media_Guide.pdf"
+    }
+  ],
+  "other_discovery": [
+    {
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth197311/m1/9/",
+      "finding": "Feb 11 1915 contemporary report identifies visiting Aggies and local Mines, YMCA gym; four-point margin; OCR score corrupted; not unique row-level match."
+    },
+    {
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth197300/m1/2/",
+      "finding": "Jan 31 1915 city league reports YMCA defeat of Mines; OCR and site designation insufficient; no new decision."
+    },
+    {
+      "url": "https://scholarworks.utep.edu/finding_aid/89/",
+      "finding": "UTEP Athletic Department archival finding aid, not game-level evidence."
+    },
+    {
+      "family": "Northern Arizona official historical records",
+      "finding": "Search for official recordbook with 1949-50 and Texas-El Paso returned no applicable official result; an unofficial copy was surfaced but not accepted. Remaining March 4 1950 row not terminalized."
+    }
+  ],
+  "convergence_basis": "Seven ancient survivors in same opponent family checked against accepted project and target evidence and obvious opponent official media guide. Duplicate safeguards preserved; no specific named decisive additional source available for 1939-40 or 1944-45 cases. 1915 bounded newspaper evidence cannot disambiguate. Converge proportionately under Stage 3A-1 source fanout; no canonical reconciliation.",
+  "prior_holds_preserved": 17,
+  "new_hold": 1
+}
