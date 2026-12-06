@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_UNPUBLISHED_SUPERSESSION_RELEASE_DISPATCHER_COMPATIBILITY_REPAIR",
+  "status": "CONSOLIDATED_REGRESSION_REPAIR_VALIDATION_DISPATCHED",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "controller_sha": "470f7e975fd29bc8a5beb53f3372fac5d9d40af5",
+  "controller_sequence": 879,
+  "exclusive_implementation_owner": "new-mexico",
+  "release_pr": 763,
+  "original_sealed_successor": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+  "preapply_predecessor": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "owner_approval_checkpoint": "03ca31788585f0215de9b701e22718764b42564f",
+  "owner_approval_blob": "aabf59a54b36ec993ab6085198661c58f041af3c",
+  "failed_candidate": {
+    "sha": "379d28925c394d56248604a54751fd93b679a836",
+    "runs": [
+      47606073144,
+      47606073125,
+      47606073075,
+      47606073126
+    ],
+    "passing_run": 47606073205,
+    "exact_artifact_id": 15968689201,
+    "exact_artifact_sha256": "42dcc88404677ec7c17908ea4462e0f4ced2c1030e17c3cc8cfe5903b22ba197",
+    "witness_artifacts": {
+      "ucf": 15969517639,
+      "vcu": 15969403132,
+      "arizona-state": 15969383033,
+      "houston": 15968723567
+    },
+    "failure": "All failed validation families share the same single existing tampered successor reference regression: RELEASE_APPLY_SUCCESSOR_KIND_HASH_MISMATCH rather than RELEASE_SUCCESSOR_HASH_MISMATCH. Exact New Mexico census PASS, 357 recommendations, site diagnostic PASS, proposal blocked by unit_tests exit 1. End-to-end local transaction not reached.",
+    "repair": "One label-only change in tools/remote_implementation_release_readiness.py; restore established SUCCESSOR hash rejection contract. Existing exact hash validation and all gates unchanged. Existing regression test retained."
+  },
+  "tooling_branch": "tooling/unpublished-seal-nit-supersession",
+  "tooling_pr": 765,
+  "tooling_candidate": "9768076d032d166248ee15582c5a7f7d7eb9347a",
+  "draft": true,
+  "validation_runs": [
+    {
+      "id": 47608613175,
+      "name": "All-History expansion known-good conformance",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47608613166,
+      "name": "Opponent identity tooling validation",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47608613170,
+      "name": "Stage 2 candidate runtime rehearsal",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47608613160,
+      "name": "All-History expansion Stage 1 foundation",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47608613267,
+      "name": "Grand Canyon guarded registered-key capability — candidate proof",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "remaining": [
+    "Authenticate exact replacement validation and complete local transaction/recovery/fresh/readiness artifact; do not speculate beyond demonstrated failures.",
+    "Inspect downstream release authority chain and exact-head checks before tooling merge.",
+    "After validated tooling merge synchronize control workflow, execute guarded live supersession, fresh verification, corrected release readiness and authenticated Preview; separate explicit Gate 2 and Production proof."
+  ],
+  "live_school_mutation": false,
+  "live_gate1_seal_created": false,
+  "live_request_dispatched": false,
+  "owner_gate_2": false
+}
