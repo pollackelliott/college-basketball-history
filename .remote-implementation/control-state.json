@@ -937,15 +937,15 @@
   "active_lock_commit": "abfe266c30553f9937b5a087961d6caf1d00dc50",
   "active_lock_owner": "github-actions:47718447690:1",
   "active_operation": "PHASE0",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "2dfe3dd8491ec5c1a6a106c3f4de27661ae443d8",
+  "active_prepared_tree_sha": "bbcdba20913c316991b2a4bfbcf83c563e6474ef",
   "active_request_id": "utep-phase0-0001",
   "active_request_sha256": "dd0e66c1e4f89aa58ce558cdaa44fc072ce7bae157d3dfc810fe8185380b7d22",
   "active_school_key": "utep",
   "active_target_branch": "data/utep-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/utep/utep-phase0-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "69dd67321d07eb867bf0f8dcce8f8eaaf393c853d6bb0b59c6e51c8396b205bd",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -1855,5 +1855,5 @@
   "lock_acquisition_request_commit": "da18746316f6b9ca379df7de8a359df2e74e951c",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "INPUTS_VERIFIED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
