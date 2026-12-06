@@ -1,38 +1,25 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "new-mexico-release-preview-0002",
+  "request_id": "new-mexico-release-preview-recovery-0002",
   "school_key": "new-mexico",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "bfb646594d10e3b69749fed4aa3bb55c12c0bf64",
-  "previous_control_state_sha256": "0be388d509759912787004e3d3254e5008f6ac64c813d59cd0b34f7ba97922a8",
+  "operation": "RECOVER",
+  "previous_control_state_commit": "361b7f3b32b4e6a9fb9bac28652252343b16e7cf",
+  "previous_control_state_sha256": "37f1fff1aeba690ea560a2c95d517d487c16b1bffb85ff5c5b58660796937da4",
   "expected_protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
-  "target_branch": "data/new-mexico-onboarding",
-  "target_sha": "4c23efc7eea51bda9e3c2feb5499a0284137495f",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-release-readiness-0002/checkpoint-manifest.json",
-    "sha256": "7dd4e7f8594c8773f63aa2004ac182a08fdf787ab66aa081bf885525d542b455"
-  },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/new-mexico/new-mexico-release-readiness-0002/release-readiness-verification.json",
-    "sha256": "11e6b375a58974292973ba6a1eedbd190e4550aeb6a7e2a5f9eb3dfb23888788"
-  },
-  "approved_plan_hash": "81ea3e820d14c1a5efc6f17b08709a626e5d431f759ef2b9ff17f7682a9d9693",
-  "release_manifest_sha256": "e438414748abed28c3ca7679b90b068f085ffd3359f24fa797e2a665a9c9a196",
-  "pr_number": 763,
   "creation_provenance": {
-    "origin": "Corrected readiness fresh PASS sequence 881; exact existing PR 763 body and head match packet; native corrected-head CI already running.",
-    "authorization": "Existing owner-authorized release preparation only; read-only exact PR/CI/Vercel Preview verification. No Gate 2 approval, merge or Production authority."
+    "origin": "Failed read-only exact Preview request 0002, run 47667704524. No tracked mutation or lock/write-ahead; target unchanged.",
+    "authorization": "Existing release phase deterministic read-only recovery under AGENTS.md; no merge, historical mutation or Gate 2 authority."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "phase0": false,
     "phase0_scope_supersession": false,
-    "recovery": false,
+    "recovery": true,
     "release": false,
     "release_gate2_approval": false,
-    "release_preview_verify": true,
+    "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
     "stage2_census": false,
@@ -45,5 +32,10 @@
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
+  },
+  "recovery": {
+    "abandoned_request_id": "new-mexico-release-preview-0002",
+    "lock_commit": null,
+    "target_branch": null
   }
 }
