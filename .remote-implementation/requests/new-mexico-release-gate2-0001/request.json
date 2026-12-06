@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "new-mexico-release-gate2-0001",
+  "school_key": "new-mexico",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "previous_control_state_commit": "3f74be0baf1ea5d93617ce937c4a29fe6cf65f96",
+  "previous_control_state_sha256": "adcd29ac61443fb9598d42b75a4c6444c51033bbb4c8186c684812c9fdbfddf3",
+  "expected_protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
+  "target_branch": "data/new-mexico-onboarding",
+  "target_sha": "4c23efc7eea51bda9e3c2feb5499a0284137495f",
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-release-preview-0003/checkpoint-manifest.json",
+    "sha256": "36c99bce1ddabf23625ddcc4169d7105592ba4149268dc080d76b45f3be3f2f4"
+  },
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/new-mexico/new-mexico-release-preview-0003/release-preview-verification.json",
+    "sha256": "776cfb8d918c2db5ce85eb50fff1d4abe939ab11b46c837903d27796a684e2c8"
+  },
+  "approved_plan_hash": "81ea3e820d14c1a5efc6f17b08709a626e5d431f759ef2b9ff17f7682a9d9693",
+  "release_manifest_sha256": "e438414748abed28c3ca7679b90b068f085ffd3359f24fa797e2a665a9c9a196",
+  "pr_number": 763,
+  "preview_deployment_id": 8327416776,
+  "preview_url": "https://college-basketball-history-p5o3himv0-elliott-pollacks-projects.vercel.app",
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly replied 'Approved. Proceed' to the exact OWNER_GATE_2_READY presentation for PR 763 and Preview deployment 8327416776.",
+    "pr_number": 763,
+    "pr_head_sha": "4c23efc7eea51bda9e3c2feb5499a0284137495f",
+    "preview_deployment_id": 8327416776,
+    "preview_url": "https://college-basketball-history-p5o3himv0-elliott-pollacks-projects.vercel.app",
+    "preview_checkpoint_sha256": "36c99bce1ddabf23625ddcc4169d7105592ba4149268dc080d76b45f3be3f2f4",
+    "preview_verification_sha256": "776cfb8d918c2db5ce85eb50fff1d4abe939ab11b46c837903d27796a684e2c8"
+  },
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "new-mexico-release-production-0001"
+  },
+  "creation_provenance": {
+    "origin": "Explicit owner approval of exact freshly verified Preview, controller sequence 884.",
+    "authorization": "Owner Gate 2 exact approval only; merge and Production proof via fresh-verified continuation packet."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": true,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": true,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  }
+}
