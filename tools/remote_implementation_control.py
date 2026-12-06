@@ -39,6 +39,7 @@ OP_STAGE2_GATE1_SEAL = "STAGE2_GATE1_SEAL"
 OP_STAGE2_SEALED_APPLY = "STAGE2_SEALED_APPLY"
 OP_RELEASE_READINESS = "RELEASE_READINESS"
 OP_RELEASE_PRESENTATION_REFRESH = "RELEASE_PRESENTATION_REFRESH"
+OP_UNPUBLISHED_SEAL_SUPERSESSION = "UNPUBLISHED_SEAL_SUPERSESSION"
 OP_RELEASE_PREVIEW_VERIFY = "RELEASE_PREVIEW_VERIFY"
 OP_RELEASE_GATE2_APPROVAL = "RELEASE_GATE2_APPROVAL"
 OP_RELEASE_PRODUCTION_PROOF = "RELEASE_PRODUCTION_PROOF"
@@ -62,6 +63,7 @@ SUPPORTED_OPERATIONS = {
     OP_STAGE2_SEALED_APPLY,
     OP_RELEASE_READINESS,
     OP_RELEASE_PRESENTATION_REFRESH,
+    OP_UNPUBLISHED_SEAL_SUPERSESSION,
     OP_RELEASE_PREVIEW_VERIFY,
     OP_RELEASE_GATE2_APPROVAL,
     OP_RELEASE_PRODUCTION_PROOF,
@@ -537,6 +539,33 @@ def validate_request(request: dict[str, Any]) -> None:
             authority.get("stage2_current_program_key_rebase") is not True,
             "REGISTERED_KEY_REBASE_AUTHORITY_FORBIDDEN",
         )
+    if operation == OP_UNPUBLISHED_SEAL_SUPERSESSION:
+        _require(
+            authority == {
+                "unpublished_seal_supersession": True,
+                "supplemental_owner_gate_1": True,
+                "phase0": False, "recovery": False,
+                "owner_gate_1": False, "owner_gate_2": False, "release": False,
+            },
+            "UNPUBLISHED_SEAL_SUPERSESSION_AUTHORITY_INVALID",
+        )
+        _require(school_key == "new-mexico" and request.get("target_branch") ==
+                 "data/new-mexico-onboarding", "UNPUBLISHED_SEAL_SUPERSESSION_TARGET_INVALID")
+        for field in ("target_sha", "preapply_predecessor_sha"):
+            _require_sha(request.get(field), 40, "UNPUBLISHED_SEAL_" + field.upper())
+        _require(request["target_sha"] != request["preapply_predecessor_sha"],
+                 "UNPUBLISHED_SEAL_PREDECESSORS_MUST_DIFFER")
+        _require_sha(request.get("owner_approval_sha256"), 64, "UNPUBLISHED_SEAL_APPROVAL_SHA_INVALID")
+        _require(re.fullmatch(
+            r"[0-9a-f]{40}:transport/new-mexico-stage2-recommendations/"
+            r"0017-supplemental-owner-gate1-approval\.json:[0-9a-f]{40}",
+            str(request.get("approval_reference") or ""),
+        ) is not None, "UNPUBLISHED_SEAL_APPROVAL_REFERENCE_INVALID")
+        _require(request.get("pr_number") == 763, "UNPUBLISHED_SEAL_PR_BINDING_INVALID")
+    else:
+        _require(authority.get("unpublished_seal_supersession") is not True
+                 and authority.get("supplemental_owner_gate_1") is not True,
+                 "UNPUBLISHED_SEAL_AUTHORITY_ON_WRONG_OPERATION")
     validate_stage2_phase_continuation(
         operation,
         request_id,
@@ -2064,6 +2093,7 @@ def verify_request_predecessor(
             OP_STAGE2_SEALED_APPLY,
             OP_STAGE2_CURRENT_MAIN_REFRESH,
             OP_RELEASE_PRESENTATION_REFRESH,
+            OP_UNPUBLISHED_SEAL_SUPERSESSION,
         }:
             _require(
                 recovery.get("target_branch") == state.get("active_target_branch"),

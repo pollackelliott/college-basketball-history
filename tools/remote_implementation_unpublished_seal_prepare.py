@@ -448,6 +448,11 @@ def prepare(args):
                                             approval_reference=args.approval_reference)
             (diag / "prepared-bundle-verification.json").write_text(
                 json.dumps(bundle, sort_keys=True, indent=2) + "\n")
+            if args.candidate_sha != main_sha:
+                from remote_implementation_unpublished_seal_transaction import rehearse_control_intent
+                dry = rehearse_control_intent(control, diag, bundle, state, predecessor_control)
+                (diag / "control-intent-rehearsal.json").write_text(
+                    json.dumps(dry, sort_keys=True, indent=2) + "\n")
             print("EXACT_UNPUBLISHED_SEAL_APPROVED_PREPARATION=PASS")
             return bundle
 

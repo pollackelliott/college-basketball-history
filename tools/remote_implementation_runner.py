@@ -33,6 +33,7 @@ from remote_implementation_control import (
     OP_STAGE2_SEALED_APPLY,
     OP_RELEASE_READINESS,
     OP_RELEASE_PRESENTATION_REFRESH,
+    OP_UNPUBLISHED_SEAL_SUPERSESSION,
     OP_RELEASE_PREVIEW_VERIFY,
     OP_RELEASE_GATE2_APPROVAL,
     OP_RELEASE_PRODUCTION_PROOF,
@@ -4226,6 +4227,15 @@ def run_recovery(
             )
             return
 
+        if state.get("active_operation") == OP_UNPUBLISHED_SEAL_SUPERSESSION:
+            from remote_implementation_unpublished_seal_transaction import recover_published
+            recover_published(
+                state=state, recovery_request=request, recovery_commit=request_commit,
+                predecessor_commit=predecessor_commit, live_main=live_main,
+                manifest=manifest, recovery_directory=directory, classification=classification,
+            )
+            return
+
         parent = git("rev-parse", "%s^" % prepared).stdout.strip()
         tree = git("rev-parse", "%s^{tree}" % prepared).stdout.strip()
         if parent != manifest["prepared_parent_sha"]:
@@ -4809,6 +4819,10 @@ def main() -> int:
                 predecessor_commit,
                 live_main,
             )
+        elif request["operation"] == OP_UNPUBLISHED_SEAL_SUPERSESSION:
+            from remote_implementation_unpublished_seal_transaction import run_supersession
+            run_supersession(state, request, request_bytes, request_commit,
+                             predecessor_commit, live_main, diag=DIAG / "unpublished-seal")
         elif request["operation"] == OP_RELEASE_PRESENTATION_REFRESH:
             run_presentation_refresh(
                 state, request, request_bytes, request_commit,
