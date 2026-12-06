@@ -1,0 +1,53 @@
+{
+  "competitive_game_ids": 2676,
+  "unique_game_ids": 2676,
+  "original_stage1_excluded_nonplayed": 1,
+  "source_facts_changed": 0,
+  "original_stage1_partition": {
+    "regular_season": 2538,
+    "postseason": 138
+  },
+  "accepted_partition_delta": {
+    "game_id": "UTEP-1942-43-016",
+    "regular_season": -1,
+    "postseason": 1
+  },
+  "regular_season": 2537,
+  "postseason_deferred": 139,
+  "game_type_distribution": {
+    "REGULAR_SEASON": 2537,
+    "POSTSEASON": 13,
+    "CONFERENCE_TOURNAMENT": 79,
+    "NCAA": 30,
+    "NIT": 17
+  },
+  "regular_season_HAN": {
+    "UNKNOWN": 199,
+    "OPPONENT_HOME": 950,
+    "HOME": 1298,
+    "NEUTRAL": 90
+  },
+  "on_court_record": {
+    "L": 1177,
+    "W": 1499
+  },
+  "home_exact": 1211,
+  "home_researched_unresolved": 87,
+  "home_locality_complete": 1298,
+  "neutral_exact": 45,
+  "neutral_historical_locality_only": 42,
+  "neutral_international_locality_only": 3,
+  "modern_US_neutral_venue_gaps": 0,
+  "unknown_HAN_researched_unresolved": 181,
+  "unknown_HAN_held_source_contradictions": 18,
+  "unknown_HAN_unaccounted": 0,
+  "opponent_home_rows_outside_source_school_building_responsibility": 950,
+  "opponent_home_structured_source_venue_tokens": 0,
+  "exact_dates_serialized": 2307,
+  "exact_date_blanks_preserved": 369,
+  "authoring_capsule_byte_identical": true,
+  "stage3a_complete": true,
+  "stage3b_started": false,
+  "pending_score_challenge": "UTEP-2007-08-002",
+  "permanent_downstream_sidecar_reconciliation_execution": "DEFERRED_TO_STAGE3B_PREFLIGHT; local row-level contract checks only"
+}

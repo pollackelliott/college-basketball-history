@@ -1,0 +1,62 @@
+{
+  "kind": "UTEP_STAGE3A2_0003_FACILITY_TRANSITION_AUDIT",
+  "parent_commit": "6796625ad4d2a4e94e057692e2928b173eabcee5",
+  "protected_main_sha": "d629828f4024ce96d09948602e344134d2282ca9",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "source_findings": [
+    {
+      "url": "https://www.utep.edu/catalogs/1967-2000/graduate%20studies%201989-1991.pdf#page=4",
+      "finding": "Institutional catalog identifies Holliday Hall completed in 1933 as basketball gym. PDF text inspected; screenshot unavailable."
+    },
+    {
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1768966/m1/6/",
+      "finding": "January 8 1934 contemporary article identifies new season opening in Holliday Hall against House of David; not an added competitive game."
+    },
+    {
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1739880/m1/8/",
+      "finding": "January 1 1936 article identifies returning Miners home to face New Mexico Aggies in Holliday Hall."
+    },
+    {
+      "url": "https://utepminers.com/news/2020/4/10/mens-basketball-gecu-presents-the-1941-border-conference-champions-the-miners-first-ever-in-basketball-program-history",
+      "finding": "Institutional 1940-41 principal home confirmation."
+    },
+    {
+      "url": "https://www.epsportscommission.com/facilities",
+      "finding": "Coliseum opened May 21 1942; no inferred immediate institutional adoption."
+    },
+    {
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1803282/m1/17/",
+      "finding": "CORRECTION supersedes checkpoint 0001 confirmed_use_by 1949-12: Coliseum reference is wrestling, not Miner basketball; no basketball venue support from this page."
+    },
+    {
+      "url": "https://lib-dspace1.ttu.edu/bitstream/handle/20.500.12255/334854/Artesia_Advocate_1951_02_06.pdf?isAllowed=y&sequence=1#page=4",
+      "finding": "February 1951 advance schedules Texas Tech game at Coliseum due to Globetrotters timing; PDF text interleaves columns and screenshot unavailable; retained lead only, not season default."
+    },
+    {
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1648793/m1/7/",
+      "finding": "January 29 1952 postgame report identifies West Texas State at El Paso Coliseum previous evening; OCR body score conflicts with heading; venue explicit, no score change."
+    },
+    {
+      "url": "https://texashistory.unt.edu/ark:/67531/metapth1794645/m1/9/",
+      "finding": "January 19 1959 Hardin-Simmons game preview names Coliseum."
+    },
+    {
+      "url": "https://www.aol.com/articles/don-haskins-utep-volleyball-memorial-140107000.html",
+      "finding": "December 1961 contemporary account reproduced 2026 establishes Coliseum all-home predecessor for several years."
+    }
+  ],
+  "exception_census": {
+    "target": 219,
+    "site_basis_explicit_building_mentions": 1,
+    "matching_holliday": "UTEP-1936-37-011",
+    "contrary": 0
+  },
+  "systematic_assignments": {
+    "holliday": 45,
+    "coliseum": 107
+  },
+  "unresolved_transition": 67,
+  "locality_added": 219,
+  "relationship_precision": "Holliday supported season coverage 1933-34 to 1941-42; Coliseum supported default 1951-52 to 1960-61, not exact start; do not infer move from construction. Preserve 1970 occasional Coliseum game separately.",
+  "stage_complete": false
+}
