@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "utep-stage1-0001",
+  "school_key": "utep",
+  "operation": "STAGE1_INVENTORY",
+  "expected_protected_main_sha": "26968b88175ae0efbc19843a8bf829d471461825",
+  "research_checkpoint": {
+    "sha256": "4adad486c65d43a894b53add96a19610291ebb3ce6d853576a555339372eb08a",
+    "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "d2ea35fba09acf6b0719d163802542b73e9097c7",
+      "path_prefix": "transport/utep/research-freeze-0001/part-",
+      "part_count": 17
+    }
+  },
+  "creation_provenance": {
+    "origin": "UTEP serialized Implementation lane",
+    "authorization": "Control Center authorization: ordinary complete-institutional Implementation confirmed; proceed with intake and Stage 1; immutable Freeze and accepted INCEPTION+ retained."
+  },
+  "authority": {
+    "phase0": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "recovery": false
+  }
+}
