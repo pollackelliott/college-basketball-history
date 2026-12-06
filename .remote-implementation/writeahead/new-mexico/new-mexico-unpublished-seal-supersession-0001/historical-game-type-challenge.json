@@ -1,0 +1,24 @@
+{
+  "authority_basis": "Explicit Control Center unpublished-seal correction scope; rehearsal only.",
+  "challenges": [
+    {
+      "challenge_type": "LITERAL_POSTSEASON_TO_NIT",
+      "evidence_basis": "Exact accepted corrective scope checkpoint: M18 Sam Houston NIT W 107-83",
+      "expected_source_game_type": "POSTSEASON",
+      "proposed_source_game_type": "NIT",
+      "source_game_id": "NM-2025-26-0034",
+      "source_row_sha256": "8dc58e3437625baf5909bcddbaeceb6d91f1d4c79bf51b936efaff26d17d2129"
+    },
+    {
+      "challenge_type": "LITERAL_POSTSEASON_TO_NIT",
+      "evidence_basis": "Exact accepted corrective scope checkpoint: A2 vs. Tulsa 3 NIT L 69-74",
+      "expected_source_game_type": "POSTSEASON",
+      "proposed_source_game_type": "NIT",
+      "source_game_id": "NM-2025-26-0037",
+      "source_row_sha256": "1c60db6d9f837ccd2232bef8f2ec5a8dec87ac7ae19bd0ffa7aa776c5af632fd"
+    }
+  ],
+  "kind": "STAGE2_HISTORICAL_GAME_TYPE_CHALLENGES",
+  "schema_version": 1,
+  "school_key": "new-mexico"
+}
