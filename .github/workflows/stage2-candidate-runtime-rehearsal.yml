@@ -613,6 +613,70 @@ jobs:
           fi
           git -C control cat-file -e "$control_commit^{commit}"
 
+      - name: Rehearse exact Stage 1 venue-registration repair on frozen portfolio
+        if: >-
+          steps.authority.outputs.mode == 'READ_ONLY_STAGE1' &&
+          startsWith(github.event.pull_request.head.ref, 'tooling/stage1-venue-registration-')
+        shell: bash
+        env:
+          STAGE1_CHECKPOINT: ${{ steps.authority.outputs.proposal_checkpoint_path }}
+          CANDIDATE_SHA: ${{ steps.authority.outputs.candidate_sha }}
+          CONTROL_SHA: ${{ steps.authority.outputs.control_commit }}
+          EXPECTED_MAIN_SHA: ${{ steps.authority.outputs.expected_main_sha }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess, sys, tempfile
+          from pathlib import Path
+
+          root = Path.cwd()
+          candidate, control = root / "candidate", root / "control"
+          sys.path.insert(0, str(candidate / "tools"))
+          from remote_implementation_io import (
+              add_isolated_worktree, materialize_research_checkpoint, materialize_payload
+          )
+          def git(repo, *args):
+              return subprocess.check_output(["git", "-C", str(repo), *args], text=True).strip()
+          assert git(candidate, "rev-parse", "HEAD") == os.environ["CANDIDATE_SHA"]
+          assert git(control, "rev-parse", "HEAD") == os.environ["CONTROL_SHA"]
+          checkpoint = control / os.environ["STAGE1_CHECKPOINT"]
+          manifest = json.loads(checkpoint.read_bytes())
+          request = json.loads((checkpoint.parent / "request.json").read_bytes())
+          school = request["school_key"]
+          main = os.environ["EXPECTED_MAIN_SHA"]
+          assert manifest["protected_main_sha"] == main
+          diag = Path("/tmp/stage2-candidate-runtime-rehearsal")
+          diag.mkdir(parents=True, exist_ok=True)
+          with tempfile.TemporaryDirectory() as tmp:
+              scratch = Path(tmp)
+              package = scratch / "research.zip"
+              os.chdir(control)
+              package_info = materialize_research_checkpoint(request, package)
+              assert package_info["member_sha256"] == manifest["research_member_sha256"]
+              venue = materialize_payload(os.environ["CONTROL_SHA"], request.get("venue_reconciliation"), scratch / "venue.json")
+              conference = materialize_payload(os.environ["CONTROL_SHA"], request.get("conference_reconciliation"), scratch / "conference.json")
+              worktree = add_isolated_worktree(main, school)
+              cmd = [sys.executable, str(candidate / "tools/implementation_stage1_inventory.py"),
+                     school, str(package), "--expected-sha256", request["research_checkpoint"]["sha256"],
+                     "--research-base", request["research_checkpoint"]["research_base_sha"],
+                     "--repo", str(worktree)]
+              if venue:
+                  cmd += ["--venue-reconciliation", str(venue)]
+              if conference:
+                  cmd += ["--conference-reconciliation", str(conference)]
+              cp = subprocess.run(cmd, cwd=worktree, text=True, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+              (diag / "stage1-candidate-replay.log").write_text(cp.stdout)
+              print(cp.stdout)
+              report = json.loads((worktree / ".onboarding" / school / "stage1-reconciliation.json").read_bytes())
+              (diag / "stage1-candidate-reconciliation.json").write_text(json.dumps(report, indent=2, sort_keys=True) + "\n")
+              assert cp.returncode == 0 and report["status"] == "PASS" and report["blocker_count"] == 0
+              assert report["research_zip_sha256"] == manifest["research_checkpoint_sha256"]
+              assert report["integration_base_sha"] == main and git(worktree, "rev-parse", "HEAD") == main
+              assert not git(worktree, "status", "--porcelain", "--untracked-files=all")
+              assert not git(control, "status", "--porcelain", "--untracked-files=all")
+              assert not git(candidate, "status", "--porcelain", "--untracked-files=all")
+              print("EXACT_FROZEN_STAGE1_CANDIDATE_PASS_NO_TRACKED_MUTATION=PASS")
+          PY
+
       - name: Replay initial Stage 2 census from verified Phase 0 with candidate tooling
         if: >-
           github.event_name == 'pull_request' &&

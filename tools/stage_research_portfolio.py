@@ -1055,6 +1055,7 @@ def research_declares_registration_only_pending(local: dict[str, str]) -> bool:
             "historical physical identity: resolved",
             "historical physical identity resolved",
             "research-resolved historical identity",
+            "accepted historical identity;",
         )
     )
     unresolved_identity = any(

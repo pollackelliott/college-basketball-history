@@ -181,7 +181,8 @@ def authenticate_stage1_candidate_route(
         and manifest.get("kind") == "REMOTE_IMPLEMENTATION_STAGE1_CHECKPOINT"
         and manifest.get("school_key") == school and manifest.get("request_id") == rid
         and sha(base, 40) and manifest.get("protected_main_sha") == base
-        and status in {"PASS", "BLOCKED"} and manifest.get("stage1_status") == status
+        and status in {"PASS", "BLOCKED", "MAINTENANCE_REQUIRED"}
+        and manifest.get("stage1_status") == status
         and type(count) is int and (count == 0 if status == "PASS" else count > 0)
         and sha(manifest.get("research_base_sha"), 40)
         and sha(manifest.get("research_checkpoint_sha256"), 64),
