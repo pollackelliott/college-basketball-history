@@ -930,18 +930,19 @@
     "new-mexico-release-gate2-0001",
     "new-mexico-release-production-0001",
     "utep-stage1-0001",
-    "utep-stage1-0002"
+    "utep-stage1-0002",
+    "utep-phase0-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:47718447690:1",
+  "active_operation": "PHASE0",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "utep-phase0-0001",
+  "active_request_sha256": "dd0e66c1e4f89aa58ce558cdaa44fc072ce7bae157d3dfc810fe8185380b7d22",
+  "active_school_key": "utep",
+  "active_target_branch": "data/utep-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1848,8 +1849,11 @@
     "stage1_reconciliation_sha256": "352667c3cb7881da1064e484ea271f189704f7d1a834deee3f82d38338d54bfb",
     "stage1_status": "PASS"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "47718447690",
+  "lock_acquisition_request_commit": "da18746316f6b9ca379df7de8a359df2e74e951c",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "LOCKED"
 }
