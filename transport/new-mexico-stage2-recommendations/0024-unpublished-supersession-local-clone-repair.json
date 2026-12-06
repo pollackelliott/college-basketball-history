@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_UNPUBLISHED_SUPERSESSION_LOCAL_CLONE_REPAIR",
+  "status": "ISOLATED_CLONE_CHECKOUT_REPAIR_VALIDATION_DISPATCHED",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "controller_sha": "470f7e975fd29bc8a5beb53f3372fac5d9d40af5",
+  "controller_sequence": 879,
+  "exclusive_implementation_owner": "new-mexico",
+  "release_pr": 763,
+  "original_sealed_successor": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+  "preapply_predecessor": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "owner_approval_checkpoint": "03ca31788585f0215de9b701e22718764b42564f",
+  "owner_approval_blob": "aabf59a54b36ec993ab6085198661c58f041af3c",
+  "failed_candidate": {
+    "sha": "9768076d032d166248ee15582c5a7f7d7eb9347a",
+    "run": 47608613170,
+    "artifact_id": 15971886346,
+    "artifact_sha256": "4228d60e4216811e937f02add3d2c027ace0f05e0e7d9ca19e0cced256134334",
+    "passed_runs": [
+      47608613166,
+      47608613175,
+      47608613160,
+      47608613267
+    ],
+    "prepared_bundle": "PASS",
+    "control_intent": "PASS",
+    "failure": "Local shared clone already contains control/remote-implementation branch; git switch -c fails before actual local transaction. Earlier dispatcher error-label regression resolved. No live mutation."
+  },
+  "repair": "Use exact detached predecessor checkout in isolated clone, verify clean exact HEAD, preserve inherited local refs; regression uses real shared no-checkout clone with existing control branch. No permanent transaction or release authority change.",
+  "tooling_branch": "tooling/unpublished-seal-nit-supersession",
+  "tooling_pr": 765,
+  "tooling_candidate": "5e8732c582525745dae58d7c701d4ca64b07dfc0",
+  "draft": true,
+  "validation_runs": [
+    {
+      "id": 47613050032,
+      "name": "All-History expansion known-good conformance",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47613050045,
+      "name": "Grand Canyon guarded registered-key capability — candidate proof",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47613050040,
+      "name": "All-History expansion Stage 1 foundation",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47613050035,
+      "name": "Opponent identity tooling validation",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 47613050033,
+      "name": "Stage 2 candidate runtime rehearsal",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "remaining": [
+    "Authenticate latest replacement artifact and actual local lock/writeahead/CAS/recovery/fresh/readiness proof; no merge on partial evidence.",
+    "If replacement exposes further topology, checkpoint and reassess bounded coherent repair; avoid serial speculative changes.",
+    "After validated tooling merge synchronize control workflow, execute live guarded supersession, independently fresh verify, corrected release readiness and authenticated Preview; separate explicit Gate 2 and Production proof."
+  ],
+  "live_school_mutation": false,
+  "live_gate1_seal_created": false,
+  "live_request_dispatched": false,
+  "owner_gate_2": false
+}
