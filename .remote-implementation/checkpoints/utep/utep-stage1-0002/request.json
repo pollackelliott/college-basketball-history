@@ -1,0 +1,31 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": false,
+    "release": false
+  },
+  "creation_provenance": {
+    "authorization": "Existing Stage 1 authority persists; rerun exact immutable ordinary Research Freeze following verified tooling-only PR #766 merge.",
+    "origin": "UTEP serialized Implementation lane"
+  },
+  "expected_protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "076a9284da16a54c2705c9a335b136d3f3936022",
+  "previous_control_state_sha256": "38c1a656eaf01768adabf1326e499d9e2748d093cb5a6100f03094a27bb84623",
+  "request_id": "utep-stage1-0002",
+  "research_checkpoint": {
+    "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+    "sha256": "4adad486c65d43a894b53add96a19610291ebb3ce6d853576a555339372eb08a",
+    "transport": {
+      "commit_sha": "d2ea35fba09acf6b0719d163802542b73e9097c7",
+      "kind": "git_base64_parts",
+      "part_count": 17,
+      "path_prefix": "transport/utep/research-freeze-0001/part-"
+    }
+  },
+  "schema_version": 1,
+  "school_key": "utep"
+}

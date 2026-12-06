@@ -1,0 +1,2449 @@
+{
+  "ambiguous_stop_count": 0,
+  "blocker_count": 0,
+  "conference": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "REUSE_CURRENT_IDENTITY": 5
+    },
+    "row_count": 5,
+    "rows": [
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "border-conference",
+        "conference_name": "Border Conference",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "wac",
+        "conference_name": "WAC",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "cusa",
+        "conference_name": "CUSA",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "mountain-west",
+        "conference_name": "Mountain West",
+        "issues": []
+      }
+    ],
+    "schema_version": 1
+  },
+  "conference_reconciliation": null,
+  "integration_base_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "maintenance_required_count": 0,
+  "origin_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "program_alias": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NO_CURRENT_VERIFIED_ALIAS": 174
+    },
+    "row_count": 174,
+    "rows": [
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Assumption University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "assumption",
+        "source_opponent_label": "@Assumption"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hardin-Simmons",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hardin-simmons",
+        "source_opponent_label": "@Hardin-Simmons"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Centenary (LA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "centenary",
+        "source_opponent_label": "@vs. Centenary"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sul Ross State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sul-ross-state",
+        "source_opponent_label": "@vs. Sul Ross"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "7th Cavalry (Fort Bliss)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "seventh-cavalry-fort-bliss",
+        "source_opponent_label": "&7th Cavalry"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Culver-Stockton",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "culver-stockton",
+        "source_opponent_label": "#Culver-Stockton"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hardin-Simmons",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hardin-simmons",
+        "source_opponent_label": "†Hardin-Simmons"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Loyola New Orleans",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "loyola-new-orleans",
+        "source_opponent_label": "†Loyola (New Orleans)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Missouri Western",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "missouri-western",
+        "source_opponent_label": "†Missouri Western"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wayland Baptist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wayland-baptist",
+        "source_opponent_label": "†Wayland"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "†West Texas A&M"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sul Ross State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sul-ross-state",
+        "source_opponent_label": "^vs. Sul Ross"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "+Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Francis Brooklyn (historical)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-francis-brooklyn",
+        "source_opponent_label": "+vs. St. Francis (N.Y.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-oklahoma-state",
+        "source_opponent_label": "=vs. Southwest Okla."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "McMurry",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mcmurry",
+        "source_opponent_label": "$vs. McMurry"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "$West Texas A&M*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "326 AA Fort Bliss (1944)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fort-bliss-326-aa-1944",
+        "source_opponent_label": "326 AA Fort Bliss"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "643 AA Fort Bliss (1944)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fort-bliss-643-aa-1944",
+        "source_opponent_label": "643 AA Fort Bliss"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "643 AA Fort Bliss (1944)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fort-bliss-643-aa-1944",
+        "source_opponent_label": "643 AA Ft. Bliss"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "75 AA Fort Bliss (1944)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fort-bliss-75-aa-1944",
+        "source_opponent_label": "75 AA Fort Bliss"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "7th Signal Corps (1919)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "seventh-signal-corps-1919",
+        "source_opponent_label": "7th Signal Corps"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "8th Cavalry (Fort Bliss)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "eighth-cavalry-fort-bliss",
+        "source_opponent_label": "8th Calvary"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "8th Cavalry (Fort Bliss)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "eighth-cavalry-fort-bliss",
+        "source_opponent_label": "8th Cavalry"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Adams State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "adams-state",
+        "source_opponent_label": "Adams State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Alaska Anchorage",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "alaska-anchorage",
+        "source_opponent_label": "Alaska-Anchorage"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Angelo State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "angelo-state",
+        "source_opponent_label": "Angelo State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Arkansas–Monticello",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "arkansas-monticello",
+        "source_opponent_label": "Arkansas-Monticello#"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Central Oklahoma",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "central-oklahoma",
+        "source_opponent_label": "at Central Oklahoma"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chihuahua (UTEP historical opponent, 1945–46)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chihuahua-utep-source-team-1945-46",
+        "source_opponent_label": "at Chihuahua"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chihuahua (UTEP historical opponent, 1948–49)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chihuahua-utep-source-team-1948-49",
+        "source_opponent_label": "at Chihuahua"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chihuahuita (Texas Western 1950–51 yearbook opponent)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chihuahuita-1950-51",
+        "source_opponent_label": "at Chihuahua"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chihuahua Dorados (1947–48 source team)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "dorados-chihuahua-1947",
+        "source_opponent_label": "at Chihuahua Dorados"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Dowell's Cafe AAU (Amarillo historical)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "dowells-cafe-aau-1950-51",
+        "source_opponent_label": "at Dowell’s Cafe"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Eastern New Mexico",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "eastern-new-mexico",
+        "source_opponent_label": "at Eastern New Mexico"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hardin-Simmons",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hardin-simmons",
+        "source_opponent_label": "at Hardin-Simmons"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hardin-Simmons",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hardin-simmons",
+        "source_opponent_label": "at Hardin-Simmons*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Kentucky Wesleyan",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "kentucky-wesleyan",
+        "source_opponent_label": "at Kentucky Wesleyan"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Midwestern State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "midwestern-state",
+        "source_opponent_label": "at Midwestern State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "New Mexico Highlands",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "new-mexico-highlands",
+        "source_opponent_label": "at New Mexico Highlands"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "New Mexico Tech",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "new-mexico-tech",
+        "source_opponent_label": "at New Mexico Mines"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Spring Hill College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "spring-hill",
+        "source_opponent_label": "at Spring Hill"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sul Ross State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sul-ross-state",
+        "source_opponent_label": "at Sul Ross"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Western New Mexico",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "western-new-mexico",
+        "source_opponent_label": "at W. New Mexico"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Washington University in St. Louis",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "washington-university-st-louis",
+        "source_opponent_label": "at Washington (Mo.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wayland Baptist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wayland-baptist",
+        "source_opponent_label": "at Wayland"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wayne State (Michigan)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wayne-state-michigan",
+        "source_opponent_label": "at Wayne State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "at West Texas A&M"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "at West Texas A&M*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Western New Mexico",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "western-new-mexico",
+        "source_opponent_label": "at Western New Mexico"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Austin Athletic Club (1927)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "austin-athletic-club-1927",
+        "source_opponent_label": "Austin Athletic Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Bankers (El Paso City League, 1919–20)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "el-paso-bankers-city-league-1919-20",
+        "source_opponent_label": "Bankers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Bankers (UTEP historical opponent, 1924–25)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "bankers-utep-source-team-1924-25",
+        "source_opponent_label": "Bankers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Bankers (UTEP historical opponent, 1925–26)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "bankers-utep-source-team-1925-26",
+        "source_opponent_label": "Bankers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Bankers (UTEP historical opponent, 1927–28)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "bankers-utep-source-team-1927-28",
+        "source_opponent_label": "Bankers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Bankers (UTEP historical opponent, 1928–29)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "bankers-utep-source-team-1928-29",
+        "source_opponent_label": "Bankers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "William Beaumont General Hospital (1944)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "william-beaumont-general-hospital-1944",
+        "source_opponent_label": "Beaumont Hospital"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Belhaven University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "belhaven",
+        "source_opponent_label": "Belhaven"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Benedictine University Mesa",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "benedictine-mesa",
+        "source_opponent_label": "Benedictine Mesa"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Block Clothiers (1929-30 historical source team)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "block-clothiers-el-paso-1929",
+        "source_opponent_label": "Block Clothiers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Breckenridge High School (1927 historical team)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "breckenridge-hs-1927",
+        "source_opponent_label": "Breckenridge H.S."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Breece-Carr (El Paso historical city-league team)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "breece-carr-el-paso",
+        "source_opponent_label": "Breese"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "C. Hernandez (Chihuahua historical named team, 1944–45)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "c-hernandez-chihuahua-1944-45",
+        "source_opponent_label": "C. Hernandez (Chihuahua)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cactus Club (UTEP 1914–16 source)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cactus-club-utep-1914-16",
+        "source_opponent_label": "Cactus Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal Poly Pomona",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-poly-pomona",
+        "source_opponent_label": "Cal Poly-Pomona"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cardinal Stritch University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cardinal-stritch",
+        "source_opponent_label": "Cardinal Stritch"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Centenary (LA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "centenary",
+        "source_opponent_label": "Centenary"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chapman University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chapman",
+        "source_opponent_label": "Chapman College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chihuahua (UTEP historical opponent, 1937–38)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chihuahua-utep-source-team-1937-38",
+        "source_opponent_label": "Chihuahua"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chihuahua (UTEP historical opponent, 1939–40)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chihuahua-utep-source-team-1939-40",
+        "source_opponent_label": "Chihuahua"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chihuahua (UTEP historical opponent, 1945–46)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chihuahua-utep-source-team-1945-46",
+        "source_opponent_label": "Chihuahua"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Colonia, Juarez (UTEP historical opponent, 1922–23)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "colonia-juarez-utep-source-team-1922-23",
+        "source_opponent_label": "Colonia, Juarez"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Colonia, Juarez (UTEP historical opponent, 1924–25)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "colonia-juarez-utep-source-team-1924-25",
+        "source_opponent_label": "Colonia, Juarez"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Community Center (El Paso, 1930–32 team)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "community-center-el-paso-1930s",
+        "source_opponent_label": "Community Center"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Culver-Stockton",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "culver-stockton",
+        "source_opponent_label": "Culver-Stockton"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Delta State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "delta-state",
+        "source_opponent_label": "Delta State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "El Paso DeMolays",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "el-paso-demolays",
+        "source_opponent_label": "DeMolays"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Doane",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "doane",
+        "source_opponent_label": "Doane College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "East Central (Oklahoma)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "east-central-oklahoma",
+        "source_opponent_label": "East Central"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "East Central (Oklahoma)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "east-central-oklahoma",
+        "source_opponent_label": "East Central Oklahoma"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Eastern New Mexico",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "eastern-new-mexico",
+        "source_opponent_label": "Eastern New Mexico"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "El Paso High School",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "el-paso-high-school",
+        "source_opponent_label": "El Paso High"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Eastern New Mexico",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "eastern-new-mexico",
+        "source_opponent_label": "ENMU"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Feldman Club (El Paso historical)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "feldman-club-el-paso-1910s",
+        "source_opponent_label": "Feldman’s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Feldman Club (El Paso historical)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "feldman-club-el-paso-1910s",
+        "source_opponent_label": "Feldmans"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fort Bliss (UTEP historical opponent, 1945–46)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fort-bliss-utep-source-team-1945-46",
+        "source_opponent_label": "Fort Bliss"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fort Bliss (UTEP historical opponent, 1947–48)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fort-bliss-utep-source-team-1947-48",
+        "source_opponent_label": "Fort Bliss"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fort Hays State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fort-hays-state",
+        "source_opponent_label": "Fort Hays State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fort Lewis",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fort-lewis",
+        "source_opponent_label": "Fort Lewis"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Grand Saline (UTEP historical opponent, 1927–28)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "grand-saline-utep-source-team-1927-28",
+        "source_opponent_label": "Grand Saline"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hardin-Simmons",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hardin-simmons",
+        "source_opponent_label": "Hardin Simmons"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hardin-Simmons",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hardin-simmons",
+        "source_opponent_label": "Hardin-Simmons"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hardin-Simmons",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hardin-simmons",
+        "source_opponent_label": "Hardin-Simmons*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal State East Bay",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-state-east-bay",
+        "source_opponent_label": "Hayward State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Houston Triangles (historical basketball club)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "houston-triangles",
+        "source_opponent_label": "Houston Triangles"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Illinois Institute of Technology",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "illinois-tech",
+        "source_opponent_label": "Illinois Tech"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "International Petro (historical named basketball opponent, 1947–48)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "international-petro-1947-48",
+        "source_opponent_label": "International Petro"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Jarvis Clothiers (1930–32 source team)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "jarvis-clothiers-1930s",
+        "source_opponent_label": "Jarvis Clothiers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Johnson Floormen (historical named team)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "johnson-floormen-1932-33",
+        "source_opponent_label": "Johnson Floormen"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "El Paso Junior College (historical)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "el-paso-junior-college",
+        "source_opponent_label": "Junior College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Kentucky State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "kentucky-state",
+        "source_opponent_label": "Kentucky State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lackland AFB (1949 team)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lackland-air-force-base-team-1949",
+        "source_opponent_label": "Lackland AFB"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "LeTourneau University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "letourneau",
+        "source_opponent_label": "LeTourneau"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal State Los Angeles",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-state-los-angeles",
+        "source_opponent_label": "Los Angeles State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Louisiana Christian",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "louisiana-christian",
+        "source_opponent_label": "Louisiana College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Loyola New Orleans",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "loyola-new-orleans",
+        "source_opponent_label": "Loyola (La.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Loyola New Orleans",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "loyola-new-orleans",
+        "source_opponent_label": "Loyola (New Orleans)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Loyola New Orleans",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "loyola-new-orleans",
+        "source_opponent_label": "Loyola [New Orleans]"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lubbock Christian",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lubbock-christian",
+        "source_opponent_label": "Lubbock Christian"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Marfa All-Stars (1923–24)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "marfa-all-stars-1923",
+        "source_opponent_label": "Marfa All Stars"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "McMurry",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mcmurry",
+        "source_opponent_label": "McMurry"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "McNutt Oilers (El Paso, 1932-33)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mcnutt-oilers-el-paso-1932",
+        "source_opponent_label": "McNutt Oil"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Colorado Mesa University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "colorado-mesa",
+        "source_opponent_label": "Mesa College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Midwestern State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "midwestern-state",
+        "source_opponent_label": "Midwestern"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Midwestern State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "midwestern-state",
+        "source_opponent_label": "Midwestern State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Millers (El Paso historical basketball team, 1915–16)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "millers-el-paso-1915-16",
+        "source_opponent_label": "Millers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Mississippi Christian University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mississippi-christian",
+        "source_opponent_label": "Mississippi College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Missouri Western",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "missouri-western",
+        "source_opponent_label": "Missouri Western"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Montana Tech",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "montana-tech",
+        "source_opponent_label": "Montana Tech"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Myers (El Paso City League, 1919–20)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "myers-el-paso-city-league-1919-20",
+        "source_opponent_label": "Myers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "National Guard (UTEP 1931–32)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "national-guard-utep-1931-32",
+        "source_opponent_label": "National Guard"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "New Mexico Highlands",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "new-mexico-highlands",
+        "source_opponent_label": "New Mexico Highlands"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "New Mexico Military Institute",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "new-mexico-military-institute",
+        "source_opponent_label": "New Mexico Military"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "New Mexico Tech",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "new-mexico-tech",
+        "source_opponent_label": "New Mexico Mines"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "New Mexico Highlands",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "new-mexico-highlands",
+        "source_opponent_label": "NMHU"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northern New Mexico College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northern-new-mexico",
+        "source_opponent_label": "Northern N.M."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northern New Mexico College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northern-new-mexico",
+        "source_opponent_label": "Northern N.M. College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northern New Mexico College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northern-new-mexico",
+        "source_opponent_label": "Northern New Mexico"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Occidental College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "occidental",
+        "source_opponent_label": "Occidental College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma Christian",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-christian",
+        "source_opponent_label": "Oklahoma Christian"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma Panhandle State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-panhandle-state",
+        "source_opponent_label": "Oklahoma Panhandle St."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Point Loma Nazarene",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "point-loma-nazarene",
+        "source_opponent_label": "Pasadena College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Peterson Lumber (1928–31 UTEP source)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "peterson-lumber-1928-31",
+        "source_opponent_label": "Peterson Lumber"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Popular Dry Goods (El Paso City League)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "popular-dry-goods-el-paso",
+        "source_opponent_label": "Popular"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Quincy",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "quincy",
+        "source_opponent_label": "Quincy College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Regis (Colorado)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "regis-colorado",
+        "source_opponent_label": "Regis"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Roosevelt University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "roosevelt",
+        "source_opponent_label": "Roosevelt"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Antonio Reemers (historical named team)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-antonio-reemers-1927-28",
+        "source_opponent_label": "San Antonio Reemers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Jacinto (UTEP historical opponent, 1925–26)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-jacinto-utep-source-team-1925-26",
+        "source_opponent_label": "San Jacinto"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sandia Base (1949 historical team)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sandia-base-team-1949",
+        "source_opponent_label": "Sandia AFB"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Western New Mexico",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "western-new-mexico",
+        "source_opponent_label": "Silver City Normal"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Simon Fraser",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "simon-fraser",
+        "source_opponent_label": "Simon Fraser"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Vanguard University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "vanguard",
+        "source_opponent_label": "So. California College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "CSU Pueblo",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "csu-pueblo",
+        "source_opponent_label": "Southern Colorado"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "University of St. Francis (Illinois)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-francis-illinois",
+        "source_opponent_label": "St. Francis"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Mary's University (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-marys-texas",
+        "source_opponent_label": "St. Mary’s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Michael's College / College of Santa Fe (historical)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "college-of-santa-fe",
+        "source_opponent_label": "St. Michael’s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Michael's College / College of Santa Fe (historical)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "college-of-santa-fe",
+        "source_opponent_label": "St. Michaels"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Thomas (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-thomas-texas",
+        "source_opponent_label": "St. Thomas (Texas)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sul Ross State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sul-ross-state",
+        "source_opponent_label": "Sul Ross"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sul Ross State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sul-ross-state",
+        "source_opponent_label": "Sul Ross State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Tahoe Paradise College (historical)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "tahoe-paradise-college",
+        "source_opponent_label": "Tahoe Paradise"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Texas A&M-Kingsville",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "texas-a-m-kingsville",
+        "source_opponent_label": "Texas A&M-Kingsville"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Texas Wesleyan",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "texas-wesleyan",
+        "source_opponent_label": "Texas Wesleyan"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "United States International University (historical)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "us-international",
+        "source_opponent_label": "US International"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "University of Science and Arts of Oklahoma",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "science-and-arts-oklahoma",
+        "source_opponent_label": "USAO"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "UT Permian Basin",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "ut-permian-basin",
+        "source_opponent_label": "UT-Permian Basin"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "UT Permian Basin",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "ut-permian-basin",
+        "source_opponent_label": "UTPB"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Utzinger (historical named basketball opponent, 1932–33)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "utzinger-historical-basketball-1932-33",
+        "source_opponent_label": "Utzinger"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wisconsin–Parkside",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wisconsin-parkside",
+        "source_opponent_label": "UW-Parkside"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wabash College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wabash",
+        "source_opponent_label": "Wabash"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Walz Company (El Paso, 1910s)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "walz-company-el-paso-1910s",
+        "source_opponent_label": "Walz"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wayland Baptist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wayland-baptist",
+        "source_opponent_label": "Wayland"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Alabama",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-alabama",
+        "source_opponent_label": "West Alabama"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "West Texas A&M"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "West Texas A&M*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Western Arizona (UTEP historical opponent, 1970–71)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "western-arizona-utep-source-team-1970-71",
+        "source_opponent_label": "Western Arizona"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Western New Mexico",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "western-new-mexico",
+        "source_opponent_label": "Western New Mexico"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Western New Mexico",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "western-new-mexico",
+        "source_opponent_label": "Western New Mexico^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Western Oregon",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "western-oregon",
+        "source_opponent_label": "Western Oregon"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Western Colorado University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "western-colorado",
+        "source_opponent_label": "Western State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Western New Mexico",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "western-new-mexico",
+        "source_opponent_label": "WNMU"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "YMCA (El Paso, 1914)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "ymca-el-paso-1914",
+        "source_opponent_label": "xYMCA"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "YMCA (El Paso, 1914)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "ymca-el-paso-1914",
+        "source_opponent_label": "YMCA"
+      }
+    ],
+    "schema_version": 1
+  },
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "research_zip_sha256": "4adad486c65d43a894b53add96a19610291ebb3ce6d853576a555339372eb08a",
+  "schema_version": 2,
+  "school_key": "utep",
+  "status": "PASS",
+  "venue": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NEW_GLOBAL_IDENTITY": 7,
+      "SAFE_REPRESENTATION_REUSE": 60
+    },
+    "rows": [
+      {
+        "candidate_venue_ids": [
+          "VEN-000325"
+        ],
+        "canonical_name": "Don Haskins Center",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "GECU Arena at the Don Haskins Center"
+        ],
+        "research_venue_id": "VEN-000325",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000325",
+        "target_venue_key": "don-haskins-center",
+        "venue_key": "don-haskins-center"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Holliday Hall",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-holliday-hall-el-paso",
+        "venue_key": "provisional-holliday-hall-el-paso"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000319"
+        ],
+        "canonical_name": "Memorial Gymnasium",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Memorial Gym"
+        ],
+        "research_venue_id": "VEN-000319",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000319",
+        "target_venue_key": "memorial-gymnasium-el-paso",
+        "venue_key": "memorial-gymnasium-el-paso"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "El Paso County Coliseum",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-el-paso-county-coliseum",
+        "venue_key": "provisional-el-paso-county-coliseum"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "El Paso County Coliseum",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-el-paso-county-coliseum",
+        "venue_key": "provisional-el-paso-county-coliseum"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "El Paso County Coliseum",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-el-paso-county-coliseum",
+        "venue_key": "provisional-el-paso-county-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000561"
+        ],
+        "canonical_name": "Gadsden High School Gym",
+        "chronology_conflicts": [],
+        "city": "Anthony",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000561",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NM",
+        "target_venue_id": "VEN-000561",
+        "target_venue_key": "gadsden-high-school-gym",
+        "venue_key": "gadsden-high-school-gym"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000079"
+        ],
+        "canonical_name": "Hilton Coliseum",
+        "chronology_conflicts": [],
+        "city": "Ames",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000079",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "IA",
+        "target_venue_id": "VEN-000079",
+        "target_venue_key": "hilton-coliseum",
+        "venue_key": "hilton-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000455"
+        ],
+        "canonical_name": "Valley High School",
+        "chronology_conflicts": [],
+        "city": "Las Vegas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000455",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000455",
+        "target_venue_key": "valley-high-school-las-vegas",
+        "venue_key": "valley-high-school-las-vegas"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000325"
+        ],
+        "canonical_name": "Don Haskins Center",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000325",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000325",
+        "target_venue_key": "don-haskins-center",
+        "venue_key": "don-haskins-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000386"
+        ],
+        "canonical_name": "Anaheim Convention Center",
+        "chronology_conflicts": [],
+        "city": "Anaheim",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000386",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000386",
+        "target_venue_key": "anaheim-convention-center",
+        "venue_key": "anaheim-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000433"
+        ],
+        "canonical_name": "Boardwalk Hall",
+        "chronology_conflicts": [],
+        "city": "Atlantic City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000433",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NJ",
+        "target_venue_id": "VEN-000433",
+        "target_venue_key": "boardwalk-hall",
+        "venue_key": "boardwalk-hall"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000194"
+        ],
+        "canonical_name": "Stan Sheriff Center",
+        "chronology_conflicts": [],
+        "city": "Honolulu",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000194",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "HI",
+        "target_venue_id": "VEN-000194",
+        "target_venue_key": "stan-sheriff-center",
+        "venue_key": "stan-sheriff-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000084"
+        ],
+        "canonical_name": "HP Field House",
+        "chronology_conflicts": [],
+        "city": "Kissimmee",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000084",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000084",
+        "target_venue_key": "hp-field-house",
+        "venue_key": "hp-field-house"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000212"
+        ],
+        "canonical_name": "Titan Gym",
+        "chronology_conflicts": [],
+        "city": "Fullerton",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000212",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000212",
+        "target_venue_key": "titan-gym",
+        "venue_key": "titan-gym"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000698"
+        ],
+        "canonical_name": "American Bank Center",
+        "chronology_conflicts": [],
+        "city": "Corpus Christi",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000698",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000698",
+        "target_venue_key": "american-bank-center",
+        "venue_key": "american-bank-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000280"
+        ],
+        "canonical_name": "TD Arena",
+        "chronology_conflicts": [],
+        "city": "Charleston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000280",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "SC",
+        "target_venue_id": "VEN-000280",
+        "target_venue_key": "td-arena",
+        "venue_key": "td-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000354"
+        ],
+        "canonical_name": "HTC Center",
+        "chronology_conflicts": [],
+        "city": "Conway",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000354",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "SC",
+        "target_venue_id": "VEN-000354",
+        "target_venue_key": "htc-center",
+        "venue_key": "htc-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000594"
+        ],
+        "canonical_name": "JSerra Pavilion",
+        "chronology_conflicts": [],
+        "city": "San Juan Capistrano",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000594",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000594",
+        "target_venue_key": "jserra-pavilion",
+        "venue_key": "jserra-pavilion"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000399"
+        ],
+        "canonical_name": "Lee’s Family Forum",
+        "chronology_conflicts": [],
+        "city": "Henderson",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000399",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000399",
+        "target_venue_key": "lees-family-forum",
+        "venue_key": "lees-family-forum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000082"
+        ],
+        "canonical_name": "Honda Center",
+        "chronology_conflicts": [],
+        "city": "Anaheim",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000082",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000082",
+        "target_venue_key": "honda-center",
+        "venue_key": "honda-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000096"
+        ],
+        "canonical_name": "Carrier Dome",
+        "chronology_conflicts": [],
+        "city": "Syracuse",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000096",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NY",
+        "target_venue_id": "VEN-000096",
+        "target_venue_key": "jma-wireless-dome",
+        "venue_key": "jma-wireless-dome"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000171"
+        ],
+        "canonical_name": "Reed Arena",
+        "chronology_conflicts": [],
+        "city": "College Station",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000171",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000171",
+        "target_venue_key": "reed-arena",
+        "venue_key": "reed-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000606"
+        ],
+        "canonical_name": "Leavey Center",
+        "chronology_conflicts": [],
+        "city": "Santa Clara",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000606",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000606",
+        "target_venue_key": "leavey-center",
+        "venue_key": "leavey-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000162"
+        ],
+        "canonical_name": "Paycom Center",
+        "chronology_conflicts": [],
+        "city": "Oklahoma City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000162",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000162",
+        "target_venue_key": "paycom-center",
+        "venue_key": "paycom-center"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Adams-Jenkins Community Sports & Music Complex",
+        "chronology_conflicts": [],
+        "city": "Jacksonville",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "FL",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-adams-jenkins-complex-jacksonville",
+        "venue_key": "provisional-adams-jenkins-complex-jacksonville"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000596"
+        ],
+        "canonical_name": "Landers Center",
+        "chronology_conflicts": [],
+        "city": "Southaven",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "DeSoto Civic Center"
+        ],
+        "research_venue_id": "VEN-000596",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MS",
+        "target_venue_id": "VEN-000596",
+        "target_venue_key": "landers-center",
+        "venue_key": "landers-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000143"
+        ],
+        "canonical_name": "Municipal Auditorium",
+        "chronology_conflicts": [],
+        "city": "Kansas City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000143",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000143",
+        "target_venue_key": "municipal-auditorium-kc",
+        "venue_key": "municipal-auditorium-kc"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000119"
+        ],
+        "canonical_name": "Lubbock Municipal Coliseum",
+        "chronology_conflicts": [],
+        "city": "Lubbock",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000119",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000119",
+        "target_venue_key": "lubbock-municipal-coliseum",
+        "venue_key": "lubbock-municipal-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000141"
+        ],
+        "canonical_name": "Moody Coliseum",
+        "chronology_conflicts": [],
+        "city": "Dallas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000141",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000141",
+        "target_venue_key": "moody-coliseum",
+        "venue_key": "moody-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000039"
+        ],
+        "canonical_name": "Charles Koch Arena",
+        "chronology_conflicts": [],
+        "city": "Wichita",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000039",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "KS",
+        "target_venue_id": "VEN-000039",
+        "target_venue_key": "charles-koch-arena",
+        "venue_key": "charles-koch-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000123",
+          "VEN-000124"
+        ],
+        "canonical_name": "Madison Square Garden",
+        "chronology_conflicts": [],
+        "city": "New York",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000123",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NY",
+        "target_venue_id": "VEN-000123",
+        "target_venue_key": "madison-square-garden-1925",
+        "venue_key": "madison-square-garden-1925"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000047"
+        ],
+        "canonical_name": "Cole Field House",
+        "chronology_conflicts": [],
+        "city": "College Park",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000047",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MD",
+        "target_venue_id": "VEN-000047",
+        "target_venue_key": "cole-field-house",
+        "venue_key": "cole-field-house"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000481"
+        ],
+        "canonical_name": "Moby Arena",
+        "chronology_conflicts": [],
+        "city": "Fort Collins",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000481",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CO",
+        "target_venue_id": "VEN-000481",
+        "target_venue_key": "moby-arena",
+        "venue_key": "moby-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000373"
+        ],
+        "canonical_name": "Gill Coliseum",
+        "chronology_conflicts": [],
+        "city": "Corvallis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000373",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OR",
+        "target_venue_id": "VEN-000373",
+        "target_venue_key": "gill-coliseum",
+        "venue_key": "gill-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000382"
+        ],
+        "canonical_name": "Smith Fieldhouse",
+        "chronology_conflicts": [],
+        "city": "Provo",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000382",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "UT",
+        "target_venue_id": "VEN-000382",
+        "target_venue_key": "smith-fieldhouse",
+        "venue_key": "smith-fieldhouse"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000129"
+        ],
+        "canonical_name": "Memorial Coliseum",
+        "chronology_conflicts": [],
+        "city": "Lexington",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000129",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "KY",
+        "target_venue_id": "VEN-000129",
+        "target_venue_key": "memorial-coliseum-kentucky",
+        "venue_key": "memorial-coliseum-kentucky"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000261"
+        ],
+        "canonical_name": "Crisler Center",
+        "chronology_conflicts": [],
+        "city": "Ann Arbor",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000261",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MI",
+        "target_venue_id": "VEN-000261",
+        "target_venue_key": "crisler-center",
+        "venue_key": "crisler-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000121"
+        ],
+        "canonical_name": "Mabee Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000121",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000121",
+        "target_venue_key": "mabee-center",
+        "venue_key": "mabee-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000374"
+        ],
+        "canonical_name": "Selland Arena",
+        "chronology_conflicts": [],
+        "city": "Fresno",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000374",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000374",
+        "target_venue_key": "selland-arena",
+        "venue_key": "selland-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000097"
+        ],
+        "canonical_name": "Jon M. Huntsman Center",
+        "chronology_conflicts": [],
+        "city": "Salt Lake City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000097",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "UT",
+        "target_venue_id": "VEN-000097",
+        "target_venue_key": "jon-m-huntsman-center",
+        "venue_key": "jon-m-huntsman-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000208"
+        ],
+        "canonical_name": "The Pit",
+        "chronology_conflicts": [],
+        "city": "Albuquerque",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000208",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NM",
+        "target_venue_id": "VEN-000208",
+        "target_venue_key": "the-pit",
+        "venue_key": "the-pit"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000364"
+        ],
+        "canonical_name": "Arena-Auditorium",
+        "chronology_conflicts": [],
+        "city": "Laramie",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000364",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "WY",
+        "target_venue_id": "VEN-000364",
+        "target_venue_key": "arena-auditorium",
+        "venue_key": "arena-auditorium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000054"
+        ],
+        "canonical_name": "Dee Events Center",
+        "chronology_conflicts": [],
+        "city": "Ogden",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000054",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "UT",
+        "target_venue_id": "VEN-000054",
+        "target_venue_key": "dee-events-center",
+        "venue_key": "dee-events-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000127"
+        ],
+        "canonical_name": "McKale Center",
+        "chronology_conflicts": [],
+        "city": "Tucson",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000127",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AZ",
+        "target_venue_id": "VEN-000127",
+        "target_venue_key": "mckale-center",
+        "venue_key": "mckale-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000161"
+        ],
+        "canonical_name": "Pauley Pavilion",
+        "chronology_conflicts": [],
+        "city": "Los Angeles",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000161",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000161",
+        "target_venue_key": "pauley-pavilion",
+        "venue_key": "pauley-pavilion"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000175"
+        ],
+        "canonical_name": "Richmond Coliseum",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000175",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000175",
+        "target_venue_key": "richmond-coliseum",
+        "venue_key": "richmond-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000221"
+        ],
+        "canonical_name": "University of Dayton Arena",
+        "chronology_conflicts": [],
+        "city": "Dayton",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000221",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OH",
+        "target_venue_id": "VEN-000221",
+        "target_venue_key": "university-of-dayton-arena",
+        "venue_key": "university-of-dayton-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000099"
+        ],
+        "canonical_name": "Kemper Arena",
+        "chronology_conflicts": [],
+        "city": "Kansas City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000099",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000099",
+        "target_venue_key": "kemper-arena",
+        "venue_key": "kemper-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000055"
+        ],
+        "canonical_name": "Delta Center",
+        "chronology_conflicts": [],
+        "city": "Salt Lake City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000055",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "UT",
+        "target_venue_id": "VEN-000055",
+        "target_venue_key": "delta-center",
+        "venue_key": "delta-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000660"
+        ],
+        "canonical_name": "McDonough Arena",
+        "chronology_conflicts": [],
+        "city": "Washington",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000660",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "DC",
+        "target_venue_id": "VEN-000660",
+        "target_venue_key": "mcdonough-arena",
+        "venue_key": "mcdonough-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000377"
+        ],
+        "canonical_name": "Thomas & Mack Center",
+        "chronology_conflicts": [],
+        "city": "Las Vegas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000377",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000377",
+        "target_venue_key": "thomas-and-mack-center",
+        "venue_key": "thomas-and-mack-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000583"
+        ],
+        "canonical_name": "Reynolds Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000583",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000583",
+        "target_venue_key": "reynolds-center",
+        "venue_key": "reynolds-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000131"
+        ],
+        "canonical_name": "Memphis Pyramid",
+        "chronology_conflicts": [],
+        "city": "Memphis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000131",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000131",
+        "target_venue_key": "memphis-pyramid",
+        "venue_key": "memphis-pyramid"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000798"
+        ],
+        "canonical_name": "Save Mart Center",
+        "chronology_conflicts": [],
+        "city": "Fresno",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000798",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000798",
+        "target_venue_key": "save-mart-center",
+        "venue_key": "save-mart-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000018"
+        ],
+        "canonical_name": "Ball Arena",
+        "chronology_conflicts": [],
+        "city": "Denver",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000018",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CO",
+        "target_venue_id": "VEN-000018",
+        "target_venue_key": "ball-arena",
+        "venue_key": "ball-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000579"
+        ],
+        "canonical_name": "Lawlor Events Center",
+        "chronology_conflicts": [],
+        "city": "Reno",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000579",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000579",
+        "target_venue_key": "lawlor-events-center",
+        "venue_key": "lawlor-events-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000062"
+        ],
+        "canonical_name": "FedExForum",
+        "chronology_conflicts": [],
+        "city": "Memphis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000062",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000062",
+        "target_venue_key": "fedexforum",
+        "venue_key": "fedexforum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000324"
+        ],
+        "canonical_name": "Robins Center",
+        "chronology_conflicts": [],
+        "city": "Richmond",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000324",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VA",
+        "target_venue_id": "VEN-000324",
+        "target_venue_key": "robins-center",
+        "venue_key": "robins-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000024"
+        ],
+        "canonical_name": "BOK Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000024",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000024",
+        "target_venue_key": "bok-center",
+        "venue_key": "bok-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000183"
+        ],
+        "canonical_name": "SAP Center",
+        "chronology_conflicts": [],
+        "city": "San Jose",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000183",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000183",
+        "target_venue_key": "sap-center",
+        "venue_key": "sap-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000109"
+        ],
+        "canonical_name": "Legacy Arena",
+        "chronology_conflicts": [],
+        "city": "Birmingham",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000109",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AL",
+        "target_venue_id": "VEN-000109",
+        "target_venue_key": "legacy-arena",
+        "venue_key": "legacy-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000123",
+          "VEN-000124"
+        ],
+        "canonical_name": "Madison Square Garden",
+        "chronology_conflicts": [],
+        "city": "New York",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP",
+          "DATE_BOUNDED_REGISTERED_NAME_DISAMBIGUATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000124",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NY",
+        "target_venue_id": "VEN-000124",
+        "target_venue_key": "madison-square-garden-1968",
+        "venue_key": "madison-square-garden-1968"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000405"
+        ],
+        "canonical_name": "Marriott Center",
+        "chronology_conflicts": [],
+        "city": "Provo",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000405",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "UT",
+        "target_venue_id": "VEN-000405",
+        "target_venue_key": "marriott-center",
+        "venue_key": "marriott-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000169"
+        ],
+        "canonical_name": "Propst Arena",
+        "chronology_conflicts": [],
+        "city": "Huntsville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Propst Arena at the Von Braun Center",
+          "Von Braun Center"
+        ],
+        "research_venue_id": "VEN-000169",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AL",
+        "target_venue_id": "VEN-000169",
+        "target_venue_key": "propst-arena",
+        "venue_key": "propst-arena"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Ford Center at The Star",
+        "chronology_conflicts": [],
+        "city": "Frisco",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [
+          "SETTLED_PENDING_REGISTRATION_READY_FOR_PHASE0"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-ford-center-at-the-star-frisco",
+        "venue_key": "provisional-ford-center-at-the-star-frisco"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "CFSB Center",
+        "chronology_conflicts": [],
+        "city": "Murray",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [
+          "SETTLED_PENDING_REGISTRATION_READY_FOR_PHASE0"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "KY",
+        "target_venue_id": "",
+        "target_venue_key": "cfsb-center",
+        "venue_key": "cfsb-center"
+      }
+    ],
+    "schema_version": 1,
+    "venue_count": 67
+  },
+  "venue_reconciliation": null
+}
