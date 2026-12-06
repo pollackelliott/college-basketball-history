@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "kind": "NEW_MEXICO_UNPUBLISHED_SUPERSESSION_LIVE_REQUEST_DISPATCH",
+  "status": "GUARDED_LIVE_REQUEST_DISPATCHED_NOT_YET_FRESH_VERIFIED",
+  "protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
+  "exclusive_implementation_owner": "new-mexico",
+  "tooling_pr": 765,
+  "controller_sequence_before_request": 879,
+  "original_controller_sha": "470f7e975fd29bc8a5beb53f3372fac5d9d40af5",
+  "workflow_sync_commit": "66d92f3b162b739c4979d071c2a85a3c8b82eeb7",
+  "workflow_blob": "81b36dc358a42daca5f50d9e9c523eb77e5e1500",
+  "workflow_sync_run": 47656986081,
+  "control_state_sha256": "482a34ae5039385febe09bcde1c4a3e584381e1d6a099007e3a2457dcf62a552",
+  "request_id": "new-mexico-unpublished-seal-supersession-0001",
+  "request_commit": "3d41e813b1b9431ec80518f37c8cc7c810e19cca",
+  "request_sha256": "0ac5e42a2a325ea852c70205deb0ad9cac51a1aef9ffac74e639572c23a96a3a",
+  "owner_approval_checkpoint": "03ca31788585f0215de9b701e22718764b42564f",
+  "owner_approval_blob": "aabf59a54b36ec993ab6085198661c58f041af3c",
+  "owner_approval_sha256": "ea2b4825c440f9ef4c1b9503889c71fc9418537f59a4f5eb212e81a749b9d8f5",
+  "release_pr": 763,
+  "original_sealed_successor": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+  "preapply_predecessor": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "observed_control_head": "3d41e813b1b9431ec80518f37c8cc7c810e19cca",
+  "observed_release_head": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+  "validation_runs": [
+    {
+      "id": 47657098278,
+      "name": "Remote Implementation control plane",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "owner_gate_2": false,
+  "remaining": [
+    "Require exact live successor and independent fresh verification; inspect controller state and run, do not replay accepted request.",
+    "Release readiness with corrected seal/successor and fresh verifier, then exact PR head and authenticated Preview; separate explicit Owner Gate 2 and Production proof."
+  ]
+}
