@@ -1,0 +1,182 @@
+{
+  "kind": "UTEP_STAGE7_RESEARCH_FREEZE_IMMUTABLE_MANIFEST_V1",
+  "schema_version": 1,
+  "school_key": "utep",
+  "stage": "STAGE_7",
+  "status": "RESEARCH_FROZEN",
+  "parent_research_sha": "fe2c32f2a0c5cd21d1acf77a278a675880241142",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
+  "six_file_package_sha256": "4adad486c65d43a894b53add96a19610291ebb3ce6d853576a555339372eb08a",
+  "six_file_package_bytes": 1204584,
+  "original_package_archive_name": "utep-research-frozen-six-files.zip",
+  "original_exact_stage6_sha256_match": true,
+  "accepted_top_level_scope": "INCEPTION+",
+  "scope_baseline_disposition": "SUPERSEDED",
+  "owner_non_d1_scan_approval_checkpoint": "stage6-0016",
+  "pre_freeze_self_challenge_checkpoint": "stage6-0018",
+  "freeze_validation": "research-freeze-validation.json",
+  "current_main_rebase_required_before_tracked_phase0": true,
+  "implementation_started": false,
+  "member_count": 13,
+  "members": [
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part001",
+      "git_blob_sha": "a0d963e7c2632db61e9f20e2425535ab45dd97eb",
+      "sha256": "3502463786c7cd046ac554c653a9a5195edabb309e2ed81b3c7d6b0d9b2731ef",
+      "size_bytes": 20520
+    },
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part002",
+      "git_blob_sha": "8ec59a4444f488ea56c896f35149abe3355a027b",
+      "sha256": "b0e50cfa5a9b6220a985efe6e68970a4af120a8cc0e8a8fa50a6434de924ae35",
+      "size_bytes": 20520
+    },
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part003",
+      "git_blob_sha": "a87b90574e0e090ce4c7e5549867a43b3d1f64da",
+      "sha256": "9c37d77c88854993bde3a05c0f6a4e2e8e7532a477be8c99d9f923590336c7ef",
+      "size_bytes": 20520
+    },
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part004",
+      "git_blob_sha": "72668c954915d0ecf146a539e65e0ec5eb46453a",
+      "sha256": "cc7fe7b531ee17ca1fb8bca247a73b0d1641a4d21e4f30bdc517feee19d62702",
+      "size_bytes": 20520
+    },
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part005",
+      "git_blob_sha": "6961c8baab7a735404b775a0819d1f47ffee6d98",
+      "sha256": "14e6652f5365b985675efa1acf89a957deded009b59e8e3d274a91eaebb4bc50",
+      "size_bytes": 16896
+    },
+    {
+      "path": "package-transport.json",
+      "git_blob_sha": "e769d33b5793e3bb1c3d698c05a40042c06f6429",
+      "sha256": "ba6c2475f87a57f238061163757c70100c7927f3b9c007c47ccd244f2fdd15c1",
+      "size_bytes": 1826
+    },
+    {
+      "path": "research-freeze-validation.json",
+      "git_blob_sha": "1c882bda6dee05904786efd6a725150744df5a66",
+      "sha256": "dc151416e8bc1c05786e1666a2c8335b8b3417532e53a9a38dfb184861ed8194",
+      "size_bytes": 7619
+    },
+    {
+      "path": "recovery-verification.json",
+      "git_blob_sha": "e59c40d0ffaac42678a4f866c74a00c18283bd0d",
+      "sha256": "0b6115b415a6e3f4e4a4de13187155816d844d8068ce654bcfddbe69dbf74f4a",
+      "size_bytes": 1249
+    },
+    {
+      "path": "freeze-cli-check.txt",
+      "git_blob_sha": "edfc4909162644126f27bc2ea6ac5b1b52d3c578",
+      "sha256": "8ed55f5d8ab6ac88f9f1fc831b67803404f5fcd4116e825efaa5e08c2a22b45a",
+      "size_bytes": 1929
+    },
+    {
+      "path": "accepted-institutional-scope.json",
+      "git_blob_sha": "9a5b947f94018b958b74cb6cd26db514e5237f77",
+      "sha256": "bc34f533593fe7fda54bd3e88b58dbe5b19ef8b23d0620c845c774231b3da75f",
+      "size_bytes": 420
+    },
+    {
+      "path": "stage5-owner-approval.json",
+      "git_blob_sha": "e8bd7cf979e131836a51d5f436e064f4c3a20a43",
+      "sha256": "4c3ede03950745336e7b5dabaf6968edeb3b4fdfa3112ada51428baa580befed",
+      "size_bytes": 758
+    },
+    {
+      "path": "stage6-self-challenge.md",
+      "git_blob_sha": "d67a96e9ed783cd1ef022eea484a995b6a7988a2",
+      "sha256": "21197771fcfe88ef5aa7bddbc433d35e4e6ebceaee0071f15b8121ef9d1eeeb0",
+      "size_bytes": 6284
+    },
+    {
+      "path": "research-freeze-status.json",
+      "git_blob_sha": "72d63896eefb5ee5176bfa78728a71fe9b8e966c",
+      "sha256": "f22daebc24270dbbe10881e5e5d2b87f6487cffd0a37949461583c99d8f50078",
+      "size_bytes": 4479
+    }
+  ],
+  "files": [
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part001",
+      "git_blob_sha": "a0d963e7c2632db61e9f20e2425535ab45dd97eb",
+      "sha256": "3502463786c7cd046ac554c653a9a5195edabb309e2ed81b3c7d6b0d9b2731ef",
+      "bytes": 20520
+    },
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part002",
+      "git_blob_sha": "8ec59a4444f488ea56c896f35149abe3355a027b",
+      "sha256": "b0e50cfa5a9b6220a985efe6e68970a4af120a8cc0e8a8fa50a6434de924ae35",
+      "bytes": 20520
+    },
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part003",
+      "git_blob_sha": "a87b90574e0e090ce4c7e5549867a43b3d1f64da",
+      "sha256": "9c37d77c88854993bde3a05c0f6a4e2e8e7532a477be8c99d9f923590336c7ef",
+      "bytes": 20520
+    },
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part004",
+      "git_blob_sha": "72668c954915d0ecf146a539e65e0ec5eb46453a",
+      "sha256": "cc7fe7b531ee17ca1fb8bca247a73b0d1641a4d21e4f30bdc517feee19d62702",
+      "bytes": 20520
+    },
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part005",
+      "git_blob_sha": "6961c8baab7a735404b775a0819d1f47ffee6d98",
+      "sha256": "14e6652f5365b985675efa1acf89a957deded009b59e8e3d274a91eaebb4bc50",
+      "bytes": 16896
+    },
+    {
+      "path": "package-transport.json",
+      "git_blob_sha": "e769d33b5793e3bb1c3d698c05a40042c06f6429",
+      "sha256": "ba6c2475f87a57f238061163757c70100c7927f3b9c007c47ccd244f2fdd15c1",
+      "bytes": 1826
+    },
+    {
+      "path": "research-freeze-validation.json",
+      "git_blob_sha": "1c882bda6dee05904786efd6a725150744df5a66",
+      "sha256": "dc151416e8bc1c05786e1666a2c8335b8b3417532e53a9a38dfb184861ed8194",
+      "bytes": 7619
+    },
+    {
+      "path": "recovery-verification.json",
+      "git_blob_sha": "e59c40d0ffaac42678a4f866c74a00c18283bd0d",
+      "sha256": "0b6115b415a6e3f4e4a4de13187155816d844d8068ce654bcfddbe69dbf74f4a",
+      "bytes": 1249
+    },
+    {
+      "path": "freeze-cli-check.txt",
+      "git_blob_sha": "edfc4909162644126f27bc2ea6ac5b1b52d3c578",
+      "sha256": "8ed55f5d8ab6ac88f9f1fc831b67803404f5fcd4116e825efaa5e08c2a22b45a",
+      "bytes": 1929
+    },
+    {
+      "path": "accepted-institutional-scope.json",
+      "git_blob_sha": "9a5b947f94018b958b74cb6cd26db514e5237f77",
+      "sha256": "bc34f533593fe7fda54bd3e88b58dbe5b19ef8b23d0620c845c774231b3da75f",
+      "bytes": 420
+    },
+    {
+      "path": "stage5-owner-approval.json",
+      "git_blob_sha": "e8bd7cf979e131836a51d5f436e064f4c3a20a43",
+      "sha256": "4c3ede03950745336e7b5dabaf6968edeb3b4fdfa3112ada51428baa580befed",
+      "bytes": 758
+    },
+    {
+      "path": "stage6-self-challenge.md",
+      "git_blob_sha": "d67a96e9ed783cd1ef022eea484a995b6a7988a2",
+      "sha256": "21197771fcfe88ef5aa7bddbc433d35e4e6ebceaee0071f15b8121ef9d1eeeb0",
+      "bytes": 6284
+    },
+    {
+      "path": "research-freeze-status.json",
+      "git_blob_sha": "72d63896eefb5ee5176bfa78728a71fe9b8e966c",
+      "sha256": "f22daebc24270dbbe10881e5e5d2b87f6487cffd0a37949461583c99d8f50078",
+      "bytes": 4479
+    }
+  ]
+}

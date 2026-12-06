@@ -1,0 +1,43 @@
+{
+  "kind": "STAGE7_SIX_FILE_PACKAGE_XZ_V1",
+  "school_key": "utep",
+  "compressor": "xz/lzma2",
+  "original_zip_name": "utep-research-frozen-six-files.zip",
+  "original_zip_bytes": 1204584,
+  "original_zip_sha256": "4adad486c65d43a894b53add96a19610291ebb3ce6d853576a555339372eb08a",
+  "compressed_bytes": 98976,
+  "compressed_sha256": "10ffeda07eb782f5a738a45351bef3b5669771cf8a33f9aa4869d11c252f363b",
+  "parts_ordered": [
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part001",
+      "bytes": 20520,
+      "sha256": "3502463786c7cd046ac554c653a9a5195edabb309e2ed81b3c7d6b0d9b2731ef",
+      "git_blob_sha": "a0d963e7c2632db61e9f20e2425535ab45dd97eb"
+    },
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part002",
+      "bytes": 20520,
+      "sha256": "b0e50cfa5a9b6220a985efe6e68970a4af120a8cc0e8a8fa50a6434de924ae35",
+      "git_blob_sha": "8ec59a4444f488ea56c896f35149abe3355a027b"
+    },
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part003",
+      "bytes": 20520,
+      "sha256": "9c37d77c88854993bde3a05c0f6a4e2e8e7532a477be8c99d9f923590336c7ef",
+      "git_blob_sha": "a87b90574e0e090ce4c7e5549867a43b3d1f64da"
+    },
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part004",
+      "bytes": 20520,
+      "sha256": "cc7fe7b531ee17ca1fb8bca247a73b0d1641a4d21e4f30bdc517feee19d62702",
+      "git_blob_sha": "72668c954915d0ecf146a539e65e0ec5eb46453a"
+    },
+    {
+      "path": "package-parts/utep-research-frozen-six-files.zip.xz.part005",
+      "bytes": 16896,
+      "sha256": "14e6652f5365b985675efa1acf89a957deded009b59e8e3d274a91eaebb4bc50",
+      "git_blob_sha": "6961c8baab7a735404b775a0819d1f47ffee6d98"
+    }
+  ],
+  "reassembly": "cat package-parts/*.part* | xz -dc > utep-research-frozen-six-files.zip"
+}
