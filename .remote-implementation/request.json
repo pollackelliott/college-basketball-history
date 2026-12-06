@@ -1,41 +1,29 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "new-mexico-release-preview-recovery-0001",
+  "request_id": "new-mexico-unpublished-seal-supersession-0001",
+  "operation": "UNPUBLISHED_SEAL_SUPERSESSION",
   "school_key": "new-mexico",
-  "operation": "RECOVER",
-  "previous_control_state_commit": "9b6ec332af8abd317173c167c897d288828405ca",
-  "previous_control_state_sha256": "92979f1b6085b9ec11223b245f54356f09c62172fd5d43b7592ddfe1d6d980b8",
-  "expected_protected_main_sha": "156a92ed1ff87a9384470c1162155585f28e7adc",
-  "recovery": {
-    "abandoned_request_id": "new-mexico-release-preview-0001",
-    "lock_commit": null,
-    "target_branch": null
-  },
+  "target_branch": "data/new-mexico-onboarding",
+  "target_sha": "0de4cceed815840ae4e7c8ec70ddb9ec6e783b4d",
+  "preapply_predecessor_sha": "6d40ef574ec034a1517a4b72e637c225cade82ae",
+  "expected_protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
+  "previous_control_state_commit": "66d92f3b162b739c4979d071c2a85a3c8b82eeb7",
+  "previous_control_state_sha256": "482a34ae5039385febe09bcde1c4a3e584381e1d6a099007e3a2457dcf62a552",
+  "approval_reference": "03ca31788585f0215de9b701e22718764b42564f:transport/new-mexico-stage2-recommendations/0017-supplemental-owner-gate1-approval.json:aabf59a54b36ec993ab6085198661c58f041af3c",
+  "owner_approval_sha256": "ea2b4825c440f9ef4c1b9503889c71fc9418537f59a4f5eb212e81a749b9d8f5",
+  "pr_number": 763,
   "creation_provenance": {
-    "origin": "Exact failed read-only Preview verification, run 47489056687, JSON decoding failure during principal chronology retrieval. Existing authorized release preparation.",
-    "authorization": "Deterministic read-only recovery under AGENTS.md. Abandon only the failed accepted request after permanent mutation classification. No tracked mutation, new historical authority, Gate 2, merge or publication."
+    "origin": "Checkpoint 0025; validated merged PR #765; exact supplemental owner approval checkpoint 0017.",
+    "authorization": "Control Center-authorized narrow unpublished-seal supersession, explicit supplemental Owner Gate 1 approval of exactly two NIT decisions; preserve both Freezes, original sealed commit and 355 unaffected decisions; no Gate 2, merge or Production authority."
   },
   "authority": {
+    "unpublished_seal_supersession": true,
+    "supplemental_owner_gate_1": true,
+    "phase0": false,
+    "recovery": false,
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": false,
-    "phase0_scope_supersession": false,
-    "recovery": true,
-    "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
-    "stage2_census": false,
-    "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
-    "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
+    "release": false
   }
 }
