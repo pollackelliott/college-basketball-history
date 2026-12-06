@@ -1,0 +1,190 @@
+{
+  "row_count": 2676,
+  "unique_game_ids": 2676,
+  "on_court_wins": 1499,
+  "on_court_losses": 1177,
+  "postseason_counts": {
+    "CONFERENCE_TOURNAMENT": {
+      "total": 79,
+      "exact": 78,
+      "han": 79
+    },
+    "NCAA": {
+      "total": 30,
+      "exact": 30,
+      "han": 30
+    },
+    "NIT": {
+      "total": 17,
+      "exact": 17,
+      "han": 17
+    },
+    "POSTSEASON": {
+      "total": 13,
+      "exact": 11,
+      "han": 12
+    }
+  },
+  "raw_fields_unchanged": true,
+  "corrections": [
+    {
+      "game_id": "UTEP-1965-66-025",
+      "field": "date",
+      "prior": "1966-03-06",
+      "accepted": "1966-03-07",
+      "disposition": "ADJUDICATED_CORRECTION_PENDING_FINAL_WRITE_THROUGH",
+      "basis": "NCAA bracket as recorded in checkpoint 0007 agrees with visually verified host Wichita State NCAA Tournament in Wichita p1, exact WSU Fieldhouse UTEP 89 Oklahoma City 74 March 7. Preserve original target March 6 literal and competing institutional box-score heading; NCAA and host dates outweigh derivative target repetition. NCAA PDF direct retrieval failed in this turn; inherited source evidence retained.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2017/4/18/NCAA_Tournament_in_Wichita.pdf#page=1",
+        "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf#page=21",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=79"
+      ]
+    },
+    {
+      "game_id": "UTEP-2007-08-002",
+      "field": "score",
+      "prior": "54-52",
+      "accepted": "77-62",
+      "disposition": "ADJUDICATED_CORRECTION_PENDING_FINAL_WRITE_THROUGH",
+      "basis": "Contemporary UTEP recap and Nov 14 game notes, opponent exact Nov 13 box score and both conferences' official records agree. Preserve historical year-by-year literal 54-52, no game identity/site/classification change.",
+      "sources": [
+        "https://utepminers.com/news/2007/11/13/Miners_Advance_to_NIT_Season_Tip_Off_South_Region_Championship.aspx",
+        "https://goislanders.com/sports/mens-basketball/stats/2007-08/texas-el-paso/boxscore/805",
+        "https://conferenceusa.com/news/2007/11/14/UTEP_Basketball_Notes_Game_3_Texas_A_amp_M.aspx",
+        "https://conferenceusa.com/schedule.aspx?schedule=94",
+        "https://static.southland.org/custompages/stats/mbball/2007-08/confstat.htm"
+      ]
+    },
+    {
+      "game_id": "UTEP-1992-93-034",
+      "field": "date",
+      "prior": "1993-03-21",
+      "accepted": "1993-03-23",
+      "disposition": "INHERITED_ADJUDICATED_CORRECTION_PENDING_FINAL_WRITE_THROUGH",
+      "basis": "Checkpoint 0009 established exact target NIT table and Georgetown official schedule agreement. No reopening."
+    }
+  ],
+  "residual_ids": [
+    "UTEP-1937-38-018",
+    "UTEP-1937-38-019",
+    "UTEP-1942-43-016"
+  ],
+  "full_ledger_sha256": "70605e72a17dda2f62c834a19883aed8547f28fba422705f16543c944c55d849",
+  "full_ledger_bytes": 4486207,
+  "authoring_ledger_sha256": "d95697a29b9bf71f548dc7293aed5bb64ce891481e0428a162033c8467f2c68e",
+  "authoring_ledger_bytes": 1184360,
+  "venue_unmatched": [],
+  "venue_conflicts": [],
+  "venue_rows": 67,
+  "new_venue_rows": 35,
+  "compact_projection": "Detailed original source/evidence fields remain in carried original ledger and full-ledger compressed companion; authoritative authoring ledger preserves raw literals and structured accepted facts, material site-gap basis, corrections, and provenance pointers.",
+  "venue_representation_decisions": [
+    {
+      "game_id": "UTEP-1971-72-027",
+      "prior_name": "Madison Square Garden",
+      "prior_key": "madison-square-garden-1925",
+      "accepted_name": "Madison Square Garden",
+      "accepted_key": "madison-square-garden-1968"
+    },
+    {
+      "game_id": "UTEP-1987-88-030",
+      "prior_name": "Mariott Center",
+      "prior_key": "",
+      "accepted_name": "Marriott Center",
+      "accepted_key": "marriott-center"
+    },
+    {
+      "game_id": "UTEP-1987-88-031",
+      "prior_name": "Mariott Center",
+      "prior_key": "",
+      "accepted_name": "Marriott Center",
+      "accepted_key": "marriott-center"
+    },
+    {
+      "game_id": "UTEP-1987-88-032",
+      "prior_name": "Mariott Center",
+      "prior_key": "",
+      "accepted_name": "Marriott Center",
+      "accepted_key": "marriott-center"
+    },
+    {
+      "game_id": "UTEP-2017-18-031",
+      "prior_name": "Ford Center at The Star",
+      "prior_key": "",
+      "accepted_name": "Ford Center at The Star",
+      "accepted_key": "provisional-ford-center-at-the-star-frisco"
+    },
+    {
+      "game_id": "UTEP-2019-20-032",
+      "prior_name": "Ford Center at The Star",
+      "prior_key": "",
+      "accepted_name": "Ford Center at The Star",
+      "accepted_key": "provisional-ford-center-at-the-star-frisco"
+    },
+    {
+      "game_id": "UTEP-2020-21-024",
+      "prior_name": "Ford Center at The Star",
+      "prior_key": "",
+      "accepted_name": "Ford Center at The Star",
+      "accepted_key": "provisional-ford-center-at-the-star-frisco"
+    },
+    {
+      "game_id": "UTEP-2021-22-031",
+      "prior_name": "Ford Center at The Star",
+      "prior_key": "",
+      "accepted_name": "Ford Center at The Star",
+      "accepted_key": "provisional-ford-center-at-the-star-frisco"
+    },
+    {
+      "game_id": "UTEP-2021-22-032",
+      "prior_name": "Ford Center at The Star",
+      "prior_key": "",
+      "accepted_name": "Ford Center at The Star",
+      "accepted_key": "provisional-ford-center-at-the-star-frisco"
+    },
+    {
+      "game_id": "UTEP-2022-23-032",
+      "prior_name": "Ford Center at The Star",
+      "prior_key": "",
+      "accepted_name": "Ford Center at The Star",
+      "accepted_key": "provisional-ford-center-at-the-star-frisco"
+    },
+    {
+      "game_id": "UTEP-2023-24-032",
+      "prior_name": "Propst Arena at the Von Braun Center",
+      "prior_key": "",
+      "accepted_name": "Propst Arena",
+      "accepted_key": "propst-arena"
+    },
+    {
+      "game_id": "UTEP-2023-24-033",
+      "prior_name": "Propst Arena at the Von Braun Center",
+      "prior_key": "",
+      "accepted_name": "Propst Arena",
+      "accepted_key": "propst-arena"
+    },
+    {
+      "game_id": "UTEP-2023-24-034",
+      "prior_name": "Propst Arena at the Von Braun Center",
+      "prior_key": "",
+      "accepted_name": "Propst Arena",
+      "accepted_key": "propst-arena"
+    },
+    {
+      "game_id": "UTEP-2024-25-032",
+      "prior_name": "Von Braun Center",
+      "prior_key": "",
+      "accepted_name": "Propst Arena",
+      "accepted_key": "propst-arena"
+    },
+    {
+      "game_id": "UTEP-2024-25-033",
+      "prior_name": "Von Braun Center",
+      "prior_key": "",
+      "accepted_name": "Propst Arena",
+      "accepted_key": "propst-arena"
+    }
+  ],
+  "conference_rows": 6,
+  "archive_access_limitations_preserved": true
+}

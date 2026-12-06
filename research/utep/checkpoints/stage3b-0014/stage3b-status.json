@@ -1,0 +1,309 @@
+{
+  "kind": "UTEP_STAGE3B_0014_COMPLETE",
+  "school_key": "utep",
+  "stage": "STAGE_3B",
+  "status": "COMPLETE",
+  "protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage3b-0013",
+  "parent_checkpoint_commit": "3438585bc200b8a5d550c476ba46706404c55e77",
+  "predecessor_research_head": "3438585bc200b8a5d550c476ba46706404c55e77",
+  "authoritative_base_ledger": "stage3a4-working-ledger.csv",
+  "authoritative_base_ledger_git_blob_sha": "ebdf2a710624996e0bdaf96be2d839cf5a073f68",
+  "stage3a_complete": true,
+  "stage3b_started": true,
+  "stage3b_complete": true,
+  "stage4_started": false,
+  "postseason_games": 139,
+  "conference_tournament_games": 79,
+  "conference_reference_games_evaluated": 79,
+  "conference_reference_site_supported": 71,
+  "conference_reference_site_residual": 1,
+  "postseason_site_residual": 3,
+  "site_type_changes": 137,
+  "postseason_han_pending": 0,
+  "remaining_site_research": {
+    "CONFERENCE_TOURNAMENT": 0,
+    "NCAA": 0,
+    "NIT": 0,
+    "POSTSEASON": 0
+  },
+  "reference_overlay": {
+    "member": "stage3b-conference-reference-results.json.gz.b64",
+    "encoding": "base64(gzip(UTF-8 JSON))",
+    "decoded_sha256": "49e93de431c3b180b5b4c017fdaa443d98799fad7b5fca466b4ac789a7058307",
+    "decoded_bytes": 42648,
+    "encoded_sha256": "d616e079481bd45afaf20d12281ef2f578204838d63dbd63a1442ba60cdb7ca9",
+    "family_count": 40,
+    "site_only": true,
+    "counts": {
+      "REFERENCE_SITE_SUPPORTED": 71,
+      "CONTRADICTORY_LOCALITY": 7,
+      "NO_REFERENCE_ROW": 1
+    },
+    "residual_families": [
+      [
+        "1942-43",
+        1,
+        "NO_REFERENCE_ROW"
+      ],
+      [
+        "1991-92",
+        3,
+        "CONTRADICTORY_LOCALITY"
+      ],
+      [
+        "1994-95",
+        1,
+        "CONTRADICTORY_LOCALITY"
+      ],
+      [
+        "2023-24",
+        3,
+        "CONTRADICTORY_LOCALITY"
+      ]
+    ]
+  },
+  "reference_authority": {
+    "tool_git_blob_sha": "8be74ad81a10643a2d855daa44a5ae4bb6122369",
+    "snapshot_git_blob_sha": "efa131053d3a5e34e67169a1048fda7f403e297e",
+    "metadata_git_blob_sha": "c95861fd26162bfdfe9f3d660845b97f443c57b0",
+    "coverage_git_blob_sha": "7290b50a143155e8fc512c92e3d7ed92c773fe62",
+    "permanent_check": "PASS",
+    "queries": [
+      "wac",
+      "conference-usa",
+      "border"
+    ],
+    "source_note_comparison": "Exact authenticated institutional transcription; preserve raw reference venue and locality values. Albuquerque spelling-only comparison normalized; no shared mutation or H/A/N inference.",
+    "session_id": "sbx_2ojGuCSJhdOhorPIqBUzX3tBoH5f",
+    "integrity_command_id": "cmd_c32e5a2731ac47a08a544acbd94b",
+    "comparison_command_id": "cmd_ab23ce965f50468b9c590de39f2b"
+  },
+  "pending_score_challenge_member": "stage3a3-cross-field-challenges-0006.json",
+  "authoring_capsule_carried": true,
+  "ledger_overlay_only": false,
+  "stage4_preflight": "PASS",
+  "next": "AWAIT_OWNER_PROCEED_TO_STAGE_4",
+  "conference_exception_site_supported": 7,
+  "conference_exact_site_supported": 78,
+  "conference_exception_overlay": "stage3b-conference-exceptions-0002.json",
+  "conference_han_supported": 79,
+  "conference_han_pending": 0,
+  "conference_han_tranche": {
+    "member": "stage3b-conference-han-0003.json",
+    "reviewed": 72,
+    "newly_supported": 36,
+    "series_exact_match": 22,
+    "external_only": 14,
+    "new_assignments": {
+      "HOME": 3,
+      "OPPONENT_HOME": 4,
+      "NEUTRAL": 29
+    },
+    "remaining_game_ids": [
+      "UTEP-1983-84-029",
+      "UTEP-1984-85-029",
+      "UTEP-1984-85-030",
+      "UTEP-1985-86-030",
+      "UTEP-1985-86-031",
+      "UTEP-1985-86-032",
+      "UTEP-1986-87-029",
+      "UTEP-1986-87-030",
+      "UTEP-1987-88-031",
+      "UTEP-1987-88-032",
+      "UTEP-1988-89-029",
+      "UTEP-1988-89-031",
+      "UTEP-1989-90-030",
+      "UTEP-1989-90-031",
+      "UTEP-1990-91-029",
+      "UTEP-1992-93-030",
+      "UTEP-1992-93-031",
+      "UTEP-1993-94-029",
+      "UTEP-1993-94-030",
+      "UTEP-1995-96-028",
+      "UTEP-1998-99-028",
+      "UTEP-2000-01-029",
+      "UTEP-2001-02-032",
+      "UTEP-2002-03-029",
+      "UTEP-2003-04-030",
+      "UTEP-2003-04-031",
+      "UTEP-2004-05-032",
+      "UTEP-2004-05-034",
+      "UTEP-2007-08-030",
+      "UTEP-2007-08-031",
+      "UTEP-2008-09-031",
+      "UTEP-2009-10-032",
+      "UTEP-2010-11-034",
+      "UTEP-2012-13-031",
+      "UTEP-2014-15-032",
+      "UTEP-2016-17-032"
+    ]
+  },
+  "conference_han_tranche_0004": {
+    "member": "stage3b-conference-han-0004.json",
+    "reviewed": 36,
+    "newly_supported": 17,
+    "counts": {
+      "HOME": 3,
+      "NEUTRAL": 14
+    },
+    "remaining_game_ids": [
+      "UTEP-1983-84-029",
+      "UTEP-1984-85-029",
+      "UTEP-1984-85-030",
+      "UTEP-1985-86-031",
+      "UTEP-1985-86-032",
+      "UTEP-1986-87-029",
+      "UTEP-1986-87-030",
+      "UTEP-1987-88-031",
+      "UTEP-1987-88-032",
+      "UTEP-1988-89-029",
+      "UTEP-1990-91-029",
+      "UTEP-1993-94-030",
+      "UTEP-1998-99-028",
+      "UTEP-2000-01-029",
+      "UTEP-2001-02-032",
+      "UTEP-2002-03-029",
+      "UTEP-2003-04-030",
+      "UTEP-2003-04-031",
+      "UTEP-2004-05-034"
+    ],
+    "additional_prior_classification_challenge": "UTEP-1991-92-029",
+    "supported_count_includes_challenged_prior": true
+  },
+  "conference_han_tranche_0005": {
+    "member": "stage3b-conference-han-0005.json",
+    "reviewed": 19,
+    "newly_supported": 18,
+    "counts": {
+      "HOME": 3,
+      "NEUTRAL": 12,
+      "OPPONENT_HOME": 3,
+      "UNKNOWN": 1
+    },
+    "remaining_game_ids": [
+      "UTEP-2004-05-034"
+    ],
+    "prior_classification_challenge": "UTEP-1991-92-029",
+    "supported_count_includes_challenged_prior": true,
+    "date_challenges": 5
+  },
+  "conference_han_tranche_0006": {
+    "member": "stage3b-conference-residual-review-0006.json",
+    "newly_supported": 1,
+    "prior_assignment_corrected": 1,
+    "date_challenges_disposed": 5,
+    "remaining_han_challenges": 0,
+    "exact_site_active_residual": "UTEP-1942-43-016",
+    "prior_challenged_classification_disposition": "ADJUDICATED_OPPONENT_HOME"
+  },
+  "ncaa_exact_site_supported": 30,
+  "ncaa_han_supported": 30,
+  "ncaa_han_pending": 0,
+  "ncaa_tranche_0007": {
+    "member": "stage3b-ncaa-exact-site-han-0007.json",
+    "reviewed": 14,
+    "newly_supported": 14,
+    "neutral": 14,
+    "active_date_challenges": 1,
+    "remaining_game_ids": [
+      "UTEP-1983-84-031",
+      "UTEP-1984-85-031",
+      "UTEP-1984-85-032",
+      "UTEP-1985-86-033",
+      "UTEP-1986-87-031",
+      "UTEP-1986-87-032",
+      "UTEP-1987-88-033",
+      "UTEP-1988-89-032",
+      "UTEP-1988-89-033",
+      "UTEP-1989-90-032",
+      "UTEP-1991-92-032",
+      "UTEP-1991-92-033",
+      "UTEP-1991-92-034",
+      "UTEP-2003-04-032",
+      "UTEP-2004-05-035",
+      "UTEP-2009-10-033"
+    ]
+  },
+  "ncaa_tranche_0008": {
+    "member": "stage3b-ncaa-exact-site-han-0008.json",
+    "reviewed": 16,
+    "newly_supported": 16,
+    "neutral": 15,
+    "opponent_home": 1,
+    "remaining_game_ids": [],
+    "venue_conflicts_adjudicated": 1
+  },
+  "nit_exact_site_supported": 17,
+  "nit_han_supported": 17,
+  "nit_han_pending": 0,
+  "nit_tranche_0009": {
+    "member": "stage3b-nit-exact-site-han-0009.json",
+    "reviewed": 17,
+    "newly_supported": 17,
+    "counts": {
+      "OPPONENT_HOME": 10,
+      "NEUTRAL": 1,
+      "HOME": 6
+    },
+    "remaining_game_ids": [],
+    "date_corrections_pending_write_through": 1,
+    "score_challenges_retained": 1
+  },
+  "other_postseason_exact_site_supported": 11,
+  "other_postseason_han_supported": 12,
+  "other_postseason_han_pending": 0,
+  "other_postseason_tranche_0010": {
+    "member": "stage3b-other-postseason-exact-site-han-0010.json",
+    "reviewed": 13,
+    "newly_supported_exact_sites": 11,
+    "newly_supported_han": 12,
+    "counts": {
+      "UNKNOWN": 1,
+      "NEUTRAL": 2,
+      "HOME": 7,
+      "OPPONENT_HOME": 3
+    },
+    "remaining_exact_site_ids": [
+      "UTEP-1937-38-018",
+      "UTEP-1937-38-019"
+    ],
+    "remaining_han_ids": [
+      "UTEP-1937-38-018"
+    ]
+  },
+  "final_residual_review_0011": {
+    "member": "stage3b-final-residual-review-0011.json",
+    "exact_site_residual": 3,
+    "han_pending": 1,
+    "archive_content_retrieval_limitation": true,
+    "corrections_pending_write_through": 3,
+    "identity_mapping_retained": true
+  },
+  "stage4_authoring_conferences_present": true,
+  "final_residual_access_0012": "stage3b-final-residual-access-0012.json",
+  "available_archival_path_convergence": true,
+  "archive_contents_examined": false,
+  "historical_residual_disposition_pending_write_through": 0,
+  "final_ledger_write_through": true,
+  "mechanical_recovery_classification": "TRANSPORT_ENVIRONMENT",
+  "authoritative_working_ledger": "stage3b-working-ledger.csv",
+  "authoritative_working_ledger_git_blob_sha": "886170963a133041fa9e07c30b8c4a8013bd8a9d",
+  "final_write_through_member": "stage3b-final-write-through-0013.json",
+  "authoring_projection_supplement": "stage3b-authoring-projection-0013.json",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "historical_residual_access_limited": 3,
+  "remaining_active_archival_paths": 0,
+  "historical_stage3b_complete": true,
+  "durable_stage3b_complete": true,
+  "stage4_preflight_result_member": "stage3b-preflight-0014-pass.json",
+  "stage4_preflight_checkpoint_sha256": "75c7da95aa5f9c15ae29c4dee9221030f19a0826192dd988695450ff80807273",
+  "stage4_preflight_defects": 0,
+  "stage3b_completion_proof_member": "stage3b-completion-proof-0014.json",
+  "opponent_name_repair_member": "stage3b-opponent-name-repair-0014.json",
+  "postseason_han_unresolved": 1,
+  "other_postseason_han_unresolved": 1,
+  "score_date_corrections_pending_write_through": 0
+}

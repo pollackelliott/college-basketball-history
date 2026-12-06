@@ -1,0 +1,795 @@
+{
+  "kind": "UTEP_STAGE3B_NIT_EXACT_SITE_HAN_0009",
+  "school_key": "utep",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage3b-0008",
+  "parent_commit": "3e1b109cf93cf373b3451fd519e26f75f484ca54",
+  "authoritative_handoff_git_blob_sha": "88768c4195fab955857144a4401c14a5d4d27092",
+  "scope": "All 17 NIT games. Prior NCAA and conference decisions preserved.",
+  "site_and_han_decisions": [
+    {
+      "game_id": "UTEP-1964-65-025",
+      "game_type": "NIT",
+      "date": "1965-03-11",
+      "accepted_exact_game_date": "1965-03-11",
+      "opponent_key": "manhattan",
+      "score": "53-71",
+      "source_date_literal": "3/11",
+      "source_opponent_literal": "#Manhattan",
+      "source_page": "129",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "madison-square-garden-1925",
+      "venue_id": "VEN-000123",
+      "venue": "Madison Square Garden",
+      "city": "New York",
+      "state": "NY",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target series Manhattan exact 1965 L53-71 A; Sports Reference exact UTEP away and Manhattan home corroborate. Do not infer from NYC locality.",
+      "venue_basis": "Exact-game institutional/event evidence and physical identity matching.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=118",
+          "observed": "Exact series Manhattan 1965 A; NIT date and score in tournament table."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1965-schedule.html",
+          "observed": "March 11 away Manhattan at Madison Square Garden (III)."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/schools/manhattan/men/1965-schedule.html",
+          "observed": "Exact reciprocal March 11 home classification, same third Garden."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Third building (1925–1968)",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1971-72-027",
+      "game_type": "NIT",
+      "date": "1972-03-19",
+      "accepted_exact_game_date": "1972-03-19",
+      "opponent_key": "niagara",
+      "score": "57-76",
+      "source_date_literal": "3/19",
+      "source_opponent_literal": "#Niagara",
+      "source_page": "130",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "madison-square-garden-1968",
+      "venue_id": "VEN-000124",
+      "venue": "Madison Square Garden",
+      "city": "New York",
+      "state": "NY",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target series Niagara exact 1972 L57-76 N.",
+      "venue_basis": "Exact-game institutional/event evidence and physical identity matching.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+          "observed": "Exact Niagara series neutral; box score March 19 1972 L57-76; NIT summary incorrectly says 48."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1972-schedule.html",
+          "observed": "March 19 neutral at Madison Square Garden (IV)."
+        },
+        {
+          "url": "https://purpleeagles.com/news/2013/3/18/MBB_0318130059.aspx",
+          "observed": "Niagara NIT history confirms exact 76-57 result."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Fourth building (1968–present)",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1979-80-027",
+      "game_type": "NIT",
+      "date": "1980-03-06",
+      "accepted_exact_game_date": "1980-03-06",
+      "opponent_key": "wichita-state",
+      "score": "58-56",
+      "source_date_literal": "3/6",
+      "source_opponent_literal": "#at Wichita State",
+      "source_page": "131",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "charles-koch-arena",
+      "venue_id": "VEN-000039",
+      "venue": "Charles Koch Arena",
+      "city": "Wichita",
+      "state": "KS",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Wichita State official 1979-80 schedule explicitly Home.",
+      "venue_basis": "Exact-game institutional/event evidence and physical identity matching.",
+      "site_evidence": [
+        {
+          "url": "https://goshockers.com/sports/mens-basketball/schedule/1979-80?grid=true",
+          "observed": "March 6 home UTEP L56-58."
+        },
+        {
+          "url": "https://storage.googleapis.com/ukathletics-com/2017/03/62043e8c-wsu_notes_031917.pdf#page=49",
+          "observed": "Visually verified exact game at Henry Levitt Arena."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Henry Levitt Arena",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1979-80-028",
+      "game_type": "NIT",
+      "date": "1980-03-11",
+      "accepted_exact_game_date": "1980-03-11",
+      "opponent_key": "michigan",
+      "score": "65-74",
+      "source_date_literal": "3/11",
+      "source_opponent_literal": "#at Michigan",
+      "source_page": "131",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "crisler-center",
+      "venue_id": "VEN-000261",
+      "venue": "Crisler Center",
+      "city": "Ann Arbor",
+      "state": "MI",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Published Michigan exact reciprocal SOURCE_PROGRAM_HOME.",
+      "venue_basis": "Exact accepted reciprocal site with matching opponent and score; target NIT table corroborates locality.",
+      "site_evidence": [],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Crisler Arena",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/michigan/source-games.csv",
+        "git_blob_sha": "f0b97e367941fbf31ce3a1887623b070de9cc8da",
+        "source_game_id": "MICHRAW-01373",
+        "date": "1980-03-11",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "observed_raw_text_excerpt": "3/11/1980 - UTEP H2 W 74-65 +9",
+        "team_score": 74,
+        "opponent_score": 65,
+        "venue": "Crisler Center",
+        "city": "Ann Arbor",
+        "state": "MI"
+      }
+    },
+    {
+      "game_id": "UTEP-1980-81-029",
+      "game_type": "NIT",
+      "date": "1981-03-11",
+      "accepted_exact_game_date": "1981-03-11",
+      "opponent_key": "san-jose-state",
+      "score": "57-53",
+      "source_date_literal": "3/11",
+      "source_opponent_literal": "#San Jose State",
+      "source_page": "131",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Published San Jose State exact reciprocal OPPONENT_HOME.",
+      "venue_basis": "Authenticated inherited PRIMARY_HOME relationship 1977-02-03 to PRESENT, exact independently supported HOME; no alternate evidence; use current physical identity.",
+      "site_evidence": [],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Special Events Center before 1997",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/san-jose-state/source-games.csv",
+        "git_blob_sha": "2fc63a4af7533b699ad90e068f2a563458e2fd60",
+        "source_game_id": "SJSU-1980-81-030",
+        "date": "1981-03-11",
+        "site_type": "OPPONENT_HOME",
+        "observed_raw_text_excerpt": "11 @UTEP (A) L 53-57",
+        "team_score": 53,
+        "opponent_score": 57,
+        "venue": "Don Haskins Center",
+        "city": "El Paso",
+        "state": "TX"
+      }
+    },
+    {
+      "game_id": "UTEP-1980-81-030",
+      "game_type": "NIT",
+      "date": "1981-03-16",
+      "accepted_exact_game_date": "1981-03-16",
+      "opponent_key": "tulsa",
+      "score": "67-72",
+      "source_date_literal": "3/16",
+      "source_opponent_literal": "#at Tulsa",
+      "source_page": "131",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "mabee-center",
+      "venue_id": "VEN-000121",
+      "venue": "Mabee Center",
+      "city": "Tulsa",
+      "state": "OK",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "UTEP series explicitly 1981 L67-72 A; target year-by-year #at Tulsa.",
+      "venue_basis": "Exact-game institutional/event evidence and physical identity matching.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+          "observed": "Exact target Tulsa away designation."
+        },
+        {
+          "url": "https://tulsahurricane.com/documents/download/2014/10/22/201415MBBGuide.pdf#page=122",
+          "observed": "Exact 1981 NIT Tulsa 72 UTEP 67 at Mabee Center."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Mabee Center",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1982-83-029",
+      "game_type": "NIT",
+      "date": "1983-03-16",
+      "accepted_exact_game_date": "1983-03-16",
+      "opponent_key": "fresno-state",
+      "score": "64-71",
+      "source_date_literal": "3/16",
+      "source_opponent_literal": "#at Fresno State",
+      "source_page": "131",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "selland-arena",
+      "venue_id": "VEN-000374",
+      "venue": "Selland Arena",
+      "city": "Fresno",
+      "state": "CA",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Published Fresno State exact reciprocal SOURCE_PROGRAM_HOME.",
+      "venue_basis": "Exact accepted reciprocal site with matching opponent and score; target NIT table corroborates locality.",
+      "site_evidence": [],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Selland Arena",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/fresno-state/source-games.csv",
+        "git_blob_sha": "bd53bdae5238aa8172cb44759570b44463398fa6",
+        "source_game_id": "FRESNO-S1-1982-83-031",
+        "date": "1983-03-16",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "observed_raw_text_excerpt": "M 16 UTEP (4) W 71-64 6,449",
+        "team_score": 71,
+        "opponent_score": 64,
+        "venue": "Selland Arena",
+        "city": "Fresno",
+        "state": "CA"
+      }
+    },
+    {
+      "game_id": "UTEP-1992-93-033",
+      "game_type": "NIT",
+      "date": "1993-03-19",
+      "accepted_exact_game_date": "1993-03-19",
+      "opponent_key": "houston",
+      "score": "67-61",
+      "source_date_literal": "3/19",
+      "source_opponent_literal": "#Houston",
+      "source_page": "133",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Published Houston exact reciprocal OPPONENT_HOME.",
+      "venue_basis": "Authenticated inherited PRIMARY_HOME relationship 1977-02-03 to PRESENT, exact independently supported HOME; no alternate evidence; use current physical identity.",
+      "site_evidence": [],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Special Events Center before 1997",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/houston/source-games.csv",
+        "git_blob_sha": "191542d4a43cc5d575ae849407f3bb9cd9459ea4",
+        "source_game_id": "HOU-R-01234",
+        "date": "1993-03-19",
+        "site_type": "OPPONENT_HOME",
+        "observed_raw_text_excerpt": "M19 L 61-67 | at UTEP",
+        "team_score": 61,
+        "opponent_score": 67,
+        "venue": "Don Haskins Center",
+        "city": "El Paso",
+        "state": "TX"
+      }
+    },
+    {
+      "game_id": "UTEP-1992-93-034",
+      "game_type": "NIT",
+      "date": "1993-03-21",
+      "accepted_exact_game_date": "1993-03-23",
+      "opponent_key": "georgetown",
+      "score": "44-71",
+      "source_date_literal": "3/21",
+      "source_opponent_literal": "#at Georgetown",
+      "source_page": "133",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "mcdonough-arena",
+      "venue_id": "VEN-000660",
+      "venue": "McDonough Arena",
+      "city": "Washington",
+      "state": "DC",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Georgetown official schedule explicitly Home and exact venue; published reciprocal agrees.",
+      "venue_basis": "Exact accepted reciprocal site with matching opponent and score; target NIT table corroborates locality.",
+      "site_evidence": [
+        {
+          "url": "https://guhoyas.com/sports/mens-basketball/schedule/1992-93?grid=true",
+          "observed": "March 23, 1993 Home UTEP at McDonough Arena W71-44."
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=86",
+          "observed": "UTEP official NIT summary March 23, 1993; resolves date discrepancy."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "McDonough Gymnasium",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/georgetown/source-games.csv",
+        "git_blob_sha": "cfec6f6e55f327ccbb908ffbb0eb76969214f604",
+        "source_game_id": "GTG-S1-01881",
+        "date": "1993-03-23",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "observed_raw_text_excerpt": "03/23 UTEP ¢ π W, 71-44",
+        "team_score": 71,
+        "opponent_score": 44,
+        "venue": "McDonough Arena",
+        "city": "Washington",
+        "state": "DC"
+      }
+    },
+    {
+      "game_id": "UTEP-1994-95-029",
+      "game_type": "NIT",
+      "date": "1995-03-17",
+      "accepted_exact_game_date": "1995-03-17",
+      "opponent_key": "montana",
+      "score": "90-60",
+      "source_date_literal": "3/17",
+      "source_opponent_literal": "#Montana",
+      "source_page": "133",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target series Montana 1995 W90-60 H; Montana official postseason notes say at UTEP.",
+      "venue_basis": "Authenticated inherited PRIMARY_HOME relationship 1977-02-03 to PRESENT, exact independently supported HOME; no alternate evidence; use current physical identity.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+          "observed": "Target series exact H."
+        },
+        {
+          "url": "https://gogriz.com/documents/download/2013/3/14/release_20130314aaa.pdf#page=8",
+          "observed": "Visually verified 1995 NIT loss at UTEP."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/schools/texas-el-paso/men/1995-schedule.html",
+          "observed": "March 17 exact game Special Events Center; established UTEP home chronology confirms building."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Special Events Center before 1997",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1994-95-030",
+      "game_type": "NIT",
+      "date": "1995-03-20",
+      "accepted_exact_game_date": "1995-03-20",
+      "opponent_key": "new-mexico-state",
+      "score": "89-92 (ot)",
+      "source_date_literal": "3/20",
+      "source_opponent_literal": "#New Mexico State",
+      "source_page": "133",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "NMSU official schedule explicitly Away March 20 1995 W92-89; apply accepted UTEP home chronology.",
+      "venue_basis": "Authenticated inherited PRIMARY_HOME relationship 1977-02-03 to PRESENT, exact independently supported HOME; no alternate evidence; use current physical identity.",
+      "site_evidence": [
+        {
+          "url": "https://nmstatesports.com/sports/mens-basketball/schedule/1994-95?grid=true",
+          "observed": "Exact March 20 road game, El Paso; regular-season UTEP away game at same home facility."
+        },
+        {
+          "url": "https://nmstatesports.com/sports/mens-basketball/opponent-history/utep/91",
+          "observed": "March 20 1995 Away El Paso W92-89."
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=86",
+          "observed": "Exact target result and date; normal HOME facility under existing chronology."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Special Events Center before 1997",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-2000-01-031",
+      "game_type": "NIT",
+      "date": "2001-03-14",
+      "accepted_exact_game_date": "2001-03-14",
+      "opponent_key": "mcneese",
+      "score": "84-74",
+      "source_date_literal": "3/14",
+      "source_opponent_literal": "#McNeese State",
+      "source_page": "134",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "UTEP official game retrospective documents game in own arena; year-by-year #McNeese State and institutional home-game series context.",
+      "venue_basis": "Authenticated inherited PRIMARY_HOME relationship 1977-02-03 to PRESENT, exact independently supported HOME; no alternate evidence; use current physical identity.",
+      "site_evidence": [
+        {
+          "url": "https://utepminers.com/news/2011/12/18/Miners_Pursue_First_Winning_Streak_of_the_Season_on_Monday",
+          "observed": "Exact March 14 2001 NIT W84-74 at Haskins Center."
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+          "observed": "Target year-by-year #McNeese State, W84-74; unprefixed home under documented institutional convention."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Special Events Center before 1997",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-2000-01-032",
+      "game_type": "NIT",
+      "date": "2001-03-20",
+      "accepted_exact_game_date": "2001-03-20",
+      "opponent_key": "memphis",
+      "score": "65-90",
+      "source_date_literal": "3/20",
+      "source_opponent_literal": "#at Memphis",
+      "source_page": "134",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "memphis-pyramid",
+      "venue_id": "VEN-000131",
+      "venue": "Memphis Pyramid",
+      "city": "Memphis",
+      "state": "TN",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target Memphis exact 2001 L65-90 A; Memphis official game review identifies hosted game.",
+      "venue_basis": "Exact-game institutional/event evidence and physical identity matching.",
+      "site_evidence": [
+        {
+          "url": "https://gotigersgo.com/documents/download/2015/5/27/_m_baskbl__2001-022000-01Review.pdf#page=26",
+          "observed": "Visually verified exact box score, The Pyramid, March 20 2001, 90-65, notes identify Memphis host."
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+          "observed": "Target series Memphis 2001 L65-90 A."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "The Pyramid",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-2005-06-030",
+      "game_type": "NIT",
+      "date": "2006-03-14",
+      "accepted_exact_game_date": "2006-03-14",
+      "opponent_key": "lipscomb",
+      "score": "85-66",
+      "source_date_literal": "3/14",
+      "source_opponent_literal": "#vs. Lipscomb",
+      "source_page": "135",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "UTEP official schedule March 14 Home Lipscomb; target exact series H.",
+      "venue_basis": "Authenticated inherited PRIMARY_HOME relationship 1977-02-03 to PRESENT, exact independently supported HOME; no alternate evidence; use current physical identity.",
+      "site_evidence": [
+        {
+          "url": "https://utepminers.com/sports/mens-basketball/schedule/2005-06?grid=true",
+          "observed": "March 14 home Lipscomb W85-66."
+        },
+        {
+          "url": "https://www.sports-reference.com/cbb/boxscores/2006-03-14-texas-el-paso.html",
+          "observed": "Exact game box score venue Don Haskins Center."
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf",
+          "observed": "Target series exact 2006 H."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Special Events Center before 1997",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-2005-06-031",
+      "game_type": "NIT",
+      "date": "2006-03-16",
+      "accepted_exact_game_date": "2006-03-16",
+      "opponent_key": "michigan",
+      "score": "67-82",
+      "source_date_literal": "3/16",
+      "source_opponent_literal": "#at Michigan",
+      "source_page": "135",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "crisler-center",
+      "venue_id": "VEN-000261",
+      "venue": "Crisler Center",
+      "city": "Ann Arbor",
+      "state": "MI",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Published Michigan exact reciprocal SOURCE_PROGRAM_HOME.",
+      "venue_basis": "Exact accepted reciprocal site with matching opponent and score; target NIT table corroborates locality.",
+      "site_evidence": [],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Crisler Arena",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/michigan/source-games.csv",
+        "git_blob_sha": "f0b97e367941fbf31ce3a1887623b070de9cc8da",
+        "source_game_id": "MICHRAW-02193",
+        "date": "2006-03-16",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "observed_raw_text_excerpt": "3/16/2006 - UTEP H3 W 82-67 +15",
+        "team_score": 82,
+        "opponent_score": 67,
+        "venue": "Crisler Center",
+        "city": "Ann Arbor",
+        "state": "MI"
+      }
+    },
+    {
+      "game_id": "UTEP-2010-11-035",
+      "game_type": "NIT",
+      "date": "2011-03-15",
+      "accepted_exact_game_date": "2011-03-15",
+      "opponent_key": "new-mexico",
+      "score": "57-69",
+      "source_date_literal": "3/15",
+      "source_opponent_literal": "at New Mexico#",
+      "source_page": "136",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "the-pit",
+      "venue_id": "VEN-000208",
+      "venue": "The Pit",
+      "city": "Albuquerque",
+      "state": "NM",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "New Mexico official contemporaneous recap describes Lobos NIT home win in The Pit; series identifies exact NIT at The Pit.",
+      "venue_basis": "Exact-game institutional/event evidence and physical identity matching.",
+      "site_evidence": [
+        {
+          "url": "https://golobos.com/news/2011/03/15/209068405",
+          "observed": "March 15 2011 exact 69-57 in The Pit."
+        },
+        {
+          "url": "https://golobos.com/news/2017/12/1/mens-basketball-lobos-look-to-continue-momentum-saturday-at-utep",
+          "observed": "Exact NIT game at The Pit; institutional series home/road distinction."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "University Arena",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-2014-15-033",
+      "game_type": "NIT",
+      "date": "2015-03-17",
+      "accepted_exact_game_date": "2015-03-17",
+      "opponent_key": "murray-state",
+      "score": "66-81",
+      "source_date_literal": "3/17",
+      "source_opponent_literal": "at Murray State#",
+      "source_page": "136",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "cfsb-center",
+      "venue_id": "",
+      "venue": "CFSB Center",
+      "city": "Murray",
+      "state": "KY",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Murray State official pregame explicitly hosts UTEP at CFSB Center; exact box score confirms.",
+      "venue_basis": "Exact-game institutional/event evidence and physical identity matching.",
+      "site_evidence": [
+        {
+          "url": "https://goracers.com/news/2015/3/17/031615MBB",
+          "observed": "March 17 host UTEP, CFSB Center."
+        },
+        {
+          "url": "https://goracers.com/sports/mens-basketball/stats/2014-15/utep/boxscore/4151",
+          "observed": "Exact game box score venue CFSB Center, 81-66."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "historical_name": "Regional Special Events Center; CFSB Center",
+        "identity_status": "HISTORICAL_IDENTITY_RESOLVED_GLOBAL_REGISTRATION_PENDING_CURRENT_MAIN_REBASE"
+      },
+      "reciprocal_evidence": null
+    }
+  ],
+  "remaining_nit_game_ids": [],
+  "cross_field_challenges": [
+    {
+      "game_id": "UTEP-1992-93-034",
+      "field": "date",
+      "prior": "1993-03-21",
+      "accepted": "1993-03-23",
+      "status": "ADJUDICATED_CORRECTION_PENDING_FINAL_WRITE_THROUGH",
+      "basis": "Both exact target NIT table and official reciprocal schedule agree March 23; published Georgetown row corroborates. Preserve source literal and previous ledger date.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=86",
+        "https://guhoyas.com/sports/mens-basketball/schedule/1992-93?grid=true"
+      ]
+    },
+    {
+      "game_id": "UTEP-1971-72-027",
+      "field": "score",
+      "prior": "57-76",
+      "contrary_summary": "48-76",
+      "status": "RETAIN_ACCEPTED",
+      "basis": "Target exact box score and opponent series corroborated by Niagara official tournament history; summary table inconsistent.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=88",
+        "https://purpleeagles.com/news/2013/3/18/MBB_0318130059.aspx"
+      ]
+    }
+  ],
+  "identity_note": "CFSB Center absent from both immutable research-base and current-main venue registry (Murray KY only Racer Arena); carry distinct physical venue provisional identity into Stage 4 authoring; no shared registry mutation. Distinct third/fourth Madison Square Garden identities reused, notwithstanding shared display name.",
+  "limitations": [
+    "UTEP and Tulsa PDF screenshot retrieval failed; indexed official text used. Wichita State, Montana and Memphis screenshot evidence succeeded.",
+    "Final ledger write-through, authoring tables and permanent Stage 4 preflight pending.",
+    "Inherited 1966 Oklahoma City date challenge, 2007 Texas A&M-Corpus Christi score challenge, Arizona 1943 building residual unchanged."
+  ]
+}

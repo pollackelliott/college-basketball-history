@@ -1,0 +1,1801 @@
+{
+  "authoring_members": {
+    "conferences.csv": "stage4-authoring/conferences.csv",
+    "opponents.csv": "stage4-authoring/opponents.csv",
+    "venues.csv": "stage4-authoring/venues.csv"
+  },
+  "authoring_opponent_rows": 877,
+  "conference_rows": 6,
+  "coverage": {
+    "primary_source_historical_cutoff": "2025-2026",
+    "required_completed_season_cutoff": "2025-2026"
+  },
+  "defects": [
+    {
+      "canonical_opponent_key": "delaware-state",
+      "names": [
+        "Delaware State",
+        "\u00a1Delaware State"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "jackson-state",
+      "names": [
+        "Jackson State",
+        "\u00a1Jackson State"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "names": [
+        "Tulsa",
+        "\u00f7Tulsa"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "names": [
+        "FAU",
+        "Florida Atlantic",
+        "Florida Atlantic $"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "alcorn-state",
+      "names": [
+        "Alcorn State",
+        "Alcorn State@"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "names": [
+        "Marshall",
+        "Marshall $"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "names": [
+        "LA Tech",
+        "Louisiana Tech"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "michigan",
+      "names": [
+        "Michigan",
+        "Michigan%"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "mcneese",
+      "names": [
+        "McNeese",
+        "McNeese State"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "georgia-tech",
+      "names": [
+        "Georgia Tech",
+        "Georgia Tech%"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "mississippi-valley-state",
+      "names": [
+        "Mississippi Valley St.",
+        "Mississippi Valley State"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "long-beach-state",
+      "names": [
+        "Long Beach State",
+        "Long Beach State $"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "washington",
+      "names": [
+        "Washington",
+        "\u00f7Washington"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "texas-a-m-corpus-christi",
+      "names": [
+        "TX A&M-Corpus Christi",
+        "Texas A&M-CC"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "montana-state",
+      "names": [
+        "Montana State",
+        "\u00f7Montana State"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "names": [
+        "ACU",
+        "Abilene Christian"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "jacksonville-state",
+      "names": [
+        "Jacksonville State",
+        "Jax State"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "liberty",
+      "names": [
+        "Liberty",
+        "Liberty$"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "names": [
+        "MTSU",
+        "Middle Tennessee",
+        "Middle Tennessee$"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "oklahoma",
+      "names": [
+        "Oklahoma",
+        "Oklahoma%"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "old-dominion",
+      "names": [
+        "ODU",
+        "Old Dominion",
+        "Old Dominion$"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "uc-santa-barbara",
+      "names": [
+        "UC Santa Barbara",
+        "UCSB"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "feldman-club-el-paso-1910s",
+      "names": [
+        "Feldman Club (El Paso historical)",
+        "Feldman Club (El Paso, 1910s)"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "florida-a-m",
+      "names": [
+        "Florida A&M",
+        "Florida A&M@"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "louisiana",
+      "names": [
+        "Louisiana Lafayette",
+        "Louisiana-Lafayette"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "ul-monroe",
+      "names": [
+        "Louisiana-Monroe",
+        "Northeast Louisiana"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "maryland-eastern-shore",
+      "names": [
+        "Maryland Eastern Shore",
+        "Maryland-Eastern Shore"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "north-carolina-a-t",
+      "names": [
+        "NC A&T",
+        "North Carolina A&T"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "norfolk-state",
+      "names": [
+        "Norfolk State",
+        "Norfolk State %"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "north-dakota-state",
+      "names": [
+        "North Dakota State",
+        "North Dakota State %"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "southern-utah",
+      "names": [
+        "Southern Utah",
+        "Southern Utah&"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "tarleton-state",
+      "names": [
+        "Tarleton State",
+        "Tarleton State &"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "western-illinois",
+      "names": [
+        "Western Illinois",
+        "Western Illinois&"
+      ],
+      "reason": "OPPONENT_CANONICAL_NAME_CONFLICT"
+    },
+    {
+      "canonical_opponent_key": "feldman-club-el-paso-1910s",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1915-16-008"
+    },
+    {
+      "canonical_opponent_key": "feldman-club-el-paso-1910s",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1917-18-005"
+    },
+    {
+      "canonical_opponent_key": "feldman-club-el-paso-1910s",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1917-18-006"
+    },
+    {
+      "canonical_opponent_key": "feldman-club-el-paso-1910s",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1925-26-005"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1947-48-008"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1947-48-009"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1952-53-008"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1953-54-006"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1954-55-003"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1954-55-006"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1955-56-004"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1956-57-006"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1957-58-016"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1958-59-001"
+    },
+    {
+      "canonical_opponent_key": "uc-santa-barbara",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1958-59-008"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1958-59-022"
+    },
+    {
+      "canonical_opponent_key": "oklahoma",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1959-60-002"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1959-60-012"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1959-60-021"
+    },
+    {
+      "canonical_opponent_key": "oklahoma",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1960-61-001"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1960-61-003"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1960-61-010"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1961-62-002"
+    },
+    {
+      "canonical_opponent_key": "washington",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1963-64-002"
+    },
+    {
+      "canonical_opponent_key": "tarleton-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1963-64-004"
+    },
+    {
+      "canonical_opponent_key": "long-beach-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1963-64-005"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1965-66-011"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1966-67-002"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1966-67-018"
+    },
+    {
+      "canonical_opponent_key": "georgia-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1968-69-008"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1968-69-011"
+    },
+    {
+      "canonical_opponent_key": "montana-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1968-69-012"
+    },
+    {
+      "canonical_opponent_key": "louisiana",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1968-69-022"
+    },
+    {
+      "canonical_opponent_key": "louisiana",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1969-70-008"
+    },
+    {
+      "canonical_opponent_key": "louisiana",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1970-71-009"
+    },
+    {
+      "canonical_opponent_key": "louisiana",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1970-71-010"
+    },
+    {
+      "canonical_opponent_key": "long-beach-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1971-72-004"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1972-73-005"
+    },
+    {
+      "canonical_opponent_key": "ul-monroe",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1973-74-018"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1975-76-007"
+    },
+    {
+      "canonical_opponent_key": "washington",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1976-77-009"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1977-78-001"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1977-78-011"
+    },
+    {
+      "canonical_opponent_key": "michigan",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1978-79-010"
+    },
+    {
+      "canonical_opponent_key": "michigan",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1979-80-028"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1980-81-030"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1981-82-007"
+    },
+    {
+      "canonical_opponent_key": "georgia-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1981-82-008"
+    },
+    {
+      "canonical_opponent_key": "mcneese",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1982-83-006"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1983-84-007"
+    },
+    {
+      "canonical_opponent_key": "michigan",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1983-84-009"
+    },
+    {
+      "canonical_opponent_key": "alcorn-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1983-84-011"
+    },
+    {
+      "canonical_opponent_key": "western-illinois",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1984-85-004"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1984-85-031"
+    },
+    {
+      "canonical_opponent_key": "washington",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1985-86-001"
+    },
+    {
+      "canonical_opponent_key": "alcorn-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1985-86-009"
+    },
+    {
+      "canonical_opponent_key": "alcorn-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1988-89-004"
+    },
+    {
+      "canonical_opponent_key": "jackson-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1988-89-005"
+    },
+    {
+      "canonical_opponent_key": "mississippi-valley-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1988-89-009"
+    },
+    {
+      "canonical_opponent_key": "delaware-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1989-90-004"
+    },
+    {
+      "canonical_opponent_key": "maryland-eastern-shore",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1990-91-005"
+    },
+    {
+      "canonical_opponent_key": "tarleton-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1991-92-006"
+    },
+    {
+      "canonical_opponent_key": "washington",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1991-92-010"
+    },
+    {
+      "canonical_opponent_key": "southern-utah",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1991-92-025"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1992-93-006"
+    },
+    {
+      "canonical_opponent_key": "washington",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1992-93-008"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1993-94-005"
+    },
+    {
+      "canonical_opponent_key": "southern-utah",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1993-94-006"
+    },
+    {
+      "canonical_opponent_key": "jacksonville-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1995-96-007"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1996-97-014"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1996-97-021"
+    },
+    {
+      "canonical_opponent_key": "southern-utah",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1997-98-004"
+    },
+    {
+      "canonical_opponent_key": "alcorn-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1997-98-008"
+    },
+    {
+      "canonical_opponent_key": "jackson-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1998-99-003"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1999-00-001"
+    },
+    {
+      "canonical_opponent_key": "jackson-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1999-00-002"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1999-00-018"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-1999-00-026"
+    },
+    {
+      "canonical_opponent_key": "washington",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2000-01-001"
+    },
+    {
+      "canonical_opponent_key": "alcorn-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2000-01-005"
+    },
+    {
+      "canonical_opponent_key": "florida-a-m",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2000-01-006"
+    },
+    {
+      "canonical_opponent_key": "jackson-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2000-01-009"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2000-01-016"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2000-01-023"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2000-01-030"
+    },
+    {
+      "canonical_opponent_key": "mcneese",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2000-01-031"
+    },
+    {
+      "canonical_opponent_key": "washington",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2001-02-007"
+    },
+    {
+      "canonical_opponent_key": "texas-a-m-corpus-christi",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2001-02-008"
+    },
+    {
+      "canonical_opponent_key": "mississippi-valley-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2001-02-010"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2001-02-012"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2001-02-016"
+    },
+    {
+      "canonical_opponent_key": "alcorn-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2001-02-021"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2001-02-025"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2001-02-031"
+    },
+    {
+      "canonical_opponent_key": "alcorn-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2002-03-002"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2002-03-014"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2002-03-018"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2002-03-022"
+    },
+    {
+      "canonical_opponent_key": "texas-a-m-corpus-christi",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2002-03-023"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2002-03-025"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2002-03-030"
+    },
+    {
+      "canonical_opponent_key": "mississippi-valley-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2003-04-009"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2003-04-012"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2003-04-019"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2003-04-021"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2003-04-026"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2003-04-029"
+    },
+    {
+      "canonical_opponent_key": "delaware-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2004-05-001"
+    },
+    {
+      "canonical_opponent_key": "jackson-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2004-05-002"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2004-05-015"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2004-05-021"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2004-05-022"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2004-05-029"
+    },
+    {
+      "canonical_opponent_key": "louisiana",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2005-06-006"
+    },
+    {
+      "canonical_opponent_key": "mississippi-valley-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2005-06-009"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2005-06-016"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2005-06-019"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2005-06-026"
+    },
+    {
+      "canonical_opponent_key": "michigan",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2005-06-031"
+    },
+    {
+      "canonical_opponent_key": "jackson-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2006-07-012"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2006-07-016"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2006-07-017"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2006-07-026"
+    },
+    {
+      "canonical_opponent_key": "texas-a-m-corpus-christi",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2007-08-002"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2007-08-018"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2007-08-023"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2007-08-024"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2007-08-032"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2008-09-019"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2008-09-022"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2008-09-024"
+    },
+    {
+      "canonical_opponent_key": "north-carolina-a-t",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2009-10-004"
+    },
+    {
+      "canonical_opponent_key": "alcorn-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2009-10-008"
+    },
+    {
+      "canonical_opponent_key": "oklahoma",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2009-10-009"
+    },
+    {
+      "canonical_opponent_key": "norfolk-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2009-10-010"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2009-10-022"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2009-10-025"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2009-10-028"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2009-10-031"
+    },
+    {
+      "canonical_opponent_key": "georgia-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2010-11-005"
+    },
+    {
+      "canonical_opponent_key": "michigan",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2010-11-006"
+    },
+    {
+      "canonical_opponent_key": "ul-monroe",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2010-11-009"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2010-11-016"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2010-11-022"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2010-11-030"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2010-11-032"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2010-11-033"
+    },
+    {
+      "canonical_opponent_key": "mcneese",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2011-12-009"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2011-12-015"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2011-12-017"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2011-12-024"
+    },
+    {
+      "canonical_opponent_key": "oklahoma",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2012-13-003"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2012-13-014"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2012-13-016"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2012-13-022"
+    },
+    {
+      "canonical_opponent_key": "montana-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2013-14-013"
+    },
+    {
+      "canonical_opponent_key": "western-illinois",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2013-14-014"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2013-14-017"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2013-14-018"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2013-14-021"
+    },
+    {
+      "canonical_opponent_key": "old-dominion",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2013-14-024"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2013-14-025"
+    },
+    {
+      "canonical_opponent_key": "tulsa",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2013-14-029"
+    },
+    {
+      "canonical_opponent_key": "washington",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2014-15-005"
+    },
+    {
+      "canonical_opponent_key": "alcorn-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2014-15-011"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2014-15-015"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2014-15-019"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2014-15-021"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2014-15-022"
+    },
+    {
+      "canonical_opponent_key": "old-dominion",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2014-15-025"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2014-15-027"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2014-15-032"
+    },
+    {
+      "canonical_opponent_key": "alcorn-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2015-16-003"
+    },
+    {
+      "canonical_opponent_key": "florida-a-m",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2015-16-004"
+    },
+    {
+      "canonical_opponent_key": "norfolk-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2015-16-011"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2015-16-016"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2015-16-019"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2015-16-022"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2015-16-023"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2015-16-026"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2015-16-028"
+    },
+    {
+      "canonical_opponent_key": "old-dominion",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2015-16-029"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2015-16-033"
+    },
+    {
+      "canonical_opponent_key": "maryland-eastern-shore",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2016-17-010"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2016-17-014"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2016-17-017"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2016-17-020"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2016-17-022"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2016-17-023"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2016-17-027"
+    },
+    {
+      "canonical_opponent_key": "old-dominion",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2016-17-029"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2016-17-032"
+    },
+    {
+      "canonical_opponent_key": "north-dakota-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2017-18-012"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2017-18-016"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2017-18-017"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2017-18-021"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2017-18-023"
+    },
+    {
+      "canonical_opponent_key": "old-dominion",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2017-18-026"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2017-18-027"
+    },
+    {
+      "canonical_opponent_key": "norfolk-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2018-19-010"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2018-19-017"
+    },
+    {
+      "canonical_opponent_key": "old-dominion",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2018-19-018"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2018-19-020"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2018-19-022"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2018-19-024"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2018-19-028"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2018-19-029"
+    },
+    {
+      "canonical_opponent_key": "north-carolina-a-t",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2019-20-008"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2019-20-015"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2019-20-017"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2019-20-022"
+    },
+    {
+      "canonical_opponent_key": "old-dominion",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2019-20-025"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2019-20-027"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2019-20-030"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2019-20-032"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2020-21-013"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2020-21-014"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2020-21-024"
+    },
+    {
+      "canonical_opponent_key": "florida-a-m",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2021-22-006"
+    },
+    {
+      "canonical_opponent_key": "mcneese",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2021-22-010"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2021-22-014"
+    },
+    {
+      "canonical_opponent_key": "old-dominion",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2021-22-017"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2021-22-020"
+    },
+    {
+      "canonical_opponent_key": "marshall",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2021-22-024"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2021-22-025"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2021-22-027"
+    },
+    {
+      "canonical_opponent_key": "old-dominion",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2021-22-031"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2021-22-032"
+    },
+    {
+      "canonical_opponent_key": "western-illinois",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2021-22-033"
+    },
+    {
+      "canonical_opponent_key": "southern-utah",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2021-22-034"
+    },
+    {
+      "canonical_opponent_key": "alcorn-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2022-23-004"
+    },
+    {
+      "canonical_opponent_key": "texas-a-m-corpus-christi",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2022-23-006"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2022-23-010"
+    },
+    {
+      "canonical_opponent_key": "north-carolina-a-t",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2022-23-011"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2022-23-015"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2022-23-020"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2022-23-022"
+    },
+    {
+      "canonical_opponent_key": "florida-atlantic",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2022-23-029"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2022-23-031"
+    },
+    {
+      "canonical_opponent_key": "uc-santa-barbara",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-003"
+    },
+    {
+      "canonical_opponent_key": "texas-a-m-corpus-christi",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-008"
+    },
+    {
+      "canonical_opponent_key": "abilene-christian",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-011"
+    },
+    {
+      "canonical_opponent_key": "norfolk-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-012"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-018"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-020"
+    },
+    {
+      "canonical_opponent_key": "jacksonville-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-022"
+    },
+    {
+      "canonical_opponent_key": "liberty",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-023"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-026"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-027"
+    },
+    {
+      "canonical_opponent_key": "jacksonville-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-029"
+    },
+    {
+      "canonical_opponent_key": "liberty",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-030"
+    },
+    {
+      "canonical_opponent_key": "liberty",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2023-24-032"
+    },
+    {
+      "canonical_opponent_key": "uc-santa-barbara",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-004"
+    },
+    {
+      "canonical_opponent_key": "long-beach-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-006"
+    },
+    {
+      "canonical_opponent_key": "tarleton-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-010"
+    },
+    {
+      "canonical_opponent_key": "jackson-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-011"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-014"
+    },
+    {
+      "canonical_opponent_key": "liberty",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-017"
+    },
+    {
+      "canonical_opponent_key": "jacksonville-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-019"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-022"
+    },
+    {
+      "canonical_opponent_key": "liberty",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-025"
+    },
+    {
+      "canonical_opponent_key": "jacksonville-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-027"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-029"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-031"
+    },
+    {
+      "canonical_opponent_key": "liberty",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2024-25-033"
+    },
+    {
+      "canonical_opponent_key": "norfolk-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2025-26-010"
+    },
+    {
+      "canonical_opponent_key": "north-dakota-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2025-26-011"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2025-26-012"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2025-26-015"
+    },
+    {
+      "canonical_opponent_key": "liberty",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2025-26-018"
+    },
+    {
+      "canonical_opponent_key": "louisiana-tech",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2025-26-021"
+    },
+    {
+      "canonical_opponent_key": "jacksonville-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2025-26-025"
+    },
+    {
+      "canonical_opponent_key": "liberty",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2025-26-026"
+    },
+    {
+      "canonical_opponent_key": "middle-tennessee",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2025-26-028"
+    },
+    {
+      "canonical_opponent_key": "jacksonville-state",
+      "reason": "OPPONENT_AUTHORITY_MISSING",
+      "source_game_id": "UTEP-2025-26-031"
+    }
+  ],
+  "early_history_uncertainty": {
+    "present": false
+  },
+  "institutional_scope": {
+    "parent_artifact_sha256": "",
+    "present": true,
+    "program_inception_season": "1914-15",
+    "publication_universe": "INCEPTION_THROUGH_PRESENT",
+    "sha256": "bc34f533593fe7fda54bd3e88b58dbe5b19ef8b23d0620c845c774231b3da75f",
+    "top_level_scope": "INCEPTION+",
+    "transition_mode": "NEW_LANE"
+  },
+  "ledger_rows": 2676,
+  "legacy_opponent_compatibility": {
+    "authoring_opponent_rows": 877,
+    "legacy_literal_mapping_rows_added": 0,
+    "package_opponent_rows": 877
+  },
+  "legacy_opponent_schema_compatibility": {
+    "legacy_schema_detected": false,
+    "projected_canonical_columns": [],
+    "projection_is_in_memory_only": true,
+    "source_opponent_rows": 877
+  },
+  "missing_authoring_files": [],
+  "opponent_rows": 877,
+  "principal_chronology_accounting": {
+    "blocking_historical_residual_count": 0,
+    "errors": [],
+    "historical_residual_count": 3,
+    "historical_source_exhaustion_verified": false,
+    "missing_relationships": [],
+    "principal_relationship_count": 4,
+    "principal_relationships": [
+      [
+        "utep",
+        "don-haskins-center",
+        "PRIMARY_HOME",
+        "1977-02-03",
+        "present",
+        "DAY"
+      ],
+      [
+        "utep",
+        "memorial-gymnasium-el-paso",
+        "PRIMARY_HOME",
+        "1961",
+        "1977-02-02",
+        "YEAR"
+      ],
+      [
+        "utep",
+        "provisional-el-paso-county-coliseum",
+        "PRIMARY_HOME",
+        "1951",
+        "1961",
+        "YEAR"
+      ],
+      [
+        "utep",
+        "provisional-holliday-hall-el-paso",
+        "PRIMARY_HOME",
+        "1933-1934",
+        "1941-1942",
+        "SEASON"
+      ]
+    ],
+    "projection": [
+      {
+        "aliases": "Special Events Center;GECU Arena at the Don Haskins Center",
+        "canonical_name": "Don Haskins Center",
+        "display_role": "primary",
+        "display_start_year": 1977,
+        "display_years": "1977\u2013Present",
+        "first_assigned_game": "1977-02-03",
+        "last_assigned_game": "2026-03-07",
+        "relationship_date_precision": "DAY",
+        "relationship_end": "PRESENT",
+        "relationship_start": "1977-02-03",
+        "venue_id": "VEN-000325"
+      },
+      {
+        "aliases": "Holiday Hall;College of Mines Gymnasium",
+        "canonical_name": "Holliday Hall",
+        "display_role": "primary",
+        "display_start_year": 1933,
+        "display_years": "1933\u20131942",
+        "first_assigned_game": "1937-02-12",
+        "last_assigned_game": "1942-02-25",
+        "relationship_date_precision": "SEASON",
+        "relationship_end": "1941-1942",
+        "relationship_start": "1933-1934",
+        "venue_id": ""
+      },
+      {
+        "aliases": "Memorial Gym",
+        "canonical_name": "Memorial Gymnasium",
+        "display_role": "primary",
+        "display_start_year": 1961,
+        "display_years": "1961\u20131977",
+        "first_assigned_game": "1961-12-12",
+        "last_assigned_game": "1977-01-15",
+        "relationship_date_precision": "YEAR",
+        "relationship_end": "1977-02-02",
+        "relationship_start": "1961",
+        "venue_id": "VEN-000319"
+      },
+      {
+        "aliases": "El Paso Coliseum;Coliseum",
+        "canonical_name": "El Paso County Coliseum",
+        "display_role": "primary",
+        "display_start_year": 1951,
+        "display_years": "1951\u20131961",
+        "first_assigned_game": "1949-12-30",
+        "last_assigned_game": "1970-02-28",
+        "relationship_date_precision": "YEAR",
+        "relationship_end": "1961",
+        "relationship_start": "1951",
+        "venue_id": ""
+      }
+    ],
+    "status": "MECHANICALLY_READY",
+    "unexpected_relationships": [],
+    "unknown_bound_relationships": [],
+    "unresolved_overlap_pairs": []
+  },
+  "projected_source_games": 2676,
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "schema_version": 1,
+  "school_key": "utep",
+  "stage": "STAGE_4_AUTHORING_PREFLIGHT",
+  "stage3a4_opponent_home_responsibility": {
+    "declared_stage3a4_rows": 950,
+    "ledger_regular_season_opponent_home_rows": 950,
+    "material_literal_source_gap_rows": 0,
+    "present": true,
+    "reconciled": true,
+    "sidecar_rows": 950
+  },
+  "stage3b_checkpoint_sha256": "1e72e4f9774f511338407b6e7ad3f80e1c67693b3431d52d8a2faefe667dba2e",
+  "stage3b_parent_topology": "CURRENT_ROOT",
+  "stage3b_status": "STAGE3B_PREFLIGHT_READY",
+  "status": "STAGE4_AUTHORING_INPUT_INVALID",
+  "venue_rows": 67
+}

@@ -1,0 +1,641 @@
+{
+  "kind": "UTEP_STAGE3B_OTHER_POSTSEASON_EXACT_SITE_HAN_0010",
+  "school_key": "utep",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "parent_checkpoint": "research/utep/checkpoints/stage3b-0009",
+  "parent_commit": "c3c00d71e45ea8509ac30777d2409a40fa2682ba",
+  "authoritative_handoff_git_blob_sha": "88768c4195fab955857144a4401c14a5d4d27092",
+  "scope": "All 13 other postseason games, including 10 modern CBI/Basketball Classic and three early AAU/NAIB rows. Prior NCAA, NIT, conference decisions unchanged.",
+  "site_and_han_decisions": [
+    {
+      "game_id": "UTEP-1937-38-018",
+      "game_type": "POSTSEASON",
+      "date": "1938-02-28",
+      "opponent_key": "seventh-cavalry-fort-bliss",
+      "score": "52-34",
+      "source_date_literal": "2/28",
+      "source_opponent_literal": "&7th Cavalry",
+      "source_page": "126",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "UNKNOWN",
+      "site_type": "UNKNOWN",
+      "venue_key": "",
+      "venue_id": "",
+      "venue": "",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "ACTIVE_EXACT_BUILDING_RESIDUAL",
+      "site_type_basis": "Target identifies Southwestern tournament, but no explicit home/road/neutral convention or independent classification for this military opponent. Locality only, not inferred H/A/N.",
+      "venue_basis": "Event locality established; exact building not established, active final review.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2024/11/4/2024_25MBB_RecordBook.pdf#page=124",
+          "observed": "1937-38 target identifies Southwestern tournament, score 52-34; earlier edition labels opponent 8th Cavalry, not the accepted 2026-27 literal 7th Cavalry."
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/lmulions.com/documents/2005/11/16/_loyo_m_baskbl__2006-MBB-SectionF.pdf#page=22",
+          "observed": "Exact same 1938 tournament footnote names El Paso; Loyola opponent and event corroborate location."
+        },
+        {
+          "url": "https://www.yumpu.com/en/document/view/4581573/record-series-e-william-h-hannon-library-loyola-marymount-",
+          "observed": "Library finding aid identifies 1938 Southwestern Amateur Basketball Tournament program, El Paso; contents not accessible in this search."
+        }
+      ],
+      "venue_registry_basis": null,
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1937-38-019",
+      "game_type": "POSTSEASON",
+      "date": "1938-03-02",
+      "opponent_key": "loyola-marymount",
+      "score": "23-50",
+      "source_date_literal": "3/2",
+      "source_opponent_literal": "&Loyola of California",
+      "source_page": "126",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "",
+      "venue_id": "",
+      "venue": "",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "ACTIVE_EXACT_BUILDING_RESIDUAL",
+      "site_type_basis": "Loyola institutional year-by-year explicitly N for 1937-38 Texas Mines in El Paso Southwestern AAU tournament, unique event/result/opponent despite points conflict.",
+      "venue_basis": "Event locality established; exact building not established, active final review.",
+      "site_evidence": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/lmulions.com/documents/2005/11/16/_loyo_m_baskbl__2006-MBB-SectionF.pdf#page=22",
+          "observed": "Visually verified printed p148: Texas Mines N W50-33, event footnote names El Paso."
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2024/11/4/2024_25MBB_RecordBook.pdf#page=124",
+          "observed": "Target 3/2 Loyola of California L23-50, same event; retain target score and inherited discrepancy."
+        },
+        {
+          "url": "https://www.yumpu.com/en/document/view/4581573/record-series-e-william-h-hannon-library-loyola-marymount-",
+          "observed": "Library finding aid identifies tournament program but actual program not retrieved."
+        },
+        {
+          "url": "https://lmulions.com/honors/hall-of-fame/james-needles/1023",
+          "observed": "Institutional history confirms El Paso Southwestern AAU tournament."
+        },
+        {
+          "url": "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/e01e1aa0-b21f-4456-bf5d-da50c405bc8f/content#page=10",
+          "observed": "March 3 contemporary report confirms Loyola won tournament; exact building not found; screenshot inaccessible."
+        }
+      ],
+      "venue_registry_basis": null,
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-1940-41-023",
+      "game_type": "POSTSEASON",
+      "date": "",
+      "opponent_key": "culver-stockton",
+      "score": "26-40",
+      "source_date_literal": "",
+      "source_opponent_literal": "#Culver-Stockton",
+      "source_page": "126",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "NEUTRAL",
+      "site_type": "NEUTRAL",
+      "venue_key": "municipal-auditorium-kc",
+      "venue_id": "VEN-000143",
+      "venue": "Municipal Auditorium",
+      "city": "Kansas City",
+      "state": "MO",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "National Intercollegiate Basketball Tournament championship record identifies first-round pairing of two qualified entrants, neither an event host; independent tournament-organizer structure and 1941 contemporary qualifying report, not geography alone.",
+      "venue_basis": "Exact 1941 event organizer results and edition-specific facility authority.",
+      "site_evidence": [
+        {
+          "url": "https://www.naia.org/wp-content/uploads/2026/07/MBB_Championship-Records.pdf#page=26",
+          "observed": "Visually verified 1941 exact Culver-Stockton 40 Texas Western 26."
+        },
+        {
+          "url": "https://www.naia.org/wp-content/uploads/2026/07/MBB_Championship-Records.pdf#page=4",
+          "observed": "Visually verified tournament organizer's explicit facility chronology 1937–74 Municipal Auditorium Kansas City."
+        },
+        {
+          "url": "https://www.naia.org/about/",
+          "observed": "National tournament organized by Naismith and local leaders, not a participating school."
+        },
+        {
+          "url": "https://newspaperarchive.com/lawrence-journal-world-mar-03-1941-p-5/",
+          "observed": "Contemporary March 3 report lists Texas School of Mines as qualified participant and tournament March 11–16. Exact game date not independently established."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-2007-08-033",
+      "game_type": "POSTSEASON",
+      "date": "2008-03-19",
+      "opponent_key": "utah",
+      "score": "69-81",
+      "source_date_literal": "3/19",
+      "source_opponent_literal": "Utah#",
+      "source_page": "135",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact reciprocal OPPONENT_HOME.",
+      "venue_basis": "Inherited PRIMARY_HOME 1977-02-03 to PRESENT, independently supported HOME; no alternate evidence.",
+      "site_evidence": [],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/utah/source-games.csv",
+        "git_blob_sha": "49705d1eb85171019b0d66cb9095bd523e3e0f5a",
+        "source_game_id": "UTA-S1-02463",
+        "date": "2008-03-19",
+        "site_type": "OPPONENT_HOME",
+        "observed_raw_text_excerpt": "03/19 at UTEP W 81-69",
+        "team_score": 81,
+        "opponent_score": 69,
+        "venue": "Don Haskins Center",
+        "city": "El Paso",
+        "state": "TX"
+      }
+    },
+    {
+      "game_id": "UTEP-2008-09-032",
+      "game_type": "POSTSEASON",
+      "date": "2009-03-17",
+      "opponent_key": "nevada",
+      "score": "79-77",
+      "source_date_literal": "3/17",
+      "source_opponent_literal": "at Nevada#",
+      "source_page": "135",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "lawlor-events-center",
+      "venue_id": "VEN-000579",
+      "venue": "Lawlor Events Center",
+      "city": "Reno",
+      "state": "NV",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact reciprocal SOURCE_PROGRAM_HOME; contemporary Nevada host announcement.",
+      "venue_basis": "Exact published reciprocal site.",
+      "site_evidence": [
+        {
+          "url": "https://nevadawolfpack.com/news/2009/3/16/Men_s_Basketball_to_Host_UTEP_in_CBI_First_Round_Tuesday.aspx",
+          "observed": "Nevada explicitly hosts UTEP."
+        },
+        {
+          "url": "https://collegebasketballinvitational.com/wp-content/uploads/2022/04/2009-CBI-Bracket.pdf",
+          "observed": "Visually verified exact result at Nevada."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/nevada/source-games.csv",
+        "git_blob_sha": "6f786c4a6e82efdf28e47ffaf072cd8b1ea609da",
+        "source_game_id": "nevada-2008-09-034",
+        "date": "2009-03-17",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "observed_raw_text_excerpt": "M.17 UTEP$ (HDNet) H L, 77-79",
+        "team_score": 77,
+        "opponent_score": 79,
+        "venue": "Lawlor Events Center",
+        "city": "Reno",
+        "state": "NV"
+      }
+    },
+    {
+      "game_id": "UTEP-2008-09-033",
+      "game_type": "POSTSEASON",
+      "date": "2009-03-23",
+      "opponent_key": "northeastern",
+      "score": "75-66",
+      "source_date_literal": "3/23",
+      "source_opponent_literal": "Northeastern#",
+      "source_page": "135",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Official tournament bracket explicitly at UTEP; accepted continuing home relationship applies, no alternate evidence.",
+      "venue_basis": "Inherited PRIMARY_HOME 1977-02-03 to PRESENT, independently supported HOME; no alternate evidence.",
+      "site_evidence": [
+        {
+          "url": "https://collegebasketballinvitational.com/wp-content/uploads/2022/04/2009-CBI-Bracket.pdf",
+          "observed": "Visually verified March 23 at UTEP, 75-66."
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/northeastern.internetconsult.com/documents/2025/3/12/PostseasonHistory.pdf#page=7",
+          "observed": "Reciprocal postseason history confirms El Paso, exact result."
+        },
+        {
+          "url": "https://collegebasketballinvitational.com/wp-content/uploads/2016/02/cbi_090328.pdf#page=1",
+          "observed": "Event notes confirm Don Haskins Center as UTEP's host facility in this tournament."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-2008-09-034",
+      "game_type": "POSTSEASON",
+      "date": "2009-03-25",
+      "opponent_key": "richmond",
+      "score": "81-69",
+      "source_date_literal": "3/25",
+      "source_opponent_literal": "at Richmond#",
+      "source_page": "135",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "robins-center",
+      "venue_id": "VEN-000324",
+      "venue": "Robins Center",
+      "city": "Richmond",
+      "state": "VA",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact reciprocal SOURCE_PROGRAM_HOME; CBI bracket explicitly at Richmond.",
+      "venue_basis": "Exact published reciprocal site.",
+      "site_evidence": [
+        {
+          "url": "https://collegebasketballinvitational.com/wp-content/uploads/2022/04/2009-CBI-Bracket.pdf",
+          "observed": "Visually verified March 25 at Richmond, 81-69."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/richmond/source-games.csv",
+        "git_blob_sha": "8eea3bf59196451136e29f39a8df6e66fddfc801",
+        "source_game_id": "richmond-2008-09-036",
+        "date": "2009-03-25",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "observed_raw_text_excerpt": "Mar. 25 UTEP L 69-81",
+        "team_score": 69,
+        "opponent_score": 81,
+        "venue": "Robins Center",
+        "city": "Richmond",
+        "state": "VA"
+      }
+    },
+    {
+      "game_id": "UTEP-2008-09-035",
+      "game_type": "POSTSEASON",
+      "date": "2009-03-30",
+      "opponent_key": "oregon-state",
+      "score": "69-75",
+      "source_date_literal": "3/30",
+      "source_opponent_literal": "at Oregon State#",
+      "source_page": "135",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "OPPONENT_HOME",
+      "site_type": "OPPONENT_HOME",
+      "venue_key": "gill-coliseum",
+      "venue_id": "VEN-000373",
+      "venue": "Gill Coliseum",
+      "city": "Corvallis",
+      "state": "OR",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact reciprocal SOURCE_PROGRAM_HOME with explicit H token.",
+      "venue_basis": "Exact published reciprocal site.",
+      "site_evidence": [
+        {
+          "url": "https://collegebasketballinvitational.com/wp-content/uploads/2022/04/2009-CBI-Bracket.pdf",
+          "observed": "Exact championship series game one score."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/oregon-state/source-games.csv",
+        "git_blob_sha": "3dfe26978fc3d0f93490bb4acb77414810bd3032",
+        "source_game_id": "OSU-S1-002777",
+        "date": "2009-03-30",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "observed_raw_text_excerpt": "3/30 $ UTEP H W 75-69 8,029",
+        "team_score": 75,
+        "opponent_score": 69,
+        "venue": "Gill Coliseum",
+        "city": "Corvallis",
+        "state": "OR"
+      }
+    },
+    {
+      "game_id": "UTEP-2008-09-036",
+      "game_type": "POSTSEASON",
+      "date": "2009-04-01",
+      "opponent_key": "oregon-state",
+      "score": "70-63",
+      "source_date_literal": "4/1",
+      "source_opponent_literal": "Oregon State#",
+      "source_page": "135",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact reciprocal OPPONENT_HOME with explicit A token.",
+      "venue_basis": "Inherited PRIMARY_HOME 1977-02-03 to PRESENT, independently supported HOME; no alternate evidence.",
+      "site_evidence": [
+        {
+          "url": "https://collegebasketballinvitational.com/wp-content/uploads/2022/04/2009-CBI-Bracket.pdf",
+          "observed": "Exact championship series game two score."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/oregon-state/source-games.csv",
+        "git_blob_sha": "3dfe26978fc3d0f93490bb4acb77414810bd3032",
+        "source_game_id": "OSU-S1-002778",
+        "date": "2009-04-01",
+        "site_type": "OPPONENT_HOME",
+        "observed_raw_text_excerpt": "4/1 $ UTEP A L 63-70 12,000",
+        "team_score": 63,
+        "opponent_score": 70,
+        "venue": "Don Haskins Center",
+        "city": "El Paso",
+        "state": "TX"
+      }
+    },
+    {
+      "game_id": "UTEP-2008-09-037",
+      "game_type": "POSTSEASON",
+      "date": "2009-04-03",
+      "opponent_key": "oregon-state",
+      "score": "73-81",
+      "source_date_literal": "4/3",
+      "source_opponent_literal": "Oregon State#",
+      "source_page": "135",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact reciprocal OPPONENT_HOME with explicit A token.",
+      "venue_basis": "Inherited PRIMARY_HOME 1977-02-03 to PRESENT, independently supported HOME; no alternate evidence.",
+      "site_evidence": [
+        {
+          "url": "https://collegebasketballinvitational.com/wp-content/uploads/2022/04/2009-CBI-Bracket.pdf",
+          "observed": "Exact championship series game three score."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/oregon-state/source-games.csv",
+        "git_blob_sha": "3dfe26978fc3d0f93490bb4acb77414810bd3032",
+        "source_game_id": "OSU-S1-002779",
+        "date": "2009-04-03",
+        "site_type": "OPPONENT_HOME",
+        "observed_raw_text_excerpt": "4/3 $ UTEP A W 81-73 12,000",
+        "team_score": 81,
+        "opponent_score": 73,
+        "venue": "Don Haskins Center",
+        "city": "El Paso",
+        "state": "TX"
+      }
+    },
+    {
+      "game_id": "UTEP-2013-14-034",
+      "game_type": "POSTSEASON",
+      "date": "2014-03-19",
+      "opponent_key": "fresno-state",
+      "score": "56-61",
+      "source_date_literal": "3/19",
+      "source_opponent_literal": "Fresno State#",
+      "source_page": "136",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Exact reciprocal OPPONENT_HOME with explicit at UTEP.",
+      "venue_basis": "Inherited PRIMARY_HOME 1977-02-03 to PRESENT, independently supported HOME; no alternate evidence.",
+      "site_evidence": [],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": {
+        "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+        "path": "schools/fresno-state/source-games.csv",
+        "git_blob_sha": "bd53bdae5238aa8172cb44759570b44463398fa6",
+        "source_game_id": "FRESNO-S1-2013-14-034",
+        "date": "2014-03-19",
+        "site_type": "OPPONENT_HOME",
+        "observed_raw_text_excerpt": "M 19 at UTEP (4) [1R] W 61-56 5,688",
+        "team_score": 61,
+        "opponent_score": 56,
+        "venue": "Don Haskins Center",
+        "city": "El Paso",
+        "state": "TX"
+      }
+    },
+    {
+      "game_id": "UTEP-2021-22-033",
+      "game_type": "POSTSEASON",
+      "date": "2022-03-19",
+      "opponent_key": "western-illinois",
+      "score": "80-54",
+      "source_date_literal": "3/19",
+      "source_opponent_literal": "Western Illinois&",
+      "source_page": "138",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target official schedule explicitly Home; official pregame confirms host.",
+      "venue_basis": "Inherited PRIMARY_HOME 1977-02-03 to PRESENT, independently supported HOME; no alternate evidence.",
+      "site_evidence": [
+        {
+          "url": "https://utepminers.com/sports/mens-basketball/schedule/2021-22?grid=true",
+          "observed": "March 19 Home Western Illinois, 80-54, Don Haskins Center."
+        },
+        {
+          "url": "https://utepminers.com/news/2022/3/14/mens-basketball-utep-mens-basketball-to-host-western-illinois-in-first-round-of-2022-basketball-classic-at-5-pm-tuesday",
+          "observed": "Host announcement."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    },
+    {
+      "game_id": "UTEP-2021-22-034",
+      "game_type": "POSTSEASON",
+      "date": "2022-03-22",
+      "opponent_key": "southern-utah",
+      "score": "69-82",
+      "source_date_literal": "3/22",
+      "source_opponent_literal": "Southern Utah&",
+      "source_page": "138",
+      "prior_site_type": "UNKNOWN",
+      "accepted_site_type": "HOME",
+      "site_type": "HOME",
+      "venue_key": "don-haskins-center",
+      "venue_id": "VEN-000325",
+      "venue": "Don Haskins Center",
+      "city": "El Paso",
+      "state": "TX",
+      "country": "USA",
+      "status": "SUPPORTED",
+      "site_type_basis": "Target official schedule explicitly Home; box score exact facility.",
+      "venue_basis": "Inherited PRIMARY_HOME 1977-02-03 to PRESENT, independently supported HOME; no alternate evidence.",
+      "site_evidence": [
+        {
+          "url": "https://utepminers.com/sports/mens-basketball/schedule/2021-22?grid=true",
+          "observed": "March 22 Home Southern Utah, 69-82, Don Haskins Center."
+        },
+        {
+          "url": "https://utepminers.com/sports/mens-basketball/stats/2021-22/southern-utah/boxscore/10864",
+          "observed": "Exact box score at Don Haskins Center."
+        }
+      ],
+      "venue_registry_basis": {
+        "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+        "path": "data/reference/venues.csv",
+        "git_blob_sha": "59ae52ea6eb4c81ade47b6e5b4a443f013f9a1e8",
+        "identity_status": "REUSE_RESEARCH_BASE"
+      },
+      "reciprocal_evidence": null
+    }
+  ],
+  "remaining_other_postseason_exact_site_ids": [
+    "UTEP-1937-38-018",
+    "UTEP-1937-38-019"
+  ],
+  "remaining_other_postseason_han_ids": [
+    "UTEP-1937-38-018"
+  ],
+  "cross_field_challenges": [
+    {
+      "game_id": "UTEP-1937-38-018",
+      "field": "opponent literal",
+      "prior": "7th Cavalry",
+      "contrary_older_target_edition": "8th Cavalry",
+      "status": "PRESERVE_ACCEPTED_IDENTITY_PENDING_NARROW_EXISTING_EVIDENCE_REVIEW",
+      "basis": "Older institutional record book contradicts accepted 2026-27 literal; do not alter accepted opponent mapping without evidence. Check whether already addressed in Stage 2 and only reopen if material new evidence.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2024/11/4/2024_25MBB_RecordBook.pdf#page=124"
+      ]
+    },
+    {
+      "game_id": "UTEP-1937-38-019",
+      "field": "score",
+      "prior": "23-50",
+      "contrary": "33-50",
+      "status": "INHERITED_CONTRADICTION_PRESERVED",
+      "basis": "Target older and current edition L23-50; Loyola exact reciprocal N W50-33; no change to accepted source score.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2024/11/4/2024_25MBB_RecordBook.pdf#page=124",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/lmulions.com/documents/2005/11/16/_loyo_m_baskbl__2006-MBB-SectionF.pdf#page=22"
+      ]
+    },
+    {
+      "game_id": "UTEP-1940-41-023",
+      "field": "date",
+      "prior": "",
+      "status": "UNRESOLVED_EXACT_DATE",
+      "basis": "Contemporary report indicates March 11–16 tournament window; exact game date not established and must not be inferred.",
+      "sources": [
+        "https://newspaperarchive.com/lawrence-journal-world-mar-03-1941-p-5/"
+      ]
+    }
+  ],
+  "limitations": [
+    "Exact building for 1938 AAU event remains active; finding aid locates program but not its contents. Do not treat as exhausted yet.",
+    "Loyola, CBI, and NAIA PDF screenshots verified; contemporary Texas Tech digitized newspaper screenshot unavailable.",
+    "Existing 1943 Arizona building and 1966/2007 challenges remain active. Final ledger write-through and authoring preflight pending."
+  ]
+}

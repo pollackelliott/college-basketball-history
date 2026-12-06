@@ -1,0 +1,158 @@
+{
+  "authoring_members": {
+    "conferences.csv": "stage4-authoring/conferences.csv",
+    "opponents.csv": "stage4-authoring/opponents.csv",
+    "venues.csv": "stage4-authoring/venues.csv"
+  },
+  "authoring_opponent_rows": 877,
+  "conference_rows": 6,
+  "coverage": {
+    "primary_source_historical_cutoff": "2025-2026",
+    "required_completed_season_cutoff": "2025-2026"
+  },
+  "defects": [],
+  "early_history_uncertainty": {
+    "present": false
+  },
+  "institutional_scope": {
+    "parent_artifact_sha256": "",
+    "present": true,
+    "program_inception_season": "1914-15",
+    "publication_universe": "INCEPTION_THROUGH_PRESENT",
+    "sha256": "bc34f533593fe7fda54bd3e88b58dbe5b19ef8b23d0620c845c774231b3da75f",
+    "top_level_scope": "INCEPTION+",
+    "transition_mode": "NEW_LANE"
+  },
+  "ledger_rows": 2676,
+  "legacy_opponent_compatibility": {
+    "authoring_opponent_rows": 877,
+    "legacy_literal_mapping_rows_added": 0,
+    "package_opponent_rows": 877
+  },
+  "legacy_opponent_schema_compatibility": {
+    "legacy_schema_detected": false,
+    "projected_canonical_columns": [],
+    "projection_is_in_memory_only": true,
+    "source_opponent_rows": 877
+  },
+  "missing_authoring_files": [],
+  "opponent_rows": 877,
+  "principal_chronology_accounting": {
+    "blocking_historical_residual_count": 0,
+    "errors": [],
+    "historical_residual_count": 3,
+    "historical_source_exhaustion_verified": false,
+    "missing_relationships": [],
+    "principal_relationship_count": 4,
+    "principal_relationships": [
+      [
+        "utep",
+        "don-haskins-center",
+        "PRIMARY_HOME",
+        "1977-02-03",
+        "present",
+        "DAY"
+      ],
+      [
+        "utep",
+        "memorial-gymnasium-el-paso",
+        "PRIMARY_HOME",
+        "1961",
+        "1977-02-02",
+        "YEAR"
+      ],
+      [
+        "utep",
+        "provisional-el-paso-county-coliseum",
+        "PRIMARY_HOME",
+        "1951",
+        "1961",
+        "YEAR"
+      ],
+      [
+        "utep",
+        "provisional-holliday-hall-el-paso",
+        "PRIMARY_HOME",
+        "1933-1934",
+        "1941-1942",
+        "SEASON"
+      ]
+    ],
+    "projection": [
+      {
+        "aliases": "Special Events Center;GECU Arena at the Don Haskins Center",
+        "canonical_name": "Don Haskins Center",
+        "display_role": "primary",
+        "display_start_year": 1977,
+        "display_years": "1977\u2013Present",
+        "first_assigned_game": "1977-02-03",
+        "last_assigned_game": "2026-03-07",
+        "relationship_date_precision": "DAY",
+        "relationship_end": "PRESENT",
+        "relationship_start": "1977-02-03",
+        "venue_id": "VEN-000325"
+      },
+      {
+        "aliases": "Holiday Hall;College of Mines Gymnasium",
+        "canonical_name": "Holliday Hall",
+        "display_role": "primary",
+        "display_start_year": 1933,
+        "display_years": "1933\u20131942",
+        "first_assigned_game": "1937-02-12",
+        "last_assigned_game": "1942-02-25",
+        "relationship_date_precision": "SEASON",
+        "relationship_end": "1941-1942",
+        "relationship_start": "1933-1934",
+        "venue_id": ""
+      },
+      {
+        "aliases": "Memorial Gym",
+        "canonical_name": "Memorial Gymnasium",
+        "display_role": "primary",
+        "display_start_year": 1961,
+        "display_years": "1961\u20131977",
+        "first_assigned_game": "1961-12-12",
+        "last_assigned_game": "1977-01-15",
+        "relationship_date_precision": "YEAR",
+        "relationship_end": "1977-02-02",
+        "relationship_start": "1961",
+        "venue_id": "VEN-000319"
+      },
+      {
+        "aliases": "El Paso Coliseum;Coliseum",
+        "canonical_name": "El Paso County Coliseum",
+        "display_role": "primary",
+        "display_start_year": 1951,
+        "display_years": "1951\u20131961",
+        "first_assigned_game": "1949-12-30",
+        "last_assigned_game": "1970-02-28",
+        "relationship_date_precision": "YEAR",
+        "relationship_end": "1961",
+        "relationship_start": "1951",
+        "venue_id": ""
+      }
+    ],
+    "status": "MECHANICALLY_READY",
+    "unexpected_relationships": [],
+    "unknown_bound_relationships": [],
+    "unresolved_overlap_pairs": []
+  },
+  "projected_source_games": 2676,
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "schema_version": 1,
+  "school_key": "utep",
+  "stage": "STAGE_4_AUTHORING_PREFLIGHT",
+  "stage3a4_opponent_home_responsibility": {
+    "declared_stage3a4_rows": 950,
+    "ledger_regular_season_opponent_home_rows": 950,
+    "material_literal_source_gap_rows": 0,
+    "present": true,
+    "reconciled": true,
+    "sidecar_rows": 950
+  },
+  "stage3b_checkpoint_sha256": "75c7da95aa5f9c15ae29c4dee9221030f19a0826192dd988695450ff80807273",
+  "stage3b_parent_topology": "CURRENT_ROOT",
+  "stage3b_status": "STAGE3B_PREFLIGHT_READY",
+  "status": "PASS",
+  "venue_rows": 67
+}

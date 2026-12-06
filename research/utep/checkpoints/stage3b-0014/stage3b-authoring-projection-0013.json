@@ -1,0 +1,45 @@
+{
+  "kind": "UTEP_STAGE3B_0013_AUTHORING_PROJECTION_SUPPLEMENT",
+  "school_key": "utep",
+  "parent_commit": "71459193b6dbbee129145ceb81e031edf0f184fe",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
+  "protected_main_at_execution": "78327c95d6e88608696f0976494497485d29499a",
+  "policy_reauthentication": "AGENTS.md and four controlling Research policy blobs byte-identical at new protected main. Immutable research base unchanged. Permanent preflight must use the new protected main runtime.",
+  "authoring_ledger": {
+    "path": "stage3b-working-ledger.csv",
+    "git_blob_sha": "886170963a133041fa9e07c30b8c4a8013bd8a9d",
+    "sha256": "610e2384892fc58cabb7dbe0e23e68e31b52f353136227dd9c18a41126e67c53",
+    "size_bytes": 1221950,
+    "rows": 2676
+  },
+  "previous_compact_projection_sha256": "d95697a29b9bf71f548dc7293aed5bb64ce891481e0428a162033c8467f2c68e",
+  "representation_supplement": "Materialized stage3b_venue_key alias and explicit FORFEIT status/note for the already adjudicated 1995-96 Hawaii game, Stage 1 UTEP-S1-R003. No game or historical fact changed.",
+  "compressed_full_evidence": {
+    "encoding": "concatenate part1 then part2; base64 decode; gzip decompress",
+    "parts": [
+      {
+        "path": "stage3b-full-ledger.csv.gz.b64.part1",
+        "git_blob_sha": "5c9c9de1b422f7d000d9f4882225fc701b0bf944",
+        "sha256": "7cd0452296114feeab6c67e0ba5ca19920a325ebba1e2a0f3dbaba388498d7b1",
+        "size_bytes": 174704
+      },
+      {
+        "path": "stage3b-full-ledger.csv.gz.b64.part2",
+        "git_blob_sha": "5fbdfd095537de618da4524a3dea9ae60b832809",
+        "sha256": "803fda5bc8ccc9cf0e4e8d1ae7445e231c4c58aeede62eda9d93bf3d734a45d6",
+        "size_bytes": 174709
+      }
+    ],
+    "concatenated_sha256": "89a6a754750fe27b3f3006c0352a17a2d913cd713aa9b8ec98226168923d384a",
+    "decoded_full_ledger_digest_member": "stage3b-final-write-through-0013.json",
+    "note": "Full inherited raw/evidence fields and accepted overlays preserved; final projection-specific alias/administrative fields documented separately."
+  },
+  "postseason": {
+    "games": 139,
+    "exact_venues": 136,
+    "han": 138,
+    "archive_access_limited_residuals": 3
+  },
+  "stage4_preflight": "NOT_RUN"
+}

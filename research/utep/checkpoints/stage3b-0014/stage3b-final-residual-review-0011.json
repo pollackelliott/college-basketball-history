@@ -1,0 +1,145 @@
+{
+  "kind": "UTEP_STAGE3B_FINAL_RESIDUAL_REVIEW_0011_IN_PROGRESS",
+  "school_key": "utep",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "protected_main_sha": "78327c95d6e88608696f0976494497485d29499a",
+  "parent_checkpoint": "research/utep/checkpoints/stage3b-0010",
+  "parent_commit": "ae2dd5de9469417d2f47d65e8ee6a6dd61b7a38b",
+  "parent_manifest_git_blob_sha": "028c3430bc205a35b49b7cc14aa1ecbd1814724f",
+  "scope": "Bounded residual review; no ledger write-through, no final site exhaustion certification, no Stage 4 execution.",
+  "site_residuals": [
+    {
+      "game_id": "UTEP-1937-38-018",
+      "date": "1938-02-28",
+      "opponent": "7th Cavalry",
+      "city": "El Paso",
+      "state": "TX",
+      "venue": "",
+      "site_type": "UNKNOWN",
+      "status": "ACTIVE_ARCHIVE_CONTENT_RETRIEVAL_LIMITATION"
+    },
+    {
+      "game_id": "UTEP-1937-38-019",
+      "date": "1938-03-02",
+      "opponent": "Loyola of California",
+      "city": "El Paso",
+      "state": "TX",
+      "venue": "",
+      "site_type": "NEUTRAL",
+      "status": "ACTIVE_ARCHIVE_CONTENT_RETRIEVAL_LIMITATION"
+    },
+    {
+      "game_id": "UTEP-1942-43-016",
+      "date": "1943-02-19",
+      "opponent": "Arizona",
+      "city": "Albuquerque",
+      "state": "NM",
+      "venue": "",
+      "site_type": "NEUTRAL",
+      "status": "ACTIVE_ARCHIVE_CONTENT_RETRIEVAL_LIMITATION"
+    }
+  ],
+  "archive_attempts": [
+    {
+      "family": "El Paso Herald-Post, UNT Portal to Texas History",
+      "urls": [
+        "https://texashistory.unt.edu/ark:/67531/metapth1816405/",
+        "https://texashistory.unt.edu/ark:/67531/metapth1816406/",
+        "https://texashistory.unt.edu/ark:/67531/metapth1816408/"
+      ],
+      "observed": "Exact Feb 28, March 1 and March 3 1938 issues authenticated by issue metadata. March 1 metadata notes missing page 6. Direct page 8 and 9 retrieval for all three issues failed in web access; container network DNS unavailable. Not an examination of the issue contents. March 2 issue listed in collection calendar but not retrieved. Do not certify exhaustion.",
+      "calendar": "https://texashistory.unt.edu/explore/collections/EPHD/dates/1938/"
+    },
+    {
+      "family": "UNM New Mexico Lobo host archive",
+      "urls": [
+        "https://digitalrepository.unm.edu/daily_lobo_1943/7/",
+        "https://digitalrepository.unm.edu/daily_lobo_1943/8/"
+      ],
+      "observed": "Exact February 19 and 26 1943 issue metadata now accessible. Both linked full-text PDF downloads failed; container DNS unavailable. No physical venue supported. Preserve prior Arizona neutral/locality and do not infer Carlisle Gym.",
+      "failed_downloads": [
+        "https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1006&context=daily_lobo_1943",
+        "https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1007&context=daily_lobo_1943"
+      ]
+    },
+    {
+      "family": "Loyola program",
+      "url": "https://www.yumpu.com/en/document/view/4581573/record-series-e-william-h-hannon-library-loyola-marymount-",
+      "observed": "Finding aid confirms 1938 tournament program; program itself not retrieved. Prior evidence preserved."
+    }
+  ],
+  "cross_field_dispositions": [
+    {
+      "game_id": "UTEP-1937-38-018",
+      "field": "opponent_key",
+      "accepted": "seventh-cavalry-fort-bliss",
+      "contrary": "eighth-cavalry-fort-bliss",
+      "disposition": "RETAIN_ACCEPTED_IDENTITY_WITH_DOCUMENTED_CONTRADICTION",
+      "basis": "Stage 2 accepted 7th Cavalry from 2026-27 literal. Newly visually verified 2004-05 UTEP series history, printed p14 PDF p25, lists 1938 W52-34 under 7th Cavalry and separately lists 8th Cavalry only for 1933 and 1942. This supports existing mapping against 2024-25 year-by-year 8th Cavalry label. Distinct regiments, no mapping rewrite or identity merger. Preserve contrary label; reopen only if actual contemporary report contradicts.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2015/4/30/04-05-mediaguide.pdf#page=25",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2024/11/4/2024_25MBB_RecordBook.pdf#page=124"
+      ]
+    },
+    {
+      "game_id": "UTEP-1965-66-025",
+      "field": "date",
+      "prior": "1966-03-06",
+      "accepted": "1966-03-07",
+      "disposition": "ADJUDICATED_CORRECTION_PENDING_FINAL_WRITE_THROUGH",
+      "basis": "NCAA bracket as recorded in checkpoint 0007 agrees with visually verified host Wichita State NCAA Tournament in Wichita p1, exact WSU Fieldhouse UTEP 89 Oklahoma City 74 March 7. Preserve original target March 6 literal and competing institutional box-score heading; NCAA and host dates outweigh derivative target repetition. NCAA PDF direct retrieval failed in this turn; inherited source evidence retained.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2017/4/18/NCAA_Tournament_in_Wichita.pdf#page=1",
+        "https://s3.amazonaws.com/fs.ncaa.org/Docs/stats/m_final4/Brackets.pdf#page=21",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utepathletics.com/documents/2025/10/30/2025-26MBB_RecordBook.pdf#page=79"
+      ]
+    },
+    {
+      "game_id": "UTEP-2007-08-002",
+      "field": "score",
+      "prior": "54-52",
+      "accepted": "77-62",
+      "disposition": "ADJUDICATED_CORRECTION_PENDING_FINAL_WRITE_THROUGH",
+      "basis": "Contemporary UTEP recap and Nov 14 game notes, opponent exact Nov 13 box score and both conferences' official records agree. Preserve historical year-by-year literal 54-52, no game identity/site/classification change.",
+      "sources": [
+        "https://utepminers.com/news/2007/11/13/Miners_Advance_to_NIT_Season_Tip_Off_South_Region_Championship.aspx",
+        "https://goislanders.com/sports/mens-basketball/stats/2007-08/texas-el-paso/boxscore/805",
+        "https://conferenceusa.com/news/2007/11/14/UTEP_Basketball_Notes_Game_3_Texas_A_amp_M.aspx",
+        "https://conferenceusa.com/schedule.aspx?schedule=94",
+        "https://static.southland.org/custompages/stats/mbball/2007-08/confstat.htm"
+      ]
+    },
+    {
+      "game_id": "UTEP-1992-93-034",
+      "field": "date",
+      "prior": "1993-03-21",
+      "accepted": "1993-03-23",
+      "disposition": "INHERITED_ADJUDICATED_CORRECTION_PENDING_FINAL_WRITE_THROUGH",
+      "basis": "Checkpoint 0009 established exact target NIT table and Georgetown official schedule agreement. No reopening."
+    },
+    {
+      "game_id": "UTEP-1937-38-019",
+      "field": "score",
+      "accepted": "23-50",
+      "contrary": "33-50",
+      "disposition": "INHERITED_CONTRADICTION_PRESERVED",
+      "basis": "Prior target editions versus Loyola reciprocal; contemporary El Paso archive content unavailable. No speculative correction."
+    }
+  ],
+  "completion": {
+    "site_exact": 136,
+    "site_type_supported": 138,
+    "total_postseason": 139,
+    "active_site_ids": [
+      "UTEP-1937-38-018",
+      "UTEP-1937-38-019",
+      "UTEP-1942-43-016"
+    ],
+    "stage4_authoring_conferences_missing": true,
+    "ledger_write_through": false,
+    "stage4_preflight": "NOT_RUN",
+    "stage3b_complete": false,
+    "stage4_started": false
+  },
+  "next": "Retrieve actual accessible primary archive contents if possible, then document exact residual disposition, execute ledger write-through (including three exact date/score corrections), update venue and conference authoring tables, validate accounting and run permanent Stage 4 preflight. No automatic Stage 4."
+}

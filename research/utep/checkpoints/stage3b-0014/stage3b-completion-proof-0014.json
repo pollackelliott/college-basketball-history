@@ -1,0 +1,68 @@
+{
+  "kind": "UTEP_STAGE3B_0014_COMPLETION_PROOF",
+  "school_key": "utep",
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "protected_main_sha": "4027923842f5a9102945ffb68a965698efb1f93a",
+  "parent_checkpoint": "research/utep/checkpoints/stage3b-0013",
+  "parent_checkpoint_commit": "3438585bc200b8a5d550c476ba46706404c55e77",
+  "verified_runtime": {
+    "tools_tree_sha": "c87c341a359d182ae75334cd0620e88bd31d8237",
+    "exact_dependency_files_verified": 51,
+    "session_id": "sbx_4g2JnN22p2uLv2EAahdfgsJ05d6S",
+    "command": "python3 tools/research_stage4.py preflight utep stage3b-0014-candidate.zip"
+  },
+  "initial_preflight": {
+    "status": "STAGE4_AUTHORING_INPUT_INVALID",
+    "exit_code": 2,
+    "opponent_name_conflicts": 33,
+    "downstream_opponent_authority_errors": 275,
+    "result_member": "stage3b-preflight-0013-invalid.json",
+    "checkpoint_zip_sha256": "1e72e4f9774f511338407b6e7ad3f80e1c67693b3431d52d8a2faefe667dba2e"
+  },
+  "repair": {
+    "classification": "DETERMINISTIC_LOCAL_REPRESENTATION",
+    "keys": 33,
+    "rows_changed": 48,
+    "opponent_rows": 877,
+    "only_field_changed": "canonical_opponent_name",
+    "source_labels_keys_membership_and_all_other_fields_unchanged": true,
+    "authority": "Immutable research-base programs.csv exact accepted keys; final Stage 2 accepted identity families for historical non-D1 key",
+    "audit_member": "stage3b-opponent-name-repair-0014.json"
+  },
+  "passing_preflight": {
+    "status": "PASS",
+    "exit_code": 0,
+    "defects": 0,
+    "ledger_rows": 2676,
+    "projected_source_games": 2676,
+    "opponent_rows": 877,
+    "venue_rows": 67,
+    "conference_rows": 6,
+    "checkpoint_zip_sha256": "75c7da95aa5f9c15ae29c4dee9221030f19a0826192dd988695450ff80807273",
+    "checkpoint_zip_bytes": 2747369,
+    "candidate_manifest_member": "stage3b-preflight-candidate-manifest-0014.json",
+    "candidate_manifest_sha256": "16f57eb315c8660c682e8e931a7348a1bc1a626bde8fda560102668308ca8009",
+    "result_member": "stage3b-preflight-0014-pass.json",
+    "result_sha256": "74a0ee500774478887cb17b3bb82dc163f79ea60a53095354a9fa991a98fed64",
+    "reconstruction": "Use exact checkpoint 0013 members, replacing only stage4-authoring/opponents.csv and checkpoint-manifest.json with the repaired table and saved candidate manifest. ZIP lexicographic path order, fixed 1980-01-01 00:00:00 timestamp, Python zipfile deflate; original candidate is bound by exact manifest and ZIP SHA-256."
+  },
+  "historical_accounting": {
+    "competitive_games": 2676,
+    "on_court_wins": 1499,
+    "on_court_losses": 1177,
+    "postseason_games": 139,
+    "exact_venues": 136,
+    "han_supported": 138,
+    "archive_access_limited_exact_site_residuals": 3,
+    "unknown_han": 1,
+    "archive_contents_examined": false,
+    "active_reasonable_accessible_research_paths_remaining": 0,
+    "residual_evidence_member": "stage3b-final-residual-access-0012.json",
+    "home_chronology_preflight_status": "MECHANICALLY_READY",
+    "home_historical_source_exhaustion_verified": false,
+    "home_blocking_historical_residual_count": 0
+  },
+  "stage3b_complete": true,
+  "stage4_started": false,
+  "next": "AWAIT_OWNER_PROCEED_TO_STAGE_4"
+}
