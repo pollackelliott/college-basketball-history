@@ -1,0 +1,98 @@
+{
+  "encoding": "Concatenate ordered parts; base64 decode; gzip decompress ZIP_STORED member archive",
+  "parts": [
+    {
+      "path": "stage6-final-output-bundle.b64.part01",
+      "bytes": 84000,
+      "sha256": "5aa1db40ae94c31edc33efa576858c5aead150608f1dad7bb939407f51ea11b4",
+      "git_blob_sha": "e248290c79eed64c7c28c2c3f1ebbb5057a58f44"
+    },
+    {
+      "path": "stage6-final-output-bundle.b64.part02",
+      "bytes": 68496,
+      "sha256": "6fd4da73cb9b3b4a6859b989b59fecf646a43d258fd39a8df3bbd137c2c85559",
+      "git_blob_sha": "d338c7450424b98437c26671ae19ecadfb126b25"
+    }
+  ],
+  "encoded_bundle": {
+    "bytes": 152496,
+    "sha256": "30e843dbf7f4785ea6e0bb43aea9e9f607cec2adb8ef9630fc3b5e0510455b24",
+    "git_blob_sha": "c2432b6935f2f2888c016ac56e1140edab10e8e7"
+  },
+  "bundle_members": {
+    "package/notes.md": {
+      "bytes": 2419,
+      "sha256": "d1d37adf19e1243be12f86c5dac3d4864ce589305b05dd436176e45253a38a5b",
+      "git_blob_sha": "ab30084615afc13d8cf25852a4aef4bdbfba57e9"
+    },
+    "package/source-games.csv": {
+      "bytes": 895279,
+      "sha256": "1f33463b29440e9892921f70eb3dd5b33294614522e22b8b0da6dbcb065d3285",
+      "git_blob_sha": "dd3e087d4017952f335b7864006166da27a15d1a"
+    },
+    "package/source-notes.md": {
+      "bytes": 8534,
+      "sha256": "7e4a97a2b97106475c03a3edce325a534a4d90af1a9eda5fe911a68ed88f7173",
+      "git_blob_sha": "bbe4ffe251ab9ff8598155d014f278f99f580651"
+    },
+    "audit/stage6-final-date-challenge-0018.json": {
+      "bytes": 43838,
+      "sha256": "9be01cad9462f19d2df302790ac05e6cc5eaeb30ab1fcbdd4dd155e489144267",
+      "git_blob_sha": "7ab3c3f33a673a85cbb97001eb0a9dbca3f76714"
+    },
+    "audit/stage6-terminal-audit-0018.json": {
+      "bytes": 16295,
+      "sha256": "6d57c0949acb9511ff5d28f9a35c6eb27c0ffc01d3f3d9a0a04ab7d23323acd0",
+      "git_blob_sha": "06188a4c91bd27785ef9eaaa17d1c0f5e6a2c1ba"
+    },
+    "audit/stage6-final-research-check-0018.json": {
+      "bytes": 7606,
+      "sha256": "483e217bee5d7d1530a6e1f825e996328fe34954a5ea5f77ce135d35087296a4",
+      "git_blob_sha": "9941b867742ca4d9f1ec879198339bd1b68e3713"
+    }
+  },
+  "parent_package_sha256": "f9114285c864e7440948e5b3dda8b96c567a4daa5ac532bc34682496e85ebd2b",
+  "candidate_package": {
+    "bytes": 1204584,
+    "sha256": "4adad486c65d43a894b53add96a19610291ebb3ce6d853576a555339372eb08a",
+    "git_blob_sha": "3c930131b107ddbc34fe5ec174d6f434a34884ce"
+  },
+  "candidate_package_members": {
+    "conferences.csv": {
+      "bytes": 1921,
+      "sha256": "4acf23ec864cfefb77d7ad2d919ee6ed6a2ef0bd40ffbd5d116d0758b26d9980",
+      "git_blob_sha": "2e3252c53d077b6fc3930dfa2e8315ad6791113f"
+    },
+    "notes.md": {
+      "bytes": 2419,
+      "sha256": "d1d37adf19e1243be12f86c5dac3d4864ce589305b05dd436176e45253a38a5b",
+      "git_blob_sha": "ab30084615afc13d8cf25852a4aef4bdbfba57e9"
+    },
+    "opponents.csv": {
+      "bytes": 267680,
+      "sha256": "6d3fd8ca4bf28934c02a3026c90903b5099cbc162d2114887034cb39eb079204",
+      "git_blob_sha": "7bdbc7bf76f4325d09ec78f195b47ed18101337e"
+    },
+    "source-games.csv": {
+      "bytes": 895279,
+      "sha256": "1f33463b29440e9892921f70eb3dd5b33294614522e22b8b0da6dbcb065d3285",
+      "git_blob_sha": "dd3e087d4017952f335b7864006166da27a15d1a"
+    },
+    "source-notes.md": {
+      "bytes": 8534,
+      "sha256": "7e4a97a2b97106475c03a3edce325a534a4d90af1a9eda5fe911a68ed88f7173",
+      "git_blob_sha": "bbe4ffe251ab9ff8598155d014f278f99f580651"
+    },
+    "venues.csv": {
+      "bytes": 28119,
+      "sha256": "f3076e7539a60109d5ac2781d740aa1e08f1b7b021596a2fd2d24c413da65697",
+      "git_blob_sha": "b4e78e5a652d4b56428e6c4d214dff9fee3ebb50"
+    }
+  },
+  "unchanged_members": [
+    "conferences.csv",
+    "opponents.csv",
+    "venues.csv"
+  ],
+  "reconstruction": "Authenticate and reconstruct checkpoint 0017 package. Replace changed members with exact bundle package/ members. Permanent write_deterministic_zip sorts lexicographically; ZIP_STORED, date 1980-01-01, external_attr=0o100644<<16, create_system=3. Verify final SHA-256."
+}
