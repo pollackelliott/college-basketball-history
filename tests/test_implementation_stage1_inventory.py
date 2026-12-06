@@ -221,6 +221,8 @@ class Stage1VenueInventoryTests(unittest.TestCase):
             "pending current-main rebase.",
             "Research-resolved historical identity; global registration "
             "pending current-main rebase.",
+            "Accepted historical identity; global registration "
+            "pending current-main rebase.",
         )
         for notes in note_variants:
             with self.subTest(notes=notes):
@@ -299,6 +301,31 @@ class Stage1VenueInventoryTests(unittest.TestCase):
             report["blockers"][0]["classification"],
             "SHARED_GLOBAL_MAINTENANCE",
         )
+
+    def test_accepted_registration_handoff_preserves_conflict_checks(self):
+        notes = "Accepted historical identity; global registration pending current-main rebase."
+        first = local_venue("event-center", "Event Center", city="Frisco", state="TX", notes=notes)
+        second = local_venue("regional-center", "Regional Center", aliases="Special Events Center",
+                             city="Murray", state="KY", notes=notes)
+        for row in (first, second):
+            row["relationship_type"] = "GAME_SITE"
+        report = venue_reconciliation_inventory([first, second], [], [])
+        self.assertEqual(report["blocker_count"], 0)
+        self.assertEqual(report["classification_counts"], {"NEW_GLOBAL_IDENTITY": 2})
+        self.assertEqual([first["venue_id"], second["venue_id"]], ["", ""])
+        unresolved = dict(second, notes=notes + " Multiple physical identities; reuse decision remains.")
+        report = venue_reconciliation_inventory([first, unresolved], [], [])
+        self.assertEqual(report["blocker_count"], 1)
+        self.assertEqual(report["blockers"][0]["classification"], "SHARED_GLOBAL_MAINTENANCE")
+        conflicting = dict(first, aliases="Other Arena")
+        registry = [global_venue("VEN-000101", "event-center", "Event Center", "Frisco", "TX"),
+                    global_venue("VEN-000102", "other-arena", "Other Arena", "Frisco", "TX")]
+        report = venue_reconciliation_inventory([conflicting], registry, [
+            venue_name("VEN-000101", "Event Center", "PROJECT_DISPLAY"),
+            venue_name("VEN-000102", "Other Arena", "PROJECT_DISPLAY"),
+        ])
+        self.assertEqual(report["blocker_count"], 1)
+        self.assertIn("CONFLICTING_REGISTERED_NAME_IDENTITIES", report["blockers"][0]["issues"])
 
     def test_unresolved_history_note_does_not_waive_global_registration_review(self):
         local = local_venue(

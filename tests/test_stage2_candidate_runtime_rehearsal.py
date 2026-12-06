@@ -90,8 +90,8 @@ class CandidateRuntimeLiveMainScopeTests(unittest.TestCase):
                 candidate_changed_paths(repo, old, self.git(repo, "rev-parse", "HEAD"))
 
 
-    def test_read_only_stage1_route_authenticates_both_terminal_statuses(self):
-        for status, count in (("PASS", 0), ("BLOCKED", 1)):
+    def test_read_only_stage1_route_authenticates_terminal_statuses(self):
+        for status, count in (("PASS", 0), ("BLOCKED", 1), ("MAINTENANCE_REQUIRED", 2)):
             with self.subTest(status=status), tempfile.TemporaryDirectory() as tmp:
                 root = Path(tmp)
                 repo, old, main, head = self.prepare(root)
