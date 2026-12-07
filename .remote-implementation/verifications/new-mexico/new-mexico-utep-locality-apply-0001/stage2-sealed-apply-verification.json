@@ -1,0 +1,35 @@
+{
+  "approved_plan_hash": "2a7c72a619b5b3e540fe8c7bedd0cabfc53bbfff67763b9fe48e92fb8e55f0c9",
+  "approved_plan_sha256": "4070bec01d2604f836438586ad48b2abeab46ceb4fa0c7a922640184f1c46518",
+  "changed_file_sha256": {
+    "data/canonical/games.csv": "ea75c8e52c47f1f8425e53e16ad105bdfa5c57c49d29c4eb283b31ea42eacf1b",
+    "data/evidence/game-assertions-0002.csv": "3ff64015da267cedd270d353ca231b69276d4c351785b2891fafe001fea0e1fe",
+    "data/reconciliation/onboarding-decisions/new-mexico-2a7c72a619b5.json": "4070bec01d2604f836438586ad48b2abeab46ceb4fa0c7a922640184f1c46518",
+    "schools/new-mexico/source-games.csv": "bb6485d8c8a8d8648a8d05b9f85c8d1535fb584e52d3ac0d929ba6697e0671ab",
+    "site/data/teams/new-mexico.json": "bb09baa93ef5922237581e6acc34f5aa347eb1f9077529ff44ca22a0460e60be"
+  },
+  "changed_path_count": 5,
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/evidence/game-assertions-0002.csv",
+    "data/reconciliation/onboarding-decisions/new-mexico-2a7c72a619b5.json",
+    "schools/new-mexico/source-games.csv",
+    "site/data/teams/new-mexico.json"
+  ],
+  "deleted_paths": [],
+  "fresh_replayed_tree_sha": "10850a9f97f00fca27aec9fb22526e06c5c3d6d5",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_SEALED_APPLY_VERIFICATION",
+  "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "release_manifest_sha256": "dd4e4494e2d9cec18dac21f4569f40b0d07b298551247863dda93be2b00184e3",
+  "remote_stage2_sealed_apply_equivalence": "PASS",
+  "request_id": "new-mexico-utep-locality-apply-0001",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "stage2_gate1_seal_checkpoint_sha256": "adb9bd3fce11ff6ad367fdc7248b99785306d23645338f517bb271288d799ac1",
+  "stage2_gate1_seal_verification_sha256": "f99fb97c371981fe7e75dd23e25b3349074777af1acfbd8052049c8d789f9034",
+  "target_branch": "data/new-mexico-correction",
+  "target_predecessor_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+  "target_sha": "c8d8336cfcbc3c12a70176104e6e0541db531e0b",
+  "target_tree_sha": "10850a9f97f00fca27aec9fb22526e06c5c3d6d5",
+  "tracked_stage2_mutation": "EXACT_SEALED_APPLY_SUCCESSOR"
+}
