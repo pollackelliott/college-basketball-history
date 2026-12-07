@@ -1,0 +1,146 @@
+{
+  "counts": {
+    "home_missing_both": 2,
+    "home_missing_location": 2,
+    "home_missing_venue": 91,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "neutral_missing_location": 3,
+    "neutral_missing_venue": 50,
+    "postseason_missing_venue": 4,
+    "public_gap_rows": 331,
+    "reciprocal_only_unknown_site_provenance": 1,
+    "reciprocal_only_unresolved_home_venue": 3,
+    "reciprocal_research_accounted_gap": 2,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 85,
+    "researched_unresolved_home_venue_rows": 85,
+    "strict_home_gap": 6,
+    "strict_home_gap_rows": 6,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 2687,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0,
+    "unknown_site_type": 190
+  },
+  "errors": [
+    "6 in-scope target HOME canonical game(s) are missing venue and/or complete location without a valid researched-unresolved HOME venue exception or exact protected-main owner-authorized HOME locality exception. Ordinary research statuses remain nonwaivable."
+  ],
+  "examples": {
+    "home_missing_both": [
+      "CBBG-0109810",
+      "CBBG-0223028"
+    ],
+    "home_missing_location": [
+      "CBBG-0109810",
+      "CBBG-0223028"
+    ],
+    "home_missing_venue": [
+      "CBBG-0089670",
+      "CBBG-0097180",
+      "CBBG-0097181",
+      "CBBG-0097534",
+      "CBBG-0097561",
+      "CBBG-0097577",
+      "CBBG-0097606",
+      "CBBG-0097639",
+      "CBBG-0109688",
+      "CBBG-0109689",
+      "CBBG-0109764",
+      "CBBG-0109776"
+    ],
+    "neutral_missing_location": [
+      "CBBG-0014079",
+      "CBBG-0022306",
+      "CBBG-0044730"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0007032",
+      "CBBG-0010088",
+      "CBBG-0012660",
+      "CBBG-0014079",
+      "CBBG-0022306",
+      "CBBG-0036449",
+      "CBBG-0044730",
+      "CBBG-0049556",
+      "CBBG-0049614",
+      "CBBG-0066494",
+      "CBBG-0079341",
+      "CBBG-0079528"
+    ],
+    "postseason_missing_venue": [
+      "CBBG-0097449",
+      "CBBG-0097518",
+      "CBBG-0224054",
+      "CBBG-0224055"
+    ],
+    "reciprocal_only_unknown_site_provenance": [
+      "CBBG-0209405"
+    ],
+    "reciprocal_only_unresolved_home_venue": [
+      "CBBG-0097180",
+      "CBBG-0097181",
+      "CBBG-0222810"
+    ],
+    "reciprocal_research_accounted_gap": [
+      "CBBG-0209405",
+      "CBBG-0223153"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0089670",
+      "CBBG-0097180",
+      "CBBG-0097181",
+      "CBBG-0097534",
+      "CBBG-0097561",
+      "CBBG-0097577",
+      "CBBG-0097606",
+      "CBBG-0097639",
+      "CBBG-0109688",
+      "CBBG-0109689",
+      "CBBG-0109764",
+      "CBBG-0109776"
+    ],
+    "strict_home_gap": [
+      "CBBG-0109810",
+      "CBBG-0222764",
+      "CBBG-0222961",
+      "CBBG-0222962",
+      "CBBG-0223003",
+      "CBBG-0223028"
+    ],
+    "unknown_site_type": [
+      "CBBG-0209405",
+      "CBBG-0209464",
+      "CBBG-0209465",
+      "CBBG-0223864",
+      "CBBG-0223865",
+      "CBBG-0223866",
+      "CBBG-0223867",
+      "CBBG-0223868",
+      "CBBG-0223869",
+      "CBBG-0223870",
+      "CBBG-0223871",
+      "CBBG-0223872"
+    ]
+  },
+  "history_start_season": "1914-1915",
+  "school_key": "utep",
+  "source_site_counts": {
+    "home_missing_venue": 87,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 334,
+    "neutral_missing_venue": 47,
+    "postseason_missing_venue": 3,
+    "researched_gap_rows": 334,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 87,
+    "unaccounted_gap_rows": 0,
+    "unknown_site_type": 200
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 2676
+  },
+  "status": "FAIL",
+  "warnings": []
+}

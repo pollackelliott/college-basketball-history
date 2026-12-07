@@ -1,0 +1,588 @@
+{
+  "action_counts": {},
+  "approved_plan_hash_preview": "19e09eab093d36cc24e085d14d789a486d1804675e5aadec036c2aeb238f62b8",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "91e497079066c3c5a5d04cb2c3bbac9c97436a3ec2dd7153885e82c70601deee",
+    "implementation-stage2-status.json": "6c3cbf5b98ad18759322cf67c7193f83441085d8f3773e2722c90e93da23e710",
+    "last-rehearsal-site-gate.json": "ac3f55069a877e6828db7b80884130e8e340bf6ca5bb849f60d91c7fb8413eb2",
+    "plan.json": "b0c45cfc287d36736c97e0925cee6e8588eafc5396ae83f4dbcf37cc5276b1c5",
+    "review.csv": "737664fa0c04c6c2c1a4d706f2f6b1148ed62a21a94496595980b0edb1928785",
+    "review.md": "438e9c2f48634ce6894c1c70a6a52b2dd17c658a2818c26b1003c9df54d5ac52"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "91e497079066c3c5a5d04cb2c3bbac9c97436a3ec2dd7153885e82c70601deee",
+    "implementation-stage2-status.json": "645a49760ce78afef1be629c227c66cefc614257f86b7349acda5ce3e4bdc673",
+    "last-rehearsal-site-gate.json": "ac3f55069a877e6828db7b80884130e8e340bf6ca5bb849f60d91c7fb8413eb2",
+    "plan.json": "6c1322b3c1ccda82947491971a8fba40b539b3a83bad915855c9ec4cadbd1c41",
+    "review.csv": "737664fa0c04c6c2c1a4d706f2f6b1148ed62a21a94496595980b0edb1928785",
+    "review.md": "75d8b8f10a2de2bacc953b4697655f37c2a642357fc51770b001bdb4d6817c40"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 101,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "REPRESENTED_BY_COUPLED_IDENTITY_REVIEW",
+      "count": 1,
+      "groups": [
+        {
+          "canonical_game_id": "CBBG-0097238",
+          "representation": "COUPLED_IDENTITY_REVIEW",
+          "required_existing_canonical_matches": 1,
+          "source_game_ids": [
+            "UTEP-1933-34-004",
+            "UTEP-1933-34-015"
+          ]
+        }
+      ],
+      "source_row_count": 2,
+      "topology": "confident_many_to_one_canonical_identity_collision"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0097238",
+          "fixed_confident_source_game_ids": [],
+          "reason": "CONFIDENT_CANONICAL_COLLISION",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1933-34-004",
+            "UTEP-1933-34-015"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0097606",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1949-50-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1949-50-026"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0097645",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1950-51-022"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1950-51-018"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0109555",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1935-36-006"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1935-36-005"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0109652",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1940-41-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1940-41-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0109659",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1940-41-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1940-41-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0111374",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1952-53-014"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1952-53-023"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0179756",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1995-96-026"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1995-96-011"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209378",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1929-30-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1929-30-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209429",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1933-34-016"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1933-34-007",
+            "UTEP-1933-34-008",
+            "UTEP-1933-34-017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209476",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1938-39-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1938-39-012",
+            "UTEP-1938-39-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209478",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1938-39-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1938-39-012",
+            "UTEP-1938-39-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209579",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1946-47-016"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1946-47-019"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209588",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1947-48-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1947-48-028"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0222781",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1929-30-017"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1930-31-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0222910",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1939-40-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1939-40-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0222917",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1939-40-015"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1939-40-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0222918",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1939-40-016"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1939-40-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0222949",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1941-42-015"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1941-42-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0222957",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1942-43-009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1942-43-010",
+            "UTEP-1942-43-011"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0222962",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1942-43-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1942-43-010",
+            "UTEP-1942-43-011"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0222992",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1945-46-005"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1945-46-004"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0222998",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1945-46-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1945-46-004"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0222999",
+          "fixed_confident_source_game_ids": [
+            "UTEP-1945-46-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UTEP-1945-46-004"
+          ]
+        }
+      ],
+      "count": 24,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    },
+    {
+      "classification": "UNCLASSIFIED_CAPABILITY_OR_HISTORY",
+      "count": 6,
+      "examples": [],
+      "topology": "strict_home_gap_rows"
+    }
+  ],
+  "changed_path_count": null,
+  "command_exit_code": 1,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+    "runtime_decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "utep",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 108,
+    "confident_collision_groups": 1,
+    "confident_collision_source_rows": 2,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 5,
+      "conditional_discrepancy": 108,
+      "discrepancy": 106,
+      "identity": 23,
+      "publication": 1
+    },
+    "decision_count": 244,
+    "decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+    "discrepancies_to_add": 106,
+    "existing_game_matches": 1138,
+    "identity_cardinality_constraints": 24,
+    "new_canonical_games": 1515,
+    "plan_path": ".onboarding/utep/plan.json",
+    "review_path": ".onboarding/utep/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {},
+  "protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "recommendation_map": {
+    "action_counts": {
+      "APPLY_ACCOMPLISHMENT_PATCH": 1,
+      "APPLY_CANONICAL_PATCH": 5,
+      "ENABLE_PUBLIC_PAGE": 1,
+      "FORCE_NEW": 5,
+      "KEEP_CANONICAL": 33,
+      "LEAVE_UNRESOLVED": 55,
+      "MATCH_CANONICAL:CBBG-0097238": 1,
+      "MATCH_CANONICAL:CBBG-0097618": 1,
+      "MATCH_CANONICAL:CBBG-0097639": 1,
+      "MATCH_CANONICAL:CBBG-0109304": 1,
+      "MATCH_CANONICAL:CBBG-0109554": 1,
+      "MATCH_CANONICAL:CBBG-0109661": 1,
+      "MATCH_CANONICAL:CBBG-0111380": 1,
+      "MATCH_CANONICAL:CBBG-0179747": 1,
+      "MATCH_CANONICAL:CBBG-0209379": 1,
+      "MATCH_CANONICAL:CBBG-0209477": 1,
+      "MATCH_CANONICAL:CBBG-0209479": 1,
+      "MATCH_CANONICAL:CBBG-0209580": 1,
+      "MATCH_CANONICAL:CBBG-0209597": 1,
+      "MATCH_CANONICAL:CBBG-0222911": 1,
+      "MATCH_CANONICAL:CBBG-0222940": 1,
+      "MATCH_CANONICAL:CBBG-0222958": 1,
+      "MATCH_CANONICAL:CBBG-0222961": 1,
+      "MATCH_CANONICAL:CBBG-0222991": 1,
+      "NOT_APPLICABLE": 81,
+      "USE_SOURCE": 45
+    },
+    "approved_plan_hash_preview": "19e09eab093d36cc24e085d14d789a486d1804675e5aadec036c2aeb238f62b8",
+    "decision_count": 244,
+    "path": "/tmp/remote-stage2-proposal-map-0a3a4nva/recommendation-map.json",
+    "sha256": "75438338c663ce030c7c78a762df8aa00f2543c616a697043b792085bc36c0d6"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/utep/utep-stage2-proposal-0001/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/payloads/utep/utep-stage2-proposal-0001/recommendation-map.json",
+  "recommendation_map_sha256": "75438338c663ce030c7c78a762df8aa00f2543c616a697043b792085bc36c0d6",
+  "request_id": "utep-stage2-proposal-0001",
+  "request_sha256": "552ed3a32a9833bce3a25b13f148eb56c0064541cb2a0c5f01cd5f77f0c31610",
+  "runtime_commit_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "runtime_decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "8cdcbb5a0f4a6dd1feeb23e292a9e9a7c46dfa407735b0b2e23994e0198718d3",
+    "tools/onboarding_hardening.py": "cc5134c0ca7356d3e435113fea65550f34a8280e7118d88de0334710af01c69c",
+    "tools/onboarding_plan.py": "5f865b9af59da02b36d7c9e95cc774f8e524fa0c1a9ca96cc64132f9f0dc7d47",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "utep",
+  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_both": 2,
+      "home_missing_location": 2,
+      "home_missing_venue": 91,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_location": 3,
+      "neutral_missing_venue": 50,
+      "postseason_missing_venue": 4,
+      "public_gap_rows": 331,
+      "reciprocal_only_unknown_site_provenance": 1,
+      "reciprocal_only_unresolved_home_venue": 3,
+      "reciprocal_research_accounted_gap": 2,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 85,
+      "researched_unresolved_home_venue_rows": 85,
+      "strict_home_gap": 6,
+      "strict_home_gap_rows": 6,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2687,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 190
+    },
+    "errors": [
+      "6 in-scope target HOME canonical game(s) are missing venue and/or complete location without a valid researched-unresolved HOME venue exception or exact protected-main owner-authorized HOME locality exception. Ordinary research statuses remain nonwaivable."
+    ],
+    "examples": {
+      "home_missing_both": [
+        "CBBG-0109810",
+        "CBBG-0223028"
+      ],
+      "home_missing_location": [
+        "CBBG-0109810",
+        "CBBG-0223028"
+      ],
+      "home_missing_venue": [
+        "CBBG-0089670",
+        "CBBG-0097180",
+        "CBBG-0097181",
+        "CBBG-0097534",
+        "CBBG-0097561",
+        "CBBG-0097577",
+        "CBBG-0097606",
+        "CBBG-0097639",
+        "CBBG-0109688",
+        "CBBG-0109689",
+        "CBBG-0109764",
+        "CBBG-0109776"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0014079",
+        "CBBG-0022306",
+        "CBBG-0044730"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0007032",
+        "CBBG-0010088",
+        "CBBG-0012660",
+        "CBBG-0014079",
+        "CBBG-0022306",
+        "CBBG-0036449",
+        "CBBG-0044730",
+        "CBBG-0049556",
+        "CBBG-0049614",
+        "CBBG-0066494",
+        "CBBG-0079341",
+        "CBBG-0079528"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0097449",
+        "CBBG-0097518",
+        "CBBG-0224054",
+        "CBBG-0224055"
+      ],
+      "reciprocal_only_unknown_site_provenance": [
+        "CBBG-0209405"
+      ],
+      "reciprocal_only_unresolved_home_venue": [
+        "CBBG-0097180",
+        "CBBG-0097181",
+        "CBBG-0222810"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0209405",
+        "CBBG-0223153"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0089670",
+        "CBBG-0097180",
+        "CBBG-0097181",
+        "CBBG-0097534",
+        "CBBG-0097561",
+        "CBBG-0097577",
+        "CBBG-0097606",
+        "CBBG-0097639",
+        "CBBG-0109688",
+        "CBBG-0109689",
+        "CBBG-0109764",
+        "CBBG-0109776"
+      ],
+      "strict_home_gap": [
+        "CBBG-0109810",
+        "CBBG-0222764",
+        "CBBG-0222961",
+        "CBBG-0222962",
+        "CBBG-0223003",
+        "CBBG-0223028"
+      ],
+      "unknown_site_type": [
+        "CBBG-0209405",
+        "CBBG-0209464",
+        "CBBG-0209465",
+        "CBBG-0223864",
+        "CBBG-0223865",
+        "CBBG-0223866",
+        "CBBG-0223867",
+        "CBBG-0223868",
+        "CBBG-0223869",
+        "CBBG-0223870",
+        "CBBG-0223871",
+        "CBBG-0223872"
+      ]
+    },
+    "history_start_season": "1914-1915",
+    "school_key": "utep",
+    "source_site_counts": {
+      "home_missing_venue": 87,
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 334,
+      "neutral_missing_venue": 47,
+      "postseason_missing_venue": 3,
+      "researched_gap_rows": 334,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 87,
+      "unaccounted_gap_rows": 0,
+      "unknown_site_type": 200
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 2676
+    },
+    "status": "FAIL",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "stage2_authority_path": ".remote-implementation/successors/utep/utep-stage2-display-0001/successor-manifest.json",
+  "stage2_authority_sha256": "ab39ef9bdd1dbf11d305936824d04e4fd56e308fa98fa99016bb87d8182bedf8",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/utep-onboarding",
+  "target_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec",
+  "target_tree_sha": "ed6c6bd120590753ee767ded168de810a7676b7a",
+  "tracked_mutation_proof": {
+    "after_head_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec",
+    "after_status": "",
+    "after_tree_sha": "ed6c6bd120590753ee767ded168de810a7676b7a",
+    "before_head_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec",
+    "before_status": "",
+    "before_tree_sha": "ed6c6bd120590753ee767ded168de810a7676b7a",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
