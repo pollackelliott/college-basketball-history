@@ -1,0 +1,111 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "2379bac2778d34ea0aad39f4bc8dea135ad7b434714f08a2e0be4e97630c282c",
+    "implementation-stage2-status.json": "23c3d7dcf65e91ffc2daf2aa21b47947b53f5701dd45a4f665c50a627a7d736d",
+    "plan.json": "02e5586f01c6cd4f4c8d8c3b21da69bdcbd6db5c9f61c719c2e62151ad4104e1",
+    "review.csv": "5ca1d774c69a6167767e2d8adee154b8b1ae90be8f1ae088a7b0d6bfa5e83626",
+    "review.md": "ed7915f0cd7f30e1dc617c6b2d23f2d3d05cfb77d641729509016aebfdb7cd6b"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "2379bac2778d34ea0aad39f4bc8dea135ad7b434714f08a2e0be4e97630c282c",
+    "implementation-stage2-status.json": "2537daffc3f84150274317a34ae9aca480db7fffb53f9034e232bcf7f84c0f2d",
+    "plan.json": "3abbcf96911249ae3a9adbf9b3c98d2779ed1791ed5dcb713218777ea49c02ab",
+    "review.csv": "5ca1d774c69a6167767e2d8adee154b8b1ae90be8f1ae088a7b0d6bfa5e83626",
+    "review.md": "2b92bda640269e98159e7ddd0dc7a38cab57e91160f79457082566747a97d578"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "2379bac2778d34ea0aad39f4bc8dea135ad7b434714f08a2e0be4e97630c282c",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "correction_site_patch": 4
+    },
+    "decision_count": 4,
+    "decision_fields": {
+      "site_metadata": 4
+    },
+    "site_or_han_review_decision_ids": [
+      "CORRECTION-SITE-NM-1928-29-0018-CBBG-0222764",
+      "CORRECTION-SITE-NM-1942-43-0014-CBBG-0222961",
+      "CORRECTION-SITE-NM-1942-43-0015-CBBG-0222962",
+      "CORRECTION-SITE-NM-1946-47-0003-CBBG-0223003"
+    ],
+    "warning_count": 4
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 4,
+      "topology": "preflight_warnings"
+    },
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 4,
+      "topology": "site_or_han_review_population"
+    }
+  ],
+  "command_exit_code": 0,
+  "correction_integration_freeze_path": ".remote-implementation/payloads/new-mexico/new-mexico-utep-locality-census-0001/integration-freeze.json",
+  "correction_integration_freeze_sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d",
+  "correction_origin_main_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "new-mexico"
+  ],
+  "phase0_protected_main_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "phase0_successor_path": null,
+  "phase0_successor_sha256": null,
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "correction_site_patch": 4
+    },
+    "decision_count": 4,
+    "decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 2891,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/new-mexico/plan.json",
+    "review_path": ".onboarding/new-mexico/review.csv",
+    "warning_count": 4
+  },
+  "protected_main_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "request_id": "new-mexico-utep-locality-census-0001",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "f11f5749acad5a2e712a0e35a598b4d0f436dee7bde750f778d518f5028de2e1",
+  "stage2_current_main_refresh_successor_path": null,
+  "stage2_current_main_refresh_successor_sha256": null,
+  "stage2_current_main_refresh_verification_path": null,
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_authority_kind": "POST_PUBLICATION_CORRECTION",
+  "target_branch": "data/new-mexico-correction",
+  "target_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+  "target_tree_sha": "2dd9e9ea13af38e69a403f3e690a9bbf827fb654",
+  "tracked_mutation_proof": {
+    "after_head_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+    "after_status": "",
+    "after_tree_sha": "2dd9e9ea13af38e69a403f3e690a9bbf827fb654",
+    "before_head_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+    "before_status": "",
+    "before_tree_sha": "2dd9e9ea13af38e69a403f3e690a9bbf827fb654",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
