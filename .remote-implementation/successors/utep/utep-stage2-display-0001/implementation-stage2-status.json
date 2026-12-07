@@ -1,0 +1,45 @@
+{
+  "branch": "remote-stage2-census/utep-f53c3ec2d9d7",
+  "capability_census": {
+    "path": ".onboarding/utep/implementation-stage2-capability-census.json",
+    "status": "CENSUS_CAPTURED",
+    "topology_group_count": 3
+  },
+  "head_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec",
+  "integration_base_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "integration_semantic_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "next_action": "Review the durable capability census, complete the bounded deterministic/adversarial review and supported historical recommendations, then write one compact recommendation map and rerun this command with --map <path>. Do not merge the first generic tooling repair until the complete currently detected repair scope is classified.",
+  "origin_main_sha_at_integration_freeze": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 108,
+    "confident_collision_groups": 1,
+    "confident_collision_source_rows": 2,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 5,
+      "conditional_discrepancy": 108,
+      "discrepancy": 106,
+      "identity": 23,
+      "publication": 1
+    },
+    "decision_count": 244,
+    "decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+    "discrepancies_to_add": 106,
+    "existing_game_matches": 1138,
+    "identity_cardinality_constraints": 24,
+    "new_canonical_games": 1515,
+    "plan_path": ".onboarding/utep/plan.json",
+    "review_path": ".onboarding/utep/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "schema_version": 1,
+  "school_key": "utep",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "CAPABILITY_CENSUS_READY"
+}
