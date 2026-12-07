@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A1_CONSOLIDATED_OWNER_DECISION_PACKET",
+  "checkpoint": "0069",
+  "status": "AWAITING_OWNER_HISTORICAL_DISPOSITION",
+  "binding": {
+    "parent_checkpoint": "0068",
+    "parent_commit": "aaa7bdd5a04f8c464ef576e7a74eb70edc737512",
+    "parent_path": "research/fresno-state-all-history-expansion/stage3a1/stage3a1-collegiate-reciprocal-review-0068",
+    "parent_zip_sha256": "781a26b8f72c3120c4377ddba56627da9ed7749483fb1aee2c4bd600085fa079",
+    "ledger_sha256": "b6373a70e2d15ad5119b353e60bbeaaa53291a6590c4a65c9c002a48803d87e4",
+    "queue_sha256": "7bc47e4fb09085e5c94a5361cb084f686019f3990fdf9220d9125df60278d9ac",
+    "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+    "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c"
+  },
+  "packet_sha256": "94bc2c35edf10fec47229f9b64f088f4a8d8a14387825cc5f42335d956680a34",
+  "packet_bytes": 127287,
+  "readme_sha256": "f9f806d72e92e885dbc69719eb67802378e91c5ada17a7e8cdeb241348c49543",
+  "group_counts": {
+    "A": 24,
+    "B": 1,
+    "C": 1,
+    "D": 3
+  },
+  "current_census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 947,
+    "new_regular_accepted": 2,
+    "cumulative_accepted": 949,
+    "home": 521,
+    "opponent_home": 427,
+    "neutral": 1,
+    "unknown": 44,
+    "new_postseason_site_classifications": 0,
+    "terminal_researched_unresolved": 15,
+    "active_han_residual": 29
+  },
+  "authoritative_working_archive": "0068",
+  "stage3a1_complete": false,
+  "stage3a2_started": false
+}

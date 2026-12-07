@@ -1,0 +1,1949 @@
+{
+  "checkpoint": "0069",
+  "kind": "FRESNO_STAGE3A1_CONSOLIDATED_OWNER_DECISION_PACKET",
+  "status": "AWAITING_OWNER_HISTORICAL_DISPOSITION",
+  "binding": {
+    "parent_checkpoint": "0068",
+    "parent_commit": "aaa7bdd5a04f8c464ef576e7a74eb70edc737512",
+    "parent_path": "research/fresno-state-all-history-expansion/stage3a1/stage3a1-collegiate-reciprocal-review-0068",
+    "parent_zip_sha256": "781a26b8f72c3120c4377ddba56627da9ed7749483fb1aee2c4bd600085fa079",
+    "ledger_sha256": "b6373a70e2d15ad5119b353e60bbeaaa53291a6590c4a65c9c002a48803d87e4",
+    "queue_sha256": "7bc47e4fb09085e5c94a5361cb084f686019f3990fdf9220d9125df60278d9ac",
+    "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+    "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c"
+  },
+  "policy": [
+    {
+      "path": "docs/stage3a-regular-season-site-research.md",
+      "lines": "213-243",
+      "authority": "bounded source hierarchy and population-level convergence"
+    },
+    {
+      "path": "docs/stage3a1-source-fanout-contract.md",
+      "lines": "139-196",
+      "authority": "terminal research accounting; preserve genuine contradictions"
+    },
+    {
+      "path": "docs/research-convergence-and-stopping.md",
+      "lines": "138-171",
+      "authority": "proportionate stopping and authoritative unknown"
+    }
+  ],
+  "scope": "Consolidation of existing evidence, not fresh independent row adjudication or acceptance; no repeated notation pass.",
+  "current_census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 947,
+    "new_regular_accepted": 2,
+    "cumulative_accepted": 949,
+    "home": 521,
+    "opponent_home": 427,
+    "neutral": 1,
+    "unknown": 44,
+    "new_postseason_site_classifications": 0,
+    "terminal_researched_unresolved": 15,
+    "active_han_residual": 29
+  },
+  "groups": {
+    "A": {
+      "title": "24 collegiate site contradictions",
+      "recommendation": "Retain UNKNOWN as terminal researched-unresolved with all contradictory assertions preserved. Neither target source nor reciprocal/canonical evidence gets universal precedence. Distinguish actual conflicting site assertions from score-only corroboration, missing coverage and inaccessible contemporary fallback. Do not alter canonical games. Reopen only upon materially decisive evidence.",
+      "counts": {
+        "san_jose_state": 15,
+        "uc_davis": 3,
+        "byu": 2,
+        "chico_state": 2,
+        "arizona_state": 1,
+        "cal_state_los_angeles": 1
+      },
+      "rows": [
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1927-28-002",
+          "season": "1927-28",
+          "opponent_key": "san-jose-state",
+          "source_literal": "San Jose State L 27-26",
+          "team_points": "26",
+          "opponent_points": "27",
+          "prior_queue_row": "FRESNO-EXP-CAND-1927-28-002,1927-28,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1927-28-002,FRESNO-EXP-CAND-1927-28-002,FRESNO-EXP-CAND-1927-28-002,1927-28,San Jose State L 27-26,San Jose State,L,L,26,27,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1927-28-002",
+            "season": "1927-28",
+            "source_literal": "San Jose State L 27-26",
+            "score": [
+              26,
+              27
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Dec. 16, 1927",
+            "reciprocal_site_literal": "H",
+            "reciprocal_score": [
+              27,
+              26
+            ],
+            "reciprocal_fresno_site": "OPPONENT_HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 219887,
+              "id": "CBBG-0219949",
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "san-jose-state"
+            },
+            "fresno_notation_candidate": "HOME",
+            "fresno_retrospective_series_site": "H",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1927-28-002",
+              "season": "1927-28",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "San Jose State",
+              "source_literal": "San Jose State L 27-26",
+              "source_site_token": "",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "H",
+              "official_series_row": "26-27",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0219949"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1927-28-002,1927-28,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1927-28-002,FRESNO-EXP-CAND-1927-28-002,FRESNO-EXP-CAND-1927-28-002,1927-28,San Jose State L 27-26,San Jose State,L,L,26,27,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1927-28-009",
+          "season": "1927-28",
+          "opponent_key": "uc-davis",
+          "source_literal": "at UC Davis W 43-19",
+          "team_points": "43",
+          "opponent_points": "19",
+          "prior_queue_row": "FRESNO-EXP-CAND-1927-28-009,1927-28,uc-davis,at UC Davis,at,UNKNOWN,REVIEW_REQUIRED,SOURCE_YEAR_BY_YEAR_AT_VS_SERIES_SITE_CONTRADICTION; 0068_RECIPROCAL_REVIEW_SCORE_MATCH_NO_SITE",
+          "ledger_row": "FRESNO-EXP-CAND-1927-28-009,FRESNO-EXP-CAND-1927-28-009,FRESNO-EXP-CAND-1927-28-009,1927-28,at UC Davis W 43-19,at UC Davis,W,W,43,19,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,UC Davis,uc-davis,UC Davis,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "collegiate-reciprocal-review-0068.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1927-28-009",
+            "season": "1927-28",
+            "source_literal": "at UC Davis W 43-19",
+            "score": [
+              43,
+              19
+            ],
+            "reciprocal_source": {
+              "url": "https://ucdavisaggies.com/sports/2026/5/19/mens-basketball-record-book.aspx",
+              "detail": "Official year-by-year scores for early seasons omit sites. 1927-28 L43-19; 1929-30 L36-32; 1938-39 W55-36. 2019-20 record book https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucdavisaggies.com/documents/2020/10/6/2019_20_MBB_Records_Book.pdf also provides score histories without usable site marks; screenshot unavailable. Exact score match does not resolve site."
+            },
+            "canonical": {
+              "id": "CBBG-0214108",
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 214046,
+              "site_type": "TEAM_A_HOME",
+              "designated_home_team_key": "fresno-state"
+            },
+            "prior_evidence": [
+              {
+                "research_game_id": "FRESNO-EXP-CAND-1927-28-009",
+                "season": "1927-28",
+                "opponent_key": "uc-davis",
+                "opponent_literal": "at UC Davis",
+                "source_literal": "at UC Davis W 43-19",
+                "source_site_token": "at",
+                "state": "UNKNOWN",
+                "issue": "SOURCE_YEAR_BY_YEAR_AT_VS_SERIES_SITE_CONTRADICTION",
+                "official_pdf_page": 69,
+                "official_series_site": "H",
+                "official_series_row": "43-19",
+                "canonical_matches": 1,
+                "canonical_game_ids": [
+                  "CBBG-0214108"
+                ]
+              }
+            ],
+            "old_queue_row": "FRESNO-EXP-CAND-1927-28-009,1927-28,uc-davis,at UC Davis,at,UNKNOWN,REVIEW_REQUIRED,SOURCE_YEAR_BY_YEAR_AT_VS_SERIES_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1927-28-009,FRESNO-EXP-CAND-1927-28-009,FRESNO-EXP-CAND-1927-28-009,1927-28,at UC Davis W 43-19,at UC Davis,W,W,43,19,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,UC Davis,uc-davis,UC Davis,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Official year-by-year scores for early seasons omit sites. 1927-28 L43-19; 1929-30 L36-32; 1938-39 W55-36. 2019-20 record book https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucdavisaggies.com/documents/2020/10/6/2019_20_MBB_Records_Book.pdf also provides score histories without usable site marks; screenshot unavailable. Exact score match does not resolve site."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1929-30-014",
+          "season": "1929-30",
+          "opponent_key": "uc-davis",
+          "source_literal": "at UC Davis W 36-32",
+          "team_points": "36",
+          "opponent_points": "32",
+          "prior_queue_row": "FRESNO-EXP-CAND-1929-30-014,1929-30,uc-davis,at UC Davis,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0068_RECIPROCAL_REVIEW_SCORE_MATCH_NO_SITE",
+          "ledger_row": "FRESNO-EXP-CAND-1929-30-014,FRESNO-EXP-CAND-1929-30-014,FRESNO-EXP-CAND-1929-30-014,1929-30,at UC Davis W 36-32,at UC Davis,W,W,36,32,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,UC Davis,uc-davis,UC Davis,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "collegiate-reciprocal-review-0068.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1929-30-014",
+            "season": "1929-30",
+            "source_literal": "at UC Davis W 36-32",
+            "score": [
+              36,
+              32
+            ],
+            "reciprocal_source": {
+              "url": "https://ucdavisaggies.com/sports/2026/5/19/mens-basketball-record-book.aspx",
+              "detail": "Official year-by-year scores for early seasons omit sites. 1927-28 L43-19; 1929-30 L36-32; 1938-39 W55-36. 2019-20 record book https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucdavisaggies.com/documents/2020/10/6/2019_20_MBB_Records_Book.pdf also provides score histories without usable site marks; screenshot unavailable. Exact score match does not resolve site."
+            },
+            "canonical": {
+              "id": "CBBG-0214142",
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 214080,
+              "site_type": "TEAM_A_HOME",
+              "designated_home_team_key": "fresno-state"
+            },
+            "prior_evidence": [
+              {
+                "research_game_id": "FRESNO-EXP-CAND-1929-30-014",
+                "season": "1929-30",
+                "opponent_key": "uc-davis",
+                "opponent_literal": "at UC Davis",
+                "source_literal": "at UC Davis W 36-32",
+                "source_site_token": "at",
+                "state": "UNKNOWN",
+                "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+                "official_pdf_page": 69,
+                "official_series_site": "A",
+                "official_series_row": "36-32",
+                "canonical_matches": 1,
+                "canonical_game_ids": [
+                  "CBBG-0214142"
+                ]
+              }
+            ],
+            "old_queue_row": "FRESNO-EXP-CAND-1929-30-014,1929-30,uc-davis,at UC Davis,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1929-30-014,FRESNO-EXP-CAND-1929-30-014,FRESNO-EXP-CAND-1929-30-014,1929-30,at UC Davis W 36-32,at UC Davis,W,W,36,32,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,UC Davis,uc-davis,UC Davis,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Official year-by-year scores for early seasons omit sites. 1927-28 L43-19; 1929-30 L36-32; 1938-39 W55-36. 2019-20 record book https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucdavisaggies.com/documents/2020/10/6/2019_20_MBB_Records_Book.pdf also provides score histories without usable site marks; screenshot unavailable. Exact score match does not resolve site."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1931-32-013",
+          "season": "1931-32",
+          "opponent_key": "san-jose-state",
+          "source_literal": "at San Jose State W 27-26",
+          "team_points": "27",
+          "opponent_points": "26",
+          "prior_queue_row": "FRESNO-EXP-CAND-1931-32-013,1931-32,san-jose-state,at San Jose State,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1931-32-013,FRESNO-EXP-CAND-1931-32-013,FRESNO-EXP-CAND-1931-32-013,1931-32,at San Jose State W 27-26,at San Jose State,W,W,27,26,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1931-32-013",
+            "season": "1931-32",
+            "source_literal": "at San Jose State W 27-26",
+            "score": [
+              27,
+              26
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Feb. 20, 1932",
+            "reciprocal_site_literal": "A",
+            "reciprocal_score": [
+              26,
+              27
+            ],
+            "reciprocal_fresno_site": "HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 219956,
+              "id": "CBBG-0220018",
+              "site_type": "TEAM_A_HOME",
+              "designated_home_team_key": "fresno-state"
+            },
+            "fresno_notation_candidate": "OPPONENT_HOME",
+            "fresno_retrospective_series_site": "A",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1931-32-013",
+              "season": "1931-32",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "at San Jose State",
+              "source_literal": "at San Jose State W 27-26",
+              "source_site_token": "at",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "A",
+              "official_series_row": "27-26",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220018"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1931-32-013,1931-32,san-jose-state,at San Jose State,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1931-32-013,FRESNO-EXP-CAND-1931-32-013,FRESNO-EXP-CAND-1931-32-013,1931-32,at San Jose State W 27-26,at San Jose State,W,W,27,26,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1933-34-001",
+          "season": "1933-34",
+          "opponent_key": "san-jose-state",
+          "source_literal": "San Jose State L 51-13",
+          "team_points": "13",
+          "opponent_points": "51",
+          "prior_queue_row": "FRESNO-EXP-CAND-1933-34-001,1933-34,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1933-34-001,FRESNO-EXP-CAND-1933-34-001,FRESNO-EXP-CAND-1933-34-001,1933-34,San Jose State L 51-13,San Jose State,L,L,13,51,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1933-34-001",
+            "season": "1933-34",
+            "source_literal": "San Jose State L 51-13",
+            "score": [
+              13,
+              51
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Feb. 16, 1934",
+            "reciprocal_site_literal": "H",
+            "reciprocal_score": [
+              51,
+              13
+            ],
+            "reciprocal_fresno_site": "OPPONENT_HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 219982,
+              "id": "CBBG-0220044",
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "san-jose-state"
+            },
+            "fresno_notation_candidate": null,
+            "fresno_retrospective_series_site": "H",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1933-34-001",
+              "season": "1933-34",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "San Jose State",
+              "source_literal": "San Jose State L 51-13",
+              "source_site_token": "",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "H",
+              "official_series_row": "13-51",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220044"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1933-34-001,1933-34,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1933-34-001,FRESNO-EXP-CAND-1933-34-001,FRESNO-EXP-CAND-1933-34-001,1933-34,San Jose State L 51-13,San Jose State,L,L,13,51,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1934-35-017",
+          "season": "1934-35",
+          "opponent_key": "san-jose-state",
+          "source_literal": "at San Jose State W 35-33",
+          "team_points": "35",
+          "opponent_points": "33",
+          "prior_queue_row": "FRESNO-EXP-CAND-1934-35-017,1934-35,san-jose-state,at San Jose State,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1934-35-017,FRESNO-EXP-CAND-1934-35-017,FRESNO-EXP-CAND-1934-35-017,1934-35,at San Jose State W 35-33,at San Jose State,W,W,35,33,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1934-35-017",
+            "season": "1934-35",
+            "source_literal": "at San Jose State W 35-33",
+            "score": [
+              35,
+              33
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Feb. 15, 1935",
+            "reciprocal_site_literal": "A",
+            "reciprocal_score": [
+              33,
+              35
+            ],
+            "reciprocal_fresno_site": "HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 219993,
+              "id": "CBBG-0220055",
+              "site_type": "TEAM_A_HOME",
+              "designated_home_team_key": "fresno-state"
+            },
+            "fresno_notation_candidate": "OPPONENT_HOME",
+            "fresno_retrospective_series_site": "A",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1934-35-017",
+              "season": "1934-35",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "at San Jose State",
+              "source_literal": "at San Jose State W 35-33",
+              "source_site_token": "at",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "A",
+              "official_series_row": "35-33",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220055"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1934-35-017,1934-35,san-jose-state,at San Jose State,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1934-35-017,FRESNO-EXP-CAND-1934-35-017,FRESNO-EXP-CAND-1934-35-017,1934-35,at San Jose State W 35-33,at San Jose State,W,W,35,33,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1934-35-018",
+          "season": "1934-35",
+          "opponent_key": "san-jose-state",
+          "source_literal": "at San Jose State L 39-37",
+          "team_points": "37",
+          "opponent_points": "39",
+          "prior_queue_row": "FRESNO-EXP-CAND-1934-35-018,1934-35,san-jose-state,at San Jose State,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1934-35-018,FRESNO-EXP-CAND-1934-35-018,FRESNO-EXP-CAND-1934-35-018,1934-35,at San Jose State L 39-37,at San Jose State,L,L,37,39,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1934-35-018",
+            "season": "1934-35",
+            "source_literal": "at San Jose State L 39-37",
+            "score": [
+              37,
+              39
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Feb. 16, 1935",
+            "reciprocal_site_literal": "A",
+            "reciprocal_score": [
+              39,
+              37
+            ],
+            "reciprocal_fresno_site": "HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 219994,
+              "id": "CBBG-0220056",
+              "site_type": "TEAM_A_HOME",
+              "designated_home_team_key": "fresno-state"
+            },
+            "fresno_notation_candidate": "OPPONENT_HOME",
+            "fresno_retrospective_series_site": "A",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1934-35-018",
+              "season": "1934-35",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "at San Jose State",
+              "source_literal": "at San Jose State L 39-37",
+              "source_site_token": "at",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "A",
+              "official_series_row": "37-39",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220056"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1934-35-018,1934-35,san-jose-state,at San Jose State,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1934-35-018,FRESNO-EXP-CAND-1934-35-018,FRESNO-EXP-CAND-1934-35-018,1934-35,at San Jose State L 39-37,at San Jose State,L,L,37,39,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1936-37-003",
+          "season": "1936-37",
+          "opponent_key": "byu",
+          "source_literal": "at BYU L 38-30",
+          "team_points": "30",
+          "opponent_points": "38",
+          "prior_queue_row": "FRESNO-EXP-CAND-1936-37-003,1936-37,byu,at BYU,at,UNKNOWN,REVIEW_REQUIRED,0053:CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0068_RECIPROCAL_REVIEW_EXACT_CONFLICT",
+          "ledger_row": "FRESNO-EXP-CAND-1936-37-003,FRESNO-EXP-CAND-1936-37-003,FRESNO-EXP-CAND-1936-37-003,1936-37,at BYU L 38-30,at BYU,L,L,30,38,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,BYU,byu,BYU,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "collegiate-reciprocal-review-0068.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1936-37-003",
+            "season": "1936-37",
+            "source_literal": "at BYU L 38-30",
+            "score": [
+              30,
+              38
+            ],
+            "reciprocal_source": {
+              "url": "https://storage.googleapis.com/byucougars-prod/2023/08/07/7a3Kzgd3ybJtMvRE5pE8ChlGQL8G3vNzqvvun2tQ.pdf#page=69",
+              "detail": "Historical results printed p67 1936-37: A 38 Fresno State 30; A 45 Fresno State 44. Explicit location column. Both support Fresno HOME, consistent with canonical, contrary to Fresno at and retrospective A. Screenshot unavailable; extracted table inspected. No decisive independent contemporary evidence retrieved."
+            },
+            "canonical": {
+              "id": "CBBG-0107083",
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 107021,
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "fresno-state"
+            },
+            "prior_evidence": [
+              {
+                "research_game_id": "FRESNO-EXP-CAND-1936-37-003",
+                "season": "1936-37",
+                "opponent_key": "byu",
+                "source_literal": "at BYU L 38-30",
+                "source_site_token": "at",
+                "reason": "CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+                "guide_exact_match_count": 1,
+                "guide_matched_row": {
+                  "guide_heading": "BRIGHAM YOUNG (BYU)",
+                  "accepted_opponent_key": "byu",
+                  "pdf_page_1based": 61,
+                  "guide_date_literal": "1936-37",
+                  "date_format": "SEASON_ONLY",
+                  "season_start_year": 1936,
+                  "winner_literal": "BYU",
+                  "guide_result_from_fresno_view": "L",
+                  "guide_score_literal": "30-38",
+                  "fresno_points": "30",
+                  "opponent_points": "38",
+                  "guide_site_literal": "A",
+                  "guide_site_code": "A"
+                },
+                "canonical_exact_match_count": 1,
+                "canonical_ids": [
+                  "CBBG-0107083"
+                ],
+                "source_state": "UNKNOWN",
+                "resolution": "PRESERVED_UNCLASSIFIED",
+                "next_opponent_source_path": "NOT_ATTEMPTED_IN_THIS_TRANCHE"
+              }
+            ],
+            "old_queue_row": "FRESNO-EXP-CAND-1936-37-003,1936-37,byu,at BYU,at,UNKNOWN,REVIEW_REQUIRED,0053:CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1936-37-003,FRESNO-EXP-CAND-1936-37-003,FRESNO-EXP-CAND-1936-37-003,1936-37,at BYU L 38-30,at BYU,L,L,30,38,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,BYU,byu,BYU,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Historical results printed p67 1936-37: A 38 Fresno State 30; A 45 Fresno State 44. Explicit location column. Both support Fresno HOME, consistent with canonical, contrary to Fresno at and retrospective A. Screenshot unavailable; extracted table inspected. No decisive independent contemporary evidence retrieved."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1936-37-004",
+          "season": "1936-37",
+          "opponent_key": "byu",
+          "source_literal": "at BYU L 45-44",
+          "team_points": "44",
+          "opponent_points": "45",
+          "prior_queue_row": "FRESNO-EXP-CAND-1936-37-004,1936-37,byu,at BYU,at,UNKNOWN,REVIEW_REQUIRED,0053:CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0068_RECIPROCAL_REVIEW_EXACT_CONFLICT",
+          "ledger_row": "FRESNO-EXP-CAND-1936-37-004,FRESNO-EXP-CAND-1936-37-004,FRESNO-EXP-CAND-1936-37-004,1936-37,at BYU L 45-44,at BYU,L,L,44,45,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,BYU,byu,BYU,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "collegiate-reciprocal-review-0068.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1936-37-004",
+            "season": "1936-37",
+            "source_literal": "at BYU L 45-44",
+            "score": [
+              44,
+              45
+            ],
+            "reciprocal_source": {
+              "url": "https://storage.googleapis.com/byucougars-prod/2023/08/07/7a3Kzgd3ybJtMvRE5pE8ChlGQL8G3vNzqvvun2tQ.pdf#page=69",
+              "detail": "Historical results printed p67 1936-37: A 38 Fresno State 30; A 45 Fresno State 44. Explicit location column. Both support Fresno HOME, consistent with canonical, contrary to Fresno at and retrospective A. Screenshot unavailable; extracted table inspected. No decisive independent contemporary evidence retrieved."
+            },
+            "canonical": {
+              "id": "CBBG-0107084",
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 107022,
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "fresno-state"
+            },
+            "prior_evidence": [
+              {
+                "research_game_id": "FRESNO-EXP-CAND-1936-37-004",
+                "season": "1936-37",
+                "opponent_key": "byu",
+                "source_literal": "at BYU L 45-44",
+                "source_site_token": "at",
+                "reason": "CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+                "guide_exact_match_count": 1,
+                "guide_matched_row": {
+                  "guide_heading": "BRIGHAM YOUNG (BYU)",
+                  "accepted_opponent_key": "byu",
+                  "pdf_page_1based": 61,
+                  "guide_date_literal": "1936-37",
+                  "date_format": "SEASON_ONLY",
+                  "season_start_year": 1936,
+                  "winner_literal": "BYU",
+                  "guide_result_from_fresno_view": "L",
+                  "guide_score_literal": "44-45",
+                  "fresno_points": "44",
+                  "opponent_points": "45",
+                  "guide_site_literal": "A",
+                  "guide_site_code": "A"
+                },
+                "canonical_exact_match_count": 1,
+                "canonical_ids": [
+                  "CBBG-0107084"
+                ],
+                "source_state": "UNKNOWN",
+                "resolution": "PRESERVED_UNCLASSIFIED",
+                "next_opponent_source_path": "NOT_ATTEMPTED_IN_THIS_TRANCHE"
+              }
+            ],
+            "old_queue_row": "FRESNO-EXP-CAND-1936-37-004,1936-37,byu,at BYU,at,UNKNOWN,REVIEW_REQUIRED,0053:CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1936-37-004,FRESNO-EXP-CAND-1936-37-004,FRESNO-EXP-CAND-1936-37-004,1936-37,at BYU L 45-44,at BYU,L,L,44,45,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,BYU,byu,BYU,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Historical results printed p67 1936-37: A 38 Fresno State 30; A 45 Fresno State 44. Explicit location column. Both support Fresno HOME, consistent with canonical, contrary to Fresno at and retrospective A. Screenshot unavailable; extracted table inspected. No decisive independent contemporary evidence retrieved."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1938-39-014",
+          "season": "1938-39",
+          "opponent_key": "uc-davis",
+          "source_literal": "at UC Davis L 55-36",
+          "team_points": "36",
+          "opponent_points": "55",
+          "prior_queue_row": "FRESNO-EXP-CAND-1938-39-014,1938-39,uc-davis,at UC Davis,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0068_RECIPROCAL_REVIEW_SCORE_MATCH_NO_SITE",
+          "ledger_row": "FRESNO-EXP-CAND-1938-39-014,FRESNO-EXP-CAND-1938-39-014,FRESNO-EXP-CAND-1938-39-014,1938-39,at UC Davis L 55-36,at UC Davis,L,L,36,55,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,UC Davis,uc-davis,UC Davis,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "collegiate-reciprocal-review-0068.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1938-39-014",
+            "season": "1938-39",
+            "source_literal": "at UC Davis L 55-36",
+            "score": [
+              36,
+              55
+            ],
+            "reciprocal_source": {
+              "url": "https://ucdavisaggies.com/sports/2026/5/19/mens-basketball-record-book.aspx",
+              "detail": "Official year-by-year scores for early seasons omit sites. 1927-28 L43-19; 1929-30 L36-32; 1938-39 W55-36. 2019-20 record book https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucdavisaggies.com/documents/2020/10/6/2019_20_MBB_Records_Book.pdf also provides score histories without usable site marks; screenshot unavailable. Exact score match does not resolve site."
+            },
+            "canonical": {
+              "id": "CBBG-0214310",
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 214248,
+              "site_type": "TEAM_A_HOME",
+              "designated_home_team_key": "fresno-state"
+            },
+            "prior_evidence": [
+              {
+                "research_game_id": "FRESNO-EXP-CAND-1938-39-014",
+                "season": "1938-39",
+                "opponent_key": "uc-davis",
+                "opponent_literal": "at UC Davis",
+                "source_literal": "at UC Davis L 55-36",
+                "source_site_token": "at",
+                "state": "UNKNOWN",
+                "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+                "official_pdf_page": 70,
+                "official_series_site": "A",
+                "official_series_row": "36-55",
+                "canonical_matches": 1,
+                "canonical_game_ids": [
+                  "CBBG-0214310"
+                ]
+              }
+            ],
+            "old_queue_row": "FRESNO-EXP-CAND-1938-39-014,1938-39,uc-davis,at UC Davis,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1938-39-014,FRESNO-EXP-CAND-1938-39-014,FRESNO-EXP-CAND-1938-39-014,1938-39,at UC Davis L 55-36,at UC Davis,L,L,36,55,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,UC Davis,uc-davis,UC Davis,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Official year-by-year scores for early seasons omit sites. 1927-28 L43-19; 1929-30 L36-32; 1938-39 W55-36. 2019-20 record book https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucdavisaggies.com/documents/2020/10/6/2019_20_MBB_Records_Book.pdf also provides score histories without usable site marks; screenshot unavailable. Exact score match does not resolve site."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1940-41-014",
+          "season": "1940-41",
+          "opponent_key": "san-jose-state",
+          "source_literal": "San Jose State L 56-38",
+          "team_points": "38",
+          "opponent_points": "56",
+          "prior_queue_row": "FRESNO-EXP-CAND-1940-41-014,1940-41,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1940-41-014,FRESNO-EXP-CAND-1940-41-014,FRESNO-EXP-CAND-1940-41-014,1940-41,San Jose State L 56-38,San Jose State,L,L,38,56,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1940-41-014",
+            "season": "1940-41",
+            "source_literal": "San Jose State L 56-38",
+            "score": [
+              38,
+              56
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Feb. 1, 1941",
+            "reciprocal_site_literal": "H",
+            "reciprocal_score": [
+              56,
+              38
+            ],
+            "reciprocal_fresno_site": "OPPONENT_HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 220090,
+              "id": "CBBG-0220152",
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "san-jose-state"
+            },
+            "fresno_notation_candidate": "HOME",
+            "fresno_retrospective_series_site": "H",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1940-41-014",
+              "season": "1940-41",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "San Jose State",
+              "source_literal": "San Jose State L 56-38",
+              "source_site_token": "",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "H",
+              "official_series_row": "38-56",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220152"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1940-41-014,1940-41,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1940-41-014,FRESNO-EXP-CAND-1940-41-014,FRESNO-EXP-CAND-1940-41-014,1940-41,San Jose State L 56-38,San Jose State,L,L,38,56,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1940-41-015",
+          "season": "1940-41",
+          "opponent_key": "san-jose-state",
+          "source_literal": "San Jose State L 39-27",
+          "team_points": "27",
+          "opponent_points": "39",
+          "prior_queue_row": "FRESNO-EXP-CAND-1940-41-015,1940-41,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1940-41-015,FRESNO-EXP-CAND-1940-41-015,FRESNO-EXP-CAND-1940-41-015,1940-41,San Jose State L 39-27,San Jose State,L,L,27,39,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1940-41-015",
+            "season": "1940-41",
+            "source_literal": "San Jose State L 39-27",
+            "score": [
+              27,
+              39
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Jan. 31, 1941",
+            "reciprocal_site_literal": "H",
+            "reciprocal_score": [
+              39,
+              27
+            ],
+            "reciprocal_fresno_site": "OPPONENT_HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 220089,
+              "id": "CBBG-0220151",
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "san-jose-state"
+            },
+            "fresno_notation_candidate": "HOME",
+            "fresno_retrospective_series_site": "H",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1940-41-015",
+              "season": "1940-41",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "San Jose State",
+              "source_literal": "San Jose State L 39-27",
+              "source_site_token": "",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "H",
+              "official_series_row": "27-39",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220151"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1940-41-015,1940-41,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1940-41-015,FRESNO-EXP-CAND-1940-41-015,FRESNO-EXP-CAND-1940-41-015,1940-41,San Jose State L 39-27,San Jose State,L,L,27,39,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1941-42-011",
+          "season": "1941-42",
+          "opponent_key": "san-jose-state",
+          "source_literal": "San Jose State L 51-47",
+          "team_points": "47",
+          "opponent_points": "51",
+          "prior_queue_row": "FRESNO-EXP-CAND-1941-42-011,1941-42,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1941-42-011,FRESNO-EXP-CAND-1941-42-011,FRESNO-EXP-CAND-1941-42-011,1941-42,San Jose State L 51-47,San Jose State,L,L,47,51,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1941-42-011",
+            "season": "1941-42",
+            "source_literal": "San Jose State L 51-47",
+            "score": [
+              47,
+              51
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "1941-42",
+            "reciprocal_site_literal": "H",
+            "reciprocal_score": [
+              51,
+              47
+            ],
+            "reciprocal_fresno_site": "OPPONENT_HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 220117,
+              "id": "CBBG-0220179",
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "san-jose-state"
+            },
+            "fresno_notation_candidate": "HOME",
+            "fresno_retrospective_series_site": "H",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1941-42-011",
+              "season": "1941-42",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "San Jose State",
+              "source_literal": "San Jose State L 51-47",
+              "source_site_token": "",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "H",
+              "official_series_row": "47-51",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220179"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1941-42-011,1941-42,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1941-42-011,FRESNO-EXP-CAND-1941-42-011,FRESNO-EXP-CAND-1941-42-011,1941-42,San Jose State L 51-47,San Jose State,L,L,47,51,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1941-42-012",
+          "season": "1941-42",
+          "opponent_key": "san-jose-state",
+          "source_literal": "San Jose State W 41-28",
+          "team_points": "41",
+          "opponent_points": "28",
+          "prior_queue_row": "FRESNO-EXP-CAND-1941-42-012,1941-42,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1941-42-012,FRESNO-EXP-CAND-1941-42-012,FRESNO-EXP-CAND-1941-42-012,1941-42,San Jose State W 41-28,San Jose State,W,W,41,28,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1941-42-012",
+            "season": "1941-42",
+            "source_literal": "San Jose State W 41-28",
+            "score": [
+              41,
+              28
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "1941-42",
+            "reciprocal_site_literal": "H",
+            "reciprocal_score": [
+              28,
+              41
+            ],
+            "reciprocal_fresno_site": "OPPONENT_HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 220118,
+              "id": "CBBG-0220180",
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "san-jose-state"
+            },
+            "fresno_notation_candidate": "HOME",
+            "fresno_retrospective_series_site": "H",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1941-42-012",
+              "season": "1941-42",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "San Jose State",
+              "source_literal": "San Jose State W 41-28",
+              "source_site_token": "",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "H",
+              "official_series_row": "41-28",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220180"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1941-42-012,1941-42,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1941-42-012,FRESNO-EXP-CAND-1941-42-012,FRESNO-EXP-CAND-1941-42-012,1941-42,San Jose State W 41-28,San Jose State,W,W,41,28,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1945-46-015",
+          "season": "1945-46",
+          "opponent_key": "san-jose-state",
+          "source_literal": "at San Jose State L 43-35",
+          "team_points": "35",
+          "opponent_points": "43",
+          "prior_queue_row": "FRESNO-EXP-CAND-1945-46-015,1945-46,san-jose-state,at San Jose State,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1945-46-015,FRESNO-EXP-CAND-1945-46-015,FRESNO-EXP-CAND-1945-46-015,1945-46,at San Jose State L 43-35,at San Jose State,L,L,35,43,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1945-46-015",
+            "season": "1945-46",
+            "source_literal": "at San Jose State L 43-35",
+            "score": [
+              35,
+              43
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Feb. 1, 1946",
+            "reciprocal_site_literal": "A",
+            "reciprocal_score": [
+              43,
+              35
+            ],
+            "reciprocal_fresno_site": "HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 220196,
+              "id": "CBBG-0220258",
+              "site_type": "TEAM_A_HOME",
+              "designated_home_team_key": "fresno-state"
+            },
+            "fresno_notation_candidate": "OPPONENT_HOME",
+            "fresno_retrospective_series_site": "A",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1945-46-015",
+              "season": "1945-46",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "at San Jose State",
+              "source_literal": "at San Jose State L 43-35",
+              "source_site_token": "at",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "A",
+              "official_series_row": "35-43",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220258"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1945-46-015,1945-46,san-jose-state,at San Jose State,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1945-46-015,FRESNO-EXP-CAND-1945-46-015,FRESNO-EXP-CAND-1945-46-015,1945-46,at San Jose State L 43-35,at San Jose State,L,L,35,43,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1945-46-016",
+          "season": "1945-46",
+          "opponent_key": "san-jose-state",
+          "source_literal": "at San Jose State W 46-45",
+          "team_points": "46",
+          "opponent_points": "45",
+          "prior_queue_row": "FRESNO-EXP-CAND-1945-46-016,1945-46,san-jose-state,at San Jose State,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1945-46-016,FRESNO-EXP-CAND-1945-46-016,FRESNO-EXP-CAND-1945-46-016,1945-46,at San Jose State W 46-45,at San Jose State,W,W,46,45,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1945-46-016",
+            "season": "1945-46",
+            "source_literal": "at San Jose State W 46-45",
+            "score": [
+              46,
+              45
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Feb. 2, 1946",
+            "reciprocal_site_literal": "A",
+            "reciprocal_score": [
+              45,
+              46
+            ],
+            "reciprocal_fresno_site": "HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 220197,
+              "id": "CBBG-0220259",
+              "site_type": "TEAM_A_HOME",
+              "designated_home_team_key": "fresno-state"
+            },
+            "fresno_notation_candidate": "OPPONENT_HOME",
+            "fresno_retrospective_series_site": "A",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1945-46-016",
+              "season": "1945-46",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "at San Jose State",
+              "source_literal": "at San Jose State W 46-45",
+              "source_site_token": "at",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "A",
+              "official_series_row": "46-45",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220259"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1945-46-016,1945-46,san-jose-state,at San Jose State,at,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1945-46-016,FRESNO-EXP-CAND-1945-46-016,FRESNO-EXP-CAND-1945-46-016,1945-46,at San Jose State W 46-45,at San Jose State,W,W,46,45,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1945-46-019",
+          "season": "1945-46",
+          "opponent_key": "san-jose-state",
+          "source_literal": "San Jose State L 57-40",
+          "team_points": "40",
+          "opponent_points": "57",
+          "prior_queue_row": "FRESNO-EXP-CAND-1945-46-019,1945-46,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1945-46-019,FRESNO-EXP-CAND-1945-46-019,FRESNO-EXP-CAND-1945-46-019,1945-46,San Jose State L 57-40,San Jose State,L,L,40,57,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1945-46-019",
+            "season": "1945-46",
+            "source_literal": "San Jose State L 57-40",
+            "score": [
+              40,
+              57
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Feb. 15, 1946",
+            "reciprocal_site_literal": "H",
+            "reciprocal_score": [
+              57,
+              40
+            ],
+            "reciprocal_fresno_site": "OPPONENT_HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 220203,
+              "id": "CBBG-0220265",
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "san-jose-state"
+            },
+            "fresno_notation_candidate": "HOME",
+            "fresno_retrospective_series_site": "H",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1945-46-019",
+              "season": "1945-46",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "San Jose State",
+              "source_literal": "San Jose State L 57-40",
+              "source_site_token": "",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "H",
+              "official_series_row": "40-57",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220265"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1945-46-019,1945-46,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1945-46-019,FRESNO-EXP-CAND-1945-46-019,FRESNO-EXP-CAND-1945-46-019,1945-46,San Jose State L 57-40,San Jose State,L,L,40,57,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1945-46-020",
+          "season": "1945-46",
+          "opponent_key": "san-jose-state",
+          "source_literal": "San Jose State L 55-35",
+          "team_points": "35",
+          "opponent_points": "55",
+          "prior_queue_row": "FRESNO-EXP-CAND-1945-46-020,1945-46,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1945-46-020,FRESNO-EXP-CAND-1945-46-020,FRESNO-EXP-CAND-1945-46-020,1945-46,San Jose State L 55-35,San Jose State,L,L,35,55,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1945-46-020",
+            "season": "1945-46",
+            "source_literal": "San Jose State L 55-35",
+            "score": [
+              35,
+              55
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Feb. 16, 1946",
+            "reciprocal_site_literal": "H",
+            "reciprocal_score": [
+              55,
+              35
+            ],
+            "reciprocal_fresno_site": "OPPONENT_HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 220204,
+              "id": "CBBG-0220266",
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "san-jose-state"
+            },
+            "fresno_notation_candidate": "HOME",
+            "fresno_retrospective_series_site": "H",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1945-46-020",
+              "season": "1945-46",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "San Jose State",
+              "source_literal": "San Jose State L 55-35",
+              "source_site_token": "",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "H",
+              "official_series_row": "35-55",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220266"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1945-46-020,1945-46,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1945-46-020,FRESNO-EXP-CAND-1945-46-020,FRESNO-EXP-CAND-1945-46-020,1945-46,San Jose State L 55-35,San Jose State,L,L,35,55,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1946-47-015",
+          "season": "1946-47",
+          "opponent_key": "san-jose-state",
+          "source_literal": "San Jose State L 49-31",
+          "team_points": "31",
+          "opponent_points": "49",
+          "prior_queue_row": "FRESNO-EXP-CAND-1946-47-015,1946-47,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1946-47-015,FRESNO-EXP-CAND-1946-47-015,FRESNO-EXP-CAND-1946-47-015,1946-47,San Jose State L 49-31,San Jose State,L,L,31,49,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1946-47-015",
+            "season": "1946-47",
+            "source_literal": "San Jose State L 49-31",
+            "score": [
+              31,
+              49
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Feb. 8, 1947",
+            "reciprocal_site_literal": "H",
+            "reciprocal_score": [
+              49,
+              31
+            ],
+            "reciprocal_fresno_site": "OPPONENT_HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 220224,
+              "id": "CBBG-0220286",
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "san-jose-state"
+            },
+            "fresno_notation_candidate": "HOME",
+            "fresno_retrospective_series_site": "H",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1946-47-015",
+              "season": "1946-47",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "San Jose State",
+              "source_literal": "San Jose State L 49-31",
+              "source_site_token": "",
+              "state": "UNKNOWN",
+              "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+              "official_pdf_page": 68,
+              "official_series_site": "H",
+              "official_series_row": "31-49",
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220286"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1946-47-015,1946-47,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1946-47-015,FRESNO-EXP-CAND-1946-47-015,FRESNO-EXP-CAND-1946-47-015,1946-47,San Jose State L 49-31,San Jose State,L,L,31,49,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1948-49-002",
+          "season": "1948-49",
+          "opponent_key": "chico-state",
+          "source_literal": "at Chico State W 43-31",
+          "team_points": "43",
+          "opponent_points": "31",
+          "prior_queue_row": "FRESNO-EXP-CAND-1948-49-002,1948-49,chico-state,at Chico State,at,UNKNOWN,REVIEW_REQUIRED,0054:TOKEN_CONFLICT; 0068_RECIPROCAL_REVIEW_NO_EXACT_SITE_SUPPORT",
+          "ledger_row": "FRESNO-EXP-CAND-1948-49-002,FRESNO-EXP-CAND-1948-49-002,FRESNO-EXP-CAND-1948-49-002,1948-49,at Chico State W 43-31,at Chico State,W,W,43,31,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Chico State,chico-state,Chico State,No,RESOLVED,EXACT_ACCEPTED_PUBLISHED_FRESNO_SOURCE_LABEL,UNKNOWN",
+          "evidence_members": [
+            "collegiate-reciprocal-review-0068.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1948-49-002",
+            "season": "1948-49",
+            "source_literal": "at Chico State W 43-31",
+            "score": [
+              43,
+              31
+            ],
+            "reciprocal_source": {
+              "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/chicowildcats.com/documents/2024/11/13/FINAL_2024-25_MBB_Record_Book__rhoskin_csuchico.edu_.pdf",
+              "detail": "Official nonconference series lists only 1974 and 1976 Fresno games. 1948-49 matches absent; screenshot unavailable. Fresno own guide series H vs at remains contradictory."
+            },
+            "canonical": null,
+            "prior_evidence": [
+              {
+                "research_game_id": "FRESNO-EXP-CAND-1948-49-002",
+                "season": "1948-49",
+                "opponent_key": "chico-state",
+                "source_literal": "at Chico State W 43-31",
+                "site_token": "at",
+                "reason": "TOKEN_CONFLICT",
+                "guide_matches": [
+                  {
+                    "heading": "CHICO STATE",
+                    "opponent_key": "chico-state",
+                    "pdf_page_1based": 72,
+                    "date_literal": "1948-49",
+                    "season_start": 1948,
+                    "winner_literal": "Fresno State",
+                    "result": "W",
+                    "score_literal": "43-31",
+                    "fresno_points": "43",
+                    "opponent_points": "31",
+                    "site_literal": "H"
+                  }
+                ],
+                "canonical_matches": [],
+                "assertions": [],
+                "opponent_institutional_path": "NOT_ATTEMPTED"
+              }
+            ],
+            "old_queue_row": "FRESNO-EXP-CAND-1948-49-002,1948-49,chico-state,at Chico State,at,UNKNOWN,REVIEW_REQUIRED,0054:TOKEN_CONFLICT",
+            "old_ledger_row": "FRESNO-EXP-CAND-1948-49-002,FRESNO-EXP-CAND-1948-49-002,FRESNO-EXP-CAND-1948-49-002,1948-49,at Chico State W 43-31,at Chico State,W,W,43,31,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Chico State,chico-state,Chico State,No,RESOLVED,EXACT_ACCEPTED_PUBLISHED_FRESNO_SOURCE_LABEL,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Official nonconference series lists only 1974 and 1976 Fresno games. 1948-49 matches absent; screenshot unavailable. Fresno own guide series H vs at remains contradictory."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1948-49-003",
+          "season": "1948-49",
+          "opponent_key": "chico-state",
+          "source_literal": "at Chico State W 47-45",
+          "team_points": "47",
+          "opponent_points": "45",
+          "prior_queue_row": "FRESNO-EXP-CAND-1948-49-003,1948-49,chico-state,at Chico State,at,UNKNOWN,REVIEW_REQUIRED,0054:TOKEN_CONFLICT; 0068_RECIPROCAL_REVIEW_NO_EXACT_SITE_SUPPORT",
+          "ledger_row": "FRESNO-EXP-CAND-1948-49-003,FRESNO-EXP-CAND-1948-49-003,FRESNO-EXP-CAND-1948-49-003,1948-49,at Chico State W 47-45,at Chico State,W,W,47,45,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Chico State,chico-state,Chico State,No,RESOLVED,EXACT_ACCEPTED_PUBLISHED_FRESNO_SOURCE_LABEL,UNKNOWN",
+          "evidence_members": [
+            "collegiate-reciprocal-review-0068.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1948-49-003",
+            "season": "1948-49",
+            "source_literal": "at Chico State W 47-45",
+            "score": [
+              47,
+              45
+            ],
+            "reciprocal_source": {
+              "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/chicowildcats.com/documents/2024/11/13/FINAL_2024-25_MBB_Record_Book__rhoskin_csuchico.edu_.pdf",
+              "detail": "Official nonconference series lists only 1974 and 1976 Fresno games. 1948-49 matches absent; screenshot unavailable. Fresno own guide series H vs at remains contradictory."
+            },
+            "canonical": null,
+            "prior_evidence": [
+              {
+                "research_game_id": "FRESNO-EXP-CAND-1948-49-003",
+                "season": "1948-49",
+                "opponent_key": "chico-state",
+                "source_literal": "at Chico State W 47-45",
+                "site_token": "at",
+                "reason": "TOKEN_CONFLICT",
+                "guide_matches": [
+                  {
+                    "heading": "CHICO STATE",
+                    "opponent_key": "chico-state",
+                    "pdf_page_1based": 72,
+                    "date_literal": "1948-49",
+                    "season_start": 1948,
+                    "winner_literal": "Fresno State",
+                    "result": "W",
+                    "score_literal": "47-45",
+                    "fresno_points": "47",
+                    "opponent_points": "45",
+                    "site_literal": "H"
+                  }
+                ],
+                "canonical_matches": [],
+                "assertions": [],
+                "opponent_institutional_path": "NOT_ATTEMPTED"
+              }
+            ],
+            "old_queue_row": "FRESNO-EXP-CAND-1948-49-003,1948-49,chico-state,at Chico State,at,UNKNOWN,REVIEW_REQUIRED,0054:TOKEN_CONFLICT",
+            "old_ledger_row": "FRESNO-EXP-CAND-1948-49-003,FRESNO-EXP-CAND-1948-49-003,FRESNO-EXP-CAND-1948-49-003,1948-49,at Chico State W 47-45,at Chico State,W,W,47,45,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Chico State,chico-state,Chico State,No,RESOLVED,EXACT_ACCEPTED_PUBLISHED_FRESNO_SOURCE_LABEL,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Official nonconference series lists only 1974 and 1976 Fresno games. 1948-49 matches absent; screenshot unavailable. Fresno own guide series H vs at remains contradictory."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1958-59-022",
+          "season": "1958-59",
+          "opponent_key": "arizona-state",
+          "source_literal": "at Arizona State W 69-62",
+          "team_points": "69",
+          "opponent_points": "62",
+          "prior_queue_row": "FRESNO-EXP-CAND-1958-59-022,1958-59,arizona-state,at Arizona State,at,UNKNOWN,REVIEW_REQUIRED,0053:CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0068_RECIPROCAL_REVIEW_NO_EXACT_SITE_SUPPORT",
+          "ledger_row": "FRESNO-EXP-CAND-1958-59-022,FRESNO-EXP-CAND-1958-59-022,FRESNO-EXP-CAND-1958-59-022,1958-59,at Arizona State W 69-62,at Arizona State,W,W,69,62,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Arizona State,arizona-state,Arizona State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "collegiate-reciprocal-review-0068.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1958-59-022",
+            "season": "1958-59",
+            "source_literal": "at Arizona State W 69-62",
+            "score": [
+              69,
+              62
+            ],
+            "reciprocal_source": {
+              "url": "https://thesundevils.com/sun-devil-basketball-series-records",
+              "detail": "Fresno aggregate 4-3 only. Official all-time scores https://thesundevils.com/sun-devil-mens-basketball-all-time-scores currently reaches 1982-83, not 1958-59. No exact site result; preserve existing conflict."
+            },
+            "canonical": {
+              "id": "CBBG-0111509",
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 111447,
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "fresno-state"
+            },
+            "prior_evidence": [
+              {
+                "research_game_id": "FRESNO-EXP-CAND-1958-59-022",
+                "season": "1958-59",
+                "opponent_key": "arizona-state",
+                "source_literal": "at Arizona State W 69-62",
+                "source_site_token": "at",
+                "reason": "CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+                "guide_exact_match_count": 1,
+                "guide_matched_row": {
+                  "guide_heading": "ARIZONA STATE",
+                  "accepted_opponent_key": "arizona-state",
+                  "pdf_page_1based": 61,
+                  "guide_date_literal": "1958-59",
+                  "date_format": "SEASON_ONLY",
+                  "season_start_year": 1958,
+                  "winner_literal": "Fresno State",
+                  "guide_result_from_fresno_view": "W",
+                  "guide_score_literal": "69-62",
+                  "fresno_points": "69",
+                  "opponent_points": "62",
+                  "guide_site_literal": "A",
+                  "guide_site_code": "A"
+                },
+                "canonical_exact_match_count": 1,
+                "canonical_ids": [
+                  "CBBG-0111509"
+                ],
+                "source_state": "UNKNOWN",
+                "resolution": "PRESERVED_UNCLASSIFIED",
+                "next_opponent_source_path": "NOT_ATTEMPTED_IN_THIS_TRANCHE"
+              }
+            ],
+            "old_queue_row": "FRESNO-EXP-CAND-1958-59-022,1958-59,arizona-state,at Arizona State,at,UNKNOWN,REVIEW_REQUIRED,0053:CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+            "old_ledger_row": "FRESNO-EXP-CAND-1958-59-022,FRESNO-EXP-CAND-1958-59-022,FRESNO-EXP-CAND-1958-59-022,1958-59,at Arizona State W 69-62,at Arizona State,W,W,69,62,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Arizona State,arizona-state,Arizona State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Fresno aggregate 4-3 only. Official all-time scores https://thesundevils.com/sun-devil-mens-basketball-all-time-scores currently reaches 1982-83, not 1958-59. No exact site result; preserve existing conflict."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1960-61-017",
+          "season": "1960-61",
+          "opponent_key": "san-jose-state",
+          "source_literal": "San Jose State W 68-63",
+          "team_points": "68",
+          "opponent_points": "63",
+          "prior_queue_row": "FRESNO-EXP-CAND-1960-61-017,1960-61,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,0055:PROJECT_CONFLICT; 0067_EXACT_RECIPROCAL_SITE_CONTRADICTION_CONTEMPORARY_FALLBACK_INACCESSIBLE",
+          "ledger_row": "FRESNO-EXP-CAND-1960-61-017,FRESNO-EXP-CAND-1960-61-017,FRESNO-EXP-CAND-1960-61-017,1960-61,San Jose State W 68-63,San Jose State,W,W,68,63,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "san-jose-series-convergence-0067.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1960-61-017",
+            "season": "1960-61",
+            "source_literal": "San Jose State W 68-63",
+            "score": [
+              68,
+              63
+            ],
+            "reciprocal_source": "https://storage.googleapis.com/san-jose-state-prod/2026/04/21/Ik0pm8DDgKB6ENzO3zHhvyS2o3rZoeInrWqjl7tD.pdf#page=38",
+            "reciprocal_date_literal": "Jan. 28, 1961",
+            "reciprocal_site_literal": "H",
+            "reciprocal_score": [
+              63,
+              68
+            ],
+            "reciprocal_fresno_site": "OPPONENT_HOME",
+            "canonical": {
+              "sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+              "path": "data/canonical/games.csv",
+              "line": 220535,
+              "id": "CBBG-0220597",
+              "site_type": "TEAM_B_HOME",
+              "designated_home_team_key": "san-jose-state"
+            },
+            "fresno_notation_candidate": "HOME",
+            "fresno_retrospective_series_site": "H",
+            "prior_evidence": {
+              "research_game_id": "FRESNO-EXP-CAND-1960-61-017",
+              "season": "1960-61",
+              "opponent_key": "san-jose-state",
+              "opponent_literal": "San Jose State",
+              "source_literal": "San Jose State W 68-63",
+              "source_site_token": "",
+              "state": "UNKNOWN",
+              "issue": "NO_EXACT_OFFICIAL_SERIES_ROW",
+              "official_pdf_page": null,
+              "official_series_site": null,
+              "official_series_row": null,
+              "canonical_matches": 1,
+              "canonical_game_ids": [
+                "CBBG-0220597"
+              ]
+            },
+            "old_queue_row": "FRESNO-EXP-CAND-1960-61-017,1960-61,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,0055:PROJECT_CONFLICT",
+            "old_ledger_row": "FRESNO-EXP-CAND-1960-61-017,FRESNO-EXP-CAND-1960-61-017,FRESNO-EXP-CAND-1960-61-017,1960-61,San Jose State W 68-63,San Jose State,W,W,68,63,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+            "additional_prior_evidence": {
+              "id": "FRESNO-EXP-CAND-1960-61-017",
+              "key": "san-jose-state",
+              "decision": "PROJECT_CONFLICT",
+              "guide": [
+                {
+                  "heading": "SAN JOSE STATE",
+                  "page": 68,
+                  "date_literal": "1/28/61",
+                  "format": "date",
+                  "winner": "Fresno State",
+                  "result": "W",
+                  "score": "68-63",
+                  "site": "H"
+                }
+              ],
+              "canonical": [
+                {
+                  "canonical_game_id": "CBBG-0220597",
+                  "season_label": "1960-1961",
+                  "game_date": "1961-01-28",
+                  "date_precision": "EXACT",
+                  "team_a_key": "fresno-state",
+                  "team_b_key": "san-jose-state",
+                  "team_a_score": "68",
+                  "team_b_score": "63",
+                  "result_winner_team_key": "fresno-state",
+                  "overtime_periods": "",
+                  "site_type": "TEAM_B_HOME",
+                  "designated_home_team_key": "san-jose-state",
+                  "venue_key": "",
+                  "venue_id": "",
+                  "site_city": "San Jose",
+                  "site_state": "CA",
+                  "game_type": "REGULAR_SEASON",
+                  "postseason_round": "",
+                  "administrative_status": "",
+                  "administrative_note": "",
+                  "canonical_status": "PROVISIONAL",
+                  "notes": "[RESEARCHED_UNRESOLVED_HOME_VENUE source=san-jose-state/SJSU-1960-61-015]"
+                }
+              ],
+              "assertions": [],
+              "prior_reason": "NO_EXACT_OFFICIAL_SERIES_ROW"
+            },
+            "site_type": "UNKNOWN",
+            "basis": "Reciprocal institutional explicit site conflicts with Fresno year-by-year supported convention and/or Fresno retrospective site. Canonical matches reciprocal but is not independent corroboration of its source. No decisive contemporary fallback retrieved. Retain genuine contradiction; no exhaustion claim."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1964-65-021",
+          "season": "1964-65",
+          "opponent_key": "cal-state-los-angeles",
+          "source_literal": "at CSU Los Angeles W 79-78",
+          "team_points": "79",
+          "opponent_points": "78",
+          "prior_queue_row": "FRESNO-EXP-CAND-1964-65-021,1964-65,cal-state-los-angeles,at CSU Los Angeles,at,UNKNOWN,REVIEW_REQUIRED,0054:TOKEN_CONFLICT; 0068_RECIPROCAL_REVIEW_NO_EXACT_SITE_SUPPORT",
+          "ledger_row": "FRESNO-EXP-CAND-1964-65-021,FRESNO-EXP-CAND-1964-65-021,FRESNO-EXP-CAND-1964-65-021,1964-65,at CSU Los Angeles W 79-78,at CSU Los Angeles,W,W,79,78,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,CSU Los Angeles,cal-state-los-angeles,Cal State Los Angeles,No,RESOLVED,EXACT_ACCEPTED_PUBLISHED_FRESNO_SOURCE_LABEL,UNKNOWN",
+          "evidence_members": [
+            "collegiate-reciprocal-review-0068.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1964-65-021",
+            "season": "1964-65",
+            "source_literal": "at CSU Los Angeles W 79-78",
+            "score": [
+              79,
+              78
+            ],
+            "reciprocal_source": {
+              "url": "https://lagoldeneagles.com/sports/mens-basketball",
+              "detail": "Targeted official institutional discovery did not retrieve historical game-by-game results for 1964-65. No exact site evidence; existing Fresno at versus H series contradiction remains. No aggregator used as authority."
+            },
+            "canonical": null,
+            "prior_evidence": [
+              {
+                "research_game_id": "FRESNO-EXP-CAND-1964-65-021",
+                "season": "1964-65",
+                "opponent_key": "cal-state-los-angeles",
+                "source_literal": "at CSU Los Angeles W 79-78",
+                "site_token": "at",
+                "reason": "TOKEN_CONFLICT",
+                "guide_matches": [
+                  {
+                    "heading": "CSU LOS ANGELES",
+                    "opponent_key": "cal-state-los-angeles",
+                    "pdf_page_1based": 72,
+                    "date_literal": "1964-65",
+                    "season_start": 1964,
+                    "winner_literal": "Fresno State",
+                    "result": "W",
+                    "score_literal": "79-78",
+                    "fresno_points": "79",
+                    "opponent_points": "78",
+                    "site_literal": "H"
+                  }
+                ],
+                "canonical_matches": [],
+                "assertions": [],
+                "opponent_institutional_path": "NOT_ATTEMPTED"
+              }
+            ],
+            "old_queue_row": "FRESNO-EXP-CAND-1964-65-021,1964-65,cal-state-los-angeles,at CSU Los Angeles,at,UNKNOWN,REVIEW_REQUIRED,0054:TOKEN_CONFLICT",
+            "old_ledger_row": "FRESNO-EXP-CAND-1964-65-021,FRESNO-EXP-CAND-1964-65-021,FRESNO-EXP-CAND-1964-65-021,1964-65,at CSU Los Angeles W 79-78,at CSU Los Angeles,W,W,79,78,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,CSU Los Angeles,cal-state-los-angeles,Cal State Los Angeles,No,RESOLVED,EXACT_ACCEPTED_PUBLISHED_FRESNO_SOURCE_LABEL,UNKNOWN",
+            "site_type": "UNKNOWN",
+            "basis": "Targeted official institutional discovery did not retrieve historical game-by-game results for 1964-65. No exact site evidence; existing Fresno at versus H series contradiction remains. No aggregator used as authority."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        }
+      ]
+    },
+    "B": {
+      "title": "1937-38 Nevada score mismatch",
+      "recommendation": "Retain the accepted Fresno L37-42 game and existing season/inclusion, preserve Nevada L37-46 reciprocal-perspective conflict (Nevada W46-37); do not merge, correct score or assign site from the mismatched result. Terminal UNKNOWN for site after bounded review.",
+      "rows": [
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1937-38-014",
+          "season": "1937-38",
+          "opponent_key": "nevada",
+          "source_literal": "Nevada L 42-37",
+          "team_points": "37",
+          "opponent_points": "42",
+          "prior_queue_row": "FRESNO-EXP-CAND-1937-38-014,1937-38,nevada,Nevada,,UNKNOWN,REVIEW_REQUIRED,0066:NEVADA_RECIPROCAL_SCORE_MISMATCH_46_37_VS_42_37",
+          "ledger_row": "FRESNO-EXP-CAND-1937-38-014,FRESNO-EXP-CAND-1937-38-014,FRESNO-EXP-CAND-1937-38-014,1937-38,Nevada L 42-37,Nevada,L,L,37,42,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,Nevada,nevada,Nevada,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+          "evidence_members": [
+            "bounded-convergence-review-0066.json",
+            "prior-0052/review-and-unmatched-source-family.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1937-38-014",
+            "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nevadawolfpack.com/documents/2026/6/3/2026-27_Nevada_MBB_Record_Book.pdf#page=36",
+            "source_literal": "Nevada L 42-37",
+            "reciprocal": "1937-38 Nevada A W 46-37 (p36); also 2017-18 Nevada guide 1937-38 at Fresno State W46-37",
+            "basis": "No exact match to 42-37. No score/site adoption; genuine identity/score uncertainty, retain UNKNOWN."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        }
+      ]
+    },
+    "C": {
+      "title": "1940-41 Hickam Field possible exhibition",
+      "recommendation": "Retain the accepted L27-47 game in the existing competitive universe, preserving the possible exhibition report and lack of exact identity match. Do not declare it exhibition or change game type. Retain terminal UNKNOWN site, pending materially new exact evidence. Explicit owner inclusion ruling requested.",
+      "rows": [
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1940-41-005",
+          "season": "1940-41",
+          "opponent_key": "hickam-field-service-team",
+          "source_literal": "at Hickam Field L 47-27",
+          "team_points": "27",
+          "opponent_points": "47",
+          "prior_queue_row": "FRESNO-EXP-CAND-1940-41-005,1940-41,hickam-field-service-team,at Hickam Field,at,UNKNOWN,REVIEW_REQUIRED,0059:POSSIBLE_EXHIBITION_AND_HAN_CONTRADICTION",
+          "ledger_row": "FRESNO-EXP-CAND-1940-41-005,FRESNO-EXP-CAND-1940-41-005,FRESNO-EXP-CAND-1940-41-005,1940-41,at Hickam Field L 47-27,at Hickam Field,L,L,27,47,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Hickam Field,hickam-field-service-team,Hickam Field,No,RESOLVED,SOURCE_NAMED_HISTORICAL_SERVICE_TEAM_PLUS_INSTALLATION_HISTORY,UNKNOWN",
+          "evidence_members": [
+            "midwest-hawaii-review-0059.json"
+          ],
+          "evidence": {
+            "prior_0059": {
+              "parent_checkpoint_sha": "629f0f25495805491a23f40b660f97bbf09dd098",
+              "parent_zip_sha256": "fef41fe453cf49b047285f37b38adf7c1d82b544eda6580e98a4b08e096b8ee5",
+              "protected_main_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+              "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+              "accepted_site_changes": [
+                {
+                  "id": "FRESNO-EXP-CAND-1949-50-010",
+                  "opponent": "beloit",
+                  "score": [
+                    43,
+                    71
+                  ],
+                  "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/beloitc.sidearmsports.com/documents/2018/12/28/MBB_History.pdf#page=19",
+                  "basis": "Printed p.23, 1949-50, 12/22 Fresno State W 71-43; screenshot inspected. Exact reciprocal season and score; opponent schedule distinguishes at and vs. from home games. Fresno literal at Beloit agrees.",
+                  "new_site": "OPPONENT_HOME",
+                  "target_source": "https://gobulldogs.com/documents/download/2016/6/9/bballmediaguide.pdf#page=26",
+                  "old_ledger_row": "FRESNO-EXP-CAND-1949-50-010,FRESNO-EXP-CAND-1949-50-010,FRESNO-EXP-CAND-1949-50-010,1949-50,at Beloit L 71-43,at Beloit,L,L,43,71,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Beloit,beloit,Beloit,No,RESOLVED,PRIMARY_COLLEGE_ATHLETICS_HISTORICAL_IDENTITY,UNKNOWN",
+                  "new_ledger_row": "FRESNO-EXP-CAND-1949-50-010,FRESNO-EXP-CAND-1949-50-010,FRESNO-EXP-CAND-1949-50-010,1949-50,at Beloit L 71-43,at Beloit,L,L,43,71,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Beloit,beloit,Beloit,No,RESOLVED,PRIMARY_COLLEGE_ATHLETICS_HISTORICAL_IDENTITY,OPPONENT_HOME",
+                  "old_queue_row": "FRESNO-EXP-CAND-1949-50-010,1949-50,beloit,at Beloit,at,UNKNOWN,PENDING_NOT_IN_THIS_TRANCHE,Await next coherent evidence class"
+                },
+                {
+                  "id": "FRESNO-EXP-CAND-1951-52-008",
+                  "opponent": "morningside",
+                  "score": [
+                    63,
+                    64
+                  ],
+                  "source": "https://www.qkstats.net/mside/mensbb/career/histresu.htm",
+                  "basis": "1951-52 section, FRESNO STATE W 64-63, Sioux City IA. Same table distinguishes at and vs from home games. Exact reciprocal score and season, explicit locality and Fresno at token agree; listed 12/17/1952 conflicts with season section and December 1951 sequence. Date not adopted. Team stats index https://www.qkstats.net/mside/mensbb/mensbasketindex.html.",
+                  "new_site": "OPPONENT_HOME",
+                  "target_source": "https://gobulldogs.com/documents/download/2016/6/9/bballmediaguide.pdf#page=26",
+                  "old_ledger_row": "FRESNO-EXP-CAND-1951-52-008,FRESNO-EXP-CAND-1951-52-008,FRESNO-EXP-CAND-1951-52-008,1951-52,at Morningside College L 64-63,at Morningside College,L,L,63,64,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Morningside College,morningside,Morningside,No,RESOLVED,PRIMARY_COLLEGE_ARCHIVE_HISTORICAL_IDENTITY,UNKNOWN",
+                  "new_ledger_row": "FRESNO-EXP-CAND-1951-52-008,FRESNO-EXP-CAND-1951-52-008,FRESNO-EXP-CAND-1951-52-008,1951-52,at Morningside College L 64-63,at Morningside College,L,L,63,64,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Morningside College,morningside,Morningside,No,RESOLVED,PRIMARY_COLLEGE_ARCHIVE_HISTORICAL_IDENTITY,OPPONENT_HOME",
+                  "old_queue_row": "FRESNO-EXP-CAND-1951-52-008,1951-52,morningside,at Morningside College,at,UNKNOWN,PENDING_NOT_IN_THIS_TRANCHE,Await next coherent evidence class"
+                }
+              ],
+              "hawaii_review": {
+                "rows": [
+                  {
+                    "id": "FRESNO-EXP-CAND-1940-41-004",
+                    "literal": "at U.S. Marines W 35-23",
+                    "disposition": "RESEARCHED_PARTIAL",
+                    "reason": "0059:HAWAII_TRIP_TARGET_TOKEN_AND_ARCHIVE_NO_EXACT_HOST_SUPPORT"
+                  },
+                  {
+                    "id": "FRESNO-EXP-CAND-1940-41-005",
+                    "literal": "at Hickam Field L 47-27",
+                    "disposition": "REVIEW_REQUIRED",
+                    "reason": "0059:POSSIBLE_EXHIBITION_AND_HAN_CONTRADICTION"
+                  },
+                  {
+                    "id": "FRESNO-EXP-CAND-1940-41-006",
+                    "literal": "at Coca Cola L 27-24",
+                    "disposition": "RESEARCHED_PARTIAL",
+                    "reason": "0059:HAWAII_TRIP_TARGET_TOKEN_AND_ARCHIVE_NO_EXACT_HOST_SUPPORT"
+                  },
+                  {
+                    "id": "FRESNO-EXP-CAND-1940-41-007",
+                    "literal": "at Coca Cola W 35-32",
+                    "disposition": "RESEARCHED_PARTIAL",
+                    "reason": "0059:HAWAII_TRIP_TARGET_TOKEN_AND_ARCHIVE_NO_EXACT_HOST_SUPPORT"
+                  },
+                  {
+                    "id": "FRESNO-EXP-CAND-1940-41-008",
+                    "literal": "at Coca Cola W 36-35",
+                    "disposition": "RESEARCHED_PARTIAL",
+                    "reason": "0059:HAWAII_TRIP_TARGET_TOKEN_AND_ARCHIVE_NO_EXACT_HOST_SUPPORT"
+                  }
+                ],
+                "source": "https://upload.wikimedia.org/wikipedia/commons/8/88/Hickam_Army_Airfield_Hawaii_1942_Yearbook.pdf#page=44",
+                "target_source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gobulldogs.com/documents/2026/7/7/NEW_25-26_MBB_Media_Guide_V2.pdf?timestamp=20260707112053#page=42",
+                "assessment": "1942 Hickam Bomber PDF p.44, screenshot inspected, calls a Fresno State defeat an exhibition during the Coca-Cola tournament in Honolulu. No score/date; possible match to 27-47 loss. Hold inclusion and H/A/N contradiction; no game removal, reclassification or venue inference. Four other trip games retain UNKNOWN: target at token and trip geography are insufficient; no exact host evidence. Fresno State institutional archive landing https://library.fresnostate.edu/find/digital-archives links to https://archives.calstate.edu/catalog?f%5Bcampus_sim%5D%5B%5D=Fresno (inaccessible in retrieval); not historical exhaustion."
+              },
+              "census": {
+                "games": 1011,
+                "regular_season": 993,
+                "postseason": 18,
+                "postseason_unchanged": 18,
+                "postseason_reclassified": 0,
+                "previous_accepted": 824,
+                "new_regular_accepted": 2,
+                "cumulative_accepted": 826,
+                "home": 431,
+                "opponent_home": 394,
+                "neutral": 1,
+                "unknown": 167,
+                "new_postseason_site_classifications": 0
+              }
+            },
+            "reason": "Possible exhibition and H/A/N contradiction; archival yearbook does not bind reported event to exact ledger score/date. No accepted inclusion reversal."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        }
+      ]
+    },
+    "D": {
+      "title": "Three 1940-41 Coca-Cola entries",
+      "recommendation": "Retain the three accepted scores, opponent mappings and game types; preserve event/opponent and host ambiguity and archive-access limitations. Do not assume NEUTRAL from a tournament reference or AWAY from ambiguous event labels. Retain terminal UNKNOWN after bounded source paths.",
+      "rows": [
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1940-41-006",
+          "season": "1940-41",
+          "opponent_key": "hawaii-coca-cola-basketball-1940-41",
+          "source_literal": "at Coca Cola L 27-24",
+          "team_points": "24",
+          "opponent_points": "27",
+          "prior_queue_row": "FRESNO-EXP-CAND-1940-41-006,1940-41,hawaii-coca-cola-basketball-1940-41,at Coca Cola,at,UNKNOWN,RESEARCHED_PARTIAL,0066:HAWAII_EVENT_HOST_AMBIGUITY_ARCHIVE_ACCESS_LIMITATION",
+          "ledger_row": "FRESNO-EXP-CAND-1940-41-006,FRESNO-EXP-CAND-1940-41-006,FRESNO-EXP-CAND-1940-41-006,1940-41,at Coca Cola L 27-24,at Coca Cola,L,L,24,27,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Coca Cola,hawaii-coca-cola-basketball-1940-41,Coca-Cola (Hawaiʻi basketball club),No,RESOLVED,SOURCE_NAMED_HISTORICAL_LOCAL_CLUB_PLUS_INDEPENDENT_ORG_CONTEXT,UNKNOWN",
+          "evidence_members": [
+            "bounded-convergence-review-0066.json",
+            "midwest-hawaii-review-0059.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1940-41-006",
+            "source_literal": "at Coca Cola L 27-24",
+            "prior_queue": "FRESNO-EXP-CAND-1940-41-006,1940-41,hawaii-coca-cola-basketball-1940-41,at Coca Cola,at,UNKNOWN,RESEARCHED_PARTIAL,0059:HAWAII_TRIP_TARGET_TOKEN_AND_ARCHIVE_NO_EXACT_HOST_SUPPORT",
+            "site_type": "UNKNOWN",
+            "research_state": "RESEARCHED_PARTIAL",
+            "basis": "0059 Hickam yearbook identifies Coca-Cola tournament but does not identify host/site for these exact scores. Official Hawaii newspaper library guide https://maui.hawaii.libguides.com/newspapers identifies relevant newspaper/index access; bounded discovery yielded no exact game-level article. Retain event/opponent ambiguity, not historical exhaustion or a supported neutral assignment."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1940-41-007",
+          "season": "1940-41",
+          "opponent_key": "hawaii-coca-cola-basketball-1940-41",
+          "source_literal": "at Coca Cola W 35-32",
+          "team_points": "35",
+          "opponent_points": "32",
+          "prior_queue_row": "FRESNO-EXP-CAND-1940-41-007,1940-41,hawaii-coca-cola-basketball-1940-41,at Coca Cola,at,UNKNOWN,RESEARCHED_PARTIAL,0066:HAWAII_EVENT_HOST_AMBIGUITY_ARCHIVE_ACCESS_LIMITATION",
+          "ledger_row": "FRESNO-EXP-CAND-1940-41-007,FRESNO-EXP-CAND-1940-41-007,FRESNO-EXP-CAND-1940-41-007,1940-41,at Coca Cola W 35-32,at Coca Cola,W,W,35,32,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Coca Cola,hawaii-coca-cola-basketball-1940-41,Coca-Cola (Hawaiʻi basketball club),No,RESOLVED,SOURCE_NAMED_HISTORICAL_LOCAL_CLUB_PLUS_INDEPENDENT_ORG_CONTEXT,UNKNOWN",
+          "evidence_members": [
+            "bounded-convergence-review-0066.json",
+            "midwest-hawaii-review-0059.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1940-41-007",
+            "source_literal": "at Coca Cola W 35-32",
+            "prior_queue": "FRESNO-EXP-CAND-1940-41-007,1940-41,hawaii-coca-cola-basketball-1940-41,at Coca Cola,at,UNKNOWN,RESEARCHED_PARTIAL,0059:HAWAII_TRIP_TARGET_TOKEN_AND_ARCHIVE_NO_EXACT_HOST_SUPPORT",
+            "site_type": "UNKNOWN",
+            "research_state": "RESEARCHED_PARTIAL",
+            "basis": "0059 Hickam yearbook identifies Coca-Cola tournament but does not identify host/site for these exact scores. Official Hawaii newspaper library guide https://maui.hawaii.libguides.com/newspapers identifies relevant newspaper/index access; bounded discovery yielded no exact game-level article. Retain event/opponent ambiguity, not historical exhaustion or a supported neutral assignment."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        },
+        {
+          "research_game_id": "FRESNO-EXP-CAND-1940-41-008",
+          "season": "1940-41",
+          "opponent_key": "hawaii-coca-cola-basketball-1940-41",
+          "source_literal": "at Coca Cola W 36-35",
+          "team_points": "36",
+          "opponent_points": "35",
+          "prior_queue_row": "FRESNO-EXP-CAND-1940-41-008,1940-41,hawaii-coca-cola-basketball-1940-41,at Coca Cola,at,UNKNOWN,RESEARCHED_PARTIAL,0066:HAWAII_EVENT_HOST_AMBIGUITY_ARCHIVE_ACCESS_LIMITATION",
+          "ledger_row": "FRESNO-EXP-CAND-1940-41-008,FRESNO-EXP-CAND-1940-41-008,FRESNO-EXP-CAND-1940-41-008,1940-41,at Coca Cola W 36-35,at Coca Cola,W,W,36,35,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,at,Coca Cola,hawaii-coca-cola-basketball-1940-41,Coca-Cola (Hawaiʻi basketball club),No,RESOLVED,SOURCE_NAMED_HISTORICAL_LOCAL_CLUB_PLUS_INDEPENDENT_ORG_CONTEXT,UNKNOWN",
+          "evidence_members": [
+            "bounded-convergence-review-0066.json",
+            "midwest-hawaii-review-0059.json"
+          ],
+          "evidence": {
+            "id": "FRESNO-EXP-CAND-1940-41-008",
+            "source_literal": "at Coca Cola W 36-35",
+            "prior_queue": "FRESNO-EXP-CAND-1940-41-008,1940-41,hawaii-coca-cola-basketball-1940-41,at Coca Cola,at,UNKNOWN,RESEARCHED_PARTIAL,0059:HAWAII_TRIP_TARGET_TOKEN_AND_ARCHIVE_NO_EXACT_HOST_SUPPORT",
+            "site_type": "UNKNOWN",
+            "research_state": "RESEARCHED_PARTIAL",
+            "basis": "0059 Hickam yearbook identifies Coca-Cola tournament but does not identify host/site for these exact scores. Official Hawaii newspaper library guide https://maui.hawaii.libguides.com/newspapers identifies relevant newspaper/index access; bounded discovery yielded no exact game-level article. Retain event/opponent ambiguity, not historical exhaustion or a supported neutral assignment."
+          },
+          "proposed_site_type": "UNKNOWN",
+          "proposed_research_state": "RESEARCHED_UNRESOLVED",
+          "authority_status": "PROPOSED_ONLY_PENDING_OWNER_DECISION",
+          "proposed_inclusion": "RETAIN_EXISTING_ACCEPTED_UNIVERSE"
+        }
+      ]
+    }
+  },
+  "preserved_terminal_rows": [
+    "FRESNO-EXP-CAND-1921-22-002",
+    "FRESNO-EXP-CAND-1921-22-003",
+    "FRESNO-EXP-CAND-1921-22-004",
+    "FRESNO-EXP-CAND-1921-22-005",
+    "FRESNO-EXP-CAND-1921-22-007",
+    "FRESNO-EXP-CAND-1921-22-008",
+    "FRESNO-EXP-CAND-1932-33-002",
+    "FRESNO-EXP-CAND-1932-33-005",
+    "FRESNO-EXP-CAND-1932-33-006",
+    "FRESNO-EXP-CAND-1937-38-001",
+    "FRESNO-EXP-CAND-1937-38-002",
+    "FRESNO-EXP-CAND-1937-38-004",
+    "FRESNO-EXP-CAND-1937-38-005",
+    "FRESNO-EXP-CAND-1937-38-012",
+    "FRESNO-EXP-CAND-1937-38-021"
+  ],
+  "proposed_post_approval_census": {
+    "accepted": 949,
+    "unknown_terminal": 44,
+    "unknown_active": 0,
+    "regular_season": 993,
+    "postseason_unchanged": 18,
+    "games": 1011
+  },
+  "current_ledger_and_queue_unchanged": true,
+  "owner_approval_required_before_write_through": true,
+  "stage3a1_complete": false,
+  "stage3a2_started": false,
+  "technical_exception": {
+    "path": "stage3b-postseason-handoff.json",
+    "sha256": "892ac0600424814339691e5d7ed5d1258cf8f59a9411ea9d709a4d68348096b2",
+    "disposition": "Inherited malformed JSON U+0013 issue preserved; deterministic repair separately before consumption. No historical postseason changes."
+  },
+  "home_arena_requirement": "Owner/Control Center directive 2026-12-01: Stage 3A-2 must establish complete principal institutional HOME facility chronology including earlier arenas and inherited Selland Arena and Save Mart Center; preserve inherited authority; distinguish occasional HOME sites and temporary relocations; identify venue relationship representations necessary for Home Arena History and carry through supplemental authoring/Freeze. Do not mutate main or inherited published records. Deferred to Stage 3A-2; no venue work performed."
+}
