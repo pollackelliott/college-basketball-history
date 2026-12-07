@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "utep-stage2-proposal-0001",
+  "school_key": "utep",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "expected_protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "target_branch": "data/utep-onboarding",
+  "target_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec",
+  "stage2_authority": {
+    "path": ".remote-implementation/successors/utep/utep-stage2-display-0001/successor-manifest.json",
+    "sha256": "ab39ef9bdd1dbf11d305936824d04e4fd56e308fa98fa99016bb87d8182bedf8"
+  },
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/utep/utep-stage2-proposal-0001/recommendation-map.json",
+    "sha256": "75438338c663ce030c7c78a762df8aa00f2543c616a697043b792085bc36c0d6"
+  },
+  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+  "creation_provenance": {
+    "origin": "UTEP serialized Implementation lane",
+    "authorization": "Owner-authorized Stage 2 through OWNER_GATE_1_READY. Exact 244-row candidate recommendation map; read-only permanent proposal validation and full disposable rehearsal only. No owner gate authority."
+  },
+  "authority": {
+    "phase0": false,
+    "recovery": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false
+  }
+}
