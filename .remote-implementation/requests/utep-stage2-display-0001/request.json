@@ -1,0 +1,31 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": false,
+    "release": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": true
+  },
+  "creation_provenance": {
+    "authorization": "Phase-persistent Stage 2 owner Proceed; exact fresh-verified census has 25 historical opponent display conflicts only, zero warnings and zero owner decisions. Guarded representation-only normalization of the exact census keys; no historical or owner-gate authority.",
+    "origin": "UTEP serialized Implementation lane"
+  },
+  "expected_protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "b7f15f8e0047faaabb0fb7017b9224c30517ed36",
+  "previous_control_state_sha256": "8d8eed484646393cd2a60ab3a4520d8aa6481886f90ecacdc08250aed7ed3416",
+  "request_id": "utep-stage2-display-0001",
+  "schema_version": 1,
+  "school_key": "utep",
+  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/utep/utep-stage2-census-0001/checkpoint-manifest.json",
+    "sha256": "72d6a3422a0bc88ffd27e411a00b38c151a585a465e229d8b579757b36b30766"
+  },
+  "target_branch": "data/utep-onboarding",
+  "target_sha": "2dfe3dd8491ec5c1a6a106c3f4de27661ae443d8"
+}
