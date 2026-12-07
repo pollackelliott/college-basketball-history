@@ -1,0 +1,94 @@
+{
+  "checkpoint": "0060",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "68b683fd782da0abb404b536540140490ed71937",
+  "research_parent_sha": "985f27e8cc51ef052d55c498feddcb67589e22d3",
+  "parent_zip_sha256": "ad6d97f9761a45011caa175e8e802bc2ef167b0f9e3fea2023e0931a3e998e15",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "source_family": "Modesto Junior College 1922-23 through 1924-25 reciprocal institutional yearbook and bounded contemporary local newspaper fallback",
+  "source_paths": [
+    {
+      "url": "https://libguides.mjc.edu/localhistory/libraries",
+      "result": "Institutional library confirms digitized yearbooks from 1922 through early 1960s; collection link points to https://libguides.mjc.edu/mjclibrarydigital, which retrieval could not access."
+    },
+    {
+      "url": "https://cdm17235.contentdm.oclc.org/",
+      "result": "Direct institutional CONTENTdm collection endpoint identified by Stanislaus library August 2018 newsletter (https://www.stanislauslibrary.org/pdf/modesto/foml_news_aug18.pdf#page=6); direct root and /digital/api/collections both returned inaccessible. No yearbook pages inspected."
+    },
+    {
+      "url": "https://library.csustan.edu/modestobee/historical",
+      "result": "Official archive guide identifies Modesto Morning Herald 1911-1924 and Modesto Evening News 1921-1923 online via CDNC. Site-restricted Fresno/Modesto basketball searches yielded no game-level source; https://cdnc.ucr.edu/ returned inaccessible. 1925 Modesto News holdings identified at https://digitalarchives.csustan.edu/repositories/2/archival_objects/52 but physical collection not examined."
+    }
+  ],
+  "rows": [
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1922-23-017",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Institutional archive identified but inaccessible; bounded contemporary fallback yielded no exact host evidence. No inference from target at token or absence of token."
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1923-24-003",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Institutional archive identified but inaccessible; bounded contemporary fallback yielded no exact host evidence. No inference from target at token or absence of token."
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1923-24-007",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Institutional archive identified but inaccessible; bounded contemporary fallback yielded no exact host evidence. No inference from target at token or absence of token."
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1923-24-010",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Institutional archive identified but inaccessible; bounded contemporary fallback yielded no exact host evidence. No inference from target at token or absence of token."
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1924-25-005",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Institutional archive identified but inaccessible; bounded contemporary fallback yielded no exact host evidence. No inference from target at token or absence of token."
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1924-25-006",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Institutional archive identified but inaccessible; bounded contemporary fallback yielded no exact host evidence. No inference from target at token or absence of token."
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1924-25-009",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Institutional archive identified but inaccessible; bounded contemporary fallback yielded no exact host evidence. No inference from target at token or absence of token."
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1924-25-010",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Institutional archive identified but inaccessible; bounded contemporary fallback yielded no exact host evidence. No inference from target at token or absence of token."
+    }
+  ],
+  "accepted_new": 0,
+  "source_access_failure_not_historical_exhaustion": true,
+  "ledger_sha256_unchanged": "6bdebc4381b4926cd17ba5e6cf93e4e62f9245e67b670e6fe10dcada861e3e6b",
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 826,
+    "new_regular_accepted": 0,
+    "cumulative_accepted": 826,
+    "home": 431,
+    "opponent_home": 394,
+    "neutral": 1,
+    "unknown": 167,
+    "new_postseason_site_classifications": 0
+  },
+  "stage3a1_complete": false,
+  "stage3a2_started": false
+}
