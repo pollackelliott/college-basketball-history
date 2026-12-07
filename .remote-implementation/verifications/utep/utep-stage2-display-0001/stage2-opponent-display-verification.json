@@ -1,0 +1,70 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "1202e27f62c37616ba4995acc58815d15107dbe0570b3e858efc3723c1150a0c",
+    "implementation-stage2-status.json": "caed7d75051f84c826d743b60a48770692c68da673ea11c8b00187323d4d8eda",
+    "plan.json": "b0c45cfc287d36736c97e0925cee6e8588eafc5396ae83f4dbcf37cc5276b1c5",
+    "review.csv": "737664fa0c04c6c2c1a4d706f2f6b1148ed62a21a94496595980b0edb1928785",
+    "review.md": "438e9c2f48634ce6894c1c70a6a52b2dd17c658a2818c26b1003c9df54d5ac52"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "1202e27f62c37616ba4995acc58815d15107dbe0570b3e858efc3723c1150a0c",
+    "implementation-stage2-status.json": "626195c14ac589dff3d5f2beb968b0d9742be16b35c68267424840e5247c1dd6",
+    "plan.json": "5c4db8e763beb273fabbfeb949dd72c263ab55cfa74d07098d4165bf20bdb42e",
+    "review.csv": "737664fa0c04c6c2c1a4d706f2f6b1148ed62a21a94496595980b0edb1928785",
+    "review.md": "88e829eb27b600f94d2809aebe0937f4fd41eb9bf49c5b0731bff2219610c0c2"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "changed_paths": [
+    "schools/utep/opponents.csv",
+    "schools/utep/source-games.csv"
+  ],
+  "decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+  "expected_blocker_keys": [
+    "assumption",
+    "belhaven",
+    "benedictine-mesa",
+    "cardinal-stritch",
+    "centenary",
+    "chapman",
+    "college-of-santa-fe",
+    "colorado-mesa",
+    "culver-stockton",
+    "houston-triangles",
+    "illinois-tech",
+    "letourneau",
+    "occidental",
+    "regis-colorado",
+    "roosevelt",
+    "science-and-arts-oklahoma",
+    "spring-hill",
+    "st-francis-brooklyn",
+    "st-francis-illinois",
+    "st-marys-texas",
+    "us-international",
+    "vanguard",
+    "wabash",
+    "wayne-state-michigan",
+    "western-colorado"
+  ],
+  "field_level_proof_sha256": "10a8c33c0e1a28e4f4bc3e72ef51c13cb1098a0570269d9cfa157d4a8bd5b548",
+  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_VERIFICATION",
+  "normalization_report_sha256": "f3d295f1a7ffb804dee8b590fb9d01b0fcb208984b3f42c8e52e4bd5cf9b9198",
+  "normalized_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "remote_stage2_opponent_display_equivalence": "PASS",
+  "request_id": "utep-stage2-display-0001",
+  "schema_version": 1,
+  "school_key": "utep",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/utep-onboarding",
+  "target_predecessor_sha": "2dfe3dd8491ec5c1a6a106c3f4de27661ae443d8",
+  "target_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec",
+  "target_tree_sha": "ed6c6bd120590753ee767ded168de810a7676b7a",
+  "tracked_stage2_mutation": "NONE"
+}
