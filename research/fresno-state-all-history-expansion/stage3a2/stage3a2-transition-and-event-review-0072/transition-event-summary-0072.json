@@ -1,0 +1,278 @@
+{
+  "checkpoint": "0072",
+  "stage": "STAGE_3A_2",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "research_parent_sha": "09762b5f9ea34b271fc77b90deb48fe189292bd4",
+  "parent_zip_sha256": "2e3b5293dea5c65c42411f5ddbccd15d09cf1e0a6b8751a3d9da7982475340b7",
+  "parent_ledger_sha256": "890f8e458de1be0450df83bb81df7ef5eb9088d29309a8742323f017cdfa25b9",
+  "parent_queue_sha256": "c8f7a878b5b63a9b7cf7264847850eb347967076b4c5c1b3eaa3c9f4811d00b1",
+  "ledger_sha256": "695447e49f362e6ebbe250d6a14e72e63249316aba3fa5d16ab2adcd84bbf069",
+  "queue_sha256": "590260e93a89acd1ce875e2da562e13a224b222cd4614fab00b5993416a541b2",
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 949,
+    "new_regular_accepted": 0,
+    "cumulative_accepted": 949,
+    "home": 521,
+    "opponent_home": 427,
+    "neutral": 1,
+    "unknown": 44,
+    "new_postseason_site_classifications": 0,
+    "terminal_researched_unresolved": 44,
+    "active_han_residual": 0,
+    "home_venue_exact": 208,
+    "home_locality_supported": 521,
+    "home_venue_active_residual": 313,
+    "home_venue_terminal_unresolved": 0
+  },
+  "accepted": [
+    {
+      "id": "FRESNO-EXP-CAND-1952-53-028",
+      "season": "1952-53",
+      "source_literal": "UCSB W 67-64",
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "curated_venue_name": "Fresno State North Gym",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "UCSB 2025 record book PDF p50 image exact Feb 28 1953 Fresno 67 UCSB 64, after Jan 16 North Gym first competition. Existing HOME authority unchanged; UCSB 1952-53 table lacks systematic site marks. No conflicting explicit host in that table; date used only for facility coverage. https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucsb.sidearmsports.com/documents/2024/7/24/MBB_Record_Book_2025.pdf#page=50; https://gobulldogs.com/news/2000/7/12/the_north_gymnasium; https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9",
+      "home_venue_evidence_class": "NORTH_GYM_DATED_RECIPROCAL_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1966-67-003",
+      "season": "1966-67",
+      "source_literal": "San Diego W 71-61",
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "curated_venue_name": "Fresno State North Gym",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Fresno 2023-24 record book p8 expressly defines College Gym/North Gym HOME through 1966-67; independent contemporary Cal Poly Pomona 1966-67 guide p17 designates Fresno FSC Gym (2300). No row-specific alternate site evidence in reviewed material. Two high-attendance rows excluded separately. https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf#page=10",
+      "home_venue_evidence_class": "NORTH_GYM_1966_67_CORROBORATED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1966-67-009",
+      "season": "1966-67",
+      "source_literal": "Sacramento State W 114-69",
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "curated_venue_name": "Fresno State North Gym",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Fresno 2023-24 record book p8 expressly defines College Gym/North Gym HOME through 1966-67; independent contemporary Cal Poly Pomona 1966-67 guide p17 designates Fresno FSC Gym (2300). No row-specific alternate site evidence in reviewed material. Two high-attendance rows excluded separately. https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf#page=10",
+      "home_venue_evidence_class": "NORTH_GYM_1966_67_CORROBORATED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1966-67-010",
+      "season": "1966-67",
+      "source_literal": "CSU Los Angeles W 101-78",
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "curated_venue_name": "Fresno State North Gym",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Fresno 2023-24 record book p8 expressly defines College Gym/North Gym HOME through 1966-67; independent contemporary Cal Poly Pomona 1966-67 guide p17 designates Fresno FSC Gym (2300). No row-specific alternate site evidence in reviewed material. Two high-attendance rows excluded separately. https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf#page=10",
+      "home_venue_evidence_class": "NORTH_GYM_1966_67_CORROBORATED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1966-67-011",
+      "season": "1966-67",
+      "source_literal": "CSU Northridge W 85-66",
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "curated_venue_name": "Fresno State North Gym",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Fresno 2023-24 record book p8 expressly defines College Gym/North Gym HOME through 1966-67; independent contemporary Cal Poly Pomona 1966-67 guide p17 designates Fresno FSC Gym (2300). No row-specific alternate site evidence in reviewed material. Two high-attendance rows excluded separately. https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf#page=10",
+      "home_venue_evidence_class": "NORTH_GYM_1966_67_CORROBORATED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1966-67-015",
+      "season": "1966-67",
+      "source_literal": "Cal Poly W 79-63",
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "curated_venue_name": "Fresno State North Gym",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Fresno 2023-24 record book p8 expressly defines College Gym/North Gym HOME through 1966-67; independent contemporary Cal Poly Pomona 1966-67 guide p17 designates Fresno FSC Gym (2300). No row-specific alternate site evidence in reviewed material. Two high-attendance rows excluded separately. https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf#page=10",
+      "home_venue_evidence_class": "NORTH_GYM_1966_67_CORROBORATED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1966-67-017",
+      "season": "1966-67",
+      "source_literal": "CSU Fullerton W 108-65",
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "curated_venue_name": "Fresno State North Gym",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Fresno 2023-24 record book p8 expressly defines College Gym/North Gym HOME through 1966-67; independent contemporary Cal Poly Pomona 1966-67 guide p17 designates Fresno FSC Gym (2300). No row-specific alternate site evidence in reviewed material. Two high-attendance rows excluded separately. https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf#page=10",
+      "home_venue_evidence_class": "NORTH_GYM_1966_67_CORROBORATED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1966-67-018",
+      "season": "1966-67",
+      "source_literal": "Cal Poly Pomona L 59-56",
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "curated_venue_name": "Fresno State North Gym",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Fresno 2023-24 record book p8 expressly defines College Gym/North Gym HOME through 1966-67; independent contemporary Cal Poly Pomona 1966-67 guide p17 designates Fresno FSC Gym (2300). No row-specific alternate site evidence in reviewed material. Two high-attendance rows excluded separately. https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf#page=10",
+      "home_venue_evidence_class": "NORTH_GYM_1966_67_CORROBORATED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1966-67-019",
+      "season": "1966-67",
+      "source_literal": "UNLV W 92-69",
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "curated_venue_name": "Fresno State North Gym",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Fresno 2023-24 record book p8 expressly defines College Gym/North Gym HOME through 1966-67; independent contemporary Cal Poly Pomona 1966-67 guide p17 designates Fresno FSC Gym (2300). No row-specific alternate site evidence in reviewed material. Two high-attendance rows excluded separately. https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf#page=10",
+      "home_venue_evidence_class": "NORTH_GYM_1966_67_CORROBORATED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1966-67-023",
+      "season": "1966-67",
+      "source_literal": "Long Beach State W 62-60",
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "curated_venue_name": "Fresno State North Gym",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Fresno 2023-24 record book p8 expressly defines College Gym/North Gym HOME through 1966-67; independent contemporary Cal Poly Pomona 1966-67 guide p17 designates Fresno FSC Gym (2300). No row-specific alternate site evidence in reviewed material. Two high-attendance rows excluded separately. https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf#page=10",
+      "home_venue_evidence_class": "NORTH_GYM_1966_67_CORROBORATED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1966-67-024",
+      "season": "1966-67",
+      "source_literal": "San Diego State W 76-62",
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "curated_venue_name": "Fresno State North Gym",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Fresno 2023-24 record book p8 expressly defines College Gym/North Gym HOME through 1966-67; independent contemporary Cal Poly Pomona 1966-67 guide p17 designates Fresno FSC Gym (2300). No row-specific alternate site evidence in reviewed material. Two high-attendance rows excluded separately. https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf#page=10",
+      "home_venue_evidence_class": "NORTH_GYM_1966_67_CORROBORATED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1968-69-008",
+      "season": "1968-69",
+      "source_literal": "San Francisco State (1) W 76-73OT 1,500",
+      "venue_key": "selland-arena",
+      "venue_id": "VEN-000374",
+      "curated_venue_name": "Selland Arena",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Prior accepted HOME and Fresno Holiday Classic event identity; exact full season HOME W-L census matches institutional Selland arena W-L record (1967-68 12-1; 1968-69 10-3; 1969-70 10-4), plus record book p8 explicit era. This count reconciliation covers marked events without relying on tournament geography alone. https://gobulldogs.com/news/2000/9/28/Selland_Arena; https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9",
+      "home_venue_evidence_class": "SELLAND_HOLIDAY_CLASSIC_COUNT_RECONCILED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1968-69-009",
+      "season": "1968-69",
+      "source_literal": "Seattle Pacific (1) W 98-86 1,800",
+      "venue_key": "selland-arena",
+      "venue_id": "VEN-000374",
+      "curated_venue_name": "Selland Arena",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Prior accepted HOME and Fresno Holiday Classic event identity; exact full season HOME W-L census matches institutional Selland arena W-L record (1967-68 12-1; 1968-69 10-3; 1969-70 10-4), plus record book p8 explicit era. This count reconciliation covers marked events without relying on tournament geography alone. https://gobulldogs.com/news/2000/9/28/Selland_Arena; https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9",
+      "home_venue_evidence_class": "SELLAND_HOLIDAY_CLASSIC_COUNT_RECONCILED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1969-70-005",
+      "season": "1969-70",
+      "source_literal": "Cal Poly Pomona* W 97-88",
+      "venue_key": "selland-arena",
+      "venue_id": "VEN-000374",
+      "curated_venue_name": "Selland Arena",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Prior accepted HOME and Fresno Holiday Classic event identity; exact full season HOME W-L census matches institutional Selland arena W-L record (1967-68 12-1; 1968-69 10-3; 1969-70 10-4), plus record book p8 explicit era. This count reconciliation covers marked events without relying on tournament geography alone. https://gobulldogs.com/news/2000/9/28/Selland_Arena; https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9",
+      "home_venue_evidence_class": "SELLAND_HOLIDAY_CLASSIC_COUNT_RECONCILED_DEFAULT"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1969-70-006",
+      "season": "1969-70",
+      "source_literal": "Eastern Washington* L 84-83",
+      "venue_key": "selland-arena",
+      "venue_id": "VEN-000374",
+      "curated_venue_name": "Selland Arena",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Prior accepted HOME and Fresno Holiday Classic event identity; exact full season HOME W-L census matches institutional Selland arena W-L record (1967-68 12-1; 1968-69 10-3; 1969-70 10-4), plus record book p8 explicit era. This count reconciliation covers marked events without relying on tournament geography alone. https://gobulldogs.com/news/2000/9/28/Selland_Arena; https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9",
+      "home_venue_evidence_class": "SELLAND_HOLIDAY_CLASSIC_COUNT_RECONCILED_DEFAULT"
+    }
+  ],
+  "retained_holds": [
+    {
+      "id": "FRESNO-EXP-CAND-1952-53-008",
+      "source_literal": "UCSB W 67-57",
+      "reason": "UCSB exact Dec 20 1952 score match predates North Gym; predecessor still unsupported.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucsb.sidearmsports.com/documents/2024/7/24/MBB_Record_Book_2025.pdf#page=50"
+      ]
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1952-53-010",
+      "source_literal": "San Francisco L 87-74",
+      "reason": "USF exact Dec 27 1952 at Fresno 87-74 predates North Gym; predecessor unsupported.",
+      "sources": [
+        "https://usfdons.com/sports/2014/8/7/MBB_0807145833?path=history"
+      ]
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1952-53-023",
+      "source_literal": "San Francisco L 84-62",
+      "reason": "USF exact Feb 14 1953 84-62 Fresno game is marked USF home (# venue convention); conflicts with existing Fresno HOME. Do not reopen accepted H/A/N or assign Fresno building without adjudicating contrary evidence.",
+      "sources": [
+        "https://usfdons.com/sports/2014/8/7/MBB_0807145833?path=history"
+      ]
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1966-67-001",
+      "source_literal": "UCSB W 79-59 3,000",
+      "reason": "Recorded attendance 3000/3500 exceeds contemporary guide's FSC Gym 2300 capacity; 1966 Selland opening and broad retrospective chronology are insufficient to identify alternate venue. Exact game-level evidence required; no inference from attendance alone.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf#page=10",
+        "https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9",
+        "https://gobulldogs.com/news/2000/9/28/Selland_Arena"
+      ]
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1966-67-002",
+      "source_literal": "Pacific L 85-58 3,500",
+      "reason": "Recorded attendance 3000/3500 exceeds contemporary guide's FSC Gym 2300 capacity; 1966 Selland opening and broad retrospective chronology are insufficient to identify alternate venue. Exact game-level evidence required; no inference from attendance alone.",
+      "sources": [
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf#page=10",
+        "https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9",
+        "https://gobulldogs.com/news/2000/9/28/Selland_Arena"
+      ]
+    }
+  ],
+  "season_selland_counts": {
+    "1967-68": [
+      12,
+      1
+    ],
+    "1968-69": [
+      10,
+      3
+    ],
+    "1969-70": [
+      10,
+      4
+    ]
+  },
+  "source_observations": {
+    "record_book": "Page image p8 inspected; explicit North Gym through 1966-67, Selland 1967-68 through March 2003.",
+    "contemporary_guide": "Page image printed 17 inspected. FSC Gym 2300 for 1966-67. Does not establish that 3000/3500 attendees were in the same building; keep two exact potential exceptions.",
+    "selland": "Official facility article supplies exact season venue W-L totals; all three match accepted regular-season HOME ledger. Four qualified event games included under default.",
+    "ucsb": "Page images PDF 49 and 50 inspected. 1952-53 dates Dec 20 and Feb 28 confirmed, no explicit H/A/N in that season table.",
+    "predecessor": "State Archives 1946 men's gym drawing https://archives.sos.ca.gov/Items/Details/37087 documents design, not completion or competitive use. Fresno State institutional old-campus history https://campusnews.fresnostate.edu/may-7-2018/president-castro-presents-plaque-to-fresno-city-college confirms shared campus; Fresno Memorial Auditorium https://historicfresno.org/nrhp/memorial.htm documents building, not Bulldogs use. No new predecessor venue identity adopted; no terminal waiver. Targeted searches did not yield exact predecessor competition evidence. Preserve earlier archive-access limitations."
+  },
+  "remaining": {
+    "pre_1953_predecessor": 295,
+    "north_opening": 16,
+    "selland_transition": 2,
+    "holiday_classic": 0
+  },
+  "stage3a1_complete": true,
+  "stage3a2_started": true,
+  "stage3a2_complete": false,
+  "stage3a3_started": false,
+  "technical_postseason_issue_preserved": true
+}
