@@ -1,0 +1,7 @@
+# Fresno State — Stage 3A-1 checkpoint 0065 (IN_PROGRESS)
+
+Parent 960a12dcdbb251a184922da38f2ea81e8c4d04de; protected main 951b2395e5b7d49ccf2a982b11ca4a7fb193672c; immutable Research base 087ac5dedc65780b65b7ae8d61e239d2033e2eea. Parent archive SHA-256 50e7e16a53268e9bef772ffd211b543ce1e852a71c913c5f33fbdea54f8b44cd verified including all manifested members.
+
+Systematic institutional notation pass under merged PR #772, controlling source-fanout contract section 1.1. All 993 regular-season rows and all 164 prior residuals examined. Official Fresno 2023-24 record book printed pp.14–20 page images inspected. 109 supported classifications: {"HOME":83,"OPPONENT_HOME":26}. Existing 829 accepted values, literal evidence, 18 postseason rows and prior reviews preserved. Four entirely unmarked seasons excluded from HOME default; existing REVIEW_REQUIRED holds and Coca Cola event ambiguity preserved. 55 residuals. No independent row research, venue work, Stage 3A-2 or 3B execution.
+
+Owner/Control Center directive 2026-12-01: Stage 3A-2 must establish complete principal institutional HOME facility chronology including earlier arenas and inherited Selland Arena and Save Mart Center; preserve inherited authority; distinguish occasional HOME sites and temporary relocations; identify venue relationship representations necessary for Home Arena History and carry through supplemental authoring/Freeze. Do not mutate main or inherited published records. Deferred to Stage 3A-2; no venue work performed.

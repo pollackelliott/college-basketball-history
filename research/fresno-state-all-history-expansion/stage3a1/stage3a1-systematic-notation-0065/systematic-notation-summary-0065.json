@@ -1,0 +1,41 @@
+{
+  "policy": {
+    "merge_pr": 772,
+    "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+    "controlling_file": "docs/stage3a1-source-fanout-contract.md",
+    "controlling_blob": "0a24ed01919560c1b4407e760e3c843de972fb43",
+    "section": "1.1 Institutional schedule-notation classification",
+    "other_changed_policies": {
+      "AGENTS.md": "c5eb0f73b3336c201121826a90cba5708ef5499a",
+      "docs/research-convergence-and-stopping.md": "bc48d243e65ddc071adaa27ed62bb32cb1f6542c",
+      "docs/research-lane-bounded-execution.md": "1a676548616673aaf2b149a8ddb6a779ddfbc943",
+      "docs/stage3a-regular-season-site-research.md": "f132abbab181c4299973248a0bd78e8c19702ccb"
+    }
+  },
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 829,
+    "new_regular_accepted": 109,
+    "cumulative_accepted": 938,
+    "home": 514,
+    "opponent_home": 423,
+    "neutral": 1,
+    "unknown": 55,
+    "new_postseason_site_classifications": 0
+  },
+  "accepted_new_by_type": {
+    "HOME": 83,
+    "OPPONENT_HOME": 26
+  },
+  "remaining_by_reason": {
+    "ENTIRELY_UNMARKED_SEASON_NO_HOME_DEFAULT": 16,
+    "EXISTING_REVIEW_HOLD_PRESERVED": 36,
+    "COCA_COLA_EVENT_OR_OPPONENT_AMBIGUITY_PRESERVED": 3
+  },
+  "accepted_existing_exceptions": 11,
+  "systematic_pass_complete": true
+}
