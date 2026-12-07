@@ -1,6 +1,5 @@
 {
   "approved_plan_hash": "2a7c72a619b5b3e540fe8c7bedd0cabfc53bbfff67763b9fe48e92fb8e55f0c9",
-  "approved_plan_sha256": "4070bec01d2604f836438586ad48b2abeab46ceb4fa0c7a922640184f1c46518",
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -11,7 +10,7 @@
     "release_gate2_approval": false,
     "release_preview_verify": false,
     "release_production_proof": false,
-    "release_readiness": false,
+    "release_readiness": true,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
@@ -20,36 +19,34 @@
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": true,
+    "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from new-mexico-utep-locality-seal-0001",
-    "origin": "repository-owned Stage 2 phase continuation"
+    "authorization": "Owner Proceed; prepare exact independently verified sealed four-locality correction for release Preview. No Gate 2 approval or merge authority.",
+    "origin": "UTEP serialized Implementation — authorized New Mexico correction"
   },
-  "decision_id_set_sha256": "87f853566d550fa4c27899a744c432c75f3fac388f442ec351df20167ef66608",
-  "decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
   "expected_protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
-  "filled_review_sha256": "e237e9e86a8dbba3446281197c0aaabdfac0dc0fc5ee4d58cc9c411b12a718df",
-  "integration_freeze_sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_SEALED_APPLY",
-  "owner_gate_1_approval_sha256": "ac544bffd9e9702dc6244ed9dafea1e8d9b97732a01385b75800a0bb133f7ae4",
-  "previous_control_state_commit": "d977f0b593d44f850198dbca888d785a2ee1efdf",
-  "previous_control_state_sha256": "e3e6ba6a882d425ba5202155ecf9a6c6339a6cd75b54b55132b87ab9112e0afe",
-  "recommendation_map_sha256": "234e1ea946d4d51a363d4574efb55152fea72fac8e9c4ccd1cead58cb5ec8241",
-  "request_id": "new-mexico-utep-locality-apply-0001",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "d267c375d6f4849e97d4aa4a6e004efd010c4d52",
+  "previous_control_state_sha256": "7e2054ae9fdf1ef11f4d230dab9ccf370b1b1e3682070e7771a85a9a6da100b5",
+  "release_manifest_sha256": "dd4e4494e2d9cec18dac21f4569f40b0d07b298551247863dda93be2b00184e3",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "new-mexico-utep-locality-preview-0001"
+  },
+  "request_id": "new-mexico-utep-locality-release-readiness-0001",
   "schema_version": 1,
   "school_key": "new-mexico",
-  "semantic_snapshot_sha256": "f11f5749acad5a2e712a0e35a598b4d0f436dee7bde750f778d518f5028de2e1",
-  "stage2_gate1_seal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-seal-0001/checkpoint-manifest.json",
-    "sha256": "adb9bd3fce11ff6ad367fdc7248b99785306d23645338f517bb271288d799ac1"
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/new-mexico/new-mexico-utep-locality-apply-0001/successor-manifest.json",
+    "sha256": "755d055ad355e10a1d4c45c6cf8b54363c59847530d13c582abcb484ff351fe4"
   },
-  "stage2_gate1_seal_verification": {
-    "path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-seal-0001/stage2-gate1-seal-verification.json",
-    "sha256": "f99fb97c371981fe7e75dd23e25b3349074777af1acfbd8052049c8d789f9034"
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "97f2216c82751e23aa87bed532e6dd2fa563bfec156cf372d0caeee2b7b02e18"
   },
   "target_branch": "data/new-mexico-correction",
-  "target_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5"
+  "target_sha": "c8d8336cfcbc3c12a70176104e6e0541db531e0b"
 }
