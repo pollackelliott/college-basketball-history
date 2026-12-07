@@ -2,41 +2,29 @@
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": true,
+    "phase0": false,
     "recovery": false,
-    "release": false
+    "release": false,
+    "stage2_census": true
   },
   "creation_provenance": {
-    "authorization": "Control Center ordinary complete-institutional Implementation authorization; Stage 1 continuation through guarded integration freeze and stable Phase 0. No owner gate authority.",
+    "authorization": "Owner Proceed following completed fresh-verified Phase 0: authorize Stage 2 through OWNER_GATE_1_READY, including mandatory adversarial challenge. This request authorizes read-only initial census only.",
     "origin": "UTEP serialized Implementation lane"
   },
   "expected_protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
-  "history_scope": {
-    "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
-    "intervals": "",
-    "notes": "Owner-confirmed Stage 1 final scope supersession: INCEPTION+; institutional inception 1914-15; publication universe INCEPTION_THROUGH_PRESENT. Preserve the immutable Stage 7 Research Freeze.",
-    "start_season": "1914-1915"
-  },
+  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "PHASE0",
-  "previous_control_state_commit": "22e8d72421ae1d901b6b21c06daebac8ad8cc512",
-  "previous_control_state_sha256": "08bcee4bd4456ac99a8ced832509359bfb78ca318fde0e3dad2f9c50bb8a5b2f",
-  "request_id": "utep-phase0-0001",
-  "research_checkpoint": {
-    "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
-    "sha256": "4adad486c65d43a894b53add96a19610291ebb3ce6d853576a555339372eb08a",
-    "transport": {
-      "commit_sha": "d2ea35fba09acf6b0719d163802542b73e9097c7",
-      "kind": "git_base64_parts",
-      "part_count": 17,
-      "path_prefix": "transport/utep/research-freeze-0001/part-"
-    }
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/utep/utep-phase0-0001/successor-manifest.json",
+    "sha256": "81409f2e837944c8eb47af42375a4e5f9eb115ae278e9b5071002cf1b800f13b"
   },
+  "previous_control_state_commit": "b54d2cfd166dbfde0857b3600042c6e0b80d0a06",
+  "previous_control_state_sha256": "38a6470ab0dac42e97e9570dbfd40d2ccc13d97173e4afb51618524d1f37fb97",
+  "request_id": "utep-stage2-census-0001",
   "schema_version": 1,
   "school_key": "utep",
-  "stage1_checkpoint": {
-    "path": ".remote-implementation/checkpoints/utep/utep-stage1-0002/checkpoint-manifest.json",
-    "sha256": "c245a9daf1f2357006922ce2f261ca61d2f63f98f4512643f25284beb3f012e0"
-  },
-  "target_branch": "data/utep-onboarding"
+  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "target_branch": "data/utep-onboarding",
+  "target_sha": "2dfe3dd8491ec5c1a6a106c3f4de27661ae443d8"
 }
