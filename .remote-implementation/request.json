@@ -1,7 +1,7 @@
 {
   "approved_plan_hash_preview": "2bbee4e27504c86e74417a986da737ce99777f74b3df2d01bd423f5fd847c03f",
   "authority": {
-    "owner_gate_1": true,
+    "owner_gate_1": false,
     "owner_gate_2": false,
     "phase0": false,
     "phase0_scope_supersession": false,
@@ -13,52 +13,46 @@
     "release_readiness": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": true,
+    "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
+    "stage2_preseal_rehearsal": true,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "Owner explicitly replied Approved. Proceed to exact independently verified four-row Owner Gate 1 packet. PR #772 advanced main only in AGENTS.md and four Research policy documents; no runtime or basketball changes. Preserve exact approved packet; authorize fill and permanent post-Gate-1 chain only. No Gate 2 approval.",
-    "origin": "UTEP serialized Implementation — authorized New Mexico correction"
+    "authorization": "phase-persistent owner/Control Center authority inherited from new-mexico-utep-locality-gate1-fill-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
   },
+  "decision_id_set_sha256": "87f853566d550fa4c27899a744c432c75f3fac388f442ec351df20167ef66608",
   "decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
   "expected_protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "filled_review_sha256": "e237e9e86a8dbba3446281197c0aaabdfac0dc0fc5ee4d58cc9c411b12a718df",
   "integration_freeze_sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_GATE1_FILL",
-  "owner_gate_1_approval": {
-    "approval_basis": "Owner: Approved. Proceed. Exact four New Mexico vs UTEP canonical locality patches and assertion synchronization, preserving all other authority, as presented in the independently verified Owner Gate 1 packet.",
-    "approved": true,
-    "approved_plan_hash_preview": "2bbee4e27504c86e74417a986da737ce99777f74b3df2d01bd423f5fd847c03f",
-    "decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
-    "proposal_checkpoint_sha256": "68ec650904e6d32356286d3c3767681b650ba854819f5ad194af7d2d2e04d3bd",
-    "recommendation_map_sha256": "234e1ea946d4d51a363d4574efb55152fea72fac8e9c4ccd1cead58cb5ec8241"
-  },
+  "operation": "STAGE2_PRESEAL_REHEARSAL",
   "phase_continuation": {
     "apply_request_id": "new-mexico-utep-locality-apply-0001",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "new-mexico-utep-locality-preseal-0001",
     "seal_request_id": "new-mexico-utep-locality-seal-0001"
   },
-  "previous_control_state_commit": "f140ca463015e9902b489aa61224b3511ed5ee80",
-  "previous_control_state_sha256": "7fabcdcf96ce4ec88c958dcc841de825eaadb368b16ecfe928fea5fa2b5fc767",
+  "previous_control_state_commit": "32e3118acc099b439dc5440c8b9cf9bce3e4512d",
+  "previous_control_state_sha256": "e6de1d4f05c577a19e61122c99aaa58c0de73a47f126c88c927aba6000243323",
   "recommendation_map_sha256": "234e1ea946d4d51a363d4574efb55152fea72fac8e9c4ccd1cead58cb5ec8241",
-  "request_id": "new-mexico-utep-locality-gate1-fill-0001",
+  "request_id": "new-mexico-utep-locality-preseal-0001",
   "schema_version": 1,
   "school_key": "new-mexico",
   "semantic_snapshot_sha256": "f11f5749acad5a2e712a0e35a598b4d0f436dee7bde750f778d518f5028de2e1",
-  "stage2_proposal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-proposal-0002/checkpoint-manifest.json",
-    "sha256": "68ec650904e6d32356286d3c3767681b650ba854819f5ad194af7d2d2e04d3bd"
+  "stage2_gate1_fill_checkpoint": {
+    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-gate1-fill-0001/checkpoint-manifest.json",
+    "sha256": "d373a78b3fd489acdb062a1ec47f63ad19ba7461145b98a34cbf13ec7928fe13"
   },
-  "stage2_proposal_verification": {
-    "path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-proposal-0002/stage2-proposal-rehearsal-verification.json",
-    "sha256": "00720360faed1bca3a35a4f7b81419c4300a0912cf02aa03acb5119558c43927"
+  "stage2_gate1_fill_verification": {
+    "path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-gate1-fill-0001/stage2-gate1-fill-verification.json",
+    "sha256": "0e06cd00913e32ee8db418cf7bfc6640ee625cbfbfdbdf0fb4802b57ac8dfbda"
   },
   "target_branch": "data/new-mexico-correction",
   "target_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5"
