@@ -1,0 +1,50 @@
+{
+  "approved_plan_hash_preview": "19e09eab093d36cc24e085d14d789a486d1804675e5aadec036c2aeb238f62b8",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "91e497079066c3c5a5d04cb2c3bbac9c97436a3ec2dd7153885e82c70601deee",
+    "implementation-stage2-status.json": "6c3cbf5b98ad18759322cf67c7193f83441085d8f3773e2722c90e93da23e710",
+    "last-rehearsal-site-gate.json": "ac3f55069a877e6828db7b80884130e8e340bf6ca5bb849f60d91c7fb8413eb2",
+    "plan.json": "b0c45cfc287d36736c97e0925cee6e8588eafc5396ae83f4dbcf37cc5276b1c5",
+    "review.csv": "737664fa0c04c6c2c1a4d706f2f6b1148ed62a21a94496595980b0edb1928785",
+    "review.md": "438e9c2f48634ce6894c1c70a6a52b2dd17c658a2818c26b1003c9df54d5ac52"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "91e497079066c3c5a5d04cb2c3bbac9c97436a3ec2dd7153885e82c70601deee",
+    "implementation-stage2-status.json": "6082d7fed8162808ab0b2627a87d8cc030ba43222f30c5ad7c32b42383c6cb8d",
+    "last-rehearsal-site-gate.json": "ac3f55069a877e6828db7b80884130e8e340bf6ca5bb849f60d91c7fb8413eb2",
+    "plan.json": "8dbd0fef280bf645cd7d9a6397b1c68567eacf3b3e0f1a0338434f48b4d97af2",
+    "review.csv": "737664fa0c04c6c2c1a4d706f2f6b1148ed62a21a94496595980b0edb1928785",
+    "review.md": "4dc7358258098609f1ec51edb905e6998bb6c4ef207d4680cef638580028dade"
+  },
+  "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+    "runtime_decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "recommendation_map_sha256": "75438338c663ce030c7c78a762df8aa00f2543c616a697043b792085bc36c0d6",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "utep-stage2-proposal-0001",
+  "runtime_decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
+  "schema_version": 1,
+  "school_key": "utep",
+  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/utep-onboarding",
+  "target_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec",
+  "target_tree_sha": "ed6c6bd120590753ee767ded168de810a7676b7a",
+  "tracked_stage2_mutation": "NONE"
+}
