@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE1_EXACT_CANDIDATE_REHEARSAL_VERIFIED_0066",
+  "school_key": "gonzaga",
+  "stage": "STAGE_1",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "parent_research_head": "22f0b631513feab5454f9feadadc478ad2020f4f",
+  "decision_packet_path": "schools/gonzaga/research/checkpoints/stage1-terminal-accounting-owner-decision-packet-0065.json",
+  "decision_packet_git_blob": "9d0491b8e4aa9639db4bbc50dc6932f5707cf705",
+  "exact_parent_zip_sha256": "395ce3badae0c54a3f3a79f0c5d0af472c47f34f45a3839f0e669da119de5258",
+  "candidate_validation": {
+    "pr": 769,
+    "head_sha": "38e3c860272bf8e55186f2a137a32dfb596c3939",
+    "protected_main_base": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+    "workflow_run": 47759518809,
+    "rehearsal_job": 146430477662,
+    "regression_job": 146430477958,
+    "regression_tests": 9,
+    "regression_result": "PASS",
+    "proof_artifact_id": 16033641782,
+    "proof_artifact_sha256": "fba48a591df7fb8262c2e0ec187917ad91a97f74950fc5c60efc65fa71ffd4ee",
+    "proof": {
+      "aggregate_coverage_seasons": 45,
+      "aggregate_difference_games": 422,
+      "aggregate_only_zero_identity_seasons": 1,
+      "candidate_commit": "22f0b631513feab5454f9feadadc478ad2020f4f",
+      "candidate_only": true,
+      "exact_original_git_blobs_verified": 33,
+      "formal_terminal_acceptance": false,
+      "identified_games": 568,
+      "identified_ledger_sha256": "94e3095a1c67788430269608a66dffadebb11da5f7c6a88d1de981e42d94bac2",
+      "immutable_parent_members_preserved": true,
+      "live_owner_gate": "FAIL_CLOSED_NO_EXACT_OWNER_AUTHORITY",
+      "live_registry_sha256": "f3149ce23bca527b7e63d4e99160152a158766d10af029411cdb2814f9099252",
+      "manifested_members": 36,
+      "parent_checkpoint_sha256": "395ce3badae0c54a3f3a79f0c5d0af472c47f34f45a3839f0e669da119de5258",
+      "prior_accounting_contradictions": 5,
+      "protected_main_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+      "runtime_sha": "38e3c860272bf8e55186f2a137a32dfb596c3939",
+      "season_census_sha256": "958ef77805e6a18a18f0c75f41ce8a0379db2443500a21277fa1896347143e64",
+      "simulated_audit": "ELIGIBLE_FOR_EARLY_HISTORY_ACCOUNTING_CLOSEOUT",
+      "simulated_independent_verification": "VERIFIED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT",
+      "source_checkpoint_commit": "b443117fc24adae0aaa0a0113c594bcb388fa09e",
+      "stage2_authorized": false,
+      "status": "PASS"
+    },
+    "required_checks": [
+      {
+        "run_id": 47759518802,
+        "name": "Opponent identity tooling validation",
+        "conclusion": "success"
+      },
+      {
+        "run_id": 47759518662,
+        "name": "All-History expansion known-good conformance",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "coordination": {
+    "current_protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+    "old_candidate_base_stale": true,
+    "intervening_commits": 8,
+    "candidate_paths_disjoint_from_intervening_main": true,
+    "global_control_commit": "7a0abb30dbc021af0a34d71d2532f14b1ab67170",
+    "global_control_sequence": 900,
+    "global_control_observed_state": "IDLE / COMPLETE",
+    "pending_request": "new-mexico-utep-locality-release-readiness-0001",
+    "pending_workflow_run": 47891574913,
+    "pending_workflow_status": "in_progress",
+    "sdsu_pr": 768,
+    "sdsu_pr_state": "open",
+    "sdsu_merge_precedence_preserved": true,
+    "merge_hold": "Existing coordination hold; do not rebase/revalidate against an intermediate main or merge ahead of SDSU and UTEP correction release boundary. Refresh exact base after coordinated advancement; repeat candidate rehearsal and required checks."
+  },
+  "owner_decision": {
+    "prior_five_approved": true,
+    "remaining_45_approval_pending": true,
+    "continue_is_not_substantive_approval": true,
+    "packet": "Accept the 45 exact institutional aggregate coverage records as bounded research-exhausted season-level accounting only, with 422 aggregate-minus-identified results (not individually established game identities), including 44 partially identified seasons and 1917-18 aggregate-only. Preserve the 568 verified rows, all source literals and access limits, and five previously approved contradictions. Reopen only on concrete new game-level evidence. This is not formal terminal acceptance or Stage 2 authorization."
+  },
+  "historical_ledger_mutation": false,
+  "registry_mutation": false,
+  "protected_main_mutation": false
+}
