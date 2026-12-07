@@ -1,0 +1,83 @@
+{
+  "checkpoint": "0064",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+  "research_parent_sha": "b40ec907b97760256bcbe63c11a18a2279d8224e",
+  "parent_zip_sha256": "bbb5d5b797bb5e5a5ae4c039b20769b449e7fc444addec5df4d4830c4085bb74",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "adjudication": {
+    "id": "FRESNO-EXP-CAND-1921-22-010",
+    "opponent": "san-jose-state",
+    "score": [
+      38,
+      34
+    ],
+    "new_site": "OPPONENT_HOME",
+    "old_ledger_row": "FRESNO-EXP-CAND-1921-22-010,FRESNO-EXP-CAND-1921-22-010,FRESNO-EXP-CAND-1921-22-010,1921-22,San Jose State W 38-34,San Jose State,W,W,38,34,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+    "new_ledger_row": "FRESNO-EXP-CAND-1921-22-010,FRESNO-EXP-CAND-1921-22-010,FRESNO-EXP-CAND-1921-22-010,1921-22,San Jose State W 38-34,San Jose State,W,W,38,34,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,San Jose State,san-jose-state,San Jose State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,OPPONENT_HOME",
+    "old_queue_row": "FRESNO-EXP-CAND-1921-22-010,1921-22,san-jose-state,San Jose State,,UNKNOWN,REVIEW_REQUIRED,OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION; 0063_YEARBOOK_ROAD_CORROBORATION_PENDING_EXACT_CONFLICT_ADJUDICATION",
+    "source": "https://www.cagenweb.org/fresno/misc_the_collegian_1922_fresno_state.pdf",
+    "basis": "Contemporary 1922 institutional yearbook printed p.68, as preserved in accepted 0063 review, independently distinguishes February 17 road win 38–34 from February 24 home win 26–24. Exact protected-main canonical game agrees, as does the distinct reciprocal return game. The retrospective series H entry is retained as contradictory evidence but not selected for the Research site classification. No date, game inclusion, venue or canonical mutation.",
+    "canonical_source": {
+      "sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+      "path": "data/canonical/games.csv",
+      "line": 219800,
+      "row": "CBBG-0219862,1921-1922,1922-02-17,EXACT,fresno-state,san-jose-state,38,34,fresno-state,,TEAM_B_HOME,san-jose-state,,,San Jose,CA,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=san-jose-state/SJSU-1921-22-010]"
+    },
+    "return_game": {
+      "research_game_id": "FRESNO-EXP-CAND-1921-22-011",
+      "canonical_line": 219802,
+      "canonical_row": "CBBG-0219864,1921-1922,1922-02-24,EXACT,fresno-state,san-jose-state,26,24,fresno-state,,TEAM_A_HOME,fresno-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,",
+      "unchanged": true
+    },
+    "contradictory_prior_evidence": {
+      "research_game_id": "FRESNO-EXP-CAND-1921-22-010",
+      "season": "1921-22",
+      "opponent_key": "san-jose-state",
+      "opponent_literal": "San Jose State",
+      "source_literal": "San Jose State W 38-34",
+      "source_site_token": "",
+      "state": "UNKNOWN",
+      "issue": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+      "official_pdf_page": 68,
+      "official_series_site": "H",
+      "official_series_row": "38-34",
+      "canonical_matches": 1,
+      "canonical_game_ids": [
+        "CBBG-0219862"
+      ]
+    },
+    "yearbook_preserved_evidence": {
+      "id": "FRESNO-EXP-CAND-1921-22-010",
+      "score": [
+        38,
+        34
+      ],
+      "prior_disposition": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+      "new_evidence": "Printed p.68 narrates Fresno traveling to San Jose on February 17 and winning 38–34; source further distinguishes the February 24 return in Fresno (26–24). Both match ledger scores. Direct contemporaneous road corroboration; preserve existing review hold until exact competing project assertion is adjudicated.",
+      "site_type": "UNKNOWN"
+    },
+    "source_access_note": "Fresh direct retrieval of yearbook PDF failed in this turn; reliance is on the durable 0063 extracted-text evidence, not claimed fresh page inspection."
+  },
+  "accepted_new": 1,
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 828,
+    "new_regular_accepted": 1,
+    "cumulative_accepted": 829,
+    "home": 431,
+    "opponent_home": 397,
+    "neutral": 1,
+    "unknown": 164,
+    "new_postseason_site_classifications": 0
+  },
+  "stage3a1_complete": false,
+  "stage3a2_started": false,
+  "notation_policy_pr": 772,
+  "notation_policy_applied": false
+}

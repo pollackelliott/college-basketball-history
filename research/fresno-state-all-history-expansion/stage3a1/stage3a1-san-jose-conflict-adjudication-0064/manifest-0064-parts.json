@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A1_CHECKPOINT_0064_PARTITIONED_BASE64",
+  "school_key": "fresno-state",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+  "research_parent_sha": "b40ec907b97760256bcbe63c11a18a2279d8224e",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "checkpoint_path": "research/fresno-state-all-history-expansion/stage3a1/stage3a1-san-jose-conflict-adjudication-0064/",
+  "parent_zip_sha256": "bbb5d5b797bb5e5a5ae4c039b20769b449e7fc444addec5df4d4830c4085bb74",
+  "zip_filename": "fresno-stage3a1-working-0064.zip",
+  "zip_sha256": "50e7e16a53268e9bef772ffd211b543ce1e852a71c913c5f33fbdea54f8b44cd",
+  "zip_bytes": 144704,
+  "parts": [
+    {
+      "filename": "parts/part-00.b64",
+      "bytes": 10800,
+      "sha256": "2321d7e61372693d4167bdd3923352d40e081b6dc150b54665aa6217024cea1d",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-01.b64",
+      "bytes": 10800,
+      "sha256": "85dea58da40965dd68d4bd898b7ec0a31638de62d0ecd30d7f246969fd9e5c1c",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-02.b64",
+      "bytes": 10800,
+      "sha256": "e17fc2d216029d289a5ae0a283550d037978b9728a0d2d0f1c33425e681db676",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-03.b64",
+      "bytes": 10800,
+      "sha256": "6a524b58ae06e899655d40d980ac3c65851e76308810e31516f9f7f21cd014b3",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-04.b64",
+      "bytes": 10800,
+      "sha256": "2215e9e49dc77ef404bc3ba7b0e6ae2dc4589a736be94db73a9202d4ce1c171d",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-05.b64",
+      "bytes": 10800,
+      "sha256": "889c6c1f610c8036d65f78e2b5155606054bc45ad519ababa04efe64ac093c66",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-06.b64",
+      "bytes": 10800,
+      "sha256": "2c50ba65ec482cd1d0764958a336eeba1ace9dbc90316e4a9b0c5ffcb2ccab80",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-07.b64",
+      "bytes": 10800,
+      "sha256": "e68098636fe628dc290d4a9f8be0ecbc71108abff74860b584b470bbbe76ca25",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-08.b64",
+      "bytes": 10800,
+      "sha256": "6b39546a51aa5c16e96a60703674e93215d226d19e637671bbb5eb6b327aafc7",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-09.b64",
+      "bytes": 10800,
+      "sha256": "beb55632fb2fab2ca6d79d0b7cd17140b972744d60d81c0a8f5958b166bc93f9",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-10.b64",
+      "bytes": 10800,
+      "sha256": "b100608d3f14aed51f84189817d8fcef4b35c45c61f3f5d25a6eb10b192eb606",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-11.b64",
+      "bytes": 10800,
+      "sha256": "3d9f713144f9665f0822149c7c6cda0cbb7ead4f6a9817123fc4b0c073943cfd",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-12.b64",
+      "bytes": 10800,
+      "sha256": "9f28df8e6a8df736f297b089d188d77c255565333ae8c09042f36b54dd7f49ac",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-13.b64",
+      "bytes": 4304,
+      "sha256": "10d3fcb7da2e4557eebf73fa361f6af40ce6e2e58865241872b3c72e3fd77a67",
+      "encoding": "base64"
+    }
+  ],
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 828,
+    "new_regular_accepted": 1,
+    "cumulative_accepted": 829,
+    "home": 431,
+    "opponent_home": 397,
+    "neutral": 1,
+    "unknown": 164,
+    "new_postseason_site_classifications": 0
+  },
+  "home_arena_requirement": "Owner/Control Center directive 2026-12-01: Stage 3A-2 must establish complete principal institutional HOME facility chronology including earlier arenas and inherited Selland Arena and Save Mart Center; preserve inherited authority; distinguish occasional HOME sites and temporary relocations; identify venue relationship representations necessary for Home Arena History and carry through supplemental authoring/Freeze. Do not mutate main or inherited published records. Deferred to Stage 3A-2; no venue work performed.",
+  "stage3a1_complete": false,
+  "stage3a2_started": false
+}
