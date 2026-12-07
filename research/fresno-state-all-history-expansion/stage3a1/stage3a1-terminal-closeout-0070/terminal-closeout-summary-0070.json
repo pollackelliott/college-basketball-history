@@ -1,0 +1,226 @@
+{
+  "checkpoint": "0070",
+  "stage": "STAGE_3A_1",
+  "status": "COMPLETE_AWAITING_STAGE_3A_2_OWNER_AUTHORIZATION",
+  "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "research_parent_sha": "a80145fb4e00531964198f533ea0984b8550c3da",
+  "working_archive_parent_sha": "aaa7bdd5a04f8c464ef576e7a74eb70edc737512",
+  "parent_zip_sha256": "781a26b8f72c3120c4377ddba56627da9ed7749483fb1aee2c4bd600085fa079",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "authority": {
+    "owner_message": "Approved. Proceed",
+    "decision": "All four recommendations A–D approved as requested in checkpoint 0069; authorization limited to terminal write-through and Stage 3A-1 closeout.",
+    "packet_commit": "a80145fb4e00531964198f533ea0984b8550c3da",
+    "packet_path": "research/fresno-state-all-history-expansion/stage3a1/stage3a1-consolidated-decision-packet-0069/owner-decision-packet-0069.json",
+    "packet_sha256": "94bc2c35edf10fec47229f9b64f088f4a8d8a14387825cc5f42335d956680a34",
+    "bound_parent_commit": "aaa7bdd5a04f8c464ef576e7a74eb70edc737512",
+    "bound_parent_archive_sha256": "781a26b8f72c3120c4377ddba56627da9ed7749483fb1aee2c4bd600085fa079",
+    "bound_ledger_sha256": "b6373a70e2d15ad5119b353e60bbeaaa53291a6590c4a65c9c002a48803d87e4",
+    "bound_queue_sha256": "7bc47e4fb09085e5c94a5361cb084f686019f3990fdf9220d9125df60278d9ac"
+  },
+  "ledger_sha256": "b6373a70e2d15ad5119b353e60bbeaaa53291a6590c4a65c9c002a48803d87e4",
+  "prior_queue_sha256": "7bc47e4fb09085e5c94a5361cb084f686019f3990fdf9220d9125df60278d9ac",
+  "terminal_queue_sha256": "23dc51cda383b179953b95ae9b1313fb99619bfe1f9e4c12ee46f58b38c4bdb0",
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 949,
+    "new_regular_accepted": 0,
+    "cumulative_accepted": 949,
+    "home": 521,
+    "opponent_home": 427,
+    "neutral": 1,
+    "unknown": 44,
+    "new_postseason_site_classifications": 0,
+    "terminal_researched_unresolved": 44,
+    "active_han_residual": 0
+  },
+  "group_counts": {
+    "A": 24,
+    "B": 1,
+    "C": 1,
+    "D": 3
+  },
+  "owner_approved_dispositions": [
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1927-28-002",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1927-28-009",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1929-30-014",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1931-32-013",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1933-34-001",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1934-35-017",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1934-35-018",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1936-37-003",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1936-37-004",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1937-38-014",
+      "group": "B",
+      "basis": "OWNER_APPROVED_NEVADA_SCORE_MISMATCH_RETAIN_EXISTING_GAME_UNKNOWN_SITE"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1938-39-014",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1940-41-005",
+      "group": "C",
+      "basis": "OWNER_APPROVED_HICKAM_COMPETITIVE_INCLUSION_RETAINED_POSSIBLE_EXHIBITION_UNRESOLVED_SITE"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1940-41-006",
+      "group": "D",
+      "basis": "OWNER_APPROVED_COCA_COLA_EVENT_HOST_AMBIGUITY_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1940-41-007",
+      "group": "D",
+      "basis": "OWNER_APPROVED_COCA_COLA_EVENT_HOST_AMBIGUITY_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1940-41-008",
+      "group": "D",
+      "basis": "OWNER_APPROVED_COCA_COLA_EVENT_HOST_AMBIGUITY_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1940-41-014",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1940-41-015",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1941-42-011",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1941-42-012",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1945-46-015",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1945-46-016",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1945-46-019",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1945-46-020",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1946-47-015",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1948-49-002",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1948-49-003",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1958-59-022",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1960-61-017",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1964-65-021",
+      "group": "A",
+      "basis": "OWNER_APPROVED_COLLEGIATE_SITE_CONTRADICTIONS_PRESERVED_UNKNOWN"
+    }
+  ],
+  "previous_terminal_rows_preserved": [
+    "FRESNO-EXP-CAND-1921-22-002",
+    "FRESNO-EXP-CAND-1921-22-003",
+    "FRESNO-EXP-CAND-1921-22-004",
+    "FRESNO-EXP-CAND-1921-22-005",
+    "FRESNO-EXP-CAND-1921-22-007",
+    "FRESNO-EXP-CAND-1921-22-008",
+    "FRESNO-EXP-CAND-1932-33-002",
+    "FRESNO-EXP-CAND-1932-33-005",
+    "FRESNO-EXP-CAND-1932-33-006",
+    "FRESNO-EXP-CAND-1937-38-001",
+    "FRESNO-EXP-CAND-1937-38-002",
+    "FRESNO-EXP-CAND-1937-38-004",
+    "FRESNO-EXP-CAND-1937-38-005",
+    "FRESNO-EXP-CAND-1937-38-012",
+    "FRESNO-EXP-CAND-1937-38-021"
+  ],
+  "downstream_counts": {
+    "home": 521,
+    "neutral": 1,
+    "opponent_home": 427,
+    "terminal_unknown": 44,
+    "postseason_deferred": 18
+  },
+  "technical": {
+    "path": "stage3b-postseason-handoff.json",
+    "sha256": "892ac0600424814339691e5d7ed5d1258cf8f59a9411ea9d709a4d68348096b2",
+    "disposition": "Inherited malformed JSON U+0013 remains byte-identical. Must repair/verify before consumption; separate technical issue. No historical postseason change."
+  },
+  "stage3a1_complete": true,
+  "stage3a2_started": false,
+  "home_arena_requirement": "Owner/Control Center directive 2026-12-01: Stage 3A-2 must establish complete principal institutional HOME facility chronology including earlier arenas and inherited Selland Arena and Save Mart Center; preserve inherited authority; distinguish occasional HOME sites and temporary relocations; identify venue relationship representations necessary for Home Arena History and carry through supplemental authoring/Freeze. Do not mutate main or inherited published records. Deferred to Stage 3A-2; no venue work performed."
+}
