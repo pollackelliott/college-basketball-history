@@ -1,0 +1,63 @@
+{
+  "action_counts": {
+    "APPLY_CANONICAL_PATCH": 4
+  },
+  "approved_plan_hash_preview": "2bbee4e27504c86e74417a986da737ce99777f74b3df2d01bd423f5fd847c03f",
+  "authority_statement": "Owner Gate 1 fill checkpoint only. The exact explicit owner approval is hash-bound to the exact OWNER_GATE_1_READY proposal, decision universe, recommendation map, and approved-plan preview. The permanent fill-review command populated only ignored review state; no tracked basketball mutation, pre-seal rehearsal, cryptographic seal, apply, Preview, merge, or release authority is included.",
+  "command_exit_code": 0,
+  "decision_count": 4,
+  "decision_id_set_sha256": "87f853566d550fa4c27899a744c432c75f3fac388f442ec351df20167ef66608",
+  "decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
+  "filled_review_checkpoint_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-gate1-fill-0001/filled-review.csv",
+  "filled_review_sha256": "e237e9e86a8dbba3446281197c0aaabdfac0dc0fc5ee4d58cc9c411b12a718df",
+  "gate1_fill_status": "FILLED",
+  "integration_freeze_sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_GATE1_FILL_CHECKPOINT",
+  "owner_gate_1_approval": {
+    "approval_basis": "Owner: Approved. Proceed. Exact four New Mexico vs UTEP canonical locality patches and assertion synchronization, preserving all other authority, as presented in the independently verified Owner Gate 1 packet.",
+    "approved": true,
+    "approved_plan_hash_preview": "2bbee4e27504c86e74417a986da737ce99777f74b3df2d01bd423f5fd847c03f",
+    "decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
+    "proposal_checkpoint_sha256": "68ec650904e6d32356286d3c3767681b650ba854819f5ad194af7d2d2e04d3bd",
+    "recommendation_map_sha256": "234e1ea946d4d51a363d4574efb55152fea72fac8e9c4ccd1cead58cb5ec8241"
+  },
+  "owner_gate_1_approval_sha256": "ac544bffd9e9702dc6244ed9dafea1e8d9b97732a01385b75800a0bb133f7ae4",
+  "permanent_command": [
+    "python",
+    "tools/onboarding_hardening.py",
+    "fill-review",
+    "new-mexico",
+    "--map",
+    "<MAP>"
+  ],
+  "plan_checkpoint_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-gate1-fill-0001/plan.json",
+  "plan_sha256": "4ceaba9b65256104aeaa961358a02edb73bac7cac832aa61b06e75e3a66d43dc",
+  "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-gate1-fill-0001/recommendation-map.json",
+  "recommendation_map_sha256": "234e1ea946d4d51a363d4574efb55152fea72fac8e9c4ccd1cead58cb5ec8241",
+  "request_id": "new-mexico-utep-locality-gate1-fill-0001",
+  "request_sha256": "a0746eade84160c3891889a34fdb43630d6e23f9def9a4ee4f472b940ef8edb8",
+  "runtime_commit_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "runtime_tool_sha256": "cc5134c0ca7356d3e435113fea65550f34a8280e7118d88de0334710af01c69c",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "f11f5749acad5a2e712a0e35a598b4d0f436dee7bde750f778d518f5028de2e1",
+  "source_proposal_request_id": "new-mexico-utep-locality-proposal-0002",
+  "source_review_sha256": "5ca1d774c69a6167767e2d8adee154b8b1ae90be8f1ae088a7b0d6bfa5e83626",
+  "stage2_proposal_checkpoint_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-proposal-0002/checkpoint-manifest.json",
+  "stage2_proposal_checkpoint_sha256": "68ec650904e6d32356286d3c3767681b650ba854819f5ad194af7d2d2e04d3bd",
+  "stage2_proposal_verification_path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-proposal-0002/stage2-proposal-rehearsal-verification.json",
+  "stage2_proposal_verification_sha256": "00720360faed1bca3a35a4f7b81419c4300a0912cf02aa03acb5119558c43927",
+  "target_branch": "data/new-mexico-correction",
+  "target_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+  "target_tree_sha": "2dd9e9ea13af38e69a403f3e690a9bbf827fb654",
+  "tracked_mutation_proof": {
+    "after_head_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+    "after_status": "",
+    "after_tree_sha": "2dd9e9ea13af38e69a403f3e690a9bbf827fb654",
+    "before_head_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+    "before_status": "",
+    "before_tree_sha": "2dd9e9ea13af38e69a403f3e690a9bbf827fb654",
+    "tracked_stage2_mutation": "NONE"
+  }
+}

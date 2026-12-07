@@ -1,0 +1,46 @@
+{
+  "identity": {},
+  "decisions": {
+    "CORRECTION-SITE-NM-1928-29-0018-CBBG-0222764": "APPLY_CANONICAL_PATCH",
+    "CORRECTION-SITE-NM-1942-43-0014-CBBG-0222961": "APPLY_CANONICAL_PATCH",
+    "CORRECTION-SITE-NM-1942-43-0015-CBBG-0222962": "APPLY_CANONICAL_PATCH",
+    "CORRECTION-SITE-NM-1946-47-0003-CBBG-0223003": "APPLY_CANONICAL_PATCH"
+  },
+  "basis_by_decision": {
+    "CORRECTION-SITE-NM-1928-29-0018-CBBG-0222764": "Control Center explicitly authorized exact city/state enrichment for NM-1928-29-0018 and CBBG-0222764 with corresponding assertion synchronization. UNM 2019–20 official media guide identifies exact dated game in El Paso, Texas; existing literal reciprocal at UTEP and canonical TEAM_B_HOME retained. Evidence and scope: transport/new-mexico-utep-locality-0001/approved-scope.json at 73249645bd33ea1a36f1b90fa670e3ed9a50cda8; UTEP checkpoint 0005 at 08ed7b74e2fecc149060925c7af9e2ee7ad3dc99. Preserve UTEP's conflicting frozen assertions, original scores/dates/identity/H/A/N and blank venue pair. No new historical decision.",
+    "CORRECTION-SITE-NM-1942-43-0014-CBBG-0222961": "Control Center explicitly authorized exact city/state enrichment for NM-1942-43-0014 and CBBG-0222961 with corresponding assertion synchronization. UNM 2019–20 official media guide identifies exact dated game in El Paso, Texas; existing literal reciprocal at UTEP and canonical TEAM_B_HOME retained. Evidence and scope: transport/new-mexico-utep-locality-0001/approved-scope.json at 73249645bd33ea1a36f1b90fa670e3ed9a50cda8; UTEP checkpoint 0005 at 08ed7b74e2fecc149060925c7af9e2ee7ad3dc99. Preserve UTEP's conflicting frozen assertions, original scores/dates/identity/H/A/N and blank venue pair. No new historical decision.",
+    "CORRECTION-SITE-NM-1942-43-0015-CBBG-0222962": "Control Center explicitly authorized exact city/state enrichment for NM-1942-43-0015 and CBBG-0222962 with corresponding assertion synchronization. UNM 2019–20 official media guide identifies exact dated game in El Paso, Texas; existing literal reciprocal at UTEP and canonical TEAM_B_HOME retained. Evidence and scope: transport/new-mexico-utep-locality-0001/approved-scope.json at 73249645bd33ea1a36f1b90fa670e3ed9a50cda8; UTEP checkpoint 0005 at 08ed7b74e2fecc149060925c7af9e2ee7ad3dc99. Preserve UTEP's conflicting frozen assertions, original scores/dates/identity/H/A/N and blank venue pair. No new historical decision.",
+    "CORRECTION-SITE-NM-1946-47-0003-CBBG-0223003": "Control Center explicitly authorized exact city/state enrichment for NM-1946-47-0003 and CBBG-0223003 with corresponding assertion synchronization. UNM 2019–20 official media guide identifies exact dated game in El Paso, Texas; existing literal reciprocal at UTEP and canonical TEAM_B_HOME retained. Evidence and scope: transport/new-mexico-utep-locality-0001/approved-scope.json at 73249645bd33ea1a36f1b90fa670e3ed9a50cda8; UTEP checkpoint 0005 at 08ed7b74e2fecc149060925c7af9e2ee7ad3dc99. Preserve UTEP's conflicting frozen assertions, original scores/dates/identity/H/A/N and blank venue pair. No new historical decision."
+  },
+  "canonical_patch_by_decision": {
+    "CORRECTION-SITE-NM-1928-29-0018-CBBG-0222764": {
+      "site_city": "El Paso",
+      "site_state": "TX",
+      "site_type": "TEAM_B_HOME",
+      "venue_id": "",
+      "venue_key": ""
+    },
+    "CORRECTION-SITE-NM-1942-43-0014-CBBG-0222961": {
+      "site_city": "El Paso",
+      "site_state": "TX",
+      "site_type": "TEAM_B_HOME",
+      "venue_id": "",
+      "venue_key": ""
+    },
+    "CORRECTION-SITE-NM-1942-43-0015-CBBG-0222962": {
+      "site_city": "El Paso",
+      "site_state": "TX",
+      "site_type": "TEAM_B_HOME",
+      "venue_id": "",
+      "venue_key": ""
+    },
+    "CORRECTION-SITE-NM-1946-47-0003-CBBG-0223003": {
+      "site_city": "El Paso",
+      "site_state": "TX",
+      "site_type": "TEAM_B_HOME",
+      "venue_id": "",
+      "venue_key": ""
+    }
+  },
+  "defaults": {}
+}
