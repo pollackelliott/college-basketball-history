@@ -1,0 +1,52 @@
+{
+  "approved_plan_hash": "2a7c72a619b5b3e540fe8c7bedd0cabfc53bbfff67763b9fe48e92fb8e55f0c9",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": true,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Owner Proceed; prepare exact independently verified sealed four-locality correction for release Preview. No Gate 2 approval or merge authority.",
+    "origin": "UTEP serialized Implementation — authorized New Mexico correction"
+  },
+  "expected_protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "d267c375d6f4849e97d4aa4a6e004efd010c4d52",
+  "previous_control_state_sha256": "7e2054ae9fdf1ef11f4d230dab9ccf370b1b1e3682070e7771a85a9a6da100b5",
+  "release_manifest_sha256": "dd4e4494e2d9cec18dac21f4569f40b0d07b298551247863dda93be2b00184e3",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "new-mexico-utep-locality-preview-0001"
+  },
+  "request_id": "new-mexico-utep-locality-release-readiness-0001",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/new-mexico/new-mexico-utep-locality-apply-0001/successor-manifest.json",
+    "sha256": "755d055ad355e10a1d4c45c6cf8b54363c59847530d13c582abcb484ff351fe4"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "97f2216c82751e23aa87bed532e6dd2fa563bfec156cf372d0caeee2b7b02e18"
+  },
+  "target_branch": "data/new-mexico-correction",
+  "target_sha": "c8d8336cfcbc3c12a70176104e6e0541db531e0b"
+}
