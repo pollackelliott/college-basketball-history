@@ -1,0 +1,118 @@
+{
+  "authoring_members": {
+    "conferences.csv": "stage4-authoring/conferences.csv",
+    "opponents.csv": "stage4-authoring/opponents.csv",
+    "venues.csv": "stage4-authoring/venues.csv"
+  },
+  "authoring_opponent_rows": 341,
+  "conference_rows": 10,
+  "coverage": {
+    "primary_source_historical_cutoff": "2025-2026",
+    "required_completed_season_cutoff": "2025-2026"
+  },
+  "defects": [
+    {
+      "reason": "AGGREGATE_COVERAGE_INVALID_STRUCTURE"
+    }
+  ],
+  "early_history_uncertainty": {
+    "present": false
+  },
+  "historical_season_coverage": {
+    "accounting_contradiction_seasons": [],
+    "present": true,
+    "seasons": [],
+    "sha256": "ca3922abb628ebccc810263e9e068fb1964940e00d668dd8ee7660a3699195f2",
+    "unidentified_games": 0
+  },
+  "ledger_rows": 1086,
+  "legacy_opponent_compatibility": {
+    "authoring_opponent_rows": 341,
+    "legacy_literal_mapping_rows_added": 0,
+    "package_opponent_rows": 341
+  },
+  "legacy_opponent_schema_compatibility": {
+    "legacy_schema_detected": false,
+    "projected_canonical_columns": [],
+    "projection_is_in_memory_only": true,
+    "source_opponent_rows": 341
+  },
+  "missing_authoring_files": [],
+  "opponent_rows": 341,
+  "principal_chronology_accounting": {
+    "blocking_historical_residual_count": 0,
+    "errors": [],
+    "historical_residual_count": 4,
+    "historical_source_exhaustion_verified": false,
+    "missing_relationships": [],
+    "principal_relationship_count": 2,
+    "principal_relationships": [
+      [
+        "san-diego-state",
+        "aztec-gym",
+        "PRIMARY_HOME_WITH_DOCUMENTED_ALTERNATES_AND_POSTSEASON",
+        "1933-1934",
+        "1960-1961",
+        "SEASON"
+      ],
+      [
+        "san-diego-state",
+        "peterson-gym",
+        "PRIMARY_HOME_WITH_DOCUMENTED_ALTERNATES_AND_POSTSEASON",
+        "1961-1962",
+        "1969-1970",
+        "SEASON"
+      ]
+    ],
+    "projection": [
+      {
+        "aliases": "",
+        "canonical_name": "Aztec Gym",
+        "display_role": "primary",
+        "display_start_year": 1933,
+        "display_years": "1933\u20131961",
+        "first_assigned_game": "1933-12-29",
+        "last_assigned_game": "1961-02-21",
+        "relationship_date_precision": "SEASON",
+        "relationship_end": "1960-61",
+        "relationship_start": "1933-34",
+        "venue_id": ""
+      },
+      {
+        "aliases": "",
+        "canonical_name": "Peterson Gym",
+        "display_role": "primary",
+        "display_start_year": 1961,
+        "display_years": "1961\u20131970",
+        "first_assigned_game": "1961-12-08",
+        "last_assigned_game": "1970-02-21",
+        "relationship_date_precision": "SEASON",
+        "relationship_end": "1969-70",
+        "relationship_start": "1961-62",
+        "venue_id": "VEN-000995"
+      }
+    ],
+    "status": "MECHANICALLY_READY",
+    "unexpected_relationships": [],
+    "unknown_bound_relationships": [],
+    "unresolved_overlap_pairs": []
+  },
+  "projected_source_games": 1086,
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "stage": "STAGE_4_AUTHORING_PREFLIGHT",
+  "stage3a4_opponent_home_responsibility": {
+    "declared_stage3a4_rows": 412,
+    "ledger_regular_season_opponent_home_rows": 412,
+    "material_literal_source_gap_rows": 0,
+    "present": true,
+    "reconciled": true,
+    "sidecar_rows": 412
+  },
+  "stage3b_checkpoint_sha256": "b1efaa9377cc4440e2c27d889681fe6f98533509bd34b9041ac0550a689232f4",
+  "stage3b_parent_topology": "CURRENT_ROOT",
+  "stage3b_status": "STAGE3B_PREFLIGHT_READY",
+  "status": "STAGE4_AUTHORING_INPUT_INVALID",
+  "venue_rows": 8
+}
