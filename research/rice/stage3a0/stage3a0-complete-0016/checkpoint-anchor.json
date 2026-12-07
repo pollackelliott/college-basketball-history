@@ -1,0 +1,38 @@
+{
+  "checkpoint": "0016",
+  "stage3a0_status": "COMPLETE",
+  "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "protected_main_sha": "68b683fd782da0abb404b536540140490ed71937",
+  "parent_archive_sha256": "44d027775a200d1560cf05faebccc467d70ea6ce78615f5f431421959c80b252",
+  "archive_filename": "rice-stage3a0-0016.zip",
+  "archive_sha256": "f3bea2932b62fe9caeac6167cd12800d4e9e5ab9f17c9ebe97e869ba5618dfae",
+  "archive_bytes": 5736240,
+  "tool_artifact": {
+    "run_id": 47832413175,
+    "artifact_id": 16064343162,
+    "sha256": "f1a65a709cba97da9dae8b291188b4ea28a4a6c00c11b754ff09c01b27f11657",
+    "portable_verifier": "COMPLETE",
+    "defects": []
+  },
+  "ledger_sha256": "4b5af44cc1abe96b0d58b4212b48f161a379b634adbd39f77c3f03061eb44364",
+  "status_sha256": "86578396219ca97014c4f46444259289e222ea379cde2ecf2f1727b290ca8289",
+  "unknown_queue_sha256": "c6baa340c783aa809b6057beb3fc6791ae27d3016129d189ad7633821eb69af4",
+  "postseason_queue_sha256": "4754991eb5cd5f41d65fac896a65e5ad0dcea4d588297b1864dd50e70b3f6e4f",
+  "opponents_capsule_sha256": "cbdc33e1b2451024b415f063236a229c961aca73f256235aa0cb04e503800fd6",
+  "institutional_scope_sha256": "0816c14a2c0d6598e6e3f76ece0084d135be96dc5803dbce629fa28832a17aa3",
+  "games": 2778,
+  "regular_season": 2689,
+  "postseason": 89,
+  "unclassified": 0,
+  "regular_season_site_census": {
+    "HOME": 0,
+    "OPPONENT_HOME": 0,
+    "NEUTRAL": 0,
+    "UNKNOWN": 2689
+  },
+  "readiness_defects": 0,
+  "external_historical_research_used": false,
+  "manifest_hashes_verified": 12,
+  "transport": "Attachment-backed archive with unchanged permanent output and exact embedded Stage 2 parent.",
+  "next": "STOP_AT_STAGE_3A0_BOUNDARY; owner Proceed to Stage 3A-1 H/A/N completion."
+}
