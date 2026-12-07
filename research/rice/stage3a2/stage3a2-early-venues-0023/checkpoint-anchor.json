@@ -1,0 +1,34 @@
+{
+  "checkpoint": "0023",
+  "stage3a2_status": "IN_PROGRESS",
+  "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "protected_main_sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+  "parent_archive_sha256": "860d97d242c641ee40a9353fb19a3522030cc1f678e17338cb4385f1048bc91f",
+  "archive_filename": "rice-stage3a2-early-venues-0023.zip",
+  "archive_sha256": "fc7d4dbb64cc13ba1a81f149d860e473a3a9d3bb952b46ffe8ef06073047abdb",
+  "archive_bytes": 7907036,
+  "ledger_sha256": "39ab5896d96ec4f28e7f66d03eae863492482e375fef42df87c9627f0bc8db3d",
+  "venues_capsule_sha256": "f413f20de8ba0b9e12eb04f5f105e541093e8ee422d23a53222638a85b7d472f",
+  "residual_sha256": "a95dec7ed5ae1cd147236cc220a2850e914f6df2b94a47c9bf8dfd60e61d3f75",
+  "assignments_sha256": "16eacb5bceec510462c88930b738ab004b70207526667dd902595983077ed8b0",
+  "status_sha256": "02113b65224e5259ebdf0e88611ae5334309467c417887b53e04dc920f1ee275",
+  "games": 2778,
+  "home_games": 1401,
+  "home_exact_venue": 1063,
+  "newly_exact_venue": 39,
+  "home_remaining": 338,
+  "new_assignments": {
+    "Houston City Auditorium": 26,
+    "Sam Houston Coliseum": 7,
+    "Autry Court": 6
+  },
+  "authoring_relationship_rows": 29,
+  "manifest_members_verified": 10,
+  "limitations": [
+    "Early venue tenure boundaries not fully established; no blanket Field House or City Auditorium default.",
+    "Houston guide screenshot failed but official extracted text supports all three editions.",
+    "1939-40 nonconference and opener ambiguity held; two Centenary site contradictions preserved for bounded review."
+  ],
+  "transport": "Attachment-backed ZIP embeds exact parent 0022. Opponents, institutional scope and postseason handoff byte-preserved.",
+  "next": "Continue systematic pre-1950 archival chronology; resolve mixed facility populations and HOME geography; no Stage 3A-3 authorization."
+}
