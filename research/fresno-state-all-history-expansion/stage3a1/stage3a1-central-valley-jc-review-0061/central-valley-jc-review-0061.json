@@ -1,0 +1,100 @@
+{
+  "checkpoint": "0061",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+  "research_parent_sha": "b96cbec5ec7022243695dc4c7feb0b016a76dfba",
+  "parent_zip_sha256": "0372add38afea3fa4aded8d8796e14c5f1a28171d4a3f36314b1ef6616f2ad3c",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "source_family": "Central Valley junior-college reciprocal yearbook collections: Porterville, Reedley and Visalia, 1939-47",
+  "scope": "Five exact pending rows; 1922-23 Reedley identity residual excluded as separate source-team question.",
+  "source_paths": [
+    {
+      "url": "https://gobulldogs.com/documents/download/2019/2/8/18_19_MBB_Record_Book.pdf",
+      "result": "Inspected PDF page images 11 and 12 (printed pp.26-27). All five season/opponent/score matches confirmed; all five rows unmarked, while other opponents have at tokens. No explicit H/A/N legend on these pages; no new classification inferred solely from absence of mark under authenticated controlling policy."
+    },
+    {
+      "url": "https://reedleycollege.libguides.com/c.php?g=1430903",
+      "result": "Official guide states digitized yearbooks span 1930-1978; direct text retrieval exposes no cover/PDF links. Relevant years held in Fresno County library (https://fresnolibrary.org/genealogy/yearb.html). No game pages inspected."
+    },
+    {
+      "url": "https://portervillecollegeyearbook.wordpress.com/",
+      "result": "Indexed yearbook collection describes digitization; direct open returns Private Site. No relevant yearbook page inspected."
+    },
+    {
+      "url": "https://portervillehistory.wordpress.com/",
+      "result": "Indexed locator references College of the Sequoias yearbooks 1938-1980; direct retrieval returns Private Site. COS library landing https://www.cos.edu/library/ provides library access but no historical game-level results in retrieved text. No yearbook page inspected."
+    },
+    {
+      "url": "https://www.tularecountylibrary.org/_files/ugd/ed9783_b5d618c5d35e454b9d1d6c79946fda2c.pdf#page=3",
+      "result": "Search-indexed holdings locator only; no game-level evidence relied upon."
+    }
+  ],
+  "rows": [
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1939-40-005",
+      "opponent": "Porterville JC",
+      "score": "W 70-47",
+      "page": 11,
+      "reason": "Porterville yearbook project private on direct retrieval; no relevant game page accessible.",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1942-43-001",
+      "opponent": "Reedley JC",
+      "score": "W 108-13",
+      "page": 11,
+      "reason": "Reedley library digitized yearbook guide accessible but cover/PDF links not exposed by retrieval; Fresno public library inventory confirms relevant yearbooks.",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1942-43-008",
+      "opponent": "Visalia JC",
+      "score": "W 48-32",
+      "page": 11,
+      "reason": "COS yearbook collection locator private on direct retrieval; Tulare County library inventory is holdings-only.",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1944-45-001",
+      "opponent": "Reedley JC",
+      "score": "W 79-37",
+      "page": 11,
+      "reason": "Reedley library yearbook guide accessible but cover/PDF links not exposed; holdings confirmed.",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL"
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1946-47-013",
+      "opponent": "Visalia JC",
+      "score": "L 35-36",
+      "page": 12,
+      "reason": "COS yearbook collection locator private on direct retrieval; no game-level host support.",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "accepted_new": 0,
+  "source_access_failure_not_historical_exhaustion": true,
+  "ledger_sha256_unchanged": "6bdebc4381b4926cd17ba5e6cf93e4e62f9245e67b670e6fe10dcada861e3e6b",
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 826,
+    "new_regular_accepted": 0,
+    "cumulative_accepted": 826,
+    "home": 431,
+    "opponent_home": 394,
+    "neutral": 1,
+    "unknown": 167,
+    "new_postseason_site_classifications": 0
+  },
+  "stage3a1_complete": false,
+  "stage3a2_started": false
+}
