@@ -1,0 +1,39 @@
+{
+  "checkpoint": "0019",
+  "stage3a1_status": "IN_PROGRESS",
+  "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "protected_main_sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+  "parent_archive_sha256": "c5a7087e0e7c31a136a0d28cde9e2388090339951ce40009a180cc85c15143d3",
+  "archive_filename": "rice-stage3a1-event-0019.zip",
+  "archive_sha256": "7fd36f55ddbf0a33edc8ddcc884bfc9d7b99ac02c0e9ef2804d700a7cd021813",
+  "archive_bytes": 6565675,
+  "ledger_sha256": "05746ada611a08fd62a35af5bd7e4e69cedd4466d284100a5cd1a8f2eacfff90",
+  "queue_sha256": "8b710d310c1d4a6237df59333215b83412e066a3a052cc32c61d4c4df3f473f5",
+  "adjudications_sha256": "f8a04ff50eecd34ce0f294706ede7c3eb6553adac9158830dc853f42d8192c24",
+  "contradictions_sha256": "203981cb054c72015fa1594bf568110d261c0ab7b5a3990cabc7c817bf463b6f",
+  "games": 2778,
+  "regular_season": 2689,
+  "postseason": 89,
+  "new_classified": 24,
+  "site_census": {
+    "HOME": 1382,
+    "OPPONENT_HOME": 1144,
+    "NEUTRAL": 148,
+    "UNKNOWN": 15
+  },
+  "remaining_by_reason": {
+    "UNMARKED_SEASON": 7,
+    "HELD_RECIPROCAL_CONTRADICTION": 8
+  },
+  "competing_assertions_preserved": 12,
+  "prior_accepted_conflicts_pending": 5,
+  "manifest_members_verified": 17,
+  "source_families": "Published opponent packages, Rice fact book p117 tournament index, Rice institutional opponent histories and verified-content schedules.",
+  "limitations": [
+    "Eight text schedule URLs returned other institutions and were excluded.",
+    "Inaugural Feb 4 Baylor same-day Southwestern conflict remains.",
+    "Original season site diagnostic retained as prior snapshot; recompute after contradiction review."
+  ],
+  "transport": "Attachment-backed archive embeds exact parent 0018; authoring capsule and postseason handoff unchanged.",
+  "next": "Resolve 15 unknowns and five prior accepted conflicts; challenge remaining seasonal diagnostics and close Stage 3A-1 under controlling policy."
+}
