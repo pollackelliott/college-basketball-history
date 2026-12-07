@@ -1,0 +1,55 @@
+{
+  "approved_plan_hash": "2a7c72a619b5b3e540fe8c7bedd0cabfc53bbfff67763b9fe48e92fb8e55f0c9",
+  "approved_plan_sha256": "4070bec01d2604f836438586ad48b2abeab46ceb4fa0c7a922640184f1c46518",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": true,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from new-mexico-utep-locality-seal-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_id_set_sha256": "87f853566d550fa4c27899a744c432c75f3fac388f442ec351df20167ef66608",
+  "decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
+  "expected_protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "filled_review_sha256": "e237e9e86a8dbba3446281197c0aaabdfac0dc0fc5ee4d58cc9c411b12a718df",
+  "integration_freeze_sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_SEALED_APPLY",
+  "owner_gate_1_approval_sha256": "ac544bffd9e9702dc6244ed9dafea1e8d9b97732a01385b75800a0bb133f7ae4",
+  "previous_control_state_commit": "d977f0b593d44f850198dbca888d785a2ee1efdf",
+  "previous_control_state_sha256": "e3e6ba6a882d425ba5202155ecf9a6c6339a6cd75b54b55132b87ab9112e0afe",
+  "recommendation_map_sha256": "234e1ea946d4d51a363d4574efb55152fea72fac8e9c4ccd1cead58cb5ec8241",
+  "request_id": "new-mexico-utep-locality-apply-0001",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "f11f5749acad5a2e712a0e35a598b4d0f436dee7bde750f778d518f5028de2e1",
+  "stage2_gate1_seal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-seal-0001/checkpoint-manifest.json",
+    "sha256": "adb9bd3fce11ff6ad367fdc7248b99785306d23645338f517bb271288d799ac1"
+  },
+  "stage2_gate1_seal_verification": {
+    "path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-seal-0001/stage2-gate1-seal-verification.json",
+    "sha256": "f99fb97c371981fe7e75dd23e25b3349074777af1acfbd8052049c8d789f9034"
+  },
+  "target_branch": "data/new-mexico-correction",
+  "target_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5"
+}
