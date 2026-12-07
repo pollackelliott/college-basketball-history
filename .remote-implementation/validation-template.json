@@ -1,0 +1,31 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": false,
+    "release": false,
+    "stage2_census": true,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false
+  },
+  "correction_integration_freeze": {
+    "path": ".remote-implementation/payloads/new-mexico/new-mexico-utep-locality-census-0001/integration-freeze.json",
+    "sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d"
+  },
+  "creation_provenance": {
+    "authorization": "Existing Control Center exact four-row correction authority; fresh read-only census after generic deterministic plan serialization repair PR #770; preserve exact Integration Freeze and historical authority. Supersedes unverified read-only census 0001 without replaying a tracked mutation. No owner gate or publication authority.",
+    "origin": "UTEP serialized Implementation lane — temporary authorized New Mexico correction"
+  },
+  "expected_protected_main_sha": "68b683fd782da0abb404b536540140490ed71937",
+  "integration_freeze_sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "request_id": "new-mexico-utep-locality-census-0002",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "f11f5749acad5a2e712a0e35a598b4d0f436dee7bde750f778d518f5028de2e1",
+  "target_branch": "data/new-mexico-correction",
+  "target_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5"
+}
