@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "utep-stage2-display-0001",
+  "school_key": "utep",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "expected_protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "target_branch": "data/utep-onboarding",
+  "target_sha": "2dfe3dd8491ec5c1a6a106c3f4de27661ae443d8",
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/utep/utep-stage2-census-0001/checkpoint-manifest.json",
+    "sha256": "72d6a3422a0bc88ffd27e411a00b38c151a585a465e229d8b579757b36b30766"
+  },
+  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "creation_provenance": {
+    "origin": "UTEP serialized Implementation lane",
+    "authorization": "Phase-persistent Stage 2 owner Proceed; exact fresh-verified census has 25 historical opponent display conflicts only, zero warnings and zero owner decisions. Guarded representation-only normalization of the exact census keys; no historical or owner-gate authority."
+  },
+  "authority": {
+    "phase0": false,
+    "recovery": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": true
+  }
+}
