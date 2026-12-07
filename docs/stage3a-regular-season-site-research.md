@@ -204,8 +204,7 @@ Resolve the H/A/N residual before broad venue research.
 `docs/stage3a1-source-fanout-contract.md` is controlling for source hierarchy,
 source-fanout limits, and proportional convergence in this substage.
 
-Partition unresolved H/A/N rows into real evidence classes, then bundle multiple small
-classes that can be handled through the same source/research mode.
+Before independent row research, complete any remaining systematic institutional schedule-notation pass under that contract across the complete applicable population. A supported convention need not have a printed legend. Preserve raw notation, provenance, accepted values and contradictions; do not infer from geography. The independent row cap does not apply to mechanical notation classification. Partition only genuine residuals, ambiguous notation and contradictions into real evidence classes, then bundle multiple small classes that can be handled through the same source/research mode.
 
 A systematic source family may resolve a large population in one turn. When a class
 requires separate external searching, source comparison, or historical adjudication for
