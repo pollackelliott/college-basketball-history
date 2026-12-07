@@ -163,6 +163,89 @@ def _freeze_from_writeahead(
     return freeze_bytes, writeahead
 
 
+def _accepted_correction_locality_warnings(
+    *, kind: str, authority: dict[str, Any], authority_path: str,
+    warning_count: int, freeze_bytes: bytes, control_commit: str,
+    source_repo: Path,
+) -> list[str]:
+    """Accept only frozen locality-only assertion deltas awaiting sealed sync.
+
+    The permanent preflight already compares each live assertion to the
+    authenticated pre-correction snapshot. Preserve every warning and decision;
+    do not treat this compatibility as application or owner approval.
+    """
+    from integration_freeze_guard import semantic_snapshot_sha256
+
+    def require(condition):
+        if not condition:
+            raise Stop("STAGE2_PROPOSAL_AUTHORITY_WARNINGS_PRESENT")
+
+    if warning_count == 0:
+        return []
+    require(warning_count > 0
+            and kind == "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT"
+            and authority.get("target_authority_kind") == "POST_PUBLICATION_CORRECTION")
+    freeze = json.loads(freeze_bytes)
+    require(freeze.get("workflow_kind") == "POST_PUBLICATION_CORRECTION"
+            and freeze.get("status") == "INTEGRATION_FROZEN"
+            and freeze.get("correction_mode") == "SOURCE_GAME_DELTA"
+            # SOURCE_GAME_DELTA forbids package-only member declarations.
+            and freeze.get("correction_package_members") == []
+            and freeze.get("school_key") == authority.get("school_key"))
+    ids = freeze.get("correction_source_game_ids")
+    require(isinstance(ids, list) and len(ids) == warning_count
+            and all(isinstance(s, str) and s for s in ids)
+            and len(set(ids)) == len(ids))
+    guards = [freeze.get(k) or {} for k in (
+        "pre_correction_source_semantic_guard", "source_game_semantic_guard")]
+    snapshots = [g.get("snapshot") for g in guards]
+    require(all(isinstance(s, dict) and semantic_snapshot_sha256(s) == g.get("snapshot_sha256")
+                for s, g in zip(snapshots, guards)))
+    pre, post = snapshots
+    fields = pre.get("fields")
+    require(isinstance(fields, list) and fields == post.get("fields")
+            and {"city", "state", "curated_site_type"}.issubset(fields))
+    before, after = pre.get("rows"), post.get("rows")
+    require(isinstance(before, dict) and isinstance(after, dict)
+            and set(before) == set(after)
+            and {sid for sid in before if before[sid] != after[sid]} == set(ids))
+    expected = []
+    for sid in ids:
+        old, new = before[sid], after[sid]
+        require(isinstance(old, dict) and isinstance(new, dict)
+                and set(old) == set(new) == set(fields))
+        delta = {k for k in fields if old[k] != new[k]}
+        require(bool(delta) and delta <= {"city", "state"}
+                and all(old[k] == "" and isinstance(new[k], str) and new[k].strip()
+                        for k in delta)
+                and old["curated_site_type"] in {"TEAM_HOME", "OPPONENT_HOME", "NEUTRAL"})
+        expected.append(f"{sid}: global assertion differs in {', '.join(sorted(delta))} "
+                        "(authorized correction delta pending sealed reconciliation)")
+    plan_path = (Path(authority_path).parent / "plan.json").as_posix()
+    plan_bytes = git_show_bytes(control_commit, plan_path, cwd=source_repo)
+    if sha256_bytes(plan_bytes) != (authority.get("artifact_sha256") or {}).get("plan.json"):
+        raise Stop("STAGE2_PROPOSAL_AUTHORITY_PLAN_HASH_MISMATCH")
+    plan = json.loads(plan_bytes)
+    warnings = plan.get("warnings")
+    require(isinstance(warnings, list) and all(isinstance(w, str) for w in warnings)
+            and sorted(warnings) == sorted(expected)
+            and not plan.get("blockers") and not (plan.get("package") or {}).get("warnings")
+            and plan.get("school_key") == freeze["school_key"])
+    decisions = plan.get("decisions")
+    require(isinstance(decisions, list) and len(decisions) == len(ids)
+            and all(d.get("category") == "correction_site_patch"
+                    and d.get("allowed_actions") == ["APPLY_CANONICAL_PATCH"]
+                    and d.get("decision") == "PENDING"
+                    and d.get("source_game_id") in ids
+                    and d.get("source_value") == after[d["source_game_id"]]["curated_site_type"]
+                    for d in decisions)
+            and {d["source_game_id"] for d in decisions} == set(ids)
+            and len({d.get("canonical_game_id") for d in decisions}) == len(ids)
+            and all(d.get("canonical_game_id") for d in decisions)
+            and _decision_universe_sha256(decisions) == authority.get("decision_universe_sha256"))
+    return warnings
+
+
 def _accepted_expansion_legacy_warnings(
     *,
     kind: str,
@@ -476,7 +559,12 @@ def verify_stage2_proposal_authority(
             request=request,
             source_repo=source_repo,
         )
-    accepted_legacy_warnings = _accepted_expansion_legacy_warnings(
+    accept_warnings = (
+        _accepted_correction_locality_warnings
+        if correction_freeze_bytes is not None
+        else _accepted_expansion_legacy_warnings
+    )
+    accepted_legacy_warnings = accept_warnings(
         kind=kind,
         authority=authority,
         authority_path=request["stage2_authority"]["path"],
