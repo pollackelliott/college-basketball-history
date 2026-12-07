@@ -948,15 +948,15 @@
   "active_lock_commit": "550cf7882eeb88fc2b052e0d1e8eb3cd7bd5e646",
   "active_lock_owner": "github-actions:47882669332:1",
   "active_operation": "STAGE2_SEALED_APPLY",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "c8d8336cfcbc3c12a70176104e6e0541db531e0b",
+  "active_prepared_tree_sha": "10850a9f97f00fca27aec9fb22526e06c5c3d6d5",
   "active_request_id": "new-mexico-utep-locality-apply-0001",
   "active_request_sha256": "2e3ea4ae58bf5536afbb68d8994e0c5edd708d9b95223f5594e70947de7abcb1",
   "active_school_key": "new-mexico",
   "active_target_branch": "data/new-mexico-correction",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/new-mexico/new-mexico-utep-locality-apply-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "bc3ab0d22cbbe076495444876cdd5ced1bf94ca285bfcf25bc0f5af5d0bfbd52",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -1893,5 +1893,5 @@
   "lock_acquisition_request_commit": "9bad5c9e9af388dc75408831ee5e1c9fe288c16b",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
