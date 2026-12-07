@@ -1,0 +1,104 @@
+{
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 947,
+    "new_regular_accepted": 2,
+    "cumulative_accepted": 949,
+    "home": 521,
+    "opponent_home": 427,
+    "neutral": 1,
+    "unknown": 44,
+    "new_postseason_site_classifications": 0,
+    "terminal_researched_unresolved": 15,
+    "active_han_residual": 29
+  },
+  "states": {
+    "RESEARCHED_UNRESOLVED": 15,
+    "REVIEW_REQUIRED": 26,
+    "RESEARCHED_PARTIAL": 3
+  },
+  "accepted": [
+    {
+      "id": "FRESNO-EXP-CAND-1926-27-016",
+      "new_site": "HOME",
+      "basis": "Exact independent reciprocal Stanford A and Fresno H series agree with marked-season blank. Canonical opposite retained as conflicting evidence."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1954-55-022",
+      "new_site": "HOME",
+      "basis": "Exact UCSB at Fresno State and Fresno H series agree; Fresno year-by-year at UCSB contradicts and is preserved. Cross-institution explicit site agreement supports HOME. Played score and forfeit fields unchanged."
+    }
+  ],
+  "held": [
+    {
+      "id": "FRESNO-EXP-CAND-1927-28-009",
+      "reason": "Official year-by-year scores for early seasons omit sites. 1927-28 L43-19; 1929-30 L36-32; 1938-39 W55-36. 2019-20 record book https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucdavisaggies.com/documents/2020/10/6/2019_20_MBB_Records_Book.pdf also provides score histories without usable site marks; screenshot unavailable. Exact score match does not resolve site."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1929-30-014",
+      "reason": "Official year-by-year scores for early seasons omit sites. 1927-28 L43-19; 1929-30 L36-32; 1938-39 W55-36. 2019-20 record book https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucdavisaggies.com/documents/2020/10/6/2019_20_MBB_Records_Book.pdf also provides score histories without usable site marks; screenshot unavailable. Exact score match does not resolve site."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1938-39-014",
+      "reason": "Official year-by-year scores for early seasons omit sites. 1927-28 L43-19; 1929-30 L36-32; 1938-39 W55-36. 2019-20 record book https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucdavisaggies.com/documents/2020/10/6/2019_20_MBB_Records_Book.pdf also provides score histories without usable site marks; screenshot unavailable. Exact score match does not resolve site."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1936-37-003",
+      "reason": "Historical results printed p67 1936-37: A 38 Fresno State 30; A 45 Fresno State 44. Explicit location column. Both support Fresno HOME, consistent with canonical, contrary to Fresno at and retrospective A. Screenshot unavailable; extracted table inspected. No decisive independent contemporary evidence retrieved."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1936-37-004",
+      "reason": "Historical results printed p67 1936-37: A 38 Fresno State 30; A 45 Fresno State 44. Explicit location column. Both support Fresno HOME, consistent with canonical, contrary to Fresno at and retrospective A. Screenshot unavailable; extracted table inspected. No decisive independent contemporary evidence retrieved."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1958-59-022",
+      "reason": "Fresno aggregate 4-3 only. Official all-time scores https://thesundevils.com/sun-devil-mens-basketball-all-time-scores currently reaches 1982-83, not 1958-59. No exact site result; preserve existing conflict."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1948-49-002",
+      "reason": "Official nonconference series lists only 1974 and 1976 Fresno games. 1948-49 matches absent; screenshot unavailable. Fresno own guide series H vs at remains contradictory."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1948-49-003",
+      "reason": "Official nonconference series lists only 1974 and 1976 Fresno games. 1948-49 matches absent; screenshot unavailable. Fresno own guide series H vs at remains contradictory."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1964-65-021",
+      "reason": "Targeted official institutional discovery did not retrieve historical game-by-game results for 1964-65. No exact site evidence; existing Fresno at versus H series contradiction remains. No aggregator used as authority."
+    }
+  ],
+  "sources": {
+    "stanford": {
+      "url": "https://gostanford.com/news/2014/09/26/records-vs-opponents-4",
+      "detail": "Official records vs opponents, Fresno State (9-1), 1926-27 A L 21-23; explicit away from Stanford perspective."
+    },
+    "davis": {
+      "url": "https://ucdavisaggies.com/sports/2026/5/19/mens-basketball-record-book.aspx",
+      "detail": "Official year-by-year scores for early seasons omit sites. 1927-28 L43-19; 1929-30 L36-32; 1938-39 W55-36. 2019-20 record book https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucdavisaggies.com/documents/2020/10/6/2019_20_MBB_Records_Book.pdf also provides score histories without usable site marks; screenshot unavailable. Exact score match does not resolve site."
+    },
+    "byu": {
+      "url": "https://storage.googleapis.com/byucougars-prod/2023/08/07/7a3Kzgd3ybJtMvRE5pE8ChlGQL8G3vNzqvvun2tQ.pdf#page=69",
+      "detail": "Historical results printed p67 1936-37: A 38 Fresno State 30; A 45 Fresno State 44. Explicit location column. Both support Fresno HOME, consistent with canonical, contrary to Fresno at and retrospective A. Screenshot unavailable; extracted table inspected. No decisive independent contemporary evidence retrieved."
+    },
+    "asu": {
+      "url": "https://thesundevils.com/sun-devil-basketball-series-records",
+      "detail": "Fresno aggregate 4-3 only. Official all-time scores https://thesundevils.com/sun-devil-mens-basketball-all-time-scores currently reaches 1982-83, not 1958-59. No exact site result; preserve existing conflict."
+    },
+    "chico": {
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/chicowildcats.com/documents/2024/11/13/FINAL_2024-25_MBB_Record_Book__rhoskin_csuchico.edu_.pdf",
+      "detail": "Official nonconference series lists only 1974 and 1976 Fresno games. 1948-49 matches absent; screenshot unavailable. Fresno own guide series H vs at remains contradictory."
+    },
+    "ucsb": {
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/ucsb.sidearmsports.com/documents/2022/9/19/UCSB_MBB_RecordBook_4_22.pdf#page=22",
+      "detail": "1954-55 all-time results table: 2/28 at Fresno State W 78-56, explicit at from UCSB perspective; independent institutional source agrees with Fresno series H despite Fresno year-by-year at UCSB. Screenshot failed; extracted table inspected. No date/forfeit/score alteration."
+    },
+    "csula": {
+      "url": "https://lagoldeneagles.com/sports/mens-basketball",
+      "detail": "Targeted official institutional discovery did not retrieve historical game-by-game results for 1964-65. No exact site evidence; existing Fresno at versus H series contradiction remains. No aggregator used as authority."
+    }
+  }
+}
