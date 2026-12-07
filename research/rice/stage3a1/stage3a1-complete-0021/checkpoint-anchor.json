@@ -1,0 +1,43 @@
+{
+  "checkpoint": "0021",
+  "stage3a1_status": "COMPLETE",
+  "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "protected_main_sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+  "parent_archive_sha256": "e4fc4a98c7010bc48da70165f50a6725b0b47de810ed1d800b93c009fa756242",
+  "archive_filename": "rice-stage3a1-complete-0021.zip",
+  "archive_sha256": "3b9b12c329a151939c1d7f868ae25b9bbcdb283dbf28e0620ac5910e0c94b649",
+  "archive_bytes": 7407737,
+  "ledger_sha256": "d6a2c0d0f7c8e780c7460c6ce2a4b253c5c55453806de78c7c16a58d3f7d43a8",
+  "status_sha256": "735d9296b1280ee2fad3a79e937eae6c72b3c6ff5230a305516c61ac57236574",
+  "home_queue_sha256": "c05552c47c80fcb76a59cd207ddd3b3054f434665a07e00f7c16debd0bf17131",
+  "neutral_queue_sha256": "39461e50b31c7f23a8eab64d126f2d7ecc02b0bad7b21ef5e31645a2dac1e38b",
+  "adjudications_sha256": "8594674cd68d0acdfd28ff9d0a31d4e5ae42d08d64eec9f283fdd81ff099c730",
+  "season_diagnostic_sha256": "8d18cc6e93a0ee2c03cc76f805b7bbda258e31387a7fb32ac2ef6ad55ddced3b",
+  "games": 2778,
+  "regular_season": 2689,
+  "postseason": 89,
+  "site_census": {
+    "HOME": 1401,
+    "OPPONENT_HOME": 1143,
+    "NEUTRAL": 145,
+    "UNKNOWN": 0
+  },
+  "corrections": [
+    "rice-1953-54-009",
+    "rice-1953-54-010",
+    "rice-1955-56-010",
+    "rice-1958-59-008",
+    "rice-1959-60-008"
+  ],
+  "season_diagnostics": {
+    "exact": 83,
+    "incomplete": 22,
+    "discrepant_dispositioned": 7,
+    "postseason_dependent": 4,
+    "game_level_evidence_retained": 3
+  },
+  "manifest_members_verified": 26,
+  "validation": "Exact parent hash and all parent members verified. 5 site changes only with supporting official Rice exact opponent histories; all other historical fields and postseason rows unchanged. Authoring capsule carried unchanged.",
+  "transport": "Attachment-backed ZIP embeds exact parent 0020.",
+  "next": "STOP_AT_STAGE_3A1_BOUNDARY; owner Proceed to Stage 3A-2 HOME venue research."
+}
