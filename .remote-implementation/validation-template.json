@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "new-mexico-utep-locality-census-0001",
+  "school_key": "new-mexico",
+  "operation": "STAGE2_CENSUS",
+  "expected_protected_main_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "target_branch": "data/new-mexico-correction",
+  "target_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+  "correction_integration_freeze": {
+    "path": ".remote-implementation/payloads/new-mexico/new-mexico-utep-locality-census-0001/integration-freeze.json",
+    "sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d"
+  },
+  "integration_freeze_sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d",
+  "semantic_snapshot_sha256": "f11f5749acad5a2e712a0e35a598b4d0f436dee7bde750f778d518f5028de2e1",
+  "creation_provenance": {
+    "origin": "UTEP serialized Implementation lane — temporary authorized New Mexico correction",
+    "authorization": "Control Center authorized exact four reciprocal locality enrichments and assertion synchronization; staged ordinary post-publication correction; read-only census only; UTEP remains suspended; no owner gate or publication authority."
+  },
+  "authority": {
+    "phase0": false,
+    "recovery": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "stage2_census": true,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false
+  }
+}
