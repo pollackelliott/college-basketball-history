@@ -1,0 +1,92 @@
+name: Exact correction census candidate runtime rehearsal
+on:
+  push:
+    branches: [correction-preparation/new-mexico-utep-locality-0001]
+    paths: ['.github/workflows/rehearse-correction-census-order.yml']
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 95a8393aae77ecd6c2f625cf4955ef2846986aac
+          fetch-depth: 0
+          path: runtime
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Replay unchanged read-only census under two fixed hash seeds
+        working-directory: runtime
+        env:
+          OUT: ${{ runner.temp }}/nm-census-diagnosis
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p "$OUT"
+          git fetch --no-tags origin +refs/heads/main:refs/remotes/origin/main +refs/heads/control/remote-implementation:refs/remotes/origin/control/remote-implementation +refs/heads/data/new-mexico-correction:refs/remotes/origin/data/new-mexico-correction
+          test "$(git rev-parse HEAD)" = "95a8393aae77ecd6c2f625cf4955ef2846986aac"
+          test "$(git rev-parse HEAD^)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          test "$(git rev-parse origin/main)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          test "$(git rev-parse origin/control/remote-implementation)" = "8432f1013a268a96f59eb608805ab710234edf22"
+          test "$(git rev-parse origin/data/new-mexico-correction)" = "8740c59682577ae77eac0530756b8d2bfa2458d5"
+          cp_path=".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-census-0001"
+          git show "8432f1013a268a96f59eb608805ab710234edf22:$cp_path/plan.json" > "$OUT/archived-plan.json"
+          git show "8432f1013a268a96f59eb608805ab710234edf22:$cp_path/checkpoint-manifest.json" > "$OUT/archived-manifest.json"
+          git show "8432f1013a268a96f59eb608805ab710234edf22:.remote-implementation/payloads/new-mexico/new-mexico-utep-locality-census-0001/integration-freeze.json" > "$OUT/freeze.json"
+          test "$(sha256sum "$OUT/archived-manifest.json" | cut -d' ' -f1)" = "7b38cd72361d1612edc051245cb9791b647ad8579d13649a71e323975addb0fb"
+          test "$(sha256sum "$OUT/archived-plan.json" | cut -d' ' -f1)" = "3abbcf96911249ae3a9adbf9b3c98d2779ed1791ed5dcb713218777ea49c02ab"
+          test "$(sha256sum "$OUT/freeze.json" | cut -d' ' -f1)" = "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d"
+          git worktree add -b remote-stage2-census/new-mexico-8740c5968257 "$RUNNER_TEMP/target" "8740c59682577ae77eac0530756b8d2bfa2458d5"
+          PYTHONHASHSEED=1 python -m unittest tests.test_correction_identity_patch -v
+          PYTHONHASHSEED=2 python -m unittest tests.test_correction_identity_patch -v
+          for seed in 1 2; do
+            mkdir -p "$OUT/seed-$seed"
+            PYTHONHASHSEED=$seed python - "$RUNNER_TEMP/target" "$OUT" "$seed" <<'PY'
+          import json,sys
+          from pathlib import Path
+          sys.path.insert(0,"tools")
+          from remote_implementation_stage2_census import run_stage2_census_tool
+          repo,out,seed=Path(sys.argv[1]),Path(sys.argv[2]),sys.argv[3]
+          result=run_stage2_census_tool(repo,"new-mexico",(out/"freeze.json").read_bytes(),out/("seed-"+seed))
+          (out/("seed-"+seed)/"result.json").write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
+          assert result["stage2_status"]=="CAPABILITY_CENSUS_READY"
+          assert result["status"]["preflight"]["decision_universe_sha256"]=="e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff"
+          for name in result["artifact_sha256"]:
+              (out/("seed-"+seed)/name).write_bytes((repo/".onboarding/new-mexico"/name).read_bytes())
+          PY
+          done
+          python - <<'PY'
+          import json,os,hashlib
+          from pathlib import Path
+          out=Path(os.environ["OUT"])
+          docs=[json.loads((out/p).read_bytes()) for p in ("archived-plan.json","seed-1/plan.json","seed-2/plan.json")]
+          for d in docs: d.pop("created_at",None)
+          def diff(a,b,path="$"):
+              if type(a)!=type(b): return [path]
+              if isinstance(a,dict):
+                  return [path+"."+k for k in sorted(a.keys()^b.keys())]+[p for k in sorted(a.keys()&b.keys()) for p in diff(a[k],b[k],path+"."+k)]
+              if isinstance(a,list):
+                  if len(a)!=len(b): return [path+".length"]
+                  return [p for i,(x,y) in enumerate(zip(a,b)) for p in diff(x,y,path+"["+str(i)+"]")]
+              return [] if a==b else [path]
+          results=[json.loads((out/f"seed-{i}/result.json").read_bytes()) for i in (1,2)]
+          report={"archived_to_seed1_semantic_difference_paths":diff(docs[0],docs[1]),"seed1_to_seed2_semantic_difference_paths":diff(docs[1],docs[2]),"canonical_site_expected_key_orders":[[list(x["canonical_site_expected"]) for x in d["decisions"]] for d in docs],"normalized_hashes":[r["artifact_normalized_sha256"] for r in results],"decision_universe":[r["status"]["preflight"]["decision_universe_sha256"] for r in results],"tracked_mutation":[r["tracked_mutation_proof"]["tracked_stage2_mutation"] for r in results]}
+          (out/"diagnosis.json").write_text(json.dumps(report,indent=2,sort_keys=True)+"\n")
+          print(json.dumps(report,sort_keys=True))
+          assert report["archived_to_seed1_semantic_difference_paths"]==[] and report["seed1_to_seed2_semantic_difference_paths"]==[]
+          assert report["normalized_hashes"][0]==report["normalized_hashes"][1]
+          assert report["tracked_mutation"]==["NONE","NONE"]
+          assert all(keys==sorted(keys) for run in report["canonical_site_expected_key_orders"][1:] for keys in run)
+          print("EXACT_CANDIDATE_CENSUS_EQUIVALENCE=PASS")
+          PY
+          test "$(git status --porcelain)" = ""
+          test "$(git -C "$RUNNER_TEMP/target" status --porcelain)" = ""
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: correction-census-candidate-rehearsal
+          path: ${{ runner.temp }}/nm-census-diagnosis/
+          retention-days: 14
