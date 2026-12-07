@@ -1,0 +1,124 @@
+{
+  "checkpoint": "0063",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+  "research_parent_sha": "59676ade76b7c09b1cca56224359f26bad95e7be",
+  "parent_zip_sha256": "7067ea50b9d252092b68efdff96cee094ae7db75e4e60a88a5528fca73d36b97",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "source_family": "Contemporary 1922 Fresno State College yearbook, The Collegian, inaugural season 1921–22",
+  "source_paths": [
+    {
+      "url": "https://www.cagenweb.org/fresno/misc_the_collegian_1922_fresno_state.pdf",
+      "result": "Institutional yearbook, digitized copy hosted by CA GenWeb; full extracted text printed pp.66–68 examined. PDF screenshot attempts for pages 66 and 67 returned source inaccessible; page-image verification not claimed. Explicit narrative evidence used, not inference from geography or notation."
+    }
+  ],
+  "accepted": [
+    {
+      "id": "FRESNO-EXP-CAND-1921-22-001",
+      "opponent": "selma-high-school-california",
+      "score": [
+        31,
+        29
+      ],
+      "source": "https://www.cagenweb.org/fresno/misc_the_collegian_1922_fresno_state.pdf",
+      "basis": "1922 Collegian, printed pp.66–67: Jan 4 overtime win, 31–29; narrative identifies low rafters at Selma's court as a difficulty for Fresno's players. Exact opponent court and score; OPPONENT_HOME.",
+      "new_site": "OPPONENT_HOME",
+      "old_ledger_row": "FRESNO-EXP-CAND-1921-22-001,FRESNO-EXP-CAND-1921-22-001,FRESNO-EXP-CAND-1921-22-001,1921-22,Selma HS W 31-29,Selma HS,W,W,31,29,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,Selma HS,selma-high-school-california,Selma High School (California),No,RESOLVED,SOURCE_EXPLICIT_HIGH_SCHOOL_PLUS_PRIMARY_DISTRICT_CHRONOLOGY,UNKNOWN",
+      "new_ledger_row": "FRESNO-EXP-CAND-1921-22-001,FRESNO-EXP-CAND-1921-22-001,FRESNO-EXP-CAND-1921-22-001,1921-22,Selma HS W 31-29,Selma HS,W,W,31,29,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,Selma HS,selma-high-school-california,Selma High School (California),No,RESOLVED,SOURCE_EXPLICIT_HIGH_SCHOOL_PLUS_PRIMARY_DISTRICT_CHRONOLOGY,OPPONENT_HOME",
+      "old_queue_row": "FRESNO-EXP-CAND-1921-22-001,1921-22,selma-high-school-california,Selma HS,,UNKNOWN,PENDING_NOT_IN_THIS_TRANCHE,Await next coherent evidence class"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1921-22-009",
+      "opponent": "sacramento-ymca-basketball-1921-22",
+      "score": [
+        25,
+        33
+      ],
+      "source": "https://www.cagenweb.org/fresno/misc_the_collegian_1922_fresno_state.pdf",
+      "basis": "1922 Collegian, printed p.67: Fresno traveled to Sacramento/Davis; Davis quarantined, Coach Jones arranged substitute game with Sacramento YMCA; Sacramento 33, Fresno 25. Explicit road-trip replacement against Sacramento YMCA; no exact building inferred.",
+      "new_site": "OPPONENT_HOME",
+      "old_ledger_row": "FRESNO-EXP-CAND-1921-22-009,FRESNO-EXP-CAND-1921-22-009,FRESNO-EXP-CAND-1921-22-009,1921-22,Sacramento YMCA L 33-25,Sacramento YMCA,L,L,25,33,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,Sacramento YMCA,sacramento-ymca-basketball-1921-22,Sacramento YMCA,No,RESOLVED,SOURCE_NAMED_NON_D1_TEAM_PLUS_CONTEMPORARY_OR_INDEPENDENT_RESULT,UNKNOWN",
+      "new_ledger_row": "FRESNO-EXP-CAND-1921-22-009,FRESNO-EXP-CAND-1921-22-009,FRESNO-EXP-CAND-1921-22-009,1921-22,Sacramento YMCA L 33-25,Sacramento YMCA,L,L,25,33,REGULAR_SEASON,Fresno year-by-year varsity results without corresponding postseason marker; ordinary holiday tournament is regular season. Exact event footnote assignment separate.,ACCEPTED_NEW_COMPETITIVE_SOURCE_GAME,,,Sacramento YMCA,sacramento-ymca-basketball-1921-22,Sacramento YMCA,No,RESOLVED,SOURCE_NAMED_NON_D1_TEAM_PLUS_CONTEMPORARY_OR_INDEPENDENT_RESULT,OPPONENT_HOME",
+      "old_queue_row": "FRESNO-EXP-CAND-1921-22-009,1921-22,sacramento-ymca-basketball-1921-22,Sacramento YMCA,,UNKNOWN,PENDING_NOT_IN_THIS_TRANCHE,Await next coherent evidence class"
+    }
+  ],
+  "partial_rows": [
+    {
+      "id": "FRESNO-EXP-CAND-1921-22-002",
+      "reason": "Monmouth loss 16–28 explicitly described; no host identified.",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1921-22-003",
+      "reason": "Fresno High loss 32–35 explicitly described; no host identified, shared city not site evidence.",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1921-22-004",
+      "reason": "Fowler win mentioned without score or host.",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1921-22-005",
+      "reason": "Sun Maid win mentioned without score or host.",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1921-22-007",
+      "reason": "Second Selma loss 25–32 explicitly described; no host identified. First game's road evidence not transferred.",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1921-22-008",
+      "reason": "Lemoore win not described in yearbook basketball narrative; no change to accepted inclusion.",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL"
+    }
+  ],
+  "held_review": {
+    "id": "FRESNO-EXP-CAND-1921-22-010",
+    "score": [
+      38,
+      34
+    ],
+    "prior_disposition": "OFFICIAL_SERIES_VS_CURRENT_MAIN_CANONICAL_SITE_CONTRADICTION",
+    "new_evidence": "Printed p.68 narrates Fresno traveling to San Jose on February 17 and winning 38–34; source further distinguishes the February 24 return in Fresno (26–24). Both match ledger scores. Direct contemporaneous road corroboration; preserve existing review hold until exact competing project assertion is adjudicated.",
+    "site_type": "UNKNOWN"
+  },
+  "accepted_existing_corroboration": [
+    {
+      "id": "FRESNO-EXP-CAND-1921-22-006",
+      "site_type": "HOME",
+      "basis": "Davis team brought down, Fresno described as locals; exact 28–36."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1921-22-011",
+      "site_type": "HOME",
+      "basis": "San Jose came to Fresno, 26–24."
+    }
+  ],
+  "new_classifications": 2,
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 826,
+    "new_regular_accepted": 2,
+    "cumulative_accepted": 828,
+    "home": 431,
+    "opponent_home": 396,
+    "neutral": 1,
+    "unknown": 165,
+    "new_postseason_site_classifications": 0
+  },
+  "stage3a1_complete": false,
+  "stage3a2_started": false
+}
