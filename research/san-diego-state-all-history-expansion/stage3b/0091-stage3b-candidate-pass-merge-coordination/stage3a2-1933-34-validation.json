@@ -1,0 +1,32 @@
+{
+  "kind": "SDSU_STAGE3A2_0077_LEDGER_EXACT_INVARIANTS_V1",
+  "parent_checkpoint": "research/san-diego-state-all-history-expansion/stage3a/0076-stage3a2-pre1933-home-locality",
+  "parent_full_ledger_sha256": "dac2a99d55e4b1368d28aba9688bdde0527d9b6b8f929a70ca8f65cd3ecdd534",
+  "new_full_ledger_sha256": "a1fc9e0a6237a537b723de1a06f09694c6ea741e99c26bf954fc9fec2df53224",
+  "total_games": 1086,
+  "home_games": 557,
+  "changed_rows": 8,
+  "unchanged_rows": 1078,
+  "allowed_changed_fields": [
+    "curated_venue_name",
+    "venue_research_status",
+    "venue_research_basis",
+    "venue_source_references"
+  ],
+  "no_other_column_changes": true,
+  "site_types_and_game_types_preserved": true,
+  "raw_literals_scores_opponent_keys_preserved": true,
+  "postseason_rows_preserved": true,
+  "home_venue_before": 443,
+  "home_venue_after": 451,
+  "home_geography_before": 557,
+  "home_geography_after": 557,
+  "pre1933_unresolved_buildings_preserved": 88,
+  "active_venue_queue": 18,
+  "active_queue_reason_counts": {
+    "1942_44_WARTIME_ALTERNATE_SITE_UNCONFIRMED": 12,
+    "1958_POINSETTIA_BUILDING_AND_SITE_CONFLICT": 1,
+    "PETERSON_1961_1963_KIWANIS_EVENT_SITE_UNCONFIRMED": 5
+  },
+  "status": "LOCAL_PREPUBLICATION_PASS"
+}

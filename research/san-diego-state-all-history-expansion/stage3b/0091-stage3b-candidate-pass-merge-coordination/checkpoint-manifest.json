@@ -1,0 +1,470 @@
+{
+  "kind": "SDSU_STAGE3B_0091_CANDIDATE_PASS_MERGE_COORDINATION",
+  "school_key": "san-diego-state",
+  "stage": "STAGE_3B",
+  "status": "STAGE3B_PREFLIGHT_READY",
+  "stage3a_complete": true,
+  "stage3b_complete": false,
+  "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "immutable_research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "parent_checkpoint": "research/san-diego-state-all-history-expansion/stage3b/0090-stage3b-source-acknowledged-gap-authority",
+  "parent_manifest_sha256": "745cdb6b8b8644f6efd6f48623776fe1e73a9fe86dc14c1ff2dfd19ef08a944c",
+  "parent_research_head": "17f81034632d781ff4b172529e4dd36b5184c763",
+  "full_ledger_member": "stage3b-working-ledger.csv",
+  "files": {
+    "cal-poly-24-institutional-site-review.csv": {
+      "bytes": 11119,
+      "sha256": "8a3a3b901ad2fd5f8476621cb087327cc56ecf259d05aaf7cbfdac8c4b88f202"
+    },
+    "cal-poly-official-3-conflicts.json": {
+      "bytes": 3204,
+      "sha256": "baf925a40abfdb9f2e9565a775fbe8332deaab2bd8767ed00f0faf1264ebb86e"
+    },
+    "eight-season-1951-1970-whole-source-parity-proof.csv": {
+      "bytes": 2703,
+      "sha256": "64c446e5d42fe094655594f2d165dbdd93084120c07e3fc6703bc186fe985eca"
+    },
+    "eleven-nonpropagated-1951-1970-seasons.json": {
+      "bytes": 1484,
+      "sha256": "ea64d51f3cbb1a08b7d82b6e6a84575229bb16ae2831083b616a1c8e20c03d8b"
+    },
+    "fifteen-series-21-family-accounting.json": {
+      "bytes": 3104,
+      "sha256": "6290f31da939e8a556b3bcf8fff726110dcf4290cd6a270402ccc558b6947f5a"
+    },
+    "fifteen-series-21-row-official-exact-proof.csv": {
+      "bytes": 4126,
+      "sha256": "6803203e5b0c9ce6cba110a14fdd3c55555c7e7c8b02035a5441f2e88dc346a9"
+    },
+    "four-marked-tournament-source-adjudications.csv": {
+      "bytes": 3546,
+      "sha256": "136c65cb9faa27103c8cc7e0621c6ddebb7aed27f7ba6337431de55d047557a6"
+    },
+    "four-nonpropagated-nearby-seasons.json": {
+      "bytes": 894,
+      "sha256": "fca41cae6f97b8dd958202018de34ce5c2322ff6c1a1d3b7ca14e23d4fd55a0b"
+    },
+    "fresno-final-eight-institutional-review.csv": {
+      "bytes": 3959,
+      "sha256": "0afd85ad6f54adca7b0f8a1b6f2f143223591a98bc392ee45cd4ebed64e0c486"
+    },
+    "fresno-reciprocal-25-row-review.csv": {
+      "bytes": 10977,
+      "sha256": "0d79de7e5f1009900ddc1fd6d50ec17adfbfeee7d0abe0009a38e03fe126a910"
+    },
+    "fresno-reciprocal-4-conflicts.json": {
+      "bytes": 3953,
+      "sha256": "51a96c0ce91f356715ae8e32f996a82642e239f90543fe457e777acbc057c21a"
+    },
+    "official-series-excluded-three-discrepancies.json": {
+      "bytes": 1994,
+      "sha256": "93cf697be76d2a13ada84c4442fc7d94c2ea4a2128d1363c333f78c0a5d15329"
+    },
+    "source-notation-nonpropagation-boundaries.json": {
+      "bytes": 967,
+      "sha256": "7ceedc51412146142f9e6decfe6865f396c5a369fcbc431da949fbe04ea204c3"
+    },
+    "stage3a1-1921-22-1924-25-24-row-review.csv": {
+      "bytes": 12432,
+      "sha256": "469be9cd944e23f80e727eb859585ca782f5a287514711c2d7ff05f16626b04f"
+    },
+    "stage3a1-1921-22-1924-25-provenance.json": {
+      "bytes": 4131,
+      "sha256": "88ab189ce3acc270b4b8a134dabdcc7ecec51915107e81c5bd4729669a9104ff"
+    },
+    "stage3a1-1928-29-official-season-parity-provenance.json": {
+      "bytes": 2543,
+      "sha256": "644d2f779a83cfa7641b34ada5444aa3b78bbe6701f04beadd6f4e2ac2d0d476"
+    },
+    "stage3a1-1928-29-ten-row-season-win-parity-review.csv": {
+      "bytes": 4528,
+      "sha256": "afde1c552b95fa27b4352ba1cdabfa18b52ddd7f2851cfaa408e9345df7012b4"
+    },
+    "stage3a1-1941-47-25-row-wartime-review.csv": {
+      "bytes": 11501,
+      "sha256": "ade5a063bd99e44e5f9b91b211c0a87f62582c9a4a0527c402d09cc0d0bdd772"
+    },
+    "stage3a1-1941-47-season-parity-provenance.json": {
+      "bytes": 4855,
+      "sha256": "d051418288159a326cab7cc8317625674996f497f13fbf8ed07058dea0c5181a"
+    },
+    "stage3a1-1950-68-final-15-row-review.csv": {
+      "bytes": 7449,
+      "sha256": "02a9e18745c127c3120b6825b75371a810428dc05d13f4ab9443bf986645e500"
+    },
+    "stage3a1-1950-68-final-source-adjudication.json": {
+      "bytes": 3562,
+      "sha256": "e4064627833ba91e46c8c6ef7ad189a7090feb4cdface351d07e56530d1bcbd6"
+    },
+    "stage3a1-cumulative-contradictions.json": {
+      "bytes": 6734,
+      "sha256": "42d549910287993bd9ba3a7001637b95520dd8862ab5d1f38aefd041ff1ae678"
+    },
+    "stage3a1-final-72-unknown-accounting.csv": {
+      "bytes": 22270,
+      "sha256": "eb0912417100e40fbbf836f83a69d382539dc3019eb0f79b96aa23676e4202ec"
+    },
+    "stage3a1-mcrd-source-family-provenance.json": {
+      "bytes": 3535,
+      "sha256": "2a9cf018a366e630309fbfe51225f01708fadc34904e88b0fdc52f5f7832351e"
+    },
+    "stage3a1-mcrd-ten-row-review.csv": {
+      "bytes": 3944,
+      "sha256": "d21bbe6751ca3b6b9ec5aa90a0e7b62021f41e5d1853cdc6d1ce2e26149482a8"
+    },
+    "stage3a1-reciprocal-candidates.json": {
+      "bytes": 9722,
+      "sha256": "d232da7ed3d5166f8e0569ffd4f68a37adcaa85f7d7445927dba8960fe938f1e"
+    },
+    "stage3a1-reciprocal-conflicts.json": {
+      "bytes": 461,
+      "sha256": "90f3a5982ee97d3fe108df3e7e4ff37b404c0b2473231c6662d6ce52903d25e9"
+    },
+    "stage3a1-remaining-unknown-queue.csv": {
+      "bytes": 14636,
+      "sha256": "9f01f5a7a7d6ebfe615fed50582b1d3d82340d83585b771266431a6dea33f24e"
+    },
+    "stage3a1-source-family-precedent.json": {
+      "bytes": 1484,
+      "sha256": "e5af936926035b868c5d21906a01b0dc2de74b4187ceb92e98dc52193334c4b1"
+    },
+    "stage3a1-summary.json": {
+      "bytes": 5159,
+      "sha256": "3ef196c1c68a83f8d35466cd82ad71f6ab2c001e3ad2ba30a680a4f502165f21"
+    },
+    "stage3a1-supported-site-decisions.csv": {
+      "bytes": 562084,
+      "sha256": "7f999f71af161b4e44928c8151d35a8c6af56d7a81038c95dabd1b0786df28d8"
+    },
+    "stage3a1-working-ledger.csv": {
+      "bytes": 2049994,
+      "sha256": "dd4d86f54af96ed2ba59fda62f4f99a60d7af37f5243bb11b519dc9894123058"
+    },
+    "stage3a2-0078-final-18-adjudications.csv": {
+      "bytes": 11262,
+      "sha256": "29385619ac77aa34cc196e10913c628cdd08180ddc661157ab053a05a5f1ebea"
+    },
+    "stage3a2-0078-source-evidence.json": {
+      "bytes": 3938,
+      "sha256": "e104e171c40b8730f99410e4e08d437fdc0cdac46806b4b841d8873a79a6037c"
+    },
+    "stage3a2-1933-34-eight-row-review.csv": {
+      "bytes": 11772,
+      "sha256": "02b806545046e469350d89af7cdca3aec5199da079595cffef96edfce3c38407"
+    },
+    "stage3a2-1933-34-source-evidence.json": {
+      "bytes": 2380,
+      "sha256": "1edf22c5fb30d4442ba7a1aa4bdcfcf1ab43ec0a2d3a062ea921321fe000fe2a"
+    },
+    "stage3a2-1933-34-validation.json": {
+      "bytes": 1227,
+      "sha256": "eb3663bfe5684872d323640bfbd4d1447a26cee8a34dd776d6993769926dc8ee"
+    },
+    "stage3a2-1942-44-wartime-18-row-review.csv": {
+      "bytes": 10865,
+      "sha256": "a7b4b1de3bdad321ffe2886f6ab83f66b512c8d662b9cf2f16dee20a1c7758ed"
+    },
+    "stage3a2-1944-1961-venue-decisions.csv": {
+      "bytes": 144946,
+      "sha256": "e60ade995dade2c09bac69123e3f88e5bfc6a985610977a822d0006630d045f7"
+    },
+    "stage3a2-1958-poinsettia-conflict.json": {
+      "bytes": 1329,
+      "sha256": "a1a653616bf2601654c1c5c35463bea299ec115aff58dec32419635c6d4c46c9"
+    },
+    "stage3a2-1961-1970-112-row-review.csv": {
+      "bytes": 79279,
+      "sha256": "8288329bce057c5c796839e3b111be27c8ff073a0d7c11404b75be4c6c22492f"
+    },
+    "stage3a2-1961-1970-source-evidence.json": {
+      "bytes": 2077,
+      "sha256": "f5d1c9a9b853d2b14e5fe312b0c31b76d4092418dd9a9fd64d04a7aee133e9c3"
+    },
+    "stage3a2-1961-1970-validation.json": {
+      "bytes": 1629,
+      "sha256": "a335850e750ddcfb8e9d1f3576f6f5a34ccea597a8ba32aeedaf8151825e81be"
+    },
+    "stage3a2-facility-chronology.json": {
+      "bytes": 8225,
+      "sha256": "9224e9ea00714927670510b397026e01a6e180ad139f693720ef6fc1527943e7"
+    },
+    "stage3a2-home-venue-decisions.csv": {
+      "bytes": 120734,
+      "sha256": "4c9ce62645d79f10151dea021e54530df410d8f0ea86767f0111b7c729355c47"
+    },
+    "stage3a2-pre1933-89-row-review.csv": {
+      "bytes": 97998,
+      "sha256": "1c8c6b636aa24fa4896c2eb03d48f5dfe270949808fa8a275b12172c4c93ef4b"
+    },
+    "stage3a2-pre1933-source-evidence.json": {
+      "bytes": 2013,
+      "sha256": "f32c17feb2c54533b165a7267c6f1ad9aa8388dea3e3dc6cf42f6022b9f7d140"
+    },
+    "stage3a2-pre1933-validation.json": {
+      "bytes": 1246,
+      "sha256": "b0b7bc079bd1955fff5a806053567ba3d83e70e3db265008f5518babf2c50433"
+    },
+    "stage3a2-remaining-home-venue-queue.csv": {
+      "bytes": 111,
+      "sha256": "d84087b4ec17ea925db436398a9b9ab6db180bf4ad10dca026f4c4ed71416b74"
+    },
+    "stage3a2-summary.json": {
+      "bytes": 1348,
+      "sha256": "7a15c553feaf54c0ee5a384e5ac8afa9f32a81ecea058665833f113812bf4615"
+    },
+    "stage3a2-wartime-source-evidence.json": {
+      "bytes": 6725,
+      "sha256": "b1690a74331b3f16c84736fff44ff017bba032929706c4ed7acbbfa8d3c0b6b5"
+    },
+    "stage3a2-working-ledger.csv": {
+      "bytes": 2463155,
+      "sha256": "a662d935368cdabf28949599c78acde479d0d93c13b7a137fdc62c3d5e6a6593"
+    },
+    "stage3a3-0079-historical-location-adjudications.json": {
+      "bytes": 1720,
+      "sha256": "c29452682d897a2785c92f13b22539ac703ab25725a579f08ec4a5c88be8e8b2"
+    },
+    "stage3a3-final-neutral-queue.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "stage3a3-summary.json": {
+      "bytes": 1613,
+      "sha256": "944784b372f2202b807a87a9764d217ce4309c06aff1014ca7c8139446528f5f"
+    },
+    "stage3a3-tier1-accepted-project-evidence.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "stage3a3-tier1-contradictions.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    "stage3a3-tier1-remaining-neutral-ids.json": {
+      "bytes": 63,
+      "sha256": "9362c2482d280ab06febf6f34be6e4731f3ec53e16b9a2e068e6356ee8f7e814"
+    },
+    "stage3a3-tier1-status.json": {
+      "bytes": 596,
+      "sha256": "53e07bef4f809ead9a8a2d4992a84538605172f6792d37f152175b6a1cd083cf"
+    },
+    "stage3a3-tier1-unresolved.json": {
+      "bytes": 321,
+      "sha256": "e56d71e415bb5dab9fdaae0f13a6db9a193fff5d6823031b4200f92185a589b1"
+    },
+    "stage3a3-working-ledger.csv": {
+      "bytes": 2463035,
+      "sha256": "946f774cdc64aa299fddeb89727d3a5ca56ae19ad02d3762378bc61732d67f24"
+    },
+    "stage3a4-final-ledger.csv": {
+      "bytes": 2463035,
+      "sha256": "946f774cdc64aa299fddeb89727d3a5ca56ae19ad02d3762378bc61732d67f24"
+    },
+    "stage3a4-opponent-home-outside-responsibility.json": {
+      "bytes": 213706,
+      "sha256": "488d32ed8c31ae6bc5c847c6209665e14e973fab185d89583904912f4fc79d84"
+    },
+    "stage3a4-qa-report.json": {
+      "bytes": 1333,
+      "sha256": "cf0954b67dd7a0e0933404c947dde43babf781683cfadbbb49a4cce67a6fb56f"
+    },
+    "stage3a4-stage1-partition-reconciliation.json": {
+      "bytes": 644,
+      "sha256": "cdd5d32e83b506e098a1e0a480d11a6d6f4b83606d0f6b1547c24d56554b330c"
+    },
+    "stage3a4-status.json": {
+      "bytes": 1520,
+      "sha256": "4ee6e273e10a8535c384a2cc3fc9862843062fa1a7383c15d9c37ede5b4caa06"
+    },
+    "stage3a4-supported-physical-venue-assignments.json": {
+      "bytes": 49659,
+      "sha256": "03697d9cbc2aa940df3b039d338992145a0777b46b31ff394f39aafab19ead33"
+    },
+    "stage3a4-terminal-debt-and-handoff.json": {
+      "bytes": 15933,
+      "sha256": "7d81e9f76d82eb7b5e1b9da8b83bf5039b8a8f4eff2fe1e0bc2f6a526743bf9c"
+    },
+    "stage3b-accepted-project-reciprocals.csv": {
+      "bytes": 1036,
+      "sha256": "9505adc49f1dcda108b67fd87a47bf8bfb795c8f73ec3d454d9a79f17991bb64"
+    },
+    "stage3b-source-taxonomy-and-site-census.csv": {
+      "bytes": 11517,
+      "sha256": "3a6a1ee0373be6ce6ab8436aca3e65ec319268e59ef60598ed4b4fa9281708d3"
+    },
+    "stage3b-status.json": {
+      "bytes": 7026,
+      "sha256": "796c8fc5f39746629741f25060f9fffd3d68d98901269b1742488eab916980d9"
+    },
+    "stage3b-working-ledger.csv": {
+      "bytes": 2539071,
+      "sha256": "077f64883e19a81417e3865b64d372af573ce2450cb3828905db6b997200cc53"
+    },
+    "stage4-authoring/opponents.csv": {
+      "bytes": 289478,
+      "sha256": "b115ba0b5c1de314345e12342d8b76e2eb082c77411d985343f713adf696707d"
+    },
+    "stage4-authoring/season-coverage.json": {
+      "bytes": 505,
+      "sha256": "ca3922abb628ebccc810263e9e068fb1964940e00d668dd8ee7660a3699195f2"
+    },
+    "stage4-authoring/venues.csv": {
+      "bytes": 7074,
+      "sha256": "1331dfa35ffe8bbfec2366aa72e48ded342818dc0cb400143cb7f50f94885dd6"
+    },
+    "target-guide-12-season-census-proof.csv": {
+      "bytes": 2639,
+      "sha256": "d186143f0df300f3dcf688572258a83e898ebb723a50c333aaafad83cfd22585"
+    },
+    "ten-season-full-source-home-parity-proof.csv": {
+      "bytes": 2966,
+      "sha256": "6cb8858d8e1de0d870bc4674f33b51015eaddd82bfd8fa6cf31f97150e63e37d"
+    },
+    "three-series-24-family-accounting.json": {
+      "bytes": 1751,
+      "sha256": "f75ff5e5a471df708edfb4ba27ae0a8fee168f03cce419aff713979f0ec0d9c9"
+    },
+    "three-series-24-row-official-exact-parity.csv": {
+      "bytes": 4850,
+      "sha256": "2d9fb1beda6544bd225a3ad0edd7969ae7fd38fbcb38e50f8ef6c7781934ab6d"
+    },
+    "two-first-party-all-time-series-exact-row-proof.csv": {
+      "bytes": 7753,
+      "sha256": "b34c2813dbfed57cc3566dbbd9932328f0193cc550880cf3ba8d948893a95ad1"
+    },
+    "two-first-party-all-time-series-family-accounting.json": {
+      "bytes": 2010,
+      "sha256": "a3294cf6fd22d5371cbe31613d3d44593c26fe2f08735ed6d9a96d3980f0fc43"
+    },
+    "two-ncaa-season-full-source-han-proof.csv": {
+      "bytes": 1164,
+      "sha256": "1e37ca762ff6cf7feeb927a3cdb798f995b73b0a6a9745871437d960b00a6c52"
+    },
+    "ucsb-san-jose-official-series-22-row-proof.csv": {
+      "bytes": 4319,
+      "sha256": "08ff3abcd9fb1136f5b9127a73a70a4506aaa921860392a8dc9135a9cc472cbc"
+    },
+    "ucsb-san-jose-official-series-family-accounting.json": {
+      "bytes": 1550,
+      "sha256": "a433393f0167cc2bd71d34e3f9d799b08368bd1488499f9e2afb69acba7f6b3d"
+    },
+    "whittier-two-era-80-game-complete-site-proof.csv": {
+      "bytes": 16457,
+      "sha256": "46fd1d72dccedea3e4e3d1bbe3590532eb5b179fadefe2ab95c28fe7bc54ad5c"
+    },
+    "whittier-two-era-forced-site-accounting.json": {
+      "bytes": 2839,
+      "sha256": "16f2f13be592d2a063636a1d7bc76436a12f5e3728abea7922daeacd70b237b4"
+    },
+    "stage3b-ncaa-six-site-decisions.csv": {
+      "bytes": 2773,
+      "sha256": "d1209be2210938d036995a38f778e97d6562c51233685b8b31ee71a3d8f0890f"
+    },
+    "stage3b-ncaa-six-evidence.json": {
+      "bytes": 5009,
+      "sha256": "6f0138e05af7c2e377e04385db830fd21b37c03bb4c27bb9f7910fa1bd2b02ec"
+    },
+    "stage3b-naia-national-19-game-evidence.csv": {
+      "bytes": 11375,
+      "sha256": "8344731c690c550864f04b06a3896a148cf6f7377582c6e8fa8436fbca9b43c9"
+    },
+    "stage3b-non-ncaa-16-residual-and-source-review.json": {
+      "bytes": 6575,
+      "sha256": "793980dd3ef7517e4e4f4e2562b71735355bac789f85bffddd09907c00dd2069"
+    },
+    "stage3b-local-11-parity-and-exhaustion.json": {
+      "bytes": 5975,
+      "sha256": "1b244e9515a8a54b8a9d83f6ad52f9391b0fb5071851d63626fd573f0182953b"
+    },
+    "stage3b-local-11-adjudications.csv": {
+      "bytes": 2388,
+      "sha256": "5a024f6cec02fb7f0df8cfb5829aa72d4e3c40a917dc587a6f17c43e3171d8e7"
+    },
+    "stage3b-active-five-residual-queue.json": {
+      "bytes": 1779,
+      "sha256": "d866d910d6689107d4b118cd1cdb0284d6e95729f34b470cfd61ae857946318f"
+    },
+    "stage3b-five-case-evidence.json": {
+      "bytes": 5932,
+      "sha256": "77b68759a5897c20954f72201974043142b7fd4c494ab5723188a8dba78ec015"
+    },
+    "stage3b-active-one-residual-queue.json": {
+      "bytes": 1796,
+      "sha256": "6f8cac8b9ccdc3cb4cccc584bf224470bde3b684b28ca6a485dd6a8133f338af"
+    },
+    "home-arena-reconciliation-requirement.json": {
+      "bytes": 1388,
+      "sha256": "0a02bd7ecee1bc9e09e8d858a66c882d91cc1b1f9c1e8faa79f2a015979a6b03"
+    },
+    "stage3b-humboldt-final-residual.json": {
+      "bytes": 2334,
+      "sha256": "499897e6e1ffe36e142eba95435a8f10abf509964088b729fc3c83c07687367f"
+    },
+    "stage3b-final-residual-queue.json": {
+      "bytes": 278,
+      "sha256": "b5ebf1ee2380b0dd9d803cc218487250e09f2a3368bdba6dabbe7bc37f6cfe41"
+    },
+    "stage4-authoring/conferences.csv": {
+      "bytes": 2954,
+      "sha256": "653ef9fc162e1817b36763172dca18292497824f63f9be6a7e60ec92ea97b0f4"
+    },
+    "stage3b-conference-chronology-evidence.json": {
+      "bytes": 1651,
+      "sha256": "83449c574c578b228cf8a77ba36f2bdd9f32f098b837c7cb783832068642cc22"
+    },
+    "stage4-authoring/home-chronology-accounting.json": {
+      "bytes": 3449,
+      "sha256": "abe12612d0532221c13fa507c58bd66bb63d00a61e2799494de6d627543fa155"
+    },
+    "stage3b-accounting-reconciliation.json": {
+      "bytes": 2309,
+      "sha256": "0b4d496ca3467537f394687a69a37987c0d230ec590db7f1cac64d6efa8b9180"
+    },
+    "stage3b-permanent-preflight-result.json": {
+      "bytes": 1435,
+      "sha256": "9bde7127dec8a005bfdcf096b45ce28f27434e3b96449ec5097fa97c8e68c084"
+    },
+    "stage3b-permanent-preflight-stdout.json": {
+      "bytes": 3642,
+      "sha256": "5fad39dacfab7e3e90180a6249d4054515ceac64e7cdb0256d4a3bf6a0c47fa7"
+    },
+    "stage3b-transport-stdout.json": {
+      "bytes": 590,
+      "sha256": "c3f23950dca3ebe49ebc9b905734532003cd923cb8fca0a413f7e33e4e1ab064"
+    },
+    "stage1-coverage-authority/audited-parent.zip": {
+      "bytes": 323186,
+      "sha256": "42a37718684f8745900eb6c977c743ae62a185ccbdd04403d01d5358e8fea49a"
+    },
+    "stage1-coverage-authority/complete-checkpoint.zip": {
+      "bytes": 451387,
+      "sha256": "25d9eed65d15dfdb9a32bc1434b7f71e98ecf6b9d0f731cd8e8d6ceb8e2aa7c6"
+    },
+    "stage1-coverage-authority/audit-report.json": {
+      "bytes": 1095,
+      "sha256": "1c17e7c90c453e140dc679c7ca73b9fae6f4228116f3ed817d8de0606cb618d2"
+    },
+    "stage1-coverage-authority/closeout-status.json": {
+      "bytes": 2039,
+      "sha256": "add4d99d63d3d17aaf87111e546dc20cac433930f8f410391255a13aa26a54eb"
+    },
+    "stage4-authoring/source-acknowledged-coverage-proof.json": {
+      "bytes": 682,
+      "sha256": "36b35f64c7a12c5ff105c0d8f44e2bbe6ca84845f6e72d80e56994a647d2bc23"
+    },
+    "stage3b-candidate-preflight-result.json": {
+      "bytes": 1646,
+      "sha256": "b8ca82de524b70006a28840dcbdda2bb76130f445993354d69ae438030a54835"
+    },
+    "stage3b-candidate-preflight-stdout.json": {
+      "bytes": 3831,
+      "sha256": "5507e050d556b12868a48aaca8d77449bc3dbaa084b2363eb360da03fc3182b1"
+    },
+    "stage3b-candidate-transport-stdout.json": {
+      "bytes": 598,
+      "sha256": "228770af42623e7507b56782b25e36115420686d9634aa771d081210e61e7cd5"
+    }
+  },
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a"
+}
