@@ -934,18 +934,19 @@
     "utep-phase0-0001",
     "utep-stage2-census-0001",
     "utep-stage2-display-0001",
-    "utep-stage2-proposal-0001"
+    "utep-stage2-proposal-0001",
+    "new-mexico-utep-locality-census-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "new-mexico-utep-locality-census-0001",
+  "active_request_sha256": "b64401c75906fbd0545a993265dd83920bdf8f4b56797eca08b169727b9c0906",
+  "active_school_key": "new-mexico",
+  "active_target_branch": "data/new-mexico-correction",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1871,8 +1872,11 @@
     "target_branch": "data/utep-onboarding",
     "target_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "47759216490",
+  "lock_acquisition_request_commit": "e597055d3702f76ef77bc8cc967b3deeffc77a8d",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
