@@ -1,0 +1,43 @@
+{
+  "checkpoint": "0015",
+  "stage2_complete": true,
+  "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "authenticated_main_sha": "68b683fd782da0abb404b536540140490ed71937",
+  "parent_archive_sha256": "c5cbdaaf89adab2a847d5ffe29b8c086a5ad7975d1664d66003c420a0498805f",
+  "stage1_archive_sha256": "9030dd3e1dc236f993681b82213fadb61bf973022197166881467a82eb451cd9",
+  "archive_filename": "rice-stage2-complete-0015.zip",
+  "archive_sha256": "44d027775a200d1560cf05faebccc467d70ea6ce78615f5f431421959c80b252",
+  "archive_bytes": 5368665,
+  "ledger_sha256": "4b5af44cc1abe96b0d58b4212b48f161a379b634adbd39f77c3f03061eb44364",
+  "opponents_capsule_sha256": "cbdc33e1b2451024b415f063236a229c961aca73f256235aa0cb04e503800fd6",
+  "owner_packet_sha256": "93547f74ca341b8d925cb87dfd651d066ddcaae4b9e2eb58f5ec5d152b789b67",
+  "owner_approved_sha256": "aef20fe79bc5577d9b460c5d6ecf49be2cbb8302400e3c845160500cbfaf27ba",
+  "non_d1_census_sha256": "e50ff5f2d206831d347aca42d8e6409bd5b80ab1e2ebf0dc30e07f043422fee3",
+  "owner_response": "Approved. Proceed",
+  "approved_identities": [
+    {
+      "id": "rice-1914-15-003",
+      "key": "galveston-historical"
+    },
+    {
+      "id": "rice-1919-20-003",
+      "key": "midwestern-state-1920-historical"
+    }
+  ],
+  "games": 2778,
+  "mapped_games": 2778,
+  "unresolved_identities": 0,
+  "seasons": 112,
+  "wins": 1216,
+  "losses": 1562,
+  "distinct_d1": 235,
+  "distinct_non_d1": 92,
+  "d1_games": 2581,
+  "non_d1_games": 197,
+  "opponent_capsule_pairs": 850,
+  "site_unknown": 2778,
+  "accepted_field_corrections": 2,
+  "validation": "Local exact parent/ledger/capsule reconciliation and manifested ZIP hashes. No permanent later-stage tool executed.",
+  "transport": "Complete conversation attachment embeds immutable Stage 1 and Stage 2 parent archives; archive bytes not in Git.",
+  "next": "Owner Proceed to Stage 3A-0; no Stage 3A-0 authorization assumed."
+}
