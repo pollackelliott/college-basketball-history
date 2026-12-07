@@ -237,7 +237,7 @@ Resolve every game to the correct historical/canonical opponent identity without
 - produce the informational self-corrected-opponent list;
 - preserve a game-level opponent mapping and identity provenance;
 - serialize the complete accepted package-ready opponent table as `stage4-authoring/opponents.csv` under `docs/research-stage4-authoring-contract.md`; include canonical display, current-D1 classification at the immutable Research base, resolution method/provenance, and every literal source-label mapping needed later by `opponents.csv`;
-- when an accepted target source explicitly documents an H/A/N notation convention, mechanically normalize the preserved source token into standardized `site_type` no later than Stage 2 while preserving the raw token; do not open new site research for this step, infer from geography, or interpret an undocumented token convention.
+- apply the institutional schedule-notation standard in `docs/stage3a1-source-fanout-contract.md` across complete applicable populations by Stage 2 when supported by accepted source evidence, preserving raw notation and convention provenance; a printed legend is not required when consistent institutional usage establishes the convention. Do not open new site research for this step or infer from geography; defer ambiguous, unsupported or contradictory cases to Stage 3A-1.
 
 For obscure historical/NON_D1 opponents, research must remain proportionate to the purpose: establish a defensible canonical identity, avoid false merges/splits, and preserve literal evidence. Do not pursue exhaustive institutional genealogy after available evidence is exhausted when it would not materially affect canonical identity, duplicate handling, or the game universe. Genuine unresolved historical identity remains preferable to unsupported certainty when repository policy permits it.
 
@@ -249,7 +249,7 @@ For obscure historical/NON_D1 opponents, research must remain proportionate to t
 - ambiguous current-program matches = 0;
 - Stage 1 universe remains accounted exactly;
 - opponent artifacts are durable, including manifested `stage4-authoring/opponents.csv`; a per-game opponent key alone is not sufficient;
-- the full game-level Stage 2 ledger carries any H/A/N that was mechanically established from an explicit documented source convention; only rows without safely established source meaning remain `UNKNOWN` for Stage 3A-1.
+- the full game-level Stage 2 ledger carries H/A/N mechanically established under the institutional notation standard across all applicable rows; only rows without safely established source meaning remain `UNKNOWN` for Stage 3A-1.
 
 The formal owner NON_D1 sanity scan does **not** occur yet; it occurs after package assembly/QA in Stage 5.
 
@@ -330,7 +330,7 @@ Resolve the regular-season H/A/N residual before broad venue research.
 `docs/stage3a1-source-fanout-contract.md` is controlling for source hierarchy and
 fanout. **A bounded row queue does not authorize unbounded source discovery.**
 
-First partition the unresolved H/A/N population into coherent evidence classes. Then work
+First complete any outstanding systematic institutional schedule-notation pass under the controlling source-fanout contract, without the 25-row independent-adjudication cap. Preserve accepted values, literal evidence and contradictions. Then partition only the remaining unsupported, ambiguous or contradictory H/A/N rows into coherent evidence classes and work
 the **largest safely completable bundle of related classes** that use the same research
 mode.
 
