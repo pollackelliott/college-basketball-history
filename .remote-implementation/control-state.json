@@ -942,18 +942,19 @@
     "new-mexico-utep-locality-gate1-fill-0001",
     "new-mexico-utep-locality-preseal-0001",
     "new-mexico-utep-locality-seal-0001",
-    "new-mexico-utep-locality-apply-0001"
+    "new-mexico-utep-locality-apply-0001",
+    "new-mexico-utep-locality-release-readiness-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "new-mexico-utep-locality-release-readiness-0001",
+  "active_request_sha256": "32ae2880f3678f7272d732b2286d61bf8c5423913a83a27cce474b612f77c2cd",
+  "active_school_key": "new-mexico",
+  "active_target_branch": "data/new-mexico-correction",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1883,8 +1884,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/new-mexico/new-mexico-utep-locality-apply-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "bc3ab0d22cbbe076495444876cdd5ced1bf94ca285bfcf25bc0f5af5d0bfbd52"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "47891574913",
+  "lock_acquisition_request_commit": "7a0abb30dbc021af0a34d71d2532f14b1ab67170",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
