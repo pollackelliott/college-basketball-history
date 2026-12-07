@@ -1,0 +1,110 @@
+{
+  "kind": "UTEP_STAGE2_BLOCKED_PROPOSAL_REPAIR_SCOPE_V1",
+  "authority": "Evidence and proposed repair scope only; no tracked basketball mutation, no Gate 1, no new historical authority",
+  "protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "target_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec",
+  "control_sha": "096f89ce77e7bc1ebe845e8aecf2bec49269cbfb",
+  "proposal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/utep/utep-stage2-proposal-0001/checkpoint-manifest.json",
+    "sha256": "19d2365c466b9abd87bcc79564d24bec52d777b0254b1d983d17667e84f8c80f",
+    "fresh_runner_verification": "PASS",
+    "workflow_run": 47751310486
+  },
+  "map_sha256": "75438338c663ce030c7c78a762df8aa00f2543c616a697043b792085bc36c0d6",
+  "population": {
+    "strict_home_gap_rows": 6,
+    "unknown_target_site_locality_patches": 2,
+    "conflicting_known_target_site_missing_reciprocal_locality": 4,
+    "strict_ncaa_gap": 0,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap": 0,
+    "unpropagated_reciprocal_site": 0
+  },
+  "evidence": {
+    "immutable_research_ref": "4a0e5f6ab4438fe36a974c7a24e2f318477f8bf1",
+    "target_series_path": "research/utep/checkpoints/stage3a1-0022/stage3a1-institutional-direct-series-0013.json",
+    "target_series_recordbook_sha256": "372e3a961f196b37df66a56ade3c6d084306dd84ad94c44594c7c6fc1120f532",
+    "reciprocal_older_guide": "https://storage.googleapis.com/golobos-prod/2020/06/713b969b-2019_20_lobo_men_s_basketball_media_guide_compressed.pdf",
+    "access": "Indexed text supports exact dated score/location rows; screenshot attempts for relevant pages returned tool access errors. Secondary mcubed reproduces UNM's site results, not independent corroboration; focused contemporary search no decisive four-game witness recovered."
+  },
+  "rows": [
+    {
+      "canonical": "CBBG-0222764",
+      "target": "UTEP-1928-29-012",
+      "reciprocal": "NM-1928-29-0018",
+      "date": "1929-02-21",
+      "target_series": "L27-46A",
+      "reciprocal_literal": "F21 at UTEP W 46-27",
+      "older_guide": "1928-29 Feb 21 46-27 El Paso, Texas",
+      "classification": "GENUINE_CONFLICT_PLUS_MISSING_RECIPROCAL_LOCALITY_REPRESENTATION"
+    },
+    {
+      "canonical": "CBBG-0222961",
+      "target": "UTEP-1942-43-011",
+      "reciprocal": "NM-1942-43-0014",
+      "date": "1943-02-12",
+      "target_series": "W57-33A",
+      "reciprocal_literal": "F12 at UTEP Lot 53-57",
+      "older_guide": "1942-43 Feb 12 53-57 OT El Paso, Texas",
+      "classification": "GENUINE_IDENTITY_SCORE_SITE_CONFLICT_PLUS_MISSING_RECIPROCAL_LOCALITY_REPRESENTATION",
+      "residual": "proposed identity is not exact-score match; preserve competing 57-33 vs 57-53 OT"
+    },
+    {
+      "canonical": "CBBG-0222962",
+      "target": "UTEP-1942-43-012",
+      "reciprocal": "NM-1942-43-0015",
+      "date": "1943-02-13",
+      "target_series": "W51-43A",
+      "reciprocal_literal": "F13 at UTEP L 43-51",
+      "older_guide": "1942-43 Feb 13 43-51 El Paso, Texas",
+      "classification": "GENUINE_CONFLICT_PLUS_MISSING_RECIPROCAL_LOCALITY_REPRESENTATION"
+    },
+    {
+      "canonical": "CBBG-0223003",
+      "target": "UTEP-1946-47-002",
+      "reciprocal": "NM-1946-47-0003",
+      "date": "1946-12-17",
+      "target_series": "L58-67A",
+      "reciprocal_literal": "D17 at UTEP W 67-58",
+      "older_guide": "1946-47 Dec 17 67-58 El Paso, Texas",
+      "classification": "GENUINE_CONFLICT_PLUS_MISSING_RECIPROCAL_LOCALITY_REPRESENTATION"
+    },
+    {
+      "canonical": "CBBG-0223028",
+      "target": "UTEP-1947-48-013",
+      "reciprocal": "NM-1947-48-0017",
+      "date": "1948-01-13",
+      "target_series": "W72-42H; year-by-year literal at New Mexico",
+      "reciprocal_literal": "J13 at UTEP L 42-72",
+      "classification": "EXISTING_RECONCILED_UNKNOWN_SITE_HOME_VENUE_POLICY",
+      "decision": "DISCREPANCY-UTEP-1947-48-013-SITE_TYPE",
+      "proposed_action": "KEEP_CANONICAL",
+      "proposed_patch": {
+        "site_city": "El Paso",
+        "site_state": "TX",
+        "venue_id": "",
+        "venue_key": ""
+      },
+      "basis": "Target remains researched UNKNOWN because target series H and year-by-year at contradict. Reciprocal explicitly at UTEP; accepted institutional HOME geography supports El Paso. 1942–51 chronology gap, no exact building. Preserve source assertion and researched status; existing canonical-only UNKNOWN supplement, owner review required."
+    },
+    {
+      "canonical": "CBBG-0109810",
+      "target": "UTEP-1947-48-023",
+      "reciprocal": "ARIZ-STG1-00024",
+      "date": "1948-02-14",
+      "target_series": "year-by-year literal at Arizona; reciprocal contradiction held in Freeze",
+      "reciprocal_literal": "F14 *at UTEP W 68-49",
+      "classification": "EXISTING_RECONCILED_UNKNOWN_SITE_HOME_VENUE_POLICY",
+      "decision": "DISCREPANCY-UTEP-1947-48-023-SITE_TYPE",
+      "proposed_action": "KEEP_CANONICAL",
+      "proposed_patch": {
+        "site_city": "El Paso",
+        "site_state": "TX",
+        "venue_id": "",
+        "venue_key": ""
+      },
+      "basis": "Target remains researched UNKNOWN; reciprocal exact date reverse score explicitly at UTEP. Prefer canonical HOME as owner-reviewed recommendation, not change target uncertainty. Accepted institutional El Paso geography; 1942–51 transition no exact supported building."
+    }
+  ],
+  "conclusion": "Four known opposing source-site assertions are genuine direct institutional contradictions, not inferred target site. Correct earlier map rationale that implied target lacked direct site evidence: target series page 120 supplies explicit A. Older UNM guide supplies more specific exact-date locality evidence; recommend retaining canonical UTEP HOME as provisional owner choice while retaining target evidence. No building supported. Existing RECONCILED_UNRESOLVED_HOME_VENUE rule requires an agreeing reciprocal assertion with complete city/state; current UNM assertion rows lack these despite the older guide. Do not normalize target to erase contradictory evidence, invent venue, weaken gate, or silently change published reciprocal state. Determine authorized narrow mechanism to represent exact reciprocal evidence (four city/state pairs only; no site/type/date/score/identity changes). Two UNKNOWN rows use existing canonical patch mechanism. Entire six-row population classified; no generic tool defect proven. No repeated rehearsal until coherent scope resolved. Any shared published-state maintenance or policy expansion requires Control Center authorization."
+}
