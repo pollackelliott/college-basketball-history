@@ -1,0 +1,95 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "1be566a517e2eb400ba03ad761ee75d90445a27c27cb5bed3bbdc62843424ab0",
+    "implementation-stage2-status.json": "39ac05f9eb4e02af1696271cbc543e86d3451460c236a2c0ce8fe54526d63539",
+    "plan.json": "4ac3812574db3a2527a87db50e2fca8b26a8d822d2c943f67bb343508aac4c55",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "10327cc2174b4222009ffaeb17fa1d48e61aa5eb5dc1ddf57bd5edcf50d3ae98"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "1be566a517e2eb400ba03ad761ee75d90445a27c27cb5bed3bbdc62843424ab0",
+    "implementation-stage2-status.json": "fc1aed7c6e86d3969e72846f3f39b07470334c2d64db87978d50c50b92ccdc3d",
+    "plan.json": "df34e31568022de5e78c136314a3e3feed274ba6a46c6b933afea501cb700bc2",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "cd8ff7705085dc29d13c5fd2e99cce3058f05793314fa5464cc97c1d15f4139f"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "1be566a517e2eb400ba03ad761ee75d90445a27c27cb5bed3bbdc62843424ab0",
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "capability_preflight": {
+    "blocker_count": 25,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_fields": {},
+    "site_or_han_review_decision_ids": [],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 25,
+      "topology": "preflight_blockers"
+    }
+  ],
+  "command_exit_code": 1,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "utep"
+  ],
+  "phase0_protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "phase0_successor_path": ".remote-implementation/successors/utep/utep-phase0-0001/successor-manifest.json",
+  "phase0_successor_sha256": "81409f2e837944c8eb47af42375a4e5f9eb115ae278e9b5071002cf1b800f13b",
+  "preflight": {
+    "blocker_count": 25,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/utep/plan.json",
+    "review_path": ".onboarding/utep/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "request_id": "utep-stage2-census-0001",
+  "schema_version": 1,
+  "school_key": "utep",
+  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "stage2_current_main_refresh_successor_path": null,
+  "stage2_current_main_refresh_successor_sha256": null,
+  "stage2_current_main_refresh_verification_path": null,
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "BLOCKED",
+  "target_authority_kind": "PHASE0_SUCCESSOR",
+  "target_branch": "data/utep-onboarding",
+  "target_sha": "2dfe3dd8491ec5c1a6a106c3f4de27661ae443d8",
+  "target_tree_sha": "bbcdba20913c316991b2a4bfbcf83c563e6474ef",
+  "tracked_mutation_proof": {
+    "after_head_sha": "2dfe3dd8491ec5c1a6a106c3f4de27661ae443d8",
+    "after_status": "",
+    "after_tree_sha": "bbcdba20913c316991b2a4bfbcf83c563e6474ef",
+    "before_head_sha": "2dfe3dd8491ec5c1a6a106c3f4de27661ae443d8",
+    "before_status": "",
+    "before_tree_sha": "bbcdba20913c316991b2a4bfbcf83c563e6474ef",
+    "tracked_stage2_mutation": "NONE"
+  }
+}

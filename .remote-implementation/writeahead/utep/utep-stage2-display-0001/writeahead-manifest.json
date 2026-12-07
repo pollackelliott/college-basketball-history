@@ -1,0 +1,90 @@
+{
+  "allowed_paths": [
+    "schools/utep/opponents.csv",
+    "schools/utep/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/utep/opponents.csv": "25b3da0fc6f2126927df5a4c37ec336888594c6ac1a41fe386b080a4b5b4d3f9",
+    "schools/utep/source-games.csv": "6e95dad83789ac534cf7fccc867f58d389516e9f8f0952f0151fd73f6e88de5a"
+  },
+  "changed_paths": [
+    "schools/utep/opponents.csv",
+    "schools/utep/source-games.csv"
+  ],
+  "commit_message": "Normalize utep historical opponent display representation",
+  "expected_blocker_keys": [
+    "assumption",
+    "belhaven",
+    "benedictine-mesa",
+    "cardinal-stritch",
+    "centenary",
+    "chapman",
+    "college-of-santa-fe",
+    "colorado-mesa",
+    "culver-stockton",
+    "houston-triangles",
+    "illinois-tech",
+    "letourneau",
+    "occidental",
+    "regis-colorado",
+    "roosevelt",
+    "science-and-arts-oklahoma",
+    "spring-hill",
+    "st-francis-brooklyn",
+    "st-francis-illinois",
+    "st-marys-texas",
+    "us-international",
+    "vanguard",
+    "wabash",
+    "wayne-state-michigan",
+    "western-colorado"
+  ],
+  "expected_target_predecessor_sha": "2dfe3dd8491ec5c1a6a106c3f4de27661ae443d8",
+  "field_level_proof_sha256": "10a8c33c0e1a28e4f4bc3e72ef51c13cb1098a0570269d9cfa157d4a8bd5b548",
+  "global_lock_commit": "3bcf4cc253eb0a2db114c4a3021554d6fa26b81c",
+  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "f3d295f1a7ffb804dee8b590fb9d01b0fcb208984b3f42c8e52e4bd5cf9b9198",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec",
+  "prepared_parent_sha": "2dfe3dd8491ec5c1a6a106c3f4de27661ae443d8",
+  "prepared_tree_sha": "ed6c6bd120590753ee767ded168de810a7676b7a",
+  "protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "repository_validation": "PASS",
+  "request_id": "utep-stage2-display-0001",
+  "request_sha256": "b49da17265f28f09561fc70ca25df08d09f7626685c6dbd4bd183b062b61e4fb",
+  "schema_version": 1,
+  "school_key": "utep",
+  "semantic_drift_after": {
+    "baseline_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+    "integration_base_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+    "school_key": "utep",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+    "integration_base_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+    "school_key": "utep",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "72d6a3422a0bc88ffd27e411a00b38c151a585a465e229d8b579757b36b30766",
+    "field-level-proof.json": "10a8c33c0e1a28e4f4bc3e72ef51c13cb1098a0570269d9cfa157d4a8bd5b548",
+    "integration-freeze.json": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+    "normalization-report.json": "f3d295f1a7ffb804dee8b590fb9d01b0fcb208984b3f42c8e52e4bd5cf9b9198",
+    "semantic-drift-proof.json": "107b59dedceaa2011408a51651b9c1f2f4f0a93eda66268d7bcf46cd011b9bff"
+  },
+  "source_game_normalized_name_row_count": 36,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/utep/utep-stage2-census-0001/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "72d6a3422a0bc88ffd27e411a00b38c151a585a465e229d8b579757b36b30766",
+  "sync_current_d1": false,
+  "target_branch": "data/utep-onboarding"
+}
