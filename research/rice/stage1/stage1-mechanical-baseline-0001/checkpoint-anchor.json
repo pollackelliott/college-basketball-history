@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "kind": "PORTABLE_RESEARCH_BASELINE_ANCHOR",
+  "school_key": "rice",
+  "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "stage": "STAGE_1",
+  "checkpoint": "0001",
+  "stage1_complete": false,
+  "status": "MECHANICAL_BASELINE_INCOMPLETE",
+  "archive": {
+    "filename": "rice-stage1-baseline-0001.zip",
+    "sha256": "3485e42c1a503999cb838d1644a14a91688a7d238562e9b3e6162ad60550dd66",
+    "size_bytes": 4808846,
+    "transport": "Conversation attachment; complete archive bytes are not in Git. Require exact SHA-256 and manifest verification on recovery.",
+    "ledger_sha256": "e1dc87d85a0740a296c17d405ab493ea7e191d4d0b3071f48100c74f063c61e4",
+    "source_pdf_sha256": "1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b"
+  },
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "candidate_counts": {
+    "seasons": 112,
+    "games": 2778,
+    "wins": 1216,
+    "losses": 1562,
+    "season_count_mismatches": 0,
+    "missing_dates": 18,
+    "missing_scores": 5
+  },
+  "inception_evidence": [
+    {
+      "source": "2026-27 Rice Men's Basketball Fact Book",
+      "printed_pages": [
+        1,
+        82
+      ],
+      "fact": "First varsity season 1914-15; Jan. 16 Galveston YMCA 64–16."
+    },
+    {
+      "url": "https://ricehistoricalsociety.rice.edu/rice-history/",
+      "fact": "The institutional historical society dates the organization of the men's basketball team to 1915."
+    },
+    {
+      "url": "https://riceowls.com/documents/download/2018/7/11/4391__m_baskbl_2013_14_release__release.pdf#page=3",
+      "fact": "Rice Athletics identifies the inaugural game as Jan. 16, 1915, 64–16 over Galveston YMCA, first of nine games."
+    }
+  ],
+  "next_action": "Recover exact portable archive; bounded competitive inclusion/series-index challenge and exact residual resolution; verify game-type vocabulary and postseason classifications; Stage 1 remains open. No Stage 2.",
+  "home_facility_directive": "Carry forward complete principal HOME chronology including earlier facilities, temporary relocations, occasional HOME venues and former names.",
+  "limitations": "Repository branch contains only the scope and archive identity anchor, not a self-contained row-level Git checkpoint. Direct container GitHub access failed DNS resolution; connector cannot upload container file bytes."
+}
