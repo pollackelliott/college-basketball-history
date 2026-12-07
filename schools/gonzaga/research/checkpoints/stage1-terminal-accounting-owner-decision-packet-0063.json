@@ -1,0 +1,1988 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE1_CONSOLIDATED_TERMINAL_ACCOUNTING_OWNER_DECISION_PACKET_0063",
+  "school_key": "gonzaga",
+  "stage": "STAGE_1",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "protected_main_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "parent_research_head": "1882bafd975210fb952fbf965252c81a63e41071",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "authority": {
+    "ledger_path": "schools/gonzaga/research/checkpoints/stage1-identified-game-ledger-0039.csv",
+    "ledger_git_blob": "071c196d54c60d31d1b195959d0bc72b42c0aca6",
+    "ledger_rows": 568,
+    "ledger_wins": 221,
+    "ledger_losses": 347,
+    "season_census_path": "schools/gonzaga/research/checkpoints/stage1-51-season-convergence-reconciliation-0005.csv",
+    "season_census_git_blob": "496589ad9e94fd3bd715347d77cb156fd4405f99",
+    "predecessor_status_git_blob": "6720eca8f33a461c39c9016662f07e29727ccbeb",
+    "prior_assessment_git_blob": "9e40dcc34b9a25362e6832d1a08b640bc07668dd",
+    "owner_registry_git_blob": "3a1934cc2201e0fa4fd4f63156584c6b2e62d5ee",
+    "permanent_auditor_git_blob": "73aea93b8b599daf576314316168d7a0c11318f0",
+    "exact_parent_zip_sha256": null,
+    "exact_parent_zip_note": "Not materialized; this is an exact Git-blob-bound historical decision packet, not a registered exact-parent terminal audit."
+  },
+  "owner_identity_ruling": "OWNER HISTORICAL RULING — GONZAGA: Retain the accepted Washington game. Do not admit the January 1926 Checkerboards candidate into the verified game universe because of the unresolved identity/date collision. Preserve all evidence and uncertainty without declaring the game fictitious or exhibition.",
+  "identity_disposition": {
+    "candidate_id": "GONZAGA-HOLD-NW2528-001",
+    "accepted_game_id": "GONZAGA-EXP-UW-008",
+    "disposition": "OWNER_NONADMISSION__PRESERVE_UNCERTAINTY",
+    "active_holds": 0,
+    "source_artifact": "schools/gonzaga/research/checkpoints/stage1-1926-01-18-washington-coliseum-adjudication-0001.json",
+    "ledger_mutation": false
+  },
+  "population": {
+    "all_seasons": 51,
+    "reconciled": 1,
+    "historical_decision_ready_contradictions": 5,
+    "conditional_aggregate_coverage": 45,
+    "partial_identity": 44,
+    "zero_identity": 1,
+    "fully_audit_eligible_now": 0,
+    "positive_delta": 422,
+    "negative_delta": -13,
+    "net_arithmetic_delta": 409
+  },
+  "accumulated_evidence": {
+    "published_canonical_census": {
+      "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+      "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd",
+      "scope": "213202 published canonical games scanned; exact Gonzaga key; historical source boundaries preserved"
+    },
+    "published_original_source_census": {
+      "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+      "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f",
+      "scope": "114 other-school original source-games files successfully read; named Gonzaga stem only"
+    },
+    "prior_positive_coverage_screen": {
+      "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+      "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0",
+      "explicit_family_seasons": 34,
+      "not_explicitly_listed_in_seven_limit_artifacts": 11,
+      "explicitly_nonterminal_source_scope": 13
+    },
+    "finding": "Systematic reciprocal/project-wide and multi-season original-source work supports stopping broad discovery; these populations do not prove historical corpus completeness. Access failure remains access failure. No more game harvesting merely to match 977."
+  },
+  "owner_decision_ready": [
+    {
+      "season": "1915-16",
+      "institutional_record": {
+        "wins": 2,
+        "losses": 7,
+        "games": 9
+      },
+      "identified_record": {
+        "wins": 0,
+        "losses": 9,
+        "games": 9
+      },
+      "mechanical_delta": {
+        "wins": 2,
+        "losses": -2,
+        "games": 0
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_SOURCE_ACCOUNTING_CONTRADICTION",
+      "decision_readiness": "HISTORICAL_DISPOSITION_READY__NOT_PERMANENT_AUDIT_ELIGIBLE",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-1915-1916-nine-game-accounting-contradiction-audit-0001.json",
+          "blob": "509bda8589f0c1e55a7b42c80635e42f40b0c8cc"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-owner-ruling-and-convergence-assessment-0062.json",
+          "blob": "9e40dcc34b9a25362e6832d1a08b640bc07668dd"
+        }
+      ],
+      "limits": "Exact identified-game/official aggregate contradiction; prior targeted audits and owner inclusion decisions; no inferred overlaps or result flips."
+    },
+    {
+      "season": "1930-31",
+      "institutional_record": {
+        "wins": 7,
+        "losses": 8,
+        "games": 15
+      },
+      "identified_record": {
+        "wins": 5,
+        "losses": 10,
+        "games": 15
+      },
+      "mechanical_delta": {
+        "wins": 2,
+        "losses": -2,
+        "games": 0
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_SOURCE_ACCOUNTING_CONTRADICTION",
+      "decision_readiness": "HISTORICAL_DISPOSITION_READY__NOT_PERMANENT_AUDIT_ELIGIBLE",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-1930-1931-fifteen-game-accounting-contradiction-audit-0001.json",
+          "blob": "c2b136eb7783b0d6353fa6e683a6112e228f68ec"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-owner-ruling-and-convergence-assessment-0062.json",
+          "blob": "9e40dcc34b9a25362e6832d1a08b640bc07668dd"
+        }
+      ],
+      "limits": "Exact identified-game/official aggregate contradiction; prior targeted audits and owner inclusion decisions; no inferred overlaps or result flips."
+    },
+    {
+      "season": "1936-37",
+      "institutional_record": {
+        "wins": 1,
+        "losses": 5,
+        "games": 6
+      },
+      "identified_record": {
+        "wins": 4,
+        "losses": 5,
+        "games": 9
+      },
+      "mechanical_delta": {
+        "wins": -3,
+        "losses": 0,
+        "games": -3
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_SOURCE_ACCOUNTING_CONTRADICTION",
+      "decision_readiness": "HISTORICAL_DISPOSITION_READY__NOT_PERMANENT_AUDIT_ELIGIBLE",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-1936-1937-nine-game-accounting-contradiction-audit-0001.json",
+          "blob": "dfb8ef55ea8380d393ac4b529e79907bf6acba54"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-owner-ruling-and-convergence-assessment-0062.json",
+          "blob": "9e40dcc34b9a25362e6832d1a08b640bc07668dd"
+        }
+      ],
+      "limits": "Exact identified-game/official aggregate contradiction; prior targeted audits and owner inclusion decisions; no inferred overlaps or result flips."
+    },
+    {
+      "season": "1937-38",
+      "institutional_record": {
+        "wins": 0,
+        "losses": 4,
+        "games": 4
+      },
+      "identified_record": {
+        "wins": 1,
+        "losses": 9,
+        "games": 10
+      },
+      "mechanical_delta": {
+        "wins": -1,
+        "losses": -5,
+        "games": -6
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_SOURCE_ACCOUNTING_CONTRADICTION",
+      "decision_readiness": "HISTORICAL_DISPOSITION_READY__NOT_PERMANENT_AUDIT_ELIGIBLE",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-1937-1938-whitman-four-source-games-adjudication-0002.json",
+          "blob": "3a3e9e84314d4c44abfc151fbb5d09af8b2c84a1"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-owner-ruling-and-convergence-assessment-0062.json",
+          "blob": "9e40dcc34b9a25362e6832d1a08b640bc07668dd"
+        }
+      ],
+      "limits": "Exact identified-game/official aggregate contradiction; prior targeted audits and owner inclusion decisions; no inferred overlaps or result flips."
+    },
+    {
+      "season": "1942-43",
+      "institutional_record": {
+        "wins": 2,
+        "losses": 9,
+        "games": 11
+      },
+      "identified_record": {
+        "wins": 6,
+        "losses": 9,
+        "games": 15
+      },
+      "mechanical_delta": {
+        "wins": -4,
+        "losses": 0,
+        "games": -4
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_SOURCE_ACCOUNTING_CONTRADICTION",
+      "decision_readiness": "HISTORICAL_DISPOSITION_READY__NOT_PERMANENT_AUDIT_ELIGIBLE",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-1942-1943-february-source-inclusion-authority-assessment-0001.json",
+          "blob": "877c4414b4302b18e1bfd90f2db5d71f3f65df00"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-owner-ruling-and-convergence-assessment-0062.json",
+          "blob": "9e40dcc34b9a25362e6832d1a08b640bc07668dd"
+        }
+      ],
+      "limits": "Exact identified-game/official aggregate contradiction; prior targeted audits and owner inclusion decisions; no inferred overlaps or result flips."
+    }
+  ],
+  "conditional_population": [
+    {
+      "season": "1907-08",
+      "institutional_record": {
+        "wins": 9,
+        "losses": 2,
+        "games": 11
+      },
+      "identified_record": {
+        "wins": 1,
+        "losses": 1,
+        "games": 2
+      },
+      "mechanical_delta": {
+        "wins": 8,
+        "losses": 1,
+        "games": 9
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-early-reciprocal-tranche-0001.json",
+      "prior_scope": "SEASON_LISTED_IN_BOUNDED_RECIPROCAL_TRANCHE_NOT_FULL_SEASON_EXHAUSTION",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1908-09",
+      "institutional_record": {
+        "wins": 10,
+        "losses": 2,
+        "games": 12
+      },
+      "identified_record": {
+        "wins": 0,
+        "losses": 1,
+        "games": 1
+      },
+      "mechanical_delta": {
+        "wins": 10,
+        "losses": 1,
+        "games": 11
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-early-reciprocal-tranche-0001.json",
+      "prior_scope": "SEASON_LISTED_IN_BOUNDED_RECIPROCAL_TRANCHE_NOT_FULL_SEASON_EXHAUSTION",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1909-10",
+      "institutional_record": {
+        "wins": 11,
+        "losses": 3,
+        "games": 14
+      },
+      "identified_record": {
+        "wins": 1,
+        "losses": 2,
+        "games": 3
+      },
+      "mechanical_delta": {
+        "wins": 10,
+        "losses": 1,
+        "games": 11
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 2,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-early-reciprocal-tranche-0001.json ; schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "SEASON_LISTED_IN_BOUNDED_RECIPROCAL_TRANCHE_NOT_FULL_SEASON_EXHAUSTION ; ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1910-11",
+      "institutional_record": {
+        "wins": 8,
+        "losses": 1,
+        "games": 9
+      },
+      "identified_record": {
+        "wins": 1,
+        "losses": 0,
+        "games": 1
+      },
+      "mechanical_delta": {
+        "wins": 7,
+        "losses": 1,
+        "games": 8
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-early-reciprocal-tranche-0001.json",
+      "prior_scope": "SEASON_LISTED_IN_BOUNDED_RECIPROCAL_TRANCHE_NOT_FULL_SEASON_EXHAUSTION",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1911-12",
+      "institutional_record": {
+        "wins": 4,
+        "losses": 2,
+        "games": 6
+      },
+      "identified_record": {
+        "wins": 2,
+        "losses": 2,
+        "games": 4
+      },
+      "mechanical_delta": {
+        "wins": 2,
+        "losses": 0,
+        "games": 2
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-early-reciprocal-tranche-0001.json",
+      "prior_scope": "SEASON_LISTED_IN_BOUNDED_RECIPROCAL_TRANCHE_NOT_FULL_SEASON_EXHAUSTION",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1912-13",
+      "institutional_record": {
+        "wins": 4,
+        "losses": 2,
+        "games": 6
+      },
+      "identified_record": {
+        "wins": 0,
+        "losses": 2,
+        "games": 2
+      },
+      "mechanical_delta": {
+        "wins": 4,
+        "losses": 0,
+        "games": 4
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-early-reciprocal-tranche-0001.json",
+      "prior_scope": "SEASON_LISTED_IN_BOUNDED_RECIPROCAL_TRANCHE_NOT_FULL_SEASON_EXHAUSTION",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1913-14",
+      "institutional_record": {
+        "wins": 5,
+        "losses": 2,
+        "games": 7
+      },
+      "identified_record": {
+        "wins": 3,
+        "losses": 2,
+        "games": 5
+      },
+      "mechanical_delta": {
+        "wins": 2,
+        "losses": 0,
+        "games": 2
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 2,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-early-reciprocal-tranche-0001.json ; schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "SEASON_LISTED_IN_BOUNDED_RECIPROCAL_TRANCHE_NOT_FULL_SEASON_EXHAUSTION ; ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1914-15",
+      "institutional_record": {
+        "wins": 5,
+        "losses": 2,
+        "games": 7
+      },
+      "identified_record": {
+        "wins": 2,
+        "losses": 1,
+        "games": 3
+      },
+      "mechanical_delta": {
+        "wins": 3,
+        "losses": 1,
+        "games": 4
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 0,
+      "prior_bounded_family_artifacts": "",
+      "prior_scope": "Only global systematic source/canonical census and accepted individual-game provenance considered; no targeted terminal-exhaustion certificate in this exact pass",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1916-17",
+      "institutional_record": {
+        "wins": 4,
+        "losses": 5,
+        "games": 9
+      },
+      "identified_record": {
+        "wins": 0,
+        "losses": 3,
+        "games": 3
+      },
+      "mechanical_delta": {
+        "wins": 4,
+        "losses": 2,
+        "games": 6
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1917-18",
+      "institutional_record": {
+        "wins": 3,
+        "losses": 2,
+        "games": 5
+      },
+      "identified_record": {
+        "wins": 0,
+        "losses": 0,
+        "games": 0
+      },
+      "mechanical_delta": {
+        "wins": 3,
+        "losses": 2,
+        "games": 5
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_ZERO_IDENTITY__ACCESS_LIMIT_NOT_CERTIFIED_EXHAUSTION",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-1917-1918-zero-identified-game-source-classification-0001.json",
+          "blob": "1b8fd3f1970da956d251e364bd679f55d068d9ad"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-1917-1918-whitman-primary-source-feasibility-0001.json",
+          "blob": "159575fe5ce00ba4601508c32c7d9707ee3762ca"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 0,
+      "prior_bounded_family_artifacts": "",
+      "prior_scope": "Only global systematic source/canonical census and accepted individual-game provenance considered; no targeted terminal-exhaustion certificate in this exact pass",
+      "limits": "Explicit 3-2 season aggregate; no identified rows; Whitman and Gonzaga archive access limits remain, yearbook unavailable by publication history. Do not claim entire source corpus read."
+    },
+    {
+      "season": "1918-19",
+      "institutional_record": {
+        "wins": 8,
+        "losses": 4,
+        "games": 12
+      },
+      "identified_record": {
+        "wins": 0,
+        "losses": 1,
+        "games": 1
+      },
+      "mechanical_delta": {
+        "wins": 8,
+        "losses": 3,
+        "games": 11
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1919-20",
+      "institutional_record": {
+        "wins": 1,
+        "losses": 13,
+        "games": 14
+      },
+      "identified_record": {
+        "wins": 0,
+        "losses": 3,
+        "games": 3
+      },
+      "mechanical_delta": {
+        "wins": 1,
+        "losses": 10,
+        "games": 11
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 0,
+      "prior_bounded_family_artifacts": "",
+      "prior_scope": "Only global systematic source/canonical census and accepted individual-game provenance considered; no targeted terminal-exhaustion certificate in this exact pass",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1920-21",
+      "institutional_record": {
+        "wins": 4,
+        "losses": 8,
+        "games": 12
+      },
+      "identified_record": {
+        "wins": 1,
+        "losses": 2,
+        "games": 3
+      },
+      "mechanical_delta": {
+        "wins": 3,
+        "losses": 6,
+        "games": 9
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1921-22",
+      "institutional_record": {
+        "wins": 2,
+        "losses": 15,
+        "games": 17
+      },
+      "identified_record": {
+        "wins": 0,
+        "losses": 11,
+        "games": 11
+      },
+      "mechanical_delta": {
+        "wins": 2,
+        "losses": 4,
+        "games": 6
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1922-23",
+      "institutional_record": {
+        "wins": 10,
+        "losses": 8,
+        "games": 18
+      },
+      "identified_record": {
+        "wins": 4,
+        "losses": 6,
+        "games": 10
+      },
+      "mechanical_delta": {
+        "wins": 6,
+        "losses": 2,
+        "games": 8
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1923-24",
+      "institutional_record": {
+        "wins": 9,
+        "losses": 10,
+        "games": 19
+      },
+      "identified_record": {
+        "wins": 1,
+        "losses": 9,
+        "games": 10
+      },
+      "mechanical_delta": {
+        "wins": 8,
+        "losses": 1,
+        "games": 9
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1924-25",
+      "institutional_record": {
+        "wins": 9,
+        "losses": 12,
+        "games": 21
+      },
+      "identified_record": {
+        "wins": 1,
+        "losses": 9,
+        "games": 10
+      },
+      "mechanical_delta": {
+        "wins": 8,
+        "losses": 3,
+        "games": 11
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1925-26",
+      "institutional_record": {
+        "wins": 16,
+        "losses": 7,
+        "games": 23
+      },
+      "identified_record": {
+        "wins": 6,
+        "losses": 5,
+        "games": 11
+      },
+      "mechanical_delta": {
+        "wins": 10,
+        "losses": 2,
+        "games": 12
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1926-27",
+      "institutional_record": {
+        "wins": 8,
+        "losses": 16,
+        "games": 24
+      },
+      "identified_record": {
+        "wins": 1,
+        "losses": 9,
+        "games": 10
+      },
+      "mechanical_delta": {
+        "wins": 7,
+        "losses": 7,
+        "games": 14
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1927-28",
+      "institutional_record": {
+        "wins": 9,
+        "losses": 16,
+        "games": 25
+      },
+      "identified_record": {
+        "wins": 4,
+        "losses": 11,
+        "games": 15
+      },
+      "mechanical_delta": {
+        "wins": 5,
+        "losses": 5,
+        "games": 10
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1928-29",
+      "institutional_record": {
+        "wins": 14,
+        "losses": 12,
+        "games": 26
+      },
+      "identified_record": {
+        "wins": 5,
+        "losses": 7,
+        "games": 12
+      },
+      "mechanical_delta": {
+        "wins": 9,
+        "losses": 5,
+        "games": 14
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json",
+      "prior_scope": "ONE_OPPONENT_RECIPROCAL_NOT_GONZAGA_COMPLETE_GAME_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1931-32",
+      "institutional_record": {
+        "wins": 4,
+        "losses": 7,
+        "games": 11
+      },
+      "identified_record": {
+        "wins": 2,
+        "losses": 7,
+        "games": 9
+      },
+      "mechanical_delta": {
+        "wins": 2,
+        "losses": 0,
+        "games": 2
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 0,
+      "prior_bounded_family_artifacts": "",
+      "prior_scope": "Only global systematic source/canonical census and accepted individual-game provenance considered; no targeted terminal-exhaustion certificate in this exact pass",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1932-33",
+      "institutional_record": {
+        "wins": 4,
+        "losses": 15,
+        "games": 19
+      },
+      "identified_record": {
+        "wins": 0,
+        "losses": 3,
+        "games": 3
+      },
+      "mechanical_delta": {
+        "wins": 4,
+        "losses": 12,
+        "games": 16
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 0,
+      "prior_bounded_family_artifacts": "",
+      "prior_scope": "Only global systematic source/canonical census and accepted individual-game provenance considered; no targeted terminal-exhaustion certificate in this exact pass",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1933-34",
+      "institutional_record": {
+        "wins": 7,
+        "losses": 16,
+        "games": 23
+      },
+      "identified_record": {
+        "wins": 0,
+        "losses": 5,
+        "games": 5
+      },
+      "mechanical_delta": {
+        "wins": 7,
+        "losses": 11,
+        "games": 18
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 0,
+      "prior_bounded_family_artifacts": "",
+      "prior_scope": "Only global systematic source/canonical census and accepted individual-game provenance considered; no targeted terminal-exhaustion certificate in this exact pass",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1934-35",
+      "institutional_record": {
+        "wins": 6,
+        "losses": 14,
+        "games": 20
+      },
+      "identified_record": {
+        "wins": 3,
+        "losses": 6,
+        "games": 9
+      },
+      "mechanical_delta": {
+        "wins": 3,
+        "losses": 8,
+        "games": 11
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 0,
+      "prior_bounded_family_artifacts": "",
+      "prior_scope": "Only global systematic source/canonical census and accepted individual-game provenance considered; no targeted terminal-exhaustion certificate in this exact pass",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1935-36",
+      "institutional_record": {
+        "wins": 9,
+        "losses": 10,
+        "games": 19
+      },
+      "identified_record": {
+        "wins": 2,
+        "losses": 5,
+        "games": 7
+      },
+      "mechanical_delta": {
+        "wins": 7,
+        "losses": 5,
+        "games": 12
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 0,
+      "prior_bounded_family_artifacts": "",
+      "prior_scope": "Only global systematic source/canonical census and accepted individual-game provenance considered; no targeted terminal-exhaustion certificate in this exact pass",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1938-39",
+      "institutional_record": {
+        "wins": 7,
+        "losses": 10,
+        "games": 17
+      },
+      "identified_record": {
+        "wins": 2,
+        "losses": 7,
+        "games": 9
+      },
+      "mechanical_delta": {
+        "wins": 5,
+        "losses": 3,
+        "games": 8
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 0,
+      "prior_bounded_family_artifacts": "",
+      "prior_scope": "Only global systematic source/canonical census and accepted individual-game provenance considered; no targeted terminal-exhaustion certificate in this exact pass",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1939-40",
+      "institutional_record": {
+        "wins": 9,
+        "losses": 15,
+        "games": 24
+      },
+      "identified_record": {
+        "wins": 2,
+        "losses": 7,
+        "games": 9
+      },
+      "mechanical_delta": {
+        "wins": 7,
+        "losses": 8,
+        "games": 15
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 0,
+      "prior_bounded_family_artifacts": "",
+      "prior_scope": "Only global systematic source/canonical census and accepted individual-game provenance considered; no targeted terminal-exhaustion certificate in this exact pass",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1940-41",
+      "institutional_record": {
+        "wins": 13,
+        "losses": 14,
+        "games": 27
+      },
+      "identified_record": {
+        "wins": 3,
+        "losses": 9,
+        "games": 12
+      },
+      "mechanical_delta": {
+        "wins": 10,
+        "losses": 5,
+        "games": 15
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 0,
+      "prior_bounded_family_artifacts": "",
+      "prior_scope": "Only global systematic source/canonical census and accepted individual-game provenance considered; no targeted terminal-exhaustion certificate in this exact pass",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1941-42",
+      "institutional_record": {
+        "wins": 16,
+        "losses": 13,
+        "games": 29
+      },
+      "identified_record": {
+        "wins": 5,
+        "losses": 12,
+        "games": 17
+      },
+      "mechanical_delta": {
+        "wins": 11,
+        "losses": 1,
+        "games": 12
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-season-first-1941-1947-source-limits-0001.json",
+      "prior_scope": "BOUNDED_MULTIOPPONENT_PASS_NOT_TERMINAL_EXHAUSTION",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1943-44",
+      "institutional_record": {
+        "wins": 22,
+        "losses": 4,
+        "games": 26
+      },
+      "identified_record": {
+        "wins": 14,
+        "losses": 2,
+        "games": 16
+      },
+      "mechanical_delta": {
+        "wins": 8,
+        "losses": 2,
+        "games": 10
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-season-first-1941-1947-source-limits-0001.json",
+      "prior_scope": "BOUNDED_MULTIOPPONENT_PASS_NOT_TERMINAL_EXHAUSTION",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1944-45",
+      "institutional_record": {
+        "wins": 12,
+        "losses": 19,
+        "games": 31
+      },
+      "identified_record": {
+        "wins": 4,
+        "losses": 12,
+        "games": 16
+      },
+      "mechanical_delta": {
+        "wins": 8,
+        "losses": 7,
+        "games": 15
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 2,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-season-first-1941-1947-source-limits-0001.json ; schools/gonzaga/research/checkpoints/stage1-season-first-1944-1946-source-limits-0001.json",
+      "prior_scope": "BOUNDED_MULTIOPPONENT_PASS_NOT_TERMINAL_EXHAUSTION ; EXPLICITLY_NOT_TERMINAL_SOURCE_EXHAUSTED",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1945-46",
+      "institutional_record": {
+        "wins": 6,
+        "losses": 14,
+        "games": 20
+      },
+      "identified_record": {
+        "wins": 0,
+        "losses": 9,
+        "games": 9
+      },
+      "mechanical_delta": {
+        "wins": 6,
+        "losses": 5,
+        "games": 11
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 2,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-season-first-1941-1947-source-limits-0001.json ; schools/gonzaga/research/checkpoints/stage1-season-first-1944-1946-source-limits-0001.json",
+      "prior_scope": "BOUNDED_MULTIOPPONENT_PASS_NOT_TERMINAL_EXHAUSTION ; EXPLICITLY_NOT_TERMINAL_SOURCE_EXHAUSTED",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1946-47",
+      "institutional_record": {
+        "wins": 20,
+        "losses": 9,
+        "games": 29
+      },
+      "identified_record": {
+        "wins": 9,
+        "losses": 7,
+        "games": 16
+      },
+      "mechanical_delta": {
+        "wins": 11,
+        "losses": 2,
+        "games": 13
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-season-first-1941-1947-source-limits-0001.json",
+      "prior_scope": "BOUNDED_MULTIOPPONENT_PASS_NOT_TERMINAL_EXHAUSTION",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1947-48",
+      "institutional_record": {
+        "wins": 24,
+        "losses": 11,
+        "games": 35
+      },
+      "identified_record": {
+        "wins": 15,
+        "losses": 7,
+        "games": 22
+      },
+      "mechanical_delta": {
+        "wins": 9,
+        "losses": 4,
+        "games": 13
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-season-first-1947-1952-source-limits-0001.json",
+      "prior_scope": "EXPLICITLY_NOT_COMPLETE_SEASON_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1948-49",
+      "institutional_record": {
+        "wins": 17,
+        "losses": 12,
+        "games": 29
+      },
+      "identified_record": {
+        "wins": 8,
+        "losses": 7,
+        "games": 15
+      },
+      "mechanical_delta": {
+        "wins": 9,
+        "losses": 5,
+        "games": 14
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-season-first-1947-1952-source-limits-0001.json",
+      "prior_scope": "EXPLICITLY_NOT_COMPLETE_SEASON_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1949-50",
+      "institutional_record": {
+        "wins": 18,
+        "losses": 11,
+        "games": 29
+      },
+      "identified_record": {
+        "wins": 14,
+        "losses": 11,
+        "games": 25
+      },
+      "mechanical_delta": {
+        "wins": 4,
+        "losses": 0,
+        "games": 4
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-season-first-1947-1952-source-limits-0001.json",
+      "prior_scope": "EXPLICITLY_NOT_COMPLETE_SEASON_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1950-51",
+      "institutional_record": {
+        "wins": 8,
+        "losses": 22,
+        "games": 30
+      },
+      "identified_record": {
+        "wins": 6,
+        "losses": 10,
+        "games": 16
+      },
+      "mechanical_delta": {
+        "wins": 2,
+        "losses": 12,
+        "games": 14
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-season-first-1947-1952-source-limits-0001.json",
+      "prior_scope": "EXPLICITLY_NOT_COMPLETE_SEASON_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1951-52",
+      "institutional_record": {
+        "wins": 19,
+        "losses": 16,
+        "games": 35
+      },
+      "identified_record": {
+        "wins": 13,
+        "losses": 13,
+        "games": 26
+      },
+      "mechanical_delta": {
+        "wins": 6,
+        "losses": 3,
+        "games": 9
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-season-first-1947-1952-source-limits-0001.json",
+      "prior_scope": "EXPLICITLY_NOT_COMPLETE_SEASON_UNIVERSE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1952-53",
+      "institutional_record": {
+        "wins": 15,
+        "losses": 14,
+        "games": 29
+      },
+      "identified_record": {
+        "wins": 11,
+        "losses": 11,
+        "games": 22
+      },
+      "mechanical_delta": {
+        "wins": 4,
+        "losses": 3,
+        "games": 7
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-1950s-institutional-schedule-source-limits-0001.json",
+      "prior_scope": "EXPLICIT_SOURCE_INDEX_INCOMPLETE_AND_NOT_NEGATIVE_EVIDENCE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1953-54",
+      "institutional_record": {
+        "wins": 12,
+        "losses": 16,
+        "games": 28
+      },
+      "identified_record": {
+        "wins": 7,
+        "losses": 12,
+        "games": 19
+      },
+      "mechanical_delta": {
+        "wins": 5,
+        "losses": 4,
+        "games": 9
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-1950s-institutional-schedule-source-limits-0001.json",
+      "prior_scope": "EXPLICIT_SOURCE_INDEX_INCOMPLETE_AND_NOT_NEGATIVE_EVIDENCE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1954-55",
+      "institutional_record": {
+        "wins": 16,
+        "losses": 13,
+        "games": 29
+      },
+      "identified_record": {
+        "wins": 14,
+        "losses": 12,
+        "games": 26
+      },
+      "mechanical_delta": {
+        "wins": 2,
+        "losses": 1,
+        "games": 3
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 1,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-1950s-institutional-schedule-source-limits-0001.json",
+      "prior_scope": "EXPLICIT_SOURCE_INDEX_INCOMPLETE_AND_NOT_NEGATIVE_EVIDENCE",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1955-56",
+      "institutional_record": {
+        "wins": 13,
+        "losses": 15,
+        "games": 28
+      },
+      "identified_record": {
+        "wins": 9,
+        "losses": 14,
+        "games": 23
+      },
+      "mechanical_delta": {
+        "wins": 4,
+        "losses": 1,
+        "games": 5
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 2,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-1950s-institutional-schedule-source-limits-0001.json ; schools/gonzaga/research/checkpoints/stage1-1955-1958-pacific-northwest-source-limits-0001.json",
+      "prior_scope": "EXPLICIT_SOURCE_INDEX_INCOMPLETE_AND_NOT_NEGATIVE_EVIDENCE ; SOURCE_FAMILY_ONLY_NOT_COMPLETE_GONZAGA_SEASON",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1956-57",
+      "institutional_record": {
+        "wins": 11,
+        "losses": 16,
+        "games": 27
+      },
+      "identified_record": {
+        "wins": 9,
+        "losses": 13,
+        "games": 22
+      },
+      "mechanical_delta": {
+        "wins": 2,
+        "losses": 3,
+        "games": 5
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 2,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-1950s-institutional-schedule-source-limits-0001.json ; schools/gonzaga/research/checkpoints/stage1-1955-1958-pacific-northwest-source-limits-0001.json",
+      "prior_scope": "EXPLICIT_SOURCE_INDEX_INCOMPLETE_AND_NOT_NEGATIVE_EVIDENCE ; SOURCE_FAMILY_ONLY_NOT_COMPLETE_GONZAGA_SEASON",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    },
+    {
+      "season": "1957-58",
+      "institutional_record": {
+        "wins": 16,
+        "losses": 10,
+        "games": 26
+      },
+      "identified_record": {
+        "wins": 12,
+        "losses": 10,
+        "games": 22
+      },
+      "mechanical_delta": {
+        "wins": 4,
+        "losses": 0,
+        "games": 4
+      },
+      "proposed_terminal_class": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+      "decision_readiness": "CONDITIONAL_PARTIAL_IDENTITY__EXACT_TERMINAL_EVIDENCE_AND_AUDITOR_REPRESENTATION_UNRESOLVED",
+      "evidence": [
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-45-positive-season-coverage-exception-eligibility-0001.csv",
+          "blob": "c618b12014218a65dd1b52d103bfb7a5a8da30a0"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-canonical-1907-1958-audit-0001.json",
+          "blob": "1208d9f5b2115a04ad94bcf8e0752eae694112dd"
+        },
+        {
+          "path": "schools/gonzaga/research/checkpoints/stage1-all-published-source-games-1907-1958-audit-0001.json",
+          "blob": "2555a66706a3da47f326c2c36f83a0a78c865c5f"
+        }
+      ],
+      "prior_bounded_family_evidence_count": 2,
+      "prior_bounded_family_artifacts": "schools/gonzaga/research/checkpoints/stage1-1950s-institutional-schedule-source-limits-0001.json ; schools/gonzaga/research/checkpoints/stage1-1955-1958-pacific-northwest-source-limits-0001.json",
+      "prior_scope": "EXPLICIT_SOURCE_INDEX_INCOMPLETE_AND_NOT_NEGATIVE_EVIDENCE ; SOURCE_FAMILY_ONLY_NOT_COMPLETE_GONZAGA_SEASON",
+      "limits": "Positive arithmetic difference alone is neither a specific missing-game count nor proof of full source exhaustion; bounded source and project-wide sweeps support proportional stopping. Existing mixed auditor aggregate member requires zero identified rows; do not relabel as detailed-source contradiction without affirmative evidence."
+    }
+  ],
+  "reconciled_population": [
+    {
+      "season": "1929-30",
+      "institutional_record": {
+        "wins": 8,
+        "losses": 7,
+        "games": 15
+      },
+      "identified_record": {
+        "wins": 8,
+        "losses": 7,
+        "games": 15
+      },
+      "mechanical_delta": {
+        "wins": 0,
+        "losses": 0,
+        "games": 0
+      },
+      "proposed_terminal_class": null,
+      "decision_readiness": "RECONCILED_NO_TERMINAL_CASE",
+      "evidence": [],
+      "limits": "Count and W/L match."
+    }
+  ],
+  "proposed_owner_decision": "Approve preservation of the five exact source-accounting contradictions listed in this packet as terminal historical accounting debt, without changing any of the 568 verified identified games or institutional literal records. This is historical disposition only; no certification of the 45 conditional coverage cases, no permission to alter the auditor or policy, and no Stage 2 authorization.",
+  "acceptance_blockers": [
+    {
+      "kind": "OWNER_AUTHORITY",
+      "detail": "Five historical contradictions are ready for a substantive disposition, but no Gonzaga exact-parent registry authority exists; no owner authorization is inferred."
+    },
+    {
+      "kind": "EVIDENCE",
+      "detail": "45 conditional coverage cases require exact bounded systematic evidence adequacy assessment, not proof that all imaginable source corpora are exhausted. Existing prior screen explicitly did not certify exhaustion. 1917-18 has zero identity and documented access restrictions; distinguish access limitation from historical absence."
+    },
+    {
+      "kind": "PERMANENT_AUDITOR_COMPATIBILITY",
+      "detail": "Current mixed closeout tool enforces zero identified rows for aggregate class, although policy describes zero OR incomplete recoverable identities. 44 partial seasons cannot enter that member honestly. It also expects Fordham-shaped summary/residual fields and direct result-conflict evidence; no honest exact Gonzaga projection has been validated. Do not relabel partial rows or fabricate summary/conflict evidence. This is a technical acceptance boundary, not new historical research or permission to initiate maintenance."
+    },
+    {
+      "kind": "EXACT_PARENT_ARTIFACT",
+      "detail": "Need a manifested, SHA-256-pinned parent ZIP in permanent tool format and eventual exact registry binding; current packet is pinned to Git blobs only. Do not call historical approval formal terminal authority or stage completion."
+    }
+  ],
+  "next": "Return consolidated historical owner decision packet and report conditional acceptance blockers to Control Center. No broad research, policy maintenance, registry mutation, or Stage 2. If owner approves five historical contradictions, preserve approval; do not claim terminal audit eligibility or run incompatible closeout."
+}
