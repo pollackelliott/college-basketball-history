@@ -1,0 +1,97 @@
+name: Stage exact New Mexico reciprocal locality correction
+on:
+  push:
+    branches: [correction-preparation/new-mexico-utep-locality-0001]
+    paths: ['.github/workflows/stage-new-mexico-utep-locality.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: remote-implementation-global-control
+  cancel-in-progress: false
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 2e0ea8e121d0fb8382e703800880fdeaeac02aa8
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-mexico-utep-locality-preparation
+          run-id: '47755972369'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/nm-locality
+      - name: Authenticate exact accepted Freeze and serialized predecessor
+        shell: bash
+        env:
+          OUT: ${{ runner.temp }}/nm-locality
+        run: |
+          set -euo pipefail
+          test "$(sha256sum "$OUT/correction-frozen.zip" | cut -d' ' -f1)" = "edea789ead48898aea26168bb59c6404d5169f8c7cd5f496ae318e31dd269144"
+          test "$(sha256sum "$OUT/approved-scope.json" | cut -d' ' -f1)" = "c006106ff46a1fb6fd11dcf848e029063f0b3f9581d9f2b69a34a2315e460f33"
+          git fetch --no-tags origin +refs/heads/main:refs/remotes/origin/main +refs/heads/control/remote-implementation:refs/remotes/origin/control/remote-implementation +refs/heads/data/new-mexico-correction:refs/remotes/origin/data/new-mexico-correction
+          test "$(git rev-parse HEAD)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          test "$(git rev-parse origin/main)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          test "$(git rev-parse origin/data/new-mexico-correction)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          test "$(git rev-parse origin/control/remote-implementation)" = "096f89ce77e7bc1ebe845e8aecf2bec49269cbfb"
+          python - <<'PY'
+          import json,subprocess
+          s=json.loads(subprocess.check_output(["git","show","origin/control/remote-implementation:.remote-implementation/control-state.json"]))
+          assert s["lifecycle_state"]=="IDLE" and s["transaction_state"]=="COMPLETE" and s["recovery_required"] is False
+          assert all(v is None for k,v in s.items() if k.startswith("active_"))
+          PY
+          git switch -c data/new-mexico-correction
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+      - name: Permanent correction stage and exact delta verification
+        shell: bash
+        env:
+          OUT: ${{ runner.temp }}/nm-locality
+        run: |
+          set -euo pipefail
+          python tools/correction_lifecycle.py stage new-mexico "$OUT/correction-frozen.zip" --expected-sha256 edea789ead48898aea26168bb59c6404d5169f8c7cd5f496ae318e31dd269144 --apply --commit
+          test "$(git rev-parse HEAD^)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          test "$(git diff-tree --no-commit-id --name-only -r HEAD)" = "schools/new-mexico/source-games.csv"
+          test -z "$(git status --porcelain)"
+          python - <<'PY'
+          import hashlib,os,json,subprocess,zipfile
+          from pathlib import Path
+          out=Path(os.environ["OUT"])
+          p=Path(".onboarding/new-mexico/integration-freeze.json")
+          raw=p.read_bytes(); m=json.loads(raw)
+          assert m["workflow_kind"]=="POST_PUBLICATION_CORRECTION" and m["status"]=="INTEGRATION_FROZEN"
+          assert m["correction_diff_sha256"]=="358898e42d9d3fa9bb3adec7b2ca64cdf30ab7c10a44065a61ec17ccb575084e"
+          assert set(m["correction_source_game_ids"])=={"NM-1928-29-0018","NM-1942-43-0014","NM-1942-43-0015","NM-1946-47-0003"}
+          assert m["integration_base_sha"]=="2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          for name,h in m["package_member_sha256"].items():
+              assert hashlib.sha256(Path("schools/new-mexico",name).read_bytes()).hexdigest()==h
+          (out/"integration-freeze.json").write_bytes(raw)
+          def git(*args): return subprocess.check_output(["git",*args],text=True).strip()
+          receipt={"kind":"CORRECTION_STAGE_EXACT_CANDIDATE_V1","main_sha":"2e0ea8e121d0fb8382e703800880fdeaeac02aa8","controller_predecessor":"096f89ce77e7bc1ebe845e8aecf2bec49269cbfb","target_branch":"data/new-mexico-correction","target_sha":git("rev-parse","HEAD"),"target_tree_sha":git("rev-parse","HEAD^{tree}"),"integration_freeze_sha256":hashlib.sha256(raw).hexdigest(),"semantic_snapshot_sha256":m["source_game_semantic_guard"]["snapshot_sha256"],"correction_freeze_sha256":m["correction_freeze_sha256"],"changed_paths":["schools/new-mexico/source-games.csv"],"repository_validation":"PASS","publication":"STAGING_ONLY"}
+          (out/"stage-receipt.json").write_text(json.dumps(receipt,sort_keys=True,indent=2)+"\n")
+          print(json.dumps(receipt,sort_keys=True))
+          PY
+      - name: Preserve staged branch with expected-head lease
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin +refs/heads/main:refs/remotes/origin/main +refs/heads/control/remote-implementation:refs/remotes/origin/control/remote-implementation +refs/heads/data/new-mexico-correction:refs/remotes/origin/data/new-mexico-correction
+          test "$(git rev-parse origin/main)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          test "$(git rev-parse origin/control/remote-implementation)" = "096f89ce77e7bc1ebe845e8aecf2bec49269cbfb"
+          test "$(git rev-parse origin/data/new-mexico-correction)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          git push --force-with-lease=refs/heads/data/new-mexico-correction:2e0ea8e121d0fb8382e703800880fdeaeac02aa8 origin HEAD:refs/heads/data/new-mexico-correction
+          test "$(git ls-remote origin refs/heads/data/new-mexico-correction | cut -f1)" = "$(git rev-parse HEAD)"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: new-mexico-utep-locality-stage
+          path: |
+            ${{ runner.temp }}/nm-locality/integration-freeze.json
+            ${{ runner.temp }}/nm-locality/stage-receipt.json
+          retention-days: 14
