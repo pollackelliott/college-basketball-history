@@ -1,0 +1,93 @@
+{
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 938,
+    "new_regular_accepted": 6,
+    "cumulative_accepted": 944,
+    "home": 518,
+    "opponent_home": 425,
+    "neutral": 1,
+    "unknown": 49,
+    "new_postseason_site_classifications": 0,
+    "terminal_researched_unresolved": 15,
+    "active_han_residual": 34
+  },
+  "states": {
+    "RESEARCHED_UNRESOLVED": 15,
+    "REVIEW_REQUIRED": 31,
+    "RESEARCHED_PARTIAL": 3
+  },
+  "technical_sidecar_issue": {
+    "path": "stage3b-postseason-handoff.json",
+    "sha256": "892ac0600424814339691e5d7ed5d1258cf8f59a9411ea9d709a4d68348096b2",
+    "error": "SyntaxError: Bad control character in string literal in JSON at position 569 (line 15 column 31)",
+    "detail": "Parent 0065 member hash verified; raw unescaped U+0013 in provenance (1935–36 text). Preserve bytes; separate deterministic serialization repair/verification before downstream consumption; no postseason historical work or mutation authorized here."
+  },
+  "accepted": [
+    {
+      "id": "FRESNO-EXP-CAND-1925-26-013",
+      "new_site": "OPPONENT_HOME",
+      "basis": "Nevada official reciprocal series p36 screenshot: exact season and reversed score, Nevada H. Exact canonical CBBG-0215954 also Nevada home, overriding Fresno retrospective H entry for Research only."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1926-27-019",
+      "new_site": "HOME",
+      "basis": "Nevada official reciprocal series p36 screenshot: exact season and reversed score, Nevada A; agrees with exact canonical CBBG-0215969. Fresno series A conflicts and is retained."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1926-27-020",
+      "new_site": "HOME",
+      "basis": "Nevada official reciprocal series p36 screenshot explicitly groups 32-17 as second row in 1926-27 (text extraction shifts rows; image controls). Nevada A agrees with exact canonical CBBG-0215970. Fresno series A retained as conflict."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1953-54-008",
+      "new_site": "OPPONENT_HOME",
+      "basis": "Nevada reciprocal explicit H agrees with Fresno year-by-year at and retrospective A. Both independent institutions agree on exact season and score. Canonical CBBG-0216365 currently says Fresno home; preserve that competing assertion for downstream reconciliation; no canonical mutation."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1968-69-009",
+      "new_site": "HOME",
+      "basis": "Printed p46 series screenshot gives explicit H!; ! legend identifies Fresno State Holiday Classic, Fresno. Printed p20 year-by-year exact Seattle Pacific (1) and same event legend. H is explicit host status, not inferred from city; no exact building adopted."
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1969-70-005",
+      "new_site": "HOME",
+      "basis": "Printed p45 series screenshot exact H with Holiday Classic qualifier (extracted as H~); legend Fresno State Holiday Classic, Fresno. Printed p20 year-by-year star and footer marker mismatch retained; explicit H controls, no building adopted."
+    }
+  ],
+  "terminal": [
+    "FRESNO-EXP-CAND-1921-22-002",
+    "FRESNO-EXP-CAND-1921-22-003",
+    "FRESNO-EXP-CAND-1921-22-004",
+    "FRESNO-EXP-CAND-1921-22-005",
+    "FRESNO-EXP-CAND-1921-22-007",
+    "FRESNO-EXP-CAND-1921-22-008",
+    "FRESNO-EXP-CAND-1932-33-002",
+    "FRESNO-EXP-CAND-1932-33-005",
+    "FRESNO-EXP-CAND-1932-33-006",
+    "FRESNO-EXP-CAND-1937-38-001",
+    "FRESNO-EXP-CAND-1937-38-002",
+    "FRESNO-EXP-CAND-1937-38-004",
+    "FRESNO-EXP-CAND-1937-38-005",
+    "FRESNO-EXP-CAND-1937-38-012",
+    "FRESNO-EXP-CAND-1937-38-021"
+  ],
+  "new_held": [
+    {
+      "id": "FRESNO-EXP-CAND-1937-38-014",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nevadawolfpack.com/documents/2026/6/3/2026-27_Nevada_MBB_Record_Book.pdf#page=36",
+      "source_literal": "Nevada L 42-37",
+      "reciprocal": "1937-38 Nevada A W 46-37 (p36); also 2017-18 Nevada guide 1937-38 at Fresno State W46-37",
+      "basis": "No exact match to 42-37. No score/site adoption; genuine identity/score uncertainty, retain UNKNOWN."
+    }
+  ],
+  "hawaii_partial": [
+    "FRESNO-EXP-CAND-1940-41-006",
+    "FRESNO-EXP-CAND-1940-41-007",
+    "FRESNO-EXP-CAND-1940-41-008"
+  ]
+}

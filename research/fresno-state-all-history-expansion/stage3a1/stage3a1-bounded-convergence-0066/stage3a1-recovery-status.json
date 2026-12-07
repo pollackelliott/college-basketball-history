@@ -1,0 +1,148 @@
+{
+  "school_key": "fresno-state",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "research_parent_sha": "74317b254f0335fd5cff04f041229cd888f0c53b",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "parent_zip_sha256": "8193de1bea11c045d7384ba1354f5c373295992bfde027bee7ab49a1fea4eea5",
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 938,
+    "new_regular_accepted": 6,
+    "cumulative_accepted": 944,
+    "home": 518,
+    "opponent_home": 425,
+    "neutral": 1,
+    "unknown": 49,
+    "new_postseason_site_classifications": 0,
+    "terminal_researched_unresolved": 15,
+    "active_han_residual": 34
+  },
+  "source_families": {
+    "chapman": {
+      "url": "https://athletics.chapman.edu/sports/mens-basketball/opponent-history",
+      "description": "Official opponent-history listing contains no Fresno State entry; no accessible 1928-33 game-level record surfaced in bounded institutional discovery. No further archive opened."
+    },
+    "san-francisco": {
+      "url": "https://usfdons.com/sports/2014/8/7/MBB_0807145833",
+      "description": "Official 1950-60 year-by-year results support 1953-54 game; bounded institutional discovery for 1926-28 did not locate a corresponding game-level list."
+    },
+    "saint-mary-s": {
+      "url": "https://smcgaels.com/documents/download/2025/9/11/MBB_Record_Book_post_24-25_season_w__Updates.pdf",
+      "description": "Official 2024-25 record book year-by-year and series-site tables; printed p.27 screenshot inspected. Series/year-by-year January 1947/1948 inconsistency retained, no dates changed."
+    },
+    "san-diego-state": {
+      "url": "https://storage.googleapis.com/sdsu-prod/2024/06/17/4jVONejCwMkSosTRpS7GzEc5osLcrIsf9miDDdFM.pdf",
+      "description": "Official 2023-24 record book All-Time Series Fresno State and Year-By-Year Records. Extracted source tables accessible; page screenshot retrieval failed. Two supported site classes, one neutral playoff-marker contradiction and five differing-score/unmatched cases held."
+    },
+    "sdsu_playoff_adjudication": {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1958-03-03/ed-1/seq-6/",
+      "description": "Contemporary Medford Mail Tribune, March 3, 1958, page image 6, names Los Angeles CCAA championship playoff between SDSU and Fresno State, with NCAA small-college tournament berth at stake. Corroborates exact SDSU official series neutral/playoff evidence recovered in 0057. CCAA official NCAA history lists Fresno regional games separately. No exact building inferred."
+    },
+    "beloit": {
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/beloitc.sidearmsports.com/documents/2018/12/28/MBB_History.pdf#page=19",
+      "description": "Printed p.23, 1949-50, 12/22 Fresno State W 71-43; screenshot inspected. Exact reciprocal season and score; opponent schedule distinguishes at and vs. from home games. Fresno literal at Beloit agrees."
+    },
+    "morningside": {
+      "url": "https://www.qkstats.net/mside/mensbb/career/histresu.htm",
+      "description": "1951-52 section, FRESNO STATE W 64-63, Sioux City IA. Same table distinguishes at and vs from home games. Exact reciprocal score and season, explicit locality and Fresno at token agree; listed 12/17/1952 conflicts with season section and December 1951 sequence. Date not adopted. Team stats index https://www.qkstats.net/mside/mensbb/mensbasketindex.html."
+    },
+    "hawaii_trip_1940_41": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Hickam_Army_Airfield_Hawaii_1942_Yearbook.pdf#page=44",
+      "description": "1942 Hickam Bomber PDF p.44, screenshot inspected, calls a Fresno State defeat an exhibition during the Coca-Cola tournament in Honolulu. No score/date; possible match to 27-47 loss. Hold inclusion and H/A/N contradiction; no game removal, reclassification or venue inference. Four other trip games retain UNKNOWN: target at token and trip geography are insufficient; no exact host evidence. Fresno State institutional archive landing https://library.fresnostate.edu/find/digital-archives links to https://archives.calstate.edu/catalog?f%5Bcampus_sim%5D%5B%5D=Fresno (inaccessible in retrieval); not historical exhaustion."
+    },
+    "modesto_jc": {
+      "url": "https://libguides.mjc.edu/localhistory/libraries",
+      "description": "Eight rows reviewed. Collection guide confirms relevant yearbooks; collection link, CONTENTdm root/API and CDNC root inaccessible. Bounded newspaper discovery yielded no exact host evidence. No historical changes or terminal dispositions."
+    },
+    "central_valley_jc": {
+      "url": "https://reedleycollege.libguides.com/c.php?g=1430903",
+      "description": "Five exact pending rows confirmed by Fresno 2018-19 guide page images pp.26-27. Reciprocal Porterville/Reedley/Visalia yearbook paths lack accessible game pages. Partial only; no H/A/N changes."
+    },
+    "hammer_pinedale": {
+      "url": "https://webapps.library.fresnostate.edu/scrc/local-history",
+      "description": "Five exact rows confirmed from Fresno 2023-24 record book p16. Hammer Field archival finding aid indexed, direct open inaccessible; Night Hawk microfilm catalog only; Pinedale Logger wrong era/entity; contemporary Fresno Bee requires institutional access or microfilm. Partial only."
+    },
+    "inaugural_yearbook": {
+      "url": "https://www.cagenweb.org/fresno/misc_the_collegian_1922_fresno_state.pdf",
+      "description": "Printed pp.66–68, extracted text accessible, page screenshot failed. Exact Selma 31–29 road and Sacramento YMCA 25–33 road classifications. Six residual rows partial. San Jose 38–34 road directly corroborated but held for exact conflict adjudication."
+    },
+    "san_jose_1922_adjudication": {
+      "url": "https://github.com/pollackelliott/college-basketball-history/blob/869a41d174c3e15c9342763d892c6e80ff7398e3/data/canonical/games.csv#L219800-L219802",
+      "description": "Exact February 17 canonical game CBBG-0219862 corroborates contemporary yearbook road narrative preserved in 0063. Retrospective series H entry preserved but rejected for this row; one accepted OPPONENT_HOME, no other field changed."
+    },
+    "systematic_notation": {
+      "url": "https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf",
+      "description": "Official 2023-24 record book year-by-year printed pp.14–20, all page images inspected. Applied revised protected-main notation standard across full 993 regular-season population and 164 residuals; explicit at and ordinary blanks in marked seasons only. Existing accepted and held cases preserved."
+    },
+    "nevada_reciprocal_0066": {
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nevadawolfpack.com/documents/2026/6/3/2026-27_Nevada_MBB_Record_Book.pdf#page=36",
+      "description": "Printed p36 screenshot: four exact reciprocal H/A rows adjudicated, one 1937-38 score mismatch held. Canonical contrary 1953-54 retained for later reconciliation."
+    },
+    "holiday_classic_0066": {
+      "url": "https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf",
+      "description": "Printed pp20,45,46 screenshots: exact Seattle Pacific and Cal Poly Pomona qualified H entries and Fresno State Holiday Classic legends; two HOME resolved."
+    },
+    "ancient_population_convergence_0066": {
+      "url": "https://guides.library.fresnostate.edu/c.php?g=717548&p=5108329",
+      "collection": "https://digitized.library.fresnostate.edu/cdm/landingpage/collection/yrbk",
+      "result": "Official guide confirms 1911-1991 yearbook collection. Direct collection link inaccessible; not examined. Existing 1922 yearbook text and 0057 Chapman opponent-history path exhausted for site support; 1932-33/1937-38 entirely unmarked source tables and no systematic reciprocal opportunity for local/club class. Population-level proportional stopping, not claim all archive holdings exhausted; inaccessible material expressly retained as limitation."
+    }
+  },
+  "stage3a1_complete": false,
+  "stage3a2_started": false,
+  "home_arena_requirement": "Owner/Control Center directive 2026-12-01: Stage 3A-2 must establish complete principal institutional HOME facility chronology including earlier arenas and inherited Selland Arena and Save Mart Center; preserve inherited authority; distinguish occasional HOME sites and temporary relocations; identify venue relationship representations necessary for Home Arena History and carry through supplemental authoring/Freeze. Do not mutate main or inherited published records. Deferred to Stage 3A-2; no venue work performed.",
+  "next_bounded_assignment": "Continue exact reciprocal contradiction adjudication, prioritizing remaining San Jose State family, then other collegiate families; distinguish genuine unresolved from exhausted. Keep 15 terminal ancient rows UNKNOWN without reopening. Preserve Hickam inclusion hold and Hawaii access/ambiguity. Separate mechanical repair of inherited malformed postseason handoff before its consumption; do not start Stage 3A-2 or 3B.",
+  "held_review_game_type_site_conflict": "FRESNO-EXP-CAND-1940-41-005",
+  "adjudicated_game_type_site_conflict": "FRESNO-S1-1957-58-025",
+  "systematic_notation_pass": {
+    "policy": {
+      "merge_pr": 772,
+      "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+      "controlling_file": "docs/stage3a1-source-fanout-contract.md",
+      "controlling_blob": "0a24ed01919560c1b4407e760e3c843de972fb43",
+      "section": "1.1 Institutional schedule-notation classification",
+      "other_changed_policies": {
+        "AGENTS.md": "c5eb0f73b3336c201121826a90cba5708ef5499a",
+        "docs/research-convergence-and-stopping.md": "bc48d243e65ddc071adaa27ed62bb32cb1f6542c",
+        "docs/research-lane-bounded-execution.md": "1a676548616673aaf2b149a8ddb6a779ddfbc943",
+        "docs/stage3a-regular-season-site-research.md": "f132abbab181c4299973248a0bd78e8c19702ccb"
+      }
+    },
+    "source": "https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf",
+    "all_regular_rows_examined": 993,
+    "prior_residual_examined": 164,
+    "accepted_new_by_type": {
+      "HOME": 83,
+      "OPPONENT_HOME": 26
+    },
+    "remaining_by_reason": {
+      "ENTIRELY_UNMARKED_SEASON_NO_HOME_DEFAULT": 16,
+      "EXISTING_REVIEW_HOLD_PRESERVED": 36,
+      "COCA_COLA_EVENT_OR_OPPONENT_AMBIGUITY_PRESERVED": 3
+    },
+    "accepted_existing_exceptions": 11,
+    "completed": true
+  },
+  "convergence_0066": {
+    "accepted_new": 6,
+    "terminal_ancient": 15,
+    "active_residual": 34,
+    "queue_states": {
+      "RESEARCHED_UNRESOLVED": 15,
+      "REVIEW_REQUIRED": 31,
+      "RESEARCHED_PARTIAL": 3
+    },
+    "technical_sidecar_issue": {
+      "path": "stage3b-postseason-handoff.json",
+      "sha256": "892ac0600424814339691e5d7ed5d1258cf8f59a9411ea9d709a4d68348096b2",
+      "error": "SyntaxError: Bad control character in string literal in JSON at position 569 (line 15 column 31)",
+      "detail": "Parent 0065 member hash verified; raw unescaped U+0013 in provenance (1935–36 text). Preserve bytes; separate deterministic serialization repair/verification before downstream consumption; no postseason historical work or mutation authorized here."
+    }
+  }
+}

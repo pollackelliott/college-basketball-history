@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A1_CHECKPOINT_0066_PARTITIONED_BASE64",
+  "school_key": "fresno-state",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "research_parent_sha": "74317b254f0335fd5cff04f041229cd888f0c53b",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "checkpoint_path": "research/fresno-state-all-history-expansion/stage3a1/stage3a1-bounded-convergence-0066/",
+  "parent_zip_sha256": "8193de1bea11c045d7384ba1354f5c373295992bfde027bee7ab49a1fea4eea5",
+  "zip_filename": "fresno-stage3a1-working-0066.zip",
+  "zip_sha256": "32e1b5181308482c17ad00a867734c0be9a24f0d9dafa0d111c1a29a66b6c045",
+  "zip_bytes": 173389,
+  "parts": [
+    {
+      "filename": "parts/part-00.b64",
+      "bytes": 10800,
+      "sha256": "372ab522d60abb9f5ff94ffc1a088f620b1381aca857bdc69d89f1013269ad25",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-01.b64",
+      "bytes": 10800,
+      "sha256": "5ec018003fc624ecd3330d80aadc7fa7fb8760a93887c643b8e66872e97abe63",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-02.b64",
+      "bytes": 10800,
+      "sha256": "77cd607b3ca282977982001d5cbec93d200022249fd0e99c42a3370d4fc9860d",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-03.b64",
+      "bytes": 10800,
+      "sha256": "751ab243dec3eacd9c1d632aa6fea9c8a822bff9ebe617bc16f2e1931dbcf26c",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-04.b64",
+      "bytes": 10800,
+      "sha256": "b35abd31a0cf6538a6c6199cd29b4ce2573602faabe8c12255dda758fc1c1796",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-05.b64",
+      "bytes": 10800,
+      "sha256": "84dd48421fe5368bcbecd815bd5d61b9d49e4f310fa971c888c6df5590c147cb",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-06.b64",
+      "bytes": 10800,
+      "sha256": "b849e2e59e61961bb3c1be4763c7dcd8fecb7aaec32bfa5ccd228ae74c96a528",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-07.b64",
+      "bytes": 10800,
+      "sha256": "0fb9a33d1ca07cca62df1cd9a88ded185e04a6a55921ba0fc8371b1ec3e34fb6",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-08.b64",
+      "bytes": 10800,
+      "sha256": "a561242b78fb7777372b112da04de79b188b10e5cdb107cabde1ee023cc30574",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-09.b64",
+      "bytes": 10800,
+      "sha256": "09cf61223a013fe0a735305fbb6608ef1b865b89ceeb72d81547a72021247d4e",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-10.b64",
+      "bytes": 10800,
+      "sha256": "32972c48dea044b80958ef56307c3327a3effd410e82c1f936221a3d48984120",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-11.b64",
+      "bytes": 10800,
+      "sha256": "617c8a8e988daf74e8115327aabe897e9b6c829abe8032df37f315d68fee93d0",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-12.b64",
+      "bytes": 10800,
+      "sha256": "1f9352000520b3e07b8ffb5021671648ee0ca0b00fff061d72c60ef61561dd88",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-13.b64",
+      "bytes": 10800,
+      "sha256": "bf7a281d837f73e466b810ff027f1667c62c4279084865c46bf0a80a5886500d",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-14.b64",
+      "bytes": 10800,
+      "sha256": "a1ff3f066ef5255d922e830774c1373187ebac1614d900e90e2fe3a2630eeb14",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-15.b64",
+      "bytes": 10800,
+      "sha256": "271af63acb5887f7f2b4d387b064433300d5548951c1d55db25805848071e112",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-16.b64",
+      "bytes": 589,
+      "sha256": "68893137b4899deddb9e84434dd1174f5d54dcdf3b356ed158b18cbd5ec43e95",
+      "encoding": "base64"
+    }
+  ],
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 938,
+    "new_regular_accepted": 6,
+    "cumulative_accepted": 944,
+    "home": 518,
+    "opponent_home": 425,
+    "neutral": 1,
+    "unknown": 49,
+    "new_postseason_site_classifications": 0,
+    "terminal_researched_unresolved": 15,
+    "active_han_residual": 34
+  },
+  "home_arena_requirement": "Owner/Control Center directive 2026-12-01: Stage 3A-2 must establish complete principal institutional HOME facility chronology including earlier arenas and inherited Selland Arena and Save Mart Center; preserve inherited authority; distinguish occasional HOME sites and temporary relocations; identify venue relationship representations necessary for Home Arena History and carry through supplemental authoring/Freeze. Do not mutate main or inherited published records. Deferred to Stage 3A-2; no venue work performed.",
+  "stage3a1_complete": false,
+  "stage3a2_started": false
+}
