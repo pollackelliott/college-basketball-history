@@ -1,0 +1,52 @@
+{
+  "school_key": "fresno-state",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "research_parent_sha": "ecc1d05810fce7d9cb375fa5b5ab16c9f43e07eb",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "parent_zip_sha256": "ad70eeae1d3ee74ab9604d90debe5a09824abcaa6a21bf3ef8aa20dd0f45847d",
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 17,
+    "postseason_reclassified": 1,
+    "previous_accepted": 824,
+    "new_regular_accepted": 0,
+    "cumulative_accepted": 824,
+    "home": 431,
+    "opponent_home": 392,
+    "neutral": 1,
+    "unknown": 169,
+    "new_postseason_site_classifications": 1
+  },
+  "source_families": {
+    "chapman": {
+      "url": "https://athletics.chapman.edu/sports/mens-basketball/opponent-history",
+      "description": "Official opponent-history listing contains no Fresno State entry; no accessible 1928-33 game-level record surfaced in bounded institutional discovery. No further archive opened."
+    },
+    "san-francisco": {
+      "url": "https://usfdons.com/sports/2014/8/7/MBB_0807145833",
+      "description": "Official 1950-60 year-by-year results support 1953-54 game; bounded institutional discovery for 1926-28 did not locate a corresponding game-level list."
+    },
+    "saint-mary-s": {
+      "url": "https://smcgaels.com/documents/download/2025/9/11/MBB_Record_Book_post_24-25_season_w__Updates.pdf",
+      "description": "Official 2024-25 record book year-by-year and series-site tables; printed p.27 screenshot inspected. Series/year-by-year January 1947/1948 inconsistency retained, no dates changed."
+    },
+    "san-diego-state": {
+      "url": "https://storage.googleapis.com/sdsu-prod/2024/06/17/4jVONejCwMkSosTRpS7GzEc5osLcrIsf9miDDdFM.pdf",
+      "description": "Official 2023-24 record book All-Time Series Fresno State and Year-By-Year Records. Extracted source tables accessible; page screenshot retrieval failed. Two supported site classes, one neutral playoff-marker contradiction and five differing-score/unmatched cases held."
+    },
+    "sdsu_playoff_adjudication": {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1958-03-03/ed-1/seq-6/",
+      "description": "Contemporary Medford Mail Tribune, March 3, 1958, page image 6, names Los Angeles CCAA championship playoff between SDSU and Fresno State, with NCAA small-college tournament berth at stake. Corroborates exact SDSU official series neutral/playoff evidence recovered in 0057. CCAA official NCAA history lists Fresno regional games separately. No exact building inferred."
+    }
+  },
+  "stage3a1_complete": false,
+  "stage3a2_started": false,
+  "home_arena_requirement": "Owner/Control Center directive 2026-12-01: Stage 3A-2 must establish complete principal institutional HOME facility chronology including earlier arenas and inherited Selland Arena and Save Mart Center; preserve inherited authority; distinguish occasional HOME sites and temporary relocations; identify venue relationship representations necessary for Home Arena History and carry through supplemental authoring/Freeze. Do not mutate main or inherited published records. Deferred to Stage 3A-2; no venue work performed.",
+  "next_bounded_assignment": "Use exact remaining 169 UNKNOWN rows and serialized prior source dispositions; distinguish still-unattempted coherent institutional opportunities from exhausted ancient residuals. No Stage 3A-2 or 3B execution authorized.",
+  "held_review_game_type_site_conflict": null,
+  "adjudicated_game_type_site_conflict": "FRESNO-S1-1957-58-025"
+}

@@ -1,0 +1,44 @@
+{
+  "research_game_id": "FRESNO-S1-1957-58-025",
+  "parent_checkpoint_sha": "ecc1d05810fce7d9cb375fa5b5ab16c9f43e07eb",
+  "parent_zip_sha256": "ad70eeae1d3ee74ab9604d90debe5a09824abcaa6a21bf3ef8aa20dd0f45847d",
+  "old_fields": {
+    "game_type": "REGULAR_SEASON",
+    "site_type": "UNKNOWN",
+    "source_site_token": "at"
+  },
+  "accepted_fields": {
+    "game_type": "POSTSEASON",
+    "site_type": "NEUTRAL"
+  },
+  "locality_for_stage3b": {
+    "city": "Los Angeles",
+    "state": "California",
+    "country": "United States",
+    "venue": "",
+    "exact_venue_status": "ACTIVE_STAGE3B_RESEARCH_REQUIRED"
+  },
+  "event": "California Collegiate Athletic Association championship playoff",
+  "event_date_evidence": "1958-03-04 (Tuesday, according to March 3 contemporaneous report and predecessor institutional series match; no new ledger date field)",
+  "score_preserved": "Fresno State 76 - San Diego State 73",
+  "source_families": [
+    {
+      "url": "https://storage.googleapis.com/sdsu-prod/2024/06/17/4jVONejCwMkSosTRpS7GzEc5osLcrIsf9miDDdFM.pdf",
+      "role": "0057 accepted institutional source; matching 76-73 neutral/playoff-marker conflict, Los Angeles"
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1958-03-03/ed-1/seq-6/",
+      "role": "New contemporary independent newspaper evidence, explicitly describes CCAA championship playoff at Los Angeles and NCAA berth"
+    },
+    {
+      "url": "https://goccaa.org/sports/2019/3/10/mbb-ncaa-championship-history.aspx",
+      "role": "Official CCAA NCAA championship history corroborates subsequent distinct regional participation, not playoff venue"
+    }
+  ],
+  "taxonomy": "Outside accepted top-level scope (1970-71+); genuine postseason title playoff uses POSTSEASON rather than CONFERENCE_TOURNAMENT or NCAA_TOURNAMENT.",
+  "decision": "RESOLVED_DIRECT_CORROBORATION; preserve original literal at token, prior game identity, scores, result and all other rows. Do not infer physical venue.",
+  "old_ledger_row": "FRESNO-S1-1957-58-025,FRESNO-S1-1957-58-025,FRESNO-S1-1957-58-025,1957-58,at San Diego State W 76-73,at San Diego State,W,W,76,73,REGULAR_SEASON,Exact original accepted Research game_type preserved,INHERITED_PRIOR_ACCEPTED_RESEARCH_ID,FRESNO-S1-1957-58-025,at,San Diego State,san-diego-state,San Diego State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,UNKNOWN",
+  "new_ledger_row": "FRESNO-S1-1957-58-025,FRESNO-S1-1957-58-025,FRESNO-S1-1957-58-025,1957-58,at San Diego State W 76-73,at San Diego State,W,W,76,73,POSTSEASON,Exact original accepted Research game_type preserved as predecessor; 0058 correction: CCAA championship playoff for NCAA small-college berth corroborated by contemporary 1958-03-03 report and SDSU official series evidence,INHERITED_PRIOR_ACCEPTED_RESEARCH_ID,FRESNO-S1-1957-58-025,at,San Diego State,san-diego-state,San Diego State,Yes,RESOLVED,UNIQUE_EXACT_IMMUTABLE_BASE_PROGRAM_NAME,NEUTRAL",
+  "removed_unknown_queue_row": "FRESNO-S1-1957-58-025,1957-58,san-diego-state,at San Diego State,at,UNKNOWN,REVIEW_REQUIRED,0057:REVIEW_GAME_TYPE_AND_SITE_CONTRADICTION",
+  "prior_postseason_rows_unchanged": 17
+}

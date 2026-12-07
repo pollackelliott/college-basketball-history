@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A1_CHECKPOINT_0058_PARTITIONED_BASE64",
+  "school_key": "fresno-state",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "research_parent_sha": "ecc1d05810fce7d9cb375fa5b5ab16c9f43e07eb",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "checkpoint_path": "research/fresno-state-all-history-expansion/stage3a1/stage3a1-sdsu-playoff-adjudication-0058/",
+  "parent_zip_sha256": "ad70eeae1d3ee74ab9604d90debe5a09824abcaa6a21bf3ef8aa20dd0f45847d",
+  "zip_filename": "fresno-stage3a1-working-0058.zip",
+  "zip_sha256": "fef41fe453cf49b047285f37b38adf7c1d82b544eda6580e98a4b08e096b8ee5",
+  "zip_bytes": 128150,
+  "parts": [
+    {
+      "filename": "parts/part-00.b64",
+      "bytes": 10800,
+      "sha256": "5a9acff935b5726d228280b679faaa1d1bef6f76da6baece8aa39911c1b6e8f1",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-01.b64",
+      "bytes": 10800,
+      "sha256": "4aba1030265b6f517b5c56d18e9c005299fe59f519297c88a11ae78c620020fa",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-02.b64",
+      "bytes": 10800,
+      "sha256": "5907cb787e03d74a6c70bfc854da5eda19e9785c3f92875ab6311a4317f273dc",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-03.b64",
+      "bytes": 10800,
+      "sha256": "7eea4997a0a9424abe14ea2639138b95da4ea71d02cd9b35265a794cec05fc55",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-04.b64",
+      "bytes": 10800,
+      "sha256": "993ad347ee7e43717639263d60029b8891869c4a27296c12879ef0c947b80dc9",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-05.b64",
+      "bytes": 10800,
+      "sha256": "1cc8df7a0c5db7d52be61b1c0bca0c3510998c8297bdaeb3ae4eed81bed4fb55",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-06.b64",
+      "bytes": 10800,
+      "sha256": "b54c4f0af9a19b2da075de67dd120667febf58cac8e1e76a6139a799504dc82e",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-07.b64",
+      "bytes": 10800,
+      "sha256": "ce1acc733efabe22bde6d1b1010a3d89f8b4fe04f4bef363693a80589a85f882",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-08.b64",
+      "bytes": 10800,
+      "sha256": "c3a9c54d0dd62bb4365f8bef27b2a74b4cc4c50f16b6b20a79e1c5285ef86200",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-09.b64",
+      "bytes": 10800,
+      "sha256": "a899636077b200fe7fc14e957a47c917e0d320a69e9e92a31b3c4f034eb5aa3e",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-10.b64",
+      "bytes": 10800,
+      "sha256": "85fb5999ed719f13f72b85498a2be02aa385a22f4fa35279b02a77fb731bad41",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-11.b64",
+      "bytes": 9350,
+      "sha256": "8e9dc42a23b941406a6ed36ee0b52e6625fcd04acb9db36963d853692b5bef21",
+      "encoding": "base64"
+    }
+  ],
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 17,
+    "postseason_reclassified": 1,
+    "previous_accepted": 824,
+    "new_regular_accepted": 0,
+    "cumulative_accepted": 824,
+    "home": 431,
+    "opponent_home": 392,
+    "neutral": 1,
+    "unknown": 169,
+    "new_postseason_site_classifications": 1
+  },
+  "home_arena_requirement": "Owner/Control Center directive 2026-12-01: Stage 3A-2 must establish complete principal institutional HOME facility chronology including earlier arenas and inherited Selland Arena and Save Mart Center; preserve inherited authority; distinguish occasional HOME sites and temporary relocations; identify venue relationship representations necessary for Home Arena History and carry through supplemental authoring/Freeze. Do not mutate main or inherited published records. Deferred to Stage 3A-2; no venue work performed.",
+  "stage3a1_complete": false,
+  "stage3a2_started": false
+}
