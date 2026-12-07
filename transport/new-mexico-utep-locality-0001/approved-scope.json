@@ -1,0 +1,73 @@
+{
+  "kind": "OWNER_AUTHORIZED_PUBLISHED_FIELD_CORRECTION_V1",
+  "school_key": "new-mexico",
+  "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "utep_checkpoint": "08ed7b74e2fecc149060925c7af9e2ee7ad3dc99",
+  "utep_target_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec",
+  "controller_predecessor": "096f89ce77e7bc1ebe845e8aecf2bec49269cbfb",
+  "authorization": "Control Center explicit approval: exactly four New Mexico reciprocal locality enrichments, city/state El Paso, TX, corresponding assertion synchronization, no other historical changes, preserve UTEP conflicting assertions and unknown buildings. Ordinary correction lifecycle and all applicable downstream safeguards required.",
+  "evidence_url": "https://storage.googleapis.com/golobos-prod/2020/06/713b969b-2019_20_lobo_men_s_basketball_media_guide_compressed.pdf",
+  "rows": [
+    {
+      "source_game_id": "NM-1928-29-0018",
+      "canonical_game_id": "CBBG-0222764",
+      "game_date": "1929-02-21",
+      "raw_text": "F21 at UTEP W 46-27",
+      "expected_site": "OPPONENT_HOME",
+      "old": {
+        "city": "",
+        "state": ""
+      },
+      "new": {
+        "city": "El Paso",
+        "state": "TX"
+      }
+    },
+    {
+      "source_game_id": "NM-1942-43-0014",
+      "canonical_game_id": "CBBG-0222961",
+      "game_date": "1943-02-12",
+      "raw_text": "F12 at UTEP Lot 53-57",
+      "expected_site": "OPPONENT_HOME",
+      "old": {
+        "city": "",
+        "state": ""
+      },
+      "new": {
+        "city": "El Paso",
+        "state": "TX"
+      }
+    },
+    {
+      "source_game_id": "NM-1942-43-0015",
+      "canonical_game_id": "CBBG-0222962",
+      "game_date": "1943-02-13",
+      "raw_text": "F13 at UTEP L 43-51",
+      "expected_site": "OPPONENT_HOME",
+      "old": {
+        "city": "",
+        "state": ""
+      },
+      "new": {
+        "city": "El Paso",
+        "state": "TX"
+      }
+    },
+    {
+      "source_game_id": "NM-1946-47-0003",
+      "canonical_game_id": "CBBG-0223003",
+      "game_date": "1946-12-17",
+      "raw_text": "D17 at UTEP W 67-58",
+      "expected_site": "OPPONENT_HOME",
+      "old": {
+        "city": "",
+        "state": ""
+      },
+      "new": {
+        "city": "El Paso",
+        "state": "TX"
+      }
+    }
+  ],
+  "scope": "SOURCE_GAME_DELTA; field-correction; source-games.csv city/state only; no micro-correction; no Gate 1, Gate 2, or publication approval implied"
+}

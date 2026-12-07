@@ -1,0 +1,144 @@
+name: Prepare exact New Mexico reciprocal locality correction
+on:
+  push:
+    branches: [correction-preparation/new-mexico-utep-locality-0001]
+    paths: ['.github/workflows/prepare-new-mexico-utep-locality.yml']
+permissions:
+  contents: read
+concurrency:
+  group: new-mexico-utep-locality-preparation
+  cancel-in-progress: false
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: inputs
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 2e0ea8e121d0fb8382e703800880fdeaeac02aa8
+          path: runtime
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Authenticate baseline and global idle control
+        working-directory: runtime
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin +refs/heads/main:refs/remotes/origin/main +refs/heads/control/remote-implementation:refs/remotes/origin/control/remote-implementation
+          test "$(git rev-parse HEAD)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          test "$(git rev-parse origin/main)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          test "$(git rev-parse origin/control/remote-implementation)" = "096f89ce77e7bc1ebe845e8aecf2bec49269cbfb"
+          python - <<'PY'
+          import json,subprocess
+          state=json.loads(subprocess.check_output(["git","show","origin/control/remote-implementation:.remote-implementation/control-state.json"]))
+          assert state["lifecycle_state"]=="IDLE" and state["transaction_state"]=="COMPLETE" and state["recovery_required"] is False
+          assert not state["active_request_id"] and not state["active_lock_owner"]
+          print("Exact protected main and idle controller authenticated")
+          PY
+          git switch -c data/new-mexico-correction
+      - name: Materialize four-row candidate without altering any tracked file
+        working-directory: runtime
+        env:
+          SPEC: ${{ github.workspace }}/inputs/transport/new-mexico-utep-locality-0001/approved-scope.json
+          OUT: ${{ runner.temp }}/nm-locality
+        run: |
+          set -euo pipefail
+          mkdir -p "$OUT"
+          python - <<'PY'
+          import csv,io,json,hashlib,os,sys,zipfile
+          from pathlib import Path
+          sys.path.insert(0,"tools")
+          from game_assertion_store import read_game_assertions
+          spec=Path(os.environ["SPEC"]); out=Path(os.environ["OUT"])
+          s=json.loads(spec.read_bytes())
+          assert s["research_base_sha"]=="2e0ea8e121d0fb8382e703800880fdeaeac02aa8" and s["school_key"]=="new-mexico"
+          expected={x["source_game_id"]:x for x in s["rows"]}
+          assert set(expected)=={"NM-1928-29-0018","NM-1942-43-0014","NM-1942-43-0015","NM-1946-47-0003"}
+          def parse(data):
+              r=csv.DictReader(io.StringIO(data.decode("utf-8-sig"),newline=""))
+              return list(r.fieldnames),list(r)
+          _,assertions=read_game_assertions(Path("."))
+          seen={}
+          for a in assertions:
+              sid=a.get("source_game_id")
+              if a.get("source_program_key")!="new-mexico" or sid not in expected: continue
+              x=expected[sid]
+              assert sid not in seen and a["canonical_game_id"]==x["canonical_game_id"]
+              assert a["normalized_opponent_key"]=="utep" and a["curated_site_type"]=="OPPONENT_HOME"
+              assert a.get("city","")==a.get("state","")==a.get("curated_venue_name","")==""
+              seen[sid]=a["canonical_game_id"]
+          assert set(seen)==set(expected)
+          source=Path("schools/new-mexico/source-games.csv").read_bytes()
+          fields,before=parse(source)
+          lines=source.splitlines(keepends=True); patched=[]; found=set()
+          for line in lines:
+              sid=line.split(b",",1)[0].decode("utf-8",errors="replace").strip('"')
+              if sid not in expected:
+                  patched.append(line); continue
+              x=expected[sid]; r=list(csv.reader(io.StringIO(line.decode("utf-8"),newline="")))
+              assert len(r)==1 and len(r[0])==len(fields) and sid not in found
+              row=dict(zip(fields,r[0]))
+              assert row["game_date"]==x["game_date"] and row["raw_text"]==x["raw_text"]
+              assert row["source_program_key"]=="new-mexico" and row["normalized_opponent_key"]=="utep"
+              assert row["curated_site_type"]==x["expected_site"] and row["curated_venue_name"]==""
+              assert {k:row[k] for k in ("city","state")}==x["old"]
+              row.update(x["new"]); buf=io.StringIO(newline="")
+              csv.DictWriter(buf,fieldnames=fields,lineterminator="\r\n" if line.endswith(b"\r\n") else "\n").writerow(row)
+              patched.append(buf.getvalue().encode());found.add(sid)
+          assert found==set(expected)
+          after_bytes=b"".join(patched); new_fields,after=parse(after_bytes)
+          assert fields==new_fields and len(before)==len(after)
+          diffs={}
+          for a,b in zip(before,after):
+              assert a["source_game_id"]==b["source_game_id"]
+              delta={k:(a[k],b[k]) for k in fields if a[k]!=b[k]}
+              if delta: diffs[a["source_game_id"]]=delta
+          assert set(diffs)==set(expected)
+          assert all(x=={"city":("","El Paso"),"state":("","TX")} for x in diffs.values())
+          names=["source-games.csv","opponents.csv","venues.csv","conferences.csv","notes.md","source-notes.md"]
+          with zipfile.ZipFile(out/"candidate.zip","w",zipfile.ZIP_DEFLATED) as z:
+              for n in names:
+                  z.writestr(n,after_bytes if n=="source-games.csv" else Path("schools/new-mexico",n).read_bytes())
+          (out/"approved-scope.json").write_bytes(spec.read_bytes())
+          print("EXACT_FOUR_SOURCE_ROWS_AND_RECIPROCAL_ASSERTION_BINDINGS_VERIFIED",json.dumps(seen,sort_keys=True))
+          PY
+      - name: Permanent correction freeze report and exact-delta acknowledgment
+        working-directory: runtime
+        env:
+          OUT: ${{ runner.temp }}/nm-locality
+        run: |
+          set -euo pipefail
+          digest=$(sha256sum "$OUT/approved-scope.json" | cut -d' ' -f1)
+          python tools/correction_lifecycle.py freeze new-mexico "$OUT/candidate.zip" --research-base 2e0ea8e121d0fb8382e703800880fdeaeac02aa8 --scope field-correction --research-authority-ref 08ed7b74e2fecc149060925c7af9e2ee7ad3dc99 --research-authority-digest "$digest" --report-json "$OUT/correction-report.json"
+          diff=$(python - <<'PY'
+          import json,os
+          from pathlib import Path
+          r=json.loads((Path(os.environ["OUT"])/"correction-report.json").read_bytes())
+          d=r["correction_diff"]; source=d["source_games"]
+          assert r["scoped_acceptance"]["status"]=="PASS"
+          assert source["added_count"]==source["deleted_count"]==0 and source["modified_count"]==4
+          assert set(source["changed_source_game_ids"])=={"NM-1928-29-0018","NM-1942-43-0014","NM-1942-43-0015","NM-1946-47-0003"}
+          assert all(m["fields"]=={"city":{"before":"","after":"El Paso"},"state":{"before":"","after":"TX"}} for m in source["modified"])
+          assert {n for n,m in d["members"].items() if m["changed"]}=={"source-games.csv"}
+          print(r["correction_diff_sha256"])
+          PY
+          )
+          python tools/correction_lifecycle.py freeze new-mexico "$OUT/candidate.zip" --research-base 2e0ea8e121d0fb8382e703800880fdeaeac02aa8 --scope field-correction --research-authority-ref 08ed7b74e2fecc149060925c7af9e2ee7ad3dc99 --research-authority-digest "$digest" --expected-diff-sha256 "$diff" --output "$OUT/correction-frozen.zip"
+          sha=$(sha256sum "$OUT/correction-frozen.zip" | cut -d' ' -f1)
+          python tools/correction_lifecycle.py stage new-mexico "$OUT/correction-frozen.zip" --expected-sha256 "$sha"
+          test "$(git status --porcelain)" = ""
+          test "$(git rev-parse HEAD)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          echo "CORRECTION_FREEZE_SHA256=$sha"
+          echo "CORRECTION_DIFF_SHA256=$diff"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: new-mexico-utep-locality-preparation
+          path: ${{ runner.temp }}/nm-locality/
+          retention-days: 14
