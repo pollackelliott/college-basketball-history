@@ -8,9 +8,9 @@
     "recovery": false,
     "release": false,
     "release_gate2_approval": false,
-    "release_preview_verify": false,
+    "release_preview_verify": true,
     "release_production_proof": false,
-    "release_readiness": true,
+    "release_readiness": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
@@ -23,30 +23,27 @@
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "Owner Proceed; prepare exact independently verified sealed four-locality correction for release Preview. No Gate 2 approval or merge authority.",
-    "origin": "UTEP serialized Implementation — authorized New Mexico correction"
+    "authorization": "Owner-authorized release preparation; exact independently verified PR packet and bound Preview continuation. No Gate 2 approval.",
+    "origin": "UTEP serialized Implementation — New Mexico correction"
   },
   "expected_protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "RELEASE_READINESS",
-  "previous_control_state_commit": "d267c375d6f4849e97d4aa4a6e004efd010c4d52",
-  "previous_control_state_sha256": "7e2054ae9fdf1ef11f4d230dab9ccf370b1b1e3682070e7771a85a9a6da100b5",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "pr_number": 773,
+  "previous_control_state_commit": "b17b7cdc763ff5e81f05a249c1c4e7cb70fb6df2",
+  "previous_control_state_sha256": "d825f202a515733c7ddb9fd109f3d51cf8d260c174315074e489de1ae54515db",
   "release_manifest_sha256": "dd4e4494e2d9cec18dac21f4569f40b0d07b298551247863dda93be2b00184e3",
-  "release_phase_continuation": {
-    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
-    "preview_request_id": "new-mexico-utep-locality-preview-0001"
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "fb73d190860b297044b350301a5dee40bbaf9ed7638e8b01bb88c96cbb9e3471"
   },
-  "request_id": "new-mexico-utep-locality-release-readiness-0001",
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "57165f579fbc2c0c68f066a4ef77f8924a093eb6887140a6e4ae9671cf42b65f"
+  },
+  "request_id": "new-mexico-utep-locality-preview-0001",
   "schema_version": 1,
   "school_key": "new-mexico",
-  "stage2_apply_successor": {
-    "path": ".remote-implementation/successors/new-mexico/new-mexico-utep-locality-apply-0001/successor-manifest.json",
-    "sha256": "755d055ad355e10a1d4c45c6cf8b54363c59847530d13c582abcb484ff351fe4"
-  },
-  "stage2_apply_verification": {
-    "path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-apply-0001/stage2-sealed-apply-verification.json",
-    "sha256": "97f2216c82751e23aa87bed532e6dd2fa563bfec156cf372d0caeee2b7b02e18"
-  },
   "target_branch": "data/new-mexico-correction",
   "target_sha": "c8d8336cfcbc3c12a70176104e6e0541db531e0b"
 }
