@@ -5,34 +5,29 @@
     "phase0": false,
     "recovery": false,
     "release": false,
-    "stage2_census": false,
+    "stage2_census": true,
     "stage2_opponent_display_normalize": false,
-    "stage2_proposal_rehearsal": true,
+    "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false
   },
+  "correction_integration_freeze": {
+    "path": ".remote-implementation/payloads/new-mexico/new-mexico-utep-locality-census-0001/integration-freeze.json",
+    "sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d"
+  },
   "creation_provenance": {
-    "authorization": "Owner-authorized Stage 2 through OWNER_GATE_1_READY. Exact 244-row candidate recommendation map; read-only permanent proposal validation and full disposable rehearsal only. No owner gate authority.",
-    "origin": "UTEP serialized Implementation lane"
+    "authorization": "Control Center authorized exact four reciprocal locality enrichments and assertion synchronization; staged ordinary post-publication correction; read-only census only; UTEP remains suspended; no owner gate or publication authority.",
+    "origin": "UTEP serialized Implementation lane — temporary authorized New Mexico correction"
   },
-  "decision_universe_sha256": "c81846f180107b1c8ce64349398f0f2ea54428bae96dbecebfb17f96dea4e1c3",
-  "expected_protected_main_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
-  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+  "expected_protected_main_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "integration_freeze_sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_PROPOSAL_REHEARSAL",
-  "previous_control_state_commit": "56b46d511891a9c05410b9b47826393d64c03c4c",
-  "previous_control_state_sha256": "c076961fb246837fca52e3437194f595ff27816c78bee58c7d43a49f8107d428",
-  "recommendation_map": {
-    "path": ".remote-implementation/payloads/utep/utep-stage2-proposal-0001/recommendation-map.json",
-    "sha256": "75438338c663ce030c7c78a762df8aa00f2543c616a697043b792085bc36c0d6"
-  },
-  "request_id": "utep-stage2-proposal-0001",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "61667e79c29010dd083d840adbdb941fd494b1c2",
+  "previous_control_state_sha256": "a631189ccb55fc62071d7e5717ae1b7570527a75baa823792b8fccdbd83078bb",
+  "request_id": "new-mexico-utep-locality-census-0001",
   "schema_version": 1,
-  "school_key": "utep",
-  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
-  "stage2_authority": {
-    "path": ".remote-implementation/successors/utep/utep-stage2-display-0001/successor-manifest.json",
-    "sha256": "ab39ef9bdd1dbf11d305936824d04e4fd56e308fa98fa99016bb87d8182bedf8"
-  },
-  "target_branch": "data/utep-onboarding",
-  "target_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec"
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "f11f5749acad5a2e712a0e35a598b4d0f436dee7bde750f778d518f5028de2e1",
+  "target_branch": "data/new-mexico-correction",
+  "target_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5"
 }
