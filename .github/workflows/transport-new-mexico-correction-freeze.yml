@@ -1,0 +1,71 @@
+name: Preserve exact correction Integration Freeze on controller
+on:
+  push:
+    branches: [correction-preparation/new-mexico-utep-locality-0001]
+    paths: ['.github/workflows/transport-new-mexico-correction-freeze.yml']
+permissions:
+  contents: write
+  actions: read
+concurrency:
+  group: remote-implementation-global-control
+  cancel-in-progress: false
+jobs:
+  transport:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 096f89ce77e7bc1ebe845e8aecf2bec49269cbfb
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          name: new-mexico-utep-locality-stage
+          run-id: '47757125368'
+          github-token: ${{ github.token }}
+          path: ${{ runner.temp }}/nm-stage
+      - name: Authenticate exact artifact and publish payload-only commit
+        shell: bash
+        env:
+          OUT: ${{ runner.temp }}/nm-stage
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin +refs/heads/main:refs/remotes/origin/main +refs/heads/control/remote-implementation:refs/remotes/origin/control/remote-implementation +refs/heads/data/new-mexico-correction:refs/remotes/origin/data/new-mexico-correction +refs/heads/data/utep-onboarding:refs/remotes/origin/data/utep-onboarding
+          test "$(git rev-parse HEAD)" = "096f89ce77e7bc1ebe845e8aecf2bec49269cbfb"
+          test "$(git rev-parse origin/control/remote-implementation)" = "096f89ce77e7bc1ebe845e8aecf2bec49269cbfb"
+          test "$(git rev-parse origin/main)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          test "$(git rev-parse origin/data/new-mexico-correction)" = "8740c59682577ae77eac0530756b8d2bfa2458d5"
+          test "$(git rev-parse origin/data/utep-onboarding)" = "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec"
+          python - <<'PY'
+          import hashlib,json,os,subprocess
+          from pathlib import Path
+          state=json.loads(Path(".remote-implementation/control-state.json").read_bytes())
+          assert state["lifecycle_state"]=="IDLE" and state["transaction_state"]=="COMPLETE" and state["recovery_required"] is False
+          assert all(v is None for k,v in state.items() if k.startswith("active_"))
+          out=Path(os.environ["OUT"])
+          raw=(out/"integration-freeze.json").read_bytes()
+          assert hashlib.sha256(raw).hexdigest()=="6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d"
+          r=json.loads((out/"stage-receipt.json").read_bytes())
+          m=json.loads(raw)
+          assert r["target_sha"]=="8740c59682577ae77eac0530756b8d2bfa2458d5" and r["main_sha"]=="2e0ea8e121d0fb8382e703800880fdeaeac02aa8" and r["repository_validation"]=="PASS"
+          assert m["school_key"]=="new-mexico" and m["status"]=="INTEGRATION_FROZEN" and m["workflow_kind"]=="POST_PUBLICATION_CORRECTION"
+          assert set(m["correction_source_game_ids"])=={"NM-1928-29-0018","NM-1942-43-0014","NM-1942-43-0015","NM-1946-47-0003"}
+          assert m["source_game_semantic_guard"]["snapshot_sha256"]=="f11f5749acad5a2e712a0e35a598b4d0f436dee7bde750f778d518f5028de2e1"
+          for name,digest in m["package_member_sha256"].items():
+              assert hashlib.sha256(subprocess.check_output(["git","show","8740c59682577ae77eac0530756b8d2bfa2458d5:schools/new-mexico/"+name])).hexdigest()==digest
+          p=Path(".remote-implementation/payloads/new-mexico/new-mexico-utep-locality-census-0001/integration-freeze.json")
+          assert not p.exists()
+          p.parent.mkdir(parents=True,exist_ok=True)
+          p.write_bytes(raw)
+          PY
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add -- ".remote-implementation/payloads/new-mexico/new-mexico-utep-locality-census-0001/integration-freeze.json"
+          test "$(git diff --cached --name-only)" = ".remote-implementation/payloads/new-mexico/new-mexico-utep-locality-census-0001/integration-freeze.json"
+          git commit -m "[remote-implementation-internal] Preserve exact validated New Mexico correction Integration Freeze payload"
+          test "$(git rev-parse HEAD^)" = "096f89ce77e7bc1ebe845e8aecf2bec49269cbfb"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "2e0ea8e121d0fb8382e703800880fdeaeac02aa8"
+          test "$(git ls-remote origin refs/heads/data/new-mexico-correction | cut -f1)" = "8740c59682577ae77eac0530756b8d2bfa2458d5"
+          git push --force-with-lease=refs/heads/control/remote-implementation:096f89ce77e7bc1ebe845e8aecf2bec49269cbfb origin HEAD:refs/heads/control/remote-implementation
+          test "$(git ls-remote origin refs/heads/control/remote-implementation | cut -f1)" = "$(git rev-parse HEAD)"
+          echo "EXACT_CORRECTION_FREEZE_PAYLOAD_COMMIT=$(git rev-parse HEAD)"
