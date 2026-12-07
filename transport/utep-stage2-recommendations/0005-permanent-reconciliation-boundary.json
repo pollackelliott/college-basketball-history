@@ -1,0 +1,75 @@
+{
+  "kind": "UTEP_STAGE2_PERMANENT_RECONCILIATION_BOUNDARY_V1",
+  "main_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "main_protected": true,
+  "onboarding_sha": "f53c3ec2d9d7ff8f8512f0bd272a2b52ed0703ec",
+  "control_sha": "096f89ce77e7bc1ebe845e8aecf2bec49269cbfb",
+  "blocked_proposal": {
+    "path": ".remote-implementation/checkpoints/utep/utep-stage2-proposal-0001/checkpoint-manifest.json",
+    "sha256": "19d2365c466b9abd87bcc79564d24bec52d777b0254b1d983d17667e84f8c80f",
+    "fresh_runner_verification": "PASS",
+    "workflow_run": 47751310486
+  },
+  "authority": "Control Center direction: use existing Stage 2 and Gate 1 mechanisms; preserve frozen source contradictions; escalate only demonstrably separate cross-school mutation.",
+  "changes": [
+    {
+      "id": "DISCREPANCY-UTEP-1928-29-012-SITE_TYPE",
+      "kind": "CORRECT_COMPETING_EVIDENCE_BASIS",
+      "canonical": "CBBG-0222764"
+    },
+    {
+      "id": "CONDITIONAL-DISCREPANCY-UTEP-1942-43-011-CBBG-0222961-SITE_TYPE",
+      "kind": "CORRECT_COMPETING_EVIDENCE_BASIS",
+      "canonical": "CBBG-0222961"
+    },
+    {
+      "id": "DISCREPANCY-UTEP-1942-43-012-SITE_TYPE",
+      "kind": "CORRECT_COMPETING_EVIDENCE_BASIS",
+      "canonical": "CBBG-0222962"
+    },
+    {
+      "id": "DISCREPANCY-UTEP-1946-47-002-SITE_TYPE",
+      "kind": "CORRECT_COMPETING_EVIDENCE_BASIS",
+      "canonical": "CBBG-0223003"
+    },
+    {
+      "id": "DISCREPANCY-UTEP-1947-48-013-SITE_TYPE",
+      "kind": "CANONICAL_LOCALITY_PATCH",
+      "canonical": "CBBG-0223028"
+    },
+    {
+      "id": "DISCREPANCY-UTEP-1947-48-023-SITE_TYPE",
+      "kind": "CANONICAL_LOCALITY_PATCH",
+      "canonical": "CBBG-0109810"
+    }
+  ],
+  "proof": {
+    "policy": "docs/home-venue-research-unresolved-policy.md: reconciliation-backed canonical HOME supplement requires an agreeing reciprocal assertion independently supporting city/state; distinct UNKNOWN supplement allows owner-approved canonical site patch with researched UNKNOWN preserved.",
+    "code": [
+      {
+        "path": "tools/onboarding_plan.py",
+        "lines": "8334–8490",
+        "finding": "_record_reconciled_unresolved_home_venue_markers: UNKNOWN branch accepts exact canonical locality patch subject to reciprocal agreement; known contradictory-site branch requires complete agreeing reciprocal assertion locality equal to canonical locality. No marker emitted when reciprocal locality absent."
+      },
+      {
+        "path": "tools/onboarding_plan.py",
+        "lines": "9960–10013,10079–10105",
+        "finding": "ordinary discrepancy apply selects exactly one target assertion; source_patch modifies that target source and copies its fields into that assertion, never a different school's assertion."
+      },
+      {
+        "path": "tools/onboarding_plan.py",
+        "lines": "7207–7268",
+        "finding": "site_gap_provenance is restricted to reciprocal-only regular-season NEUTRAL gaps; not a matched HOME correction mechanism."
+      },
+      {
+        "path": "tools/onboarding_plan.py",
+        "lines": "8209–8332",
+        "finding": "reciprocal-only canonical site patch marker explicitly requires no target assertion; four known conflicts have target assertions."
+      }
+    ],
+    "separate_mutation": "Four UNM rows require exact city/state enrichment in the published reciprocal source evidence and matching assertion representation. This is not reachable by existing target-only patch schema; do not patch only assertion and create package drift. Existing post-publication correction lifecycle requires separate accepted bounded correction authority, serialized execution and publication safeguards; any dedicated maintenance route requires explicit Control Center authorization. Do not broaden tooling policy or normalize frozen target AWAY to HOME as a workaround."
+  },
+  "two_unknown_rows": "Revised candidate map includes the two explicit canonical locality patches, preserving frozen UNKNOWN; unexecuted until coherent four-row reciprocal evidence path authorized. No claim of successful rehearsal.",
+  "main_advance": "Protected main advanced linearly solely by generic Research checkpoint directory transport (workflow, tests, tool). No basketball authority changes; ordinary disjoint refresh is delegated and should be performed once after any separately authorized shared evidence mutation to avoid redundant rebase/rehearsal.",
+  "next": "Control Center disposition only for exact four-row reciprocal locality enrichment outside ordinary UTEP sealed reconciliation; not routine Stage 2 continuation or owner historical decision. Preserve UTEP lane and both Freezes. Following approved path, refresh current main, regenerate census, confirm decision universe, rehearse revised map, independent verification, Gate 1."
+}
