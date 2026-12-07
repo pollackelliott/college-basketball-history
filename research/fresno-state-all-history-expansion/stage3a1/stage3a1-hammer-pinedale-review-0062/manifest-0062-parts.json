@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A1_CHECKPOINT_0062_PARTITIONED_BASE64",
+  "school_key": "fresno-state",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+  "research_parent_sha": "97639f347539e52133204e5dedce46b1b1096df9",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "checkpoint_path": "research/fresno-state-all-history-expansion/stage3a1/stage3a1-hammer-pinedale-review-0062/",
+  "parent_zip_sha256": "56f58dfdf54e3ef2385d7e70d3ea462670ad60c15bdf811eb6d7f014d54e65fc",
+  "zip_filename": "fresno-stage3a1-working-0062.zip",
+  "zip_sha256": "7067ea50b9d252092b68efdff96cee094ae7db75e4e60a88a5528fca73d36b97",
+  "zip_bytes": 161715,
+  "parts": [
+    {
+      "filename": "parts/part-00.b64",
+      "bytes": 10800,
+      "sha256": "b92a3530676c03026add9a43f2e2bfbd34309d35f54e7f04bcf0688996db0f4c",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-01.b64",
+      "bytes": 10800,
+      "sha256": "5572446f4484fab95a3aa90c9942366f81eb2afa2f4eaff063abf358e19f53db",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-02.b64",
+      "bytes": 10800,
+      "sha256": "0906b3b7b3bd3972114b43dacb258325928082f889f3bc82ca45b7d16bcb45d2",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-03.b64",
+      "bytes": 10800,
+      "sha256": "1419c18b742d170388b7b8d8889966cb4c50e85f0031feb5d5f47135cb7ef735",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-04.b64",
+      "bytes": 10800,
+      "sha256": "6df11e782c0a0294684e6075e053de626cdb05a12d600cbddb4da553b85660fc",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-05.b64",
+      "bytes": 10800,
+      "sha256": "ead2c8b087fb8179e25155379de636f74ade678c2b89c163e7cfd65f809dcdd0",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-06.b64",
+      "bytes": 10800,
+      "sha256": "58dffc3914e843035a447f42991b333ce01039a8491eb4524c5fef30a39c484a",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-07.b64",
+      "bytes": 10800,
+      "sha256": "3114fc921feef5b68eac81c16b256f486582242041db823f20fb7a3966662f84",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-08.b64",
+      "bytes": 10800,
+      "sha256": "da3f210efc19f6678f9b6bc1b4fac2c61ba4824d8bd7016c9f0bc6ea01d56750",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-09.b64",
+      "bytes": 10800,
+      "sha256": "52de058933bbd1bb2d157319df9075241552825b8789dfe7f7e91c4ec5bc98a3",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-10.b64",
+      "bytes": 10800,
+      "sha256": "db91cbbb3f0ad4b383e5c15e8d77baa273c75c94163d5ccc6c09b06f9cb391ea",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-11.b64",
+      "bytes": 10800,
+      "sha256": "812f6017dba5a4aaf5a34fcd4e9d8994a9c4c7ae0b5a69a4a92f9cadd36cf848",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-12.b64",
+      "bytes": 10800,
+      "sha256": "d6d3acd3478391492079f8b0e7bf864383d89a4c10f2706def211d1e99afd9fe",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-13.b64",
+      "bytes": 10800,
+      "sha256": "cae74a1bea965370b49420ec2fcf34dcca464b1fb119509ac361b6557c994959",
+      "encoding": "base64"
+    },
+    {
+      "filename": "parts/part-14.b64",
+      "bytes": 10515,
+      "sha256": "62b0001f7eec9e165494c8715666b76b682d3d738e617b62af299c2ba163fd57",
+      "encoding": "base64"
+    }
+  ],
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 826,
+    "new_regular_accepted": 0,
+    "cumulative_accepted": 826,
+    "home": 431,
+    "opponent_home": 394,
+    "neutral": 1,
+    "unknown": 167,
+    "new_postseason_site_classifications": 0
+  },
+  "home_arena_requirement": "Owner/Control Center directive 2026-12-01: Stage 3A-2 must establish complete principal institutional HOME facility chronology including earlier arenas and inherited Selland Arena and Save Mart Center; preserve inherited authority; distinguish occasional HOME sites and temporary relocations; identify venue relationship representations necessary for Home Arena History and carry through supplemental authoring/Freeze. Do not mutate main or inherited published records. Deferred to Stage 3A-2; no venue work performed.",
+  "stage3a1_complete": false,
+  "stage3a2_started": false
+}

@@ -1,0 +1,94 @@
+{
+  "checkpoint": "0062",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+  "research_parent_sha": "97639f347539e52133204e5dedce46b1b1096df9",
+  "parent_zip_sha256": "56f58dfdf54e3ef2385d7e70d3ea462670ad60c15bdf811eb6d7f014d54e65fc",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "source_family": "Fresno-area wartime service opponents Hammer Field and Camp Pinedale 1942-46",
+  "source_paths": [
+    {
+      "url": "https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=17",
+      "result": "PDF page image 16 (zero-based), printed p16, inspected. All five season/opponent/result/score matches confirmed. All five unmarked, other rows use at. No explicit notation legend on this page. Current protected-main policy unchanged from 0061; no classification based on absence of token."
+    },
+    {
+      "url": "https://webapps.library.fresnostate.edu/scrc/local-history",
+      "result": "Search-indexed institutional description: Hammer Field collection 1942-1945 includes newspaper articles and photographs; photographs digitized. Direct open returned inaccessible. No game article examined."
+    },
+    {
+      "url": "https://www.library.illinois.edu/hpnl/newspapers/results_full.php?bib_id=46724",
+      "result": "Institutional holdings catalog identifies Night Hawk (Hammer Field), microfilm reel 38, single dated issue Nov 29 1944; no game content available in retrieved catalog."
+    },
+    {
+      "url": "https://ddr.densho.org/ddr-densho-192/",
+      "result": "Indexed Pinedale Logger collection pertains to May-July 1942 civilian detention assembly center, not 1944-46 military basketball. Excluded as wrong era and entity; no host inference."
+    },
+    {
+      "url": "https://guides.lib.berkeley.edu/major-california-newspapers/fresno-bee",
+      "result": "Named contemporary newspaper fallback: UC Berkeley guide confirms historical Fresno Bee image database requires UCB IP; 1923-1995 microfilm holdings. Fresno County Historical Society https://www.valleyhistory.org/research confirms full microfilm holdings. No historical issue retrieved; site-restricted indexed contemporary searches returned no exact game-level result."
+    }
+  ],
+  "rows": [
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1942-43-002",
+      "opponent": "Hammer Field",
+      "score": "L 31-42",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Official game result confirmed; archival material not accessible at game-level. Not historical exhaustion."
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1944-45-004",
+      "opponent": "Hammer Field",
+      "score": "W 47-40",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Official game result confirmed; archival material not accessible at game-level. Not historical exhaustion."
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1944-45-005",
+      "opponent": "Camp Pinedale",
+      "score": "L 26-39",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Official game result confirmed; archival material not accessible at game-level. Not historical exhaustion."
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1945-46-007",
+      "opponent": "Camp Pinedale",
+      "score": "L 32-34",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Official game result confirmed; archival material not accessible at game-level. Not historical exhaustion."
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1945-46-012",
+      "opponent": "Camp Pinedale",
+      "score": "L 47-52",
+      "site_type": "UNKNOWN",
+      "research_state": "RESEARCHED_PARTIAL",
+      "reason": "Official game result confirmed; archival material not accessible at game-level. Not historical exhaustion."
+    }
+  ],
+  "accepted_new": 0,
+  "source_access_failure_not_historical_exhaustion": true,
+  "ledger_sha256_unchanged": "6bdebc4381b4926cd17ba5e6cf93e4e62f9245e67b670e6fe10dcada861e3e6b",
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 826,
+    "new_regular_accepted": 0,
+    "cumulative_accepted": 826,
+    "home": 431,
+    "opponent_home": 394,
+    "neutral": 1,
+    "unknown": 167,
+    "new_postseason_site_classifications": 0
+  },
+  "stage3a1_complete": false,
+  "stage3a2_started": false
+}
