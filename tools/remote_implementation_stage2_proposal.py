@@ -189,7 +189,8 @@ def _accepted_correction_locality_warnings(
     require(freeze.get("workflow_kind") == "POST_PUBLICATION_CORRECTION"
             and freeze.get("status") == "INTEGRATION_FROZEN"
             and freeze.get("correction_mode") == "SOURCE_GAME_DELTA"
-            and freeze.get("correction_package_members") == ["source-games.csv"]
+            # SOURCE_GAME_DELTA forbids package-only member declarations.
+            and freeze.get("correction_package_members") == []
             and freeze.get("school_key") == authority.get("school_key"))
     ids = freeze.get("correction_source_game_ids")
     require(isinstance(ids, list) and len(ids) == warning_count

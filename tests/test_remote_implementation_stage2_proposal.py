@@ -274,7 +274,7 @@ class RemoteStage2ProposalTests(unittest.TestCase):
             "workflow_kind": "POST_PUBLICATION_CORRECTION",
             "status": "INTEGRATION_FROZEN", "school_key": SCHOOL,
             "correction_mode": "SOURCE_GAME_DELTA",
-            "correction_package_members": ["source-games.csv"],
+            "correction_package_members": [],
             "correction_source_game_ids": [sid],
         }
         for key, snap in zip(("pre_correction_source_semantic_guard",
@@ -303,6 +303,12 @@ class RemoteStage2ProposalTests(unittest.TestCase):
                     control_commit="a" * 40, source_repo=Path("."))
 
         self.assertEqual(check(plan, freeze), [warning])
+        # Real SOURCE_GAME_DELTA freezes declare no package-only members.
+        for invalid_members in (["source-games.csv"], ["conferences.csv"], None):
+            bad = deepcopy(freeze)
+            bad["correction_package_members"] = invalid_members
+            with self.assertRaises(Stop):
+                check(plan, bad)
         for change in ("unrelated warning", "foreign row", "package warning", "wrong decision"):
             bad = deepcopy(plan)
             if change == "unrelated warning":
