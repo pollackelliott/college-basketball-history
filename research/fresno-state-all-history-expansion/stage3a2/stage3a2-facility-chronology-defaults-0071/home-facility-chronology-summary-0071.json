@@ -1,0 +1,405 @@
+{
+  "checkpoint": "0071",
+  "stage": "STAGE_3A_2",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "research_parent_sha": "85b3be7db81d771126b8bb3fc78eef21a13f9feb",
+  "parent_zip_sha256": "c0bcf468de4c1a849504d1face76def5e769e758a2dbb68ada4596d029093ea0",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "authority": "Owner Proceed following completed 0070; Stage 3A-2 only.",
+  "authoritative_working_ledger": "working-stage3a-ledger.csv",
+  "archived_prior_ledger": "working-stage3a1-ledger.csv (byte-identical approved Stage 3A-1 baseline; not active competing authority)",
+  "baseline_ledger_sha256": "b6373a70e2d15ad5119b353e60bbeaaa53291a6590c4a65c9c002a48803d87e4",
+  "ledger_sha256": "890f8e458de1be0450df83bb81df7ef5eb9088d29309a8742323f017cdfa25b9",
+  "home_residual_queue_sha256": "c8f7a878b5b63a9b7cf7264847850eb347967076b4c5c1b3eaa3c9f4811d00b1",
+  "scope": "Facility chronology plus default/exception write-through. No H/A/N reopening, no dates authored, no inherited published record mutation.",
+  "sources": {
+    "north": "https://gobulldogs.com/news/2000/7/12/the_north_gymnasium",
+    "selland": "https://gobulldogs.com/sports/2016/6/8/genrel-021203aab-html",
+    "sellandOpening": "https://gobulldogs.com/news/2000/9/28/Selland_Arena",
+    "sellandContrary": "https://gobulldogs.com/news/2025/10/16/mens-basketball-fresno-state-athletics-announces-return-to-selland-game",
+    "oldCampus": "https://gobulldogs.com/sports/2016/6/8/ot-bulldog-mbb-blog-html",
+    "campusHistory": "https://www.scccd.edu/_uploaded-files/documents/measure-e/project-information/fresno/eir-report.pdf#page=141",
+    "yearbook": "https://www.cagenweb.org/fresno/misc_the_collegian_1922_fresno_state.pdf#page=37",
+    "yearbookBasketball": "https://www.cagenweb.org/fresno/misc_the_collegian_1922_fresno_state.pdf#page=67",
+    "pep": "https://pepperdinewaves.com/sports/mens-basketball/opponent-history/fresno-state/51",
+    "sjsu": "https://github.com/pollackelliott/college-basketball-history/blob/951b2395e5b7d49ccf2a982b11ca4a7fb193672c/schools/san-jose-state/source-games.csv",
+    "nevada": "https://github.com/pollackelliott/college-basketball-history/blob/951b2395e5b7d49ccf2a982b11ca4a7fb193672c/schools/nevada/source-games.csv",
+    "registry": "https://github.com/pollackelliott/college-basketball-history/blob/951b2395e5b7d49ccf2a982b11ca4a7fb193672c/data/reference/venues.csv",
+    "inherited": "https://github.com/pollackelliott/college-basketball-history/blob/951b2395e5b7d49ccf2a982b11ca4a7fb193672c/schools/fresno-state/venues.csv",
+    "inheritedGames": "https://github.com/pollackelliott/college-basketball-history/blob/951b2395e5b7d49ccf2a982b11ca4a7fb193672c/schools/fresno-state/source-games.csv",
+    "save": "https://gobulldogs.com/facilities/detail/2",
+    "saveOpener": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gobulldogs.com/documents/2025/11/5/NEW_25-26_MBB_Media_Guide_V2.pdf?timestamp=20251105032632#page=8",
+    "relocation": "https://gobulldogs.com/news/2009/11/24/Return_to_Grant_s_Tomb_One_Week_Away_",
+    "return2025": "https://gobulldogs.com/news/2025/10/16/mens-basketball-fresno-state-athletics-announces-return-to-selland-game",
+    "archive": "https://www.fresnostatenews.com/2014/04/18/yearbook-and-newspaper-archive-now-online/"
+  },
+  "source_observations": {
+    "north": "Official 2000 facility history states exact first competition Jan 16 1953 Pepperdine 85-71 and home use until 1967-68 move. Registry current-main VEN-001171, opening month 1953-01, college gym alias. Nevada published exact 1965-66 postseason row supports North Gym identity but is not rewritten or used to change postseason classification.",
+    "selland": "Official 2003 article gives first principal season 1967-68, agreeing with protected main. Official 2000 article reports opening Sep 1966, 32nd season wording inconsistent; 2025 marketing summary 1966-2003 preserved as competing broad statement. 1966-67 game exceptions unresolved. Protected-main VEN-000374.",
+    "save": "Inherited principal relationship 2003-12 to present, VEN-000798. Facility source confirms home since 2003. Exact opener Dec 5 2003 appears in official guide and protected-main first assignment; guide PDF not independently image verified in this tranche, inherited authority controls.",
+    "predecessor": "2009 institutional retrospective describes 1930s home events on old campus (now Fresno City College). SCCCD EIR records old campus gym, pool and courts and 1956 move; 1922 Collegian identifies a college gym (social activities) and two Fresno hosted basketball games, but basketball photograph shows outdoor court and exact building of those games unproved. 2000 North Gym account calls 1953 building first gymnasium. Preserve earlier gym/outdoor possibility and identity contradiction without assigning a physical venue. City Fresno is supported by institutional geography; ordinary already HOME rows only.",
+    "access": "1922 yearbook extracted text accessible; direct PDF and screenshot retrieval failed. SCCCD EIR text accessible; screenshot unavailable. Institutional yearbook archive locator exists but prior direct archive access failed; no claim all holdings examined.",
+    "reciprocal_project_review": {
+      "checked": [
+        "nevada",
+        "san-jose-state",
+        "san-diego-state",
+        "byu",
+        "stanford",
+        "arizona-state"
+      ],
+      "not_available": [
+        "pacific",
+        "uc-santa-barbara"
+      ],
+      "result": "Inspected exact early Fresno opponent matches in six accessible school source-games files. SJSU exact Feb 17 1953 reciprocal dates North Gym-era default; Nevada 1965-66 postseason exact North Gym retained deferred. No agreeing regular-season alternate building found among inspected files. This is not a complete all-opponent scan; remaining project reciprocal check to be completed before Stage 3A-2 closure. No contrary H/A/N assertion overwritten."
+    },
+    "inherited_exceptions": "Published Fresno source-games all 1709 rows (1970-71 onward); no inherited SOURCE_PROGRAM_HOME row outside Selland/Save Mart found. Published relationship row identifies 2009 and 2025 Selland NEUTRAL exact events; 2009 institutional article says scheduling-conflict temporary relocation, 2025 special return. Preserve both accepted NEUTRAL classifications and exact venue, do not silently recast HOME or extend principal relationship. Out-of-scope newer games not added."
+  },
+  "relationships": [
+    {
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "venue_name": "Fresno State North Gym",
+      "city": "Fresno",
+      "state": "CA",
+      "aliases": [
+        "Fresno State College Gym",
+        "North Gym"
+      ],
+      "relationship_type": "primary_home",
+      "relationship_start": "1952-53",
+      "relationship_end": "1966-67",
+      "relationship_date_precision": "season",
+      "earliest_competition": "1953-01-16",
+      "source_basis": [
+        "https://gobulldogs.com/news/2000/7/12/the_north_gymnasium",
+        "https://github.com/pollackelliott/college-basketball-history/blob/951b2395e5b7d49ccf2a982b11ca4a7fb193672c/data/reference/venues.csv",
+        "https://github.com/pollackelliott/college-basketball-history/blob/951b2395e5b7d49ccf2a982b11ca4a7fb193672c/schools/nevada/source-games.csv"
+      ],
+      "site_rule": "Apply only to independently HOME games after first competition and before documented move; mixed 1952-53 and 1966-67 residuals isolated. Reuse existing global venue ID. Research-local supplemental relationship; carry into authoring and Freeze after closure.",
+      "assigned_expansion_rows": 157,
+      "authority": "ACCEPTED_PRINCIPAL_CHRONOLOGY_WITH_TRANSITION_EXCEPTION_QUEUE"
+    },
+    {
+      "venue_key": "selland-arena",
+      "venue_id": "VEN-000374",
+      "venue_name": "Selland Arena",
+      "city": "Fresno",
+      "state": "CA",
+      "relationship_type": "primary_home",
+      "relationship_start": "1967-68",
+      "relationship_end": "2002-03",
+      "relationship_date_precision": "season",
+      "source_basis": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/951b2395e5b7d49ccf2a982b11ca4a7fb193672c/schools/fresno-state/venues.csv",
+        "https://gobulldogs.com/sports/2016/6/8/genrel-021203aab-html",
+        "https://gobulldogs.com/news/2000/9/28/Selland_Arena"
+      ],
+      "site_rule": "Preserve inherited primary relationship; add expansion HOME assignments only. Opening 1966 and later retrospective 1966-2003 claims do not establish earlier game assignment. Retain 2009 and 2025 exact NEUTRAL inherited exceptions unchanged.",
+      "assigned_expansion_rows": 36,
+      "authority": "INHERITED_PROTECTED_MAIN_RELATIONSHIP_PRESERVED"
+    },
+    {
+      "venue_key": "save-mart-center",
+      "venue_id": "VEN-000798",
+      "venue_name": "Save Mart Center",
+      "city": "Fresno",
+      "state": "CA",
+      "relationship_type": "primary_home",
+      "relationship_start": "2003-12",
+      "relationship_end": "present",
+      "relationship_date_precision": "month_to_present",
+      "earliest_competition": "2003-12-05",
+      "source_basis": [
+        "https://github.com/pollackelliott/college-basketball-history/blob/951b2395e5b7d49ccf2a982b11ca4a7fb193672c/schools/fresno-state/venues.csv",
+        "https://gobulldogs.com/facilities/detail/2",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gobulldogs.com/documents/2025/11/5/NEW_25-26_MBB_Media_Guide_V2.pdf?timestamp=20251105032632#page=8"
+      ],
+      "site_rule": "Preserve inherited relationship and all inherited assignments. No expansion population rows after 1969-70.",
+      "assigned_expansion_rows": 0,
+      "authority": "INHERITED_PROTECTED_MAIN_RELATIONSHIP_PRESERVED"
+    }
+  ],
+  "predecessor_candidate": {
+    "description": "Old Fresno State College campus gymnasium / possible outdoor courts; physical building identity and competitive span unproven",
+    "status": "OPEN_BUILDING_IDENTITY_AND_RELATIONSHIP_REVIEW",
+    "sources": [
+      "https://gobulldogs.com/sports/2016/6/8/ot-bulldog-mbb-blog-html",
+      "https://www.scccd.edu/_uploaded-files/documents/measure-e/project-information/fresno/eir-report.pdf#page=141",
+      "https://www.cagenweb.org/fresno/misc_the_collegian_1922_fresno_state.pdf#page=37",
+      "https://www.cagenweb.org/fresno/misc_the_collegian_1922_fresno_state.pdf#page=67"
+    ],
+    "registration": "NONE"
+  },
+  "accepted_venue_count": 193,
+  "all_home_locality_count": 521,
+  "home_venue_counts": {
+    "north_gym": 157,
+    "selland_arena": 36
+  },
+  "residual_counts": {
+    "PRE_1953_PREDECESSOR_BUILDING_REVIEW": 295,
+    "NORTH_GYM_OPENING_1952_53_REVIEW": 17,
+    "SELLAND_TRANSITION_1966_67_REVIEW": 12,
+    "HOLIDAY_CLASSIC_EXACT_EVENT_VENUE_REVIEW": 4
+  },
+  "season_census": {
+    "1921-22": {
+      "home": 2,
+      "resolved": 0,
+      "residual": 2
+    },
+    "1922-23": {
+      "home": 15,
+      "resolved": 0,
+      "residual": 15
+    },
+    "1923-24": {
+      "home": 7,
+      "resolved": 0,
+      "residual": 7
+    },
+    "1924-25": {
+      "home": 9,
+      "resolved": 0,
+      "residual": 9
+    },
+    "1925-26": {
+      "home": 5,
+      "resolved": 0,
+      "residual": 5
+    },
+    "1926-27": {
+      "home": 11,
+      "resolved": 0,
+      "residual": 11
+    },
+    "1927-28": {
+      "home": 7,
+      "resolved": 0,
+      "residual": 7
+    },
+    "1928-29": {
+      "home": 9,
+      "resolved": 0,
+      "residual": 9
+    },
+    "1929-30": {
+      "home": 9,
+      "resolved": 0,
+      "residual": 9
+    },
+    "1930-31": {
+      "home": 8,
+      "resolved": 0,
+      "residual": 8
+    },
+    "1931-32": {
+      "home": 8,
+      "resolved": 0,
+      "residual": 8
+    },
+    "1932-33": {
+      "home": 9,
+      "resolved": 0,
+      "residual": 9
+    },
+    "1933-34": {
+      "home": 1,
+      "resolved": 0,
+      "residual": 1
+    },
+    "1934-35": {
+      "home": 10,
+      "resolved": 0,
+      "residual": 10
+    },
+    "1935-36": {
+      "home": 12,
+      "resolved": 0,
+      "residual": 12
+    },
+    "1936-37": {
+      "home": 9,
+      "resolved": 0,
+      "residual": 9
+    },
+    "1937-38": {
+      "home": 13,
+      "resolved": 0,
+      "residual": 13
+    },
+    "1938-39": {
+      "home": 12,
+      "resolved": 0,
+      "residual": 12
+    },
+    "1939-40": {
+      "home": 9,
+      "resolved": 0,
+      "residual": 9
+    },
+    "1940-41": {
+      "home": 12,
+      "resolved": 0,
+      "residual": 12
+    },
+    "1941-42": {
+      "home": 12,
+      "resolved": 0,
+      "residual": 12
+    },
+    "1942-43": {
+      "home": 9,
+      "resolved": 0,
+      "residual": 9
+    },
+    "1944-45": {
+      "home": 6,
+      "resolved": 0,
+      "residual": 6
+    },
+    "1945-46": {
+      "home": 12,
+      "resolved": 0,
+      "residual": 12
+    },
+    "1946-47": {
+      "home": 12,
+      "resolved": 0,
+      "residual": 12
+    },
+    "1947-48": {
+      "home": 17,
+      "resolved": 0,
+      "residual": 17
+    },
+    "1948-49": {
+      "home": 14,
+      "resolved": 0,
+      "residual": 14
+    },
+    "1949-50": {
+      "home": 11,
+      "resolved": 0,
+      "residual": 11
+    },
+    "1950-51": {
+      "home": 12,
+      "resolved": 0,
+      "residual": 12
+    },
+    "1951-52": {
+      "home": 13,
+      "resolved": 0,
+      "residual": 13
+    },
+    "1952-53": {
+      "home": 19,
+      "resolved": 2,
+      "residual": 17
+    },
+    "1953-54": {
+      "home": 11,
+      "resolved": 11,
+      "residual": 0
+    },
+    "1954-55": {
+      "home": 15,
+      "resolved": 15,
+      "residual": 0
+    },
+    "1955-56": {
+      "home": 12,
+      "resolved": 12,
+      "residual": 0
+    },
+    "1956-57": {
+      "home": 14,
+      "resolved": 14,
+      "residual": 0
+    },
+    "1957-58": {
+      "home": 9,
+      "resolved": 9,
+      "residual": 0
+    },
+    "1958-59": {
+      "home": 10,
+      "resolved": 10,
+      "residual": 0
+    },
+    "1959-60": {
+      "home": 12,
+      "resolved": 12,
+      "residual": 0
+    },
+    "1960-61": {
+      "home": 11,
+      "resolved": 11,
+      "residual": 0
+    },
+    "1961-62": {
+      "home": 13,
+      "resolved": 13,
+      "residual": 0
+    },
+    "1962-63": {
+      "home": 12,
+      "resolved": 12,
+      "residual": 0
+    },
+    "1963-64": {
+      "home": 12,
+      "resolved": 12,
+      "residual": 0
+    },
+    "1964-65": {
+      "home": 12,
+      "resolved": 12,
+      "residual": 0
+    },
+    "1965-66": {
+      "home": 12,
+      "resolved": 12,
+      "residual": 0
+    },
+    "1966-67": {
+      "home": 12,
+      "resolved": 0,
+      "residual": 12
+    },
+    "1967-68": {
+      "home": 13,
+      "resolved": 13,
+      "residual": 0
+    },
+    "1968-69": {
+      "home": 13,
+      "resolved": 11,
+      "residual": 2
+    },
+    "1969-70": {
+      "home": 14,
+      "resolved": 12,
+      "residual": 2
+    }
+  },
+  "accepted_exact_opening_era_ids": [
+    "FRESNO-EXP-CAND-1952-53-016",
+    "FRESNO-EXP-CAND-1952-53-024"
+  ],
+  "exception_ids": [
+    "FRESNO-EXP-CAND-1968-69-008",
+    "FRESNO-EXP-CAND-1968-69-009",
+    "FRESNO-EXP-CAND-1969-70-005",
+    "FRESNO-EXP-CAND-1969-70-006"
+  ],
+  "stage3a1_complete": true,
+  "stage3a2_started": true,
+  "stage3a2_complete": false,
+  "stage3a3_started": false,
+  "technical_postseason_issue_preserved": true
+}
