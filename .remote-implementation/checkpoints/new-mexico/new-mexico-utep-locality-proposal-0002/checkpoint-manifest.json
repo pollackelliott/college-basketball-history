@@ -1,0 +1,225 @@
+{
+  "action_counts": {
+    "APPLY_CANONICAL_PATCH": 4
+  },
+  "approved_plan_hash_preview": "2bbee4e27504c86e74417a986da737ce99777f74b3df2d01bd423f5fd847c03f",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "f4ac9a8157e67d088ff7019d5bcdcf1432e9def70d28314e9ae6a6b6ca86f06f",
+    "implementation-stage2-status.json": "12dfa8db094b0d5b7887ff3bdce879fe4c00b9e44789ad3e2cc83f8d0a6ca708",
+    "last-rehearsal-site-gate.json": "c00ac717fab5917f590fd2bc316261a8fd77e27d87959fe22d69ae8dece239da",
+    "plan.json": "2370d31748509b98f5ee6d9cd921b840443dad24a2e285662ed8c034e0e788b1",
+    "review.csv": "5ca1d774c69a6167767e2d8adee154b8b1ae90be8f1ae088a7b0d6bfa5e83626",
+    "review.md": "ed7915f0cd7f30e1dc617c6b2d23f2d3d05cfb77d641729509016aebfdb7cd6b"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "f4ac9a8157e67d088ff7019d5bcdcf1432e9def70d28314e9ae6a6b6ca86f06f",
+    "implementation-stage2-status.json": "f18da7a8f4d1d08ba3955e16848277a9780cd91d2e4e134edf652ce95f869c6c",
+    "last-rehearsal-site-gate.json": "c00ac717fab5917f590fd2bc316261a8fd77e27d87959fe22d69ae8dece239da",
+    "plan.json": "4ceaba9b65256104aeaa961358a02edb73bac7cac832aa61b06e75e3a66d43dc",
+    "review.csv": "5ca1d774c69a6167767e2d8adee154b8b1ae90be8f1ae088a7b0d6bfa5e83626",
+    "review.md": "d82562cfe79e9fc0d36697ed59596deb2ec582f41528afc746d0d6fc949c034e"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "PASS",
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 4,
+      "topology": "preflight_warnings"
+    },
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 4,
+      "topology": "site_or_han_review_population"
+    }
+  ],
+  "changed_path_count": 5,
+  "command_exit_code": 0,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
+    "runtime_decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "new-mexico",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "correction_site_patch": 4
+    },
+    "decision_count": 4,
+    "decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 2891,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/new-mexico/plan.json",
+    "review_path": ".onboarding/new-mexico/review.csv",
+    "warning_count": 4
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "APPLY_CANONICAL_PATCH": 4
+    },
+    "approved_plan_hash_preview": "2bbee4e27504c86e74417a986da737ce99777f74b3df2d01bd423f5fd847c03f",
+    "changed_path_count": 5
+  },
+  "protected_main_sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+  "recommendation_map": {
+    "action_counts": {
+      "APPLY_CANONICAL_PATCH": 4
+    },
+    "approved_plan_hash_preview": "2bbee4e27504c86e74417a986da737ce99777f74b3df2d01bd423f5fd847c03f",
+    "decision_count": 4,
+    "path": "/tmp/remote-stage2-proposal-map-3vhjf0_l/recommendation-map.json",
+    "sha256": "234e1ea946d4d51a363d4574efb55152fea72fac8e9c4ccd1cead58cb5ec8241"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-proposal-0002/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/payloads/new-mexico/new-mexico-utep-locality-proposal-0001/recommendation-map.json",
+  "recommendation_map_sha256": "234e1ea946d4d51a363d4574efb55152fea72fac8e9c4ccd1cead58cb5ec8241",
+  "request_id": "new-mexico-utep-locality-proposal-0002",
+  "request_sha256": "9df44b992868cdce2ca5328ab301092f87d12a5944b0ca62daece20084752871",
+  "runtime_commit_sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+  "runtime_decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "8cdcbb5a0f4a6dd1feeb23e292a9e9a7c46dfa407735b0b2e23994e0198718d3",
+    "tools/onboarding_hardening.py": "cc5134c0ca7356d3e435113fea65550f34a8280e7118d88de0334710af01c69c",
+    "tools/onboarding_plan.py": "f7952cd563b71d7c2c1fa79a0726a619f2ed3c3b2be0715fa4991a37534a0670",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "f11f5749acad5a2e712a0e35a598b4d0f436dee7bde750f778d518f5028de2e1",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 113,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_location": 4,
+      "neutral_missing_venue": 34,
+      "public_gap_rows": 148,
+      "reciprocal_only_unknown_site_provenance": 1,
+      "reciprocal_research_accounted_gap": 2,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 113,
+      "researched_unresolved_home_venue_rows": 113,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2897,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 1
+    },
+    "errors": [],
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0109279",
+        "CBBG-0109322",
+        "CBBG-0109323",
+        "CBBG-0109352",
+        "CBBG-0109353",
+        "CBBG-0109369",
+        "CBBG-0109370",
+        "CBBG-0109400",
+        "CBBG-0109401",
+        "CBBG-0222609",
+        "CBBG-0222610",
+        "CBBG-0222611"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0222928",
+        "CBBG-0222937",
+        "CBBG-0222938",
+        "CBBG-0222939"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0064436",
+        "CBBG-0069199",
+        "CBBG-0071947",
+        "CBBG-0097346",
+        "CBBG-0097680",
+        "CBBG-0102947",
+        "CBBG-0107363",
+        "CBBG-0109841",
+        "CBBG-0177505",
+        "CBBG-0220727",
+        "CBBG-0222928",
+        "CBBG-0222937"
+      ],
+      "reciprocal_only_unknown_site_provenance": [
+        "CBBG-0111379"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0111379",
+        "CBBG-0220727"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0109279",
+        "CBBG-0109322",
+        "CBBG-0109323",
+        "CBBG-0109352",
+        "CBBG-0109353",
+        "CBBG-0109369",
+        "CBBG-0109370",
+        "CBBG-0109400",
+        "CBBG-0109401",
+        "CBBG-0222609",
+        "CBBG-0222610",
+        "CBBG-0222611"
+      ],
+      "unknown_site_type": [
+        "CBBG-0111379"
+      ]
+    },
+    "history_start_season": "1899-1900",
+    "school_key": "new-mexico",
+    "source_site_counts": {
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 0,
+      "researched_gap_rows": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 0,
+      "unaccounted_gap_rows": 0
+    },
+    "source_validation_scope": {
+      "correction_source_games": 4,
+      "mode": "CORRECTION_DELTA",
+      "scoped_source_games": 4
+    },
+    "status": "PASS",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-census-0003/checkpoint-manifest.json",
+  "stage2_authority_sha256": "8ee5630830f5a642838dc14ebdebfdb39d5743d76230977041428f655d512d1c",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/new-mexico-correction",
+  "target_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+  "target_tree_sha": "2dd9e9ea13af38e69a403f3e690a9bbf827fb654",
+  "tracked_mutation_proof": {
+    "after_head_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+    "after_status": "",
+    "after_tree_sha": "2dd9e9ea13af38e69a403f3e690a9bbf827fb654",
+    "before_head_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+    "before_status": "",
+    "before_tree_sha": "2dd9e9ea13af38e69a403f3e690a9bbf827fb654",
+    "tracked_stage2_mutation": "NONE"
+  }
+}

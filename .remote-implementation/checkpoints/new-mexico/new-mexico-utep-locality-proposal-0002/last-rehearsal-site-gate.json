@@ -1,0 +1,99 @@
+{
+  "counts": {
+    "home_missing_venue": 113,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "neutral_missing_location": 4,
+    "neutral_missing_venue": 34,
+    "public_gap_rows": 148,
+    "reciprocal_only_unknown_site_provenance": 1,
+    "reciprocal_research_accounted_gap": 2,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 113,
+    "researched_unresolved_home_venue_rows": 113,
+    "strict_home_gap_rows": 0,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 2897,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0,
+    "unknown_site_type": 1
+  },
+  "errors": [],
+  "examples": {
+    "home_missing_venue": [
+      "CBBG-0109279",
+      "CBBG-0109322",
+      "CBBG-0109323",
+      "CBBG-0109352",
+      "CBBG-0109353",
+      "CBBG-0109369",
+      "CBBG-0109370",
+      "CBBG-0109400",
+      "CBBG-0109401",
+      "CBBG-0222609",
+      "CBBG-0222610",
+      "CBBG-0222611"
+    ],
+    "neutral_missing_location": [
+      "CBBG-0222928",
+      "CBBG-0222937",
+      "CBBG-0222938",
+      "CBBG-0222939"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0064436",
+      "CBBG-0069199",
+      "CBBG-0071947",
+      "CBBG-0097346",
+      "CBBG-0097680",
+      "CBBG-0102947",
+      "CBBG-0107363",
+      "CBBG-0109841",
+      "CBBG-0177505",
+      "CBBG-0220727",
+      "CBBG-0222928",
+      "CBBG-0222937"
+    ],
+    "reciprocal_only_unknown_site_provenance": [
+      "CBBG-0111379"
+    ],
+    "reciprocal_research_accounted_gap": [
+      "CBBG-0111379",
+      "CBBG-0220727"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0109279",
+      "CBBG-0109322",
+      "CBBG-0109323",
+      "CBBG-0109352",
+      "CBBG-0109353",
+      "CBBG-0109369",
+      "CBBG-0109370",
+      "CBBG-0109400",
+      "CBBG-0109401",
+      "CBBG-0222609",
+      "CBBG-0222610",
+      "CBBG-0222611"
+    ],
+    "unknown_site_type": [
+      "CBBG-0111379"
+    ]
+  },
+  "history_start_season": "1899-1900",
+  "school_key": "new-mexico",
+  "source_site_counts": {
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 0,
+    "researched_gap_rows": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 0,
+    "unaccounted_gap_rows": 0
+  },
+  "source_validation_scope": {
+    "correction_source_games": 4,
+    "mode": "CORRECTION_DELTA",
+    "scoped_source_games": 4
+  },
+  "status": "PASS",
+  "warnings": []
+}
