@@ -1,0 +1,37 @@
+{
+  "checkpoint": "0022",
+  "stage3a2_status": "IN_PROGRESS",
+  "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "protected_main_sha": "869a41d174c3e15c9342763d892c6e80ff7398e3",
+  "parent_archive_sha256": "3b9b12c329a151939c1d7f868ae25b9bbcdb283dbf28e0620ac5910e0c94b649",
+  "archive_filename": "rice-stage3a2-chronology-0022.zip",
+  "archive_sha256": "860d97d242c641ee40a9353fb19a3522030cc1f678e17338cb4385f1048bc91f",
+  "archive_bytes": 7663000,
+  "ledger_sha256": "6eeb2c93133351c3e2100ecba1c01e796b4a1f99d2758230ffcc650efabf06c3",
+  "venues_capsule_sha256": "481721bdfc185eeb2fe44f4fb81cc9a26670de3717a1235f142d50a3e91324a8",
+  "residual_sha256": "6f1e8a63b8260e50ec3e217c96db9d0febb82326053f5fb53a98541a415a0934",
+  "assignments_sha256": "4466b96989a282e8b885f4d322747c93abe01ba6de68b379f905e4769828a283",
+  "status_sha256": "623e4259b69349b084381d3fe0443217b6c31129fa3793ab23b28bec9773458d",
+  "games": 2778,
+  "home_games": 1401,
+  "home_exact_venue": 1024,
+  "newly_exact_venue": 1023,
+  "home_remaining": 377,
+  "venue_counts": {
+    "Autry Court": 1004,
+    "The Summit": 5,
+    "Toyota Center": 2,
+    "Merrell Center": 5,
+    "Reliant Arena": 7,
+    "Jerabeck Activity and Athletic Center": 1
+  },
+  "residual_reasons": {
+    "PRE_1950_MIXED_FACILITY_CHRONOLOGY": 371,
+    "BLUEBONNET_EVENT_EXACT_FACILITY_REVIEW": 6
+  },
+  "authoring_relationship_rows": 16,
+  "manifest_members_verified": 11,
+  "transport": "Attachment-backed ZIP embeds exact parent 0021. Inherited authoring files preserved byte-for-byte.",
+  "limitations": "Two provisional identities; early mixed facility chronology and six Bluebonnet games active; no permanent stage closeout claimed.",
+  "next": "Resolve pre-1950 chronology and exact event exceptions; complete HOME geography and durable principal chronology accounting before Stage 3A-2 closeout."
+}
