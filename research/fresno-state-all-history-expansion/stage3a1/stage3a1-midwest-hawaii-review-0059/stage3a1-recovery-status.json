@@ -1,0 +1,64 @@
+{
+  "school_key": "fresno-state",
+  "stage": "STAGE_3A_1",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "research_parent_sha": "629f0f25495805491a23f40b660f97bbf09dd098",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "parent_zip_sha256": "fef41fe453cf49b047285f37b38adf7c1d82b544eda6580e98a4b08e096b8ee5",
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 824,
+    "new_regular_accepted": 2,
+    "cumulative_accepted": 826,
+    "home": 431,
+    "opponent_home": 394,
+    "neutral": 1,
+    "unknown": 167,
+    "new_postseason_site_classifications": 0
+  },
+  "source_families": {
+    "chapman": {
+      "url": "https://athletics.chapman.edu/sports/mens-basketball/opponent-history",
+      "description": "Official opponent-history listing contains no Fresno State entry; no accessible 1928-33 game-level record surfaced in bounded institutional discovery. No further archive opened."
+    },
+    "san-francisco": {
+      "url": "https://usfdons.com/sports/2014/8/7/MBB_0807145833",
+      "description": "Official 1950-60 year-by-year results support 1953-54 game; bounded institutional discovery for 1926-28 did not locate a corresponding game-level list."
+    },
+    "saint-mary-s": {
+      "url": "https://smcgaels.com/documents/download/2025/9/11/MBB_Record_Book_post_24-25_season_w__Updates.pdf",
+      "description": "Official 2024-25 record book year-by-year and series-site tables; printed p.27 screenshot inspected. Series/year-by-year January 1947/1948 inconsistency retained, no dates changed."
+    },
+    "san-diego-state": {
+      "url": "https://storage.googleapis.com/sdsu-prod/2024/06/17/4jVONejCwMkSosTRpS7GzEc5osLcrIsf9miDDdFM.pdf",
+      "description": "Official 2023-24 record book All-Time Series Fresno State and Year-By-Year Records. Extracted source tables accessible; page screenshot retrieval failed. Two supported site classes, one neutral playoff-marker contradiction and five differing-score/unmatched cases held."
+    },
+    "sdsu_playoff_adjudication": {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1958-03-03/ed-1/seq-6/",
+      "description": "Contemporary Medford Mail Tribune, March 3, 1958, page image 6, names Los Angeles CCAA championship playoff between SDSU and Fresno State, with NCAA small-college tournament berth at stake. Corroborates exact SDSU official series neutral/playoff evidence recovered in 0057. CCAA official NCAA history lists Fresno regional games separately. No exact building inferred."
+    },
+    "beloit": {
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/beloitc.sidearmsports.com/documents/2018/12/28/MBB_History.pdf#page=19",
+      "description": "Printed p.23, 1949-50, 12/22 Fresno State W 71-43; screenshot inspected. Exact reciprocal season and score; opponent schedule distinguishes at and vs. from home games. Fresno literal at Beloit agrees."
+    },
+    "morningside": {
+      "url": "https://www.qkstats.net/mside/mensbb/career/histresu.htm",
+      "description": "1951-52 section, FRESNO STATE W 64-63, Sioux City IA. Same table distinguishes at and vs from home games. Exact reciprocal score and season, explicit locality and Fresno at token agree; listed 12/17/1952 conflicts with season section and December 1951 sequence. Date not adopted. Team stats index https://www.qkstats.net/mside/mensbb/mensbasketindex.html."
+    },
+    "hawaii_trip_1940_41": {
+      "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/Hickam_Army_Airfield_Hawaii_1942_Yearbook.pdf#page=44",
+      "description": "1942 Hickam Bomber PDF p.44, screenshot inspected, calls a Fresno State defeat an exhibition during the Coca-Cola tournament in Honolulu. No score/date; possible match to 27-47 loss. Hold inclusion and H/A/N contradiction; no game removal, reclassification or venue inference. Four other trip games retain UNKNOWN: target at token and trip geography are insufficient; no exact host evidence. Fresno State institutional archive landing https://library.fresnostate.edu/find/digital-archives links to https://archives.calstate.edu/catalog?f%5Bcampus_sim%5D%5B%5D=Fresno (inaccessible in retrieval); not historical exhaustion."
+    }
+  },
+  "stage3a1_complete": false,
+  "stage3a2_started": false,
+  "home_arena_requirement": "Owner/Control Center directive 2026-12-01: Stage 3A-2 must establish complete principal institutional HOME facility chronology including earlier arenas and inherited Selland Arena and Save Mart Center; preserve inherited authority; distinguish occasional HOME sites and temporary relocations; identify venue relationship representations necessary for Home Arena History and carry through supplemental authoring/Freeze. Do not mutate main or inherited published records. Deferred to Stage 3A-2; no venue work performed.",
+  "next_bounded_assignment": "Continue meaningful unattempted families and proportionate convergence for 167 UNKNOWN rows. Hold Hickam potential inclusion/site conflict for exact corroboration or owner adjudication. No Stage 3A-2 or 3B.",
+  "held_review_game_type_site_conflict": "FRESNO-EXP-CAND-1940-41-005",
+  "adjudicated_game_type_site_conflict": "FRESNO-S1-1957-58-025"
+}
