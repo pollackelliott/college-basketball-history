@@ -1,0 +1,72 @@
+{
+  "actual_published_target_sha": "c8d8336cfcbc3c12a70176104e6e0541db531e0b",
+  "apply_runtime_tool_sha256": {
+    "tools/onboard_school.py": "8cdcbb5a0f4a6dd1feeb23e292a9e9a7c46dfa407735b0b2e23994e0198718d3",
+    "tools/onboarding_plan.py": "f7952cd563b71d7c2c1fa79a0726a619f2ed3c3b2be0715fa4991a37534a0670",
+    "tools/validate_data.py": "58a288b964b98af0f6a49a0afc7dfa1c9f7b665f0f03a05de1378d00ee58287b"
+  },
+  "approved_plan_hash": "2a7c72a619b5b3e540fe8c7bedd0cabfc53bbfff67763b9fe48e92fb8e55f0c9",
+  "approved_plan_sha256": "4070bec01d2604f836438586ad48b2abeab46ceb4fa0c7a922640184f1c46518",
+  "changed_file_sha256": {
+    "data/canonical/games.csv": "ea75c8e52c47f1f8425e53e16ad105bdfa5c57c49d29c4eb283b31ea42eacf1b",
+    "data/evidence/game-assertions-0002.csv": "3ff64015da267cedd270d353ca231b69276d4c351785b2891fafe001fea0e1fe",
+    "data/reconciliation/onboarding-decisions/new-mexico-2a7c72a619b5.json": "4070bec01d2604f836438586ad48b2abeab46ceb4fa0c7a922640184f1c46518",
+    "schools/new-mexico/source-games.csv": "bb6485d8c8a8d8648a8d05b9f85c8d1535fb584e52d3ac0d929ba6697e0671ab",
+    "site/data/teams/new-mexico.json": "bb09baa93ef5922237581e6acc34f5aa347eb1f9077529ff44ca22a0460e60be"
+  },
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/evidence/game-assertions-0002.csv",
+    "data/reconciliation/onboarding-decisions/new-mexico-2a7c72a619b5.json",
+    "schools/new-mexico/source-games.csv",
+    "site/data/teams/new-mexico.json"
+  ],
+  "current_main_preseal": {
+    "approved_plan_hash_preview": "2bbee4e27504c86e74417a986da737ce99777f74b3df2d01bd423f5fd847c03f",
+    "changed_path_count": 5,
+    "equivalence_sha256": "193a4b4a6e3cf44691cc98f9d6e6a749d3faa3f40af5187bbbc41aa3381dacf3",
+    "preseal_status": "READY_TO_SEAL",
+    "runtime_tool_sha256": {
+      "tools/onboard_school.py": "8cdcbb5a0f4a6dd1feeb23e292a9e9a7c46dfa407735b0b2e23994e0198718d3",
+      "tools/onboarding_hardening.py": "cc5134c0ca7356d3e435113fea65550f34a8280e7118d88de0334710af01c69c",
+      "tools/validate_data.py": "58a288b964b98af0f6a49a0afc7dfa1c9f7b665f0f03a05de1378d00ee58287b"
+    },
+    "site_gate_normalized_sha256": "c287499671b85a9cbb72942a701aa1075f979e3e8adf0f558376afdfa2f3f99e",
+    "tracked_stage2_mutation": "NONE"
+  },
+  "decision_id_set_sha256": "87f853566d550fa4c27899a744c432c75f3fac388f442ec351df20167ef66608",
+  "decision_universe_sha256": "e390bcb3f4e367a33287b428c141b67f686f18bccbec63aad6db453f508a55ff",
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+  "filled_review_sha256": "e237e9e86a8dbba3446281197c0aaabdfac0dc0fc5ee4d58cc9c411b12a718df",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "550cf7882eeb88fc2b052e0d1e8eb3cd7bd5e646",
+  "integration_freeze_sha256": "6853d6fd806872fb5ec635fc6ddb50b3167aea40c0776b65c1803ed85896a72d",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_SEALED_APPLY_SUCCESSOR",
+  "operation": "STAGE2_SEALED_APPLY",
+  "owner_gate_1_approval_sha256": "ac544bffd9e9702dc6244ed9dafea1e8d9b97732a01385b75800a0bb133f7ae4",
+  "prepared_commit_sha": "c8d8336cfcbc3c12a70176104e6e0541db531e0b",
+  "prepared_parent_sha": "8740c59682577ae77eac0530756b8d2bfa2458d5",
+  "prepared_tree_sha": "10850a9f97f00fca27aec9fb22526e06c5c3d6d5",
+  "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recommendation_map_sha256": "234e1ea946d4d51a363d4574efb55152fea72fac8e9c4ccd1cead58cb5ec8241",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "release_manifest_changed_path_count": 5,
+  "release_manifest_sha256": "dd4e4494e2d9cec18dac21f4569f40b0d07b298551247863dda93be2b00184e3",
+  "repository_validation": "PASS",
+  "request_id": "new-mexico-utep-locality-apply-0001",
+  "request_sha256": "2e3ea4ae58bf5536afbb68d8994e0c5edd708d9b95223f5594e70947de7abcb1",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "semantic_snapshot_sha256": "f11f5749acad5a2e712a0e35a598b4d0f436dee7bde750f778d518f5028de2e1",
+  "stage2_gate1_seal_checkpoint_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-seal-0001/checkpoint-manifest.json",
+  "stage2_gate1_seal_checkpoint_sha256": "adb9bd3fce11ff6ad367fdc7248b99785306d23645338f517bb271288d799ac1",
+  "stage2_gate1_seal_verification_path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-seal-0001/stage2-gate1-seal-verification.json",
+  "stage2_gate1_seal_verification_sha256": "f99fb97c371981fe7e75dd23e25b3349074777af1acfbd8052049c8d789f9034",
+  "target_branch": "data/new-mexico-correction",
+  "writeahead_commit": "eb975978e03d67e3dccb2fd716a472105fb8f456",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/new-mexico/new-mexico-utep-locality-apply-0001/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "bc3ab0d22cbbe076495444876cdd5ced1bf94ca285bfcf25bc0f5af5d0bfbd52"
+}
