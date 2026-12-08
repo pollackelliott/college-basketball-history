@@ -1,0 +1,3 @@
+# Fresno State Stage 3A-3 Tier 1 — checkpoint 0079
+
+Permanent Tier 1 executed unchanged on authenticated 0078 ledger and complete verified exact-main evidence snapshot. All five permanent outputs plus original tool manifest are preserved byte-for-byte (manifest paths are original runtime paths; filenames here are their basenames). No ledger changes; parent 0078 retains all authority and members. One historical neutral residual, no modern residuals, no accepted matches or contradictions. Next historical location-enrichment pass only; no new external research performed. Stage 3A-3 remains in progress.

@@ -1,0 +1,83 @@
+{
+  "kind": "FRESNO_STAGE3A3_TIER1_CHECKPOINT_0079",
+  "checkpoint": "0079",
+  "status": "TIER1_COMPLETE",
+  "protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "research_parent_sha": "44917617d0d5a9221dbea74687ec13cc7efb8532",
+  "parent_checkpoint_path": "research/fresno-state-all-history-expansion/stage3a2/stage3a2-owner-approved-closeout-0078",
+  "parent_manifest_sha256": "089f9cf3eeb3bb36b33c53425b070d3fb6189ac2d410f4dfbcd1ba75b44e61d5",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "authoritative_working_ledger": "research/fresno-state-all-history-expansion/stage3a2/stage3a2-owner-approved-closeout-0078/working-stage3a-ledger.csv (reconstruct with parent reassemble.py)",
+  "ledger_sha256": "c154b53d6cdd74c60f8b0162d06552216d86bf2220ba6615a499e241ad99515a",
+  "home_residual_queue_sha256": "4f27ec889cb40544fbb8910bd215aaf4cdc59175c2fbf5862f734484be5c61bb",
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 949,
+    "new_regular_accepted": 0,
+    "cumulative_accepted": 949,
+    "home": 520,
+    "opponent_home": 428,
+    "neutral": 1,
+    "unknown": 44,
+    "new_postseason_site_classifications": 0,
+    "terminal_researched_unresolved": 44,
+    "active_han_residual": 0,
+    "home_venue_exact": 211,
+    "home_locality_supported": 520,
+    "home_venue_active_residual": 0,
+    "home_venue_terminal_unresolved": 309,
+    "home_venue_registered": 210,
+    "home_venue_research_local": 1
+  },
+  "stage3a1_complete": true,
+  "stage3a2_complete": true,
+  "stage3a3_started": true,
+  "stage3a3_complete": false,
+  "tier1_complete": true,
+  "remaining_modern": 0,
+  "remaining_historical": 1,
+  "accepted_count": 0,
+  "contradiction_count": 0,
+  "unresolved_count": 1,
+  "portable_evidence": {
+    "workflow_run": 48130129804,
+    "artifact_id": 16199810861,
+    "artifact_sha256": "cc883c881ae945033868d0d68ea611387d2da24885939e05c8659b91c730e666",
+    "permanent_verifier_status": "COMPLETE",
+    "file_count": 123,
+    "published_reciprocal_file_count": 120,
+    "defects": []
+  },
+  "permanent_outputs": {
+    "accepted-project-evidence.json": {
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    "tier1-contradictions.json": {
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "bytes": 3
+    },
+    "remaining-neutral-queue.json": {
+      "sha256": "f393422cb6a84b549e7036deaa4af4c711f913a36e7645bff7b2b7edbd7947f7",
+      "bytes": 1418
+    },
+    "stage3a3-tier1-status.json": {
+      "sha256": "139782cc0fa1ddb2bc83d093baae191dbb997a62117a5a10e5c7be65d2156033",
+      "bytes": 596
+    },
+    "tier1-unresolved.json": {
+      "sha256": "ce0a84510684d3780e32391a26395a537dc00d081b4ae42206242a7b14c44ba1",
+      "bytes": 194
+    },
+    "manifest.json": {
+      "sha256": "6114bf9307329a726b6f6f0c24f91902b1d64324fbd8b8af4b98ea3fc0d867af",
+      "bytes": 870
+    }
+  },
+  "next_bounded_assignment": "No modern rows. Apply one historical location-enrichment pass for FRESNO-EXP-CAND-1966-67-007 under historical neutral standard, preserve literal footnote and accepted identity. Do not infer venue; no Stage 3A-4 yet.",
+  "downstream_home_relationships": "Preserve 0078 parent member and all inherited obligations; ledger unchanged."
+}
