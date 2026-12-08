@@ -1,0 +1,18 @@
+{
+  "approved_plan_hash": "26ecde08581cb50f5399800e5a964c11cb33090142cd2d711cb151df92d8c95b",
+  "authority_statement": "Exact connector-owned PR creation packet after fresh release readiness. The school Implementation lane may create or reuse only this exact head/base/body PR (using new_pr_title when creating a new PR), then queue the bound Preview verification request. This packet grants no Owner Gate 2, merge, Production, or tracked mutation authority.",
+  "base_branch": "main",
+  "body_checkpoint_path": ".remote-implementation/checkpoints/utep/utep-release-readiness-0001/pr-body.md",
+  "body_sha256": "042d089e88666917a69643008e149b8fdde173b6e863fd4bc37f0a412e61773e",
+  "head_branch": "data/utep-onboarding",
+  "head_sha": "ef94387d50d9ca1f3458f43ea4e4c8ed8f7d9b4c",
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_PR_PACKET",
+  "new_pr_title": "Ingest and publish UTEP history",
+  "owner_gate_2": false,
+  "pr_created_by_runner": false,
+  "preview_request_id": "utep-release-preview-0001",
+  "readiness_request_id": "utep-release-readiness-0001",
+  "release_manifest_sha256": "8c5a5bdb56c1f3a3eaf1c069fb1ab5ad1740c65d9587977111e839a9272415a0",
+  "schema_version": 1,
+  "school_key": "utep"
+}
