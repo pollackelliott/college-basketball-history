@@ -1,0 +1,3 @@
+# Fresno State — Stage 3A-2 checkpoint 0074
+
+Complete replacement working ledger and exact missing-building queue, hash-bound to 0073. Inaugural 1921-22 exact two HOME games terminal under researched-unresolved HOME venue exception; Fresno CA supported, no building invented. Three opening-season reciprocal evidence holds enriched (two SFSU score-only matches and one USF explicit contrary Kezar venue). No new exact venues: 210 established, 2 terminal venue blanks, 309 active, 521 HOME localities. Queue retains all 311 building blanks with distinct terminal/active state. Earlier yearbook pages partially accessible; no blanket exhaustion or pre-1953 building assignment. No H/A/N, date, score or protected-main mutation, no Stage 3A-3.
