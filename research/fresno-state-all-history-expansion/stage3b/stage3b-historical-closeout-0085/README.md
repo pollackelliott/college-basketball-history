@@ -1,0 +1,3 @@
+# Fresno State checkpoint 0085 — Stage 3B historical closeout
+
+Explicit owner ruling establishes 1936 Pacific championship HOME, Fresno CA; accepted L34-43 preserved. Earlier ROAD and reciprocal 34-48 score preserved as contrary evidence. Deliberately researched predecessor building remains unknown under the HOME venue exception; twelve same-season regular HOME exceptions support locality and research-exhaustion context. All 18 postseason sites historically accounted, 16 exact NCAA venues, two researched building blanks; all 18 have locality. 993 regular-season rows unchanged. Full historical work complete, Stage 3B durability/preflight outstanding. No Stage 4.

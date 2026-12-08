@@ -1,0 +1,94 @@
+{
+  "kind": "FRESNO_STAGE3B_HISTORICAL_CLOSEOUT_0085",
+  "status": "IN_PROGRESS",
+  "school_key": "fresno-state",
+  "checkpoint": "0085",
+  "protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "research_parent_sha": "06927c793cb732fa868d6b7e999647290be30fbe",
+  "parent_checkpoint_path": "research/fresno-state-all-history-expansion/stage3b/stage3b-ncaa-sites-complete-0084",
+  "parent_manifest_sha256": null,
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "authoritative_working_ledger": "working-stage3b-ledger.csv",
+  "ledger_materialization": "reassemble.py exact single-row hash-bound successor to 0084",
+  "ledger_sha256": "d9ba1b880e28143241dd8bcb0d8426011e25f0771532179ed8cbc988fab659a7",
+  "ledger_bytes": 1234695,
+  "stage3a_complete": true,
+  "stage3b_started": true,
+  "stage3b_complete": false,
+  "stage4_started": false,
+  "postseason_total": 18,
+  "ncaa_tournament": 16,
+  "other_postseason": 2,
+  "exact_venue": 16,
+  "partial_locality": 2,
+  "unresearched_site": 0,
+  "active_exact_site_residual": 0,
+  "regular_season_unchanged": 993,
+  "changed_postseason_rows": 1,
+  "original_handoff_recovery": {
+    "original_archive_sha256": "2e3b5293dea5c65c42411f5ddbccd15d09cf1e0a6b8751a3d9da7982475340b7",
+    "verified_archive_parts": 26,
+    "original_handoff_member": "stage3b-postseason-handoff.json",
+    "original_bytes": 19128,
+    "original_sha256": "892ac0600424814339691e5d7ed5d1258cf8f59a9411ea9d709a4d68348096b2",
+    "repair": "Escape one literal U+0013 at byte offset 569 to JSON \\u0013; decoded content unchanged. Preserve original archive and original member bytes. Authoritative ledger already preserves intended 1935–36 display text; no history mutation.",
+    "recovered_bytes": 19133,
+    "recovered_sha256": "3632fb615ed6186e84dd1b951ce03f225fe72b3419257e3021a01bdeb220a1ef",
+    "decoded_equivalence": true,
+    "postseason_ids_match": true,
+    "only_handoff_ledger_difference": "1935-36 Pacific provenance has literal U+0013 in original handoff versus en dash in accepted ledger; no core-field differences."
+  },
+  "authoring_members": {
+    "stage4-authoring/opponents.csv": {
+      "bytes": 97107,
+      "sha256": "57c5e6e35818c9bcf3075291c5722aca0b90927e686687e3e653047f9d2e69a0"
+    },
+    "stage4-authoring/season-coverage.json": {
+      "bytes": 1380,
+      "sha256": "b492f7ee8955ce37aa34fb5330f2ed96d67247bf9e3a392a555991aa004f9278"
+    },
+    "stage3b-postseason-handoff.json": {
+      "bytes": 19128,
+      "sha256": "892ac0600424814339691e5d7ed5d1258cf8f59a9411ea9d709a4d68348096b2",
+      "technical_exception": "Inherited U+0013 JSON defect; preserve original bytes; Stage 3B recovery required."
+    }
+  },
+  "carry_forward": "0081 HOME relationships and authoring authority preserved; venue and conference capsules must be finalized before Stage 3B completion.",
+  "next": "Mechanical Stage 3B durability closeout: full authoritative ledger, package-ready venue and conference authoring capsule from accepted authority, preserved opponents and season coverage, permanent research_stage4.py preflight. No Stage 4 or new historical research.",
+  "parent_manifest_git_blob": "7e0664d020095a6df9a930c662dccd1afd4b7041",
+  "parent_ledger_sha256": "1264970f68c44949e97de22210e6427a712257da9241b05735aaf77771734d22",
+  "owner_rulings": {
+    "authority": "Owner ruling 2026-12-08: “I have that unlv game at royal brougham pavilion in Seattle Washington which is of course neutral. I also have Fresno’s subsequent game against Seattle pacific at the same venue - that would be ROAD for Fresno.”",
+    "venue_id": "VEN-001166",
+    "ids": [
+      "FRESNO-EXP-CAND-1964-65-026",
+      "FRESNO-EXP-CAND-1964-65-027"
+    ],
+    "conflicting_evidence_preserved": true
+  },
+  "research_local_venue_candidate": {
+    "venue_key": "cook-gymnasium-santa-ana",
+    "display_name": "Cook Gymnasium",
+    "city": "Santa Ana",
+    "state": "CA",
+    "venue_id": "",
+    "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gobulldogs.com/documents/2024/3/26/2023-24_MBB_Record_Book.pdf?timestamp=20240326061312#page=19",
+    "registration": "pending normal Implementation"
+  },
+  "terminal_historical_other_postseason_building_debt": 1,
+  "active_owner_adjudication": 0,
+  "ncaa_sites_complete": true,
+  "historical_stage3b_complete": true,
+  "postseason_locality_complete": 18,
+  "terminal_historical_home_venue_exception": 1,
+  "owner_pacific_ruling": {
+    "authority": "Pacific record book has AT FRESNO. Call it Fresno home.",
+    "date": "2026-12-08",
+    "id": "FRESNO-EXP-CAND-1935-36-027",
+    "site_type": "HOME",
+    "city": "Fresno",
+    "state": "CA",
+    "score": "L34-43",
+    "conflicting_evidence_preserved": true
+  }
+}

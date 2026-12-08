@@ -1,0 +1,28 @@
+[
+  {
+    "research_game_id": "FRESNO-S1-1957-58-025",
+    "site_type": "NEUTRAL",
+    "city": "Los Angeles",
+    "state": "CA",
+    "venue_key": "",
+    "disposition": "TERMINAL_HISTORICAL_LOWER_LEVEL_POSTSEASON_BUILDING_DEBT",
+    "policy": "tools/site_completeness.py lower_level_postseason_site_disposition",
+    "target_top_level": false,
+    "target_home": false,
+    "shared_top_level_obligation": false,
+    "research_accounted": true
+  },
+  {
+    "research_game_id": "FRESNO-EXP-CAND-1935-36-027",
+    "site_type": "HOME",
+    "city": "Fresno",
+    "state": "CA",
+    "venue_key": "",
+    "disposition": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+    "owner_authority": "Pacific record book has AT FRESNO. Call it Fresno home.",
+    "authority_date": "2026-12-08",
+    "same_season_accepted_home_exceptions": 12,
+    "prior_contradictory_evidence_preserved": true,
+    "policy": "docs/home-venue-research-unresolved-policy.md"
+  }
+]
