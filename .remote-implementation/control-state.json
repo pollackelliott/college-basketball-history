@@ -954,18 +954,19 @@
     "utep-stage2-diagnostic-0002",
     "utep-stage2-proposal-0003",
     "utep-stage2-gate1-fill-0001",
-    "utep-stage2-preseal-0001"
+    "utep-stage2-preseal-0001",
+    "utep-stage2-seal-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_GATE1_SEAL",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "utep-stage2-seal-0001",
+  "active_request_sha256": "02e12a7b4565063bfea1dac3dd2e52538ef1652178a45f042220852b28bb78ad",
+  "active_school_key": "utep",
+  "active_target_branch": "data/utep-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1912,8 +1913,11 @@
     "target_branch": "data/utep-onboarding",
     "target_sha": "0dc521ce58f3feae2d8e6b373e70dbebc33f4214"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "48170025139",
+  "lock_acquisition_request_commit": "7d078de4345de858c81a32da58994f5bbc5453ff",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_GATE1_SEAL_RUNNING"
 }
