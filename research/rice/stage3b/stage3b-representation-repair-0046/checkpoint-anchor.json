@@ -1,0 +1,23 @@
+{
+  "school_key": "rice",
+  "checkpoint": "0046",
+  "stage": "STAGE_3B",
+  "status": "COMPLETE",
+  "protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "parent_archive_sha256": "c78b0d7d1219f23abd75335f3a2c21baad5bbe77ba17280e1f14c1a7dd0629a2",
+  "archive_filename": "rice-stage3b-representation-repair-0046.zip",
+  "archive_sha256": "6ef43aeb0c3b9a790d801a6c250c2ff0880cfffad5cdba0306f7120d5c3947a4",
+  "archive_bytes": 53561282,
+  "manifest_members": 43,
+  "authoritative_ledger": "structured-stage3b-ledger.csv",
+  "authoritative_ledger_sha256": "1fe22a0aedbf9581e13bcf1d68288d1fa9d45f44ebbeeac010cc9fbfad2a2530",
+  "representation_only": true,
+  "original_columns_unchanged": true,
+  "home_exception_projection_rows": 305,
+  "foreign_neutral_accounting_rows": 2,
+  "permanent_preflight": "PASS",
+  "initial_stage4_acceptance": "FAIL: 305 HOME and two historical Tokyo neutral debt projections omitted",
+  "historical_changes": 0,
+  "tool_changes": 0
+}
