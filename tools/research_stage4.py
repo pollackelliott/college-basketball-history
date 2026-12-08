@@ -1581,6 +1581,9 @@ def _source_notes(
                 "dates, opponents, or scores. Any accounting_contradictions entries "
                 "are diagnostic source conflicts only; their deltas must never be "
                 "treated as missing-game counts, overlap identities, or result allocations.",
+                "Any terminal_source_accounting_uncertainties entries preserve possible "
+                "source-accounting error and an additional unidentified loss as uncertainty, "
+                "not an established game count.",
                 "",
                 "```json",
                 json.dumps(aggregate_coverage, indent=2, sort_keys=True),
@@ -1699,7 +1702,15 @@ def _aggregate_coverage_payload(
 ) -> tuple[dict[str, Any] | None, list[dict[str, Any]], dict[str, Any]]:
     logical = AUTHORING_DIR + "/" + AGGREGATE_COVERAGE_AUTHORING_FILE
     member = prefix + logical
+    # Issue #732: exact independently verified Stage 1 handoff 0036, not an
+    # aggregate gap. Its original bytes and possible-loss caveat are authority.
+    owner_source_accounting_case = (
+        school_key == "fresno-state"
+        and research_base_sha == "087ac5dedc65780b65b7ae8d61e239d2033e2eea"
+    )
     if member not in archive.namelist():
+        if owner_source_accounting_case:
+            return None, [{"reason": "OWNER_SOURCE_ACCOUNTING_MISSING"}], {"present": False}
         return None, [], {"present": False}
     defects: list[dict[str, Any]] = []
     if logical not in _manifest_names(manifest):
@@ -1709,6 +1720,27 @@ def _aggregate_coverage_payload(
         payload = json.loads(raw)
     except (json.JSONDecodeError, UnicodeDecodeError):
         return None, [{"reason": "AGGREGATE_COVERAGE_INVALID_JSON"}], {"present": True}
+
+    if owner_source_accounting_case or (
+        isinstance(payload, dict) and "terminal_source_accounting_uncertainties" in payload
+    ):
+        # The fixed hash is from 0036 verify-closeout and sealed handoff, not
+        # from the supplied checkpoint. Reject altered bytes, wrong base/school,
+        # missing manifest, or mixed/ordinary coverage substituted for this case.
+        if not owner_source_accounting_case or sha256_bytes(raw) != (
+            "b492f7ee8955ce37aa34fb5330f2ed96d67247bf9e3a392a555991aa004f9278"
+        ):
+            defects.append({"reason": "OWNER_SOURCE_ACCOUNTING_AUTHORITY_MISMATCH"})
+        return payload, defects, {
+            "present": True,
+            "sha256": sha256_bytes(raw),
+            "seasons": [],
+            "unidentified_games": 0,
+            "accounting_contradiction_seasons": [],
+            "terminal_source_accounting_uncertainty_seasons": ["1965-66"] if not defects else [],
+            "independent_additional_loss_possible": True if not defects else None,
+            "unidentified_game_count_asserted": False if not defects else None,
+        }
 
     entries = payload.get("coverage") if isinstance(payload, dict) else None
     accounting = payload.get("accounting_contradictions", []) if isinstance(payload, dict) else []
