@@ -1,0 +1,48 @@
+{
+  "parent_ledger_sha256": "110a0548a1447381617271d9648b9233e461638e224004cebeda90fa31063356",
+  "successor_ledger_sha256": "9fa3f5c596435d60f9e9215726905d89e09b0e10763d910b7e0104c7f2bbf820",
+  "successor_ledger_bytes": 1221297,
+  "patches": [
+    {
+      "research_game_id": "FRESNO-S1-1957-58-025",
+      "old_row_sha256": "5d8f3c27e621b997099096e9345def935167f8565864fea9dcc4bcf7f01a840e",
+      "new_row_sha256": "9cbe240eea88253bd63e890b61413eb0d6bef925a1bacc37bbccc1f166f320ac",
+      "fields": {
+        "city": "Los Angeles",
+        "state": "CA",
+        "country": "USA",
+        "site_research_status": "RESEARCHED_PARTIAL",
+        "site_research_basis": "0082: carry forward accepted 0058 CCAA championship playoff at Los Angeles on March 4 1958 (NEUTRAL, W76-73); contemporary March 3 report and SDSU institutional series corroborate. No building supported; active Stage 3B obligation. https://oregonnews.uoregon.edu/lccn/sn97071090/1958-03-03/ed-1/seq-6/ ; https://storage.googleapis.com/sdsu-prod/2024/06/17/4jVONejCwMkSosLcrIsf9miDDdFM.pdf"
+      }
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1964-65-026",
+      "old_row_sha256": "238eb449e1f34f58fed15ad522e46844566ad3911f4be10cda51adde02132597",
+      "new_row_sha256": "29e0851759fb43494bd6e7033457abf395ba5d60cc33a8b34112088b98e0730a",
+      "fields": {
+        "site_type": "NEUTRAL",
+        "city": "Seattle",
+        "state": "WA",
+        "country": "USA",
+        "site_research_status": "RESEARCHED_PARTIAL",
+        "site_research_basis": "0082: exact season/opponent/score match W74-61, March 5 1965, accepted UNLV reciprocal unlv-1964-65-028 and canonical CBBG-0212833 (provisional): NEUTRAL Seattle WA. Preserve reciprocal researched-unresolved building and reported conflict: compiled histories name Royal Brougham Pavilion, Seattle Pacific institutional evidence places the March 6 final at Seattle Center Arena, not evidence for March 5. NCAA exact building remains active; no neighboring-game inference. https://github.com/pollackelliott/college-basketball-history/blob/d8a9511cfb7b466a849f58f997a77b1b35fd1244/schools/unlv/source-games.csv ; https://github.com/pollackelliott/college-basketball-history/blob/d8a9511cfb7b466a849f58f997a77b1b35fd1244/data/canonical/games.csv"
+      }
+    },
+    {
+      "research_game_id": "FRESNO-EXP-CAND-1965-66-027",
+      "old_row_sha256": "e8754ed4d84991e040e2753beac46c1494fca283b05e8a676448dfbab1a6ff77",
+      "new_row_sha256": "1fccb3c706b88ba93913d739fbd592341f0a4c6491abf3020d41cf55dda3b118",
+      "fields": {
+        "site_type": "HOME",
+        "venue_key": "fresno-state-north-gym",
+        "venue_id": "VEN-001171",
+        "curated_venue_name": "Fresno State North Gym",
+        "city": "Fresno",
+        "state": "CA",
+        "country": "USA",
+        "site_research_status": "RESEARCHED_RESOLVED",
+        "site_research_basis": "0082: exact season/opponent/score W127-78, March 10 1966, Nevada reciprocal nevada-1965-19-026 explicitly A and Fresno State North Gym, NCAA Division II Pacific Coast Regionals in Fresno; canonical CBBG-0216614 (provisional) corroborates Fresno HOME and registered VEN-001171. Preserve accepted NCAA_TOURNAMENT taxonomy despite reciprocal generic POSTSEASON classification. https://github.com/pollackelliott/college-basketball-history/blob/d8a9511cfb7b466a849f58f997a77b1b35fd1244/schools/nevada/source-games.csv ; https://github.com/pollackelliott/college-basketball-history/blob/d8a9511cfb7b466a849f58f997a77b1b35fd1244/data/canonical/games.csv ; https://github.com/pollackelliott/college-basketball-history/blob/d8a9511cfb7b466a849f58f997a77b1b35fd1244/data/reference/venues.csv"
+      }
+    }
+  ]
+}

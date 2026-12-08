@@ -1,0 +1,13 @@
+{
+  "original_archive_sha256": "2e3b5293dea5c65c42411f5ddbccd15d09cf1e0a6b8751a3d9da7982475340b7",
+  "verified_archive_parts": 26,
+  "original_handoff_member": "stage3b-postseason-handoff.json",
+  "original_bytes": 19128,
+  "original_sha256": "892ac0600424814339691e5d7ed5d1258cf8f59a9411ea9d709a4d68348096b2",
+  "repair": "Escape one literal U+0013 at byte offset 569 to JSON \\u0013; decoded content unchanged. Preserve original archive and original member bytes. Authoritative ledger already preserves intended 1935–36 display text; no history mutation.",
+  "recovered_bytes": 19133,
+  "recovered_sha256": "3632fb615ed6186e84dd1b951ce03f225fe72b3419257e3021a01bdeb220a1ef",
+  "decoded_equivalence": true,
+  "postseason_ids_match": true,
+  "only_handoff_ledger_difference": "1935-36 Pacific provenance has literal U+0013 in original handoff versus en dash in accepted ledger; no core-field differences."
+}

@@ -1,0 +1,58 @@
+{
+  "kind": "FRESNO_STAGE3B_ACCEPTED_EVIDENCE_REUSE_0082",
+  "status": "IN_PROGRESS",
+  "school_key": "fresno-state",
+  "checkpoint": "0082",
+  "protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "research_parent_sha": "3b878b43daf3bfb74611ded7ba287097b02ac208",
+  "parent_checkpoint_path": "research/fresno-state-all-history-expansion/stage3a4/stage3a4-complete-0081",
+  "parent_manifest_sha256": "492dc9392011cb2c8327fe672241b5637b7b845a6300eff0c999fe0be6dede65",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "authoritative_working_ledger": "working-stage3b-ledger.csv",
+  "ledger_materialization": "reassemble.py applies exact three-row hash-bound successor to 0081",
+  "ledger_sha256": "9fa3f5c596435d60f9e9215726905d89e09b0e10763d910b7e0104c7f2bbf820",
+  "ledger_bytes": 1221297,
+  "stage3a_complete": true,
+  "stage3b_started": true,
+  "stage3b_complete": false,
+  "stage4_started": false,
+  "postseason_total": 18,
+  "ncaa_tournament": 16,
+  "other_postseason": 2,
+  "exact_venue": 1,
+  "partial_locality": 2,
+  "unresearched_site": 15,
+  "active_exact_site_residual": 17,
+  "regular_season_unchanged": 993,
+  "changed_postseason_rows": 3,
+  "original_handoff_recovery": {
+    "original_archive_sha256": "2e3b5293dea5c65c42411f5ddbccd15d09cf1e0a6b8751a3d9da7982475340b7",
+    "verified_archive_parts": 26,
+    "original_handoff_member": "stage3b-postseason-handoff.json",
+    "original_bytes": 19128,
+    "original_sha256": "892ac0600424814339691e5d7ed5d1258cf8f59a9411ea9d709a4d68348096b2",
+    "repair": "Escape one literal U+0013 at byte offset 569 to JSON \\u0013; decoded content unchanged. Preserve original archive and original member bytes. Authoritative ledger already preserves intended 1935–36 display text; no history mutation.",
+    "recovered_bytes": 19133,
+    "recovered_sha256": "3632fb615ed6186e84dd1b951ce03f225fe72b3419257e3021a01bdeb220a1ef",
+    "decoded_equivalence": true,
+    "postseason_ids_match": true,
+    "only_handoff_ledger_difference": "1935-36 Pacific provenance has literal U+0013 in original handoff versus en dash in accepted ledger; no core-field differences."
+  },
+  "authoring_members": {
+    "stage4-authoring/opponents.csv": {
+      "bytes": 97107,
+      "sha256": "57c5e6e35818c9bcf3075291c5722aca0b90927e686687e3e653047f9d2e69a0"
+    },
+    "stage4-authoring/season-coverage.json": {
+      "bytes": 1380,
+      "sha256": "b492f7ee8955ce37aa34fb5330f2ed96d67247bf9e3a392a555991aa004f9278"
+    },
+    "stage3b-postseason-handoff.json": {
+      "bytes": 19128,
+      "sha256": "892ac0600424814339691e5d7ed5d1258cf8f59a9411ea9d709a4d68348096b2",
+      "technical_exception": "Inherited U+0013 JSON defect; preserve original bytes; Stage 3B recovery required."
+    }
+  },
+  "carry_forward": "0081 HOME relationships and authoring authority preserved; venue and conference capsules must be finalized before Stage 3B completion.",
+  "next": "Continue NCAA historical regional-site evidence systematic family, prioritizing exact 1958/1960/1962-66 institutional event evidence. Preserve UNLV exact venue contradiction; no adjacent-game inference. Lower-level playoff exact building and 1936 Pacific still active. No Stage 4."
+}

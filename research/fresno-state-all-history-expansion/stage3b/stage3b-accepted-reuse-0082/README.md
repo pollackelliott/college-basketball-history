@@ -1,0 +1,3 @@
+# Fresno Stage 3B checkpoint 0082 — accepted evidence reuse
+
+Original 0071 archive and handoff verified; a single invalid JSON control character was escaped without changing decoded content. Three exact postseason rows advanced using accepted source and reciprocal evidence, including Nevada HOME North Gym, UNLV NEUTRAL Seattle and SDSU playoff Los Angeles. 17 active site obligations, including two with supported locality. The full successor ledger was generated locally and verified; `reassemble.py` recreates it from the 0081 full ledger and checks each exact row hash. 993 regular-season rows and all game types, scores, identities unchanged. Preserve original handoff and downstream authoring obligations. Stage 3B in progress.
