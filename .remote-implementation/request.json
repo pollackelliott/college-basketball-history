@@ -2,13 +2,13 @@
   "approved_plan_hash": "26ecde08581cb50f5399800e5a964c11cb33090142cd2d711cb151df92d8c95b",
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": false,
+    "owner_gate_2": true,
     "phase0": false,
     "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": true,
+    "release_gate2_approval": true,
+    "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
     "stage2_census": false,
@@ -23,25 +23,41 @@
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "Existing owner-authorized release preparation continuation; PR #775 created at exact packet head/base/body. Read-only exact-head CI/Preview verification through OWNER_GATE_2_READY only.",
-    "origin": "Serialized UTEP release preparation — exact independently verified release-readiness PR packet"
+    "authorization": "Owner explicitly responded 'Approved. Proceed' to PR #775 exact-head Preview and disclosed visual-QA limitation; authorizes scoped Gate 2 approval, exact connector merge after fresh verification, and mandatory independent Production proof. No additional historical authority.",
+    "origin": "Serialized UTEP Implementation — exact independently verified Owner Gate 2 Preview"
   },
   "expected_protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "utep-release-production-0001"
+  },
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "RELEASE_PREVIEW_VERIFY",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "owner_gate_2_approval": {
+    "approval_basis": "Explicit owner response 'Approved. Proceed' to the exact UTEP OWNER_GATE_2_READY packet for PR #775, independently verified Preview deployment 8393291908, including disclosure that a separate visual-qa.md was not present in the checkpoint.",
+    "approved": true,
+    "pr_head_sha": "ef94387d50d9ca1f3458f43ea4e4c8ed8f7d9b4c",
+    "pr_number": 775,
+    "preview_checkpoint_sha256": "1c8bc6d54b382a4fb69131db803e3dac38d4fc12df9cf8190b34a7e1dbc5117c",
+    "preview_deployment_id": 8393291908,
+    "preview_url": "https://college-basketball-history-e4kkahlmf-elliott-pollacks-projects.vercel.app",
+    "preview_verification_sha256": "4d94c19ba71dafa27a37eeaec4fbdcf170a281e04fc2a4cd6848785b91ce5dbd"
+  },
   "pr_number": 775,
-  "previous_control_state_commit": "4efa08b81f7762937fa616d256aa0741ee9f93b7",
-  "previous_control_state_sha256": "f41859662f04c21bec838bbaab53ed869376a535d13f7cfd823a81d64abdc8be",
+  "preview_deployment_id": 8393291908,
+  "preview_url": "https://college-basketball-history-e4kkahlmf-elliott-pollacks-projects.vercel.app",
+  "previous_control_state_commit": "f51acc5f1fccc405670e5623507c64c6322b9206",
+  "previous_control_state_sha256": "5801388aadaf899f7d56172ea30bc4428b11c1756ec6ec6cff8fe66ced7b5333",
   "release_manifest_sha256": "8c5a5bdb56c1f3a3eaf1c069fb1ab5ad1740c65d9587977111e839a9272415a0",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/utep/utep-release-readiness-0001/checkpoint-manifest.json",
-    "sha256": "b1ef8f7b5b3a66970ff2e2c90790273733710bc71eaf41f845563a64dc2b7ba3"
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/utep/utep-release-preview-0001/checkpoint-manifest.json",
+    "sha256": "1c8bc6d54b382a4fb69131db803e3dac38d4fc12df9cf8190b34a7e1dbc5117c"
   },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/utep/utep-release-readiness-0001/release-readiness-verification.json",
-    "sha256": "f70774c19bd0c03c1a022d3c8046fc7b7dc41a4e29869c859ab819b300f9dbdf"
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/utep/utep-release-preview-0001/release-preview-verification.json",
+    "sha256": "4d94c19ba71dafa27a37eeaec4fbdcf170a281e04fc2a4cd6848785b91ce5dbd"
   },
-  "request_id": "utep-release-preview-0001",
+  "request_id": "utep-release-gate2-0001",
   "schema_version": 1,
   "school_key": "utep",
   "target_branch": "data/utep-onboarding",
