@@ -1,0 +1,3 @@
+# Fresno Stage 3A-3 complete — checkpoint 0080
+
+Historical neutral population of one: 1966–67 University of Albuquerque, W 91–78, Las Vegas Holiday Classic, Las Vegas NV. Official institutional footnote supports event/locality, not exact building. Terminal nonblocking historical building debt; no further building search authorized. Modern tiers empty; no active neutral residual. One-row exact delta applied and successor ledger SHA-256 verified locally. Reconstruct from repository checkout with `python reassemble.py` in this directory; immutable predecessor member inventory preserved. No Stage 3A-4 work yet.
