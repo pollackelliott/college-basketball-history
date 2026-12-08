@@ -1,0 +1,230 @@
+{
+  "branch": "remote-stage2-census/utep-0dc521ce58f3",
+  "capability_census": {
+    "path": ".onboarding/utep/implementation-stage2-capability-census.json",
+    "status": "PASS",
+    "topology_group_count": 3
+  },
+  "head_sha": "0dc521ce58f3feae2d8e6b373e70dbebc33f4214",
+  "integration_base_sha": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "integration_semantic_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "next_action": "Present the single consolidated Owner Gate 1 reconciliation packet. Do not fill, seal, or apply the real owner review until explicit approval.",
+  "origin_main_sha_at_integration_freeze": "d0cee0eae1619ac97c592d87822b3c47d458a7a9",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 108,
+    "confident_collision_groups": 1,
+    "confident_collision_source_rows": 2,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 5,
+      "conditional_discrepancy": 108,
+      "discrepancy": 106,
+      "identity": 23,
+      "publication": 1
+    },
+    "decision_count": 244,
+    "decision_universe_sha256": "5282616ed58c958af1ecfee0202f273824b0b3e4ae66173002ab56928b505de0",
+    "discrepancies_to_add": 106,
+    "existing_game_matches": 1138,
+    "identity_cardinality_constraints": 24,
+    "new_canonical_games": 1515,
+    "plan_path": ".onboarding/utep/plan.json",
+    "review_path": ".onboarding/utep/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "APPLY_ACCOMPLISHMENT_PATCH": 1,
+      "APPLY_CANONICAL_PATCH": 5,
+      "ENABLE_PUBLIC_PAGE": 1,
+      "FORCE_NEW": 5,
+      "KEEP_CANONICAL": 33,
+      "LEAVE_UNRESOLVED": 55,
+      "MATCH_CANONICAL:CBBG-0097238": 1,
+      "MATCH_CANONICAL:CBBG-0097618": 1,
+      "MATCH_CANONICAL:CBBG-0097639": 1,
+      "MATCH_CANONICAL:CBBG-0109304": 1,
+      "MATCH_CANONICAL:CBBG-0109554": 1,
+      "MATCH_CANONICAL:CBBG-0109661": 1,
+      "MATCH_CANONICAL:CBBG-0111380": 1,
+      "MATCH_CANONICAL:CBBG-0179747": 1,
+      "MATCH_CANONICAL:CBBG-0209379": 1,
+      "MATCH_CANONICAL:CBBG-0209477": 1,
+      "MATCH_CANONICAL:CBBG-0209479": 1,
+      "MATCH_CANONICAL:CBBG-0209580": 1,
+      "MATCH_CANONICAL:CBBG-0209597": 1,
+      "MATCH_CANONICAL:CBBG-0222911": 1,
+      "MATCH_CANONICAL:CBBG-0222940": 1,
+      "MATCH_CANONICAL:CBBG-0222958": 1,
+      "MATCH_CANONICAL:CBBG-0222961": 1,
+      "MATCH_CANONICAL:CBBG-0222991": 1,
+      "NOT_APPLICABLE": 81,
+      "USE_SOURCE": 45
+    },
+    "approved_plan_hash_preview": "99322f5ed185fc45cca266a6bd10421095e2482513b6fbdcbfdc46b1ef51fece",
+    "changed_path_count": 99
+  },
+  "recommendation_map": {
+    "action_counts": {
+      "APPLY_ACCOMPLISHMENT_PATCH": 1,
+      "APPLY_CANONICAL_PATCH": 5,
+      "ENABLE_PUBLIC_PAGE": 1,
+      "FORCE_NEW": 5,
+      "KEEP_CANONICAL": 33,
+      "LEAVE_UNRESOLVED": 55,
+      "MATCH_CANONICAL:CBBG-0097238": 1,
+      "MATCH_CANONICAL:CBBG-0097618": 1,
+      "MATCH_CANONICAL:CBBG-0097639": 1,
+      "MATCH_CANONICAL:CBBG-0109304": 1,
+      "MATCH_CANONICAL:CBBG-0109554": 1,
+      "MATCH_CANONICAL:CBBG-0109661": 1,
+      "MATCH_CANONICAL:CBBG-0111380": 1,
+      "MATCH_CANONICAL:CBBG-0179747": 1,
+      "MATCH_CANONICAL:CBBG-0209379": 1,
+      "MATCH_CANONICAL:CBBG-0209477": 1,
+      "MATCH_CANONICAL:CBBG-0209479": 1,
+      "MATCH_CANONICAL:CBBG-0209580": 1,
+      "MATCH_CANONICAL:CBBG-0209597": 1,
+      "MATCH_CANONICAL:CBBG-0222911": 1,
+      "MATCH_CANONICAL:CBBG-0222940": 1,
+      "MATCH_CANONICAL:CBBG-0222958": 1,
+      "MATCH_CANONICAL:CBBG-0222961": 1,
+      "MATCH_CANONICAL:CBBG-0222991": 1,
+      "NOT_APPLICABLE": 81,
+      "USE_SOURCE": 45
+    },
+    "approved_plan_hash_preview": "99322f5ed185fc45cca266a6bd10421095e2482513b6fbdcbfdc46b1ef51fece",
+    "decision_count": 244,
+    "path": "/tmp/remote-stage2-proposal-map-46b7wz4f/recommendation-map.json",
+    "sha256": "ac4930b1e4fbe4b67b96eccc346bfa2ede122aa3201c5936bd1729e4fc1ac560"
+  },
+  "research_base_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "schema_version": 1,
+  "school_key": "utep",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 91,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_location": 3,
+      "neutral_missing_venue": 50,
+      "postseason_missing_venue": 4,
+      "public_gap_rows": 331,
+      "reciprocal_only_unknown_site_provenance": 1,
+      "reciprocal_only_unresolved_home_venue": 3,
+      "reciprocal_research_accounted_gap": 2,
+      "reciprocal_unpropagated": 0,
+      "reconciled_unknown_site_unresolved_home_venue": 2,
+      "reconciled_unresolved_home_venue": 4,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 91,
+      "researched_unresolved_home_venue_rows": 91,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2687,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 190
+    },
+    "errors": [],
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0089670",
+        "CBBG-0097180",
+        "CBBG-0097181",
+        "CBBG-0097534",
+        "CBBG-0097561",
+        "CBBG-0097577",
+        "CBBG-0097606",
+        "CBBG-0097639",
+        "CBBG-0109688",
+        "CBBG-0109689",
+        "CBBG-0109764",
+        "CBBG-0109776"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0014079",
+        "CBBG-0022306",
+        "CBBG-0044730"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0007032",
+        "CBBG-0010088",
+        "CBBG-0012660",
+        "CBBG-0014079",
+        "CBBG-0022306",
+        "CBBG-0036449",
+        "CBBG-0044730",
+        "CBBG-0049556",
+        "CBBG-0049614",
+        "CBBG-0066494",
+        "CBBG-0079341",
+        "CBBG-0079528"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0097449",
+        "CBBG-0097518",
+        "CBBG-0224054",
+        "CBBG-0224055"
+      ],
+      "reciprocal_only_unknown_site_provenance": [
+        "CBBG-0209405"
+      ],
+      "reciprocal_only_unresolved_home_venue": [
+        "CBBG-0097180",
+        "CBBG-0097181",
+        "CBBG-0222810"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0209405",
+        "CBBG-0223153"
+      ],
+      "reconciled_unknown_site_unresolved_home_venue": [
+        "CBBG-0109810",
+        "CBBG-0223028"
+      ],
+      "reconciled_unresolved_home_venue": [
+        "CBBG-0222764",
+        "CBBG-0222961",
+        "CBBG-0222962",
+        "CBBG-0223003"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0089670",
+        "CBBG-0097180",
+        "CBBG-0097181",
+        "CBBG-0097534",
+        "CBBG-0097561",
+        "CBBG-0097577",
+        "CBBG-0097606",
+        "CBBG-0097639",
+        "CBBG-0109688",
+        "CBBG-0109689",
+        "CBBG-0109764",
+        "CBBG-0109776"
+      ],
+      "unknown_site_type": [
+        "CBBG-0209405",
+        "CBBG-0209464",
+        "CBBG-0209465",
+        "CBBG-0223864",
+        "CBBG-0223865",
+        "CBBG-0223866",
+        "CBBG-0223867",
+        "CBBG-0223868",
+        "CBBG-0223869",
+        "CBBG-0223870",
+        "CBBG-0223871",
+        "CBBG-0223872"
+      ]
+    },
+    "path": ".onboarding/utep/last-rehearsal-site-gate.json",
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "OWNER_GATE_1_READY"
+}
