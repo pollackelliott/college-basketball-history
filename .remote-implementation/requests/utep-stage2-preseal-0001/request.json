@@ -1,0 +1,59 @@
+{
+  "approved_plan_hash_preview": "99322f5ed185fc45cca266a6bd10421095e2482513b6fbdcbfdc46b1ef51fece",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": true,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from utep-stage2-gate1-fill-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_id_set_sha256": "516d5c604b980f0d2e624878119af4adb7e98d7072b39915db90e5af21aa2492",
+  "decision_universe_sha256": "5282616ed58c958af1ecfee0202f273824b0b3e4ae66173002ab56928b505de0",
+  "expected_protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "filled_review_sha256": "31a5f981517c355fa13b68b27aece90834c3f0a5213f217128b96caa07579e0e",
+  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PRESEAL_REHEARSAL",
+  "phase_continuation": {
+    "apply_request_id": "utep-stage2-apply-0001",
+    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
+    "preseal_request_id": "utep-stage2-preseal-0001",
+    "seal_request_id": "utep-stage2-seal-0001"
+  },
+  "previous_control_state_commit": "8746f61c3c3c4075951db37cf0e283c0f8203719",
+  "previous_control_state_sha256": "cd4c2f8b6c01514df1a4355a9e827bd4b1dbb9998da54cf87bf6ea937662d781",
+  "recommendation_map_sha256": "ac4930b1e4fbe4b67b96eccc346bfa2ede122aa3201c5936bd1729e4fc1ac560",
+  "request_id": "utep-stage2-preseal-0001",
+  "schema_version": 1,
+  "school_key": "utep",
+  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "stage2_gate1_fill_checkpoint": {
+    "path": ".remote-implementation/checkpoints/utep/utep-stage2-gate1-fill-0001/checkpoint-manifest.json",
+    "sha256": "93348e03e527d562e5779603be6221298029b67b90bcac61337a51272a154797"
+  },
+  "stage2_gate1_fill_verification": {
+    "path": ".remote-implementation/verifications/utep/utep-stage2-gate1-fill-0001/stage2-gate1-fill-verification.json",
+    "sha256": "a80b52ddd444c35c18799e7c3ed81a1c508fe86fe2db39a02c4dd3dd004821dc"
+  },
+  "target_branch": "data/utep-onboarding",
+  "target_sha": "0dc521ce58f3feae2d8e6b373e70dbebc33f4214"
+}
