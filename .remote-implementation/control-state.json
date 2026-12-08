@@ -946,18 +946,19 @@
     "new-mexico-utep-locality-release-readiness-0001",
     "new-mexico-utep-locality-preview-0001",
     "new-mexico-utep-locality-gate2-0001",
-    "new-mexico-utep-locality-production-0001"
+    "new-mexico-utep-locality-production-0001",
+    "utep-stage2-refresh-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:48133258650:1",
+  "active_operation": "STAGE2_CURRENT_MAIN_REFRESH",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "utep-stage2-refresh-0001",
+  "active_request_sha256": "5bbe8a172dbb617c5bdbae8ac0de3db02a150ad567004560686e3a9e84abd594",
+  "active_school_key": "utep",
+  "active_target_branch": "data/utep-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1887,8 +1888,11 @@
     "request_id": "new-mexico-utep-locality-production-0001",
     "school_key": "new-mexico"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "48133258650",
+  "lock_acquisition_request_commit": "53de60bff01396b5e799ee1e4611955c1f6c3e2e",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
