@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE3A2_CHECKPOINT_0075_HASH_BOUND_MEMBER_OVERLAY",
+  "status": "IN_PROGRESS",
+  "stage": "STAGE_3A_2",
+  "protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "research_parent_sha": "55c6b7a3eb40da47f43af053b9739bd550377938",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "parent_checkpoint_path": "research/fresno-state-all-history-expansion/stage3a2/stage3a2-inaugural-venue-convergence-0074",
+  "parent_archive_sha256": "2e3b5293dea5c65c42411f5ddbccd15d09cf1e0a6b8751a3d9da7982475340b7",
+  "parent_ledger_sha256": "5816d4872056a55581e80b259e32cdbc7ed1b69c3a81d368f00d070dc0888dd3",
+  "parent_queue_sha256": "6be0312d7eea229a35ce9d270420fc0f3d68be569ee7b0f4845d5ebf93e53068",
+  "authoritative_working_ledger": "working-stage3a-ledger.csv",
+  "ledger_sha256": "2d527b36f9d4f48da26fb0bedf8da0c460ac5cb000ed1bef18e995c22bede045",
+  "home_residual_queue_sha256": "afb0920a11de48b07d1e35e6c72bb6258f3f959aae13cde5222488c44e9cd190",
+  "members": {
+    "working-stage3a-ledger.csv": {
+      "bytes": 1019621,
+      "sha256": "2d527b36f9d4f48da26fb0bedf8da0c460ac5cb000ed1bef18e995c22bede045",
+      "packed_bytes": 54561,
+      "packed_sha256": "0953ecbc3e9df86cff0eea8e3e10275b139da07088290f141545506bfba5c759",
+      "encoding": "raw-deflate-base64-parts",
+      "parts": [
+        {
+          "filename": "members/working-stage3a-ledger.csv/part-00.b64",
+          "bytes": 10800,
+          "sha256": "5aaa7cc1850295ad5031c55b89cfde16f7aca602630c5384f4593dc6d1bf6ba8"
+        },
+        {
+          "filename": "members/working-stage3a-ledger.csv/part-01.b64",
+          "bytes": 10800,
+          "sha256": "b665216eea87ec2cd2e94670cf69a5836d9657b38f477d3bf06b32c7112e010e"
+        },
+        {
+          "filename": "members/working-stage3a-ledger.csv/part-02.b64",
+          "bytes": 10800,
+          "sha256": "b3a7142dc04f5305b1cb613b931b10f0c53dd25b4a869a1f0bd1c2fe0277c693"
+        },
+        {
+          "filename": "members/working-stage3a-ledger.csv/part-03.b64",
+          "bytes": 10800,
+          "sha256": "62bcf65f935827b2d9d54482e8763bd5de96fd93b4b0f28c84ada3b7558e8490"
+        },
+        {
+          "filename": "members/working-stage3a-ledger.csv/part-04.b64",
+          "bytes": 10800,
+          "sha256": "d9bbd749e09a1ffc3f0fb0affe9de902c85a880cd0f793ef08378e186b8f6b1b"
+        },
+        {
+          "filename": "members/working-stage3a-ledger.csv/part-05.b64",
+          "bytes": 561,
+          "sha256": "f952a36d5b0abce93a8a8d7c8c46e3d345af55608257014c7640dac18c2eefc7"
+        }
+      ]
+    },
+    "exact-home-venue-residual-queue.csv": {
+      "bytes": 433949,
+      "sha256": "afb0920a11de48b07d1e35e6c72bb6258f3f959aae13cde5222488c44e9cd190",
+      "packed_bytes": 15268,
+      "packed_sha256": "2dce6785046ceef041f67cee6595fc629ccc21e4cab57d2343cab77be2035d6b",
+      "encoding": "raw-deflate-base64-parts",
+      "parts": [
+        {
+          "filename": "members/exact-home-venue-residual-queue.csv/part-00.b64",
+          "bytes": 10800,
+          "sha256": "e953fe5dd6e8180067bf4798e4e7df198eb7a966af3efabe4ccacc71f6999866"
+        },
+        {
+          "filename": "members/exact-home-venue-residual-queue.csv/part-01.b64",
+          "bytes": 4468,
+          "sha256": "8d8a2b056311009d1a90c412ab27edb9ee941b024b2a6b6edd9a113710e0ac82"
+        }
+      ]
+    },
+    "stage3a2-status.json": {
+      "bytes": 2893,
+      "sha256": "ba8509bbc4261b8141569bb399bb44b00b79a9539118a216f90400df5c36ff26",
+      "packed_bytes": 1841,
+      "packed_sha256": "4b26d43997ef14cc3eaf4882c04f64138f9663ecacb3149aee01f638546bb39e",
+      "encoding": "raw-deflate-base64-parts",
+      "parts": [
+        {
+          "filename": "members/stage3a2-status.json/part-00.b64",
+          "bytes": 1841,
+          "sha256": "4b26d43997ef14cc3eaf4882c04f64138f9663ecacb3149aee01f638546bb39e"
+        }
+      ]
+    },
+    "home-venue-relationship-candidates-0073.json": {
+      "bytes": 5145,
+      "sha256": "e41bffe1341a3c5c2a672599c940601d0044059f5c179a04247cb32fa278ed66",
+      "packed_bytes": 2339,
+      "packed_sha256": "067a1661b04f59cbc51282a40a723c67606fb2d21888481b45a3a3b583a29a47",
+      "encoding": "raw-deflate-base64-parts",
+      "parts": [
+        {
+          "filename": "members/home-venue-relationship-candidates-0073.json/part-00.b64",
+          "bytes": 2339,
+          "sha256": "067a1661b04f59cbc51282a40a723c67606fb2d21888481b45a3a3b583a29a47"
+        }
+      ]
+    },
+    "ancient-predecessor-convergence-0075.json": {
+      "bytes": 127262,
+      "sha256": "082b0f61b652b9229d71e061f7060e780ac3e146a89c76921bef4d0f212095ec",
+      "packed_bytes": 46521,
+      "packed_sha256": "5015c93af9fa27bd5f3ef24c375d1fca5278dfff3d657b0cd2f3844768c674e3",
+      "encoding": "raw-deflate-base64-parts",
+      "parts": [
+        {
+          "filename": "members/ancient-predecessor-convergence-0075.json/part-00.b64",
+          "bytes": 10800,
+          "sha256": "5cbaba04798932aff62136403aae7943db215dd8f213c2f4c181c61bad1dcaa1"
+        },
+        {
+          "filename": "members/ancient-predecessor-convergence-0075.json/part-01.b64",
+          "bytes": 10800,
+          "sha256": "6ef29abc246c999299986151ec738ffed5014a008142b85e8a577d134c49754a"
+        },
+        {
+          "filename": "members/ancient-predecessor-convergence-0075.json/part-02.b64",
+          "bytes": 10800,
+          "sha256": "54c99eac52dda80e87ac7e39c5a5477f27c752f4846e4d513340e0740d7ee864"
+        },
+        {
+          "filename": "members/ancient-predecessor-convergence-0075.json/part-03.b64",
+          "bytes": 10800,
+          "sha256": "28b97ef29825314747014a61f5ad49e6fb8993afe0d771f9e6eccef2db5a75b8"
+        },
+        {
+          "filename": "members/ancient-predecessor-convergence-0075.json/part-04.b64",
+          "bytes": 3321,
+          "sha256": "fc3957a759b8293297e2641851a3234c289e6325360c50a8be119ca5062e7f29"
+        }
+      ]
+    }
+  },
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 949,
+    "new_regular_accepted": 0,
+    "cumulative_accepted": 949,
+    "home": 521,
+    "opponent_home": 427,
+    "neutral": 1,
+    "unknown": 44,
+    "new_postseason_site_classifications": 0,
+    "terminal_researched_unresolved": 44,
+    "active_han_residual": 0,
+    "home_venue_exact": 210,
+    "home_locality_supported": 521,
+    "home_venue_active_residual": 146,
+    "home_venue_terminal_unresolved": 165,
+    "home_venue_registered": 209,
+    "home_venue_research_local": 1
+  },
+  "home_arena_requirement": "Owner/Control Center directive 2026-12-01: complete principal institutional HOME facility chronology including predecessor(s) and inherited Selland Arena and Save Mart Center; preserve inherited authority; distinguish occasional HOME sites and temporary relocations; identify venue relationship representations necessary for Home Arena History and carry through supplemental authoring/Freeze. No main or inherited published-record mutation. Stage 3A-2 in progress.",
+  "stage3a1_complete": true,
+  "stage3a2_started": true,
+  "stage3a2_complete": false,
+  "stage3a3_started": false,
+  "parent_manifest_sha256": "c23d25b763212bd17de2869d41f773bb5832d6930e531396a7b50cc591e0fdf7",
+  "base_archive_checkpoint": "0071",
+  "base_archive_sha256": "2e3b5293dea5c65c42411f5ddbccd15d09cf1e0a6b8751a3d9da7982475340b7"
+}

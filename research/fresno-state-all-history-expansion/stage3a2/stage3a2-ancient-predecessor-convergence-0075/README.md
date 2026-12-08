@@ -1,0 +1,3 @@
+# Fresno State — Stage 3A-2 checkpoint 0075
+
+Complete replacement working ledger and exact missing-building queue, hash-bound to 0074. 163 ordinary ancient HOME rows 1922-23 through 1939-40 terminal RESEARCHED_UNRESOLVED_HOME_VENUE under population-level authority; 0 potential special markers excluded. 1939 contemporary campus history distinguishes women's gymnasium and fieldhouse from planned men's gymnasium; exact competitive building remains unsupported. No new physical venue or principal era fabricated. 210 exact venues, 165 terminal building blanks, 146 active, all 521 HOME localities. Earlier archive-access limitations preserved; no claim all holdings exhausted. No H/A/N, date, score, inclusion or main mutation. No Stage 3A-3.
