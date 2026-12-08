@@ -1,0 +1,101 @@
+{
+  "kind": "FRESNO_STAGE3B_DURABILITY_PREFLIGHT_BLOCKED_0086",
+  "checkpoint": "0086",
+  "school_key": "fresno-state",
+  "stage": "STAGE_3B",
+  "status": "STAGE3B_DURABILITY_PREFLIGHT_BLOCKED",
+  "research_parent_sha": "1255e5ef2fc0f6d33abe507116e8ab017f1ca7f5",
+  "protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "historical_parent_ledger_sha256": "d9ba1b880e28143241dd8bcb0d8426011e25f0771532179ed8cbc988fab659a7",
+  "authoritative_working_ledger": {
+    "path": "working-stage3b-ledger.csv",
+    "sha256": "b5d98d113c9cae6e41ff6e003d0dd7f288fc32756b3e3a106735ff53d4612bee"
+  },
+  "stage3b_historical_research_complete": true,
+  "stage3b_complete": false,
+  "stage4_started": false,
+  "stage4_preflight_ready": false,
+  "stage4_preflight_status": "STAGE4_AUTHORING_INPUT_INVALID",
+  "stage4_preflight_blocker": "Permanent _aggregate_coverage_payload requires coverage entries classified EARLY_HISTORY_AGGREGATE_RECONCILED_GAP; exact Fresno terminal_source_accounting_uncertainties sidecar is a different accepted authority explicitly required byte-for-byte by controlling authoring contract. Do not manufacture a definite missing-game count or reinterpret it.",
+  "stage4_preflight_defect_count": 1,
+  "stage4_preflight_defect_counts": {
+    "AGGREGATE_COVERAGE_INVALID_STRUCTURE": 1
+  },
+  "candidate": {
+    "sha256": "596b1ebd8f204c6b01e49ff8bcd61cadda9421a2e29d34ca894efb8de1412e05",
+    "bytes": 89737,
+    "manifest_sha256": "f1b505a3a0df7edc6f309ebc3ce2c31c07b9b7cbae4c02d072ed622d335355d5",
+    "members": {
+      "stage3a4-opponent-home-outside-responsibility.json": {
+        "bytes": 114611,
+        "sha256": "0cde2253c5bfaa592fa5e6800e0db97eb12f3fc599150a4a3e62d88c914e1fe2"
+      },
+      "stage3b-status.json": {
+        "bytes": 1069,
+        "sha256": "c2890f63bc801993fd8c63a0665fa7683100587637fc12f213e3ebbb97a1c72e"
+      },
+      "stage4-authoring/conferences.csv": {
+        "bytes": 1285,
+        "sha256": "f8281a5553fb872372fc673e1af9c451325c7e630f2c1f92825d56391d288c38"
+      },
+      "stage4-authoring/home-chronology-accounting.json": {
+        "bytes": 2990,
+        "sha256": "6e0b0866757f0282b7d6db10e9c735150790dd368943831edd39de59ee66033f"
+      },
+      "stage4-authoring/opponents.csv": {
+        "bytes": 97107,
+        "sha256": "57c5e6e35818c9bcf3075291c5722aca0b90927e686687e3e653047f9d2e69a0"
+      },
+      "stage4-authoring/season-coverage.json": {
+        "bytes": 1380,
+        "sha256": "b492f7ee8955ce37aa34fb5330f2ed96d67247bf9e3a392a555991aa004f9278"
+      },
+      "stage4-authoring/venues.csv": {
+        "bytes": 12589,
+        "sha256": "ecde95bb62f54d06e637004559143a00ebb7ff5d49ec08038a3b8493233eccb9"
+      },
+      "working-stage3b-ledger.csv": {
+        "bytes": 1248803,
+        "sha256": "b5d98d113c9cae6e41ff6e003d0dd7f288fc32756b3e3a106735ff53d4612bee"
+      }
+    },
+    "preflight_report_sha256": "682def4b60d767d3c7648c9fb0c326c733210a959a00d1fecb25473f6c1366dd",
+    "preflight_report_bytes": 4199
+  },
+  "portable_tool": {
+    "run_id": 48130129837,
+    "artifact_id": 16199775625,
+    "sha256": "42ad70bb19dd44c8fc9f97b1a204f5656a5334a27503c18b49360d042aa32c8c",
+    "verified_file_count": 152
+  },
+  "initial_local_attempts": [
+    {
+      "failure": "DESCRIPTIVE_ROOT_LEDGER_POINTER_REQUIRES_OBJECT",
+      "corrected": true
+    },
+    {
+      "failure": "SOURCE_LABEL_OPPONENT_MAPPING_MISSING",
+      "count": 1011,
+      "correction": "Add source_opponent_label alias identical to opponent_literal; all exact literal/key pairs match inherited Stage 2 authority, original columns and rows equal; zero historical edits"
+    },
+    {
+      "failure": "AGGREGATE_COVERAGE_INVALID_STRUCTURE",
+      "count": 1,
+      "corrected": false
+    }
+  ],
+  "preflight_validated": {
+    "projected_rows": 1011,
+    "opponent_rows": 222,
+    "venue_rows": 9,
+    "conference_rows": 4,
+    "principal_relationships": 3,
+    "principal_chronology_accounting": "MECHANICALLY_READY",
+    "opponent_home_accounting_rows": 428,
+    "opponent_home_reconciled": true,
+    "missing_authoring_files": 0
+  },
+  "coverage_declaration_caveat": "Candidate cutoff values refer only to the explicit supplemental excerpt (1921-22 through 1969-70); verify full primary guide cutoff and distinguish inherited baseline before formal completion. No source-title inference.",
+  "next": "Bounded same-family permanent compatibility repair for exact Fresno 1965–66 terminal source-accounting authority, with exact sidecar hash preservation, regression tests and exact target candidate rehearsal. Coordinate normal exact-head tooling PR with serialized Implementation; rerun unchanged-after-merge preflight. No Stage 4."
+}
