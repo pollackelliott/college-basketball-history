@@ -1,0 +1,169 @@
+{
+  "checkpoint": "0073",
+  "stage": "STAGE_3A_2",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "research_parent_sha": "f553c433103987894bc4203dd8e34919852e77eb",
+  "parent_ledger_sha256": "695447e49f362e6ebbe250d6a14e72e63249316aba3fa5d16ab2adcd84bbf069",
+  "parent_queue_sha256": "590260e93a89acd1ce875e2da562e13a224b222cd4614fab00b5993416a541b2",
+  "ledger_sha256": "fb572d11cd0aae01d9273e1c4e33b8c3642a6d58948a6a9b970ba64b6a409dbb",
+  "queue_sha256": "75614351c29f99677d96b3527dded1a8ae2422ce036ddfa4cdd97962cc349b5f",
+  "census": {
+    "games": 1011,
+    "regular_season": 993,
+    "postseason": 18,
+    "postseason_unchanged": 18,
+    "postseason_reclassified": 0,
+    "previous_accepted": 949,
+    "new_regular_accepted": 0,
+    "cumulative_accepted": 949,
+    "home": 521,
+    "opponent_home": 427,
+    "neutral": 1,
+    "unknown": 44,
+    "new_postseason_site_classifications": 0,
+    "terminal_researched_unresolved": 44,
+    "active_han_residual": 0,
+    "home_venue_exact": 210,
+    "home_locality_supported": 521,
+    "home_venue_active_residual": 311,
+    "home_venue_terminal_unresolved": 0,
+    "home_venue_registered": 209,
+    "home_venue_research_local": 1
+  },
+  "accepted": [
+    {
+      "id": "FRESNO-EXP-CAND-1952-53-012",
+      "venue_key": "roosevelt-high-school-gymnasium-fresno",
+      "venue_id": "",
+      "curated_venue_name": "Roosevelt High School Gymnasium",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Santa Clara official record book PDF p36 image inspected: Jan 3 1953 A Fresno (Roosevelt HS) W74-67. Fresno HOME preserved. Municipal historic resources survey PDF p102 image identifies 1941 gymnasium, distinct from 1953 auditorium, confirmed by local register and 1953 school yearbook. Exact occasional HOME site only; physical identity research-local, no invented global ID or principal era. https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/santaclara.sidearmsports.com/documents/2023/11/28/23-24-mbb_record_book_Niall_Updated.pdf#page=36; https://www.fresno.gov/wp-content/uploads/2023/03/HistoricPresMidCenturyFeb122009.pdf#page=102; https://historicfresno.org/lrhr/230d.htm; https://www.e-yearbook.com/yearbooks/Roosevelt_High_School_Nautilus_Yearbook/1953/Page_5.html; https://resources.finalsite.net/images/v1727124895/fresnouorg/zawosu1pqplce4t9smn2/Roosevelt-High-School.pdf#page=1; https://www.fresnobee.com/news/local/education-lab/article312919552.html",
+      "home_venue_evidence_class": "EXACT_OCCASIONAL_HOME_RESEARCH_LOCAL_VENUE"
+    },
+    {
+      "id": "FRESNO-EXP-CAND-1952-53-029",
+      "venue_key": "fresno-state-north-gym",
+      "venue_id": "VEN-001171",
+      "curated_venue_name": "Fresno State North Gym",
+      "site_research_status": "RESEARCHED_RESOLVED",
+      "site_research_basis": "Fresno official 2016 media guide p45 series exact 3/2/53 SDSU L79-82 H; after Jan 16 1953 North Gym opener. 2023-24 record book p8 image confirms era. No date authored. Earlier PDF screenshot failed; extracted official table inspected. https://gobulldogs.com/documents/download/2016/6/9/bballmediaguide.pdf#page=45; https://gobulldogs.com/news/2000/7/12/the_north_gymnasium; https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9",
+      "home_venue_evidence_class": "NORTH_GYM_DATED_TARGET_SERIES_DEFAULT"
+    }
+  ],
+  "occasionally_used_home_facility": {
+    "venue_key": "roosevelt-high-school-gymnasium-fresno",
+    "venue_id": "",
+    "venue_name": "Roosevelt High School Gymnasium",
+    "city": "Fresno",
+    "state": "CA",
+    "country": "USA",
+    "address": "4250 E. Tulare Street, Fresno, CA",
+    "venue_type": "gymnasium",
+    "known_opened": "1941",
+    "venue_date_precision": "year",
+    "relationship_type": "occasional_home_exact_game",
+    "relationship_start": "1953-01-03",
+    "relationship_end": "1953-01-03",
+    "relationship_date_precision": "exact_game",
+    "assigned_expansion_rows": 1,
+    "authority": "RESEARCH_LOCAL_PHYSICAL_IDENTITY_PENDING_GLOBAL_REGISTRY_RECONCILIATION",
+    "source_basis": [
+      "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/santaclara.sidearmsports.com/documents/2023/11/28/23-24-mbb_record_book_Niall_Updated.pdf#page=36",
+      "https://www.fresno.gov/wp-content/uploads/2023/03/HistoricPresMidCenturyFeb122009.pdf#page=102",
+      "https://historicfresno.org/lrhr/230d.htm",
+      "https://www.e-yearbook.com/yearbooks/Roosevelt_High_School_Nautilus_Yearbook/1953/Page_5.html",
+      "https://resources.finalsite.net/images/v1727124895/fresnouorg/zawosu1pqplce4t9smn2/Roosevelt-High-School.pdf#page=1",
+      "https://www.fresnobee.com/news/local/education-lab/article312919552.html"
+    ],
+    "site_rule": "Only FRESNO-EXP-CAND-1952-53-012; no era-wide inference; no global venue ID fabricated. Santa Clara literal Roosevelt HS identifies the site, municipal survey and local register identify the existing 1941 gymnasium, 1953 yearbook describes gym and school address, 2025 report confirms one existing gym with second proposed. City survey screenshot resolves misleading search extraction: 1953 refers to separate auditorium. District's 1928 PE facilities do not establish an alternate competitive gym. Carry exact relationship and research-local registration into authoring/Freeze; registration deferred to normal Implementation."
+  },
+  "project_reciprocal_scan": {
+    "scope": "All nine opponent program directories overlapping exact 0072 residual population (95 rows by opponent key, not necessarily matched reciprocal games); current protected main only changed New Mexico correction since prior scan.",
+    "opponents": {
+      "uc-davis": {
+        "residuals": 32,
+        "early_matches_in_source_file": 44,
+        "all_pre1970_matches": 48,
+        "blob": "43d7672a23f93c2206c1c9af7613b576b49aa4dd",
+        "result": "Known venue rows are Davis HOME only (Old Recreation Hall/Hickey Gym); no agreeing Fresno HOME building."
+      },
+      "san-jose-state": {
+        "residuals": 25,
+        "prior_checkpoint": "0071",
+        "result": "Previously scanned exact reciprocal matches; no Fresno building."
+      },
+      "oregon-state": {
+        "residuals": 3,
+        "all_pre1970_matches": 3,
+        "blob": "3dfe26978fc3d0f93490bb4acb77414810bd3032",
+        "result": "No curated/source venue."
+      },
+      "nevada": {
+        "residuals": 18,
+        "prior_checkpoint": "0071",
+        "result": "One known North Gym assignment is 1965-66 postseason, deferred; no eligible predecessor venue."
+      },
+      "stanford": {
+        "residuals": 1,
+        "prior_checkpoint": "0071",
+        "result": "No eligible Fresno building."
+      },
+      "california": {
+        "residuals": 1,
+        "all_pre1970_matches": 1,
+        "blob": "23c9f1d13b6c3f4211aa3bf687ca51856f75eb5f",
+        "result": "No curated/source venue."
+      },
+      "san-diego-state": {
+        "residuals": 12,
+        "all_pre1970_matches": 0,
+        "blob": "36f3357bf62d1a4765fc417407492cb4cbb3d6dc",
+        "result": "Published source population has no matches under normalized key in pre-1970 period. Not a claim other archival sources do not exist."
+      },
+      "new-mexico": {
+        "residuals": 2,
+        "all_pre1970_matches": 2,
+        "blob": "b70e9b9095d45c0289ba3d55bd00b1165569ecd4",
+        "result": "No curated/source venue."
+      },
+      "arizona-state": {
+        "residuals": 1,
+        "prior_checkpoint": "0071",
+        "result": "No eligible Fresno building."
+      }
+    },
+    "no_agreeing_additional_venue": true,
+    "coverage_limit": "This is the published project reciprocal source-games scan, not all external archives, and not a canonical re-adjudication. Prior scans inherited unchanged where main comparison confirms no corresponding source-file change."
+  },
+  "source_paths": {
+    "scu": "https://dbukjj6eu5tsf.cloudfront.net/sidearm.sites/santaclara.sidearmsports.com/documents/2023/11/28/23-24-mbb_record_book_Niall_Updated.pdf#page=36",
+    "city": "https://www.fresno.gov/wp-content/uploads/2023/03/HistoricPresMidCenturyFeb122009.pdf#page=102",
+    "register": "https://historicfresno.org/lrhr/230d.htm",
+    "district": "https://resources.finalsite.net/images/v1727124895/fresnouorg/zawosu1pqplce4t9smn2/Roosevelt-High-School.pdf#page=1",
+    "yearbook": "https://www.e-yearbook.com/yearbooks/Roosevelt_High_School_Nautilus_Yearbook/1953/Page_5.html",
+    "secondGym": "https://www.fresnobee.com/news/local/education-lab/article312919552.html",
+    "sdsu": "https://gobulldogs.com/documents/download/2016/6/9/bballmediaguide.pdf#page=45",
+    "north": "https://gobulldogs.com/news/2000/7/12/the_north_gymnasium",
+    "record": "https://gobulldogs.com/documents/download/2024/3/26/2023-24_MBB_Record_Book.pdf#page=9",
+    "oldYearbook": "https://www.cagenweb.org/fresno/misc_the_collegian_1922_fresno_state.pdf#page=66",
+    "archive": "https://www.e-yearbook.com/yearbooks/Fresno_State_College_Campus_Yearbook/1938/Page_106.html",
+    "registry": "https://github.com/pollackelliott/college-basketball-history/blob/d8a9511cfb7b466a849f58f997a77b1b35fd1244/data/reference/venues.csv"
+  },
+  "source_observations": {
+    "predecessor": "Targeted old-campus and contemporary gym/auditorium searches produced no principal predecessor span. 1922 yearbook shows outdoor court and mentions gym; 1953 official North Gym history calls it first gymnasium. Newly identified Roosevelt High School game demonstrates off-campus hosting before North Gym but cannot be generalized. E-yearbook provides accessible partial OCR pages for 1927, 1933–35, 1938, 1948; basketball section discovery is a materially promising next path, not yet systematically reviewed. Retain prior archive limitations; no terminal waiver.",
+    "roosevelt": "Santa Clara PDF image, municipal survey image, district PDF image and school yearbook text inspected; municipal gym built 1941, separate auditorium 1953. No Roosevelt match in global venues/venue-names at authenticated main. No new global ID.",
+    "sdsu": "2016 Fresno official series extracted table explicitly 3/2/53 H 79-82; screenshot attempted but inaccessible. Current record-book image provides era corroboration.",
+    "unresolved": "Prior high-attendance 1966-67 UCSB/Pacific holds and 1952-53 USF conflict preserved. Targeted searches yielded no decisive alternate venue. Aggregator dates not adopted. No claims of archival exhaustion."
+  },
+  "remaining": {
+    "pre_1953_predecessor": 295,
+    "north_opening": 14,
+    "selland_transition": 2,
+    "holiday_classic": 0
+  },
+  "stage3a1_complete": true,
+  "stage3a2_started": true,
+  "stage3a2_complete": false,
+  "stage3a3_started": false
+}
