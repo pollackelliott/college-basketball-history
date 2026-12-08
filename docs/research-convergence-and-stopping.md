@@ -124,7 +124,7 @@ Across Stage 3A, work coherent populations/evidence classes rather than recursiv
 turning each surviving blank into a new research project. Preserve the distinction
 between **research coherence** and **execution size**:
 
-- one systematic evidence structure may resolve a large population as a whole;
+- one systematic evidence structure may resolve a large population as a whole; apply supported institutional H/A/N schedule-notation conventions across complete applicable populations by Stage 2 or at the outset of Stage 3A-1 under `docs/stage3a1-source-fanout-contract.md`. The independent-adjudication cap does not apply to this mechanical classification;
 - multiple small families using the same source/research mode should normally be bundled
   into one meaningful tranche;
 - independent row-level research is capped at 25 adjudications per turn, but when a

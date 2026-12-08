@@ -1,0 +1,134 @@
+name: Research checkpoint directory transport and Stage 3B preflight
+
+on:
+  push:
+    branches:
+      - 'research/checkpoint-transport-requests/**'
+  pull_request:
+    paths:
+      - 'tools/research_checkpoint_directory_transport.py'
+      - 'tests/test_research_checkpoint_directory_transport.py'
+      - '.github/workflows/research-checkpoint-directory-transport.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s tests -p test_research_checkpoint_directory_transport.py
+
+  transport-preflight:
+    if: github.event_name == 'push'
+    needs: regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Authenticate request, candidate or protected-main runtime
+        shell: bash
+        run: |
+          python - <<'PY'
+          import json, os, pathlib, re, subprocess
+          def git(*args):
+              return subprocess.check_output(['git', *args], text=True).strip()
+          reqpath = '.github/research-checkpoint-transport-request.json'
+          req = json.loads(pathlib.Path(reqpath).read_text())
+          required = {'protected_main_sha', 'checkpoint_commit', 'checkpoint_path',
+                      'manifest_blob_sha', 'research_base_sha', 'school_key',
+                      'validation_mode', 'runtime_sha'}
+          if set(req) != required:
+              raise SystemExit('invalid request fields')
+          for k in ('protected_main_sha','checkpoint_commit','manifest_blob_sha','research_base_sha','runtime_sha'):
+              if not re.fullmatch('[0-9a-f]{40}', req[k]):
+                  raise SystemExit('invalid exact SHA: ' + k)
+          if not re.fullmatch('[a-z0-9]+(?:-[a-z0-9]+)*', req['school_key']):
+              raise SystemExit('invalid school key')
+          if not re.fullmatch(r'research/[a-zA-Z0-9_./-]+', req['checkpoint_path']) or any(
+              x in ('', '.', '..') for x in req['checkpoint_path'].split('/')):
+              raise SystemExit('invalid checkpoint path')
+          main, runtime = req['protected_main_sha'], req['runtime_sha']
+          if git('ls-remote','origin','refs/heads/main').split()[0] != main:
+              raise SystemExit('protected main moved')
+          for sha in (main, runtime, req['checkpoint_commit']):
+              subprocess.run(['git','fetch','--no-tags','--depth=1','origin',sha],check=True)
+          parent = git('cat-file','-p','HEAD').splitlines()[1]
+          if parent != 'parent ' + runtime:
+              raise SystemExit('request must be one commit above bound runtime')
+          if set(git('diff','--name-only',runtime,'HEAD').splitlines()) != {reqpath}:
+              raise SystemExit('extraneous request changes')
+          allowed = {'tools/research_checkpoint_directory_transport.py',
+                     'tests/test_research_checkpoint_directory_transport.py',
+                     '.github/workflows/research-checkpoint-directory-transport.yml'}
+          if req['validation_mode'] == 'PROTECTED_MAIN':
+              if runtime != main:
+                  raise SystemExit('production runtime mismatch')
+          elif req['validation_mode'] == 'CANDIDATE_VALIDATION':
+              if os.environ['GITHUB_REF_NAME'] != 'research/checkpoint-transport-requests/candidate-validation':
+                  raise SystemExit('candidate outside reserved ref')
+              if git('cat-file','-p',runtime).splitlines()[1] != 'parent ' + main:
+                  raise SystemExit('candidate must directly descend from exact main')
+              if set(git('diff','--name-only',main,runtime).splitlines()) != allowed:
+                  raise SystemExit('candidate changed paths differ')
+          else:
+              raise SystemExit('invalid validation mode')
+          for path in allowed:
+              if subprocess.check_output(['git','show',runtime+':'+path]) != pathlib.Path(path).read_bytes():
+                  raise SystemExit('runtime bytes differ: '+path)
+          # The preflight always runs from protected main, even during transport candidate validation.
+          subprocess.run(['git','archive','--format=tar','-o',os.environ['RUNNER_TEMP']+'/preflight-tools.tar',main,'tools'],check=True)
+          pathlib.Path(os.environ['RUNNER_TEMP'],'transport-request.json').write_text(json.dumps(req,sort_keys=True))
+          PY
+      - name: Materialize exact checkpoint and execute unchanged permanent preflight
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/preflight-runtime" "$RUNNER_TEMP/checkpoint-result"
+          tar -xf "$RUNNER_TEMP/preflight-tools.tar" -C "$RUNNER_TEMP/preflight-runtime"
+          python - <<'PY'
+          import json, os, pathlib, subprocess, sys
+          root = pathlib.Path(os.environ['RUNNER_TEMP'])
+          req = json.loads((root/'transport-request.json').read_text())
+          out = root/'checkpoint-result'
+          (out/'request.json').write_text(json.dumps(req,indent=2,sort_keys=True)+'\n')
+          subprocess.run([sys.executable,'tools/research_checkpoint_directory_transport.py',
+              '--repo-root','.', '--checkpoint-commit',req['checkpoint_commit'],
+              '--checkpoint-path',req['checkpoint_path'], '--manifest-blob',req['manifest_blob_sha'],
+              '--output-dir',str(out)],check=True)
+          proof=json.loads((out/'checkpoint-transport.json').read_text())
+          for k in ('school_key','research_base_sha'):
+              if proof[k] != req[k]:
+                  raise SystemExit('checkpoint identity mismatch: '+k)
+          runtime=root/'preflight-runtime'
+          completed=subprocess.run([sys.executable,str(runtime/'tools/research_stage4.py'),
+              'preflight',req['school_key'],str(out/'stage3b-checkpoint.zip'),
+              '--output-dir',str(out)],cwd=runtime)
+          result_path=out/'stage4-authoring-preflight.json'
+          result=json.loads(result_path.read_text()) if result_path.is_file() else {}
+          latest=subprocess.check_output(['git','ls-remote','origin','refs/heads/main'],text=True).split()[0]
+          if latest != req['protected_main_sha']:
+              raise SystemExit('protected main moved during validation')
+          if completed.returncode or result.get('status') != 'PASS':
+              raise SystemExit('permanent preflight did not pass')
+          PY
+      - name: Preserve exact checkpoint transport and permanent preflight evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: research-checkpoint-preflight-${{ github.sha }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/checkpoint-result
+          if-no-files-found: error
+          retention-days: 7

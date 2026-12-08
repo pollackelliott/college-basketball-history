@@ -238,6 +238,12 @@ class CorrectionIdentityTests(unittest.TestCase):
             self.assertEqual(review[0]["category"], "correction_site_patch")
             self.assertEqual(review[0]["canonical_site_expected"]["site_type"],
                              "TEAM_A_HOME")
+            # The exact plan JSON is compared by independent remote runners.
+            # Never serialize this set-derived mapping in hash-seed order.
+            self.assertEqual(
+                list(review[0]["canonical_site_expected"]),
+                sorted(plan.CORRECTION_SITE_PATCH_FIELDS),
+            )
 
     def test_normal_ingestion_locality_fill_is_accepted_only_when_exact(self):
         before = {

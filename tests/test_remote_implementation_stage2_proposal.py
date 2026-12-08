@@ -260,6 +260,78 @@ class RemoteStage2ProposalTests(unittest.TestCase):
         self.assertEqual(result["target_tree_sha"], TREE)
         self.assertEqual(sha(result["freeze_bytes"]), request["integration_freeze_sha256"])
 
+    def test_exact_frozen_locality_assertion_warning_only(self):
+        from copy import deepcopy
+        from integration_freeze_guard import semantic_snapshot_sha256
+
+        sid = "NM-1"
+        fields = ["city", "state", "curated_site_type", "team_score"]
+        old = dict(zip(fields, ["", "", "OPPONENT_HOME", "27"]))
+        new = dict(old, city="El Paso", state="TX")
+        snapshots = [{"fields": fields, "rows": {sid: row}, "schema_version": 1}
+                     for row in (old, new)]
+        freeze = {
+            "workflow_kind": "POST_PUBLICATION_CORRECTION",
+            "status": "INTEGRATION_FROZEN", "school_key": SCHOOL,
+            "correction_mode": "SOURCE_GAME_DELTA",
+            "correction_package_members": [],
+            "correction_source_game_ids": [sid],
+        }
+        for key, snap in zip(("pre_correction_source_semantic_guard",
+                              "source_game_semantic_guard"), snapshots):
+            freeze[key] = {"snapshot": snap, "snapshot_sha256": semantic_snapshot_sha256(snap)}
+        warning = (sid + ": global assertion differs in city, state "
+                   "(authorized correction delta pending sealed reconciliation)")
+        plan = {"school_key": SCHOOL, "warnings": [warning], "blockers": [],
+                "package": {"warnings": []}, "decisions": [{
+                    "decision_id": "CORRECTION-SITE-NM-1-CBBG-1",
+                    "category": "correction_site_patch", "allowed_actions": ["APPLY_CANONICAL_PATCH"],
+                    "source_game_id": sid, "canonical_game_id": "CBBG-1",
+                    "source_value": "OPPONENT_HOME", "decision": "PENDING"}]}
+        kind = "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT"
+
+        def check(doc, frozen, count=1, tamper=False):
+            raw = canonical_json_bytes(doc)
+            authority = {"target_authority_kind": "POST_PUBLICATION_CORRECTION",
+                         "school_key": SCHOOL,
+                         "artifact_sha256": {"plan.json": sha(raw) if not tamper else "0" * 64},
+                         "decision_universe_sha256": proposal._decision_universe_sha256(doc["decisions"])}
+            with patch.object(proposal, "git_show_bytes", return_value=raw):
+                return proposal._accepted_correction_locality_warnings(
+                    kind=kind, authority=authority, authority_path="checkpoint/manifest.json",
+                    warning_count=count, freeze_bytes=canonical_json_bytes(frozen),
+                    control_commit="a" * 40, source_repo=Path("."))
+
+        self.assertEqual(check(plan, freeze), [warning])
+        # Real SOURCE_GAME_DELTA freezes declare no package-only members.
+        for invalid_members in (["source-games.csv"], ["conferences.csv"], None):
+            bad = deepcopy(freeze)
+            bad["correction_package_members"] = invalid_members
+            with self.assertRaises(Stop):
+                check(plan, bad)
+        for change in ("unrelated warning", "foreign row", "package warning", "wrong decision"):
+            bad = deepcopy(plan)
+            if change == "unrelated warning":
+                bad["warnings"] = ["unrelated warning"]
+            elif change == "foreign row":
+                bad["warnings"] = [warning.replace(sid, "NM-2")]
+            elif change == "package warning":
+                bad["package"]["warnings"] = [warning]
+            else:
+                bad["decisions"][0]["category"] = "identity"
+            with self.assertRaises(Stop):
+                check(bad, freeze)
+        with self.assertRaises(Stop):
+            check(plan, freeze, tamper=True)
+        with self.assertRaises(Stop):
+            check(plan, freeze, count=2)
+        bad = deepcopy(freeze)
+        guard = bad["source_game_semantic_guard"]
+        guard["snapshot"]["rows"][sid]["team_score"] = "99"
+        guard["snapshot_sha256"] = semantic_snapshot_sha256(guard["snapshot"])
+        with self.assertRaises(Stop):
+            check(plan, bad)
+
     def test_expansion_census_legacy_warning_is_authenticated(self):
         warning = (
             "LEGACY-001: curated venue 'Allen Fieldhouse' absent from venues.csv "

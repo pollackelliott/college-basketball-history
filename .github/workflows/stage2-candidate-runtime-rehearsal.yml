@@ -316,6 +316,19 @@ jobs:
                       fail('opponent-display successor does not bind exact verified last operation')
               elif (last.get('operation') == 'STAGE2_CENSUS'
                     and last.get('stage2_status') == 'CAPABILITY_CENSUS_READY'
+                    and last.get('fresh_runner_verification') == 'PENDING'
+                    and last.get('remote_stage2_census_equivalence') == 'PENDING'
+                    and os.environ['PR_HEAD_REF'].startswith(
+                        'tooling/correction-site-plan-')):
+                  # The failed independent census is evidence only, never Gate 1 authority.
+                  from stage2_candidate_pending_correction_census import authenticate
+                  checkpoint, manifest, _, _ = authenticate(Path('control'))
+                  mode = 'PENDING_CORRECTION_CENSUS'
+                  expected_main = manifest['protected_main_sha']
+                  if expected_main != os.environ['PR_BASE_SHA']:
+                      fail('pending correction census candidate base changed')
+              elif (last.get('operation') == 'STAGE2_CENSUS'
+                    and last.get('stage2_status') == 'CAPABILITY_CENSUS_READY'
                     and last.get('fresh_runner_verification') == 'PASS'
                     and last.get('remote_stage2_census_equivalence') == 'PASS'
                     and os.environ['PR_HEAD_REF'].startswith(
@@ -676,6 +689,22 @@ jobs:
               assert not git(candidate, "status", "--porcelain", "--untracked-files=all")
               print("EXACT_FROZEN_STAGE1_CANDIDATE_PASS_NO_TRACKED_MUTATION=PASS")
           PY
+
+      - name: Rehearse exact pending correction census without accepting it
+        if: steps.authority.outputs.mode == 'PENDING_CORRECTION_CENSUS'
+        shell: bash
+        env:
+          CANDIDATE_SHA: ${{ steps.authority.outputs.candidate_sha }}
+          CONTROL_SHA: ${{ steps.authority.outputs.control_commit }}
+          MAIN_SHA: ${{ steps.authority.outputs.expected_main_sha }}
+          CHECKPOINT: ${{ steps.authority.outputs.proposal_checkpoint_path }}
+        run: |
+          set -euo pipefail
+          (cd candidate && python -m unittest tests.test_stage2_candidate_pending_correction_census -v)
+          python candidate/tools/stage2_candidate_pending_correction_census.py \
+            --control control --candidate candidate --candidate-sha "$CANDIDATE_SHA" \
+            --control-sha "$CONTROL_SHA" --main-sha "$MAIN_SHA" --checkpoint "$CHECKPOINT" \
+            --diag /tmp/stage2-candidate-runtime-rehearsal
 
       - name: Replay initial Stage 2 census from verified Phase 0 with candidate tooling
         if: >-
@@ -1978,6 +2007,21 @@ jobs:
           ))
           PY
           )"
+          elif [[ "$AUTHORITY_MODE" == "PENDING_CORRECTION_CENSUS" ]]; then
+            scoped_main="$EXPECTED_MAIN_SHA"
+            python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          proof = json.loads(Path('/tmp/stage2-candidate-runtime-rehearsal/pending-correction-census-summary.json').read_text())
+          assert proof['candidate_sha'] == os.environ['SELECTED_CANDIDATE']
+          assert proof['control_commit'] == os.environ['SELECTED_CONTROL']
+          assert proof['candidate_scope_main_sha'] == os.environ['EXPECTED_MAIN_SHA']
+          assert proof['candidate_equivalence'] == 'PASS' and proof['tracked_mutation'] == 'NONE'
+          assert proof['live_verification_authority'] is False
+          ref = 'refs/heads/' + proof['target_branch']
+          live = subprocess.check_output(['git','-C','candidate','ls-remote','origin',ref],text=True).split()
+          assert live == [proof['target_sha'], ref]
+          PY
           elif [[ "$AUTHORITY_MODE" == "LIVE_CENSUS_AFTER_PHASE0" ]]; then
             scoped_main="$EXPECTED_MAIN_SHA"
           elif [[ "$AUTHORITY_MODE" == "VERIFIED_COLLISION_CENSUS" ]]; then

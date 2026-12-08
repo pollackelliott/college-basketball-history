@@ -3885,7 +3885,7 @@ def _post_publication_site_review_decisions(
 
         expected = {
             key: canonical.get(key, "").strip()
-            for key in CORRECTION_SITE_PATCH_FIELDS
+            for key in sorted(CORRECTION_SITE_PATCH_FIELDS)
         }
         reciprocal = sorted({
             row.get("source_program_key", "").strip()

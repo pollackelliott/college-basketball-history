@@ -13,6 +13,49 @@ The Stage 3A-1 row cap controls how many independent historical adjudications ma
 
 The objective is defensible H/A/N research with efficient convergence, not exhaustive searching of every theoretically available source.
 
+### 1.1 Institutional schedule-notation classification (Stage 2 / Stage 3A-1)
+
+Apply an accepted institutional schedule or historical-results source's supported H/A/N
+notation mechanically across its **complete applicable population** before independent
+row-level research. Scope the convention to the source, table/format and season or era
+where it is demonstrated; do not assume that conventions transfer across different
+formats, seasons or institutions.
+
+- `at` or `@` preceding an opponent is sufficient evidence of `AWAY` from the source
+  school's perspective.
+- Explicit neutral indicators (including applicable neutral-site symbols, labels or
+  footnotes) are sufficient evidence of `NEUTRAL`.
+- `vs.` (or equivalent versus notation) follows the established source convention:
+  it may denote neutral games, home games or merely an opponent separator. Do not
+  universally classify it as neutral or home.
+- Genuinely unmarked rows within a demonstrated marking convention ordinarily support
+  `HOME` when that convention distinguishes away and neutral games from home games.
+  An entirely unmarked era, incomplete extraction, ambiguous formatting or a convention
+  that does not distinguish home from neutral is not evidence of HOME by default.
+
+A printed legend is sufficient but not necessary. Consistent institutional usage,
+including internally consistent marked/unmarked examples and explicit site descriptions
+where available, can establish the convention. Record the institutional source locator,
+scope, literal tokens/markers (including relevant footnotes and genuine absence of a
+marker), the supported mapping and its basis in the existing durable evidence/ledger
+artifacts. Preserve the raw source fields. Never infer H/A/N from opponent geography,
+city/state or presumed venue location.
+
+Prefer to apply supported conventions by Stage 2 when the accepted source already
+provides the evidence; do not delay Stage 1 or open new site research in Stage 2.
+Otherwise complete the outstanding population-level notation pass at the outset of
+Stage 3A-1, including the obvious institutional source opportunity. Stage 3A-0 remains
+checkpoint-only, with no notation interpretation or historical research.
+
+Apply the rule to all applicable rows, not a sample or a series of 25-row batches.
+The independent row-level research cap does not apply to systematic mechanical
+classification. Retain accepted values and isolate any conflicting evidence for bounded
+adjudication rather than silently overwriting accepted facts. Only unsupported rows,
+ambiguous tokens, exceptions and contradictions require further H/A/N research under the
+existing evidence hierarchy. Preserve genuine unresolved cases and all ordinary
+acceptance, checkpoint and owner-boundary requirements; do not reopen completed stages or
+immutable Freezes solely to retrofit this standard.
+
 ## 2. Required evidence hierarchy
 
 For each coherent Stage 3A-1 evidence class, use the following order:
@@ -77,7 +120,7 @@ Such sources may occasionally point to an authoritative source, but they are not
 
 ## 5. Class-first execution
 
-Before opening external sources, define the smallest coherent evidence classes in the queue.
+After applying §1.1 to accepted source evidence, define the smallest coherent evidence classes in the genuine residual queue before opening independent external source paths.
 
 Examples:
 
@@ -159,6 +202,8 @@ Then stop at the required substage boundary.
 
 Flag a Stage 3A-1 execution if it:
 
+- skips the systematic institutional notation pass, requires a printed legend despite demonstrated consistent usage, or applies the independent-row cap to mechanical classification;
+- treats an ambiguous `vs.` or an unmarked era as a universal site default, discards literal evidence, or infers H/A/N from geography;
 - opens broad web search before defining an evidence class/source plan;
 - treats a <=25-row queue as permission for <=25 separate deep searches;
 - opens many unrelated domains for one row;
