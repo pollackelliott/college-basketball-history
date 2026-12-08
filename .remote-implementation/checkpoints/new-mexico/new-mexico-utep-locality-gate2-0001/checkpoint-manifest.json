@@ -1,0 +1,30 @@
+{
+  "approval_proof_sha256": "2ba82de53fa9b43526a4db8f9fee44ea60fe07590b2ad5e72eb93f1ffc012f21",
+  "approved_plan_hash": "2a7c72a619b5b3e540fe8c7bedd0cabfc53bbfff67763b9fe48e92fb8e55f0c9",
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "new-mexico-utep-locality-production-0001"
+  },
+  "gate2_merge_packet_path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-gate2-0001/gate2-merge-packet.json",
+  "gate2_merge_packet_sha256": "f894213afe499a237e92a50403e0b44455a0c9b760711f720425beb0eb638922",
+  "kind": "REMOTE_IMPLEMENTATION_OWNER_GATE_2_APPROVED_CHECKPOINT",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "c8d8336cfcbc3c12a70176104e6e0541db531e0b",
+  "pr_number": 773,
+  "preview_checkpoint_sha256": "77824d7980f87909c0801bf982e6a37e9e5c45ae7ec067ba49399ce674f6fc7d",
+  "preview_deployment_id": 8356490741,
+  "preview_url": "https://college-basketball-history-q5jwyunge-elliott-pollacks-projects.vercel.app",
+  "preview_verification_sha256": "e22ed77bfa668a6fa6bebff23b0e298b3278f68b72c52c9ce718307bc72118ef",
+  "production_proof": false,
+  "production_request_id": "new-mexico-utep-locality-production-0001",
+  "protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "release_manifest_sha256": "dd4e4494e2d9cec18dac21f4569f40b0d07b298551247863dda93be2b00184e3",
+  "request_id": "new-mexico-utep-locality-gate2-0001",
+  "request_sha256": "0a46b5d0371344ca57dc7bbfe9df62a516e171928afce0f3aa79a9093491689b",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "status": "OWNER_GATE_2_APPROVED",
+  "target_branch": "data/new-mexico-correction",
+  "target_sha": "c8d8336cfcbc3c12a70176104e6e0541db531e0b"
+}
