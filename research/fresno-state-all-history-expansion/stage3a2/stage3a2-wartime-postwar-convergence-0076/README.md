@@ -1,0 +1,3 @@
+# Fresno State — Stage 3A-2 checkpoint 0076
+
+Complete replacement working ledger and exact missing-building queue, hash-bound to 0075. 130 ordinary 1940-41 through 1951-52 HOME games terminal researched-unresolved under existing population authority, 0 special-marker exclusions. 210 exact venue identities, 295 terminal building blanks, 16 active; all 521 HOME localities. Contemporary construction history and exact Santa Clara reciprocal source reviewed; no defensible principal predecessor building. Retain conflicting 1954 generic opening date with exact January 1953 first game. No date, H/A/N, score, inclusion, existing venue or protected-main mutation. No Stage 3A-3.
