@@ -1,0 +1,49 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Existing Stage 2 authority; fresh census exact 244 IDs, one changed canonical locality value. Preserve every recommendation action and patch; update only affected rationale to identify published locality. Read-only permanent rehearsal.",
+    "origin": "UTEP Stage 2 after independently verified New Mexico correction"
+  },
+  "decision_universe_sha256": "5282616ed58c958af1ecfee0202f273824b0b3e4ae66173002ab56928b505de0",
+  "expected_protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "cc2c00930ee87db04e3401cbe9cc080c3a5f6a20",
+  "previous_control_state_sha256": "c5baa8ffdbc903197a05d2a1f0512475bf69858d6d003278f5e185651d5ef173",
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/utep/utep-stage2-proposal-0002/recommendation-map.json",
+    "sha256": "1b84d0ab3c0f52783e05f90d848308178c1536230d758ff1be42a8302c9ec6b8"
+  },
+  "request_id": "utep-stage2-proposal-0002",
+  "schema_version": 1,
+  "school_key": "utep",
+  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/utep/utep-stage2-census-0002/checkpoint-manifest.json",
+    "sha256": "b659468d9eb5476b876572e252e88066b234f4bae76b10cac0f64036da394c15"
+  },
+  "target_branch": "data/utep-onboarding",
+  "target_sha": "0dc521ce58f3feae2d8e6b373e70dbebc33f4214"
+}
