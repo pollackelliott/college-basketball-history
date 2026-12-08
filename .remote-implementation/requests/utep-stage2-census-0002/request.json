@@ -1,0 +1,52 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Existing Stage 2 authority; regenerate read-only reconciliation census against exact independently verified refresh successor, preserving Integration Freeze and historical evidence.",
+    "origin": "Serialized UTEP Implementation after verified New Mexico correction and current-main refresh"
+  },
+  "expected_protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "integration_freeze_sha256": "e689e7a0fc20162a4bae49511e6b850e37dfd76e603a2c6ccd3e1de8d6bc462c",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/utep/utep-phase0-0001/successor-manifest.json",
+    "sha256": "81409f2e837944c8eb47af42375a4e5f9eb115ae278e9b5071002cf1b800f13b"
+  },
+  "previous_control_state_commit": "ce50d37fc0424044c8fbe128a5092707f38332d8",
+  "previous_control_state_sha256": "ec13812dbe2d04e28342a2f657bb1b4e6145c19b3d15de76300626f003a3c45b",
+  "request_id": "utep-stage2-census-0002",
+  "schema_version": 1,
+  "school_key": "utep",
+  "semantic_snapshot_sha256": "87645684057c37d1848ff1f09dd7763cbd80c275b2c99e3c9c1f82db9b450f09",
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/utep/utep-stage2-refresh-0001/successor-manifest.json",
+    "sha256": "3c8bcbce3045738dfd4410153d7ec51537c444aa98f79b1a2e58805f6fd23d0f"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/utep/utep-stage2-display-0001/successor-manifest.json",
+    "sha256": "ab39ef9bdd1dbf11d305936824d04e4fd56e308fa98fa99016bb87d8182bedf8"
+  },
+  "target_branch": "data/utep-onboarding",
+  "target_sha": "0dc521ce58f3feae2d8e6b373e70dbebc33f4214"
+}
