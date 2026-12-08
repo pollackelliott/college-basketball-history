@@ -1,15 +1,14 @@
 {
-  "approved_plan_hash": "2a7c72a619b5b3e540fe8c7bedd0cabfc53bbfff67763b9fe48e92fb8e55f0c9",
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": true,
+    "owner_gate_2": false,
     "phase0": false,
     "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
-    "release_gate2_approval": true,
+    "release_gate2_approval": false,
     "release_preview_verify": false,
-    "release_production_proof": false,
+    "release_production_proof": true,
     "release_readiness": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
@@ -23,41 +22,25 @@
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "Explicit owner response: Approved. Proceed. to exact OWNER_GATE_2_READY packet for PR #773 and Preview deployment 8356490741; final release continuation authorized.",
+    "authorization": "Exact fresh-verified Owner Gate 2 merge packet consumed with approved two-parent merge; explicit owner Approved. Proceed authorizes independent Production proof only.",
     "origin": "UTEP serialized Implementation — authorized New Mexico correction"
   },
-  "expected_protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
-  "final_release_continuation": {
-    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
-    "production_request_id": "new-mexico-utep-locality-production-0001"
-  },
+  "expected_protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "RELEASE_GATE2_APPROVAL",
-  "owner_gate_2_approval": {
-    "approval_basis": "Owner explicitly responded 'Approved. Proceed' to the independently verified Gate 2 packet for the four New Mexico reciprocal El Paso, TX locality corrections, PR #773 and exact Preview deployment.",
-    "approved": true,
-    "pr_head_sha": "c8d8336cfcbc3c12a70176104e6e0541db531e0b",
-    "pr_number": 773,
-    "preview_checkpoint_sha256": "77824d7980f87909c0801bf982e6a37e9e5c45ae7ec067ba49399ce674f6fc7d",
-    "preview_deployment_id": 8356490741,
-    "preview_url": "https://college-basketball-history-q5jwyunge-elliott-pollacks-projects.vercel.app",
-    "preview_verification_sha256": "e22ed77bfa668a6fa6bebff23b0e298b3278f68b72c52c9ce718307bc72118ef"
+  "merge_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-gate2-0001/checkpoint-manifest.json",
+    "sha256": "86f664e56054ac5b5a7a4e691d18393485e38a915a33dbfc1043a0aaec5bc1cc"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-gate2-0001/gate2-approval-verification.json",
+    "sha256": "babe0cea773fd8ed5d1db5c593e5452724d53e2c5eaa334dd5a78e86a2ea80c1"
   },
   "pr_number": 773,
-  "preview_deployment_id": 8356490741,
-  "preview_url": "https://college-basketball-history-q5jwyunge-elliott-pollacks-projects.vercel.app",
-  "previous_control_state_commit": "1a3d6d69b2d04e09168fb667eb8bfe2652070b93",
-  "previous_control_state_sha256": "eb4a4a11e4a4f19ad44a11fe6f7143efd1fa028ca6c5b4dc30c8b2faedff0d1c",
-  "release_manifest_sha256": "dd4e4494e2d9cec18dac21f4569f40b0d07b298551247863dda93be2b00184e3",
-  "release_preview_checkpoint": {
-    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-preview-0001/checkpoint-manifest.json",
-    "sha256": "77824d7980f87909c0801bf982e6a37e9e5c45ae7ec067ba49399ce674f6fc7d"
-  },
-  "release_preview_verification": {
-    "path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-preview-0001/release-preview-verification.json",
-    "sha256": "e22ed77bfa668a6fa6bebff23b0e298b3278f68b72c52c9ce718307bc72118ef"
-  },
-  "request_id": "new-mexico-utep-locality-gate2-0001",
+  "previous_control_state_commit": "394fddd6bf93b0bdad633f4be38102aa1f7027a5",
+  "previous_control_state_sha256": "cbd5a1791da3c6646e2abb2b6bcd10392c6e55a2d2ee79b4d4afa707cb991f72",
+  "request_id": "new-mexico-utep-locality-production-0001",
   "schema_version": 1,
   "school_key": "new-mexico",
   "target_branch": "data/new-mexico-correction",
