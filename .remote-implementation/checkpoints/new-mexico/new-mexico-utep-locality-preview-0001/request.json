@@ -1,0 +1,49 @@
+{
+  "approved_plan_hash": "2a7c72a619b5b3e540fe8c7bedd0cabfc53bbfff67763b9fe48e92fb8e55f0c9",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": true,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Owner-authorized release preparation; exact independently verified PR packet and bound Preview continuation. No Gate 2 approval.",
+    "origin": "UTEP serialized Implementation — New Mexico correction"
+  },
+  "expected_protected_main_sha": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "pr_number": 773,
+  "previous_control_state_commit": "b17b7cdc763ff5e81f05a249c1c4e7cb70fb6df2",
+  "previous_control_state_sha256": "d825f202a515733c7ddb9fd109f3d51cf8d260c174315074e489de1ae54515db",
+  "release_manifest_sha256": "dd4e4494e2d9cec18dac21f4569f40b0d07b298551247863dda93be2b00184e3",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "fb73d190860b297044b350301a5dee40bbaf9ed7638e8b01bb88c96cbb9e3471"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "57165f579fbc2c0c68f066a4ef77f8924a093eb6887140a6e4ae9671cf42b65f"
+  },
+  "request_id": "new-mexico-utep-locality-preview-0001",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "target_branch": "data/new-mexico-correction",
+  "target_sha": "c8d8336cfcbc3c12a70176104e6e0541db531e0b"
+}
