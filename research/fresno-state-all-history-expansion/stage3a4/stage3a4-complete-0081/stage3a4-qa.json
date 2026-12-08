@@ -1,0 +1,36 @@
+{
+  "stage1_archive_sha256": "1c21a940a2cb246fa66765d700b742136e58edc4e40fec44db0d6eadc48812f9",
+  "stage1_manifest_git_blob": "4c7cd404380cf9e5adfe861dccea8098ec6179e5",
+  "stage1_game_ids_hash": "324a22a5c578a40257735ab3ec9d5107f6ced6e1c855911393a4706c88ea8f0e",
+  "stage1_regular_before_ids_hash": "f20db40bbd0b77f613953f4120fd93b6d15525f84edc03f9ac78662787c9bc54",
+  "stage1_postseason_before_ids_hash": "1dc2ae8eedeebf8e4cae64231a4b48a6ed6774d5fd539662e7a920b8c082e51b",
+  "regular_after_ids_hash": "eeabf097f26cbcefab5a3fb02fc6ae5527ff3271f8c2f48fd36990657c5763b1",
+  "postseason_after_ids_hash": "3cfa67d46cfcbac7d98738e5e0d929ec00dd05a6c4b5d58571e25e7ebc85c339",
+  "only_core_correction": {
+    "id": "FRESNO-S1-1957-58-025",
+    "authority_blob": "16e625e45983be71f7854ec2e8a7f245c4b26794",
+    "before": "REGULAR_SEASON",
+    "after": "POSTSEASON"
+  },
+  "original_17_postseason_unchanged": true,
+  "stage3a4_accounting_tool_git_blob": "2d11c0776225f6dd814bc5af6b8e95a4dcdfc717",
+  "permanent_accounting_reconciliation": {
+    "present": true,
+    "sidecar_rows": 428,
+    "ledger_regular_season_opponent_home_rows": 428,
+    "material_literal_source_gap_rows": 0,
+    "declared_stage3a4_rows": 428,
+    "reconciled": true
+  },
+  "registry_git_blob": "2b5c74a7b147ec6fcc1157db2318128f7b8bada0",
+  "registered_venue_keys": [
+    "fresno-state-north-gym",
+    "selland-arena",
+    "kezar-pavilion"
+  ],
+  "research_local_venue_keys": [
+    "roosevelt-high-school-gymnasium-fresno"
+  ],
+  "historical_changes": 0,
+  "defects": []
+}

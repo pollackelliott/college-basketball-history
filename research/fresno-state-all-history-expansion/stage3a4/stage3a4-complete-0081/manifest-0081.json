@@ -1,0 +1,201 @@
+{
+  "kind": "FRESNO_STAGE3A4_COMPLETE_0081_FULL_LEDGER",
+  "status": "COMPLETE",
+  "school_key": "fresno-state",
+  "research_parent_sha": "bbfee95efa5fc366d21631c27cc1cf69460b740d",
+  "protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "immutable_research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "parent_manifest_sha256": "5dc202c361d0e8ef7c47913d5ad864963a4b775a76921b086d90983dd550c9d7",
+  "ledger_sha256": "110a0548a1447381617271d9648b9233e461638e224004cebeda90fa31063356",
+  "authoritative_ledger": "working-stage3a-ledger.csv",
+  "stage3a0_complete": true,
+  "stage3a1_complete": true,
+  "stage3a2_complete": true,
+  "stage3a3_complete": true,
+  "stage3a4_complete": true,
+  "stage3a_complete": true,
+  "stage3b_started": false,
+  "census": {
+    "status": "COMPLETE",
+    "school_key": "fresno-state",
+    "checkpoint": "0081",
+    "protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+    "ledger_sha256": "110a0548a1447381617271d9648b9233e461638e224004cebeda90fa31063356",
+    "games": 1011,
+    "regular_season_games": 993,
+    "postseason_games": 18,
+    "home": 520,
+    "opponent_home": 428,
+    "neutral": 1,
+    "unknown_han_terminal": 44,
+    "active_han_residual": 0,
+    "home_exact": 211,
+    "home_locality_supported": 520,
+    "home_terminal_unresolved": 309,
+    "neutral_historical_terminal_building_debt": 1,
+    "neutral_active_residual": 0,
+    "opponent_home_rows_outside_source_school_building_responsibility": 428,
+    "opponent_home_building_blank": 427,
+    "ambiguous_physical_venue_identities": 0,
+    "stage3a_complete": true,
+    "stage3b_started": false
+  },
+  "members": {
+    "stage3a4-status.json": {
+      "bytes": 718,
+      "sha256": "18d285815045f8ab945bf7e6eef1c1a8bb51fbcfdb0d954e3cd28c1e510189cc",
+      "encoding": "plain",
+      "filename": "stage3a4-status.json"
+    },
+    "stage3a4-opponent-home-outside-responsibility.json": {
+      "bytes": 114611,
+      "sha256": "0cde2253c5bfaa592fa5e6800e0db97eb12f3fc599150a4a3e62d88c914e1fe2",
+      "packed_bytes": 5316,
+      "packed_sha256": "b85d6ddd192a0db0ec1787dcc9cd1a8a610cf996ccd07a8dedc5505525713b10",
+      "encoding": "raw-deflate-base64-parts",
+      "parts": [
+        {
+          "filename": "members/stage3a4-opponent-home-outside-responsibility.json/part-00.b64",
+          "bytes": 5316,
+          "sha256": "b85d6ddd192a0db0ec1787dcc9cd1a8a610cf996ccd07a8dedc5505525713b10"
+        }
+      ]
+    },
+    "regular-season-ids.json": {
+      "bytes": 29350,
+      "sha256": "3b195a7d5afe086546068240ed11c9f8cbb86a1107f9712b655ba5c58cee60a5",
+      "packed_bytes": 4058,
+      "packed_sha256": "aea95eb5e66920804c7f1ab0dbf905b228581b94c5a40040beb12418d11b459f",
+      "encoding": "raw-deflate-base64-parts",
+      "parts": [
+        {
+          "filename": "members/regular-season-ids.json/part-00.b64",
+          "bytes": 4058,
+          "sha256": "aea95eb5e66920804c7f1ab0dbf905b228581b94c5a40040beb12418d11b459f"
+        }
+      ]
+    },
+    "postseason-handoff-ids.json": {
+      "bytes": 524,
+      "sha256": "805315ade31fed34a7b90d46be8a5db8eaa1f245588246e0cb620b640cd5216c",
+      "encoding": "plain",
+      "filename": "postseason-handoff-ids.json"
+    },
+    "home-unresolved-venue-ids.json": {
+      "bytes": 9280,
+      "sha256": "a52b56577e68d21ab073e4030dbc2c790d23d0955dd9f9260b7c0f73cc1ea41c",
+      "encoding": "plain",
+      "filename": "home-unresolved-venue-ids.json"
+    },
+    "terminal-han-ids.json": {
+      "bytes": 1322,
+      "sha256": "350eec8b4c6dc15a3f6f7090fdd457268a33d281b22961c0d3aa0892ce44f959",
+      "encoding": "plain",
+      "filename": "terminal-han-ids.json"
+    },
+    "terminal-historical-neutral-ids.json": {
+      "bytes": 32,
+      "sha256": "da14cc83c709a1214b59bc349277390996370bb706e9141101f7fd31b36cb3a6",
+      "encoding": "plain",
+      "filename": "terminal-historical-neutral-ids.json"
+    },
+    "working-stage3a-ledger.csv": {
+      "bytes": 1219236,
+      "sha256": "110a0548a1447381617271d9648b9233e461638e224004cebeda90fa31063356",
+      "packed_bytes": 61490,
+      "packed_sha256": "8a49465ca1dda2cf5be04591666b020adc1eda20e94c5c6fa4f04a97be41751b",
+      "encoding": "raw-deflate-base64-parts",
+      "parts": [
+        {
+          "filename": "members/working-stage3a-ledger.csv/part-00.b64",
+          "bytes": 10800,
+          "sha256": "392fa4b82b73b2da5acbd8acbc8b4ac9a4302c1bff88a7fb225795000e035530"
+        },
+        {
+          "filename": "members/working-stage3a-ledger.csv/part-01.b64",
+          "bytes": 10800,
+          "sha256": "882af749e2d9dd0e78a88b8e3b3b6b13339335fe89f5188fe0501dc3fe1054a4"
+        },
+        {
+          "filename": "members/working-stage3a-ledger.csv/part-02.b64",
+          "bytes": 10800,
+          "sha256": "1a1f82178b2ae05577cbc901f8a82b1a1625a8a5ac11867104ead60a72365b73"
+        },
+        {
+          "filename": "members/working-stage3a-ledger.csv/part-03.b64",
+          "bytes": 10800,
+          "sha256": "9ff9947285ae04e144067a17f90ad7ade704782014c8b81f775b748a3042213e"
+        },
+        {
+          "filename": "members/working-stage3a-ledger.csv/part-04.b64",
+          "bytes": 10800,
+          "sha256": "ac539868d68b82ea40d84e0cbfddf6694d02cc8d01468f42d4d386af162333fa"
+        },
+        {
+          "filename": "members/working-stage3a-ledger.csv/part-05.b64",
+          "bytes": 7490,
+          "sha256": "ddf2fe715d0c6fa8eeb59e35a75affd18bcb05789dc8717781355149d6a0feff"
+        }
+      ]
+    },
+    "exact-home-venue-residual-queue.csv": {
+      "bytes": 627526,
+      "sha256": "4f27ec889cb40544fbb8910bd215aaf4cdc59175c2fbf5862f734484be5c61bb",
+      "packed_bytes": 19481,
+      "packed_sha256": "f6beab4536c20a4b772b554c5f8b48f9557cb59e6be72fb91198e37cef07a241",
+      "encoding": "raw-deflate-base64-parts",
+      "parts": [
+        {
+          "filename": "members/exact-home-venue-residual-queue.csv/part-00.b64",
+          "bytes": 10800,
+          "sha256": "b44eba96dca7ab753a9fa760b0d6715997a2836ca60eb862bab17adfe400c54f"
+        },
+        {
+          "filename": "members/exact-home-venue-residual-queue.csv/part-01.b64",
+          "bytes": 8681,
+          "sha256": "6fc491f25d6e69c2fed9c7384df9010dc405c23182ebd9b1a8f194115c35650c"
+        }
+      ]
+    },
+    "home-venue-relationship-candidates-0077.json": {
+      "bytes": 5145,
+      "sha256": "1bed4d5430dbeddf866aba8b82f17f4d1323043ecbf789deeac81bd5ebdb1b58",
+      "packed_bytes": 2338,
+      "packed_sha256": "208769f062040084d63a876dfa49b7c6612c007437c7b4793fe95ef73e9b88a0",
+      "encoding": "raw-deflate-base64-parts",
+      "parts": [
+        {
+          "filename": "members/home-venue-relationship-candidates-0077.json/part-00.b64",
+          "bytes": 2338,
+          "sha256": "208769f062040084d63a876dfa49b7c6612c007437c7b4793fe95ef73e9b88a0"
+        }
+      ]
+    },
+    "stage3a4-qa.json": {
+      "bytes": 1539,
+      "sha256": "b2d82b1515db86f2549b0153fd6dd81d9deb3742cb899fd6765e86e852be15ac",
+      "encoding": "plain",
+      "filename": "stage3a4-qa.json"
+    }
+  },
+  "inherited_archive": {
+    "path": "research/fresno-state-all-history-expansion/stage3a2/stage3a2-facility-chronology-defaults-0071/",
+    "sha256": "2e3b5293dea5c65c42411f5ddbccd15d09cf1e0a6b8751a3d9da7982475340b7",
+    "members": {
+      "stage4-authoring/opponents.csv": {
+        "bytes": 97107,
+        "sha256": "57c5e6e35818c9bcf3075291c5722aca0b90927e686687e3e653047f9d2e69a0"
+      },
+      "stage4-authoring/season-coverage.json": {
+        "bytes": 1380,
+        "sha256": "b492f7ee8955ce37aa34fb5330f2ed96d67247bf9e3a392a555991aa004f9278"
+      },
+      "stage3b-postseason-handoff.json": {
+        "bytes": 19128,
+        "sha256": "892ac0600424814339691e5d7ed5d1258cf8f59a9411ea9d709a4d68348096b2",
+        "technical_exception": "Inherited U+0013 JSON defect; preserve original bytes; Stage 3B recovery required."
+      }
+    }
+  },
+  "next": "Stage 3B after owner Proceed; exact 18 postseason IDs. Preserve 0071 original handoff bytes, address inherited technical exception without changing historical authority, carry authoring members and home relationship obligations. No Stage 4."
+}
