@@ -273,6 +273,43 @@ accepted evidence indicates an alternate/off-campus location, that geography may
 propagated across already-established HOME rows as a default-with-exceptions operation.
 This is not inference of H/A/N from geography.
 
+#### Required owner-facing Home Arena History preview
+
+At Stage 3A-2 closeout, before authorizing Stage 3A-3, present the owner with
+a faithful preview of the public Home Arena History card derived from the
+accepted facility chronology and supported relationship intervals. This applies
+to ordinary and All-History Expansion Research. For expansions show the full
+proposed public history, including inherited accepted intervals, not merely the
+supplemental years. Follow the existing publication semantics in
+`docs/school-onboarding-fast-path.md`: principal tenures, supported names and
+former-name annotations, locations, chronological intervals and transitions,
+and explicit uncertainty; distinguish occasional HOME sites and unresolved
+buildings from principal tenures rather than inventing or displaying unsupported
+tenures. Explain any material difference between the research preview and the
+expected public rendering. A preview is not a deployed Preview or publication proof.
+
+Consolidate this review with outstanding Stage 3A-2 historical decisions.
+Obtain explicit owner approval of the final card content at the existing
+substage boundary; do not add a numbered Owner Gate. Preserve the exact preview,
+its SHA-256, the supporting chronology/checkpoint identity and the owner's
+approval in durable Research checkpoint evidence, and carry that authority
+forward in the existing Freeze evidence without changing the package schema.
+If owner dispositions change the card, present the resulting card for approval
+before closeout. Do not require repeat approval of unchanged content.
+
+Before Freeze, verify that the final chronology and intended card remain
+consistent with the approved preview. Material changes require a consolidated
+updated preview and owner approval before Freeze; mechanical representation
+changes that preserve meaning do not. Implementation must preserve the accepted
+historical authority subject to existing reconciliation rules; actual rendered
+Preview, Owner Gate 2 and independent Production proof remain mandatory.
+
+For active lanes already beyond Stage 3A-2 when this rule takes effect, perform
+the review at the next appropriate pre-Freeze owner boundary without replaying
+completed research. Existing immutable Freezes are grandfathered, including
+Rice's already owner-reviewed preview; do not reopen them solely for this rule.
+Existing Implementation lanes are unaffected.
+
 ### 4.4 Stage 3A-3 — NEUTRAL venue research
 
 `docs/stage3a3-neutral-tranche-contract.md` is controlling for execution tiers,
