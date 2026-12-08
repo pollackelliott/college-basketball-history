@@ -1,0 +1,48 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": true,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Exact fresh-verified Owner Gate 2 merge packet consumed with approved two-parent merge; explicit owner Approved. Proceed authorizes independent Production proof only.",
+    "origin": "UTEP serialized Implementation — authorized New Mexico correction"
+  },
+  "expected_protected_main_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "merge_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/new-mexico/new-mexico-utep-locality-gate2-0001/checkpoint-manifest.json",
+    "sha256": "86f664e56054ac5b5a7a4e691d18393485e38a915a33dbfc1043a0aaec5bc1cc"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/new-mexico/new-mexico-utep-locality-gate2-0001/gate2-approval-verification.json",
+    "sha256": "babe0cea773fd8ed5d1db5c593e5452724d53e2c5eaa334dd5a78e86a2ea80c1"
+  },
+  "pr_number": 773,
+  "previous_control_state_commit": "394fddd6bf93b0bdad633f4be38102aa1f7027a5",
+  "previous_control_state_sha256": "cbd5a1791da3c6646e2abb2b6bcd10392c6e55a2d2ee79b4d4afa707cb991f72",
+  "request_id": "new-mexico-utep-locality-production-0001",
+  "schema_version": 1,
+  "school_key": "new-mexico",
+  "target_branch": "data/new-mexico-correction",
+  "target_sha": "c8d8336cfcbc3c12a70176104e6e0541db531e0b"
+}
