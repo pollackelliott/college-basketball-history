@@ -1,0 +1,3 @@
+# Fresno State — Stage 3A-2 checkpoint 0077
+
+Final transition review: one North Gym assignment, ten terminal researched-unresolved HOME venues, five exact owner decision holds. 211 exact buildings, 305 terminal blanks, 5 active; 521 supported HOME localities, all 1011 games and 949 H/A/N decisions unchanged. Owner packet SHA-256 5d61cadb4aef5e5996b4b4ced6452c84bfd4f9147d348c4f5b8a248c7bdc54cb. Recommend A retain Pomona pair, B accept exact USF Kezar Pavilion reciprocal correction only under explicit owner authority, C retain attendance-anomaly pair with terminal blank building. No Stage 3A-3 or protected-main mutation. Full replacement ledger/queue members hash-bound to 0076.
