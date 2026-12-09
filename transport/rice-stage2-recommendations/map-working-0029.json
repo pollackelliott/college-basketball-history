@@ -1,0 +1,436 @@
+{
+  "kind": "RICE_STAGE2_SITE_METADATA_WORKING_CHECKPOINT",
+  "status": "ALL_84_SITE_RECOMMENDATIONS_PREPARED_WITH_DISCLOSED_VENUE_RESIDUALS",
+  "parent_checkpoint_commit": "e55b2fb292a039ee7ebe06c636431e2c5f92fa29",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+  "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "canonical_ledger_blob": "6c2ec967458437428a96502288b03289ecb796b4",
+  "global_venue_registry_blob": "f79350f93d7de71409b25b37d86b3ee4f8e48a70",
+  "school_venue_portfolio_blob": "6e554f62b749b6a095cc4dfe4d7e80d1d69486dc",
+  "cumulative_reviewed": 84,
+  "reviewed": [
+    {
+      "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+      "source_game_id": "rice-1931-32-006",
+      "canonical_before": {
+        "canonical_game_id": "CBBG-0059066",
+        "season_label": "1931-1932",
+        "game_date": "1932-01-23",
+        "date_precision": "EXACT",
+        "team_a_key": "rice",
+        "team_b_key": "texas",
+        "team_a_score": "25",
+        "team_b_score": "22",
+        "result_winner_team_key": "rice",
+        "overtime_periods": "0",
+        "site_type": "TEAM_A_HOME",
+        "designated_home_team_key": "rice",
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "",
+        "site_state": ""
+      },
+      "canonical_expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_patch": {
+        "curated_venue_name": "",
+        "city": "Houston",
+        "state": "TX",
+        "site_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+        "site_research_basis": "Texas records place the exact Rice-oriented score 19-26 on Feb 24 at Austin and 25-22 on Jan 23 at Houston; Rice assigns these scores in opposite order and marks both away. This is a coupled chronology/result/site conflict; do not independently select H/A/N.\n\n0024 convergence: Checkpoint 0013 proposed correcting the transposed January 23 and February 24 scores/winners. Texas reciprocal literal 1/23 at Rice L 22-25 and February 24 at home W 26-19, secondary chronology, and contemporary 1932 Cactus p149 explicitly identifying February 24 Texas 26–19 at Gregory Gym jointly support the ordered pair. Recommend Rice HOME Jan23, as a coupled correction, not an inference from Houston alone. Exact early Rice building not established; preserve original AWAY notation and separately resolve venue/locality obligations.\nEvidence locators: https://mcubed.net/ncaab/series/tx/rice.shtml | https://www.e-yearbook.com/yearbooks/University_Texas_Cactus_Yearbook/1932/Page_149.html | https://mcubed.net/ncaab/yearly/rice/1932.shtml | Rice 2023–24 Fact Book printed p109 explicitly associates 25–22 victory with Houston, although transposed to Feb24; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2023/11/3/2023-24_MBB_Fact_Book.pdf#page=110. Earlier frozen 1931–32 HOME venue review established no safely assignable building; no building inferred."
+      },
+      "relationship_patch": null
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1948-49-008-SITE_TYPE",
+      "source_game_id": "rice-1948-49-008",
+      "canonical_before": {
+        "canonical_game_id": "CBBG-0183126",
+        "season_label": "1948-1949",
+        "game_date": "1948-12-21",
+        "date_precision": "EXACT",
+        "team_a_key": "rice",
+        "team_b_key": "saint-louis",
+        "team_a_score": "47",
+        "team_b_score": "74",
+        "result_winner_team_key": "saint-louis",
+        "overtime_periods": "",
+        "site_type": "TEAM_B_HOME",
+        "designated_home_team_key": "saint-louis",
+        "venue_key": "kiel-auditorium",
+        "venue_id": "VEN-000500",
+        "site_city": "St. Louis",
+        "site_state": "MO"
+      },
+      "canonical_expected": {
+        "venue_key": "kiel-auditorium",
+        "venue_id": "VEN-000500",
+        "site_city": "St. Louis",
+        "site_state": "MO"
+      },
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_patch": {
+        "curated_venue_name": "Kiel Auditorium",
+        "city": "St. Louis",
+        "state": "MO",
+        "site_research_status": "",
+        "site_research_basis": ""
+      },
+      "relationship_patch": {
+        "venue_id": "VEN-000500",
+        "venue_key": "kiel-auditorium"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1968-69-013-SITE_TYPE",
+      "source_game_id": "rice-1968-69-013",
+      "canonical_before": {
+        "canonical_game_id": "CBBG-0133419",
+        "season_label": "1968-1969",
+        "game_date": "1969-01-23",
+        "date_precision": "EXACT",
+        "team_a_key": "georgia-tech",
+        "team_b_key": "rice",
+        "team_a_score": "75",
+        "team_b_score": "56",
+        "result_winner_team_key": "georgia-tech",
+        "overtime_periods": "0",
+        "site_type": "TEAM_A_HOME",
+        "designated_home_team_key": "georgia-tech",
+        "venue_key": "mccamish-pavilion",
+        "venue_id": "VEN-000249",
+        "site_city": "Atlanta",
+        "site_state": "GA"
+      },
+      "canonical_expected": {
+        "venue_key": "mccamish-pavilion",
+        "venue_id": "VEN-000249",
+        "site_city": "Atlanta",
+        "site_state": "GA"
+      },
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_patch": {
+        "curated_venue_name": "McCamish Pavilion",
+        "city": "Atlanta",
+        "state": "GA"
+      },
+      "relationship_patch": {
+        "venue_id": "VEN-000249",
+        "venue_key": "mccamish-pavilion"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1976-77-010-SITE_TYPE",
+      "source_game_id": "rice-1976-77-010",
+      "canonical_before": {
+        "canonical_game_id": "CBBG-0093242",
+        "season_label": "1976-1977",
+        "game_date": "1976-12-30",
+        "date_precision": "EXACT",
+        "team_a_key": "duke",
+        "team_b_key": "rice",
+        "team_a_score": "87",
+        "team_b_score": "77",
+        "result_winner_team_key": "duke",
+        "overtime_periods": "0",
+        "site_type": "NEUTRAL",
+        "designated_home_team_key": "",
+        "venue_key": "reynolds-coliseum",
+        "venue_id": "VEN-000174",
+        "site_city": "Raleigh",
+        "site_state": "NC"
+      },
+      "canonical_expected": {
+        "venue_key": "reynolds-coliseum",
+        "venue_id": "VEN-000174",
+        "site_city": "Raleigh",
+        "site_state": "NC"
+      },
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_patch": {
+        "curated_venue_name": "Reynolds Coliseum",
+        "city": "Raleigh",
+        "state": "NC"
+      },
+      "relationship_patch": {
+        "venue_id": "VEN-000174",
+        "venue_key": "reynolds-coliseum"
+      }
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1992-93-001-SITE_TYPE",
+      "source_game_id": "rice-1992-93-001",
+      "canonical_before": {
+        "canonical_game_id": "CBBG-0049747",
+        "season_label": "1992-1993",
+        "game_date": "1992-12-01",
+        "date_precision": "EXACT",
+        "team_a_key": "michigan",
+        "team_b_key": "rice",
+        "team_a_score": "75",
+        "team_b_score": "71",
+        "result_winner_team_key": "michigan",
+        "overtime_periods": "0",
+        "site_type": "TEAM_B_HOME",
+        "designated_home_team_key": "rice",
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "",
+        "site_state": ""
+      },
+      "canonical_expected": {
+        "venue_key": "the-summit",
+        "venue_id": "VEN-000210",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_patch": {
+        "curated_venue_name": "The Summit",
+        "city": "Houston",
+        "state": "TX"
+      },
+      "relationship_patch": null
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-2002-03-004-SITE_TYPE",
+      "source_game_id": "rice-2002-03-004",
+      "canonical_before": {
+        "canonical_game_id": "CBBG-0108559",
+        "season_label": "2002-2003",
+        "game_date": "2002-11-30",
+        "date_precision": "EXACT",
+        "team_a_key": "byu",
+        "team_b_key": "rice",
+        "team_a_score": "95",
+        "team_b_score": "56",
+        "result_winner_team_key": "byu",
+        "overtime_periods": "0",
+        "site_type": "TEAM_A_HOME",
+        "designated_home_team_key": "byu",
+        "venue_key": "marriott-center",
+        "venue_id": "VEN-000405",
+        "site_city": "Provo",
+        "site_state": "UT"
+      },
+      "canonical_expected": {
+        "venue_key": "marriott-center",
+        "venue_id": "VEN-000405",
+        "site_city": "Provo",
+        "site_state": "UT"
+      },
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_patch": {
+        "curated_venue_name": "Marriott Center",
+        "city": "Provo",
+        "state": "UT"
+      },
+      "relationship_patch": null
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-2005-06-025-SITE_TYPE",
+      "source_game_id": "rice-2005-06-025",
+      "canonical_before": {
+        "canonical_game_id": "CBBG-0124276",
+        "season_label": "2005-2006",
+        "game_date": "2006-02-25",
+        "date_precision": "EXACT",
+        "team_a_key": "rice",
+        "team_b_key": "ucf",
+        "team_a_score": "64",
+        "team_b_score": "77",
+        "result_winner_team_key": "ucf",
+        "overtime_periods": "0",
+        "site_type": "TEAM_A_HOME",
+        "designated_home_team_key": "rice",
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "",
+        "site_state": ""
+      },
+      "canonical_expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_patch": {
+        "curated_venue_name": "Autry Court",
+        "city": "Houston",
+        "state": "TX"
+      },
+      "relationship_patch": null
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-2006-07-002-SITE_TYPE",
+      "source_game_id": "rice-2006-07-002",
+      "canonical_before": {
+        "canonical_game_id": "CBBG-0174536",
+        "season_label": "2006-2007",
+        "game_date": "2006-11-14",
+        "date_precision": "EXACT",
+        "team_a_key": "gonzaga",
+        "team_b_key": "rice",
+        "team_a_score": "88",
+        "team_b_score": "50",
+        "result_winner_team_key": "gonzaga",
+        "overtime_periods": "",
+        "site_type": "NEUTRAL",
+        "designated_home_team_key": "",
+        "venue_key": "numerica-veterans-arena",
+        "venue_id": "VEN-000152",
+        "site_city": "Spokane",
+        "site_state": "WA"
+      },
+      "canonical_expected": {
+        "venue_key": "numerica-veterans-arena",
+        "venue_id": "VEN-000152",
+        "site_city": "Spokane",
+        "site_state": "WA"
+      },
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_patch": {
+        "curated_venue_name": "Numerica Veterans Arena",
+        "city": "Spokane",
+        "state": "WA"
+      },
+      "relationship_patch": null
+    }
+  ],
+  "draft_map_fragment": {
+    "source_patch_by_decision": {
+      "DISCREPANCY-RICE-1931-32-006-SITE_TYPE": {
+        "curated_venue_name": "",
+        "city": "Houston",
+        "state": "TX",
+        "site_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+        "site_research_basis": "Texas records place the exact Rice-oriented score 19-26 on Feb 24 at Austin and 25-22 on Jan 23 at Houston; Rice assigns these scores in opposite order and marks both away. This is a coupled chronology/result/site conflict; do not independently select H/A/N.\n\n0024 convergence: Checkpoint 0013 proposed correcting the transposed January 23 and February 24 scores/winners. Texas reciprocal literal 1/23 at Rice L 22-25 and February 24 at home W 26-19, secondary chronology, and contemporary 1932 Cactus p149 explicitly identifying February 24 Texas 26–19 at Gregory Gym jointly support the ordered pair. Recommend Rice HOME Jan23, as a coupled correction, not an inference from Houston alone. Exact early Rice building not established; preserve original AWAY notation and separately resolve venue/locality obligations.\nEvidence locators: https://mcubed.net/ncaab/series/tx/rice.shtml | https://www.e-yearbook.com/yearbooks/University_Texas_Cactus_Yearbook/1932/Page_149.html | https://mcubed.net/ncaab/yearly/rice/1932.shtml | Rice 2023–24 Fact Book printed p109 explicitly associates 25–22 victory with Houston, although transposed to Feb24; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2023/11/3/2023-24_MBB_Fact_Book.pdf#page=110. Earlier frozen 1931–32 HOME venue review established no safely assignable building; no building inferred."
+      },
+      "DISCREPANCY-RICE-1948-49-008-SITE_TYPE": {
+        "curated_venue_name": "Kiel Auditorium",
+        "city": "St. Louis",
+        "state": "MO",
+        "site_research_status": "",
+        "site_research_basis": ""
+      },
+      "DISCREPANCY-RICE-1968-69-013-SITE_TYPE": {
+        "curated_venue_name": "McCamish Pavilion",
+        "city": "Atlanta",
+        "state": "GA"
+      },
+      "DISCREPANCY-RICE-1976-77-010-SITE_TYPE": {
+        "curated_venue_name": "Reynolds Coliseum",
+        "city": "Raleigh",
+        "state": "NC"
+      },
+      "DISCREPANCY-RICE-1992-93-001-SITE_TYPE": {
+        "curated_venue_name": "The Summit",
+        "city": "Houston",
+        "state": "TX"
+      },
+      "DISCREPANCY-RICE-2002-03-004-SITE_TYPE": {
+        "curated_venue_name": "Marriott Center",
+        "city": "Provo",
+        "state": "UT"
+      },
+      "DISCREPANCY-RICE-2005-06-025-SITE_TYPE": {
+        "curated_venue_name": "Autry Court",
+        "city": "Houston",
+        "state": "TX"
+      },
+      "DISCREPANCY-RICE-2006-07-002-SITE_TYPE": {
+        "curated_venue_name": "Numerica Veterans Arena",
+        "city": "Spokane",
+        "state": "WA"
+      }
+    },
+    "canonical_patch_by_decision": {
+      "DISCREPANCY-RICE-1931-32-006-SITE_TYPE": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "DISCREPANCY-RICE-1948-49-008-SITE_TYPE": {
+        "venue_key": "kiel-auditorium",
+        "venue_id": "VEN-000500",
+        "site_city": "St. Louis",
+        "site_state": "MO"
+      },
+      "DISCREPANCY-RICE-1968-69-013-SITE_TYPE": {
+        "venue_key": "mccamish-pavilion",
+        "venue_id": "VEN-000249",
+        "site_city": "Atlanta",
+        "site_state": "GA"
+      },
+      "DISCREPANCY-RICE-1976-77-010-SITE_TYPE": {
+        "venue_key": "reynolds-coliseum",
+        "venue_id": "VEN-000174",
+        "site_city": "Raleigh",
+        "site_state": "NC"
+      },
+      "DISCREPANCY-RICE-1992-93-001-SITE_TYPE": {
+        "venue_key": "the-summit",
+        "venue_id": "VEN-000210",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "DISCREPANCY-RICE-2002-03-004-SITE_TYPE": {
+        "venue_key": "marriott-center",
+        "venue_id": "VEN-000405",
+        "site_city": "Provo",
+        "site_state": "UT"
+      },
+      "DISCREPANCY-RICE-2005-06-025-SITE_TYPE": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "DISCREPANCY-RICE-2006-07-002-SITE_TYPE": {
+        "venue_key": "numerica-veterans-arena",
+        "venue_id": "VEN-000152",
+        "site_city": "Spokane",
+        "site_state": "WA"
+      }
+    },
+    "venue_relationship_patch_by_decision": {
+      "DISCREPANCY-RICE-1948-49-008-SITE_TYPE": {
+        "venue_id": "VEN-000500",
+        "venue_key": "kiel-auditorium"
+      },
+      "DISCREPANCY-RICE-1968-69-013-SITE_TYPE": {
+        "venue_id": "VEN-000249",
+        "venue_key": "mccamish-pavilion"
+      },
+      "DISCREPANCY-RICE-1976-77-010-SITE_TYPE": {
+        "venue_id": "VEN-000174",
+        "venue_key": "reynolds-coliseum"
+      }
+    },
+    "basis_by_decision": {
+      "DISCREPANCY-RICE-1931-32-006-SITE_TYPE": "Texas records place the exact Rice-oriented score 19-26 on Feb 24 at Austin and 25-22 on Jan 23 at Houston; Rice assigns these scores in opposite order and marks both away. This is a coupled chronology/result/site conflict; do not independently select H/A/N.\n\n0024 convergence: Checkpoint 0013 proposed correcting the transposed January 23 and February 24 scores/winners. Texas reciprocal literal 1/23 at Rice L 22-25 and February 24 at home W 26-19, secondary chronology, and contemporary 1932 Cactus p149 explicitly identifying February 24 Texas 26–19 at Gregory Gym jointly support the ordered pair. Recommend Rice HOME Jan23, as a coupled correction, not an inference from Houston alone. Exact early Rice building not established; preserve original AWAY notation and separately resolve venue/locality obligations.\nEvidence locators: https://mcubed.net/ncaab/series/tx/rice.shtml | https://www.e-yearbook.com/yearbooks/University_Texas_Cactus_Yearbook/1932/Page_149.html | https://mcubed.net/ncaab/yearly/rice/1932.shtml",
+      "DISCREPANCY-RICE-1948-49-008-SITE_TYPE": "Saint Louis literal H and Kiel Auditorium conflict with Rice home-default notation and frozen Houston locality; targeted independent site confirmation not found.\n\n0024 convergence: Contemporary United Press dispatch datelined St Louis Dec22 reports the previous night's 74–47 Billikens victory and attendance 7,106. Saint Louis official 1948–49 schedule explicitly locates Dec21 game in St Louis and reciprocal literal H gives Kiel Auditorium. Together these favor Saint Louis HOME over Rice's unmarked home default. Recommend Rice AWAY; exact Kiel venue must be authenticated against the existing registry, no new venue inferred. Newspaper retrieved as extracted text; screenshot failed.\nEvidence locators: https://www.mcubed.net/ncaab/series/rice/stlouis.shtml | https://newspapers.swco.ttu.edu/server/api/core/bitstreams/6a28b88f-f928-42ad-b0fb-dd45f2e699e3/content#page=3 | https://slubillikens.com/sports/mens-basketball/schedule/1948-49",
+      "DISCREPANCY-RICE-1968-69-013-SITE_TYPE": "Rice official series explicitly says HOME Houston; Georgia Tech explicit h and accepted Alexander Memorial Coliseum, secondary schedules favor Atlanta. Genuine institutional site conflict; no independent contemporary report established.\n\n0024 convergence: Jan24 1969 Abilene Reporter-News p14 AP dispatch datelined Atlanta expressly reports Georgia Tech's 75–56 victory Thursday night, matching Jan23. Georgia Tech reciprocal literal h and secondary schedule with Alexander Memorial Coliseum establish supported host, against Rice's conflicting Houston home-default. Recommend Rice AWAY, Atlanta GA; existing venue identity and relationship require exact verification. Contemporary article read as archive text.\nEvidence locators: https://riceowls.com/sports/mbball/opponent-history/georgia-tech/246 | https://www.sports-reference.com/cbb/schools/rice/men/1969-schedule.html | https://texashistory.unt.edu/ark:/67531/metapth1776628/m1/14/ | https://www.sports-reference.com/cbb/schools/georgia-tech/men/1969-schedule.html",
+      "DISCREPANCY-RICE-1976-77-010-SITE_TYPE": "Duke exact institutional schedule explicitly neutral Holiday Doubleheader Raleigh, secondary bilateral agrees. Rice at notation contradicted by specific event evidence. Preserve raw at marker; exact venue conflicting Reynolds Coliseum vs Raleigh Memorial Auditorium requires separate verification before map.\nEvidence locators: https://goduke.com/sports/mens-basketball/schedule/text/1976-77 | https://mcubed.net/ncaab/series/duke/rice.shtml | https://www.sports-reference.com/cbb/schools/rice/men/1977-schedule.html\nCanonical venue retained provisionally: Reynolds Coliseum is the existing exact reciprocal assignment; Duke StatsGeek names Raleigh Coliseum for both Holiday Doubleheader dates and also the Feb16 NC State home game (https://duke.statsgeek.com/mens-basketball/season/?year=1977). Sports Reference assigns Raleigh Memorial Auditorium; competing building claim remains genuine and explicitly disclosed, not independently resolved. Recommend preserving existing registered canonical venue rather than changing the building on inconclusive evidence. Owner review and permanent rehearsal required.",
+      "DISCREPANCY-RICE-1992-93-001-SITE_TYPE": "Rice official exact opponent history explicitly HOME Houston The Summit, Michigan literal at Rice and secondary schedule agree. Preserve competing neutral marker; special home site exact building established.\nEvidence locators: https://riceowls.com/sports/mbball/opponent-history/university-of-michigan/496 | https://mcubed.net/ncaab/yearly/rice/1993.shtml",
+      "DISCREPANCY-RICE-2002-03-004-SITE_TYPE": "Contemporaneous BYU Nov 29 2002 pregame explicitly home opener at Marriott Center; exact reciprocal and secondary game records agree. Rice unmarked HOME default is superseded; existing frozen Autry Court assignment cannot stand, require coherent source-site patch.\nEvidence locators: https://byucougars.com/news/2002/11/29/game-4-notes-byu-hosts-rice-saturday | https://www.sports-reference.com/cbb/schools/rice/men/2003-schedule.html",
+      "DISCREPANCY-RICE-2005-06-025-SITE_TYPE": "Rice contemporaneous season archive and opponent history exact HOME Autry Court; UCF reciprocal at Rice and conference schedule Autry Court agree. Correct frozen road classification, preserve raw at UCF.\nEvidence locators: https://riceowls.com/sports/2018/7/17/_m_baskbl_archive_m_baskbl_sched_2005_html | https://riceowls.com/sports/mbball/opponent-history/ucf/332 | https://conferenceusa.com/schedule.aspx?schedule=57",
+      "DISCREPANCY-RICE-2006-07-002-SITE_TYPE": "Contemporaneous Rice and Gonzaga reports agree 88-50 at Spokane Arena NIT West Semifinal. Rice at Gonzaga and secondary away classification conflict with Gonzaga accepted NEUTRAL; regional host versus neutral determination must be explicitly verified. Score discrepancy 80 versus 88 independently identified for next tranche.\n\n0024 convergence: Contemporary AP game recap published on Rice's official site Nov15 explicitly calls Spokane Arena a neutral court and distinguishes Gonzaga home-court wins from arena wins. Gonzaga official opponent history independently labels NEUTRAL; regional event announcement identifies Gonzaga as organizer/host of common-site NIT West Region, not proof that the individual game is HOME. Recommend NEUTRAL at Spokane Arena, Spokane WA, preserving literal at Gonzaga and prior score reconciliation. Use registered physical venue identity rather than contemporary sponsor-name inference.\nEvidence locators: https://riceowls.com/news/2006/11/15/Gonzaga_88_Rice_50 | https://gozags.com/sports/mens-basketball/opponent-history/rice-university/294 | https://gozags.com/news/2006/11/13/bullodgs_meet_rice_in_nit_season_tip_off | https://riceowls.com/news/2006/11/15/rice_falls_to_gonzaga_in_opening_round_of_nit_season_tip_off | https://gozags.com/news/2006/5/11/gonzaga_to_host_nit_season_tip_off"
+    }
+  },
+  "limitations": [
+    "1932 Jan23 Houston locality established via exact score and paired transposition, building unresolved; exception eligibility requires rehearsal.",
+    "1976 Duke building remains contested; proposed canonical Reynolds retention explicitly not verified historical truth.",
+    "Auburn venue candidate remains pending exact registered opponent-home resolution; preserve existing Auburn locality patch pending permanent proof.",
+    "Three proposed GAME_SITE relationships are proposal-only; existing identities, no global venue creation. Permanent rehearsal may reject redundant or incompatible relationships.",
+    "Coupled chronology and permanent independent verification outstanding."
+  ]
+}
