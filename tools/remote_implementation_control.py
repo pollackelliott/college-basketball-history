@@ -324,6 +324,7 @@ def _validate_payload_ref(value: Any, name: str, *, required: bool = False) -> N
     _require_sha(value.get("sha256"), 64, f"REQUEST_{name.upper()}_SHA_INVALID")
 
 
+ORDINARY_STARTUP_CONTINUATION_KIND = "ORDINARY_STAGE1_TO_CENSUS_V1"
 PHASE0_CENSUS_CONTINUATION_KIND = "PHASE0_TO_STAGE2_CENSUS_V1"
 STAGE2_PHASE_CONTINUATION_KIND = "STAGE2_REFRESH_CENSUS_PROPOSAL_V1"
 STAGE2_POST_GATE1_CONTINUATION_KIND = "STAGE2_GATE1_FILL_TO_APPLY_V1"
@@ -342,6 +343,27 @@ def validate_stage2_phase_continuation(
         return
     _require(isinstance(value, dict), "REQUEST_STAGE2_PHASE_CONTINUATION_INVALID")
     kind = value.get("kind")
+
+    if kind == ORDINARY_STARTUP_CONTINUATION_KIND:
+        _require(operation == OP_STAGE1, "ORDINARY_STARTUP_WRONG_OPERATION")
+        _require(set(value) == {"kind", "phase0_request_id", "census_request_id",
+                                "history_scope"}, "ORDINARY_STARTUP_FIELDS_INVALID")
+        ids = [value.get("phase0_request_id"), value.get("census_request_id")]
+        _require(all(isinstance(i, str) and REQUEST_ID_RE.fullmatch(i) for i in ids),
+                 "ORDINARY_STARTUP_CHILD_ID_INVALID")
+        _require(len({parent_request_id, *ids}) == 3, "ORDINARY_STARTUP_ID_COLLISION")
+        scope = value.get("history_scope")
+        _require(isinstance(scope, dict) and
+                 set(scope) <= {"start_season", "basis", "notes", "intervals"},
+                 "ORDINARY_STARTUP_SCOPE_INVALID")
+        for key in ("start_season", "basis", "notes"):
+            _require(isinstance(scope.get(key), str) and bool(scope[key].strip()),
+                     "ORDINARY_STARTUP_SCOPE_" + key.upper() + "_MISSING")
+        _require_canonical_season(scope["start_season"], "ORDINARY_STARTUP_SCOPE_SEASON_INVALID")
+        if scope["basis"] == "TOP_LEVEL_INTERVALS":
+            _require(isinstance(scope.get("intervals"), str) and bool(scope["intervals"].strip()),
+                     "ORDINARY_STARTUP_SCOPE_INTERVALS_MISSING")
+        return
 
     if kind == PHASE0_CENSUS_CONTINUATION_KIND:
         _require(operation == OP_PHASE0, "REQUEST_PHASE0_CENSUS_CONTINUATION_FORBIDDEN")

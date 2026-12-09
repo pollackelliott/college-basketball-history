@@ -44,7 +44,8 @@ jobs:
        !contains(github.event.pull_request.head.ref, 'expansion-stage1-') &&
        !startsWith(github.event.pull_request.head.ref, 'tooling/expansion-preintegration-') &&
        !startsWith(github.event.pull_request.head.ref, 'tooling/expansion-venue-') &&
-       github.event.pull_request.head.ref != 'tooling/ordinary-phase0-census-continuation')
+       github.event.pull_request.head.ref != 'tooling/ordinary-phase0-census-continuation' &&
+       github.event.pull_request.head.ref != 'tooling/ordinary-stage1-startup-continuation')
     runs-on: ubuntu-latest
     steps:
       - name: Check out control authority
@@ -2166,6 +2167,61 @@ jobs:
           }
           assert set(git('diff', '--name-only', os.environ['BASE_SHA'], 'HEAD').splitlines()) == allowed
           PY
+          python candidate/tools/ordinary_phase0_census_candidate_rehearsal.py control
+          (cd candidate && python -m unittest discover -s tests -p 'test_remote_implementation_stage2_continuation.py' -v)
+          test "$(git -C candidate ls-remote origin refs/heads/main | cut -f1)" = "$BASE_SHA"
+          test -z "$(git -C control status --porcelain)"
+
+  ordinary-stage1-startup-candidate:
+    # This startup-specific candidate has no live blocked Stage 2 proposal.
+    # Require the exact historical UTEP handoff witness instead; never use
+    # this route for unrelated tooling or explicit blocked-proposal dispatch.
+    if: >-
+      github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.head.ref == 'tooling/ordinary-stage1-startup-continuation'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          path: candidate
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 556308a30b2f3d0e8b3edf5d1833f72b5da8ae1d
+          path: control
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Rehearse exact archived UTEP startup without publishing
+        env:
+          CANDIDATE_SHA: ${{ github.event.pull_request.head.sha }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          python - <<'PY'
+          import os, subprocess
+          def git(*args):
+              return subprocess.check_output(['git', '-C', 'candidate', *args], text=True).strip()
+          assert git('rev-parse', 'HEAD') == os.environ['CANDIDATE_SHA']
+          assert git('ls-remote', 'origin', 'refs/heads/main').split()[0] == os.environ['BASE_SHA']
+          assert subprocess.run(['git', '-C', 'candidate', 'merge-base', '--is-ancestor', os.environ['BASE_SHA'], os.environ['CANDIDATE_SHA']]).returncode == 0
+          allowed = {
+              '.github/workflows/remote-implementation.yml',
+              '.github/workflows/stage2-candidate-runtime-rehearsal.yml',
+              'docs/remote-implementation-runner.md',
+              'tests/test_remote_implementation_stage2_continuation.py',
+              'tests/test_remote_implementation_workflow_runtime.py',
+              'tools/remote_implementation_control.py',
+              'tools/remote_implementation_stage2_continuation.py',
+              'tools/ordinary_stage1_startup_candidate_rehearsal.py',
+          }
+          assert set(git('diff', '--name-only', os.environ['BASE_SHA'], 'HEAD').splitlines()) == allowed
+          PY
+          python candidate/tools/ordinary_stage1_startup_candidate_rehearsal.py control
           python candidate/tools/ordinary_phase0_census_candidate_rehearsal.py control
           (cd candidate && python -m unittest discover -s tests -p 'test_remote_implementation_stage2_continuation.py' -v)
           test "$(git -C candidate ls-remote origin refs/heads/main | cut -f1)" = "$BASE_SHA"

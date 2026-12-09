@@ -179,6 +179,13 @@ jobs:
           CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET: ${{ (steps.detect.outputs.operation == 'RELEASE_PREVIEW_VERIFY' || steps.detect.outputs.operation == 'RELEASE_GATE2_APPROVAL') && secrets.CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET || '' }}
         run: python "$GITHUB_WORKSPACE/runtime/tools/remote_implementation_runner.py"
 
+      - name: Queue authorized ordinary Stage 1 startup continuation
+        if: steps.detect.outputs.operation == 'STAGE1_INVENTORY'
+        working-directory: control
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python "$GITHUB_WORKSPACE/runtime/tools/remote_implementation_stage2_continuation.py"
+
       - name: Upload request diagnostics
         if: steps.detect.outputs.has_request == 'true' && always()
         uses: actions/upload-artifact@v4
