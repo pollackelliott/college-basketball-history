@@ -53,6 +53,22 @@ class HistoricalCoverageBuildTests(unittest.TestCase):
         self.assertIn("six", result[0]["note"].lower().replace("6", "six"))
         self.assertEqual(self.seasons, before)
 
+    def test_identified_unknown_result_does_not_inflate_unidentified_games(self):
+        case=self.authority[("example","1919-20")]
+        case.update({"coverage_schema":"IDENTIFIED_UNKNOWN_RESULTS_V1",
+            "identified_record":{"wins":3,"losses":6,"games":10,"unknown_results":1},
+            "unidentified_record":{"games":6},"identified_unknown_result_ids":["UNKNOWN-GAME"],
+            "known_result_remainder":{"wins":3,"losses":4,"games":7}})
+        self.row.update(documented_losses="6",unidentified_wins="",unidentified_losses="")
+        self.seasons["1919-1920"]=[{"result":"W"}]*3+[{"result":"L"}]*6+[{"result":None}]
+        result=self.build()[0]
+        self.assertEqual(result["documented_record"]["unknown_results"],1)
+        self.assertEqual(result["unidentified_record"],{"games":6})
+        self.assertEqual(result["known_result_remainder"]["games"],7)
+        self.row["unidentified_wins"]="3"
+        with self.assertRaisesRegex(ValueError,"arithmetic/canonical discrepancy"):
+            self.build()
+
     def test_no_coverage_row_preserves_current_build(self):
         self.assertEqual(self.build(rows=[]), [])
 
