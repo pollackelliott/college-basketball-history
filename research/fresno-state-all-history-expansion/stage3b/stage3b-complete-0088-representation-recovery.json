@@ -1,0 +1,38 @@
+{
+  "alias_fields": {
+    "notes": "provenance",
+    "raw_text": "source_literal",
+    "team_score": "team_points"
+  },
+  "all_original_columns_and_values_preserved": true,
+  "kind": "FRESNO_STAGE4_PARENT_REPRESENTATION_RECOVERY_0088",
+  "manifest_git_blob": "b6d3ac2fa8de32bdb9900194dd4c51c8e3018c5d",
+  "next": "Permanent authenticated Stage 4 Git transport, exact successor ZIP; run unchanged author in genuine Git checkout. No Stage 5.",
+  "original_blank_score_pairs_preserved": 2,
+  "original_ledger_sha256": "b5d98d113c9cae6e41ff6e003d0dd7f288fc32756b3e3a106735ff53d4612bee",
+  "parent_checkpoint": "382b0558a6d1978eb33fc70ad973e3c57373ef38",
+  "parent_zip_sha256": "edcc6e1873b1a78285daeb8cc272be9217b988e136be8d4fc39ecd3c4fd4e7bc",
+  "prior_authoring_attempt": {
+    "errors": 1010,
+    "missing_completed_season_error": 1,
+    "one_score_projection_errors": 1009,
+    "permanent_tool": "research_stage4.py author"
+  },
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "rows": 1011,
+  "score_pairs_preserved": 1009,
+  "successor_authoring_attempt": {
+    "immutable_git_proof": "BLOCKED_LOCAL_NO_GIT_CHECKOUT",
+    "ordinary_research_report_errors": 1,
+    "parent_semantic_comparison": "PASS",
+    "preflight": "PASS",
+    "sole_error": "research package declares required completed-season cutoff 2025-2026 but contains zero competitive target-school rows for that season",
+    "stage4_complete": false,
+    "unexpected_semantic_mismatches": 0
+  },
+  "successor_ledger_sha256": "791e80771d9ac05e1e8627dc9cf1b35aa6cc528c4fbc201fa6cec2a2a3a94d7a",
+  "successor_zip_bytes": 101532,
+  "successor_zip_sha256": "9fc3b4f2d928b61c9be8c2bf03dd56fe3bbe7d338eb60067e6543670dd1531f1",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "workflow_kind_basis": "Exact already-accepted research_mode in 0087; no scope change."
+}
