@@ -959,18 +959,19 @@
     "utep-stage2-apply-0001",
     "utep-release-readiness-0001",
     "utep-release-preview-0001",
-    "utep-release-gate2-0001"
+    "utep-release-gate2-0001",
+    "utep-release-production-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "443bca5f3f9e2af91b0d649ce6ce013a08f39f57",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_PRODUCTION_PROOF",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "utep-release-production-0001",
+  "active_request_sha256": "c292e7f0f473089831c684bf682fe1c5507372caca3392a91d51494dbcd9ce19",
+  "active_school_key": "utep",
+  "active_target_branch": "data/utep-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1914,8 +1915,11 @@
     "target_branch": "data/utep-onboarding",
     "target_sha": "ef94387d50d9ca1f3458f43ea4e4c8ed8f7d9b4c"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "48212128274",
+  "lock_acquisition_request_commit": "6ab1dcea35e6ab73804faf8130083949b664d2cb",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_PRODUCTION_RUNNING"
 }

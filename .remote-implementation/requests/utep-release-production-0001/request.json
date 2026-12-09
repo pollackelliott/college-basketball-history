@@ -1,0 +1,48 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": true,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Owner-approved final continuation: PR #775 merged through authorized connector, exact two-parent merge verified; read-only mandatory Production proof only.",
+    "origin": "Serialized UTEP final release — exact fresh-verified Gate 2 merge packet"
+  },
+  "expected_protected_main_sha": "443bca5f3f9e2af91b0d649ce6ce013a08f39f57",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "merge_sha": "443bca5f3f9e2af91b0d649ce6ce013a08f39f57",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/utep/utep-release-gate2-0001/checkpoint-manifest.json",
+    "sha256": "fe7836b385d16cee0db5792c6d2cfe07c11118c029d0e8fee37892bf302bb571"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/utep/utep-release-gate2-0001/gate2-approval-verification.json",
+    "sha256": "25a2e881ea6988dbcfb407f360d7aa42e697154ac31dbeed8d814ebb02922bc0"
+  },
+  "pr_number": 775,
+  "previous_control_state_commit": "7d18d30c084b30ff2838b5b9349eb48294e001b9",
+  "previous_control_state_sha256": "d9396105b5e0f6126252162e6ff6705c33f3a4f455c2221ac6f2e46d660bdb76",
+  "request_id": "utep-release-production-0001",
+  "schema_version": 1,
+  "school_key": "utep",
+  "target_branch": "data/utep-onboarding",
+  "target_sha": "ef94387d50d9ca1f3458f43ea4e4c8ed8f7d9b4c"
+}
