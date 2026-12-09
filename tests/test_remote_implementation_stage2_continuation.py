@@ -10,6 +10,8 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 
 from remote_implementation_control import (  # noqa: E402
+    OP_PHASE0,
+    PHASE0_CENSUS_CONTINUATION_KIND,
     OP_STAGE2_CENSUS,
     OP_STAGE2_CURRENT_MAIN_REFRESH,
     OP_STAGE2_GATE1_FILL,
@@ -250,6 +252,172 @@ class ContinuationMainAdvanceTests(unittest.TestCase):
             code = continuation.main()
         self.assertEqual(code, 0)
         queue.assert_not_called()
+
+
+class OrdinaryPhase0CensusContinuationTests(unittest.TestCase):
+    def setUp(self):
+        self.main = "a" * 40
+        self.target = "b" * 40
+        self.branch = "data/school-onboarding"
+        self.parent = {
+            "request_id": "school-phase0-next",
+            "school_key": "school",
+            "operation": OP_PHASE0,
+            "target_branch": self.branch,
+            "expected_protected_main_sha": self.main,
+            "phase_continuation": {
+                "kind": PHASE0_CENSUS_CONTINUATION_KIND,
+                "census_request_id": "school-stage2-census-next",
+            },
+        }
+        self.parent_bytes = json.dumps(self.parent).encode()
+        self.last = {
+            "operation": OP_PHASE0,
+            "request_id": self.parent["request_id"],
+            "school_key": "school",
+            "target_branch": self.branch,
+            "target_sha": self.target,
+            "protected_main_sha": self.main,
+            "integration_freeze_sha256": "c" * 64,
+            "successor_manifest_path": ".remote-implementation/successors/school/school-phase0-next/successor-manifest.json",
+            "successor_manifest_sha256": "d" * 64,
+            "fresh_runner_verification": "PASS",
+            "remote_phase0_equivalence": "PASS",
+        }
+        self.state = {
+            "transaction_state": "COMPLETE",
+            "lifecycle_state": "IDLE",
+            "recovery_required": False,
+            "last_operation": self.last,
+        }
+        self.successor = {
+            "kind": "REMOTE_IMPLEMENTATION_SUCCESSOR",
+            "request_sha256": continuation.sha256_bytes(self.parent_bytes),
+            "final_transaction_state": "COMPLETE",
+            "repository_validation": "PASS",
+            "actual_published_target_sha": self.target,
+            "prepared_commit_sha": self.target,
+            "protected_main_sha": self.main,
+            "school_key": "school",
+            "request_id": self.parent["request_id"],
+            "target_branch": self.branch,
+            "integration_freeze_sha256": "c" * 64,
+            "semantic_snapshot_sha256": "e" * 64,
+        }
+        self.verification = {
+            key: self.successor[key] for key in (
+                "request_id", "school_key", "protected_main_sha", "target_branch",
+                "integration_freeze_sha256", "semantic_snapshot_sha256",
+                "repository_validation",
+            )
+        }
+        self.verification.update(
+            target_sha=self.target, remote_phase0_equivalence="PASS",
+            exact_sidecars_verified=True, package_member_hashes_verified=True,
+        )
+        self.current_request = self.parent
+        self.live_target = self.target
+        self.used = False
+
+    def invoke(self):
+        def read_json(_head, path):
+            if path == continuation.REQUEST_PATH.as_posix():
+                return self.current_request
+            return self.verification
+
+        with patch.object(
+            continuation, "_load_archived_request",
+            return_value=(self.parent, self.parent_bytes),
+        ), patch.object(
+            continuation, "_already_queued", return_value=self.used,
+        ), patch.object(
+            continuation, "git_show_json", side_effect=read_json,
+        ), patch.object(
+            continuation, "_verify_payload_ref",
+            return_value=json.dumps(self.successor).encode(),
+        ), patch.object(
+            continuation, "remote_head", return_value=self.live_target,
+        ), patch.object(continuation, "_queue_request") as queue:
+            self.queue = queue
+            code = continuation.queue_after_phase0(
+                live_main=self.main, control_head="f" * 40,
+                state=self.state, state_bytes=b"{}", last=self.last,
+            )
+            self.assertEqual(code, 0)
+            return queue
+
+    def test_exact_fresh_phase0_queues_only_read_only_census(self):
+        queue = self.invoke()
+        queue.assert_called_once()
+        req = queue.call_args.args[0]
+        validate_request(req)
+        self.assertEqual(req["operation"], OP_STAGE2_CENSUS)
+        self.assertEqual(req["target_sha"], self.target)
+        self.assertEqual(req["phase0_successor"]["sha256"], "d" * 64)
+        self.assertEqual(req["integration_freeze_sha256"], "c" * 64)
+        self.assertEqual(req["semantic_snapshot_sha256"], "e" * 64)
+        self.assertEqual(
+            {key for key, value in req["authority"].items() if value},
+            {"stage2_census"},
+        )
+        self.assertNotIn("phase_continuation", req)
+        self.assertNotIn("recommendation_map", req)
+
+    def test_unverified_phase0_stops(self):
+        self.last["remote_phase0_equivalence"] = "PENDING"
+        with self.assertRaisesRegex(Stop, "NOT_VERIFIED"):
+            self.invoke()
+        self.queue.assert_not_called()
+
+    def test_changed_target_stops(self):
+        self.live_target = "1" * 40
+        with self.assertRaisesRegex(Stop, "LIVE_TARGET_CHANGED"):
+            self.invoke()
+        self.queue.assert_not_called()
+
+    def test_changed_main_stops(self):
+        self.main = "1" * 40
+        with self.assertRaisesRegex(Stop, "AUTHORITY_CHANGED"):
+            self.invoke()
+        self.queue.assert_not_called()
+
+    def test_conflicting_pending_request_stops(self):
+        self.current_request = {"request_id": "another-request"}
+        with self.assertRaisesRegex(Stop, "PENDING_REQUEST_CHANGED"):
+            self.invoke()
+        self.queue.assert_not_called()
+
+    def test_wrong_verification_binding_stops(self):
+        self.verification["semantic_snapshot_sha256"] = "1" * 64
+        with self.assertRaisesRegex(Stop, "VERIFICATION_MISMATCH"):
+            self.invoke()
+        self.queue.assert_not_called()
+
+    def test_archived_request_hash_mismatch_stops(self):
+        self.successor["request_sha256"] = "1" * 64
+        with self.assertRaisesRegex(Stop, "SUCCESSOR_MISMATCH"):
+            self.invoke()
+        self.queue.assert_not_called()
+
+    def test_duplicate_child_does_not_queue(self):
+        self.used = True
+        self.invoke().assert_not_called()
+
+    def test_legacy_phase0_does_not_queue(self):
+        self.parent.pop("phase_continuation")
+        self.invoke().assert_not_called()
+
+    def test_spec_cannot_appear_on_other_operation_or_carry_gate_authority(self):
+        spec = self.parent["phase_continuation"]
+        validate_stage2_phase_continuation(OP_PHASE0, self.parent["request_id"], spec)
+        with self.assertRaises(RemoteImplementationError):
+            validate_stage2_phase_continuation(OP_STAGE2_CENSUS, self.parent["request_id"], spec)
+        with self.assertRaises(RemoteImplementationError):
+            validate_stage2_phase_continuation(OP_PHASE0, self.parent["request_id"],
+                                               dict(spec, owner_gate_1=True))
+        with self.assertRaises(RemoteImplementationError):
+            validate_stage2_phase_continuation(OP_PHASE0, self.parent["request_id"],
+                                               dict(spec, census_request_id=self.parent["request_id"]))
 
 
 class QueueAfterRefreshTests(unittest.TestCase):
