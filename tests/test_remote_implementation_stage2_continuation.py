@@ -254,6 +254,157 @@ class ContinuationMainAdvanceTests(unittest.TestCase):
         queue.assert_not_called()
 
 
+class OrdinaryStage1StartupContinuationTests(unittest.TestCase):
+    def setUp(self):
+        self.main = "a" * 40
+        self.control = "b" * 40
+        self.rid = "school-stage1-next"
+        self.directory = f".remote-implementation/checkpoints/school/{self.rid}"
+        self.parent = {
+            "schema_version": 1, "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+            "request_id": self.rid, "school_key": "school",
+            "operation": continuation.OP_STAGE1,
+            "previous_control_state_commit": "1" * 40,
+            "previous_control_state_sha256": "2" * 64,
+            "expected_protected_main_sha": self.main,
+            "creation_provenance": {"origin": "test", "authorization": "explicit startup"},
+            "authority": continuation._base_authority(),
+            "research_checkpoint": {
+                "sha256": "c" * 64, "research_base_sha": "d" * 40,
+                "transport": {"kind": "git_base64_parts", "commit_sha": "e" * 40,
+                              "part_count": 1, "path_prefix": "transport/school/part-"},
+            },
+            "phase_continuation": {
+                "kind": continuation.ORDINARY_STARTUP_CONTINUATION_KIND,
+                "phase0_request_id": "school-phase0-next",
+                "census_request_id": "school-census-next",
+                "history_scope": {"start_season": "1914-1915",
+                                  "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+                                  "notes": "explicitly authorized"},
+            },
+        }
+        self.report = {"school_key": "school", "status": "PASS", "blocker_count": 0,
+                       "ambiguous_stop_count": 0, "maintenance_required_count": 0,
+                       "origin_main_sha": self.main, "integration_base_sha": self.main,
+                       "research_zip_sha256": "c" * 64, "research_base_sha": "d" * 40}
+        self.last = {"request_id": self.rid, "operation": continuation.OP_STAGE1,
+                     "school_key": "school", "protected_main_sha": self.main,
+                     "stage1_status": "PASS",
+                     "checkpoint_manifest_path": self.directory + "/checkpoint-manifest.json"}
+        self.state = {"lifecycle_state": "IDLE", "transaction_state": "IDLE",
+                      "recovery_required": False, "last_operation": self.last,
+                      "accepted_request_ids": [self.rid], "consumed_request_ids": [self.rid],
+                      "abandoned_request_ids": []}
+        self.live_target = None
+        self.live_main = self.main
+        self.pending_override = None
+        self.tamper = False
+
+    def invoke(self):
+        raw = json.dumps(self.parent).encode()
+        report = json.dumps(self.report).encode()
+        sidecars = {"request.json": continuation.sha256_bytes(raw),
+                    "stage1-reconciliation.json": continuation.sha256_bytes(report)}
+        manifest = {"kind": "REMOTE_IMPLEMENTATION_STAGE1_CHECKPOINT",
+                    "request_id": self.rid, "school_key": "school",
+                    "protected_main_sha": self.main, "research_checkpoint_sha256": "c" * 64,
+                    "research_base_sha": "d" * 40, "stage1_status": "PASS",
+                    "stage1_blocker_count": 0, "sidecars": sidecars}
+        encoded = json.dumps(manifest).encode()
+        self.last["checkpoint_manifest_sha256"] = continuation.sha256_bytes(encoded)
+        self.last["stage1_reconciliation_sha256"] = sidecars["stage1-reconciliation.json"]
+        paths = {self.directory + "/checkpoint-manifest.json": encoded,
+                 self.directory + "/request.json": raw,
+                 self.directory + "/stage1-reconciliation.json": report,
+                 continuation.REQUEST_PATH.as_posix():
+                     json.dumps(self.pending_override or self.parent).encode(),
+                 continuation._archived_request_path(self.rid): raw}
+        if self.tamper:
+            paths[self.directory + "/stage1-reconciliation.json"] += b" "
+        with patch.object(continuation, "git_show_bytes", side_effect=lambda h, p: paths[p]), \
+             patch.object(continuation, "git_show_json",
+                          side_effect=lambda h, p: json.loads(paths[p])), \
+             patch.object(continuation, "remote_head", return_value=self.live_target), \
+             patch.object(continuation, "_queue_request") as queue:
+            self.queue = queue
+            result = continuation.queue_after_stage1(
+                live_main=self.live_main, control_head=self.control,
+                state=self.state, state_bytes=b"{}", last=self.last)
+            self.assertEqual(result, 0)
+            return queue
+
+    def test_pass_queues_exact_scope_and_census_opt_in(self):
+        q = self.invoke()
+        q.assert_called_once()
+        req = q.call_args.args[0]
+        validate_request(req)
+        self.assertEqual(req["operation"], OP_PHASE0)
+        self.assertEqual(req["history_scope"], self.parent["phase_continuation"]["history_scope"])
+        self.assertEqual(req["research_checkpoint"], self.parent["research_checkpoint"])
+        self.assertEqual(req["phase_continuation"]["census_request_id"], "school-census-next")
+        self.assertEqual({k for k, v in req["authority"].items() if v}, {"phase0"})
+
+    def test_blocked_does_not_queue(self):
+        self.last["stage1_status"] = "MAINTENANCE_REQUIRED"
+        self.invoke().assert_not_called()
+
+    def test_report_blocker_stops(self):
+        self.report["blocker_count"] = 1
+        with self.assertRaisesRegex(Stop, "REPORT_MISMATCH"):
+            self.invoke()
+        self.queue.assert_not_called()
+
+    def test_main_changed_stops(self):
+        self.live_main = "9" * 40
+        with self.assertRaisesRegex(Stop, "AUTHORITY_CHANGED"):
+            self.invoke()
+        self.queue.assert_not_called()
+
+    def test_target_exists_stops(self):
+        self.live_target = "9" * 40
+        with self.assertRaisesRegex(Stop, "TARGET_ALREADY_EXISTS"):
+            self.invoke()
+        self.queue.assert_not_called()
+
+    def test_recovery_stops(self):
+        self.state["recovery_required"] = True
+        with self.assertRaisesRegex(Stop, "CONTROL_NOT_READY"):
+            self.invoke()
+
+    def test_tampered_report_stops(self):
+        self.tamper = True
+        with self.assertRaisesRegex(Stop, "HASH_MISMATCH"):
+            self.invoke()
+
+    def test_conflicting_pending_request_stops(self):
+        self.pending_override = {"request_id": "other"}
+        with self.assertRaisesRegex(Stop, "PENDING_REQUEST_CHANGED"):
+            self.invoke()
+
+    def test_legacy_no_opt_in(self):
+        self.parent.pop("phase_continuation")
+        self.invoke().assert_not_called()
+
+    def test_used_child_not_replayed(self):
+        self.state["consumed_request_ids"].append("school-phase0-next")
+        self.invoke().assert_not_called()
+
+    def test_used_census_id_stops(self):
+        self.state["consumed_request_ids"].append("school-census-next")
+        with self.assertRaisesRegex(Stop, "CENSUS_ID_ALREADY_USED"):
+            self.invoke()
+
+    def test_invalid_scope_or_id_collision(self):
+        spec = self.parent["phase_continuation"]
+        spec["history_scope"]["start_season"] = "1914-15"
+        with self.assertRaises(RemoteImplementationError):
+            validate_request(self.parent)
+        spec["history_scope"]["start_season"] = "1914-1915"
+        spec["census_request_id"] = spec["phase0_request_id"]
+        with self.assertRaises(RemoteImplementationError):
+            validate_request(self.parent)
+
+
 class OrdinaryPhase0CensusContinuationTests(unittest.TestCase):
     def setUp(self):
         self.main = "a" * 40
