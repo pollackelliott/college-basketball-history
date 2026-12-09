@@ -312,3 +312,46 @@ Technical failures may require an owner relay when the Codespace is the only exe
 The objective remains:
 
 > **MORE THROUGHPUT, LESS RELAY WORK, SAME HISTORICAL AND RELEASE QUALITY.**
+
+
+### CI historical witness applicability
+
+Keep the complete VCU, Arizona State, Houston and UCF known-good expansion
+witness cohort. The aggregate conformance check must remain present for every
+triggered workflow. Full replay remains the default, including manual dispatch,
+shared runtime or control-schema changes, additions/deletions/renames, mixed or
+unclassified changes, stale base or unavailable scope evidence.
+
+A same-repository PR may omit the historical replay matrix only when the
+current protected-base version of the exact-path scheduling-only classifier
+proves that the complete base-to-head diff consists exclusively of its
+allowlisted ordinary modifications, with exact current main and head,
+base ancestry and regular-file modes authenticated. Independently repeat
+that applicability check at aggregation. Report
+`NOT_APPLICABLE_SCHEDULING_ONLY`, not historical replay PASS, and retain
+ordinary mandatory PR validation and applicable candidate rehearsals.
+Any changed classification policy or witness workflow is itself full-scope.
+This CI routing is not historical acceptance, live gate or mutation authority.
+
+
+### CI reuse of identical pre-transaction unit-suite evidence
+
+The bundled opponent-identity validation may run the unchanged full
+pre-transaction repository unit suite once, alongside the independent
+transaction rehearsal, rather than duplicate that suite on equivalent
+merge candidates. Both workers must independently construct the exact
+live-main/PR-head merge candidate and bind the same clean tracked tree,
+runner image, operating system, architecture and Python runtime version.
+The existing `validate` check retains the full unit suite and its other
+validations. The independent transaction worker retains its targeted
+tests, acceptance checks, lifecycle-specific rehearsal and the complete
+post-transaction suite whenever the disposable transaction changes the
+repository.
+
+The existing `rehearse` check must fail closed unless both workers succeed
+in the same workflow execution, their candidate/runtime bindings match
+exactly, and protected main still equals their common bound main.
+Missing, mismatched, failed, skipped or stale proof is not reusable.
+The two substantive workers remain parallel; only the lightweight join
+waits for both. No live implementation or historical acceptance gate is
+altered by this CI optimization.

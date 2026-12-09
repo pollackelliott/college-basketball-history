@@ -139,11 +139,25 @@ class RemoteImplementationWorkflowRuntimeAuthorityTests(unittest.TestCase):
             'run: python "$GITHUB_WORKSPACE/runtime/tools/'
             'remote_implementation_stage2_continuation.py"'
         )
-        self.assertEqual(text.count(runtime_call), 6)
+        self.assertEqual(text.count(runtime_call), 9)
         self.assertNotIn(
             "run: python tools/remote_implementation_stage2_continuation.py",
             text,
         )
+        startup = text.split("      - name: Queue authorized ordinary Stage 1 startup continuation", 1)[1].split("      - name: Upload request diagnostics", 1)[0]
+        self.assertIn("if: steps.detect.outputs.operation == 'STAGE1_INVENTORY'", startup)
+        self.assertIn(runtime_call, startup)
+        self.assertLess(text.index("remote_implementation_runner.py"), text.index("Queue authorized ordinary Stage 1 startup continuation"))
+        display = text.split("  fresh-stage2-opponent-display-verification:", 1)[1].split("      - name: Upload Stage 2 opponent-display verification diagnostics", 1)[0]
+        self.assertIn("Queue authorized single-batch Stage 2 recensus", display)
+        self.assertLess(display.index("remote_implementation_verify.py"), display.index(runtime_call))
+        phase0 = text.split("  fresh-phase0-verification:", 1)[1].split(
+            "  fresh-registered-key-rebase-verification:", 1
+        )[0]
+        self.assertIn("Queue authorized ordinary Phase 0 census continuation", phase0)
+        self.assertIn("if: needs.process-request.outputs.operation == 'PHASE0'", phase0)
+        self.assertLess(phase0.index("remote_implementation_verify.py"),
+                        phase0.index(runtime_call))
         self.assertIn(
             "Queue authorized Stage 2 census continuation",
             text,

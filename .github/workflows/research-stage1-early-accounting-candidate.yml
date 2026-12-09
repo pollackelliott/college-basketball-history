@@ -1,0 +1,235 @@
+name: Research Stage 1 early-accounting regression and candidate rehearsal
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+    paths:
+      - 'tools/research_stage1_early_accounting_closeout.py'
+      - 'tests/test_research_stage1_early_accounting_closeout.py'
+      - '.github/workflows/research-stage1-early-accounting-candidate.yml'
+
+permissions:
+  contents: read
+
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Preserve legacy and partial-coverage fail-closed behavior
+        run: python -m unittest discover -s tests -p test_research_stage1_early_accounting_closeout.py -v
+
+  exact-candidate-rehearsal:
+    if: github.event.pull_request.head.repo.full_name == github.repository && contains(github.event.pull_request.body, 'EARLY_ACCOUNTING_CANDIDATE_V1')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Authenticate exact immutable Research input and rehearse without live authority
+        shell: bash
+        run: |
+          mkdir -p "$RUNNER_TEMP/early-accounting-rehearsal"
+          python - <<'PY'
+          import copy
+          import hashlib
+          import importlib.util
+          import json
+          import os
+          import re
+          import subprocess
+          from pathlib import Path, PurePosixPath
+
+          event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+          pr = event["pull_request"]
+          body = pr["body"] or ""
+          matches = re.findall(r"<!-- EARLY_ACCOUNTING_CANDIDATE_V1\s*(\{.*?\})\s*-->", body, re.S)
+          if len(matches) != 1:
+              raise SystemExit("EXACT_CANDIDATE_REQUEST_MISSING_OR_DUPLICATE")
+          request = json.loads(matches[0])
+          required = {"protected_main_sha", "candidate_commit", "source_checkpoint_commit",
+                      "source_checkpoint_path", "candidate_zip_path", "candidate_zip_sha256",
+                      "candidate_zip_git_blob", "decision_packet_path", "decision_packet_git_blob"}
+          if set(request) != required:
+              raise SystemExit("INVALID_CANDIDATE_REQUEST_FIELDS")
+          for name in ("protected_main_sha", "candidate_commit", "source_checkpoint_commit",
+                       "candidate_zip_git_blob", "decision_packet_git_blob"):
+              if not re.fullmatch(r"[0-9a-f]{40}", request[name]):
+                  raise SystemExit("INVALID_EXACT_GIT_OBJECT:" + name)
+          if not re.fullmatch(r"[0-9a-f]{64}", request["candidate_zip_sha256"]):
+              raise SystemExit("INVALID_CANDIDATE_ZIP_HASH")
+          for name in ("source_checkpoint_path", "candidate_zip_path", "decision_packet_path"):
+              raw = request[name]
+              p = PurePosixPath(raw)
+              if (not raw.startswith("schools/") or p.is_absolute() or ".." in p.parts
+                      or not re.fullmatch(r"[A-Za-z0-9_./-]+", raw)):
+                  raise SystemExit("UNSAFE_REQUEST_PATH:" + name)
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+          def require(condition, reason):
+              if not condition:
+                  raise SystemExit(reason)
+          def main_tip():
+              return git("ls-remote", "origin", "refs/heads/main").decode().split()[0]
+          base = request["protected_main_sha"]
+          head = pr["head"]["sha"]
+          candidate = request["candidate_commit"]
+          source = request["source_checkpoint_commit"]
+          require(pr["base"]["ref"] == "main" and pr["base"]["sha"] == base,
+                  "EXACT_PR_BASE_MISMATCH")
+          require(git("rev-parse", "HEAD").decode().strip() == head, "EXACT_PR_HEAD_MISMATCH")
+          require(main_tip() == base, "PROTECTED_MAIN_MOVED_BEFORE_REHEARSAL")
+          for sha in (base, candidate, source):
+              subprocess.run(["git", "fetch", "--no-tags", "--depth=1", "origin", sha], check=True)
+          def parents(sha):
+              return [line.split()[1] for line in git("cat-file", "-p", sha).decode().split("\n\n", 1)[0].splitlines()
+                      if line.startswith("parent ")]
+          require(parents(head) == [base], "CANDIDATE_RUNTIME_NOT_EXACT_MAIN_SUCCESSOR")
+          require(parents(candidate) == [source], "RESEARCH_CANDIDATE_PARENT_MISMATCH")
+          registry_path = Path("data/reference/early-history-accounting-authorities.json")
+          live_bytes = registry_path.read_bytes()
+          require(live_bytes == git("show", f"{base}:{registry_path.as_posix()}"),
+                  "LIVE_AUTHORITY_REGISTRY_MUTATED")
+          for path_name, blob_name in (("candidate_zip_path", "candidate_zip_git_blob"),
+                                       ("decision_packet_path", "decision_packet_git_blob")):
+              require(git("rev-parse", f"{candidate}:{request[path_name]}").decode().strip()
+                      == request[blob_name], "RESEARCH_CANDIDATE_GIT_BLOB_MISMATCH:" + path_name)
+          root = Path(os.environ["RUNNER_TEMP"]) / "early-accounting-rehearsal"
+          # The only persisted result is the rehearsal proof, never simulated authority
+          # or a simulated accepted successor ZIP.
+          import tempfile
+          spec = importlib.util.spec_from_file_location("early_accounting",
+                    Path("tools/research_stage1_early_accounting_closeout.py"))
+          mod = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(mod)
+          packet = json.loads(git("show", f"{candidate}:{request['decision_packet_path']}"))
+          raw = git("show", f"{candidate}:{request['candidate_zip_path']}")
+          sha = request["candidate_zip_sha256"]
+          require(mod.digest(raw) == sha == packet["exact_parent_zip_sha256"], "EXACT_PARENT_HASH_MISMATCH")
+          require(packet["exact_parent_zip_git_blob"] == request["candidate_zip_git_blob"]
+                  and packet["source_checkpoint_commit"] == source
+                  and packet["stage1_complete"] is False
+                  and packet["stage2_authorized"] is False
+                  and packet["aggregate_population_approval_pending"] is True
+                  and packet["candidate_rehearsal_required"] is True,
+                  "CANDIDATE_DECISION_PACKET_NOT_PENDING")
+          with tempfile.TemporaryDirectory() as td:
+              tmp = Path(td)
+              parent = tmp / "parent.zip"
+              parent.write_bytes(raw)
+              members, _ = mod.read_zip(parent, sha)
+              require(not mod.manifest_defects(members), "EXACT_PARENT_MANIFEST_FAILED")
+              require(mod.digest(members["manifest.json"]) == packet["manifest_sha256"]
+                      and len(members) - 1 == packet["manifested_members"], "MANIFEST_PACKET_MISMATCH")
+              manifest = json.loads(members["manifest.json"])
+              evidence = json.loads(members[mod.PARTIAL_EVIDENCE])
+              require(manifest["source_checkpoint_commit"] == source
+                      and evidence["source_checkpoint_commit"] == source, "SOURCE_CHECKPOINT_BINDING_MISMATCH")
+              original = evidence["source_git_blobs"]
+              logical = {"stage1-identified-game-ledger.csv", "stage1-season-census.csv",
+                         mod.PARTIAL_OFFICIAL}
+              checked = set()
+              for name, blob in original.items():
+                  require(re.fullmatch(r"[A-Za-z0-9_.-]+", name) is not None
+                          and re.fullmatch(r"[0-9a-f]{40}", blob) is not None, "INVALID_SOURCE_BLOB_REFERENCE")
+                  source_path = request["source_checkpoint_path"].rstrip("/") + "/" + name
+                  require(git("rev-parse", f"{source}:{source_path}").decode().strip() == blob,
+                          "ORIGINAL_SOURCE_GIT_BLOB_MISMATCH:" + name)
+                  data = git("show", f"{source}:{source_path}")
+                  target = "evidence/" + name
+                  if target not in members:
+                      matched = [key for key in logical if members[key] == data]
+                      require(len(matched) == 1, "SOURCE_MEMBER_MAPPING_MISMATCH:" + name)
+                      target = matched[0]
+                  require(target not in checked and members[target] == data, "ORIGINAL_BYTES_CHANGED:" + name)
+                  checked.add(target)
+              require(logical <= checked and len(checked) == len(original)
+                      and len(checked) + 3 == packet["manifested_members"], "SOURCE_POPULATION_NOT_EXACT")
+              live = mod.audit_checkpoint(parent, expected_parent_sha256=sha)
+              require(live["status"] == "FAIL" and live["stage1_complete"] is False
+                      and "NO_EXACT_OWNER_AUTHORITY" in live["defects"], "LIVE_OWNER_GATE_DID_NOT_FAIL_CLOSED")
+              require(mod.lookup_authority(packet["school_key"], registry_path) is None,
+                      "LIVE_AUTHORITY_ALREADY_PRESENT")
+              # Temporary test fixture only. It is not a historical owner decision.
+              simulated = copy.deepcopy(json.loads(live_bytes))
+              fixture = {"school_key": packet["school_key"], "input_schema": mod.PARTIAL_SCHEMA,
+                         "research_base_sha": packet["research_base_sha"],
+                         "parent_checkpoint_sha256": sha,
+                         "owner_disposition": "https://github.com/" + os.environ["GITHUB_REPOSITORY"]
+                             + "/blob/" + candidate + "/" + request["decision_packet_path"]
+                             + "#isolated-candidate-rehearsal-not-owner-approval",
+                         **packet["authority_bindings"],
+                         "aggregate_only_seasons": packet["aggregate_only_seasons"],
+                         "accounting_contradiction_seasons": packet["accounting_contradiction_seasons"],
+                         "approved_aggregate_unidentified_games": packet["proposed_aggregate_unidentified_games"]}
+              simulated["cases"].append(fixture)
+              registry = tmp / "simulated-registry.json"
+              registry.write_bytes(mod.json_bytes(simulated))
+              audit = mod.audit_checkpoint(parent, expected_parent_sha256=sha, registry=registry)
+              if audit["status"] != mod.ELIGIBLE:
+                  (root / "candidate-defects.json").write_bytes(mod.json_bytes({
+                      "candidate_only": True, "defects": audit.get("defects", [])}))
+                  raise SystemExit("EXACT_CANDIDATE_AUDIT_FAILED:" + str(audit.get("defects")))
+              require(audit["stage1_complete"] is False
+                      and audit["identified_game_rows"] == fixture["identified_rows"]
+                      and audit["aggregate_unidentified_games"] == fixture["approved_aggregate_unidentified_games"]
+                      and len(audit["aggregate_coverage"]) == len(fixture["aggregate_only_seasons"])
+                      and len(audit["accounting_contradictions"]) == len(fixture["accounting_contradiction_seasons"]),
+                      "EXACT_CANDIDATE_POPULATION_MISMATCH")
+              ap = tmp / "audit.json"
+              ap.write_bytes(mod.json_bytes(audit))
+              audit_sha = mod.digest(ap.read_bytes())
+              successor = tmp / "simulated-successor.zip"
+              close = mod.closeout(parent, ap, successor, parent_sha=sha, audit_sha=audit_sha, registry=registry)
+              verified = mod.verify_closeout(parent, successor, ap, parent_sha=sha,
+                  successor_sha=close["closeout_sha256"], audit_sha=audit_sha, registry=registry)
+              require(verified["status"] == mod.VERIFIED, "EXACT_CANDIDATE_INDEPENDENT_VERIFY_FAILED")
+              after, _ = mod.read_zip(successor, close["closeout_sha256"])
+              mutable = {"stage1-status.json", "stage1-residuals.csv", "manifest.json"}
+              require(all(after.get(key) == value for key, value in members.items() if key not in mutable),
+                      "PRESERVED_PARENT_BYTES_CHANGED")
+              require(set(after) == set(members) | {mod.CLOSEOUT_MEMBER, mod.AUTHORING_MEMBER},
+                      "UNEXPECTED_SUCCESSOR_MEMBER")
+              require(json.loads(after["stage1-status.json"])["stage2_authorized"] is False,
+                      "STAGE2_PREMATURELY_AUTHORIZED")
+              require(registry_path.read_bytes() == live_bytes, "LIVE_AUTHORITY_REGISTRY_MUTATED")
+              require(main_tip() == base, "PROTECTED_MAIN_MOVED_DURING_REHEARSAL")
+              proof = {"status": "PASS", "candidate_only": True, "formal_terminal_acceptance": False,
+                       "stage2_authorized": False, "runtime_sha": head, "protected_main_sha": base,
+                       "source_checkpoint_commit": source, "candidate_commit": candidate,
+                       "parent_checkpoint_sha256": sha, "manifested_members": packet["manifested_members"],
+                       "exact_original_git_blobs_verified": len(checked),
+                       "identified_games": fixture["identified_rows"],
+                       "identified_ledger_sha256": fixture["identified_ledger_sha256"],
+                       "season_census_sha256": fixture["season_census_sha256"],
+                       "aggregate_coverage_seasons": len(audit["aggregate_coverage"]),
+                       "aggregate_only_zero_identity_seasons": sum(x["identified_record"]["games"] == 0 for x in audit["aggregate_coverage"]),
+                       "aggregate_difference_games": audit["aggregate_unidentified_games"],
+                       "prior_accounting_contradictions": len(audit["accounting_contradictions"]),
+                       "live_owner_gate": "FAIL_CLOSED_NO_EXACT_OWNER_AUTHORITY",
+                       "simulated_audit": audit["status"],
+                       "simulated_independent_verification": verified["status"],
+                       "immutable_parent_members_preserved": True,
+                       "live_registry_sha256": mod.digest(live_bytes)}
+              (root / "candidate-rehearsal-proof.json").write_bytes(mod.json_bytes(proof))
+              print(json.dumps(proof, sort_keys=True))
+          PY
+      - name: Preserve candidate-only proof or defects
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: early-accounting-candidate-rehearsal-${{ github.event.pull_request.head.sha }}
+          path: ${{ runner.temp }}/early-accounting-rehearsal/
+          if-no-files-found: warn
+          retention-days: 14

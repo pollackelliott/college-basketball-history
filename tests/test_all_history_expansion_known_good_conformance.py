@@ -39,7 +39,7 @@ class AllHistoryExpansionKnownGoodConformanceTests(unittest.TestCase):
         )
         self.assertIn("cancel-in-progress: true", workflow)
         self.assertIn("--school \"$WITNESS_SCHOOL\"", workflow)
-        self.assertIn("needs: known-good-witness", workflow)
+        self.assertIn("needs: [conformance-scope, known-good-witness]", workflow)
         self.assertIn(
             "ALL_HISTORY_EXPANSION_KNOWN_GOOD_CONFORMANCE=PASS",
             workflow,

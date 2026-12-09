@@ -411,6 +411,30 @@ A blocked Stage 1 inventory may be checkpointed honestly; it does not authorize 
 
 A failed accepted request is not replayable. Explicit recovery is required before normal progression resumes.
 
+### Ordinary startup continuation
+
+For an explicitly authorized ordinary startup through first census, the
+`STAGE1_INVENTORY` request may opt in to
+`phase_continuation.kind=ORDINARY_STAGE1_TO_CENSUS_V1` with distinct
+`phase0_request_id` and `census_request_id` and the exact already-authorized
+`history_scope` object. The inventory itself remains read-only; no Phase 0
+authority flag is permitted on it. The scheduling spec is not an inference
+of historical scope, a shared-reference maintenance authorization, or a gate.
+
+Only durable PASS with zero blockers, unchanged protected main, an idle safe
+controller and an absent onboarding target permits the helper to queue the
+ordinary guarded Phase 0 child. It authenticates the archived request,
+manifest, exact reconciliation report and all sidecars, and transports the
+same Freeze and reconciliation payloads plus the explicitly bound scope.
+A blocked inventory ends the chain. Phase 0 must independently reproduce
+Stage 1 PASS using its existing permanent command before preparing and
+publishing under the ordinary mutation lock, write-ahead and CAS contract.
+Fresh Phase 0 verification then permits the existing
+`PHASE0_TO_STAGE2_CENSUS_V1` read-only child. No recommendations or owner
+gates are automated by this startup spec. A pre-existing target, changed
+authority or conflicting pending request stops the chain; no replay.
+Legacy requests without the opt-in remain unchanged.
+
 ## 7. Phase 0 request and global lock
 
 `PHASE0` requires a hash-bound PASS Stage 1 checkpoint from the same current protected main and Research Freeze.
@@ -586,6 +610,29 @@ The refresh may be chained after another fresh-verified refresh using immutable 
 authority. It creates no Owner Gate 1 authority and does not carry forward a stale Stage 2
 decision universe by assertion: Stage 2 must regenerate from the refreshed target.
 
+### Ordinary Phase 0 -> Stage 2 census continuation
+
+An expressly authorized ordinary startup phase may include the read-only first
+Stage 2 census. The ordinary `PHASE0` request may opt in using
+`phase_continuation.kind=PHASE0_TO_STAGE2_CENSUS_V1` and one distinct future
+`census_request_id`. No additional fields or owner-gate authority are permitted
+in that specification. Legacy requests without the opt-in are unchanged.
+
+Only after the ordinary Phase 0 verifier durably records fresh equivalence
+PASS may the existing continuation helper queue the ordinary
+`STAGE2_CENSUS` child. It checks the exact archived request hash, complete
+successor manifest, independent verification, unchanged main and target, idle
+control, absence of a conflicting pending request and unused child identity.
+The child binds the original Phase 0 successor and Integration Freeze and
+semantic snapshot hashes. Ordinary request validation, control CAS, dispatch
+and independent census verification still apply. A duplicate is not replayed;
+an authority change stops the chain. The child carries only read-only census
+authority and terminates at the ordinary census result. It neither creates a
+recommendation map nor grants Gate 1, repair, or release authority.
+
+This opt-in does not automate earlier startup steps, expansion or correction
+startup, or recovery of a failed Phase 0 transaction.
+
 ### 7B.1 Repository-owned refresh -> census -> proposal continuation
 
 When the current-main refresh exists only because a generic tooling repair advanced
@@ -734,6 +781,36 @@ Recovery reuses the ordinary mutation classifier. `PREPARED_NOT_PUBLISHED` may b
 Fresh verification independently reauthenticates the original census request, reproduces the permanent normalizer dry run from the predecessor, recomputes the predecessor→prepared field proof, authenticates/restores the exact Integration Freeze, confirms semantic drift remains `PASS`, reruns unchanged Stage 2 without `--map`, compares exact/normalized discovery artifacts, and verifies no further tracked mutation.
 
 This operation authorizes no recommendation map, proposal rehearsal, `OWNER_GATE_1_READY`, Gate 1, sealed apply, Preview, release, or arbitrary Stage 2 repair.
+
+### Explicit ordinary census/display/recensus continuation
+
+An ordinary initial `STAGE2_CENSUS` may opt in with
+`phase_continuation.kind=STAGE2_CENSUS_DISPLAY_RECENSUS_V1`,
+`initial_census_request_id` (the census itself), and distinct
+`display_request_id` and `recensus_request_id`. This binds one separately
+authorized ordinary repair batch; it does not grant mutation authority to
+the census. After independent census verification, the helper may queue
+the existing guarded display normalization request only for a direct
+ordinary Phase 0 census with nonempty exclusively display-conflict blockers,
+zero warnings and zero decisions. It authenticates the current state,
+exact archived parent, census manifest/status and verification, unchanged
+main/target and the permanent census/Freeze authenticator. Other blockers,
+corrections, expansion, current-D1, registered-key and refresh successors
+remain outside this automatic route.
+
+After the existing independent repair verification, an exact archived
+initial census and verified successor authorize one ordinary read-only
+census child against the new target. No continuation spec is carried into
+that final census. Neither repeated repair nor recommendation-map creation,
+Gate 1 or publication is authorized. Legacy requests are unchanged.
+The initial ordinary startup specification (and ordinary Phase 0 census
+specification) may include this exact nested object as `display_continuation`.
+All five Stage 1/Phase 0/census/display/recensus IDs must be distinct;
+the nested initial census ID must equal the startup census ID. Used future
+repair IDs stop scheduling. The helper transports the nested object unchanged
+through the ordinary Phase 0 and initial census requests; their immediate
+authorities remain unchanged. Without this explicit optional spec, startup
+still ends at the first census. The final recensus never carries the spec.
 
 ### Stage 2 proposal rehearsal request
 

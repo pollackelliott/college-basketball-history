@@ -1,3 +1,7 @@
+import os
+import subprocess
+import tempfile
+import textwrap
 import unittest
 from pathlib import Path
 
@@ -36,6 +40,63 @@ class FrozenReleasePrRevalidationWorkflowTests(unittest.TestCase):
         self.assertFalse(
             (ROOT / ".github/workflows/opponent-identity-transaction-validation.yml").exists()
         )
+
+
+    def test_parallel_workers_share_only_exact_pretransaction_suite(self):
+        source = WORKFLOW.read_text(encoding="utf-8")
+        validate, rest = source.split("  validate:\n", 1)[1].split("  rehearse-transaction:\n", 1)
+        transaction, join = rest.split("  rehearse:\n", 1)
+        self.assertNotIn("    needs:", validate)
+        self.assertNotIn("    needs:", transaction)
+        self.assertIn("needs: [validate, rehearse-transaction]", join)
+        self.assertIn("if: always()", join)
+        self.assertEqual(source.count("python -m unittest discover -s tests -v"), 2)
+        self.assertIn("Run full repository test suite", validate)
+        self.assertNotIn("Run full repository tests before lifecycle validation", transaction)
+        self.assertIn("Validate disposable post-transaction repository", transaction)
+        self.assertIn("working-directory: /tmp/opponent-identity-rehearsal", transaction)
+        self.assertIn("python -m unittest discover -s tests -v", transaction)
+        self.assertLess(validate.index("Run full repository test suite"), validate.index("id: suite-binding"))
+        binding = validate.split("id: suite-binding", 1)[1].split("      - name:", 1)[0]
+        other = transaction.split("id: suite-binding", 1)[1].split("      - name:", 1)[0]
+        self.assertEqual(binding, other)
+        for marker in ("HEAD^1", "HEAD^2", "HEAD^{tree}", "git status --porcelain",
+                       "ImageOS", "ImageVersion", "RUNNER_OS", "RUNNER_ARCH", "python -VV"):
+            self.assertIn(marker, binding)
+
+    def test_shared_suite_join_fails_closed_on_unmatched_proof(self):
+        source = WORKFLOW.read_text(encoding="utf-8")
+        join = source.split("  rehearse:\n", 1)[1]
+        script = textwrap.dedent(join.split("        run: |\n", 1)[1])
+        main = "a" * 40
+        binding = "b" * 64
+        with tempfile.TemporaryDirectory() as directory:
+            gh = Path(directory) / "gh"
+            gh.write_text('#!/bin/sh\nif [ "$MOCK_GH_FAIL" = 1 ]; then exit 1; fi\nprintf "%s\\n" "$MOCK_MAIN"\n')
+            gh.chmod(0o755)
+            baseline = dict(os.environ, PATH=directory + os.pathsep + os.environ["PATH"],
+                            GITHUB_REPOSITORY="fixture/repository",
+                            VALIDATE_RESULT="success", TRANSACTION_RESULT="success",
+                            VALIDATE_BINDING=binding, TRANSACTION_BINDING=binding,
+                            VALIDATE_MAIN=main, TRANSACTION_MAIN=main,
+                            MOCK_MAIN=main, MOCK_GH_FAIL="0")
+            cases = (
+                ({}, True),
+                ({"VALIDATE_RESULT": "failure"}, False),
+                ({"TRANSACTION_RESULT": "skipped"}, False),
+                ({"VALIDATE_BINDING": ""}, False),
+                ({"TRANSACTION_BINDING": "c" * 64}, False),
+                ({"VALIDATE_MAIN": "not-a-sha"}, False),
+                ({"TRANSACTION_MAIN": "c" * 40}, False),
+                ({"MOCK_MAIN": "c" * 40}, False),
+                ({"MOCK_GH_FAIL": "1"}, False),
+            )
+            for changes, expected in cases:
+                with self.subTest(changes=changes):
+                    result = subprocess.run(["bash", "-c", script], env=dict(baseline, **changes),
+                                            capture_output=True, text=True, check=False)
+                    self.assertEqual(result.returncode == 0, expected, result.stderr)
+                    self.assertEqual("EXACT_SHARED_FULL_SUITE_AND_TRANSACTION=PASS" in result.stdout, expected)
 
 
 if __name__ == "__main__":

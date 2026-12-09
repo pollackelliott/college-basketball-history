@@ -132,9 +132,248 @@ def authority_records(items: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
     return out
 
 
+
+# The legacy mixed-accounting input is retained byte-for-byte in its original
+# audit path. This explicitly selected representation supports the existing
+# policy's partially identified institutional aggregate coverage as well.
+PARTIAL_SCHEMA = "PARTIAL_COVERAGE_V1"
+PARTIAL_AGGREGATE = "EARLY_SOURCE_EXPLICIT_AGGREGATE_COVERAGE_GAME_IDENTITIES_INCOMPLETE"
+PARTIAL_ACCOUNTING = "EARLY_DETAILED_VS_INSTITUTIONAL_ACCOUNTING_CONTRADICTION"
+PARTIAL_EVIDENCE = "early-history-accounting-evidence.json"
+PARTIAL_OFFICIAL = "official-season-census.csv"
+PARTIAL_KEYS = ("wins", "losses", "games")
+
+
+def audit_partial_checkpoint(members, parent_sha, registry):
+    """Validate an exact mixed population without inventing legacy club data."""
+    defects = manifest_defects(members)
+    required = {"stage1-status.json", "stage1-residuals.csv",
+                "stage1-identified-game-ledger.csv", "stage1-season-census.csv",
+                PARTIAL_EVIDENCE, PARTIAL_OFFICIAL, "manifest.json"}
+    if required - set(members):
+        return {"status": "FAIL", "stage1_complete": False,
+                "defects": sorted(defects + ["MISSING_REQUIRED_MEMBER:" + x
+                                            for x in required - set(members)])}
+    try:
+        status = json.loads(members["stage1-status.json"])
+        manifest = json.loads(members["manifest.json"])
+        evidence = json.loads(members[PARTIAL_EVIDENCE])
+        ledger = csv_rows(members["stage1-identified-game-ledger.csv"])
+        census = csv_rows(members["stage1-season-census.csv"])
+        official_rows = csv_rows(members[PARTIAL_OFFICIAL])
+        residuals = csv_rows(members["stage1-residuals.csv"])
+        school = status["school_key"]
+        base = status["research_base_sha"]
+        authority = lookup_authority(school, registry)
+        if authority is None:
+            defects.append("NO_EXACT_OWNER_AUTHORITY")
+            authority = {}
+        elif (authority.get("input_schema") != PARTIAL_SCHEMA
+              or authority.get("parent_checkpoint_sha256") != parent_sha
+              or authority.get("research_base_sha") != base
+              or not str(authority.get("owner_disposition", "")).startswith("https://github.com/")):
+            defects.append("OWNER_AUTHORITY_BINDING_MISMATCH")
+        if (status.get("stage") != "STAGE_1" or status.get("stage1_complete") is not False
+                or status.get("stage2_authorized") is not False
+                or status.get("accounting_input_schema") != PARTIAL_SCHEMA
+                or status.get("active_individual_game_holds") != 0
+                or status.get("anonymous_games_manufactured") != 0):
+            defects.append("PARENT_NOT_BLOCKED_STAGE1")
+        if (manifest.get("school_key") != school or manifest.get("research_base_sha") != base
+                or manifest.get("accounting_input_schema") != PARTIAL_SCHEMA):
+            defects.append("MANIFEST_AUTHORITY_MISMATCH")
+        for member, field in (
+                ("stage1-identified-game-ledger.csv", "identified_ledger_sha256"),
+                ("stage1-season-census.csv", "season_census_sha256"),
+                (PARTIAL_OFFICIAL, "official_season_census_sha256"),
+                (PARTIAL_EVIDENCE, "research_evidence_sha256")):
+            if authority.get(field) != digest(members[member]):
+                defects.append("PARTIAL_AUTHORITY_HASH_MISMATCH:" + field)
+        if authority.get("identified_rows") != len(ledger):
+            defects.append("IDENTIFIED_LEDGER_COUNT_MISMATCH")
+
+        def season_key(s):
+            if not isinstance(s, str) or len(s) != 7 or s[4] != "-" or not (
+                    s[:4].isdigit() and s[5:].isdigit()
+                    and (int(s[:4]) + 1) % 100 == int(s[5:])):
+                raise ValueError("INVALID_SEASON_LABEL:" + str(s))
+            return s
+
+        def rec(w, l, g):
+            result = dict(zip(PARTIAL_KEYS, (int(w), int(l), int(g))))
+            if min(result.values()) < 0 or result["wins"] + result["losses"] != result["games"]:
+                raise ValueError("INVALID_RECORD")
+            return result
+
+        def index(rows, field):
+            out = {}
+            for row in rows:
+                season = season_key(row[field])
+                if season in out:
+                    raise ValueError("DUPLICATE_SEASON:" + season)
+                out[season] = row
+            return out
+
+        by_season = {}
+        ids = set()
+        for row in ledger:
+            gid = row["research_game_id"].strip()
+            season = season_key(row["season_label"])
+            opponent = row["source_opponent_label"].strip()
+            result = row["played_result"]
+            # A literal negative provenance statement is not a manufactured game.
+            # Strip only the exact terminal negation, never the identity fields or
+            # any affirmative/other anonymous/placeholder marker.
+            notes = row.get("notes", "").upper().removesuffix(", NO ANONYMOUS GAMES.")
+            marker_fields = " ".join((gid, opponent, row.get("source_opponent_raw", ""),
+                                      notes)).upper()
+            if (not gid or gid in ids or not opponent or result not in {"W", "L"}
+                    or not row.get("game_type", "").strip()
+                    or not row.get("source", "").strip()
+                    or not row.get("source_locator", "").strip()
+                    or row.get("inclusion_status", "").upper() in {"EXCLUDED", "EXHIBITION", "NON_GAME"}
+                    or any(x in marker_fields for x in ("PLACEHOLDER", "ANONYMOUS GAME"))):
+                defects.append("INVALID_IDENTIFIED_GAME:" + gid)
+            ids.add(gid)
+            tally = by_season.setdefault(season, dict.fromkeys(PARTIAL_KEYS, 0))
+            tally["games"] += 1
+            if result in {"W", "L"}:
+                tally["wins" if result == "W" else "losses"] += 1
+
+        c = index(census, "season_label")
+        # Only explicitly in-scope institutional seasons enter this parent.
+        o = index([x for x in official_rows if x.get("publication_disposition")
+                   == "EXPANSION_REQUIRED"], "season_label")
+        if set(c) != set(o) or not c or set(by_season) - set(c):
+            defects.append("SEASON_CENSUS_POPULATION_MISMATCH")
+        agg_auth = authority_records(authority.get("aggregate_only_seasons", []))
+        acc_auth = authority_records(authority.get("accounting_contradiction_seasons", []))
+        if set(agg_auth) & set(acc_auth):
+            defects.append("OVERLAPPING_TERMINAL_POPULATIONS")
+        if (evidence.get("schema_version") != 1
+                or evidence.get("school_key") != school
+                or evidence.get("research_base_sha") != base
+                or evidence.get("reconciliation_guard") != "NO_INFERRED_GAME_ROWS_OR_RESULT_ALLOCATIONS"):
+            defects.append("ACCOUNTING_RECONCILIATION_GUARD_MISSING")
+        evid = authority_records(evidence["seasons"])
+        if set(evid) != set(c):
+            defects.append("RESEARCH_EVIDENCE_POPULATION_MISMATCH")
+
+        zero = dict.fromkeys(PARTIAL_KEYS, 0)
+        coverage, contradictions = [], []
+        agg_seasons, acc_seasons = set(), set()
+        for season, row in sorted(c.items()):
+            official = rec(row["official_wins"], row["official_losses"], row["official_games"])
+            named = rec(row["identified_wins"], row["identified_losses"], row["identified_games"])
+            source = o.get(season, {})
+            if (not source or official != rec(source["source_aggregate_wins"],
+                                               source["source_aggregate_losses"],
+                                               source["source_aggregate_games"])
+                    or not source.get("source_basis", "").strip()):
+                defects.append("INSTITUTIONAL_RECORD_SOURCE_MISMATCH:" + season)
+            if named != by_season.get(season, zero) or int(row["identified_unknown_results"]) != 0:
+                defects.append("IDENTIFIED_CENSUS_LEDGER_MISMATCH:" + season)
+            delta = {k: official[k] - named[k] for k in PARTIAL_KEYS}
+            if delta != dict(zip(PARTIAL_KEYS, (int(row["win_arithmetic_delta"]),
+                                               int(row["loss_arithmetic_delta"]),
+                                               int(row["game_arithmetic_delta"])))):
+                defects.append("SEASON_DELTA_MISMATCH:" + season)
+            ev = evid.get(season, {})
+            if not any(delta.values()):
+                if ev.get("classification") != "RECONCILED":
+                    defects.append("RECONCILED_SEASON_CLASS_MISMATCH:" + season)
+                continue
+            cls = ev.get("classification")
+            refs = ev.get("evidence_members", [])
+            if (ev.get("research_disposition") != "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED"
+                    or ev.get("remaining_actionable_leads") != []
+                    or not str(ev.get("bounded_scope", "")).strip()
+                    or not str(ev.get("limits", "")).strip()
+                    or not str(ev.get("source_note", "")).strip()
+                    or not isinstance(refs, list) or len(set(refs)) < 2
+                    or any(not isinstance(ref, str) or not ref.startswith("evidence/")
+                           or ref not in members or not members[ref] for ref in refs)):
+                defects.append("RESEARCH_EXHAUSTION_EVIDENCE_INSUFFICIENT:" + season)
+            common = {"school_key": school, "season": season,
+                      "institutional_record": official, "identified_record": named,
+                      "source_description": ev.get("source_note"),
+                      "owner_disposition": authority.get("owner_disposition"),
+                      "parent_checkpoint_sha256": parent_sha, "research_base_sha": base}
+            if cls == AGGREGATE_TERMINAL:
+                agg_seasons.add(season)
+                auth = agg_auth.get(season, {})
+                if delta["games"] <= 0 or min(delta.values()) < 0:
+                    defects.append("AGGREGATE_ARITHMETIC_OR_ROW_IDENTITY_INVALID:" + season)
+                if (auth.get("institutional_record") != official or auth.get("identified_record") != named
+                        or auth.get("unidentified_record") != delta
+                        or auth.get("source_note") != ev.get("source_note")):
+                    defects.append("AGGREGATE_RECORD_AUTHORITY_MISMATCH:" + season)
+                coverage.append({**common, "unidentified_record": delta,
+                                 "terminal_classification": AGGREGATE_TERMINAL,
+                                 "warning": "Season-level aggregate difference only; no unidentified game rows or result allocations."})
+            elif cls == ACCOUNTING_TERMINAL:
+                acc_seasons.add(season)
+                auth = acc_auth.get(season, {})
+                if (auth.get("institutional_record") != official or auth.get("identified_record") != named
+                        or auth.get("mechanical_delta") != delta
+                        or auth.get("source_note") != ev.get("source_note")):
+                    defects.append("ACCOUNTING_RECORD_AUTHORITY_MISMATCH:" + season)
+                # Never relabel an ordinary positive, component-wise deficit as a
+                # contradiction to bypass aggregate coverage arithmetic.
+                if delta["games"] > 0 and min(delta.values()) >= 0:
+                    defects.append("ACCOUNTING_CONFLICT_EVIDENCE_INSUFFICIENT:" + season)
+                contradictions.append({**common, "mechanical_delta": delta,
+                                       "terminal_classification": ACCOUNTING_TERMINAL,
+                                       "warning": "Diagnostic difference only; never an unidentified-game count or result allocation."})
+            else:
+                defects.append("UNCLASSIFIED_SEASON_ACCOUNTING:" + season)
+        if not agg_seasons or set(agg_auth) != agg_seasons:
+            defects.append("AGGREGATE_SEASON_POPULATION_MISMATCH")
+        if not acc_seasons or set(acc_auth) != acc_seasons:
+            defects.append("ACCOUNTING_SEASON_POPULATION_MISMATCH")
+        blocking = [row for row in residuals if str(row.get("blocking", "")).strip().upper()
+                    in {"YES", "Y", "TRUE", "1"}]
+        expected = {PARTIAL_AGGREGATE: agg_seasons, PARTIAL_ACCOUNTING: acc_seasons}
+        if len(blocking) != 2 or {r.get("residual_class") for r in blocking} != set(expected):
+            defects.append("UNRELATED_OR_MISSING_STAGE1_BLOCKER")
+        else:
+            for row in blocking:
+                seasons = row.get("season", "").split("|")
+                if (len(seasons) != len(set(seasons)) or set(seasons) != expected[row["residual_class"]]
+                        or int(row["count"]) != len(seasons)):
+                    defects.append("BLOCKER_SEASON_POPULATION_MISMATCH:" + row["residual_class"])
+        missing_games = sum(x["unidentified_record"]["games"] for x in coverage)
+        if authority.get("approved_aggregate_unidentified_games") != missing_games:
+            defects.append("AGGREGATE_TOTAL_CONFLICT")
+        payload = {
+            "schema_version": 1, "school_key": school, "parent_checkpoint_sha256": parent_sha,
+            "research_base_sha": base, "owner_disposition": authority.get("owner_disposition"),
+            "identified_game_rows": len(ledger), "aggregate_coverage": coverage,
+            "accounting_contradictions": contradictions,
+            "aggregate_unidentified_games": missing_games,
+            "accounting_contradiction_seasons": len(contradictions),
+            "historical_ledger_mutation": "NONE",
+        }
+        return {**payload, "status": ELIGIBLE if not defects else "FAIL",
+                "payload_sha256": digest(json_bytes(payload)),
+                "defects": sorted(set(defects)), "stage1_complete": False}
+    except (KeyError, TypeError, ValueError, UnicodeError, csv.Error, AttributeError) as exc:
+        return {"status": "FAIL", "stage1_complete": False,
+                "defects": sorted(set(defects + ["INVALID_PARTIAL_COVERAGE_INPUT:" + str(exc)]))}
+
+
 def audit_checkpoint(parent: Path, *, expected_parent_sha256: str,
                      registry: Path = REGISTRY) -> dict[str, Any]:
     members, parent_sha = read_zip(parent, expected_parent_sha256)
+    try:
+        input_schema = json.loads(members.get("stage1-status.json", b"{}")).get("accounting_input_schema")
+    except (ValueError, AttributeError):
+        input_schema = None
+    if input_schema == PARTIAL_SCHEMA:
+        return audit_partial_checkpoint(members, parent_sha, registry)
+    if input_schema is not None:
+        return {"status": "FAIL", "stage1_complete": False,
+                "defects": ["UNKNOWN_ACCOUNTING_INPUT_SCHEMA"]}
     defects = manifest_defects(members)
     required = [
         "stage1-status.json", "stage1-residuals.csv", "stage1-identified-game-ledger.csv",
@@ -164,7 +403,8 @@ def audit_checkpoint(parent: Path, *, expected_parent_sha256: str,
         defects.append("NO_EXACT_OWNER_AUTHORITY")
         authority = {}
     elif (
-        authority.get("parent_checkpoint_sha256") != parent_sha
+        authority.get("input_schema") is not None
+        or authority.get("parent_checkpoint_sha256") != parent_sha
         or authority.get("research_base_sha") != research_base
         or not str(authority.get("owner_disposition", "")).startswith("https://github.com/")
     ):
@@ -319,7 +559,7 @@ def audit_checkpoint(parent: Path, *, expected_parent_sha256: str,
     }
 
 
-def render_residuals(data: bytes) -> bytes:
+def render_residuals(data: bytes, *, partial: bool = False) -> bytes:
     text = data.decode("utf-8-sig")
     reader = csv.DictReader(io.StringIO(text, newline=""))
     rows = list(reader)
@@ -328,6 +568,10 @@ def render_residuals(data: bytes) -> bytes:
         "EARLY_SOURCE_EXPLICIT_AGGREGATE_ONLY_GAME_IDENTITIES_UNKNOWN": AGGREGATE_TERMINAL,
         "EARLY_DETAILED_VS_OVERALL_CLUB_ACCOUNTING_CONTRADICTION": ACCOUNTING_TERMINAL,
     }
+    # Select one exact pair; never mix legacy and partial blocker classes.
+    if partial:
+        mapping = {PARTIAL_AGGREGATE: AGGREGATE_TERMINAL,
+                   PARTIAL_ACCOUNTING: ACCOUNTING_TERMINAL}
     seen: set[str] = set()
     for row in rows:
         cls = row.get("residual_class", "")
@@ -383,8 +627,16 @@ def expected_successor(parent_members: dict[str, bytes], report: dict[str, Any],
         "early_history_accounting_audit_sha256": audit_sha,
         "early_history_accounting_parent_sha256": report["parent_checkpoint_sha256"],
     })
+    partial = status.get("accounting_input_schema") == PARTIAL_SCHEMA
+    if partial:
+        status.update({
+            "formal_terminal_acceptance": "OWNER_AUTHORIZED_TERMINAL_CLOSEOUT__VERIFY_REQUIRED",
+            "stage1_closeout_eligible": True,
+            "stage1_closeout_eligibility_basis": "EXACT_OWNER_AUTHORIZED_AUDIT_PASSED",
+            "stage2_authorized": False,
+        })
     result["stage1-status.json"] = json_bytes(status)
-    result["stage1-residuals.csv"] = render_residuals(result["stage1-residuals.csv"])
+    result["stage1-residuals.csv"] = render_residuals(result["stage1-residuals.csv"], partial=partial)
     result[CLOSEOUT_MEMBER] = json_bytes(capsule)
     result[AUTHORING_MEMBER] = json_bytes({
         "schema_version": 1,
