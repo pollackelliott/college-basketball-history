@@ -29,6 +29,8 @@ VERIFIED = "VERIFIED_EARLY_HISTORY_UNCERTAINTY_CLOSEOUT"
 METADATA = "early-history-uncertainty.json"
 AUTHORING_METADATA = "stage4-authoring/early-history-uncertainty.json"
 PARTIAL_SCORES = "known-result-partial-score-evidence.json"
+COMPOSITION = "early-history-composition.json"
+COMPOSITION_PARENT = "early-history-composition-parent.zip"
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -421,12 +423,20 @@ def _partial_score_evidence(members, metadata, ledger, school):
     return accepted, defects
 
 
-def audit_candidate(
+def audit_candidate(parent: Path, candidate: Path, *, expected_parent_sha256: str,
+                    expected_candidate_sha256: str) -> dict[str, Any]:
+    return _audit_candidate(parent, candidate,
+                            expected_parent_sha256=expected_parent_sha256,
+                            expected_candidate_sha256=expected_candidate_sha256)
+
+
+def _audit_candidate(
     parent: Path,
     candidate: Path,
     *,
     expected_parent_sha256: str,
     expected_candidate_sha256: str,
+    _aggregate_blocker_ids: frozenset[str] | None = None,
 ) -> dict[str, Any]:
     defects: list[str] = []
     try:
@@ -450,6 +460,9 @@ def audit_candidate(
         for item in _verify_manifest(candidate_members)
     )
 
+    composed = _aggregate_blocker_ids is not None
+    if (COMPOSITION in candidate_members) != composed:
+        defects.append("COMPOSED_CLOSEOUT_REQUIRES_AGGREGATE_AUDITOR")
     parent_ledger = _required_parent_ledger(parent_members, defects)
     candidate_ledger = _required(
         candidate_members,
@@ -789,15 +802,34 @@ def audit_candidate(
             "CLASS_B_UNKNOWN_RESULT_POPULATION_MISMATCH"
         )
 
+    seen_a, seen_b, seen_ids = set(), set(), set()
     for index, blocker in enumerate(blockers):
         season, gid = _blocker_refs(blocker)
-        if (
-            season not in class_a_seasons
-            and gid not in class_b_ids
-        ):
-            defects.append(
-                f"UNRELATED_STAGE1_BLOCKER:{index}"
-            )
+        if composed:
+            bid = blocker.get("blocker_id") if isinstance(blocker, dict) else None
+            if not isinstance(bid, str) or not bid or bid in seen_ids:
+                defects.append("COMPOSITION_BLOCKER_ID_MISSING_OR_DUPLICATE")
+                continue
+            seen_ids.add(bid)
+            if bid in _aggregate_blocker_ids:
+                if blocker.get("class") != "FOUNDING_SEASON_PARTIAL_ROW_IDENTIFICATION":
+                    defects.append("COMPOSITION_AGGREGATE_BLOCKER_CLASS_MISMATCH")
+                continue
+            if (blocker.get("class") == "FOUNDING_SEASON_COVERAGE_UNQUANTIFIED"
+                and not gid and season in class_a_seasons and season not in seen_a):
+                seen_a.add(season)
+                continue
+            if (blocker.get("class") == "IDENTIFIED_GAME_RESULT_UNRESOLVED"
+                and gid in class_b_ids and gid not in seen_b
+                and season == _first(by_id.get(gid, {}), "season_label", "season")):
+                seen_b.add(gid)
+                continue
+            defects.append(f"UNRELATED_STAGE1_BLOCKER:{index}")
+        elif season not in class_a_seasons and gid not in class_b_ids:
+            defects.append(f"UNRELATED_STAGE1_BLOCKER:{index}")
+    if composed and (seen_a != class_a_seasons or seen_b != class_b_ids
+                     or not _aggregate_blocker_ids <= seen_ids):
+        defects.append("COMPOSITION_UNCERTAINTY_BLOCKER_POPULATION_MISMATCH")
     if len(blockers) != int(
         status.get("blocking_residual_count", len(blockers))
     ):
@@ -864,6 +896,8 @@ def verify_closeout(
         "CLOSEOUT_" + item
         for item in _verify_manifest(closeout_members)
     )
+    if COMPOSITION in candidate_members or COMPOSITION in closeout_members:
+        defects.append("COMPOSED_CLOSEOUT_REQUIRES_AGGREGATE_VERIFIER")
     for name in (
         "structured-stage1-ledger.csv",
         "season-census.csv",
