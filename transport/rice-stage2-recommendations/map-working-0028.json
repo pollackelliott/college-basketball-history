@@ -1,0 +1,593 @@
+{
+  "kind": "RICE_STAGE2_SITE_METADATA_WORKING_CHECKPOINT",
+  "status": "USE_SOURCE_METADATA_PREPARED_NORMALIZATION_PENDING",
+  "parent_checkpoint_commit": "e81e1ebacd61c753859c5be7da984c89ff1f9363",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+  "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "source_ledger_blob": "8ae62805e4ed0b50c623a452315a8e8a3c89757a",
+  "venue_portfolio_blob": "6e554f62b749b6a095cc4dfe4d7e80d1d69486dc",
+  "reviewed": [
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1914-15-008-CBBG-0065464-SITE_TYPE",
+      "source_game_id": "rice-1914-15-008",
+      "canonical_game_id": "CBBG-0065464",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice 2007 records p146 explicitly mark Rice-h for exact opponent/score, and 2018-19 fact book p124 supplies Houston; A&M's undated unmarked reciprocal row is weaker site evidence.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1916-17-014-CBBG-0065500-SITE_TYPE",
+      "source_game_id": "rice-1916-17-014",
+      "canonical_game_id": "CBBG-0065500",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=126). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1917-18-013-SITE_TYPE",
+      "source_game_id": "rice-1917-18-013",
+      "canonical_game_id": "CBBG-0065514",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=126). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1917-18-014-SITE_TYPE",
+      "source_game_id": "rice-1917-18-014",
+      "canonical_game_id": "CBBG-0065515",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=126). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1925-26-012-SITE_TYPE",
+      "source_game_id": "rice-1925-26-012",
+      "canonical_game_id": "CBBG-0145465",
+      "action": "USE_SOURCE",
+      "mode": "EXPLICIT_SOURCE_LOCALITY_PATCH",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Dallas",
+        "site_state": "TX"
+      },
+      "source_research_status": "",
+      "basis": "Rice 2007 printed p146 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "note": "Accepted exact-game locality already present in historical recommendation; no building inferred."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1928-29-009-SITE_TYPE",
+      "source_game_id": "rice-1928-29-009",
+      "canonical_game_id": "CBBG-0145485",
+      "action": "USE_SOURCE",
+      "mode": "EXPLICIT_SOURCE_LOCALITY_PATCH",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Dallas",
+        "site_state": "TX"
+      },
+      "source_research_status": "",
+      "basis": "Rice 2007 printed p147 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "note": "Accepted exact-game locality already present in historical recommendation; no building inferred."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1929-30-007-SITE_TYPE",
+      "source_game_id": "rice-1929-30-007",
+      "canonical_game_id": "CBBG-0145491",
+      "action": "USE_SOURCE",
+      "mode": "EXPLICIT_SOURCE_LOCALITY_PATCH",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Dallas",
+        "site_state": "TX"
+      },
+      "source_research_status": "",
+      "basis": "Rice 2007 printed p147 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "note": "Accepted exact-game locality already present in historical recommendation; no building inferred."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1930-31-010-SITE_TYPE",
+      "source_game_id": "rice-1930-31-010",
+      "canonical_game_id": "CBBG-0065698",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=128). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1931-32-003-CBBG-0065710-SITE_TYPE",
+      "source_game_id": "rice-1931-32-003",
+      "canonical_game_id": "CBBG-0065710",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=128). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1932-33-012-SITE_TYPE",
+      "source_game_id": "rice-1932-33-012",
+      "canonical_game_id": "CBBG-0065733",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=128). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1933-34-001-CBBG-0065744-SITE_TYPE",
+      "source_game_id": "rice-1933-34-001",
+      "canonical_game_id": "CBBG-0065744",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=128). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1934-35-009-SITE_TYPE",
+      "source_game_id": "rice-1934-35-009",
+      "canonical_game_id": "CBBG-0065758",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=129). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1936-37-006-SITE_TYPE",
+      "source_game_id": "rice-1936-37-006",
+      "canonical_game_id": "CBBG-0065791",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=129). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1937-38-023-SITE_TYPE",
+      "source_game_id": "rice-1937-38-023",
+      "canonical_game_id": "CBBG-0065814",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=129). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1939-40-011-SITE_TYPE",
+      "source_game_id": "rice-1939-40-011",
+      "canonical_game_id": "CBBG-0184916",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_AWAY_SITE_ONLY_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "",
+        "site_state": ""
+      },
+      "source_research_status": "",
+      "basis": "Rice literal at Loyola is affirmative AWAY evidence; reciprocal row has no site marker and UNKNOWN, not an affirmative contradiction.",
+      "note": "Explicit road notation establishes H/A/N, not physical venue or locality. Preserve blanks; permanent rehearsal must establish no prohibited reciprocal regression."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1939-40-018-SITE_TYPE",
+      "source_game_id": "rice-1939-40-018",
+      "canonical_game_id": "CBBG-0145560",
+      "action": "USE_SOURCE",
+      "mode": "EXPLICIT_SOURCE_LOCALITY_PATCH",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Dallas",
+        "site_state": "TX"
+      },
+      "source_research_status": "",
+      "basis": "Rice 2007 printed p148 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "note": "Accepted exact-game locality already present in historical recommendation; no building inferred."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1941-42-020-SITE_TYPE",
+      "source_game_id": "rice-1941-42-020",
+      "canonical_game_id": "CBBG-0145574",
+      "action": "USE_SOURCE",
+      "mode": "EXPLICIT_SOURCE_LOCALITY_PATCH",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Dallas",
+        "site_state": "TX"
+      },
+      "source_research_status": "",
+      "basis": "Rice 2007 printed p148 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "note": "Accepted exact-game locality already present in historical recommendation; no building inferred."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1942-43-014-SITE_TYPE",
+      "source_game_id": "rice-1942-43-014",
+      "canonical_game_id": "CBBG-0065889",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=131). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1943-44-017-SITE_TYPE",
+      "source_game_id": "rice-1943-44-017",
+      "canonical_game_id": "CBBG-0065911",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=131). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1944-45-013-CBBG-0065929-SITE_TYPE",
+      "source_game_id": "rice-1944-45-013",
+      "canonical_game_id": "CBBG-0065929",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_RESEARCHED_HOME_GAP_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "source_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "basis": "Rice's accepted demonstrated season notation classifies this exact row HOME; the frozen 2018-19 Rice fact book explicit Houston entry corroborates locality (https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=131). Texas A&M reciprocal raw row(s) have no affirmative away/home marker for this game and no exact site locality; the undated inferred HOME classification is weaker. Retain all competing literal evidence, and do not infer a building from geography.",
+      "note": "Exact frozen source row confirms researched HOME exception and complete locality; preserve source basis."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1947-48-006-SITE_TYPE",
+      "source_game_id": "rice-1947-48-006",
+      "canonical_game_id": "CBBG-0148724",
+      "action": "USE_SOURCE",
+      "mode": "EXPLICIT_SOURCE_LOCALITY_PATCH",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Omaha",
+        "site_state": "NE"
+      },
+      "source_research_status": "",
+      "basis": "Rice literal at Creighton and exact institutional schedule specify AWAY Omaha; competing Creighton at Rice retained. Rice's explicit city and separate schedule reinforce its claim, not a geography inference.\nEvidence locators: https://riceowls.com/sports/mens-basketball/schedule/text/1947-48",
+      "note": "Accepted exact-game locality already present in historical recommendation; no building inferred."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1956-57-004-SITE_TYPE",
+      "source_game_id": "rice-1956-57-004",
+      "canonical_game_id": "CBBG-0030508",
+      "action": "USE_SOURCE",
+      "mode": "EXPLICIT_SOURCE_LOCALITY_PATCH",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Auburn",
+        "site_state": "AL"
+      },
+      "source_research_status": "",
+      "basis": "Rice explicit road marker and official series Away Auburn AL; secondary schedule identifies Auburn Sports Arena, corroborating away claim. Auburn neutral marker retained.\nEvidence locators: https://riceowls.com/sports/mbball/opponent-history/auburn-university/467 | https://www.sports-reference.com/cbb/schools/rice/men/1957-schedule.html",
+      "note": "Accepted Auburn locality; secondary building candidate retained for final exact venue review, not silently assigned."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1959-60-012-SITE_TYPE",
+      "source_game_id": "rice-1959-60-012",
+      "canonical_game_id": "CBBG-0059641",
+      "action": "USE_SOURCE",
+      "mode": "EXPLICIT_SOURCE_LOCALITY_PATCH",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Austin",
+        "site_state": "TX"
+      },
+      "source_research_status": "",
+      "basis": "Rice official text schedule explicitly labels Away Austin, TX, Jan 9 1960 L 50-52, confirming original explicit at Texas. Preserve conflicting Texas reciprocal. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "note": "Accepted exact-game locality already present in historical recommendation; no building inferred."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1965-66-002-SITE_TYPE",
+      "source_game_id": "rice-1965-66-002",
+      "canonical_game_id": "CBBG-0028493",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_AWAY_SITE_ONLY_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "",
+        "site_state": ""
+      },
+      "source_research_status": "",
+      "basis": "Rice explicit at Alabama affirmative AWAY; reciprocal site UNKNOWN, no contradiction.",
+      "note": "Explicit road notation establishes H/A/N, not physical venue or locality. Preserve blanks; permanent rehearsal must establish no prohibited reciprocal regression."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1967-68-007-SITE_TYPE",
+      "source_game_id": "rice-1967-68-007",
+      "canonical_game_id": "CBBG-0189415",
+      "action": "USE_SOURCE",
+      "mode": "EXPLICIT_SOURCE_VENUE_LOCALITY_PATCH",
+      "expected": {
+        "venue_key": "charlotte-coliseum-1955",
+        "venue_id": "VEN-000040",
+        "site_city": "Charlotte",
+        "site_state": "NC"
+      },
+      "source_research_status": "RESEARCHED_PARTIAL",
+      "basis": "Rice exact series Neutral Charlotte and literal Charlotte Invitational; secondary Davidson schedule also N at Charlotte Coliseum. Prefer neutral while preserving date conflict and exact reciprocal venue for later reconciliation.\nEvidence locators: https://riceowls.com/sports/mbball/opponent-history/davidson/569 | https://www.sports-reference.com/cbb/schools/davidson/men/1968-schedule.html?cf=1992",
+      "note": "Existing accepted exact-game basis plus integrated physical identity and matching site-rule portfolio row; no new relationship or venue identity."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1976-77-023-SITE_TYPE",
+      "source_game_id": "rice-1976-77-023",
+      "canonical_game_id": "CBBG-0004279",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_PARTIAL_NEUTRAL_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Little Rock",
+        "site_state": "AR"
+      },
+      "source_research_status": "RESEARCHED_PARTIAL",
+      "basis": "Both frozen Rice and reciprocal Arkansas literal rows use vs; Arkansas raw additionally specifies Little Rock, not the usual Fayetteville campus, and contemporary Arkansas student publication schedule confirms Little Rock. Preserve accepted neutral classification on exact event notation, not geography alone; reciprocal structured HOME and conflicting secondary listings remain preserved.\nEvidence locators: https://digitalcollections.uark.edu/digital/api/collection/BADTimes/id/6/download#page=4 | https://www.hogstats.com/schedule.php?season=1976-77",
+      "note": "Retain accepted locality and genuine building debt."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1981-82-007-SITE_TYPE",
+      "source_game_id": "rice-1981-82-007",
+      "canonical_game_id": "CBBG-0197411",
+      "action": "USE_SOURCE",
+      "mode": "FROZEN_PARTIAL_NEUTRAL_SYNC",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "San Francisco",
+        "site_state": "CA"
+      },
+      "source_research_status": "RESEARCHED_PARTIAL",
+      "basis": "Rice explicit neutral and Golden Gate Classic San Francisco annotation; reciprocal site UNKNOWN, no contrary claim.",
+      "note": "Retain accepted locality and genuine building debt."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1997-98-019-SITE_TYPE",
+      "source_game_id": "rice-1997-98-019",
+      "canonical_game_id": "CBBG-0103423",
+      "action": "USE_SOURCE",
+      "mode": "EXPLICIT_SOURCE_VENUE_LOCALITY_PATCH",
+      "expected": {
+        "venue_key": "schollmaier-arena",
+        "venue_id": "VEN-000370",
+        "site_city": "Fort Worth",
+        "site_state": "TX"
+      },
+      "source_research_status": "",
+      "basis": "Rice official opponent history says AWAY Fort Worth; TCU official schedule and opponent history explicitly say AWAY Houston. Sports Reference lists Daniel-Meyer Coliseum and secondary bilateral results agree with Rice; contemporaneous site confirmation not established, preserve contradiction.\n\n0024 convergence: Rice official dated series explicitly places January 29 in Fort Worth and February 28 in Houston. TCU official schedule and series place both games in Houston. Sports Reference TCU schedule gives January 29 as a home game at Daniel-Meyer Coliseum. Paired evidence and specific compiled venue support Rice AWAY provisionally; targeted contemporary searches did not produce a deciding report. Preserve TCU literal at Rice and require exact venue/relationship validation; do not infer venue merely from host.\nEvidence locators: https://riceowls.com/sports/mbball/opponent-history/tcu/317 | https://gofrogs.com/sports/mens-basketball/schedule/text/1997-98 | https://www.sports-reference.com/cbb/schools/texas-christian/men/1998-schedule.html?cf=1992",
+      "note": "Existing accepted exact-game basis plus integrated physical identity and matching site-rule portfolio row; no new relationship or venue identity."
+    }
+  ],
+  "pending": [
+    {
+      "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": "",
+      "reason": "Exact canonical metadata and coordinated normalization must be authenticated; no assumption that reciprocal candidate equals canonical site."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1948-49-008-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX",
+      "reason": "Exact canonical metadata and coordinated normalization must be authenticated; no assumption that reciprocal candidate equals canonical site."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1968-69-013-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "Autry Court",
+      "source_city": "Houston",
+      "source_state": "TX",
+      "reason": "Exact canonical metadata and coordinated normalization must be authenticated; no assumption that reciprocal candidate equals canonical site."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1976-77-010-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": "",
+      "reason": "Exact canonical metadata and coordinated normalization must be authenticated; no assumption that reciprocal candidate equals canonical site."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1992-93-001-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "NEUTRAL",
+      "source_venue": "The Summit",
+      "source_city": "Houston",
+      "source_state": "TX",
+      "reason": "Exact canonical metadata and coordinated normalization must be authenticated; no assumption that reciprocal candidate equals canonical site."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-2002-03-004-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "Autry Court",
+      "source_city": "Houston",
+      "source_state": "TX",
+      "reason": "Exact canonical metadata and coordinated normalization must be authenticated; no assumption that reciprocal candidate equals canonical site."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-2005-06-025-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": "",
+      "reason": "Exact canonical metadata and coordinated normalization must be authenticated; no assumption that reciprocal candidate equals canonical site."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-2006-07-002-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": "",
+      "reason": "Exact canonical metadata and coordinated normalization must be authenticated; no assumption that reciprocal candidate equals canonical site."
+    }
+  ],
+  "source_patch_by_decision": {
+    "DISCREPANCY-RICE-1925-26-012-SITE_TYPE": {
+      "city": "Dallas",
+      "state": "TX"
+    },
+    "DISCREPANCY-RICE-1928-29-009-SITE_TYPE": {
+      "city": "Dallas",
+      "state": "TX"
+    },
+    "DISCREPANCY-RICE-1929-30-007-SITE_TYPE": {
+      "city": "Dallas",
+      "state": "TX"
+    },
+    "DISCREPANCY-RICE-1939-40-018-SITE_TYPE": {
+      "city": "Dallas",
+      "state": "TX"
+    },
+    "DISCREPANCY-RICE-1941-42-020-SITE_TYPE": {
+      "city": "Dallas",
+      "state": "TX"
+    },
+    "DISCREPANCY-RICE-1947-48-006-SITE_TYPE": {
+      "city": "Omaha",
+      "state": "NE"
+    },
+    "DISCREPANCY-RICE-1956-57-004-SITE_TYPE": {
+      "city": "Auburn",
+      "state": "AL"
+    },
+    "DISCREPANCY-RICE-1959-60-012-SITE_TYPE": {
+      "city": "Austin",
+      "state": "TX"
+    },
+    "DISCREPANCY-RICE-1967-68-007-SITE_TYPE": {
+      "curated_venue_name": "Charlotte Coliseum",
+      "city": "Charlotte",
+      "state": "NC",
+      "site_research_status": "",
+      "site_research_basis": ""
+    },
+    "DISCREPANCY-RICE-1997-98-019-SITE_TYPE": {
+      "curated_venue_name": "Schollmaier Arena",
+      "city": "Fort Worth",
+      "state": "TX"
+    }
+  },
+  "counts": {
+    "FROZEN_RESEARCHED_HOME_GAP_SYNC": 14,
+    "EXPLICIT_SOURCE_LOCALITY_PATCH": 8,
+    "FROZEN_AWAY_SITE_ONLY_SYNC": 2,
+    "EXPLICIT_SOURCE_VENUE_LOCALITY_PATCH": 2,
+    "FROZEN_PARTIAL_NEUTRAL_SYNC": 2
+  },
+  "cumulative_reviewed": 76,
+  "limitations": [
+    "Auburn secondary exact building candidate still requires registered relationship review.",
+    "Two explicit AWAY games lack locality/venue evidence; no guesses.",
+    "Eight normalization decisions require exact canonical metadata and coupled chronology; permanent rehearsal and independent proof outstanding."
+  ]
+}
