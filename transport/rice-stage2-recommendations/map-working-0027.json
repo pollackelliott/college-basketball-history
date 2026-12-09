@@ -1,0 +1,919 @@
+{
+  "kind": "RICE_STAGE2_SITE_METADATA_WORKING_CHECKPOINT",
+  "status": "DETERMINISTIC_SITE_SYNC_REVIEW_PARTIAL",
+  "parent_checkpoint_commit": "0f9ce514c8cc75fccaef8a1665033c8beee3553f",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+  "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "venue_portfolio_blob": "6e554f62b749b6a095cc4dfe4d7e80d1d69486dc",
+  "reviewed": [
+    {
+      "decision_id": "DISCREPANCY-RICE-1914-15-004-SITE_TYPE",
+      "source_game_id": "rice-1914-15-004",
+      "canonical_game_id": "CBBG-0099047",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1914-15-005-SITE_TYPE",
+      "source_game_id": "rice-1914-15-005",
+      "canonical_game_id": "CBBG-0058746",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1916-17-004-SITE_TYPE",
+      "source_game_id": "rice-1916-17-004",
+      "canonical_game_id": "CBBG-0065492",
+      "action": "LEAVE_UNRESOLVED",
+      "mode": "RETAIN_CANONICAL_NO_PATCH",
+      "basis": "Existing unresolved disposition; do not overwrite either site's historical evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1916-17-008-SITE_TYPE",
+      "source_game_id": "rice-1916-17-008",
+      "canonical_game_id": "CBBG-0058770",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1917-18-007-SITE_TYPE",
+      "source_game_id": "rice-1917-18-007",
+      "canonical_game_id": "CBBG-0099076",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1917-18-008-SITE_TYPE",
+      "source_game_id": "rice-1917-18-008",
+      "canonical_game_id": "CBBG-0099077",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1922-23-009-SITE_TYPE",
+      "source_game_id": "rice-1922-23-009",
+      "canonical_game_id": "CBBG-0099133",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1922-23-010-SITE_TYPE",
+      "source_game_id": "rice-1922-23-010",
+      "canonical_game_id": "CBBG-0099134",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1922-23-013-CBBG-0065588-SITE_TYPE",
+      "source_game_id": "rice-1922-23-013",
+      "canonical_game_id": "CBBG-0065588",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_id": "VEN-001205",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1922-23-014-SITE_TYPE",
+      "source_game_id": "rice-1922-23-014",
+      "canonical_game_id": "CBBG-0065589",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_id": "VEN-001205",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1922-23-019-SITE_TYPE",
+      "source_game_id": "rice-1922-23-019",
+      "canonical_game_id": "CBBG-0080607",
+      "action": "LEAVE_UNRESOLVED",
+      "mode": "RETAIN_CANONICAL_NO_PATCH",
+      "basis": "Existing unresolved disposition; do not overwrite either site's historical evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1923-24-009-SITE_TYPE",
+      "source_game_id": "rice-1923-24-009",
+      "canonical_game_id": "CBBG-0099155",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1923-24-010-SITE_TYPE",
+      "source_game_id": "rice-1923-24-010",
+      "canonical_game_id": "CBBG-0099154",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1925-26-004-SITE_TYPE",
+      "source_game_id": "rice-1925-26-004",
+      "canonical_game_id": "CBBG-0099172",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1925-26-014-SITE_TYPE",
+      "source_game_id": "rice-1925-26-014",
+      "canonical_game_id": "CBBG-0145466",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1927-28-005-SITE_TYPE",
+      "source_game_id": "rice-1927-28-005",
+      "canonical_game_id": "CBBG-0099199",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_id": "VEN-001205",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1927-28-008-SITE_TYPE",
+      "source_game_id": "rice-1927-28-008",
+      "canonical_game_id": "CBBG-0102513",
+      "action": "LEAVE_UNRESOLVED",
+      "mode": "RETAIN_CANONICAL_NO_PATCH",
+      "basis": "Existing unresolved disposition; do not overwrite either site's historical evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1928-29-006-SITE_TYPE",
+      "source_game_id": "rice-1928-29-006",
+      "canonical_game_id": "CBBG-0145484",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1929-30-006-SITE_TYPE",
+      "source_game_id": "rice-1929-30-006",
+      "canonical_game_id": "CBBG-0145490",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_id": "VEN-001205",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1929-30-011-SITE_TYPE",
+      "source_game_id": "rice-1929-30-011",
+      "canonical_game_id": "CBBG-0065687",
+      "action": "LEAVE_UNRESOLVED",
+      "mode": "RETAIN_CANONICAL_NO_PATCH",
+      "basis": "Existing unresolved disposition; do not overwrite either site's historical evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1929-30-016-SITE_TYPE",
+      "source_game_id": "rice-1929-30-016",
+      "canonical_game_id": "CBBG-0099228",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_id": "VEN-001205",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1932-33-005-CBBG-0065728-SITE_TYPE",
+      "source_game_id": "rice-1932-33-005",
+      "canonical_game_id": "CBBG-0065728",
+      "action": "LEAVE_UNRESOLVED",
+      "mode": "RETAIN_CANONICAL_NO_PATCH",
+      "basis": "Existing unresolved disposition; do not overwrite either site's historical evidence."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1937-38-012-CBBG-0003354-SITE_TYPE",
+      "source_game_id": "rice-1937-38-012",
+      "canonical_game_id": "CBBG-0003354",
+      "action": "LEAVE_UNRESOLVED",
+      "mode": "RETAIN_CANONICAL_NO_PATCH",
+      "basis": "Existing unresolved disposition; do not overwrite either site's historical evidence."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1937-38-013-CBBG-0003355-SITE_TYPE",
+      "source_game_id": "rice-1937-38-013",
+      "canonical_game_id": "CBBG-0003355",
+      "action": "LEAVE_UNRESOLVED",
+      "mode": "RETAIN_CANONICAL_NO_PATCH",
+      "basis": "Existing unresolved disposition; do not overwrite either site's historical evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1938-39-011-SITE_TYPE",
+      "source_game_id": "rice-1938-39-011",
+      "canonical_game_id": "CBBG-0065828",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_id": "VEN-001205",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1939-40-020-SITE_TYPE",
+      "source_game_id": "rice-1939-40-020",
+      "canonical_game_id": "CBBG-0099354",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "sam-houston-coliseum",
+        "venue_id": "VEN-000584",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1940-41-023-SITE_TYPE",
+      "source_game_id": "rice-1940-41-023",
+      "canonical_game_id": "CBBG-0099374",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1946-47-003-SITE_TYPE",
+      "source_game_id": "rice-1946-47-003",
+      "canonical_game_id": "CBBG-0089943",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1946-47-004-SITE_TYPE",
+      "source_game_id": "rice-1946-47-004",
+      "canonical_game_id": "CBBG-0150897",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP",
+      "expected": {
+        "venue_key": "",
+        "venue_id": "",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Frozen source supports Houston locality but no exact building; permanent source sync clears conflicting venue and carries qualifying researched HOME exception. Exception eligibility remains subject to permanent rehearsal."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1948-49-009-SITE_TYPE",
+      "source_game_id": "rice-1948-49-009",
+      "canonical_game_id": "CBBG-0170573",
+      "action": "LEAVE_UNRESOLVED",
+      "mode": "RETAIN_CANONICAL_NO_PATCH",
+      "basis": "Existing unresolved disposition; do not overwrite either site's historical evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1953-54-009-SITE_TYPE",
+      "source_game_id": "rice-1953-54-009",
+      "canonical_game_id": "CBBG-0145666",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1953-54-010-SITE_TYPE",
+      "source_game_id": "rice-1953-54-010",
+      "canonical_game_id": "CBBG-0059518",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1954-55-008-SITE_TYPE",
+      "source_game_id": "rice-1954-55-008",
+      "canonical_game_id": "CBBG-0003744",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1954-55-009-SITE_TYPE",
+      "source_game_id": "rice-1954-55-009",
+      "canonical_game_id": "CBBG-0099561",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1955-56-010-SITE_TYPE",
+      "source_game_id": "rice-1955-56-010",
+      "canonical_game_id": "CBBG-0059557",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1956-57-010-SITE_TYPE",
+      "source_game_id": "rice-1956-57-010",
+      "canonical_game_id": "CBBG-0099583",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1956-57-011-SITE_TYPE",
+      "source_game_id": "rice-1956-57-011",
+      "canonical_game_id": "CBBG-0003790",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1957-58-006-SITE_TYPE",
+      "source_game_id": "rice-1957-58-006",
+      "canonical_game_id": "CBBG-0159293",
+      "action": "LEAVE_UNRESOLVED",
+      "mode": "RETAIN_CANONICAL_NO_PATCH",
+      "basis": "Existing unresolved disposition; do not overwrite either site's historical evidence."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1957-58-007-SITE_TYPE",
+      "source_game_id": "rice-1957-58-007",
+      "canonical_game_id": "CBBG-0099596",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1957-58-008-SITE_TYPE",
+      "source_game_id": "rice-1957-58-008",
+      "canonical_game_id": "CBBG-0003812",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1957-58-009-SITE_TYPE",
+      "source_game_id": "rice-1957-58-009",
+      "canonical_game_id": "CBBG-0102870",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1958-59-008-SITE_TYPE",
+      "source_game_id": "rice-1958-59-008",
+      "canonical_game_id": "CBBG-0059617",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1959-60-008-SITE_TYPE",
+      "source_game_id": "rice-1959-60-008",
+      "canonical_game_id": "CBBG-0059638",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1959-60-009-SITE_TYPE",
+      "source_game_id": "rice-1959-60-009",
+      "canonical_game_id": "CBBG-0102895",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1964-65-005-SITE_TYPE",
+      "source_game_id": "rice-1964-65-005",
+      "canonical_game_id": "CBBG-0030629",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1971-72-009-SITE_TYPE",
+      "source_game_id": "rice-1971-72-009",
+      "canonical_game_id": "CBBG-0023726",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "memorial-gymnasium",
+        "venue_id": "VEN-000130",
+        "site_city": "Nashville",
+        "site_state": "TN"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1973-74-023-SITE_TYPE",
+      "source_game_id": "rice-1973-74-023",
+      "canonical_game_id": "CBBG-0059934",
+      "action": "USE_SOURCE",
+      "mode": "PERMANENT_SOURCE_SYNC",
+      "expected": {
+        "venue_key": "autry-court",
+        "venue_id": "VEN-000554",
+        "site_city": "Houston",
+        "site_state": "TX"
+      },
+      "basis": "Exact frozen source venue and locality match one integrated venue identity. Permanent USE_SOURCE synchronizes all four canonical metadata fields; no redundant explicit patch."
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1990-91-005-SITE_TYPE",
+      "source_game_id": "rice-1990-91-005",
+      "canonical_game_id": "CBBG-0164930",
+      "action": "LEAVE_UNRESOLVED",
+      "mode": "RETAIN_CANONICAL_NO_PATCH",
+      "basis": "Existing unresolved disposition; do not overwrite either site's historical evidence."
+    }
+  ],
+  "pending": [
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1914-15-008-CBBG-0065464-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1916-17-014-CBBG-0065500-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1917-18-013-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1917-18-014-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1925-26-012-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1928-29-009-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1929-30-007-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1930-31-010-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1931-32-003-CBBG-0065710-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1932-33-012-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1933-34-001-CBBG-0065744-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1934-35-009-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1936-37-006-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1937-38-023-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1939-40-011-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1939-40-018-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1941-42-020-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1942-43-014-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1943-44-017-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1944-45-013-CBBG-0065929-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1947-48-006-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1948-49-008-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1956-57-004-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1959-60-012-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1965-66-002-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1967-68-007-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "NEUTRAL",
+      "source_venue": "",
+      "source_city": "Charlotte",
+      "source_state": "NC"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1968-69-013-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "Autry Court",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1976-77-010-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1976-77-023-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "NEUTRAL",
+      "source_venue": "",
+      "source_city": "Little Rock",
+      "source_state": "AR"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1981-82-007-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "NEUTRAL",
+      "source_venue": "",
+      "source_city": "San Francisco",
+      "source_state": "CA"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1992-93-001-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "NEUTRAL",
+      "source_venue": "The Summit",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1997-98-019-SITE_TYPE",
+      "action": "USE_SOURCE",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-2002-03-004-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "SOURCE_PROGRAM_HOME",
+      "source_venue": "Autry Court",
+      "source_city": "Houston",
+      "source_state": "TX"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-2005-06-025-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-2006-07-002-SITE_TYPE",
+      "action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "source_site": "OPPONENT_HOME",
+      "source_venue": "",
+      "source_city": "",
+      "source_state": ""
+    }
+  ],
+  "counts": {
+    "PERMANENT_SOURCE_SYNC_RESEARCHED_HOME_GAP": 15,
+    "RETAIN_CANONICAL_NO_PATCH": 10,
+    "PERMANENT_SOURCE_SYNC": 23
+  },
+  "limitations": "Static expected metadata only; no permanent execution or proof of chronology, exception eligibility or reciprocal releaseability. No historical actions changed. Remaining rows require exact canonical metadata and source relationship review."
+}
