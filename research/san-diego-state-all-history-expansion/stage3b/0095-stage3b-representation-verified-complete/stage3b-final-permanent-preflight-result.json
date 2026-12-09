@@ -1,0 +1,30 @@
+{
+  "kind": "STAGE3B_PROTECTED_MAIN_PREFLIGHT_PASS_CAPTURE",
+  "checkpoint_commit": "17f81034632d781ff4b172529e4dd36b5184c763",
+  "checkpoint_path": "research/san-diego-state-all-history-expansion/stage3b/0090-stage3b-source-acknowledged-gap-authority",
+  "checkpoint_zip_sha256": "94829b77ebff5f4ab2122f470460eb46fa3c35778f51bbfa5d9fc690623f6151",
+  "checkpoint_manifest_sha256": "745cdb6b8b8644f6efd6f48623776fe1e73a9fe86dc14c1ff2dfd19ef08a944c",
+  "protected_main_runtime_sha": "57c34e349743ef3032097f8d69e48f1bfed5483b",
+  "authenticated_current_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "merge_pr": 768,
+  "merge_parents": [
+    "9cefa4a1492d0a3059ebd72c9c5dcc62c39c2384",
+    "2f04a96c16955bbb193945945d7273009ef3bf74"
+  ],
+  "request_commit": "300121c77a4ee3279e2adedadf4429e16fa676d7",
+  "run_id": 48331979331,
+  "job_id": 148403005504,
+  "run_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48331979331",
+  "artifact_id": 16300161266,
+  "artifact_digest": "sha256:6473bb84bfd3ac91ff03b30659353255fbe0783c4824db5824fe86ad4d0cb26d",
+  "capture_method": "Authenticated job stdout; original artifact bytes not independently extracted",
+  "preflight_stdout_sha256": "5507e050d556b12868a48aaca8d77449bc3dbaa084b2363eb360da03fc3182b1",
+  "transport_stdout_sha256": "228770af42623e7507b56782b25e36115420686d9634aa771d081210e61e7cd5",
+  "preflight_status": "PASS",
+  "defects": [],
+  "unchanged_preflight_validated_members": 109,
+  "ledger_sha256": "077f64883e19a81417e3865b64d372af573ce2450cb3828905db6b997200cc53",
+  "historical_authority_changed": false,
+  "stage3b_complete": true,
+  "stage4_started": false
+}

@@ -1,0 +1,63 @@
+{
+  "kind": "SDSU_STAGE3A2_0078_FINAL_18_SOURCE_ADJUDICATION_V1",
+  "parent_manifest_sha256": "b0cd2d0193557a83a1f7d6735beffe6887545231e455fb7678da9202b5ed45d6",
+  "ids": [
+    "SDSU-EXP-S1-1942-43-0001",
+    "SDSU-EXP-S1-1942-43-0002",
+    "SDSU-EXP-S1-1942-43-0003",
+    "SDSU-EXP-S1-1942-43-0008",
+    "SDSU-EXP-S1-1942-43-0009",
+    "SDSU-EXP-S1-1942-43-0010",
+    "SDSU-EXP-S1-1942-43-0014",
+    "SDSU-EXP-S1-1942-43-0015",
+    "SDSU-EXP-S1-1942-43-0016",
+    "SDSU-EXP-S1-1942-43-0017",
+    "SDSU-EXP-S1-1942-43-0022",
+    "SDSU-EXP-S1-1942-43-0023",
+    "SDSU-EXP-S1-1958-59-0005",
+    "SDSU-EXP-S1-1961-62-0011",
+    "SDSU-EXP-S1-1961-62-0012",
+    "SDSU-EXP-S1-1962-63-0010",
+    "SDSU-EXP-S1-1962-63-0011",
+    "SDSU-EXP-S1-1962-63-0012"
+  ],
+  "exact_venue_matches": [
+    {
+      "research_game_id": "SDSU-EXP-S1-1961-62-0012",
+      "venue": "Peterson Gym",
+      "source": "https://storage.googleapis.com/sdsu-prod/2024/09/12/VubhdpmCjti2w7NoLhj5JNbkgTOtjWpKPUS7NScq.pdf",
+      "basis": "SDSU official Colorado State all-time series: 1961-12-30 San Diego (PG) (KI), L 57-72. PG explicitly identifies Peterson Gym, KI identifies Kiwanis; exact dated opponent-series building evidence."
+    },
+    {
+      "research_game_id": "SDSU-EXP-S1-1962-63-0010",
+      "venue": "Peterson Gym",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/10/22500__m_baskbl__notesgm11.pdf",
+      "basis": "SDSU official Iowa State all-time series: 1962-12-22 San Diego (PG) (BF), L 59-72, with printed PG = Peterson Gym key; BF festival notation is distinct. Exact game-level venue assertion."
+    },
+    {
+      "research_game_id": "SDSU-EXP-S1-1962-63-0011",
+      "venue": "Peterson Gym",
+      "source": "https://storage.googleapis.com/sdsu-prod/2024/06/21/RfxN0dcB6PasxknHsUY5I3XTV3K2C8WUTJ2BGeRQ.pdf",
+      "basis": "SDSU official San Francisco State all-time series: 1962-12-28 San Diego (PG), W 73-63. PG indicates Peterson Gym, not inferred from adjacent Kiwanis games."
+    }
+  ],
+  "terminal_source_methods": {
+    "wartime": "SDSU official 2008-09 guide pp.146,164-165,168, season records, exact-match all-time series, accepted facility chronology, recognized reciprocal/period sources and targeted historical search reviewed. Both Aztec Gym and San Diego High School Gym were used for wartime HOME games, but neither supported for this exact game. HOME and San Diego, CA established. Do not choose a venue from date proximity or (D) annotation.",
+    "poinsettia": "SDSU official 1958-59 season and San Jose State all-time series mark Poinsettia Tournament, San Diego (PO denotes event, NOT building). Reciprocal SJSU guide marks game neutral; accepted Stage 3A-1 HOME status preserved and conflict documented separately. First-party, reciprocal, facility chronology and obvious event-specific sources yield no exact gym. Era Aztec Gym default is not proof for named exception.",
+    "kiwanis": "SDSU Kiwanis festival year-by-year season listings, official all-time opponent series, facility chronology and event-specific source searches reviewed. Three neighboring Kiwanis games have exact Peterson Gym assertions, but no first-party or reciprocal source specifies this exact Nevada-Reno/Redlands game physical building. Event name and same-festival proximity are not evidence of gym. San Diego, CA established."
+  },
+  "terminal_census": {
+    "wartime_1942_43": 12,
+    "poinsettia_1958": 1,
+    "kiwanis_1961_63": 2
+  },
+  "ancient_88_unchanged": true,
+  "conflict_1958": {
+    "id": "SDSU-EXP-S1-1958-59-0005",
+    "target": "HOME",
+    "reciprocal": "NEUTRAL",
+    "research_scope": "H_A_N_PRESERVED",
+    "reciprocal_url": "https://storage.googleapis.com/san-jose-state-prod/2023/06/28/44GWVSzhDsLLj4IY58Z68gBSZz0E3sSVj6fjmYww.pdf"
+  },
+  "anti_inference": "No site assignment from event names, neighboring games, target campus geography, or competing wartime gyms."
+}

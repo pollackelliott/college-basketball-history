@@ -1,0 +1,60 @@
+{
+  "kind": "SDSU_STAGE3A1_0064_COMPLETE_FIRST_PARTY_SERIES_PARITY_V1",
+  "school_key": "san-diego-state",
+  "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+  "source_printed_pages": [
+    162,
+    164
+  ],
+  "source_pdf_page_indices": [
+    19,
+    21
+  ],
+  "series": [
+    {
+      "opponent": "Chapman",
+      "total": "19-5",
+      "home": "15-4",
+      "away": "3-1",
+      "neutral": "1-0",
+      "new_exact_HOME": 8
+    },
+    {
+      "opponent": "Cal State Los Angeles",
+      "total": "31-20",
+      "home": "16-10",
+      "away": "15-9",
+      "neutral": "0-1",
+      "new_exact_HOME": 9
+    },
+    {
+      "opponent": "Long Beach State",
+      "total": "34-22",
+      "home": "18-10",
+      "away": "16-12",
+      "neutral": "0-0",
+      "new_exact_HOME": 7
+    }
+  ],
+  "method": "Exact opponent, date, result, score, with complete primary source HOME/AWAY/NEUTRAL series accounting; no missing-marker or geography-alone assumption.",
+  "chapman_1929_note": "1929 Chapman source J.5.29 explicitly San Diego (YM), marked as SDSU home by complete series accounting; no stage3A2 venue imputation made.",
+  "whittier_note": "Whittier 80-game total present in guide but not an exact dated all-time series table; all 12 UNKNOWN retained pending independent evidence.",
+  "before": {
+    "HOME": 479,
+    "OPPONENT_HOME": 412,
+    "NEUTRAL": 2,
+    "UNKNOWN": 150
+  },
+  "after": {
+    "HOME": 503,
+    "OPPONENT_HOME": 412,
+    "NEUTRAL": 2,
+    "UNKNOWN": 126
+  },
+  "new_decisions": 24,
+  "regular_unchanged": 1043,
+  "postseason_untouched": 43,
+  "all_game_rows_unchanged": 1086,
+  "previous_nine_conflicts_unchanged": true,
+  "stage3a1_complete": false
+}

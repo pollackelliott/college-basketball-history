@@ -1,0 +1,33 @@
+{
+  "kind": "STAGE3B_REPRESENTATION_ONLY_HOME_EXCEPTION_REPAIR",
+  "school_key": "san-diego-state",
+  "immutable_completed_parent": "7fffcb92eb56fabbd190e0f286b10e31e238c9a2",
+  "parent_manifest_sha256": "fbfc6cd2b2b683d7647c1698b20c0eafdebf7b937bf4a653a6c532ae659f2765",
+  "parent_ledger_sha256": "077f64883e19a81417e3865b64d372af573ce2450cb3828905db6b997200cc53",
+  "source_failure_checkpoint": "c29646744ad55594676f07c8722e525db752a455",
+  "source_rehearsal_run_id": 48413184135,
+  "old_venue_sha256": "1331dfa35ffe8bbfec2366aa72e48ded342818dc0cb400143cb7f50f94885dd6",
+  "new_venue_sha256": "f2ffa95a022165ecbc0832d8a0b82b3b0961588fdfd8c056ba8ac256eb29ac6d",
+  "exact_affected_games": {
+    "san-diego-high-school-gym": [
+      "SDSU-EXP-S1-1942-43-0004",
+      "SDSU-EXP-S1-1942-43-0005",
+      "SDSU-EXP-S1-1942-43-0007",
+      "SDSU-EXP-S1-1943-44-0014"
+    ],
+    "san-diego-sports-arena": [
+      "SDSU-EXP-S1-1969-70-0001",
+      "SDSU-EXP-S1-1969-70-0002",
+      "SDSU-EXP-S1-1969-70-0003"
+    ]
+  },
+  "changed_fields": [
+    "site_rule"
+  ],
+  "relationship_role_or_date_changes": 0,
+  "game_assignments_changed": 0,
+  "historical_authority_changed": false,
+  "stage4_authoring_attempted": true,
+  "stage5_started": false,
+  "preflight": "PENDING"
+}

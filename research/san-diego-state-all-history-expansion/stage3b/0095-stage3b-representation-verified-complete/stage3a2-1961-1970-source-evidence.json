@@ -1,0 +1,55 @@
+{
+  "kind": "SDSU_STAGE3A2_0075_1961_70_EVIDENCE_V1",
+  "school_key": "san-diego-state",
+  "parent_checkpoint": "research/san-diego-state-all-history-expansion/stage3a/0074-stage3a2-wartime-home-exact-sites-1942-1944",
+  "source_hierarchy": [
+    "SDSU official 2011-12 men basketball historical guide",
+    "SDSU Peterson Gym facility history",
+    "Cal Poly Pomona official 1966-67 basketball opponent guide",
+    "SDSU 2004-05 game notes all-time series"
+  ],
+  "sources": [
+    {
+      "url": "https://storage.googleapis.com/sdsu-prod/2024/06/21/RfxN0dcB6PasxknHsUY5I3XTV3K2C8WUTJ2BGeRQ.pdf",
+      "printed_pages": [
+        144,
+        145,
+        151,
+        161
+      ],
+      "notes": "1961-69 season HOME listing; explicit 1969-70 PG/SA site; key PG=Peterson Gym SA=San Diego Sports Arena; 1961-63 named Kiwanis event notes"
+    },
+    {
+      "url": "https://goaztecs.com/peterson-gym",
+      "note": "Peterson Gym opened May 1961 and was former men's basketball site"
+    },
+    {
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/broncoathletics.com/documents/2026/3/26/1966-67_Mens_Basketball_Media_Guide.pdf",
+      "printed_page": 14,
+      "note": "1966-67 opponent guide calls SDSU home court C.E. Peterson Gym"
+    },
+    {
+      "url": "https://storage.googleapis.com/sdsu-prod/2024/06/21/h1zAxqE2FJqJhKuPUDLLkuZ7EayqlZcoDfqCeJyE.pdf",
+      "printed_page": 4,
+      "note": "SDSU versus University of San Diego series pinpoints 1962, 1965, 1966 and 1969 home games at Peterson"
+    }
+  ],
+  "decision_population": {
+    "family": 112,
+    "chronology_default_peterson": 94,
+    "explicit_pg_1969_70": 10,
+    "explicit_sa_1969_70": 3,
+    "event_specific_venue_holds": 5,
+    "home_geography_written": 112
+  },
+  "hold_policy": "No unverified event building or propagation from ordinary season to Kiwanis games",
+  "retained_fields": [
+    "accepted site_type",
+    "raw source literal",
+    "opponent identity",
+    "score",
+    "postseason",
+    "prior Research decisions"
+  ],
+  "disposition": "Stage 3A-2 remains IN_PROGRESS"
+}

@@ -1,0 +1,62 @@
+{
+  "kind": "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1",
+  "school_key": "san-diego-state",
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "scope_basis": "Supplemental 1921-22 through 1969-70 accepted All-History Expansion population; dates for Peterson Gym are scoped to this capsule, not a claim of institutional tenure termination in 1970. Inherited post-1970 relationships remain separately governed by the immutable published baseline and home-arena-reconciliation-requirement.json.",
+  "source_classes_examined": [
+    "Target institutional media-guide game-level facility annotations and official series histories",
+    "Institutional campus facility history and National Register Dual Gymnasium nomination",
+    "Independent exact-game reciprocal institutional media guides and tournament site evidence",
+    "Inherited published facility identities and owner-preserved home arena reconciliation directive"
+  ],
+  "principal_relationships": [
+    {
+      "identity": [
+        "san-diego-state",
+        "aztec-gym",
+        "PRIMARY_HOME_WITH_DOCUMENTED_ALTERNATES_AND_POSTSEASON",
+        "1933-1934",
+        "1960-1961",
+        "SEASON"
+      ],
+      "evidence_basis": "stage3a2-facility-chronology.json: 1933 basketball use through 1960-61; specific 1942-44 high-school and held Poinsettia exceptions preserved; Stage 3B exact postseason evidence."
+    },
+    {
+      "identity": [
+        "san-diego-state",
+        "peterson-gym",
+        "PRIMARY_HOME_WITH_DOCUMENTED_ALTERNATES_AND_POSTSEASON",
+        "1961-1962",
+        "1969-1970",
+        "SEASON"
+      ],
+      "evidence_basis": "stage3a2-facility-chronology.json: May 1961 opening, ordinary home defaults through 1968-69, 1969-70 explicit PG/SA distinctions; Stage 3B exact NCAA evidence; supplemental interval only."
+    }
+  ],
+  "residuals": [
+    {
+      "period": "1921-22 through 1932-33",
+      "issue": "No independently established principal facility chronology; 88 regular-season HOME buildings researched-unresolved, one exact Army-Navy YMCA game only.",
+      "disposition": "NONBLOCKING_RESEARCHED",
+      "evidence_basis": "stage3a2-facility-chronology.json and stage3a2-pre1933-source-evidence.json; do not elevate exact-game venue into tenure."
+    },
+    {
+      "period": "1942-43 through 1943-44",
+      "issue": "12 wartime HOME buildings researched-unresolved; exact San Diego High School Gym exceptions retained.",
+      "disposition": "NONBLOCKING_RESEARCHED",
+      "evidence_basis": "stage3a2-wartime-source-evidence.json and accepted facility chronology."
+    },
+    {
+      "period": "1958-59 and 1961-63",
+      "issue": "One Poinsettia and two Kiwanis regular-season HOME buildings unresolved; accepted per-game dispositions unchanged.",
+      "disposition": "NONBLOCKING_RESEARCHED",
+      "evidence_basis": "stage3a2-facility-chronology.json; no forced venue assignment."
+    },
+    {
+      "period": "1966-1997 inherited overlap and 1997-present",
+      "issue": "Sports Arena alternating home use and Peterson later principal tenure require representation reconciliation against inherited baseline; Viejas Arena formerly Cox Arena is inherited, not new supplemental authority.",
+      "disposition": "NONBLOCKING_RESEARCHED",
+      "evidence_basis": "home-arena-reconciliation-requirement.json; preserve exact 1969-70 Sports Arena game-only assignments and avoid unsupported overlapping principal tenures."
+    }
+  ]
+}

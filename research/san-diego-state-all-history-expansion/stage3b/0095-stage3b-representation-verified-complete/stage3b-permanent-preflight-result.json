@@ -1,0 +1,28 @@
+{
+  "kind": "PROTECTED_MAIN_PERMANENT_PREFLIGHT_RESULT_CAPTURE",
+  "protected_main_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "checkpoint_commit": "81582ffe58044bd93d925d8011716a6d31716e67",
+  "checkpoint_path": "research/san-diego-state-all-history-expansion/stage3b/0088-stage3b-accounting-reconciliation",
+  "request_commit": "cf044da559a159e3d4d7b4b27ff4694e96e564c2",
+  "run_id": 47753964515,
+  "job_id": 146413222282,
+  "run_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/47753964515",
+  "artifact_id": 16031885349,
+  "artifact_sha256": "c542016f02c4abc169e84457d05da5f7aba1ee408e00e067dcb3b9039be0e7bf",
+  "artifact_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/47753964515/artifacts/16031885349",
+  "capture_method": "Authenticated job stdout JSON; not claimed as byte-verified artifact extraction",
+  "preflight_stdout_capture_sha256": "5fad39dacfab7e3e90180a6249d4054515ceac64e7cdb0256d4a3bf6a0c47fa7",
+  "transport_stdout_capture_sha256": "c3f23950dca3ebe49ebc9b905734532003cd923cb8fca0a413f7e33e4e1ab064",
+  "transport_status": "PASS",
+  "chronology_status": "MECHANICALLY_READY",
+  "preflight_status": "STAGE4_AUTHORING_INPUT_INVALID",
+  "defects": [
+    {
+      "reason": "AGGREGATE_COVERAGE_INVALID_STRUCTURE"
+    }
+  ],
+  "ledger_rows": 1086,
+  "historical_authority_changed": false,
+  "stage4_started": false,
+  "stage3b_complete": false
+}

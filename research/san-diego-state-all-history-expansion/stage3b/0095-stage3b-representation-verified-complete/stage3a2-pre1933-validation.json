@@ -1,0 +1,35 @@
+{
+  "kind": "SDSU_STAGE3A2_0076_VALIDATION_V1",
+  "parent_checkpoint": "research/san-diego-state-all-history-expansion/stage3a/0075-stage3a2-peterson-sports-arena-1961-1970",
+  "parent_full_ledger_sha256": "0f6fe107340e3c9bbd1c66631b29a4abd487130a08abc08434003f7ff8c63dae",
+  "new_full_ledger_sha256": "dac2a99d55e4b1368d28aba9688bdde0527d9b6b8f929a70ca8f65cd3ecdd534",
+  "total_games": 1086,
+  "home_games": 557,
+  "changed_games": 89,
+  "untouched_games": 997,
+  "allowed_changed_fields": [
+    "curated_venue_name",
+    "city",
+    "state",
+    "venue_research_status",
+    "venue_research_basis",
+    "venue_source_references"
+  ],
+  "protected_game_facts_unchanged": true,
+  "stage3a1_site_type_invariant": true,
+  "raw_literals_invariant": true,
+  "postseason_invariant": true,
+  "home_venue_before": 442,
+  "home_venue_after": 443,
+  "home_geography_before": 468,
+  "home_geography_after": 557,
+  "researched_unresolved_ancient_buildings": 88,
+  "active_queue": 26,
+  "queue_reason_counts": {
+    "1933_34_OPENING_TRANSITION": 8,
+    "1942_44_WARTIME_ALTERNATE_SITE_UNCONFIRMED": 12,
+    "1958_POINSETTIA_BUILDING_AND_SITE_CONFLICT": 1,
+    "PETERSON_1961_1963_KIWANIS_EVENT_SITE_UNCONFIRMED": 5
+  },
+  "status": "LOCAL_PREPUBLISH_PASS"
+}
