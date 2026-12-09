@@ -1,44 +1,32 @@
 {
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "rice-stage2-opponent-display-0001",
+  "school_key": "rice",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "018e1c1c5cb30a973808c00e3d49d8d6ff0b429b",
+  "previous_control_state_sha256": "790d898a358d8424646140cce7563e28ee484e93e1ddb6591a6e06134e12cd5c",
+  "expected_protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "creation_provenance": {
+    "origin": "Authenticated Rice Implementation lane, owner Proceed after startup census",
+    "authorization": "Ordinary bounded census-bound representation-only normalization of all four deterministic historical opponent display conflicts; no new historical or owner gate authority."
+  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": false,
-    "phase0_scope_supersession": false,
-    "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
-    "stage2_census": true,
-    "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
-    "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": true,
+    "stage2_proposal_rehearsal": false
   },
-  "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from rice-phase0-0002",
-    "origin": "repository-owned Stage 2 phase continuation"
-  },
-  "expected_protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
-  "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_CENSUS",
-  "phase0_successor": {
-    "path": ".remote-implementation/successors/rice/rice-phase0-0002/successor-manifest.json",
-    "sha256": "7129dd5fbbe31cd160fff68d97c8fb78b020bb73fe96baa0b866cb8448674cc9"
-  },
-  "previous_control_state_commit": "17fb8216553230efc60151a80c1d384b6daa16d9",
-  "previous_control_state_sha256": "e83b099b076ec811e354374e575a7f9e7d87ad5937a632a8b6babd2e94c2815b",
-  "request_id": "rice-stage2-census-0002",
-  "schema_version": 1,
-  "school_key": "rice",
-  "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
   "target_branch": "data/rice-onboarding",
-  "target_sha": "2c1e91914285c5a6037904b3ba4fafde21e166b5"
+  "target_sha": "2c1e91914285c5a6037904b3ba4fafde21e166b5",
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/rice/rice-stage2-census-0002/checkpoint-manifest.json",
+    "sha256": "3a1acd66b11683de3578b483e70a45f62c6219d4a7ca4973473af6af39853dea"
+  },
+  "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
+  "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea"
 }
