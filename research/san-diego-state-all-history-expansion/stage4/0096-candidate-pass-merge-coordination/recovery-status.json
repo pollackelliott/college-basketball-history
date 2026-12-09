@@ -1,0 +1,66 @@
+{
+  "kind": "SDSU_STAGE4_0096_CANDIDATE_PASS_MERGE_COORDINATION",
+  "school_key": "san-diego-state",
+  "stage": "STAGE_4",
+  "status": "CANDIDATE_PASS_PROTECTED_MAIN_PENDING",
+  "stage3b_complete": true,
+  "stage4_complete": false,
+  "stage5_started": false,
+  "owner_non_d1_scan_approved": false,
+  "parent_commit": "f0e94391c1ec057cd9281d28429b576b17dbb265",
+  "parent_checkpoint": "research/san-diego-state-all-history-expansion/stage3b/0095-stage3b-representation-verified-complete",
+  "parent_manifest_sha256": "db1eb64c19c4a1f56b90785f44e7dc11a06786458f3a8ae0946c2247e33022dd",
+  "ledger_sha256": "077f64883e19a81417e3865b64d372af573ce2450cb3828905db6b997200cc53",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "candidate_pr": 787,
+  "candidate_head": "f1294d9ce59e146c22bc426f37963200508adacd",
+  "candidate_request": "29569b4a5af8ec2c54eafaeed10a9ec300ab69e7",
+  "run_id": 48419916393,
+  "author_job_id": 148718323094,
+  "independent_verification_job_id": 148719927789,
+  "artifact": {
+    "id": 16343245565,
+    "sha256": "07451fdf787dc4c3fa1d16bdfd5f6103ea9c3d47036c33abbb4c6220f8b6c03c",
+    "capture_method": "Authenticated workflow result and independent runner proof; artifact not locally extracted"
+  },
+  "proof": {
+    "authoring_runtime_sha": "f1294d9ce59e146c22bc426f37963200508adacd",
+    "checkpoint_commit": "f0e94391c1ec057cd9281d28429b576b17dbb265",
+    "execution_runtime_sha": "f1294d9ce59e146c22bc426f37963200508adacd",
+    "manifest_blob_sha": "0144439ce6924c746d0c76c05a798bf4290a6272",
+    "non_d1_owner_scan_distinct_identities": 143,
+    "non_d1_owner_scan_games": 577,
+    "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+    "repository_mutations": 0,
+    "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+    "school_key": "san-diego-state",
+    "six_file_package_sha256": "bcbe014e611e81533031f42718fd0f61714d74dc7a914e4a56d1a674dbe94d69",
+    "source_games_rows": 1086,
+    "stage3b_checkpoint_sha256": "259c144497b221bdf3a660f961d4ade32013f0728a1230959692ac3dcadf4e16",
+    "stage4_checkpoint_sha256": "3171e8d42ba6730621773b7660eb64185314a72c45a8be604bc8fe4c97fa7267",
+    "stage4_manifest_sha256": "cc150df6d94fd8b4ff3659c30246d8e29d108f613915ff3d46f7cc46634bf075",
+    "stage5_started": false,
+    "status": "PASS",
+    "validation_mode": "STAGE4_AUTHOR_CANDIDATE_VALIDATION"
+  },
+  "merge_blockers": {
+    "rice": {
+      "controller_head": "2798a173d4d364ab3a3200aca8421c57acdbc0ba",
+      "sequence": 924,
+      "transaction": "STAGE2_PROPOSAL_REHEARSAL_RUNNING",
+      "recovery_required": true,
+      "run_id": 48420697301
+    },
+    "stage2_ci": {
+      "run_id": 48416729284,
+      "status": "FAIL"
+    },
+    "shared_ci": {
+      "run_id": 48416729268,
+      "job_id": 148709168248,
+      "status": "FAIL"
+    }
+  },
+  "historical_authority_changed": false,
+  "next_bounded_unit": "Coordinate both red CI checks and safe Rice boundary with Control Center; no merge before exact-head required checks pass and coordinated review. Then run permanent authoring on merged main, independently verify and preserve terminal checkpoint. No Stage 5."
+}
