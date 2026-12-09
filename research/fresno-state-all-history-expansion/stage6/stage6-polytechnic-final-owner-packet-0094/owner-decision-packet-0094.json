@@ -1,0 +1,253 @@
+{
+  "kind": "FRESNO_STAGE6_FINAL_POLYTECHNIC_OWNER_PACKET_0094",
+  "status": "OWNER_DISPOSITION_REQUIRED",
+  "school_key": "fresno-state",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "research_parent_commit": "aa9ef20c8e660711e4683a0c116a94aab58350ae",
+  "parent_checkpoint_zip_sha256": "cb43c2057573dee46140c8bae3121dba9f476ae6697508a8857d20e9196757b2",
+  "parent_package_sha256": "e7e444de6196e9b4e63757f08a47dae8c8058a9ee4dad7fef61d64dc7181a7a8",
+  "parent_ledger_sha256": "04e897f9791478461739cfbacb886a02e1e1c187dabb99db6c6bd5f1c849ba1d",
+  "previous_approval_git_blob": "5b52cf1e6b597231278c4581eb038fcb09c58ab6",
+  "previous_decision_packet_git_blob": "40799e0c8dd52c947de065f1bcf27532e785f20d",
+  "prior_24_approved_identity_corrections_preserved": true,
+  "decision_A": {
+    "requested": "Approve eight additional identity corrections; two exact dates with conflicting scores retained; no site or score changes.",
+    "rows": [
+      {
+        "id": "FRESNO-EXP-CAND-1922-23-012",
+        "literal": "Cal Poly Pomona W 44-8",
+        "old_key": "cal-poly-pomona",
+        "recommended_key": "cal-poly",
+        "accepted_site": "HOME",
+        "recommended_date": "",
+        "basis": "Fresno institutional conference history identifies Cal Poly as a 1922 opponent; Pomona campus established 1938. Strong institutional-context attribution, not exact score-level reciprocal match."
+      },
+      {
+        "id": "FRESNO-EXP-CAND-1922-23-014",
+        "literal": "Cal Poly Pomona W 26-13",
+        "old_key": "cal-poly-pomona",
+        "recommended_key": "cal-poly",
+        "accepted_site": "HOME",
+        "recommended_date": "",
+        "basis": "Fresno institutional conference history identifies Cal Poly as a 1922 opponent; Pomona campus established 1938. Strong institutional-context attribution, not exact score-level reciprocal match."
+      },
+      {
+        "id": "FRESNO-EXP-CAND-1945-46-001",
+        "literal": "at Cal Poly Pomona W 45-36",
+        "old_key": "cal-poly-pomona",
+        "recommended_key": "cal-poly",
+        "accepted_site": "OPPONENT_HOME",
+        "recommended_date": "",
+        "basis": "Pomona campus closed 1943 until fall 1946; SLO official athlete history explicitly documents game against Fresno in January 1946; SLO annual record book identifies 1945-46 city league schedule but does not enumerate individual games. Strong season-level attribution, not proof of every exact score/date. Preserve accepted Fresno competitive inclusion and all literal evidence."
+      },
+      {
+        "id": "FRESNO-EXP-CAND-1945-46-002",
+        "literal": "at Cal Poly Pomona W 52-39",
+        "old_key": "cal-poly-pomona",
+        "recommended_key": "cal-poly",
+        "accepted_site": "OPPONENT_HOME",
+        "recommended_date": "",
+        "basis": "Pomona campus closed 1943 until fall 1946; SLO official athlete history explicitly documents game against Fresno in January 1946; SLO annual record book identifies 1945-46 city league schedule but does not enumerate individual games. Strong season-level attribution, not proof of every exact score/date. Preserve accepted Fresno competitive inclusion and all literal evidence."
+      },
+      {
+        "id": "FRESNO-EXP-CAND-1945-46-010",
+        "literal": "Cal Poly Pomona W 59-34",
+        "old_key": "cal-poly-pomona",
+        "recommended_key": "cal-poly",
+        "accepted_site": "HOME",
+        "recommended_date": "",
+        "basis": "Pomona campus closed 1943 until fall 1946; SLO official athlete history explicitly documents game against Fresno in January 1946; SLO annual record book identifies 1945-46 city league schedule but does not enumerate individual games. Strong season-level attribution, not proof of every exact score/date. Preserve accepted Fresno competitive inclusion and all literal evidence."
+      },
+      {
+        "id": "FRESNO-EXP-CAND-1945-46-011",
+        "literal": "Cal Poly Pomona W 56-42",
+        "old_key": "cal-poly-pomona",
+        "recommended_key": "cal-poly",
+        "accepted_site": "HOME",
+        "recommended_date": "",
+        "basis": "Pomona campus closed 1943 until fall 1946; SLO official athlete history explicitly documents game against Fresno in January 1946; SLO annual record book identifies 1945-46 city league schedule but does not enumerate individual games. Strong season-level attribution, not proof of every exact score/date. Preserve accepted Fresno competitive inclusion and all literal evidence."
+      },
+      {
+        "id": "FRESNO-S1-1955-56-016",
+        "literal": "Cal Poly Pomona L 81-56",
+        "old_key": "cal-poly-pomona",
+        "recommended_key": "cal-poly",
+        "accepted_site": "HOME",
+        "recommended_date": "1956-01-24",
+        "fresno_score": "56-81",
+        "reciprocal_score": "58-81",
+        "recommended_score_disposition": "Retain accepted Fresno score; preserve contrary Cal Poly score.",
+        "basis": "SLO series PDF p21 and annual results PDF p8 both identify same opponent, date, outcome, winner score and site; small losing-score discrepancy. No other accepted row uses the proposed date."
+      },
+      {
+        "id": "FRESNO-S1-1955-56-025",
+        "literal": "at Cal Poly Pomona L 112-107",
+        "old_key": "cal-poly-pomona",
+        "recommended_key": "cal-poly",
+        "accepted_site": "OPPONENT_HOME",
+        "recommended_date": "1956-02-18",
+        "fresno_score": "107-112",
+        "reciprocal_score": "106-112",
+        "recommended_score_disposition": "Retain accepted Fresno score; preserve contrary Cal Poly score.",
+        "basis": "SLO series PDF p21 and annual results PDF p8 both identify same opponent, date, outcome, winner score and site; small losing-score discrepancy. No other accepted row uses the proposed date."
+      }
+    ]
+  },
+  "decision_B": {
+    "requested": "Approve six specified site corrections on previously approved Cal Poly SLO matches, including explicit supersession of 0078 for February 7 1953; preserve contrary source literals and recompute dependent site, venue and outside-responsibility accounting.",
+    "rows": [
+      {
+        "id": "FRESNO-EXP-CAND-1947-48-012",
+        "date": "1948-01-10",
+        "literal": "at Cal Poly Pomona W 62-47",
+        "old_site": "OPPONENT_HOME",
+        "recommended_site": "SOURCE_PROGRAM_HOME",
+        "site_basis": "Cal Poly SLO exact dated result, matching season and score, explicit established at/unmarked site convention in both institutional series and annual results. Fresno literal retained; secondary compiled series concordant but not independent primary evidence.",
+        "annual_pdf_page": 2,
+        "prior_owner_override": "NONE",
+        "dependent_venue_locality_obligation": "Fresno CA; researched predecessor building blank, carry applicable accepted historical HOME research basis."
+      },
+      {
+        "id": "FRESNO-EXP-CAND-1947-48-022",
+        "date": "1948-02-20",
+        "literal": "Cal Poly Pomona L 64-42",
+        "old_site": "SOURCE_PROGRAM_HOME",
+        "recommended_site": "OPPONENT_HOME",
+        "site_basis": "Cal Poly SLO exact dated result, matching season and score, explicit established at/unmarked site convention in both institutional series and annual results. Fresno literal retained; secondary compiled series concordant but not independent primary evidence.",
+        "annual_pdf_page": 2,
+        "prior_owner_override": "NONE",
+        "dependent_venue_locality_obligation": "Remove prior Fresno HOME locality/building assertion from active fields, preserve it as contrary provenance. Ordinary opponent-home exact building outside Fresno responsibility; do not infer an exact venue."
+      },
+      {
+        "id": "FRESNO-EXP-CAND-1952-53-022",
+        "date": "1953-02-07",
+        "literal": "Cal Poly Pomona L 84-73",
+        "old_site": "SOURCE_PROGRAM_HOME",
+        "recommended_site": "OPPONENT_HOME",
+        "site_basis": "Cal Poly SLO exact dated result, matching season and score, explicit established at/unmarked site convention in both institutional series and annual results. Fresno literal retained; secondary compiled series concordant but not independent primary evidence.",
+        "annual_pdf_page": 6,
+        "prior_owner_override": "REQUIRES_EXPLICIT_SUPERSESSION_OF_0078_HOME_RULING",
+        "dependent_venue_locality_obligation": "Remove prior Fresno HOME locality/building assertion from active fields, preserve it as contrary provenance. Ordinary opponent-home exact building outside Fresno responsibility; do not infer an exact venue."
+      },
+      {
+        "id": "FRESNO-EXP-CAND-1954-55-015",
+        "date": "1955-01-21",
+        "literal": "Cal Poly Pomona L 98-73",
+        "old_site": "SOURCE_PROGRAM_HOME",
+        "recommended_site": "OPPONENT_HOME",
+        "site_basis": "Cal Poly SLO exact dated result, matching season and score, explicit established at/unmarked site convention in both institutional series and annual results. Fresno literal retained; secondary compiled series concordant but not independent primary evidence.",
+        "annual_pdf_page": 7,
+        "prior_owner_override": "NONE",
+        "dependent_venue_locality_obligation": "Remove prior Fresno HOME locality/building assertion from active fields, preserve it as contrary provenance. Ordinary opponent-home exact building outside Fresno responsibility; do not infer an exact venue."
+      },
+      {
+        "id": "FRESNO-EXP-CAND-1954-55-019",
+        "date": "1955-02-05",
+        "literal": "at Cal Poly Pomona W 54-52",
+        "old_site": "OPPONENT_HOME",
+        "recommended_site": "SOURCE_PROGRAM_HOME",
+        "site_basis": "Cal Poly SLO exact dated result, matching season and score, explicit established at/unmarked site convention in both institutional series and annual results. Fresno literal retained; secondary compiled series concordant but not independent primary evidence.",
+        "annual_pdf_page": 7,
+        "prior_owner_override": "NONE",
+        "dependent_venue_locality_obligation": "Fresno CA; North Gym assignment subject to accepted full-season chronology, no alternate site evidence found."
+      },
+      {
+        "id": "FRESNO-EXP-CAND-1958-59-021",
+        "date": "1959-02-28",
+        "literal": "at Cal Poly Pomona W 93-72",
+        "old_site": "OPPONENT_HOME",
+        "recommended_site": "SOURCE_PROGRAM_HOME",
+        "site_basis": "Cal Poly SLO exact dated result, matching season and score, explicit established at/unmarked site convention in both institutional series and annual results. Fresno literal retained; secondary compiled series concordant but not independent primary evidence.",
+        "annual_pdf_page": 10,
+        "prior_owner_override": "NONE",
+        "dependent_venue_locality_obligation": "Fresno CA; North Gym assignment subject to accepted full-season chronology, no alternate site evidence found."
+      }
+    ]
+  },
+  "other_14": {
+    "disposition": "Retain existing Pomona identity; no comparable SLO exact score match in institutional series; no new authority for change. Includes accepted NCAA games. Do not infer from shared name.",
+    "rows": [
+      [
+        "FRESNO-EXP-CAND-1960-61-010",
+        "at Cal Poly Pomona W 78-69"
+      ],
+      [
+        "FRESNO-EXP-CAND-1961-62-007",
+        "Cal Poly Pomona W 87-81"
+      ],
+      [
+        "FRESNO-EXP-CAND-1961-62-025",
+        "vs. Cal Poly Pomona (1) L 88-81"
+      ],
+      [
+        "FRESNO-EXP-CAND-1963-64-026",
+        "Cal Poly Pomona (1) L 79-72"
+      ],
+      [
+        "FRESNO-EXP-CAND-1964-65-020",
+        "Cal Poly Pomona W 80-69"
+      ],
+      [
+        "FRESNO-EXP-CAND-1965-66-016",
+        "Cal Poly Pomona W 80-72"
+      ],
+      [
+        "FRESNO-EXP-CAND-1965-66-024",
+        "at Cal Poly Pomona L 72-70"
+      ],
+      [
+        "FRESNO-EXP-CAND-1966-67-018",
+        "Cal Poly Pomona L 59-56"
+      ],
+      [
+        "FRESNO-EXP-CAND-1966-67-026",
+        "at Cal Poly Pomona L 89-81"
+      ],
+      [
+        "FRESNO-EXP-CAND-1967-68-016",
+        "at Cal Poly Pomona L 63-59"
+      ],
+      [
+        "FRESNO-EXP-CAND-1967-68-025",
+        "Cal Poly Pomona W 80-77 2,300"
+      ],
+      [
+        "FRESNO-EXP-CAND-1968-69-015",
+        "Cal Poly Pomona W 112-86 1,500"
+      ],
+      [
+        "FRESNO-EXP-CAND-1968-69-023",
+        "at Cal Poly Pomona W 79-63 3,100"
+      ],
+      [
+        "FRESNO-EXP-CAND-1969-70-005",
+        "Cal Poly Pomona* W 97-88"
+      ]
+    ]
+  },
+  "source_register": {
+    "fresno_conference": "https://today.fresnostate.edu/the-rise-to-the-pac-12/",
+    "pomona_archive": "https://oac.cdlib.org/findaid/ark%3A%2F13030%2Fc8qn6d7z",
+    "pomona_history": "https://libguides.library.cpp.edu/c.php?g=686944&p=5013734",
+    "slo_1946": "https://gopoly.com/news/2021/2/1/general-guyton-perkins-moore-samuels-break-barriers-in-first-half-century",
+    "slo_series": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gopoly.com/documents/2024/10/10/Cal_Poly_Men_s_Basketball_Series_Records_Year-by-Year.pdf",
+    "slo_results": "https://gopoly.com/documents/download/2024/10/9/Cal_Poly_Men_s_Basketball_Year-by-Year_Results.pdf",
+    "fresno_guide": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gobulldogs.com/documents/2025/11/5/NEW_25-26_MBB_Media_Guide_V2.pdf?timestamp=20251105032632#page=72",
+    "fresno_north_gym": "https://gobulldogs.com/news/2000/7/12/the_north_gymnasium"
+  },
+  "verification": {
+    "local_parent_zip_sha256": "cb43c2057573dee46140c8bae3121dba9f476ae6697508a8857d20e9196757b2",
+    "local_rows": 1011,
+    "six_site_conflicts": 6,
+    "eight_identity_residuals": 8,
+    "new_date_collisions": 0,
+    "pdf_screenshots_inspected": [
+      "SLO series pp20-21",
+      "SLO annual results pp1,2,6,7,8,10"
+    ],
+    "limits": "No contemporary exact score reports independently recovered for 1922-23 or 1945-46. Cal Poly 1945-46 official schedule characterization is not grounds to change Fresno accepted inclusion. Targeted newspaper queries for six site conflicts did not add independent primary confirmation. Do not claim full newspaper exhaustion."
+  },
+  "no_historical_data_mutation": true,
+  "stage6_complete": false,
+  "stage7_authorized": false
+}
