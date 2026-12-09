@@ -139,11 +139,15 @@ class RemoteImplementationWorkflowRuntimeAuthorityTests(unittest.TestCase):
             'run: python "$GITHUB_WORKSPACE/runtime/tools/'
             'remote_implementation_stage2_continuation.py"'
         )
-        self.assertEqual(text.count(runtime_call), 7)
+        self.assertEqual(text.count(runtime_call), 8)
         self.assertNotIn(
             "run: python tools/remote_implementation_stage2_continuation.py",
             text,
         )
+        startup = text.split("      - name: Queue authorized ordinary Stage 1 startup continuation", 1)[1].split("      - name: Upload request diagnostics", 1)[0]
+        self.assertIn("if: steps.detect.outputs.operation == 'STAGE1_INVENTORY'", startup)
+        self.assertIn(runtime_call, startup)
+        self.assertLess(text.index("remote_implementation_runner.py"), text.index("Queue authorized ordinary Stage 1 startup continuation"))
         phase0 = text.split("  fresh-phase0-verification:", 1)[1].split(
             "  fresh-registered-key-rebase-verification:", 1
         )[0]
