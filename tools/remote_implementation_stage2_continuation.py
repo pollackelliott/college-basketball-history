@@ -753,6 +753,9 @@ def queue_after_stage1(
         return 0
     if request_used(state, spec["census_request_id"]):
         raise Stop("ORDINARY_STARTUP_CENSUS_ID_ALREADY_USED")
+    nested = spec.get("display_continuation")
+    if nested is not None and any(request_used(state, nested[k]) for k in ("display_request_id", "recensus_request_id")):
+        raise Stop("ORDINARY_STARTUP_DISPLAY_CHILD_ID_USED")
     if git_show_json(control_head, REQUEST_PATH.as_posix()) != parent:
         raise Stop("ORDINARY_STARTUP_PENDING_REQUEST_CHANGED")
     school = parent["school_key"]
@@ -833,6 +836,8 @@ def queue_after_stage1(
             "census_request_id": spec["census_request_id"],
         },
     })
+    if nested is not None:
+        request["phase_continuation"]["display_continuation"] = nested
     for key in ("venue_reconciliation", "conference_reconciliation"):
         if parent.get(key) is not None:
             request[key] = parent[key]
@@ -864,6 +869,9 @@ def queue_after_phase0(
     if _already_queued(control_head, state, spec["census_request_id"]):
         print("STAGE2 CONTINUATION: census already queued/used")
         return 0
+    nested = spec.get("display_continuation")
+    if nested is not None and any(request_used(state, nested[k]) for k in ("display_request_id", "recensus_request_id")):
+        raise Stop("PHASE0_DISPLAY_CHILD_ID_USED")
     current = git_show_json(control_head, REQUEST_PATH.as_posix())
     if current != parent:
         raise Stop("PHASE0_CENSUS_CONTINUATION_PENDING_REQUEST_CHANGED")
@@ -931,6 +939,8 @@ def queue_after_phase0(
         "integration_freeze_sha256": successor["integration_freeze_sha256"],
         "semantic_snapshot_sha256": successor["semantic_snapshot_sha256"],
     })
+    if nested is not None:
+        request["phase_continuation"] = nested
     _queue_request(request, expected_control_head=control_head, state=state)
     return 0
 
