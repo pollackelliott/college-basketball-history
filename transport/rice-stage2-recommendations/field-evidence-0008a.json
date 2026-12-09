@@ -1,0 +1,749 @@
+{
+  "kind": "RICE_STAGE2_FIELD_REVIEW_WORKING_CHECKPOINT",
+  "status": "EVIDENCE_REVIEW_IN_PROGRESS",
+  "parent_field_working_commit": "0743d389893e2ecedb64e52143930663664da5ab",
+  "parent_identity_commit": "7b0f43ddf7743626e0df10c7f2fe6c598c41f004",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "control_census_commit": "f3b8539f45515d774c7c326772990fdd5728a9cc",
+  "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+  "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "rows": [
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1922-23-019-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1922-23-019",
+        "canonical_game_id": "CBBG-0080607",
+        "season_label": "1922-1923",
+        "source_game_date": "1923-03-05",
+        "canonical_game_date": "1923-03-06",
+        "matchup": "oklahoma-state vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "oklahoma-state 1923-03-06: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "oklahoma-state",
+      "source": {
+        "id": "rice-1922-23-019",
+        "date": "1923-03-05",
+        "score": "28-21",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Mar. 5 * Oklahoma A&M (Oklahoma St.) W 28 21",
+        "page": "83",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 3, y=135.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=127; 2018–19 Rice fact book printed p125, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "OKSTRAW-00169",
+          "date": "1923-03-06",
+          "score": "21-28",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "Mar. 6 * Rice L 21-28",
+          "page": "PDF p. 151",
+          "venue": "Oklahoma A&M New Armory",
+          "city": "Stillwater",
+          "state": "OK",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1939-40-011-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1939-40-011",
+        "canonical_game_id": "CBBG-0184916",
+        "season_label": "1939-1940",
+        "source_game_date": "[unknown]",
+        "canonical_game_date": "[unknown]",
+        "matchup": "loyola-chicago vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "UNKNOWN",
+        "relevant_evidence": "loyola-chicago [unknown]: UNKNOWN",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "loyola-chicago",
+      "source": {
+        "id": "rice-1939-40-011",
+        "date": "",
+        "score": "55-41",
+        "site": "OPPONENT_HOME",
+        "raw": "at Loyola (Ill.) W 55 41",
+        "page": "85",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 84, PDF p. 85, column 1, y=560.2. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 84; literal row preserved.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "LOY-STG1-00351",
+          "date": "",
+          "score": "41-55",
+          "site": "UNKNOWN",
+          "raw": "Rice Institute                  L         41-55",
+          "page": "37",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": "",
+          "site_basis": "PRE_1946_POPULATION_CONVERGENCE: Owner-supplied Loyola 2018-19 media guide, Year-By-Year Results p.37. Historical tables do not provide a proven complete at/@ + vs. + unmarked H/A/N convention for this era. Previously accepted 32 published reciprocal packages were mechanically crosswalked; 61 affirmative ancient H/A/N classifications are already retained. No further coherent first-party H/A/N classification evidence established for this row. Unmarked is not HOME evidence; geography is not H/A/N evidence. Site remains UNKNOWN as terminal researched uncertainty. No independent opponent-row research asserted."
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1946-47-003-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1946-47-003",
+        "canonical_game_id": "CBBG-0089943",
+        "season_label": "1946-1947",
+        "source_game_date": "1946-12-14",
+        "canonical_game_date": "1946-12-14",
+        "matchup": "depaul vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "depaul 1946-12-14: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "depaul",
+      "source": {
+        "id": "rice-1946-47-003",
+        "date": "1946-12-14",
+        "score": "44-48",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 14 $ DePaul L 44 48",
+        "page": "86",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 85, PDF p. 86, column 1, y=238.6. | Literal source annotation: $ Houston Tournament (Houston Texas) | Accepted H/A/N evidence: Rice official opponent history explicitly identifies exact date and score as Home Houston, TX; 1946-47 institutional schedule corroborates tournament.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=132; 2018–19 Rice fact book printed p130, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. 1940s: municipal Coliseum substantial use since 1942, only explicitly supported 1939–40 conference and 1947–48 tenure coverage; other City Auditorium and off-campus exceptions documented. No unsupported continuous assignment."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "DEPRAW-00439",
+          "date": "1946-12-14",
+          "score": "48-44",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "12/14/46 Rice Institute^ W, 48-44",
+          "page": "",
+          "venue": "Chicago Stadium",
+          "city": "Chicago",
+          "state": "IL",
+          "site_basis": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1946-47-004-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1946-47-004",
+        "canonical_game_id": "CBBG-0150897",
+        "season_label": "1946-1947",
+        "source_game_date": "1946-12-16",
+        "canonical_game_date": "1946-12-16",
+        "matchup": "marquette vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "marquette 1946-12-16: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "marquette",
+      "source": {
+        "id": "rice-1946-47-004",
+        "date": "1946-12-16",
+        "score": "45-38",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 16 $ Marquette W 45 38",
+        "page": "86",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 85, PDF p. 86, column 1, y=247.0. | Literal source annotation: $ Houston Tournament (Houston Texas) | Accepted H/A/N evidence: Rice official opponent history explicitly identifies exact date and score as Home Houston, TX; 1946-47 institutional schedule corroborates tournament.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=132; 2018–19 Rice fact book printed p130, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. 1940s: municipal Coliseum substantial use since 1942, only explicitly supported 1939–40 conference and 1947–48 tenure coverage; other City Auditorium and off-campus exceptions documented. No unsupported continuous assignment."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "MARQ-STG1-00507",
+          "date": "1946-12-16",
+          "score": "38-45",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "D 16  Rice  L   38-45",
+          "page": "Marquette.pdf p. 8",
+          "venue": "Marquette Gym",
+          "city": "Milwaukee",
+          "state": "WI",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1947-48-006-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1947-48-006",
+        "canonical_game_id": "CBBG-0148724",
+        "season_label": "1947-1948",
+        "source_game_date": "1947-12-18",
+        "canonical_game_date": "1947-12-18",
+        "matchup": "creighton vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "TEAM_B_HOME",
+        "relevant_evidence": "creighton 1947-12-18: TEAM_B_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "creighton",
+      "source": {
+        "id": "rice-1947-48-006",
+        "date": "1947-12-18",
+        "score": "43-52",
+        "site": "OPPONENT_HOME",
+        "raw": "Dec. 18 at Creighton L 43 52",
+        "page": "86",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 85, PDF p. 86, column 1, y=526.6. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 85; literal row preserved.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "CREIGHTON-STG1-00559",
+          "date": "1947-12-18",
+          "score": "52-43",
+          "site": "OPPONENT_HOME",
+          "raw": "12/18 at Rice W 52-43",
+          "page": "Creighton.pdf guide p. 165 (PDF p. 167)",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1948-49-008-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1948-49-008",
+        "canonical_game_id": "CBBG-0183126",
+        "season_label": "1948-1949",
+        "source_game_date": "1948-12-21",
+        "canonical_game_date": "1948-12-21",
+        "matchup": "rice vs saint-louis",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "TEAM_B_HOME",
+        "relevant_evidence": "saint-louis 1948-12-21: TEAM_B_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "saint-louis",
+      "source": {
+        "id": "rice-1948-49-008",
+        "date": "1948-12-21",
+        "score": "47-74",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 21 Saint Louis L 47 74",
+        "page": "86",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 85, PDF p. 86, column 2, y=137.2. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 85; literal row preserved.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=132; 2018–19 Rice fact book printed p130, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. 1940s: municipal Coliseum substantial use since 1942, only explicitly supported 1939–40 conference and 1947–48 tenure coverage; other City Auditorium and off-campus exceptions documented. No unsupported continuous assignment."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "saint-louis-1948-49-005",
+          "date": "1948-12-21",
+          "score": "74-47",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "D21 Rice H W 74-47",
+          "page": "42",
+          "venue": "Kiel Auditorium",
+          "city": "St. Louis",
+          "state": "MO",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1948-49-009-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1948-49-009",
+        "canonical_game_id": "CBBG-0170573",
+        "season_label": "1948-1949",
+        "source_game_date": "1948-12-27",
+        "canonical_game_date": "[unknown]",
+        "matchup": "long-island-university vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "long-island-university [unknown]: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "long-island-university",
+      "source": {
+        "id": "rice-1948-49-009",
+        "date": "1948-12-27",
+        "score": "66-69",
+        "site": "OPPONENT_HOME",
+        "raw": "Dec. 27 at Long Island L 66 69",
+        "page": "86",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 85, PDF p. 86, column 2, y=145.6. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 85; literal row preserved.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "LIU-S1-00471",
+          "date": "",
+          "score": "69-66",
+          "site": "NEUTRAL",
+          "raw": "W | 69-66",
+          "page": "39",
+          "venue": "Madison Square Garden (1925–1968 building)",
+          "city": "New York",
+          "state": "NY",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1956-57-004-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1956-57-004",
+        "canonical_game_id": "CBBG-0030508",
+        "season_label": "1956-1957",
+        "source_game_date": "1956-12-08",
+        "canonical_game_date": "1956-12-08",
+        "matchup": "auburn vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "auburn 1956-12-08: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "auburn",
+      "source": {
+        "id": "rice-1956-57-004",
+        "date": "1956-12-08",
+        "score": "68-88",
+        "site": "OPPONENT_HOME",
+        "raw": "Dec. 8 at Auburn L 68 88",
+        "page": "87",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 2, y=95.2. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 86; literal row preserved.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "AUBRAW-00762",
+          "date": "1956-12-08",
+          "score": "88-68",
+          "site": "NEUTRAL",
+          "raw": "D8 Rice - - N1 W 88 68",
+          "page": "PDF p. 103",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1957-58-006-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1957-58-006",
+        "canonical_game_id": "CBBG-0159293",
+        "season_label": "1957-1958",
+        "source_game_date": "1957-12-21",
+        "canonical_game_date": "1957-12-21",
+        "matchup": "rice vs st-john-s",
+        "field_name": "site_type",
+        "source_value": "NEUTRAL",
+        "canonical_value": "TEAM_B_HOME",
+        "relevant_evidence": "st-john-s 1957-12-21: TEAM_B_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "st-john-s",
+      "source": {
+        "id": "rice-1957-58-006",
+        "date": "1957-12-21",
+        "score": "67-80",
+        "site": "NEUTRAL",
+        "raw": "Dec. 21 $ vs. St. John’s L 67 80",
+        "page": "87",
+        "venue": "Madison Square Garden (1925)",
+        "city": "New York",
+        "state": "NY",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 2, y=374.8. | Literal source annotation: $ New York, N.Y. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_NEUTRAL_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 86; literal row preserved. | Accepted venue/locality evidence: Stage 3A-3 permanent Tier 1 accepted exact-game evidence; published_reciprocal exact game SJ-GUIDE-1957-1958-006: https://github.com/pollackelliott/college-basketball-history/blob/951b2395e5b7d49ccf2a982b11ca4a7fb193672c/schools/st-john-s/source-games.csv (file SHA-256 46871cc7391896fc197bee667cad186d2a80706168dceac98667dc2a94114fa0) | Research-base dated physical identity VEN-000123 (1925–1968); same canonical label as existing capsule.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "SJ-GUIDE-1957-1958-006",
+          "date": "1957-12-21",
+          "score": "80-67",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "Dec. 21\tNo. 14 Rice (MSG) W 80-67",
+          "page": "128",
+          "venue": "Madison Square Garden",
+          "city": "New York",
+          "state": "NY",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1964-65-005-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1964-65-005",
+        "canonical_game_id": "CBBG-0030629",
+        "season_label": "1964-1965",
+        "source_game_date": "1964-12-17",
+        "canonical_game_date": "1964-12-17",
+        "matchup": "auburn vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "auburn 1964-12-17: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "auburn",
+      "source": {
+        "id": "rice-1964-65-005",
+        "date": "1964-12-17",
+        "score": "71-94",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 17 $ Auburn L 71 94",
+        "page": "88",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 87, PDF p. 88, column 1, y=722.2. | Literal source annotation: $ Bluebonnet Classic (Houston, Texas) | Accepted H/A/N evidence: Rice official opponent history explicitly labels exact game Home Houston, TX; season schedule corroborates date and score. | Accepted venue/locality evidence: https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/uhcougars.com/documents/2024/10/21/MBB_2425_Complete_Small.pdf?timestamp=20241021114914#page=158; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/uhcougars.com/documents/2025/10/21/MBB_2526_Complete2.pdf?timestamp=20251021020546#page=228; Houston official 2024-25 year-by-year results identify Rice Gym for the 1964-65, 1965-66 and 1966-67 Bluebonnet Classic editions; same dates and four-team event (Rice ledger pairs complementary opponents on the same two dates). 2025-26 tournament history explicitly identifies Rice Gym for 1964-65 and 1966-67.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "AUBRAW-00942",
+          "date": "1964-12-17",
+          "score": "94-71",
+          "site": "NEUTRAL",
+          "raw": "D17 Rice - - N1 W 94 71",
+          "page": "PDF p. 105",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1965-66-002-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1965-66-002",
+        "canonical_game_id": "CBBG-0028493",
+        "season_label": "1965-1966",
+        "source_game_date": "1965-12-04",
+        "canonical_game_date": "1965-12-04",
+        "matchup": "alabama vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "UNKNOWN",
+        "relevant_evidence": "alabama 1965-12-04: UNKNOWN",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "alabama",
+      "source": {
+        "id": "rice-1965-66-002",
+        "date": "1965-12-04",
+        "score": "80-84",
+        "site": "OPPONENT_HOME",
+        "raw": "Dec. 4 at Alabama L 80 84",
+        "page": "88",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 87, PDF p. 88, column 2, y=247.0. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 87; literal row preserved.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "ALARAW-01048",
+          "date": "1965-12-04",
+          "score": "84-80",
+          "site": "UNKNOWN",
+          "raw": "Dec. 4 Rice -/- W 84 80",
+          "page": "PDF p. 7",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1967-68-007-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1967-68-007",
+        "canonical_game_id": "CBBG-0189415",
+        "season_label": "1967-1968",
+        "source_game_date": "1967-12-19",
+        "canonical_game_date": "1967-12-18",
+        "matchup": "davidson vs rice",
+        "field_name": "site_type",
+        "source_value": "NEUTRAL",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "davidson 1967-12-18: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "davidson",
+      "source": {
+        "id": "rice-1967-68-007",
+        "date": "1967-12-19",
+        "score": "68-90",
+        "site": "NEUTRAL",
+        "raw": "Dec. 19 $ vs. #6 Davidson L 68 90",
+        "page": "88",
+        "venue": "",
+        "city": "Charlotte",
+        "state": "NC",
+        "notes": "Primary source locator: printed p. 87, PDF p. 88, column 3, y=120.4. | Literal source annotation: $ Charlotte Invitational (Charlotte, N.C.) | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_NEUTRAL_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 87; literal row preserved.",
+        "site_basis": "Accepted Stage 3A-3 historical neutral location Charlotte, NC: Stage 3A-3 Tier 4 checkpoint 0034: explicit Rice institutional event locality, printed p. 87; literal $ Charlotte Invitational (Charlotte, N.C.); source SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b. No building inference.; exact building not established under location-first policy."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "DAV-S1-1967-68-007",
+          "date": "1967-12-18",
+          "score": "90-68",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "18 Rice3 90- 68 W",
+          "page": "PDF page 126 / internal page 124",
+          "venue": "Charlotte Coliseum (1955; now Bojangles Coliseum)",
+          "city": "Charlotte",
+          "state": "NC",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1968-69-013-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1968-69-013",
+        "canonical_game_id": "CBBG-0133419",
+        "season_label": "1968-1969",
+        "source_game_date": "1969-01-23",
+        "canonical_game_date": "1969-01-23",
+        "matchup": "georgia-tech vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "georgia-tech 1969-01-23: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "georgia-tech",
+      "source": {
+        "id": "rice-1968-69-013",
+        "date": "1969-01-23",
+        "score": "56-75",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Jan. 23 Georgia Tech L 56 75",
+        "page": "88",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 87, PDF p. 88, column 3, y=442.0. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 87; literal row preserved. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "GT-STG1-001079",
+          "date": "1969-01-23",
+          "score": "75-56",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "J23 h W 75-56 Rice ...................................................................... 5-8",
+          "page": "78",
+          "venue": "Alexander Memorial Coliseum",
+          "city": "Atlanta",
+          "state": "GA",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    }
+  ]
+}
