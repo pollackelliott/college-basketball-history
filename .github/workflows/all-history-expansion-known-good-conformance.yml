@@ -18,10 +18,41 @@ permissions:
   contents: read
 
 jobs:
+  conformance-scope:
+    if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-latest
+    outputs:
+      mode: ${{ steps.scope.outputs.mode }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Classify using exact protected-base policy
+        id: scope
+        shell: bash
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          mode=FULL
+          if [[ "$BASE_SHA" =~ ^[0-9a-f]{40}$ && "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]] &&
+             git show "$BASE_SHA:tools/known_good_conformance_scope.py" > /tmp/known-good-scope.py; then
+            result="$(python3 /tmp/known-good-scope.py --repo . --base "$BASE_SHA" --head "$HEAD_SHA")" || result=FULL
+            if [[ "$result" == SCOPED ]]; then mode=SCOPED; fi
+          fi
+          echo "mode=$mode" >> "$GITHUB_OUTPUT"
+          echo "KNOWN_GOOD_APPLICABILITY=$mode"
+
   known-good-witness:
+    needs: conformance-scope
     if: >-
-      github.event_name == 'workflow_dispatch' ||
-      github.event.pull_request.head.repo.full_name == github.repository
+      always() &&
+      (github.event_name == 'workflow_dispatch' ||
+       github.event.pull_request.head.repo.full_name == github.repository) &&
+      (needs.conformance-scope.result != 'success' ||
+       needs.conformance-scope.outputs.mode != 'SCOPED')
     strategy:
       fail-fast: false
       matrix:
@@ -100,10 +131,35 @@ jobs:
       always() &&
       (github.event_name == 'workflow_dispatch' ||
        github.event.pull_request.head.repo.full_name == github.repository)
-    needs: known-good-witness
+    needs: [conformance-scope, known-good-witness]
     runs-on: ubuntu-latest
     steps:
+      - name: Check out exact scoped candidate for independent applicability check
+        if: needs.conformance-scope.result == 'success' && needs.conformance-scope.outputs.mode == 'SCOPED'
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Require unchanged protected-base scope and skipped witness matrix
+        if: needs.conformance-scope.result == 'success' && needs.conformance-scope.outputs.mode == 'SCOPED'
+        shell: bash
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          MATRIX_RESULT: ${{ needs.known-good-witness.result }}
+        run: |
+          set -euo pipefail
+          test "$MATRIX_RESULT" = "skipped"
+          [[ "$BASE_SHA" =~ ^[0-9a-f]{40}$ && "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]
+          git show "$BASE_SHA:tools/known_good_conformance_scope.py" > /tmp/known-good-scope.py
+          test "$(python3 /tmp/known-good-scope.py --repo . --base "$BASE_SHA" --head "$HEAD_SHA")" = "SCOPED"
+          echo 'ALL_HISTORY_EXPANSION_KNOWN_GOOD_CONFORMANCE=NOT_APPLICABLE_SCHEDULING_ONLY'
+          echo 'Ordinary mandatory PR validation and candidate rehearsal remain required.'
+
       - name: Require all four authenticated witnesses
+        if: needs.conformance-scope.result != 'success' || needs.conformance-scope.outputs.mode != 'SCOPED'
         env:
           MATRIX_RESULT: ${{ needs.known-good-witness.result }}
         run: |
