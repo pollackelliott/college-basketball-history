@@ -5,6 +5,7 @@ import subprocess
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
+from unittest.mock import patch
 
 import gate1_packet_preparation as prep
 
@@ -55,6 +56,14 @@ def main():
         for row in group["decisions"]:
             assert row["research_map_draft"] == {k: filled[row["decision_id"]].get(k, "")
                                                   for k in prep.DRAFT_FIELDS}
+    # Simulate only the live ref identities, never a real live census.
+    refs = {prep.CONTROL_BRANCH: CENSUS, "main": manifest["protected_main_sha"],
+            manifest["target_branch"]: manifest["target_sha"]}
+    with patch.object(prep, "remote_head", side_effect=lambda repo, branch: refs[branch]):
+        automatic = prep.automatic_worklist(repo, CENSUS)
+    expected = dict(worklist, provenance=dict(worklist["provenance"], archive_only=False))
+    assert automatic == expected
+    print("UTEP_AUTOMATIC_WORKLIST_SIMULATED_LIVE_REF_EQUIVALENCE=PASS")
     assert draft["owner_approval"] is False and draft["live_mutation"] == "NONE"
     assert not git("status", "--porcelain")
     print("UTEP_GATE1_PACKET_ARCHIVED_EQUIVALENCE=PASS")

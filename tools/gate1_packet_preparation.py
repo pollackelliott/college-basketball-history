@@ -13,6 +13,7 @@ import csv
 import io
 import json
 import re
+import sys
 import tempfile
 from collections import Counter, defaultdict
 from pathlib import Path
@@ -258,15 +259,53 @@ def prepare_packet(manifest, artifacts, provenance, *, map_bytes=None, map_sha=N
     }
 
 
+
+def automatic_worklist(control_repo: Path, commit: str):
+    """Generate a convenience artifact only at the verified census boundary.
+
+    An honestly blocked verified census has no research-ready packet. Other
+    states and stale identities are errors rather than silent skips.
+    """
+    require(bool(SHA40.fullmatch(commit)), "CONTROL_SHA_INVALID")
+    state = unique_json(git_show_bytes(commit, STATE_PATH.as_posix(), cwd=control_repo))
+    validate_control_state(state)
+    last = state.get("last_operation") or {}
+    require(state.get("lifecycle_state") == "IDLE" and
+            state.get("transaction_state") == "COMPLETE" and
+            state.get("recovery_required") is False and
+            last.get("operation") == OP_STAGE2_CENSUS and
+            last.get("fresh_runner_verification") == "PASS" and
+            last.get("remote_stage2_census_equivalence") == "PASS" and
+            request_used(state, last["request_id"]), "AUTOMATIC_CENSUS_NOT_VERIFIED")
+    require(remote_head(control_repo, CONTROL_BRANCH) == commit and
+            remote_head(control_repo, "main") == last["protected_main_sha"] and
+            remote_head(control_repo, last["target_branch"]) == last["target_sha"],
+            "LIVE_AUTHORITY_CHANGED")
+    if last.get("stage2_status") == "BLOCKED":
+        return None
+    manifest, artifacts, provenance = read_verified_census(
+        control_repo, commit, archive_only=False)
+    return prepare_packet(manifest, artifacts, provenance)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--control-repo", type=Path, required=True)
     parser.add_argument("--control-commit", required=True)
     parser.add_argument("--archive-only", action="store_true")
+    parser.add_argument("--automatic-worklist", action="store_true")
     parser.add_argument("--map", type=Path)
     parser.add_argument("--map-sha256")
     args = parser.parse_args()
     require(bool(args.map) == bool(args.map_sha256), "MAP_AND_SHA_REQUIRED_TOGETHER")
+    if args.automatic_worklist:
+        require(not args.archive_only and args.map is None, "AUTOMATIC_MODE_CONFLICT")
+        packet = automatic_worklist(args.control_repo.resolve(), args.control_commit)
+        if packet is None:
+            print("GATE1_WORKLIST_NOT_APPLICABLE_BLOCKED_CENSUS", file=sys.stderr)
+            return
+        print(json.dumps(packet, sort_keys=True, ensure_ascii=False, indent=2))
+        return
     manifest, artifacts, provenance = read_verified_census(
         args.control_repo.resolve(), args.control_commit, archive_only=args.archive_only)
     packet = prepare_packet(manifest, artifacts, provenance,

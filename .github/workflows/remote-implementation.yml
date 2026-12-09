@@ -469,6 +469,24 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: python "$GITHUB_WORKSPACE/runtime/tools/remote_implementation_verify.py"
 
+      - name: Prepare read-only Gate 1 research worklist when census is ready
+        continue-on-error: true
+        working-directory: control
+        shell: bash
+        run: |
+          set -euo pipefail
+          directory=/tmp/remote-implementation-verification
+          mkdir -p "$directory"
+          tmp="$(mktemp "$directory/.gate1-worklist.XXXXXX")"
+          trap 'rm -f "$tmp"' EXIT
+          python "$GITHUB_WORKSPACE/runtime/tools/gate1_packet_preparation.py" \
+            --control-repo . --control-commit "$(git rev-parse HEAD)" \
+            --automatic-worklist > "$tmp"
+          if test -s "$tmp"; then
+            mv "$tmp" "$directory/gate1-research-worklist.json"
+            echo 'GATE1_RESEARCH_WORKLIST_PREPARED'
+          fi
+
       - name: Queue authorized Stage 2 proposal continuation
         working-directory: control
         env:
