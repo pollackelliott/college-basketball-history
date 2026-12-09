@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "workflow_version": 1,
+  "school_key": "rice",
+  "created_at": "2026-12-09T19:11:53.793386+00:00",
+  "input_fingerprint": {
+    "sha256": "04c52a669479c8e13eb78000a27c9dbf1ec23a4bbae58a6761f845fad130d1f9",
+    "git_head": "2c1e91914285c5a6037904b3ba4fafde21e166b5",
+    "files": {
+      "schools/rice/source-games.csv": "ad225e44ee8d4b4ba0cefbca8e0c3810138987054cf681b94f81b2534dbaccd7",
+      "schools/rice/opponents.csv": "5f8620345ae2b70cc5acc009884cc868c44a170bc7bff4bb34a01f14fd98ab50",
+      "schools/rice/venues.csv": "7ad702785fb2bd349ecf48b352e5ab9a2cce59263d145ad7fc2149eb243f0d4d",
+      "schools/rice/conferences.csv": "bfb4a0bce7c8d7e12ad79de4d8d1a6065f50ff4943f83f1e212ea5960263617b",
+      "schools/rice/notes.md": "a61733f7d9211888c7b8ed5df670a13fdbdb1a925cc1124ff0924c5d640cb7fa",
+      "schools/rice/source-notes.md": "cbff9bd418f0bc3dc78b0a1a15f5c14d16753190dec75b9f9c6aa28002578ab4",
+      "data/canonical/games.csv": "d3ffba285d90627552e5d51733c8dcf02c73a451bf56f8afea6a7d8a4f7151a3",
+      "data/reconciliation/discrepancies.csv": "61b0fd58a50f3d6c407f95800083bc60a7fd31df9897ed9ff6d0f1b1c1698521",
+      "data/reference/programs.csv": "6c7dc24da1314f86b42fc47d0e6b3f3ea5971a641e2e256f9b2407d58caa8bf7",
+      "data/reference/program-names.csv": "61dab03e6dd3f7a8121583837bb90ab2b17d0514a8d73a6e44f106ae30d01367",
+      "data/reference/program-accomplishments.csv": "d386a19b6f32a63ed26dc517cb21919e38358be0de89f960fea7fa5abb31f2ec",
+      "data/reference/conference-membership.csv": "beb2ab5514fa88a7b1a221ea49a66b7c465b36e727d5d98b29f13854e529d2ef",
+      "data/reference/conferences.csv": "1a5e8aa9fb333c2f9fce60fdaf28d145a1813258c018c8f59210d86b261d93a9",
+      "data/reference/venues.csv": "809a036878358047e1048c41ce101f80e04a3d5bff93b4172a63257a627818bb",
+      "data/reference/venue-names.csv": "d47cfa20503c6d59f7ef51f7755943772d4e50bd19d11ea1bb5265c6f2e92e48",
+      "tools/administrative_status.py": "0c33f2963c5b9bcfdd78345b45dfe45a414429a91402f675188420a5f62436a7",
+      "tools/build_site_data.py": "3288c7fdb69b520426f1b8abf3a0a90a8c0cbd0cf41bcc7d595537ab5e1c5600",
+      "tools/conference_reference.py": "4b53595c9546f023ab87e26e96bd68f3d23093ebd588fb9f659f7c8c07630bbc",
+      "tools/game_assertion_store.py": "e2f21c89858ccd9b17441b996d4f8cfad1ed6f7d18e1fe18c30197b292f52a5a",
+      "tools/ingest_school.py": "27e44339ca8f7e859ed50c1ded5c79bd9f373d7bb87f43012787752e6f7d47e1",
+      "tools/location_safety.py": "03a9a3a192d3f5e2207e1846e26e4f02ff84e0d5b11436dc78a08dc95bdf5c3c",
+      "tools/ncaa_safety.py": "fdec6a5b252dbf44ef6cd5e0ca1b2e46702bdb37a6437945b413ff925c9ed29f",
+      "tools/onboard_school.py": "8cdcbb5a0f4a6dd1feeb23e292a9e9a7c46dfa407735b0b2e23994e0198718d3",
+      "tools/onboarding_plan.py": "f7952cd563b71d7c2c1fa79a0726a619f2ed3c3b2be0715fa4991a37534a0670",
+      "tools/program_history.py": "d1b6d69e15a994dcefb628d7078e100f792c671db35e32bd5efef504b6c860da",
+      "tools/validate_data.py": "58a288b964b98af0f6a49a0afc7dfa1c9f7b665f0f03a05de1378d00ee58287b",
+      "tools/verify_program_accomplishments.py": "9b2cd4ec6bafcd9f825fd6d6a1c42a52ecce0497c523f3fbdb48f157aab59dcb",
+      "tools/primary_home_history.py": "ca15c90110d5a50ec7c236faa3ec3e7bd6254e8375873165cbd1d7d70041a50b",
+      "tools/home_arena_annotation_overrides.py": "2c373b2b4bea8eefec1d8c2a13c45cb4d49cc8f5f6449980f5db84d323818171",
+      "tools/home_chronology_contract.py": "c7d53968cffa9b67fc8ace00129aeede05fc8a30045a0153e3ffdc93632bb9f9",
+      "tools/home_chronology_accounting.py": "4d5c98ba934bcff4c442cbe45a01dbf744045348bb5962e3a11a4dd1e5a46853",
+      "tools/home_chronology_applicability.py": "6607f7aee30814ce16983f1a70c2b265862ca0f590692c63bc81179d6c489197",
+      "tools/home_chronology_publication_authority.py": "750bd9573078a276cae9030dab37b65bb17069ca69f9f3850ebf8092d7c96355",
+      "tools/expansion_venue_phase0_contract.py": "872c842fd3d5e03dc3072c6b6c0226606d5b7b1951a20fa3388ff0f32f236ece",
+      "tools/all_history_expansion_display_successor_guard.py": "8107d8855bc3512e67e4bc542699aaa2cd2ec5924da2d74fa7333cfc3ce826f0",
+      "tools/integration_freeze_guard.py": "347efe7c488c962d432456175626faeae0212d27e57bcf84658113a5e295a44a",
+      "tools/site_completeness.py": "f87edc2a5d3018e2b34a7cdf14e1468e3351e894e8ab0c9fea84e4b030797b23",
+      "tools/plan_home_chronology_remediation.py": "7e4bbcbc8246b38550579e012f6c29b773ef934f5881ba1d6c533491c7552fbe",
+      "tools/apply_home_chronology_remediation.py": "279c506d3e56d8c7152e55b97473d650ae454f6e888a7da678d2b9a9fb29aa25",
+      "tools/venue_reference.py": "937b2cacca4132fe91b064c0111a9b3c416f52962ddce3e3522988fe5541ead0",
+      "data/evidence/game-assertions.csv": "36f75a73d7656ebb23f76767ab854f55eb97f3c90f55eedcb752594dad0d0e03",
+      "data/evidence/game-assertions-0002.csv": "6e27bb3e4f241ab0fed3fdf3e19aa10538c0db7042187fb7472f9d6d88179e59",
+      ".onboarding/rice/integration-freeze.json": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4"
+    }
+  },
+  "package": {
+    "errors": [
+      "historical opponent display conflict: albright: ['Albright', 'Albright College']. Normalize the school opponent display to existing project authority before Gate 1.",
+      "historical opponent display conflict: lackland-air-force-base: ['Lackland AAF', 'Lackland Air Force Base']. Normalize the school opponent display to existing project authority before Gate 1.",
+      "historical opponent display conflict: mobile: ['Mobile', 'University of Mobile (AL)']. Normalize the school opponent display to existing project authority before Gate 1.",
+      "historical opponent display conflict: rochester: ['Rochester', 'University of Rochester']. Normalize the school opponent display to existing project authority before Gate 1."
+    ],
+    "warnings": [],
+    "source_consistency_issues": [],
+    "counts": {
+      "source_games": 2778,
+      "correction_unchanged_published_rows": 0,
+      "opponents": 850,
+      "venues": 123,
+      "conference_intervals": 6,
+      "source_consistency_issues": 0
+    }
+  },
+  "blockers": [
+    "historical opponent display conflict: albright: ['Albright', 'Albright College']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: lackland-air-force-base: ['Lackland AAF', 'Lackland Air Force Base']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: mobile: ['Mobile', 'University of Mobile (AL)']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: rochester: ['Rochester', 'University of Rochester']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "warnings": [],
+  "summary": {},
+  "decisions": []
+}

@@ -1,0 +1,44 @@
+{
+  "blockers": [
+    "historical opponent display conflict: albright: ['Albright', 'Albright College']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: lackland-air-force-base: ['Lackland AAF', 'Lackland Air Force Base']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: mobile: ['Mobile', 'University of Mobile (AL)']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: rochester: ['Rochester', 'University of Rochester']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "branch": "remote-stage2-census/rice-2c1e91914285",
+  "capability_census": {
+    "path": ".onboarding/rice/implementation-stage2-capability-census.json",
+    "status": "PREFLIGHT_BLOCKED",
+    "topology_group_count": 1
+  },
+  "head_sha": "2c1e91914285c5a6037904b3ba4fafde21e166b5",
+  "integration_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "integration_semantic_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
+  "next_action": "Classify the complete durable capability census before the first generic tooling repair. Resolve the authoritative preflight blockers as one coherent repair scope where they share a topology, then rerun this same Stage-2 command.",
+  "origin_main_sha_at_integration_freeze": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "preflight": {
+    "blocker_count": 4,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/rice/plan.json",
+    "review_path": ".onboarding/rice/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "schema_version": 1,
+  "school_key": "rice",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "BLOCKED"
+}
