@@ -1,0 +1,2597 @@
+{
+  "kind": "RICE_STAGE2_FIELD_REVIEW_WORKING_CHECKPOINT",
+  "status": "PARTIAL_FIELD_RECOMMENDATIONS_NOT_OWNER_GATE1_READY",
+  "parent_field_working_commit": "3cb7ab7581ed0c1460ae9940bc6d2d87e2eaed47",
+  "parent_identity_commit": "7b0f43ddf7743626e0df10c7f2fe6c598c41f004",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "control_census_commit": "f3b8539f45515d774c7c326772990fdd5728a9cc",
+  "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+  "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "rows": [
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1914-15-004-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1914-15-004",
+        "canonical_game_id": "CBBG-0099047",
+        "season_label": "1914-1915",
+        "source_game_date": "1915-01-29",
+        "canonical_game_date": "1915-01-29",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "baylor 1915-01-29: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1914-15-004",
+        "date": "1915-01-29",
+        "score": "45-10",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Jan. 29 * Baylor W 45 10",
+        "page": "83",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 1, y=95.2. | Accepted H/A/N evidence: Rice 2007 records printed p146 (PDF p34) explicitly marks Rice-h for this exact opponent and score; 2026–27 chronological season header independently reports 8–1 HOME. No reliance on absence of notation. 2026–27 named series lists exact game at Houston, corroborating the explicit home marker.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=126; 2018–19 Rice fact book printed p124, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00092",
+          "date": "1915-01-29",
+          "score": "10-45",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "J29 * RICE L 10-45 J",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 100",
+          "venue": "Carroll Field",
+          "city": "Waco",
+          "state": "TX",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice 2007 records printed p146 (PDF p34) explicitly marks Rice-h for this exact opponent and score; 2026–27 chronological season header independently reports 8–1 HOME. No reliance on absence of notation. 2026–27 named series lists exact game at Houston, corroborating the explicit home marker. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1914-15-005-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1914-15-005",
+        "canonical_game_id": "CBBG-0058746",
+        "season_label": "1914-1915",
+        "source_game_date": "1915-02-03",
+        "canonical_game_date": "1915-02-03",
+        "matchup": "rice vs texas",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "TEAM_B_HOME",
+        "relevant_evidence": "texas 1915-02-03: TEAM_B_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1914-15-005",
+        "date": "1915-02-03",
+        "score": "14-28",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Feb. 3 * Texas L 14 28",
+        "page": "83",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 1, y=103.6. | Accepted H/A/N evidence: Rice 2007 records printed p146 (PDF p34) explicitly marks Rice-h for this exact opponent and score; 2026–27 chronological season header independently reports 8–1 HOME. No reliance on absence of notation. 2026–27 named series lists exact game at Houston, corroborating the explicit home marker.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=126; 2018–19 Rice fact book printed p124, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TEXRAW-00079",
+          "date": "1915-02-03",
+          "score": "28-14",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "2/3 Rice W 28-14",
+          "page": "Year-by-Year Results p. 91",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice 2007 records printed p146 (PDF p34) explicitly marks Rice-h for this exact opponent and score; 2026–27 chronological season header independently reports 8–1 HOME. No reliance on absence of notation. 2026–27 named series lists exact game at Houston, corroborating the explicit home marker. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1916-17-008-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1916-17-008",
+        "canonical_game_id": "CBBG-0058770",
+        "season_label": "1916-1917",
+        "source_game_date": "1917-01-30",
+        "canonical_game_date": "1917-01-30",
+        "matchup": "rice vs texas",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "TEAM_B_HOME",
+        "relevant_evidence": "texas 1917-01-30: TEAM_B_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1916-17-008",
+        "date": "1917-01-30",
+        "score": "24-18",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Jan. 30 Texas W 24 18",
+        "page": "83",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 1, y=452.8. | Accepted H/A/N evidence: Rice 2007 exact score explicitly marks Rice-h (PDF p34); 2026–27 chronological unmarked in demonstrated notation season and exact named series Houston corroborate. Supersede prior reciprocal classification; retain prior venue and site assertion in evidence and exact parent.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=126; 2018–19 Rice fact book printed p124, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TEXRAW-00103",
+          "date": "1917-01-30",
+          "score": "18-24",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "1/30 Rice (*) L 18-24",
+          "page": "Year-by-Year Results p. 91",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice 2007 exact score explicitly marks Rice-h (PDF p34); 2026–27 chronological unmarked in demonstrated notation season and exact named series Houston corroborate. Supersede prior reciprocal classification; retain prior venue and site assertion in evidence and exact parent. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1917-18-007-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1917-18-007",
+        "canonical_game_id": "CBBG-0099076",
+        "season_label": "1917-1918",
+        "source_game_date": "1918-02-13",
+        "canonical_game_date": "1918-02-13",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "baylor 1918-02-13: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1917-18-007",
+        "date": "1918-02-13",
+        "score": "53-20",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Feb. 13 * Baylor W 53 20",
+        "page": "83",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 1, y=623.2. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=126; 2018–19 Rice fact book printed p124, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00146",
+          "date": "1918-02-13",
+          "score": "20-53",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "F13 * RICE L 20-53",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 100",
+          "venue": "Carroll Field",
+          "city": "Waco",
+          "state": "TX",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=126; 2018–19 Rice fact book printed p124, explicit Houston entry; locality only, no inference of building or H/A/N.. Rice has explicit institutional locality in addition to demonstrated home-default notation; reciprocal classification and Waco venue/location are based on unmarked schedule/home chronology. Recommend Rice's evidence with historical conflict retained, not building inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1917-18-008-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1917-18-008",
+        "canonical_game_id": "CBBG-0099077",
+        "season_label": "1917-1918",
+        "source_game_date": "1918-02-14",
+        "canonical_game_date": "1918-02-14",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "baylor 1918-02-14: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1917-18-008",
+        "date": "1918-02-14",
+        "score": "52-21",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Feb. 14 * Baylor W 52 21",
+        "page": "83",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 1, y=631.6. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=126; 2018–19 Rice fact book printed p124, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00147",
+          "date": "1918-02-14",
+          "score": "21-52",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "F14 * RICE L 21-52 D",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 100",
+          "venue": "Carroll Field",
+          "city": "Waco",
+          "state": "TX",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=126; 2018–19 Rice fact book printed p124, explicit Houston entry; locality only, no inference of building or H/A/N.. Rice has explicit institutional locality in addition to demonstrated home-default notation; reciprocal classification and Waco venue/location are based on unmarked schedule/home chronology. Recommend Rice's evidence with historical conflict retained, not building inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1922-23-009-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1922-23-009",
+        "canonical_game_id": "CBBG-0099133",
+        "season_label": "1922-1923",
+        "source_game_date": "1923-02-02",
+        "canonical_game_date": "1923-02-02",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "baylor 1923-02-02: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1922-23-009",
+        "date": "1923-02-02",
+        "score": "22-20",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Feb. 2 * Baylor W 22 20",
+        "page": "83",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 3, y=51.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=127; 2018–19 Rice fact book printed p125, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00234",
+          "date": "1923-02-02",
+          "score": "20-22",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "F2 * RICE L 20-22",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 101",
+          "venue": "",
+          "city": "Waco",
+          "state": "TX",
+          "site_basis": "Baylor institutional facility history, almanac home-court history, and game ledger establish Baylor HOME in Waco; early-1920s transition from Carroll Field to an open-air wooden auditorium/gym cannot be assigned safely at individual-game level through 1937-38."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=127; 2018–19 Rice fact book printed p125, explicit Houston entry; locality only, no inference of building or H/A/N.. Rice has explicit institutional locality in addition to demonstrated home-default notation; reciprocal classification and Waco venue/location are based on unmarked schedule/home chronology. Recommend Rice's evidence with historical conflict retained, not building inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1922-23-010-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1922-23-010",
+        "canonical_game_id": "CBBG-0099134",
+        "season_label": "1922-1923",
+        "source_game_date": "1923-02-03",
+        "canonical_game_date": "1923-02-03",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "baylor 1923-02-03: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1922-23-010",
+        "date": "1923-02-03",
+        "score": "8-11",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Feb. 3 * Baylor L 8 11",
+        "page": "83",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 3, y=59.8. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=127; 2018–19 Rice fact book printed p125, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00235",
+          "date": "1923-02-03",
+          "score": "11-8",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "F3 * RICE W 11-8",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 101",
+          "venue": "",
+          "city": "Waco",
+          "state": "TX",
+          "site_basis": "Baylor institutional facility history, almanac home-court history, and game ledger establish Baylor HOME in Waco; early-1920s transition from Carroll Field to an open-air wooden auditorium/gym cannot be assigned safely at individual-game level through 1937-38."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=127; 2018–19 Rice fact book printed p125, explicit Houston entry; locality only, no inference of building or H/A/N.. Rice has explicit institutional locality in addition to demonstrated home-default notation; reciprocal classification and Waco venue/location are based on unmarked schedule/home chronology. Recommend Rice's evidence with historical conflict retained, not building inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1923-24-009-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1923-24-009",
+        "canonical_game_id": "CBBG-0099155",
+        "season_label": "1923-1924",
+        "source_game_date": "1924-02-01",
+        "canonical_game_date": "1924-02-02",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "baylor 1924-02-02: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1923-24-009",
+        "date": "1924-02-01",
+        "score": "33-17",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Feb. 1 *Baylor W 33 17",
+        "page": "83",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 3, y=263.8. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=127; 2018–19 Rice fact book printed p125, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00268",
+          "date": "1924-02-02",
+          "score": "17-33",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "F2 * RICE L 17-33",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 101",
+          "venue": "",
+          "city": "Waco",
+          "state": "TX",
+          "site_basis": "Baylor institutional facility history, almanac home-court history, and game ledger establish Baylor HOME in Waco; early-1920s transition from Carroll Field to an open-air wooden auditorium/gym cannot be assigned safely at individual-game level through 1937-38."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=127; 2018–19 Rice fact book printed p125, explicit Houston entry; locality only, no inference of building or H/A/N.. Rice has explicit institutional locality in addition to demonstrated home-default notation; reciprocal classification and Waco venue/location are based on unmarked schedule/home chronology. Recommend Rice's evidence with historical conflict retained, not building inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1923-24-010-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1923-24-010",
+        "canonical_game_id": "CBBG-0099154",
+        "season_label": "1923-1924",
+        "source_game_date": "1924-02-02",
+        "canonical_game_date": "1924-02-01",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "baylor 1924-02-01: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1923-24-010",
+        "date": "1924-02-02",
+        "score": "22-26",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Feb. 2 *Baylor L 22 26",
+        "page": "83",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 3, y=272.2. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=127; 2018–19 Rice fact book printed p125, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00267",
+          "date": "1924-02-01",
+          "score": "26-22",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "F1 * RICE W 26-22",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 101",
+          "venue": "",
+          "city": "Waco",
+          "state": "TX",
+          "site_basis": "Baylor institutional facility history, almanac home-court history, and game ledger establish Baylor HOME in Waco; early-1920s transition from Carroll Field to an open-air wooden auditorium/gym cannot be assigned safely at individual-game level through 1937-38."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=127; 2018–19 Rice fact book printed p125, explicit Houston entry; locality only, no inference of building or H/A/N.. Rice has explicit institutional locality in addition to demonstrated home-default notation; reciprocal classification and Waco venue/location are based on unmarked schedule/home chronology. Recommend Rice's evidence with historical conflict retained, not building inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1925-26-004-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1925-26-004",
+        "canonical_game_id": "CBBG-0099172",
+        "season_label": "1925-1926",
+        "source_game_date": "1926-01-18",
+        "canonical_game_date": "1926-01-18",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "baylor 1926-01-18: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1925-26-004",
+        "date": "1926-01-18",
+        "score": "21-23",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Jan. 18 *Baylor L 21 23",
+        "page": "83",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 3, y=613.0. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=127; 2018–19 Rice fact book printed p125, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00302",
+          "date": "1926-01-18",
+          "score": "14-13",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "J18 * RICE W 14-13",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 101",
+          "venue": "",
+          "city": "Waco",
+          "state": "TX",
+          "site_basis": "Baylor institutional facility history, almanac home-court history, and game ledger establish Baylor HOME in Waco; early-1920s transition from Carroll Field to an open-air wooden auditorium/gym cannot be assigned safely at individual-game level through 1937-38."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 82; literal row preserved.; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=127; 2018–19 Rice fact book printed p125, explicit Houston entry; locality only, no inference of building or H/A/N.. Rice has explicit institutional locality in addition to demonstrated home-default notation; reciprocal classification and Waco venue/location are based on unmarked schedule/home chronology. Recommend Rice's evidence with historical conflict retained, not building inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1925-26-012-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1925-26-012",
+        "canonical_game_id": "CBBG-0145465",
+        "season_label": "1925-1926",
+        "source_game_date": "1926-02-20",
+        "canonical_game_date": "1926-02-20",
+        "matchup": "rice vs smu",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "smu 1926-02-20: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1925-26-012",
+        "date": "1926-02-20",
+        "score": "9-29",
+        "site": "OPPONENT_HOME",
+        "raw": "Feb. 20 *at SMU L 9 29",
+        "page": "83",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 3, y=680.2. | Accepted H/A/N evidence: Rice 2007 printed p146 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "SMU-S1-000170",
+          "date": "1926-02-20",
+          "score": "29-9",
+          "site": "OPPONENT_HOME",
+          "raw": "F20 at Rice* W 29-9",
+          "page": "",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": "",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice 2007 printed p146 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1925-26-014-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1925-26-014",
+        "canonical_game_id": "CBBG-0145466",
+        "season_label": "1925-1926",
+        "source_game_date": "1926-02-26",
+        "canonical_game_date": "1926-02-26",
+        "matchup": "rice vs smu",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "TEAM_B_HOME",
+        "relevant_evidence": "smu 1926-02-26: TEAM_B_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1925-26-014",
+        "date": "1926-02-26",
+        "score": "9-23",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Feb. 23 *SMU L 9 23",
+        "page": "83",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 82, PDF p. 83, column 3, y=697.0. | Accepted H/A/N evidence: Rice 2007 exact host/score entry and 2024–25 series list Feb 26, 1926, L9–23 at Houston; SMU reciprocal also Feb 26 but explicitly SMU HOME/Dallas. Correct date only and retain Rice explicit host/locale; genuine contradictory SMU host/venue preserved. No building assignment.",
+        "site_basis": "Rice 2007 exact host/score entry and 2024–25 series list Feb 26, 1926, L9–23 at Houston; SMU reciprocal also Feb 26 but explicitly SMU HOME/Dallas. Correct date only and retain Rice explicit host/locale; genuine contradictory SMU host/venue preserved. No building assignment. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "SMU-S1-000172",
+          "date": "1926-02-26",
+          "score": "23-9",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "F26 RICE* W 23-9",
+          "page": "",
+          "venue": "SMU Gym",
+          "city": "Dallas",
+          "state": "TX",
+          "notes": "",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice 2007 exact host/score entry and 2024–25 series list Feb 26, 1926, L9–23 at Houston; SMU reciprocal also Feb 26 but explicitly SMU HOME/Dallas. Correct date only and retain Rice explicit host/locale; genuine contradictory SMU host/venue preserved. No building assignment. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1927-28-005-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1927-28-005",
+        "canonical_game_id": "CBBG-0099199",
+        "season_label": "1927-1928",
+        "source_game_date": "1928-01-28",
+        "canonical_game_date": "1928-01-28",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "baylor 1928-01-28: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1927-28-005",
+        "date": "1928-01-28",
+        "score": "37-27",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Jan. 28 *Baylor W 37 27",
+        "page": "84",
+        "venue": "Houston City Auditorium",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 83, PDF p. 84, column 1, y=232.0. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved. | Accepted venue/locality evidence: https://texashistory.unt.edu/ark:/67531/metapth1854206/m1/14/; Jan 27 1928 preview identifies Saturday Jan 28 Baylor at City Auditorium.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00335",
+          "date": "1928-01-28",
+          "score": "27-37",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "J28 * RICE L 27-37",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 101",
+          "venue": "",
+          "city": "Waco",
+          "state": "TX",
+          "site_basis": "Baylor institutional facility history, almanac home-court history, and game ledger establish Baylor HOME in Waco; early-1920s transition from Carroll Field to an open-air wooden auditorium/gym cannot be assigned safely at individual-game level through 1937-38."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; https://texashistory.unt.edu/ark:/67531/metapth1854206/m1/14/; Jan 27 1928 preview identifies Saturday Jan 28 Baylor at City Auditorium. Exact-game preview/photo or documented tournament/home-facility chronology supports Rice's accepted HOME claim. Baylor venue assignment is based on opposing schedule classification, not a separately documented exact event.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1927-28-008-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1927-28-008",
+        "canonical_game_id": "CBBG-0102513",
+        "season_label": "1927-1928",
+        "source_game_date": "1928-02-13",
+        "canonical_game_date": "1928-02-13",
+        "matchup": "rice vs tcu",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "tcu 1928-02-13: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1927-28-008",
+        "date": "1928-02-13",
+        "score": "21-20",
+        "site": "OPPONENT_HOME",
+        "raw": "Feb. 13 *at TCU W 21 20",
+        "page": "84",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 83, PDF p. 84, column 1, y=257.2. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TCU-R-00204",
+          "date": "1928-02-13",
+          "score": "20-21",
+          "site": "OPPONENT_HOME",
+          "raw": " Feb. 13 L 20-21 *at Rice",
+          "page": "Tcu.pdf file page 97",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": "Accepted from TCU fact-book year-by-year results; subject to Stage 1 reconciliation.",
+          "site_basis": ""
+        }
+      ],
+      "classification": "RESIDUAL_GENUINE_CONTRADICTION",
+      "proposed_action": null,
+      "resolution_basis": "Both official fact-book rows explicitly say at the opponent; TCU historical schedule and secondary bilateral results favor Rice HOME, but no contemporary exact-site record established. Preserve conflicting frozen claim pending combined site review.",
+      "external_sources": [
+        "https://gofrogs.com/sports/mens-basketball/schedule/1927-28",
+        "https://mcubed.net/ncaab/yearly/tcu/1928.shtml"
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1928-29-006-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1928-29-006",
+        "canonical_game_id": "CBBG-0145484",
+        "season_label": "1928-1929",
+        "source_game_date": "1929-02-09",
+        "canonical_game_date": "1929-02-09",
+        "matchup": "rice vs smu",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "TEAM_B_HOME",
+        "relevant_evidence": "smu 1929-02-09: TEAM_B_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1928-29-006",
+        "date": "1929-02-09",
+        "score": "20-26",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Feb. 9 *SMU L 20 26",
+        "page": "84",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 83, PDF p. 84, column 1, y=394.0. | Accepted H/A/N evidence: Rice 2007 exact score explicitly marks Rice-h (PDF p35); 2026–27 chronological unmarked in demonstrated notation season and exact named series Houston corroborate. Supersede prior reciprocal classification; retain prior venue and site assertion in evidence and exact parent.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=128; 2018–19 Rice fact book printed p126, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "SMU-S1-000218",
+          "date": "1929-02-09",
+          "score": "26-20",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "F9 RICE* W 26-20",
+          "page": "",
+          "venue": "SMU Basketball Pavilion",
+          "city": "Dallas",
+          "state": "TX",
+          "notes": "",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice 2007 exact score explicitly marks Rice-h (PDF p35); 2026–27 chronological unmarked in demonstrated notation season and exact named series Houston corroborate. Supersede prior reciprocal classification; retain prior venue and site assertion in evidence and exact parent. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1928-29-009-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1928-29-009",
+        "canonical_game_id": "CBBG-0145485",
+        "season_label": "1928-1929",
+        "source_game_date": "1929-02-18",
+        "canonical_game_date": "1929-02-18",
+        "matchup": "rice vs smu",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "smu 1929-02-18: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1928-29-009",
+        "date": "1929-02-18",
+        "score": "28-29",
+        "site": "OPPONENT_HOME",
+        "raw": "Feb. 18 *at SMU L 28 29",
+        "page": "84",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 83, PDF p. 84, column 1, y=419.2. | Accepted H/A/N evidence: Rice 2007 printed p147 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "SMU-S1-000221",
+          "date": "1929-02-18",
+          "score": "29-28",
+          "site": "OPPONENT_HOME",
+          "raw": "F18 at Rice* W 29-28",
+          "page": "",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": "",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice 2007 printed p147 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1929-30-006-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1929-30-006",
+        "canonical_game_id": "CBBG-0145490",
+        "season_label": "1929-1930",
+        "source_game_date": "1930-01-11",
+        "canonical_game_date": "1930-01-11",
+        "matchup": "rice vs smu",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "TEAM_B_HOME",
+        "relevant_evidence": "smu 1930-01-11: TEAM_B_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1929-30-006",
+        "date": "1930-01-11",
+        "score": "40-41",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Jan. 11 * SMU L 40 41",
+        "page": "84",
+        "venue": "Houston City Auditorium",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 83, PDF p. 84, column 1, y=547.6. | Accepted H/A/N evidence: Rice 2007 exact score explicitly marks Rice-h (PDF p35); 2026–27 chronological unmarked in demonstrated notation season and exact named series Houston corroborate. Supersede prior reciprocal classification; retain prior venue and site assertion in evidence and exact parent. | Accepted venue/locality evidence: https://ricehistorycorner.com/page/149/; https://texashistory.unt.edu/ark:/67531/metapth230156/m1/1/; Rice archives historian identifies City Auditorium as home-games site during 1929-30, including exact March 1 Baylor photo; Jan 10 Thresher confirms Jan 11 SMU there. Bounded season default, no alternate marker in accepted row.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "SMU-S1-000231",
+          "date": "1930-01-11",
+          "score": "41-40",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "J11 RICE* W 41-40",
+          "page": "",
+          "venue": "SMU Basketball Pavilion",
+          "city": "Dallas",
+          "state": "TX",
+          "notes": "",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice 2007 exact score explicitly marks Rice-h (PDF p35); 2026–27 chronological unmarked in demonstrated notation season and exact named series Houston corroborate. Supersede prior reciprocal classification; retain prior venue and site assertion in evidence and exact parent. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1929-30-007-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1929-30-007",
+        "canonical_game_id": "CBBG-0145491",
+        "season_label": "1929-1930",
+        "source_game_date": "1930-01-17",
+        "canonical_game_date": "1930-01-17",
+        "matchup": "rice vs smu",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "smu 1930-01-17: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1929-30-007",
+        "date": "1930-01-17",
+        "score": "28-34",
+        "site": "OPPONENT_HOME",
+        "raw": "Jan. 17 * at SMU L 28 34",
+        "page": "84",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 83, PDF p. 84, column 1, y=556.0. | Accepted H/A/N evidence: Rice 2007 printed p147 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "SMU-S1-000232",
+          "date": "1930-01-17",
+          "score": "34-28",
+          "site": "OPPONENT_HOME",
+          "raw": "J17 at Rice* W 34-28",
+          "page": "",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": "",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice 2007 printed p147 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1929-30-016-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1929-30-016",
+        "canonical_game_id": "CBBG-0099228",
+        "season_label": "1929-1930",
+        "source_game_date": "1930-03-01",
+        "canonical_game_date": "1930-03-01",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "baylor 1930-03-01: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1929-30-016",
+        "date": "1930-03-01",
+        "score": "37-41",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Mar. 1 * Baylor L 37 41",
+        "page": "84",
+        "venue": "Houston City Auditorium",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 83, PDF p. 84, column 1, y=631.6. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved. | Accepted venue/locality evidence: https://ricehistorycorner.com/page/149/; https://texashistory.unt.edu/ark:/67531/metapth230156/m1/1/; Rice archives historian identifies City Auditorium as home-games site during 1929-30, including exact March 1 Baylor photo; Jan 10 Thresher confirms Jan 11 SMU there. Bounded season default, no alternate marker in accepted row.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00376",
+          "date": "1930-03-01",
+          "score": "41-37",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "M1 * RICE W 41-37",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 101",
+          "venue": "",
+          "city": "Waco",
+          "state": "TX",
+          "site_basis": "Baylor institutional facility history, almanac home-court history, and game ledger establish Baylor HOME in Waco; early-1920s transition from Carroll Field to an open-air wooden auditorium/gym cannot be assigned safely at individual-game level through 1937-38."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; https://ricehistorycorner.com/page/149/; https://texashistory.unt.edu/ark:/67531/metapth230156/m1/1/; Rice archives historian identifies City Auditorium as home-games site during 1929-30, including exact March 1 Baylor photo; Jan 10 Thresher confirms Jan 11 SMU there. Bounded season default, no alternate marker in accepted row. Exact-game preview/photo or documented tournament/home-facility chronology supports Rice's accepted HOME claim. Baylor venue assignment is based on opposing schedule classification, not a separately documented exact event.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1931-32-006",
+        "canonical_game_id": "CBBG-0059066",
+        "season_label": "1931-1932",
+        "source_game_date": "1932-01-23",
+        "canonical_game_date": "1932-01-23",
+        "matchup": "rice vs texas",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "texas 1932-01-23: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1931-32-006",
+        "date": "1932-01-23",
+        "score": "19-26",
+        "site": "OPPONENT_HOME",
+        "raw": "Jan. 23 * at Texas L 19 26",
+        "page": "84",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TEXRAW-00417",
+          "date": "1932-01-23",
+          "score": "22-25",
+          "site": "OPPONENT_HOME",
+          "raw": "1/23 at Rice L 22-25",
+          "page": "Year-by-Year Results p. 93",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        },
+        {
+          "id": "TEXRAW-00422",
+          "date": "1932-02-24",
+          "score": "26-19",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "2/24 Rice W 26-19",
+          "page": "Year-by-Year Results p. 93",
+          "venue": "Gregory Gym",
+          "city": "Austin",
+          "state": "TX",
+          "notes": ""
+        }
+      ],
+      "classification": "RESIDUAL_GENUINE_CONTRADICTION",
+      "proposed_action": null,
+      "resolution_basis": "Texas records place the exact Rice-oriented score 19-26 on Feb 24 at Austin and 25-22 on Jan 23 at Houston; Rice assigns these scores in opposite order and marks both away. This is a coupled chronology/result/site conflict; do not independently select H/A/N.",
+      "external_sources": [
+        "https://mcubed.net/ncaab/series/tx/rice.shtml"
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1937-38-012-CBBG-0003354-SITE_TYPE",
+        "category": "conditional_discrepancy",
+        "applies_if_identity_decision": "MATCH_CANONICAL:CBBG-0003354",
+        "source_game_id": "rice-1937-38-012",
+        "canonical_game_id": "CBBG-0003354",
+        "season_label": "1937-1938",
+        "source_game_date": "1938-01-11",
+        "canonical_game_date": "1938-01-20",
+        "matchup": "arkansas vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "arkansas 1938-01-20: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "NOT_APPLICABLE",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Applies only if the owner selects this canonical identity; otherwise approval seals it NOT_APPLICABLE."
+      },
+      "source": {
+        "id": "rice-1937-38-012",
+        "date": "1938-01-11",
+        "score": "31-38",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Jan. 11 * Arkansas L 31 38",
+        "page": "85",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 84, PDF p. 85, column 1, y=59.8. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 84; literal row preserved.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=129; 2018–19 Rice fact book printed p127, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "ARKRAW-00326",
+          "date": "1938-01-20",
+          "score": "38-31",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "01/20 Rice * W 38 31",
+          "page": "",
+          "venue": "Men's Gymnasium / Field House",
+          "city": "Fayetteville",
+          "state": "AR",
+          "notes": ""
+        }
+      ],
+      "classification": "RESIDUAL_GENUINE_CONTRADICTION",
+      "proposed_action": null,
+      "resolution_basis": "Rice official series explicitly lists Jan 11 Houston 31-38; Arkansas records Jan 20 Fayetteville and exact score; secondary Arkansas history corroborates Jan 20 Fayetteville. Genuine series-wide date/site contradiction; hold jointly with second game.",
+      "external_sources": [
+        "https://riceowls.com/documents/download/2025/11/11/2025-26_MBB_Fact_Book.pdf#page=105",
+        "https://www.hogstats.com/seriesresults.php?opponent=Rice"
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "CONDITIONAL-DISCREPANCY-RICE-1937-38-013-CBBG-0003355-SITE_TYPE",
+        "category": "conditional_discrepancy",
+        "applies_if_identity_decision": "MATCH_CANONICAL:CBBG-0003355",
+        "source_game_id": "rice-1937-38-013",
+        "canonical_game_id": "CBBG-0003355",
+        "season_label": "1937-1938",
+        "source_game_date": "1938-01-12",
+        "canonical_game_date": "1938-01-21",
+        "matchup": "arkansas vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "arkansas 1938-01-21: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "NOT_APPLICABLE",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Applies only if the owner selects this canonical identity; otherwise approval seals it NOT_APPLICABLE."
+      },
+      "source": {
+        "id": "rice-1937-38-013",
+        "date": "1938-01-12",
+        "score": "37-59",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Jan. 12 * Arkansas L 37 59",
+        "page": "85",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 84, PDF p. 85, column 1, y=68.2. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 84; literal row preserved.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=129; 2018–19 Rice fact book printed p127, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. Pre-1940: City Auditorium predominant usage, Field House practice/some games, YMCA alternate; exact season and per-game coverage not established."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "ARKRAW-00327",
+          "date": "1938-01-21",
+          "score": "59-37",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "01/21 Rice * W 59 37",
+          "page": "",
+          "venue": "Men's Gymnasium / Field House",
+          "city": "Fayetteville",
+          "state": "AR",
+          "notes": ""
+        }
+      ],
+      "classification": "RESIDUAL_GENUINE_CONTRADICTION",
+      "proposed_action": null,
+      "resolution_basis": "Rice official series explicitly lists Jan 12 Houston 37-59; Arkansas records Jan 21 Fayetteville and exact score; secondary Arkansas history corroborates Jan 21 Fayetteville. Genuine series-wide date/site contradiction; hold jointly with first game.",
+      "external_sources": [
+        "https://riceowls.com/documents/download/2025/11/11/2025-26_MBB_Fact_Book.pdf#page=105",
+        "https://www.hogstats.com/seriesresults.php?opponent=Rice"
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1939-40-018-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1939-40-018",
+        "canonical_game_id": "CBBG-0145560",
+        "season_label": "1939-1940",
+        "source_game_date": "1940-01-22",
+        "canonical_game_date": "1940-01-22",
+        "matchup": "rice vs smu",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "smu 1940-01-22: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1939-40-018",
+        "date": "1940-01-22",
+        "score": "52-33",
+        "site": "OPPONENT_HOME",
+        "raw": "Jan. 22 * at SMU W 52 33",
+        "page": "85",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 84, PDF p. 85, column 1, y=619.0. | Accepted H/A/N evidence: Rice 2007 printed p148 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "SMU-S1-000424",
+          "date": "1940-01-22",
+          "score": "33-52",
+          "site": "OPPONENT_HOME",
+          "raw": "J22 at Rice* L 33-52",
+          "page": "",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": "",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice 2007 printed p148 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1939-40-020-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1939-40-020",
+        "canonical_game_id": "CBBG-0099354",
+        "season_label": "1939-1940",
+        "source_game_date": "1940-01-26",
+        "canonical_game_date": "1940-01-26",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "baylor 1940-01-26: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1939-40-020",
+        "date": "1940-01-26",
+        "score": "43-45",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Jan. 26 * Baylor L 43 45",
+        "page": "85",
+        "venue": "Sam Houston Coliseum",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 84, PDF p. 85, column 1, y=635.8. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 84; literal row preserved. | Accepted venue/locality evidence: https://riceowls.com/documents/download/2007/10/3/_rice_m_baskbl__records-07mbb.pdf#page=36; Rice 2007 guide p148 explicitly identifies SWC games at Sam Houston Coliseum. This assignment is limited to accepted HOME conference rows; opener and nonconference games not generalized.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00563",
+          "date": "1940-01-26",
+          "score": "45-43",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "J26 * RICE W 45-43",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 102",
+          "venue": "Marrs-McLean Gymnasium",
+          "city": "Waco",
+          "state": "TX",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 84; literal row preserved.; https://riceowls.com/documents/download/2007/10/3/_rice_m_baskbl__records-07mbb.pdf#page=36; Rice 2007 guide p148 explicitly identifies SWC games at Sam Houston Coliseum. This assignment is limited to accepted HOME conference rows; opener and nonconference games not generalized. Exact-game preview/photo or documented tournament/home-facility chronology supports Rice's accepted HOME claim. Baylor venue assignment is based on opposing schedule classification, not a separately documented exact event.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1940-41-023-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1940-41-023",
+        "canonical_game_id": "CBBG-0099374",
+        "season_label": "1940-1941",
+        "source_game_date": "1941-02-24",
+        "canonical_game_date": "1941-02-24",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "baylor 1941-02-24: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1940-41-023",
+        "date": "1941-02-24",
+        "score": "62-60",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Feb. 24 * Baylor W 62 60",
+        "page": "85",
+        "venue": "",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 84, PDF p. 85, column 2, y=254.8. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 84; literal row preserved.",
+        "site_basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=130; 2018–19 Rice fact book printed p128, explicit Houston entry; locality only, no inference of building or H/A/N. | Cumulative 0022–0028 institutional facility history and Rice archivist Field House/City Auditorium account; 2007 and 2018 complete early chronology/series/localities; 2026–27 accepted chronology; project exact reciprocal evidence; Thresher, Houston Post/Dispatch, Citizen and contemporary archive family systematic season/exception review. Mixed courts, documented alternates and incomplete tenure boundaries prevent safely extending a building default. No known exact accepted building omitted. Ancient HOME building residual converged at population level per Stage 3A-2; retain specific locality and original evidence. 1940s: municipal Coliseum substantial use since 1942, only explicitly supported 1939–40 conference and 1947–48 tenure coverage; other City Auditorium and off-campus exceptions documented. No unsupported continuous assignment."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00591",
+          "date": "1941-02-24",
+          "score": "60-62",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "F24 * RICE L 60-62",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 102",
+          "venue": "Marrs-McLean Gymnasium",
+          "city": "Waco",
+          "state": "TX",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 84; literal row preserved.; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2018/11/12/2018_19_MBB_Fact_Book.pdf#page=130; 2018–19 Rice fact book printed p128, explicit Houston entry; locality only, no inference of building or H/A/N.. Rice has explicit institutional locality in addition to demonstrated home-default notation; reciprocal classification and Waco venue/location are based on unmarked schedule/home chronology. Recommend Rice's evidence with historical conflict retained, not building inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1941-42-020-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1941-42-020",
+        "canonical_game_id": "CBBG-0145574",
+        "season_label": "1941-1942",
+        "source_game_date": "1942-02-14",
+        "canonical_game_date": "1942-02-14",
+        "matchup": "rice vs smu",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "smu 1942-02-14: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1941-42-020",
+        "date": "1942-02-14",
+        "score": "65-31",
+        "site": "OPPONENT_HOME",
+        "raw": "Feb. 14 * at SMU W 65 31",
+        "page": "85",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 84, PDF p. 85, column 2, y=509.2. | Accepted H/A/N evidence: Rice 2007 printed p148 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "SMU-S1-000468",
+          "date": "1942-02-14",
+          "score": "31-65",
+          "site": "OPPONENT_HOME",
+          "raw": "F14 at Rice* L 31-65",
+          "page": "",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": "",
+          "site_basis": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice 2007 printed p148 explicitly marks SMU-h for exact score/date; 2026–27 chronological at and series Dallas agree. Preserve conflicting SMU reciprocal site. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1953-54-009-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1953-54-009",
+        "canonical_game_id": "CBBG-0145666",
+        "season_label": "1953-1954",
+        "source_game_date": "1953-12-29",
+        "canonical_game_date": "1953-12-29",
+        "matchup": "rice vs smu",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "smu 1953-12-29: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1953-54-009",
+        "date": "1953-12-29",
+        "score": "80-79",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 29 $ SMU W 80 79",
+        "page": "86",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 85, PDF p. 86, column 3, y=713.8. | Literal source annotation: $ Southwest Conference Tournament (Houston, Texas) | Accepted H/A/N evidence: Exact Rice official opponent series: 1953-12-29, W 80-79, explicitly Home Houston, TX. Rice fact book p117 confirms exact tournament edition; Houston, physical facility unspecified. Stronger target-specific host evidence; competing reciprocal NEUTRAL retained, no inference from city. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "SMU-S1-000718",
+          "date": "1953-12-29",
+          "score": "79-80",
+          "site": "NEUTRAL",
+          "raw": "Rice (N1) L 79-80",
+          "page": "",
+          "venue": "",
+          "city": "Houston",
+          "state": "TX",
+          "notes": "",
+          "site_basis": "SMU 2025-26 media guide Year-By-Year Results & Stats explicitly identifies SWC Christmas Tournament at Houston; under the 1995-96-and-earlier historical neutral location-first standard, the supported locality completes the active obligation and no building-only source path was opened."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Exact Rice official opponent series: 1953-12-29, W 80-79, explicitly Home Houston, TX. Rice fact book p117 confirms exact tournament edition; Houston, physical facility unspecified. Stronger target-specific host evidence; competing reciprocal NEUTRAL retained, no inference from city. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1953-54-010-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1953-54-010",
+        "canonical_game_id": "CBBG-0059518",
+        "season_label": "1953-1954",
+        "source_game_date": "1953-12-30",
+        "canonical_game_date": "1953-12-30",
+        "matchup": "rice vs texas",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "texas 1953-12-30: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1953-54-010",
+        "date": "1953-12-30",
+        "score": "65-58",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 30 $ Texas W 65 58",
+        "page": "86",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 85, PDF p. 86, column 3, y=722.2. | Literal source annotation: $ Southwest Conference Tournament (Houston, Texas) | Accepted H/A/N evidence: Exact Rice official opponent series: 1953-12-30, W 65-58, explicitly Home Houston, TX. Rice fact book p117 confirms exact tournament edition; Houston, physical facility unspecified. Stronger target-specific host evidence; competing reciprocal NEUTRAL retained, no inference from city. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TEXRAW-00932",
+          "date": "1953-12-30",
+          "score": "58-65",
+          "site": "NEUTRAL",
+          "raw": "12/30 16 vs. Rice L 58-65",
+          "page": "Year-by-Year Results p. 96",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Exact Rice official opponent series: 1953-12-30, W 65-58, explicitly Home Houston, TX. Rice fact book p117 confirms exact tournament edition; Houston, physical facility unspecified. Stronger target-specific host evidence; competing reciprocal NEUTRAL retained, no inference from city. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1954-55-008-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1954-55-008",
+        "canonical_game_id": "CBBG-0003744",
+        "season_label": "1954-1955",
+        "source_game_date": "1954-12-27",
+        "canonical_game_date": "1954-12-27",
+        "matchup": "arkansas vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "arkansas 1954-12-27: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1954-55-008",
+        "date": "1954-12-27",
+        "score": "66-73",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 27 $ Arkansas L 66 73",
+        "page": "87",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 1, y=305.8. | Literal source annotation: $ SWC Tournament (Houston, Texas) | Accepted H/A/N evidence: Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "ARKRAW-00721",
+          "date": "1954-12-27",
+          "score": "73-66",
+          "site": "NEUTRAL",
+          "raw": "12/27 vs. Rice W 73 66",
+          "page": "",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1954-55-009-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1954-55-009",
+        "canonical_game_id": "CBBG-0099561",
+        "season_label": "1954-1955",
+        "source_game_date": "1954-12-28",
+        "canonical_game_date": "1954-12-28",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "baylor 1954-12-28: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1954-55-009",
+        "date": "1954-12-28",
+        "score": "67-64",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 28 $ Baylor W 67 64",
+        "page": "87",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 1, y=314.2. | Literal source annotation: $ SWC Tournament (Houston, Texas) | Accepted H/A/N evidence: Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00905",
+          "date": "1954-12-28",
+          "score": "64-67",
+          "site": "NEUTRAL",
+          "raw": "D28 — — vs. Rice1 L 64-67",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 104",
+          "venue": "",
+          "city": "Houston",
+          "state": "TX",
+          "site_basis": "Baylor regular-season tournament/site history and targeted official/reciprocal evidence establish neutral classification and municipality/state; exact physical venue not safely established in Stage 3A."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1955-56-010-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1955-56-010",
+        "canonical_game_id": "CBBG-0059557",
+        "season_label": "1955-1956",
+        "source_game_date": "1955-12-29",
+        "canonical_game_date": "1955-12-29",
+        "matchup": "rice vs texas",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "texas 1955-12-29: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1955-56-010",
+        "date": "1955-12-29",
+        "score": "80-72",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 29 $ Texas W 80 72",
+        "page": "87",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 1, y=568.6. | Literal source annotation: $ SWC Tournament (Houston, Texas) | Accepted H/A/N evidence: Exact Rice official opponent series: 1955-12-29, W 80-72, explicitly Home Houston, TX. Rice fact book p117 confirms exact tournament edition; explicitly Autry Court. Stronger target-specific host evidence; competing reciprocal NEUTRAL retained, no inference from city. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TEXRAW-00979",
+          "date": "1955-12-29",
+          "score": "72-80",
+          "site": "NEUTRAL",
+          "raw": "12/29 17 vs. Rice L 72-80",
+          "page": "Year-by-Year Results p. 96",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Exact Rice official opponent series: 1955-12-29, W 80-72, explicitly Home Houston, TX. Rice fact book p117 confirms exact tournament edition; explicitly Autry Court. Stronger target-specific host evidence; competing reciprocal NEUTRAL retained, no inference from city. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1956-57-010-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1956-57-010",
+        "canonical_game_id": "CBBG-0099583",
+        "season_label": "1956-1957",
+        "source_game_date": "1956-12-27",
+        "canonical_game_date": "1956-12-26",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "baylor 1956-12-26: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1956-57-010",
+        "date": "1956-12-27",
+        "score": "71-55",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 27 $ Baylor W 71 55",
+        "page": "87",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 2, y=145.6. | Literal source annotation: $ SWC Tournament (Houston, Texas) | Accepted H/A/N evidence: Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Rice official schedule corroborates exact date/score. Baylor package places identical scores on Dec 26, not Dec 27; preserve date difference and neutral assertion; Rice schedule and tournament table agree Dec 27. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00951",
+          "date": "1956-12-26",
+          "score": "55-71",
+          "site": "NEUTRAL",
+          "raw": "D26 — — vs. Rice 1 L 55-71",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 104",
+          "venue": "",
+          "city": "Houston",
+          "state": "TX",
+          "site_basis": "Baylor regular-season tournament/site history and targeted official/reciprocal evidence establish neutral classification and municipality/state; exact physical venue not safely established in Stage 3A."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Rice official schedule corroborates exact date/score. Baylor package places identical scores on Dec 26, not Dec 27; preserve date difference and neutral assertion; Rice schedule and tournament table agree Dec 27. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1956-57-011-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1956-57-011",
+        "canonical_game_id": "CBBG-0003790",
+        "season_label": "1956-1957",
+        "source_game_date": "1956-12-28",
+        "canonical_game_date": "1956-12-28",
+        "matchup": "arkansas vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "arkansas 1956-12-28: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1956-57-011",
+        "date": "1956-12-28",
+        "score": "70-81",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 28 $ Arkansas L 70 81",
+        "page": "87",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 2, y=154.0. | Literal source annotation: $ SWC Tournament (Houston, Texas) | Accepted H/A/N evidence: Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Rice official schedule corroborates exact date/score. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "ARKRAW-00769",
+          "date": "1956-12-28",
+          "score": "81-70",
+          "site": "NEUTRAL",
+          "raw": "12/28 vs. Rice W 81 70",
+          "page": "",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Rice official schedule corroborates exact date/score. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1957-58-007-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1957-58-007",
+        "canonical_game_id": "CBBG-0099596",
+        "season_label": "1957-1958",
+        "source_game_date": "1957-12-26",
+        "canonical_game_date": "1957-12-26",
+        "matchup": "baylor vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "baylor 1957-12-26: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1957-58-007",
+        "date": "1957-12-26",
+        "score": "62-52",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 26 ^ Baylor W 62 52",
+        "page": "87",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 2, y=383.2. | Literal source annotation: ^ SWC Tournament (Houston, Texas) | Accepted H/A/N evidence: Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Rice official schedule corroborates exact date/score. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BAYRAW-00974",
+          "date": "1957-12-26",
+          "score": "52-62",
+          "site": "NEUTRAL",
+          "raw": "D26 — — vs. Rice 1 L 52-62 D",
+          "page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 104",
+          "venue": "",
+          "city": "Houston",
+          "state": "TX",
+          "site_basis": "Baylor regular-season tournament/site history and targeted official/reciprocal evidence establish neutral classification and municipality/state; exact physical venue not safely established in Stage 3A."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Rice official schedule corroborates exact date/score. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1957-58-008-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1957-58-008",
+        "canonical_game_id": "CBBG-0003812",
+        "season_label": "1957-1958",
+        "source_game_date": "1957-12-27",
+        "canonical_game_date": "1957-12-27",
+        "matchup": "arkansas vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "arkansas 1957-12-27: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1957-58-008",
+        "date": "1957-12-27",
+        "score": "50-49",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 27 ^ Arkansas W 50 49",
+        "page": "87",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 2, y=391.6. | Literal source annotation: ^ SWC Tournament (Houston, Texas) | Accepted H/A/N evidence: Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Rice official schedule corroborates exact date/score. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "ARKRAW-00792",
+          "date": "1957-12-27",
+          "score": "49-50",
+          "site": "NEUTRAL",
+          "raw": "12/27 vs. Rice L 49 50",
+          "page": "",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Rice official schedule corroborates exact date/score. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1957-58-009-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1957-58-009",
+        "canonical_game_id": "CBBG-0102870",
+        "season_label": "1957-1958",
+        "source_game_date": "1957-12-28",
+        "canonical_game_date": "1957-12-28",
+        "matchup": "rice vs tcu",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "tcu 1957-12-28: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1957-58-009",
+        "date": "1957-12-28",
+        "score": "55-57",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 28 ^ TCU L 55 57",
+        "page": "87",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 2, y=400.0. | Literal source annotation: ^ SWC Tournament (Houston, Texas) | Accepted H/A/N evidence: Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Rice official schedule corroborates exact date/score. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TCU-R-00855",
+          "date": "1957-12-28",
+          "score": "57-55",
+          "site": "NEUTRAL",
+          "raw": "  Dec. 28 W 57-55 $Rice",
+          "page": "Tcu.pdf file page 100",
+          "venue": "",
+          "city": "Houston",
+          "state": "TX",
+          "notes": "Accepted from TCU fact-book year-by-year results; subject to Stage 1 reconciliation.",
+          "site_basis": "TCU All-Time Tournament Results explicitly places this December Southwest Conference Tournament in Houston; TCU was not the host-site program. Exact physical building is not identified by the reviewed TCU evidence, so venue remains unresolved rather than inferred."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Rice official schedule corroborates exact date/score. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1958-59-008-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1958-59-008",
+        "canonical_game_id": "CBBG-0059617",
+        "season_label": "1958-1959",
+        "source_game_date": "1958-12-26",
+        "canonical_game_date": "1958-12-26",
+        "matchup": "rice vs texas",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "texas 1958-12-26: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1958-59-008",
+        "date": "1958-12-26",
+        "score": "62-43",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 26 $ Texas W 62 43",
+        "page": "87",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 2, y=662.8. | Literal source annotation: $ SWC Tournament (Houston, Texas) | Accepted H/A/N evidence: Exact Rice official opponent series: 1958-12-26, W 62-43, explicitly Home Houston, TX. Rice fact book p117 confirms exact tournament edition; explicitly Autry Court. Stronger target-specific host evidence; competing reciprocal NEUTRAL retained, no inference from city. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TEXRAW-01050",
+          "date": "1958-12-26",
+          "score": "43-62",
+          "site": "NEUTRAL",
+          "raw": "12/26 vs. Rice L 43-62",
+          "page": "Year-by-Year Results p. 97",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Exact Rice official opponent series: 1958-12-26, W 62-43, explicitly Home Houston, TX. Rice fact book p117 confirms exact tournament edition; explicitly Autry Court. Stronger target-specific host evidence; competing reciprocal NEUTRAL retained, no inference from city. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1959-60-008-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1959-60-008",
+        "canonical_game_id": "CBBG-0059638",
+        "season_label": "1959-1960",
+        "source_game_date": "1959-12-28",
+        "canonical_game_date": "1959-12-28",
+        "matchup": "rice vs texas",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "texas 1959-12-28: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1959-60-008",
+        "date": "1959-12-28",
+        "score": "53-79",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 28 $ Texas L 53 79",
+        "page": "87",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 3, y=205.0. | Literal source annotation: $ SWC Tournament (Houston, Texas) | Accepted H/A/N evidence: Exact Rice official opponent series: 1959-12-28, L 53-79, explicitly Home Houston, TX. Rice fact book p117 confirms exact tournament edition; explicitly Autry Court. Stronger target-specific host evidence; competing reciprocal NEUTRAL retained, no inference from city. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TEXRAW-01074",
+          "date": "1959-12-28",
+          "score": "79-53",
+          "site": "NEUTRAL",
+          "raw": "12/28 vs. Rice W 79-53",
+          "page": "Year-by-Year Results p. 97",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Exact Rice official opponent series: 1959-12-28, L 53-79, explicitly Home Houston, TX. Rice fact book p117 confirms exact tournament edition; explicitly Autry Court. Stronger target-specific host evidence; competing reciprocal NEUTRAL retained, no inference from city. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1959-60-009-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1959-60-009",
+        "canonical_game_id": "CBBG-0102895",
+        "season_label": "1959-1960",
+        "source_game_date": "1959-12-29",
+        "canonical_game_date": "1959-12-29",
+        "matchup": "rice vs tcu",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "tcu 1959-12-29: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1959-60-009",
+        "date": "1959-12-29",
+        "score": "72-83",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Dec. 29 $ TCU L 72 83",
+        "page": "87",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 3, y=213.4. | Literal source annotation: $ SWC Tournament (Houston, Texas) | Accepted H/A/N evidence: Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Rice official text schedule explicitly labels Home. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TCU-R-00904",
+          "date": "1959-12-29",
+          "score": "83-72",
+          "site": "NEUTRAL",
+          "raw": " Dec. 29 W 83-72 $Rice",
+          "page": "Tcu.pdf file page 100",
+          "venue": "",
+          "city": "Houston",
+          "state": "TX",
+          "notes": "Accepted from TCU fact-book year-by-year results; subject to Stage 1 reconciliation.",
+          "site_basis": "TCU All-Time Tournament Results explicitly places this December Southwest Conference Tournament in Houston; TCU was not the host-site program. Exact physical building is not identified by the reviewed TCU evidence, so venue remains unresolved rather than inferred."
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice in-season tournament results explicitly identify this edition at Autry Court, Rice home facility; exact opponent/date/result match in chronological results. Campus-host evidence, not city inference. Rice official text schedule explicitly labels Home. Preserve reciprocal NEUTRAL assertion; recommend Rice host classification with accepted Autry Court evidence, not merely same-city inference.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1959-60-012-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1959-60-012",
+        "canonical_game_id": "CBBG-0059641",
+        "season_label": "1959-1960",
+        "source_game_date": "1960-01-09",
+        "canonical_game_date": "1960-01-09",
+        "matchup": "rice vs texas",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "texas 1960-01-09: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1959-60-012",
+        "date": "1960-01-09",
+        "score": "50-52",
+        "site": "OPPONENT_HOME",
+        "raw": "Jan. 9 * at Texas L 50 52",
+        "page": "87",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 86, PDF p. 87, column 3, y=238.6. | Accepted H/A/N evidence: Rice official text schedule explicitly labels Away Austin, TX, Jan 9 1960 L 50-52, confirming original explicit at Texas. Preserve conflicting Texas reciprocal.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TEXRAW-01078",
+          "date": "1960-01-09",
+          "score": "52-50",
+          "site": "OPPONENT_HOME",
+          "raw": "1/9 at Rice W 52-50",
+          "page": "Year-by-Year Results p. 97",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice official text schedule explicitly labels Away Austin, TX, Jan 9 1960 L 50-52, confirming original explicit at Texas. Preserve conflicting Texas reciprocal. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1973-74-023-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1973-74-023",
+        "canonical_game_id": "CBBG-0059934",
+        "season_label": "1973-1974",
+        "source_game_date": "1974-02-16",
+        "canonical_game_date": "1974-02-16",
+        "matchup": "rice vs texas",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "TEAM_B_HOME",
+        "relevant_evidence": "texas 1974-02-16: TEAM_B_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1973-74-023",
+        "date": "1974-02-16",
+        "score": "76-85",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Feb. 16 * Texas L 76 85",
+        "page": "89",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 88, PDF p. 89, column 2, y=542.8. | Accepted H/A/N evidence: Rice 2007 exact score explicitly marks Rice-h (PDF p39); 2026–27 chronological unmarked in demonstrated notation season and exact named series Houston corroborate. Supersede prior reciprocal classification; retain prior venue and site assertion in evidence and exact parent. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TEXRAW-01436",
+          "date": "1974-02-16",
+          "score": "85-76",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "2/16 Rice W 85-76",
+          "page": "Year-by-Year Results p. 99",
+          "venue": "Gregory Gym",
+          "city": "Austin",
+          "state": "TX",
+          "notes": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Rice 2007 exact score explicitly marks Rice-h (PDF p39); 2026–27 chronological unmarked in demonstrated notation season and exact named series Houston corroborate. Supersede prior reciprocal classification; retain prior venue and site assertion in evidence and exact parent. Prefer the explicit additional institutional host/locale evidence over conflicting reciprocal schedule notation; competing literal assertions and venue records retained.",
+      "external_sources": []
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1976-77-023-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1976-77-023",
+        "canonical_game_id": "CBBG-0004279",
+        "season_label": "1976-1977",
+        "source_game_date": "1977-02-12",
+        "canonical_game_date": "1977-02-12",
+        "matchup": "arkansas vs rice",
+        "field_name": "site_type",
+        "source_value": "NEUTRAL",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "arkansas 1977-02-12: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1976-77-023",
+        "date": "1977-02-12",
+        "score": "51-78",
+        "site": "NEUTRAL",
+        "raw": "Feb. 12 *$ vs. #13 Arkansas L 51 78",
+        "page": "89",
+        "venue": "",
+        "city": "Little Rock",
+        "state": "AR",
+        "notes": "Primary source locator: printed p. 88, PDF p. 89, column 3, y=686.2. | Literal source annotation: $ Little Rock, Ark. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_NEUTRAL_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 88; literal row preserved.",
+        "site_basis": "Accepted Stage 3A-3 historical neutral location Little Rock, AR: Stage 3A-3 permanent Tier 1 accepted exact-game evidence; published_reciprocal exact game ARKRAW-01273: https://github.com/pollackelliott/college-basketball-history/blob/951b2395e5b7d49ccf2a982b11ca4a7fb193672c/schools/arkansas/source-games.csv (file SHA-256 ffb5a077349956c80284a00d7af1317c14e64a0cf35166b8f7948eec59c98c5e); exact building not established under location-first policy."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "ARKRAW-01273",
+          "date": "1977-02-12",
+          "score": "78-51",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "02/12 vs. Rice * @ LR 11/nr W 78 51",
+          "page": "",
+          "venue": "",
+          "city": "Little Rock",
+          "state": "AR",
+          "notes": ""
+        }
+      ],
+      "classification": "PROVISIONAL_RECOMMENDATION",
+      "proposed_action": "USE_SOURCE",
+      "resolution_basis": "Both frozen Rice and reciprocal Arkansas literal rows use vs; Arkansas raw additionally specifies Little Rock, not the usual Fayetteville campus, and contemporary Arkansas student publication schedule confirms Little Rock. Preserve accepted neutral classification on exact event notation, not geography alone; reciprocal structured HOME and conflicting secondary listings remain preserved.",
+      "external_sources": [
+        "https://digitalcollections.uark.edu/digital/api/collection/BADTimes/id/6/download#page=4",
+        "https://www.hogstats.com/schedule.php?season=1976-77"
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1997-98-019-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1997-98-019",
+        "canonical_game_id": "CBBG-0103423",
+        "season_label": "1997-1998",
+        "source_game_date": "1998-01-29",
+        "canonical_game_date": "1998-01-29",
+        "matchup": "rice vs tcu",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "tcu 1998-01-29: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "source": {
+        "id": "rice-1997-98-019",
+        "date": "1998-01-29",
+        "score": "67-97",
+        "site": "OPPONENT_HOME",
+        "raw": "Jan. 29 * at TCU L 67 97",
+        "page": "92",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 91, PDF p. 92, column 3, y=736.6. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 91; literal row preserved.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "TCU-R-01946",
+          "date": "1998-01-29",
+          "score": "97-67",
+          "site": "OPPONENT_HOME",
+          "raw": " Jan. 29 W 97-67 *at Rice",
+          "page": "Tcu.pdf file page 104",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": "Accepted from TCU fact-book year-by-year results; subject to Stage 1 reconciliation.",
+          "site_basis": ""
+        }
+      ],
+      "classification": "RESIDUAL_GENUINE_CONTRADICTION",
+      "proposed_action": null,
+      "resolution_basis": "Rice official opponent history says AWAY Fort Worth; TCU official schedule and opponent history explicitly say AWAY Houston. Sports Reference lists Daniel-Meyer Coliseum and secondary bilateral results agree with Rice; contemporaneous site confirmation not established, preserve contradiction.",
+      "external_sources": [
+        "https://riceowls.com/sports/mbball/opponent-history/tcu/317",
+        "https://gofrogs.com/sports/mens-basketball/schedule/text/1997-98",
+        "https://www.sports-reference.com/cbb/schools/texas-christian/men/1998-schedule.html?cf=1992"
+      ]
+    }
+  ],
+  "parent_field_evidence_commit": "921833f90672be798a2e0b5b974e7ca212f45149"
+}
