@@ -28,6 +28,7 @@ ELIGIBLE = "ELIGIBLE_FOR_EARLY_HISTORY_UNCERTAINTY_CLOSEOUT"
 VERIFIED = "VERIFIED_EARLY_HISTORY_UNCERTAINTY_CLOSEOUT"
 METADATA = "early-history-uncertainty.json"
 AUTHORING_METADATA = "stage4-authoring/early-history-uncertainty.json"
+PARTIAL_SCORES = "known-result-partial-score-evidence.json"
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -340,7 +341,7 @@ def _blocker_refs(blocker: Any) -> tuple[str, str]:
 
 
 def _policy_payload(metadata: dict[str, Any]) -> dict[str, Any]:
-    return {
+    payload = {
         "schema_version": metadata.get("schema_version"),
         "school_key": metadata.get("school_key"),
         "research_base_sha": metadata.get("research_base_sha"),
@@ -357,6 +358,67 @@ def _policy_payload(metadata: dict[str, Any]) -> dict[str, Any]:
         "class_a": metadata.get("class_a", []),
         "class_b": metadata.get("class_b", []),
     }
+    if "known_result_partial_score_evidence_sha256" in metadata:
+        payload["known_result_partial_score_evidence_sha256"] = metadata[
+            "known_result_partial_score_evidence_sha256"]
+    return payload
+
+
+def _partial_score_evidence(members, metadata, ledger, school):
+    """Require a reviewed direct outcome statement from the preserved literal."""
+    actual = {}
+    for row in ledger:
+        team, opp, result, known = _row_result(row, school)
+        if bool(team) != bool(opp):
+            actual[row["research_game_id"]] = (row, team, opp, result, known)
+    defects = []
+    accepted = set()
+    try:
+        raw = members[PARTIAL_SCORES]
+        if metadata.get("known_result_partial_score_evidence_sha256") != sha256_bytes(raw):
+            raise ValueError("PARTIAL_SCORE_EVIDENCE_HASH_MISMATCH")
+        payload = _json(raw)
+        if (payload.get("schema_version") != 1 or payload.get("school_key") != school
+            or payload.get("research_base_sha") != metadata.get("research_base_sha")):
+            raise ValueError("PARTIAL_SCORE_EVIDENCE_AUTHORITY_MISMATCH")
+        records = payload["games"]
+        if not isinstance(records, list):
+            raise ValueError("PARTIAL_SCORE_EVIDENCE_POPULATION_MISMATCH")
+        ids = [r["research_game_id"] for r in records]
+        if len(ids) != len(set(ids)) or set(ids) != set(actual):
+            defects.append("PARTIAL_SCORE_EVIDENCE_POPULATION_MISMATCH")
+        for item in records:
+            gid = item["research_game_id"]
+            if gid not in actual:
+                continue
+            row, team, opp, result, known = actual[gid]
+            literal = _first(row, "raw_source_row", "source_row_excerpt", "literal_evidence")
+            citation = _first(row, "source_citation", "source", "source_locator")
+            quote = str(item.get("direct_outcome_excerpt", "")).strip()
+            if (not known or not re.fullmatch(r"[0-9]+", team or opp)
+                or item.get("result") != result
+                or item.get("season") != _first(row, "season_label", "season")
+                or item.get("team_score") != team or item.get("opponent_score") != opp
+                or item.get("missing_field") != ("opponent_score" if team else "team_score")
+                or item.get("evidence_kind") != "DIRECT_OUTCOME_STATEMENT"
+                or item.get("competitive_inclusion") is not True
+                or item.get("aggregate_result_allocation_used") is not False
+                or not literal or not citation
+                or item.get("literal_source_row") != literal
+                or item.get("source_citation") != citation
+                or not quote or quote not in literal
+                or not re.search(r"\b(?:won|wins?|winning|lost|loss(?:es)?|defeats?|defeated|beat|beats|beaten|victor(?:y|ies)|fell|prevailed|tied|tie|draw|[WLT])\b", quote, re.IGNORECASE)
+                or any(str(row.get(key, "")).strip().upper() in {"W", "L", "T"}
+                       and str(row[key]).strip().upper() != result
+                       for key in ("accepted_result", "played_result", "on_court_result", "source_result", "result"))
+                or not str(item.get("outcome_adjudication", "")).strip()
+                or _first(row, "game_inclusion", "inclusion_status") not in {"INCLUDED", "COMPETITIVE_INCLUDED"}):
+                defects.append("PARTIAL_SCORE_OUTCOME_EVIDENCE_INSUFFICIENT:" + gid)
+            else:
+                accepted.add(gid)
+    except (KeyError, TypeError, ValueError, AttributeError) as exc:
+        defects.append("PARTIAL_SCORE_EVIDENCE_INVALID:" + str(exc))
+    return accepted, defects
 
 
 def audit_candidate(
@@ -529,6 +591,12 @@ def audit_candidate(
                 known_t += 1
         elif not team and not opp:
             unknown_ids.add(gid)
+    if PARTIAL_SCORES in candidate_members:
+        partial_ok, partial_defects = _partial_score_evidence(candidate_members, metadata, ledger, school)
+        defects.extend(partial_defects)
+        malformed_score_ids -= partial_ok
+    elif "known_result_partial_score_evidence_sha256" in metadata:
+        defects.append("PARTIAL_SCORE_EVIDENCE_MISSING")
     if malformed_score_ids:
         defects.append(
             "ONE_SIDED_SCORE_POPULATION:"
@@ -860,6 +928,17 @@ def verify_closeout(
             "defects": sorted(set(defects)),
         }
 
+    if PARTIAL_SCORES in candidate_members or PARTIAL_SCORES in closeout_members:
+        if (candidate_members.get(PARTIAL_SCORES) != closeout_members.get(PARTIAL_SCORES)
+            or not candidate_members.get(PARTIAL_SCORES)
+            or candidate_metadata.get("known_result_partial_score_evidence_sha256")
+                != sha256_bytes(candidate_members[PARTIAL_SCORES])):
+            defects.append("PARTIAL_SCORE_EVIDENCE_DRIFT")
+        else:
+            _, partial_defects = _partial_score_evidence(
+                candidate_members, candidate_metadata, closeout_ledger,
+                str(candidate_metadata.get("school_key", "")))
+            defects.extend(partial_defects)
     if _policy_payload(candidate_metadata) != _policy_payload(
         closeout_metadata
     ):
