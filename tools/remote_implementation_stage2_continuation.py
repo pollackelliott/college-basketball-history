@@ -18,6 +18,8 @@ from typing import Any
 
 from remote_implementation_control import (
     LIFECYCLE_IDLE,
+    OP_PHASE0,
+    PHASE0_CENSUS_CONTINUATION_KIND,
     OP_STAGE2_CENSUS,
     OP_STAGE2_CURRENT_MAIN_REFRESH,
     OP_STAGE2_GATE1_FILL,
@@ -46,6 +48,7 @@ from remote_implementation_io import (
     git_show_bytes,
     git_show_json,
     push_control,
+    remote_head,
     run,
     write_json,
 )
@@ -713,6 +716,101 @@ def verify_phase_continuation_payloads(
         )
 
 
+def queue_after_phase0(
+    *,
+    live_main: str,
+    control_head: str,
+    state: dict[str, Any],
+    state_bytes: bytes,
+    last: dict[str, Any],
+) -> int:
+    """Schedule only the ordinary read-only census from an exact verified Phase 0."""
+    parent, parent_bytes = _load_archived_request(control_head, last["request_id"])
+    spec = _continuation_from_parent(parent)
+    if spec is None:
+        print("STAGE2 CONTINUATION: Phase 0 has no census continuation")
+        return 0
+    if (parent.get("operation") != OP_PHASE0
+            or spec["kind"] != PHASE0_CENSUS_CONTINUATION_KIND
+            or state.get("transaction_state") != TX_COMPLETE
+            or state.get("recovery_required")
+            or last.get("remote_phase0_equivalence") != "PASS"
+            or last.get("fresh_runner_verification") != "PASS"):
+        raise Stop("PHASE0_CENSUS_CONTINUATION_NOT_VERIFIED")
+    if _already_queued(control_head, state, spec["census_request_id"]):
+        print("STAGE2 CONTINUATION: census already queued/used")
+        return 0
+    current = git_show_json(control_head, REQUEST_PATH.as_posix())
+    if current != parent:
+        raise Stop("PHASE0_CENSUS_CONTINUATION_PENDING_REQUEST_CHANGED")
+    school = parent["school_key"]
+    request_id = parent["request_id"]
+    branch = f"data/{school}-onboarding"
+    target = last.get("target_sha")
+    if (last.get("school_key") != school
+            or parent.get("target_branch") != branch
+            or last.get("target_branch") != branch
+            or parent.get("expected_protected_main_sha") != live_main
+            or last.get("protected_main_sha") != live_main):
+        raise Stop("PHASE0_CENSUS_CONTINUATION_AUTHORITY_CHANGED")
+    ref = {
+        "path": last["successor_manifest_path"],
+        "sha256": last["successor_manifest_sha256"],
+    }
+    successor = json.loads(_verify_payload_ref(control_head, ref, "PHASE0_SUCCESSOR"))
+    if (successor.get("kind") != "REMOTE_IMPLEMENTATION_SUCCESSOR"
+            or successor.get("request_sha256") != sha256_bytes(parent_bytes)
+            or successor.get("final_transaction_state") != "COMPLETE"
+            or successor.get("repository_validation") != "PASS"
+            or successor.get("actual_published_target_sha") != target
+            or successor.get("prepared_commit_sha") != target
+            or successor.get("protected_main_sha") != live_main
+            or successor.get("school_key") != school
+            or successor.get("request_id") != request_id
+            or successor.get("target_branch") != branch
+            or successor.get("integration_freeze_sha256") != last.get("integration_freeze_sha256")):
+        raise Stop("PHASE0_CENSUS_CONTINUATION_SUCCESSOR_MISMATCH")
+    verification = git_show_json(
+        control_head,
+        f".remote-implementation/verifications/{school}/{request_id}/fresh-verification.json",
+    )
+    for key, expected in {
+        "request_id": request_id,
+        "school_key": school,
+        "protected_main_sha": live_main,
+        "target_branch": branch,
+        "target_sha": target,
+        "integration_freeze_sha256": successor["integration_freeze_sha256"],
+        "semantic_snapshot_sha256": successor["semantic_snapshot_sha256"],
+        "remote_phase0_equivalence": "PASS",
+        "repository_validation": "PASS",
+        "exact_sidecars_verified": True,
+        "package_member_hashes_verified": True,
+    }.items():
+        if verification.get(key) != expected:
+            raise Stop("PHASE0_CENSUS_CONTINUATION_VERIFICATION_MISMATCH:" + key)
+    if remote_head(Path.cwd(), branch) != target:
+        raise Stop("PHASE0_CENSUS_CONTINUATION_LIVE_TARGET_CHANGED")
+    request = _request_base(
+        parent=parent,
+        operation=OP_STAGE2_CENSUS,
+        request_id=spec["census_request_id"],
+        control_head=control_head,
+        state_bytes=state_bytes,
+        live_main=live_main,
+        authority=_base_authority(census=True),
+    )
+    request.update({
+        "target_branch": branch,
+        "target_sha": target,
+        "phase0_successor": ref,
+        "integration_freeze_sha256": successor["integration_freeze_sha256"],
+        "semantic_snapshot_sha256": successor["semantic_snapshot_sha256"],
+    })
+    _queue_request(request, expected_control_head=control_head, state=state)
+    return 0
+
+
 def queue_after_refresh(
     *,
     live_main: str,
@@ -1117,6 +1215,14 @@ def main() -> int:
             )
             return 0
         raise Stop("STAGE2_CONTINUATION_PROTECTED_MAIN_CHANGED")
+    if operation == OP_PHASE0:
+        return queue_after_phase0(
+            live_main=live_main,
+            control_head=control_head,
+            state=state,
+            state_bytes=state_bytes,
+            last=last,
+        )
     if operation == OP_STAGE2_CURRENT_MAIN_REFRESH:
         return queue_after_refresh(
             live_main=live_main,
