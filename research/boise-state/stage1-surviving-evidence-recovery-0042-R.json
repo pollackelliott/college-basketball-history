@@ -1,0 +1,4096 @@
+{
+  "kind": "BOISE_STATE_STAGE1_SURVIVING_EVIDENCE_RECOVERY_OVERLAY",
+  "checkpoint": "0042-R",
+  "status": "RECOVERED_IDENTIFIED_UNIVERSE_STAGE1_IN_PROGRESS",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "protected_main": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "exact_research_parent": "3dc388f5b845fa3600ff3d3c3a58714a09fd8950",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "original_attachment": {
+    "filename": "boise-state-expansion-stage1-college-idaho-1940s-0016.zip",
+    "sha256": "38fdaccba94223ceeb1948fafd494e2cc3b60f6b8635d66cbcb5d4a303306e5a",
+    "manifest_members_independently_verified": 19,
+    "ledger_sha256": "3009bb837d7c81f44c996c35c572941f68f24487e090c77319874b46b3e1000b",
+    "residuals_sha256": "e4238b2a76a2302c9ac2632e56782a13054545ecaef706ce62240619cb3d2e2e",
+    "season_census_sha256": "49ea531b42d779c145fc70dbf939fd6873170cbb305f854204cd92a0273f3e7b",
+    "transport_authority": {
+      "path": "research/boise-state/stage1-nnc-crusader-0017-checkpoint-transport.json",
+      "git_blob_sha": "a9ce00a6e903fe0c762b4a2af7b5b955de2ff842",
+      "size": 461
+    },
+    "attachment_byte_storage": "Original uploaded bytes retained separately in recovery carrier, not embedded in this Git JSON."
+  },
+  "source_representation": {
+    "original_0016_mirror": {
+      "path": "research/boise-state/stage1-college-idaho-1940s-0016-ledger.csv",
+      "git_blob_sha": "c0d74399f7016d6d05c7895476a419427fe47488",
+      "size": 26124
+    },
+    "final_0040_mirror": {
+      "path": "research/boise-state/stage1-idaho-state-site-0040-ledger.csv",
+      "git_blob_sha": "73a52fb4997beadc06b41b12ba81a997f8d618da",
+      "size": 43798
+    },
+    "comparison": "Nine common substantive columns agree between 0016 archive and mirror by field-wise UTF-16 FNV-1a 64 fingerprints computed independently (ID, season, date, opponent, site_type, result, both scores, game_type); compact site token and source event representations differ. These fingerprints are comparison checks, not cryptographic authority; original ZIP authenticated by SHA-256. Preserve original source text, never overwrite with compact aliases except documented accepted repair.",
+    "missing_archives": [
+      "0027",
+      "0028",
+      "0040"
+    ],
+    "byte_equivalence_to_missing_archives": false
+  },
+  "counts": {
+    "original_ids": 192,
+    "added_ids": 62,
+    "removed_ids": 0,
+    "accepted_ids": 254,
+    "wins": 128,
+    "losses": 126,
+    "changed_inherited_ids": 16,
+    "site_repairs_0040": 14,
+    "site_repairs_0039": 1,
+    "date_repairs_0031": 1,
+    "known_score_blank_rows": 13,
+    "unknown_outcomes": 0,
+    "score_result_conflicts": 0,
+    "season_records": 38,
+    "residuals_original_0016": 35,
+    "residuals_reported_0040": 40,
+    "exact_0040_residual_bytes_recovered": false
+  },
+  "season_identified_counts": {
+    "1934-35": {
+      "games": 5,
+      "wins": 0,
+      "losses": 5,
+      "other": 0
+    },
+    "1939-40": {
+      "games": 10,
+      "wins": 5,
+      "losses": 5,
+      "other": 0
+    },
+    "1968-69": {
+      "games": 27,
+      "wins": 19,
+      "losses": 8,
+      "other": 0
+    },
+    "1969-70": {
+      "games": 28,
+      "wins": 20,
+      "losses": 8,
+      "other": 0
+    },
+    "1966-67": {
+      "games": 7,
+      "wins": 4,
+      "losses": 3,
+      "other": 0
+    },
+    "1967-68": {
+      "games": 4,
+      "wins": 2,
+      "losses": 2,
+      "other": 0
+    },
+    "1952-53": {
+      "games": 9,
+      "wins": 5,
+      "losses": 4,
+      "other": 0
+    },
+    "1954-55": {
+      "games": 8,
+      "wins": 6,
+      "losses": 2,
+      "other": 0
+    },
+    "1955-56": {
+      "games": 14,
+      "wins": 7,
+      "losses": 7,
+      "other": 0
+    },
+    "1956-57": {
+      "games": 11,
+      "wins": 8,
+      "losses": 3,
+      "other": 0
+    },
+    "1960-61": {
+      "games": 4,
+      "wins": 1,
+      "losses": 3,
+      "other": 0
+    },
+    "1937-38": {
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "other": 0
+    },
+    "1944-45": {
+      "games": 10,
+      "wins": 6,
+      "losses": 4,
+      "other": 0
+    },
+    "1953-54": {
+      "games": 2,
+      "wins": 0,
+      "losses": 2,
+      "other": 0
+    },
+    "1942-43": {
+      "games": 8,
+      "wins": 1,
+      "losses": 7,
+      "other": 0
+    },
+    "1945-46": {
+      "games": 11,
+      "wins": 4,
+      "losses": 7,
+      "other": 0
+    },
+    "1947-48": {
+      "games": 6,
+      "wins": 1,
+      "losses": 5,
+      "other": 0
+    },
+    "1948-49": {
+      "games": 9,
+      "wins": 3,
+      "losses": 6,
+      "other": 0
+    },
+    "1949-50": {
+      "games": 15,
+      "wins": 9,
+      "losses": 6,
+      "other": 0
+    },
+    "1950-51": {
+      "games": 11,
+      "wins": 3,
+      "losses": 8,
+      "other": 0
+    },
+    "1951-52": {
+      "games": 5,
+      "wins": 3,
+      "losses": 2,
+      "other": 0
+    },
+    "1940-41": {
+      "games": 2,
+      "wins": 1,
+      "losses": 1,
+      "other": 0
+    },
+    "1941-42": {
+      "games": 8,
+      "wins": 3,
+      "losses": 5,
+      "other": 0
+    },
+    "1961-62": {
+      "games": 7,
+      "wins": 3,
+      "losses": 4,
+      "other": 0
+    },
+    "1946-47": {
+      "games": 5,
+      "wins": 3,
+      "losses": 2,
+      "other": 0
+    },
+    "1957-58": {
+      "games": 5,
+      "wins": 4,
+      "losses": 1,
+      "other": 0
+    },
+    "1958-59": {
+      "games": 2,
+      "wins": 1,
+      "losses": 1,
+      "other": 0
+    },
+    "1959-60": {
+      "games": 5,
+      "wins": 1,
+      "losses": 4,
+      "other": 0
+    },
+    "1962-63": {
+      "games": 2,
+      "wins": 1,
+      "losses": 1,
+      "other": 0
+    },
+    "1963-64": {
+      "games": 2,
+      "wins": 0,
+      "losses": 2,
+      "other": 0
+    },
+    "1933-34": {
+      "games": 6,
+      "wins": 4,
+      "losses": 2,
+      "other": 0
+    },
+    "1936-37": {
+      "games": 1,
+      "wins": 0,
+      "losses": 1,
+      "other": 0
+    },
+    "1938-39": {
+      "games": 4,
+      "wins": 0,
+      "losses": 4,
+      "other": 0
+    }
+  },
+  "season_accounting": {
+    "path": "research/boise-state/stage1-coi-1939-40-0039-accounting.csv",
+    "git_blob_sha": "b9fef2c2d440734edd1f45dea4407a109172b19d",
+    "size": 4526
+  },
+  "season_census": {
+    "path": "research/boise-state/stage1-coi-1939-40-0039-season-census.csv",
+    "git_blob_sha": "b4153d4acd8c3609084a5b8531a17d918b413639",
+    "size": 5735
+  },
+  "reconstruction_rule": "Start from authenticated original 0016 16-column ledger; keep all original 192 rows, retain original literal source/uncertainty fields, apply documented 16-row repairs with before/after crosswalk and evidence overlay, append 62 accepted mirror rows in mirror order with committed source evidence records verbatim as labeled. For later rows do not infer unpreserved literal fields: use committed excerpts only when explicitly labeled; keep separate evidence records and mark missing raw text. All accepted games COMPETITIVE_INCLUDED based on documented acceptance and 0038 normalization. This is a new recovery representation, not exact original 0040 schema/bytes or certified terminal input.",
+  "added_rows": [
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1956-003",
+        "season_label": "1956-57",
+        "game_date": "1956-12-08",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "NNC 1956-11-21 schedule, Boise JC Dec 8 There",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "69",
+        "opponent_score": "72",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "NNC Crusader 1956-12-12 p6 and 1956-11-21 schedule"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-crusader-0017-evidence.csv",
+            "git_blob_sha": "9354a56780689f9f0ffbe0937b46265d0f601fe8",
+            "size": 659
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-NNC-1956-003",
+              "season": "1956-57",
+              "result": "L",
+              "team_score": "69",
+              "opponent_score": "72",
+              "game_date": "1956-12-08",
+              "source": "NNC Crusader 1956-12-12 p6 result; Nov21 schedule date",
+              "source_url": "https://nnu.whdl.org/sites/default/files/resource/periodical/1956.12.12.pdf?language=en",
+              "uncertainty": "Date inferred by connecting schedule to completed retrospective; site UNKNOWN; screenshot failed, text readable"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1959-001",
+        "season_label": "1959-60",
+        "game_date": "1959-12-11",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "54",
+        "opponent_score": "66",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "NNC Crusader 1960-01-15 p4"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-crusader-0017-evidence.csv",
+            "git_blob_sha": "9354a56780689f9f0ffbe0937b46265d0f601fe8",
+            "size": 659
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-NNC-1959-001",
+              "season": "1959-60",
+              "result": "L",
+              "team_score": "54",
+              "opponent_score": "66",
+              "game_date": "1959-12-11",
+              "source": "NNC Crusader 1960-01-15 p4 chronological score table and same-page date",
+              "source_url": "https://nnu.whdl.org/sites/default/files/resource/periodical/1960.01.15.pdf?language=en",
+              "uncertainty": "H/A/N UNKNOWN; PDF screenshot reviewed"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1950-001",
+        "season_label": "1950-51",
+        "game_date": "1950-12-11",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "Source scheduled Dec 11: BJC at NNC; retrospective links played NNC Nampa win",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "",
+        "opponent_score": "",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "NNC Crusader 1950-12-08 schedule + 1951-02-16 completed retrospective (NNC won Nampa game)"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-1950-51-0018-evidence.csv",
+            "git_blob_sha": "ba5f2ae59b180bb02932c3e89e3afc8f05972977",
+            "size": 1411
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-NNC-1950-001",
+              "season": "1950-51",
+              "game_date": "1950-12-11",
+              "boise_result": "L",
+              "boise_score": "",
+              "nnc_score": "",
+              "source_citation": "NNC Crusader 1951-02-16 p3 + 1950-12-08 p1",
+              "source_url": "https://www.whdl.org/sites/default/files/resource/periodical/1951.02.16.pdf?language=en",
+              "source_excerpt": "First series teams split; NNC won in Nampa",
+              "uncertainty": "Result direct retrospective, played date based on independent prior schedule, score unknown, H/A/N UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1950-002",
+        "season_label": "1950-51",
+        "game_date": "1950-12-12",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "Source scheduled Dec 12: NNC at BJC; retrospective links played BJC Boise win",
+        "site_type": "UNKNOWN",
+        "played_result": "W",
+        "team_score": "",
+        "opponent_score": "",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "NNC Crusader 1950-12-08 schedule + 1951-02-16 completed retrospective (BJC won Boise game)"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-1950-51-0018-evidence.csv",
+            "git_blob_sha": "ba5f2ae59b180bb02932c3e89e3afc8f05972977",
+            "size": 1411
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-NNC-1950-002",
+              "season": "1950-51",
+              "game_date": "1950-12-12",
+              "boise_result": "W",
+              "boise_score": "",
+              "nnc_score": "",
+              "source_citation": "NNC Crusader 1951-02-16 p3 + 1950-12-08 p1",
+              "source_url": "https://www.whdl.org/sites/default/files/resource/periodical/1951.02.16.pdf?language=en",
+              "source_excerpt": "First series teams split; Boise won in Boise",
+              "uncertainty": "Result direct retrospective, played date based on prior schedule, score unknown, H/A/N UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1950-003",
+        "season_label": "1950-51",
+        "game_date": "1951-02-19",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "Source scheduled Feb 19: BJC vs NNC at Central Auditorium; venue not independently confirmed as actual game site",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "53",
+        "opponent_score": "68",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "NNC Crusader 1951-03-02 p3 NNC68 BJC53 boxscore; 1951-02-02 schedule"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-1950-51-0018-evidence.csv",
+            "git_blob_sha": "ba5f2ae59b180bb02932c3e89e3afc8f05972977",
+            "size": 1411
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-NNC-1950-003",
+              "season": "1950-51",
+              "game_date": "1951-02-19",
+              "boise_result": "L",
+              "boise_score": "53",
+              "nnc_score": "68",
+              "source_citation": "NNC Crusader 1951-03-02 p3 and 1951-02-02 p4",
+              "source_url": "https://www.whdl.org/sites/default/files/resource/periodical/1951.03.02.pdf?language=en",
+              "source_excerpt": "NNC beat BJC 68-53 in last home game",
+              "uncertainty": "Played score first-party explicit, scheduled date crosswalk, H/A/N UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1950-004",
+        "season_label": "1950-51",
+        "game_date": "1951-02-20",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "Source scheduled Feb 20: NNC at BJC, Boise High gym; venue not independently confirmed as actual game site",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "55",
+        "opponent_score": "56",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "NNC Crusader 1951-03-02 p3 NNC56 BJC55 boxscore; 1951-02-02 schedule"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-1950-51-0018-evidence.csv",
+            "git_blob_sha": "ba5f2ae59b180bb02932c3e89e3afc8f05972977",
+            "size": 1411
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-NNC-1950-004",
+              "season": "1950-51",
+              "game_date": "1951-02-20",
+              "boise_result": "L",
+              "boise_score": "55",
+              "nnc_score": "56",
+              "source_citation": "NNC Crusader 1951-03-02 p3 and 1951-02-02 p4",
+              "source_url": "https://www.whdl.org/sites/default/files/resource/periodical/1951.03.02.pdf?language=en",
+              "source_excerpt": "NNC beat BJC 56-55 in season finale; NNC won three of four Boise games",
+              "uncertainty": "Played score first-party explicit, scheduled date crosswalk, H/A/N UNKNOWN"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1951-001",
+        "season_label": "1951-52",
+        "game_date": "1952-01-14",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "NNC Crusader 1952-01-18 p3 Central gym visiting Broncos",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "W",
+        "team_score": "62",
+        "opponent_score": "58",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "The NNC Crusader 1952-01-18 p3"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-1951-52-0019-evidence.csv",
+            "git_blob_sha": "0bf18637edbac06e57400b084f6aa43aa5cbeabd",
+            "size": 1117
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-NNC-1951-001",
+              "season": "1951-52",
+              "game_date": "1952-01-14",
+              "boise_result": "W",
+              "boise_score": "62",
+              "opponent_score": "58",
+              "site_type": "OPPONENT_HOME",
+              "source_citation": "The NNC Crusader Jan 18 1952 p3",
+              "source_url": "https://nnu.whdl.org/sites/default/files/resource/periodical/1952.01.18.pdf?language=en",
+              "literal_evidence": "Boise (visiting) wins 62-58 at NNC Central gym last Monday; photo caption and recap",
+              "uncertainty": "Jan14 computed from contemporaneous last-Monday report"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1951-002",
+        "season_label": "1951-52",
+        "game_date": "",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "52",
+        "opponent_score": "61",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "The NNC Crusader 1952-02-08 p3; between semesters"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-1951-52-0019-evidence.csv",
+            "git_blob_sha": "0bf18637edbac06e57400b084f6aa43aa5cbeabd",
+            "size": 1117
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-NNC-1951-002",
+              "season": "1951-52",
+              "game_date": "",
+              "boise_result": "L",
+              "boise_score": "52",
+              "opponent_score": "61",
+              "site_type": "UNKNOWN",
+              "source_citation": "The NNC Crusader Feb 8 1952 p3",
+              "source_url": "https://nnu.whdl.org/sites/default/files/resource/periodical/1952.02.08.pdf?language=en",
+              "literal_evidence": "NNC beat Boise JC 61-52 between semesters; first two played games split",
+              "uncertainty": "Date and H/A/N unknown; Whitman score 68-64 is unrelated"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1951-003",
+        "season_label": "1951-52",
+        "game_date": "1952-02-18",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "NNC Crusader 1952-02-22 p3 NNC collegiate home season finale",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "60",
+        "opponent_score": "70",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "The NNC Crusader 1952-02-22 p3"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-1951-52-0019-evidence.csv",
+            "git_blob_sha": "0bf18637edbac06e57400b084f6aa43aa5cbeabd",
+            "size": 1117
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-NNC-1951-003",
+              "season": "1951-52",
+              "game_date": "1952-02-18",
+              "boise_result": "L",
+              "boise_score": "60",
+              "opponent_score": "70",
+              "site_type": "OPPONENT_HOME",
+              "source_citation": "The NNC Crusader Feb 22 1952 p3",
+              "source_url": "https://nnu.whdl.org/sites/default/files/resource/periodical/1952.02.22.pdf?language=en",
+              "literal_evidence": "NNC won 70-60 Monday night against visiting Boise JC; concluded NNC home slate",
+              "uncertainty": "Feb18 crosswalked to Feb8 schedule; actual play and outcome proven by Feb22 box score"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1953-002",
+        "season_label": "1953-54",
+        "game_date": "1953-12-30",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "BJC Invitational tournament at Boise, Dec 29-30; NNC defeated host Boise in final",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "79",
+        "opponent_score": "83",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "1953 Boise Junior College Invitational",
+        "source_page": "NNC Crusader 1954-01-15 p3 original tournament recap"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-1953-54-0020-evidence.csv",
+            "git_blob_sha": "cc638a0a8307ba50e8a77ca1ca3e5a691cd1df28",
+            "size": 784
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-NNC-1953-002",
+              "season": "1953-54",
+              "game_date": "1953-12-30",
+              "original_opponent": "Northwest Nazarene College",
+              "boise_result": "L",
+              "boise_score": "79",
+              "opponent_score": "83",
+              "game_type": "REGULAR_SEASON",
+              "site_type": "UNKNOWN",
+              "source_citation": "Northwest Nazarene College, The NNC Crusader, 1954-01-15 p3 (original scanned page visually inspected)",
+              "source_url": "https://www.whdl.org/sites/default/files/resource/periodical/1954.01.15.pdf?language=en",
+              "literal_evidence": "NNC Crusaders won BJC Invitational at Boise Dec29–30; beat Mountain Home Air Force Base opener and the host Boise Broncos final night 83-79",
+              "uncertainty": "Tournament champion game dated final night Dec30; exact building and game-specific H/A/N unknown; not duplicate of existing BJC 51-69 vs NNC",
+              "disposition": "NEW_COMPETITIVE_IDENTITY"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1961-001",
+        "season_label": "1961-62",
+        "game_date": "1961-12-08",
+        "source_opponent_literal": "University of Idaho freshmen (Idaho Vandal Babes)",
+        "source_site_token": "Original Idaho Argonaut: two-game Frosh vs BJC series reported in Boise; venue/HAN unverified",
+        "site_type": "UNKNOWN",
+        "played_result": "W",
+        "team_score": "58",
+        "opponent_score": "57",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "Idaho Frosh vs Boise Junior College weekend series",
+        "source_page": "Argonaut 1961-12-12 p2 Friday Idaho Frosh lost to Boise JC 57-58; location Boise"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-idaho-frosh-0023-evidence.csv",
+            "git_blob_sha": "fbc1a4177a0444209bd3b00ebd6b7797a0953765",
+            "size": 1760
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1961-001",
+              "season": "1961-62",
+              "date": "1961-12-08",
+              "source_opponent_literal": "Idaho Frosh (Vandal Babes)",
+              "boise_result": "W",
+              "boise_score": "58",
+              "opponent_score": "57",
+              "site_type": "UNKNOWN",
+              "game_type": "REGULAR_SEASON",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1961-12-12.pdf",
+              "citation": "Argonaut 1961-12-12 p2 Friday Idaho Frosh lost to Boise JC 57-58; location Boise",
+              "uncertainty": "Game date from relative weekday reference to publication; explicit freshmen opponent, Boise locality not H/A/N; numerical score omitted where unreadable"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1961-002",
+        "season_label": "1961-62",
+        "game_date": "1961-12-09",
+        "source_opponent_literal": "University of Idaho freshmen (Idaho Vandal Babes)",
+        "source_site_token": "Original Idaho Argonaut: two-game Frosh vs BJC series reported in Boise; venue/HAN unverified",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "",
+        "opponent_score": "",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "Idaho Frosh vs Boise Junior College weekend series",
+        "source_page": "Argonaut 1961-12-12 p2 Idaho Frosh comeback victory Saturday at Boise; numerical final uncertain"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-idaho-frosh-0023-evidence.csv",
+            "git_blob_sha": "fbc1a4177a0444209bd3b00ebd6b7797a0953765",
+            "size": 1760
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1961-002",
+              "season": "1961-62",
+              "date": "1961-12-09",
+              "source_opponent_literal": "Idaho Frosh (Vandal Babes)",
+              "boise_result": "L",
+              "boise_score": "",
+              "opponent_score": "",
+              "site_type": "UNKNOWN",
+              "game_type": "REGULAR_SEASON",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1961-12-12.pdf",
+              "citation": "Argonaut 1961-12-12 p2 Idaho Frosh comeback victory Saturday at Boise; numerical final uncertain",
+              "uncertainty": "Game date from relative weekday reference to publication; explicit freshmen opponent, Boise locality not H/A/N; numerical score omitted where unreadable"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1962-001",
+        "season_label": "1962-63",
+        "game_date": "1962-11-30",
+        "source_opponent_literal": "University of Idaho freshmen (Idaho Vandal Babes)",
+        "source_site_token": "Original Idaho Argonaut: two-game Frosh vs BJC series reported in Boise; venue/HAN unverified",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "56",
+        "opponent_score": "57",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "Idaho Frosh vs Boise Junior College weekend series",
+        "source_page": "Argonaut 1962-12-04 p4 Idaho Frosh won Friday 57-56 at Boise"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-idaho-frosh-0023-evidence.csv",
+            "git_blob_sha": "fbc1a4177a0444209bd3b00ebd6b7797a0953765",
+            "size": 1760
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1962-001",
+              "season": "1962-63",
+              "date": "1962-11-30",
+              "source_opponent_literal": "Idaho Frosh (Vandal Babes)",
+              "boise_result": "L",
+              "boise_score": "56",
+              "opponent_score": "57",
+              "site_type": "UNKNOWN",
+              "game_type": "REGULAR_SEASON",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1962-12-04.pdf",
+              "citation": "Argonaut 1962-12-04 p4 Idaho Frosh won Friday 57-56 at Boise",
+              "uncertainty": "Game date from relative weekday reference to publication; explicit freshmen opponent, Boise locality not H/A/N; numerical score omitted where unreadable"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1962-002",
+        "season_label": "1962-63",
+        "game_date": "1962-12-01",
+        "source_opponent_literal": "University of Idaho freshmen (Idaho Vandal Babes)",
+        "source_site_token": "Original Idaho Argonaut: two-game Frosh vs BJC series reported in Boise; venue/HAN unverified",
+        "site_type": "UNKNOWN",
+        "played_result": "W",
+        "team_score": "59",
+        "opponent_score": "43",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "Idaho Frosh vs Boise Junior College weekend series",
+        "source_page": "Argonaut 1962-12-04 p4 Boise JC won Saturday 59-43; Idaho Argonaut 1962-12-07 p5 confirms split"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-idaho-frosh-0023-evidence.csv",
+            "git_blob_sha": "fbc1a4177a0444209bd3b00ebd6b7797a0953765",
+            "size": 1760
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1962-002",
+              "season": "1962-63",
+              "date": "1962-12-01",
+              "source_opponent_literal": "Idaho Frosh (Vandal Babes)",
+              "boise_result": "W",
+              "boise_score": "59",
+              "opponent_score": "43",
+              "site_type": "UNKNOWN",
+              "game_type": "REGULAR_SEASON",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1962-12-04.pdf",
+              "citation": "Argonaut 1962-12-04 p4 Boise JC won Saturday 59-43; Idaho Argonaut 1962-12-07 p5 confirms split",
+              "uncertainty": "Game date from relative weekday reference to publication; explicit freshmen opponent, Boise locality not H/A/N; numerical score omitted where unreadable"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1955-001",
+        "season_label": "1955-56",
+        "game_date": "1955-12-09",
+        "source_opponent_literal": "University of Idaho freshmen (Vandal Babes)",
+        "source_site_token": "Idaho Frosh explicit home schedule; preliminary to varsity games",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "50",
+        "opponent_score": "66",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "Idaho Argonaut 1955-12-13 p4; 1955-12-09 p6"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-argonaut-1955-57-0024-evidence.csv",
+            "git_blob_sha": "6145b2bb83b065d79a8157b7b164aec693e94699",
+            "size": 1969
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1955-001",
+              "season": "1955-56",
+              "game_date": "1955-12-09",
+              "original_opponent": "University of Idaho freshmen (Vandal Babes)",
+              "boise_result": "L",
+              "boise_score": "50",
+              "opponent_score": "66",
+              "site_type": "OPPONENT_HOME",
+              "game_type": "REGULAR_SEASON",
+              "source_citation": "Idaho Argonaut 1955-12-13 p4; 1955-12-09 p6",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1955-12-13.pdf",
+              "evidence_limit": "Original issue sports page image inspected; game outcome distinct; site explicitly home only when source establishes home"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1955-002",
+        "season_label": "1955-56",
+        "game_date": "1955-12-10",
+        "source_opponent_literal": "University of Idaho freshmen (Vandal Babes)",
+        "source_site_token": "Idaho Frosh explicit home schedule; preliminary to varsity games",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "53",
+        "opponent_score": "71",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "Idaho Argonaut 1955-12-13 p4; 1955-12-09 p6"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-argonaut-1955-57-0024-evidence.csv",
+            "git_blob_sha": "6145b2bb83b065d79a8157b7b164aec693e94699",
+            "size": 1969
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1955-002",
+              "season": "1955-56",
+              "game_date": "1955-12-10",
+              "original_opponent": "University of Idaho freshmen (Vandal Babes)",
+              "boise_result": "L",
+              "boise_score": "53",
+              "opponent_score": "71",
+              "site_type": "OPPONENT_HOME",
+              "game_type": "REGULAR_SEASON",
+              "source_citation": "Idaho Argonaut 1955-12-13 p4; 1955-12-09 p6",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1955-12-13.pdf",
+              "evidence_limit": "Original issue sports page image inspected; game outcome distinct; site explicitly home only when source establishes home"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1955-003",
+        "season_label": "1955-56",
+        "game_date": "1955-12-12",
+        "source_opponent_literal": "University of Idaho freshmen (Vandal Babes)",
+        "source_site_token": "Original Boise Junior College first home stand",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "L",
+        "team_score": "47",
+        "opponent_score": "55",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "Idaho Argonaut 1955-12-16 p6 Frosh Split At BJC / Yearlings Win Third"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-argonaut-1955-57-0024-evidence.csv",
+            "git_blob_sha": "6145b2bb83b065d79a8157b7b164aec693e94699",
+            "size": 1969
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1955-003",
+              "season": "1955-56",
+              "game_date": "1955-12-12",
+              "original_opponent": "University of Idaho freshmen (Vandal Babes)",
+              "boise_result": "L",
+              "boise_score": "47",
+              "opponent_score": "55",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "game_type": "REGULAR_SEASON",
+              "source_citation": "Idaho Argonaut 1955-12-16 p6 Frosh Split At BJC / Yearlings Win Third",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1955-12-16.pdf",
+              "evidence_limit": "Original issue sports page image inspected; game outcome distinct; site explicitly home only when source establishes home"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1955-004",
+        "season_label": "1955-56",
+        "game_date": "1955-12-13",
+        "source_opponent_literal": "University of Idaho freshmen (Vandal Babes)",
+        "source_site_token": "Original Boise Junior College first home stand",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "W",
+        "team_score": "60",
+        "opponent_score": "50",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "Idaho Argonaut 1955-12-16 p6 BJC Avenges Two Losses"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-argonaut-1955-57-0024-evidence.csv",
+            "git_blob_sha": "6145b2bb83b065d79a8157b7b164aec693e94699",
+            "size": 1969
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1955-004",
+              "season": "1955-56",
+              "game_date": "1955-12-13",
+              "original_opponent": "University of Idaho freshmen (Vandal Babes)",
+              "boise_result": "W",
+              "boise_score": "60",
+              "opponent_score": "50",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "game_type": "REGULAR_SEASON",
+              "source_citation": "Idaho Argonaut 1955-12-16 p6 BJC Avenges Two Losses",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1955-12-16.pdf",
+              "evidence_limit": "Original issue sports page image inspected; game outcome distinct; site explicitly home only when source establishes home"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1957-001",
+        "season_label": "1957-58",
+        "game_date": "1957-12-13",
+        "source_opponent_literal": "University of Idaho freshmen (Vandal Babes)",
+        "source_site_token": "Idaho Argonaut reports Boise city, tournament context; H/A/N unverified",
+        "site_type": "UNKNOWN",
+        "played_result": "W",
+        "team_score": "77",
+        "opponent_score": "51",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "1957 North-South basketball tournament",
+        "source_page": "Idaho Argonaut 1957-12-17 p4; 1957-12-13 p6"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-argonaut-1955-57-0024-evidence.csv",
+            "git_blob_sha": "6145b2bb83b065d79a8157b7b164aec693e94699",
+            "size": 1969
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1957-001",
+              "season": "1957-58",
+              "game_date": "1957-12-13",
+              "original_opponent": "University of Idaho freshmen (Vandal Babes)",
+              "boise_result": "W",
+              "boise_score": "77",
+              "opponent_score": "51",
+              "site_type": "UNKNOWN",
+              "game_type": "REGULAR_SEASON",
+              "source_citation": "Idaho Argonaut 1957-12-17 p4; 1957-12-13 p6",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1957-12-17.pdf",
+              "evidence_limit": "Original issue sports page image inspected; game outcome distinct; site explicitly home only when source establishes home"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1963-001",
+        "season_label": "1963-64",
+        "game_date": "1963-12-06",
+        "source_opponent_literal": "University of Idaho freshmen (Vandal Babes)",
+        "source_site_token": "Boise Junior College vs Idaho freshmen weekend series; exact location and H/A/N not established",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "53",
+        "opponent_score": "75",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "Idaho Argonaut 1963-12-10 p4 Babes Take Two Games From BJC"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-argonaut-1963-0025-evidence.csv",
+            "git_blob_sha": "cc0e0914f4a055d9b0840b1807f5fcdf3600b377",
+            "size": 972
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1963-001",
+              "season": "1963-64",
+              "game_date": "1963-12-06",
+              "original_opponent": "University of Idaho freshmen (Vandal Babes)",
+              "boise_result": "L",
+              "boise_score": "53",
+              "opponent_score": "75",
+              "site_type": "UNKNOWN",
+              "game_type": "REGULAR_SEASON",
+              "source_citation": "Idaho Argonaut 1963-12-10 p4 Babes Take Two Games From BJC",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1963-12-10.pdf",
+              "literal_evidence": "Idaho Frosh beat Boise JC in first Friday weekend meeting 75 to 53",
+              "uncertainty": "Date from Tuesday December 10 source Friday statement; exact H/A/N and building unknown"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1963-002",
+        "season_label": "1963-64",
+        "game_date": "1963-12-07",
+        "source_opponent_literal": "University of Idaho freshmen (Vandal Babes)",
+        "source_site_token": "Boise Junior College vs Idaho freshmen weekend series; exact location and H/A/N not established",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "69",
+        "opponent_score": "76",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "Idaho Argonaut 1963-12-10 p4 Babes Take Two Games From BJC"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-argonaut-1963-0025-evidence.csv",
+            "git_blob_sha": "cc0e0914f4a055d9b0840b1807f5fcdf3600b377",
+            "size": 972
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1963-002",
+              "season": "1963-64",
+              "game_date": "1963-12-07",
+              "original_opponent": "University of Idaho freshmen (Vandal Babes)",
+              "boise_result": "L",
+              "boise_score": "69",
+              "opponent_score": "76",
+              "site_type": "UNKNOWN",
+              "game_type": "REGULAR_SEASON",
+              "source_citation": "Idaho Argonaut 1963-12-10 p4 Babes Take Two Games From BJC",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1963-12-10.pdf",
+              "literal_evidence": "Idaho Frosh defeated Boise JC in second weekend meeting 76 to 69",
+              "uncertainty": "Date from consecutive Saturday meeting described in Tuesday December 10 source; exact H/A/N unknown"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1966-001",
+        "season_label": "1966-67",
+        "game_date": "1966-12-09",
+        "source_opponent_literal": "University of Idaho freshmen (Vandal Babes)",
+        "source_site_token": "Argonaut reports Boise home team; exact building not established",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "W",
+        "team_score": "83",
+        "opponent_score": "53",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "Idaho Argonaut 1966-12-13 p4 Boise sweep"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-argonaut-1966-0026-evidence.csv",
+            "git_blob_sha": "9ac00ceb023d93790bb866abd5abf202c1ddf78e",
+            "size": 1268
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1966-001",
+              "season": "1966-67",
+              "game_date": "1966-12-09",
+              "opponent": "University of Idaho freshmen (Vandal Babes)",
+              "result": "W",
+              "boise_score": "83",
+              "opponent_score": "53",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "source": "Idaho Argonaut 1966-12-13 p4 Boise sweep",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1966-12-13.pdf",
+              "uncertainty": "Explicit completed scores; home team Boise, exact building not established"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-IDF-1966-002",
+        "season_label": "1966-67",
+        "game_date": "1966-12-10",
+        "source_opponent_literal": "University of Idaho freshmen (Vandal Babes)",
+        "source_site_token": "Argonaut reports Boise home team; exact building not established",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "W",
+        "team_score": "79",
+        "opponent_score": "66",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "Idaho Argonaut 1966-12-13 p4 Boise sweep"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-argonaut-1966-0026-evidence.csv",
+            "git_blob_sha": "9ac00ceb023d93790bb866abd5abf202c1ddf78e",
+            "size": 1268
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-IDF-1966-002",
+              "season": "1966-67",
+              "game_date": "1966-12-10",
+              "opponent": "University of Idaho freshmen (Vandal Babes)",
+              "result": "W",
+              "boise_score": "79",
+              "opponent_score": "66",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "source": "Idaho Argonaut 1966-12-13 p4 Boise sweep",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1966-12-13.pdf",
+              "uncertainty": "Explicit completed scores; home team Boise, exact building not established"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-CBC-1966-001",
+        "season_label": "1966-67",
+        "game_date": "",
+        "source_opponent_literal": "Columbia Basin (Hawks)",
+        "source_site_token": "",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "",
+        "opponent_score": "",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "Idaho Argonaut 1966-12-09 p4 two-game Columbia Basin split; first loss by ten"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-argonaut-1966-0026-evidence.csv",
+            "git_blob_sha": "9ac00ceb023d93790bb866abd5abf202c1ddf78e",
+            "size": 1268
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-CBC-1966-001",
+              "season": "1966-67",
+              "game_date": "",
+              "opponent": "Columbia Basin (Hawks)",
+              "result": "L",
+              "boise_score": "",
+              "opponent_score": "",
+              "site_type": "UNKNOWN",
+              "source": "Idaho Argonaut 1966-12-09 p4 two-game Columbia Basin split; first loss by ten",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1966-12-09.pdf",
+              "uncertainty": "Two completed games; full scores, exact dates and H/A/N unsupported"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-CBC-1966-002",
+        "season_label": "1966-67",
+        "game_date": "",
+        "source_opponent_literal": "Columbia Basin (Hawks)",
+        "source_site_token": "",
+        "site_type": "UNKNOWN",
+        "played_result": "W",
+        "team_score": "",
+        "opponent_score": "",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "Idaho Argonaut 1966-12-09 p4 two-game Columbia Basin split; second win"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-argonaut-1966-0026-evidence.csv",
+            "git_blob_sha": "9ac00ceb023d93790bb866abd5abf202c1ddf78e",
+            "size": 1268
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-CBC-1966-002",
+              "season": "1966-67",
+              "game_date": "",
+              "opponent": "Columbia Basin (Hawks)",
+              "result": "W",
+              "boise_score": "",
+              "opponent_score": "",
+              "site_type": "UNKNOWN",
+              "source": "Idaho Argonaut 1966-12-09 p4 two-game Columbia Basin split; second win",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1966-12-09.pdf",
+              "uncertainty": "Two completed games; full scores, exact dates and H/A/N unsupported"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-UIVAR-1946-001",
+        "season_label": "1946-47",
+        "game_date": "1946-12-18",
+        "source_opponent_literal": "University of Idaho varsity (Vandals)",
+        "source_site_token": "Idaho official guide says A (away); 1946 Argonaut scheduled at Boise Junior College; exact building unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "L",
+        "team_score": "35",
+        "opponent_score": "60",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "Idaho Athletics official 2017-18 All-Time Results 1946-47; Idaho Argonaut 1946-11-19 p4"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-idaho-varsity-0029-evidence.csv",
+            "git_blob_sha": "769740dbee546182fc7314503bca4688d348bc9e",
+            "size": 1661
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-UIVAR-1946-001",
+              "season": "1946-47",
+              "date": "1946-12-18",
+              "boise_result": "L",
+              "boise_score": "35",
+              "opponent_score": "60",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "source": "Idaho 2017-18 Official All-Time Results",
+              "source_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/govandals.com/documents/2018/3/19/201718_MG_FULL.pdf",
+              "literal": "1946-47: 12/18 W A Boise State 60--35",
+              "evidence_limits": "Modern successor name Boise State; 1946 contemporaneous Argonaut shows Boise Junior College, no building proven"
+            },
+            {
+              "research_game_id": "BOISE-EXP-S1-UIVAR-1946-001",
+              "season": "1946-47",
+              "date": "1946-12-18",
+              "boise_result": "L",
+              "boise_score": "35",
+              "opponent_score": "60",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "source": "Idaho Argonaut 1946-11-19 p4",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1946-11-19.pdf",
+              "literal": "Boise junior college is scheduled December 18 in the Idaho capital.",
+              "evidence_limits": "A schedule alone does not prove play; paired with official completed score"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-UIVAR-1948-001",
+        "season_label": "1948-49",
+        "game_date": "",
+        "source_opponent_literal": "University of Idaho varsity (Vandals)",
+        "source_site_token": "Idaho original 1949 Gem yearbook result, exact venue and H/A/N unknown",
+        "site_type": "UNKNOWN",
+        "played_result": "L",
+        "team_score": "35",
+        "opponent_score": "51",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "University of Idaho Gem of the Mountains 1949 p236 preconference scorebox; Idaho 2017-18 official results"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-idaho-varsity-0029-evidence.csv",
+            "git_blob_sha": "769740dbee546182fc7314503bca4688d348bc9e",
+            "size": 1661
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-UIVAR-1948-001",
+              "season": "1948-49",
+              "date": "",
+              "boise_result": "L",
+              "boise_score": "35",
+              "opponent_score": "51",
+              "site_type": "UNKNOWN",
+              "source": "Original University of Idaho Gem 1949 p236",
+              "source_url": "https://www.lib.uidaho.edu/digital/gem/items/uidaho_gem_1949.html",
+              "literal": "Idaho 51 Boise Junior College 35",
+              "evidence_limits": "Original first-party yearbook digitized OCR full text read, PDF too large to screenshot"
+            },
+            {
+              "research_game_id": "BOISE-EXP-S1-UIVAR-1948-001",
+              "season": "1948-49",
+              "date": "",
+              "boise_result": "L",
+              "boise_score": "35",
+              "opponent_score": "51",
+              "site_type": "UNKNOWN",
+              "source": "Idaho 2017-18 Official All-Time Results",
+              "source_url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/govandals.com/documents/2018/3/19/201718_MG_FULL.pdf",
+              "literal": "1948-49: W Boise State 51--35",
+              "evidence_limits": "Exact game date and H/A/N unknown"
+            },
+            {
+              "research_game_id": "BOISE-EXP-S1-UIVAR-1948-001",
+              "season": "1948-49",
+              "date": "",
+              "boise_result": "L",
+              "boise_score": "35",
+              "opponent_score": "51",
+              "site_type": "UNKNOWN",
+              "source": "Idaho Argonaut 1948-12-10 p4",
+              "source_url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1948-12-10.pdf",
+              "literal": "Returned from three-game schedule with Utah, Utah State, and Boise Junior college.",
+              "evidence_limits": "Original PDF page four visually inspected; no date or score in article"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1949-001",
+        "season_label": "1949-50",
+        "game_date": "",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "NNC Feb17 schedule: Feb18 Central gym, Feb20 and Feb27 BJC; per-score date/site unresolved",
+        "site_type": "UNKNOWN",
+        "played_result": "W",
+        "team_score": "60",
+        "opponent_score": "51",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "NNC Crusader 1950-03-03 printed p3 completed scores; 1950-02-17 printed p3 schedule"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-1949-50-0033-source-census.csv",
+            "git_blob_sha": "4e52fde75bb7ec2b1bc2e22aa1c54e07068f3afc",
+            "size": 485
+          },
+          "records": [
+            {
+              "source_date": "1950-02-17",
+              "source": "NNC Crusader",
+              "page": "3",
+              "url": "https://nnu.whdl.org/sites/default/files/resource/periodical/1950.02.17.pdf?language=en",
+              "disposition": "SCHEDULE_NOT_RESULTS",
+              "finding": "NNC Feb18 host at Central gym, Feb20 and Feb27 at Boise JC; no score-to-date match"
+            },
+            {
+              "source_date": "1950-03-03",
+              "source": "NNC Crusader",
+              "page": "3",
+              "url": "https://nnu.whdl.org/sites/default/files/resource/periodical/1950.03.03.pdf?language=en",
+              "disposition": "THREE_PLAYED_GAMES",
+              "finding": "NNC season recap three completed Boise wins 60-51 52-46 59-58; final game described"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1949-002",
+        "season_label": "1949-50",
+        "game_date": "",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "NNC Feb17 schedule: Feb18 Central gym, Feb20 and Feb27 BJC; per-score date/site unresolved",
+        "site_type": "UNKNOWN",
+        "played_result": "W",
+        "team_score": "52",
+        "opponent_score": "46",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "NNC Crusader 1950-03-03 printed p3 completed scores; 1950-02-17 printed p3 schedule"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-1949-50-0033-source-census.csv",
+            "git_blob_sha": "4e52fde75bb7ec2b1bc2e22aa1c54e07068f3afc",
+            "size": 485
+          },
+          "records": [
+            {
+              "source_date": "1950-02-17",
+              "source": "NNC Crusader",
+              "page": "3",
+              "url": "https://nnu.whdl.org/sites/default/files/resource/periodical/1950.02.17.pdf?language=en",
+              "disposition": "SCHEDULE_NOT_RESULTS",
+              "finding": "NNC Feb18 host at Central gym, Feb20 and Feb27 at Boise JC; no score-to-date match"
+            },
+            {
+              "source_date": "1950-03-03",
+              "source": "NNC Crusader",
+              "page": "3",
+              "url": "https://nnu.whdl.org/sites/default/files/resource/periodical/1950.03.03.pdf?language=en",
+              "disposition": "THREE_PLAYED_GAMES",
+              "finding": "NNC season recap three completed Boise wins 60-51 52-46 59-58; final game described"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-NNC-1949-003",
+        "season_label": "1949-50",
+        "game_date": "",
+        "source_opponent_literal": "Northwest Nazarene College",
+        "source_site_token": "NNC Feb17 schedule: Feb18 Central gym, Feb20 and Feb27 BJC; per-score date/site unresolved",
+        "site_type": "UNKNOWN",
+        "played_result": "W",
+        "team_score": "59",
+        "opponent_score": "58",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "NNC Crusader 1950-03-03 printed p3 completed scores; 1950-02-17 printed p3 schedule"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-nnc-1949-50-0033-source-census.csv",
+            "git_blob_sha": "4e52fde75bb7ec2b1bc2e22aa1c54e07068f3afc",
+            "size": 485
+          },
+          "records": [
+            {
+              "source_date": "1950-02-17",
+              "source": "NNC Crusader",
+              "page": "3",
+              "url": "https://nnu.whdl.org/sites/default/files/resource/periodical/1950.02.17.pdf?language=en",
+              "disposition": "SCHEDULE_NOT_RESULTS",
+              "finding": "NNC Feb18 host at Central gym, Feb20 and Feb27 at Boise JC; no score-to-date match"
+            },
+            {
+              "source_date": "1950-03-03",
+              "source": "NNC Crusader",
+              "page": "3",
+              "url": "https://nnu.whdl.org/sites/default/files/resource/periodical/1950.03.03.pdf?language=en",
+              "disposition": "THREE_PLAYED_GAMES",
+              "finding": "NNC season recap three completed Boise wins 60-51 52-46 59-58; final game described"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1944-002",
+        "season_label": "1944-45",
+        "game_date": "1945-01-15",
+        "source_opponent_literal": "College of Idaho Coyotes",
+        "source_site_token": "College of Idaho 1944-45 institutional results: at Boise State, Boise ID; historic note Boise Junior College; gym unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "W",
+        "team_score": "42",
+        "opponent_score": "31",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "College of Idaho Athletics 1944-45 Men's Basketball Results game log; 01/15/45 at Boise State L31-42"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1945-0034-sources.csv",
+            "git_blob_sha": "b9082f1943a1ce95778abe9f8da53f6984bca3a4",
+            "size": 1394
+          },
+          "records": [
+            {
+              "source_id": "COI-1944-JAN15",
+              "season": "1944-45",
+              "date": "1945-01-15",
+              "opponent": "College of Idaho",
+              "score_in_boise_order": "Boise W42-31",
+              "source_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1944.htm",
+              "literal_result": "01/15/45 at Boise State L 31-42; Boise Junior College",
+              "decision": "ADD_BOISE-EXP-S1-COI-1944-002_SOURCE_PROGRAM_HOME",
+              "limit": "Explicit opponent away, city Boise not sole basis; no exact facility"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1944-003",
+        "season_label": "1944-45",
+        "game_date": "1945-01-22",
+        "source_opponent_literal": "College of Idaho Coyotes",
+        "source_site_token": "College of Idaho 1944-45 home game in Caldwell; 2020 CoI athletic retrospective confirms Jan22 home opener; gym unknown",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "W",
+        "team_score": "37",
+        "opponent_score": "24",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "College of Idaho Athletics 1944-45 results game log; 01/22/45 BOISE STATE L24-37; 2020-12-30 CoI home opener retrospective"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1945-0034-sources.csv",
+            "git_blob_sha": "b9082f1943a1ce95778abe9f8da53f6984bca3a4",
+            "size": 1394
+          },
+          "records": [
+            {
+              "source_id": "COI-1944-JAN22",
+              "season": "1944-45",
+              "date": "1945-01-22",
+              "opponent": "College of Idaho",
+              "score_in_boise_order": "Boise W37-24",
+              "source_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1944.htm",
+              "literal_result": "01/22/45 BOISE STATE L 24-37 Caldwell; Boise Junior College",
+              "decision": "ADD_BOISE-EXP-S1-COI-1944-003_OPPONENT_HOME",
+              "limit": "Official home schedule and separate 2020 athletics retrospective; no exact facility"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1945-001",
+        "season_label": "1945-46",
+        "game_date": "1946-01-08",
+        "source_opponent_literal": "College of Idaho (Coyotes)",
+        "source_site_token": "College of Idaho at Boise Junior College; exact building unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "W",
+        "team_score": "32",
+        "opponent_score": "15",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI official 1945-46 results, 1946-01-08, opponent label Boise State (Boise Junior College note)"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1945-49-0035-evidence.csv",
+            "git_blob_sha": "5a3834d98721f0ca471377361c9b343a8d293609",
+            "size": 2857
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1945-001",
+              "season": "1945-46",
+              "date": "1946-01-08",
+              "boise_outcome": "W",
+              "boise_score": "32",
+              "college_of_idaho_score": "15",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "college_of_idaho_literally_home_away": "College of Idaho at Boise Junior College",
+              "original_firstparty_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1945.htm",
+              "evidence_limit": "Institutional retrospective; exact facility unverified; explicit schedule home/away"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1945-002",
+        "season_label": "1945-46",
+        "game_date": "1946-01-15",
+        "source_opponent_literal": "College of Idaho (Coyotes)",
+        "source_site_token": "College of Idaho home vs Boise Junior College; exact building unknown",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "37",
+        "opponent_score": "39",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI official 1945-46 results, 1946-01-15, opponent label Boise State (Boise Junior College note)"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1945-49-0035-evidence.csv",
+            "git_blob_sha": "5a3834d98721f0ca471377361c9b343a8d293609",
+            "size": 2857
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1945-002",
+              "season": "1945-46",
+              "date": "1946-01-15",
+              "boise_outcome": "L",
+              "boise_score": "37",
+              "college_of_idaho_score": "39",
+              "site_type": "OPPONENT_HOME",
+              "college_of_idaho_literally_home_away": "College of Idaho home vs Boise Junior College",
+              "original_firstparty_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1945.htm",
+              "evidence_limit": "Institutional retrospective; exact facility unverified; explicit schedule home/away"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1945-003",
+        "season_label": "1945-46",
+        "game_date": "1946-02-05",
+        "source_opponent_literal": "College of Idaho (Coyotes)",
+        "source_site_token": "College of Idaho at Boise Junior College; exact building unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "W",
+        "team_score": "66",
+        "opponent_score": "37",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI official 1945-46 results, 1946-02-05, opponent label Boise State (Boise Junior College note)"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1945-49-0035-evidence.csv",
+            "git_blob_sha": "5a3834d98721f0ca471377361c9b343a8d293609",
+            "size": 2857
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1945-003",
+              "season": "1945-46",
+              "date": "1946-02-05",
+              "boise_outcome": "W",
+              "boise_score": "66",
+              "college_of_idaho_score": "37",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "college_of_idaho_literally_home_away": "College of Idaho at Boise Junior College",
+              "original_firstparty_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1945.htm",
+              "evidence_limit": "Institutional retrospective; exact facility unverified; explicit schedule home/away"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1945-004",
+        "season_label": "1945-46",
+        "game_date": "1946-02-12",
+        "source_opponent_literal": "College of Idaho (Coyotes)",
+        "source_site_token": "College of Idaho home vs Boise Junior College; exact building unknown",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "32",
+        "opponent_score": "38",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI official 1945-46 results, 1946-02-12, opponent label Boise State (Boise Junior College note)"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1945-49-0035-evidence.csv",
+            "git_blob_sha": "5a3834d98721f0ca471377361c9b343a8d293609",
+            "size": 2857
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1945-004",
+              "season": "1945-46",
+              "date": "1946-02-12",
+              "boise_outcome": "L",
+              "boise_score": "32",
+              "college_of_idaho_score": "38",
+              "site_type": "OPPONENT_HOME",
+              "college_of_idaho_literally_home_away": "College of Idaho home vs Boise Junior College",
+              "original_firstparty_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1945.htm",
+              "evidence_limit": "Institutional retrospective; exact facility unverified; explicit schedule home/away"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1946-001",
+        "season_label": "1946-47",
+        "game_date": "1947-01-14",
+        "source_opponent_literal": "College of Idaho (Coyotes)",
+        "source_site_token": "College of Idaho home vs Boise Junior College; exact building unknown",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "39",
+        "opponent_score": "44",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI official 1946-47 results, 1947-01-14, opponent label Boise State (Boise Junior College note)"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1945-49-0035-evidence.csv",
+            "git_blob_sha": "5a3834d98721f0ca471377361c9b343a8d293609",
+            "size": 2857
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1946-001",
+              "season": "1946-47",
+              "date": "1947-01-14",
+              "boise_outcome": "L",
+              "boise_score": "39",
+              "college_of_idaho_score": "44",
+              "site_type": "OPPONENT_HOME",
+              "college_of_idaho_literally_home_away": "College of Idaho home vs Boise Junior College",
+              "original_firstparty_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1946.htm",
+              "evidence_limit": "Institutional retrospective; exact facility unverified; explicit schedule home/away"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1946-002",
+        "season_label": "1946-47",
+        "game_date": "1947-02-11",
+        "source_opponent_literal": "College of Idaho (Coyotes)",
+        "source_site_token": "College of Idaho at Boise Junior College; exact building unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "W",
+        "team_score": "48",
+        "opponent_score": "47",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI official 1946-47 results, 1947-02-11, opponent label Boise State (Boise Junior College note)"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1945-49-0035-evidence.csv",
+            "git_blob_sha": "5a3834d98721f0ca471377361c9b343a8d293609",
+            "size": 2857
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1946-002",
+              "season": "1946-47",
+              "date": "1947-02-11",
+              "boise_outcome": "W",
+              "boise_score": "48",
+              "college_of_idaho_score": "47",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "college_of_idaho_literally_home_away": "College of Idaho at Boise Junior College",
+              "original_firstparty_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1946.htm",
+              "evidence_limit": "Institutional retrospective; exact facility unverified; explicit schedule home/away"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1947-001",
+        "season_label": "1947-48",
+        "game_date": "1947-12-22",
+        "source_opponent_literal": "College of Idaho (Coyotes)",
+        "source_site_token": "College of Idaho home vs Boise Junior College; exact building unknown",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "42",
+        "opponent_score": "55",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI official 1947-48 results, 1947-12-22, opponent label Boise State (Boise Junior College note)"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1945-49-0035-evidence.csv",
+            "git_blob_sha": "5a3834d98721f0ca471377361c9b343a8d293609",
+            "size": 2857
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1947-001",
+              "season": "1947-48",
+              "date": "1947-12-22",
+              "boise_outcome": "L",
+              "boise_score": "42",
+              "college_of_idaho_score": "55",
+              "site_type": "OPPONENT_HOME",
+              "college_of_idaho_literally_home_away": "College of Idaho home vs Boise Junior College",
+              "original_firstparty_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1947.htm",
+              "evidence_limit": "Institutional retrospective; exact facility unverified; explicit schedule home/away"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1947-002",
+        "season_label": "1947-48",
+        "game_date": "1948-01-06",
+        "source_opponent_literal": "College of Idaho (Coyotes)",
+        "source_site_token": "College of Idaho at Boise Junior College; exact building unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "L",
+        "team_score": "53",
+        "opponent_score": "56",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI official 1947-48 results, 1948-01-06, opponent label Boise State (Boise Junior College note)"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1945-49-0035-evidence.csv",
+            "git_blob_sha": "5a3834d98721f0ca471377361c9b343a8d293609",
+            "size": 2857
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1947-002",
+              "season": "1947-48",
+              "date": "1948-01-06",
+              "boise_outcome": "L",
+              "boise_score": "53",
+              "college_of_idaho_score": "56",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "college_of_idaho_literally_home_away": "College of Idaho at Boise Junior College",
+              "original_firstparty_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1947.htm",
+              "evidence_limit": "Institutional retrospective; exact facility unverified; explicit schedule home/away"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1948-001",
+        "season_label": "1948-49",
+        "game_date": "1948-12-04",
+        "source_opponent_literal": "College of Idaho (Coyotes)",
+        "source_site_token": "College of Idaho home vs Boise Junior College; exact building unknown",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "39",
+        "opponent_score": "45",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI official 1948-49 results, 1948-12-04, opponent label Boise State (Boise Junior College note)"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1945-49-0035-evidence.csv",
+            "git_blob_sha": "5a3834d98721f0ca471377361c9b343a8d293609",
+            "size": 2857
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1948-001",
+              "season": "1948-49",
+              "date": "1948-12-04",
+              "boise_outcome": "L",
+              "boise_score": "39",
+              "college_of_idaho_score": "45",
+              "site_type": "OPPONENT_HOME",
+              "college_of_idaho_literally_home_away": "College of Idaho home vs Boise Junior College",
+              "original_firstparty_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1948.htm",
+              "evidence_limit": "Institutional retrospective; exact facility unverified; explicit schedule home/away"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1948-002",
+        "season_label": "1948-49",
+        "game_date": "1949-02-01",
+        "source_opponent_literal": "College of Idaho (Coyotes)",
+        "source_site_token": "College of Idaho home vs Boise Junior College; exact building unknown",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "62",
+        "opponent_score": "68",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI official 1948-49 results, 1949-02-01, opponent label Boise State (Boise Junior College note)"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1945-49-0035-evidence.csv",
+            "git_blob_sha": "5a3834d98721f0ca471377361c9b343a8d293609",
+            "size": 2857
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1948-002",
+              "season": "1948-49",
+              "date": "1949-02-01",
+              "boise_outcome": "L",
+              "boise_score": "62",
+              "college_of_idaho_score": "68",
+              "site_type": "OPPONENT_HOME",
+              "college_of_idaho_literally_home_away": "College of Idaho home vs Boise Junior College",
+              "original_firstparty_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1948.htm",
+              "evidence_limit": "Institutional retrospective; exact facility unverified; explicit schedule home/away"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1941-002",
+        "season_label": "1941-42",
+        "game_date": "1941-12-17",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "College of Idaho official results: COI HOME vs BOISE STATE, historical note Boise Junior College",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "32",
+        "opponent_score": "52",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "College of Idaho first-party season results 1941-42, 1941-12-17; exact physical facility unknown"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1941-43-0036-evidence.csv",
+            "git_blob_sha": "a5ed970fc9224456f47aa86cd03c0710b7cc2e97",
+            "size": 899
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-COI-1941-002",
+              "season": "1941-42",
+              "game_date": "1941-12-17",
+              "boise_result": "L",
+              "boise_score": "32",
+              "college_idaho_score": "52",
+              "site_type": "OPPONENT_HOME",
+              "institutional_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1941.htm",
+              "disposition": "NEW_ACCEPTED"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1941-003",
+        "season_label": "1941-42",
+        "game_date": "1942-01-06",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "College of Idaho official results: COI HOME vs BOISE STATE, historical note Boise Junior College",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "34",
+        "opponent_score": "46",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "College of Idaho first-party season results 1941-42, 1942-01-06; exact physical facility unknown"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1941-43-0036-evidence.csv",
+            "git_blob_sha": "a5ed970fc9224456f47aa86cd03c0710b7cc2e97",
+            "size": 899
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-COI-1941-003",
+              "season": "1941-42",
+              "game_date": "1942-01-06",
+              "boise_result": "L",
+              "boise_score": "34",
+              "college_idaho_score": "46",
+              "site_type": "OPPONENT_HOME",
+              "institutional_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1941.htm",
+              "disposition": "NEW_ACCEPTED"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1941-004",
+        "season_label": "1941-42",
+        "game_date": "1942-01-17",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "College of Idaho official results: at Boise State, historical note Boise Junior College",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "L",
+        "team_score": "38",
+        "opponent_score": "47",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "College of Idaho first-party season results 1941-42, 1942-01-17; exact physical facility unknown"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1941-43-0036-evidence.csv",
+            "git_blob_sha": "a5ed970fc9224456f47aa86cd03c0710b7cc2e97",
+            "size": 899
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-COI-1941-004",
+              "season": "1941-42",
+              "game_date": "1942-01-17",
+              "boise_result": "L",
+              "boise_score": "38",
+              "college_idaho_score": "47",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "institutional_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1941.htm",
+              "disposition": "NEW_ACCEPTED"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1942-001",
+        "season_label": "1942-43",
+        "game_date": "1942-12-03",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "College of Idaho official results: at Boise State, historical note Boise Junior College",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "L",
+        "team_score": "26",
+        "opponent_score": "41",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "College of Idaho first-party season results 1942-43, 1942-12-03; exact physical facility unknown"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1941-43-0036-evidence.csv",
+            "git_blob_sha": "a5ed970fc9224456f47aa86cd03c0710b7cc2e97",
+            "size": 899
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-COI-1942-001",
+              "season": "1942-43",
+              "game_date": "1942-12-03",
+              "boise_result": "L",
+              "boise_score": "26",
+              "college_idaho_score": "41",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "institutional_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1942.htm",
+              "disposition": "NEW_ACCEPTED"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1942-002",
+        "season_label": "1942-43",
+        "game_date": "1942-12-08",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "College of Idaho official results: COI HOME vs BOISE STATE, historical note Boise Junior College",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "41",
+        "opponent_score": "47",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "College of Idaho first-party season results 1942-43, 1942-12-08; exact physical facility unknown"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1941-43-0036-evidence.csv",
+            "git_blob_sha": "a5ed970fc9224456f47aa86cd03c0710b7cc2e97",
+            "size": 899
+          },
+          "records": [
+            {
+              "research_game_id": "BOISE-EXP-S1-COI-1942-002",
+              "season": "1942-43",
+              "game_date": "1942-12-08",
+              "boise_result": "L",
+              "boise_score": "41",
+              "college_idaho_score": "47",
+              "site_type": "OPPONENT_HOME",
+              "institutional_results_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1942.htm",
+              "disposition": "NEW_ACCEPTED"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1933-001",
+        "season_label": "1933-34",
+        "game_date": "",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "at Boise State (CoI's perspective), historic Boise Junior College; exact gym unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "W",
+        "team_score": "42",
+        "opponent_score": "33",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI Athletics official 1933-34 results, row #1; literal 1933-34 | at Boise State | L 33-42 | Boise, ID | Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+            "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+            "size": 2683
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1933-001",
+              "season": "1933-34",
+              "game_date": "SOURCE_SEASON_ONLY",
+              "boise_result": "W",
+              "boise_score": "42",
+              "opponent_score": "33",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "source_literal": "1933-34 | at Boise State | L 33-42 | Boise, ID | Boise Junior College",
+              "url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1933.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1933-002",
+        "season_label": "1933-34",
+        "game_date": "",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "BOISE STATE (CoI's perspective), historic Boise Junior College; exact gym unknown",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "21",
+        "opponent_score": "42",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI Athletics official 1933-34 results, row #2; literal 1933-34 | BOISE STATE | W 42-21 | Caldwell, ID"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+            "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+            "size": 2683
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1933-002",
+              "season": "1933-34",
+              "game_date": "SOURCE_SEASON_ONLY",
+              "boise_result": "L",
+              "boise_score": "21",
+              "opponent_score": "42",
+              "site_type": "OPPONENT_HOME",
+              "source_literal": "1933-34 | BOISE STATE | W 42-21 | Caldwell, ID",
+              "url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1933.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1933-003",
+        "season_label": "1933-34",
+        "game_date": "",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "at Boise State (CoI's perspective), historic Boise Junior College; exact gym unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "W",
+        "team_score": "28",
+        "opponent_score": "22",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI Athletics official 1933-34 results, row #3; literal 1933-34 | at Boise State | L 22-28 | Boise, ID | Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+            "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+            "size": 2683
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1933-003",
+              "season": "1933-34",
+              "game_date": "SOURCE_SEASON_ONLY",
+              "boise_result": "W",
+              "boise_score": "28",
+              "opponent_score": "22",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "source_literal": "1933-34 | at Boise State | L 22-28 | Boise, ID | Boise Junior College",
+              "url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1933.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1933-004",
+        "season_label": "1933-34",
+        "game_date": "",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "BOISE STATE (CoI's perspective), historic Boise Junior College; exact gym unknown",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "28",
+        "opponent_score": "37",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI Athletics official 1933-34 results, row #4; literal 1933-34 | BOISE STATE | W 37-28 | Caldwell, ID | Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+            "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+            "size": 2683
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1933-004",
+              "season": "1933-34",
+              "game_date": "SOURCE_SEASON_ONLY",
+              "boise_result": "L",
+              "boise_score": "28",
+              "opponent_score": "37",
+              "site_type": "OPPONENT_HOME",
+              "source_literal": "1933-34 | BOISE STATE | W 37-28 | Caldwell, ID | Boise Junior College",
+              "url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1933.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1933-005",
+        "season_label": "1933-34",
+        "game_date": "",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "at Boise State (CoI's perspective), historic Boise Junior College; exact gym unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "W",
+        "team_score": "35",
+        "opponent_score": "27",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI Athletics official 1933-34 results, row #5; literal 1933-34 | at Boise State | L 27-35 | Boise, ID | Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+            "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+            "size": 2683
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1933-005",
+              "season": "1933-34",
+              "game_date": "SOURCE_SEASON_ONLY",
+              "boise_result": "W",
+              "boise_score": "35",
+              "opponent_score": "27",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "source_literal": "1933-34 | at Boise State | L 27-35 | Boise, ID | Boise Junior College",
+              "url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1933.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1933-006",
+        "season_label": "1933-34",
+        "game_date": "",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "at Boise State (CoI's perspective), historic Boise Junior College; exact gym unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "W",
+        "team_score": "38",
+        "opponent_score": "33",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI Athletics official 1933-34 results, row #6; literal 1933-34 | at Boise State | L 33-38 | Boise, ID | Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+            "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+            "size": 2683
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1933-006",
+              "season": "1933-34",
+              "game_date": "SOURCE_SEASON_ONLY",
+              "boise_result": "W",
+              "boise_score": "38",
+              "opponent_score": "33",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "source_literal": "1933-34 | at Boise State | L 33-38 | Boise, ID | Boise Junior College",
+              "url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1933.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1934-001",
+        "season_label": "1934-35",
+        "game_date": "",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "at Boise State (CoI's perspective), historic Boise Junior College; exact gym unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "L",
+        "team_score": "28",
+        "opponent_score": "44",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI Athletics official 1934-35 results, row #1; literal 1934-35 | at Boise State | W 44-28 | Boise, ID | Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+            "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+            "size": 2683
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1934-001",
+              "season": "1934-35",
+              "game_date": "SOURCE_SEASON_ONLY",
+              "boise_result": "L",
+              "boise_score": "28",
+              "opponent_score": "44",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "source_literal": "1934-35 | at Boise State | W 44-28 | Boise, ID | Boise Junior College",
+              "url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1934.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1936-001",
+        "season_label": "1936-37",
+        "game_date": "1937-01-05",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "BOISE STATE (CoI's perspective), historic Boise Junior College; exact gym unknown",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "30",
+        "opponent_score": "37",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI Athletics official 1936-37 results, row #1; literal 01/05/37 | BOISE STATE | W 37-30 | Caldwell, ID | Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+            "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+            "size": 2683
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1936-001",
+              "season": "1936-37",
+              "game_date": "1937-01-05",
+              "boise_result": "L",
+              "boise_score": "30",
+              "opponent_score": "37",
+              "site_type": "OPPONENT_HOME",
+              "source_literal": "01/05/37 | BOISE STATE | W 37-30 | Caldwell, ID | Boise Junior College",
+              "url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1936.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1938-001",
+        "season_label": "1938-39",
+        "game_date": "1938-12-06",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "at Boise State (CoI's perspective), historic Boise Junior College; exact gym unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "L",
+        "team_score": "10",
+        "opponent_score": "30",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI Athletics official 1938-39 results, row #1; literal 12/06/38 | at Boise State | W 30-10 | Boise, ID | Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+            "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+            "size": 2683
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1938-001",
+              "season": "1938-39",
+              "game_date": "1938-12-06",
+              "boise_result": "L",
+              "boise_score": "10",
+              "opponent_score": "30",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "source_literal": "12/06/38 | at Boise State | W 30-10 | Boise, ID | Boise Junior College",
+              "url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1938.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1938-002",
+        "season_label": "1938-39",
+        "game_date": "1939-01-07",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "at Boise State (CoI's perspective), historic Boise Junior College; exact gym unknown",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "L",
+        "team_score": "23",
+        "opponent_score": "39",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI Athletics official 1938-39 results, row #2; literal 01/07/39 | at Boise State | W 39-23 | Boise, ID | Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+            "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+            "size": 2683
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1938-002",
+              "season": "1938-39",
+              "game_date": "1939-01-07",
+              "boise_result": "L",
+              "boise_score": "23",
+              "opponent_score": "39",
+              "site_type": "SOURCE_PROGRAM_HOME",
+              "source_literal": "01/07/39 | at Boise State | W 39-23 | Boise, ID | Boise Junior College",
+              "url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1938.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1938-003",
+        "season_label": "1938-39",
+        "game_date": "1939-01-24",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "BOISE STATE (CoI's perspective), historic Boise Junior College; exact gym unknown",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "22",
+        "opponent_score": "28",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI Athletics official 1938-39 results, row #3; literal 01/24/39 | BOISE STATE | W 28-22 | Caldwell, ID"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+            "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+            "size": 2683
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1938-003",
+              "season": "1938-39",
+              "game_date": "1939-01-24",
+              "boise_result": "L",
+              "boise_score": "22",
+              "opponent_score": "28",
+              "site_type": "OPPONENT_HOME",
+              "source_literal": "01/24/39 | BOISE STATE | W 28-22 | Caldwell, ID",
+              "url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1938.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1938-004",
+        "season_label": "1938-39",
+        "game_date": "1939-02-14",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "BOISE STATE (CoI's perspective), historic Boise Junior College; exact gym unknown",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "24",
+        "opponent_score": "36",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "CoI Athletics official 1938-39 results, row #4; literal 02/14/39 | BOISE STATE | W 36-24 | Caldwell, ID | Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+            "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+            "size": 2683
+          },
+          "records": [
+            {
+              "game_id": "BOISE-EXP-S1-COI-1938-004",
+              "season": "1938-39",
+              "game_date": "1939-02-14",
+              "boise_result": "L",
+              "boise_score": "24",
+              "opponent_score": "36",
+              "site_type": "OPPONENT_HOME",
+              "source_literal": "02/14/39 | BOISE STATE | W 36-24 | Caldwell, ID | Boise Junior College",
+              "url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1938.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1939-001",
+        "season_label": "1939-40",
+        "game_date": "1940-01-09",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "College of Idaho first-party home game, Caldwell ID; historic Boise Junior College",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "W",
+        "team_score": "38",
+        "opponent_score": "30",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "College of Idaho 1939-40 official results: 01/09/40 BOISE STATE L 30-38 Caldwell, ID Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1939-40-0039-source-crosswalk.csv",
+            "git_blob_sha": "32d17072f3c101d7ec45f895864b252d5ca67f2a",
+            "size": 1017
+          },
+          "records": [
+            {
+              "source_date": "1940-01-09",
+              "boise_result": "W38-30",
+              "source_opponent_literal": "College of Idaho",
+              "research_game_id": "BOISE-EXP-S1-COI-1939-001",
+              "disposition": "NEW_COMPETITIVE_GAME",
+              "HAN": "OPPONENT_HOME",
+              "first_party_source_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1939.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1939-002",
+        "season_label": "1939-40",
+        "game_date": "1940-02-23",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "College of Idaho first-party home game, Caldwell ID; historic Boise Junior College",
+        "site_type": "OPPONENT_HOME",
+        "played_result": "L",
+        "team_score": "27",
+        "opponent_score": "35",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "College of Idaho 1939-40 official results: 02/23/40 BOISE STATE W 35-27 Caldwell, ID Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1939-40-0039-source-crosswalk.csv",
+            "git_blob_sha": "32d17072f3c101d7ec45f895864b252d5ca67f2a",
+            "size": 1017
+          },
+          "records": [
+            {
+              "source_date": "1940-02-23",
+              "boise_result": "L27-35",
+              "source_opponent_literal": "College of Idaho",
+              "research_game_id": "BOISE-EXP-S1-COI-1939-002",
+              "disposition": "NEW_COMPETITIVE_GAME",
+              "HAN": "OPPONENT_HOME",
+              "first_party_source_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1939.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    },
+    {
+      "accepted_row": {
+        "research_game_id": "BOISE-EXP-S1-COI-1939-003",
+        "season_label": "1939-40",
+        "game_date": "1940-02-24",
+        "source_opponent_literal": "College of Idaho",
+        "source_site_token": "College of Idaho first-party at Boise State, Boise ID; historic Boise Junior College",
+        "site_type": "SOURCE_PROGRAM_HOME",
+        "played_result": "W",
+        "team_score": "37",
+        "opponent_score": "36",
+        "game_type": "REGULAR_SEASON",
+        "source_event": "",
+        "source_page": "College of Idaho 1939-40 official results: 02/24/40 at Boise State L 36-37 Boise, ID Boise Junior College"
+      },
+      "evidence": [
+        {
+          "source": {
+            "path": "research/boise-state/stage1-coi-1939-40-0039-source-crosswalk.csv",
+            "git_blob_sha": "32d17072f3c101d7ec45f895864b252d5ca67f2a",
+            "size": 1017
+          },
+          "records": [
+            {
+              "source_date": "1940-02-24",
+              "boise_result": "W37-36",
+              "source_opponent_literal": "College of Idaho",
+              "research_game_id": "BOISE-EXP-S1-COI-1939-003",
+              "disposition": "NEW_COMPETITIVE_GAME",
+              "HAN": "SOURCE_PROGRAM_HOME",
+              "first_party_source_url": "https://static.yoteathletics.com/custompages/stats/mbasketball/1939.htm"
+            }
+          ]
+        }
+      ],
+      "raw_source_row_recovery": "Only verbatim committed fields as labeled; original later ZIP raw_source_row, exact field-level wording and formatting not asserted recovered."
+    }
+  ],
+  "accepted_inherited_repairs": [
+    {
+      "research_game_id": "BOISE-EXP-S1-RECIP-1934-001",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "OPPONENT_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-RECIP-1934-002",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "OPPONENT_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-RECIP-1934-003",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "SOURCE_PROGRAM_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-RECIP-1934-004",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "SOURCE_PROGRAM_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-RECIP-1939-001",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "SOURCE_PROGRAM_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-RECIP-1939-002",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "OPPONENT_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-ORE-1939-003",
+      "checkpoint": 39,
+      "changes": [
+        {
+          "field": "source_site_token",
+          "before_compact": "Contemporary Oregon newspaper; site type unverified",
+          "after_compact": "College of Idaho 1939-40 results: at Boise State, Boise ID; historically Boise Junior College; exact gym unknown"
+        },
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "SOURCE_PROGRAM_HOME"
+        },
+        {
+          "field": "source_page",
+          "before_compact": "",
+          "after_compact": "; College of Idaho first-party 02/20/40 at Boise State L37-47, confirms Boise home"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-coi-1939-40-0039-source-crosswalk.csv",
+          "git_blob_sha": "32d17072f3c101d7ec45f895864b252d5ca67f2a",
+          "size": 1017
+        },
+        {
+          "path": "research/boise-state/stage1-coi-1939-40-0039.md",
+          "git_blob_sha": "5fdff1d9f2ae9a82acf0c4e2ddd71be26348e86c",
+          "size": 2367
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-WEST-0007-008",
+      "checkpoint": 31,
+      "changes": [
+        {
+          "field": "game_date",
+          "before_compact": "",
+          "after_compact": "1956-12-21"
+        },
+        {
+          "field": "source_page",
+          "before_compact": "",
+          "after_compact": "; 0031 CoI first-party Dec21 1956 51-42; Medford Mail Tribune Dec23 p8 Friday scoreboard 51-43: one game, unresolved score difference"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-coi-0031-reciprocal-sources.csv",
+          "git_blob_sha": "77ec27b61dd608ccf551c5679ce78e08ff2c3fdf",
+          "size": 1169
+        },
+        {
+          "path": "research/boise-state/stage1-coi-0031-residual-disposition.csv",
+          "git_blob_sha": "db4faa810754ab2d6bc03aa7792e55cffb1d8990",
+          "size": 476
+        },
+        {
+          "path": "research/boise-state/stage1-coi-0031.md",
+          "git_blob_sha": "63d248857d8e7f3a1fa43aaaa642331dd10192fe",
+          "size": 1829
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-ISU-1941-001",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "SOURCE_PROGRAM_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-ISU-1941-002",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "SOURCE_PROGRAM_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-ISU-1942-001",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "OPPONENT_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-ISU-1944-001",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "SOURCE_PROGRAM_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-ISU-1945-001",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "OPPONENT_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-ISU-1945-002",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "SOURCE_PROGRAM_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-ISU-1945-003",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "SOURCE_PROGRAM_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    },
+    {
+      "research_game_id": "BOISE-EXP-S1-ISU-1946-002",
+      "checkpoint": 40,
+      "changes": [
+        {
+          "field": "site_type",
+          "before_compact": "UNKNOWN",
+          "after_compact": "OPPONENT_HOME"
+        }
+      ],
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+          "size": 3772
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+          "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+          "size": 1895
+        }
+      ],
+      "preservation": "Retain original raw_source_row and citation from 0016; use accepted new field values only where documented; append committed evidence rather than replace original literal."
+    }
+  ],
+  "exact_pinned_surviving_evidence_index": [
+    {
+      "path": "research/boise-state/stage1-argonaut-1955-57-0024-accounting.csv",
+      "git_blob_sha": "539e02aec6e9184d29c5abf18872734b2461a224",
+      "size": 4476
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1955-57-0024-candidates.csv",
+      "git_blob_sha": "9d39722e18fe3a151d459a065d4cc32f2e8321eb",
+      "size": 226
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1955-57-0024-checkpoint-transport.json",
+      "git_blob_sha": "3415646afe794c54ab327f45b692db9455db4345",
+      "size": 977
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1955-57-0024-evidence.csv",
+      "git_blob_sha": "6145b2bb83b065d79a8157b7b164aec693e94699",
+      "size": 1969
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1955-57-0024-ledger.csv",
+      "git_blob_sha": "fe0cd6cf821d9cb034bdccac7e16e09b116f1afd",
+      "size": 31034
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1955-57-0024-season-census.csv",
+      "git_blob_sha": "d361ad71e0f19fee149ae35c716f288190616f2a",
+      "size": 3660
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1955-57-0024-source-access.csv",
+      "git_blob_sha": "9cb750a858d79929d10fd1f47bed5e9472565b22",
+      "size": 844
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1955-57-0024.md",
+      "git_blob_sha": "973b2a9b2d92fda2316e12ca1c436675aeb2c6e8",
+      "size": 4154
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1963-0025-accounting.csv",
+      "git_blob_sha": "6125caba71c6814a9a337de7e8a8ec4e0c60f945",
+      "size": 4476
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1963-0025-checkpoint-transport.json",
+      "git_blob_sha": "8b4386792ead46be30fedeb4c74836c38359c7d8",
+      "size": 1071
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1963-0025-evidence.csv",
+      "git_blob_sha": "cc0e0914f4a055d9b0840b1807f5fcdf3600b377",
+      "size": 972
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1963-0025-ledger.csv",
+      "git_blob_sha": "648f4b434a3290eb64e99c40869f559da2733113",
+      "size": 31586
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1963-0025-season-census.csv",
+      "git_blob_sha": "20044e092c1f4b7a5d29e433d634986dde19de5c",
+      "size": 3814
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1963-0025-source-access.csv",
+      "git_blob_sha": "66b7d021340b1ee69ffc306496f665604c9f8602",
+      "size": 658
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1963-0025.md",
+      "git_blob_sha": "8c0083e4cc999c0574c62a637f07e61621dd6197",
+      "size": 3240
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1964-66-0027-checkpoint-transport.json",
+      "git_blob_sha": "aeff7e7bc655c0c2352e0e3bebba29aa89c37c6f",
+      "size": 1100
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1964-66-0027-source-census.csv",
+      "git_blob_sha": "e8bb17546f9d63f2d6e5b9c195a7b3268935940b",
+      "size": 3024
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1964-66-0027.md",
+      "git_blob_sha": "afc1c97da6fe60d83065deeadad6d09f64820682",
+      "size": 2867
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1966-0026-accounting.csv",
+      "git_blob_sha": "f532401d63bbe50e13c096101f0b098ba39314dd",
+      "size": 4476
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1966-0026-checkpoint-transport.json",
+      "git_blob_sha": "0d011ece289b332509566602395977d28885f087",
+      "size": 1008
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1966-0026-evidence.csv",
+      "git_blob_sha": "9ac00ceb023d93790bb866abd5abf202c1ddf78e",
+      "size": 1268
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1966-0026-ledger.csv",
+      "git_blob_sha": "d0ef2b46d0897d0794a4442af9a5f2d01616efac",
+      "size": 32387
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1966-0026-season-census.csv",
+      "git_blob_sha": "60dfaaaf7613086ec11b6d66a40b1e7f4ffcac2e",
+      "size": 3993
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1966-0026-source-access.csv",
+      "git_blob_sha": "24034a294d50074337fa3e3ff6ffdb7dec664dd6",
+      "size": 800
+    },
+    {
+      "path": "research/boise-state/stage1-argonaut-1966-0026.md",
+      "git_blob_sha": "86e0e20638c4fbab8acffdace06a030cc2fcc515",
+      "size": 3294
+    },
+    {
+      "path": "research/boise-state/stage1-coi-0031-accounting.csv",
+      "git_blob_sha": "83dd94da3a45bf54ce183ac33d0f538100ffa793",
+      "size": 4476
+    },
+    {
+      "path": "research/boise-state/stage1-coi-0031-checkpoint-transport.json",
+      "git_blob_sha": "afefd22e55d0838c3d8343db6b2b247e0b349c90",
+      "size": 1534
+    },
+    {
+      "path": "research/boise-state/stage1-coi-0031-ledger.csv",
+      "git_blob_sha": "0385f5ddbeaf2bf1c9eeccd991260783f0fea072",
+      "size": 33143
+    },
+    {
+      "path": "research/boise-state/stage1-coi-0031-reciprocal-sources.csv",
+      "git_blob_sha": "77ec27b61dd608ccf551c5679ce78e08ff2c3fdf",
+      "size": 1169
+    },
+    {
+      "path": "research/boise-state/stage1-coi-0031-residual-disposition.csv",
+      "git_blob_sha": "db4faa810754ab2d6bc03aa7792e55cffb1d8990",
+      "size": 476
+    },
+    {
+      "path": "research/boise-state/stage1-coi-0031-season-census.csv",
+      "git_blob_sha": "ed05ca882cb295d72b91f9699ccb029f17f495a4",
+      "size": 4248
+    },
+    {
+      "path": "research/boise-state/stage1-coi-0031.md",
+      "git_blob_sha": "63d248857d8e7f3a1fa43aaaa642331dd10192fe",
+      "size": 1829
+    },
+    {
+      "path": "research/boise-state/stage1-coi-0032-checkpoint-transport.json",
+      "git_blob_sha": "97b4b58e7e379b13291ab29941b8681a4368873b",
+      "size": 1048
+    },
+    {
+      "path": "research/boise-state/stage1-coi-0032-source-census.csv",
+      "git_blob_sha": "cd2935b2db2f018c033cc0bd2cfa3c60eddddd3b",
+      "size": 2181
+    },
+    {
+      "path": "research/boise-state/stage1-coi-0032.md",
+      "git_blob_sha": "430b95361859e9e72b726b889b433e7db65517f3",
+      "size": 3072
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1933-39-0037-accounting.csv",
+      "git_blob_sha": "9b96e19021fa3f81975fd438e1f967f2d4644ba9",
+      "size": 4526
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+      "git_blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974",
+      "size": 2683
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1933-39-0037-ledger.csv",
+      "git_blob_sha": "4442dd8d2832094dd175bba5ed9d817c716b1f65",
+      "size": 42620
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1933-39-0037-season-census.csv",
+      "git_blob_sha": "53a1764bd5b8bc5a4ba745a1e6489dd65d33d030",
+      "size": 5619
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1933-39-0037-source-census.csv",
+      "git_blob_sha": "16f289e878739b5d9cb180902e0bc1320519384d",
+      "size": 1177
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1933-39-0037-transport.json",
+      "git_blob_sha": "28794308a28faea0f2c28a98a4bbfd751c41620b",
+      "size": 1393
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1933-39-0037.md",
+      "git_blob_sha": "e2de402afcd4bf79751c60032486c9639a66ebf0",
+      "size": 3257
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1933-39-0038-inclusion-normalization.csv",
+      "git_blob_sha": "f88c7734c29e276ab41ce4fdfd08574d843937fa",
+      "size": 1870
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1933-39-0038-transport.json",
+      "git_blob_sha": "550271375237478ede71c297c8bff5d7da481724",
+      "size": 1756
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1933-39-0038.md",
+      "git_blob_sha": "9e98f40223bafca02a40977056734545a55d9be6",
+      "size": 2779
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1939-40-0039-accounting.csv",
+      "git_blob_sha": "b9fef2c2d440734edd1f45dea4407a109172b19d",
+      "size": 4526
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1939-40-0039-ledger.csv",
+      "git_blob_sha": "94f372c1306ffc86b82d499137908b402de9b8e0",
+      "size": 43666
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1939-40-0039-season-census.csv",
+      "git_blob_sha": "b4153d4acd8c3609084a5b8531a17d918b413639",
+      "size": 5735
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1939-40-0039-source-crosswalk.csv",
+      "git_blob_sha": "32d17072f3c101d7ec45f895864b252d5ca67f2a",
+      "size": 1017
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1939-40-0039-transport.json",
+      "git_blob_sha": "936c5c48ac7ac955cb302f1a04c9fa13347dfced",
+      "size": 1438
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1939-40-0039.md",
+      "git_blob_sha": "5fdff1d9f2ae9a82acf0c4e2ddd71be26348e86c",
+      "size": 2367
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1941-43-0036-accounting.csv",
+      "git_blob_sha": "1ef3ca31c2ce59100da08de34fbce43e58d1a4f5",
+      "size": 4478
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1941-43-0036-crosswalk.csv",
+      "git_blob_sha": "9f16acc2269fbd0f52d374b467e4e2dd7f5dc052",
+      "size": 562
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1941-43-0036-evidence.csv",
+      "git_blob_sha": "a5ed970fc9224456f47aa86cd03c0710b7cc2e97",
+      "size": 899
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1941-43-0036-ledger.csv",
+      "git_blob_sha": "7208ccdf16f4561c2bf971b76ee2dc0b073dc7ce",
+      "size": 38924
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1941-43-0036-season-census.csv",
+      "git_blob_sha": "536a858b3ca3afceb51c4b198e8a2501bca850ec",
+      "size": 5134
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1941-43-0036-source-census.csv",
+      "git_blob_sha": "611c012de0c56261a642e1a6b2864a999254f389",
+      "size": 950
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1941-43-0036-transport.json",
+      "git_blob_sha": "912cd2a619f1a5443dd0f67ece3bb88839294b4e",
+      "size": 1264
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1941-43-0036.md",
+      "git_blob_sha": "a114afee6ab8f049162b4b3863e8b919f062ea39",
+      "size": 2302
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1945-0034-accounting.csv",
+      "git_blob_sha": "d0797d5b3883a5d7982686eb32748b9154ac8876",
+      "size": 4477
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1945-0034-checkpoint-transport.json",
+      "git_blob_sha": "efeb5304d699232ba6da1a510d49c3659ac1a15a",
+      "size": 1098
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1945-0034-ledger.csv",
+      "git_blob_sha": "db20f08c74878aea53f8d5951febff202d444268",
+      "size": 34646
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1945-0034-season-census.csv",
+      "git_blob_sha": "a10d799c5038c3ab6796d70be64429fc6dd74d20",
+      "size": 4549
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1945-0034-sources.csv",
+      "git_blob_sha": "b9082f1943a1ce95778abe9f8da53f6984bca3a4",
+      "size": 1394
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1945-0034.md",
+      "git_blob_sha": "ec9093dde762e923452a2e48117fe45aa7b76805",
+      "size": 3412
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1945-49-0035-accounting.csv",
+      "git_blob_sha": "92b3459e6e45fa04570e9a7dc93f01d093051433",
+      "size": 4478
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1945-49-0035-evidence.csv",
+      "git_blob_sha": "5a3834d98721f0ca471377361c9b343a8d293609",
+      "size": 2857
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1945-49-0035-ledger.csv",
+      "git_blob_sha": "75a2c624eb6bf7ea9f84750fe48bd694136a84ce",
+      "size": 37440
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1945-49-0035-season-census.csv",
+      "git_blob_sha": "c946b0cdcafbc0cfb24728bafb70f3f31d57f49c",
+      "size": 4900
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1945-49-0035-transport.json",
+      "git_blob_sha": "bf046305ca7ee2d3c1d35dd0b0c69d48546daaa9",
+      "size": 1176
+    },
+    {
+      "path": "research/boise-state/stage1-coi-1945-49-0035.md",
+      "git_blob_sha": "9ab13e12f01af7c598b73379de3886948c33e6e7",
+      "size": 2527
+    },
+    {
+      "path": "research/boise-state/stage1-convergence-owner-packet-0041.md",
+      "git_blob_sha": "bba653bc084f1bcc26cc457479c12d4ee3b19dd6",
+      "size": 12023
+    },
+    {
+      "path": "research/boise-state/stage1-coverage-0028-audit-and-transport.json",
+      "git_blob_sha": "88b954f3a75782a6fbefa0ae484839310086d046",
+      "size": 1255
+    },
+    {
+      "path": "research/boise-state/stage1-coverage-0028-season-matrix.csv",
+      "git_blob_sha": "02bcaddf65f014b32ac7cbcd56abd89fe0506f79",
+      "size": 1808
+    },
+    {
+      "path": "research/boise-state/stage1-coverage-0028.md",
+      "git_blob_sha": "dbb72db30c925d20dae49dda3d7d8963f0a74698",
+      "size": 3583
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-frosh-0023-accounting.csv",
+      "git_blob_sha": "a88258027a0be9228bf093e3c77b013c0ed890ee",
+      "size": 4476
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-frosh-0023-checkpoint-transport.json",
+      "git_blob_sha": "fa2fb45b0463bb20ce1c95410c2aa8b373dbf7d9",
+      "size": 965
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-frosh-0023-evidence.csv",
+      "git_blob_sha": "fbc1a4177a0444209bd3b00ebd6b7797a0953765",
+      "size": 1760
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-frosh-0023-ledger.csv",
+      "git_blob_sha": "3ab32c86461c1a9e613ec4d1005609b58db12488",
+      "size": 29803
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-frosh-0023-season-census.csv",
+      "git_blob_sha": "b4aad503a058f80ce05b4eaf942b1d51f2998f59",
+      "size": 3424
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-frosh-0023-source-access.csv",
+      "git_blob_sha": "ea8a6a5f022889099773e054205df0f7c569d37a",
+      "size": 886
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-frosh-0023.md",
+      "git_blob_sha": "44e908fef8a5d076cc41374fc7ae3e06cb8f2df0",
+      "size": 3613
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-state-site-0040-ledger.csv",
+      "git_blob_sha": "73a52fb4997beadc06b41b12ba81a997f8d618da",
+      "size": 43798
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+      "git_blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f",
+      "size": 3772
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-state-site-0040-transport.json",
+      "git_blob_sha": "fbd4d3aed7f7e6a6c521c6d0e631947e2c4ee598",
+      "size": 1571
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-state-site-0040.md",
+      "git_blob_sha": "00bc5d6e4523695d86d91e20d609f27da3f0577a",
+      "size": 1895
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-varsity-0029-accounting.csv",
+      "git_blob_sha": "83dd94da3a45bf54ce183ac33d0f538100ffa793",
+      "size": 4476
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-varsity-0029-checkpoint-transport.json",
+      "git_blob_sha": "c472d2f2165959c9bd9e53d23fb65ce0f4e8bcdc",
+      "size": 1055
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-varsity-0029-evidence.csv",
+      "git_blob_sha": "769740dbee546182fc7314503bca4688d348bc9e",
+      "size": 1661
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-varsity-0029-ledger.csv",
+      "git_blob_sha": "68fce4544db0ae3ee034ba83b050863deb846426",
+      "size": 32998
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-varsity-0029-resolved-residuals.csv",
+      "git_blob_sha": "4fa9aa6cac7df13965b8d79cfc1284f88d8ea37f",
+      "size": 387
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-varsity-0029-season-census.csv",
+      "git_blob_sha": "ed05ca882cb295d72b91f9699ccb029f17f495a4",
+      "size": 4248
+    },
+    {
+      "path": "research/boise-state/stage1-idaho-varsity-0029.md",
+      "git_blob_sha": "fb64efaf60476b807e286631a89571f8b8bc356e",
+      "size": 3021
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1949-50-0033-accounting.csv",
+      "git_blob_sha": "a2ecb01bd56cca02e55d4bc6f87a0f71fb7303ab",
+      "size": 4476
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1949-50-0033-checkpoint-transport.json",
+      "git_blob_sha": "38098650d9600d456e2270e2f150e7035250531e",
+      "size": 1335
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1949-50-0033-ledger.csv",
+      "git_blob_sha": "c59c7db3c649c4a25f533dec8822920cfb52a126",
+      "size": 33956
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1949-50-0033-season-census.csv",
+      "git_blob_sha": "8eba10dbffc1209f882c0d5678cf2c3163b3e0c1",
+      "size": 4365
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1949-50-0033-source-census.csv",
+      "git_blob_sha": "4e52fde75bb7ec2b1bc2e22aa1c54e07068f3afc",
+      "size": 485
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1949-50-0033.md",
+      "git_blob_sha": "ded24ffb3677431420c58cde893a599a98b3502f",
+      "size": 2411
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1950-51-0018-accounting.csv",
+      "git_blob_sha": "864adb6fdffe6f0c207908d6d8df848f312bd341",
+      "size": 4476
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1950-51-0018-checkpoint-transport.json",
+      "git_blob_sha": "29301602aeb43176d859add30534acc40265e51a",
+      "size": 745
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1950-51-0018-evidence.csv",
+      "git_blob_sha": "ba5f2ae59b180bb02932c3e89e3afc8f05972977",
+      "size": 1411
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1950-51-0018-ledger.csv",
+      "git_blob_sha": "bb0df3e23a64f5a6d54337850e0292c631ea5006",
+      "size": 27565
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1950-51-0018-season-census.csv",
+      "git_blob_sha": "81216fb61a828b5135dbed7fe39b718c94cd9a8e",
+      "size": 2985
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1950-51-0018-source-access.csv",
+      "git_blob_sha": "bd10bcad0d9bb01013dce937a0194e19b06a3c67",
+      "size": 1384
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1950-51-0018.md",
+      "git_blob_sha": "e3f74daa0122baa2e4f679528ce14219184f1955",
+      "size": 2992
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1951-52-0019-accounting.csv",
+      "git_blob_sha": "605e2029329ca092e6ed88caac9dd6d6ac50a551",
+      "size": 4476
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1951-52-0019-candidates.csv",
+      "git_blob_sha": "7a61f776a4efea4d84730952bfe6a2c82de2e16c",
+      "size": 383
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1951-52-0019-checkpoint-transport.json",
+      "git_blob_sha": "8e0f04dbf7467b38fe5ee0d1626e77876e08c53e",
+      "size": 745
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1951-52-0019-evidence.csv",
+      "git_blob_sha": "0bf18637edbac06e57400b084f6aa43aa5cbeabd",
+      "size": 1117
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1951-52-0019-ledger.csv",
+      "git_blob_sha": "9a9f4f38ccc7c0dd4520b29046415b7d21a59df4",
+      "size": 28109
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1951-52-0019-season-census.csv",
+      "git_blob_sha": "d07c834e1c6a3e9a00221a9d679796464f7138f7",
+      "size": 3109
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1951-52-0019-source-access.csv",
+      "git_blob_sha": "cfc0f2a597a1258b8ef85aa7bba97542dc492947",
+      "size": 1533
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1951-52-0019.md",
+      "git_blob_sha": "6a73f7dac98bf05ce142d4e721ac3b2fa76c008b",
+      "size": 3471
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1953-54-0020-accounting.csv",
+      "git_blob_sha": "b0120f640c1efe16e4e68187b22d7265a0a5e362",
+      "size": 4476
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1953-54-0020-candidates.csv",
+      "git_blob_sha": "8c45038cc126e0b65cc7cb5fb7062642ec7cf4d4",
+      "size": 572
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1953-54-0020-checkpoint-transport.json",
+      "git_blob_sha": "a11e9872fd453cd1216c8cd1504e12f88da878fa",
+      "size": 844
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1953-54-0020-evidence.csv",
+      "git_blob_sha": "cc638a0a8307ba50e8a77ca1ca3e5a691cd1df28",
+      "size": 784
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1953-54-0020-ledger.csv",
+      "git_blob_sha": "df55b4c2369790c1f5abfef0ac7b25527234361e",
+      "size": 28388
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1953-54-0020-residual-summary.csv",
+      "git_blob_sha": "92953a9031b92929cbd79c469b744cd1fbeb854b",
+      "size": 337
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1953-54-0020-season-census.csv",
+      "git_blob_sha": "a61fd480dd6b227d9b71575be5193c80a8d1e6c9",
+      "size": 3260
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1953-54-0020-source-access.csv",
+      "git_blob_sha": "a37378e85979b7f7fef94308791e3c993efcf153",
+      "size": 1778
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1953-54-0020.md",
+      "git_blob_sha": "4d0219257fd64884f636d6103e203d8a13921eaf",
+      "size": 3402
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1956-57-0030-checkpoint-transport.json",
+      "git_blob_sha": "e603d0a04f010061af9fec6af526ebad8a5557c1",
+      "size": 2187
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1956-57-0030-residual-disposition.csv",
+      "git_blob_sha": "7bfe614778061933be54d0a902ff8e875a1db6bf",
+      "size": 478
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1956-57-0030-source-census.csv",
+      "git_blob_sha": "ab0895313953524e32f0680f7d5a4a0edc626a73",
+      "size": 1254
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1956-57-0030.md",
+      "git_blob_sha": "d75d5baeab234654553790be017079ea4cfdd3a7",
+      "size": 3039
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1957-59-0021-accounting.csv",
+      "git_blob_sha": "b0120f640c1efe16e4e68187b22d7265a0a5e362",
+      "size": 4476
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1957-59-0021-checkpoint-transport.json",
+      "git_blob_sha": "a04d43c50727041c057869265f45f28259760ff5",
+      "size": 984
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1957-59-0021-exclusions.csv",
+      "git_blob_sha": "dcc458a0899f9f7bb0943e705d39ae0af70f121d",
+      "size": 252
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1957-59-0021-ledger.csv",
+      "git_blob_sha": "df55b4c2369790c1f5abfef0ac7b25527234361e",
+      "size": 28388
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1957-59-0021-season-census.csv",
+      "git_blob_sha": "a61fd480dd6b227d9b71575be5193c80a8d1e6c9",
+      "size": 3260
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1957-59-0021-source-access.csv",
+      "git_blob_sha": "be806f34cb4aec5528801fa7f9fae0db781ab93f",
+      "size": 1715
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1957-59-0021-unaccepted-candidates.csv",
+      "git_blob_sha": "22bf2310f52467ffda6c015154224b8b87a425de",
+      "size": 749
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-1957-59-0021.md",
+      "git_blob_sha": "fdf8b1e54d080c754a1dde05a19af299104672ae",
+      "size": 3481
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-crusader-0017-accounting.csv",
+      "git_blob_sha": "314c1ab53ad4d3b83c5dbe2ad760d9a901f525e4",
+      "size": 4475
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-crusader-0017-candidates.csv",
+      "git_blob_sha": "f2deb0ff518d363f4c4c838d3a811b17716eeda5",
+      "size": 266
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-crusader-0017-checkpoint-transport.json",
+      "git_blob_sha": "a9ce00a6e903fe0c762b4a2af7b5b955de2ff842",
+      "size": 461
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-crusader-0017-evidence.csv",
+      "git_blob_sha": "9354a56780689f9f0ffbe0937b46265d0f601fe8",
+      "size": 659
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-crusader-0017-ledger.csv",
+      "git_blob_sha": "117712414ad2e9541707ad5fea3c4809b7f7d18b",
+      "size": 26459
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-crusader-0017-season-census.csv",
+      "git_blob_sha": "4cb5e3613c698caae5ab70adf9239674553ee886",
+      "size": 2822
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-crusader-0017-source-access.csv",
+      "git_blob_sha": "a782cf5c5f84a0b487825a0279bbb0c7af97d0b6",
+      "size": 1174
+    },
+    {
+      "path": "research/boise-state/stage1-nnc-crusader-0017.md",
+      "git_blob_sha": "413d8c14f4a06428fa552e302c53ffb9afa084ce",
+      "size": 3896
+    },
+    {
+      "path": "research/boise-state/stage1-roundup-access-0022-accounting.csv",
+      "git_blob_sha": "b0120f640c1efe16e4e68187b22d7265a0a5e362",
+      "size": 4476
+    },
+    {
+      "path": "research/boise-state/stage1-roundup-access-0022-census.csv",
+      "git_blob_sha": "c32a8ec7c4eb8e1aa00551445bb6daa53480dd0f",
+      "size": 1576
+    },
+    {
+      "path": "research/boise-state/stage1-roundup-access-0022-checkpoint-transport.json",
+      "git_blob_sha": "ad0c9fa59f13666e7893f4cf15eaca117e20e002",
+      "size": 883
+    },
+    {
+      "path": "research/boise-state/stage1-roundup-access-0022-ledger.csv",
+      "git_blob_sha": "df55b4c2369790c1f5abfef0ac7b25527234361e",
+      "size": 28388
+    },
+    {
+      "path": "research/boise-state/stage1-roundup-access-0022-season-census.csv",
+      "git_blob_sha": "a61fd480dd6b227d9b71575be5193c80a8d1e6c9",
+      "size": 3260
+    },
+    {
+      "path": "research/boise-state/stage1-roundup-access-0022.md",
+      "git_blob_sha": "e0283f00666eed89c61d9c6ba908668956befb21",
+      "size": 3281
+    }
+  ],
+  "residual_recovery": {
+    "original_35_retained_exact_in_0016": true,
+    "latest_reported_count": 40,
+    "known_resolved": [
+      {
+        "ids": [
+          "BOISE-S1-R020",
+          "BOISE-S1-R024",
+          "BOISE-S1-R021"
+        ],
+        "source": {
+          "path": "research/boise-state/stage1-idaho-varsity-0029-resolved-residuals.csv",
+          "git_blob_sha": "4fa9aa6cac7df13965b8d79cfc1284f88d8ea37f",
+          "size": 387
+        }
+      },
+      {
+        "ids": [
+          "BOISE-S1-R025"
+        ],
+        "source": {
+          "path": "research/boise-state/stage1-nnc-1956-57-0030-residual-disposition.csv",
+          "git_blob_sha": "7bfe614778061933be54d0a902ff8e875a1db6bf",
+          "size": 478
+        }
+      },
+      {
+        "ids": [
+          "BOISE-S1-R-COI1956"
+        ],
+        "source": {
+          "path": "research/boise-state/stage1-coi-0031-residual-disposition.csv",
+          "git_blob_sha": "db4faa810754ab2d6bc03aa7792e55cffb1d8990",
+          "size": 476
+        }
+      },
+      {
+        "ids": [
+          "BOISE-S1-0017-NNC-1950-SCHEDULE"
+        ],
+        "source": {
+          "path": "research/boise-state/stage1-nnc-1949-50-0033.md",
+          "git_blob_sha": "ded24ffb3677431420c58cde893a599a98b3502f",
+          "size": 2411
+        }
+      },
+      {
+        "ids": [
+          "BOISE-S1-0016-COI-JAN22-1945"
+        ],
+        "source": {
+          "path": "research/boise-state/stage1-coi-1945-0034.md",
+          "git_blob_sha": "ec9093dde762e923452a2e48117fe45aa7b76805",
+          "size": 3412
+        }
+      }
+    ],
+    "partial_resolution": [
+      {
+        "ids": [
+          "BOISE-S1-R007",
+          "BOISE-S1-R013"
+        ],
+        "source": {
+          "path": "research/boise-state/stage1-coi-1933-39-0038.md",
+          "git_blob_sha": "9e98f40223bafca02a40977056734545a55d9be6",
+          "size": 2779
+        },
+        "meaning": "1938-39 active documented, both unlisted annual totals unknown; 1937-38 accepted game preserved."
+      }
+    ],
+    "known_post_0016_residual_families": [
+      {
+        "source": {
+          "path": "research/boise-state/stage1-nnc-crusader-0017-candidates.csv",
+          "git_blob_sha": "f2deb0ff518d363f4c4c838d3a811b17716eeda5",
+          "size": 266
+        },
+        "resolved_by": {
+          "path": "research/boise-state/stage1-nnc-1949-50-0033.md",
+          "git_blob_sha": "ded24ffb3677431420c58cde893a599a98b3502f",
+          "size": 2411
+        }
+      },
+      {
+        "source": {
+          "path": "research/boise-state/stage1-nnc-1951-52-0019-candidates.csv",
+          "git_blob_sha": "7a61f776a4efea4d84730952bfe6a2c82de2e16c",
+          "size": 383
+        }
+      },
+      {
+        "source": {
+          "path": "research/boise-state/stage1-nnc-1953-54-0020-candidates.csv",
+          "git_blob_sha": "8c45038cc126e0b65cc7cb5fb7062642ec7cf4d4",
+          "size": 572
+        }
+      },
+      {
+        "source": {
+          "path": "research/boise-state/stage1-nnc-1957-59-0021-unaccepted-candidates.csv",
+          "git_blob_sha": "22bf2310f52467ffda6c015154224b8b87a425de",
+          "size": 749
+        }
+      },
+      {
+        "source": {
+          "path": "research/boise-state/stage1-argonaut-1955-57-0024-candidates.csv",
+          "git_blob_sha": "9d39722e18fe3a151d459a065d4cc32f2e8321eb",
+          "size": 226
+        }
+      },
+      {
+        "source": {
+          "path": "research/boise-state/stage1-coi-1941-43-0036-crosswalk.csv",
+          "git_blob_sha": "9f16acc2269fbd0f52d374b467e4e2dd7f5dc052",
+          "size": 562
+        }
+      },
+      {
+        "source": {
+          "path": "research/boise-state/stage1-coi-1939-40-0039-source-crosswalk.csv",
+          "git_blob_sha": "32d17072f3c101d7ec45f895864b252d5ca67f2a",
+          "size": 1017
+        }
+      }
+    ],
+    "unrecoverable": "Original 0040 40-row residual table including exact IDs/classes/status/wording of all five net additions and intervening modifications is not reproduced byte-for-byte. Retain all 35 base residuals and later candidate/access records, preserve unresolved post-0016 families, and explicitly mark exact residual completeness unverified. Do not synthesize five slots or infer closure from arithmetic."
+  },
+  "eligibility": "Transport recovery supports 254 accepted game identities and season-level accounting. Not yet eligible under existing exact-parent audited terminal pathways: no Boise protected-main owner authority; true inclusion/identity/inception blockers and incomplete exact residual/exhaustion provenance. New recovery parent must be manifested and evaluated on surviving evidence without claiming original equivalence. No policy maintenance, no Stage 2."
+}
