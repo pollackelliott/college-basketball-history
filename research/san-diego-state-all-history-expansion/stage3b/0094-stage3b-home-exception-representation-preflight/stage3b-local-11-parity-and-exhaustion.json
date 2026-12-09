@@ -1,0 +1,194 @@
+{
+  "kind": "SDSU_STAGE3B_0084_AAU_YMCA_EXACT_FAMILY_PROOF_V1",
+  "status": "POSTSEASON_LOCAL_11_RESEARCHED_TERMINAL",
+  "parent_head": "9b783da98768170331de149ded75fbba8b5a31f4",
+  "immutable_research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "site_method": "Game-specific H/A/N from SDSU official seasonal W/L totals minus accepted Stage 3A regular-game H/A/N: only 1925-26, 1926-27, 1927-28 uniquely establish 8 HOME. The four-year source contains 1924-25 forfeits and UNKNOWN regular season rows, so three AAU games remain UNKNOWN. Independent city/state from accepted pre-1933 source-school HOME geography on 8 only.",
+  "season_parity": {
+    "1924-25": {
+      "home": [
+        16,
+        4
+      ],
+      "away": [
+        1,
+        3
+      ],
+      "regular_home": [
+        0,
+        0
+      ],
+      "regular_away": [
+        1,
+        3
+      ],
+      "regular_unknown": [
+        10,
+        4
+      ],
+      "tournament": [
+        3,
+        0
+      ],
+      "excluded_forfeits": 3,
+      "home_proven": false
+    },
+    "1925-26": {
+      "home": [
+        11,
+        3
+      ],
+      "away": [
+        4,
+        1
+      ],
+      "regular_home": [
+        11,
+        2
+      ],
+      "regular_away": [
+        4,
+        1
+      ],
+      "regular_unknown": [
+        0,
+        0
+      ],
+      "tournament": [
+        0,
+        1
+      ],
+      "excluded_forfeits": 0,
+      "home_proven": true
+    },
+    "1926-27": {
+      "home": [
+        9,
+        0
+      ],
+      "away": [
+        0,
+        6
+      ],
+      "regular_home": [
+        6,
+        0
+      ],
+      "regular_away": [
+        0,
+        6
+      ],
+      "regular_unknown": [
+        0,
+        0
+      ],
+      "tournament": [
+        3,
+        0
+      ],
+      "excluded_forfeits": 0,
+      "home_proven": true
+    },
+    "1927-28": {
+      "home": [
+        7,
+        4
+      ],
+      "away": [
+        3,
+        4
+      ],
+      "regular_home": [
+        4,
+        3
+      ],
+      "regular_away": [
+        3,
+        4
+      ],
+      "regular_unknown": [
+        0,
+        0
+      ],
+      "tournament": [
+        3,
+        1
+      ],
+      "excluded_forfeits": 0,
+      "home_proven": true
+    }
+  },
+  "exact_game_ids": [
+    "SDSU-EXP-S1-1924-25-0019",
+    "SDSU-EXP-S1-1924-25-0020",
+    "SDSU-EXP-S1-1924-25-0021",
+    "SDSU-EXP-S1-1925-26-0019",
+    "SDSU-EXP-S1-1926-27-0013",
+    "SDSU-EXP-S1-1926-27-0014",
+    "SDSU-EXP-S1-1926-27-0015",
+    "SDSU-EXP-S1-1927-28-0015",
+    "SDSU-EXP-S1-1927-28-0016",
+    "SDSU-EXP-S1-1927-28-0017",
+    "SDSU-EXP-S1-1927-28-0018"
+  ],
+  "supported_home_ids": [
+    "SDSU-EXP-S1-1925-26-0019",
+    "SDSU-EXP-S1-1926-27-0013",
+    "SDSU-EXP-S1-1926-27-0014",
+    "SDSU-EXP-S1-1926-27-0015",
+    "SDSU-EXP-S1-1927-28-0015",
+    "SDSU-EXP-S1-1927-28-0016",
+    "SDSU-EXP-S1-1927-28-0017",
+    "SDSU-EXP-S1-1927-28-0018"
+  ],
+  "han_unresolved_ids": [
+    "SDSU-EXP-S1-1924-25-0019",
+    "SDSU-EXP-S1-1924-25-0020",
+    "SDSU-EXP-S1-1924-25-0021"
+  ],
+  "venue_result": "All 11 exact-building identities remain researched unresolved; no current row can be assigned Army-Navy YMCA, downtown YMCA, school gym, or later campus Dual Gym merely by event title or later facility chronology.",
+  "research_paths_exhausted": [
+    {
+      "source": "SDSU official 2011-12 institutional media guide history",
+      "url": "https://storage.googleapis.com/sdsu-prod/2024/06/21/RfxN0dcB6PasxknHsUY5I3XTV3K2C8WUTJ2BGeRQ.pdf",
+      "scope": "exact game scores, season home/away totals, tournament heading; no physical building for these 11"
+    },
+    {
+      "source": "SDSU 2008-09 institutional historical guide plus all-time site legend",
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+      "scope": "original exact game tokens and all-time venue annotations, no supported physical tournament venue"
+    },
+    {
+      "source": "Accepted SDSU Stage3A2 pre1933 chronology at parent 0083",
+      "path": "stage3a2-facility-chronology.json",
+      "scope": "physical-site archaeological class completed; 88 early HOME game venue blanks have terminal documented research, San Diego CA HOME locality accepted; distinct 1926 Army-Navy YMCA game not propagated"
+    },
+    {
+      "source": "San Diego History Center 1982 local high school basketball oral history",
+      "url": "https://sandiegohistory.org/journal/1982/april/oral/",
+      "scope": "historical variety of off-campus gym sites, no 1925-28 dated tournament gym"
+    },
+    {
+      "source": "Local downtown YMCA physical buildings chronicle",
+      "url": "https://www.sohosandiego.org/enews/0324marstonpart11.htm",
+      "scope": "1913 downtown YMCA and distinct Army Navy Y; names do not prove any exact game venue"
+    },
+    {
+      "source": "bounded targeted contemporary archival discovery",
+      "queries": [
+        "1925 San Diego County AAU Tournament Bostonians Marines USS Omaha gym",
+        "1927 San Diego AAU Tournament Grossmont alumni YMCA Navy basketball gym",
+        "1928 San Diego YMCA tournament DeMolay Submarines Pacific gym"
+      ],
+      "result": "No game/event-matched contemporary exact gym source recovered; no repeat arbitrary web fanout"
+    },
+    {
+      "source": "Accepted project same-game reciprocal evidence",
+      "result": "No independently published exact-game reciprocal venue or H/A/N source for these historical NON_D1 participants"
+    }
+  ],
+  "excluded_rows": "1928-29 0015 and 0016 are REGULAR_SEASON despite YMCA event context, not researched, reclassified, or edited.",
+  "unresolved_caution": "Postseason exact building remains stricter than historical regular-season neutral. Exhaustion is documented; no venue claim is made. Reopen only new authoritative edition-specific evidence or contradiction.",
+  "all_other_game_ids_preserved": true
+}

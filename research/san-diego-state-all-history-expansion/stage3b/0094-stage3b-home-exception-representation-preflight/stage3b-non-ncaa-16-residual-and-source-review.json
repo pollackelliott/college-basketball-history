@@ -1,0 +1,177 @@
+{
+  "kind": "SDSU_STAGE3B_0083_NAIA_NATIONAL_RESEARCH_PROVENANCE_AND_RESIDUAL_V1",
+  "school_key": "san-diego-state",
+  "status": "STAGE_3B_IN_PROGRESS",
+  "parent_head": "252d17d304c083eb0784ca9058d81962aba347e0",
+  "main": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "immutable_research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "completed_family": "NAIA_NATIONAL_TOURNAMENT",
+  "accepted_national_games": 19,
+  "exact_accepted_game_ids": [
+    "SDSU-EXP-S1-1938-39-0027",
+    "SDSU-EXP-S1-1938-39-0028",
+    "SDSU-EXP-S1-1938-39-0029",
+    "SDSU-EXP-S1-1938-39-0030",
+    "SDSU-EXP-S1-1938-39-0031",
+    "SDSU-EXP-S1-1939-40-0024",
+    "SDSU-EXP-S1-1939-40-0025",
+    "SDSU-EXP-S1-1939-40-0026",
+    "SDSU-EXP-S1-1939-40-0027",
+    "SDSU-EXP-S1-1939-40-0028",
+    "SDSU-EXP-S1-1940-41-0027",
+    "SDSU-EXP-S1-1940-41-0028",
+    "SDSU-EXP-S1-1940-41-0029",
+    "SDSU-EXP-S1-1940-41-0030",
+    "SDSU-EXP-S1-1940-41-0031",
+    "SDSU-EXP-S1-1941-42-0021",
+    "SDSU-EXP-S1-1941-42-0022",
+    "SDSU-EXP-S1-1955-56-0028",
+    "SDSU-EXP-S1-1955-56-0029"
+  ],
+  "site": "Municipal Auditorium, Kansas City, MO",
+  "existing_registry_venue_id": "VEN-000143",
+  "sources": {
+    "original_sdsu": "stage3b-working-ledger.csv literal source rows and event headings",
+    "organizer_naia_1987_program": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/salemiu.sidearmsports.com/documents/2024/6/20/1987_NAIA_Basketball_Media_Guide.pdf",
+    "naia_history": "https://www.naia.org/about/",
+    "host_institution_facility_history": "https://jbuathletics.com/facilities/municipal-auditorium/3",
+    "city_san_diego_1939_archival": "https://www.sandiego.gov/digitalarchives/new-discoveries/supported-the-aztecs-as-always",
+    "discrepant_1942_kansas_history": "https://www.kansashistory.gov/p/some-notes-on-college-basketball-in-kansas/12902",
+    "kansas_city_old_convention_hall_archives": "https://collections.shsmo.org/manuscripts/kansas-city/k0269"
+  },
+  "qualification": "1939 1942 historical account uses 'Convention hall' but archive confirms former Convention Hall removed 1936-37. Exact Municipal Auditorium site supported by official NAIA and specific 1939 City SDSU archival linkage; do not treat demolished physical hall as synonym or assign VEN-000050.",
+  "han_basis": "Neutral: centralized national-association staged basketball bracket in distinct civic arena, matched to SDSU source tournament headings and NAIA/host history. Not inferred from distance, Kansas City geography, or opponent domicile alone.",
+  "preservation": {
+    "game_universe": 1086,
+    "regular_season_unchanged": 1043,
+    "prior_ncaa_exact_games_unchanged": 8,
+    "other_game_rows_unchanged": 1067,
+    "game_type_and_round_labels_not_changed": true,
+    "accepted_source_dates_scores_literal_tokens_not_changed": true,
+    "shared_references_not_mutated": true
+  },
+  "remaining_non_ncaa_count": 16,
+  "remaining_by_family": {
+    "LOCAL_AAU_TOURNAMENT": 7,
+    "LOCAL_YMCA_TOURNAMENT": 4,
+    "NAIA_OTHER_TOURNAMENT_SITE_TO_VERIFY": 1,
+    "NAIA_DISTRICT_TOURNAMENT": 3,
+    "CCAA_PLAYOFF_GENERIC_POSTSEASON": 1
+  },
+  "remaining_queue": [
+    {
+      "id": "SDSU-EXP-S1-1924-25-0019",
+      "season": "1924-25",
+      "family": "LOCAL_AAU_TOURNAMENT",
+      "event_context": "SAN DIEGO COUNTY AAU TOURNAMENT",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1924-25-0020",
+      "season": "1924-25",
+      "family": "LOCAL_AAU_TOURNAMENT",
+      "event_context": "SAN DIEGO COUNTY AAU TOURNAMENT",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1924-25-0021",
+      "season": "1924-25",
+      "family": "LOCAL_AAU_TOURNAMENT",
+      "event_context": "SAN DIEGO COUNTY AAU TOURNAMENT",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1925-26-0019",
+      "season": "1925-26",
+      "family": "LOCAL_AAU_TOURNAMENT",
+      "event_context": "SAN DIEGO AAU TOURNAMENT",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1926-27-0013",
+      "season": "1926-27",
+      "family": "LOCAL_AAU_TOURNAMENT",
+      "event_context": "SAN DIEGO AAU TOURNAMENT",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1926-27-0014",
+      "season": "1926-27",
+      "family": "LOCAL_AAU_TOURNAMENT",
+      "event_context": "SAN DIEGO AAU TOURNAMENT",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1926-27-0015",
+      "season": "1926-27",
+      "family": "LOCAL_AAU_TOURNAMENT",
+      "event_context": "SAN DIEGO AAU TOURNAMENT",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1927-28-0015",
+      "season": "1927-28",
+      "family": "LOCAL_YMCA_TOURNAMENT",
+      "event_context": "SAN DIEGO YMCA TOURNAMENT",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1927-28-0016",
+      "season": "1927-28",
+      "family": "LOCAL_YMCA_TOURNAMENT",
+      "event_context": "SAN DIEGO YMCA TOURNAMENT",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1927-28-0017",
+      "season": "1927-28",
+      "family": "LOCAL_YMCA_TOURNAMENT",
+      "event_context": "SAN DIEGO YMCA TOURNAMENT",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1927-28-0018",
+      "season": "1927-28",
+      "family": "LOCAL_YMCA_TOURNAMENT",
+      "event_context": "SAN DIEGO YMCA TOURNAMENT",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1953-54-0024",
+      "season": "1953-54",
+      "family": "NAIA_OTHER_TOURNAMENT_SITE_TO_VERIFY",
+      "event_context": "NAIA TOURNAMENT (Pasadena, Calif.)",
+      "source_token": "at"
+    },
+    {
+      "id": "SDSU-EXP-S1-1955-56-0025",
+      "season": "1955-56",
+      "family": "NAIA_DISTRICT_TOURNAMENT",
+      "event_context": "NAIA DISTRICT (Aztec Gym/San Diego, Calif.)",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1955-56-0026",
+      "season": "1955-56",
+      "family": "NAIA_DISTRICT_TOURNAMENT",
+      "event_context": "NAIA DISTRICT (Aztec Gym/San Diego, Calif.)",
+      "source_token": ""
+    },
+    {
+      "id": "SDSU-EXP-S1-1955-56-0027",
+      "season": "1955-56",
+      "family": "NAIA_DISTRICT_TOURNAMENT",
+      "event_context": "NAIA DISTRICT (Aztec Gym/San Diego, Calif.)",
+      "source_token": "at"
+    },
+    {
+      "id": "SDSU-EXP-S1-1957-58-0025",
+      "season": "1957-58",
+      "family": "CCAA_PLAYOFF_GENERIC_POSTSEASON",
+      "event_context": "CCAA PLAYOFF (Los Angeles, Calif.)",
+      "source_token": "vs."
+    }
+  ],
+  "next_bounded_research": "One coherent remaining family, not NAIA national and not NCAA",
+  "no_acceptance_in_other_families": true
+}
