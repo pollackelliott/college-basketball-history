@@ -254,6 +254,43 @@ class ContinuationMainAdvanceTests(unittest.TestCase):
         queue.assert_not_called()
 
 
+class DisplayChainValidationTests(unittest.TestCase):
+    def test_spec_is_single_batch_and_bound_to_parent(self):
+        spec = {"kind": continuation.DISPLAY_CENSUS_CONTINUATION_KIND,
+                "initial_census_request_id": "school-census",
+                "display_request_id": "school-display",
+                "recensus_request_id": "school-recensus"}
+        validate_stage2_phase_continuation(OP_STAGE2_CENSUS, "school-census", spec)
+        validate_stage2_phase_continuation(continuation.OP_STAGE2_OPPONENT_DISPLAY_NORMALIZE,
+                                           "school-display", spec)
+        for operation, rid, value in (
+            (OP_PHASE0, "school-census", spec),
+            (OP_STAGE2_CENSUS, "school-recensus", spec),
+            (OP_STAGE2_CENSUS, "school-census", dict(spec, recensus_request_id="school-display")),
+            (OP_STAGE2_CENSUS, "school-census", dict(spec, recommendation_map={})),
+            (OP_STAGE2_CENSUS, "school-census", dict(spec, display_request_id=None)),
+        ):
+            with self.subTest(operation=operation, rid=rid, value=value):
+                with self.assertRaises(RemoteImplementationError):
+                    validate_stage2_phase_continuation(operation, rid, value)
+
+    def test_ready_census_does_not_schedule_display(self):
+        with patch.object(continuation, "_queue_request") as queue:
+            self.assertEqual(continuation.queue_display_after_census(
+                parent={}, spec={}, live_main="", control_head="", state={},
+                state_bytes=b"", last={"stage2_status": "CAPABILITY_CENSUS_READY"}), 0)
+            queue.assert_not_called()
+
+    def test_duplicate_repair_is_not_replayed(self):
+        spec = {"display_request_id": "school-display"}
+        with patch.object(continuation, "_already_queued", return_value=True), \
+             patch.object(continuation, "_queue_request") as queue:
+            self.assertEqual(continuation.queue_display_after_census(
+                parent={}, spec=spec, live_main="", control_head="", state={},
+                state_bytes=b"", last={"stage2_status": "BLOCKED"}), 0)
+            queue.assert_not_called()
+
+
 class OrdinaryStage1StartupContinuationTests(unittest.TestCase):
     def setUp(self):
         self.main = "a" * 40

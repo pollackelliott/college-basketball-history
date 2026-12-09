@@ -782,6 +782,29 @@ Fresh verification independently reauthenticates the original census request, re
 
 This operation authorizes no recommendation map, proposal rehearsal, `OWNER_GATE_1_READY`, Gate 1, sealed apply, Preview, release, or arbitrary Stage 2 repair.
 
+### Explicit ordinary census/display/recensus continuation
+
+An ordinary initial `STAGE2_CENSUS` may opt in with
+`phase_continuation.kind=STAGE2_CENSUS_DISPLAY_RECENSUS_V1`,
+`initial_census_request_id` (the census itself), and distinct
+`display_request_id` and `recensus_request_id`. This binds one separately
+authorized ordinary repair batch; it does not grant mutation authority to
+the census. After independent census verification, the helper may queue
+the existing guarded display normalization request only for a direct
+ordinary Phase 0 census with nonempty exclusively display-conflict blockers,
+zero warnings and zero decisions. It authenticates the current state,
+exact archived parent, census manifest/status and verification, unchanged
+main/target and the permanent census/Freeze authenticator. Other blockers,
+corrections, expansion, current-D1, registered-key and refresh successors
+remain outside this automatic route.
+
+After the existing independent repair verification, an exact archived
+initial census and verified successor authorize one ordinary read-only
+census child against the new target. No continuation spec is carried into
+that final census. Neither repeated repair nor recommendation-map creation,
+Gate 1 or publication is authorized. Legacy requests are unchanged.
+The startup chain does not yet carry this optional spec automatically.
+
 ### Stage 2 proposal rehearsal request
 
 `STAGE2_PROPOSAL_REHEARSAL` is read-only with respect to tracked basketball state. It exists only to authenticate one exact blocker-free Stage 2 authority record and one exact recommendation-map payload, then invoke the unchanged permanent coordinator through its existing `--map` path.

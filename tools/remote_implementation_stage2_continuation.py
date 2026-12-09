@@ -24,6 +24,8 @@ from remote_implementation_control import (
     TX_IDLE,
     PHASE0_CENSUS_CONTINUATION_KIND,
     OP_STAGE2_CENSUS,
+    OP_STAGE2_OPPONENT_DISPLAY_NORMALIZE,
+    DISPLAY_CENSUS_CONTINUATION_KIND,
     OP_STAGE2_CURRENT_MAIN_REFRESH,
     OP_STAGE2_GATE1_FILL,
     OP_STAGE2_PRESEAL_REHEARSAL,
@@ -1002,6 +1004,216 @@ def queue_after_refresh(
     return 0
 
 
+def _display_chain_ready(parent, state, last, live_main, control_head):
+    """Authenticate the current scheduling boundary without extending authority."""
+    if (state.get("lifecycle_state") != LIFECYCLE_IDLE
+            or state.get("transaction_state") != TX_COMPLETE
+            or state.get("recovery_required") is not False
+            or last.get("fresh_runner_verification") != "PASS"
+            or last.get("request_id") != parent["request_id"]
+            or last.get("operation") != parent["operation"]
+            or last.get("school_key") != parent["school_key"]
+            or last.get("protected_main_sha") != live_main
+            or parent.get("expected_protected_main_sha") != live_main
+            or last.get("target_branch") != parent.get("target_branch")
+            or parent.get("target_branch") != f"data/{parent['school_key']}-onboarding"
+            or not request_used(state, parent["request_id"])):
+        raise Stop("DISPLAY_CHAIN_AUTHORITY_CHANGED")
+    if git_show_json(control_head, REQUEST_PATH.as_posix()) != parent:
+        raise Stop("DISPLAY_CHAIN_PENDING_REQUEST_CHANGED")
+    if remote_head(Path.cwd(), parent["target_branch"]) != last.get("target_sha"):
+        raise Stop("DISPLAY_CHAIN_TARGET_CHANGED")
+
+
+def _display_chain_verification(parent, last, control_head, filename, fields):
+    path = (f".remote-implementation/verifications/{parent['school_key']}/"
+            f"{parent['request_id']}/{filename}")
+    verification = git_show_json(control_head, path)
+    expected = {
+        "request_id": parent["request_id"], "school_key": parent["school_key"],
+        "protected_main_sha": last["protected_main_sha"],
+        "target_branch": parent["target_branch"], "target_sha": last["target_sha"],
+        "integration_freeze_sha256": parent["integration_freeze_sha256"],
+        "semantic_snapshot_sha256": parent["semantic_snapshot_sha256"],
+        "tracked_stage2_mutation": "NONE", **fields,
+    }
+    for key, value in expected.items():
+        if verification.get(key) != value:
+            raise Stop("DISPLAY_CHAIN_VERIFICATION_MISMATCH:" + key)
+    return verification
+
+
+def queue_display_after_census(*, parent, spec, live_main, control_head,
+                               state, state_bytes, last):
+    # Keep this first unit ordinary, direct Phase 0, display-only, zero warnings.
+    # Corrections, expansion legacy warning exceptions and registered-key cases
+    # stay on their established explicit paths.
+    if last.get("stage2_status") != "BLOCKED":
+        print("DISPLAY CHAIN: no blocked census requiring normalization")
+        return 0
+    if _already_queued(control_head, state, spec["display_request_id"]):
+        return 0
+    if request_used(state, spec["recensus_request_id"]):
+        raise Stop("DISPLAY_CHAIN_RECENSUS_ID_USED")
+    _display_chain_ready(parent, state, last, live_main, control_head)
+    if (parent.get("target_sha") != last.get("target_sha")
+            or last.get("remote_stage2_census_equivalence") != "PASS"):
+        raise Stop("DISPLAY_CHAIN_CENSUS_NOT_VERIFIED")
+    if any(parent.get(k) is not None for k in (
+        "correction_integration_freeze", "stage2_opponent_display_successor",
+        "stage2_current_main_refresh_successor",
+        "stage2_current_program_key_rebase_successor", "historical_game_type_challenge",
+    )):
+        print("DISPLAY CHAIN: outside initial ordinary census scope")
+        return 0
+    ref = {"path": last["checkpoint_manifest_path"],
+           "sha256": last["checkpoint_manifest_sha256"]}
+    directory = f".remote-implementation/checkpoints/{parent['school_key']}/{parent['request_id']}"
+    if ref["path"] != directory + "/checkpoint-manifest.json":
+        raise Stop("DISPLAY_CHAIN_CENSUS_PATH_MISMATCH")
+    manifest = json.loads(_verify_payload_ref(control_head, ref, "DISPLAY_CHAIN_CENSUS"))
+    for key, value in {
+        "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+        "request_id": parent["request_id"], "school_key": parent["school_key"],
+        "protected_main_sha": live_main, "target_branch": parent["target_branch"],
+        "target_sha": parent["target_sha"], "stage2_status": "BLOCKED",
+        "integration_freeze_sha256": parent["integration_freeze_sha256"],
+        "semantic_snapshot_sha256": parent["semantic_snapshot_sha256"],
+        "decision_universe_sha256": last["decision_universe_sha256"],
+        "capability_census_sha256": last["capability_census_sha256"],
+    }.items():
+        if manifest.get(key) != value:
+            raise Stop("DISPLAY_CHAIN_CENSUS_MISMATCH:" + key)
+    phase0 = parent.get("phase0_successor") or {}
+    if (manifest.get("phase0_successor_path") != phase0.get("path")
+            or manifest.get("phase0_successor_sha256") != phase0.get("sha256")):
+        raise Stop("DISPLAY_CHAIN_PHASE0_BINDING_MISMATCH")
+    preflight = manifest.get("preflight") or {}
+    if (manifest.get("capability_census_status") != "PREFLIGHT_BLOCKED"
+            or manifest.get("target_authority_kind") != "PHASE0_SUCCESSOR"
+            or preflight.get("warning_count") != 0
+            or preflight.get("decision_count") != 0
+            or not isinstance(preflight.get("blocker_count"), int)
+            or preflight["blocker_count"] <= 0):
+        print("DISPLAY CHAIN: census has noneligible preflight population")
+        return 0
+    _display_chain_verification(parent, last, control_head,
+        "stage2-census-verification.json", {
+            "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+            "remote_stage2_census_equivalence": "PASS",
+            "stage2_status": "BLOCKED", "capability_census_status": "PREFLIGHT_BLOCKED",
+            "decision_universe_sha256": last["decision_universe_sha256"],
+            "target_tree_sha": manifest["target_tree_sha"],
+        })
+    from remote_implementation_stage2_opponent_display import (
+        DISPLAY_BLOCKER_RE, EXPANSION_FREEZE_KIND, verify_census_and_freeze_authority,
+    )
+    status = json.loads(_verify_payload_ref(control_head, {
+        "path": directory + "/implementation-stage2-status.json",
+        "sha256": manifest["artifact_sha256"]["implementation-stage2-status.json"],
+    }, "DISPLAY_CHAIN_STATUS"))
+    blockers = status.get("blockers")
+    if (not isinstance(blockers, list) or len(blockers) != preflight["blocker_count"]):
+        raise Stop("DISPLAY_CHAIN_BLOCKER_COUNT_MISMATCH")
+    if not all(isinstance(b, str) and DISPLAY_BLOCKER_RE.match(b) for b in blockers):
+        print("DISPLAY CHAIN: other blocker; no automatic repair")
+        return 0
+    authority = _base_authority()
+    authority["stage2_opponent_display_normalize"] = True
+    request = _request_base(parent=parent, operation=OP_STAGE2_OPPONENT_DISPLAY_NORMALIZE,
+        request_id=spec["display_request_id"], control_head=control_head,
+        state_bytes=state_bytes, live_main=live_main, authority=authority)
+    request.update({
+        "target_branch": parent["target_branch"], "target_sha": parent["target_sha"],
+        "stage2_census_checkpoint": ref,
+        "integration_freeze_sha256": parent["integration_freeze_sha256"],
+        "semantic_snapshot_sha256": parent["semantic_snapshot_sha256"],
+        "phase_continuation": spec,
+    })
+    validate_request(request)
+    proof = verify_census_and_freeze_authority(request, control_head, source_repo=Path.cwd())
+    if (proof["current_d1_blocker_keys"] or proof["accepted_legacy_warnings"]
+            or json.loads(proof["freeze_bytes"]).get("kind") == EXPANSION_FREEZE_KIND):
+        print("DISPLAY CHAIN: nonordinary display authority")
+        return 0
+    _queue_request(request, expected_control_head=control_head, state=state)
+    return 0
+
+
+def queue_after_display(*, live_main, control_head, state, state_bytes, last):
+    parent, raw = _load_archived_request(control_head, last["request_id"])
+    spec = _continuation_from_parent(parent)
+    if spec is None:
+        return 0
+    if spec["kind"] != DISPLAY_CENSUS_CONTINUATION_KIND:
+        raise Stop("DISPLAY_CHAIN_WRONG_SPEC")
+    if _already_queued(control_head, state, spec["recensus_request_id"]):
+        return 0
+    _display_chain_ready(parent, state, last, live_main, control_head)
+    if (last.get("remote_stage2_opponent_display_equivalence") != "PASS"
+            or last.get("recovery_classification") is not None
+            or last.get("recovery_request_id") is not None):
+        raise Stop("DISPLAY_CHAIN_REPAIR_NOT_VERIFIED")
+    initial, _ = _load_archived_request(control_head, spec["initial_census_request_id"])
+    if (_continuation_from_parent(initial) != spec
+            or initial["operation"] != OP_STAGE2_CENSUS
+            or initial["school_key"] != parent["school_key"]
+            or initial["target_branch"] != parent["target_branch"]
+            or initial["target_sha"] != parent["target_sha"]
+            or initial["expected_protected_main_sha"] != live_main
+            or initial["integration_freeze_sha256"] != parent["integration_freeze_sha256"]
+            or initial["semantic_snapshot_sha256"] != parent["semantic_snapshot_sha256"]
+            or not request_used(state, initial["request_id"])):
+        raise Stop("DISPLAY_CHAIN_INITIAL_AUTHORITY_MISMATCH")
+    ref = {"path": last["successor_manifest_path"], "sha256": last["successor_manifest_sha256"]}
+    expected_path = (f".remote-implementation/successors/{parent['school_key']}/"
+                     f"{parent['request_id']}/successor-manifest.json")
+    if ref["path"] != expected_path:
+        raise Stop("DISPLAY_CHAIN_SUCCESSOR_PATH_MISMATCH")
+    successor = json.loads(_verify_payload_ref(control_head, ref, "DISPLAY_CHAIN_SUCCESSOR"))
+    for key, value in {
+        "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+        "operation": OP_STAGE2_OPPONENT_DISPLAY_NORMALIZE,
+        "request_id": parent["request_id"], "school_key": parent["school_key"],
+        "request_sha256": sha256_bytes(raw), "protected_main_sha": live_main,
+        "target_branch": parent["target_branch"], "actual_published_target_sha": last["target_sha"],
+        "prepared_commit_sha": last["target_sha"], "prepared_parent_sha": parent["target_sha"],
+        "expected_target_predecessor_sha": parent["target_sha"],
+        "integration_freeze_sha256": parent["integration_freeze_sha256"],
+        "semantic_snapshot_sha256": parent["semantic_snapshot_sha256"],
+        "stage2_census_checkpoint_path": parent["stage2_census_checkpoint"]["path"],
+        "stage2_census_checkpoint_sha256": parent["stage2_census_checkpoint"]["sha256"],
+        "repository_validation": "PASS", "publication_cas": "EXISTING_REF_CAS_PASS",
+        "final_transaction_state": "COMPLETE", "recovery_classification": None,
+    }.items():
+        if successor.get(key) != value:
+            raise Stop("DISPLAY_CHAIN_SUCCESSOR_MISMATCH:" + key)
+    _display_chain_verification(parent, last, control_head,
+        "stage2-opponent-display-verification.json", {
+            "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_VERIFICATION",
+            "remote_stage2_opponent_display_equivalence": "PASS", "semantic_drift": "PASS",
+            "target_predecessor_sha": parent["target_sha"],
+            "target_tree_sha": successor["prepared_tree_sha"],
+            "field_level_proof_sha256": successor["field_level_proof_sha256"],
+            "normalization_report_sha256": successor["normalization_report_sha256"],
+            "stage2_status": last["stage2_status"],
+            "decision_universe_sha256": last["decision_universe_sha256"],
+        })
+    request = _request_base(parent=parent, operation=OP_STAGE2_CENSUS,
+        request_id=spec["recensus_request_id"], control_head=control_head,
+        state_bytes=state_bytes, live_main=live_main, authority=_base_authority(census=True))
+    request.update({
+        "target_branch": parent["target_branch"], "target_sha": last["target_sha"],
+        "phase0_successor": initial["phase0_successor"],
+        "stage2_opponent_display_successor": ref,
+        "integration_freeze_sha256": parent["integration_freeze_sha256"],
+        "semantic_snapshot_sha256": parent["semantic_snapshot_sha256"],
+    })
+    # Deliberately no continuation: one repair batch, terminal census.
+    _queue_request(request, expected_control_head=control_head, state=state)
+    return 0
+
+
 def queue_after_census(
     *,
     live_main: str,
@@ -1015,6 +1227,11 @@ def queue_after_census(
     if continuation is None:
         print("STAGE2 CONTINUATION: census has no phase continuation")
         return 0
+
+    if continuation["kind"] == DISPLAY_CENSUS_CONTINUATION_KIND:
+        return queue_display_after_census(
+            parent=parent, spec=continuation, live_main=live_main,
+            control_head=control_head, state=state, state_bytes=state_bytes, last=last)
 
     if last.get("stage2_status") != "CAPABILITY_CENSUS_READY":
         raise Stop(
@@ -1358,6 +1575,10 @@ def main() -> int:
             state_bytes=state_bytes,
             last=last,
         )
+    if operation == OP_STAGE2_OPPONENT_DISPLAY_NORMALIZE:
+        return queue_after_display(
+            live_main=live_main, control_head=control_head,
+            state=state, state_bytes=state_bytes, last=last)
     if operation == OP_STAGE2_CENSUS:
         return queue_after_census(
             live_main=live_main,
