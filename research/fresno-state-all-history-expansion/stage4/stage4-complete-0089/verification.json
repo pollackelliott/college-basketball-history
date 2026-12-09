@@ -1,0 +1,42 @@
+{
+  "kind": "FRESNO_STAGE4_COMPLETE_0089",
+  "status": "COMPLETE_OWNER_NON_D1_SANITY_SCAN_READY",
+  "school_key": "fresno-state",
+  "research_parent_commit": "5d9211a25d14b8eae6b8860e2db6b69b404816e6",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "source_stage3b_complete_checkpoint_sha256": "9fc3b4f2d928b61c9be8c2bf03dd56fe3bbe7d338eb60067e6543670dd1531f1",
+  "stage4_checkpoint_sha256": "e5591b25a02bbbd31f6bad05982497ddadab57fd20fb354f9de39438983761c7",
+  "stage4_checkpoint_bytes": 2283550,
+  "checkpoint_manifest_sha256": "c95e25a9a21cc573664983eb7f4a92c4fbdc49a7099c612fcb55cb9bac3eb831",
+  "six_file_package_sha256": "1da3ca02f58889cdb558d9800455003118f81cd02285fa5ed05fc25cf9e491ab",
+  "owner_scan_csv_sha256": "e53b4b4dcc5bce30d37f9aa3543e9b97c32903320988a5ac7e0633f461dd106b",
+  "owner_scan_distinct_identities": 97,
+  "owner_scan_games": 347,
+  "stage5_started": false,
+  "owner_non_d1_scan_approved": false,
+  "stage6_authorized": false,
+  "freeze_created": false,
+  "transport": {
+    "workflow_run_id": 48387096503,
+    "artifact_id": 16325534294,
+    "artifact_sha256": "e4cb1a1a1ae6d5cc79c2269ca2a33c21107eeb255d32e05ed5240cc26a83654d",
+    "bundle_sha256": "c9b893b67412d38c6f0263000a9877f9b33150f973940b4acf03a6d1cb20cd93",
+    "bundle_bytes": 382221943,
+    "authenticated_checkout": true,
+    "tool_files_verified": 158,
+    "initial_consumer_timeout": true,
+    "recovered_by_genuine_bundle_clone": true
+  },
+  "independent_verification": {
+    "all_16_manifested_members_verified": true,
+    "exact_package_replay": true,
+    "exact_full_checkpoint_replay": true,
+    "exact_scan_replay": true
+  },
+  "storage": {
+    "checkpoint_zip": "Original verified attachment fresno-state-stage4-complete-0089.zip; exact SHA-256 above.",
+    "repository": "Exact scan, terminal status, expansion proof and original ZIP member manifest committed; full ZIP recoverable using exact parent 0088 and pinned unchanged author command in documented layout, independently reproduced byte-for-byte. Full ZIP not committed as a binary blob."
+  },
+  "historical_mutations": 0
+}
