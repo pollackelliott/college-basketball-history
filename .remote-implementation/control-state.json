@@ -965,18 +965,19 @@
     "rice-stage1-inventory-0002",
     "rice-phase0-0002",
     "rice-stage2-census-0002",
-    "rice-stage2-opponent-display-0001"
+    "rice-stage2-opponent-display-0001",
+    "rice-stage2-census-0003"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "rice-stage2-census-0003",
+  "active_request_sha256": "23fec9d8d703877a945aa7e9fa5147641772334caca21f70e5365fee66b9c5cc",
+  "active_school_key": "rice",
+  "active_target_branch": "data/rice-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1930,8 +1931,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/rice/rice-stage2-opponent-display-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "cacb99f1cc886fd754aa7e6f4342bf939279c4b8ce930144fd38f26dbace5bc9"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "48387777130",
+  "lock_acquisition_request_commit": "cfa8b2f4ac41ab3bd2f8df2ed898359114be7020",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
