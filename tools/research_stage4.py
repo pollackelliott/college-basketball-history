@@ -498,7 +498,7 @@ def _project_overtime(value: str) -> str:
         return value
     if value.startswith("(") and value.endswith(")"):
         value = value[1:-1].strip()
-    match = re.fullmatch(r"(?:(\d+))?OT", value.upper())
+    match = re.fullmatch(r"(?:(\d+))?OT-?", value.upper())
     if match:
         return match.group(1) or "1"
     return value
@@ -1066,6 +1066,10 @@ def _projection(
                 "notes": " ".join(part for part in (
                     _first(row, "notes", "stage1_notes"), round_note, score_note,
                     date_note, raw_score_note, type_note, location_note, source_postseason_note,
+                    (
+                        "Accepted literal overtime token: " + repr(_first(row, "source_overtime_token", "overtime_text", "overtime_periods", "overtime")) + "."
+                        if re.fullmatch(r"(?:(\d+))?OT-", _first(row, "overtime_periods", "overtime", "source_overtime_token", "overtime_text").strip().upper()) else ""
+                    ),
                     (
                         "Original institutional guide venue footnote: "
                         + repr(row["guide_exact_venue_note"].strip()) + "."
