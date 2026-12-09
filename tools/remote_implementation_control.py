@@ -362,12 +362,20 @@ def validate_stage2_phase_continuation(
 
     if kind == ORDINARY_STARTUP_CONTINUATION_KIND:
         _require(operation == OP_STAGE1, "ORDINARY_STARTUP_WRONG_OPERATION")
-        _require(set(value) == {"kind", "phase0_request_id", "census_request_id",
-                                "history_scope"}, "ORDINARY_STARTUP_FIELDS_INVALID")
+        base_fields = {"kind", "phase0_request_id", "census_request_id", "history_scope"}
+        _require(set(value) in (base_fields, base_fields | {"display_continuation"}),
+                 "ORDINARY_STARTUP_FIELDS_INVALID")
         ids = [value.get("phase0_request_id"), value.get("census_request_id")]
         _require(all(isinstance(i, str) and REQUEST_ID_RE.fullmatch(i) for i in ids),
                  "ORDINARY_STARTUP_CHILD_ID_INVALID")
         _require(len({parent_request_id, *ids}) == 3, "ORDINARY_STARTUP_ID_COLLISION")
+        if "display_continuation" in value:
+            nested = value["display_continuation"]
+            _require(isinstance(nested, dict) and nested.get("kind") == DISPLAY_CENSUS_CONTINUATION_KIND,
+                     "ORDINARY_STARTUP_DISPLAY_SPEC_INVALID")
+            validate_stage2_phase_continuation(OP_STAGE2_CENSUS, ids[1], nested)
+            _require(not {parent_request_id, ids[0]} & {nested["display_request_id"], nested["recensus_request_id"]},
+                     "ORDINARY_STARTUP_DISPLAY_ID_COLLISION")
         scope = value.get("history_scope")
         _require(isinstance(scope, dict) and
                  set(scope) <= {"start_season", "basis", "notes", "intervals"},
@@ -383,13 +391,21 @@ def validate_stage2_phase_continuation(
 
     if kind == PHASE0_CENSUS_CONTINUATION_KIND:
         _require(operation == OP_PHASE0, "REQUEST_PHASE0_CENSUS_CONTINUATION_FORBIDDEN")
-        _require(set(value) == {"kind", "census_request_id"},
+        base_fields = {"kind", "census_request_id"}
+        _require(set(value) in (base_fields, base_fields | {"display_continuation"}),
                  "REQUEST_PHASE0_CENSUS_CONTINUATION_FIELDS_INVALID")
         census_id = str(value.get("census_request_id") or "")
         _require(bool(REQUEST_ID_RE.fullmatch(census_id)),
                  "REQUEST_PHASE0_CENSUS_CONTINUATION_ID_INVALID")
         _require(census_id != parent_request_id,
                  "REQUEST_PHASE0_CENSUS_CONTINUATION_PARENT_COLLISION")
+        if "display_continuation" in value:
+            nested = value["display_continuation"]
+            _require(isinstance(nested, dict) and nested.get("kind") == DISPLAY_CENSUS_CONTINUATION_KIND,
+                     "PHASE0_DISPLAY_SPEC_INVALID")
+            validate_stage2_phase_continuation(OP_STAGE2_CENSUS, census_id, nested)
+            _require(parent_request_id not in {nested["display_request_id"], nested["recensus_request_id"]},
+                     "PHASE0_DISPLAY_ID_COLLISION")
         return
 
     if kind == STAGE2_PHASE_CONTINUATION_KIND:

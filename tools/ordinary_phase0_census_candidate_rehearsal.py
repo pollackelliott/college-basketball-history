@@ -69,6 +69,11 @@ def main():
         "kind": c.PHASE0_CENSUS_CONTINUATION_KIND,
         "census_request_id": CHILD_ID,
     }
+    nested = None
+    if "--display-chain" in sys.argv[2:]:
+        from ordinary_census_display_candidate_rehearsal import SPEC
+        nested = SPEC
+        parent["phase_continuation"]["display_continuation"] = nested
     validate_request(parent)
     parent_bytes = encode(parent)
     successor["request_sha256"] = c.sha256_bytes(parent_bytes)
@@ -109,7 +114,10 @@ def main():
         assert generated["previous_control_state_sha256"] == c.sha256_bytes(state_bytes)
         assert {k for k, v in generated["authority"].items() if v} == {"stage2_census"}
         assert {k for k, v in child["authority"].items() if v} == {"stage2_census"}
-        assert "phase_continuation" not in generated
+        if nested is None:
+            assert "phase_continuation" not in generated
+        else:
+            assert generated["phase_continuation"] == nested
     assert not git("status", "--porcelain")
     print("UTEP_ARCHIVED_HANDOFF_SCHEDULING_EQUIVALENCE=PASS")
     print("SYNTHETIC_OPT_IN_ONLY=true LIVE_MUTATION=NONE LIVE_AUTHORITY=false")

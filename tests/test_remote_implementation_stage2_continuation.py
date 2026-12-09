@@ -291,6 +291,13 @@ class DisplayChainValidationTests(unittest.TestCase):
             queue.assert_not_called()
 
 
+def display_spec(census_id):
+    return {"kind": continuation.DISPLAY_CENSUS_CONTINUATION_KIND,
+            "initial_census_request_id": census_id,
+            "display_request_id": "school-display-next",
+            "recensus_request_id": "school-recensus-next"}
+
+
 class OrdinaryStage1StartupContinuationTests(unittest.TestCase):
     def setUp(self):
         self.main = "a" * 40
@@ -431,6 +438,33 @@ class OrdinaryStage1StartupContinuationTests(unittest.TestCase):
         with self.assertRaisesRegex(Stop, "CENSUS_ID_ALREADY_USED"):
             self.invoke()
 
+    def test_startup_preserves_exact_nested_display_spec(self):
+        spec = self.parent["phase_continuation"]
+        nested = display_spec(spec["census_request_id"])
+        spec["display_continuation"] = nested
+        req = self.invoke().call_args.args[0]
+        validate_request(req)
+        self.assertEqual(req["phase_continuation"]["display_continuation"], nested)
+        self.assertEqual({k for k,v in req["authority"].items() if v}, {"phase0"})
+
+    def test_used_nested_child_blocks_startup(self):
+        spec = self.parent["phase_continuation"]
+        spec["display_continuation"] = display_spec(spec["census_request_id"])
+        self.state["consumed_request_ids"].append("school-display-next")
+        with self.assertRaisesRegex(Stop, "DISPLAY_CHILD_ID_USED"):
+            self.invoke()
+
+    def test_nested_scope_id_and_parent_collisions_rejected(self):
+        spec = self.parent["phase_continuation"]
+        nested = display_spec(spec["census_request_id"])
+        for value in (None, {}, dict(nested, initial_census_request_id="other"),
+                      dict(nested, display_request_id=self.rid),
+                      dict(nested, recensus_request_id=spec["phase0_request_id"]),
+                      dict(nested, owner_gate_1=True)):
+            spec["display_continuation"] = value
+            with self.subTest(value=value), self.assertRaises(RemoteImplementationError):
+                validate_request(self.parent)
+
     def test_invalid_scope_or_id_collision(self):
         spec = self.parent["phase_continuation"]
         spec["history_scope"]["start_season"] = "1914-15"
@@ -550,6 +584,28 @@ class OrdinaryPhase0CensusContinuationTests(unittest.TestCase):
         )
         self.assertNotIn("phase_continuation", req)
         self.assertNotIn("recommendation_map", req)
+
+    def test_phase0_transports_exact_nested_display_spec_without_mutation_authority(self):
+        spec = self.parent["phase_continuation"]
+        nested = display_spec(spec["census_request_id"])
+        spec["display_continuation"] = nested
+        self.parent_bytes = json.dumps(self.parent).encode()
+        self.successor["request_sha256"] = continuation.sha256_bytes(self.parent_bytes)
+        req = self.invoke().call_args.args[0]
+        validate_request(req)
+        self.assertEqual(req["phase_continuation"], nested)
+        self.assertEqual({k for k,v in req["authority"].items() if v}, {"stage2_census"})
+
+    def test_phase0_rejects_nested_child_collision_and_reuse(self):
+        spec = self.parent["phase_continuation"]
+        nested = display_spec(spec["census_request_id"])
+        spec["display_continuation"] = dict(nested, display_request_id=self.parent["request_id"])
+        with self.assertRaises(RemoteImplementationError):
+            validate_stage2_phase_continuation(OP_PHASE0, self.parent["request_id"], spec)
+        spec["display_continuation"] = nested
+        self.state["consumed_request_ids"] = [nested["recensus_request_id"]]
+        with self.assertRaisesRegex(Stop, "DISPLAY_CHILD_ID_USED"):
+            self.invoke()
 
     def test_unverified_phase0_stops(self):
         self.last["remote_phase0_equivalence"] = "PENDING"

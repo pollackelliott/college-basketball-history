@@ -68,6 +68,11 @@ def main():
         "census_request_id": CENSUS_ID,
         "history_scope": child["history_scope"],
     }
+    nested = None
+    if "--display-chain" in sys.argv[2:]:
+        from ordinary_census_display_candidate_rehearsal import SPEC
+        nested = SPEC
+        parent["phase_continuation"]["display_continuation"] = nested
     validate_request(parent)
     parent_bytes = encode(parent)
     manifest["sidecars"]["request.json"] = c.sha256_bytes(parent_bytes)
@@ -108,8 +113,10 @@ def main():
         assert generated["previous_control_state_sha256"] == c.sha256_bytes(state_bytes)
         assert {k for k, v in generated["authority"].items() if v} == {"phase0"}
         assert {k for k, v in child["authority"].items() if v} == {"phase0"}
-        assert generated["phase_continuation"] == {
-            "kind": c.PHASE0_CENSUS_CONTINUATION_KIND, "census_request_id": CENSUS_ID}
+        expected_spec = {"kind": c.PHASE0_CENSUS_CONTINUATION_KIND, "census_request_id": CENSUS_ID}
+        if nested is not None:
+            expected_spec["display_continuation"] = nested
+        assert generated["phase_continuation"] == expected_spec
     assert not git("status", "--porcelain")
     print("UTEP_ARCHIVED_STAGE1_STARTUP_SCHEDULING_EQUIVALENCE=PASS")
     print("SYNTHETIC_UPFRONT_SCOPE=true LIVE_MUTATION=NONE LIVE_AUTHORITY=false")
