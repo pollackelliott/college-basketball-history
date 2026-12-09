@@ -1569,7 +1569,17 @@ def _source_notes(
                 "```",
             ]
         )
-    if aggregate_coverage:
+    if aggregate_coverage and aggregate_coverage.get("kind") == SOURCE_ACKNOWLEDGED_KIND:
+        proof = json.loads(archive.read(prefix + SOURCE_ACKNOWLEDGED_PROOF))
+        lines.extend([
+            "", "## Source-acknowledged unidentified game coverage gap", "",
+            "Explicit unidentified institutional results remain outside the identified competitive "
+            "game universe. Institutional totals may include noncompetitive results or administrative "
+            "awards; no aggregate difference is inferred as games.", "", "```json",
+            json.dumps({"coverage": aggregate_coverage, "audit_authority": proof},
+                       indent=2, sort_keys=True), "```",
+        ])
+    elif aggregate_coverage:
         lines.extend(
             [
                 "",
@@ -1689,6 +1699,148 @@ def _institutional_scope_payload(
     }
 
 
+
+SOURCE_ACKNOWLEDGED_KIND = "STAGE1_SEASON_COVERAGE_V1"
+SOURCE_ACKNOWLEDGED_CLASS = "SOURCE_ACKNOWLEDGED_UNIDENTIFIED_GAME_GAP"
+SOURCE_ACKNOWLEDGED_PROOF = "stage4-authoring/source-acknowledged-coverage-proof.json"
+
+
+def _source_acknowledged_coverage(archive, prefix, manifest, payload, raw, *,
+                                  school_key, research_base_sha, ledger):
+    """Validate the distinct source-explicit Stage 1 exception without aggregate inference."""
+    from tempfile import TemporaryDirectory
+    from research_stage1_coverage_gap import audit_checkpoint, WORDS
+
+    def require(condition, message):
+        if not condition:
+            raise ValueError(message)
+
+    names = _manifest_names(manifest)
+    def read(logical):
+        require(logical in names and archive.namelist().count(prefix + logical) == 1,
+                "unmanifested or ambiguous source-acknowledged authority: " + logical)
+        return archive.read(prefix + logical)
+
+    proof = json.loads(read(SOURCE_ACKNOWLEDGED_PROOF))
+    require(proof.get("kind") == "SOURCE_ACKNOWLEDGED_COVERAGE_PROOF_V1"
+            and proof.get("school_key") == school_key
+            and proof.get("research_base_sha") == research_base_sha
+            and proof.get("coverage_sha256") == sha256_bytes(raw),
+            "source-acknowledged authority identity mismatch")
+    def authority(name, digest_key):
+        data = read("stage1-coverage-authority/" + name)
+        require(sha256_bytes(data) == proof.get(digest_key),
+                "source-acknowledged authority hash mismatch: " + name)
+        return data
+
+    parent = authority("audited-parent.zip", "audit_checkpoint_sha256")
+    complete = authority("complete-checkpoint.zip", "complete_checkpoint_sha256")
+    audit = json.loads(authority("audit-report.json", "audit_report_sha256"))
+    close = json.loads(authority("closeout-status.json", "closeout_status_sha256"))
+    require(close.get("stage1_complete") is True and close.get("status") == "COMPLETE"
+            and close.get("school_key") == school_key
+            and close.get("research_base_sha") == research_base_sha
+            and close.get("terminal_coverage_gap_class") == SOURCE_ACKNOWLEDGED_CLASS
+            and close.get("audited_parent_zip_sha256") == proof["audit_checkpoint_sha256"]
+            and close.get("complete_checkpoint_zip_sha256") == proof["complete_checkpoint_sha256"]
+            and close.get("audit_report_sha256") == proof["audit_report_sha256"]
+            and close.get("audit_status") == "ELIGIBLE_FOR_SOURCE_ACKNOWLEDGED_COVERAGE_GAP"
+            and close.get("game_rows_added_for_missing_games") == 0
+            and close.get("anonymous_canonical_game_ids") == 0,
+            "source-acknowledged Stage 1 closeout identity mismatch")
+    with TemporaryDirectory() as directory:
+        path = Path(directory) / "audited-parent.zip"
+        path.write_bytes(parent)
+        replay = audit_checkpoint(path, evidence_member=proof["evidence_member"],
+                                  expected_sha256=proof["audit_checkpoint_sha256"])
+    require(replay == audit and replay.get("status") == "ELIGIBLE_FOR_SOURCE_ACKNOWLEDGED_COVERAGE_GAP"
+            and not replay.get("defects") and replay.get("school") == school_key
+            and replay.get("research_base_sha") == research_base_sha,
+            "source-acknowledged permanent audit replay mismatch")
+    with zipfile.ZipFile(io.BytesIO(parent)) as z:
+        root = next(n.rsplit("/", 1)[0] + "/" for n in z.namelist()
+                    if n.endswith("/stage1-manifest.json"))
+        original_ledger = z.read(root + "structured-stage1-ledger.csv")
+        residuals = json.loads(z.read(root + "blocking-residuals.json"))
+    with zipfile.ZipFile(io.BytesIO(complete)) as z:
+        paths = z.namelist()
+        require(len(paths) == len(set(paths)) and not z.testzip(),
+                "invalid Stage 1 complete archive")
+        manifests = [n for n in paths if n.endswith("/stage1-manifest.json")
+                     and n.count("/") == 1]
+        require(len(manifests) == 1, "ambiguous Stage 1 complete manifest")
+        root = manifests[0].rsplit("/", 1)[0] + "/"
+        cm = json.loads(z.read(manifests[0]))
+        tracked = cm.get("members", {})
+        require(cm.get("stage1_complete") is True and isinstance(tracked, dict)
+                and set(paths) == {manifests[0]} | {root + n for n in tracked},
+                "Stage 1 complete manifest population mismatch")
+        for name, item in tracked.items():
+            data = z.read(root + name)
+            require(sha256_bytes(data) == item.get("sha256")
+                    and len(data) == item.get("size", item.get("bytes")),
+                    "Stage 1 complete member mismatch: " + name)
+        require(z.read(root + "structured-stage1-ledger.csv") == original_ledger
+                and root + "source-acknowledged-coverage-gaps.json" in paths,
+                "Stage 1 closeout altered identified ledger or omitted terminal gap")
+    _, old_rows = _csv_bytes(original_ledger)
+    def population(rows):
+        return Counter((project_game_id(r), project_season_label(r.get("season_label", "")))
+                       for r in rows)
+    require(ledger is not None and population(ledger) == population(old_rows)
+            and len(ledger) == replay["identified_competitive_games"] == close.get("accepted_games"),
+            "source-acknowledged identified game population changed")
+    gaps = payload.get("gaps")
+    require(isinstance(gaps, list) and gaps and all(isinstance(g, dict) for g in gaps),
+            "invalid source-acknowledged gap population")
+    by_season = {g["season"]: g for g in replay["source_coverage_gaps"]}
+    require(len(gaps) == len(by_season) == close.get("terminal_coverage_gap_seasons")
+            and {g.get("season") for g in gaps} == set(by_season),
+            "source-acknowledged season population mismatch")
+    for gap in gaps:
+        season = gap["season"]
+        audited = by_season[season]
+        require(gap.get("class") == SOURCE_ACKNOWLEDGED_CLASS
+                and gap.get("unidentified_games") == audited["remaining_unidentified_count"]
+                and gap.get("identified_competitive_games") == audited["identified_game_rows"]
+                and gap.get("source_note") == audited["source_note"]
+                and gap.get("official_aggregate") == audited["source_heading"],
+                "source-acknowledged season evidence mismatch: " + season)
+        detail = next(r.get("detail", {}) for r in residuals if r.get("season") == season)
+        outcomes = ("unidentified_wins", "unidentified_losses", "unidentified_ties")
+        if any(k in gap for k in outcomes):
+            actual = [gap.get(k, 0) for k in outcomes]
+            require(all(type(x) is int and x >= 0 for x in actual)
+                    and sum(actual) == gap["unidentified_games"],
+                    "source-acknowledged outcome arithmetic mismatch: " + season)
+            if any(k in detail for k in outcomes):
+                expected = [int(detail.get(k, 0)) for k in outcomes]
+            else:
+                # Only an explicit unknown-opponent clause can supply outcomes.
+                note = audited["source_note"]
+                clause = re.search(
+                    r"((?:\b(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten)\s+"
+                    r"(?:wins?|loss(?:es)?|ties?)(?:\s*,?\s*(?:and\s+)?))+)"
+                    r"(?:vs\.?|versus|against)\s+(?:unknown|unidentified|unnamed)\s+"
+                    r"(?:teams?|opponents?)\b", note, re.I)
+                require(clause is not None and audited["identified_recovered_from_gap"] == 0,
+                        "source-acknowledged outcomes lack explicit authority: " + season)
+                expected = [0, 0, 0]
+                for number, kind in re.findall(r"(\w+)\s+(wins?|loss(?:es)?|ties?)",
+                                               clause.group(1), re.I):
+                    expected[0 if kind.lower().startswith("win") else
+                             1 if kind.lower().startswith("loss") else 2] += (
+                        int(number) if number.isdecimal() else WORDS[number.lower()])
+            require(actual == expected, "source-acknowledged outcomes differ from audit: " + season)
+    return {"present": True, "sha256": sha256_bytes(raw),
+            "classification": SOURCE_ACKNOWLEDGED_CLASS,
+            "audit_sha256": proof["audit_report_sha256"],
+            "stage1_complete_checkpoint_sha256": proof["complete_checkpoint_sha256"],
+            "seasons": sorted(by_season),
+            "unidentified_games": replay["unidentified_games_not_added"],
+            "accounting_contradiction_seasons": []}
+
+
 def _aggregate_coverage_payload(
     archive: zipfile.ZipFile,
     prefix: str,
@@ -1696,6 +1848,7 @@ def _aggregate_coverage_payload(
     *,
     school_key: str,
     research_base_sha: str,
+    ledger: list[dict[str, str]] | None = None,
 ) -> tuple[dict[str, Any] | None, list[dict[str, Any]], dict[str, Any]]:
     logical = AUTHORING_DIR + "/" + AGGREGATE_COVERAGE_AUTHORING_FILE
     member = prefix + logical
@@ -1709,6 +1862,18 @@ def _aggregate_coverage_payload(
         payload = json.loads(raw)
     except (json.JSONDecodeError, UnicodeDecodeError):
         return None, [{"reason": "AGGREGATE_COVERAGE_INVALID_JSON"}], {"present": True}
+
+    if isinstance(payload, dict) and payload.get("kind") == SOURCE_ACKNOWLEDGED_KIND:
+        try:
+            summary = _source_acknowledged_coverage(
+                archive, prefix, manifest, payload, raw, school_key=school_key,
+                research_base_sha=research_base_sha, ledger=ledger,
+            )
+            return payload, defects, summary
+        except (ValueError, KeyError, TypeError, OSError, AttributeError, StopIteration,
+                zipfile.BadZipFile, csv.Error) as exc:
+            return payload, defects + [{"reason": "SOURCE_ACKNOWLEDGED_COVERAGE_INVALID",
+                                        "detail": str(exc)}], {"present": True}
 
     entries = payload.get("coverage") if isinstance(payload, dict) else None
     accounting = payload.get("accounting_contradictions", []) if isinstance(payload, dict) else []
@@ -1971,7 +2136,7 @@ def inspect_checkpoint(
             aggregate_coverage_summary,
         ) = _aggregate_coverage_payload(
             archive, layout["prefix"], manifest,
-            school_key=school_key, research_base_sha=research_base_sha,
+            school_key=school_key, research_base_sha=research_base_sha, ledger=ledger,
         )
         (
             institutional_scope,
