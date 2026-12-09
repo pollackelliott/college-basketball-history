@@ -1,0 +1,1438 @@
+{
+  "checkpoint": "0043-R",
+  "status": "STAGE_1_IN_PROGRESS_PERMANENT_ELIGIBILITY_BLOCKED",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "protected_main": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "research_parent": "87db7fa5058d2a17345d2e5045113f93158fba62",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "owner_authority": {
+    "verbatim": "I approve decisions 1–5 as recommended, including 3A and conditional 3B under the permanent identified-game uncertainty requirements.",
+    "packet": {
+      "path": "research/boise-state/stage1-consolidated-owner-packet-0042-R.md",
+      "blob_sha": "cbc4e2f5251aeb0bd08edba2ce4acc1666371bb9"
+    },
+    "scope": "Historical dispositions only; not new registry authority or policy change.",
+    "inception": "1932-33",
+    "conditional_class_B_not_yet_admitted": true
+  },
+  "parent_carrier_sha256": "d9250cc65c1ac9b3deb622336f725bbf46c924c658aa77566a265b50dd1b4c6a",
+  "original_residual_evidence": "Authenticated 0016 ZIP residuals.csv/source-inventory.md/structured-stage1-ledger.csv, exact SHA-256 in parent carrier.",
+  "original_35_residual_dispositions": [
+    {
+      "original_residual_id": "BOISE-S1-R001",
+      "disposition": "BLOCKING_QUANTIFIED_COVERAGE",
+      "reason": "33 listed seasons 787 reported, 194 identified, diagnostic delta 593; 4 aggregate-only, 29 partial. No explicit missing-game note. Exact owner-registry and exhaustion requirements not met.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-coi-1939-40-0039-accounting.csv",
+          "blob_sha": "b9fef2c2d440734edd1f45dea4407a109172b19d"
+        },
+        {
+          "path": "research/boise-state/stage1-coverage-0028-season-matrix.csv",
+          "blob_sha": "02bcaddf65f014b32ac7cbcd56abd89fe0506f79"
+        }
+      ],
+      "owner_decision": "5"
+    },
+    {
+      "original_residual_id": "BOISE-S1-R002",
+      "disposition": "OWNER_INCEPTION_ACCEPTED_UNQUANTIFIED_COVERAGE_OPEN",
+      "reason": "1932-33 accepted inception, no verified game count or zero-games finding. Class A conditional on exact audit; St Joseph candidate not admitted.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-founding-0002.md",
+          "blob_sha": "893964504b92e29e5cd0cd8b8bad8ef6a2cede2a"
+        }
+      ],
+      "owner_decision": "1"
+    },
+    {
+      "original_residual_id": "BOISE-S1-R003",
+      "disposition": "NONBLOCKING_SOURCE_SUMMARY",
+      "reason": "Keep 3 marked 1968-69 competitive games (1-2) and NAIA summary 0-2; preserve competing taxonomy/summary.",
+      "evidence_refs": [],
+      "owner_decision": "5"
+    },
+    {
+      "original_residual_id": "BOISE-S1-R004",
+      "disposition": "ACCOUNTED",
+      "reason": "Guide cutoff 2023-24; published baseline through 2025-26, supplemental through 1969-70.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R005",
+      "disposition": "NONBLOCKING_DATE_FIELD",
+      "reason": "Six undated Idaho State reciprocal identities retained; source tokens and later 0040 site repair preserved.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-idaho-state-site-0040-source-crosswalk.csv",
+          "blob_sha": "36727a1b27e8fb0aece86c1d3b4d2088bc2ac63f"
+        }
+      ],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R006",
+      "disposition": "SOURCE_ACCESS_LIMIT_RETAINED",
+      "reason": "Yearbook HTTP403; not proof of absence or archive exhaustion.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R007",
+      "disposition": "OWNER_ACTIVITY_ACCEPTED_UNQUANTIFIED_COVERAGE_OPEN",
+      "reason": "1937-38 one accepted loss and 1938-39 four accepted losses; both active, annual totals unknown.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-coi-1933-39-0037-evidence.csv",
+          "blob_sha": "cb8f807bfbd128a63d5db64249c75905351bc974"
+        },
+        {
+          "path": "research/boise-state/stage1-coi-1933-39-0038.md",
+          "blob_sha": "9e98f40223bafca02a40977056734545a55d9be6"
+        }
+      ],
+      "owner_decision": "1"
+    },
+    {
+      "original_residual_id": "BOISE-S1-R008",
+      "disposition": "DOWNSTREAM_POSTSEASON_SOURCE_SITE_DEBT",
+      "reason": "6 national/regional source and venue obligations retained; no venue inference.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R009",
+      "disposition": "ACCOUNTING_SOURCE_CONFLICT_RETAINED",
+      "reason": "Four 1994 history vs MW records and specialist 1955/1957 totals retained; not arithmetic contradiction class.",
+      "evidence_refs": [],
+      "owner_decision": "5"
+    },
+    {
+      "original_residual_id": "BOISE-S1-R010",
+      "disposition": "ACCOUNTING_SOURCE_CONFLICT_RETAINED",
+      "reason": "Same four competing annual records; retain both original residual IDs without double-counting seasons.",
+      "evidence_refs": [],
+      "owner_decision": "5"
+    },
+    {
+      "original_residual_id": "BOISE-S1-R011",
+      "disposition": "OWNER_NONADMISSION",
+      "reason": "Globetrotters L60-65 not admitted as verified competitive varsity; not proven exhibition.",
+      "evidence_refs": [],
+      "owner_decision": "2"
+    },
+    {
+      "original_residual_id": "BOISE-S1-R012",
+      "disposition": "DOWNSTREAM_POSTSEASON_SOURCE_SITE_DEBT",
+      "reason": "11 secondary bracket provenance/venue obligations retained; not a new acceptance of venue fact.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R013",
+      "disposition": "OWNER_INCLUSION_CONFIRMED_UNQUANTIFIED_COVERAGE_OPEN",
+      "reason": "Preserve accepted 1937-38 NNC loss and Boise-side varsity caveat; no annual count inferred.",
+      "evidence_refs": [],
+      "owner_decision": "1"
+    },
+    {
+      "original_residual_id": "BOISE-S1-R014",
+      "disposition": "NONBLOCKING_DATE_FIELD",
+      "reason": "Six 1944-45 NNC score-backed identities retained with undated/unknown sites.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R015",
+      "disposition": "ACCOUNTED_DATE_PROVENANCE",
+      "reason": "Relative weekday-derived dates and source limits preserved.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R016",
+      "disposition": "NONBLOCKING_PARTIAL_SCORE_DATE_FIELDS",
+      "reason": "Preserve all known W/L, score fragments and dates; no score invented or erased.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R017",
+      "disposition": "OWNER_NONADMISSION",
+      "reason": "AAU additional candidates not admitted on unresolved segmentation, competition and overlap; Denver retained.",
+      "evidence_refs": [],
+      "owner_decision": "2"
+    },
+    {
+      "original_residual_id": "BOISE-S1-R018",
+      "disposition": "EXCLUDED_PRACTICE",
+      "reason": "Montgomery Ward practice exclusion retained.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R019",
+      "disposition": "SCHEDULE_ONLY_NOT_ADMITTED",
+      "reason": "Dec6 1941 EOC scheduled, play unproven.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R020",
+      "disposition": "RESOLVED_PRIOR",
+      "reason": "Idaho varsity 1948-49 L35-51, accepted UIVAR-1948-001.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-idaho-varsity-0029-resolved-residuals.csv",
+          "blob_sha": "4fa9aa6cac7df13965b8d79cfc1284f88d8ea37f"
+        }
+      ],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R021",
+      "disposition": "RESOLVED_PRIOR",
+      "reason": "Idaho varsity Dec18 1946 L35-60 accepted UIVAR-1946-001.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-idaho-varsity-0029-resolved-residuals.csv",
+          "blob_sha": "4fa9aa6cac7df13965b8d79cfc1284f88d8ea37f"
+        }
+      ],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R022",
+      "disposition": "NONBLOCKING_SCORE_CONFLICT",
+      "reason": "Denver 35/38-77, one accepted loss, preserve both claims.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R023",
+      "disposition": "SOURCE_ACCESS_LIMIT_RETAINED",
+      "reason": "Roundup inaccessible despite source index; no repeated identical access retries.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-roundup-access-0022.md",
+          "blob_sha": "e0283f00666eed89c61d9c6ba908668956befb21"
+        }
+      ],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R024",
+      "disposition": "RESOLVED_PRIOR_DUPLICATE_CANDIDATE",
+      "reason": "Same game as R020; not a second identity.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-idaho-varsity-0029-resolved-residuals.csv",
+          "blob_sha": "4fa9aa6cac7df13965b8d79cfc1284f88d8ea37f"
+        }
+      ],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R025",
+      "disposition": "RESOLVED_PRIOR_NONADDITIVE",
+      "reason": "Jan17 1957 undated mention nonadditive per 0030; three accepted NNC games preserved.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-nnc-1956-57-0030-residual-disposition.csv",
+          "blob_sha": "7bfe614778061933be54d0a902ff8e875a1db6bf"
+        }
+      ],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-R-COI1950",
+      "disposition": "OWNER_IDENTITY_NONADMISSION",
+      "reason": "Retain WEST-0007-003 and unadmitted competing candidate; no forced merge, score or date repair.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-coi-0032.md",
+          "blob_sha": "430b95361859e9e72b726b889b433e7db65517f3"
+        }
+      ],
+      "owner_decision": "4"
+    },
+    {
+      "original_residual_id": "BOISE-S1-R-COI1951",
+      "disposition": "OWNER_IDENTITY_NONADMISSION",
+      "reason": "Retain WEST-0007-004 and unadmitted competing candidate; no forced merge, score or date repair.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-coi-0032.md",
+          "blob_sha": "430b95361859e9e72b726b889b433e7db65517f3"
+        }
+      ],
+      "owner_decision": "4"
+    },
+    {
+      "original_residual_id": "BOISE-S1-R-COI1956",
+      "disposition": "RESOLVED_IDENTITY_NONBLOCKING_SCORE",
+      "reason": "Dec21 date repair retained; 51-43 vs 51-42 one accepted game.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-coi-0031-residual-disposition.csv",
+          "blob_sha": "db4faa810754ab2d6bc03aa7792e55cffb1d8990"
+        }
+      ],
+      "owner_decision": "4"
+    },
+    {
+      "original_residual_id": "BOISE-S1-R-COIHAN",
+      "disposition": "DOWNSTREAM_SITE_FIELD_CONFLICT",
+      "reason": "Competing site/locality tokens remain, no H/A/N inferred.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-0013-WEBER-SOURCE",
+      "disposition": "SOURCE_GRADE_OBLIGATION_RETAINED",
+      "reason": "23 accepted secondary-only rows retain provenance and unresolved first-party corroboration requirement; no unsupported upgrade or deletion.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-0013-WEBER-1961-COLLISION",
+      "disposition": "OWNER_IDENTITY_RETAINED_NONBLOCKING_SCORE",
+      "reason": "One W83-68 versus W85-66 conflict, both preserved, no additional identity.",
+      "evidence_refs": [],
+      "owner_decision": "4"
+    },
+    {
+      "original_residual_id": "BOISE-S1-0015-1951-REGION-IV-CLIPPING-DATE",
+      "disposition": "NONBLOCKING_DATE_FIELD",
+      "reason": "Original Branch game result retained; exact publication/game date and venue unknown.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-0015-SIGNPOST-ARCHIVE-ACCESS",
+      "disposition": "SOURCE_ACCESS_LIMIT_RETAINED",
+      "reason": "HTTP418; 23 secondary-only rows remain, no false exhaustive inspection.",
+      "evidence_refs": [],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-0016-COI-JAN22-1945",
+      "disposition": "RESOLVED_PRIOR",
+      "reason": "Jan22 W37-24 distinct from Jan6 W50-37; accepted COI-1944-003.",
+      "evidence_refs": [
+        {
+          "path": "research/boise-state/stage1-coi-1945-0034-sources.csv",
+          "blob_sha": "b9082f1943a1ce95778abe9f8da53f6984bca3a4"
+        }
+      ],
+      "owner_decision": null
+    },
+    {
+      "original_residual_id": "BOISE-S1-0016-NNU-STATS-ACCESS",
+      "disposition": "SOURCE_ACCESS_LIMIT_RETAINED",
+      "reason": "18 official PDF shells unreadable; later Crusader targeted sources retained, no broad exhaustion claim.",
+      "evidence_refs": [],
+      "owner_decision": null
+    }
+  ],
+  "later_surviving_evidence_families": [
+    {
+      "family": "1949-50 NNC three scheduled games",
+      "original_id": "BOISE-S1-0017-NNC-1950-SCHEDULE",
+      "disposition": "RESOLVED_PRIOR_THREE_PLAYED_GAMES",
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-nnc-crusader-0017-candidates.csv",
+          "blob_sha": "f2deb0ff518d363f4c4c838d3a811b17716eeda5"
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1949-50-0033-source-census.csv",
+          "blob_sha": "4e52fde75bb7ec2b1bc2e22aa1c54e07068f3afc"
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1949-50-0033.md",
+          "blob_sha": "ded24ffb3677431420c58cde893a599a98b3502f"
+        }
+      ],
+      "limit": "Three scores, individual date/site crosswalk unknown."
+    },
+    {
+      "family": "1952-53 NNC January 13",
+      "disposition": "OWNER_NONADMISSION",
+      "owner": "3A",
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-nnc-1951-52-0019-candidates.csv",
+          "blob_sha": "7a61f776a4efea4d84730952bfe6a2c82de2e16c"
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1951-52-0019-source-access.csv",
+          "blob_sha": "cfc0f2a597a1258b8ef85aa7bba97542dc492947"
+        }
+      ],
+      "limit": "Possible played mention; distinct competitive identity insufficient."
+    },
+    {
+      "family": "1957-58 NNC February played reference",
+      "disposition": "CONDITIONAL_OWNER_APPROVAL_CLASS_B_PENDING",
+      "owner": "3B",
+      "candidate_id": "BOISE-S1-NNC-1957-58-FEB-UNSCORED",
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-nnc-1957-59-0021-unaccepted-candidates.csv",
+          "blob_sha": "22bf2310f52467ffda6c015154224b8b87a425de"
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1957-59-0021-source-access.csv",
+          "blob_sha": "be806f34cb4aec5528801fa7f9fae0db781ab93f"
+        },
+        {
+          "path": "research/boise-state/stage1-roundup-access-0022.md",
+          "blob_sha": "e0283f00666eed89c61d9c6ba908668956befb21"
+        }
+      ],
+      "limit": "No accepted NNC match in season; proposed REGULAR_SEASON, both scores and W/L blank; independent Class B audit unavailable for genuine policy/evidence blockers. Do not append to accepted ledger or imply exhaustion."
+    },
+    {
+      "family": "1941-43 CoI three identity collisions",
+      "disposition": "OWNER_IDENTITY_NONADMISSION",
+      "owner": "4",
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-coi-1941-43-0036-crosswalk.csv",
+          "blob_sha": "9f16acc2269fbd0f52d374b467e4e2dd7f5dc052"
+        }
+      ],
+      "limit": "Preserve COI-1941-001 and HON-0008-004/-005; hold possible alternate identities."
+    },
+    {
+      "family": "1939-40 Feb19 prior win absent from CoI record",
+      "disposition": "OWNER_EXISTING_IDENTITY_RETAINED",
+      "owner": "4",
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-coi-1939-40-0039-source-crosswalk.csv",
+          "blob_sha": "32d17072f3c101d7ec45f895864b252d5ca67f2a"
+        }
+      ],
+      "limit": "Preserve ORE-1939-002, no forced merger."
+    },
+    {
+      "family": "Other later schedule-only / possible schedule overlaps",
+      "disposition": "NOT_ADMITTED",
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-nnc-1951-52-0019-candidates.csv",
+          "blob_sha": "7a61f776a4efea4d84730952bfe6a2c82de2e16c"
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1953-54-0020-candidates.csv",
+          "blob_sha": "8c45038cc126e0b65cc7cb5fb7062642ec7cf4d4"
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1957-59-0021-unaccepted-candidates.csv",
+          "blob_sha": "22bf2310f52467ffda6c015154224b8b87a425de"
+        },
+        {
+          "path": "research/boise-state/stage1-argonaut-1955-57-0024-candidates.csv",
+          "blob_sha": "9d39722e18fe3a151d459a065d4cc32f2e8321eb"
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1957-59-0021-exclusions.csv",
+          "blob_sha": "dcc458a0899f9f7bb0943e705d39ae0af70f121d"
+        }
+      ],
+      "limit": "No played proof; retain baseball disambiguation."
+    },
+    {
+      "family": "Later source access and coverage work",
+      "disposition": "SOURCE_ACCESS_LIMITS_AND_BOUNDED_RESEARCH_RETAINED",
+      "evidence": [
+        {
+          "path": "research/boise-state/stage1-argonaut-1955-57-0024-source-access.csv",
+          "git_blob_sha": "9cb750a858d79929d10fd1f47bed5e9472565b22",
+          "size": 844
+        },
+        {
+          "path": "research/boise-state/stage1-argonaut-1963-0025-source-access.csv",
+          "git_blob_sha": "66b7d021340b1ee69ffc306496f665604c9f8602",
+          "size": 658
+        },
+        {
+          "path": "research/boise-state/stage1-argonaut-1964-66-0027-source-census.csv",
+          "git_blob_sha": "e8bb17546f9d63f2d6e5b9c195a7b3268935940b",
+          "size": 3024
+        },
+        {
+          "path": "research/boise-state/stage1-argonaut-1966-0026-source-access.csv",
+          "git_blob_sha": "24034a294d50074337fa3e3ff6ffdb7dec664dd6",
+          "size": 800
+        },
+        {
+          "path": "research/boise-state/stage1-coi-0031-reciprocal-sources.csv",
+          "git_blob_sha": "77ec27b61dd608ccf551c5679ce78e08ff2c3fdf",
+          "size": 1169
+        },
+        {
+          "path": "research/boise-state/stage1-coi-0032-source-census.csv",
+          "git_blob_sha": "cd2935b2db2f018c033cc0bd2cfa3c60eddddd3b",
+          "size": 2181
+        },
+        {
+          "path": "research/boise-state/stage1-coi-1933-39-0037-source-census.csv",
+          "git_blob_sha": "16f289e878739b5d9cb180902e0bc1320519384d",
+          "size": 1177
+        },
+        {
+          "path": "research/boise-state/stage1-coi-1941-43-0036-source-census.csv",
+          "git_blob_sha": "611c012de0c56261a642e1a6b2864a999254f389",
+          "size": 950
+        },
+        {
+          "path": "research/boise-state/stage1-coi-1945-0034-sources.csv",
+          "git_blob_sha": "b9082f1943a1ce95778abe9f8da53f6984bca3a4",
+          "size": 1394
+        },
+        {
+          "path": "research/boise-state/stage1-coverage-0028-audit-and-transport.json",
+          "git_blob_sha": "88b954f3a75782a6fbefa0ae484839310086d046",
+          "size": 1255
+        },
+        {
+          "path": "research/boise-state/stage1-coverage-0028-season-matrix.csv",
+          "git_blob_sha": "02bcaddf65f014b32ac7cbcd56abd89fe0506f79",
+          "size": 1808
+        },
+        {
+          "path": "research/boise-state/stage1-coverage-0028.md",
+          "git_blob_sha": "dbb72db30c925d20dae49dda3d7d8963f0a74698",
+          "size": 3583
+        },
+        {
+          "path": "research/boise-state/stage1-idaho-frosh-0023-source-access.csv",
+          "git_blob_sha": "ea8a6a5f022889099773e054205df0f7c569d37a",
+          "size": 886
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1949-50-0033-source-census.csv",
+          "git_blob_sha": "4e52fde75bb7ec2b1bc2e22aa1c54e07068f3afc",
+          "size": 485
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1950-51-0018-source-access.csv",
+          "git_blob_sha": "bd10bcad0d9bb01013dce937a0194e19b06a3c67",
+          "size": 1384
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1951-52-0019-source-access.csv",
+          "git_blob_sha": "cfc0f2a597a1258b8ef85aa7bba97542dc492947",
+          "size": 1533
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1953-54-0020-source-access.csv",
+          "git_blob_sha": "a37378e85979b7f7fef94308791e3c993efcf153",
+          "size": 1778
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1956-57-0030-source-census.csv",
+          "git_blob_sha": "ab0895313953524e32f0680f7d5a4a0edc626a73",
+          "size": 1254
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-1957-59-0021-source-access.csv",
+          "git_blob_sha": "be806f34cb4aec5528801fa7f9fae0db781ab93f",
+          "size": 1715
+        },
+        {
+          "path": "research/boise-state/stage1-nnc-crusader-0017-source-access.csv",
+          "git_blob_sha": "a782cf5c5f84a0b487825a0279bbb0c7af97d0b6",
+          "size": 1174
+        },
+        {
+          "path": "research/boise-state/stage1-roundup-access-0022-accounting.csv",
+          "git_blob_sha": "b0120f640c1efe16e4e68187b22d7265a0a5e362",
+          "size": 4476
+        },
+        {
+          "path": "research/boise-state/stage1-roundup-access-0022-census.csv",
+          "git_blob_sha": "c32a8ec7c4eb8e1aa00551445bb6daa53480dd0f",
+          "size": 1576
+        },
+        {
+          "path": "research/boise-state/stage1-roundup-access-0022-checkpoint-transport.json",
+          "git_blob_sha": "ad0c9fa59f13666e7893f4cf15eaca117e20e002",
+          "size": 883
+        },
+        {
+          "path": "research/boise-state/stage1-roundup-access-0022-ledger.csv",
+          "git_blob_sha": "df55b4c2369790c1f5abfef0ac7b25527234361e",
+          "size": 28388
+        },
+        {
+          "path": "research/boise-state/stage1-roundup-access-0022-season-census.csv",
+          "git_blob_sha": "a61fd480dd6b227d9b71575be5193c80a8d1e6c9",
+          "size": 3260
+        },
+        {
+          "path": "research/boise-state/stage1-roundup-access-0022.md",
+          "git_blob_sha": "e0283f00666eed89c61d9c6ba908668956befb21",
+          "size": 3281
+        }
+      ],
+      "limit": "Do not claim archive-wide or per-season exhaustive coverage from partial inaccessible routes."
+    }
+  ],
+  "exact_old_40_row_residual_bytes_recovered": false,
+  "warning": "New disposition overlay, not a fabricated reconstruction of old 40 rows. All 35 original IDs addressed; later candidates and access limits enumerated by family, exact missing archive content remains unknown.",
+  "accepted_rows": 254,
+  "known_wins": 128,
+  "known_losses": 126,
+  "conditional_game_not_added": 1,
+  "season_accounting": [
+    {
+      "season": "1932-33",
+      "institutional_record": null,
+      "identified": {
+        "games": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "arithmetic_delta": null,
+      "classification": "UNQUANTIFIED",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official 2024-25 year-by-year",
+      "accounting_status": "UNVERIFIED_NOT_LISTED"
+    },
+    {
+      "season": "1933-34",
+      "institutional_record": {
+        "games": 8,
+        "wins": 6,
+        "losses": 2
+      },
+      "identified": {
+        "games": 6,
+        "wins": 4,
+        "losses": 2
+      },
+      "arithmetic_delta": {
+        "games": 2,
+        "wins": 2,
+        "losses": 0
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "ACTIVE_RECORDED"
+    },
+    {
+      "season": "1934-35",
+      "institutional_record": {
+        "games": 12,
+        "wins": 0,
+        "losses": 12
+      },
+      "identified": {
+        "games": 5,
+        "wins": 0,
+        "losses": 5
+      },
+      "arithmetic_delta": {
+        "games": 7,
+        "wins": 0,
+        "losses": 7
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "ACTIVE_RECORDED"
+    },
+    {
+      "season": "1935-36",
+      "institutional_record": {
+        "games": 15,
+        "wins": 12,
+        "losses": 3
+      },
+      "identified": {
+        "games": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "arithmetic_delta": {
+        "games": 15,
+        "wins": 12,
+        "losses": 3
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "ACTIVE_RECORDED"
+    },
+    {
+      "season": "1936-37",
+      "institutional_record": {
+        "games": 19,
+        "wins": 12,
+        "losses": 7
+      },
+      "identified": {
+        "games": 1,
+        "wins": 0,
+        "losses": 1
+      },
+      "arithmetic_delta": {
+        "games": 18,
+        "wins": 12,
+        "losses": 6
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "ACTIVE_RECORDED"
+    },
+    {
+      "season": "1937-38",
+      "institutional_record": null,
+      "identified": {
+        "games": 1,
+        "wins": 0,
+        "losses": 1
+      },
+      "arithmetic_delta": null,
+      "classification": "UNQUANTIFIED",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official 2024-25 year-by-year",
+      "accounting_status": "DOCUMENTED_GAME_OFFICIAL_SEASON_UNLISTED"
+    },
+    {
+      "season": "1938-39",
+      "institutional_record": null,
+      "identified": {
+        "games": 4,
+        "wins": 0,
+        "losses": 4
+      },
+      "arithmetic_delta": null,
+      "classification": "UNQUANTIFIED",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official 2024-25 year-by-year",
+      "accounting_status": "ACTIVE_CONFIRMED_RECIPROCAL_COI_1938_39_OFFICIAL_ANNUAL_TOTAL_UNKNOWN"
+    },
+    {
+      "season": "1939-40",
+      "institutional_record": {
+        "games": 19,
+        "wins": 12,
+        "losses": 7
+      },
+      "identified": {
+        "games": 10,
+        "wins": 5,
+        "losses": 5
+      },
+      "arithmetic_delta": {
+        "games": 9,
+        "wins": 7,
+        "losses": 2
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "SOURCE_RECONCILED_RECORD_PARTIAL_CONTEMPORARY_NEWSPAPER"
+    },
+    {
+      "season": "1940-41",
+      "institutional_record": {
+        "games": 26,
+        "wins": 12,
+        "losses": 14
+      },
+      "identified": {
+        "games": 2,
+        "wins": 1,
+        "losses": 1
+      },
+      "arithmetic_delta": {
+        "games": 24,
+        "wins": 11,
+        "losses": 13
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_IDAHO_VARSITY_1940_0009"
+    },
+    {
+      "season": "1941-42",
+      "institutional_record": {
+        "games": 27,
+        "wins": 14,
+        "losses": 13
+      },
+      "identified": {
+        "games": 8,
+        "wins": 3,
+        "losses": 5
+      },
+      "arithmetic_delta": {
+        "games": 19,
+        "wins": 11,
+        "losses": 8
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_1940S_CONTEMPORARY_COI_0016"
+    },
+    {
+      "season": "1942-43",
+      "institutional_record": {
+        "games": 19,
+        "wins": 7,
+        "losses": 12
+      },
+      "identified": {
+        "games": 8,
+        "wins": 1,
+        "losses": 7
+      },
+      "arithmetic_delta": {
+        "games": 11,
+        "wins": 6,
+        "losses": 5
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_ISU_OFFICIAL_RECIPROCAL_0011"
+    },
+    {
+      "season": "1943-44",
+      "institutional_record": {
+        "games": 19,
+        "wins": 7,
+        "losses": 12
+      },
+      "identified": {
+        "games": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "arithmetic_delta": {
+        "games": 19,
+        "wins": 7,
+        "losses": 12
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "ACTIVE_RECORDED"
+    },
+    {
+      "season": "1944-45",
+      "institutional_record": {
+        "games": 34,
+        "wins": 18,
+        "losses": 16
+      },
+      "identified": {
+        "games": 10,
+        "wins": 6,
+        "losses": 4
+      },
+      "arithmetic_delta": {
+        "games": 24,
+        "wins": 12,
+        "losses": 12
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_1940S_CONTEMPORARY_COI_0016"
+    },
+    {
+      "season": "1945-46",
+      "institutional_record": {
+        "games": 22,
+        "wins": 5,
+        "losses": 17
+      },
+      "identified": {
+        "games": 11,
+        "wins": 4,
+        "losses": 7
+      },
+      "arithmetic_delta": {
+        "games": 11,
+        "wins": 1,
+        "losses": 10
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_ISU_OFFICIAL_RECIPROCAL_0011"
+    },
+    {
+      "season": "1946-47",
+      "institutional_record": {
+        "games": 33,
+        "wins": 24,
+        "losses": 9
+      },
+      "identified": {
+        "games": 5,
+        "wins": 3,
+        "losses": 2
+      },
+      "arithmetic_delta": {
+        "games": 28,
+        "wins": 21,
+        "losses": 7
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_ISU_OFFICIAL_RECIPROCAL_0011"
+    },
+    {
+      "season": "1947-48",
+      "institutional_record": {
+        "games": 25,
+        "wins": 4,
+        "losses": 21
+      },
+      "identified": {
+        "games": 6,
+        "wins": 1,
+        "losses": 5
+      },
+      "arithmetic_delta": {
+        "games": 19,
+        "wins": 3,
+        "losses": 16
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "SOURCE_RECONCILED_RECORD_PARTIAL_CONTEMPORARY_NEWSPAPER"
+    },
+    {
+      "season": "1948-49",
+      "institutional_record": {
+        "games": 26,
+        "wins": 17,
+        "losses": 9
+      },
+      "identified": {
+        "games": 9,
+        "wins": 3,
+        "losses": 6
+      },
+      "arithmetic_delta": {
+        "games": 17,
+        "wins": 14,
+        "losses": 3
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_WEBER_RECIPROCAL_0013"
+    },
+    {
+      "season": "1949-50",
+      "institutional_record": {
+        "games": 26,
+        "wins": 16,
+        "losses": 10
+      },
+      "identified": {
+        "games": 15,
+        "wins": 9,
+        "losses": 6
+      },
+      "arithmetic_delta": {
+        "games": 11,
+        "wins": 7,
+        "losses": 4
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_WEBER_RECIPROCAL_0013"
+    },
+    {
+      "season": "1950-51",
+      "institutional_record": {
+        "games": 24,
+        "wins": 8,
+        "losses": 16
+      },
+      "identified": {
+        "games": 11,
+        "wins": 3,
+        "losses": 8
+      },
+      "arithmetic_delta": {
+        "games": 13,
+        "wins": 5,
+        "losses": 8
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_WEBER_1951_REGION_IV_NEWSPAPER_CLIPPING_0015"
+    },
+    {
+      "season": "1951-52",
+      "institutional_record": {
+        "games": 18,
+        "wins": 10,
+        "losses": 8
+      },
+      "identified": {
+        "games": 5,
+        "wins": 3,
+        "losses": 2
+      },
+      "arithmetic_delta": {
+        "games": 13,
+        "wins": 7,
+        "losses": 6
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_OFFICIAL_COLLEGE_OF_IDAHO_RECIPROCAL_0012"
+    },
+    {
+      "season": "1952-53",
+      "institutional_record": {
+        "games": 22,
+        "wins": 14,
+        "losses": 8
+      },
+      "identified": {
+        "games": 9,
+        "wins": 5,
+        "losses": 4
+      },
+      "arithmetic_delta": {
+        "games": 13,
+        "wins": 9,
+        "losses": 4
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_WEBER_RECIPROCAL_0013"
+    },
+    {
+      "season": "1953-54",
+      "institutional_record": {
+        "games": 26,
+        "wins": 14,
+        "losses": 12
+      },
+      "identified": {
+        "games": 2,
+        "wins": 0,
+        "losses": 2
+      },
+      "arithmetic_delta": {
+        "games": 24,
+        "wins": 14,
+        "losses": 10
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_NNC_RECIPROCAL"
+    },
+    {
+      "season": "1954-55",
+      "institutional_record": {
+        "games": 29,
+        "wins": 18,
+        "losses": 11
+      },
+      "identified": {
+        "games": 8,
+        "wins": 6,
+        "losses": 2
+      },
+      "arithmetic_delta": {
+        "games": 21,
+        "wins": 12,
+        "losses": 9
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_WEBER_RECIPROCAL_0013"
+    },
+    {
+      "season": "1955-56",
+      "institutional_record": {
+        "games": 29,
+        "wins": 18,
+        "losses": 11
+      },
+      "identified": {
+        "games": 14,
+        "wins": 7,
+        "losses": 7
+      },
+      "arithmetic_delta": {
+        "games": 15,
+        "wins": 11,
+        "losses": 4
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_WEBER_RECIPROCAL_0013"
+    },
+    {
+      "season": "1956-57",
+      "institutional_record": {
+        "games": 31,
+        "wins": 25,
+        "losses": 6
+      },
+      "identified": {
+        "games": 11,
+        "wins": 8,
+        "losses": 3
+      },
+      "arithmetic_delta": {
+        "games": 20,
+        "wins": 17,
+        "losses": 3
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_OFFICIAL_COLLEGE_OF_IDAHO_RECIPROCAL_0012"
+    },
+    {
+      "season": "1957-58",
+      "institutional_record": {
+        "games": 22,
+        "wins": 17,
+        "losses": 5
+      },
+      "identified": {
+        "games": 5,
+        "wins": 4,
+        "losses": 1
+      },
+      "arithmetic_delta": {
+        "games": 17,
+        "wins": 13,
+        "losses": 4
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_WEBER_RECIPROCAL_0013"
+    },
+    {
+      "season": "1958-59",
+      "institutional_record": {
+        "games": 19,
+        "wins": 6,
+        "losses": 13
+      },
+      "identified": {
+        "games": 2,
+        "wins": 1,
+        "losses": 1
+      },
+      "arithmetic_delta": {
+        "games": 17,
+        "wins": 5,
+        "losses": 12
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_WEBER_RECIPROCAL_0013"
+    },
+    {
+      "season": "1959-60",
+      "institutional_record": {
+        "games": 24,
+        "wins": 15,
+        "losses": 9
+      },
+      "identified": {
+        "games": 5,
+        "wins": 1,
+        "losses": 4
+      },
+      "arithmetic_delta": {
+        "games": 19,
+        "wins": 14,
+        "losses": 5
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_WEBER_RECIPROCAL_0013"
+    },
+    {
+      "season": "1960-61",
+      "institutional_record": {
+        "games": 22,
+        "wins": 9,
+        "losses": 13
+      },
+      "identified": {
+        "games": 4,
+        "wins": 1,
+        "losses": 3
+      },
+      "arithmetic_delta": {
+        "games": 18,
+        "wins": 8,
+        "losses": 10
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_WEBER_RECIPROCAL_0013"
+    },
+    {
+      "season": "1961-62",
+      "institutional_record": {
+        "games": 27,
+        "wins": 19,
+        "losses": 8
+      },
+      "identified": {
+        "games": 7,
+        "wins": 3,
+        "losses": 4
+      },
+      "arithmetic_delta": {
+        "games": 20,
+        "wins": 16,
+        "losses": 4
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "PARTIAL_WEBER_RECIPROCAL_0013"
+    },
+    {
+      "season": "1962-63",
+      "institutional_record": {
+        "games": 24,
+        "wins": 15,
+        "losses": 9
+      },
+      "identified": {
+        "games": 2,
+        "wins": 1,
+        "losses": 1
+      },
+      "arithmetic_delta": {
+        "games": 22,
+        "wins": 14,
+        "losses": 8
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "ACTIVE_RECORDED"
+    },
+    {
+      "season": "1963-64",
+      "institutional_record": {
+        "games": 26,
+        "wins": 13,
+        "losses": 13
+      },
+      "identified": {
+        "games": 2,
+        "wins": 0,
+        "losses": 2
+      },
+      "arithmetic_delta": {
+        "games": 24,
+        "wins": 13,
+        "losses": 11
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "ACTIVE_RECORDED"
+    },
+    {
+      "season": "1964-65",
+      "institutional_record": {
+        "games": 23,
+        "wins": 8,
+        "losses": 15
+      },
+      "identified": {
+        "games": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "arithmetic_delta": {
+        "games": 23,
+        "wins": 8,
+        "losses": 15
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "ACTIVE_RECORDED"
+    },
+    {
+      "season": "1965-66",
+      "institutional_record": {
+        "games": 25,
+        "wins": 14,
+        "losses": 11
+      },
+      "identified": {
+        "games": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "arithmetic_delta": {
+        "games": 25,
+        "wins": 14,
+        "losses": 11
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "ACTIVE_RECORDED"
+    },
+    {
+      "season": "1966-67",
+      "institutional_record": {
+        "games": 35,
+        "wins": 26,
+        "losses": 9
+      },
+      "identified": {
+        "games": 7,
+        "wins": 4,
+        "losses": 3
+      },
+      "arithmetic_delta": {
+        "games": 28,
+        "wins": 22,
+        "losses": 6
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "ACTIVE_RECORDED"
+    },
+    {
+      "season": "1967-68",
+      "institutional_record": {
+        "games": 31,
+        "wins": 26,
+        "losses": 5
+      },
+      "identified": {
+        "games": 4,
+        "wins": 2,
+        "losses": 2
+      },
+      "arithmetic_delta": {
+        "games": 27,
+        "wins": 24,
+        "losses": 3
+      },
+      "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Mountain West official MBB Record Book 2024-25",
+      "accounting_status": "ACTIVE_RECORDED"
+    },
+    {
+      "season": "1968-69",
+      "institutional_record": {
+        "games": 27,
+        "wins": 19,
+        "losses": 8
+      },
+      "identified": {
+        "games": 27,
+        "wins": 19,
+        "losses": 8
+      },
+      "arithmetic_delta": {
+        "games": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "classification": "RECONCILED",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Boise State MBB Record Book 2024",
+      "accounting_status": "ACTIVE_RECORDED"
+    },
+    {
+      "season": "1969-70",
+      "institutional_record": {
+        "games": 28,
+        "wins": 20,
+        "losses": 8
+      },
+      "identified": {
+        "games": 28,
+        "wins": 20,
+        "losses": 8
+      },
+      "arithmetic_delta": {
+        "games": 0,
+        "wins": 0,
+        "losses": 0
+      },
+      "classification": "RECONCILED",
+      "research_exhaustion": "NOT_CERTIFIED_PER_SEASON",
+      "source": "Boise State MBB Record Book 2024",
+      "accounting_status": "ACTIVE_RECORDED"
+    }
+  ],
+  "one_sided_score_rows": [
+    {
+      "id": "BOISE-EXP-S1-ORE-1949-004",
+      "season": "1949-50",
+      "result": "W",
+      "team_score": "",
+      "opponent_score": "34"
+    },
+    {
+      "id": "BOISE-EXP-S1-WEST-0007-003",
+      "season": "1950-51",
+      "result": "L",
+      "team_score": "59",
+      "opponent_score": ""
+    }
+  ],
+  "policy_assessment": {
+    "type": "Exact source predicate assessment, not an executed eligible audit or completed closeout",
+    "counted_gap": "No primary institutional explicit missing-game count; 593 arithmetic difference is not one.",
+    "aggregate": "No Boise exact registered authority; 33 componentwise nonnegative gaps; aggregate auditor lines 718-759 rejects unrelated blockers and requires maximum eligible founding-era year and registered scope; lines 809-831 require per-season structured exhaustion evidence, >=3 source records including target institution (or exact registered legacy exception). Unquantified seasons and conditional unknown-result game are distinct blockers; unknown outcome in 1957-58 would also fail known-outcome requirement (lines 762-768).",
+    "mixed_accounting": "PARTIAL_COVERAGE_V1 lines 208-280 requires numeric institutional W/L/G on every in-scope season and zero unknown results, lines 319-337 rejects componentwise positive deficits as contradictions and requires nonempty aggregate AND contradiction populations; 33 positive deficits, zero qualifying arithmetic contradictions; no fabricated accounting contradiction. Legacy mixed path requires aggregate-only and actual detailed-vs-club contradiction population, not Boise topology.",
+    "uncertainty": "audit_candidate lines 504-515 flags one-sided scores across whole accepted ledger; actual two known-result rows trigger ONE_SIDED_SCORE_POPULATION; lines 615-622, 709-716 require research exhausted with >=2 evidence items; lines 724-731 reject unrelated aggregate blockers; exact parent ledger/census unchanged, so no lawful sequential closeout by dropping debt or scores. Class A 1932-33/1937-38/1938-39 plausible subject to founding-era and evidence checks; Class B candidate preserved pending independent qualification.",
+    "material_evidence_limit": "Exact post-0016 literal/40-row residual bytes cannot be reproduced; all surviving records retained, not independently certified exhaustive. 23 Weber source-grade obligations remain explicit. Do not recast archive access failure as research exhaustion; no remaining broad discovery authorized.",
+    "escalation": "Precisely demonstrated mixed quantified/unquantified/conditional unknown result coexistence and known-result one-sided-score compatibility gap. No eligible permanent terminal mechanism on present evidence; refer Control Center for scope decision only. No new policy maintenance, no registry mutation, no Stage 2.",
+    "tool_blobs": {
+      "aggregate": "6ac9893ea421bbbd0c90f49ab01f01fd83218608",
+      "mixed": "8ac79284318d96e75e9449a7967bef4269df7d12",
+      "uncertainty": "3d8b261d2f5fe92ef290e50efa9a481a7f721fc6"
+    }
+  }
+}
