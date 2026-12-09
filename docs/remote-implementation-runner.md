@@ -586,6 +586,29 @@ The refresh may be chained after another fresh-verified refresh using immutable 
 authority. It creates no Owner Gate 1 authority and does not carry forward a stale Stage 2
 decision universe by assertion: Stage 2 must regenerate from the refreshed target.
 
+### Ordinary Phase 0 -> Stage 2 census continuation
+
+An expressly authorized ordinary startup phase may include the read-only first
+Stage 2 census. The ordinary `PHASE0` request may opt in using
+`phase_continuation.kind=PHASE0_TO_STAGE2_CENSUS_V1` and one distinct future
+`census_request_id`. No additional fields or owner-gate authority are permitted
+in that specification. Legacy requests without the opt-in are unchanged.
+
+Only after the ordinary Phase 0 verifier durably records fresh equivalence
+PASS may the existing continuation helper queue the ordinary
+`STAGE2_CENSUS` child. It checks the exact archived request hash, complete
+successor manifest, independent verification, unchanged main and target, idle
+control, absence of a conflicting pending request and unused child identity.
+The child binds the original Phase 0 successor and Integration Freeze and
+semantic snapshot hashes. Ordinary request validation, control CAS, dispatch
+and independent census verification still apply. A duplicate is not replayed;
+an authority change stops the chain. The child carries only read-only census
+authority and terminates at the ordinary census result. It neither creates a
+recommendation map nor grants Gate 1, repair, or release authority.
+
+This opt-in does not automate earlier startup steps, expansion or correction
+startup, or recovery of a failed Phase 0 transaction.
+
 ### 7B.1 Repository-owned refresh -> census -> proposal continuation
 
 When the current-main refresh exists only because a generic tooling repair advanced
