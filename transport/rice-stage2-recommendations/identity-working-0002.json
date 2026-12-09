@@ -1,0 +1,4819 @@
+{
+  "kind": "RICE_STAGE2_IDENTITY_RECOMMENDATION_WORKING_CHECKPOINT",
+  "status": "PARTIAL_NOT_OWNER_GATE1_READY",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "control_census_commit": "f3b8539f45515d774c7c326772990fdd5728a9cc",
+  "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+  "census_manifest_sha256": "7ded85c606eaa09866c6d9232f3c5c8007c4fe6f27f5e6e13105dc4be6030a32",
+  "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "scope": "51 identity decisions reviewed; 45 provisional recommendations; six residuals; field discrepancies, conditional applicability, site patches, accomplishments and publication not complete",
+  "rows": [
+    {
+      "decision_id": "IDENTITY-RICE-1914-15-008",
+      "source": {
+        "source_game_id": "rice-1914-15-008",
+        "game_date": "1915-02-06",
+        "season_label": "1914-1915",
+        "team_score": "27",
+        "opponent_score": "15",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 6 * Texas A&M W 27 15",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065464",
+          "date": "[unknown]",
+          "score": [
+            27,
+            16
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00017",
+          "game_date": "",
+          "season_label": "1914-1915",
+          "team_score": "16",
+          "opponent_score": "27",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice L 16-27",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1914-15-008",
+          "game_date": "1915-02-06",
+          "season_label": "1914-1915",
+          "team_score": "27",
+          "opponent_score": "15",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 6 * Texas A&M W 27 15",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065464",
+      "resolution_basis": "One game in each institutional pair-season ledger, 27-15 versus 27-16 Rice-oriented, no competing candidate. Site and score are distinct historical disputes.",
+      "notes": "UNIQUE_PAIR_SEASON_ONLY"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1915-16-005",
+      "source": {
+        "source_game_id": "rice-1915-16-005",
+        "game_date": "1916-01-31",
+        "season_label": "1915-1916",
+        "team_score": "35",
+        "opponent_score": "19",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 31 * Baylor W 35 19",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "baylor",
+      "candidates": [
+        {
+          "id": "CBBG-0099052",
+          "date": "1915-12-31",
+          "score": [
+            35,
+            19
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0099053",
+          "date": "1916-01-01",
+          "score": [
+            34,
+            15
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "BAYRAW-00102",
+          "game_date": "1915-12-31",
+          "season_label": "1915-1916",
+          "team_score": "19",
+          "opponent_score": "35",
+          "site": "OPPONENT_HOME",
+          "raw_text": "D31 * at Rice L 19-35",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 100"
+        },
+        {
+          "source_game_id": "BAYRAW-00103",
+          "game_date": "1916-01-01",
+          "season_label": "1915-1916",
+          "team_score": "15",
+          "opponent_score": "34",
+          "site": "OPPONENT_HOME",
+          "raw_text": "J1 * at Rice L 15-34",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 100"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1915-16-005",
+          "game_date": "1916-01-31",
+          "season_label": "1915-1916",
+          "team_score": "35",
+          "opponent_score": "19",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 31 * Baylor W 35 19",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1915-16-006",
+          "game_date": "1916-02-01",
+          "season_label": "1915-1916",
+          "team_score": "34",
+          "opponent_score": "15",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 1 * Baylor W 34 15",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0099052",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1915-16-006",
+      "source": {
+        "source_game_id": "rice-1915-16-006",
+        "game_date": "1916-02-01",
+        "season_label": "1915-1916",
+        "team_score": "34",
+        "opponent_score": "15",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 1 * Baylor W 34 15",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "baylor",
+      "candidates": [
+        {
+          "id": "CBBG-0099052",
+          "date": "1915-12-31",
+          "score": [
+            35,
+            19
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0099053",
+          "date": "1916-01-01",
+          "score": [
+            34,
+            15
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "BAYRAW-00102",
+          "game_date": "1915-12-31",
+          "season_label": "1915-1916",
+          "team_score": "19",
+          "opponent_score": "35",
+          "site": "OPPONENT_HOME",
+          "raw_text": "D31 * at Rice L 19-35",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 100"
+        },
+        {
+          "source_game_id": "BAYRAW-00103",
+          "game_date": "1916-01-01",
+          "season_label": "1915-1916",
+          "team_score": "15",
+          "opponent_score": "34",
+          "site": "OPPONENT_HOME",
+          "raw_text": "J1 * at Rice L 15-34",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 100"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1915-16-005",
+          "game_date": "1916-01-31",
+          "season_label": "1915-1916",
+          "team_score": "35",
+          "opponent_score": "19",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 31 * Baylor W 35 19",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1915-16-006",
+          "game_date": "1916-02-01",
+          "season_label": "1915-1916",
+          "team_score": "34",
+          "opponent_score": "15",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 1 * Baylor W 34 15",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0099053",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1916-17-014",
+      "source": {
+        "source_game_id": "rice-1916-17-014",
+        "game_date": "1917-02-26",
+        "season_label": "1916-1917",
+        "team_score": "23",
+        "opponent_score": "24",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 26 Texas A&M L 23 24",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065491",
+          "date": "[unknown]",
+          "score": [
+            19,
+            16
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0065492",
+          "date": "[unknown]",
+          "score": [
+            13,
+            21
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0065500",
+          "date": "[unknown]",
+          "score": [
+            25,
+            24
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065501",
+          "date": "[unknown]",
+          "score": [
+            20,
+            27
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00044",
+          "game_date": "",
+          "season_label": "1916-1917",
+          "team_score": "16",
+          "opponent_score": "19",
+          "site": "OPPONENT_HOME",
+          "raw_text": "at Rice L 16-19",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00045",
+          "game_date": "",
+          "season_label": "1916-1917",
+          "team_score": "21",
+          "opponent_score": "13",
+          "site": "OPPONENT_HOME",
+          "raw_text": "at Rice W 21-13",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00055",
+          "game_date": "",
+          "season_label": "1916-1917",
+          "team_score": "24",
+          "opponent_score": "25",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "RICE L 24-25",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00056",
+          "game_date": "",
+          "season_label": "1916-1917",
+          "team_score": "27",
+          "opponent_score": "20",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "RICE W 27-20",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1916-17-003",
+          "game_date": "1917-01-15",
+          "season_label": "1916-1917",
+          "team_score": "19",
+          "opponent_score": "16",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 15 Texas A&M W 19 16",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1916-17-004",
+          "game_date": "1917-01-16",
+          "season_label": "1916-1917",
+          "team_score": "13",
+          "opponent_score": "21",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 16 at Texas A&M L 13 21",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1916-17-014",
+          "game_date": "1917-02-26",
+          "season_label": "1916-1917",
+          "team_score": "23",
+          "opponent_score": "24",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 26 Texas A&M L 23 24",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1916-17-015",
+          "game_date": "1917-02-27",
+          "season_label": "1916-1917",
+          "team_score": "20",
+          "opponent_score": "27",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 27 at Texas A&M L 20 27",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065500",
+      "resolution_basis": "Four games in both ledgers, three other matches occupy the other candidates, same chronological slot before the 20-27 game; remaining 23-24 versus 25-24 result/score conflict must be adjudicated separately.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1920-21-004",
+      "source": {
+        "source_game_id": "rice-1920-21-004",
+        "game_date": "1921-01-21",
+        "season_label": "1920-1921",
+        "team_score": "17",
+        "opponent_score": "19",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 21 * Texas A&M L 17 19",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065549",
+          "date": "[unknown]",
+          "score": [
+            19,
+            20
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065550",
+          "date": "[unknown]",
+          "score": [
+            17,
+            35
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0065555",
+          "date": "[unknown]",
+          "score": [
+            16,
+            26
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0065556",
+          "date": "[unknown]",
+          "score": [
+            18,
+            28
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00120",
+          "game_date": "",
+          "season_label": "1920-1921",
+          "team_score": "20",
+          "opponent_score": "19",
+          "site": "OPPONENT_HOME",
+          "raw_text": "* at Rice W 20-19",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00121",
+          "game_date": "",
+          "season_label": "1920-1921",
+          "team_score": "35",
+          "opponent_score": "17",
+          "site": "OPPONENT_HOME",
+          "raw_text": "* at Rice W 35-17",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00130",
+          "game_date": "",
+          "season_label": "1920-1921",
+          "team_score": "26",
+          "opponent_score": "16",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* RICE W 26-16",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00131",
+          "game_date": "",
+          "season_label": "1920-1921",
+          "team_score": "28",
+          "opponent_score": "18",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* RICE W 28-18",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1920-21-004",
+          "game_date": "1921-01-21",
+          "season_label": "1920-1921",
+          "team_score": "17",
+          "opponent_score": "19",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 21 * Texas A&M L 17 19",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1920-21-005",
+          "game_date": "1921-01-22",
+          "season_label": "1920-1921",
+          "team_score": "17",
+          "opponent_score": "35",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 22 * Texas A&M L 17 35",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1920-21-011",
+          "game_date": "1921-02-17",
+          "season_label": "1920-1921",
+          "team_score": "16",
+          "opponent_score": "26",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 17 * at Texas A&M L 16 26",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1920-21-012",
+          "game_date": "1921-02-18",
+          "season_label": "1920-1921",
+          "team_score": "18",
+          "opponent_score": "28",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 18 * at Texas A&M L 18 28",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065549",
+      "resolution_basis": "Four-game series in both ledgers; other three oriented scores agree exactly in sequence; remaining first game 17-19 versus 19-20, same loss.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1921-22-014",
+      "source": {
+        "source_game_id": "rice-1921-22-014",
+        "game_date": "1922-03-03",
+        "season_label": "1921-1922",
+        "team_score": "11",
+        "opponent_score": "26",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Mar. 3 * Baylor L 11 26",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "baylor",
+      "candidates": [
+        {
+          "id": "CBBG-0099125",
+          "date": "1922-02-03",
+          "score": [
+            25,
+            22
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0099130",
+          "date": "1922-03-04",
+          "score": [
+            13,
+            26
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "BAYRAW-00216",
+          "game_date": "1922-02-03",
+          "season_label": "1921-1922",
+          "team_score": "22",
+          "opponent_score": "25",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "F3 * RICE L 22-25",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 100"
+        },
+        {
+          "source_game_id": "BAYRAW-00227",
+          "game_date": "1922-03-04",
+          "season_label": "1921-1922",
+          "team_score": "26",
+          "opponent_score": "13",
+          "site": "OPPONENT_HOME",
+          "raw_text": "M4 * at Rice W 26-13",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 100"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1921-22-007",
+          "game_date": "1922-02-03",
+          "season_label": "1921-1922",
+          "team_score": "25",
+          "opponent_score": "22",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 3 * at Baylor W 25 22",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1921-22-014",
+          "game_date": "1922-03-03",
+          "season_label": "1921-1922",
+          "team_score": "11",
+          "opponent_score": "26",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Mar. 3 * Baylor L 11 26",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0099130",
+      "resolution_basis": "Two-game series, first game exact date/score, second both home Rice, one-day discrepancy and 11-26 versus 13-26.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1922-23-007",
+      "source": {
+        "source_game_id": "rice-1922-23-007",
+        "game_date": "1923-01-26",
+        "season_label": "1922-1923",
+        "team_score": "24",
+        "opponent_score": "33",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Jan. 26 * at Texas A&M L 24 33",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065584",
+          "date": "[unknown]",
+          "score": [
+            24,
+            32
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065585",
+          "date": "[unknown]",
+          "score": [
+            26,
+            15
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0065588",
+          "date": "[unknown]",
+          "score": [
+            24,
+            29
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065589",
+          "date": "[unknown]",
+          "score": [
+            23,
+            25
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00167",
+          "game_date": "",
+          "season_label": "1922-1923",
+          "team_score": "32",
+          "opponent_score": "24",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice W 32-24",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00168",
+          "game_date": "",
+          "season_label": "1922-1923",
+          "team_score": "15",
+          "opponent_score": "26",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice L 15-26",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00173",
+          "game_date": "",
+          "season_label": "1922-1923",
+          "team_score": "29",
+          "opponent_score": "24",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice W 29-24",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00174",
+          "game_date": "",
+          "season_label": "1922-1923",
+          "team_score": "25",
+          "opponent_score": "23",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice W 25-23",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1922-23-007",
+          "game_date": "1923-01-26",
+          "season_label": "1922-1923",
+          "team_score": "24",
+          "opponent_score": "33",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 26 * at Texas A&M L 24 33",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1922-23-008",
+          "game_date": "1923-01-27",
+          "season_label": "1922-1923",
+          "team_score": "26",
+          "opponent_score": "15",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 27 * at Texas A&M W 26 15",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1922-23-013",
+          "game_date": "1923-02-16",
+          "season_label": "1922-1923",
+          "team_score": "25",
+          "opponent_score": "29",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 16 * Texas A&M L 25 29",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1922-23-014",
+          "game_date": "1923-02-17",
+          "season_label": "1922-1923",
+          "team_score": "23",
+          "opponent_score": "25",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 17 * Texas A&M L 23 25",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065584",
+      "resolution_basis": "Four-game sequence, exact second and fourth games already matched; remaining first game 24-33 versus 24-32 and third 25-29 versus 24-29. Pair jointly by sequence and near score, not site inference.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1922-23-011",
+      "source": {
+        "source_game_id": "rice-1922-23-011",
+        "game_date": "1923-02-09",
+        "season_label": "1922-1923",
+        "team_score": "17",
+        "opponent_score": "36",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Feb. 9 * at Texas L 17 36",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas",
+      "candidates": [
+        {
+          "id": "CBBG-0058887",
+          "date": "1923-02-07",
+          "score": [
+            17,
+            36
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0058888",
+          "date": "1923-02-08",
+          "score": [
+            17,
+            24
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0058892",
+          "date": "1923-02-23",
+          "score": [
+            29,
+            21
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0058893",
+          "date": "1923-02-24",
+          "score": [
+            33,
+            26
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TEXRAW-00220",
+          "game_date": "1923-02-07",
+          "season_label": "1922-1923",
+          "team_score": "36",
+          "opponent_score": "17",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "2/7 Rice W 36-17",
+          "source_page": "Year-by-Year Results p. 92",
+          "source_era": "2025-26_fact_book_year_by_year"
+        },
+        {
+          "source_game_id": "TEXRAW-00221",
+          "game_date": "1923-02-08",
+          "season_label": "1922-1923",
+          "team_score": "24",
+          "opponent_score": "17",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "2/8 Rice W 24-17",
+          "source_page": "Year-by-Year Results p. 92",
+          "source_era": "2025-26_fact_book_year_by_year"
+        },
+        {
+          "source_game_id": "TEXRAW-00225",
+          "game_date": "1923-02-23",
+          "season_label": "1922-1923",
+          "team_score": "21",
+          "opponent_score": "29",
+          "site": "OPPONENT_HOME",
+          "raw_text": "2/23 at Rice L 21-29",
+          "source_page": "Year-by-Year Results p. 92",
+          "source_era": "2025-26_fact_book_year_by_year"
+        },
+        {
+          "source_game_id": "TEXRAW-00226",
+          "game_date": "1923-02-24",
+          "season_label": "1922-1923",
+          "team_score": "26",
+          "opponent_score": "33",
+          "site": "OPPONENT_HOME",
+          "raw_text": "2/24 at Rice L 26-33",
+          "source_page": "Year-by-Year Results p. 92",
+          "source_era": "2025-26_fact_book_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1922-23-011",
+          "game_date": "1923-02-09",
+          "season_label": "1922-1923",
+          "team_score": "17",
+          "opponent_score": "36",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 9 * at Texas L 17 36",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1922-23-012",
+          "game_date": "1923-02-10",
+          "season_label": "1922-1923",
+          "team_score": "17",
+          "opponent_score": "24",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 10 * at Texas L 17 24",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1922-23-015",
+          "game_date": "1923-02-23",
+          "season_label": "1922-1923",
+          "team_score": "29",
+          "opponent_score": "21",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 23 * Texas W 29 21",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1922-23-016",
+          "game_date": "1923-02-24",
+          "season_label": "1922-1923",
+          "team_score": "32",
+          "opponent_score": "26",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 24 * Texas W 32 26",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0058887",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1922-23-012",
+      "source": {
+        "source_game_id": "rice-1922-23-012",
+        "game_date": "1923-02-10",
+        "season_label": "1922-1923",
+        "team_score": "17",
+        "opponent_score": "24",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Feb. 10 * at Texas L 17 24",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas",
+      "candidates": [
+        {
+          "id": "CBBG-0058887",
+          "date": "1923-02-07",
+          "score": [
+            17,
+            36
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0058888",
+          "date": "1923-02-08",
+          "score": [
+            17,
+            24
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0058892",
+          "date": "1923-02-23",
+          "score": [
+            29,
+            21
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0058893",
+          "date": "1923-02-24",
+          "score": [
+            33,
+            26
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TEXRAW-00220",
+          "game_date": "1923-02-07",
+          "season_label": "1922-1923",
+          "team_score": "36",
+          "opponent_score": "17",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "2/7 Rice W 36-17",
+          "source_page": "Year-by-Year Results p. 92",
+          "source_era": "2025-26_fact_book_year_by_year"
+        },
+        {
+          "source_game_id": "TEXRAW-00221",
+          "game_date": "1923-02-08",
+          "season_label": "1922-1923",
+          "team_score": "24",
+          "opponent_score": "17",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "2/8 Rice W 24-17",
+          "source_page": "Year-by-Year Results p. 92",
+          "source_era": "2025-26_fact_book_year_by_year"
+        },
+        {
+          "source_game_id": "TEXRAW-00225",
+          "game_date": "1923-02-23",
+          "season_label": "1922-1923",
+          "team_score": "21",
+          "opponent_score": "29",
+          "site": "OPPONENT_HOME",
+          "raw_text": "2/23 at Rice L 21-29",
+          "source_page": "Year-by-Year Results p. 92",
+          "source_era": "2025-26_fact_book_year_by_year"
+        },
+        {
+          "source_game_id": "TEXRAW-00226",
+          "game_date": "1923-02-24",
+          "season_label": "1922-1923",
+          "team_score": "26",
+          "opponent_score": "33",
+          "site": "OPPONENT_HOME",
+          "raw_text": "2/24 at Rice L 26-33",
+          "source_page": "Year-by-Year Results p. 92",
+          "source_era": "2025-26_fact_book_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1922-23-011",
+          "game_date": "1923-02-09",
+          "season_label": "1922-1923",
+          "team_score": "17",
+          "opponent_score": "36",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 9 * at Texas L 17 36",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1922-23-012",
+          "game_date": "1923-02-10",
+          "season_label": "1922-1923",
+          "team_score": "17",
+          "opponent_score": "24",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 10 * at Texas L 17 24",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1922-23-015",
+          "game_date": "1923-02-23",
+          "season_label": "1922-1923",
+          "team_score": "29",
+          "opponent_score": "21",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 23 * Texas W 29 21",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1922-23-016",
+          "game_date": "1923-02-24",
+          "season_label": "1922-1923",
+          "team_score": "32",
+          "opponent_score": "26",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 24 * Texas W 32 26",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0058888",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1922-23-013",
+      "source": {
+        "source_game_id": "rice-1922-23-013",
+        "game_date": "1923-02-16",
+        "season_label": "1922-1923",
+        "team_score": "25",
+        "opponent_score": "29",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 16 * Texas A&M L 25 29",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065584",
+          "date": "[unknown]",
+          "score": [
+            24,
+            32
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065585",
+          "date": "[unknown]",
+          "score": [
+            26,
+            15
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0065588",
+          "date": "[unknown]",
+          "score": [
+            24,
+            29
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065589",
+          "date": "[unknown]",
+          "score": [
+            23,
+            25
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00167",
+          "game_date": "",
+          "season_label": "1922-1923",
+          "team_score": "32",
+          "opponent_score": "24",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice W 32-24",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00168",
+          "game_date": "",
+          "season_label": "1922-1923",
+          "team_score": "15",
+          "opponent_score": "26",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice L 15-26",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00173",
+          "game_date": "",
+          "season_label": "1922-1923",
+          "team_score": "29",
+          "opponent_score": "24",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice W 29-24",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00174",
+          "game_date": "",
+          "season_label": "1922-1923",
+          "team_score": "25",
+          "opponent_score": "23",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice W 25-23",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1922-23-007",
+          "game_date": "1923-01-26",
+          "season_label": "1922-1923",
+          "team_score": "24",
+          "opponent_score": "33",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 26 * at Texas A&M L 24 33",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1922-23-008",
+          "game_date": "1923-01-27",
+          "season_label": "1922-1923",
+          "team_score": "26",
+          "opponent_score": "15",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 27 * at Texas A&M W 26 15",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1922-23-013",
+          "game_date": "1923-02-16",
+          "season_label": "1922-1923",
+          "team_score": "25",
+          "opponent_score": "29",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 16 * Texas A&M L 25 29",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1922-23-014",
+          "game_date": "1923-02-17",
+          "season_label": "1922-1923",
+          "team_score": "23",
+          "opponent_score": "25",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 17 * Texas A&M L 23 25",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065588",
+      "resolution_basis": "Same four-game sequence and exact second/fourth anchors; third game 25-29 versus 24-29, first 24-33 versus 24-32.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1925-26-006",
+      "source": {
+        "source_game_id": "rice-1925-26-006",
+        "game_date": "1926-01-22",
+        "season_label": "1925-1926",
+        "team_score": "29",
+        "opponent_score": "31",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 22 *Texas A&M L 29 31",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065629",
+          "date": "[unknown]",
+          "score": [
+            30,
+            32
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065630",
+          "date": "[unknown]",
+          "score": [
+            28,
+            32
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00226",
+          "game_date": "",
+          "season_label": "1925-1926",
+          "team_score": "32",
+          "opponent_score": "30",
+          "site": "OPPONENT_HOME",
+          "raw_text": "* at Rice W 32-30",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00227",
+          "game_date": "",
+          "season_label": "1925-1926",
+          "team_score": "32",
+          "opponent_score": "28",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* RICE W 32-28",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1925-26-006",
+          "game_date": "1926-01-22",
+          "season_label": "1925-1926",
+          "team_score": "29",
+          "opponent_score": "31",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 22 *Texas A&M L 29 31",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1925-26-007",
+          "game_date": "1926-01-26",
+          "season_label": "1925-1926",
+          "team_score": "28",
+          "opponent_score": "32",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 26 *at Texas A&M L 28 32",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065629",
+      "resolution_basis": "Two-game pair-season, second exact score already matched; first 29-31 versus 30-32, same margin and corresponding home/away evidence.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1926-27-008",
+      "source": {
+        "source_game_id": "rice-1926-27-008",
+        "game_date": "1927-02-23",
+        "season_label": "1926-1927",
+        "team_score": "20",
+        "opponent_score": "40",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Feb. 23 at Texas A&M L 20 40",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065641",
+          "date": "[unknown]",
+          "score": [
+            28,
+            29
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0065647",
+          "date": "[unknown]",
+          "score": [
+            20,
+            44
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00242",
+          "game_date": "",
+          "season_label": "1926-1927",
+          "team_score": "29",
+          "opponent_score": "28",
+          "site": "OPPONENT_HOME",
+          "raw_text": "* at Rice W 29-28",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00251",
+          "game_date": "",
+          "season_label": "1926-1927",
+          "team_score": "44",
+          "opponent_score": "20",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* RICE W 44-20",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1926-27-003",
+          "game_date": "1927-01-14",
+          "season_label": "1926-1927",
+          "team_score": "28",
+          "opponent_score": "29",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 14 Texas A&M L 28 29",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1926-27-008",
+          "game_date": "1927-02-23",
+          "season_label": "1926-1927",
+          "team_score": "20",
+          "opponent_score": "40",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 23 at Texas A&M L 20 40",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065647",
+      "resolution_basis": "Two-game pair-season, first exact score already matched; second 20-40 versus 20-44, both at Texas A&M.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1928-29-012",
+      "source": {
+        "source_game_id": "rice-1928-29-012",
+        "game_date": "1929-03-02",
+        "season_label": "1928-1929",
+        "team_score": "43",
+        "opponent_score": "28",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Mar. 2 *Baylor W 43 28",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "baylor",
+      "candidates": [
+        {
+          "id": "CBBG-0099210",
+          "date": "1929-01-26",
+          "score": [
+            38,
+            41
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0099215",
+          "date": "[unknown]",
+          "score": [
+            20,
+            40
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0099216",
+          "date": "[unknown]",
+          "score": [
+            28,
+            36
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "BAYRAW-00353",
+          "game_date": "1929-01-26",
+          "season_label": "1928-1929",
+          "team_score": "41",
+          "opponent_score": "38",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "J26 * RICE W 41-38",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 101"
+        },
+        {
+          "source_game_id": "BAYRAW-00359",
+          "game_date": "",
+          "season_label": "1928-1929",
+          "team_score": "40",
+          "opponent_score": "20",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* RICE W 40-20",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 101"
+        },
+        {
+          "source_game_id": "BAYRAW-00360",
+          "game_date": "",
+          "season_label": "1928-1929",
+          "team_score": "36",
+          "opponent_score": "28",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* RICE W 36-28",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 101"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1928-29-004",
+          "game_date": "1929-01-26",
+          "season_label": "1928-1929",
+          "team_score": "38",
+          "opponent_score": "41",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 26 *at Baylor L 38 41",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1928-29-012",
+          "game_date": "1929-03-02",
+          "season_label": "1928-1929",
+          "team_score": "43",
+          "opponent_score": "28",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Mar. 2 *Baylor W 43 28",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "RESIDUAL",
+      "proposed_action": null,
+      "resolution_basis": "",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1929-30-010",
+      "source": {
+        "source_game_id": "rice-1929-30-010",
+        "game_date": "1930-02-03",
+        "season_label": "1929-1930",
+        "team_score": "24",
+        "opponent_score": "23",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 3 * TCU W 24 23",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "tcu",
+      "candidates": [
+        {
+          "id": "CBBG-0102529",
+          "date": "1930-01-18",
+          "score": [
+            24,
+            33
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0102530",
+          "date": "1930-01-27",
+          "score": [
+            24,
+            23
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TCU-R-00233",
+          "game_date": "1930-01-18",
+          "season_label": "1929-1930",
+          "team_score": "33",
+          "opponent_score": "24",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": " Jan. 18 W 33-24 *Rice",
+          "source_page": "Tcu.pdf file page 97",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        },
+        {
+          "source_game_id": "TCU-R-00235",
+          "game_date": "1930-01-27",
+          "season_label": "1929-1930",
+          "team_score": "23",
+          "opponent_score": "24",
+          "site": "OPPONENT_HOME",
+          "raw_text": " Jan. 27 L 23-24 *at Rice",
+          "source_page": "Tcu.pdf file page 97",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1929-30-008",
+          "game_date": "1930-01-18",
+          "season_label": "1929-1930",
+          "team_score": "24",
+          "opponent_score": "33",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 18 * at TCU L 24 33",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1929-30-010",
+          "game_date": "1930-02-03",
+          "season_label": "1929-1930",
+          "team_score": "24",
+          "opponent_score": "23",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 3 * TCU W 24 23",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102530",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1931-32-003",
+      "source": {
+        "source_game_id": "rice-1931-32-003",
+        "game_date": "1932-01-09",
+        "season_label": "1931-1932",
+        "team_score": "40",
+        "opponent_score": "26",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 9 * Texas A&M W 40 26",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065710",
+          "date": "[unknown]",
+          "score": [
+            40,
+            29
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065718",
+          "date": "[unknown]",
+          "score": [
+            6,
+            27
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00331",
+          "game_date": "",
+          "season_label": "1931-1932",
+          "team_score": "29",
+          "opponent_score": "40",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice L 29-40",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00340",
+          "game_date": "",
+          "season_label": "1931-1932",
+          "team_score": "27",
+          "opponent_score": "6",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice W 27-6",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1931-32-003",
+          "game_date": "1932-01-09",
+          "season_label": "1931-1932",
+          "team_score": "40",
+          "opponent_score": "26",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 9 * Texas A&M W 40 26",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1931-32-008",
+          "game_date": "1932-02-16",
+          "season_label": "1931-1932",
+          "team_score": "6",
+          "opponent_score": "27",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 16 * at Texas A&M L 6 27",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065710",
+      "resolution_basis": "Two-game pair-season, second exact score already matched; first 40-26 versus 40-29. Site conflict separately preserved.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1932-33-001",
+      "source": {
+        "source_game_id": "rice-1932-33-001",
+        "game_date": "1932-12-13",
+        "season_label": "1932-1933",
+        "team_score": "50",
+        "opponent_score": "35",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Dec. 13 Texas A&M W 50 35",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065728",
+          "date": "[unknown]",
+          "score": [
+            18,
+            35
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065733",
+          "date": "[unknown]",
+          "score": [
+            18,
+            26
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00353",
+          "game_date": "",
+          "season_label": "1932-1933",
+          "team_score": "35",
+          "opponent_score": "18",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice W 35-18",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00359",
+          "game_date": "",
+          "season_label": "1932-1933",
+          "team_score": "26",
+          "opponent_score": "18",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice W 26-18",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1932-33-001",
+          "game_date": "1932-12-13",
+          "season_label": "1932-1933",
+          "team_score": "50",
+          "opponent_score": "35",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Dec. 13 Texas A&M W 50 35",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1932-33-005",
+          "game_date": "1933-01-07",
+          "season_label": "1932-1933",
+          "team_score": "35",
+          "opponent_score": "18",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 7 Texas A&M W 35 18",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1932-33-012",
+          "game_date": "1933-02-11",
+          "season_label": "1932-1933",
+          "team_score": "18",
+          "opponent_score": "26",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 11 * Texas A&M L 18 26",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "RESIDUAL",
+      "proposed_action": null,
+      "resolution_basis": "",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1932-33-005",
+      "source": {
+        "source_game_id": "rice-1932-33-005",
+        "game_date": "1933-01-07",
+        "season_label": "1932-1933",
+        "team_score": "35",
+        "opponent_score": "18",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 7 Texas A&M W 35 18",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065728",
+          "date": "[unknown]",
+          "score": [
+            18,
+            35
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065733",
+          "date": "[unknown]",
+          "score": [
+            18,
+            26
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00353",
+          "game_date": "",
+          "season_label": "1932-1933",
+          "team_score": "35",
+          "opponent_score": "18",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice W 35-18",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00359",
+          "game_date": "",
+          "season_label": "1932-1933",
+          "team_score": "26",
+          "opponent_score": "18",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice W 26-18",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1932-33-001",
+          "game_date": "1932-12-13",
+          "season_label": "1932-1933",
+          "team_score": "50",
+          "opponent_score": "35",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Dec. 13 Texas A&M W 50 35",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1932-33-005",
+          "game_date": "1933-01-07",
+          "season_label": "1932-1933",
+          "team_score": "35",
+          "opponent_score": "18",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 7 Texas A&M W 35 18",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1932-33-012",
+          "game_date": "1933-02-11",
+          "season_label": "1932-1933",
+          "team_score": "18",
+          "opponent_score": "26",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 11 * Texas A&M L 18 26",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "RESIDUAL",
+      "proposed_action": null,
+      "resolution_basis": "",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1933-34-001",
+      "source": {
+        "source_game_id": "rice-1933-34-001",
+        "game_date": "1934-01-10",
+        "season_label": "1933-1934",
+        "team_score": "31",
+        "opponent_score": "29",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 10 * Texas A&M W 31 29",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065744",
+          "date": "[unknown]",
+          "score": [
+            31,
+            28
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065751",
+          "date": "[unknown]",
+          "score": [
+            36,
+            40
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00373",
+          "game_date": "",
+          "season_label": "1933-1934",
+          "team_score": "28",
+          "opponent_score": "31",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice L 28-31",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00383",
+          "game_date": "",
+          "season_label": "1933-1934",
+          "team_score": "40",
+          "opponent_score": "36",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice W 40-36",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1933-34-001",
+          "game_date": "1934-01-10",
+          "season_label": "1933-1934",
+          "team_score": "31",
+          "opponent_score": "29",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 10 * Texas A&M W 31 29",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1933-34-011",
+          "game_date": "1934-02-28",
+          "season_label": "1933-1934",
+          "team_score": "36",
+          "opponent_score": "40",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 28 * at Texas A&M L 36 40",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065744",
+      "resolution_basis": "Two-game pair-season, second exact score already matched; first 31-29 versus 31-28. Site conflict separately preserved.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1934-35-022",
+      "source": {
+        "source_game_id": "rice-1934-35-022",
+        "game_date": "1935-03-03",
+        "season_label": "1934-1935",
+        "team_score": "34",
+        "opponent_score": "28",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Mar. 3 * at Texas W 34 28",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas",
+      "candidates": [
+        {
+          "id": "CBBG-0059131",
+          "date": "1935-02-09",
+          "score": [
+            49,
+            35
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0059134",
+          "date": "1935-03-01",
+          "score": [
+            34,
+            28
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TEXRAW-00486",
+          "game_date": "1935-02-09",
+          "season_label": "1934-1935",
+          "team_score": "35",
+          "opponent_score": "49",
+          "site": "OPPONENT_HOME",
+          "raw_text": "2/9 at Rice L 35-49",
+          "source_page": "Year-by-Year Results p. 93",
+          "source_era": "2025-26_fact_book_year_by_year"
+        },
+        {
+          "source_game_id": "TEXRAW-00491",
+          "game_date": "1935-03-01",
+          "season_label": "1934-1935",
+          "team_score": "28",
+          "opponent_score": "34",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "3/1 Rice L 28-34",
+          "source_page": "Year-by-Year Results p. 93",
+          "source_era": "2025-26_fact_book_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1934-35-018",
+          "game_date": "1935-02-09",
+          "season_label": "1934-1935",
+          "team_score": "43",
+          "opponent_score": "35",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 9 * Texas W 43 35",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1934-35-022",
+          "game_date": "1935-03-03",
+          "season_label": "1934-1935",
+          "team_score": "34",
+          "opponent_score": "28",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Mar. 3 * at Texas W 34 28",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0059134",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1935-36-013",
+      "source": {
+        "source_game_id": "rice-1935-36-013",
+        "game_date": "1936-01-22",
+        "season_label": "1935-1936",
+        "team_score": "42",
+        "opponent_score": "37",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Jan. 22 at LSU W 42 37",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "lsu",
+      "candidates": [
+        {
+          "id": "CBBG-0040310",
+          "date": "1936-01-23",
+          "score": [
+            42,
+            38
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0040311",
+          "date": "1936-01-24",
+          "score": [
+            38,
+            30
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "LSURAW-00430",
+          "game_date": "1936-01-23",
+          "season_label": "1935-1936",
+          "team_score": "38",
+          "opponent_score": "42",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "1-23 Rice H L, 38-42",
+          "source_page": "PDF p. 86",
+          "source_era": "2025-26_record_book_year_by_year"
+        },
+        {
+          "source_game_id": "LSURAW-00431",
+          "game_date": "1936-01-24",
+          "season_label": "1935-1936",
+          "team_score": "30",
+          "opponent_score": "38",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "1-24 Rice H L, 30-38",
+          "source_page": "PDF p. 86",
+          "source_era": "2025-26_record_book_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1935-36-013",
+          "game_date": "1936-01-22",
+          "season_label": "1935-1936",
+          "team_score": "42",
+          "opponent_score": "37",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 22 at LSU W 42 37",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1935-36-014",
+          "game_date": "1936-01-23",
+          "season_label": "1935-1936",
+          "team_score": "38",
+          "opponent_score": "30",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 23 at LSU W 38 30",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0040310",
+      "resolution_basis": "Two-game consecutive road series in both ledgers, second exact score matched, first 42-37 versus 42-38 and one-day date disagreement.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1937-38-012",
+      "source": {
+        "source_game_id": "rice-1937-38-012",
+        "game_date": "1938-01-11",
+        "season_label": "1937-1938",
+        "team_score": "31",
+        "opponent_score": "38",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 11 * Arkansas L 31 38",
+        "source_page": "85",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "arkansas",
+      "candidates": [
+        {
+          "id": "CBBG-0003354",
+          "date": "1938-01-20",
+          "score": [
+            31,
+            38
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0003355",
+          "date": "1938-01-21",
+          "score": [
+            37,
+            59
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "ARKRAW-00326",
+          "game_date": "1938-01-20",
+          "season_label": "1937-1938",
+          "team_score": "38",
+          "opponent_score": "31",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "01/20 Rice * W 38 31",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        },
+        {
+          "source_game_id": "ARKRAW-00327",
+          "game_date": "1938-01-21",
+          "season_label": "1937-1938",
+          "team_score": "59",
+          "opponent_score": "37",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "01/21 Rice * W 59 37",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1937-38-012",
+          "game_date": "1938-01-11",
+          "season_label": "1937-1938",
+          "team_score": "31",
+          "opponent_score": "38",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 11 * Arkansas L 31 38",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1937-38-013",
+          "game_date": "1938-01-12",
+          "season_label": "1937-1938",
+          "team_score": "37",
+          "opponent_score": "59",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 12 * Arkansas L 37 59",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0003354",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1937-38-013",
+      "source": {
+        "source_game_id": "rice-1937-38-013",
+        "game_date": "1938-01-12",
+        "season_label": "1937-1938",
+        "team_score": "37",
+        "opponent_score": "59",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 12 * Arkansas L 37 59",
+        "source_page": "85",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "arkansas",
+      "candidates": [
+        {
+          "id": "CBBG-0003354",
+          "date": "1938-01-20",
+          "score": [
+            31,
+            38
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0003355",
+          "date": "1938-01-21",
+          "score": [
+            37,
+            59
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "ARKRAW-00326",
+          "game_date": "1938-01-20",
+          "season_label": "1937-1938",
+          "team_score": "38",
+          "opponent_score": "31",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "01/20 Rice * W 38 31",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        },
+        {
+          "source_game_id": "ARKRAW-00327",
+          "game_date": "1938-01-21",
+          "season_label": "1937-1938",
+          "team_score": "59",
+          "opponent_score": "37",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "01/21 Rice * W 59 37",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1937-38-012",
+          "game_date": "1938-01-11",
+          "season_label": "1937-1938",
+          "team_score": "31",
+          "opponent_score": "38",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 11 * Arkansas L 31 38",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1937-38-013",
+          "game_date": "1938-01-12",
+          "season_label": "1937-1938",
+          "team_score": "37",
+          "opponent_score": "59",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 12 * Arkansas L 37 59",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0003355",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1938-39-009",
+      "source": {
+        "source_game_id": "rice-1938-39-009",
+        "game_date": "1939-01-05",
+        "season_label": "1938-1939",
+        "team_score": "51",
+        "opponent_score": "49",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Jan. 5 * at Texas A&M W 51 49",
+        "source_page": "85",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065826",
+          "date": "[unknown]",
+          "score": [
+            51,
+            39
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065828",
+          "date": "[unknown]",
+          "score": [
+            37,
+            29
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00477",
+          "game_date": "",
+          "season_label": "1938-1939",
+          "team_score": "39",
+          "opponent_score": "51",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice L 39-51",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00479",
+          "game_date": "",
+          "season_label": "1938-1939",
+          "team_score": "29",
+          "opponent_score": "37",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice L 29-37",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1938-39-009",
+          "game_date": "1939-01-05",
+          "season_label": "1938-1939",
+          "team_score": "51",
+          "opponent_score": "49",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 5 * at Texas A&M W 51 49",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1938-39-011",
+          "game_date": "1939-01-16",
+          "season_label": "1938-1939",
+          "team_score": "37",
+          "opponent_score": "29",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 16 * Texas A&M W 37 29",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065826",
+      "resolution_basis": "Two-game pair-season, second exact score matched; first 51-49 versus 51-39. Both institutions identify first game as Texas A&M home.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1940-41-011",
+      "source": {
+        "source_game_id": "rice-1940-41-011",
+        "game_date": "1941-01-11",
+        "season_label": "1940-1941",
+        "team_score": "68",
+        "opponent_score": "43",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 11 * Texas A&M W 68 43",
+        "source_page": "85",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065859",
+          "date": "[unknown]",
+          "score": [
+            68,
+            34
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0065866",
+          "date": "[unknown]",
+          "score": [
+            50,
+            46
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00518",
+          "game_date": "",
+          "season_label": "1940-1941",
+          "team_score": "34",
+          "opponent_score": "68",
+          "site": "OPPONENT_HOME",
+          "raw_text": "* at Rice L 34-68",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00527",
+          "game_date": "",
+          "season_label": "1940-1941",
+          "team_score": "46",
+          "opponent_score": "50",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice L 46-50",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1940-41-011",
+          "game_date": "1941-01-11",
+          "season_label": "1940-1941",
+          "team_score": "68",
+          "opponent_score": "43",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 11 * Texas A&M W 68 43",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1940-41-022",
+          "game_date": "1941-02-22",
+          "season_label": "1940-1941",
+          "team_score": "50",
+          "opponent_score": "46",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 22 * at Texas A&M W 50 46",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065859",
+      "resolution_basis": "Two-game pair-season, second exact score matched; first 68-43 versus 68-34 (digit transposition), matching Rice home designation.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1940-41-020",
+      "source": {
+        "source_game_id": "rice-1940-41-020",
+        "game_date": "1941-02-17",
+        "season_label": "1940-1941",
+        "team_score": "59",
+        "opponent_score": "46",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 17 * TCU W 59 46",
+        "source_page": "85",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "tcu",
+      "candidates": [
+        {
+          "id": "CBBG-0102649",
+          "date": "1941-01-20",
+          "score": [
+            61,
+            43
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TCU-R-00446",
+          "game_date": "1941-01-20",
+          "season_label": "1940-1941",
+          "team_score": "43",
+          "opponent_score": "61",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": " Jan. 20 L 43-61 *Rice",
+          "source_page": "Tcu.pdf file page 98",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1940-41-013",
+          "game_date": "1941-01-20",
+          "season_label": "1940-1941",
+          "team_score": "61",
+          "opponent_score": "43",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 20 * at TCU W 61 43",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1940-41-020",
+          "game_date": "1941-02-17",
+          "season_label": "1940-1941",
+          "team_score": "59",
+          "opponent_score": "46",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 17 * TCU W 59 46",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_FORCE_NEW_DISTINCT_FROZEN_ASSERTION",
+      "proposed_action": "FORCE_NEW",
+      "resolution_basis": "Only reciprocal canonical candidate is already occupied by exact 1941-01-20 Rice road win 61-43. The accepted distinct Rice home win 59-46 on 1941-02-17 has no unused candidate; preserve as separate rather than violate exact cardinality.",
+      "notes": "UNIQUE_PAIR_SEASON_ONLY"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1941-42-019",
+      "source": {
+        "source_game_id": "rice-1941-42-019",
+        "game_date": "1942-02-12",
+        "season_label": "1941-1942",
+        "team_score": "44",
+        "opponent_score": "37",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Feb. 12 * at TCU W 44 37",
+        "source_page": "85",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "tcu",
+      "candidates": [
+        {
+          "id": "CBBG-0102664",
+          "date": "1942-02-14",
+          "score": [
+            44,
+            37
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0102665",
+          "date": "1942-02-20",
+          "score": [
+            52,
+            32
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TCU-R-00471",
+          "game_date": "1942-02-14",
+          "season_label": "1941-1942",
+          "team_score": "37",
+          "opponent_score": "44",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": " Feb. 14 L 37-44 *Rice",
+          "source_page": "Tcu.pdf file page 98",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        },
+        {
+          "source_game_id": "TCU-R-00473",
+          "game_date": "1942-02-20",
+          "season_label": "1941-1942",
+          "team_score": "32",
+          "opponent_score": "52",
+          "site": "OPPONENT_HOME",
+          "raw_text": " Feb. 20 L 32-52 *at Rice",
+          "source_page": "Tcu.pdf file page 98",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1941-42-019",
+          "game_date": "1942-02-12",
+          "season_label": "1941-1942",
+          "team_score": "44",
+          "opponent_score": "37",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 12 * at TCU W 44 37",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1941-42-021",
+          "game_date": "1942-02-20",
+          "season_label": "1941-1942",
+          "team_score": "52",
+          "opponent_score": "32",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 20 * TCU W 52 32",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102664",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1942-43-022",
+      "source": {
+        "source_game_id": "rice-1942-43-022",
+        "game_date": "1943-02-22",
+        "season_label": "1942-1943",
+        "team_score": "36",
+        "opponent_score": "28",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Feb. 22 * at TCU W 36 28",
+        "source_page": "85",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "tcu",
+      "candidates": [
+        {
+          "id": "CBBG-0102678",
+          "date": "1943-01-11",
+          "score": [
+            23,
+            27
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0102683",
+          "date": "1943-02-27",
+          "score": [
+            36,
+            28
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TCU-R-00493",
+          "game_date": "1943-01-11",
+          "season_label": "1942-1943",
+          "team_score": "27",
+          "opponent_score": "23",
+          "site": "OPPONENT_HOME",
+          "raw_text": " Jan. 11 W 27-23 *at Rice",
+          "source_page": "Tcu.pdf file page 98",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        },
+        {
+          "source_game_id": "TCU-R-00502",
+          "game_date": "1943-02-27",
+          "season_label": "1942-1943",
+          "team_score": "28",
+          "opponent_score": "36",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": " Feb. 27 L 28-36 *Rice",
+          "source_page": "Tcu.pdf file page 98",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1942-43-011",
+          "game_date": "1943-01-11",
+          "season_label": "1942-1943",
+          "team_score": "23",
+          "opponent_score": "27",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 11 * TCU L 23 27",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1942-43-022",
+          "game_date": "1943-02-22",
+          "season_label": "1942-1943",
+          "team_score": "36",
+          "opponent_score": "28",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 22 * at TCU W 36 28",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102683",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1943-44-007",
+      "source": {
+        "source_game_id": "rice-1943-44-007",
+        "game_date": "1943-12-28",
+        "season_label": "1943-1944",
+        "team_score": "60",
+        "opponent_score": "37",
+        "site": "NEUTRAL",
+        "raw_text": "Dec. 28 $ vs. Texas Tech W 60 37",
+        "source_page": "85",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-tech",
+      "candidates": [
+        {
+          "id": "CBBG-0097456",
+          "date": "1943-12-29",
+          "score": [
+            60,
+            36
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TTRAW-00393",
+          "game_date": "1943-12-29",
+          "season_label": "1943-1944",
+          "team_score": "36",
+          "opponent_score": "60",
+          "site": "NEUTRAL",
+          "raw_text": "12/29 vs. Rice L • 60-36",
+          "source_page": "Texas Tech 2026-27 Record Book PDF p. 62",
+          "source_era": "2026-27_texas_tech_record_book_year_by_year_results"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1943-44-007",
+          "game_date": "1943-12-28",
+          "season_label": "1943-1944",
+          "team_score": "60",
+          "opponent_score": "37",
+          "site": "NEUTRAL",
+          "raw_text": "Dec. 28 $ vs. Texas Tech W 60 37",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0097456",
+      "resolution_basis": "Only pair-season game in both ledgers, both neutral, 60-37 versus 60-36 and one-day discrepancy.",
+      "notes": "UNIQUE_PAIR_SEASON_ONLY"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1944-45-013",
+      "source": {
+        "source_game_id": "rice-1944-45-013",
+        "game_date": "1945-01-20",
+        "season_label": "1944-1945",
+        "team_score": "66",
+        "opponent_score": "25",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 20 * Texas A&M W 66 25",
+        "source_page": "85",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0065925",
+          "date": "[unknown]",
+          "score": [
+            53,
+            22
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0065929",
+          "date": "[unknown]",
+          "score": [
+            68,
+            25
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00603",
+          "game_date": "",
+          "season_label": "1944-1945",
+          "team_score": "22",
+          "opponent_score": "53",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice L 22-53",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00608",
+          "game_date": "",
+          "season_label": "1944-1945",
+          "team_score": "25",
+          "opponent_score": "68",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* Rice L 25-68",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1944-45-009",
+          "game_date": "1945-01-06",
+          "season_label": "1944-1945",
+          "team_score": "53",
+          "opponent_score": "22",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 6 * at Texas A&M W 53 22",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1944-45-013",
+          "game_date": "1945-01-20",
+          "season_label": "1944-1945",
+          "team_score": "66",
+          "opponent_score": "25",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 20 * Texas A&M W 66 25",
+          "source_page": "85",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0065929",
+      "resolution_basis": "Two-game pair-season, first exact score already matched; second 66-25 versus 68-25; site disagreement separately reviewed.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1945-46-007",
+      "source": {
+        "source_game_id": "rice-1945-46-007",
+        "game_date": "1945-12-28",
+        "season_label": "1945-1946",
+        "team_score": "55",
+        "opponent_score": "35",
+        "site": "NEUTRAL",
+        "raw_text": "Dec. 28 $ vs. Texas W 55 35",
+        "source_page": "86",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas",
+      "candidates": [
+        {
+          "id": "CBBG-0059353",
+          "date": "1945-12-27",
+          "score": [
+            55,
+            52
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0059361",
+          "date": "1946-02-02",
+          "score": [
+            46,
+            71
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0059364",
+          "date": "1946-02-13",
+          "score": [
+            48,
+            50
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TEXRAW-00736",
+          "game_date": "1945-12-27",
+          "season_label": "1945-1946",
+          "team_score": "52",
+          "opponent_score": "55",
+          "site": "NEUTRAL",
+          "raw_text": "12/27 vs. Rice L 52-55",
+          "source_page": "Year-by-Year Results p. 95",
+          "source_era": "2025-26_fact_book_year_by_year"
+        },
+        {
+          "source_game_id": "TEXRAW-00746",
+          "game_date": "1946-02-02",
+          "season_label": "1945-1946",
+          "team_score": "71",
+          "opponent_score": "46",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "2/2 Rice W 71-46",
+          "source_page": "Year-by-Year Results p. 95",
+          "source_era": "2025-26_fact_book_year_by_year"
+        },
+        {
+          "source_game_id": "TEXRAW-00749",
+          "game_date": "1946-02-13",
+          "season_label": "1945-1946",
+          "team_score": "50",
+          "opponent_score": "48",
+          "site": "OPPONENT_HOME",
+          "raw_text": "2/13 at Rice W 50-48",
+          "source_page": "Year-by-Year Results p. 95",
+          "source_era": "2025-26_fact_book_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1945-46-007",
+          "game_date": "1945-12-28",
+          "season_label": "1945-1946",
+          "team_score": "55",
+          "opponent_score": "35",
+          "site": "NEUTRAL",
+          "raw_text": "Dec. 28 $ vs. Texas W 55 35",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1945-46-017",
+          "game_date": "1946-02-02",
+          "season_label": "1945-1946",
+          "team_score": "46",
+          "opponent_score": "71",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 2 * at Texas L 46 71",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1945-46-019",
+          "game_date": "1946-02-13",
+          "season_label": "1945-1946",
+          "team_score": "48",
+          "opponent_score": "50",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 13 * Texas L 48 50",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0059353",
+      "resolution_basis": "Three-game pair-season, other two dates and scores agree exactly and occupy candidates. Remaining neutral game dates one day apart, identical Rice score 55 but opponent score 35 versus 52; preserve score conflict.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1945-46-020",
+      "source": {
+        "source_game_id": "rice-1945-46-020",
+        "game_date": "1946-02-22",
+        "season_label": "1945-1946",
+        "team_score": "45",
+        "opponent_score": "62",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Feb. 22 * at Arkansas L 45 62",
+        "source_page": "86",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "arkansas",
+      "candidates": [
+        {
+          "id": "CBBG-0003546",
+          "date": "1946-02-04",
+          "score": [
+            45,
+            62
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0003547",
+          "date": "1946-02-05",
+          "score": [
+            25,
+            68
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "ARKRAW-00518",
+          "game_date": "1946-02-04",
+          "season_label": "1945-1946",
+          "team_score": "62",
+          "opponent_score": "45",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "02/04 Rice * W 62 45",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        },
+        {
+          "source_game_id": "ARKRAW-00519",
+          "game_date": "1946-02-05",
+          "season_label": "1945-1946",
+          "team_score": "68",
+          "opponent_score": "25",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "02/05 Rice * W 68 25",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1945-46-020",
+          "game_date": "1946-02-22",
+          "season_label": "1945-1946",
+          "team_score": "45",
+          "opponent_score": "62",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 22 * at Arkansas L 45 62",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1945-46-021",
+          "game_date": "1946-02-23",
+          "season_label": "1945-1946",
+          "team_score": "25",
+          "opponent_score": "68",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 23 * at Arkansas L 25 68",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0003546",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1945-46-021",
+      "source": {
+        "source_game_id": "rice-1945-46-021",
+        "game_date": "1946-02-23",
+        "season_label": "1945-1946",
+        "team_score": "25",
+        "opponent_score": "68",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Feb. 23 * at Arkansas L 25 68",
+        "source_page": "86",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "arkansas",
+      "candidates": [
+        {
+          "id": "CBBG-0003546",
+          "date": "1946-02-04",
+          "score": [
+            45,
+            62
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0003547",
+          "date": "1946-02-05",
+          "score": [
+            25,
+            68
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "ARKRAW-00518",
+          "game_date": "1946-02-04",
+          "season_label": "1945-1946",
+          "team_score": "62",
+          "opponent_score": "45",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "02/04 Rice * W 62 45",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        },
+        {
+          "source_game_id": "ARKRAW-00519",
+          "game_date": "1946-02-05",
+          "season_label": "1945-1946",
+          "team_score": "68",
+          "opponent_score": "25",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "02/05 Rice * W 68 25",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1945-46-020",
+          "game_date": "1946-02-22",
+          "season_label": "1945-1946",
+          "team_score": "45",
+          "opponent_score": "62",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 22 * at Arkansas L 45 62",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1945-46-021",
+          "game_date": "1946-02-23",
+          "season_label": "1945-1946",
+          "team_score": "25",
+          "opponent_score": "68",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 23 * at Arkansas L 25 68",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0003547",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1948-49-017",
+      "source": {
+        "source_game_id": "rice-1948-49-017",
+        "game_date": "1949-02-09",
+        "season_label": "1948-1949",
+        "team_score": "66",
+        "opponent_score": "59",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 9 * TCU W 66 59",
+        "source_page": "86",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "tcu",
+      "candidates": [
+        {
+          "id": "CBBG-0102758",
+          "date": "1949-02-11",
+          "score": [
+            66,
+            59
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0102759",
+          "date": "1949-02-18",
+          "score": [
+            62,
+            44
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TCU-R-00643",
+          "game_date": "1949-02-11",
+          "season_label": "1948-1949",
+          "team_score": "59",
+          "opponent_score": "66",
+          "site": "OPPONENT_HOME",
+          "raw_text": " Feb. 11 L 59-66 *at Rice",
+          "source_page": "Tcu.pdf file page 99",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        },
+        {
+          "source_game_id": "TCU-R-00645",
+          "game_date": "1949-02-18",
+          "season_label": "1948-1949",
+          "team_score": "44",
+          "opponent_score": "62",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": " Feb. 18 L 44-62 *Rice",
+          "source_page": "Tcu.pdf file page 99",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1948-49-017",
+          "game_date": "1949-02-09",
+          "season_label": "1948-1949",
+          "team_score": "66",
+          "opponent_score": "59",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 9 * TCU W 66 59",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1948-49-020",
+          "game_date": "1949-02-18",
+          "season_label": "1948-1949",
+          "team_score": "62",
+          "opponent_score": "44",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 18 * at TCU W 62 44",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102758",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1949-50-012",
+      "source": {
+        "source_game_id": "rice-1949-50-012",
+        "game_date": "1950-01-06",
+        "season_label": "1949-1950",
+        "team_score": "80",
+        "opponent_score": "61",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 6 * TCU W 80 61",
+        "source_page": "86",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "tcu",
+      "candidates": [
+        {
+          "id": "CBBG-0102769",
+          "date": "1950-01-04",
+          "score": [
+            80,
+            61
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0102773",
+          "date": "1950-02-11",
+          "score": [
+            36,
+            64
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TCU-R-00660",
+          "game_date": "1950-01-04",
+          "season_label": "1949-1950",
+          "team_score": "61",
+          "opponent_score": "80",
+          "site": "OPPONENT_HOME",
+          "raw_text": " Jan. 4 L 61-80 *at Rice",
+          "source_page": "Tcu.pdf file page 99",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        },
+        {
+          "source_game_id": "TCU-R-00667",
+          "game_date": "1950-02-11",
+          "season_label": "1949-1950",
+          "team_score": "64",
+          "opponent_score": "36",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": " Feb. 11 W 64-36 *Rice",
+          "source_page": "Tcu.pdf file page 99",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1949-50-012",
+          "game_date": "1950-01-06",
+          "season_label": "1949-1950",
+          "team_score": "80",
+          "opponent_score": "61",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 6 * TCU W 80 61",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1949-50-018",
+          "game_date": "1950-02-11",
+          "season_label": "1949-1950",
+          "team_score": "36",
+          "opponent_score": "64",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 11 * at TCU L 36 64",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102769",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1950-51-014",
+      "source": {
+        "source_game_id": "rice-1950-51-014",
+        "game_date": "1951-01-13",
+        "season_label": "1950-1951",
+        "team_score": "55",
+        "opponent_score": "69",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 13 * Baylor L 55 69",
+        "source_page": "86",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "baylor",
+      "candidates": [
+        {
+          "id": "CBBG-0099513",
+          "date": "1951-01-16",
+          "score": [
+            55,
+            69
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0099517",
+          "date": "1951-02-12",
+          "score": [
+            58,
+            61
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "BAYRAW-00818",
+          "game_date": "1951-01-16",
+          "season_label": "1950-1951",
+          "team_score": "69",
+          "opponent_score": "55",
+          "site": "OPPONENT_HOME",
+          "raw_text": "J16 — — * at Rice W 69-55",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 103"
+        },
+        {
+          "source_game_id": "BAYRAW-00824",
+          "game_date": "1951-02-12",
+          "season_label": "1950-1951",
+          "team_score": "61",
+          "opponent_score": "58",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "F12 — — * RICE W 61-58",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 103"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1950-51-014",
+          "game_date": "1951-01-13",
+          "season_label": "1950-1951",
+          "team_score": "55",
+          "opponent_score": "69",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 13 * Baylor L 55 69",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1950-51-019",
+          "game_date": "1951-02-09",
+          "season_label": "1950-1951",
+          "team_score": "58",
+          "opponent_score": "61",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 9 * at Baylor L 58 61",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0099513",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1950-51-017",
+      "source": {
+        "source_game_id": "rice-1950-51-017",
+        "game_date": "1951-02-01",
+        "season_label": "1950-1951",
+        "team_score": "42",
+        "opponent_score": "50",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 1 * Arkansas L 42 50",
+        "source_page": "86",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "arkansas",
+      "candidates": [
+        {
+          "id": "CBBG-0003668",
+          "date": "1951-02-05",
+          "score": [
+            42,
+            50
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0003675",
+          "date": "1951-02-27",
+          "score": [
+            43,
+            57
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "ARKRAW-00641",
+          "game_date": "1951-02-05",
+          "season_label": "1950-1951",
+          "team_score": "50",
+          "opponent_score": "42",
+          "site": "OPPONENT_HOME",
+          "raw_text": "02/05 at Rice * W 50 42",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        },
+        {
+          "source_game_id": "ARKRAW-00648",
+          "game_date": "1951-02-27",
+          "season_label": "1950-1951",
+          "team_score": "57",
+          "opponent_score": "43",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "02/27 vs. Rice @ LR * W 57 43",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1950-51-017",
+          "game_date": "1951-02-01",
+          "season_label": "1950-1951",
+          "team_score": "42",
+          "opponent_score": "50",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 1 * Arkansas L 42 50",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1950-51-023",
+          "game_date": "1951-02-27",
+          "season_label": "1950-1951",
+          "team_score": "43",
+          "opponent_score": "57",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 27 * at Arkansas L 43 57",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0003668",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1950-51-018",
+      "source": {
+        "source_game_id": "rice-1950-51-018",
+        "game_date": "1951-02-05",
+        "season_label": "1950-1951",
+        "team_score": "51",
+        "opponent_score": "77",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Feb. 5 * at Texas L 51 77",
+        "source_page": "86",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas",
+      "candidates": [
+        {
+          "id": "CBBG-0059462",
+          "date": "1951-01-06",
+          "score": [
+            54,
+            56
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0059467",
+          "date": "1951-02-09",
+          "score": [
+            51,
+            77
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TEXRAW-00864",
+          "game_date": "1951-01-06",
+          "season_label": "1950-1951",
+          "team_score": "56",
+          "opponent_score": "54",
+          "site": "OPPONENT_HOME",
+          "raw_text": "1/6 at Rice W 56-54",
+          "source_page": "Year-by-Year Results p. 96",
+          "source_era": "2025-26_fact_book_year_by_year"
+        },
+        {
+          "source_game_id": "TEXRAW-00870",
+          "game_date": "1951-02-09",
+          "season_label": "1950-1951",
+          "team_score": "77",
+          "opponent_score": "51",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "2/9 Rice W 77-51",
+          "source_page": "Year-by-Year Results p. 96",
+          "source_era": "2025-26_fact_book_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1950-51-012",
+          "game_date": "1951-01-06",
+          "season_label": "1950-1951",
+          "team_score": "54",
+          "opponent_score": "56",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 6 * Texas L 54 56",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1950-51-018",
+          "game_date": "1951-02-05",
+          "season_label": "1950-1951",
+          "team_score": "51",
+          "opponent_score": "77",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 5 * at Texas L 51 77",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0059467",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1950-51-019",
+      "source": {
+        "source_game_id": "rice-1950-51-019",
+        "game_date": "1951-02-09",
+        "season_label": "1950-1951",
+        "team_score": "58",
+        "opponent_score": "61",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Feb. 9 * at Baylor L 58 61",
+        "source_page": "86",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "baylor",
+      "candidates": [
+        {
+          "id": "CBBG-0099513",
+          "date": "1951-01-16",
+          "score": [
+            55,
+            69
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0099517",
+          "date": "1951-02-12",
+          "score": [
+            58,
+            61
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "BAYRAW-00818",
+          "game_date": "1951-01-16",
+          "season_label": "1950-1951",
+          "team_score": "69",
+          "opponent_score": "55",
+          "site": "OPPONENT_HOME",
+          "raw_text": "J16 — — * at Rice W 69-55",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 103"
+        },
+        {
+          "source_game_id": "BAYRAW-00824",
+          "game_date": "1951-02-12",
+          "season_label": "1950-1951",
+          "team_score": "61",
+          "opponent_score": "58",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "F12 — — * RICE W 61-58",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 103"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1950-51-014",
+          "game_date": "1951-01-13",
+          "season_label": "1950-1951",
+          "team_score": "55",
+          "opponent_score": "69",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 13 * Baylor L 55 69",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1950-51-019",
+          "game_date": "1951-02-09",
+          "season_label": "1950-1951",
+          "team_score": "58",
+          "opponent_score": "61",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 9 * at Baylor L 58 61",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0099517",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1950-51-020",
+      "source": {
+        "source_game_id": "rice-1950-51-020",
+        "game_date": "1951-02-12",
+        "season_label": "1950-1951",
+        "team_score": "54",
+        "opponent_score": "49",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 12 * TCU W 54 49",
+        "source_page": "86",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "tcu",
+      "candidates": [
+        {
+          "id": "CBBG-0102781",
+          "date": "1951-01-09",
+          "score": [
+            66,
+            87
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0102784",
+          "date": "1951-02-17",
+          "score": [
+            54,
+            49
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TCU-R-00685",
+          "game_date": "1951-01-09",
+          "season_label": "1950-1951",
+          "team_score": "87",
+          "opponent_score": "66",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": " Jan. 9 W 87-66 *Rice",
+          "source_page": "Tcu.pdf file page 99",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        },
+        {
+          "source_game_id": "TCU-R-00693",
+          "game_date": "1951-02-17",
+          "season_label": "1950-1951",
+          "team_score": "49",
+          "opponent_score": "54",
+          "site": "OPPONENT_HOME",
+          "raw_text": " Feb. 17 L 49-54 *at Rice",
+          "source_page": "Tcu.pdf file page 99",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1950-51-013",
+          "game_date": "1951-01-09",
+          "season_label": "1950-1951",
+          "team_score": "66",
+          "opponent_score": "87",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 9 * at TCU L 66 87",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1950-51-020",
+          "game_date": "1951-02-12",
+          "season_label": "1950-1951",
+          "team_score": "54",
+          "opponent_score": "49",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 12 * TCU W 54 49",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102784",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1950-51-021",
+      "source": {
+        "source_game_id": "rice-1950-51-021",
+        "game_date": "1951-02-17",
+        "season_label": "1950-1951",
+        "team_score": "41",
+        "opponent_score": "45",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 17 * Texas A&M L 41 45",
+        "source_page": "86",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0066039",
+          "date": "1951-01-04",
+          "score": [
+            39,
+            51
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0066046",
+          "date": "[unknown]",
+          "score": [
+            42,
+            45
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-00746",
+          "game_date": "1951-01-04",
+          "season_label": "1950-1951",
+          "team_score": "51",
+          "opponent_score": "39",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "* RICE W 51-39",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-00756",
+          "game_date": "",
+          "season_label": "1950-1951",
+          "team_score": "45",
+          "opponent_score": "42",
+          "site": "OPPONENT_HOME",
+          "raw_text": "* at Rice W 45-42",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1950-51-011",
+          "game_date": "1951-01-04",
+          "season_label": "1950-1951",
+          "team_score": "39",
+          "opponent_score": "51",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 4 * at Texas A&M L 39 51",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1950-51-021",
+          "game_date": "1951-02-17",
+          "season_label": "1950-1951",
+          "team_score": "41",
+          "opponent_score": "45",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 17 * Texas A&M L 41 45",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0066046",
+      "resolution_basis": "Two-game pair-season, first exact date and score matched; second 41-45 versus 42-45, matching Rice home designation.",
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1952-53-007",
+      "source": {
+        "source_game_id": "rice-1952-53-007",
+        "game_date": "1952-12-29",
+        "season_label": "1952-1953",
+        "team_score": "65",
+        "opponent_score": "56",
+        "site": "NEUTRAL",
+        "raw_text": "Dec. 29 $ vs. Baylor W 65 56",
+        "source_page": "86",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "baylor",
+      "candidates": [
+        {
+          "id": "CBBG-0099535",
+          "date": "1952-12-27",
+          "score": [
+            65,
+            56
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0099537",
+          "date": "1953-01-13",
+          "score": [
+            75,
+            63
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0099542",
+          "date": "1953-02-17",
+          "score": [
+            66,
+            54
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "BAYRAW-00858",
+          "game_date": "1952-12-27",
+          "season_label": "1952-1953",
+          "team_score": "56",
+          "opponent_score": "65",
+          "site": "NEUTRAL",
+          "raw_text": "D27 — — vs. Rice1 L 56-65",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 103"
+        },
+        {
+          "source_game_id": "BAYRAW-00862",
+          "game_date": "1953-01-13",
+          "season_label": "1952-1953",
+          "team_score": "63",
+          "opponent_score": "75",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "J13 — — * RICE L 63-75",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 103"
+        },
+        {
+          "source_game_id": "BAYRAW-00870",
+          "game_date": "1953-02-17",
+          "season_label": "1952-1953",
+          "team_score": "54",
+          "opponent_score": "66",
+          "site": "OPPONENT_HOME",
+          "raw_text": "F17 — — * at Rice L 54-66",
+          "source_page": "BU_MBB_Media_Almanac_25-26_Final.pdf PDF page 103"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1952-53-007",
+          "game_date": "1952-12-29",
+          "season_label": "1952-1953",
+          "team_score": "65",
+          "opponent_score": "56",
+          "site": "NEUTRAL",
+          "raw_text": "Dec. 29 $ vs. Baylor W 65 56",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1952-53-010",
+          "game_date": "1953-01-13",
+          "season_label": "1952-1953",
+          "team_score": "75",
+          "opponent_score": "63",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 13 * at Baylor W 75 63",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1952-53-018",
+          "game_date": "1953-02-17",
+          "season_label": "1952-1953",
+          "team_score": "65",
+          "opponent_score": "54",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 17 * Baylor W 65 54",
+          "source_page": "86",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0099535",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1962-63-007",
+      "source": {
+        "source_game_id": "rice-1962-63-007",
+        "game_date": "1962-12-26",
+        "season_label": "1962-1963",
+        "team_score": "57",
+        "opponent_score": "67",
+        "site": "NEUTRAL",
+        "raw_text": "Dec. 26 $ vs. Florida L 57 67",
+        "source_page": "88",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "florida",
+      "candidates": [
+        {
+          "id": "CBBG-0018410",
+          "date": "1962-12-27",
+          "score": [
+            57,
+            66
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "FLARAW-00805",
+          "game_date": "1962-12-27",
+          "season_label": "1962-1963",
+          "team_score": "66",
+          "opponent_score": "57",
+          "site": "NEUTRAL",
+          "raw_text": "D27    Rice*               N  W     66    57",
+          "source_page": "PDF p. 104",
+          "source_era": "historical_media_guide"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1962-63-007",
+          "game_date": "1962-12-26",
+          "season_label": "1962-1963",
+          "team_score": "57",
+          "opponent_score": "67",
+          "site": "NEUTRAL",
+          "raw_text": "Dec. 26 $ vs. Florida L 57 67",
+          "source_page": "88",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_PAIR_SEASON_SEQUENCE_AND_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0018410",
+      "resolution_basis": "Only pair-season game in both ledgers, both neutral, 57-67 versus 57-66 and one-day date discrepancy.",
+      "notes": "UNIQUE_PAIR_SEASON_ONLY"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1970-71-014",
+      "source": {
+        "source_game_id": "rice-1970-71-014",
+        "game_date": "1971-01-19",
+        "season_label": "1970-1971",
+        "team_score": "73",
+        "opponent_score": "74",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 19 * Texas A&M L 73 74",
+        "source_page": "89",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "texas-a-m",
+      "candidates": [
+        {
+          "id": "CBBG-0066419",
+          "date": "1971-01-26",
+          "score": [
+            73,
+            74
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0066422",
+          "date": "1971-02-13",
+          "score": [
+            73,
+            71
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TAMRAW-01233",
+          "game_date": "1971-01-26",
+          "season_label": "1970-1971",
+          "team_score": "74",
+          "opponent_score": "73",
+          "site": "OPPONENT_HOME",
+          "raw_text": "J26 * at Rice W 74-73 5-10 (1-2)",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        },
+        {
+          "source_game_id": "TAMRAW-01238",
+          "game_date": "1971-02-13",
+          "season_label": "1970-1971",
+          "team_score": "71",
+          "opponent_score": "73",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "F13 * RICE L 71-73 6-14 (2-6)",
+          "source_page": "Texas A&M official records/history annual results; exact page varies by season",
+          "source_era": "2024-25_media_guide_year_by_year"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1970-71-014",
+          "game_date": "1971-01-19",
+          "season_label": "1970-1971",
+          "team_score": "73",
+          "opponent_score": "74",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 19 * Texas A&M L 73 74",
+          "source_page": "89",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1970-71-020",
+          "game_date": "1971-02-13",
+          "season_label": "1970-1971",
+          "team_score": "73",
+          "opponent_score": "71",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 13 * at Texas A&M W 73 71",
+          "source_page": "89",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0066419",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1970-71-015",
+      "source": {
+        "source_game_id": "rice-1970-71-015",
+        "game_date": "1971-01-26",
+        "season_label": "1970-1971",
+        "team_score": "78",
+        "opponent_score": "67",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Jan. 26 * SMU W 78 67",
+        "source_page": "89",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "smu",
+      "candidates": [
+        {
+          "id": "CBBG-0145790",
+          "date": "1971-01-19",
+          "score": [
+            78,
+            67
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0145791",
+          "date": "1971-02-23",
+          "score": [
+            87,
+            95
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "SMU-S1-001147",
+          "game_date": "1971-01-19",
+          "season_label": "1970-1971",
+          "team_score": "67",
+          "opponent_score": "78",
+          "site": "OPPONENT_HOME",
+          "raw_text": "J19 at Rice * L 67-78",
+          "source_page": "",
+          "source_era": ""
+        },
+        {
+          "source_game_id": "SMU-S1-001157",
+          "game_date": "1971-02-23",
+          "season_label": "1970-1971",
+          "team_score": "95",
+          "opponent_score": "87",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "F23 RICE * W 95-87",
+          "source_page": "",
+          "source_era": ""
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1970-71-015",
+          "game_date": "1971-01-26",
+          "season_label": "1970-1971",
+          "team_score": "78",
+          "opponent_score": "67",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Jan. 26 * SMU W 78 67",
+          "source_page": "89",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1970-71-023",
+          "game_date": "1971-02-23",
+          "season_label": "1970-1971",
+          "team_score": "87",
+          "opponent_score": "95",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 23 * at SMU L 87 95",
+          "source_page": "89",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0145790",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1981-82-027",
+      "source": {
+        "source_game_id": "rice-1981-82-027",
+        "game_date": "1982-02-20",
+        "season_label": "1981-1982",
+        "team_score": "65",
+        "opponent_score": "72",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 20 * #17 Arkansas L 65 72",
+        "source_page": "90",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "arkansas",
+      "candidates": [
+        {
+          "id": "CBBG-0004427",
+          "date": "1982-01-29",
+          "score": [
+            54,
+            60
+          ],
+          "fixed": true
+        },
+        {
+          "id": "CBBG-0004434",
+          "date": "1982-02-10",
+          "score": [
+            65,
+            72
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "ARKRAW-01422",
+          "game_date": "1982-01-29",
+          "season_label": "1981-1982",
+          "team_score": "60",
+          "opponent_score": "54",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "01/29 Rice * 12/nr W 60 54",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        },
+        {
+          "source_game_id": "ARKRAW-01429",
+          "game_date": "1982-02-10",
+          "season_label": "1981-1982",
+          "team_score": "72",
+          "opponent_score": "65",
+          "site": "OPPONENT_HOME",
+          "raw_text": "02/10 at Rice * 17/nr W 72 65",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1981-82-020",
+          "game_date": "1982-01-29",
+          "season_label": "1981-1982",
+          "team_score": "54",
+          "opponent_score": "60",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Jan. 29 * at #12 Arkansas L 54 60",
+          "source_page": "90",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1981-82-027",
+          "game_date": "1982-02-20",
+          "season_label": "1981-1982",
+          "team_score": "65",
+          "opponent_score": "72",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 20 * #17 Arkansas L 65 72",
+          "source_page": "90",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0004434",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW"
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1923-24-015",
+      "source": {
+        "source_game_id": "rice-1923-24-015",
+        "game_date": "1924-02-22",
+        "season_label": "1923-1924",
+        "team_score": "22",
+        "opponent_score": "29",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 22 *Arkansas L 22 29",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "arkansas",
+      "candidates": [
+        {
+          "id": "CBBG-0003054",
+          "date": "1924-02-23",
+          "score": [
+            22,
+            29
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0003053",
+          "date": "1924-02-22",
+          "score": [
+            22,
+            19
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "ARKRAW-00025",
+          "game_date": "1924-02-22",
+          "season_label": "1923-1924",
+          "team_score": "19",
+          "opponent_score": "22",
+          "site": "OPPONENT_HOME",
+          "raw_text": "02/22 at Rice * L 19 22",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        },
+        {
+          "source_game_id": "ARKRAW-00026",
+          "game_date": "1924-02-23",
+          "season_label": "1923-1924",
+          "team_score": "29",
+          "opponent_score": "22",
+          "site": "OPPONENT_HOME",
+          "raw_text": "02/23 at Rice * W 29 22",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1923-24-015",
+          "game_date": "1924-02-22",
+          "season_label": "1923-1924",
+          "team_score": "22",
+          "opponent_score": "29",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 22 *Arkansas L 22 29",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1923-24-016",
+          "game_date": "1924-02-23",
+          "season_label": "1923-1924",
+          "team_score": "30",
+          "opponent_score": "19",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 23 *Arkansas W 30 19",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "RESIDUAL_COUPLED_1924_ARKANSAS",
+      "proposed_action": null,
+      "resolution_basis": "Hold both 1924 Arkansas assignments together: exact reciprocal score conflicts with dates, and other result is inconsistent by date and score; additional contemporaneous evidence or explicitly qualified coupled recommendation required.",
+      "notes": "Generated by the generic confident-collision fail-closed path. Exactly one coupled target identity may retain the existing canonical game; the other distinct row(s) must select an eligible alternative or split. If this row retains the canonical identity, conditional discrepancies and their canonical_patch_json authority may repair hybrid canonical fields supported by the source evidence. Do not invent a blank/unknown source value merely to eliminate a hybrid field."
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1923-24-016",
+      "source": {
+        "source_game_id": "rice-1923-24-016",
+        "game_date": "1924-02-23",
+        "season_label": "1923-1924",
+        "team_score": "30",
+        "opponent_score": "19",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 23 *Arkansas W 30 19",
+        "source_page": "83",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "arkansas",
+      "candidates": [
+        {
+          "id": "CBBG-0003054",
+          "date": "1924-02-23",
+          "score": [
+            22,
+            29
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0003053",
+          "date": "1924-02-22",
+          "score": [
+            22,
+            19
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "ARKRAW-00025",
+          "game_date": "1924-02-22",
+          "season_label": "1923-1924",
+          "team_score": "19",
+          "opponent_score": "22",
+          "site": "OPPONENT_HOME",
+          "raw_text": "02/22 at Rice * L 19 22",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        },
+        {
+          "source_game_id": "ARKRAW-00026",
+          "game_date": "1924-02-23",
+          "season_label": "1923-1924",
+          "team_score": "29",
+          "opponent_score": "22",
+          "site": "OPPONENT_HOME",
+          "raw_text": "02/23 at Rice * W 29 22",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1923-24-015",
+          "game_date": "1924-02-22",
+          "season_label": "1923-1924",
+          "team_score": "22",
+          "opponent_score": "29",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 22 *Arkansas L 22 29",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1923-24-016",
+          "game_date": "1924-02-23",
+          "season_label": "1923-1924",
+          "team_score": "30",
+          "opponent_score": "19",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 23 *Arkansas W 30 19",
+          "source_page": "83",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "RESIDUAL",
+      "proposed_action": null,
+      "resolution_basis": "",
+      "notes": "Generated by the generic confident-collision fail-closed path. Exactly one coupled target identity may retain the existing canonical game; the other distinct row(s) must select an eligible alternative or split. If this row retains the canonical identity, conditional discrepancies and their canonical_patch_json authority may repair hybrid canonical fields supported by the source evidence. Do not invent a blank/unknown source value merely to eliminate a hybrid field."
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1931-32-013",
+      "source": {
+        "source_game_id": "rice-1931-32-013",
+        "game_date": "1932-02-26",
+        "season_label": "1931-1932",
+        "team_score": "23",
+        "opponent_score": "25",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 26 * Arkansas L 23 25",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "arkansas",
+      "candidates": [
+        {
+          "id": "CBBG-0003231",
+          "date": "1932-02-27",
+          "score": [
+            23,
+            25
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0003232",
+          "date": "1932-02-29",
+          "score": [
+            19,
+            34
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "ARKRAW-00203",
+          "game_date": "1932-02-27",
+          "season_label": "1931-1932",
+          "team_score": "25",
+          "opponent_score": "23",
+          "site": "OPPONENT_HOME",
+          "raw_text": "02/27 at Rice * W 25 23",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        },
+        {
+          "source_game_id": "ARKRAW-00204",
+          "game_date": "1932-02-29",
+          "season_label": "1931-1932",
+          "team_score": "34",
+          "opponent_score": "19",
+          "site": "OPPONENT_HOME",
+          "raw_text": "02/29 at Rice * W 34 19",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1931-32-013",
+          "game_date": "1932-02-26",
+          "season_label": "1931-1932",
+          "team_score": "23",
+          "opponent_score": "25",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 26 * Arkansas L 23 25",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1931-32-014",
+          "game_date": "1932-02-27",
+          "season_label": "1931-1932",
+          "team_score": "19",
+          "opponent_score": "34",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 27 * Arkansas L 19 34",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0003231",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "Generated by the generic confident-collision fail-closed path. Exactly one coupled target identity may retain the existing canonical game; the other distinct row(s) must select an eligible alternative or split. If this row retains the canonical identity, conditional discrepancies and their canonical_patch_json authority may repair hybrid canonical fields supported by the source evidence. Do not invent a blank/unknown source value merely to eliminate a hybrid field."
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1931-32-014",
+      "source": {
+        "source_game_id": "rice-1931-32-014",
+        "game_date": "1932-02-27",
+        "season_label": "1931-1932",
+        "team_score": "19",
+        "opponent_score": "34",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Feb. 27 * Arkansas L 19 34",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "arkansas",
+      "candidates": [
+        {
+          "id": "CBBG-0003231",
+          "date": "1932-02-27",
+          "score": [
+            23,
+            25
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0003232",
+          "date": "1932-02-29",
+          "score": [
+            19,
+            34
+          ],
+          "fixed": false
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "ARKRAW-00203",
+          "game_date": "1932-02-27",
+          "season_label": "1931-1932",
+          "team_score": "25",
+          "opponent_score": "23",
+          "site": "OPPONENT_HOME",
+          "raw_text": "02/27 at Rice * W 25 23",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        },
+        {
+          "source_game_id": "ARKRAW-00204",
+          "game_date": "1932-02-29",
+          "season_label": "1931-1932",
+          "team_score": "34",
+          "opponent_score": "19",
+          "site": "OPPONENT_HOME",
+          "raw_text": "02/29 at Rice * W 34 19",
+          "source_page": "",
+          "source_era": "historical_media_guide"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1931-32-013",
+          "game_date": "1932-02-26",
+          "season_label": "1931-1932",
+          "team_score": "23",
+          "opponent_score": "25",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 26 * Arkansas L 23 25",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1931-32-014",
+          "game_date": "1932-02-27",
+          "season_label": "1931-1932",
+          "team_score": "19",
+          "opponent_score": "34",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": "Feb. 27 * Arkansas L 19 34",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_UNIQUE_RECIPROCAL_SCORE",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0003232",
+      "resolution_basis": "Unique unoccupied candidate with identical oriented score, corroborated by one literal reciprocal source row and one Rice assertion in the pair-season. Date/site disagreements remain separate Gate 1 dispositions.",
+      "notes": "Generated by the generic confident-collision fail-closed path. Exactly one coupled target identity may retain the existing canonical game; the other distinct row(s) must select an eligible alternative or split. If this row retains the canonical identity, conditional discrepancies and their canonical_patch_json authority may repair hybrid canonical fields supported by the source evidence. Do not invent a blank/unknown source value merely to eliminate a hybrid field."
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1927-28-011",
+      "source": {
+        "source_game_id": "rice-1927-28-011",
+        "game_date": "1928-02-24",
+        "season_label": "1927-1928",
+        "team_score": "15",
+        "opponent_score": "21",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Feb. 24 *at TCU L 15 21",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "tcu",
+      "candidates": [
+        {
+          "id": "CBBG-0102514",
+          "date": "1928-02-24",
+          "score": [
+            15,
+            21
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0102513",
+          "date": "1928-02-13",
+          "score": [
+            21,
+            20
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TCU-R-00204",
+          "game_date": "1928-02-13",
+          "season_label": "1927-1928",
+          "team_score": "20",
+          "opponent_score": "21",
+          "site": "OPPONENT_HOME",
+          "raw_text": " Feb. 13 L 20-21 *at Rice",
+          "source_page": "Tcu.pdf file page 97",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        },
+        {
+          "source_game_id": "TCU-R-00206",
+          "game_date": "1928-02-24",
+          "season_label": "1927-1928",
+          "team_score": "21",
+          "opponent_score": "15",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": " Feb. 24 W 21-15 *Rice",
+          "source_page": "Tcu.pdf file page 97",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1927-28-008",
+          "game_date": "1928-02-13",
+          "season_label": "1927-1928",
+          "team_score": "21",
+          "opponent_score": "20",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 13 *at TCU W 21 20",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1927-28-011",
+          "game_date": "1928-02-24",
+          "season_label": "1927-1928",
+          "team_score": "15",
+          "opponent_score": "21",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 24 *at TCU L 15 21",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1927-28-012",
+          "game_date": "1928-02-25",
+          "season_label": "1927-1928",
+          "team_score": "15",
+          "opponent_score": "21",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 25 *at TCU L 15 21",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "PROPOSE_MATCH_EXACT_DATE_SCORE_DISTINCT_REPEAT",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102514",
+      "resolution_basis": "Exact date and oriented score in both institutional rows; other Rice same-score assertion remains distinct and separately reviewed.",
+      "notes": "Generated by the generic confident-collision fail-closed path. Exactly one coupled target identity may retain the existing canonical game; the other distinct row(s) must select an eligible alternative or split. If this row retains the canonical identity, conditional discrepancies and their canonical_patch_json authority may repair hybrid canonical fields supported by the source evidence. Do not invent a blank/unknown source value merely to eliminate a hybrid field."
+    },
+    {
+      "decision_id": "IDENTITY-RICE-1927-28-012",
+      "source": {
+        "source_game_id": "rice-1927-28-012",
+        "game_date": "1928-02-25",
+        "season_label": "1927-1928",
+        "team_score": "15",
+        "opponent_score": "21",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Feb. 25 *at TCU L 15 21",
+        "source_page": "84",
+        "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+      },
+      "opponent_key": "tcu",
+      "candidates": [
+        {
+          "id": "CBBG-0102514",
+          "date": "1928-02-24",
+          "score": [
+            15,
+            21
+          ],
+          "fixed": false
+        },
+        {
+          "id": "CBBG-0102513",
+          "date": "1928-02-13",
+          "score": [
+            21,
+            20
+          ],
+          "fixed": true
+        }
+      ],
+      "reciprocal_pair_season": [
+        {
+          "source_game_id": "TCU-R-00204",
+          "game_date": "1928-02-13",
+          "season_label": "1927-1928",
+          "team_score": "20",
+          "opponent_score": "21",
+          "site": "OPPONENT_HOME",
+          "raw_text": " Feb. 13 L 20-21 *at Rice",
+          "source_page": "Tcu.pdf file page 97",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        },
+        {
+          "source_game_id": "TCU-R-00206",
+          "game_date": "1928-02-24",
+          "season_label": "1927-1928",
+          "team_score": "21",
+          "opponent_score": "15",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw_text": " Feb. 24 W 21-15 *Rice",
+          "source_page": "Tcu.pdf file page 97",
+          "source_era": "TCU 2025-26 Fact Book year-by-year results"
+        }
+      ],
+      "rice_pair_season": [
+        {
+          "source_game_id": "rice-1927-28-008",
+          "game_date": "1928-02-13",
+          "season_label": "1927-1928",
+          "team_score": "21",
+          "opponent_score": "20",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 13 *at TCU W 21 20",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1927-28-011",
+          "game_date": "1928-02-24",
+          "season_label": "1927-1928",
+          "team_score": "15",
+          "opponent_score": "21",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 24 *at TCU L 15 21",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        },
+        {
+          "source_game_id": "rice-1927-28-012",
+          "game_date": "1928-02-25",
+          "season_label": "1927-1928",
+          "team_score": "15",
+          "opponent_score": "21",
+          "site": "OPPONENT_HOME",
+          "raw_text": "Feb. 25 *at TCU L 15 21",
+          "source_page": "84",
+          "source_era": "Rice 2026-27 Men’s Basketball Fact Book — All-Time Results"
+        }
+      ],
+      "classification": "RESIDUAL",
+      "proposed_action": null,
+      "resolution_basis": "",
+      "notes": "Generated by the generic confident-collision fail-closed path. Exactly one coupled target identity may retain the existing canonical game; the other distinct row(s) must select an eligible alternative or split. If this row retains the canonical identity, conditional discrepancies and their canonical_patch_json authority may repair hybrid canonical fields supported by the source evidence. Do not invent a blank/unknown source value merely to eliminate a hybrid field."
+    }
+  ],
+  "parent_working_checkpoint_commit": "d84e2b99743f59c826693b7050ffa8f55c628bac"
+}
