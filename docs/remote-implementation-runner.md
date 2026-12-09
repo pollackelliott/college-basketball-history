@@ -411,6 +411,30 @@ A blocked Stage 1 inventory may be checkpointed honestly; it does not authorize 
 
 A failed accepted request is not replayable. Explicit recovery is required before normal progression resumes.
 
+### Ordinary startup continuation
+
+For an explicitly authorized ordinary startup through first census, the
+`STAGE1_INVENTORY` request may opt in to
+`phase_continuation.kind=ORDINARY_STAGE1_TO_CENSUS_V1` with distinct
+`phase0_request_id` and `census_request_id` and the exact already-authorized
+`history_scope` object. The inventory itself remains read-only; no Phase 0
+authority flag is permitted on it. The scheduling spec is not an inference
+of historical scope, a shared-reference maintenance authorization, or a gate.
+
+Only durable PASS with zero blockers, unchanged protected main, an idle safe
+controller and an absent onboarding target permits the helper to queue the
+ordinary guarded Phase 0 child. It authenticates the archived request,
+manifest, exact reconciliation report and all sidecars, and transports the
+same Freeze and reconciliation payloads plus the explicitly bound scope.
+A blocked inventory ends the chain. Phase 0 must independently reproduce
+Stage 1 PASS using its existing permanent command before preparing and
+publishing under the ordinary mutation lock, write-ahead and CAS contract.
+Fresh Phase 0 verification then permits the existing
+`PHASE0_TO_STAGE2_CENSUS_V1` read-only child. No recommendations or owner
+gates are automated by this startup spec. A pre-existing target, changed
+authority or conflicting pending request stops the chain; no replay.
+Legacy requests without the opt-in remain unchanged.
+
 ## 7. Phase 0 request and global lock
 
 `PHASE0` requires a hash-bound PASS Stage 1 checkpoint from the same current protected main and Research Freeze.
