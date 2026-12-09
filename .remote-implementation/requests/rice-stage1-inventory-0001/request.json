@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "rice-stage1-inventory-0001",
+  "school_key": "rice",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "1105f266cab489422e4205e1878ddd0d2897632c",
+  "previous_control_state_sha256": "5e61094f27a062a75fd814614e57bc86d5e7e7fdeea4e17e84785117457f12a5",
+  "expected_protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "creation_provenance": {
+    "origin": "Control Center authorized Rice ordinary complete-institutional Implementation; authenticated GitHub connector",
+    "authorization": "Explicit startup authority ORDINARY_STAGE1_TO_CENSUS_V1 through first Stage 2 census; INCEPTION+; checkpoint 0048; Control Center transport recovery direction."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "99d14450d52a981bad53fc44f172af4b284543fd62691be7af127aa69fb22f96",
+    "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "8f9221fe20ef5f9a94b455ce0adaf2dac2fcb8da",
+      "path_prefix": "transport/rice-freeze-0048/rice-research-freeze.zip.part",
+      "part_count": 12,
+      "sha256": "99d14450d52a981bad53fc44f172af4b284543fd62691be7af127aa69fb22f96"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null,
+  "phase_continuation": {
+    "kind": "ORDINARY_STAGE1_TO_CENSUS_V1",
+    "phase0_request_id": "rice-phase0-0001",
+    "census_request_id": "rice-stage2-census-0001",
+    "history_scope": {
+      "start_season": "1914-1915",
+      "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+      "intervals": "",
+      "notes": "Owner-authorized complete-institutional INCEPTION+ scope; Rice Research Freeze checkpoint 0048, 1914-15 through 2025-26."
+    }
+  }
+}

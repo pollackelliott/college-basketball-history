@@ -960,17 +960,18 @@
     "utep-release-readiness-0001",
     "utep-release-preview-0001",
     "utep-release-gate2-0001",
-    "utep-release-production-0001"
+    "utep-release-production-0001",
+    "rice-stage1-inventory-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "rice-stage1-inventory-0001",
+  "active_request_sha256": "87b1e29683b17aaab2bb04e0a44216a71750e530c6f207d386c9b9faa3040102",
+  "active_school_key": "rice",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -1915,8 +1916,11 @@
     "request_id": "utep-release-production-0001",
     "school_key": "utep"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "48371768139",
+  "lock_acquisition_request_commit": "efa6bbf5bd3a3456da62f9eef9a1585b45257911",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE1_RUNNING"
 }
