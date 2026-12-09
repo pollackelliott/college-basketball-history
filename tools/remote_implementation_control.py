@@ -324,6 +324,7 @@ def _validate_payload_ref(value: Any, name: str, *, required: bool = False) -> N
     _require_sha(value.get("sha256"), 64, f"REQUEST_{name.upper()}_SHA_INVALID")
 
 
+PHASE0_CENSUS_CONTINUATION_KIND = "PHASE0_TO_STAGE2_CENSUS_V1"
 STAGE2_PHASE_CONTINUATION_KIND = "STAGE2_REFRESH_CENSUS_PROPOSAL_V1"
 STAGE2_POST_GATE1_CONTINUATION_KIND = "STAGE2_GATE1_FILL_TO_APPLY_V1"
 RELEASE_PHASE_CONTINUATION_KIND = "RELEASE_READINESS_TO_PREVIEW_V1"
@@ -341,6 +342,17 @@ def validate_stage2_phase_continuation(
         return
     _require(isinstance(value, dict), "REQUEST_STAGE2_PHASE_CONTINUATION_INVALID")
     kind = value.get("kind")
+
+    if kind == PHASE0_CENSUS_CONTINUATION_KIND:
+        _require(operation == OP_PHASE0, "REQUEST_PHASE0_CENSUS_CONTINUATION_FORBIDDEN")
+        _require(set(value) == {"kind", "census_request_id"},
+                 "REQUEST_PHASE0_CENSUS_CONTINUATION_FIELDS_INVALID")
+        census_id = str(value.get("census_request_id") or "")
+        _require(bool(REQUEST_ID_RE.fullmatch(census_id)),
+                 "REQUEST_PHASE0_CENSUS_CONTINUATION_ID_INVALID")
+        _require(census_id != parent_request_id,
+                 "REQUEST_PHASE0_CENSUS_CONTINUATION_PARENT_COLLISION")
+        return
 
     if kind == STAGE2_PHASE_CONTINUATION_KIND:
         _require(
