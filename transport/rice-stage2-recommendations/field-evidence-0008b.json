@@ -1,0 +1,466 @@
+{
+  "kind": "RICE_STAGE2_FIELD_REVIEW_WORKING_CHECKPOINT",
+  "status": "EVIDENCE_REVIEW_IN_PROGRESS",
+  "parent_field_working_commit": "0743d389893e2ecedb64e52143930663664da5ab",
+  "parent_identity_commit": "7b0f43ddf7743626e0df10c7f2fe6c598c41f004",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "control_census_commit": "f3b8539f45515d774c7c326772990fdd5728a9cc",
+  "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+  "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "rows": [
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1971-72-009-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1971-72-009",
+        "canonical_game_id": "CBBG-0023726",
+        "season_label": "1971-1972",
+        "source_game_date": "1971-12-30",
+        "canonical_game_date": "1971-12-30",
+        "matchup": "rice vs vanderbilt",
+        "field_name": "site_type",
+        "source_value": "NEUTRAL",
+        "canonical_value": "TEAM_B_HOME",
+        "relevant_evidence": "vanderbilt 1971-12-30: TEAM_B_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "vanderbilt",
+      "source": {
+        "id": "rice-1971-72-009",
+        "date": "1971-12-30",
+        "score": "87-105",
+        "site": "NEUTRAL",
+        "raw": "Dec. 30 $ vs. Vanderbilt L 87 105",
+        "page": "89",
+        "venue": "Memorial Gymnasium",
+        "city": "Nashville",
+        "state": "TN",
+        "notes": "Primary source locator: printed p. 88, PDF p. 89, column 1, y=535.0. | Literal source annotation: $ Old Dominion Classic (Norfolk, Va.) | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_NEUTRAL_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 88; literal row preserved. | Accepted venue/locality evidence: Stage 3A-3 permanent Tier 1 accepted exact-game evidence; published_reciprocal exact game VANRAW-01305: https://github.com/pollackelliott/college-basketball-history/blob/951b2395e5b7d49ccf2a982b11ca4a7fb193672c/schools/vanderbilt/source-games.csv (file SHA-256 defe29d0cc730a90b16f49c5b517f4179dfbff158a82ac48505b1384080236b5)",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "VANRAW-01305",
+          "date": "1971-12-30",
+          "score": "105-87",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "12.30 Rice ....................................... W 105-87",
+          "page": "2025-26 Fact Book p. 34",
+          "venue": "Memorial Gymnasium",
+          "city": "Nashville",
+          "state": "TN",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1976-77-010-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1976-77-010",
+        "canonical_game_id": "CBBG-0093242",
+        "season_label": "1976-1977",
+        "source_game_date": "1976-12-30",
+        "canonical_game_date": "1976-12-30",
+        "matchup": "duke vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "duke 1976-12-30: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "duke",
+      "source": {
+        "id": "rice-1976-77-010",
+        "date": "1976-12-30",
+        "score": "77-87",
+        "site": "OPPONENT_HOME",
+        "raw": "Dec. 30 at Duke L 77 87",
+        "page": "89",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 88, PDF p. 89, column 3, y=577.0. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 88; literal row preserved.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "DUKE-PRINT-01582",
+          "date": "1976-12-30",
+          "score": "87-77",
+          "site": "NEUTRAL",
+          "raw": "D 30 Rice - - N3 W 87 77",
+          "page": "171",
+          "venue": "Reynolds Coliseum",
+          "city": "Raleigh",
+          "state": "NC",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1981-82-007-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1981-82-007",
+        "canonical_game_id": "CBBG-0197411",
+        "season_label": "1981-1982",
+        "source_game_date": "1981-12-19",
+        "canonical_game_date": "1981-12-19",
+        "matchup": "la-salle vs rice",
+        "field_name": "site_type",
+        "source_value": "NEUTRAL",
+        "canonical_value": "UNKNOWN",
+        "relevant_evidence": "la-salle 1981-12-19: UNKNOWN",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "la-salle",
+      "source": {
+        "id": "rice-1981-82-007",
+        "date": "1981-12-19",
+        "score": "58-64",
+        "site": "NEUTRAL",
+        "raw": "Dec. 19 $ vs. LaSalle L 58 64",
+        "page": "90",
+        "venue": "",
+        "city": "San Francisco",
+        "state": "CA",
+        "notes": "Primary source locator: printed p. 89, PDF p. 90, column 2, y=585.4. | Literal source annotation: $ Golden Gate Classic (San Franciso, Calif.) | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_NEUTRAL_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 89; literal row preserved.",
+        "site_basis": "Accepted Stage 3A-3 historical neutral location San Francisco, CA: Stage 3A-3 Tier 4 checkpoint 0034: explicit Rice institutional event locality, printed p. 89; literal $ Golden Gate Classic (San Franciso, Calif.); source SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b. No building inference.; exact building not established under location-first policy."
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "LAS-1981-82-008",
+          "date": "1981-12-19",
+          "score": "64-58",
+          "site": "UNKNOWN",
+          "raw": "Dec. 19 Rice^ 64 58",
+          "page": "23",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": "",
+          "site_basis": "TERMINAL_EVENT_HAN_DEBT:EVENT_MARKER_LEGEND_NOT_BOUND_IN_SOURCE. Target institutional event/site notation was inspected, accepted reciprocal project evidence was checked where available, and the bounded Stage 3A-1 source hierarchy does not support a HOME/NEUTRAL choice. Do not infer from event city or venue geography."
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1990-91-005-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1990-91-005",
+        "canonical_game_id": "CBBG-0164930",
+        "season_label": "1990-1991",
+        "source_game_date": "1990-12-08",
+        "canonical_game_date": "1990-12-08",
+        "matchup": "georgetown vs rice",
+        "field_name": "site_type",
+        "source_value": "NEUTRAL",
+        "canonical_value": "TEAM_B_HOME",
+        "relevant_evidence": "georgetown 1990-12-08: TEAM_B_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "georgetown",
+      "source": {
+        "id": "rice-1990-91-005",
+        "date": "1990-12-08",
+        "score": "47-53",
+        "site": "NEUTRAL",
+        "raw": "Dec. 8 $ vs. #6 Georgetown L 47 53",
+        "page": "91",
+        "venue": "The Summit",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 90, PDF p. 91, column 3, y=467.8. | Literal source annotation: $ The Summit (Houston, Texas) | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_NEUTRAL_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 90; literal row preserved. | Accepted venue/locality evidence: Stage 3A-3 Tier 4 checkpoint 0034: explicit Rice institutional event locality, printed p. 90; literal $ The Summit (Houston, Texas); source SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b. No building inference. | Stage 3A-3 Tier 4 checkpoint 0035: Exact institutional game event marker explicitly names The Summit and Houston. | Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b printed p90",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "GTG-S1-01792",
+          "date": "1990-12-08",
+          "score": "53-47",
+          "site": "OPPONENT_HOME",
+          "raw": "12/08  at Rice............................................W, 53-47",
+          "page": "90",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-1992-93-001-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-1992-93-001",
+        "canonical_game_id": "CBBG-0049747",
+        "season_label": "1992-1993",
+        "source_game_date": "1992-12-01",
+        "canonical_game_date": "1992-12-01",
+        "matchup": "michigan vs rice",
+        "field_name": "site_type",
+        "source_value": "NEUTRAL",
+        "canonical_value": "TEAM_B_HOME",
+        "relevant_evidence": "michigan 1992-12-01: TEAM_B_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "michigan",
+      "source": {
+        "id": "rice-1992-93-001",
+        "date": "1992-12-01",
+        "score": "71-75",
+        "site": "NEUTRAL",
+        "raw": "Dec. 1 $ vs. #1 Michigan L 71 75",
+        "page": "92",
+        "venue": "The Summit",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 91, PDF p. 92, column 1, y=416.8. | Literal source annotation: $ The Summit (Houston, Texas) | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_NEUTRAL_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 91; literal row preserved. | Accepted venue/locality evidence: Stage 3A-3 Tier 4 checkpoint 0034: explicit Rice institutional event locality, printed p. 91; literal $ The Summit (Houston, Texas); source SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b. No building inference. | Stage 3A-3 Tier 4 checkpoint 0035: Exact institutional game event marker explicitly names The Summit and Houston. | Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b printed p91",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "MICHRAW-01753",
+          "date": "1992-12-01",
+          "score": "75-71",
+          "site": "OPPONENT_HOME",
+          "raw": "12/1/1992   #1   at Rice               A  W*  75-71  +4",
+          "page": "PDF p. 93 (printed p. 28)",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-2002-03-004-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-2002-03-004",
+        "canonical_game_id": "CBBG-0108559",
+        "season_label": "2002-2003",
+        "source_game_date": "2002-11-30",
+        "canonical_game_date": "2002-11-30",
+        "matchup": "byu vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "byu 2002-11-30: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "byu",
+      "source": {
+        "id": "rice-2002-03-004",
+        "date": "2002-11-30",
+        "score": "56-95",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw": "Nov. 30 BYU L 56 95",
+        "page": "93",
+        "venue": "Autry Court",
+        "city": "Houston",
+        "state": "TX",
+        "notes": "Primary source locator: printed p. 92, PDF p. 93, column 2, y=721.6. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; SEASON_NOTATION_HOME_DEFAULT; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 92; literal row preserved. | Accepted venue/locality evidence: https://riceowls.com/news/2005/9/1/historic_autry_court_gets_new_look; https://texashistory.unt.edu/ark:/67531/metapth230856/m1/1/; https://www.chron.com/sports/college-basketball-men/article/It-s-time-to-say-farewell-for-now-to-Rice-s-1795091.php; https://riceowls.com/sports/2018/7/17/facilities-autry-court-html; https://riceowls.com/news/2008/11/15/Rice_Falls_in_Season_Opener; Rice 2026–27 Fact Book SHA256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, exact supported primary-home era, no applicable alternate venue marker. Site classification independently accepted in Stage 3A-1.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "BYURAW-02353",
+          "date": "2002-11-30",
+          "score": "95-56",
+          "site": "SOURCE_PROGRAM_HOME",
+          "raw": "N 30 Rice 95-56 W",
+          "page": "guide p. 82",
+          "venue": "Marriott Center",
+          "city": "Provo",
+          "state": "UT",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-2005-06-025-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-2005-06-025",
+        "canonical_game_id": "CBBG-0124276",
+        "season_label": "2005-2006",
+        "source_game_date": "2006-02-25",
+        "canonical_game_date": "2006-02-25",
+        "matchup": "rice vs ucf",
+        "field_name": "site_type",
+        "source_value": "TEAM_B_HOME",
+        "canonical_value": "TEAM_A_HOME",
+        "relevant_evidence": "ucf 2006-02-25: TEAM_A_HOME",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "ucf",
+      "source": {
+        "id": "rice-2005-06-025",
+        "date": "2006-02-25",
+        "score": "64-77",
+        "site": "OPPONENT_HOME",
+        "raw": "Feb. 25 * at UCF L 64 77",
+        "page": "94",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 93, PDF p. 94, column 1, y=465.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 93; literal row preserved.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "UCF-R-200506-025",
+          "date": "2006-02-25",
+          "score": "77-64",
+          "site": "OPPONENT_HOME",
+          "raw": "F25 at Rice W 77-64",
+          "page": "UCF.pdf PDF p.13 / media-guide p.99; extracted line 1805",
+          "venue": "",
+          "city": "",
+          "state": "",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    },
+    {
+      "decision": {
+        "decision_id": "DISCREPANCY-RICE-2006-07-002-SITE_TYPE",
+        "category": "discrepancy",
+        "source_game_id": "rice-2006-07-002",
+        "canonical_game_id": "CBBG-0174536",
+        "season_label": "2006-2007",
+        "source_game_date": "2006-11-14",
+        "canonical_game_date": "2006-11-14",
+        "matchup": "gonzaga vs rice",
+        "field_name": "site_type",
+        "source_value": "TEAM_A_HOME",
+        "canonical_value": "NEUTRAL",
+        "relevant_evidence": "gonzaga 2006-11-14: NEUTRAL",
+        "recommended_action": "KEEP_CANONICAL",
+        "allowed_actions": [
+          "KEEP_CANONICAL",
+          "LEAVE_UNRESOLVED",
+          "NORMALIZE_SOURCE_TO_CANONICAL",
+          "USE_SOURCE"
+        ],
+        "decision": "PENDING",
+        "resolution_basis": "",
+        "canonical_patch_json": "{}",
+        "source_patch_json": "{}",
+        "notes": "Material source/canonical conflict; raw source evidence will remain preserved."
+      },
+      "opponent": "gonzaga",
+      "source": {
+        "id": "rice-2006-07-002",
+        "date": "2006-11-14",
+        "score": "50-80",
+        "site": "OPPONENT_HOME",
+        "raw": "Nov. 14 $ at Gonzaga L 50 80",
+        "page": "94",
+        "venue": "",
+        "city": "",
+        "state": "",
+        "notes": "Primary source locator: printed p. 93, PDF p. 94, column 1, y=585.4. | Literal source annotation: $ NIT Preseason Tip-Off (Spokane, Wash.) | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026–27 Men’s Basketball Fact Book, All-Time Results, printed pp. 82–96; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 93; literal row preserved.",
+        "site_basis": ""
+      },
+      "reciprocal_candidates": [
+        {
+          "id": "GONZAGA-2006-07-002",
+          "date": "2006-11-14",
+          "score": "88-50",
+          "site": "NEUTRAL",
+          "raw": "11/14  + Rice                   W          88-50",
+          "page": "73",
+          "venue": "Numerica Veterans Arena",
+          "city": "Spokane",
+          "state": "WA",
+          "notes": "",
+          "site_basis": ""
+        }
+      ]
+    }
+  ]
+}
