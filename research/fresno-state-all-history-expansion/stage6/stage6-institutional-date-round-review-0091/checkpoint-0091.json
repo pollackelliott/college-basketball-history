@@ -1,0 +1,79 @@
+{
+  "kind": "FRESNO_STAGE6_INSTITUTIONAL_DATE_ROUND_REVIEW_0091",
+  "stage": "STAGE_6",
+  "status": "IN_PROGRESS",
+  "school_key": "fresno-state",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "research_parent_commit": "99a8198518e086d3f4c5957ed0b791d0ff6b325e",
+  "research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "stage5_complete": true,
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "freeze_created": false,
+  "old_stage4_checkpoint_sha256": "0c43e16458c3dbe144c6a5b429e4e2504baa15725407644e93c69fb659b11d15",
+  "old_six_file_package_sha256": "0bf23e7670f96e311975dce94a32e16ec0691a3463ad28aa5996863ed2032d88",
+  "new_stage4_checkpoint_sha256": "07ed833c61a8705bf502a74efab341b2ddc4624e929e33976fccc1b764e71e2e",
+  "new_six_file_package_sha256": "98854e395d761fa232db956b11a80af0e0352e8c07f12b97349f172c000526c4",
+  "new_stage4_manifest_sha256": "12675c0b2705fea498705c17c95d44fb7f3ccfda4b8d3e470774fb67cdddf034",
+  "delta": {
+    "file": "date-round-dispositions-0091.json",
+    "sha256": "d8b19915f9b968559d29aa2624925c1228992bda7f47bec7ed677f4f9fdc4b03",
+    "git_blob": "ec4b2c59b00243dca71c731e1c67846ed7278b0e",
+    "parent_zip_sha256": "4cb5d69e1f145e7a41f4460fa2169046bb644488a2850ce56503938780053937",
+    "repaired_parent_zip_sha256": "ddf00511dad140c817be4f11ea82f2a301478fcf3358d05790f87c831c1fc90a",
+    "repaired_ledger_sha256": "ae0b9cd0f464d8d6de34544f688a579ad0686bbe50cde5dfaaf638d09cb7ecf8"
+  },
+  "date_accounting": {
+    "initial_unknown": 1011,
+    "previous_recovery": 163,
+    "new_recovery": 112,
+    "pacific": 82,
+    "uc_santa_barbara": 30,
+    "nevada_four_exact_matches_already_dated": true,
+    "final_known": 275,
+    "remaining_unknown": 736,
+    "remaining_by_decade": {
+      "1920s": 108,
+      "1930s": 129,
+      "1940s": 122,
+      "1950s": 184,
+      "1960s": 193
+    },
+    "method": "Exact unique season/opponent/result/score-pair matches from dated institutional series. Excluded conflicting scores and suspicious duplicated dates; no date inference."
+  },
+  "ncaa_round_accounting": {
+    "reviewed": 16,
+    "standardized_rounds": 15,
+    "round_counts": {
+      "R32": 7,
+      "Sweet Sixteen": 6,
+      "Elite Eight": 2
+    },
+    "literal_regional_third_place": 1,
+    "consolation_standardized_round_blank": "No supported controlled label; literal preserved."
+  },
+  "qa": {
+    "permanent_authoring": "PASS",
+    "permanent_research_acceptance": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "source_games": 1011,
+    "source_id_population_exact_match": true,
+    "unexpected_parent_semantic_mismatches": 0,
+    "changed_game_fields": {
+      "game_date": 112,
+      "notes": 127,
+      "source_round": 16,
+      "curated_postseason_round": 15
+    },
+    "unchanged_other_game_fields": true,
+    "owner_scan_sha256": "e53b4b4dcc5bce30d37f9aa3543e9b97c32903320988a5ac7e0633f461dd106b",
+    "all_16_manifested_members_verified": true,
+    "source_games_sha256": "48ed117f0a4d20219ab0bdbe64bb4c63820a720d82c83773d03c279cfeab9744",
+    "venues_sha256": "2b76ece023143c0fa697ffe5b710b097ac20dc4a5d8ded18df7451fb90e865ee",
+    "research_check_sha256": "01e7d0d415b80529feed430c58045a6e51bf5eac6fcd5986a7b63db80121e59e",
+    "parent_sanity_sha256": "a82213e8ba00faa94f4e8223ad1c8af1da848479c4b0de8ec1b0d5a3bf7c2af8",
+    "expansion_coverage_proof_sha256": "4e6260dffd7b738c3c8a982d35daf476afc6cf4bf1d13a0e690cc80ddeb8ca55"
+  },
+  "remaining": "Final bounded Stanford 1926-27 reciprocal HOME contradiction audit; California/New Mexico identity alias triggers; two alternate physical-venue candidate checks; targeted review of remaining concentrated institutional date opportunities and terminal debt. Prior owner decisions and all non-date/non-round fields unchanged. No Stage 7."
+}

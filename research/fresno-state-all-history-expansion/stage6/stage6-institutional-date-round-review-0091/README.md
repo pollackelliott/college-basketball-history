@@ -1,0 +1,5 @@
+# Fresno Stage 6 checkpoint 0091
+
+112 additional exact dates (Pacific 82, UC Santa Barbara 30), 16 NCAA rounds reviewed (15 standardized, one literal regional third place). No score, result, game identity, site, venue or owner approval change. 275 dated and 736 undated games; 1,011 accepted rows. Permanent authoring and acceptance PASS, 0 errors/0 warnings, exact owner scan unchanged; all 16 members verified. No Stage 7 authority.
+
+Recovery: obtain 0090 repaired parent by its documented replay, then run `python reassemble.py original-0090-repaired-parent.zip stage6-repaired-parent-0091.zip`. Require hashes in checkpoint-0091.json. From the authenticated main checkout run `python tools/research_stage4.py author fresno-state ../stage6-0091/stage6-repaired-parent-0091.zip --main-sha 740e4957eac4c91e2df95fe5d58ede639453ccc6 --output-dir ../stage6-0091/authoring` using original relative paths. Verify output checkpoint and package hashes. Complete regenerated checkpoint also delivered as portable attachment.
