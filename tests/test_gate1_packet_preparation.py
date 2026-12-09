@@ -3,6 +3,7 @@ import io
 import json
 import sys
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -103,6 +104,67 @@ class Gate1PacketPreparationTests(unittest.TestCase):
                 self.invoke(mapping)
             self.assertIn("allowed" if "NOT_APPLICABLE" in mapping["decisions"].values() else "basis",
                           str(result.exception))
+
+
+class AutomaticWorklistTests(unittest.TestCase):
+    def setUp(self):
+        self.commit = "a" * 40
+        self.main = "b" * 40
+        self.target = "c" * 40
+        self.last = {"operation": prep.OP_STAGE2_CENSUS, "request_id": "school-census",
+                     "fresh_runner_verification": "PASS",
+                     "remote_stage2_census_equivalence": "PASS",
+                     "stage2_status": "CAPABILITY_CENSUS_READY",
+                     "protected_main_sha": self.main, "target_branch": "data/school-onboarding",
+                     "target_sha": self.target}
+        self.state = {"lifecycle_state": "IDLE", "transaction_state": "COMPLETE",
+                      "recovery_required": False, "last_operation": self.last}
+        self.refs = {prep.CONTROL_BRANCH: self.commit, "main": self.main,
+                     self.last["target_branch"]: self.target}
+
+    def invoke(self):
+        with patch.object(prep, "git_show_bytes", return_value=encoded(self.state)), \
+             patch.object(prep, "validate_control_state"), \
+             patch.object(prep, "request_used", return_value=True), \
+             patch.object(prep, "remote_head", side_effect=lambda repo, branch: self.refs[branch]), \
+             patch.object(prep, "read_verified_census", return_value=({}, {}, {})) as read, \
+             patch.object(prep, "prepare_packet", return_value={"status": "RESEARCH_WORKLIST"}) as prepare:
+            self.read, self.prepare = read, prepare
+            return prep.automatic_worklist(Path("."), self.commit)
+
+    def test_ready_uses_live_authenticator(self):
+        self.assertEqual(self.invoke(), {"status": "RESEARCH_WORKLIST"})
+        self.read.assert_called_once_with(Path("."), self.commit, archive_only=False)
+        self.prepare.assert_called_once_with({}, {}, {})
+
+    def test_blocked_does_not_generate_packet(self):
+        self.last["stage2_status"] = "BLOCKED"
+        self.assertIsNone(self.invoke())
+        self.read.assert_not_called()
+        self.prepare.assert_not_called()
+
+    def test_unverified_or_stale_state_is_not_treated_as_blocked(self):
+        self.last["stage2_status"] = "BLOCKED"
+        self.last["fresh_runner_verification"] = "PENDING"
+        with self.assertRaisesRegex(prep.Stop, "AUTOMATIC_CENSUS_NOT_VERIFIED"):
+            self.invoke()
+        self.last["fresh_runner_verification"] = "PASS"
+        self.refs["main"] = "d" * 40
+        with self.assertRaisesRegex(prep.Stop, "LIVE_AUTHORITY_CHANGED"):
+            self.invoke()
+
+    def test_workflow_is_non_gating_and_uses_existing_diagnostic_upload(self):
+        workflow = (ROOT / ".github/workflows/remote-implementation.yml").read_text()
+        job = workflow.split("  fresh-stage2-census-verification:", 1)[1].split("  fresh-stage2-proposal-verification:", 1)[0]
+        step = job.split("Prepare read-only Gate 1 research worklist when census is ready", 1)[1].split("      - name:", 1)[0]
+        self.assertIn("continue-on-error: true", step)
+        self.assertIn('--control-commit "$(git rev-parse HEAD)"', step)
+        self.assertIn("--automatic-worklist", step)
+        self.assertIn('if test -s "$tmp"', step)
+        self.assertLess(job.index("remote_implementation_verify.py"), job.index("gate1_packet_preparation.py"))
+        self.assertLess(job.index("gate1_packet_preparation.py"), job.index("remote_implementation_stage2_continuation.py"))
+        self.assertIn("path: /tmp/remote-implementation-verification", job)
+
 
 
 if __name__ == "__main__":
