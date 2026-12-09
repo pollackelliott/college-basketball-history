@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE1_PERMANENT_TERMINAL_ACCOUNTING_CLOSEOUT_VERIFIED_0069",
+  "school_key": "gonzaga",
+  "stage": "STAGE_1",
+  "stage1_complete": true,
+  "stage2_authorized": false,
+  "protected_main_sha": "b89f6afef5cff5432c8e5a7a3460a4cf1d663e54",
+  "parent_research_head": "947cce0e1182a414a4aaed4b3a2ebb68ab1206a6",
+  "immutable_research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "immutable_parent_commit": "22f0b631513feab5454f9feadadc478ad2020f4f",
+  "input_git_blobs": {
+    "auditor": "8ac79284318d96e75e9449a7967bef4269df7d12",
+    "registry": "3dad860475b1ab0a2b3454b669a5673fccc47eb2",
+    "parent": "72d5895ffa41e6690d98411bf72441c225960e79"
+  },
+  "parent_sha256": "395ce3badae0c54a3f3a79f0c5d0af472c47f34f45a3839f0e669da119de5258",
+  "execution": {
+    "transport": "Authenticated GitHub connector base64, lossless tar/gzip transport to disposable network-denied Vercel Python sandbox; no new workflow, deployment or permanent tool modification",
+    "session_id": "sbx_ItBvOSx0xWLWEzy62b1j8LNt1mtF",
+    "command_id": "cmd_a1785598596e4ae0ba08baca29c1",
+    "session_stopped": true,
+    "persistent": false,
+    "authenticated_all_three_git_blob_hashes_in_runtime": true,
+    "authenticated_parent_sha256_in_runtime": true,
+    "commands": [
+      {
+        "operation": "audit",
+        "exit_code": 0,
+        "status": "ELIGIBLE_FOR_EARLY_HISTORY_ACCOUNTING_CLOSEOUT"
+      },
+      {
+        "operation": "closeout",
+        "exit_code": 0,
+        "successor_sha256": "e321fba6f385f89266152dca67623b2fe0294d7c416edb4e426f38cc10ccfb21"
+      },
+      {
+        "operation": "verify-closeout",
+        "exit_code": 0,
+        "status": "VERIFIED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT",
+        "stage1_complete": true
+      }
+    ],
+    "defects": [],
+    "live_merged_authority": true,
+    "simulated_authority": false
+  },
+  "outputs": {
+    "audit": {
+      "path": "schools/gonzaga/research/checkpoints/stage1-permanent-audit-0069.json",
+      "git_blob": "be3b10b2b7810bfa3d23ac2b0dae72e3fcf26ff2",
+      "sha256": "8c52bd86bf5fcd1c8d92a0ce9d79f555d2a4080ca7b76814d1440f28631832ca",
+      "bytes": 61794
+    },
+    "successor": {
+      "path": "schools/gonzaga/research/checkpoints/stage1-verified-successor-0069.zip",
+      "git_blob": "622d76fe4699df19829d1bedb379e7efc54a81d2",
+      "sha256": "e321fba6f385f89266152dca67623b2fe0294d7c416edb4e426f38cc10ccfb21",
+      "bytes": 145736
+    },
+    "verification": {
+      "path": "schools/gonzaga/research/checkpoints/stage1-independent-verification-0069.json",
+      "git_blob": "dc581bfb3ac23a16c92428638fbc726633fdc6a4",
+      "sha256": "06f20223863d9a8686fdf33a7b232f33bde8e11d81d002a92560352a8dd657ce",
+      "bytes": 61449
+    }
+  },
+  "identified_games": 568,
+  "identified_record": {
+    "wins": 221,
+    "losses": 347
+  },
+  "aggregate_coverage_seasons": 45,
+  "accounting_contradictions": 5,
+  "aggregate_difference_games": 422,
+  "aggregate_difference_is_not_game_identity": true,
+  "unchanged_parent_members": 34,
+  "parent_member_count": 37,
+  "successor_member_count": 39,
+  "identified_ledger_sha256": "94e3095a1c67788430269608a66dffadebb11da5f7c6a88d1de981e42d94bac2",
+  "season_census_sha256": "958ef77805e6a18a18f0c75f41ce8a0379db2443500a21277fa1896347143e64",
+  "historical_ledger_mutation": false,
+  "protected_main_mutation": false,
+  "verification_status": "VERIFIED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT",
+  "next_owner_boundary": "Stage 1 formally complete. Stop. Stage 2 requires separate authorization."
+}
