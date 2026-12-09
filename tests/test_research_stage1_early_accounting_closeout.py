@@ -310,5 +310,164 @@ class EarlyAccountingCloseoutTests(unittest.TestCase):
         self.assertEqual(verified["status"], "FAIL")
 
 
+
+class PartialCoverageCloseoutTests(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.root = Path(self.tmp.name)
+        self.parent = self.root / "parent.zip"
+        self.registry = self.root / "registry.json"
+
+    def fixture(self, *, bad_evidence=False, bad_count=False, bad_delta=False,
+                extra_blocker=False, misclassify=False, wrong_authority=False,
+                wrong_hash=False, missing_ref=False, fabricated=False, missing_source=False):
+        def rec(w, l):
+            return {"wins": w, "losses": l, "games": w+l}
+        seasons = [("1907-08", rec(9, 2), rec(1, 1), mod.AGGREGATE_TERMINAL),
+                   ("1917-18", rec(3, 2), rec(0, 0), mod.AGGREGATE_TERMINAL),
+                   ("1937-38", rec(0, 4), rec(1, 9), mod.ACCOUNTING_TERMINAL),
+                   ("1929-30", rec(1, 1), rec(1, 1), "RECONCILED")]
+        if misclassify:
+            seasons[0] = (*seasons[0][:3], mod.ACCOUNTING_TERMINAL)
+        def table(fields, rows):
+            out = io.StringIO(newline="")
+            w = csv.DictWriter(out, fieldnames=fields, lineterminator="\n")
+            w.writeheader()
+            w.writerows(rows)
+            return out.getvalue().encode()
+        ledger, census, official, evidence, aggregate, accounting = [], [], [], [], [], []
+        for season, o, n, cls in seasons:
+            delta = {k:o[k]-n[k] for k in mod.PARTIAL_KEYS}
+            for result, amount in (("W", n["wins"]), ("L", n["losses"])):
+                for i in range(amount):
+                    ledger.append({"research_game_id":f"{season}-{result}-{i}", "season_label":season,
+                                   "source_opponent_label":f"Opponent {i}", "played_result":result,
+                                   "game_type":"REGULAR_SEASON",
+                                   "source":"Institutional source", "source_locator":"page 1",
+                                   "notes":"preserved, no anonymous games."})
+            if ledger and fabricated and season == "1907-08":
+                ledger[0]["notes"] = "ANONYMOUS GAME"
+            if ledger and missing_source and season == "1907-08":
+                ledger[0]["source_locator"] = ""
+            census.append({"season_label":season, "official_wins":o["wins"], "official_losses":o["losses"],
+                           "official_games":o["games"], "identified_wins":n["wins"], "identified_losses":n["losses"],
+                           "identified_games":n["games"], "identified_unknown_results":0,
+                           "win_arithmetic_delta":delta["wins"], "loss_arithmetic_delta":delta["losses"],
+                           "game_arithmetic_delta":delta["games"]})
+            official.append({"season_label":season, "publication_disposition":"EXPANSION_REQUIRED",
+                             "source_aggregate_wins":o["wins"], "source_aggregate_losses":o["losses"],
+                             "source_aggregate_games":o["games"], "source_basis":"Institutional record page"})
+            evidence.append({"season":season,"classification":cls,"source_note":"Institutional record and exact source games",
+                             "bounded_scope":"Institutional reciprocal and historical archive review",
+                             "limits":"Accessible source families exhausted; original missing pages not read",
+                             "research_disposition":"INSUFFICIENT" if bad_evidence and season=="1907-08"
+                                else "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+                             "remaining_actionable_leads":[],
+                             "evidence_members":["evidence/a.json","evidence/missing.json" if missing_ref else "evidence/b.json"]})
+            entry={"season":season,"institutional_record":o,"identified_record":n,
+                   "source_note":evidence[-1]["source_note"]}
+            if cls==mod.AGGREGATE_TERMINAL:
+                aggregate.append({**entry,"unidentified_record":delta})
+            elif cls==mod.ACCOUNTING_TERMINAL:
+                accounting.append({**entry,"mechanical_delta":delta})
+        if bad_count:
+            ledger.pop()
+        if bad_delta:
+            aggregate[0]["unidentified_record"]["wins"] += 1
+        residuals=[{"residual_class":c,"season":"|".join(x["season"] for x in cases),
+                    "count":len(cases),"blocking":"YES","detail":"preserved","next_evidence_family":"bounded"}
+                   for c,cases in ((mod.PARTIAL_AGGREGATE,aggregate),(mod.PARTIAL_ACCOUNTING,accounting))]
+        if extra_blocker:
+            residuals.append({"residual_class":"OTHER","season":"1929-30","count":1,"blocking":"YES",
+                              "detail":"identity hold","next_evidence_family":"unresolved"})
+        status={"school_key":"example","research_base_sha":"a"*40,"stage":"STAGE_1","stage1_complete":False,
+                "stage2_authorized":False,"active_individual_game_holds":0,"anonymous_games_manufactured":0,
+                "accounting_input_schema":mod.PARTIAL_SCHEMA}
+        members={"stage1-status.json":mod.json_bytes(status),
+                 "stage1-residuals.csv":table(list(residuals[0]),residuals),
+                 "stage1-identified-game-ledger.csv":table(list(ledger[0]),ledger),
+                 "stage1-season-census.csv":table(list(census[0]),census),
+                 mod.PARTIAL_OFFICIAL:table(list(official[0]),official),
+                 mod.PARTIAL_EVIDENCE:mod.json_bytes({"schema_version":1,"school_key":"example",
+                    "research_base_sha":"a"*40,"reconciliation_guard":"NO_INFERRED_GAME_ROWS_OR_RESULT_ALLOCATIONS",
+                    "seasons":evidence}), "evidence/a.json":b'{"source":"reciprocal"}',
+                 "evidence/b.json":b'{"source":"institutional archive"}'}
+        members["manifest.json"]=mod.json_bytes({"school_key":"example","research_base_sha":"a"*40,
+                  "accounting_input_schema":mod.PARTIAL_SCHEMA,
+                  "files":[{"path":k,"size":len(v),"sha256":mod.digest(v)} for k,v in sorted(members.items())]})
+        self.sha=mod.serialize_zip(members,self.parent)
+        authority={"school_key":"example","input_schema":mod.PARTIAL_SCHEMA,"research_base_sha":"a"*40,
+                   "parent_checkpoint_sha256":self.sha,"owner_disposition":"https://github.com/example/repo/issues/1",
+                   "identified_ledger_sha256":mod.digest(members["stage1-identified-game-ledger.csv"]),
+                   "identified_rows":len(ledger),"season_census_sha256":mod.digest(members["stage1-season-census.csv"]),
+                   "official_season_census_sha256":mod.digest(members[mod.PARTIAL_OFFICIAL]),
+                   "research_evidence_sha256":mod.digest(members[mod.PARTIAL_EVIDENCE]),
+                   "aggregate_only_seasons":aggregate,"accounting_contradiction_seasons":accounting,
+                   "approved_aggregate_unidentified_games":sum(x["unidentified_record"]["games"] for x in aggregate)}
+        if wrong_authority:
+            authority["input_schema"]="LEGACY"
+        if wrong_hash:
+            authority["research_evidence_sha256"]="0"*64
+        self.registry.write_bytes(mod.json_bytes({"schema_version":1,
+          "authority_type":"OWNER_APPROVED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT","cases":[authority]}))
+        return members
+
+    def audit(self):
+        return mod.audit_checkpoint(self.parent,expected_parent_sha256=self.sha,registry=self.registry)
+
+    def test_partial_and_zero_coverage_exact_mixed_roundtrip(self):
+        before=self.fixture()
+        report=self.audit()
+        self.assertEqual(report["defects"], [])
+        self.assertEqual(report["status"],mod.ELIGIBLE)
+        self.assertEqual(report["aggregate_unidentified_games"],14)
+        self.assertEqual(report["aggregate_coverage"][0]["unidentified_record"],{"wins":8,"losses":1,"games":9})
+        audit=self.root/"audit.json"
+        audit.write_bytes(mod.json_bytes(report))
+        audit_sha=mod.digest(audit.read_bytes())
+        close=self.root/"close.zip"
+        created=mod.closeout(self.parent,audit,close,parent_sha=self.sha,audit_sha=audit_sha,registry=self.registry)
+        verified=mod.verify_closeout(self.parent,close,audit,parent_sha=self.sha,
+                   successor_sha=created["closeout_sha256"],audit_sha=audit_sha,registry=self.registry)
+        self.assertEqual(verified["status"],mod.VERIFIED)
+        after,_=mod.read_zip(close,created["closeout_sha256"])
+        for key in ("stage1-identified-game-ledger.csv","stage1-season-census.csv",mod.PARTIAL_EVIDENCE,mod.PARTIAL_OFFICIAL):
+            self.assertEqual(before[key],after[key])
+        status = json.loads(after["stage1-status.json"])
+        self.assertTrue(status["stage1_complete"])
+        self.assertFalse(status["stage2_authorized"])
+        self.assertEqual(status["formal_terminal_acceptance"], "OWNER_AUTHORIZED_TERMINAL_CLOSEOUT__VERIFY_REQUIRED")
+        coverage = json.loads(after[mod.AUTHORING_MEMBER])
+        self.assertEqual(len(coverage["coverage"]), 2)
+        self.assertEqual(len(coverage["accounting_contradictions"]), 1)
+
+    def test_partial_fail_closed(self):
+        for args, expected in [
+            ({"bad_evidence":True},"RESEARCH_EXHAUSTION_EVIDENCE_INSUFFICIENT:1907-08"),
+            ({"missing_ref":True},"RESEARCH_EXHAUSTION_EVIDENCE_INSUFFICIENT:1907-08"),
+            ({"bad_count":True},"IDENTIFIED_CENSUS_LEDGER_MISMATCH:1929-30"),
+            ({"bad_delta":True},"AGGREGATE_RECORD_AUTHORITY_MISMATCH:1907-08"),
+            ({"extra_blocker":True},"UNRELATED_OR_MISSING_STAGE1_BLOCKER"),
+            ({"misclassify":True},"ACCOUNTING_CONFLICT_EVIDENCE_INSUFFICIENT:1907-08"),
+            ({"wrong_authority":True},"OWNER_AUTHORITY_BINDING_MISMATCH"),
+            ({"wrong_hash":True},"PARTIAL_AUTHORITY_HASH_MISMATCH:research_evidence_sha256"),
+            ({"fabricated":True},"INVALID_IDENTIFIED_GAME:1907-08-W-0"),
+            ({"missing_source":True},"INVALID_IDENTIFIED_GAME:1907-08-W-0")]:
+            with self.subTest(args=args):
+                self.fixture(**args)
+                report=self.audit()
+                self.assertEqual(report["status"],"FAIL")
+                self.assertIn(expected,report["defects"])
+
+    def test_partial_missing_owner_fails(self):
+        self.fixture()
+        self.registry.write_bytes(mod.json_bytes({"schema_version":1,
+          "authority_type":"OWNER_APPROVED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT","cases":[]}))
+        report=self.audit()
+        self.assertEqual(report["status"],"FAIL")
+        self.assertIn("NO_EXACT_OWNER_AUTHORITY",report["defects"])
+
+
 if __name__ == "__main__":
     unittest.main()
