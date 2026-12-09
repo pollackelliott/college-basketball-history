@@ -803,7 +803,14 @@ initial census and verified successor authorize one ordinary read-only
 census child against the new target. No continuation spec is carried into
 that final census. Neither repeated repair nor recommendation-map creation,
 Gate 1 or publication is authorized. Legacy requests are unchanged.
-The startup chain does not yet carry this optional spec automatically.
+The initial ordinary startup specification (and ordinary Phase 0 census
+specification) may include this exact nested object as `display_continuation`.
+All five Stage 1/Phase 0/census/display/recensus IDs must be distinct;
+the nested initial census ID must equal the startup census ID. Used future
+repair IDs stop scheduling. The helper transports the nested object unchanged
+through the ordinary Phase 0 and initial census requests; their immediate
+authorities remain unchanged. Without this explicit optional spec, startup
+still ends at the first census. The final recensus never carries the spec.
 
 ### Stage 2 proposal rehearsal request
 
