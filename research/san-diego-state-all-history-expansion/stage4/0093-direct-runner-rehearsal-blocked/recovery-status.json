@@ -1,0 +1,102 @@
+{
+  "kind": "SDSU_STAGE4_0093_DIRECT_RUNNER_REHEARSAL_BLOCKED",
+  "school_key": "san-diego-state",
+  "stage": "STAGE_4",
+  "status": "BLOCKED_RESEARCH_ACCEPTANCE",
+  "stage3b_complete": true,
+  "stage4_complete": false,
+  "stage5_started": false,
+  "owner_non_d1_scan_approved": false,
+  "parent_checkpoint": {
+    "commit": "7fffcb92eb56fabbd190e0f286b10e31e238c9a2",
+    "path": "research/san-diego-state-all-history-expansion/stage3b/0092-stage3b-complete",
+    "manifest_sha256": "fbfc6cd2b2b683d7647c1698b20c0eafdebf7b937bf4a653a6c532ae659f2765",
+    "zip_sha256": "ab2a05a0f69d1e20d82a023a5e1ec8854ddd35ac42eb5b4727c8e99e858c544e",
+    "ledger_sha256": "077f64883e19a81417e3865b64d372af573ce2450cb3828905db6b997200cc53"
+  },
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "candidate": {
+    "pr": 787,
+    "head": "07052bc0f53fcb7edd4d22da83e99c1870c41e2d",
+    "request": "902375c3eb6fce89455a2eb71f8a73efde50cb77",
+    "run_id": 48413184135,
+    "job_id": 148694315810,
+    "regression": "PASS",
+    "transport": "PASS",
+    "genuine_history": "PASS",
+    "permanent_authoring_invoked": true,
+    "research_acceptance": "FAIL",
+    "independent_success_verification": "NOT_REACHED",
+    "merged": false
+  },
+  "artifact": {
+    "id": 16337598719,
+    "url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48413184135/artifacts/16337598719",
+    "sha256": "398031d36f3a1032abc074385c2003b8118c500ed012a91ef7fccbb1cad21b29",
+    "downloaded_byte_verified": true,
+    "member_sha256": {
+      "stage4/closeout/stage4-research-check.json": "7bb4b17bf46568eb80f0e697367d467fdad1a8e8b474d1c184918dfbde325694",
+      "stage4/closeout/stage4-expansion-coverage-proof.json": "f5fc7b48dc0c7152d4a3cd91aa70e99554558e7726fa3881e9a35e4a78f3f570",
+      "stage4/closeout/stage4-parent-sanity-check.json": "cb34326f678313e11a17138db08099d4cacfa1b13c1c071fb459bb00d974852c",
+      "stage4/stage4-authoring-preflight.json": "40b8e906e747b3b4b343347aeb900d781f997f508f96d59ca252ae7a42f253d9",
+      "stage4/closeout/stage4-research-package.zip": "3021ebdc1b8e21eba498f1a3a89206ba752d8845c4f74a14f2a836d94833c64d"
+    }
+  },
+  "permanent_results": {
+    "preflight": "PASS",
+    "parent_sanity": "PASS",
+    "expansion_coverage": "PASS",
+    "supplemental_games": 1086,
+    "inherited_2025_26_source_games": 33,
+    "inherited_2025_26_canonical_games": 33,
+    "research_error_count": 29
+  },
+  "failure_classification": [
+    {
+      "family": "LEGACY_OVERTIME_TOKEN_PROJECTION",
+      "errors": 28,
+      "token_counts": {
+        "ot-": 24,
+        "2ot-": 3,
+        "3ot-": 1
+      },
+      "basis": "Exact accepted source_overtime_token values emitted unchanged in numeric overtime_periods field. Representation-only correction to numeric values 1, 2, 3 respectively, preserving source tokens; no new historical judgment."
+    },
+    {
+      "family": "ACCEPTED_HOME_EXCEPTION_RELATIONSHIP_SERIALIZATION",
+      "errors": 1,
+      "affected_games": 7,
+      "groups": [
+        {
+          "venue": "San Diego High School Gym",
+          "game_ids": [
+            "SDSU-EXP-S1-1942-43-0004",
+            "SDSU-EXP-S1-1942-43-0005",
+            "SDSU-EXP-S1-1942-43-0007",
+            "SDSU-EXP-S1-1943-44-0014"
+          ]
+        },
+        {
+          "venue": "San Diego Sports Arena",
+          "game_ids": [
+            "SDSU-EXP-S1-1969-70-0001",
+            "SDSU-EXP-S1-1969-70-0002",
+            "SDSU-EXP-S1-1969-70-0003"
+          ]
+        }
+      ],
+      "basis": "Exact accepted HOME game IDs already in venue capsule notes, but no machine-readable relationship role; serialize existing exceptions without inferring additional games or adding principal chronology."
+    }
+  ],
+  "separate_ci_blocker": {
+    "run_id": 48413175915,
+    "reason": "live proposal does not bind exact fresh-verified census authority",
+    "control_sequence": 924,
+    "control_state": "IDLE",
+    "recovery_required": false,
+    "disposition": "Control Center coordination with Rice; do not mutate controller or bypass CI."
+  },
+  "historical_authority_changed": false,
+  "next_bounded_unit": "Consolidate dependent representation repair scope; preserve original 0092, resolve exact venue exception and legacy overtime projection with regression and exact candidate rehearsal; coordinate separate Stage 2 check with Control Center. No Stage 5."
+}
