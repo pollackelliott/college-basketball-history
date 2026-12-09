@@ -362,6 +362,57 @@ Common safeguards:
 
 This path is generic and evidence-preserving. It creates no school-specific waiver and no additional owner gate.
 
+### Composition of independently eligible early-history terminal coverage
+
+The existing aggregate-coverage audit / closeout / verify-closeout sequence may
+compose founding-era aggregate and early-history uncertainty mechanisms against
+one exact current-schema candidate. This is not another terminal class or a
+waiver. The candidate carries `early-history-composition.json` (schema_version
+1, school_key, research_base_sha, predecessor_sha256, exact sorted
+aggregate_blocker_ids) and its byte-identical manifested
+`early-history-composition-parent.zip`. All predecessor historical, ledger,
+census, source, residual and status members remain unchanged. The aggregate
+registry binds the full candidate SHA-256, identified-ledger hash/count, exact
+owner authority, approved season population and period. The uncertainty audit
+must independently validate Class A and Class B. The exact unique blocker-ID
+union covers all blockers; duplicates, omissions, unrelated blockers and
+quantified/unquantified season overlap fail closed. Independent verification
+replays both validators and compares the exact successor and both authoring
+sidecars. No eligibility audit is itself Stage 1 completion.
+
+For a quantified season containing an independently eligible Class B game,
+the additive entry schema `IDENTIFIED_UNKNOWN_RESULTS_V1` binds exact sorted
+identified_unknown_result_ids, identified_record (wins, losses, games,
+unknown_results), unidentified_record (games only), and known_result_remainder
+(wins, losses, games) to the exact registry authority. W+L+unknown_results
+equals identified games; official games minus identified games equals
+unidentified games. The official-minus-known W/L remainder includes the
+identified unknown results; it must sum to unidentified games plus identified
+unknown results and never represents the unidentified games' W/L split.
+All previous source, exhaustion, inclusion, identity, period and owner
+authority requirements remain. Ordinary and legacy records retain their
+existing schema. Both existing authoring payloads and the uncertainty audit
+bytes survive closeout.
+
+For a known-result row with exactly one surviving score, the uncertainty
+auditor may accept only exact manifested `known-result-partial-score-evidence.json`
+(schema_version 1, school_key, research_base_sha, games), hash-bound in the
+uncertainty metadata. Each entry binds research_game_id, season, result, both
+score fields (one blank), missing_field, DIRECT_OUTCOME_STATEMENT evidence_kind,
+competitive_inclusion, aggregate_result_allocation_used=false, literal source
+row and citation, direct outcome excerpt from the preserved literal, and
+historical outcome adjudication. An ambiguous score or unsupported result
+column is insufficient. Preserve the surviving score and every competing
+claim; Class B still requires both scores and result genuinely unknown.
+
+Stage 4 and publication preserve both linked audit hashes and separate the
+unidentified-game count from unknown outcomes. The existing published coverage
+CSV retains its columns; for the exact registered overlap schema only,
+unidentified W/L cells remain blank, identified unknown results are derived
+from documented games minus documented W/L, and site-data reconciles actual
+canonical counts to the exact registered record. No guessed split or zero
+substitution. Existing standalone/legacy mechanisms remain unchanged.
+
 ## 4. Stage 1 convergence rule
 
 Once all of the following are true:

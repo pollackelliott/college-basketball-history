@@ -19,6 +19,9 @@ import json
 import re
 import shutil
 import zipfile
+
+from research_stage1_aggregate_coverage import OVERLAP_SCHEMA, validate_overlap_record
+from research_stage1_early_history_uncertainty import _row_result as early_history_row_result
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
@@ -1938,6 +1941,45 @@ def _aggregate_coverage_payload(
         official = item.get("institutional_record", {})
         named = item.get("identified_record", {})
         missing = item.get("unidentified_record", {})
+        if item.get("coverage_schema") == OVERLAP_SCHEMA:
+            try:
+                validate_overlap_record(item)
+                uncertainty_logical = AUTHORING_DIR + "/" + EARLY_HISTORY_AUTHORING_FILE
+                if uncertainty_logical not in _manifest_names(manifest) or ledger is None:
+                    raise ValueError("OVERLAP_UNCERTAINTY_AUTHORITY_MISSING")
+                uncertainty_payload = json.loads(archive.read(prefix + uncertainty_logical))
+                if (uncertainty_payload.get("school_key") != school_key
+                    or uncertainty_payload.get("research_base_sha") != research_base_sha
+                    or uncertainty_payload.get("audit_sha256") != item["uncertainty_audit_sha256"]):
+                    raise ValueError("OVERLAP_UNCERTAINTY_AUTHORITY_MISMATCH")
+                class_b_ids = {x["research_game_id"] for x in uncertainty_payload["class_b"]}
+                class_a_seasons = {project_season_label(x["season"]) for x in uncertainty_payload["class_a"]}
+                target = project_season_label(season)
+                season_rows = [row for row in ledger
+                               if project_season_label(row.get("season_label", "")) == target]
+                counts = Counter()
+                unknown_ids = []
+                for row in season_rows:
+                    team_score, opp_score, played, known = early_history_row_result(row, school_key)
+                    if known:
+                        counts[played] += 1
+                    elif not team_score and not opp_score:
+                        unknown_ids.append(project_game_id(row))
+                    else:
+                        raise ValueError("OVERLAP_PARTIAL_UNKNOWN_RESULT")
+                if (target in class_a_seasons
+                    or sorted(unknown_ids) != item["identified_unknown_result_ids"]
+                    or not set(unknown_ids) <= class_b_ids
+                    or counts["T"] or counts["W"] != named["wins"]
+                    or counts["L"] != named["losses"] or len(season_rows) != named["games"]):
+                    raise ValueError("OVERLAP_LEDGER_OR_CLASS_B_MISMATCH")
+            except (KeyError, ValueError, TypeError, AttributeError, OSError) as exc:
+                defects.append({"reason": "AGGREGATE_COVERAGE_OVERLAP_INVALID", "season": season, "detail": str(exc)})
+            continue
+        if item.get("coverage_schema") is not None or any(
+            key in item for key in ("identified_unknown_result_ids", "known_result_remainder",
+                                    "uncertainty_audit_sha256")):
+            defects.append({"reason": "AGGREGATE_COVERAGE_UNSUPPORTED_SCHEMA", "season": season})
         if (
             not all(isinstance(record, dict) for record in (official, named, missing))
             or any(
