@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE1_OWNER_AUTHORITY_MERGED_EXECUTION_TRANSPORT_BLOCKED_0068",
+  "school_key": "gonzaga",
+  "stage": "STAGE_1",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "parent_research_head": "9eacbb400599691f1c14c092d743403c1ffe483b",
+  "protected_main_sha": "b89f6afef5cff5432c8e5a7a3460a4cf1d663e54",
+  "immutable_research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "authority": {
+    "registry_path": "data/reference/early-history-accounting-authorities.json",
+    "registry_git_blob": "3dad860475b1ab0a2b3454b669a5673fccc47eb2",
+    "repair_pr": 769,
+    "repair_merge_sha": "8c61597a929f71e60d3fdba9c8fd6fe1f63c9d98",
+    "registration_pr": 785,
+    "registration_pr_head": "d450d36382e945cbbea61727ebda6749207e77e4",
+    "registration_base_sha": "8c61597a929f71e60d3fdba9c8fd6fe1f63c9d98",
+    "registration_merge_sha": "b89f6afef5cff5432c8e5a7a3460a4cf1d663e54",
+    "registration_workflow_run": 48338933432,
+    "validation_jobs": [
+      {
+        "id": 148427648987,
+        "status": "success"
+      },
+      {
+        "id": 148427649537,
+        "status": "success"
+      },
+      {
+        "id": 148431444191,
+        "status": "success"
+      }
+    ],
+    "exact_registry_case_verified": true,
+    "other_cases_unchanged": true,
+    "owner_approval_checkpoint_git_blob": "2281f7bc8df508627a35665592e4ce9acfcf0cac",
+    "exact_parent_zip_path": "schools/gonzaga/research/checkpoints/stage1-terminal-accounting-parent-0065.zip",
+    "decision_packet_path": "schools/gonzaga/research/checkpoints/stage1-terminal-accounting-owner-decision-packet-0065.json",
+    "decision_packet_git_blob": "9d0491b8e4aa9639db4bbc50dc6932f5707cf705",
+    "candidate_validation_path": "schools/gonzaga/research/checkpoints/stage1-terminal-accounting-candidate-validation-0066.json",
+    "candidate_validation_git_blob": "c437870443f8b229de7339c954f8c74302a2ee76",
+    "predecessor_status_git_blob": "cd34cec9486c88fe422f44fcc4934e3d1d52da81",
+    "exact_parent_zip_sha256": "395ce3badae0c54a3f3a79f0c5d0af472c47f34f45a3839f0e669da119de5258",
+    "exact_parent_zip_git_blob": "72d5895ffa41e6690d98411bf72441c225960e79",
+    "manifest_sha256": "bdee20a7264527fc75e31ce307b4a691f96444337fefdfe6cded7c0f7612b79e",
+    "identified_ledger_sha256": "94e3095a1c67788430269608a66dffadebb11da5f7c6a88d1de981e42d94bac2",
+    "identified_rows": 568,
+    "season_census_sha256": "958ef77805e6a18a18f0c75f41ce8a0379db2443500a21277fa1896347143e64",
+    "official_season_census_sha256": "6f4d21b2adba9cdf5c11a1a38210110ff6f829c13241cf858cd94617ef62b68c",
+    "research_evidence_sha256": "760e17e318654da9e36b2ce8767a6d8f0309b46ff808be6ec17a27d152efd679",
+    "coverage_seasons": 45,
+    "accounting_contradictions": 5
+  },
+  "transport": {
+    "classification": "TRANSPORT_ENVIRONMENT",
+    "local_exact_checkout_available": false,
+    "container_git_ls_remote_exit": 128,
+    "exact_error": "fatal: unable to access 'https://github.com/pollackelliott/college-basketball-history.git/': Could not resolve host: github.com",
+    "connector_exact_runtime_blob": "8ac79284318d96e75e9449a7967bef4269df7d12",
+    "connector_can_read_registry": true,
+    "connector_can_read_parent_git_blob": true,
+    "materialized_parent_and_runtime_available": false,
+    "existing_stage1_candidate_workflow": "Candidate-only isolated simulated authority; requires actual live registry to reject and forbids formal acceptance. Not valid for production execution.",
+    "protected_main_push_runs": [
+      {
+        "id": 48340154597,
+        "name": "Research Stage 3A-0 portable tool"
+      },
+      {
+        "id": 48340155118,
+        "name": "Research Stage 4 portable tool"
+      },
+      {
+        "id": 48340155119,
+        "name": "Research Stage 3A-3 Tier 1 portable state"
+      }
+    ],
+    "permanent_stage1_audit_executed": false,
+    "permanent_closeout_executed": false,
+    "independent_verify_executed": false
+  },
+  "historical_decisions_complete": true,
+  "formal_acceptance_pending": true,
+  "next_bounded_unit": "Establish minimal authenticated reusable Stage 1 exact-parent execution transport under existing Stage 1 tooling/transport delegation; use unchanged permanent audit/closeout/verify-closeout with live merged registry and exact checkpoint SHA-256, preserve outputs and independently verify. No bespoke school workflow without applicable Control Center exception, no reconstructed auditor, no new historical approval, no Stage 2."
+}
