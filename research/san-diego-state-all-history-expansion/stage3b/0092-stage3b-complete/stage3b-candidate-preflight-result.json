@@ -1,0 +1,38 @@
+{
+  "kind": "STAGE3B_CANDIDATE_PREFLIGHT_PASS_CAPTURE",
+  "checkpoint_commit": "17f81034632d781ff4b172529e4dd36b5184c763",
+  "candidate_runtime_sha": "e20681bf7de06bf998517d059f726c9d024d0788",
+  "candidate_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "request_commit": "531afb57366ddacce718770ce5821ab7c3641cc9",
+  "pr": 768,
+  "run_id": 47757155241,
+  "job_id": 146423259173,
+  "run_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/47757155241",
+  "artifact_metadata": [
+    {
+      "id": 16032712587,
+      "digest": "sha256:6efe106f414c9d61463dcbb7fe84112e5256c94b05463654dea4b2a06bc8342d",
+      "expired": false
+    }
+  ],
+  "capture_method": "Authenticated job stdout; not independently extracted artifact bytes",
+  "preflight_stdout_sha256": "5507e050d556b12868a48aaca8d77449bc3dbaa084b2363eb360da03fc3182b1",
+  "transport_stdout_sha256": "228770af42623e7507b56782b25e36115420686d9634aa771d081210e61e7cd5",
+  "preflight_status": "PASS",
+  "defects": [],
+  "historical_authority_changed": false,
+  "protected_main_preflight_pass": false,
+  "coordination": {
+    "authenticated_main": "951b2395e5b7d49ccf2a982b11ca4a7fb193672c",
+    "control_head": "047816c391b99563900df65419834940ca3b1efd",
+    "sequence": 900,
+    "lifecycle": "READ_ONLY_ACTIVE",
+    "transaction": "RELEASE_READINESS_RUNNING",
+    "recovery_required": true,
+    "active_request": "new-mexico-utep-locality-release-readiness-0001",
+    "run_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/47891574913",
+    "merge_deferred": true
+  },
+  "stage3b_complete": false,
+  "stage4_started": false
+}

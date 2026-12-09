@@ -1,0 +1,65 @@
+{
+  "kind": "SDSU_STAGE3A1_0067_MCRD_BOUNDED_SOURCE_EXHAUSTION_V1",
+  "school_key": "san-diego-state",
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "parent_checkpoint": "0066-stage3a1-whittier-80-game-two-era-exhaustive-parity",
+  "parent_research_head": "90884e2115f20ec4dd6219d0e317ebe405490d8b",
+  "protected_main_sha": "0e5da26f5d8144c172e12984ace82161ee6462ad",
+  "stage": "STAGE_3A1",
+  "source_population": {
+    "new_researched_unresolved_han": 10,
+    "accepted_preexisting_mcrd_home_regular": 14,
+    "marines_regular_total": 24,
+    "marines_postseason_not_researched_this_unit": 1,
+    "independent_row_level_adjudications": 10
+  },
+  "evidence_family_review": [
+    {
+      "tier": "ALREADY_ACCEPTED_PROJECT",
+      "proof": "Checkpoint 0066: 14 regular-season Marines HOME game rows supported by bounded whole-season exact parity in earlier seasons. Ten explicitly UNKNOWN games remain; prior 1951-1970 nonpropagation register and 1924-25 forfeit accounting preserved.",
+      "result": "No valid season/series-level site propagation to the ten remaining games"
+    },
+    {
+      "tier": "TARGET_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+      "companion_source": "https://storage.googleapis.com/sdsu-prod/2024/06/17/4jVONejCwMkSosTRpS7GzEc5osLcrIsf9miDDdFM.pdf",
+      "proof": "Official 2008-09 guide original schedules and season aggregate rows: 1924-25 overall 17-7 versus HOME 17-3 AWAY 1-3 (these sum to 18-6); season has three administrative forfeit wins. 1958-59 AWAY 11 but 10 original at-marked games. Other residual seasons already in explicit nonpropagation register.",
+      "result": "No forced site partition; unmarked Marines cannot be classified via source notation"
+    },
+    {
+      "tier": "OPPONENT_INSTITUTIONAL",
+      "source": "https://www.marines.mil/Portals/1/Publications/A%20Brief%20History%20of%20The%20Marine%20Corps%20Base%20and%20Recruit%20Depot%20San%20Diego%2C%20CA%201914-1962%20%20PCN%2019000259900.pdf",
+      "proof": "Marine Corps Recruit Depot institutional-history source family/official source discovery did not identify an exact corresponding ten-game basketball date-score-venue record.",
+      "result": "No affirmative opponent-institutional H/A/N evidence"
+    },
+    {
+      "tier": "ONE_BOUNDED_FALLBACK_FAMILY",
+      "source": "https://cld.bz/users/user-hAZoqtr/News-Scrapbook-1958-1960",
+      "proof": "University of San Diego historical newspaper scrapbook family contains period MCRD basketball reporting and incidental SDSU references; bounded discovery supplied no exact matching SDSU-MCRD date/score/site for the ten target rows.",
+      "result": "No same-game H/A/N proof"
+    }
+  ],
+  "preserved_authorities": {
+    "unchanged_site_census": {
+      "HOME": 536,
+      "OPPONENT_HOME": 412,
+      "NEUTRAL": 2,
+      "UNKNOWN": 93
+    },
+    "previous_researched_conflicts": 9,
+    "previous_discrepancies": 3,
+    "postseason_games": 43,
+    "unidentified_1921_22_coverage_debt": 3,
+    "accepted_whittier_80_game_whole_series": true,
+    "published_history_untouched": true,
+    "stage2_opponents_untouched": true
+  },
+  "disposition": "TEN_NEW_RESEARCHED_UNRESOLVED_HAN_WITH_NO_SUPPORTED_SITE_CHANGE",
+  "guardrails": {
+    "no_missing_at_home_inference": true,
+    "no_geography_site_inference": true,
+    "no_unapproved_baseline_correction": true,
+    "no_postseason_work": true,
+    "no_stage_advance": true
+  }
+}

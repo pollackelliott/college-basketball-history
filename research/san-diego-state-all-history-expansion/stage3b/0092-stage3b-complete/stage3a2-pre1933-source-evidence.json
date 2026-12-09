@@ -1,0 +1,35 @@
+{
+  "kind": "SDSU_STAGE3A2_0076_PRE1933_HOME_SYSTEMATIC_EVIDENCE_V1",
+  "school_key": "san-diego-state",
+  "source_hierarchy": [
+    "2008-09 SDSU official history season p.144, all-time series p.160 and home courts legend p.168",
+    "SDSU campus history: both campuses in San Diego, moved February 1931",
+    "SDSU alumni 1934 first Dual Gym",
+    "City of San Diego College Area Historic Context",
+    "San Diego History Center early basketball gym chronology"
+  ],
+  "sources": [
+    "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+    "https://www.sdsu.edu/about/facts-mission-and-history",
+    "https://www.sandiego.gov/sites/default/files/2025-10/attachment-2-college-area_hcs-final-09.25.pdf",
+    "https://www.sdsualumni.org/s/997/22/page.aspx?gid=1&pgid=10488&sid=997",
+    "https://sandiegohistory.org/journal/1982/april/oral/"
+  ],
+  "exact_game": {
+    "id": "SDSU-EXP-S1-1925-26-0015",
+    "date": "1926-02-06",
+    "opponent": "Loyola Marymount",
+    "score": "24-17",
+    "literal": "F.6.26 San Diego (AN) W 24-17",
+    "venue": "Army-Navy YMCA"
+  },
+  "systematic_geography_rule": "Only pre-established SOURCE_PROGRAM_HOME classification; both campuses within San Diego, CA and zero accepted alternate-city source-site exceptions among 89; does not determine building or H/A/N",
+  "residual_building_review": "Official season-by-season results have no building. Institutional series documents one AN example; normal school original and relocated campuses are city continuity, not evidence that all games were on campus. 88 ancient building identities retain explicit RESEARCHED_UNRESOLVED_HOME_VENUE.",
+  "prohibitions": [
+    "Do not default 1920s games to later 1934 Aztec Gym",
+    "Do not extrapolate one Army-Navy YMCA 1926 game to entire era",
+    "Do not use source (D) day notation to assert a building",
+    "Do not mistake San Diego YMCA opponent for physical venue"
+  ],
+  "status": "STAGE_3A2_IN_PROGRESS"
+}

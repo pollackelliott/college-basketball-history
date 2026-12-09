@@ -1,0 +1,79 @@
+{
+  "kind": "SDSU_STAGE3A1_0071_FINAL_15_ROW_AND_72_TERMINAL_CLOSURE_V1",
+  "school_key": "san-diego-state",
+  "immutable_research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "protected_main_sha": "9cffca5cc3d0ca14c6fd202197acd21f16870fff",
+  "parent_checkpoint": "0070-stage3a1-1941-47-wartime-25-row-convergence",
+  "parent_research_head": "0ca929d0f91a80b05859617fb87bb4a1d41307f5",
+  "stage": "STAGE_3A1",
+  "evidence_hierarchy": [
+    {
+      "tier": "ACCEPTED_PROJECT",
+      "finding": "Parent checkpoint 0070 965 supported, 78 UNKNOWN, 63 already terminal from queue; prior exact-site decisions and 12 discrepancy register entries preserved."
+    },
+    {
+      "tier": "TARGET_INSTITUTIONAL",
+      "source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+      "printed_pages": [
+        147,
+        148,
+        149,
+        163
+      ],
+      "finding": "Exact Indiana State Dec30 1950 San Diego (AG) L48-53 distinct from Dec28 N Malibu; season home/away/neutral totals establish 1950 Occidental and 1968 Redlands HOME after non-home win capacity exhausted. Other seasons have official-site tally conflict with source at-marked road rows."
+    },
+    {
+      "tier": "OBVIOUS_OPPONENT_INSTITUTIONAL",
+      "sources": [
+        "https://gosycamores.com/sports/mens-basketball/schedule/1950-51",
+        "https://uncbears.com/documents/download/2026/3/26/2025-26_MBB_Record_Book_-_Final.pdf",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/nevadawolfpack.com/documents/2026/6/3/2026-27_Nevada_MBB_Record_Book.pdf"
+      ],
+      "finding": "Indiana State Dec30 1950 at SDSU W53-48; Northern Colorado 1960 Dec22/23 at SDSU matching two winning scores; Nevada 1961 Dec29 Site=1A at SDSU matching 62-83."
+    },
+    {
+      "tier": "RELATED_OPPONENT_SOURCE_DISCOVERY",
+      "finding": "Bounded official source discovery for Redlands, Occidental, Chico State, Western New Mexico and Navy yielded no accessible exact first-party site matches for nine other rows. Noninstitutional schedule aggregators rejected as authority."
+    },
+    {
+      "tier": "FALLBACK",
+      "finding": "No identified high-yield accessible multi-game archival source for the nine residuals. Proportionately close without unsupported absent-at, geography or event-site inference."
+    }
+  ],
+  "new_supported_HOME_ids": [
+    "SDSU-EXP-S1-1950-51-0012",
+    "SDSU-EXP-S1-1950-51-0020",
+    "SDSU-EXP-S1-1960-61-0005",
+    "SDSU-EXP-S1-1960-61-0006",
+    "SDSU-EXP-S1-1961-62-0011",
+    "SDSU-EXP-S1-1968-69-0003"
+  ],
+  "new_9_terminal_ids": [
+    "SDSU-EXP-S1-1952-53-0004",
+    "SDSU-EXP-S1-1952-53-0009",
+    "SDSU-EXP-S1-1952-53-0021",
+    "SDSU-EXP-S1-1953-54-0006",
+    "SDSU-EXP-S1-1955-56-0006",
+    "SDSU-EXP-S1-1955-56-0022",
+    "SDSU-EXP-S1-1956-57-0009",
+    "SDSU-EXP-S1-1959-60-0011",
+    "SDSU-EXP-S1-1961-62-0001"
+  ],
+  "previously_terminal_rows_with_prior_ledger_status_complete": 9,
+  "previous_terminal_queue_rows_written_through": 54,
+  "new_terminal_rows_written_through": 9,
+  "final_terminal_count": 72,
+  "postseason_unchanged": 43,
+  "stage3a1_complete": true,
+  "retained_prior_conflicts_and_source_discrepancies": true,
+  "dec28_1950_Indiana_conflict_not_reopened": true,
+  "dec30_1950_Indiana_generic_Pepperdine_event_heading_not_game_site_authority": true,
+  "census": {
+    "UNKNOWN": 72,
+    "OPPONENT_HOME": 412,
+    "HOME": 557,
+    "NEUTRAL": 2
+  },
+  "immutable_core_game_facts": true,
+  "no_geography_only_site_inference": true
+}

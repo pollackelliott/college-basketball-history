@@ -1,0 +1,41 @@
+{
+  "ambiguous_physical_venue_identities": 0,
+  "full_ledger_member": "stage3a4-final-ledger.csv",
+  "home_city_state_supported": 557,
+  "home_physical_venue_supported": 454,
+  "home_terminal_unresolved_buildings": 103,
+  "immutable_research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "kind": "SDSU_ALL_HISTORY_EXPANSION_STAGE3A4_MECHANICAL_CLOSEOUT_V1",
+  "neutral_active_remaining_queue": 0,
+  "neutral_terminal_historical_building_debt": 2,
+  "next_boundary": "STOP_STAGE3B_REQUIRES_OWNER_PROCEED",
+  "opponent_home_rows_outside_source_school_building_responsibility": 412,
+  "opponent_home_sidecar": "stage3a4-opponent-home-outside-responsibility.json",
+  "parent_research_head": "b44ac192902c4020d4118e7ada207d2130f44c09",
+  "postseason_deferred_to_stage3b": 43,
+  "protected_main_sha": "ee0cf100ea4a634a72dd03c564864f7039770e7f",
+  "regular_season_census": {
+    "HOME": 557,
+    "NEUTRAL": 2,
+    "OPPONENT_HOME": 412,
+    "UNKNOWN": 72
+  },
+  "school_key": "san-diego-state",
+  "stage": "STAGE_3A4",
+  "stage3a_complete": true,
+  "stage3b_started": false,
+  "stage4_authoring_carried": {
+    "opponents.csv": {
+      "bytes": 289478,
+      "sha256": "b115ba0b5c1de314345e12342d8b76e2eb082c77411d985343f713adf696707d"
+    },
+    "season-coverage.json": {
+      "bytes": 505,
+      "sha256": "ca3922abb628ebccc810263e9e068fb1964940e00d668dd8ee7660a3699195f2"
+    }
+  },
+  "stage4_authoring_venue_rows": 5,
+  "status": "COMPLETE",
+  "universe_games": 1086,
+  "unknown_han_researched_unresolved": 72
+}

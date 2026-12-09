@@ -1,0 +1,51 @@
+{
+  "kind": "SDSU_STAGE3A1_0062_FIRST_PARTY_OPPONENT_SERIES_COHERENT_RECONCILIATION_V1",
+  "parent_checkpoint": "0061-stage3a1-two-ncaa-season-whole-source-parity",
+  "parent_research_head": "4b282c1328c4e879814209e7ceb583b1aa0832b4",
+  "immutable_research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "protected_main_sha": "e93cb113fed2255e3cf0904fc8fbbeda92802868",
+  "source_uri": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/goaztecs.com/documents/2018/7/17/08_sdsu_mbaskbl_mg_history.pdf",
+  "families": [
+    {
+      "opponent": "Pepperdine",
+      "printed_page": 165,
+      "all_series_games": 52,
+      "home_w": 9,
+      "home_l": 13,
+      "away_w": 8,
+      "away_l": 22,
+      "neutral_w": 0,
+      "neutral_l": 0,
+      "new_home": 13,
+      "new_away": 0
+    },
+    {
+      "opponent": "Loyola Marymount",
+      "printed_page": 164,
+      "all_series_games": 59,
+      "home_w": 25,
+      "home_l": 9,
+      "away_w": 8,
+      "away_l": 17,
+      "neutral_w": 0,
+      "neutral_l": 0,
+      "new_home": 10,
+      "new_away": 1
+    }
+  ],
+  "previous_unknown": 196,
+  "new_unknown": 172,
+  "new_home": 23,
+  "new_away": 1,
+  "original_postseason_unchanged": 43,
+  "existing_researched_unresolved_unchanged": 9,
+  "excluded_protected": {
+    "research_game_id": "SDSU-EXP-S1-1950-51-0010",
+    "disposition": "PRESERVE_RESEARCHED_UNRESOLVED",
+    "reason": "Original source calls at Pepperdine under Malibu invitational, reciprocal Pepperdine official guide classifies NEUTRAL under Los Angeles Invitational; existing conflict preserved."
+  },
+  "independent_rows": 24,
+  "source_paths": "one SDSU first-party historical media guide, two complete opponent series",
+  "semantic_boundary": "No site assignment by geography alone; official complete-series HOME/AWAY/NEUTRAL W-L totals and uniquely matched date/score support categories. One unmarked Loyola Marymount game Los Angeles on J.24.56 is opponent-home. No postseason touched.",
+  "stage": "STAGE_3A1_IN_PROGRESS"
+}
