@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "school_key": "rice",
+  "expected_research_zip_sha256": "99d14450d52a981bad53fc44f172af4b284543fd62691be7af127aa69fb22f96",
+  "expected_venues_sha256": "616aa822ca3c85f0c81150b95cc5083a53f519d2c5f39605b99083f1388c2813",
+  "owner_approval_basis": "Existing owner-authorized Conference USA shared tournament site reference and accepted immutable Rice Research Freeze checkpoint 0048, Stage 3B checkpoint 0040. Ordinary authorized current-main identity reconciliation under docs/shared-reference-authority.md; no new historical ruling or global maintenance.",
+  "mappings": [
+    {
+      "local_venue_key": "ford-center-at-the-star",
+      "expected_local_name": "Ford Center at The Star",
+      "expected_local_city": "Frisco",
+      "expected_local_state": "TX",
+      "global_venue_id": "VEN-001201",
+      "global_venue_key": "provisional-ford-center-at-the-star-frisco",
+      "expected_global_city": "Frisco",
+      "expected_global_state": "TX",
+      "resolution_basis": "Exact physical facility, name and locality match, nine frozen NEUTRAL CUSA tournament games 2019-03-13 through 2023-03-09; current-main UTEP registration uses same CUSA tournament evidence. Reuse existing identity; preserve distinction from Comerica Center and all frozen assertions. Current main 740e4957eac4c91e2df95fe5d58ede639453ccc6; blocked inventory ab407cc783cf0f2ca91706aa74436712054de1ea9e04a1502cf50d5cbba4705b."
+    }
+  ]
+}

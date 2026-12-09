@@ -969,15 +969,15 @@
   "active_lock_commit": "1d28f913b4bccc37c7585c5210eb77aff71974a1",
   "active_lock_owner": "github-actions:48381368182:1",
   "active_operation": "PHASE0",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "2c1e91914285c5a6037904b3ba4fafde21e166b5",
+  "active_prepared_tree_sha": "b58c4f7f234763dd0189dad8d5ebb6b12da5eb50",
   "active_request_id": "rice-phase0-0002",
   "active_request_sha256": "b3d46ef908d552b5649e30e8fbc1e4f83568cac69deff4d5513cd643a27c8cda",
   "active_school_key": "rice",
   "active_target_branch": "data/rice-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/rice/rice-phase0-0002/writeahead-manifest.json",
+  "active_writeahead_sha256": "f435ba0f212093c9211b7f06e5148cbfefe3e46475221cb56958458960ce69dc",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -1919,5 +1919,5 @@
   "lock_acquisition_request_commit": "dc1b3d72151f7c33c9f81327f4bc1551d24a1369",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "INPUTS_VERIFIED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }

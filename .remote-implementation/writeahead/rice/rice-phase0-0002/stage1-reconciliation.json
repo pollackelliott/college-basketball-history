@@ -1,0 +1,2951 @@
+{
+  "ambiguous_stop_count": 0,
+  "blocker_count": 0,
+  "conference": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "REUSE_CURRENT_IDENTITY": 5
+    },
+    "row_count": 5,
+    "rows": [
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "southwest-conference",
+        "conference_name": "Southwest Conference",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "wac",
+        "conference_name": "Western Athletic Conference",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "cusa",
+        "conference_name": "Conference USA",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "american",
+        "conference_name": "American Athletic Conference",
+        "issues": []
+      }
+    ],
+    "schema_version": 1
+  },
+  "conference_reconciliation": null,
+  "integration_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "maintenance_required_count": 0,
+  "origin_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "program_alias": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NO_CURRENT_VERIFIED_ALIAS": 107
+    },
+    "row_count": 107,
+    "rows": [
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Centenary (LA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "centenary-louisiana",
+        "source_opponent_label": "$ Centenary"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Loyola New Orleans",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "loyola-new-orleans",
+        "source_opponent_label": "$ Loyola (N.O)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Alaska Anchorage",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "alaska-anchorage",
+        "source_opponent_label": "$ at Alaska-Anchorage"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Central Missouri",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "central-missouri",
+        "source_opponent_label": "$ vs. Central Missouri State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Our Lady of the Lake University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "our-lady-of-the-lake",
+        "source_opponent_label": "$ vs. Our Lady of the Lake"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Francis (Pa.)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-francis-pa",
+        "source_opponent_label": "$ vs. St. Francis (Pa.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "U.S. International",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "us-international",
+        "source_opponent_label": "$ vs. U.S. International"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "$ vs. W. Texas St. (W. Texas A&M)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-texas",
+        "source_opponent_label": "* Southwestern (TX)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Angelo State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "angelo-state",
+        "source_opponent_label": "Angelo State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Arkansas-Monticello",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "arkansas-monticello",
+        "source_opponent_label": "Arkansas-Monticello"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Austin College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "austin-college",
+        "source_opponent_label": "Austin College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Birmingham Southern",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "birmingham-southern",
+        "source_opponent_label": "Birmingham-Southern"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Centenary (LA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "centenary-louisiana",
+        "source_opponent_label": "Centenary"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Central Methodist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "central-methodist",
+        "source_opponent_label": "Central Methodist"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "College of Biblical Studies",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "college-of-biblical-studies",
+        "source_opponent_label": "College of Biblical Studies"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Colorado School of Mines",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "colorado-school-of-mines",
+        "source_opponent_label": "Colorado School of Mines"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Concordia University Texas",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "concordia-texas",
+        "source_opponent_label": "Concordia Lutheran"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Corpus Christi NAS",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "corpus-christi-nas",
+        "source_opponent_label": "Corpus Christi NAS"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "University of Dallas",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "university-of-dallas",
+        "source_opponent_label": "Dallas Univ."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Daniel Baker",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "daniel-baker",
+        "source_opponent_label": "Daniel Baker"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Decatur Baptist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "decatur-baptist",
+        "source_opponent_label": "Decatur Baptist"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Doane",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "doane",
+        "source_opponent_label": "Doan College (Neb.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "East Central (Oklahoma)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "east-central-oklahoma",
+        "source_opponent_label": "East Central State (East Central)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Eastern New Mexico",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "eastern-new-mexico",
+        "source_opponent_label": "Eastern New Mexico"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Ellington Field",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "ellington-field",
+        "source_opponent_label": "Ellington Field"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Galveston (1915; affiliation unverified)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "galveston-historical",
+        "source_opponent_label": "Galveston"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Galveston YMCA",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "galveston-y-m-c-a",
+        "source_opponent_label": "Galveston"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Galveston YMCA",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "galveston-y-m-c-a",
+        "source_opponent_label": "Galveston YMCA"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hartford",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hartford",
+        "source_opponent_label": "Hartford"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Houston High School",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "houston-high-school",
+        "source_opponent_label": "Houston HS"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Houston YMCA",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "houston-ymca",
+        "source_opponent_label": "Houston YMCA"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hunt Oilers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hunt-oilers",
+        "source_opponent_label": "Hunt Oilers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hurst Oil",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hurst-oil",
+        "source_opponent_label": "Hurst Oil"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Jarvis Christian",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "jarvis-christian",
+        "source_opponent_label": "Jarvis Christian"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Johns Hopkins",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "johns-hopkins",
+        "source_opponent_label": "Johns Hopkins"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Kelly Field",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "kelly-field",
+        "source_opponent_label": "Kelly Field"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lackland AAF",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lackland-air-force-base",
+        "source_opponent_label": "Lackland AAF"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "LeTourneau",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "letourneau",
+        "source_opponent_label": "LeTourneau"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Louisiana Christian",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "louisiana-christian",
+        "source_opponent_label": "Louisiana College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Loyola New Orleans",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "loyola-new-orleans",
+        "source_opponent_label": "Loyola (N.O.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Marshall’s Five",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "marshalls-five",
+        "source_opponent_label": "Marshall’s Five"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Mary Hardin-Baylor",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mary-hardin-baylor",
+        "source_opponent_label": "Mary Hardin-Baylor"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Midwestern State (1920; identity unverified)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "midwestern-state-1920-historical",
+        "source_opponent_label": "Midwestern State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Missouri S&T",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "missouri-s-t",
+        "source_opponent_label": "Missouri-Rolla"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "University of Mobile (AL)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mobile",
+        "source_opponent_label": "Mobile"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northeastern Oklahoma (historical)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northeastern-oklahoma-historical",
+        "source_opponent_label": "NE Oklahoma"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "New Mexico Highlands",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "new-mexico-highlands",
+        "source_opponent_label": "New Mexico Highlands"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "North American University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "north-american-university",
+        "source_opponent_label": "North American"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northwood (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northwood-texas",
+        "source_opponent_label": "Northwood"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Our Lady of the Lake University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "our-lady-of-the-lake",
+        "source_opponent_label": "Our Lady of the Lake"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Palm Beach Atlantic",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "palm-beach-atlantic",
+        "source_opponent_label": "Palm Beach Atlantic"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Paul Quinn",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "paul-quinn",
+        "source_opponent_label": "Paul Quinn"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pentathlon Military",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pentathlon-military",
+        "source_opponent_label": "Pentathlon Military"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Phelan’s Best",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "phelans-best",
+        "source_opponent_label": "Phelan’s Best"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Phillips 66 Oilers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "phillips-66-oilers",
+        "source_opponent_label": "Phillips 66"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pittsburg State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pittsburg-state",
+        "source_opponent_label": "Pittsburg State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Port Arthur (historical)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "port-arthur-historical",
+        "source_opponent_label": "Port Arthur"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Port Arthur Gulf",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "port-arthur-gulf",
+        "source_opponent_label": "Port Arthur Gulf"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Randolph Field",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "randolph-field",
+        "source_opponent_label": "Randolph Field"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Rockhurst",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "rockhurst",
+        "source_opponent_label": "Rockhurst"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-oklahoma-state",
+        "source_opponent_label": "SW’ern State (SW Okla. State)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Saint Leo",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "saint-leo",
+        "source_opponent_label": "Saint Leo"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "San Antonio YMCA",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "san-antonio-ymca",
+        "source_opponent_label": "San Antonio YMCA"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Santa Fe (historical)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "santa-fe-historical",
+        "source_opponent_label": "Sante Fe"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Second Presbyterian",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "second-presbyterian",
+        "source_opponent_label": "Second Presbyterian"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hardin-Simmons",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hardin-simmons",
+        "source_opponent_label": "Simmons"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern (Kansas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-kansas",
+        "source_opponent_label": "Southwestern (Kansas)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-texas",
+        "source_opponent_label": "Southwestern (TX)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern (Kansas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-kansas",
+        "source_opponent_label": "Southwestern (Texas)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-texas",
+        "source_opponent_label": "Southwestern (Texas)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern Christian",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-christian",
+        "source_opponent_label": "Southwestern Christian"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Edward's",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-edward-s",
+        "source_opponent_label": "St. Edward’s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Gregory’s",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-gregory-s",
+        "source_opponent_label": "St. Gregory’s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Mary's University (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-mary-s-texas",
+        "source_opponent_label": "St. Mary’s (Texas)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Thomas (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-thomas-texas",
+        "source_opponent_label": "St. Thomas"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "State Mutual",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "state-mutual",
+        "source_opponent_label": "State Mutual"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sul Ross State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sul-ross-state",
+        "source_opponent_label": "Sul Ross State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "McCloskey General Hospital",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "mccloskey-general-hospital",
+        "source_opponent_label": "Temple McCloskey"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Texas A&M-Kingsville",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "texas-a-m-kingsville",
+        "source_opponent_label": "Texas A&I (TAMU-Kingsville"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Texas A&M-Kingsville",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "texas-a-m-kingsville",
+        "source_opponent_label": "Texas A&I (TAMU-Kingsville)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Texas A&M International University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "texas-a-m-international",
+        "source_opponent_label": "Texas A&M-International"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Texas Chiropractors",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "texas-chiropractors",
+        "source_opponent_label": "Texas Chiropractors"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Texas Company",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "texas-company",
+        "source_opponent_label": "Texas Company"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Texas Lutheran",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "texas-lutheran",
+        "source_opponent_label": "Texas Lutheran"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Texas Wesleyan",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "texas-wesleyan",
+        "source_opponent_label": "Texas Wesleyan"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Trinity (TX)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "trinity-texas",
+        "source_opponent_label": "Trinity"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "UNT Dallas",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "unt-dallas",
+        "source_opponent_label": "UNT-Dallas"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "UT Permian Basin",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "ut-permian-basin",
+        "source_opponent_label": "UT-Permian Basin"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "United Gas",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "united-gas",
+        "source_opponent_label": "United Gas"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Waco AAF",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "waco-aaf",
+        "source_opponent_label": "Waco AAF"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wayland Baptist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wayland-baptist",
+        "source_opponent_label": "Wayland Baptist"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wisconsin Oshkosh",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wisconsin-oshkosh",
+        "source_opponent_label": "Wisconsin-Oshkosh"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Wisconsin-Platteville",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "wisconsin-platteville",
+        "source_opponent_label": "Wisconsin-Platteville"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "YMCA Triangles",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "ymca-triangles",
+        "source_opponent_label": "YMCA Triangles"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "^ at Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "University of Rochester",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "rochester",
+        "source_opponent_label": "^ at Rochester"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chaminade",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chaminade",
+        "source_opponent_label": "^ vs. Chaminade"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Albright College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "albright",
+        "source_opponent_label": "at Albright College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Centenary (LA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "centenary-louisiana",
+        "source_opponent_label": "at Centenary"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Corpus Christi NAS",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "corpus-christi-nas",
+        "source_opponent_label": "at Corpus Christi NAS"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Illinois Wesleyan",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "illinois-wesleyan",
+        "source_opponent_label": "at Illinois Wesleyan"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Loyola New Orleans",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "loyola-new-orleans",
+        "source_opponent_label": "at Loyola (N.O.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "at Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Mary's University (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-mary-s-texas",
+        "source_opponent_label": "at St. Mary’s (Texas)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Trinity (TX)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "trinity-texas",
+        "source_opponent_label": "at Trinity"
+      }
+    ],
+    "schema_version": 1
+  },
+  "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "research_zip_sha256": "99d14450d52a981bad53fc44f172af4b284543fd62691be7af127aa69fb22f96",
+  "schema_version": 2,
+  "school_key": "rice",
+  "status": "PASS",
+  "venue": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NEW_GLOBAL_IDENTITY": 23,
+      "SAFE_REPRESENTATION_REUSE": 100
+    },
+    "rows": [
+      {
+        "candidate_venue_ids": [
+          "VEN-000554"
+        ],
+        "canonical_name": "Autry Court",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Rice Gymnasium",
+          "Jungle Gym"
+        ],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000554",
+        "target_venue_key": "autry-court",
+        "venue_key": "autry-court"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000554"
+        ],
+        "canonical_name": "Autry Court",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Rice Gymnasium",
+          "Jungle Gym"
+        ],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000554",
+        "target_venue_key": "autry-court",
+        "venue_key": "autry-court"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Reliant Arena",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-reliant-arena",
+        "venue_key": "provisional-rice-reliant-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000210"
+        ],
+        "canonical_name": "The Summit",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000210",
+        "target_venue_key": "the-summit",
+        "venue_key": "the-summit"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000210"
+        ],
+        "canonical_name": "The Summit",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000210",
+        "target_venue_key": "the-summit",
+        "venue_key": "the-summit"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000210"
+        ],
+        "canonical_name": "The Summit",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000210",
+        "target_venue_key": "the-summit",
+        "venue_key": "the-summit"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000210"
+        ],
+        "canonical_name": "The Summit",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000210",
+        "target_venue_key": "the-summit",
+        "venue_key": "the-summit"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000210"
+        ],
+        "canonical_name": "The Summit",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000210",
+        "target_venue_key": "the-summit",
+        "venue_key": "the-summit"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000213"
+        ],
+        "canonical_name": "Toyota Center",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000213",
+        "target_venue_key": "toyota-center",
+        "venue_key": "toyota-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001004"
+        ],
+        "canonical_name": "Merrell Center",
+        "chronology_conflicts": [],
+        "city": "Katy",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Leonard E. Merrell Center"
+        ],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-001004",
+        "target_venue_key": "merrell-center",
+        "venue_key": "merrell-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000213"
+        ],
+        "canonical_name": "Toyota Center",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000213",
+        "target_venue_key": "toyota-center",
+        "venue_key": "toyota-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001004"
+        ],
+        "canonical_name": "Merrell Center",
+        "chronology_conflicts": [],
+        "city": "Katy",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Leonard E. Merrell Center"
+        ],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-001004",
+        "target_venue_key": "merrell-center",
+        "venue_key": "merrell-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001004"
+        ],
+        "canonical_name": "Merrell Center",
+        "chronology_conflicts": [],
+        "city": "Katy",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Leonard E. Merrell Center"
+        ],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-001004",
+        "target_venue_key": "merrell-center",
+        "venue_key": "merrell-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001004"
+        ],
+        "canonical_name": "Merrell Center",
+        "chronology_conflicts": [],
+        "city": "Katy",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Leonard E. Merrell Center"
+        ],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-001004",
+        "target_venue_key": "merrell-center",
+        "venue_key": "merrell-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001004"
+        ],
+        "canonical_name": "Merrell Center",
+        "chronology_conflicts": [],
+        "city": "Katy",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Leonard E. Merrell Center"
+        ],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-001004",
+        "target_venue_key": "merrell-center",
+        "venue_key": "merrell-center"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Jerabeck Activity and Athletic Center",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-jerabeck-activity-and-athletic-center",
+        "venue_key": "provisional-rice-jerabeck-activity-and-athletic-center"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston YMCA (Fannin and McKinney)",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-houston-ymca-fannin-mckinney-1908",
+        "venue_key": "provisional-houston-ymca-fannin-mckinney-1908"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Houston City Auditorium",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "provisional-rice-houston-city-auditorium",
+        "venue_key": "provisional-rice-houston-city-auditorium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000584"
+        ],
+        "canonical_name": "Sam Houston Coliseum",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000584",
+        "target_venue_key": "sam-houston-coliseum",
+        "venue_key": "sam-houston-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000569"
+        ],
+        "canonical_name": "Carroll Field",
+        "chronology_conflicts": [],
+        "city": "Waco",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000569",
+        "target_venue_key": "carroll-field-baylor",
+        "venue_key": "carroll-field-baylor"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000338"
+        ],
+        "canonical_name": "Men's Gym",
+        "chronology_conflicts": [],
+        "city": "Austin",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000338",
+        "target_venue_key": "texas-mens-gym",
+        "venue_key": "texas-mens-gym"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000797"
+        ],
+        "canonical_name": "SMU Gym",
+        "chronology_conflicts": [],
+        "city": "Dallas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000797",
+        "target_venue_key": "smu-gym",
+        "venue_key": "smu-gym"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000796"
+        ],
+        "canonical_name": "SMU Basketball Pavilion",
+        "chronology_conflicts": [],
+        "city": "Dallas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000796",
+        "target_venue_key": "smu-basketball-pavilion",
+        "venue_key": "smu-basketball-pavilion"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000335"
+        ],
+        "canonical_name": "Gregory Gym",
+        "chronology_conflicts": [],
+        "city": "Austin",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000335",
+        "target_venue_key": "gregory-gym",
+        "venue_key": "gregory-gym"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000123",
+          "VEN-000124"
+        ],
+        "canonical_name": "Madison Square Garden (1925)",
+        "chronology_conflicts": [],
+        "city": "New York",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NY",
+        "target_venue_id": "VEN-000123",
+        "target_venue_key": "madison-square-garden-1925",
+        "venue_key": "madison-square-garden-1925"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000616"
+        ],
+        "canonical_name": "Perkins Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Dallas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000616",
+        "target_venue_key": "perkins-gymnasium-smu",
+        "venue_key": "perkins-gymnasium-smu"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000573"
+        ],
+        "canonical_name": "Marrs-McLean Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Waco",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000573",
+        "target_venue_key": "marrs-mclean-gymnasium",
+        "venue_key": "marrs-mclean-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000570"
+        ],
+        "canonical_name": "Fair Park Recreation Building",
+        "chronology_conflicts": [],
+        "city": "Dallas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000570",
+        "target_venue_key": "fair-park-recreation-building",
+        "venue_key": "fair-park-recreation-building"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000141"
+        ],
+        "canonical_name": "Moody Coliseum",
+        "chronology_conflicts": [],
+        "city": "Dallas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000141",
+        "target_venue_key": "moody-coliseum",
+        "venue_key": "moody-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000068"
+        ],
+        "canonical_name": "Frank Erwin Center",
+        "chronology_conflicts": [],
+        "city": "Austin",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000068",
+        "target_venue_key": "frank-erwin-center",
+        "venue_key": "frank-erwin-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000140"
+        ],
+        "canonical_name": "Moody Center",
+        "chronology_conflicts": [],
+        "city": "Austin",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000140",
+        "target_venue_key": "moody-center",
+        "venue_key": "moody-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001057"
+        ],
+        "canonical_name": "Pitt Stadium",
+        "chronology_conflicts": [],
+        "city": "Pittsburgh",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "PA",
+        "target_venue_id": "VEN-001057",
+        "target_venue_key": "pitt-stadium-pittsburgh-pa",
+        "venue_key": "pitt-stadium-pittsburgh-pa"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000489"
+        ],
+        "canonical_name": "Jacksonville Memorial Coliseum",
+        "chronology_conflicts": [],
+        "city": "Jacksonville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000489",
+        "target_venue_key": "jacksonville-memorial-coliseum",
+        "venue_key": "jacksonville-memorial-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000585"
+        ],
+        "canonical_name": "State Fair Arena",
+        "chronology_conflicts": [],
+        "city": "Oklahoma City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000585",
+        "target_venue_key": "state-fair-arena-oklahoma-city",
+        "venue_key": "state-fair-arena-oklahoma-city"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000040",
+          "VEN-000041"
+        ],
+        "canonical_name": "Charlotte Coliseum",
+        "chronology_conflicts": [],
+        "city": "Charlotte",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP",
+          "DATE_BOUNDED_REGISTERED_NAME_DISAMBIGUATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000040",
+        "target_venue_key": "charlotte-coliseum-1955",
+        "venue_key": "charlotte-coliseum-1955"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000130"
+        ],
+        "canonical_name": "Memorial Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Nashville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000130",
+        "target_venue_key": "memorial-gymnasium",
+        "venue_key": "memorial-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000395"
+        ],
+        "canonical_name": "Houston Astrodome",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000395",
+        "target_venue_key": "houston-astrodome",
+        "venue_key": "houston-astrodome"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000108"
+        ],
+        "canonical_name": "Lahaina Civic Center",
+        "chronology_conflicts": [],
+        "city": "Lahaina",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "HI",
+        "target_venue_id": "VEN-000108",
+        "target_venue_key": "lahaina-civic-center",
+        "venue_key": "lahaina-civic-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000208"
+        ],
+        "canonical_name": "The Pit",
+        "chronology_conflicts": [],
+        "city": "Albuquerque",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NM",
+        "target_venue_id": "VEN-000208",
+        "target_venue_key": "the-pit",
+        "venue_key": "the-pit"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000652"
+        ],
+        "canonical_name": "Caguas Municipal Complex",
+        "chronology_conflicts": [],
+        "city": "Caguas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "PR",
+        "target_venue_id": "VEN-000652",
+        "target_venue_key": "caguas-municipal-complex",
+        "venue_key": "caguas-municipal-complex"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000152"
+        ],
+        "canonical_name": "Numerica Veterans Arena",
+        "chronology_conflicts": [],
+        "city": "Spokane",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "WA",
+        "target_venue_id": "VEN-000152",
+        "target_venue_key": "numerica-veterans-arena",
+        "venue_key": "numerica-veterans-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000724"
+        ],
+        "canonical_name": "South Point Arena",
+        "chronology_conflicts": [],
+        "city": "Las Vegas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000724",
+        "target_venue_key": "south-point-arena",
+        "venue_key": "south-point-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000445"
+        ],
+        "canonical_name": "South Padre Island Convention Center",
+        "chronology_conflicts": [],
+        "city": "South Padre Island",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000445",
+        "target_venue_key": "south-padre-island-convention-center",
+        "venue_key": "south-padre-island-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000386"
+        ],
+        "canonical_name": "Anaheim Convention Center",
+        "chronology_conflicts": [],
+        "city": "Anaheim",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000386",
+        "target_venue_key": "anaheim-convention-center",
+        "venue_key": "anaheim-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000567"
+        ],
+        "canonical_name": "Alaska Airlines Center",
+        "chronology_conflicts": [],
+        "city": "Anchorage",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AK",
+        "target_venue_id": "VEN-000567",
+        "target_venue_key": "alaska-airlines-center",
+        "venue_key": "alaska-airlines-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000201"
+        ],
+        "canonical_name": "T-Mobile Arena",
+        "chronology_conflicts": [],
+        "city": "Las Vegas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000201",
+        "target_venue_key": "t-mobile-arena",
+        "venue_key": "t-mobile-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000578"
+        ],
+        "canonical_name": "Hertz Arena",
+        "chronology_conflicts": [],
+        "city": "Estero",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000578",
+        "target_venue_key": "hertz-arena",
+        "venue_key": "hertz-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000399"
+        ],
+        "canonical_name": "Lee’s Family Forum",
+        "chronology_conflicts": [],
+        "city": "Henderson",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000399",
+        "target_venue_key": "lees-family-forum",
+        "venue_key": "lees-family-forum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000606"
+        ],
+        "canonical_name": "Leavey Center",
+        "chronology_conflicts": [],
+        "city": "Santa Clara",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000606",
+        "target_venue_key": "leavey-center",
+        "venue_key": "leavey-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000267"
+        ],
+        "canonical_name": "Baha Mar Convention Center",
+        "chronology_conflicts": [],
+        "city": "Nassau",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "CANONICAL_GEOGRAPHY_NORMALIZATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "",
+        "target_venue_id": "VEN-000267",
+        "target_venue_key": "baha-mar-convention-center",
+        "venue_key": "baha-mar-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001110"
+        ],
+        "canonical_name": "Alico Arena",
+        "chronology_conflicts": [],
+        "city": "Fort Myers",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-001110",
+        "target_venue_key": "alico-arena",
+        "venue_key": "alico-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000026"
+        ],
+        "canonical_name": "Bradley Center",
+        "chronology_conflicts": [],
+        "city": "Milwaukee",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "WI",
+        "target_venue_id": "VEN-000026",
+        "target_venue_key": "bradley-center",
+        "venue_key": "bradley-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000466"
+        ],
+        "canonical_name": "Carlson Center",
+        "chronology_conflicts": [],
+        "city": "Fairbanks",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AK",
+        "target_venue_id": "VEN-000466",
+        "target_venue_key": "carlson-center",
+        "venue_key": "carlson-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000037"
+        ],
+        "canonical_name": "Carver-Hawkeye Arena",
+        "chronology_conflicts": [],
+        "city": "Iowa City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "IA",
+        "target_venue_id": "VEN-000037",
+        "target_venue_key": "carver-hawkeye-arena",
+        "venue_key": "carver-hawkeye-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000079"
+        ],
+        "canonical_name": "Hilton Coliseum",
+        "chronology_conflicts": [],
+        "city": "Ames",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "IA",
+        "target_venue_id": "VEN-000079",
+        "target_venue_key": "hilton-coliseum",
+        "venue_key": "hilton-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000405"
+        ],
+        "canonical_name": "Marriott Center",
+        "chronology_conflicts": [],
+        "city": "Provo",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "UT",
+        "target_venue_id": "VEN-000405",
+        "target_venue_key": "marriott-center",
+        "venue_key": "marriott-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000449"
+        ],
+        "canonical_name": "University Credit Union Pavilion",
+        "chronology_conflicts": [],
+        "city": "Moraga",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000449",
+        "target_venue_key": "university-credit-union-pavilion",
+        "venue_key": "university-credit-union-pavilion"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000523"
+        ],
+        "canonical_name": "War Memorial Gymnasium",
+        "chronology_conflicts": [],
+        "city": "San Francisco",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000523",
+        "target_venue_key": "war-memorial-gymnasium-san-francisco",
+        "venue_key": "war-memorial-gymnasium-san-francisco"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000210"
+        ],
+        "canonical_name": "The Summit",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000210",
+        "target_venue_key": "the-summit",
+        "venue_key": "the-summit"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "McDermott Center",
+        "chronology_conflicts": [],
+        "city": "San Antonio",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "mcdermott-center-san-antonio",
+        "venue_key": "mcdermott-center-san-antonio"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "City Auditorium (Conroe)",
+        "chronology_conflicts": [],
+        "city": "Conroe",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "city-auditorium-conroe",
+        "venue_key": "city-auditorium-conroe"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000291"
+        ],
+        "canonical_name": "Fertitta Center",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000291",
+        "target_venue_key": "hofheinz-pavilion",
+        "venue_key": "hofheinz-pavilion"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000123",
+          "VEN-000124"
+        ],
+        "canonical_name": "Madison Square Garden (1925)",
+        "chronology_conflicts": [],
+        "city": "New York",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NY",
+        "target_venue_id": "VEN-000123",
+        "target_venue_key": "madison-square-garden-1925",
+        "venue_key": "madison-square-garden-1925"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000072"
+        ],
+        "canonical_name": "Gallagher-Iba Arena",
+        "chronology_conflicts": [],
+        "city": "Stillwater",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000072",
+        "target_venue_key": "gallagher-iba-arena",
+        "venue_key": "gallagher-iba-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000072"
+        ],
+        "canonical_name": "Gallagher-Iba Arena",
+        "chronology_conflicts": [],
+        "city": "Stillwater",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000072",
+        "target_venue_key": "gallagher-iba-arena",
+        "venue_key": "gallagher-iba-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000143"
+        ],
+        "canonical_name": "Municipal Auditorium",
+        "chronology_conflicts": [],
+        "city": "Kansas City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000143",
+        "target_venue_key": "municipal-auditorium-kc",
+        "venue_key": "municipal-auditorium-kc"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000370"
+        ],
+        "canonical_name": "Schollmaier Arena",
+        "chronology_conflicts": [],
+        "city": "Fort Worth",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000370",
+        "target_venue_key": "schollmaier-arena",
+        "venue_key": "schollmaier-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001128"
+        ],
+        "canonical_name": "First National Bank Arena",
+        "chronology_conflicts": [],
+        "city": "Jonesboro",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Convocation Center"
+        ],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AR",
+        "target_venue_id": "VEN-001128",
+        "target_venue_key": "first-national-bank-arena",
+        "venue_key": "first-national-bank-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000232"
+        ],
+        "canonical_name": "Wisconsin Field House",
+        "chronology_conflicts": [],
+        "city": "Madison",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "WI",
+        "target_venue_id": "VEN-000232",
+        "target_venue_key": "wisconsin-field-house",
+        "venue_key": "wisconsin-field-house"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000272"
+        ],
+        "canonical_name": "Conte Forum",
+        "chronology_conflicts": [],
+        "city": "Chestnut Hill",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MA",
+        "target_venue_id": "VEN-000272",
+        "target_venue_key": "conte-forum",
+        "venue_key": "conte-forum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000224"
+        ],
+        "canonical_name": "UW-Milwaukee Panther Arena",
+        "chronology_conflicts": [],
+        "city": "Milwaukee",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "WI",
+        "target_venue_id": "VEN-000224",
+        "target_venue_key": "uw-milwaukee-panther-arena",
+        "venue_key": "uw-milwaukee-panther-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000562"
+        ],
+        "canonical_name": "Hammons Student Center",
+        "chronology_conflicts": [],
+        "city": "Springfield",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000562",
+        "target_venue_key": "hammons-student-center",
+        "venue_key": "hammons-student-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000024"
+        ],
+        "canonical_name": "BOK Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000024",
+        "target_venue_key": "bok-center",
+        "venue_key": "bok-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000057"
+        ],
+        "canonical_name": "Dickies Arena",
+        "chronology_conflicts": [],
+        "city": "Fort Worth",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000057",
+        "target_venue_key": "dickies-arena",
+        "venue_key": "dickies-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000325"
+        ],
+        "canonical_name": "Don Haskins Center",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000325",
+        "target_venue_key": "don-haskins-center",
+        "venue_key": "don-haskins-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000062"
+        ],
+        "canonical_name": "FedExForum",
+        "chronology_conflicts": [],
+        "city": "Memphis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000062",
+        "target_venue_key": "fedexforum",
+        "venue_key": "fedexforum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001201"
+        ],
+        "canonical_name": "Ford Center at The Star",
+        "chronology_conflicts": [],
+        "city": "Frisco",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXPLICIT_RECONCILIATION",
+        "state": "TX",
+        "target_venue_id": "VEN-001201",
+        "target_venue_key": "provisional-ford-center-at-the-star-frisco",
+        "venue_key": "ford-center-at-the-star"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000579"
+        ],
+        "canonical_name": "Lawlor Events Center",
+        "chronology_conflicts": [],
+        "city": "Reno",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000579",
+        "target_venue_key": "lawlor-events-center",
+        "venue_key": "lawlor-events-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000109"
+        ],
+        "canonical_name": "Legacy Arena",
+        "chronology_conflicts": [],
+        "city": "Birmingham",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AL",
+        "target_venue_id": "VEN-000109",
+        "target_venue_key": "legacy-arena",
+        "venue_key": "legacy-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000173"
+        ],
+        "canonical_name": "Reunion Arena",
+        "chronology_conflicts": [],
+        "city": "Dallas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000173",
+        "target_venue_key": "reunion-arena",
+        "venue_key": "reunion-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000583"
+        ],
+        "canonical_name": "Reynolds Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000583",
+        "target_venue_key": "reynolds-center",
+        "venue_key": "reynolds-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000798"
+        ],
+        "canonical_name": "Save Mart Center",
+        "chronology_conflicts": [],
+        "city": "Fresno",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000798",
+        "target_venue_key": "save-mart-center",
+        "venue_key": "save-mart-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000374"
+        ],
+        "canonical_name": "Selland Arena",
+        "chronology_conflicts": [],
+        "city": "Fresno",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000374",
+        "target_venue_key": "selland-arena",
+        "venue_key": "selland-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000377"
+        ],
+        "canonical_name": "Thomas & Mack Center",
+        "chronology_conflicts": [],
+        "city": "Las Vegas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000377",
+        "target_venue_key": "thomas-and-mack-center",
+        "venue_key": "thomas-and-mack-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000377"
+        ],
+        "canonical_name": "Thomas & Mack Center",
+        "chronology_conflicts": [],
+        "city": "Las Vegas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000377",
+        "target_venue_key": "thomas-and-mack-center",
+        "venue_key": "thomas-and-mack-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000291"
+        ],
+        "canonical_name": "Fertitta Center",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000291",
+        "target_venue_key": "hofheinz-pavilion",
+        "venue_key": "hofheinz-pavilion"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000119"
+        ],
+        "canonical_name": "Lubbock Municipal Coliseum",
+        "chronology_conflicts": [],
+        "city": "Lubbock",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000119",
+        "target_venue_key": "lubbock-municipal-coliseum",
+        "venue_key": "lubbock-municipal-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000370"
+        ],
+        "canonical_name": "Schollmaier Arena",
+        "chronology_conflicts": [],
+        "city": "Fort Worth",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000370",
+        "target_venue_key": "schollmaier-arena",
+        "venue_key": "schollmaier-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000273"
+        ],
+        "canonical_name": "UNT Coliseum",
+        "chronology_conflicts": [],
+        "city": "Denton",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000273",
+        "target_venue_key": "unt-coliseum",
+        "venue_key": "unt-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000938"
+        ],
+        "canonical_name": "Athletics Center O'rena",
+        "chronology_conflicts": [],
+        "city": "Rochester",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "O'Rena"
+        ],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MI",
+        "target_venue_id": "VEN-000938",
+        "target_venue_key": "athletics-center-o-rena",
+        "venue_key": "athletics-center-o-rena"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Cajundome",
+        "chronology_conflicts": [],
+        "city": "Lafayette",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "LA",
+        "target_venue_id": "",
+        "target_venue_key": "cajundome",
+        "venue_key": "cajundome"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000482"
+        ],
+        "canonical_name": "Ocean Center",
+        "chronology_conflicts": [],
+        "city": "Daytona Beach",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Daytona Beach Ocean Center"
+        ],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000482",
+        "target_venue_key": "ocean-center",
+        "venue_key": "ocean-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000366"
+        ],
+        "canonical_name": "DeWare Field House",
+        "chronology_conflicts": [],
+        "city": "College Station",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000366",
+        "target_venue_key": "deware-field-house",
+        "venue_key": "deware-field-house"
+      }
+    ],
+    "schema_version": 1,
+    "venue_count": 123
+  },
+  "venue_reconciliation": {
+    "frozen_venues_sha256": "616aa822ca3c85f0c81150b95cc5083a53f519d2c5f39605b99083f1388c2813",
+    "mappings": [
+      {
+        "action": "REUSE_CURRENT_IDENTITY",
+        "allow_locality_variant": false,
+        "expected_global_city": "Frisco",
+        "expected_global_state": "TX",
+        "expected_local_city": "Frisco",
+        "expected_local_name": "Ford Center at The Star",
+        "expected_local_state": "TX",
+        "global_venue_id": "VEN-001201",
+        "global_venue_key": "provisional-ford-center-at-the-star-frisco",
+        "local_venue_key": "ford-center-at-the-star",
+        "local_venue_row_index": "",
+        "locality_variant_basis": "",
+        "preserve_local_representation": false,
+        "resolution_basis": "Exact physical facility, name and locality match, nine frozen NEUTRAL CUSA tournament games 2019-03-13 through 2023-03-09; current-main UTEP registration uses same CUSA tournament evidence. Reuse existing identity; preserve distinction from Comerica Center and all frozen assertions. Current main 740e4957eac4c91e2df95fe5d58ede639453ccc6; blocked inventory ab407cc783cf0f2ca91706aa74436712054de1ea9e04a1502cf50d5cbba4705b."
+      }
+    ],
+    "owner_approval_basis": "Existing owner-authorized Conference USA shared tournament site reference and accepted immutable Rice Research Freeze checkpoint 0048, Stage 3B checkpoint 0040. Ordinary authorized current-main identity reconciliation under docs/shared-reference-authority.md; no new historical ruling or global maintenance.",
+    "research_zip_sha256": "99d14450d52a981bad53fc44f172af4b284543fd62691be7af127aa69fb22f96",
+    "schema_version": 1,
+    "spec_path": "/tmp/remote-phase0-inputs-glsjekeg/venue-reconciliation.json",
+    "spec_sha256": "d4452b02b785eb28fa868ecd947b881abcb58b2527ede408e6e0c6bfee4ca613"
+  }
+}
