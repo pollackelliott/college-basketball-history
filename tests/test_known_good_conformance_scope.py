@@ -75,9 +75,17 @@ class KnownGoodScopeTests(unittest.TestCase):
             head = git("rev-parse", "HEAD")
             self.assertEqual(scope.classify(repo, base, head), "SCOPED")
             self.assertEqual(scope.classify(repo, base, "0" * 40), "FULL")
+            # Keep index and worktree modes synchronized; an index-only
+            # chmod leaves a dirty file on Linux and can block checkout.
+            p.chmod(0o755)
             git("update-index", "--chmod=+x", relative)
             git("commit", "-m", "mode")
             self.assertEqual(scope.classify(repo, base, git("rev-parse", "HEAD")), "FULL")
+            # Restore the otherwise eligible candidate so the stale-main
+            # assertion tests main advancement, not the prior mode change.
+            git("reset", "--hard", head)
+            self.assertEqual(scope.classify(repo, base, head), "SCOPED")
+            self.assertEqual(git("status", "--porcelain"), "")
             git("checkout", "main")
             p.write_text("main advanced\n")
             git("add", ".")
