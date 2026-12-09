@@ -1,0 +1,1402 @@
+{
+  "checkpoint": "0047-R",
+  "status": "HISTORICAL_CONVERGENCE_RECOMMENDED_ONE_OUTCOME_AND_PERMANENT_AUTHORITY_REMAIN",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "protected_main": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "research_parent": "06bbd241a632e60f7724b454911ed20f87c7caa4",
+  "owner_authority_verbatim": "Accept the Mountain West annual table as the controlling accounting reference, preserving competing institutional records.\n\nApprove narrowly defined aggregate-coverage eligibility for Boise’s junior-college era through 1967–68, subject to explicit permanent policy and exact authority requirements.\n\nApply proportional research convergence. Approve the two Weber textual corroborations and retain the other 21 games with explicit secondary-source provenance debt.\n\nDecline Northwest Nazarene admission on insufficient surviving competitive-identity evidence. Preserve the candidate.\n\nConduct only the indispensable bounded evidence review for the College of Idaho outcome and inadequately documented season-exhaustion determinations.\n\nAll applicable PR #786 workflows have passed. Return one consolidated final closeout-readiness assessment, including any minimum source/period policy amendment necessary.\n\nNo broad Research, repeated diagnostics, unnecessary deployments or unrelated engineering.\n\nProceed.",
+  "pr": {
+    "number": 786,
+    "head": "deaab0ae75ce43ca3869c449e55dd5b74db52edc",
+    "base": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+    "unchanged": true,
+    "draft": true,
+    "applicable_workflows_passed": 4,
+    "skipped_nonapplicable_workflow": 1,
+    "check_jobs": {
+      "success": 12,
+      "skipped": 7
+    },
+    "vercel_existing_status": "success",
+    "last_conformance_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48358297210",
+    "merge_not_executed": true
+  },
+  "approved_dispositions": {
+    "source": "Mountain West 2024–25 and 2025–26 official annual tables, 33 seasons 441–346=787, with independently school-reported era aggregate; competing Ourada records and wartime context preserved. Official conference source is not falsely relabeled a primary target-school annual table.",
+    "period": "Boise-only junior-college era 1932–33 through 1967–68, exact quantified 33 seasons; proposed registry max season-start year 1967 only under explicit controlling policy.",
+    "weber": [
+      {
+        "id": "BOISE-EXP-S1-WEBER-1949-001",
+        "season": "1949-50",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1949-002",
+        "season": "1949-50",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1949-003",
+        "season": "1949-50",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1949-004",
+        "season": "1949-50",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1949-005",
+        "season": "1949-50",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1950-001",
+        "season": "1950-51",
+        "disposition": "OWNER_APPROVED_TEXT_CORROBORATION_OBLIGATION_CLOSED_SCAN_UNVERIFIED",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1950-002",
+        "season": "1950-51",
+        "disposition": "OWNER_APPROVED_TEXT_CORROBORATION_OBLIGATION_CLOSED_SCAN_UNVERIFIED",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1950-003",
+        "season": "1950-51",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1950-004",
+        "season": "1950-51",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1952-001",
+        "season": "1952-53",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1952-002",
+        "season": "1952-53",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1952-003",
+        "season": "1952-53",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1952-004",
+        "season": "1952-53",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1955-001",
+        "season": "1955-56",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1955-002",
+        "season": "1955-56",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1958-001",
+        "season": "1958-59",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1958-002",
+        "season": "1958-59",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1959-001",
+        "season": "1959-60",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1959-002",
+        "season": "1959-60",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1959-003",
+        "season": "1959-60",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1959-004",
+        "season": "1959-60",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1960-001",
+        "season": "1960-61",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      },
+      {
+        "id": "BOISE-EXP-S1-WEBER-1960-002",
+        "season": "1960-61",
+        "disposition": "OWNER_APPROVED_RETAIN_SECONDARY_SOURCE_PROVENANCE_DEBT",
+        "source_ref": {
+          "path": "research/boise-state/stage1-weber-reciprocal-0013-evidence.csv",
+          "git_blob_sha": "e5b5c55afb99f6eea04a45d3956eb3ec55d7d84f",
+          "exact_ref": "261a0c4f1810c549fa56cd90a493d2e069c9f581"
+        },
+        "accepted_game_unchanged": true
+      }
+    ],
+    "nnc": {
+      "id": "BOISE-S1-NNC-1957-58-FEB-UNSCORED",
+      "disposition": "OWNER_DECLINED_ADMISSION_INSUFFICIENT_SURVIVING_COMPETITIVE_IDENTITY_EVIDENCE",
+      "preserve_candidate": true,
+      "not_a_claim_never_played": true,
+      "ledger_row_added": false,
+      "accounting_1957_58": {
+        "identified_games": 5,
+        "known_wins": 4,
+        "known_losses": 1,
+        "official_games": 22,
+        "official_wins": 17,
+        "official_losses": 5,
+        "arithmetic_unidentified": 17
+      }
+    }
+  },
+  "season_exhaustion": {
+    "recommendation": "Converge all 36 early debt seasons under proportional available-source standard; 2 source-complete. New evidence closes the previously inadequately documented 1935–36 and 1943–44 source-family review; 1964–66 relies on already completed documented source-access work. Historical recommendation, not a passed permanent audit or manifested terminal parent.",
+    "seasons": [
+      {
+        "season": "1932-33",
+        "institutional_record": null,
+        "identified": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "arithmetic_delta": null,
+        "classification": "UNQUANTIFIED",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1932-33"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_CLASS_A_NO_NUMERIC_TOTAL",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1933-34",
+        "institutional_record": {
+          "games": 8,
+          "wins": 6,
+          "losses": 2
+        },
+        "identified": {
+          "games": 6,
+          "wins": 4,
+          "losses": 2
+        },
+        "arithmetic_delta": {
+          "games": 2,
+          "wins": 2,
+          "losses": 0
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1933-34"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1934-35",
+        "institutional_record": {
+          "games": 12,
+          "wins": 0,
+          "losses": 12
+        },
+        "identified": {
+          "games": 5,
+          "wins": 0,
+          "losses": 5
+        },
+        "arithmetic_delta": {
+          "games": 7,
+          "wins": 0,
+          "losses": 7
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1934-35"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1935-36",
+        "institutional_record": {
+          "games": 15,
+          "wins": 12,
+          "losses": 3
+        },
+        "identified": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "arithmetic_delta": {
+          "games": 15,
+          "wins": 12,
+          "losses": 3
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1935-36"
+        },
+        "new_evidence": [
+          {
+            "source": "Idaho State Athletics, Year by Year Results, 1935–36 block",
+            "url": "https://isubengals.com/sports/2014/6/18/MBB_0618144002.aspx?id=214",
+            "finding": "19 listed results, 17–2, no Boise opponent entry; nearby 1934–35 Boise rows confirm applicability. No additional result from this reciprocal schedule."
+          },
+          {
+            "source": "College of Idaho Athletics, Coaching Records, 1935–36",
+            "url": "https://yoteathletics.com/sports/2012/8/31/MBB_0831122932.aspx?id=61",
+            "finding": "No basketball played; gym unavailable. Already established."
+          }
+        ],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1936-37",
+        "institutional_record": {
+          "games": 19,
+          "wins": 12,
+          "losses": 7
+        },
+        "identified": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1
+        },
+        "arithmetic_delta": {
+          "games": 18,
+          "wins": 12,
+          "losses": 6
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1936-37"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1937-38",
+        "institutional_record": null,
+        "identified": {
+          "games": 1,
+          "wins": 0,
+          "losses": 1
+        },
+        "arithmetic_delta": null,
+        "classification": "UNQUANTIFIED",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1937-38"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_CLASS_A_NO_NUMERIC_TOTAL",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1938-39",
+        "institutional_record": null,
+        "identified": {
+          "games": 4,
+          "wins": 0,
+          "losses": 4
+        },
+        "arithmetic_delta": null,
+        "classification": "UNQUANTIFIED",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1938-39"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_CLASS_A_NO_NUMERIC_TOTAL",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1939-40",
+        "institutional_record": {
+          "games": 19,
+          "wins": 12,
+          "losses": 7
+        },
+        "identified": {
+          "games": 10,
+          "wins": 5,
+          "losses": 5
+        },
+        "arithmetic_delta": {
+          "games": 9,
+          "wins": 7,
+          "losses": 2
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1939-40"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1940-41",
+        "institutional_record": {
+          "games": 26,
+          "wins": 12,
+          "losses": 14
+        },
+        "identified": {
+          "games": 2,
+          "wins": 1,
+          "losses": 1
+        },
+        "arithmetic_delta": {
+          "games": 24,
+          "wins": 11,
+          "losses": 13
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1940-41"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1941-42",
+        "institutional_record": {
+          "games": 27,
+          "wins": 14,
+          "losses": 13
+        },
+        "identified": {
+          "games": 8,
+          "wins": 3,
+          "losses": 5
+        },
+        "arithmetic_delta": {
+          "games": 19,
+          "wins": 11,
+          "losses": 8
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1941-42"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1942-43",
+        "institutional_record": {
+          "games": 19,
+          "wins": 7,
+          "losses": 12
+        },
+        "identified": {
+          "games": 8,
+          "wins": 1,
+          "losses": 7
+        },
+        "arithmetic_delta": {
+          "games": 11,
+          "wins": 6,
+          "losses": 5
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1942-43"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1943-44",
+        "institutional_record": {
+          "games": 19,
+          "wins": 7,
+          "losses": 12
+        },
+        "identified": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "arithmetic_delta": {
+          "games": 19,
+          "wins": 7,
+          "losses": 12
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1943-44"
+        },
+        "new_evidence": [
+          {
+            "source": "Eugene B. Chaffee, Boise College; an idea grows (1970), printed pp.121,153",
+            "url": "https://scholarworks.boisestate.edu/uni_books/5/",
+            "text_mirror": "https://citeseerx.ist.psu.edu/document?doi=73fc32099ee6131bcf92b93ef83eb87c17d6cceb&repid=rep1&type=pdf",
+            "finding": "Wartime athletics curtailed; basketball operated irregularly; 1943–44 no coach hired because of low male enrollment. Indexed original book text read; screenshot attempts failed. Does not establish competitive-game count, prove absence, or independently corroborate MW 7–12. Preserve apparent historical tension."
+          },
+          {
+            "source": "Idaho State Athletics, Year by Year Results, 1943–44",
+            "url": "https://isubengals.com/sports/2014/6/18/MBB_0618144002.aspx?id=214",
+            "finding": "No Games--World War II. Adjacent years have documented Boise results."
+          },
+          {
+            "source": "1944 Les Bois, UP 4.22, Associated Students of Boise Junior College",
+            "url": "https://scholarworks.boisestate.edu/student_yearbooks/7/",
+            "finding": "Catalog inspected: full 6.4MB book, labeled sections Administration, Classes, Departments, Organizations, Student Life; no separately listed Athletics section. Full-file retrieval failed. No body or negative content claim."
+          },
+          {
+            "source": "Boise State University Encyclopedia: World War II",
+            "url": "https://www.boisestate.edu/archives/2018/02/01/world-war-ii-1939-1945/",
+            "finding": "Enrollment declined to 204 in 1944. Supports wartime context, not game results."
+          },
+          {
+            "source": "College of Idaho Athletics, Coaching Records",
+            "url": "https://yoteathletics.com/sports/2012/8/31/MBB_0831122932.aspx?id=61",
+            "finding": "CoI reports 4–2 in 1943–44; no Boise result identified by summary. Not evidence the programs did not meet."
+          }
+        ],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1944-45",
+        "institutional_record": {
+          "games": 34,
+          "wins": 18,
+          "losses": 16
+        },
+        "identified": {
+          "games": 10,
+          "wins": 6,
+          "losses": 4
+        },
+        "arithmetic_delta": {
+          "games": 24,
+          "wins": 12,
+          "losses": 12
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1944-45"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1945-46",
+        "institutional_record": {
+          "games": 22,
+          "wins": 5,
+          "losses": 17
+        },
+        "identified": {
+          "games": 11,
+          "wins": 4,
+          "losses": 7
+        },
+        "arithmetic_delta": {
+          "games": 11,
+          "wins": 1,
+          "losses": 10
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1945-46"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1946-47",
+        "institutional_record": {
+          "games": 33,
+          "wins": 24,
+          "losses": 9
+        },
+        "identified": {
+          "games": 5,
+          "wins": 3,
+          "losses": 2
+        },
+        "arithmetic_delta": {
+          "games": 28,
+          "wins": 21,
+          "losses": 7
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1946-47"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1947-48",
+        "institutional_record": {
+          "games": 25,
+          "wins": 4,
+          "losses": 21
+        },
+        "identified": {
+          "games": 6,
+          "wins": 1,
+          "losses": 5
+        },
+        "arithmetic_delta": {
+          "games": 19,
+          "wins": 3,
+          "losses": 16
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1947-48"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1948-49",
+        "institutional_record": {
+          "games": 26,
+          "wins": 17,
+          "losses": 9
+        },
+        "identified": {
+          "games": 9,
+          "wins": 3,
+          "losses": 6
+        },
+        "arithmetic_delta": {
+          "games": 17,
+          "wins": 14,
+          "losses": 3
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1948-49"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1949-50",
+        "institutional_record": {
+          "games": 26,
+          "wins": 16,
+          "losses": 10
+        },
+        "identified": {
+          "games": 15,
+          "wins": 9,
+          "losses": 6
+        },
+        "arithmetic_delta": {
+          "games": 11,
+          "wins": 7,
+          "losses": 4
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1949-50"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1950-51",
+        "institutional_record": {
+          "games": 24,
+          "wins": 8,
+          "losses": 16
+        },
+        "identified": {
+          "games": 11,
+          "wins": 3,
+          "losses": 8
+        },
+        "arithmetic_delta": {
+          "games": 13,
+          "wins": 5,
+          "losses": 8
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1950-51"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1951-52",
+        "institutional_record": {
+          "games": 18,
+          "wins": 10,
+          "losses": 8
+        },
+        "identified": {
+          "games": 5,
+          "wins": 3,
+          "losses": 2
+        },
+        "arithmetic_delta": {
+          "games": 13,
+          "wins": 7,
+          "losses": 6
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1951-52"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1952-53",
+        "institutional_record": {
+          "games": 22,
+          "wins": 14,
+          "losses": 8
+        },
+        "identified": {
+          "games": 9,
+          "wins": 5,
+          "losses": 4
+        },
+        "arithmetic_delta": {
+          "games": 13,
+          "wins": 9,
+          "losses": 4
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1952-53"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1953-54",
+        "institutional_record": {
+          "games": 26,
+          "wins": 14,
+          "losses": 12
+        },
+        "identified": {
+          "games": 2,
+          "wins": 0,
+          "losses": 2
+        },
+        "arithmetic_delta": {
+          "games": 24,
+          "wins": 14,
+          "losses": 10
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1953-54"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1954-55",
+        "institutional_record": {
+          "games": 29,
+          "wins": 18,
+          "losses": 11
+        },
+        "identified": {
+          "games": 8,
+          "wins": 6,
+          "losses": 2
+        },
+        "arithmetic_delta": {
+          "games": 21,
+          "wins": 12,
+          "losses": 9
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1954-55"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1955-56",
+        "institutional_record": {
+          "games": 29,
+          "wins": 18,
+          "losses": 11
+        },
+        "identified": {
+          "games": 14,
+          "wins": 7,
+          "losses": 7
+        },
+        "arithmetic_delta": {
+          "games": 15,
+          "wins": 11,
+          "losses": 4
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1955-56"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1956-57",
+        "institutional_record": {
+          "games": 31,
+          "wins": 25,
+          "losses": 6
+        },
+        "identified": {
+          "games": 11,
+          "wins": 8,
+          "losses": 3
+        },
+        "arithmetic_delta": {
+          "games": 20,
+          "wins": 17,
+          "losses": 3
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1956-57"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1957-58",
+        "institutional_record": {
+          "games": 22,
+          "wins": 17,
+          "losses": 5
+        },
+        "identified": {
+          "games": 5,
+          "wins": 4,
+          "losses": 1
+        },
+        "arithmetic_delta": {
+          "games": 17,
+          "wins": 13,
+          "losses": 4
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1957-58"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1958-59",
+        "institutional_record": {
+          "games": 19,
+          "wins": 6,
+          "losses": 13
+        },
+        "identified": {
+          "games": 2,
+          "wins": 1,
+          "losses": 1
+        },
+        "arithmetic_delta": {
+          "games": 17,
+          "wins": 5,
+          "losses": 12
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1958-59"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1959-60",
+        "institutional_record": {
+          "games": 24,
+          "wins": 15,
+          "losses": 9
+        },
+        "identified": {
+          "games": 5,
+          "wins": 1,
+          "losses": 4
+        },
+        "arithmetic_delta": {
+          "games": 19,
+          "wins": 14,
+          "losses": 5
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1959-60"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1960-61",
+        "institutional_record": {
+          "games": 22,
+          "wins": 9,
+          "losses": 13
+        },
+        "identified": {
+          "games": 4,
+          "wins": 1,
+          "losses": 3
+        },
+        "arithmetic_delta": {
+          "games": 18,
+          "wins": 8,
+          "losses": 10
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1960-61"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1961-62",
+        "institutional_record": {
+          "games": 27,
+          "wins": 19,
+          "losses": 8
+        },
+        "identified": {
+          "games": 7,
+          "wins": 3,
+          "losses": 4
+        },
+        "arithmetic_delta": {
+          "games": 20,
+          "wins": 16,
+          "losses": 4
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1961-62"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1962-63",
+        "institutional_record": {
+          "games": 24,
+          "wins": 15,
+          "losses": 9
+        },
+        "identified": {
+          "games": 2,
+          "wins": 1,
+          "losses": 1
+        },
+        "arithmetic_delta": {
+          "games": 22,
+          "wins": 14,
+          "losses": 8
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1962-63"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1963-64",
+        "institutional_record": {
+          "games": 26,
+          "wins": 13,
+          "losses": 13
+        },
+        "identified": {
+          "games": 2,
+          "wins": 0,
+          "losses": 2
+        },
+        "arithmetic_delta": {
+          "games": 24,
+          "wins": 13,
+          "losses": 11
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1963-64"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1964-65",
+        "institutional_record": {
+          "games": 23,
+          "wins": 8,
+          "losses": 15
+        },
+        "identified": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "arithmetic_delta": {
+          "games": 23,
+          "wins": 8,
+          "losses": 15
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1964-65"
+        },
+        "new_evidence": [
+          {
+            "source": "Existing checkpoint 0027 Argonaut access census and 0012 CoI series",
+            "ref": "research/boise-state/stage1-argonaut-1964-66-0027.md",
+            "finding": "Previously bounded 1964–66 issue review and eight inaccessible PDFs, original scans where available, official CoI schedule sweep. No new source body claimed."
+          }
+        ],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1965-66",
+        "institutional_record": {
+          "games": 25,
+          "wins": 14,
+          "losses": 11
+        },
+        "identified": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "arithmetic_delta": {
+          "games": 25,
+          "wins": 14,
+          "losses": 11
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1965-66"
+        },
+        "new_evidence": [
+          {
+            "source": "Existing checkpoint 0027 Argonaut access census and 0012 CoI series",
+            "ref": "research/boise-state/stage1-argonaut-1964-66-0027.md",
+            "finding": "Same bounded source family; no basis for repeating inaccessible issues. Zero verified Boise games is not zero played."
+          }
+        ],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1966-67",
+        "institutional_record": {
+          "games": 35,
+          "wins": 26,
+          "losses": 9
+        },
+        "identified": {
+          "games": 7,
+          "wins": 4,
+          "losses": 3
+        },
+        "arithmetic_delta": {
+          "games": 28,
+          "wins": 22,
+          "losses": 6
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1966-67"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1967-68",
+        "institutional_record": {
+          "games": 31,
+          "wins": 26,
+          "losses": 5
+        },
+        "identified": {
+          "games": 4,
+          "wins": 2,
+          "losses": 2
+        },
+        "arithmetic_delta": {
+          "games": 27,
+          "wins": 24,
+          "losses": 3
+        },
+        "classification": "QUANTIFIED_AGGREGATE_COVERAGE_CANDIDATE",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1967-68"
+        },
+        "new_evidence": [],
+        "disposition": "RECOMMEND_BOUNDED_EXHAUSTION_AGGREGATE_COVERAGE_SUBJECT_TO_SOURCE_PERIOD_AUTHORITY",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1968-69",
+        "institutional_record": {
+          "games": 27,
+          "wins": 19,
+          "losses": 8
+        },
+        "identified": {
+          "games": 27,
+          "wins": 19,
+          "losses": 8
+        },
+        "arithmetic_delta": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "classification": "RECONCILED",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1968-69"
+        },
+        "new_evidence": [],
+        "disposition": "SOURCE_COMPLETE_PRESERVE",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      },
+      {
+        "season": "1969-70",
+        "institutional_record": {
+          "games": 28,
+          "wins": 20,
+          "losses": 8
+        },
+        "identified": {
+          "games": 28,
+          "wins": 20,
+          "losses": 8
+        },
+        "arithmetic_delta": {
+          "games": 0,
+          "wins": 0,
+          "losses": 0
+        },
+        "classification": "RECONCILED",
+        "prior_evidence_matrix": {
+          "path": "research/boise-state/stage1-season-evidence-review-0044-R.json",
+          "blob": "a69404b45455cde6d04aa163eaf53266a4b8dfae",
+          "season": "1969-70"
+        },
+        "new_evidence": [],
+        "disposition": "SOURCE_COMPLETE_PRESERVE",
+        "limits": "Proportional conclusion over surviving available systematic source families; not proof of exhaustive archive inspection, no fabricated source records or game identities. Carry actual per-season 0044-R evidence and exact original/committed sources into manifested permanent parent. Separate College of Idaho outcome hold remains."
+      }
+    ]
+  },
+  "remaining_outcome": {
+    "id": "BOISE-EXP-S1-WEST-0007-003",
+    "season": "1950-51",
+    "accepted_result": "L",
+    "team_score": "59",
+    "opponent_score": "",
+    "literal_0016": "College of Idaho C7, Boise JC 59 [scan/OCR; opponent-score tens glyph uncertain]",
+    "source": "https://oregonnews.uoregon.edu/lccn/sn85042470/1951-01-17/ed-1/seq-8/ocr/",
+    "original_0016_sha256": "38fdaccba94223ceeb1948fafd494e2cc3b60f6b8635d66cbcb5d4a303306e5a",
+    "findings": [
+      "Exact original archived ledger row reopened, source OCR independently retrieved. A 67–59 reading is plausible, but same-page OCR has other corrupted digits and ordering does not reliably establish winning side.",
+      "Original page visual retrieval failed; alternate direct container request failed DNS resolution. No original image inspected. Narrow parallel contemporary score-report searches found no independent report establishing the outcome.",
+      "CoI 1950–51 institutional log 1951-02-13 67–59 remains a matching-score candidate, not authenticated same game as January 17 report. Preserve owner-approved accepted loss and all competing date/score claims; do not force identity merge or infer W/L from MW aggregate."
+    ],
+    "disposition": "BLOCKING_INDEPENDENT_KNOWN_RESULT_EVIDENCE_NOT_ESTABLISHED",
+    "indispensable": "Readable original scoreboard establishing winner (and actual score if clear), independent same-game contemporary result statement, or authoritative same-game linkage to reciprocal 67–59. No exact final score is necessary if independently established outcome can be manifested. Current approved partial-score mechanism does not permit owner preference alone. No repeat exhausted routes."
+  },
+  "minimum_policy_amendment": {
+    "proposed_only": true,
+    "contract": "docs/stage1-game-universe-contract.md §3 (research-exhausted founding-era aggregate coverage)",
+    "text": "For Boise State only, an exact owner-authorized aggregate-coverage case may use the official Mountain West 2024–25 and 2025–26 annual Boise records, supported by Boise Athletics’ reported 441–346 junior-college aggregate, as the expressly approved institutional-accounting equivalent of a primary target-school season record. Eligibility is confined to Boise’s junior-college era through 1967–68 and the 33 exact listed quantified seasons; the three unlisted inception/founding seasons remain separately audited unquantified coverage. Preserve exact source provenance and competing institutional records. Every existing exhaustion, exact parent/base/ledger/count, owner registry, blocker partition, immutable evidence, closeout and independent verification requirement applies unchanged. No extension to another institution or later era.",
+    "implementation_boundary": "Existing maximum_eligible_season_start_year authority field supports 1967; no generic period code redesign. Audit lines 971/976 currently emit generic institutional source description and primary institutional aggregate warning. For this expressly approved source only, ensure authoring/publication faithfully label official MW table and school aggregate confirmation rather than misrepresenting it as a retrieved primary Boise annual table; use existing exact case source fields if sufficient, otherwise minimum exact-authority-bound wording adjustment and regression. No code/policy/registry change made.",
+    "authority_registration": "Only after exact permanent parent exists; bind each exact 33 season case, source, period, parent SHA-256, ledger hash/count, research base, owner ruling and arithmetic. Keep original accepted ledger and historical evidence. No unrelated historical change."
+  },
+  "accepted_games": 254,
+  "known_wins": 128,
+  "known_losses": 126,
+  "accounting": {
+    "mw_games": 787,
+    "mw_wins": 441,
+    "mw_losses": 346,
+    "identified_inside_mw_games": 194,
+    "identified_inside_mw_wins": 89,
+    "identified_inside_mw_losses": 105,
+    "arithmetic_difference": {
+      "games": 593,
+      "wins": 352,
+      "losses": 241
+    },
+    "unquantified_identified_games": 5,
+    "source_complete_games": 55
+  },
+  "next": "Control Center review: explicitly authorize minimum source/period amendment and normal PR merge separately, and resolve the single College of Idaho outcome by genuine independent evidence or a separately explicit historical/policy disposition that does not claim unsupported certainty. Prepare exact manifested surviving-evidence parent and exact registered authority only when eligible; run permanent audit, closeout, independent verify, stop at Stage 2 boundary. No Stage 2, no additional broad research. Rice held.",
+  "execution": "Read-only evidence review with one consolidated Research checkpoint commit; no PR head push, no main mutation, no Vercel sandbox, no deployment request."
+}
