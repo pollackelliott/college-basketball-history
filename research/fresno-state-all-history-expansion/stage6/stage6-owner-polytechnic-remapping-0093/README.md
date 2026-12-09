@@ -1,0 +1,5 @@
+# Fresno Stage 6 checkpoint 0093
+
+Owner approved exact 24-game Cal Poly SLO remapping. All 24 applied, 24 exact dates recovered; no scores, literal labels, venues or H/A/N changed. 22 Pomona identities remain as game rows, 97 NON_D1 distinct identities and 323 NON_D1 games; other 96 scan rows exactly unchanged. Permanent authoring/acceptance PASS 0 errors/0 warnings, 16 manifest members verified. Six site conflicts and eight other suspect identity rows remain for bounded review. Original approval preserved.
+
+Recovery: use exact 0092 repaired parent ZIP and 0092 owner-review JSON; run `python reassemble.py original-0092-repaired-parent.zip cal-poly-owner-review-0092.json stage6-repaired-parent-0093.zip`. Verify hashes in checkpoint-0093.json. From genuine checkout at bound main run `python tools/research_stage4.py author fresno-state ../stage6-0093/stage6-repaired-parent-0093.zip --main-sha 740e4957eac4c91e2df95fe5d58ede639453ccc6 --output-dir ../stage6-0093/authoring`. Verify checkpoint/package hashes. Complete regenerated ZIP provided as conversation attachment. Stage 7 unauthorized.
