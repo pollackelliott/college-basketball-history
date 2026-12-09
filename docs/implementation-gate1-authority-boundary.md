@@ -165,6 +165,29 @@ After a fresh-verified `READY_TO_SEAL` result, guarded remote `STAGE2_GATE1_SEAL
 
 After a fresh-verified remote seal, guarded remote `STAGE2_SEALED_APPLY` may cross that mutation boundary only with the exact sealed `approved_plan_hash`. It must reauthenticate the full seal chain, replay current-main technical readiness, acquire the serialized mutation lock, run the unchanged permanent transactional `--apply`, persist write-ahead before publication, publish one exact prepared successor through expected-predecessor CAS, and fresh-replay the apply to reproduce the published Git tree. No new historical authority is created by apply; the seal is the sole historical authority.
 
+### Read-only recommendation packet preparation
+
+Use `tools/gate1_packet_preparation.py --control-repo <checkout> --control-commit <exact-sha>`
+to prepare a complete game-linked research worklist from the current independently
+verified blocker-free Stage 2 census. The tool authenticates the checkpoint and
+verification, exact artifact hashes, plan/review decision population, decision
+universe, and current control/main/target refs. The optional `--archive-only`
+mode explicitly labels historical snapshots and never establishes live authority.
+Redirect stdout to a local packet JSON file if desired; the tool never publishes
+or submits a control request.
+
+All original decision records, evidence, allowed actions, coupled identity
+groups and cardinality constraints remain intact. Machine-suggested actions
+are labeled as suggestions, not findings or approved historical choices.
+A supplied researched map (`--map <path> --map-sha256 <exact-sha256>`) may be
+expanded using the permanent review parser in a temporary directory. The draft
+retains every effective action, basis and patch alongside original evidence,
+with a filled-review hash and exact action counts. It is not an owner packet
+certified as Gate 1 ready: the existing permanent exact-map proposal rehearsal,
+independent verification and explicit owner approval still control that boundary.
+The preparation helper does not choose or infer any recommendation, patch,
+identity, scope or historical outcome. No new owner gate is created.
+
 ## 6. Owner interaction
 
 Do not interrupt the owner merely because one difficult historical row appears before Gate 1.
