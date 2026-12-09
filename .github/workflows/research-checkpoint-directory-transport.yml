@@ -9,6 +9,8 @@ on:
       - 'tools/research_checkpoint_directory_transport.py'
       - 'tests/test_research_checkpoint_directory_transport.py'
       - '.github/workflows/research-checkpoint-directory-transport.yml'
+      - 'tools/research_stage4.py'
+      - 'tests/test_research_stage4_source_acknowledged_coverage.py'
 
 permissions:
   contents: read
@@ -25,6 +27,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -p test_research_checkpoint_directory_transport.py
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_research_stage4*coverage.py'
 
   transport-preflight:
     if: github.event_name == 'push'
@@ -84,13 +87,26 @@ jobs:
                   raise SystemExit('candidate must directly descend from exact main')
               if set(git('diff','--name-only',main,runtime).splitlines()) != allowed:
                   raise SystemExit('candidate changed paths differ')
+          elif req['validation_mode'] == 'PREFLIGHT_CANDIDATE_VALIDATION':
+              if os.environ['GITHUB_REF_NAME'] != 'research/checkpoint-transport-requests/preflight-candidate-validation':
+                  raise SystemExit('preflight candidate outside reserved ref')
+              if git('cat-file','-p',runtime).splitlines()[1] != 'parent ' + main:
+                  raise SystemExit('candidate must directly descend from exact main')
+              candidate_paths = {'tools/research_stage4.py',
+                                 'tests/test_research_stage4_source_acknowledged_coverage.py',
+                                 '.github/workflows/research-checkpoint-directory-transport.yml'}
+              if set(git('diff','--name-only',main,runtime).splitlines()) != candidate_paths:
+                  raise SystemExit('preflight candidate changed paths differ')
+              allowed |= candidate_paths
           else:
               raise SystemExit('invalid validation mode')
           for path in allowed:
               if subprocess.check_output(['git','show',runtime+':'+path]) != pathlib.Path(path).read_bytes():
                   raise SystemExit('runtime bytes differ: '+path)
-          # The preflight always runs from protected main, even during transport candidate validation.
-          subprocess.run(['git','archive','--format=tar','-o',os.environ['RUNNER_TEMP']+'/preflight-tools.tar',main,'tools'],check=True)
+          # Transport candidates retain protected-main preflight; a narrowly authenticated
+          # preflight candidate runs its exact proposed permanent runtime.
+          preflight_runtime = runtime if req['validation_mode'] == 'PREFLIGHT_CANDIDATE_VALIDATION' else main
+          subprocess.run(['git','archive','--format=tar','-o',os.environ['RUNNER_TEMP']+'/preflight-tools.tar',preflight_runtime,'tools'],check=True)
           pathlib.Path(os.environ['RUNNER_TEMP'],'transport-request.json').write_text(json.dumps(req,sort_keys=True))
           PY
       - name: Materialize exact checkpoint and execute unchanged permanent preflight
