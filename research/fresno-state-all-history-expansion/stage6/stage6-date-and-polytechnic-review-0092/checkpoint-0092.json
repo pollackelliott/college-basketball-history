@@ -1,0 +1,97 @@
+{
+  "kind": "FRESNO_STAGE6_DATE_AND_POLYTECHNIC_REVIEW_0092",
+  "stage": "STAGE_6",
+  "status": "OWNER_HISTORICAL_IDENTITY_DISPOSITION_REQUIRED",
+  "school_key": "fresno-state",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "research_parent_commit": "1aaea91697c067646afcaa1242983a21f5367d8b",
+  "research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "stage5_complete": true,
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "freeze_created": false,
+  "parent_checkpoint_sha256": "07ed833c61a8705bf502a74efab341b2ddc4624e929e33976fccc1b764e71e2e",
+  "parent_package_sha256": "98854e395d761fa232db956b11a80af0e0352e8c07f12b97349f172c000526c4",
+  "new_checkpoint_sha256": "e1d29e7b2d5a4c0357b92744511f70d0baa166d34ba7be2bf399ef17d0bf372d",
+  "new_checkpoint_bytes": 2562571,
+  "manifest_sha256": "36493549dae02e3668fecca22d4cb0c7cddd2e36513fd271df4efd82c9113f55",
+  "new_six_file_package_sha256": "a20a4066397b222c3d80fa4d4e9bfa65fa742ff446cd3b90b7d9d20d795bc08d",
+  "delta": {
+    "git_blob": "96b51907ccdfd5bf7f3fc4d19a6d079bc030b32c",
+    "sha256": "bce9234aba624e1af20453236793c90c614c76783fe3210a364f2ba61561d92b",
+    "parent_zip_sha256": "ddf00511dad140c817be4f11ea82f2a301478fcf3358d05790f87c831c1fc90a",
+    "repaired_parent_zip_sha256": "9fad8a826c7d3366d0545029d65ec9a246f80793acca8b620e9e5eeb706640a4",
+    "repaired_ledger_sha256": "dbbfe987044b43d7c6c65b94dcc948e8f1a0298d13a848ed5ddde3cb4501be1b"
+  },
+  "dates": {
+    "initial_unknown": 1011,
+    "previous_known": 275,
+    "new_recovered": 75,
+    "sacramento_state": 29,
+    "cal_poly": 20,
+    "long_beach_state": 26,
+    "known": 350,
+    "unknown": 661,
+    "unknown_by_decade": {
+      "1920s": 108,
+      "1930s": 129,
+      "1940s": 118,
+      "1950s": 165,
+      "1960s": 141
+    }
+  },
+  "review": {
+    "stanford": {
+      "disposition": "Preserve prior 0068 accepted Fresno HOME based on independent reciprocal Stanford A and Fresno H; exact current published opposite remains explicit.",
+      "prior_summary_git_blob": "58cb24e762ec01dd6a86c8a6cb651639d23b375d"
+    },
+    "venue_candidates": {
+      "registered_reuses": 7,
+      "research_local_candidates": 2,
+      "registry_competing_identity_found": 0,
+      "alternate_home": "Roosevelt High School Gymnasium, exact 1953 Santa Clara institutional result and local historic-school evidence; no duplicate registered identity",
+      "cook": "Santa Ana College Cook Gymnasium, college facilities records and 1956 dedication; no competing registry identity",
+      "source_urls": [
+        "https://www.e-yearbook.com/yearbooks/Roosevelt_High_School_Nautilus_Yearbook/1953/Page_5.html",
+        "https://www.latimes.com/archives/la-xpm-1991-10-22-sp-303-story.html"
+      ]
+    },
+    "aliases": {
+      "california": "Exact Fresno source name remains California; no evidence of UCSB identity for this game; cross-package label is not authority.",
+      "new_mexico": "Exact 1947-48 47-43 reciprocal from New Mexico and 57-50 vs reciprocal 57-49 discrepancy confirm context; no New Mexico State remapping.",
+      "polytechnic": {
+        "owner_review_git_blob": "40799e0c8dd52c947de065f1bcf27532e785f20d",
+        "owner_review_sha256": "f85f8170052f953789a67a441d3ea2bc43e1403bcfa73c5a161b9485f49dc66e",
+        "literal_pomona_rows": 46,
+        "exact_cal_poly_matches": 24,
+        "site_conflicts": 6,
+        "pre_campus_or_closure": 6,
+        "near_score_matches": 2,
+        "other_rows": 14,
+        "approval_pending": true,
+        "reason": "Material systematic conflict with previously approved owner NON_D1 population. Explicit owner decision before identity or accepted site changes."
+      }
+    },
+    "remaining_date_challenge": "UC Davis and SFSU historical institutional results generally omit exact dates; Chico and Pomona public record books primarily aggregate histories; further review only specific material evidence or systematic high-yield source already identified. Polytechnic conflict remains an active targeted exception."
+  },
+  "qa": {
+    "permanent_authoring": "PASS",
+    "permanent_research_acceptance": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "rows": 1011,
+    "changed_fields": {
+      "game_date": 75,
+      "notes": 75
+    },
+    "other_game_fields_unchanged": true,
+    "all_16_manifested_members_verified": true,
+    "owner_scan_sha256": "e53b4b4dcc5bce30d37f9aa3543e9b97c32903320988a5ac7e0633f461dd106b",
+    "source_games_sha256": "51059040154059495a00e759bd8001485b18062a95fd335ccfa9ff5608597876",
+    "venues_sha256": "2b76ece023143c0fa697ffe5b710b097ac20dc4a5d8ded18df7451fb90e865ee",
+    "research_check_sha256": "c48d9ca499f342149240b6fccf6ec7508734d80df5405a36cf20ab2b09bf1bf4",
+    "parent_sanity_sha256": "ce4276e77d521579e8f4f760b9684896aced03ed0c0a3717cd0e27d25fb47f28",
+    "expansion_coverage_proof_sha256": "4e6260dffd7b738c3c8a982d35daf476afc6cf4bf1d13a0e690cc80ddeb8ca55"
+  },
+  "next": "Obtain targeted owner historical disposition on exact 24 Polytechnic remappings and six site conflicts; continue only the affected Polytechnic identity population, preserving accepted literal labels and prior owner site rulings. Refresh dependent owner scan only for changed scope. No Stage 7."
+}
