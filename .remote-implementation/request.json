@@ -2,7 +2,7 @@
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": true,
+    "phase0": false,
     "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
@@ -10,7 +10,7 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": false,
+    "stage2_census": true,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
@@ -22,45 +22,23 @@
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from rice-stage1-inventory-0002",
+    "authorization": "phase-persistent owner/Control Center authority inherited from rice-phase0-0002",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "expected_protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
-  "history_scope": {
-    "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
-    "intervals": "",
-    "notes": "Owner-authorized complete-institutional INCEPTION+ scope; Rice Research Freeze checkpoint 0048, 1914-15 through 2025-26.",
-    "start_season": "1914-1915"
-  },
+  "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "PHASE0",
-  "phase_continuation": {
-    "census_request_id": "rice-stage2-census-0002",
-    "kind": "PHASE0_TO_STAGE2_CENSUS_V1"
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/rice/rice-phase0-0002/successor-manifest.json",
+    "sha256": "7129dd5fbbe31cd160fff68d97c8fb78b020bb73fe96baa0b866cb8448674cc9"
   },
-  "previous_control_state_commit": "e21f493d7ae731c55860bad6d205f6ec62ab87fc",
-  "previous_control_state_sha256": "891ebf4c4c511c108c7b7f339f1359251c188434b440a06f7594491e6242521b",
-  "request_id": "rice-phase0-0002",
-  "research_checkpoint": {
-    "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
-    "sha256": "99d14450d52a981bad53fc44f172af4b284543fd62691be7af127aa69fb22f96",
-    "transport": {
-      "commit_sha": "8f9221fe20ef5f9a94b455ce0adaf2dac2fcb8da",
-      "kind": "git_base64_parts",
-      "part_count": 12,
-      "path_prefix": "transport/rice-freeze-0048/rice-research-freeze.zip.part",
-      "sha256": "99d14450d52a981bad53fc44f172af4b284543fd62691be7af127aa69fb22f96"
-    }
-  },
+  "previous_control_state_commit": "17fb8216553230efc60151a80c1d384b6daa16d9",
+  "previous_control_state_sha256": "e83b099b076ec811e354374e575a7f9e7d87ad5937a632a8b6babd2e94c2815b",
+  "request_id": "rice-stage2-census-0002",
   "schema_version": 1,
   "school_key": "rice",
-  "stage1_checkpoint": {
-    "path": ".remote-implementation/checkpoints/rice/rice-stage1-inventory-0002/checkpoint-manifest.json",
-    "sha256": "79dd55a318d6350fe70105b528a5f9588d1ade839d7aeea8c7f1969b2419a20b"
-  },
+  "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
   "target_branch": "data/rice-onboarding",
-  "venue_reconciliation": {
-    "path": ".remote-implementation/inputs/rice/rice-stage1-inventory-0002-venue-reconciliation.json",
-    "sha256": "d4452b02b785eb28fa868ecd947b881abcb58b2527ede408e6e0c6bfee4ca613"
-  }
+  "target_sha": "2c1e91914285c5a6037904b3ba4fafde21e166b5"
 }
