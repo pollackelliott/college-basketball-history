@@ -1,0 +1,69 @@
+{
+  "allowed_paths": [
+    "schools/rice/opponents.csv",
+    "schools/rice/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/rice/opponents.csv": "ee181fae00f1759b818ce4b1ec57ad11e9a2824462967c7c48c8e6d541ae153e",
+    "schools/rice/source-games.csv": "f92fcad7b7666b7d485523186dd2c482b3fccf5fe11c6ffdb93d80100d1540bc"
+  },
+  "changed_paths": [
+    "schools/rice/opponents.csv",
+    "schools/rice/source-games.csv"
+  ],
+  "commit_message": "Normalize rice historical opponent display representation",
+  "expected_blocker_keys": [
+    "albright",
+    "lackland-air-force-base",
+    "mobile",
+    "rochester"
+  ],
+  "expected_target_predecessor_sha": "2c1e91914285c5a6037904b3ba4fafde21e166b5",
+  "field_level_proof_sha256": "b4a35f194cf63c2a7d6d8be0c5ba61dd5c27f30c9a854ae00b9d59a0d5988637",
+  "global_lock_commit": "f10c44aa388bd2e24dad09f74f0bbd53d1771a43",
+  "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "2543cdcf7bf627eb36231f9306a7409dd39b9c10f6ed2704dc29676aac1283f3",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+  "prepared_parent_sha": "2c1e91914285c5a6037904b3ba4fafde21e166b5",
+  "prepared_tree_sha": "cd6a59f134dd3886b969c80adaa720b9ae282631",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "repository_validation": "PASS",
+  "request_id": "rice-stage2-opponent-display-0001",
+  "request_sha256": "7fdd4e9b27322927749d5335c3a43f5ce980b060036c062b00eaeaeb58e266c8",
+  "schema_version": 1,
+  "school_key": "rice",
+  "semantic_drift_after": {
+    "baseline_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
+    "integration_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+    "school_key": "rice",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
+    "integration_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+    "school_key": "rice",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "3a1acd66b11683de3578b483e70a45f62c6219d4a7ca4973473af6af39853dea",
+    "field-level-proof.json": "b4a35f194cf63c2a7d6d8be0c5ba61dd5c27f30c9a854ae00b9d59a0d5988637",
+    "integration-freeze.json": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
+    "normalization-report.json": "2543cdcf7bf627eb36231f9306a7409dd39b9c10f6ed2704dc29676aac1283f3",
+    "semantic-drift-proof.json": "4df3847b3613e261f22441524dfb50f8fa16c581a4721d34e03182022b901e33"
+  },
+  "source_game_normalized_name_row_count": 4,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/rice/rice-stage2-census-0002/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "3a1acd66b11683de3578b483e70a45f62c6219d4a7ca4973473af6af39853dea",
+  "sync_current_d1": false,
+  "target_branch": "data/rice-onboarding"
+}

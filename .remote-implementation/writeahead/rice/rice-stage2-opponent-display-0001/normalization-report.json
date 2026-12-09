@@ -1,0 +1,99 @@
+{
+  "ambiguous": [],
+  "ambiguous_key_count": 0,
+  "change_key_count": 4,
+  "change_row_count": 4,
+  "changes": [
+    {
+      "authority_names": [
+        "Albright"
+      ],
+      "authority_signature": "albright",
+      "canonical_opponent_key": "albright",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Albright College"
+      ],
+      "target_row_count": 1,
+      "to_name": "Albright"
+    },
+    {
+      "authority_names": [
+        "Lackland Air Force Base"
+      ],
+      "authority_signature": "lacklandairforcebase",
+      "canonical_opponent_key": "lackland-air-force-base",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Lackland AAF"
+      ],
+      "target_row_count": 1,
+      "to_name": "Lackland Air Force Base"
+    },
+    {
+      "authority_names": [
+        "Mobile"
+      ],
+      "authority_signature": "mobile",
+      "canonical_opponent_key": "mobile",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "University of Mobile (AL)"
+      ],
+      "target_row_count": 1,
+      "to_name": "Mobile"
+    },
+    {
+      "authority_names": [
+        "Rochester"
+      ],
+      "authority_signature": "rochester",
+      "canonical_opponent_key": "rochester",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "University of Rochester"
+      ],
+      "target_row_count": 1,
+      "to_name": "Rochester"
+    }
+  ],
+  "schema_version": 1,
+  "school_key": "rice",
+  "source_game_display_change_keys": 4,
+  "source_game_display_change_rows": 4,
+  "source_game_display_changes": [
+    {
+      "from_name": "Albright College",
+      "normalized_opponent_key": "albright",
+      "source_game_id": "rice-1940-41-008",
+      "to_name": "Albright"
+    },
+    {
+      "from_name": "Lackland AAF",
+      "normalized_opponent_key": "lackland-air-force-base",
+      "source_game_id": "rice-1944-45-003",
+      "to_name": "Lackland Air Force Base"
+    },
+    {
+      "from_name": "University of Rochester",
+      "normalized_opponent_key": "rochester",
+      "source_game_id": "rice-1968-69-006",
+      "to_name": "Rochester"
+    },
+    {
+      "from_name": "University of Mobile (AL)",
+      "normalized_opponent_key": "mobile",
+      "source_game_id": "rice-2004-05-001",
+      "to_name": "Mobile"
+    }
+  ],
+  "status": "PASS"
+}
