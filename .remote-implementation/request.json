@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "rice-stage1-inventory-0001",
+  "request_id": "rice-stage1-inventory-0002",
   "school_key": "rice",
   "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "1105f266cab489422e4205e1878ddd0d2897632c",
-  "previous_control_state_sha256": "5e61094f27a062a75fd814614e57bc86d5e7e7fdeea4e17e84785117457f12a5",
+  "previous_control_state_commit": "757d099d15c29a358cf85c3555497c1a631b1df5",
+  "previous_control_state_sha256": "0cd7d159f51a9df4f2f7f7a4bc5f5cac55b7bc46c7ee27d1de3a8bdd9250b010",
   "expected_protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
   "creation_provenance": {
     "origin": "Control Center authorized Rice ordinary complete-institutional Implementation; authenticated GitHub connector",
-    "authorization": "Explicit startup authority ORDINARY_STAGE1_TO_CENSUS_V1 through first Stage 2 census; INCEPTION+; checkpoint 0048; Control Center transport recovery direction."
+    "authorization": "Explicit startup authority ORDINARY_STAGE1_TO_CENSUS_V1 through first Stage 2 census; INCEPTION+; checkpoint 0048; Control Center transport recovery direction.; existing Research-settled identity reuse after single blocked inventory; Continue."
   },
   "authority": {
     "owner_gate_1": false,
@@ -32,12 +32,15 @@
       "sha256": "99d14450d52a981bad53fc44f172af4b284543fd62691be7af127aa69fb22f96"
     }
   },
-  "venue_reconciliation": null,
+  "venue_reconciliation": {
+    "path": ".remote-implementation/inputs/rice/rice-stage1-inventory-0002-venue-reconciliation.json",
+    "sha256": "d4452b02b785eb28fa868ecd947b881abcb58b2527ede408e6e0c6bfee4ca613"
+  },
   "conference_reconciliation": null,
   "phase_continuation": {
     "kind": "ORDINARY_STAGE1_TO_CENSUS_V1",
-    "phase0_request_id": "rice-phase0-0001",
-    "census_request_id": "rice-stage2-census-0001",
+    "phase0_request_id": "rice-phase0-0002",
+    "census_request_id": "rice-stage2-census-0002",
     "history_scope": {
       "start_season": "1914-1915",
       "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
