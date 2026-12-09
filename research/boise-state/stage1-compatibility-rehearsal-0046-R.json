@@ -1,0 +1,85 @@
+{
+  "checkpoint": "0046-R",
+  "status": "STAGE_1_BLOCKED_DRAFT_PR_REVIEW",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "protected_main": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "research_parent": "8b606f381ebbb715c9ffb324eae20872937a4a13",
+  "pr": 786,
+  "pr_head": "deaab0ae75ce43ca3869c449e55dd5b74db52edc",
+  "regression": {
+    "targeted_unittest_invocations": 43,
+    "standalone_uncertainty_test_functions": 17,
+    "result": "PASS",
+    "scope": "Exact Git blob checked source/test files in isolated sandbox; not full repository CI."
+  },
+  "rehearsal": {
+    "kind": "EXACT_REVIEW_DIAGNOSTIC_NOT_TERMINAL_PARENT",
+    "status": "FAIL",
+    "candidate_sha256": "b1f2476179620dfc9c89e8feed97584c9bfba8585be3cdd951c957b1afbb3383",
+    "candidate_bytes": 109854,
+    "parent_sha256": "b061cbc482a0b7f2a4730959be09aa6b0f8f4454a44b794726c79579fdfd6554",
+    "full_report_sha256": "30650657fbf6a7cc1f9cb2209b2d3e6251d7b8fbe794b9baa88690fb5c16a8b9",
+    "identified_ledger_sha256": "891753f09a940843f14a78394f03d173e0043c6667eb87e798a516726d4cf070",
+    "accepted_games": 254,
+    "known_wins": 128,
+    "known_losses": 126,
+    "diagnostic_blockers": 61,
+    "diagnostic_blocker_partition": {
+      "quantified": 33,
+      "unquantified": 3,
+      "conditional_NNC": 1,
+      "weber": 23,
+      "review_only_provenance": 1
+    },
+    "aggregate_defects": [
+      "AGGREGATE_RESIDUAL_ARITHMETIC_MISMATCH",
+      "COMPOSITION_EXACT_AUTHORITY_REQUIRED",
+      "COMPOSITION_UNCERTAINTY_NOT_ELIGIBLE",
+      "EVIDENCE_EXHAUSTION_INCONSISTENT",
+      "IDENTIFIED_RECORD_AUTHORITY_MISMATCH",
+      "INADEQUATE_INSTITUTIONAL_EVIDENCE",
+      "INSTITUTIONAL_RECORD_AUTHORITY_MISMATCH",
+      "NO_EXACT_OWNER_AUTHORITY",
+      "OTHER_STAGE1_BLOCKERS",
+      "OUTSIDE_FOUNDING_ERA",
+      "OWNER_AUTHORITY_POPULATION_MISMATCH",
+      "RESEARCH_NOT_EXHAUSTED",
+      "RESIDUAL_COUNT_MISMATCH",
+      "SEASON_CENSUS_CONFLICT:source_aggregate_games",
+      "SEASON_CENSUS_CONFLICT:source_aggregate_losses",
+      "SEASON_CENSUS_CONFLICT:source_aggregate_wins",
+      "UNRELATED_STAGE1_BLOCKER"
+    ],
+    "uncertainty_status": "FAIL",
+    "uncertainty_named_defects": [
+      "CLASS_A_NOT_FOUNDING_ERA:1932-33",
+      "CLASS_A_NOT_FOUNDING_ERA:1937-38",
+      "CLASS_A_NOT_FOUNDING_ERA:1938-39",
+      "CLASS_A_RESEARCH_NOT_EXHAUSTED:1932-33",
+      "CLASS_A_RESEARCH_NOT_EXHAUSTED:1937-38",
+      "CLASS_A_RESEARCH_NOT_EXHAUSTED:1938-39",
+      "ONE_SIDED_SCORE_POPULATION:BOISE-EXP-S1-WEST-0007-003",
+      "PARTIAL_SCORE_EVIDENCE_POPULATION_MISMATCH"
+    ],
+    "uncertainty_unrelated_blocker_count": 25,
+    "interpretation": "Diagnostic uses actual 0040 ledger mirror plus exact committed 0043-R/0044-R/0045-R evidence, two authenticated 0016 literal score rows, no fabricated owner registry or exhaustion. The generated blocker list is a review partition, not recovered original 40-row residual bytes. Missing authority causes consequential arithmetic/record conflicts, not new historical contradictions. Eastern Oregon direct-outcome evidence passed row check; College of Idaho remains accepted L but independent outcome proof insufficient for exception. Neither conditional NNC nor any anonymous game added. Full binary diagnostic/report export truncated by sandbox connector; receipt records observed hashes and defects, not a claim that those binary artifacts are committed or the diagnostic is a terminal parent."
+  },
+  "remaining_eligibility": "0045-R is controlling per-season and per-obligation assessment; 33 quantified and 3 unquantified seasons lack certified terminal exhaustion/authority; 2 seasons reconciled; conditional NNC unadmitted; 23 Weber obligations unresolved (2 text corroborations but not fully certified, 21 compilation-only); one unsupported partial-score exception. No blanket waiver or expansion of founding era. Rice held. No merge authorized.",
+  "ci": {
+    "passed": [
+      "https://github.com/pollackelliott/college-basketball-history/actions/runs/48358305558",
+      "https://github.com/pollackelliott/college-basketball-history/actions/runs/48358297090"
+    ],
+    "in_progress": [
+      "https://github.com/pollackelliott/college-basketball-history/actions/runs/48358297095"
+    ],
+    "pending": [
+      "https://github.com/pollackelliott/college-basketball-history/actions/runs/48358297210"
+    ],
+    "skipped": [
+      "https://github.com/pollackelliott/college-basketball-history/actions/runs/48358297224"
+    ]
+  }
+}
