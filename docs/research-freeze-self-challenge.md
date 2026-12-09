@@ -304,6 +304,7 @@ Only after the self-challenge and any bounded repairs may the lane declare:
 - ambiguous physical venue identities = 0;
 - authoritative row-level Stage 3A state is present and mechanically reconciles to the Stage 1 universe;
 - the six-file package explicitly records the exact accepted target top-level scope and whether the current reusable baseline is confirmed or superseded;
+- the required owner-approved Home Arena History preview remains consistent with final chronology, with durable approval evidence under `docs/stage3a-regular-season-site-research.md` (existing immutable Freezes retain their grandfathered status);
 - `PRE-FREEZE SELF-CHALLENGE: PASS`.
 
 Then the lane may emit the immutable six-file ZIP/hash and declare:
