@@ -1,0 +1,106 @@
+{
+  "kind": "FRESNO_STAGE6_DATE_RECIPROCAL_CHALLENGE_0090",
+  "stage": "STAGE_6",
+  "status": "IN_PROGRESS",
+  "school_key": "fresno-state",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "research_parent_commit": "9ff35143be499e20c364bbccc351b9f16f8d8ddc",
+  "research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "stage5_complete": true,
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "freeze_created": false,
+  "old_stage4_checkpoint_sha256": "e5591b25a02bbbd31f6bad05982497ddadab57fd20fb354f9de39438983761c7",
+  "old_six_file_package_sha256": "1da3ca02f58889cdb558d9800455003118f81cd02285fa5ed05fc25cf9e491ab",
+  "new_stage4_checkpoint_sha256": "0c43e16458c3dbe144c6a5b429e4e2504baa15725407644e93c69fb659b11d15",
+  "new_six_file_package_sha256": "0bf23e7670f96e311975dce94a32e16ec0691a3463ad28aa5996863ed2032d88",
+  "new_stage4_manifest_sha256": "cf480b93fdfd15d9c152f773ca7f71e08d295192441398b908aebe33008e24b8",
+  "date_delta": {
+    "encoding": "zlib-base64",
+    "file": "date-dispositions-0090.json.zlib.b64",
+    "encoded_sha256": "69a8522c03d341d951887d5e32a1c05598d07e1d9a7ec62b2fab86e6b4a885d3",
+    "decoded_bytes": 22418,
+    "decoded_sha256": "e29535d5a0a234c6486badae7a05057629e2a28a9bff9ed3d77d5337376539c5",
+    "decoded_git_blob": "61e2aff709a814e4db123f1439d100c534630155",
+    "parent_zip_sha256": "9fc3b4f2d928b61c9be8c2bf03dd56fe3bbe7d338eb60067e6543670dd1531f1",
+    "repaired_parent_zip_sha256": "4cb5d69e1f145e7a41f4460fa2169046bb644488a2850ce56503938780053937",
+    "repaired_ledger_sha256": "7eb6fc9275b7634f01d99604b63934daa570da4758e2ff63272ccca7fa93f961"
+  },
+  "date_accounting": {
+    "initial_unknown": 1011,
+    "accepted_reciprocal_dates": 106,
+    "accepted_fresno_sdsu_series_dates": 55,
+    "prior_accepted_exact_site_dates": 2,
+    "final_known": 163,
+    "remaining_unknown": 848,
+    "remaining_by_decade": {
+      "1920s": 127,
+      "1930s": 148,
+      "1940s": 147,
+      "1950s": 211,
+      "1960s": 215
+    },
+    "recovery_method": "Exact unique season/opponent/score and concordant canonical exact date; or official dated series unique season/result/score; or already accepted exact date in original site_research_basis. No dates inferred from sequence, geography, or chronology. Conflicts preserved."
+  },
+  "audit": {
+    "current_main_source_packages_reviewed": 27,
+    "reciprocal_source_rows_in_expansion_seasons": 231,
+    "canonical_candidate_rows": 231,
+    "unique_and_nonunique_target_matches": 193,
+    "exact_reciprocal_dates": 106,
+    "reciprocal_HAN_unknown_matches": 21,
+    "HAN_disposition": "Existing owner-approved contradictions not overwritten. Exact date is field-specific evidence only.",
+    "HOME_venue_candidate": "One conflicting Stanford reciprocal assertion, Stanford Pavilion for 1926-27 Fresno HOME; previously accepted HOME and local uncertainty retained pending exact prior conflict audit; no geographical inference.",
+    "HOME_building_unknown": 310,
+    "unknown_HAN": 44,
+    "site_gap_rows": 356,
+    "NCAA_sites_complete": 16,
+    "NCAA_rounds_pending": 16,
+    "venue_physical_rows": 9,
+    "registered_reuses": 7,
+    "research_local_candidates": 2,
+    "physical_key_name_review": "Both local candidates absent under exact identity/name and locality search; further bounded alternate-identity check pending.",
+    "opponent_flag_mismatch": 0,
+    "identity_cross_alias_triggers": [
+      {
+        "label": "California",
+        "existing": "california",
+        "other": "uc-santa-barbara"
+      },
+      {
+        "label": "New Mexico",
+        "existing": "new-mexico",
+        "other": "new-mexico-state"
+      }
+    ],
+    "identity_trigger_disposition": "Pending source-context review; no automatic merge."
+  },
+  "qa": {
+    "permanent_authoring": "PASS",
+    "permanent_research_acceptance": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "source_games": 1011,
+    "source_id_population_exact_match": true,
+    "unexpected_parent_semantic_mismatches": 0,
+    "changed_package_game_fields": [
+      "game_date",
+      "notes"
+    ],
+    "unchanged_other_game_fields": true,
+    "updated_venue_date_summary_rows": 2,
+    "owner_scan_sha256": "e53b4b4dcc5bce30d37f9aa3543e9b97c32903320988a5ac7e0633f461dd106b",
+    "all_16_manifested_members_verified": true,
+    "source_games_sha256": "5f422c861cab8cf1e7f2eac505ac1ccde1cc5206d3c28b71e9222500063ee075",
+    "venues_sha256": "2b76ece023143c0fa697ffe5b710b097ac20dc4a5d8ded18df7451fb90e865ee",
+    "research_check_sha256": "3dbbf96440d1da2f48b46867620a84647339d63981c6fdf70c014c8057f18ecb",
+    "parent_sanity_sha256": "3b813c217b526a82245a24a2cece8741a64bfe99a0ae08e21e8cac42c3a07896",
+    "expansion_coverage_proof_sha256": "4e6260dffd7b738c3c8a982d35daf476afc6cf4bf1d13a0e690cc80ddeb8ca55"
+  },
+  "registry_blobs": {
+    "programs": "fb6922278e866b6722680f8fff6323e28e6c238c",
+    "venues": "40f77b1c13ae968e484fd043ac2f75cf47505769",
+    "canonical_games": "6c2ec967458437428a96502288b03289ecb796b4"
+  },
+  "next": "Continue bounded systematic date opportunity in official Fresno dated series (2023-24 record book), concentrated remaining institutional sources including Pacific if dated authority is available, and actual NCAA bracket/round review from CCAA and official NCAA/participant records. Confirm existing HOME/UNKNOWN contradiction accounting and alternate venue identity/alias triggers; no row-by-row archaeology, no renewed owner approval, no Stage 7."
+}
