@@ -19,6 +19,9 @@ from typing import Any
 from remote_implementation_control import (
     LIFECYCLE_IDLE,
     OP_PHASE0,
+    OP_STAGE1,
+    ORDINARY_STARTUP_CONTINUATION_KIND,
+    TX_IDLE,
     PHASE0_CENSUS_CONTINUATION_KIND,
     OP_STAGE2_CENSUS,
     OP_STAGE2_CURRENT_MAIN_REFRESH,
@@ -716,6 +719,125 @@ def verify_phase_continuation_payloads(
         )
 
 
+def queue_after_stage1(
+    *,
+    live_main: str,
+    control_head: str,
+    state: dict[str, Any],
+    state_bytes: bytes,
+    last: dict[str, Any],
+) -> int:
+    """Schedule explicitly authorized ordinary startup after durable Stage 1 PASS.
+
+    Stage 1 has no separate fresh-verifier job. The ordinary Phase 0 runner
+    independently reproduces Stage 1 before preparation and publication.
+    """
+    parent, raw = _load_archived_request(control_head, last["request_id"])
+    spec = _continuation_from_parent(parent)
+    if spec is None:
+        return 0
+    if (parent.get("operation") != OP_STAGE1
+            or spec["kind"] != ORDINARY_STARTUP_CONTINUATION_KIND
+            or state.get("lifecycle_state") != LIFECYCLE_IDLE
+            or state.get("transaction_state") != TX_IDLE
+            or state.get("recovery_required") is not False):
+        raise Stop("ORDINARY_STARTUP_CONTROL_NOT_READY")
+    validate_request(parent)
+    if last.get("stage1_status") != "PASS":
+        print("ORDINARY STARTUP: Stage 1 did not pass; no Phase 0 queued")
+        return 0
+    if _already_queued(control_head, state, spec["phase0_request_id"]):
+        print("ORDINARY STARTUP: Phase 0 already queued/used")
+        return 0
+    if request_used(state, spec["census_request_id"]):
+        raise Stop("ORDINARY_STARTUP_CENSUS_ID_ALREADY_USED")
+    if git_show_json(control_head, REQUEST_PATH.as_posix()) != parent:
+        raise Stop("ORDINARY_STARTUP_PENDING_REQUEST_CHANGED")
+    school = parent["school_key"]
+    rid = parent["request_id"]
+    branch = f"data/{school}-onboarding"
+    if (last.get("operation") != OP_STAGE1
+            or last.get("school_key") != school
+            or last.get("protected_main_sha") != live_main
+            or parent.get("expected_protected_main_sha") != live_main
+            or not request_used(state, rid)):
+        raise Stop("ORDINARY_STARTUP_AUTHORITY_CHANGED")
+    directory = f".remote-implementation/checkpoints/{school}/{rid}"
+    ref = {"path": last["checkpoint_manifest_path"],
+           "sha256": last["checkpoint_manifest_sha256"]}
+    if ref["path"] != directory + "/checkpoint-manifest.json":
+        raise Stop("ORDINARY_STARTUP_CHECKPOINT_PATH_MISMATCH")
+    manifest = json.loads(_verify_payload_ref(control_head, ref, "STARTUP_STAGE1"))
+    freeze = parent["research_checkpoint"]
+    expected = {
+        "kind": "REMOTE_IMPLEMENTATION_STAGE1_CHECKPOINT",
+        "request_id": rid, "school_key": school,
+        "protected_main_sha": live_main,
+        "research_checkpoint_sha256": freeze["sha256"],
+        "research_base_sha": freeze["research_base_sha"],
+        "stage1_status": "PASS", "stage1_blocker_count": 0,
+    }
+    for key, value in expected.items():
+        if manifest.get(key) != value:
+            raise Stop("ORDINARY_STARTUP_CHECKPOINT_MISMATCH:" + key)
+    sidecars = manifest.get("sidecars") or {}
+    expected_sidecars = {"request.json", "stage1-reconciliation.json"}
+    for key in ("venue_reconciliation", "conference_reconciliation"):
+        if parent.get(key) is not None:
+            expected_sidecars.add(key.replace("_", "-") + ".json")
+    if set(sidecars) != expected_sidecars:
+        raise Stop("ORDINARY_STARTUP_SIDECAR_SET_MISMATCH")
+    payloads = {}
+    for name, digest in sidecars.items():
+        payloads[name] = _verify_payload_ref(
+            control_head, {"path": directory + "/" + name, "sha256": digest},
+            "STARTUP_STAGE1_SIDECAR",
+        )
+    if payloads["request.json"] != raw:
+        raise Stop("ORDINARY_STARTUP_ARCHIVED_REQUEST_MISMATCH")
+    if sidecars["stage1-reconciliation.json"] != last.get("stage1_reconciliation_sha256"):
+        raise Stop("ORDINARY_STARTUP_REPORT_HASH_MISMATCH")
+    report = json.loads(payloads["stage1-reconciliation.json"])
+    for key, value in {
+        "school_key": school, "status": "PASS", "blocker_count": 0,
+        "ambiguous_stop_count": 0, "maintenance_required_count": 0,
+        "origin_main_sha": live_main, "integration_base_sha": live_main,
+        "research_zip_sha256": freeze["sha256"],
+        "research_base_sha": freeze["research_base_sha"],
+    }.items():
+        if report.get(key) != value:
+            raise Stop("ORDINARY_STARTUP_REPORT_MISMATCH:" + key)
+    for key in ("venue_reconciliation", "conference_reconciliation"):
+        if parent.get(key) is not None:
+            data = _verify_payload_ref(control_head, parent[key], "STARTUP_RECONCILIATION")
+            if data != payloads[key.replace("_", "-") + ".json"]:
+                raise Stop("ORDINARY_STARTUP_RECONCILIATION_CHANGED:" + key)
+    if remote_head(Path.cwd(), branch) is not None:
+        raise Stop("ORDINARY_STARTUP_TARGET_ALREADY_EXISTS")
+    authority = _base_authority()
+    authority["phase0"] = True
+    request = _request_base(
+        parent=parent, operation=OP_PHASE0, request_id=spec["phase0_request_id"],
+        control_head=control_head, state_bytes=state_bytes,
+        live_main=live_main, authority=authority,
+    )
+    request.update({
+        "target_branch": branch,
+        "stage1_checkpoint": ref,
+        "research_checkpoint": freeze,
+        "history_scope": spec["history_scope"],
+        "phase_continuation": {
+            "kind": PHASE0_CENSUS_CONTINUATION_KIND,
+            "census_request_id": spec["census_request_id"],
+        },
+    })
+    for key in ("venue_reconciliation", "conference_reconciliation"):
+        if parent.get(key) is not None:
+            request[key] = parent[key]
+    _queue_request(request, expected_control_head=control_head, state=state)
+    return 0
+
+
 def queue_after_phase0(
     *,
     live_main: str,
@@ -1201,6 +1323,11 @@ def main() -> int:
         raise Stop("STAGE2_CONTINUATION_CONTROL_NOT_IDLE")
 
     last = state.get("last_operation") or {}
+    if last.get("operation") == OP_STAGE1:
+        return queue_after_stage1(
+            live_main=live_main, control_head=control_head,
+            state=state, state_bytes=state_bytes, last=last,
+        )
     if last.get("fresh_runner_verification") != "PASS":
         print("STAGE2 CONTINUATION: last operation is not fresh-verified PASS")
         return 0
