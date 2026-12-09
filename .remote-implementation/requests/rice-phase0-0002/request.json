@@ -1,0 +1,66 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": true,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from rice-stage1-inventory-0002",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "expected_protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "history_scope": {
+    "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+    "intervals": "",
+    "notes": "Owner-authorized complete-institutional INCEPTION+ scope; Rice Research Freeze checkpoint 0048, 1914-15 through 2025-26.",
+    "start_season": "1914-1915"
+  },
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "PHASE0",
+  "phase_continuation": {
+    "census_request_id": "rice-stage2-census-0002",
+    "kind": "PHASE0_TO_STAGE2_CENSUS_V1"
+  },
+  "previous_control_state_commit": "e21f493d7ae731c55860bad6d205f6ec62ab87fc",
+  "previous_control_state_sha256": "891ebf4c4c511c108c7b7f339f1359251c188434b440a06f7594491e6242521b",
+  "request_id": "rice-phase0-0002",
+  "research_checkpoint": {
+    "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+    "sha256": "99d14450d52a981bad53fc44f172af4b284543fd62691be7af127aa69fb22f96",
+    "transport": {
+      "commit_sha": "8f9221fe20ef5f9a94b455ce0adaf2dac2fcb8da",
+      "kind": "git_base64_parts",
+      "part_count": 12,
+      "path_prefix": "transport/rice-freeze-0048/rice-research-freeze.zip.part",
+      "sha256": "99d14450d52a981bad53fc44f172af4b284543fd62691be7af127aa69fb22f96"
+    }
+  },
+  "schema_version": 1,
+  "school_key": "rice",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/rice/rice-stage1-inventory-0002/checkpoint-manifest.json",
+    "sha256": "79dd55a318d6350fe70105b528a5f9588d1ade839d7aeea8c7f1969b2419a20b"
+  },
+  "target_branch": "data/rice-onboarding",
+  "venue_reconciliation": {
+    "path": ".remote-implementation/inputs/rice/rice-stage1-inventory-0002-venue-reconciliation.json",
+    "sha256": "d4452b02b785eb28fa868ecd947b881abcb58b2527ede408e6e0c6bfee4ca613"
+  }
+}
