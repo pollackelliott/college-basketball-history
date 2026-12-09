@@ -2348,7 +2348,8 @@ jobs:
     if: >-
       github.event_name == 'pull_request' &&
       github.event.pull_request.head.repo.full_name == github.repository &&
-      github.event.pull_request.head.ref == 'tooling/gate1-packet-preparation'
+      (github.event.pull_request.head.ref == 'tooling/gate1-packet-preparation' ||
+       github.event.pull_request.head.ref == 'ci/gate1-ready-worklist')
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -2369,6 +2370,7 @@ jobs:
       - name: Rehearse exact archived UTEP recommendation packet preparation
         env:
           CANDIDATE_SHA: ${{ github.event.pull_request.head.sha }}
+          HEAD_REF: ${{ github.event.pull_request.head.ref }}
           BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: |
           python - <<'PY'
@@ -2385,6 +2387,8 @@ jobs:
               'tools/gate1_packet_preparation_candidate_rehearsal.py',
               'tests/test_gate1_packet_preparation.py',
           }
+          if os.environ['HEAD_REF'] == 'ci/gate1-ready-worklist':
+              allowed.add('.github/workflows/remote-implementation.yml')
           assert set(git('diff', '--name-only', os.environ['BASE_SHA'], 'HEAD').splitlines()) == allowed
           PY
           python candidate/tools/gate1_packet_preparation_candidate_rehearsal.py control
