@@ -964,15 +964,15 @@
     "rice-stage1-inventory-0001",
     "rice-stage1-inventory-0002"
   ],
-  "active_expected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "active_expected_main_sha": null,
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": "STAGE1_INVENTORY",
+  "active_operation": null,
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": "rice-stage1-inventory-0002",
-  "active_request_sha256": "69bc15f7478fb6811e18c69d07dd581924fb5f67c4661485219fb9ea719597f6",
-  "active_school_key": "rice",
+  "active_request_id": null,
+  "active_request_sha256": null,
+  "active_school_key": null,
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -1897,25 +1897,23 @@
     "utep-release-preview-0001",
     "utep-release-gate2-0001",
     "utep-release-production-0001",
-    "rice-stage1-inventory-0001"
+    "rice-stage1-inventory-0001",
+    "rice-stage1-inventory-0002"
   ],
-  "current_sequence": 919,
+  "current_sequence": 920,
   "kind": "REMOTE_IMPLEMENTATION_GLOBAL_CONTROL",
   "last_operation": {
-    "checkpoint_manifest_path": ".remote-implementation/checkpoints/rice/rice-stage1-inventory-0001/checkpoint-manifest.json",
-    "checkpoint_manifest_sha256": "37075cdfe11ade1e611f32b3948d79085180e68a2b1ea10d47116cc6f882fa2a",
+    "checkpoint_manifest_path": ".remote-implementation/checkpoints/rice/rice-stage1-inventory-0002/checkpoint-manifest.json",
+    "checkpoint_manifest_sha256": "79dd55a318d6350fe70105b528a5f9588d1ade839d7aeea8c7f1969b2419a20b",
     "operation": "STAGE1_INVENTORY",
     "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
-    "request_id": "rice-stage1-inventory-0001",
+    "request_id": "rice-stage1-inventory-0002",
     "school_key": "rice",
-    "stage1_reconciliation_sha256": "ab407cc783cf0f2ca91706aa74436712054de1ea9e04a1502cf50d5cbba4705b",
-    "stage1_status": "BLOCKED"
+    "stage1_reconciliation_sha256": "146dd64adeeaef52cb8239f09886adf517898267c6afc13d83e0902b2c5b77bb",
+    "stage1_status": "PASS"
   },
-  "lifecycle_state": "READ_ONLY_ACTIVE",
-  "lock_acquired_run_attempt": "1",
-  "lock_acquired_run_id": "48380949207",
-  "lock_acquisition_request_commit": "4511c8689b7bf97bf4ad6582ce1445ac9ebe5c06",
-  "recovery_required": true,
+  "lifecycle_state": "IDLE",
+  "recovery_required": false,
   "schema_version": 1,
-  "transaction_state": "STAGE1_RUNNING"
+  "transaction_state": "IDLE"
 }

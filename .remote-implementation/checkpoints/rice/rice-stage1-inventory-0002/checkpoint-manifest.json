@@ -1,0 +1,25 @@
+{
+  "authority_statement": "Durable remote Stage 1 checkpoint only. A new bounded PHASE0 request is required before tracked mutation.",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE1_CHECKPOINT",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "request_id": "rice-stage1-inventory-0002",
+  "research_base_sha": "2e0ea8e121d0fb8382e703800880fdeaeac02aa8",
+  "research_checkpoint_sha256": "99d14450d52a981bad53fc44f172af4b284543fd62691be7af127aa69fb22f96",
+  "research_member_sha256": {
+    "conferences.csv": "bfb4a0bce7c8d7e12ad79de4d8d1a6065f50ff4943f83f1e212ea5960263617b",
+    "notes.md": "c2c21d31b597c0125b1e54945c7ffc8762d70d0453a861d68c0a66c6e947c33b",
+    "opponents.csv": "5f8620345ae2b70cc5acc009884cc868c44a170bc7bff4bb34a01f14fd98ab50",
+    "source-games.csv": "ad225e44ee8d4b4ba0cefbca8e0c3810138987054cf681b94f81b2534dbaccd7",
+    "source-notes.md": "cbff9bd418f0bc3dc78b0a1a15f5c14d16753190dec75b9f9c6aa28002578ab4",
+    "venues.csv": "616aa822ca3c85f0c81150b95cc5083a53f519d2c5f39605b99083f1388c2813"
+  },
+  "schema_version": 1,
+  "school_key": "rice",
+  "sidecars": {
+    "request.json": "69bc15f7478fb6811e18c69d07dd581924fb5f67c4661485219fb9ea719597f6",
+    "stage1-reconciliation.json": "146dd64adeeaef52cb8239f09886adf517898267c6afc13d83e0902b2c5b77bb",
+    "venue-reconciliation.json": "d4452b02b785eb28fa868ecd947b881abcb58b2527ede408e6e0c6bfee4ca613"
+  },
+  "stage1_blocker_count": 0,
+  "stage1_status": "PASS"
+}
