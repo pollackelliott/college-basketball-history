@@ -1,0 +1,140 @@
+{
+  "authoring_members": {
+    "conferences.csv": "stage4-authoring/conferences.csv",
+    "opponents.csv": "stage4-authoring/opponents.csv",
+    "venues.csv": "stage4-authoring/venues.csv"
+  },
+  "authoring_opponent_rows": 222,
+  "conference_rows": 4,
+  "coverage": {
+    "primary_source_historical_cutoff": "2024-2025",
+    "required_completed_season_cutoff": "2025-2026"
+  },
+  "defects": [],
+  "early_history_uncertainty": {
+    "present": false
+  },
+  "historical_season_coverage": {
+    "accounting_contradiction_seasons": [],
+    "independent_additional_loss_possible": true,
+    "present": true,
+    "seasons": [],
+    "sha256": "b492f7ee8955ce37aa34fb5330f2ed96d67247bf9e3a392a555991aa004f9278",
+    "terminal_source_accounting_uncertainty_seasons": [
+      "1965-66"
+    ],
+    "unidentified_game_count_asserted": false,
+    "unidentified_games": 0
+  },
+  "ledger_rows": 1011,
+  "legacy_opponent_compatibility": {
+    "authoring_opponent_rows": 222,
+    "legacy_literal_mapping_rows_added": 0,
+    "package_opponent_rows": 222
+  },
+  "legacy_opponent_schema_compatibility": {
+    "legacy_schema_detected": false,
+    "projected_canonical_columns": [],
+    "projection_is_in_memory_only": true,
+    "source_opponent_rows": 222
+  },
+  "missing_authoring_files": [],
+  "opponent_rows": 222,
+  "principal_chronology_accounting": {
+    "blocking_historical_residual_count": 0,
+    "errors": [],
+    "historical_residual_count": 2,
+    "historical_source_exhaustion_verified": false,
+    "missing_relationships": [],
+    "principal_relationship_count": 3,
+    "principal_relationships": [
+      [
+        "fresno-state",
+        "fresno-state-north-gym",
+        "PRIMARY_HOME",
+        "1952-1953",
+        "1966-1967",
+        "SEASON"
+      ],
+      [
+        "fresno-state",
+        "save-mart-center",
+        "PRIMARY_HOME",
+        "2003-12",
+        "present",
+        "MONTH_TO_PRESENT"
+      ],
+      [
+        "fresno-state",
+        "selland-arena",
+        "PRIMARY_HOME",
+        "1967-1968",
+        "2002-2003",
+        "SEASON"
+      ]
+    ],
+    "projection": [
+      {
+        "aliases": "Fresno State College Gym; North Gym",
+        "canonical_name": "Fresno State North Gym",
+        "display_role": "primary",
+        "display_start_year": 1952,
+        "display_years": "1952\u20131967",
+        "first_assigned_game": "",
+        "last_assigned_game": "",
+        "relationship_date_precision": "season",
+        "relationship_end": "1966-67",
+        "relationship_start": "1952-53",
+        "venue_id": "VEN-001171"
+      },
+      {
+        "aliases": "",
+        "canonical_name": "Selland Arena",
+        "display_role": "primary",
+        "display_start_year": 1967,
+        "display_years": "1967\u20132003",
+        "first_assigned_game": "",
+        "last_assigned_game": "",
+        "relationship_date_precision": "season",
+        "relationship_end": "2002-03",
+        "relationship_start": "1967-68",
+        "venue_id": "VEN-000374"
+      },
+      {
+        "aliases": "",
+        "canonical_name": "Save Mart Center",
+        "display_role": "primary",
+        "display_start_year": 2003,
+        "display_years": "2003\u2013Present",
+        "first_assigned_game": "",
+        "last_assigned_game": "",
+        "relationship_date_precision": "month_to_present",
+        "relationship_end": "present",
+        "relationship_start": "2003-12",
+        "venue_id": "VEN-000798"
+      }
+    ],
+    "status": "MECHANICALLY_READY",
+    "unexpected_relationships": [],
+    "unknown_bound_relationships": [],
+    "unresolved_overlap_pairs": []
+  },
+  "projected_source_games": 1011,
+  "research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "stage": "STAGE_4_AUTHORING_PREFLIGHT",
+  "stage3a4_opponent_home_responsibility": {
+    "declared_stage3a4_rows": null,
+    "ledger_regular_season_opponent_home_rows": 428,
+    "material_literal_source_gap_rows": 0,
+    "present": true,
+    "reconciled": true,
+    "sidecar_rows": 428
+  },
+  "stage3b_checkpoint_sha256": "dd8d984df7f8dd65c6239f6eff05f6a84119cf54cc8ed32217ace96eb6e81902",
+  "stage3b_parent_topology": "MANIFESTED_DESCRIPTIVE_ROOT",
+  "stage3b_status": "STAGE3B_PREFLIGHT_READY",
+  "status": "PASS",
+  "venue_rows": 9
+}

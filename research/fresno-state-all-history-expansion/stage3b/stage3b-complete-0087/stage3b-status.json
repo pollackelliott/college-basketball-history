@@ -1,0 +1,31 @@
+{
+  "authoritative_working_ledger": {
+    "path": "stage3b-working-ledger.csv",
+    "sha256": "b5d98d113c9cae6e41ff6e003d0dd7f288fc32756b3e3a106735ff53d4612bee"
+  },
+  "checkpoint": "0087",
+  "coverage_scope_basis": "Official 2025-26 media guide year-by-year results end at 2024-25 (PDF p57, printed p55); required 2025-26 covered by 32 inherited published games at immutable research base 087ac5dedc65780b65b7ae8d61e239d2033e2eea, source-games.csv Git blob bd53bdae5238aa8172cb44759570b44463398fa6. Supplemental ledger ends 1969-70, with inherited 1970-71+ history unchanged.",
+  "durable_stage3b_complete": true,
+  "historical_parent_ledger_sha256": "d9ba1b880e28143241dd8bcb0d8426011e25f0771532179ed8cbc988fab659a7",
+  "ledger_sha256": "b5d98d113c9cae6e41ff6e003d0dd7f288fc32756b3e3a106735ff53d4612bee",
+  "parent_candidate_sha256": "596b1ebd8f204c6b01e49ff8bcd61cadda9421a2e29d34ca894efb8de1412e05",
+  "parent_checkpoint_commit": "66b54cec61676d3f66f4fd36abc1dce542b47b87",
+  "primary_source_historical_cutoff": "2024-2025",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "required_completed_season_cutoff": "2025-2026",
+  "research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "research_mode": "ALL_HISTORY_EXPANSION",
+  "school_key": "fresno-state",
+  "stage": "STAGE_3B",
+  "stage3b_complete": true,
+  "stage3b_historical_research_complete": true,
+  "stage4_authorized": false,
+  "stage4_preflight_candidate_sha256": "dd8d984df7f8dd65c6239f6eff05f6a84119cf54cc8ed32217ace96eb6e81902",
+  "stage4_preflight_defect_count": 0,
+  "stage4_preflight_ready": false,
+  "stage4_preflight_report_sha256": "342a40b268b65531e0772e3acfa52441f3b80fe82eaa7da987645bd4512a1d65",
+  "stage4_preflight_status": "PASS",
+  "stage4_started": false,
+  "status": "COMPLETE",
+  "supplemental_research_cutoff": "1969-1970"
+}

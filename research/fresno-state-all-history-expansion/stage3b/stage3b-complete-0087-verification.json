@@ -1,0 +1,44 @@
+{
+  "kind": "FRESNO_STAGE3B_COMPLETE_0087_VERIFICATION",
+  "school_key": "fresno-state",
+  "checkpoint_directory": "research/fresno-state-all-history-expansion/stage3b/stage3b-complete-0087",
+  "research_parent_sha": "66b54cec61676d3f66f4fd36abc1dce542b47b87",
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "merge_pr": 776,
+  "merge_parents": [
+    "b89f6afef5cff5432c8e5a7a3460a4cf1d663e54",
+    "45a9979c60fe007b62ae08b19e09db53dec3c881"
+  ],
+  "portable_runtime": {
+    "run_id": 48345240438,
+    "artifact_id": 16305322694,
+    "sha256": "debbeb7dc877bbef38bb5c13ba16ad9e652e4518b13886f49c4ae3d647d3be78",
+    "files_verified": 158
+  },
+  "terminal_checkpoint_zip_sha256": "edcc6e1873b1a78285daeb8cc272be9217b988e136be8d4fc39ecd3c4fd4e7bc",
+  "terminal_checkpoint_zip_bytes": 91723,
+  "manifest_git_blob": "3c5c1afba600fee9027d8b36e5376532a4929555",
+  "manifest_sha256": "869d133289d110f22af5483f6b9c7872a041a8bb61952a51c5c9aa5afc878e04",
+  "terminal_preflight_report_git_blob": "d3e31bd8e9bad643973c50b82c4833f805325578",
+  "terminal_preflight_report_sha256": "e00b533b2034ae778f0c38fe679e75d67ca050d4dbb5071160e828f86e87c41b",
+  "terminal_preflight_status": "PASS",
+  "preflight_defects": 0,
+  "projected_games": 1011,
+  "regular_season": 993,
+  "postseason": 18,
+  "ncaa_exact": 16,
+  "other_postseason_terminal_debt": 2,
+  "coverage": {
+    "primary_source_historical_cutoff": "2024-2025",
+    "required_completed_season_cutoff": "2025-2026",
+    "supplemental_research_cutoff": "1969-1970",
+    "primary_source": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gobulldogs.com/documents/2026/7/7/NEW_25-26_MBB_Media_Guide_V2.pdf?timestamp=20260707112053#page=57",
+    "baseline_source_games_git_blob": "bd53bdae5238aa8172cb44759570b44463398fa6",
+    "baseline_last_season_games": 32
+  },
+  "historical_parent_ledger_sha256": "d9ba1b880e28143241dd8bcb0d8426011e25f0771532179ed8cbc988fab659a7",
+  "terminal_authority_sha256": "b492f7ee8955ce37aa34fb5330f2ed96d67247bf9e3a392a555991aa004f9278",
+  "historical_mutation": "NONE",
+  "stage4_authorized": false,
+  "stage4_started": false
+}
