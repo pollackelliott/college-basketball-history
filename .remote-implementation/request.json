@@ -10,8 +10,8 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": false,
-    "stage2_current_main_refresh": true,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
@@ -22,42 +22,41 @@
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "origin": "Rice proposal 0003 independently verified; PR 788 exact candidate RESOLVED_TO_GATE1, unchanged decision universe; merged exact parents.",
-    "authorization": "Existing Stage 2 authority for disjoint refresh, fresh census and unchanged exact map proposal rehearsal. No Owner Gate 1 authority."
+    "authorization": "phase-persistent owner/Control Center authority inherited from rice-stage2-refresh-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
   },
   "expected_protected_main_sha": "2665feb11ab585ebd7bc81e7881f83d4cc515ccc",
   "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "operation": "STAGE2_CENSUS",
   "phase0_successor": {
     "path": ".remote-implementation/successors/rice/rice-phase0-0002/successor-manifest.json",
     "sha256": "7129dd5fbbe31cd160fff68d97c8fb78b020bb73fe96baa0b866cb8448674cc9"
   },
-  "previous_control_state_commit": "6d209b102ab6e8942aee67b093f4d785ac01bdbb",
-  "previous_control_state_sha256": "292aa7b719414f92a0382864ed96a7d51df331a424667559e5d96ba902b151d3",
-  "request_id": "rice-stage2-refresh-0001",
-  "schema_version": 1,
-  "school_key": "rice",
-  "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
-  "target_branch": "data/rice-onboarding",
-  "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
-  "stage2_opponent_display_successor": {
-    "path": ".remote-implementation/successors/rice/rice-stage2-opponent-display-0001/successor-manifest.json",
-    "sha256": "fa31ac0f6a2ce792df42cb39cba72c8748fe56b42ca4d96fc0690b9920a37fbe"
-  },
-  "current_main_refresh_authorization": {
-    "approved": true,
-    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
-    "authorization_basis": "Existing Rice Stage 2 phase authority; PR 788 exact two-parent verified generic tooling-only merge; target-only nine paths and intervening main two paths disjoint, no Rice package changes. Permanent refresh must independently establish these facts."
-  },
   "phase_continuation": {
-    "kind": "STAGE2_REFRESH_CENSUS_PROPOSAL_V1",
     "census_request_id": "rice-stage2-census-0004",
-    "proposal_request_id": "rice-stage2-proposal-0004",
     "expected_decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+    "kind": "STAGE2_REFRESH_CENSUS_PROPOSAL_V1",
+    "proposal_request_id": "rice-stage2-proposal-0004",
     "recommendation_map": {
       "path": ".remote-implementation/requests/rice-stage2-proposal-0003/recommendation-map.json",
       "sha256": "f25b06782ebba5a32fad94d0cc504ccf5d38df50546dc45ebc214ed6daf5e242"
     }
-  }
+  },
+  "previous_control_state_commit": "7424ed12777da30fcab0f529d4ee295ee4f2a9d1",
+  "previous_control_state_sha256": "3d2a6e2e6d56f96b81e29ada0d77001227277476d0c75bed81ac173735f51a2d",
+  "request_id": "rice-stage2-census-0004",
+  "schema_version": 1,
+  "school_key": "rice",
+  "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/rice/rice-stage2-refresh-0001/successor-manifest.json",
+    "sha256": "fca08bdcd6d8e436a0811dd6a2722f6cf1306e5a95e3e39d4787a4a5cca8569f"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/rice/rice-stage2-opponent-display-0001/successor-manifest.json",
+    "sha256": "fa31ac0f6a2ce792df42cb39cba72c8748fe56b42ca4d96fc0690b9920a37fbe"
+  },
+  "target_branch": "data/rice-onboarding",
+  "target_sha": "ff4cce53233951303a3f575cef539376afdc8f5a"
 }
