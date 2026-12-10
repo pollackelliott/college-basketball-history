@@ -1,0 +1,784 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 13,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 13,
+      "conditional_discrepancy": 242,
+      "discrepancy": 199,
+      "identity": 51,
+      "publication": 1
+    },
+    "decision_count": 507,
+    "decision_fields": {
+      "game_date": 95,
+      "game_identity": 51,
+      "game_type": 3,
+      "overtime_periods": 3,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 34,
+      "score": 175,
+      "site_metadata": 13,
+      "site_type": 131
+    },
+    "site_or_han_review_decision_ids": [
+      "CANONICAL-SITE-PATCH-CBBG-0003053",
+      "CANONICAL-SITE-PATCH-CBBG-0003054",
+      "CANONICAL-SITE-PATCH-CBBG-0003231",
+      "CANONICAL-SITE-PATCH-CBBG-0003232",
+      "CANONICAL-SITE-PATCH-CBBG-0065549",
+      "CANONICAL-SITE-PATCH-CBBG-0065629",
+      "CANONICAL-SITE-PATCH-CBBG-0065859",
+      "CANONICAL-SITE-PATCH-CBBG-0066046",
+      "CANONICAL-SITE-PATCH-CBBG-0099052",
+      "CANONICAL-SITE-PATCH-CBBG-0099053",
+      "CANONICAL-SITE-PATCH-CBBG-0099130",
+      "CANONICAL-SITE-PATCH-CBBG-0102758",
+      "CANONICAL-SITE-PATCH-CBBG-0102769",
+      "CONDITIONAL-DISCREPANCY-RICE-1914-15-008-CBBG-0065464-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1916-17-014-CBBG-0065500-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1916-17-014-CBBG-0065501-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1920-21-004-CBBG-0065555-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1920-21-004-CBBG-0065556-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1921-22-014-CBBG-0099125-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1922-23-011-CBBG-0058892-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1922-23-011-CBBG-0058893-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1922-23-012-CBBG-0058892-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1922-23-012-CBBG-0058893-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1922-23-013-CBBG-0065584-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1922-23-013-CBBG-0065585-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1922-23-013-CBBG-0065588-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1922-23-013-CBBG-0065589-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1925-26-006-CBBG-0065630-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1926-27-008-CBBG-0065641-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1927-28-011-CBBG-0102513-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1927-28-012-CBBG-0102513-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1928-29-012-CBBG-0099210-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1928-29-012-CBBG-0099215-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1928-29-012-CBBG-0099216-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1929-30-010-CBBG-0102529-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1931-32-003-CBBG-0065710-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1931-32-003-CBBG-0065718-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1932-33-001-CBBG-0065728-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1932-33-001-CBBG-0065733-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1932-33-005-CBBG-0065728-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1932-33-005-CBBG-0065733-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1933-34-001-CBBG-0065744-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1933-34-001-CBBG-0065751-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1934-35-022-CBBG-0059131-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1937-38-012-CBBG-0003354-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1937-38-012-CBBG-0003355-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1937-38-013-CBBG-0003354-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1937-38-013-CBBG-0003355-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1940-41-011-CBBG-0065866-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1940-41-020-CBBG-0102649-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1941-42-019-CBBG-0102665-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1942-43-022-CBBG-0102678-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1944-45-013-CBBG-0065925-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1944-45-013-CBBG-0065929-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1945-46-007-CBBG-0059361-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1945-46-007-CBBG-0059364-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1948-49-017-CBBG-0102759-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1949-50-012-CBBG-0102773-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1950-51-014-CBBG-0099517-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1950-51-017-CBBG-0003675-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1950-51-018-CBBG-0059462-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1950-51-019-CBBG-0099513-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1950-51-020-CBBG-0102781-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1950-51-021-CBBG-0066039-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1952-53-007-CBBG-0099537-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1952-53-007-CBBG-0099542-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1970-71-014-CBBG-0066422-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1970-71-015-CBBG-0145791-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-RICE-1981-82-027-CBBG-0004427-SITE_TYPE",
+      "DISCREPANCY-RICE-1914-15-004-SITE_TYPE",
+      "DISCREPANCY-RICE-1914-15-005-SITE_TYPE",
+      "DISCREPANCY-RICE-1916-17-004-SITE_TYPE",
+      "DISCREPANCY-RICE-1916-17-008-SITE_TYPE",
+      "DISCREPANCY-RICE-1917-18-007-SITE_TYPE",
+      "DISCREPANCY-RICE-1917-18-008-SITE_TYPE",
+      "DISCREPANCY-RICE-1917-18-013-SITE_TYPE",
+      "DISCREPANCY-RICE-1917-18-014-SITE_TYPE",
+      "DISCREPANCY-RICE-1922-23-009-SITE_TYPE",
+      "DISCREPANCY-RICE-1922-23-010-SITE_TYPE",
+      "DISCREPANCY-RICE-1922-23-014-SITE_TYPE",
+      "DISCREPANCY-RICE-1922-23-019-SITE_TYPE",
+      "DISCREPANCY-RICE-1923-24-009-SITE_TYPE",
+      "DISCREPANCY-RICE-1923-24-010-SITE_TYPE",
+      "DISCREPANCY-RICE-1925-26-004-SITE_TYPE",
+      "DISCREPANCY-RICE-1925-26-012-SITE_TYPE",
+      "DISCREPANCY-RICE-1925-26-014-SITE_TYPE",
+      "DISCREPANCY-RICE-1927-28-005-SITE_TYPE",
+      "DISCREPANCY-RICE-1927-28-008-SITE_TYPE",
+      "DISCREPANCY-RICE-1928-29-006-SITE_TYPE",
+      "DISCREPANCY-RICE-1928-29-009-SITE_TYPE",
+      "DISCREPANCY-RICE-1929-30-006-SITE_TYPE",
+      "DISCREPANCY-RICE-1929-30-007-SITE_TYPE",
+      "DISCREPANCY-RICE-1929-30-011-SITE_TYPE",
+      "DISCREPANCY-RICE-1929-30-016-SITE_TYPE",
+      "DISCREPANCY-RICE-1930-31-010-SITE_TYPE",
+      "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+      "DISCREPANCY-RICE-1932-33-012-SITE_TYPE",
+      "DISCREPANCY-RICE-1934-35-009-SITE_TYPE",
+      "DISCREPANCY-RICE-1936-37-006-SITE_TYPE",
+      "DISCREPANCY-RICE-1937-38-023-SITE_TYPE",
+      "DISCREPANCY-RICE-1938-39-011-SITE_TYPE",
+      "DISCREPANCY-RICE-1939-40-011-SITE_TYPE",
+      "DISCREPANCY-RICE-1939-40-018-SITE_TYPE",
+      "DISCREPANCY-RICE-1939-40-020-SITE_TYPE",
+      "DISCREPANCY-RICE-1940-41-023-SITE_TYPE",
+      "DISCREPANCY-RICE-1941-42-020-SITE_TYPE",
+      "DISCREPANCY-RICE-1942-43-014-SITE_TYPE",
+      "DISCREPANCY-RICE-1943-44-017-SITE_TYPE",
+      "DISCREPANCY-RICE-1946-47-003-SITE_TYPE",
+      "DISCREPANCY-RICE-1946-47-004-SITE_TYPE",
+      "DISCREPANCY-RICE-1947-48-006-SITE_TYPE",
+      "DISCREPANCY-RICE-1948-49-008-SITE_TYPE",
+      "DISCREPANCY-RICE-1948-49-009-SITE_TYPE",
+      "DISCREPANCY-RICE-1953-54-009-SITE_TYPE",
+      "DISCREPANCY-RICE-1953-54-010-SITE_TYPE",
+      "DISCREPANCY-RICE-1954-55-008-SITE_TYPE",
+      "DISCREPANCY-RICE-1954-55-009-SITE_TYPE",
+      "DISCREPANCY-RICE-1955-56-010-SITE_TYPE",
+      "DISCREPANCY-RICE-1956-57-004-SITE_TYPE",
+      "DISCREPANCY-RICE-1956-57-010-SITE_TYPE",
+      "DISCREPANCY-RICE-1956-57-011-SITE_TYPE",
+      "DISCREPANCY-RICE-1957-58-006-SITE_TYPE",
+      "DISCREPANCY-RICE-1957-58-007-SITE_TYPE",
+      "DISCREPANCY-RICE-1957-58-008-SITE_TYPE",
+      "DISCREPANCY-RICE-1957-58-009-SITE_TYPE",
+      "DISCREPANCY-RICE-1958-59-008-SITE_TYPE",
+      "DISCREPANCY-RICE-1959-60-008-SITE_TYPE",
+      "DISCREPANCY-RICE-1959-60-009-SITE_TYPE",
+      "DISCREPANCY-RICE-1959-60-012-SITE_TYPE",
+      "DISCREPANCY-RICE-1964-65-005-SITE_TYPE",
+      "DISCREPANCY-RICE-1965-66-002-SITE_TYPE",
+      "DISCREPANCY-RICE-1967-68-007-SITE_TYPE",
+      "DISCREPANCY-RICE-1968-69-013-SITE_TYPE",
+      "DISCREPANCY-RICE-1971-72-009-SITE_TYPE",
+      "DISCREPANCY-RICE-1973-74-023-SITE_TYPE",
+      "DISCREPANCY-RICE-1976-77-010-SITE_TYPE",
+      "DISCREPANCY-RICE-1976-77-023-SITE_TYPE",
+      "DISCREPANCY-RICE-1981-82-007-SITE_TYPE",
+      "DISCREPANCY-RICE-1990-91-005-SITE_TYPE",
+      "DISCREPANCY-RICE-1992-93-001-SITE_TYPE",
+      "DISCREPANCY-RICE-1997-98-019-SITE_TYPE",
+      "DISCREPANCY-RICE-2002-03-004-SITE_TYPE",
+      "DISCREPANCY-RICE-2005-06-025-SITE_TYPE",
+      "DISCREPANCY-RICE-2006-07-002-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 301,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 73,
+      "public_gap_rows": 377,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 300,
+      "researched_unresolved_home_venue_rows": 300,
+      "strict_home_gap": 1,
+      "strict_home_gap_rows": 1,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2781,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 3
+    },
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0003053",
+        "CBBG-0003054",
+        "CBBG-0003102",
+        "CBBG-0003103",
+        "CBBG-0003231",
+        "CBBG-0003232",
+        "CBBG-0003273",
+        "CBBG-0003274",
+        "CBBG-0003309",
+        "CBBG-0003310",
+        "CBBG-0003444",
+        "CBBG-0003445"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0225796"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0000695",
+        "CBBG-0004279",
+        "CBBG-0012204",
+        "CBBG-0018410",
+        "CBBG-0028158",
+        "CBBG-0032928",
+        "CBBG-0040471",
+        "CBBG-0040488",
+        "CBBG-0040680",
+        "CBBG-0040704",
+        "CBBG-0048276",
+        "CBBG-0059353"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0003053",
+        "CBBG-0003054",
+        "CBBG-0003102",
+        "CBBG-0003103",
+        "CBBG-0003231",
+        "CBBG-0003232",
+        "CBBG-0003273",
+        "CBBG-0003274",
+        "CBBG-0003309",
+        "CBBG-0003310",
+        "CBBG-0003444",
+        "CBBG-0003445"
+      ],
+      "strict_home_gap": [
+        "CBBG-0059066"
+      ],
+      "unknown_site_type": [
+        "CBBG-0065492",
+        "CBBG-0065687",
+        "CBBG-0102513"
+      ]
+    },
+    "status": "FAIL"
+  },
+  "status": "REPAIR_SCOPE_REQUIRED",
+  "topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 144,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "REPRESENTED_BY_COUPLED_IDENTITY_REVIEW",
+      "count": 3,
+      "groups": [
+        {
+          "canonical_game_id": "CBBG-0003054",
+          "representation": "COUPLED_IDENTITY_REVIEW",
+          "required_existing_canonical_matches": 1,
+          "source_game_ids": [
+            "rice-1923-24-015",
+            "rice-1923-24-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0003231",
+          "representation": "COUPLED_IDENTITY_REVIEW",
+          "required_existing_canonical_matches": 1,
+          "source_game_ids": [
+            "rice-1931-32-013",
+            "rice-1931-32-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102514",
+          "representation": "COUPLED_IDENTITY_REVIEW",
+          "required_existing_canonical_matches": 1,
+          "source_game_ids": [
+            "rice-1927-28-011",
+            "rice-1927-28-012"
+          ]
+        }
+      ],
+      "source_row_count": 6,
+      "topology": "confident_many_to_one_canonical_identity_collision"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0003054",
+          "fixed_confident_source_game_ids": [],
+          "reason": "CONFIDENT_CANONICAL_COLLISION",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1923-24-015",
+            "rice-1923-24-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0003231",
+          "fixed_confident_source_game_ids": [],
+          "reason": "CONFIDENT_CANONICAL_COLLISION",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1931-32-013",
+            "rice-1931-32-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102514",
+          "fixed_confident_source_game_ids": [],
+          "reason": "CONFIDENT_CANONICAL_COLLISION",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1927-28-011",
+            "rice-1927-28-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0003675",
+          "fixed_confident_source_game_ids": [
+            "rice-1950-51-023"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1950-51-017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0004427",
+          "fixed_confident_source_game_ids": [
+            "rice-1981-82-020"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1981-82-027"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0040311",
+          "fixed_confident_source_game_ids": [
+            "rice-1935-36-014"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1935-36-013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0058892",
+          "fixed_confident_source_game_ids": [
+            "rice-1922-23-015"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1922-23-011",
+            "rice-1922-23-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0058893",
+          "fixed_confident_source_game_ids": [
+            "rice-1922-23-016"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1922-23-011",
+            "rice-1922-23-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0059131",
+          "fixed_confident_source_game_ids": [
+            "rice-1934-35-018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1934-35-022"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0059361",
+          "fixed_confident_source_game_ids": [
+            "rice-1945-46-017"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1945-46-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0059364",
+          "fixed_confident_source_game_ids": [
+            "rice-1945-46-019"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1945-46-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0059462",
+          "fixed_confident_source_game_ids": [
+            "rice-1950-51-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1950-51-018"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065491",
+          "fixed_confident_source_game_ids": [
+            "rice-1916-17-003"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1916-17-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065492",
+          "fixed_confident_source_game_ids": [
+            "rice-1916-17-004"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1916-17-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065501",
+          "fixed_confident_source_game_ids": [
+            "rice-1916-17-015"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1916-17-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065550",
+          "fixed_confident_source_game_ids": [
+            "rice-1920-21-005"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1920-21-004"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065555",
+          "fixed_confident_source_game_ids": [
+            "rice-1920-21-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1920-21-004"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065556",
+          "fixed_confident_source_game_ids": [
+            "rice-1920-21-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1920-21-004"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065585",
+          "fixed_confident_source_game_ids": [
+            "rice-1922-23-008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1922-23-007",
+            "rice-1922-23-013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065589",
+          "fixed_confident_source_game_ids": [
+            "rice-1922-23-014"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1922-23-007",
+            "rice-1922-23-013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065630",
+          "fixed_confident_source_game_ids": [
+            "rice-1925-26-007"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1925-26-006"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065641",
+          "fixed_confident_source_game_ids": [
+            "rice-1926-27-003"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1926-27-008"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065718",
+          "fixed_confident_source_game_ids": [
+            "rice-1931-32-008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1931-32-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065733",
+          "fixed_confident_source_game_ids": [
+            "rice-1932-33-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1932-33-001",
+            "rice-1932-33-005"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065751",
+          "fixed_confident_source_game_ids": [
+            "rice-1933-34-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1933-34-001"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065828",
+          "fixed_confident_source_game_ids": [
+            "rice-1938-39-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1938-39-009"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065866",
+          "fixed_confident_source_game_ids": [
+            "rice-1940-41-022"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1940-41-011"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065925",
+          "fixed_confident_source_game_ids": [
+            "rice-1944-45-009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1944-45-013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0066039",
+          "fixed_confident_source_game_ids": [
+            "rice-1950-51-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1950-51-021"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0066422",
+          "fixed_confident_source_game_ids": [
+            "rice-1970-71-020"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1970-71-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0099125",
+          "fixed_confident_source_game_ids": [
+            "rice-1921-22-007"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1921-22-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0099210",
+          "fixed_confident_source_game_ids": [
+            "rice-1928-29-004"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1928-29-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0099537",
+          "fixed_confident_source_game_ids": [
+            "rice-1952-53-010"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1952-53-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0099542",
+          "fixed_confident_source_game_ids": [
+            "rice-1952-53-018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1952-53-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102513",
+          "fixed_confident_source_game_ids": [
+            "rice-1927-28-008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1927-28-011",
+            "rice-1927-28-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102529",
+          "fixed_confident_source_game_ids": [
+            "rice-1929-30-008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1929-30-010"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102649",
+          "fixed_confident_source_game_ids": [
+            "rice-1940-41-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1940-41-020"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102665",
+          "fixed_confident_source_game_ids": [
+            "rice-1941-42-021"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1941-42-019"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102678",
+          "fixed_confident_source_game_ids": [
+            "rice-1942-43-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1942-43-022"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102759",
+          "fixed_confident_source_game_ids": [
+            "rice-1948-49-020"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1948-49-017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102773",
+          "fixed_confident_source_game_ids": [
+            "rice-1949-50-018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1949-50-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102781",
+          "fixed_confident_source_game_ids": [
+            "rice-1950-51-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1950-51-020"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0145791",
+          "fixed_confident_source_game_ids": [
+            "rice-1970-71-023"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1970-71-015"
+          ]
+        }
+      ],
+      "count": 43,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    },
+    {
+      "classification": "UNCLASSIFIED_CAPABILITY_OR_HISTORY",
+      "count": 1,
+      "examples": [],
+      "topology": "strict_home_gap_rows"
+    }
+  ]
+}
