@@ -1,0 +1,61 @@
+{
+  "changed_file_sha256": {
+    "tests/test_onboarding_reconciliation_home_exception.py": "e3a9d4cdbe537aea8ee74beecee3349e131f9a7fb9d62cae0a792e05d36ebd47",
+    "tools/onboarding_plan.py": "3d0569dc8aec25ac5cb61ad6361d90a2f1be2e784555ec74b401c427b0ba2294"
+  },
+  "changed_paths": [
+    "tests/test_onboarding_reconciliation_home_exception.py",
+    "tools/onboarding_plan.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+  "main_changed_paths": [
+    "tests/test_onboarding_reconciliation_home_exception.py",
+    "tools/onboarding_plan.py"
+  ],
+  "merge_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "overlap_paths": [],
+  "package_member_sha256": {
+    "conferences.csv": "bfb4a0bce7c8d7e12ad79de4d8d1a6065f50ff4943f83f1e212ea5960263617b",
+    "notes.md": "a61733f7d9211888c7b8ed5df670a13fdbdb1a925cc1124ff0924c5d640cb7fa",
+    "opponents.csv": "ee181fae00f1759b818ce4b1ec57ad11e9a2824462967c7c48c8e6d541ae153e",
+    "source-games.csv": "f92fcad7b7666b7d485523186dd2c482b3fccf5fe11c6ffdb93d80100d1540bc",
+    "source-notes.md": "cbff9bd418f0bc3dc78b0a1a15f5c14d16753190dec75b9f9c6aa28002578ab4",
+    "venues.csv": "7ad702785fb2bd349ecf48b352e5ab9a2cce59263d145ad7fc2149eb243f0d4d"
+  },
+  "prepared_commit_sha": "ff4cce53233951303a3f575cef539376afdc8f5a",
+  "prepared_parents": [
+    "689dd7b954467df5eb87452a0f80a2474accb048",
+    "2665feb11ab585ebd7bc81e7881f83d4cc515ccc"
+  ],
+  "prepared_tree_sha": "15b083785d7881c480b23ea7b8357fcbccfba4e6",
+  "preserved_target_file_sha256": {
+    "data/reference/programs.csv": "6c7dc24da1314f86b42fc47d0e6b3f3ea5971a641e2e256f9b2407d58caa8bf7",
+    "data/reference/venue-names.csv": "d47cfa20503c6d59f7ef51f7755943772d4e50bd19d11ea1bb5265c6f2e92e48",
+    "data/reference/venues.csv": "809a036878358047e1048c41ce101f80e04a3d5bff93b4172a63257a627818bb",
+    "schools/rice/conferences.csv": "bfb4a0bce7c8d7e12ad79de4d8d1a6065f50ff4943f83f1e212ea5960263617b",
+    "schools/rice/notes.md": "a61733f7d9211888c7b8ed5df670a13fdbdb1a925cc1124ff0924c5d640cb7fa",
+    "schools/rice/opponents.csv": "ee181fae00f1759b818ce4b1ec57ad11e9a2824462967c7c48c8e6d541ae153e",
+    "schools/rice/source-games.csv": "f92fcad7b7666b7d485523186dd2c482b3fccf5fe11c6ffdb93d80100d1540bc",
+    "schools/rice/source-notes.md": "cbff9bd418f0bc3dc78b0a1a15f5c14d16753190dec75b9f9c6aa28002578ab4",
+    "schools/rice/venues.csv": "7ad702785fb2bd349ecf48b352e5ab9a2cce59263d145ad7fc2149eb243f0d4d"
+  },
+  "protected_main_sha": "2665feb11ab585ebd7bc81e7881f83d4cc515ccc",
+  "repository_validation": "PASS",
+  "schema_version": 1,
+  "school_key": "rice",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
+  "target_branch": "data/rice-onboarding",
+  "target_changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/rice/conferences.csv",
+    "schools/rice/notes.md",
+    "schools/rice/opponents.csv",
+    "schools/rice/source-games.csv",
+    "schools/rice/source-notes.md",
+    "schools/rice/venues.csv"
+  ]
+}
