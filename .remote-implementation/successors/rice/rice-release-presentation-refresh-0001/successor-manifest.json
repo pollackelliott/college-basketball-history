@@ -1,0 +1,46 @@
+{
+  "accepted_asset_blob_sha": "499ee2a80c833d984f0be7668993ce8ac7d705c8",
+  "actual_published_target_sha": "07d36aca3f1a000f86582be97f01bfca1dac1378",
+  "approved_plan_hash": "c5ee7ac286eb7dab8e9264aaa85bfc35348c1fa76021748b2290a30b0238addd",
+  "changed_file_sha256": {
+    "site/index.html": "43143c9535f50804c55d91fdc31ea08014cfef8c1aa802dd02f7ab19da9d8b87"
+  },
+  "changed_paths": [
+    "site/index.html"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "f22441629b5f88cde16e5949602a4853babe299c",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "a00b5a616d07ec0d6f86c4d404b58e4064d9c611",
+  "kind": "REMOTE_IMPLEMENTATION_PRESENTATION_REFRESH_SUCCESSOR",
+  "operation": "RELEASE_PRESENTATION_REFRESH",
+  "owner_gate_2_approved": false,
+  "prepared_commit_sha": "07d36aca3f1a000f86582be97f01bfca1dac1378",
+  "prepared_parent_sha": "f22441629b5f88cde16e5949602a4853babe299c",
+  "prepared_tree_sha": "9953acf9e101cf84d747576f2a1543cb25818d3c",
+  "protected_main_sha": "6c0dd536f099111c79866124c731d26b1ea0bb40",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "release_manifest_sha256": "ba788442433b9654fe0097627d3a354f4fcd305a88cb5eb703821dcc17eb9584",
+  "repair_main_sha": "6c0dd536f099111c79866124c731d26b1ea0bb40",
+  "repository_validation": "PASS",
+  "request_id": "rice-release-presentation-refresh-0001",
+  "request_sha256": "35d7a5032fbe681038fc8e23e872efb3372cad4f0caa0e53919790e421fc7f99",
+  "schema_version": 1,
+  "school_key": "rice",
+  "sealed_tree_sha": "8b8fa06fc7a5acb9df819a525fbdbfcd6bd42f70",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/rice/rice-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "c6c28e2fc3e809e63d387212ee5a8ad2874af223a34807fa1560914344ffc032"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/rice/rice-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "f51e93c9a9510941a6851565a85c5a536b4263cb4fb12f961eca885412a010da"
+  },
+  "target_branch": "data/rice-onboarding",
+  "tracked_basketball_mutation": "NONE",
+  "writeahead_commit": "4bbba4897ec2ca875d15fc50376a2f3f32aaf625",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/rice/rice-release-presentation-refresh-0001/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "ad70e78742977add1ddedb8f56d68c22f85afcc41d156ff73a81819d547a015f"
+}
