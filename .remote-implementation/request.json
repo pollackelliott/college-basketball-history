@@ -1,37 +1,7 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "rice-stage2-gate1-fill-0001",
-  "school_key": "rice",
-  "operation": "STAGE2_GATE1_FILL",
-  "expected_protected_main_sha": "2665feb11ab585ebd7bc81e7881f83d4cc515ccc",
-  "previous_control_state_commit": "f7c6daa247d2075180afa08effef576c014d8d07",
-  "previous_control_state_sha256": "9b63f7f03e264dca7972e4b30863bc8bf17f4d9684b737281cfb9e1f3b54e394",
-  "target_branch": "data/rice-onboarding",
-  "target_sha": "ff4cce53233951303a3f575cef539376afdc8f5a",
-  "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
-  "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
-  "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
-  "recommendation_map_sha256": "f25b06782ebba5a32fad94d0cc504ccf5d38df50546dc45ebc214ed6daf5e242",
   "approved_plan_hash_preview": "22ad5cb7dc8d4c411d5d3f4a2ffca1890a9e1c43f7466225154d0444dfc2c2ec",
-  "stage2_proposal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/rice/rice-stage2-proposal-0004/checkpoint-manifest.json",
-    "sha256": "b24195fd574309222f666a55afd9336c6d29a58ca4ebd61f0b3bfe3d0a7214a4"
-  },
-  "stage2_proposal_verification": {
-    "path": ".remote-implementation/verifications/rice/rice-stage2-proposal-0004/stage2-proposal-rehearsal-verification.json",
-    "sha256": "ecda4f7f51ac5c720e13098f8a69f6611585b6be7fd7eae42b508f3dc39f4f85"
-  },
-  "owner_gate_1_approval": {
-    "approved": true,
-    "approval_basis": "Owner explicitly replied 'Approved. Proceed' on 2026-12-10 to the consolidated Rice Owner Gate 1 packet bound to proposal 0004: all 507 recommendations including 97 unresolved historical dispositions (94 canonical retentions, three canonical UNKNOWN), four disclosed disputed winners, accomplishments, venue/chronology corrections, and conditional publication authorization. Approval authorizes fill, pre-seal, seal, transactional apply and independent verification only; Owner Gate 2 and Production proof remain mandatory.",
-    "proposal_checkpoint_sha256": "b24195fd574309222f666a55afd9336c6d29a58ca4ebd61f0b3bfe3d0a7214a4",
-    "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
-    "recommendation_map_sha256": "f25b06782ebba5a32fad94d0cc504ccf5d38df50546dc45ebc214ed6daf5e242",
-    "approved_plan_hash_preview": "22ad5cb7dc8d4c411d5d3f4a2ffca1890a9e1c43f7466225154d0444dfc2c2ec"
-  },
   "authority": {
-    "owner_gate_1": true,
+    "owner_gate_1": false,
     "owner_gate_2": false,
     "phase0": false,
     "phase0_scope_supersession": false,
@@ -43,23 +13,47 @@
     "release_readiness": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": true,
+    "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
+    "stage2_preseal_rehearsal": true,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from rice-stage2-gate1-fill-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_id_set_sha256": "c5bd47439af1f26a1db000cfd7b2667ac3e079e31dd1e07d0707ca23d3ec95f1",
+  "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "expected_protected_main_sha": "2665feb11ab585ebd7bc81e7881f83d4cc515ccc",
+  "filled_review_sha256": "ef158b83abaa9ac1309a8c50a064c0f0ad8f555d5278e5de730721a61cbb51f7",
+  "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PRESEAL_REHEARSAL",
   "phase_continuation": {
+    "apply_request_id": "rice-stage2-sealed-apply-0001",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "rice-stage2-preseal-0001",
-    "seal_request_id": "rice-stage2-gate1-seal-0001",
-    "apply_request_id": "rice-stage2-sealed-apply-0001"
+    "seal_request_id": "rice-stage2-gate1-seal-0001"
   },
-  "creation_provenance": {
-    "origin": "Rice consolidated Owner Gate 1 approval, 2026-12-10",
-    "authorization": "Explicit owner approval of exact fresh-verified proposal 0004. Permanent post-Gate-1 continuation only."
-  }
+  "previous_control_state_commit": "54434e9a5ac2acf0ade9af990ab71461dcb9b9e3",
+  "previous_control_state_sha256": "a48eb58503dfd7fe7e8437f4040a14dccf2f5c6eb982d5aa6e4c0303652846ad",
+  "recommendation_map_sha256": "f25b06782ebba5a32fad94d0cc504ccf5d38df50546dc45ebc214ed6daf5e242",
+  "request_id": "rice-stage2-preseal-0001",
+  "schema_version": 1,
+  "school_key": "rice",
+  "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
+  "stage2_gate1_fill_checkpoint": {
+    "path": ".remote-implementation/checkpoints/rice/rice-stage2-gate1-fill-0001/checkpoint-manifest.json",
+    "sha256": "9ed183588f047165ee10df0cac33e26c4db6a57230cc535b652d36908bcb49ad"
+  },
+  "stage2_gate1_fill_verification": {
+    "path": ".remote-implementation/verifications/rice/rice-stage2-gate1-fill-0001/stage2-gate1-fill-verification.json",
+    "sha256": "72a71b58e647a72768d196d21aea77bfd243106dfbb37d0314ae6d983f5ca88c"
+  },
+  "target_branch": "data/rice-onboarding",
+  "target_sha": "ff4cce53233951303a3f575cef539376afdc8f5a"
 }
