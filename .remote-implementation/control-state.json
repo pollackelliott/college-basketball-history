@@ -970,18 +970,19 @@
     "rice-stage2-proposal-0001",
     "rice-stage2-proposal-0002",
     "rice-stage2-diagnostic-0001",
-    "rice-stage2-proposal-0003"
+    "rice-stage2-proposal-0003",
+    "rice-stage2-refresh-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "2665feb11ab585ebd7bc81e7881f83d4cc515ccc",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:48558267657:1",
+  "active_operation": "STAGE2_CURRENT_MAIN_REFRESH",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "rice-stage2-refresh-0001",
+  "active_request_sha256": "dc3040f22e0e32c2708b97b21c3a51c56bd706ac73c61e37918cf13d3ba571a0",
+  "active_school_key": "rice",
+  "active_target_branch": "data/rice-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1943,8 +1944,11 @@
     "target_branch": "data/rice-onboarding",
     "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "48558267657",
+  "lock_acquisition_request_commit": "ba1facecea8c0d74ed3f90d93a1dcde02a982971",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
