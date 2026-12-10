@@ -1,0 +1,50 @@
+{
+  "approved_plan_hash_preview": "e46e0c10a2d88667b31c7b07d95c98a8dd738e35eee532296bdefbab013dfbdb",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "3cc2351c3138b886fe2219becceadcf44d0c21b97f0122db42289bfb0342657f",
+    "implementation-stage2-status.json": "b5a8a02750283049965d405b74259cee6a46c42854221282fb01c58d02a9052f",
+    "last-rehearsal-site-gate.json": "3aa58de5dd30c11836ba7fdc4b47fa3169b357870838901a107672eba05fa591",
+    "plan.json": "9e8d9525540eeeb36333741a7d6cb97f2dde27af77f95cc4de3673a96acba77d",
+    "review.csv": "a50aeebdf856c0e8708a068e6d4bb4da9bbfe28428e152b59856f7cca8263a7d",
+    "review.md": "e6239b4608711f758cb27e678f390cbee20d9cdd9736f83b1a4e94ac9da91742"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "3cc2351c3138b886fe2219becceadcf44d0c21b97f0122db42289bfb0342657f",
+    "implementation-stage2-status.json": "fcead0fa7b39c6a1ce993cc66d0b0cea118973f9422d669b6ee60adf63b83b28",
+    "last-rehearsal-site-gate.json": "3aa58de5dd30c11836ba7fdc4b47fa3169b357870838901a107672eba05fa591",
+    "plan.json": "b449a430eca064a083f33fe56be78f46afaed629bb1d52388ef74cf612cb428d",
+    "review.csv": "a50aeebdf856c0e8708a068e6d4bb4da9bbfe28428e152b59856f7cca8263a7d",
+    "review.md": "7cf6dd004167d6e2ab330bdf80a9017324b7373f58b73b42ea30f5c92551ec37"
+  },
+  "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+    "runtime_decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "recommendation_map_sha256": "c14ffed886e367d5c2663458605e7f93482885cbbc7b7b06fd290546c8d560e9",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "rice-stage2-proposal-0002",
+  "runtime_decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "schema_version": 1,
+  "school_key": "rice",
+  "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/rice-onboarding",
+  "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+  "target_tree_sha": "cd6a59f134dd3886b969c80adaa720b9ae282631",
+  "tracked_stage2_mutation": "NONE"
+}
