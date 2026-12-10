@@ -14,6 +14,9 @@ class ScopeTests(unittest.TestCase):
         self.assertEqual(route_for_paths(RESEARCH_PATHS, "pull_request"), "DISJOINT")
         self.assertEqual(route_for_paths(BOOTSTRAP_PATHS, "pull_request", bootstrap=True), "DISJOINT")
         self.assertEqual(route_for_paths(BOOTSTRAP_PATHS, "pull_request"), "REPLAY")
+        self.assertEqual(route_for_paths(BOOTSTRAP_PATHS - {
+            "tests/test_frozen_release_pr_revalidation_workflow.py"
+        }, "pull_request", bootstrap=True), "REPLAY")
         self.assertEqual(route_for_paths(RESEARCH_PATHS | BOOTSTRAP_PATHS, "pull_request",
                                          bootstrap=True), "REPLAY")
         self.assertEqual(route_for_paths({".github/workflows/stage2-candidate-runtime-rehearsal.yml"},

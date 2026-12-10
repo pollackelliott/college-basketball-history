@@ -26,6 +26,7 @@ BOOTSTRAP_PATHS = frozenset({
     ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
     "tools/ci_stage2_rehearsal_scope.py",
     "tests/test_ci_rehearsal_scope_and_binding.py",
+    "tests/test_frozen_release_pr_revalidation_workflow.py",
 })
 
 

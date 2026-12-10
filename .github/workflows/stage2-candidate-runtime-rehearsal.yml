@@ -107,6 +107,7 @@ jobs:
             python candidate/tools/ci_stage2_rehearsal_scope.py --repo candidate \
               --base "$PR_BASE" --head "$PR_HEAD" --ref "$PR_REF"
             (cd candidate && python -m unittest discover -s tests -p 'test_ci_rehearsal_scope_and_binding.py' -v)
+            (cd candidate && python -m unittest discover -s tests -p 'test_frozen_release_pr_revalidation_workflow.py' -v)
           fi
 
       - name: Resolve exact PR-head and durable blocked-proposal authority

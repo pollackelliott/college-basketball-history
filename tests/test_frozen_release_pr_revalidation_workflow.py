@@ -42,7 +42,7 @@ class FrozenReleasePrRevalidationWorkflowTests(unittest.TestCase):
         )
 
 
-    def test_parallel_workers_share_only_exact_pretransaction_suite(self):
+    def test_parallel_workers_bind_exact_candidate_and_colocate_full_suite(self):
         source = WORKFLOW.read_text(encoding="utf-8")
         validate, rest = source.split("  validate:\n", 1)[1].split("  rehearse-transaction:\n", 1)
         transaction, join = rest.split("  rehearse:\n", 1)
@@ -51,12 +51,22 @@ class FrozenReleasePrRevalidationWorkflowTests(unittest.TestCase):
         self.assertIn("needs: [validate, rehearse-transaction]", join)
         self.assertIn("if: always()", join)
         self.assertEqual(source.count("python -m unittest discover -s tests -v"), 2)
-        self.assertIn("Run full repository test suite", validate)
+        self.assertNotIn("Run full repository test suite", validate)
+        self.assertIn("Run full repository test suite on transaction runtime", transaction)
         self.assertNotIn("Run full repository tests before lifecycle validation", transaction)
         self.assertIn("Validate disposable post-transaction repository", transaction)
         self.assertIn("working-directory: /tmp/opponent-identity-rehearsal", transaction)
         self.assertIn("python -m unittest discover -s tests -v", transaction)
-        self.assertLess(validate.index("Run full repository test suite"), validate.index("id: suite-binding"))
+        self.assertLess(transaction.index("id: suite-binding"),
+                        transaction.index("Run full repository test suite on transaction runtime"))
+        self.assertLess(transaction.index("Run full repository test suite on transaction runtime"),
+                        transaction.index("Run All-History expansion implementation acceptance gate"))
+        self.assertLess(transaction.index("Validate disposable post-transaction repository"),
+                        transaction.index("id: final-runtime"))
+        self.assertIn('test "$binding" = "$EXPECTED_BINDING"', transaction)
+        self.assertIn('test "$TRANSACTION_BINDING" = "$FULL_SUITE_BINDING"', join)
+        self.assertIn('test "$TRANSACTION_BINDING" = "$FINAL_TRANSACTION_BINDING"', join)
+        self.assertIn('test "$VALIDATE_CANDIDATE" = "$TRANSACTION_CANDIDATE"', join)
         binding = validate.split("id: suite-binding", 1)[1].split("      - name:", 1)[0]
         other = transaction.split("id: suite-binding", 1)[1].split("      - name:", 1)[0]
         self.assertEqual(binding, other)
@@ -70,6 +80,8 @@ class FrozenReleasePrRevalidationWorkflowTests(unittest.TestCase):
         script = textwrap.dedent(join.split("        run: |\n", 1)[1])
         main = "a" * 40
         binding = "b" * 64
+        candidate = "d" * 64
+        independent_runtime = "e" * 64
         with tempfile.TemporaryDirectory() as directory:
             gh = Path(directory) / "gh"
             gh.write_text('#!/bin/sh\nif [ "$MOCK_GH_FAIL" = 1 ]; then exit 1; fi\nprintf "%s\\n" "$MOCK_MAIN"\n')
@@ -77,11 +89,24 @@ class FrozenReleasePrRevalidationWorkflowTests(unittest.TestCase):
             baseline = dict(os.environ, PATH=directory + os.pathsep + os.environ["PATH"],
                             GITHUB_REPOSITORY="fixture/repository",
                             VALIDATE_RESULT="success", TRANSACTION_RESULT="success",
-                            VALIDATE_BINDING=binding, TRANSACTION_BINDING=binding,
+                            VALIDATE_BINDING=independent_runtime, TRANSACTION_BINDING=binding,
+                            VALIDATE_CANDIDATE=candidate, TRANSACTION_CANDIDATE=candidate,
+                            FULL_SUITE_BINDING=binding, FINAL_TRANSACTION_BINDING=binding,
                             VALIDATE_MAIN=main, TRANSACTION_MAIN=main,
                             MOCK_MAIN=main, MOCK_GH_FAIL="0")
             cases = (
-                ({}, True),
+                ({}, True),  # Distinct hosted images, identical candidate.
+                ({"VALIDATE_BINDING": binding}, True),  # Same image also valid.
+                ({"VALIDATE_BINDING": "bad-runtime"}, False),
+                ({"VALIDATE_CANDIDATE": ""}, False),
+                ({"TRANSACTION_CANDIDATE": "f" * 64}, False),
+                ({"TRANSACTION_CANDIDATE": ""}, False),
+                ({"FULL_SUITE_BINDING": ""}, False),
+                ({"FULL_SUITE_BINDING": "f" * 64}, False),
+                ({"FINAL_TRANSACTION_BINDING": ""}, False),
+                ({"FINAL_TRANSACTION_BINDING": "f" * 64}, False),
+                ({"TRANSACTION_BINDING": ""}, False),
+                ({"TRANSACTION_BINDING": "bad-runtime"}, False),
                 ({"VALIDATE_RESULT": "failure"}, False),
                 ({"TRANSACTION_RESULT": "skipped"}, False),
                 ({"VALIDATE_BINDING": ""}, False),
