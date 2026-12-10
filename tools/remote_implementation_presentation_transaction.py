@@ -57,6 +57,13 @@ def authenticate_presentation_preflight(
         original["target_sha"] == request["target_sha"],
         "PRESENTATION_PREFLIGHT_TARGET_MISMATCH",
     )
+    if "direct_card" in request:
+        from remote_implementation_release_preview import check_pr_identity
+        check_pr_identity(
+            repo, pr_number=request["direct_card"]["pr_number"],
+            target_branch=request["target_branch"], target_sha=request["target_sha"],
+            exact_pr_body_sha256=sha256_bytes(original["sidecars"]["pr-body.md"]),
+        )
     ref = request["stage2_apply_successor"]
     payload = git_show_bytes(control_head, ref["path"], cwd=repo)
     require(

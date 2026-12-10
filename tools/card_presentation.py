@@ -109,7 +109,10 @@ def make_card_asset(raw, school, spec):
     prior = config["programs"].get(school, {})
     require(prior != spec["entry"], "no effective config change")
     require(set(prior) <= set(spec["entry"]), "cannot remove existing card configuration")
-    config["programs"][school] = spec["entry"]
+    # Normalize just the new stanza: canonical request serialization must
+    # not change the candidate blob; preserve every other school in order.
+    config["programs"][school] = json.loads(json.dumps(spec["entry"], sort_keys=True,
+                                                     ensure_ascii=False, allow_nan=False))
     payload = json.dumps(config, ensure_ascii=False, indent=2, allow_nan=False).encode()
     candidate = before + BEGIN + b"\n" + payload + b"\n    " + END + after
     new = split_config(candidate)
