@@ -1,42 +1,30 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "rice-release-gate2-0001",
+  "request_id": "rice-release-production-0001",
   "school_key": "rice",
-  "operation": "RELEASE_GATE2_APPROVAL",
-  "previous_control_state_commit": "e8c986195635dd66d65fe418915da49882edb6ff",
-  "previous_control_state_sha256": "91374d179e282c7d4bf05e70ecfcb1912688dc99a16dcfce855667a2547adfae",
-  "expected_protected_main_sha": "6c0dd536f099111c79866124c731d26b1ea0bb40",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "1868ac8227319627fe851fc4ec60fee6f826e752",
+  "previous_control_state_sha256": "f8f3bd0e8392b12639602f0fad755809e8d2d7c1206e68e4ca0475182df72dfb",
+  "expected_protected_main_sha": "5bb7ac473c0c0b15d3b19ccb0e23786dfe84c933",
   "target_branch": "data/rice-onboarding",
   "target_sha": "07d36aca3f1a000f86582be97f01bfca1dac1378",
-  "release_preview_checkpoint": {
-    "path": ".remote-implementation/checkpoints/rice/rice-release-preview-0002/checkpoint-manifest.json",
-    "sha256": "60681d1701baf2c79e40da8a3f9627383c0767187c27e149a362abacecb37877"
+  "merge_sha": "5bb7ac473c0c0b15d3b19ccb0e23786dfe84c933",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/rice/rice-release-gate2-0001/checkpoint-manifest.json",
+    "sha256": "cc835fd6b437191e6064baf20b9adb818628eecfd5a20cc23f9530a11480f7a9"
   },
-  "release_preview_verification": {
-    "path": ".remote-implementation/verifications/rice/rice-release-preview-0002/release-preview-verification.json",
-    "sha256": "db719e69afd88877709bd1ea6b1823a2099261adf1ed0ab3ebab302adc634232"
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/rice/rice-release-gate2-0001/gate2-approval-verification.json",
+    "sha256": "4f5baef8a20f26a95d1c776050cf22bd8597bef2d75ee6973c6c0b2d7ccc1763"
   },
-  "approved_plan_hash": "c5ee7ac286eb7dab8e9264aaa85bfc35348c1fa76021748b2290a30b0238addd",
-  "release_manifest_sha256": "ba788442433b9654fe0097627d3a354f4fcd305a88cb5eb703821dcc17eb9584",
   "pr_number": 790,
-  "preview_deployment_id": 8450198129,
-  "preview_url": "https://college-basketball-history-fkq6msz5k-elliott-pollacks-projects.vercel.app",
-  "owner_gate_2_approval": {
-    "approved": true,
-    "approval_basis": "Owner explicitly approved the corrected Rice Preview: Approved. Proceed",
-    "pr_number": 790,
-    "pr_head_sha": "07d36aca3f1a000f86582be97f01bfca1dac1378",
-    "preview_deployment_id": 8450198129,
-    "preview_url": "https://college-basketball-history-fkq6msz5k-elliott-pollacks-projects.vercel.app",
-    "preview_checkpoint_sha256": "60681d1701baf2c79e40da8a3f9627383c0767187c27e149a362abacecb37877",
-    "preview_verification_sha256": "db719e69afd88877709bd1ea6b1823a2099261adf1ed0ab3ebab302adc634232"
-  },
   "authority": {
     "phase0": false,
     "phase0_scope_supersession": false,
     "recovery": false,
     "owner_gate_1": false,
+    "owner_gate_2": false,
     "release": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
@@ -50,17 +38,12 @@
     "release_presentation_refresh": false,
     "release_readiness": false,
     "release_preview_verify": false,
-    "release_production_proof": false,
+    "release_gate2_approval": false,
     "venue_identity_maintenance": false,
-    "owner_gate_2": true,
-    "release_gate2_approval": true
-  },
-  "final_release_continuation": {
-    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
-    "production_request_id": "rice-release-production-0001"
+    "release_production_proof": true
   },
   "creation_provenance": {
-    "origin": "Owner approval of exact independently verified corrected Rice Preview at sequence 940",
-    "authorization": "Explicit Approved. Proceed authorizes Gate 2, guarded exact-head merge following independent Gate 2 PASS, and mandatory independent Production proof."
+    "origin": "Exact independently verified Rice Gate 2 merge packet and verified two-parent merge",
+    "authorization": "Owner Approved. Proceed; persisted RELEASE_GATE2_TO_PRODUCTION_V1 continuation authorizes mandatory independent Production proof only."
   }
 }
