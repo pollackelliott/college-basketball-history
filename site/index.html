@@ -1694,6 +1694,51 @@ function cardPresentationConfig() {
           }
         ]
       }
+    },
+    "cincinnati": {
+      "home": {
+        "source": "rendered",
+        "expected": [
+          [
+            "VEN-000350",
+            "Fifth Third Arena",
+            "1989–2017",
+            1989,
+            false
+          ],
+          [
+            "VEN-000675",
+            "BB&T Arena",
+            "2017–2018",
+            2017,
+            false
+          ],
+          [
+            "VEN-000350",
+            "Fifth Third Arena",
+            "2018–Present",
+            2018,
+            true
+          ]
+        ],
+        "patches": [
+          {
+            "venue_id": "VEN-000350",
+            "display_years": "1989–2017; 2018–Present",
+            "start_year": 1989,
+            "role": "primary",
+            "former_names": [
+              "Myrl H. Shoemaker Center (1989–2005)"
+            ]
+          },
+          {
+            "venue_id": "VEN-000675",
+            "display_years": "2017–2018",
+            "start_year": 2017,
+            "role": "temporary"
+          }
+        ]
+      }
     }
   }
 }
