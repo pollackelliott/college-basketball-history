@@ -155,6 +155,9 @@ jobs:
           fi
           echo "LIVE_MAIN_STABILITY=PASS"
   rehearse-transaction:
+    # The full suite and transaction must share a runtime, not separately
+    # rolled hosted images. The independent identity job still runs all
+    # of its other checks in parallel and binds the same candidate tree.
     runs-on: ubuntu-latest
     outputs:
       full_suite_binding: ${{ steps.full-suite.outputs.binding }}
@@ -215,9 +218,6 @@ jobs:
           echo "main_sha=$LIVE_MAIN_SHA" >> "$GITHUB_OUTPUT"
           echo "EXACT_CANDIDATE_SUITE_BINDING=$binding"
 
-      # The full suite and transaction must share a runtime, not separately
-      # rolled hosted images. The independent identity job still runs all
-      # of its other checks in parallel and binds the same candidate tree.
       - name: Run full repository test suite on transaction runtime
         id: full-suite
         shell: bash
