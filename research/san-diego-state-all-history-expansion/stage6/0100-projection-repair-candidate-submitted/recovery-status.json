@@ -1,0 +1,46 @@
+{
+  "kind": "SDSU_STAGE6_0100_PROJECTION_REPAIR_CANDIDATE_SUBMITTED",
+  "status": "CANDIDATE_AND_CI_PENDING",
+  "stage": "STAGE_6",
+  "school_key": "san-diego-state",
+  "parent_checkpoint": "2c0860a0323c01246441e3cea2f7797b95bc832c",
+  "protected_main_sha": "74090c3085e257fbc8984d1d4bd7a6aff25369eb",
+  "stage4_parent_checkpoint": "f0e94391c1ec057cd9281d28429b576b17dbb265",
+  "stage4_parent_zip_sha256": "259c144497b221bdf3a660f961d4ade32013f0728a1230959692ac3dcadf4e16",
+  "prior_stage4_checkpoint_sha256": "0f52a94a0bfe0fa22c39924ad82c6cfc9e53da0788d04cbd7a9e5ffa6168bcea",
+  "owner_scan_approval_checkpoint": "4dd2c1de637e7c7cb37d89a98195965b49686e44",
+  "owner_scan_sha256": "1ed9bb3c7c6510bdaf9e861aaaffd5b59ba0b1e17e93af44e8ecaa655e8abd5a",
+  "pr": 794,
+  "candidate_head": "ae6baf7ec82498b5e0676e818e17b234226247d6",
+  "candidate_request": "464fe2d34367544578d5e74f05b2f916de7ba2f9",
+  "candidate_runs": [
+    {
+      "id": 48671519812,
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48671519812"
+    }
+  ],
+  "repair_scope": [
+    "date tokens requiring leading corroborating literal and valid season/calendar",
+    "raw literal aliases",
+    "source event context",
+    "closeout anti-loss comparison",
+    "regression",
+    "exact four-path candidate profile"
+  ],
+  "required_output_census": {
+    "game_rows": 1086,
+    "exact_dates": 1077,
+    "blank_dates": 9,
+    "raw_literals": 1086,
+    "events": 62,
+    "owner_non_d1_identities": 143,
+    "owner_non_d1_games": 577
+  },
+  "stage6_complete": false,
+  "stage7_started": false,
+  "freeze": false,
+  "historical_authority_changed": false,
+  "next": "Require exact-head CI and independent candidate PASS; download/verify output archive and compare all parent/package fields, date and event census, derived venue assignment summaries, and owner scan identity/count equality (scan file bytes may change as dates change only if proven). Coordinate safe main advancement under normal policy; re-run permanent authoring on merged main, preserve superseding artifact and resume Stage 6. No extra historical review or Freeze."
+}
