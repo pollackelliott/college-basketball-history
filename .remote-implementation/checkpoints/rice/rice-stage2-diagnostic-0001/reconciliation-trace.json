@@ -1,0 +1,902 @@
+{
+  "approved_decisions_touching_game": [
+    {
+      "allowed_actions": [
+        "KEEP_CANONICAL",
+        "LEAVE_UNRESOLVED",
+        "NORMALIZE_SOURCE_TO_CANONICAL",
+        "USE_SOURCE"
+      ],
+      "canonical_game_date": "1932-01-23",
+      "canonical_game_id": "CBBG-0059066",
+      "canonical_patch": {},
+      "canonical_patch_json": "{}",
+      "canonical_value": "25-22",
+      "category": "discrepancy",
+      "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "decision_id": "DISCREPANCY-RICE-1931-32-006-SCORE",
+      "field_name": "score",
+      "matchup": "rice vs texas",
+      "notes": "Material source/canonical conflict; raw source evidence will remain preserved.",
+      "recommended_action": "KEEP_CANONICAL",
+      "relevant_evidence": "texas 1932-01-23: 25-22",
+      "resolution_basis": "Rice older guide reproduces same transposition of Jan23 and Feb24 outcomes; Texas institutional series gives Rice 25\u201322 at Houston and Texas 26\u201319 at Austin. Secondary dated series agrees. Contemporary Texas 1932 Cactus p149 expressly confirms Feb24 Texas 26\u201319 at Gregory Gym, supporting assignment of the other score to Jan23. Treat as coupled pair, not two independent outcomes; Jan23 preference provisional.\nEvidence locators: https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2015/4/30/_rice_m_baskbl__0607-mg-section8.pdf?timestamp=20180717013725#page=35 | https://texaslonghorns.com/documents/download/2011/11/17/2011-12-mbb-factbook.pdf#page=67 | https://mcubed.net/ncaab/series/rice/tx.shtml | https://www.e-yearbook.com/yearbooks/University_Texas_Cactus_Yearbook/1932/Page_149.html",
+      "season_label": "1931-1932",
+      "source_game_date": "1932-01-23",
+      "source_game_id": "rice-1931-32-006",
+      "source_patch": {},
+      "source_patch_json": "{}",
+      "source_value": "19-26",
+      "venue_relationship_patch": {}
+    },
+    {
+      "allowed_actions": [
+        "KEEP_CANONICAL",
+        "LEAVE_UNRESOLVED",
+        "NORMALIZE_SOURCE_TO_CANONICAL",
+        "USE_SOURCE"
+      ],
+      "canonical_game_date": "1932-01-23",
+      "canonical_game_id": "CBBG-0059066",
+      "canonical_patch": {
+        "site_city": "Houston",
+        "site_state": "TX",
+        "venue_id": "",
+        "venue_key": ""
+      },
+      "canonical_patch_json": "{}",
+      "canonical_value": "TEAM_A_HOME",
+      "category": "discrepancy",
+      "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+      "field_name": "site_type",
+      "matchup": "rice vs texas",
+      "notes": "Material source/canonical conflict; raw source evidence will remain preserved.",
+      "recommended_action": "KEEP_CANONICAL",
+      "relevant_evidence": "texas 1932-01-23: TEAM_A_HOME",
+      "resolution_basis": "Texas records place the exact Rice-oriented score 19-26 on Feb 24 at Austin and 25-22 on Jan 23 at Houston; Rice assigns these scores in opposite order and marks both away. This is a coupled chronology/result/site conflict; do not independently select H/A/N.\n\n0024 convergence: Checkpoint 0013 proposed correcting the transposed January 23 and February 24 scores/winners. Texas reciprocal literal 1/23 at Rice L 22-25 and February 24 at home W 26-19, secondary chronology, and contemporary 1932 Cactus p149 explicitly identifying February 24 Texas 26\u201319 at Gregory Gym jointly support the ordered pair. Recommend Rice HOME Jan23, as a coupled correction, not an inference from Houston alone. Exact early Rice building not established; preserve original AWAY notation and separately resolve venue/locality obligations.\nEvidence locators: https://mcubed.net/ncaab/series/tx/rice.shtml | https://www.e-yearbook.com/yearbooks/University_Texas_Cactus_Yearbook/1932/Page_149.html | https://mcubed.net/ncaab/yearly/rice/1932.shtml",
+      "season_label": "1931-1932",
+      "source_game_date": "1932-01-23",
+      "source_game_id": "rice-1931-32-006",
+      "source_patch": {
+        "city": "Houston",
+        "curated_venue_name": "",
+        "site_research_basis": "Texas records place the exact Rice-oriented score 19-26 on Feb 24 at Austin and 25-22 on Jan 23 at Houston; Rice assigns these scores in opposite order and marks both away. This is a coupled chronology/result/site conflict; do not independently select H/A/N.\n\n0024 convergence: Checkpoint 0013 proposed correcting the transposed January 23 and February 24 scores/winners. Texas reciprocal literal 1/23 at Rice L 22-25 and February 24 at home W 26-19, secondary chronology, and contemporary 1932 Cactus p149 explicitly identifying February 24 Texas 26\u201319 at Gregory Gym jointly support the ordered pair. Recommend Rice HOME Jan23, as a coupled correction, not an inference from Houston alone. Exact early Rice building not established; preserve original AWAY notation and separately resolve venue/locality obligations.\nEvidence locators: https://mcubed.net/ncaab/series/tx/rice.shtml | https://www.e-yearbook.com/yearbooks/University_Texas_Cactus_Yearbook/1932/Page_149.html | https://mcubed.net/ncaab/yearly/rice/1932.shtml | Rice 2023\u201324 Fact Book printed p109 explicitly associates 25\u201322 victory with Houston, although transposed to Feb24; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2023/11/3/2023-24_MBB_Fact_Book.pdf#page=110. Earlier frozen 1931\u201332 HOME venue review established no safely assignable building; no building inferred.",
+        "site_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+        "state": "TX"
+      },
+      "source_patch_json": "{}",
+      "source_value": "TEAM_B_HOME",
+      "venue_relationship_patch": {}
+    },
+    {
+      "allowed_actions": [
+        "KEEP_CANONICAL",
+        "LEAVE_UNRESOLVED",
+        "NORMALIZE_SOURCE_TO_CANONICAL",
+        "USE_SOURCE"
+      ],
+      "canonical_game_date": "1932-01-23",
+      "canonical_game_id": "CBBG-0059066",
+      "canonical_patch": {},
+      "canonical_patch_json": "{}",
+      "canonical_value": "rice",
+      "category": "discrepancy",
+      "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "decision_id": "DISCREPANCY-RICE-1931-32-006-RESULT_WINNER_TEAM_KEY",
+      "field_name": "result_winner_team_key",
+      "matchup": "rice vs texas",
+      "notes": "Material source/canonical conflict; raw source evidence will remain preserved.",
+      "recommended_action": "KEEP_CANONICAL",
+      "relevant_evidence": "texas 1932-01-23: rice",
+      "resolution_basis": "Rice older guide reproduces same transposition of Jan23 and Feb24 outcomes; Texas institutional series gives Rice 25\u201322 at Houston and Texas 26\u201319 at Austin. Secondary dated series agrees. Contemporary Texas 1932 Cactus p149 expressly confirms Feb24 Texas 26\u201319 at Gregory Gym, supporting assignment of the other score to Jan23. Treat as coupled pair, not two independent outcomes; Jan23 preference provisional.\nEvidence locators: https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2015/4/30/_rice_m_baskbl__0607-mg-section8.pdf?timestamp=20180717013725#page=35 | https://texaslonghorns.com/documents/download/2011/11/17/2011-12-mbb-factbook.pdf#page=67 | https://mcubed.net/ncaab/series/rice/tx.shtml | https://www.e-yearbook.com/yearbooks/University_Texas_Cactus_Yearbook/1932/Page_149.html",
+      "season_label": "1931-1932",
+      "source_game_date": "1932-01-23",
+      "source_game_id": "rice-1931-32-006",
+      "source_patch": {},
+      "source_patch_json": "{}",
+      "source_value": "texas",
+      "venue_relationship_patch": {}
+    }
+  ],
+  "authority": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "FORCE_NEW": 4,
+      "LEAVE_UNRESOLVED": 110,
+      "MATCH_CANONICAL:CBBG-0003053": 1,
+      "MATCH_CANONICAL:CBBG-0003054": 1,
+      "MATCH_CANONICAL:CBBG-0003231": 1,
+      "MATCH_CANONICAL:CBBG-0003232": 1,
+      "MATCH_CANONICAL:CBBG-0003354": 1,
+      "MATCH_CANONICAL:CBBG-0003355": 1,
+      "MATCH_CANONICAL:CBBG-0003546": 1,
+      "MATCH_CANONICAL:CBBG-0003547": 1,
+      "MATCH_CANONICAL:CBBG-0003668": 1,
+      "MATCH_CANONICAL:CBBG-0004434": 1,
+      "MATCH_CANONICAL:CBBG-0018410": 1,
+      "MATCH_CANONICAL:CBBG-0040310": 1,
+      "MATCH_CANONICAL:CBBG-0058887": 1,
+      "MATCH_CANONICAL:CBBG-0058888": 1,
+      "MATCH_CANONICAL:CBBG-0059134": 1,
+      "MATCH_CANONICAL:CBBG-0059353": 1,
+      "MATCH_CANONICAL:CBBG-0059467": 1,
+      "MATCH_CANONICAL:CBBG-0065464": 1,
+      "MATCH_CANONICAL:CBBG-0065500": 1,
+      "MATCH_CANONICAL:CBBG-0065549": 1,
+      "MATCH_CANONICAL:CBBG-0065584": 1,
+      "MATCH_CANONICAL:CBBG-0065588": 1,
+      "MATCH_CANONICAL:CBBG-0065629": 1,
+      "MATCH_CANONICAL:CBBG-0065647": 1,
+      "MATCH_CANONICAL:CBBG-0065710": 1,
+      "MATCH_CANONICAL:CBBG-0065728": 1,
+      "MATCH_CANONICAL:CBBG-0065744": 1,
+      "MATCH_CANONICAL:CBBG-0065826": 1,
+      "MATCH_CANONICAL:CBBG-0065859": 1,
+      "MATCH_CANONICAL:CBBG-0065929": 1,
+      "MATCH_CANONICAL:CBBG-0066046": 1,
+      "MATCH_CANONICAL:CBBG-0066419": 1,
+      "MATCH_CANONICAL:CBBG-0097456": 1,
+      "MATCH_CANONICAL:CBBG-0099052": 1,
+      "MATCH_CANONICAL:CBBG-0099053": 1,
+      "MATCH_CANONICAL:CBBG-0099130": 1,
+      "MATCH_CANONICAL:CBBG-0099513": 1,
+      "MATCH_CANONICAL:CBBG-0099517": 1,
+      "MATCH_CANONICAL:CBBG-0099535": 1,
+      "MATCH_CANONICAL:CBBG-0102514": 1,
+      "MATCH_CANONICAL:CBBG-0102530": 1,
+      "MATCH_CANONICAL:CBBG-0102664": 1,
+      "MATCH_CANONICAL:CBBG-0102683": 1,
+      "MATCH_CANONICAL:CBBG-0102758": 1,
+      "MATCH_CANONICAL:CBBG-0102769": 1,
+      "MATCH_CANONICAL:CBBG-0102784": 1,
+      "MATCH_CANONICAL:CBBG-0145790": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 57,
+      "NOT_APPLICABLE": 179,
+      "USE_SOURCE": 108,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "e46e0c10a2d88667b31c7b07d95c98a8dd738e35eee532296bdefbab013dfbdb",
+    "decision_count": 507,
+    "head_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+    "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
+    "plan_sha256": "8f52f3dc7369f96ac349ca20ebd44ecad8e3ef16bae3989e0849a15338d22cce",
+    "recommendation_map_sha256": "c14ffed886e367d5c2663458605e7f93482885cbbc7b7b06fd290546c8d560e9",
+    "review_sha256": "a50aeebdf856c0e8708a068e6d4bb4da9bbfe28428e152b59856f7cca8263a7d",
+    "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea"
+  },
+  "canonical_before": {
+    "administrative_note": "",
+    "administrative_status": "",
+    "canonical_game_id": "CBBG-0059066",
+    "canonical_status": "PROVISIONAL",
+    "date_precision": "EXACT",
+    "designated_home_team_key": "rice",
+    "game_date": "1932-01-23",
+    "game_type": "REGULAR_SEASON",
+    "notes": "",
+    "overtime_periods": "0",
+    "postseason_round": "",
+    "result_winner_team_key": "rice",
+    "season_label": "1931-1932",
+    "site_city": "",
+    "site_state": "",
+    "site_type": "TEAM_A_HOME",
+    "team_a_key": "rice",
+    "team_a_score": "25",
+    "team_b_key": "texas",
+    "team_b_score": "22",
+    "venue_id": "",
+    "venue_key": ""
+  },
+  "canonical_game_id": "CBBG-0059066",
+  "canonical_last_observed": {
+    "administrative_note": "",
+    "administrative_status": "",
+    "canonical_game_id": "CBBG-0059066",
+    "canonical_status": "PROVISIONAL",
+    "date_precision": "EXACT",
+    "designated_home_team_key": "rice",
+    "game_date": "1932-01-23",
+    "game_type": "REGULAR_SEASON",
+    "notes": "",
+    "overtime_periods": "0",
+    "postseason_round": "",
+    "result_winner_team_key": "rice",
+    "season_label": "1931-1932",
+    "site_city": "Houston",
+    "site_state": "TX",
+    "site_type": "TEAM_A_HOME",
+    "team_a_key": "rice",
+    "team_a_score": "25",
+    "team_b_key": "texas",
+    "team_b_score": "22",
+    "venue_id": "",
+    "venue_key": ""
+  },
+  "decision_order": [
+    {
+      "category": "discrepancy",
+      "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "decision_id": "DISCREPANCY-RICE-1931-32-006-SCORE",
+      "field_name": "score",
+      "source_game_id": "rice-1931-32-006"
+    },
+    {
+      "category": "discrepancy",
+      "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+      "field_name": "site_type",
+      "source_game_id": "rice-1931-32-006"
+    },
+    {
+      "category": "discrepancy",
+      "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "decision_id": "DISCREPANCY-RICE-1931-32-006-RESULT_WINNER_TEAM_KEY",
+      "field_name": "result_winner_team_key",
+      "source_game_id": "rice-1931-32-006"
+    },
+    {
+      "category": "publication",
+      "decision": "ENABLE_PUBLIC_PAGE",
+      "decision_id": "PUBLICATION-RICE",
+      "field_name": "public_page_enabled",
+      "source_game_id": ""
+    }
+  ],
+  "diagnostic_status": "PASS",
+  "execution_error": "",
+  "execution_status": "RECONCILIATION_COMPLETED",
+  "final_location_status": "complete",
+  "initial_location_status": "blank",
+  "integrity": {
+    "canonical": {
+      "administrative_note": "",
+      "administrative_status": "",
+      "canonical_game_id": "CBBG-0059066",
+      "canonical_status": "PROVISIONAL",
+      "date_precision": "EXACT",
+      "designated_home_team_key": "rice",
+      "game_date": "1932-01-23",
+      "game_type": "REGULAR_SEASON",
+      "notes": "",
+      "overtime_periods": "0",
+      "postseason_round": "",
+      "result_winner_team_key": "rice",
+      "season_label": "1931-1932",
+      "site_city": "Houston",
+      "site_state": "TX",
+      "site_type": "TEAM_A_HOME",
+      "team_a_key": "rice",
+      "team_a_score": "25",
+      "team_b_key": "texas",
+      "team_b_score": "22",
+      "venue_id": "",
+      "venue_key": ""
+    },
+    "check": "canonical_city_state_atomicity",
+    "status": "PASS"
+  },
+  "kind": "IMPLEMENTATION_RECONCILIATION_TRACE",
+  "linked_assertions_before": [
+    {
+      "administrative_note": "",
+      "administrative_status": "",
+      "assertion_id": "ASRT-TEXAS-TEXRAW-00417",
+      "canonical_game_id": "CBBG-0059066",
+      "city": "",
+      "curated_game_type": "REGULAR_SEASON",
+      "curated_postseason_round": "",
+      "curated_site_type": "OPPONENT_HOME",
+      "curated_venue_name": "",
+      "event_or_tournament": "",
+      "game_date": "1932-01-23",
+      "match_method": "NO_SAME_SEASON_TEAM_PAIR",
+      "match_status": "MATCHED",
+      "normalization_status": "resolved",
+      "normalized_opponent_key": "rice",
+      "normalized_opponent_name": "Rice",
+      "notes": "",
+      "opponent_score": "25",
+      "overtime_periods": "0",
+      "played_result": "L",
+      "raw_text": "1/23 at Rice L 22-25",
+      "season_label": "1931-1932",
+      "source_era": "2025-26_fact_book_year_by_year",
+      "source_game_id": "TEXRAW-00417",
+      "source_opponent_label": "Rice",
+      "source_page": "Year-by-Year Results p. 93",
+      "source_program_key": "texas",
+      "source_round": "",
+      "source_site_candidate": "Away",
+      "source_venue_name": "",
+      "state": "",
+      "team_score": "22"
+    },
+    {
+      "administrative_note": "",
+      "administrative_status": "",
+      "assertion_id": "ASRT-RICE-rice-1931-32-006",
+      "canonical_game_id": "CBBG-0059066",
+      "city": "",
+      "curated_game_type": "REGULAR_SEASON",
+      "curated_postseason_round": "",
+      "curated_site_type": "OPPONENT_HOME",
+      "curated_venue_name": "",
+      "event_or_tournament": "",
+      "game_date": "1932-01-23",
+      "match_method": "UNIQUE_PAIR_SEASON_DATE",
+      "match_status": "MATCHED",
+      "normalization_status": "RESEARCH_ACCEPTED",
+      "normalized_opponent_key": "texas",
+      "normalized_opponent_name": "Texas",
+      "notes": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.",
+      "opponent_score": "26",
+      "overtime_periods": "",
+      "played_result": "L",
+      "raw_text": "Jan. 23 * at Texas L 19 26",
+      "season_label": "1931-1932",
+      "source_era": "Rice 2026-27 Men\u2019s Basketball Fact Book \u2014 All-Time Results",
+      "source_game_id": "rice-1931-32-006",
+      "source_opponent_label": "* at Texas",
+      "source_page": "84",
+      "source_program_key": "rice",
+      "source_round": "",
+      "source_site_candidate": "at",
+      "source_venue_name": "",
+      "state": "",
+      "team_score": "19"
+    }
+  ],
+  "linked_assertions_last_observed": [
+    {
+      "administrative_note": "",
+      "administrative_status": "",
+      "assertion_id": "ASRT-RICE-rice-1931-32-006",
+      "canonical_game_id": "CBBG-0059066",
+      "city": "Houston",
+      "curated_game_type": "REGULAR_SEASON",
+      "curated_postseason_round": "",
+      "curated_site_type": "SOURCE_PROGRAM_HOME",
+      "curated_venue_name": "",
+      "event_or_tournament": "",
+      "game_date": "1932-01-23",
+      "match_method": "UNIQUE_PAIR_SEASON_DATE",
+      "match_status": "MATCHED",
+      "normalization_status": "RESEARCH_ACCEPTED",
+      "normalized_opponent_key": "texas",
+      "normalized_opponent_name": "Texas",
+      "notes": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: result_winner_team_key normalized; raw_text preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: score normalized; raw_text preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: site_type normalized; raw_text preserved.",
+      "opponent_score": "22",
+      "overtime_periods": "",
+      "played_result": "W",
+      "raw_text": "Jan. 23 * at Texas L 19 26",
+      "season_label": "1931-1932",
+      "source_era": "Rice 2026-27 Men\u2019s Basketball Fact Book \u2014 All-Time Results",
+      "source_game_id": "rice-1931-32-006",
+      "source_opponent_label": "* at Texas",
+      "source_page": "84",
+      "source_program_key": "rice",
+      "source_round": "",
+      "source_site_candidate": "at",
+      "source_venue_name": "",
+      "state": "TX",
+      "team_score": "25"
+    },
+    {
+      "administrative_note": "",
+      "administrative_status": "",
+      "assertion_id": "ASRT-TEXAS-TEXRAW-00417",
+      "canonical_game_id": "CBBG-0059066",
+      "city": "",
+      "curated_game_type": "REGULAR_SEASON",
+      "curated_postseason_round": "",
+      "curated_site_type": "OPPONENT_HOME",
+      "curated_venue_name": "",
+      "event_or_tournament": "",
+      "game_date": "1932-01-23",
+      "match_method": "NO_SAME_SEASON_TEAM_PAIR",
+      "match_status": "MATCHED",
+      "normalization_status": "resolved",
+      "normalized_opponent_key": "rice",
+      "normalized_opponent_name": "Rice",
+      "notes": "",
+      "opponent_score": "25",
+      "overtime_periods": "0",
+      "played_result": "L",
+      "raw_text": "1/23 at Rice L 22-25",
+      "season_label": "1931-1932",
+      "source_era": "2025-26_fact_book_year_by_year",
+      "source_game_id": "TEXRAW-00417",
+      "source_opponent_label": "Rice",
+      "source_page": "Year-by-Year Results p. 93",
+      "source_program_key": "texas",
+      "source_round": "",
+      "source_site_candidate": "Away",
+      "source_venue_name": "",
+      "state": "",
+      "team_score": "22"
+    }
+  ],
+  "mutations": [
+    {
+      "changes": {
+        "played_result": {
+          "after": "W",
+          "before": "L"
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-RESULT_WINNER_TEAM_KEY",
+        "field_name": "result_winner_team_key",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10037,
+      "row_id": "rice-1931-32-006",
+      "row_kind": "source"
+    },
+    {
+      "changes": {
+        "notes": {
+          "after": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: result_winner_team_key normalized; raw_text preserved.",
+          "before": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved."
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-RESULT_WINNER_TEAM_KEY",
+        "field_name": "result_winner_team_key",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10105,
+      "row_id": "rice-1931-32-006",
+      "row_kind": "source"
+    },
+    {
+      "changes": {
+        "played_result": {
+          "after": "W",
+          "before": "L"
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-RESULT_WINNER_TEAM_KEY",
+        "field_name": "result_winner_team_key",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10105,
+      "row_id": "ASRT-RICE-rice-1931-32-006",
+      "row_kind": "assertion"
+    },
+    {
+      "changes": {
+        "notes": {
+          "after": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: result_winner_team_key normalized; raw_text preserved.",
+          "before": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved."
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-RESULT_WINNER_TEAM_KEY",
+        "field_name": "result_winner_team_key",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10105,
+      "row_id": "ASRT-RICE-rice-1931-32-006",
+      "row_kind": "assertion"
+    },
+    {
+      "changes": {
+        "opponent_score": {
+          "after": "22",
+          "before": "26"
+        },
+        "team_score": {
+          "after": "25",
+          "before": "19"
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SCORE",
+        "field_name": "score",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10037,
+      "row_id": "rice-1931-32-006",
+      "row_kind": "source"
+    },
+    {
+      "changes": {
+        "notes": {
+          "after": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: result_winner_team_key normalized; raw_text preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: score normalized; raw_text preserved.",
+          "before": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: result_winner_team_key normalized; raw_text preserved."
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SCORE",
+        "field_name": "score",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10105,
+      "row_id": "rice-1931-32-006",
+      "row_kind": "source"
+    },
+    {
+      "changes": {
+        "team_score": {
+          "after": "25",
+          "before": "19"
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SCORE",
+        "field_name": "score",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10105,
+      "row_id": "ASRT-RICE-rice-1931-32-006",
+      "row_kind": "assertion"
+    },
+    {
+      "changes": {
+        "opponent_score": {
+          "after": "22",
+          "before": "26"
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SCORE",
+        "field_name": "score",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10105,
+      "row_id": "ASRT-RICE-rice-1931-32-006",
+      "row_kind": "assertion"
+    },
+    {
+      "changes": {
+        "notes": {
+          "after": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: result_winner_team_key normalized; raw_text preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: score normalized; raw_text preserved.",
+          "before": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: result_winner_team_key normalized; raw_text preserved."
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SCORE",
+        "field_name": "score",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10105,
+      "row_id": "ASRT-RICE-rice-1931-32-006",
+      "row_kind": "assertion"
+    },
+    {
+      "changes": {
+        "curated_site_type": {
+          "after": "SOURCE_PROGRAM_HOME",
+          "before": "OPPONENT_HOME"
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+        "field_name": "site_type",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10037,
+      "row_id": "rice-1931-32-006",
+      "row_kind": "source"
+    },
+    {
+      "changes": {
+        "site_city": {
+          "after": "Houston",
+          "before": ""
+        },
+        "site_state": {
+          "after": "TX",
+          "before": ""
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+        "field_name": "site_type",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10079,
+      "row_id": "CBBG-0059066",
+      "row_kind": "canonical"
+    },
+    {
+      "changes": {
+        "city": {
+          "after": "Houston",
+          "before": ""
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+        "field_name": "site_type",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10080,
+      "row_id": "rice-1931-32-006",
+      "row_kind": "source"
+    },
+    {
+      "changes": {
+        "site_research_basis": {
+          "after": "Texas records place the exact Rice-oriented score 19-26 on Feb 24 at Austin and 25-22 on Jan 23 at Houston; Rice assigns these scores in opposite order and marks both away. This is a coupled chronology/result/site conflict; do not independently select H/A/N.\n\n0024 convergence: Checkpoint 0013 proposed correcting the transposed January 23 and February 24 scores/winners. Texas reciprocal literal 1/23 at Rice L 22-25 and February 24 at home W 26-19, secondary chronology, and contemporary 1932 Cactus p149 explicitly identifying February 24 Texas 26\u201319 at Gregory Gym jointly support the ordered pair. Recommend Rice HOME Jan23, as a coupled correction, not an inference from Houston alone. Exact early Rice building not established; preserve original AWAY notation and separately resolve venue/locality obligations.\nEvidence locators: https://mcubed.net/ncaab/series/tx/rice.shtml | https://www.e-yearbook.com/yearbooks/University_Texas_Cactus_Yearbook/1932/Page_149.html | https://mcubed.net/ncaab/yearly/rice/1932.shtml | Rice 2023\u201324 Fact Book printed p109 explicitly associates 25\u201322 victory with Houston, although transposed to Feb24; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2023/11/3/2023-24_MBB_Fact_Book.pdf#page=110. Earlier frozen 1931\u201332 HOME venue review established no safely assignable building; no building inferred.",
+          "before": ""
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+        "field_name": "site_type",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10080,
+      "row_id": "rice-1931-32-006",
+      "row_kind": "source"
+    },
+    {
+      "changes": {
+        "site_research_status": {
+          "after": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+          "before": ""
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+        "field_name": "site_type",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10080,
+      "row_id": "rice-1931-32-006",
+      "row_kind": "source"
+    },
+    {
+      "changes": {
+        "state": {
+          "after": "TX",
+          "before": ""
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+        "field_name": "site_type",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10080,
+      "row_id": "rice-1931-32-006",
+      "row_kind": "source"
+    },
+    {
+      "changes": {
+        "notes": {
+          "after": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: result_winner_team_key normalized; raw_text preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: score normalized; raw_text preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: site_type normalized; raw_text preserved.",
+          "before": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: result_winner_team_key normalized; raw_text preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: score normalized; raw_text preserved."
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+        "field_name": "site_type",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10105,
+      "row_id": "rice-1931-32-006",
+      "row_kind": "source"
+    },
+    {
+      "changes": {
+        "curated_site_type": {
+          "after": "SOURCE_PROGRAM_HOME",
+          "before": "OPPONENT_HOME"
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+        "field_name": "site_type",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10105,
+      "row_id": "ASRT-RICE-rice-1931-32-006",
+      "row_kind": "assertion"
+    },
+    {
+      "changes": {
+        "city": {
+          "after": "Houston",
+          "before": ""
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+        "field_name": "site_type",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10105,
+      "row_id": "ASRT-RICE-rice-1931-32-006",
+      "row_kind": "assertion"
+    },
+    {
+      "changes": {
+        "state": {
+          "after": "TX",
+          "before": ""
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+        "field_name": "site_type",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10105,
+      "row_id": "ASRT-RICE-rice-1931-32-006",
+      "row_kind": "assertion"
+    },
+    {
+      "changes": {
+        "notes": {
+          "after": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: result_winner_team_key normalized; raw_text preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: score normalized; raw_text preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: site_type normalized; raw_text preserved.",
+          "before": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: result_winner_team_key normalized; raw_text preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: score normalized; raw_text preserved."
+        }
+      },
+      "decision": {
+        "category": "discrepancy",
+        "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+        "decision_id": "DISCREPANCY-RICE-1931-32-006-SITE_TYPE",
+        "field_name": "site_type",
+        "source_game_id": "rice-1931-32-006"
+      },
+      "function": "apply_reconciliation_decisions",
+      "line": 10105,
+      "row_id": "ASRT-RICE-rice-1931-32-006",
+      "row_kind": "assertion"
+    }
+  ],
+  "partial_location_classification": "FINAL_LOCATION_NOT_PARTIAL",
+  "real_changed_paths": [],
+  "real_tracked_repository_unchanged": true,
+  "reconciliation_counts": {
+    "canonical_changes": 108,
+    "conditional_canonical_site_not_applicable": 13,
+    "dependent_site_gap_discrepancies_added": 8,
+    "home_exception_markers_retired": 0,
+    "left_under_review": 97,
+    "processed": 262,
+    "reciprocal_discrepancies_added": 105,
+    "reciprocal_only_site_gap_entries_retired_to_target_source_accounting": 1,
+    "reciprocal_only_site_gap_fields_retired_as_resolved": 1,
+    "reciprocal_only_site_gap_fields_retired_to_target_source_accounting": 1,
+    "registry_fallbacks_retired": 24,
+    "source_normalizations": 57,
+    "venue_relationship_patches": 3
+  },
+  "schema_version": 1,
+  "school_key": "rice",
+  "site_sync_events": [],
+  "target_source_rows_before": [
+    {
+      "administrative_note": "",
+      "administrative_status": "",
+      "city": "",
+      "country": "",
+      "curated_game_type": "REGULAR_SEASON",
+      "curated_postseason_round": "",
+      "curated_site_type": "OPPONENT_HOME",
+      "curated_venue_name": "",
+      "event_or_tournament": "",
+      "game_date": "1932-01-23",
+      "normalization_status": "RESEARCH_ACCEPTED",
+      "normalized_opponent_key": "texas",
+      "normalized_opponent_name": "Texas",
+      "notes": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.",
+      "opponent_score": "26",
+      "overtime_periods": "",
+      "played_result": "L",
+      "raw_text": "Jan. 23 * at Texas L 19 26",
+      "season_label": "1931-1932",
+      "site_research_basis": "",
+      "site_research_status": "",
+      "source_era": "Rice 2026-27 Men\u2019s Basketball Fact Book \u2014 All-Time Results",
+      "source_game_id": "rice-1931-32-006",
+      "source_opponent_label": "* at Texas",
+      "source_page": "84",
+      "source_program_key": "rice",
+      "source_round": "",
+      "source_site_candidate": "at",
+      "source_venue_name": "",
+      "state": "",
+      "team_score": "19"
+    }
+  ],
+  "target_source_rows_last_observed": [
+    {
+      "administrative_note": "",
+      "administrative_status": "",
+      "city": "Houston",
+      "country": "",
+      "curated_game_type": "REGULAR_SEASON",
+      "curated_postseason_round": "",
+      "curated_site_type": "SOURCE_PROGRAM_HOME",
+      "curated_venue_name": "",
+      "event_or_tournament": "",
+      "game_date": "1932-01-23",
+      "normalization_status": "RESEARCH_ACCEPTED",
+      "normalized_opponent_key": "texas",
+      "normalized_opponent_name": "Texas",
+      "notes": "Primary source locator: printed p. 83, PDF p. 84, column 2, y=213.4. | Accepted H/A/N evidence: Owner-approved Rice source notation ruling, 2026-12-07; EXPLICIT_ROAD_NOTATION; Rice 2026\u201327 Men\u2019s Basketball Fact Book, All-Time Results, printed pp. 82\u201396; SHA-256 1bae349dd1fc86bd1eb7e06be3cc9927899a4a9e5f729fec3ece5803dceaa92b, printed p. 83; literal row preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: result_winner_team_key normalized; raw_text preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: score normalized; raw_text preserved.; Owner-approved onboarding reconciliation e46e0c10a2d8: site_type normalized; raw_text preserved.",
+      "opponent_score": "22",
+      "overtime_periods": "",
+      "played_result": "W",
+      "raw_text": "Jan. 23 * at Texas L 19 26",
+      "season_label": "1931-1932",
+      "site_research_basis": "Texas records place the exact Rice-oriented score 19-26 on Feb 24 at Austin and 25-22 on Jan 23 at Houston; Rice assigns these scores in opposite order and marks both away. This is a coupled chronology/result/site conflict; do not independently select H/A/N.\n\n0024 convergence: Checkpoint 0013 proposed correcting the transposed January 23 and February 24 scores/winners. Texas reciprocal literal 1/23 at Rice L 22-25 and February 24 at home W 26-19, secondary chronology, and contemporary 1932 Cactus p149 explicitly identifying February 24 Texas 26\u201319 at Gregory Gym jointly support the ordered pair. Recommend Rice HOME Jan23, as a coupled correction, not an inference from Houston alone. Exact early Rice building not established; preserve original AWAY notation and separately resolve venue/locality obligations.\nEvidence locators: https://mcubed.net/ncaab/series/tx/rice.shtml | https://www.e-yearbook.com/yearbooks/University_Texas_Cactus_Yearbook/1932/Page_149.html | https://mcubed.net/ncaab/yearly/rice/1932.shtml | Rice 2023\u201324 Fact Book printed p109 explicitly associates 25\u201322 victory with Houston, although transposed to Feb24; https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/riceowls.com/documents/2023/11/3/2023-24_MBB_Fact_Book.pdf#page=110. Earlier frozen 1931\u201332 HOME venue review established no safely assignable building; no building inferred.",
+      "site_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+      "source_era": "Rice 2026-27 Men\u2019s Basketball Fact Book \u2014 All-Time Results",
+      "source_game_id": "rice-1931-32-006",
+      "source_opponent_label": "* at Texas",
+      "source_page": "84",
+      "source_program_key": "rice",
+      "source_round": "",
+      "source_site_candidate": "at",
+      "source_venue_name": "",
+      "state": "TX",
+      "team_score": "25"
+    }
+  ]
+}
