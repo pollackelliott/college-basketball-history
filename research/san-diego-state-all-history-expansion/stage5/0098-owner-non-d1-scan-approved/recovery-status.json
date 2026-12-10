@@ -1,0 +1,33 @@
+{
+  "kind": "SDSU_STAGE5_0098_OWNER_NON_D1_SCAN_APPROVED",
+  "school_key": "san-diego-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_5",
+  "status": "COMPLETE_OWNER_NON_D1_SCAN_APPROVED",
+  "protected_main_sha": "74090c3085e257fbc8984d1d4bd7a6aff25369eb",
+  "parent_checkpoint_commit": "ddf332c060c24eebd3384f33e7327c3a7aaecb08",
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "stage4_checkpoint_sha256": "0f52a94a0bfe0fa22c39924ad82c6cfc9e53da0788d04cbd7a9e5ffa6168bcea",
+  "stage4_manifest_sha256": "1e4c1e943ce41da1c7fa19be75765dbc510f2fa82458e3835c6969be3fedb32c",
+  "six_file_package_sha256": "bcbe014e611e81533031f42718fd0f61714d74dc7a914e4a56d1a674dbe94d69",
+  "owner_scan": {
+    "scope": "Complete expansion-scoped NON_D1 population presented in Stage 5",
+    "csv_sha256": "1ed9bb3c7c6510bdaf9e861aaaffd5b59ba0b1e17e93af44e8ecaa655e8abd5a",
+    "distinct_identities": 143,
+    "games": 577,
+    "approved_identities": 143,
+    "flagged_identities": [],
+    "unresolved_owner_dispositions": 0,
+    "disposition": "APPROVED_ALL_AS_PRESENTED",
+    "owner_approval_literal": "I approve the complete 143-identity SDSU NON_D1 owner sanity scan.",
+    "approved": true
+  },
+  "supplemental_games": 1086,
+  "stage4_complete": true,
+  "stage5_complete": true,
+  "stage6_started": false,
+  "expansion_research_frozen": false,
+  "historical_authority_changed": false,
+  "package_mutations": 0,
+  "next_boundary": "Await explicit Stage 6 continuation; preserve exact accepted scan and immutable Stage 4 package. No Freeze or Implementation authorization."
+}
