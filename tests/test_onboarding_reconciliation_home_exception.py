@@ -363,5 +363,131 @@ class ReconciliationHomeExceptionPropagationTests(unittest.TestCase):
         self.assertEqual(source["curated_site_type"], "UNKNOWN")
 
 
+
+class NormalizedResearchHomeVenueMarkerTests(unittest.TestCase):
+    """Final sealed HOME normalization must carry existing source-backed provenance."""
+
+    def fixture(self):
+        canonical = {
+            "canonical_game_id": "CBBG-1",
+            "team_a_key": "test",
+            "team_b_key": "other",
+            "site_type": "TEAM_A_HOME",
+            "venue_key": "",
+            "venue_id": "",
+            "site_city": "Example City",
+            "site_state": "EX",
+            "game_type": "REGULAR_SEASON",
+            "notes": "",
+        }
+        source = {
+            "source_program_key": "test",
+            "source_game_id": "TEST-1",
+            "normalized_opponent_key": "other",
+            "curated_site_type": "SOURCE_PROGRAM_HOME",
+            "curated_venue_name": "",
+            "city": "Example City",
+            "state": "EX",
+            "curated_game_type": "REGULAR_SEASON",
+            "site_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+            "site_research_basis": "Institutional and archival review exhausted; building unknown.",
+            "raw_text": "at Other",
+        }
+        item = {
+            "decision_id": "DISCREPANCY-TEST-1-SITE_TYPE",
+            "canonical_game_id": "CBBG-1",
+            "source_game_id": "TEST-1",
+            "field_name": "site_type",
+            "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
+            "source_value": "TEAM_B_HOME",
+            "source_patch": {
+                key: source[key]
+                for key in ("site_research_status", "site_research_basis")
+            },
+        }
+        reciprocal = {
+            "canonical_game_id": "CBBG-1",
+            "source_program_key": "other",
+            "source_game_id": "OTHER-1",
+            "normalized_opponent_key": "test",
+            "curated_site_type": "OPPONENT_HOME",
+            "curated_venue_name": "",
+            "city": "",
+            "state": "",
+        }
+        review = {
+            "canonical_game_id": "CBBG-1",
+            "field_name": "site_type",
+            "source_a_program_key": "test",
+            "status": "RESOLVED",
+            "resolution_basis": "Sealed source normalization and research evidence.",
+        }
+        return canonical, source, item, reciprocal, review
+
+    def record(self, canonical, source, item, reciprocal, review):
+        return _record_reconciled_unresolved_home_venue_markers(
+            "test", [item], {"CBBG-1": canonical}, {"TEST-1": source},
+            [dict(source, canonical_game_id="CBBG-1"), reciprocal], [review],
+        )
+
+    def test_normalized_home_marker_is_gate_valid_and_idempotent(self):
+        from implementation_site_gate import _canonical_home_venue_exception
+
+        canonical, source, item, reciprocal, review = self.fixture()
+        before = dict(source)
+        self.assertFalse(_canonical_home_venue_exception(
+            canonical, "test", [source], [source, reciprocal],
+        ))
+        counts = self.record(canonical, source, item, reciprocal, review)
+        self.assertEqual(counts["normalized_home_venue_markers_added"], 1)
+        self.assertEqual(source, before)
+        marker = "[RESEARCHED_UNRESOLVED_HOME_VENUE source=test/TEST-1]"
+        self.assertEqual(canonical["notes"], marker)
+        self.assertTrue(_canonical_home_venue_exception(
+            canonical, "test", [source], [source, reciprocal],
+        ))
+        self.assertEqual(
+            self.record(canonical, source, item, reciprocal, review)
+            ["normalized_home_venue_markers_existing"], 1,
+        )
+        self.assertEqual(canonical["notes"].count(marker), 1)
+
+    def test_normalization_cannot_create_unsupported_exception(self):
+        cases = (
+            ("source", "site_research_basis", ""),
+            ("source", "site_research_status", "RESEARCHED_UNRESOLVED"),
+            ("source", "city", ""),
+            ("source", "state", ""),
+            ("source", "curated_site_type", "OPPONENT_HOME"),
+            ("source", "curated_venue_name", "Known Arena"),
+            ("canonical", "site_state", ""),
+            ("canonical", "venue_id", "VEN-1"),
+            ("canonical", "game_type", "NCAA_TOURNAMENT"),
+            ("canonical", "site_type", "NEUTRAL"),
+            ("reciprocal", "curated_site_type", "SOURCE_PROGRAM_HOME"),
+            ("reciprocal", "curated_venue_name", "Known Arena"),
+            ("review", "status", "UNDER_REVIEW"),
+            ("item", "decision", "LEAVE_UNRESOLVED"),
+            ("item", "source_value", "TEAM_A_HOME"),
+            ("item", "source_patch", {}),
+        )
+        for component, field, value in cases:
+            with self.subTest(component=component, field=field):
+                canonical, source, item, reciprocal, review = self.fixture()
+                rows = dict(
+                    canonical=canonical, source=source, item=item,
+                    reciprocal=reciprocal, review=review,
+                )
+                rows[component][field] = value
+                self.record(canonical, source, item, reciprocal, review)
+                self.assertEqual(canonical["notes"], "")
+
+    def test_conflicting_reciprocal_locality_does_not_generate_marker(self):
+        canonical, source, item, reciprocal, review = self.fixture()
+        reciprocal.update(city="Different City", state="EX")
+        self.record(canonical, source, item, reciprocal, review)
+        self.assertEqual(canonical["notes"], "")
+
+
 if __name__ == "__main__":
     unittest.main()

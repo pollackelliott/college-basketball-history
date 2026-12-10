@@ -8383,7 +8383,7 @@ def _record_reconciled_unresolved_home_venue_markers(
             continue
 
         source_site = _assertion_site_to_canonical(source, canonical)
-        if source_site in {"", canonical_site}:
+        if not source_site:
             continue
         source_unknown = source_site == "UNKNOWN"
 
@@ -8418,6 +8418,65 @@ def _record_reconciled_unresolved_home_venue_markers(
             canonical.get("site_city", "").strip(),
             canonical.get("site_state", "").strip(),
         )
+
+        if source_site == canonical_site:
+            # The sealed normalization may establish HOME and explicitly supply
+            # the already-authorized researched-unresolved venue metadata.
+            # Ingestion saw the original non-HOME row, so it could not emit the
+            # ordinary source-backed marker. Emit it only from the final,
+            # qualifying source state, never from an unresolved H/A/N decision.
+            patch = item.get("source_patch", {})
+            if (
+                item.get("decision") != "NORMALIZE_SOURCE_TO_CANONICAL"
+                or item.get("source_value") not in {
+                    "TEAM_A_HOME", "TEAM_B_HOME", "NEUTRAL", "UNKNOWN",
+                }
+                or item.get("source_value") == canonical_site
+                or source.get("source_program_key", "").strip() != school_key
+                or source.get("source_game_id", "").strip() != source_game_id
+                or not researched_unresolved_home_venue(source)
+                or patch.get("site_research_status")
+                != source.get("site_research_status")
+                or patch.get("site_research_basis")
+                != source.get("site_research_basis")
+                or (
+                    source.get("city", "").strip(),
+                    source.get("state", "").strip(),
+                ) != canonical_location
+            ):
+                continue
+            all_agreeing = [
+                assertion
+                for assertion in assertion_rows
+                if assertion.get("canonical_game_id", "").strip() == game_id
+                and _assertion_site_to_canonical(assertion, canonical)
+                == canonical_site
+            ]
+            if any(
+                assertion.get("curated_venue_name", "").strip()
+                or (
+                    location_pair_status(
+                        assertion.get("city", ""), assertion.get("state", "")
+                    ) == "complete"
+                    and (
+                        assertion.get("city", "").strip(),
+                        assertion.get("state", "").strip(),
+                    ) != canonical_location
+                )
+                for assertion in all_agreeing
+            ):
+                continue
+            marker = (
+                "[RESEARCHED_UNRESOLVED_HOME_VENUE "
+                f"source={school_key}/{source_game_id}]"
+            )
+            old_notes = canonical.get("notes", "")
+            canonical["notes"] = _append_note(old_notes, marker)
+            if canonical["notes"] == old_notes:
+                counts["normalized_home_venue_markers_existing"] += 1
+            else:
+                counts["normalized_home_venue_markers_added"] += 1
+            continue
 
         if source_unknown:
             if (
