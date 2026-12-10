@@ -1,32 +1,25 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "rice-release-readiness-0002",
+  "request_id": "rice-release-preview-0002",
   "school_key": "rice",
-  "operation": "RELEASE_READINESS",
-  "previous_control_state_commit": "70f7f2c6bedd5ce05c7b2a010755f4113ac28a3b",
-  "previous_control_state_sha256": "859853974214794956989bd70a1a32e856d8f31eeb1016dac500554525a6b65b",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "4507eed53f050675f6c501611e451d2c703281f2",
+  "previous_control_state_sha256": "1ab50b8fb1cce152ea9a47a316566805529774868f4105f51b6aaaa234131db6",
   "expected_protected_main_sha": "6c0dd536f099111c79866124c731d26b1ea0bb40",
   "target_branch": "data/rice-onboarding",
   "target_sha": "07d36aca3f1a000f86582be97f01bfca1dac1378",
-  "stage2_apply_successor": {
-    "path": ".remote-implementation/successors/rice/rice-stage2-sealed-apply-0001/successor-manifest.json",
-    "sha256": "c6c28e2fc3e809e63d387212ee5a8ad2874af223a34807fa1560914344ffc032"
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/rice/rice-release-readiness-0002/checkpoint-manifest.json",
+    "sha256": "4e1a735b4094a5cec25949a1302ee897d1a3bc08fa458672eadc460182f9c39c"
   },
-  "stage2_apply_verification": {
-    "path": ".remote-implementation/verifications/rice/rice-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
-    "sha256": "f51e93c9a9510941a6851565a85c5a536b4263cb4fb12f961eca885412a010da"
-  },
-  "presentation_refresh_successor": {
-    "path": ".remote-implementation/successors/rice/rice-release-presentation-refresh-0001/successor-manifest.json",
-    "sha256": "5546059c55991b42ce0e01199338aa3799d9bb54e22650197582de787667fb2d"
-  },
-  "presentation_refresh_verification": {
-    "path": ".remote-implementation/verifications/rice/rice-release-presentation-refresh-0001/presentation-refresh-verification.json",
-    "sha256": "e8a330f7a3e8caae9bd284cfac124f9290f412cfa2561a6876c94e11526696e4"
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/rice/rice-release-readiness-0002/release-readiness-verification.json",
+    "sha256": "f21de58c34b459ab3b47f410e6c2781a023be59fb11fedd4efd9503e1220a412"
   },
   "approved_plan_hash": "c5ee7ac286eb7dab8e9264aaa85bfc35348c1fa76021748b2290a30b0238addd",
   "release_manifest_sha256": "ba788442433b9654fe0097627d3a354f4fcd305a88cb5eb703821dcc17eb9584",
+  "pr_number": 790,
   "authority": {
     "phase0": false,
     "phase0_scope_supersession": false,
@@ -44,18 +37,14 @@
     "stage2_sealed_apply": false,
     "stage2_reconciliation_diagnostic": false,
     "release_presentation_refresh": false,
-    "release_preview_verify": false,
+    "release_readiness": false,
     "release_gate2_approval": false,
     "release_production_proof": false,
     "venue_identity_maintenance": false,
-    "release_readiness": true
-  },
-  "release_phase_continuation": {
-    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
-    "preview_request_id": "rice-release-preview-0002"
+    "release_preview_verify": true
   },
   "creation_provenance": {
-    "origin": "Fresh independently verified Rice presentation refresh sequence 938",
-    "authorization": "Control Center authorized continuation through fresh Preview verification, preserving Gate 1; no Gate 2, merge or Production authority."
+    "origin": "Rice fresh presentation-corrected release readiness PASS and exact existing PR 790",
+    "authorization": "Continuation of Control Center authorized release preparation through fresh OWNER_GATE_2_READY only. No Gate 2, merge or Production authority."
   }
 }
