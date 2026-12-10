@@ -3,10 +3,12 @@ import subprocess
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
-from ci_stage2_rehearsal_scope import RESEARCH_PATHS, BOOTSTRAP_PATHS, route_for_paths, exact_scope
+from ci_stage2_rehearsal_scope import (RESEARCH_PATHS, BOOTSTRAP_PATHS, PRESENTATION_BLOBS,
+                                      route_for_paths, exact_scope, exact_presentation_blobs)
 
 
 class ScopeTests(unittest.TestCase):
@@ -21,6 +23,28 @@ class ScopeTests(unittest.TestCase):
                                          bootstrap=True), "REPLAY")
         self.assertEqual(route_for_paths({".github/workflows/stage2-candidate-runtime-rehearsal.yml"},
                                          "pull_request", bootstrap=True), "REPLAY")
+
+    def test_exact_postseal_presentation_only(self):
+        paths = set(PRESENTATION_BLOBS)
+        self.assertEqual(route_for_paths(paths, "pull_request"), "REPLAY")
+        self.assertEqual(route_for_paths(paths, "pull_request", presentation_verified=True), "DISJOINT")
+        for altered in (paths - {"site/index.html"},
+                        paths - {"tests/test_rice_postseal_presentation.py"},
+                        paths | {"data/canonical/games.csv"},
+                        paths | RESEARCH_PATHS):
+            self.assertEqual(route_for_paths(altered, "pull_request",
+                                             presentation_verified=True), "REPLAY")
+        self.assertEqual(route_for_paths(paths, "workflow_dispatch",
+                                         presentation_verified=True), "REPLAY")
+        head = "a" * 40
+        def read_blob(repo, command, spec):
+            self.assertEqual(command, "rev-parse")
+            return (PRESENTATION_BLOBS[spec.split(":", 1)[1]] + "\n").encode()
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=read_blob):
+            self.assertTrue(exact_presentation_blobs(ROOT, head))
+        for wrong in (b"", b"0" * 40):
+            with patch("ci_stage2_rehearsal_scope.git", return_value=wrong):
+                self.assertFalse(exact_presentation_blobs(ROOT, head))
 
     def test_mixed_unknown_empty_and_explicit_dispatch_replay(self):
         for path in ("tools/onboarding_plan.py", "tools/remote_implementation_control.py",

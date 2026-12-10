@@ -19,6 +19,15 @@ RESEARCH_PATHS = frozenset({
     "tools/research_stage4_runner.py",
 })
 
+# Exact independently rehearsed post-seal card repair for PR #790/#791.
+# Both immutable blobs must match; arbitrary site edits or mixed diffs
+# retain the ordinary live Stage 2 replay. This is not a general exemption.
+PRESENTATION_BLOBS = {
+    "site/index.html": "499ee2a80c833d984f0be7668993ce8ac7d705c8",
+    "tests/test_rice_postseal_presentation.py": "e1a066f71dc118acd4a6ea75440e9f6843d9cdf1",
+}
+
+
 # One-time bootstrap only: after the guard is on main, any change to
 # live CI routing itself retains the existing Stage 2 rehearsal.
 BOOTSTRAP_PATHS = frozenset({
@@ -30,15 +39,21 @@ BOOTSTRAP_PATHS = frozenset({
 })
 
 
-def route_for_paths(paths, event, *, bootstrap=False):
+def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=False):
     paths = frozenset(paths)
     applicable = bool(paths) and (paths <= RESEARCH_PATHS or
-                                  (bootstrap and paths == BOOTSTRAP_PATHS))
+                                  (bootstrap and paths == BOOTSTRAP_PATHS) or
+                                  (presentation_verified and paths == PRESENTATION_BLOBS.keys()))
     return "DISJOINT" if event == "pull_request" and applicable else "REPLAY"
 
 
 def git(repo, *args):
     return subprocess.check_output(["git", "-C", str(repo), *args])
+
+
+def exact_presentation_blobs(repo, head):
+    return all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
+               for path, blob in PRESENTATION_BLOBS.items())
 
 
 def require(condition, message):
@@ -60,7 +75,10 @@ def exact_scope(repo, base, head, ref, event):
         ["git", "-C", str(repo), "cat-file", "-e",
          base + ":tools/ci_stage2_rehearsal_scope.py"],
         stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
-    route = route_for_paths(paths, event, bootstrap=not helper_on_base)
+    presentation_verified = (set(paths) == PRESENTATION_BLOBS.keys() and
+                             exact_presentation_blobs(repo, head))
+    route = route_for_paths(paths, event, bootstrap=not helper_on_base,
+                           presentation_verified=presentation_verified)
     if route == "DISJOINT":
         require(subprocess.run(["git", "-C", str(repo), "merge-base",
                                "--is-ancestor", base, head]).returncode == 0,
