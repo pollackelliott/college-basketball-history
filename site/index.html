@@ -1581,9 +1581,37 @@ function baseHomeArenaEras(key) {
   return eras;
 }
 
+// Owner-directed card-only grouping. The exact accounted feed stays intact.
+// The range labels summarize accepted endpoints for display, not continuous
+// venue tenure or per-game HOME assignment authority. PR #790, 2026-12-10.
+function guardedHomeArenaDisplayPatches(key) {
+  if (key !== "rice") return [];
+  const rows = DB.primaryHomeHistory?.[key];
+  if (!Array.isArray(rows)) return [];
+  const fields = ["venue_id","canonical_name","relationship_start","relationship_end","display_role","display_years","display_start_year","annotation_role","display_contract"];
+  const expected = [
+    ["VEN-001205","Houston City Auditorium","1929-30","1929-30","primary","1929–1930",1929,"","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"],
+    ["VEN-001205","Houston City Auditorium","1938-39","1938-39","primary","1938–1939",1938,"","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"],
+    ["VEN-000584","Sam Houston Coliseum","1939-40","1939-40","primary","1939–1940",1939,"","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"],
+    ["VEN-000584","Sam Houston Coliseum","1947-48","1947-48","primary","1947–1948",1947,"","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"],
+    ["VEN-000554","Autry Court","1950-12-09","2007-03-03","primary","1950–2007",1950,"","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"],
+    ["VEN-001203","Reliant Arena","2007-08","2007-08","temporary","2007–2008",2007,"temporary","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"],
+    ["VEN-000554","Autry Court","2008-11-15","PRESENT","primary","2008–Present",2008,"","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"]
+  ];
+  const actual = rows.map(row => fields.map(field => row[field] ?? ""));
+  if (JSON.stringify(actual) !== JSON.stringify(expected)) return [];
+  return [
+    {venue_id: "VEN-001205", display_years: "1929–1939", start_year: 1929, role: "primary"},
+    {venue_id: "VEN-000584", display_years: "1939–1948", start_year: 1939, role: "primary"},
+    {venue_id: "VEN-000554", display_years: "1950–2007; 2008–Present", start_year: 1950, role: "primary"},
+  ];
+}
+
 function homeArenaEras(key) {
   const base = baseHomeArenaEras(key);
-  const patches = DB.annotationHomeHistory?.[key] || [];
+  const annotations = DB.annotationHomeHistory?.[key] || [];
+  // Do not combine this narrowly authorized overlay with later annotations.
+  const patches = annotations.length ? annotations : guardedHomeArenaDisplayPatches(key);
   if (!patches.length) return base;
   const reference = historySeasonStart(DB.referenceSeason);
   // Freeze the exact baseline display intervals before regrouping; a
