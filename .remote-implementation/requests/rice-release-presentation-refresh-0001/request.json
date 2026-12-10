@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "rice-release-presentation-refresh-0001",
+  "school_key": "rice",
+  "operation": "RELEASE_PRESENTATION_REFRESH",
+  "previous_control_state_commit": "cc407e3448c59cfdef771c13f986d359b848c628",
+  "previous_control_state_sha256": "c7515863a818fd1e13ba03b8e13093a715e6a74ed168f0c8c4cffa181892eb92",
+  "expected_protected_main_sha": "6c0dd536f099111c79866124c731d26b1ea0bb40",
+  "target_branch": "data/rice-onboarding",
+  "target_sha": "f22441629b5f88cde16e5949602a4853babe299c",
+  "sealed_tree_sha": "8b8fa06fc7a5acb9df819a525fbdbfcd6bd42f70",
+  "repair_main_sha": "6c0dd536f099111c79866124c731d26b1ea0bb40",
+  "accepted_asset_blob_sha": "499ee2a80c833d984f0be7668993ce8ac7d705c8",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/rice/rice-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "c6c28e2fc3e809e63d387212ee5a8ad2874af223a34807fa1560914344ffc032"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/rice/rice-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "f51e93c9a9510941a6851565a85c5a536b4263cb4fb12f961eca885412a010da"
+  },
+  "approved_plan_hash": "c5ee7ac286eb7dab8e9264aaa85bfc35348c1fa76021748b2290a30b0238addd",
+  "release_manifest_sha256": "ba788442433b9654fe0097627d3a354f4fcd305a88cb5eb703821dcc17eb9584",
+  "authority": {
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "stage2_reconciliation_diagnostic": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "release_presentation_refresh": true
+  },
+  "creation_provenance": {
+    "origin": "Rice Implementation succession; independently verified merged PR #791",
+    "authorization": "Control Center explicit authorization to resume sequence 937 and execute permanent RELEASE_PRESENTATION_REFRESH through fresh Preview verification only; no renewed Gate 1 or publication."
+  }
+}
