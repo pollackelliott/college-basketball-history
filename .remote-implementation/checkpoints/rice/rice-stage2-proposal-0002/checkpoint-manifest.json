@@ -1,0 +1,803 @@
+{
+  "action_counts": {},
+  "approved_plan_hash_preview": "e46e0c10a2d88667b31c7b07d95c98a8dd738e35eee532296bdefbab013dfbdb",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "3cc2351c3138b886fe2219becceadcf44d0c21b97f0122db42289bfb0342657f",
+    "implementation-stage2-status.json": "b5a8a02750283049965d405b74259cee6a46c42854221282fb01c58d02a9052f",
+    "last-rehearsal-site-gate.json": "3aa58de5dd30c11836ba7fdc4b47fa3169b357870838901a107672eba05fa591",
+    "plan.json": "9e8d9525540eeeb36333741a7d6cb97f2dde27af77f95cc4de3673a96acba77d",
+    "review.csv": "a50aeebdf856c0e8708a068e6d4bb4da9bbfe28428e152b59856f7cca8263a7d",
+    "review.md": "e6239b4608711f758cb27e678f390cbee20d9cdd9736f83b1a4e94ac9da91742"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "3cc2351c3138b886fe2219becceadcf44d0c21b97f0122db42289bfb0342657f",
+    "implementation-stage2-status.json": "83d3a8734914d76f22dd25c136d06c490226f48cba4eddba578a363ad393d749",
+    "last-rehearsal-site-gate.json": "3aa58de5dd30c11836ba7fdc4b47fa3169b357870838901a107672eba05fa591",
+    "plan.json": "8f52f3dc7369f96ac349ca20ebd44ecad8e3ef16bae3989e0849a15338d22cce",
+    "review.csv": "a50aeebdf856c0e8708a068e6d4bb4da9bbfe28428e152b59856f7cca8263a7d",
+    "review.md": "0f2732593050899ea64c1058d8292a4854b558d5e25a8c05338458fbcedded82"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 144,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "REPRESENTED_BY_COUPLED_IDENTITY_REVIEW",
+      "count": 3,
+      "groups": [
+        {
+          "canonical_game_id": "CBBG-0003054",
+          "representation": "COUPLED_IDENTITY_REVIEW",
+          "required_existing_canonical_matches": 1,
+          "source_game_ids": [
+            "rice-1923-24-015",
+            "rice-1923-24-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0003231",
+          "representation": "COUPLED_IDENTITY_REVIEW",
+          "required_existing_canonical_matches": 1,
+          "source_game_ids": [
+            "rice-1931-32-013",
+            "rice-1931-32-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102514",
+          "representation": "COUPLED_IDENTITY_REVIEW",
+          "required_existing_canonical_matches": 1,
+          "source_game_ids": [
+            "rice-1927-28-011",
+            "rice-1927-28-012"
+          ]
+        }
+      ],
+      "source_row_count": 6,
+      "topology": "confident_many_to_one_canonical_identity_collision"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0003054",
+          "fixed_confident_source_game_ids": [],
+          "reason": "CONFIDENT_CANONICAL_COLLISION",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1923-24-015",
+            "rice-1923-24-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0003231",
+          "fixed_confident_source_game_ids": [],
+          "reason": "CONFIDENT_CANONICAL_COLLISION",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1931-32-013",
+            "rice-1931-32-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102514",
+          "fixed_confident_source_game_ids": [],
+          "reason": "CONFIDENT_CANONICAL_COLLISION",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1927-28-011",
+            "rice-1927-28-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0003675",
+          "fixed_confident_source_game_ids": [
+            "rice-1950-51-023"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1950-51-017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0004427",
+          "fixed_confident_source_game_ids": [
+            "rice-1981-82-020"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1981-82-027"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0040311",
+          "fixed_confident_source_game_ids": [
+            "rice-1935-36-014"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1935-36-013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0058892",
+          "fixed_confident_source_game_ids": [
+            "rice-1922-23-015"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1922-23-011",
+            "rice-1922-23-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0058893",
+          "fixed_confident_source_game_ids": [
+            "rice-1922-23-016"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1922-23-011",
+            "rice-1922-23-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0059131",
+          "fixed_confident_source_game_ids": [
+            "rice-1934-35-018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1934-35-022"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0059361",
+          "fixed_confident_source_game_ids": [
+            "rice-1945-46-017"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1945-46-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0059364",
+          "fixed_confident_source_game_ids": [
+            "rice-1945-46-019"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1945-46-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0059462",
+          "fixed_confident_source_game_ids": [
+            "rice-1950-51-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1950-51-018"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065491",
+          "fixed_confident_source_game_ids": [
+            "rice-1916-17-003"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1916-17-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065492",
+          "fixed_confident_source_game_ids": [
+            "rice-1916-17-004"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1916-17-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065501",
+          "fixed_confident_source_game_ids": [
+            "rice-1916-17-015"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1916-17-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065550",
+          "fixed_confident_source_game_ids": [
+            "rice-1920-21-005"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1920-21-004"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065555",
+          "fixed_confident_source_game_ids": [
+            "rice-1920-21-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1920-21-004"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065556",
+          "fixed_confident_source_game_ids": [
+            "rice-1920-21-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1920-21-004"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065585",
+          "fixed_confident_source_game_ids": [
+            "rice-1922-23-008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1922-23-007",
+            "rice-1922-23-013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065589",
+          "fixed_confident_source_game_ids": [
+            "rice-1922-23-014"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1922-23-007",
+            "rice-1922-23-013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065630",
+          "fixed_confident_source_game_ids": [
+            "rice-1925-26-007"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1925-26-006"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065641",
+          "fixed_confident_source_game_ids": [
+            "rice-1926-27-003"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1926-27-008"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065718",
+          "fixed_confident_source_game_ids": [
+            "rice-1931-32-008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1931-32-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065733",
+          "fixed_confident_source_game_ids": [
+            "rice-1932-33-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1932-33-001",
+            "rice-1932-33-005"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065751",
+          "fixed_confident_source_game_ids": [
+            "rice-1933-34-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1933-34-001"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065828",
+          "fixed_confident_source_game_ids": [
+            "rice-1938-39-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1938-39-009"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065866",
+          "fixed_confident_source_game_ids": [
+            "rice-1940-41-022"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1940-41-011"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0065925",
+          "fixed_confident_source_game_ids": [
+            "rice-1944-45-009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1944-45-013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0066039",
+          "fixed_confident_source_game_ids": [
+            "rice-1950-51-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1950-51-021"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0066422",
+          "fixed_confident_source_game_ids": [
+            "rice-1970-71-020"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1970-71-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0099125",
+          "fixed_confident_source_game_ids": [
+            "rice-1921-22-007"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1921-22-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0099210",
+          "fixed_confident_source_game_ids": [
+            "rice-1928-29-004"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1928-29-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0099537",
+          "fixed_confident_source_game_ids": [
+            "rice-1952-53-010"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1952-53-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0099542",
+          "fixed_confident_source_game_ids": [
+            "rice-1952-53-018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1952-53-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102513",
+          "fixed_confident_source_game_ids": [
+            "rice-1927-28-008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1927-28-011",
+            "rice-1927-28-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102529",
+          "fixed_confident_source_game_ids": [
+            "rice-1929-30-008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1929-30-010"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102649",
+          "fixed_confident_source_game_ids": [
+            "rice-1940-41-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1940-41-020"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102665",
+          "fixed_confident_source_game_ids": [
+            "rice-1941-42-021"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1941-42-019"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102678",
+          "fixed_confident_source_game_ids": [
+            "rice-1942-43-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1942-43-022"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102759",
+          "fixed_confident_source_game_ids": [
+            "rice-1948-49-020"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1948-49-017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102773",
+          "fixed_confident_source_game_ids": [
+            "rice-1949-50-018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1949-50-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102781",
+          "fixed_confident_source_game_ids": [
+            "rice-1950-51-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1950-51-020"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0145791",
+          "fixed_confident_source_game_ids": [
+            "rice-1970-71-023"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "rice-1970-71-015"
+          ]
+        }
+      ],
+      "count": 43,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    },
+    {
+      "classification": "UNCLASSIFIED_CAPABILITY_OR_HISTORY",
+      "count": 5,
+      "examples": [],
+      "topology": "strict_home_gap_rows"
+    }
+  ],
+  "changed_path_count": null,
+  "command_exit_code": 1,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+    "runtime_decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "rice",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 242,
+    "confident_collision_groups": 3,
+    "confident_collision_source_rows": 6,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 13,
+      "conditional_discrepancy": 242,
+      "discrepancy": 199,
+      "identity": 51,
+      "publication": 1
+    },
+    "decision_count": 507,
+    "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+    "discrepancies_to_add": 199,
+    "existing_game_matches": 1693,
+    "identity_cardinality_constraints": 43,
+    "new_canonical_games": 1034,
+    "plan_path": ".onboarding/rice/plan.json",
+    "review_path": ".onboarding/rice/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {},
+  "protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "recommendation_map": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "FORCE_NEW": 4,
+      "LEAVE_UNRESOLVED": 110,
+      "MATCH_CANONICAL:CBBG-0003053": 1,
+      "MATCH_CANONICAL:CBBG-0003054": 1,
+      "MATCH_CANONICAL:CBBG-0003231": 1,
+      "MATCH_CANONICAL:CBBG-0003232": 1,
+      "MATCH_CANONICAL:CBBG-0003354": 1,
+      "MATCH_CANONICAL:CBBG-0003355": 1,
+      "MATCH_CANONICAL:CBBG-0003546": 1,
+      "MATCH_CANONICAL:CBBG-0003547": 1,
+      "MATCH_CANONICAL:CBBG-0003668": 1,
+      "MATCH_CANONICAL:CBBG-0004434": 1,
+      "MATCH_CANONICAL:CBBG-0018410": 1,
+      "MATCH_CANONICAL:CBBG-0040310": 1,
+      "MATCH_CANONICAL:CBBG-0058887": 1,
+      "MATCH_CANONICAL:CBBG-0058888": 1,
+      "MATCH_CANONICAL:CBBG-0059134": 1,
+      "MATCH_CANONICAL:CBBG-0059353": 1,
+      "MATCH_CANONICAL:CBBG-0059467": 1,
+      "MATCH_CANONICAL:CBBG-0065464": 1,
+      "MATCH_CANONICAL:CBBG-0065500": 1,
+      "MATCH_CANONICAL:CBBG-0065549": 1,
+      "MATCH_CANONICAL:CBBG-0065584": 1,
+      "MATCH_CANONICAL:CBBG-0065588": 1,
+      "MATCH_CANONICAL:CBBG-0065629": 1,
+      "MATCH_CANONICAL:CBBG-0065647": 1,
+      "MATCH_CANONICAL:CBBG-0065710": 1,
+      "MATCH_CANONICAL:CBBG-0065728": 1,
+      "MATCH_CANONICAL:CBBG-0065744": 1,
+      "MATCH_CANONICAL:CBBG-0065826": 1,
+      "MATCH_CANONICAL:CBBG-0065859": 1,
+      "MATCH_CANONICAL:CBBG-0065929": 1,
+      "MATCH_CANONICAL:CBBG-0066046": 1,
+      "MATCH_CANONICAL:CBBG-0066419": 1,
+      "MATCH_CANONICAL:CBBG-0097456": 1,
+      "MATCH_CANONICAL:CBBG-0099052": 1,
+      "MATCH_CANONICAL:CBBG-0099053": 1,
+      "MATCH_CANONICAL:CBBG-0099130": 1,
+      "MATCH_CANONICAL:CBBG-0099513": 1,
+      "MATCH_CANONICAL:CBBG-0099517": 1,
+      "MATCH_CANONICAL:CBBG-0099535": 1,
+      "MATCH_CANONICAL:CBBG-0102514": 1,
+      "MATCH_CANONICAL:CBBG-0102530": 1,
+      "MATCH_CANONICAL:CBBG-0102664": 1,
+      "MATCH_CANONICAL:CBBG-0102683": 1,
+      "MATCH_CANONICAL:CBBG-0102758": 1,
+      "MATCH_CANONICAL:CBBG-0102769": 1,
+      "MATCH_CANONICAL:CBBG-0102784": 1,
+      "MATCH_CANONICAL:CBBG-0145790": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 57,
+      "NOT_APPLICABLE": 179,
+      "USE_SOURCE": 108,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "e46e0c10a2d88667b31c7b07d95c98a8dd738e35eee532296bdefbab013dfbdb",
+    "decision_count": 507,
+    "path": "/tmp/remote-stage2-proposal-map-luvqn7w2/recommendation-map.json",
+    "sha256": "c14ffed886e367d5c2663458605e7f93482885cbbc7b7b06fd290546c8d560e9"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/rice/rice-stage2-proposal-0002/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/requests/rice-stage2-proposal-0002/recommendation-map.json",
+  "recommendation_map_sha256": "c14ffed886e367d5c2663458605e7f93482885cbbc7b7b06fd290546c8d560e9",
+  "request_id": "rice-stage2-proposal-0002",
+  "request_sha256": "bb15d6750fc8d26a6daa435fa407d8afaad3afa06bff75ce62b3131f4dabfc1e",
+  "runtime_commit_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "runtime_decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "8cdcbb5a0f4a6dd1feeb23e292a9e9a7c46dfa407735b0b2e23994e0198718d3",
+    "tools/onboarding_hardening.py": "cc5134c0ca7356d3e435113fea65550f34a8280e7118d88de0334710af01c69c",
+    "tools/onboarding_plan.py": "f7952cd563b71d7c2c1fa79a0726a619f2ed3c3b2be0715fa4991a37534a0670",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "rice",
+  "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_both": 4,
+      "home_missing_location": 4,
+      "home_missing_venue": 305,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 73,
+      "public_gap_rows": 378,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 300,
+      "researched_unresolved_home_venue_rows": 300,
+      "strict_home_gap": 5,
+      "strict_home_gap_rows": 5,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2781,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0
+    },
+    "errors": [
+      "5 in-scope target HOME canonical game(s) are missing venue and/or complete location without a valid researched-unresolved HOME venue exception or exact protected-main owner-authorized HOME locality exception. Ordinary research statuses remain nonwaivable."
+    ],
+    "examples": {
+      "home_missing_both": [
+        "CBBG-0065492",
+        "CBBG-0065687",
+        "CBBG-0102513",
+        "CBBG-0164930"
+      ],
+      "home_missing_location": [
+        "CBBG-0065492",
+        "CBBG-0065687",
+        "CBBG-0102513",
+        "CBBG-0164930"
+      ],
+      "home_missing_venue": [
+        "CBBG-0003053",
+        "CBBG-0003054",
+        "CBBG-0003102",
+        "CBBG-0003103",
+        "CBBG-0003231",
+        "CBBG-0003232",
+        "CBBG-0003273",
+        "CBBG-0003274",
+        "CBBG-0003309",
+        "CBBG-0003310",
+        "CBBG-0003444",
+        "CBBG-0003445"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0225796"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0000695",
+        "CBBG-0004279",
+        "CBBG-0012204",
+        "CBBG-0018410",
+        "CBBG-0028158",
+        "CBBG-0032928",
+        "CBBG-0040471",
+        "CBBG-0040488",
+        "CBBG-0040680",
+        "CBBG-0040704",
+        "CBBG-0048276",
+        "CBBG-0059353"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0003053",
+        "CBBG-0003054",
+        "CBBG-0003102",
+        "CBBG-0003103",
+        "CBBG-0003231",
+        "CBBG-0003232",
+        "CBBG-0003273",
+        "CBBG-0003274",
+        "CBBG-0003309",
+        "CBBG-0003310",
+        "CBBG-0003444",
+        "CBBG-0003445"
+      ],
+      "strict_home_gap": [
+        "CBBG-0059066",
+        "CBBG-0065492",
+        "CBBG-0065687",
+        "CBBG-0102513",
+        "CBBG-0164930"
+      ]
+    },
+    "history_start_season": "1914-1915",
+    "school_key": "rice",
+    "source_site_counts": {
+      "home_missing_venue": 305,
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 381,
+      "neutral_missing_venue": 76,
+      "researched_gap_rows": 381,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 305,
+      "unaccounted_gap_rows": 0
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 2778
+    },
+    "status": "FAIL",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/rice/rice-stage2-census-0003/checkpoint-manifest.json",
+  "stage2_authority_sha256": "7ded85c606eaa09866c6d9232f3c5c8007c4fe6f27f5e6e13105dc4be6030a32",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/rice-onboarding",
+  "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+  "target_tree_sha": "cd6a59f134dd3886b969c80adaa720b9ae282631",
+  "tracked_mutation_proof": {
+    "after_head_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+    "after_status": "",
+    "after_tree_sha": "cd6a59f134dd3886b969c80adaa720b9ae282631",
+    "before_head_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
+    "before_status": "",
+    "before_tree_sha": "cd6a59f134dd3886b969c80adaa720b9ae282631",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
