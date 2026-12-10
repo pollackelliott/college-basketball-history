@@ -1,0 +1,90 @@
+{
+  "counts": {
+    "home_missing_venue": 301,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "neutral_missing_location": 1,
+    "neutral_missing_venue": 73,
+    "public_gap_rows": 377,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 301,
+    "researched_unresolved_home_venue_rows": 301,
+    "strict_home_gap_rows": 0,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 2781,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0,
+    "unknown_site_type": 3
+  },
+  "errors": [],
+  "examples": {
+    "home_missing_venue": [
+      "CBBG-0003053",
+      "CBBG-0003054",
+      "CBBG-0003102",
+      "CBBG-0003103",
+      "CBBG-0003231",
+      "CBBG-0003232",
+      "CBBG-0003273",
+      "CBBG-0003274",
+      "CBBG-0003309",
+      "CBBG-0003310",
+      "CBBG-0003444",
+      "CBBG-0003445"
+    ],
+    "neutral_missing_location": [
+      "CBBG-0225796"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0000695",
+      "CBBG-0004279",
+      "CBBG-0012204",
+      "CBBG-0018410",
+      "CBBG-0028158",
+      "CBBG-0032928",
+      "CBBG-0040471",
+      "CBBG-0040488",
+      "CBBG-0040680",
+      "CBBG-0040704",
+      "CBBG-0048276",
+      "CBBG-0059353"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0003053",
+      "CBBG-0003054",
+      "CBBG-0003102",
+      "CBBG-0003103",
+      "CBBG-0003231",
+      "CBBG-0003232",
+      "CBBG-0003273",
+      "CBBG-0003274",
+      "CBBG-0003309",
+      "CBBG-0003310",
+      "CBBG-0003444",
+      "CBBG-0003445"
+    ],
+    "unknown_site_type": [
+      "CBBG-0065492",
+      "CBBG-0065687",
+      "CBBG-0102513"
+    ]
+  },
+  "history_start_season": "1914-1915",
+  "school_key": "rice",
+  "source_site_counts": {
+    "home_missing_venue": 305,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 381,
+    "neutral_missing_venue": 76,
+    "researched_gap_rows": 381,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 305,
+    "unaccounted_gap_rows": 0
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 2778
+  },
+  "status": "PASS",
+  "warnings": []
+}
