@@ -14,45 +14,47 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
+    "stage2_gate1_seal": true,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": true,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from rice-stage2-gate1-fill-0001",
+    "authorization": "phase-persistent owner/Control Center authority inherited from rice-stage2-preseal-0001",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "c5bd47439af1f26a1db000cfd7b2667ac3e079e31dd1e07d0707ca23d3ec95f1",
   "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
+  "equivalence_sha256": "b5d7d0af034a6b58d01304a023b073071771b851b54cfe77e87d54145b97f403",
   "expected_protected_main_sha": "2665feb11ab585ebd7bc81e7881f83d4cc515ccc",
   "filled_review_sha256": "ef158b83abaa9ac1309a8c50a064c0f0ad8f555d5278e5de730721a61cbb51f7",
   "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_PRESEAL_REHEARSAL",
+  "operation": "STAGE2_GATE1_SEAL",
+  "owner_gate_1_approval_sha256": "8a70b306099baf97379da4607a9569050f2908e574981b92061799e80fcba373",
   "phase_continuation": {
     "apply_request_id": "rice-stage2-sealed-apply-0001",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "rice-stage2-preseal-0001",
     "seal_request_id": "rice-stage2-gate1-seal-0001"
   },
-  "previous_control_state_commit": "54434e9a5ac2acf0ade9af990ab71461dcb9b9e3",
-  "previous_control_state_sha256": "a48eb58503dfd7fe7e8437f4040a14dccf2f5c6eb982d5aa6e4c0303652846ad",
+  "previous_control_state_commit": "1c839a83e27a973275dbecc22a44a67f0f0701a9",
+  "previous_control_state_sha256": "b5ceed962e62d0983eaba8b194fb631012cc7a00b22ed882df3767ff8c391d33",
   "recommendation_map_sha256": "f25b06782ebba5a32fad94d0cc504ccf5d38df50546dc45ebc214ed6daf5e242",
-  "request_id": "rice-stage2-preseal-0001",
+  "request_id": "rice-stage2-gate1-seal-0001",
   "schema_version": 1,
   "school_key": "rice",
   "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
-  "stage2_gate1_fill_checkpoint": {
-    "path": ".remote-implementation/checkpoints/rice/rice-stage2-gate1-fill-0001/checkpoint-manifest.json",
-    "sha256": "9ed183588f047165ee10df0cac33e26c4db6a57230cc535b652d36908bcb49ad"
+  "stage2_preseal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/rice/rice-stage2-preseal-0001/checkpoint-manifest.json",
+    "sha256": "dd041c3beb49c083aa952defa611d4aa3b1ec6ab6eacc484022add1a86fb6aca"
   },
-  "stage2_gate1_fill_verification": {
-    "path": ".remote-implementation/verifications/rice/rice-stage2-gate1-fill-0001/stage2-gate1-fill-verification.json",
-    "sha256": "72a71b58e647a72768d196d21aea77bfd243106dfbb37d0314ae6d983f5ca88c"
+  "stage2_preseal_verification": {
+    "path": ".remote-implementation/verifications/rice/rice-stage2-preseal-0001/stage2-preseal-rehearsal-verification.json",
+    "sha256": "00f70c6a5ff9e5ade0ea02fbd87617a265d038d331a666980dbdca7696c57e7f"
   },
   "target_branch": "data/rice-onboarding",
   "target_sha": "ff4cce53233951303a3f575cef539376afdc8f5a"
