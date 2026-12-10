@@ -830,7 +830,7 @@ def _project_overtime(value: str) -> str:
         return value
     if value.startswith("(") and value.endswith(")"):
         value = value[1:-1].strip()
-    match = re.fullmatch(r"(?:(\d+))?OT", value.upper())
+    match = re.fullmatch(r"(?:(\d+))?OT-?", value.upper())
     if match:
         return match.group(1) or "1"
     return value
