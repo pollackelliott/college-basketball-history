@@ -1,23 +1,25 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "rice-stage2-diagnostic-0001",
+  "request_id": "rice-stage2-proposal-0003",
   "school_key": "rice",
-  "operation": "STAGE2_RECONCILIATION_DIAGNOSTIC",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
   "expected_protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
-  "previous_control_state_commit": "51bdc0ee0d9860d4813b6abb41d4fa8b3cd6f8f6",
-  "previous_control_state_sha256": "67715d44009a34b3466c2620147267e8b0b8b023c88aa239213710fcc987fc59",
+  "previous_control_state_commit": "47952a5285197bd79a52157d3c5d35e7e6664041",
+  "previous_control_state_sha256": "8930a4e22541166bfecb4aba7c3664d787ceaf8d319cf525b27711d391f67c64",
   "target_branch": "data/rice-onboarding",
   "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
   "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
   "semantic_snapshot_sha256": "9b81ab96d4899881cff53b4200690360126fafc2210647a8140e6e98720811ea",
   "decision_universe_sha256": "12e101031cdb69e843ede144bc8c9849dcf7bfe0c6fd504e4dcf892a47a4e626",
-  "recommendation_map_sha256": "c14ffed886e367d5c2663458605e7f93482885cbbc7b7b06fd290546c8d560e9",
-  "stage2_proposal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/rice/rice-stage2-proposal-0002/checkpoint-manifest.json",
-    "sha256": "ffd328f4d5a54637fa90ab826ddf9555764608f3ab7833b4af85a100ffa1714e"
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/rice/rice-stage2-census-0003/checkpoint-manifest.json",
+    "sha256": "7ded85c606eaa09866c6d9232f3c5c8007c4fe6f27f5e6e13105dc4be6030a32"
   },
-  "canonical_game_id": "CBBG-0059066",
+  "recommendation_map": {
+    "path": ".remote-implementation/requests/rice-stage2-proposal-0003/recommendation-map.json",
+    "sha256": "f25b06782ebba5a32fad94d0cc504ccf5d38df50546dc45ebc214ed6daf5e242"
+  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -35,13 +37,13 @@
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": true,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "origin": "Rice independently verified blocked rehearsal 0002",
-    "authorization": "Existing read-only Stage 2 authority; diagnose exact Jan 23 1932 Texas HOME venue exception failure, without modifying historical recommendations."
+    "origin": "Owner-agreed five-HOME-gap recovery scope following diagnostic 0001",
+    "authorization": "Owner agreed on 2026-12-10 to canonical UNKNOWN for three named H/A/N conflicts and exact Georgetown venue/locality recovery. Existing Stage 2 read-only rehearsal authority; no Owner Gate 1, no policy waiver, no tracked mutation. 1932 generic marker defect intentionally remains unchanged for exact candidate-runtime repair."
   }
 }

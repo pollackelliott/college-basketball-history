@@ -1,0 +1,50 @@
+{
+  "kind": "RICE_STAGE2_BOUNDED_RECOMMENDATION_SUPERSESSION",
+  "owner_reply": "Agreed. Continue",
+  "owner_reply_date": "2026-12-10",
+  "prior_proposal_checkpoint": ".remote-implementation/checkpoints/rice/rice-stage2-proposal-0002/checkpoint-manifest.json",
+  "prior_map_sha256": "c14ffed886e367d5c2663458605e7f93482885cbbc7b7b06fd290546c8d560e9",
+  "revised_map_sha256": "f25b06782ebba5a32fad94d0cc504ccf5d38df50546dc45ebc214ed6daf5e242",
+  "diagnostic_checkpoint": ".remote-implementation/checkpoints/rice/rice-stage2-diagnostic-0001/checkpoint-manifest.json",
+  "dispositions": [
+    {
+      "decision_id": "DISCREPANCY-RICE-1916-17-004-SITE_TYPE",
+      "canonical_game_id": "CBBG-0065492",
+      "previous_canonical_site": "TEAM_A_HOME",
+      "proposed_canonical_site": "UNKNOWN",
+      "source_assertions": "unchanged",
+      "action": "LEAVE_UNRESOLVED"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1927-28-008-SITE_TYPE",
+      "canonical_game_id": "CBBG-0102513",
+      "previous_canonical_site": "TEAM_A_HOME",
+      "proposed_canonical_site": "UNKNOWN",
+      "source_assertions": "unchanged",
+      "action": "LEAVE_UNRESOLVED"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1929-30-011-SITE_TYPE",
+      "canonical_game_id": "CBBG-0065687",
+      "previous_canonical_site": "TEAM_A_HOME",
+      "proposed_canonical_site": "UNKNOWN",
+      "source_assertions": "unchanged",
+      "action": "LEAVE_UNRESOLVED"
+    },
+    {
+      "decision_id": "DISCREPANCY-RICE-1990-91-005-SITE_TYPE",
+      "canonical_game_id": "CBBG-0164930",
+      "action": "LEAVE_UNRESOLVED",
+      "canonical_site": "TEAM_B_HOME",
+      "venue_id": "VEN-000210",
+      "site_city": "Houston",
+      "site_state": "TX"
+    }
+  ],
+  "unchanged_action_count": 507,
+  "historical_unresolved_count": 97,
+  "canonical_retention_count": 94,
+  "canonical_unknown_count": 3,
+  "remaining_known_generic_defect": "CBBG-0059066 researched HOME venue marker not propagated after normalization",
+  "owner_gate_1": false
+}
