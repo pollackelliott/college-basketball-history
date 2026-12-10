@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "rice-release-preview-0002",
+  "school_key": "rice",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "4507eed53f050675f6c501611e451d2c703281f2",
+  "previous_control_state_sha256": "1ab50b8fb1cce152ea9a47a316566805529774868f4105f51b6aaaa234131db6",
+  "expected_protected_main_sha": "6c0dd536f099111c79866124c731d26b1ea0bb40",
+  "target_branch": "data/rice-onboarding",
+  "target_sha": "07d36aca3f1a000f86582be97f01bfca1dac1378",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/rice/rice-release-readiness-0002/checkpoint-manifest.json",
+    "sha256": "4e1a735b4094a5cec25949a1302ee897d1a3bc08fa458672eadc460182f9c39c"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/rice/rice-release-readiness-0002/release-readiness-verification.json",
+    "sha256": "f21de58c34b459ab3b47f410e6c2781a023be59fb11fedd4efd9503e1220a412"
+  },
+  "approved_plan_hash": "c5ee7ac286eb7dab8e9264aaa85bfc35348c1fa76021748b2290a30b0238addd",
+  "release_manifest_sha256": "ba788442433b9654fe0097627d3a354f4fcd305a88cb5eb703821dcc17eb9584",
+  "pr_number": 790,
+  "authority": {
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "stage2_reconciliation_diagnostic": false,
+    "release_presentation_refresh": false,
+    "release_readiness": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "release_preview_verify": true
+  },
+  "creation_provenance": {
+    "origin": "Rice fresh presentation-corrected release readiness PASS and exact existing PR 790",
+    "authorization": "Continuation of Control Center authorized release preparation through fresh OWNER_GATE_2_READY only. No Gate 2, merge or Production authority."
+  }
+}
