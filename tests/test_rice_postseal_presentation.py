@@ -34,11 +34,11 @@ def source_function(html, name):
 
 def browser(html, feed, team, *, changed=False):
     names = ["esc", "historySeasonStart", "homeRelationshipYear",
-             "baseHomeArenaEras", "guardedHomeArenaDisplayPatches",
+             "baseHomeArenaEras", "cardPresentationConfig", "cardPresentationHomeRow",
+             "guardedHomeArenaDisplayPatches", "applyHomeArenaDisplayPatches",
              "homeArenaEras", "homeArenaHistoryMarkup"]
     sources = "\n".join(source_function(html, name) for name in names
-                        if name != "guardedHomeArenaDisplayPatches"
-                        or "function guardedHomeArenaDisplayPatches(" in html)
+                        if "function " + name + "(" in html)
     js = """
 const input = JSON.parse(require("fs").readFileSync(0, "utf8"));
 const DB = {primaryHomeHistory: input.feed.teams,

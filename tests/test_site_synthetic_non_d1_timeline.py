@@ -138,6 +138,50 @@ class SyntheticNonD1TimelineTests(unittest.TestCase):
             "1969-1970",
         )
 
+    def test_guarded_conference_card_text_preserves_distinct_eras_and_source(self):
+        # Execute the actual markup, not just the patch-selection helper.
+        # Inject only a synthetic test stanza; do not edit any public data.
+        source = [
+            affiliated("midwestern-city", "Midwestern City Conference",
+                       "1980-1981", "1981-1982"),
+            affiliated("midwestern-collegiate", "Midwestern Collegiate Conference",
+                       "1982-1983", "1983-1984"),
+        ]
+        begin = "/* CARD_PRESENTATION_CONFIG_BEGIN */"
+        end = "/* CARD_PRESENTATION_CONFIG_END */"
+        self.assertEqual(JS.count(begin), 1)
+        self.assertEqual(JS.count(end), 1)
+        before, rest = JS.split(begin)
+        raw, after = rest.split(end)
+        config = json.loads(raw)
+        config["programs"]["test"] = {"conference": [{
+            "expected": ["midwestern-city", "1980-1981", "1981-1982",
+                         "Midwestern City Conference", "conference"],
+            "name": "Midwestern City (display)", "years": "1980–1982",
+        }]}
+        candidate = before + begin + json.dumps(config) + end + after
+        def run(history):
+            result = subprocess.run(
+                ["node", "-e", candidate], input=json.dumps([{"history": history}]),
+                text=True, capture_output=True, check=True,
+            )
+            return json.loads(result.stdout)[0]
+        normal = run(source)
+        self.assertTrue(normal["unchanged"])
+        self.assertEqual(normal["displayed"], source)
+        for cls in ("conference-era-name", "conference-era-mobile-name"):
+            self.assertEqual(normal["markup"].count(
+                f'<div class="{cls}">Midwestern City (display)</div>'), 1)
+            self.assertEqual(normal["markup"].count(
+                f'<div class="{cls}">Midwestern Collegiate Conference</div>'), 1)
+        self.assertEqual(normal["markup"].count("1980–1982"), 2)
+        # A mismatched accepted membership must fail closed to original markup.
+        drift = [{**source[0], "end_season": "1980-1981"}, source[1]]
+        rejected = run(drift)
+        self.assertTrue(rejected["unchanged"])
+        self.assertEqual(rejected["displayed"], drift)
+        self.assertEqual(rejected["markup"], render([{"history": drift}])[0]["markup"])
+
     def test_exact_sealed_hawaii_public_json_and_one_file_successor_tree(self):
         # The exact sealed G is fetched by full-depth GitHub PR CI. Fail closed
         # if this immutable public JSON is missing rather than testing invented data.
@@ -192,6 +236,24 @@ class SyntheticNonD1TimelineTests(unittest.TestCase):
         ).replace(
             "const mobile = displayHistory.map(",
             "const mobile = history.map(", 1
+        )
+        # Independently reverse ONLY the known declarative card hook, just
+        # as above we reverse the earlier Non-D1 display patch. Preserve the
+        # exact sealed G function comparison; unknown changes still fail.
+        self.assertEqual(restored.count(
+            "  const cardRows = guardedConferenceCardPresentation(key, displayHistory, displayNames);\n"
+        ), 1)
+        self.assertEqual(restored.count("    const name = cardRows[index].name;"), 2)
+        self.assertEqual(restored.count("esc(cardRows[index].years)"), 2)
+        restored = restored.replace(
+            "  const cardRows = guardedConferenceCardPresentation(key, displayHistory, displayNames);\n",
+            "", 1,
+        ).replace(
+            "    const name = cardRows[index].name;",
+            "    const name = displayNames[index];", 2,
+        ).replace(
+            "esc(cardRows[index].years)",
+            "esc(conferenceMembershipYearRange(membership))", 2,
         )
         # The sealed G comparison is limited to the exact original conference
         # display functions. Later website-only additions (such as arena and

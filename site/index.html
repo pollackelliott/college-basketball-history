@@ -1406,17 +1406,18 @@ function conferenceHistoryMarkup(key) {
 
   const displayHistory = conferenceTimelineDisplayHistory(history);
   const displayNames = conferenceTimelineDisplayNames(key, displayHistory);
+  const cardRows = guardedConferenceCardPresentation(key, displayHistory, displayNames);
 
   const desktop = displayHistory.map((membership, index) => {
     const current = !membership.end_season;
-    const name = displayNames[index];
-    return `<div class="conference-era${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-name">${esc(name)}</div><div class="conference-era-seasons">${esc(conferenceMembershipYearRange(membership))}</div><div class="conference-era-dot" aria-hidden="true"></div></div>`;
+    const name = cardRows[index].name;
+    return `<div class="conference-era${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-name">${esc(name)}</div><div class="conference-era-seasons">${esc(cardRows[index].years)}</div><div class="conference-era-dot" aria-hidden="true"></div></div>`;
   }).join("");
 
   const mobile = displayHistory.map((membership, index) => {
     const current = !membership.end_season;
-    const name = displayNames[index];
-    return `<div class="conference-era-mobile${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(name)}</div><div class="conference-era-mobile-seasons">${esc(conferenceMembershipYearRange(membership))}</div></div>`;
+    const name = cardRows[index].name;
+    return `<div class="conference-era-mobile${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(name)}</div><div class="conference-era-mobile-seasons">${esc(cardRows[index].years)}</div></div>`;
   }).join("");
 
   return `<div class="panel conference-history-panel"><div class="panel-title">Conference History</div><div class="conference-timeline"><div class="conference-timeline-grid">${desktop}</div><div class="conference-timeline-mobile">${mobile}</div></div></div>`;
@@ -1584,34 +1585,261 @@ function baseHomeArenaEras(key) {
 // Owner-directed card-only grouping. The exact accounted feed stays intact.
 // The range labels summarize accepted endpoints for display, not continuous
 // venue tenure or per-game HOME assignment authority. PR #790, 2026-12-10.
-function guardedHomeArenaDisplayPatches(key) {
-  if (key !== "rice") return [];
-  const rows = DB.primaryHomeHistory?.[key];
-  if (!Array.isArray(rows)) return [];
-  const fields = ["venue_id","canonical_name","relationship_start","relationship_end","display_role","display_years","display_start_year","annotation_role","display_contract"];
-  const expected = [
-    ["VEN-001205","Houston City Auditorium","1929-30","1929-30","primary","1929–1930",1929,"","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"],
-    ["VEN-001205","Houston City Auditorium","1938-39","1938-39","primary","1938–1939",1938,"","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"],
-    ["VEN-000584","Sam Houston Coliseum","1939-40","1939-40","primary","1939–1940",1939,"","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"],
-    ["VEN-000584","Sam Houston Coliseum","1947-48","1947-48","primary","1947–1948",1947,"","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"],
-    ["VEN-000554","Autry Court","1950-12-09","2007-03-03","primary","1950–2007",1950,"","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"],
-    ["VEN-001203","Reliant Arena","2007-08","2007-08","temporary","2007–2008",2007,"temporary","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"],
-    ["VEN-000554","Autry Court","2008-11-15","PRESENT","primary","2008–Present",2008,"","PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"]
-  ];
-  const actual = rows.map(row => fields.map(field => row[field] ?? ""));
-  if (JSON.stringify(actual) !== JSON.stringify(expected)) return [];
-  return [
-    {venue_id: "VEN-001205", display_years: "1929–1939", start_year: 1929, role: "primary"},
-    {venue_id: "VEN-000584", display_years: "1939–1948", start_year: 1939, role: "primary"},
-    {venue_id: "VEN-000554", display_years: "1950–2007; 2008–Present", start_year: 1950, role: "primary"},
-  ];
+function cardPresentationConfig() {
+  return (
+    /* CARD_PRESENTATION_CONFIG_BEGIN */
+{
+  "schema_version": 1,
+  "programs": {
+    "rice": {
+      "home": {
+        "source": "accounted",
+        "expected": [
+          [
+            "VEN-001205",
+            "Houston City Auditorium",
+            "1929-30",
+            "1929-30",
+            "primary",
+            "1929–1930",
+            1929,
+            "",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ],
+          [
+            "VEN-001205",
+            "Houston City Auditorium",
+            "1938-39",
+            "1938-39",
+            "primary",
+            "1938–1939",
+            1938,
+            "",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ],
+          [
+            "VEN-000584",
+            "Sam Houston Coliseum",
+            "1939-40",
+            "1939-40",
+            "primary",
+            "1939–1940",
+            1939,
+            "",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ],
+          [
+            "VEN-000584",
+            "Sam Houston Coliseum",
+            "1947-48",
+            "1947-48",
+            "primary",
+            "1947–1948",
+            1947,
+            "",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ],
+          [
+            "VEN-000554",
+            "Autry Court",
+            "1950-12-09",
+            "2007-03-03",
+            "primary",
+            "1950–2007",
+            1950,
+            "",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ],
+          [
+            "VEN-001203",
+            "Reliant Arena",
+            "2007-08",
+            "2007-08",
+            "temporary",
+            "2007–2008",
+            2007,
+            "temporary",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ],
+          [
+            "VEN-000554",
+            "Autry Court",
+            "2008-11-15",
+            "PRESENT",
+            "primary",
+            "2008–Present",
+            2008,
+            "",
+            "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1"
+          ]
+        ],
+        "patches": [
+          {
+            "venue_id": "VEN-001205",
+            "display_years": "1929–1939",
+            "start_year": 1929,
+            "role": "primary"
+          },
+          {
+            "venue_id": "VEN-000584",
+            "display_years": "1939–1948",
+            "start_year": 1939,
+            "role": "primary"
+          },
+          {
+            "venue_id": "VEN-000554",
+            "display_years": "1950–2007; 2008–Present",
+            "start_year": 1950,
+            "role": "primary"
+          }
+        ]
+      }
+    },
+    "cincinnati": {
+      "home": {
+        "source": "rendered",
+        "expected": [
+          [
+            "VEN-000350",
+            "Fifth Third Arena",
+            "1989–2017",
+            1989,
+            false
+          ],
+          [
+            "VEN-000675",
+            "BB&T Arena",
+            "2017–2018",
+            2017,
+            false
+          ],
+          [
+            "VEN-000350",
+            "Fifth Third Arena",
+            "2018–Present",
+            2018,
+            true
+          ]
+        ],
+        "patches": [
+          {
+            "venue_id": "VEN-000350",
+            "display_years": "1989–2017; 2018–Present",
+            "start_year": 1989,
+            "role": "primary",
+            "former_names": [
+              "Myrl H. Shoemaker Center (1989–2005)"
+            ]
+          },
+          {
+            "venue_id": "VEN-000675",
+            "display_years": "2017–2018",
+            "start_year": 2017,
+            "role": "temporary"
+          }
+        ]
+      }
+    }
+  }
+}
+    /* CARD_PRESENTATION_CONFIG_END */
+  );
+}
+
+function cardPresentationHomeRow(era, index, base) {
+  const reference = historySeasonStart(DB.referenceSeason);
+  const current = era.ongoing === true || (!era.authoritative && index === base.length - 1
+    && reference !== null && era.end >= reference - 1);
+  const spans = Array.isArray(era.stints) && era.stints.length > 1
+    ? era.stints : [{start: era.start, end: era.end}];
+  const years = era.displayYears || spans.map((span, i) => String(span.start) + "–" +
+    (current && i === spans.length - 1 ? "Present" :
+      String(era.authoritative ? span.end : span.end + 1))).join("; ");
+  return [era.venueId, era.name, years, era.start, current];
+}
+
+function guardedHomeArenaDisplayPatches(key, base) {
+  const programs = cardPresentationConfig().programs;
+  const config = Object.hasOwn(programs, key) ? programs[key].home : null;
+  if (!config || !Array.isArray(config.expected) || !Array.isArray(config.patches)) return [];
+  const patches = config.patches;
+  const ids = new Set(patches.map(patch => patch.venue_id));
+  if (ids.size !== patches.length || !patches.length) return [];
+  const selected = base.map((era, i) => cardPresentationHomeRow(era, i, base))
+    .filter(row => ids.has(row[0]));
+  let actual;
+  if (config.source === "accounted") {
+    // Preserve the original Rice exact-feed guard and do not combine an
+    // accounted overlay with an intervening legacy annotation.
+    if (DB.annotationHomeHistory?.[key]?.length) return [];
+    const rows = DB.primaryHomeHistory?.[key];
+    if (!Array.isArray(rows)) return [];
+    const fields = ["venue_id","canonical_name","relationship_start","relationship_end","display_role","display_years","display_start_year","annotation_role","display_contract"];
+    actual = rows.map(row => fields.map(field => row[field] ?? ""));
+  } else if (config.source === "rendered") {
+    actual = selected;
+  } else return [];
+  if (JSON.stringify(actual) !== JSON.stringify(config.expected)) return [];
+  const range = /^\d{4}–(?:\d{4}|Present)(?:; \d{4}–(?:\d{4}|Present))*$/;
+  const text = value => typeof value === "string" && value.length > 0 && value.length <= 160 && !/[<>]/.test(value);
+  for (const patch of patches) {
+    const matches = selected.filter(row => row[0] === patch.venue_id);
+    if (!matches.length || patch.start_year !== matches[0][3] ||
+        !range.test(patch.display_years) ||
+        !["primary","temporary","interim","shared_interim","documented"].includes(patch.role) ||
+        (patch.rename !== undefined && !text(patch.rename)) ||
+        (patch.former_names !== undefined && (!Array.isArray(patch.former_names) ||
+          patch.former_names.length > 3 || !patch.former_names.every(text)))) return [];
+    const current = matches.some(row => row[4]);
+    const final = matches.at(-1)[2].split("–").at(-1);
+    // Display grouping may bridge accepted endpoints at explicit owner
+    // direction, but must preserve the outer endpoints and ongoing status.
+    const starts = new Set(matches.flatMap(row => row[2].split("; ").map(span => span.split("–")[0])));
+    const ends = new Set(matches.flatMap(row => row[2].split("; ").map(span => span.split("–")[1])));
+    const spans = patch.display_years.split("; ").map(span => span.split("–"));
+    if (spans[0][0] !== String(matches[0][3]) || spans.at(-1)[1] !== final ||
+        patch.display_years.endsWith("Present") !== current ||
+        (current && patch.role !== "primary") ||
+        spans.some(([a,b], i) => !starts.has(a) || !ends.has(b) ||
+          (b !== "Present" && Number(a) >= Number(b)) ||
+          (i < spans.length - 1 && (b === "Present" || Number(b) > Number(spans[i+1][0]))))) return [];
+  }
+  return patches;
+}
+
+function guardedConferenceCardPresentation(key, history, names) {
+  const base = history.map((membership, i) => ({
+    name: names[i], years: conferenceMembershipYearRange(membership)
+  }));
+  const programs = cardPresentationConfig().programs;
+  const patches = Object.hasOwn(programs, key) ? programs[key].conference : null;
+  if (!Array.isArray(patches) || !patches.length) return base;
+  const result = base.map(row => ({...row}));
+  const used = new Set();
+  for (const patch of patches) {
+    const indexes = history.map((row, i) => [i, [
+      row.conference_key || "", row.start_season || "", row.end_season || "",
+      row.conference_name || "", row.membership_type || ""
+    ]]).filter(([,row]) => JSON.stringify(row) === JSON.stringify(patch.expected));
+    if (indexes.length !== 1 || used.has(indexes[0][0])) return base;
+    const i = indexes[0][0];
+    if (typeof patch.name !== "string" || !patch.name || patch.name.length > 160 || /[<>]/.test(patch.name)) return base;
+    if (patch.years !== undefined && (typeof patch.years !== "string" ||
+        patch.years.replace(/–/g,"-") !== base[i].years)) return base;
+    result[i] = {name:patch.name, years:patch.years ?? base[i].years};
+    used.add(i);
+  }
+  return result;
 }
 
 function homeArenaEras(key) {
   const base = baseHomeArenaEras(key);
   const annotations = DB.annotationHomeHistory?.[key] || [];
-  // Do not combine this narrowly authorized overlay with later annotations.
-  const patches = annotations.length ? annotations : guardedHomeArenaDisplayPatches(key);
+  const annotated = applyHomeArenaDisplayPatches(base, annotations);
+  return applyHomeArenaDisplayPatches(annotated, guardedHomeArenaDisplayPatches(key, annotated));
+}
+
+function applyHomeArenaDisplayPatches(base, patches) {
   if (!patches.length) return base;
   const reference = historySeasonStart(DB.referenceSeason);
   // Freeze the exact baseline display intervals before regrouping; a
@@ -1682,8 +1910,8 @@ function homeArenaHistoryMarkup(key) {
       + (era.alternateNames?.length
         ? `<div class="home-era-alias">Also known as ${esc(era.alternateNames.join(" / "))}</div>` : "");
     return mobile
-      ? `<div class="conference-era-mobile${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(era.name)}</div><div class="conference-era-mobile-seasons">${years}</div>${role}${alias}</div>`
-      : `<div class="conference-era${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-name">${esc(era.name)}</div><div class="conference-era-seasons">${years}</div>${role}${alias}<div class="conference-era-dot" aria-hidden="true"></div></div>`;
+      ? `<div class="conference-era-mobile${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-mobile-name">${esc(era.name)}</div><div class="conference-era-mobile-seasons">${esc(years)}</div>${role}${alias}</div>`
+      : `<div class="conference-era${current ? " current" : ""}" style="--team:${team.primary}"><div class="conference-era-name">${esc(era.name)}</div><div class="conference-era-seasons">${esc(years)}</div>${role}${alias}<div class="conference-era-dot" aria-hidden="true"></div></div>`;
   }).join("");
   const note = DB.annotationHomeNotes?.[key];
   const footer = note ? `<div class="home-arena-note">${esc(note)}</div>` : "";
