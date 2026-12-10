@@ -438,6 +438,7 @@ def run_permanent_production_proof(
     school, merge_sha = request["school_key"], request["merge_sha"]
     require(0 < timeout <= 1800, "PRODUCTION_TIMEOUT_INVALID")
     readiness = authority["release_readiness_authority"]
+    direct_card = (readiness.get("presentation_refresh") or {}).get("direct_card")
     sidecars = readiness["sidecars"]
     approved = json.loads(sidecars["approved-plan.json"])
     manifest = json.loads(sidecars["release-manifest.json"])
@@ -476,6 +477,16 @@ def run_permanent_production_proof(
         checked = release_school.production_data_check(
             proof_repo, school, merge_sha, changed_paths
         )
+        if direct_card is not None:
+            expected_asset = git_show_bytes(request["target_sha"], "site/index.html", cwd=repo)
+            require((proof_repo / "site/index.html").read_bytes() == expected_asset,
+                    "PRODUCTION_DIRECT_CARD_MERGE_ASSET_MISMATCH")
+            from urllib.request import Request, urlopen
+            check = Request(release_school.PRODUCTION_BASE + "/?release=" + merge_sha,
+                            headers={"Cache-Control": "no-cache",
+                                     "User-Agent": "college-basketball-history-release-check"})
+            with urlopen(check, timeout=30) as response:
+                require(response.read() == expected_asset, "PRODUCTION_DIRECT_CARD_LIVE_ASSET_MISMATCH")
         required_public_json = {
             "/data/manifest.json",
             "/data/programs.json",
@@ -507,4 +518,5 @@ def run_permanent_production_proof(
         "owner_gate_2_verification_sha256": authority["owner_gate_2_verification_sha256"],
         "permanent_merged_main_gates": "PASS",
         "exact_production_json": "PASS",
+        **({"exact_production_card_asset": "PASS"} if direct_card is not None else {}),
     }

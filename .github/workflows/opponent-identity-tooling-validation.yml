@@ -13,6 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     outputs:
       suite_binding: ${{ steps.suite-binding.outputs.binding }}
+      candidate_binding: ${{ steps.suite-binding.outputs.candidate_binding }}
       main_sha: ${{ steps.suite-binding.outputs.main_sha }}
     steps:
       - name: Check out exact PR head
@@ -48,9 +49,6 @@ jobs:
           python -m unittest discover -s tests -p 'test_opponent_identity_remediation.py' -v
           python -m unittest discover -s tests -p 'test_published_opponent_identity_census.py' -v
 
-      - name: Run full repository test suite
-        run: python -m unittest discover -s tests -v
-
       - name: Bind exact clean candidate and test runtime
         id: suite-binding
         shell: bash
@@ -65,6 +63,10 @@ jobs:
           tree="$(git rev-parse 'HEAD^{tree}')"
           python_version="$(python -VV)"
           binding="$(printf '%s\n' "$LIVE_MAIN_SHA" "$EXPECTED_HEAD_SHA" "$tree" "$ImageOS" "$ImageVersion" "$RUNNER_OS" "$RUNNER_ARCH" "$python_version" | sha256sum | cut -d' ' -f1)"
+          candidate_binding="$(printf '%s\n' "$LIVE_MAIN_SHA" "$EXPECTED_HEAD_SHA" "$tree" | sha256sum | cut -d' ' -f1)"
+          echo "candidate_binding=$candidate_binding" >> "$GITHUB_OUTPUT"
+          echo "RUNTIME_IMAGE=$ImageOS/$ImageVersion $RUNNER_OS/$RUNNER_ARCH"
+          echo "EXACT_CANDIDATE_BINDING=$candidate_binding"
           echo "binding=$binding" >> "$GITHUB_OUTPUT"
           echo "main_sha=$LIVE_MAIN_SHA" >> "$GITHUB_OUTPUT"
           echo "EXACT_CANDIDATE_SUITE_BINDING=$binding"
@@ -153,9 +155,15 @@ jobs:
           fi
           echo "LIVE_MAIN_STABILITY=PASS"
   rehearse-transaction:
+    # The full suite and transaction must share a runtime, not separately
+    # rolled hosted images. The independent identity job still runs all
+    # of its other checks in parallel and binds the same candidate tree.
     runs-on: ubuntu-latest
     outputs:
+      full_suite_binding: ${{ steps.full-suite.outputs.binding }}
+      transaction_binding: ${{ steps.final-runtime.outputs.binding }}
       suite_binding: ${{ steps.suite-binding.outputs.binding }}
+      candidate_binding: ${{ steps.suite-binding.outputs.candidate_binding }}
       main_sha: ${{ steps.suite-binding.outputs.main_sha }}
     steps:
       # Integration CI must validate the exact PR head against the protected-main
@@ -202,9 +210,24 @@ jobs:
           tree="$(git rev-parse 'HEAD^{tree}')"
           python_version="$(python -VV)"
           binding="$(printf '%s\n' "$LIVE_MAIN_SHA" "$EXPECTED_HEAD_SHA" "$tree" "$ImageOS" "$ImageVersion" "$RUNNER_OS" "$RUNNER_ARCH" "$python_version" | sha256sum | cut -d' ' -f1)"
+          candidate_binding="$(printf '%s\n' "$LIVE_MAIN_SHA" "$EXPECTED_HEAD_SHA" "$tree" | sha256sum | cut -d' ' -f1)"
+          echo "candidate_binding=$candidate_binding" >> "$GITHUB_OUTPUT"
+          echo "RUNTIME_IMAGE=$ImageOS/$ImageVersion $RUNNER_OS/$RUNNER_ARCH"
+          echo "EXACT_CANDIDATE_BINDING=$candidate_binding"
           echo "binding=$binding" >> "$GITHUB_OUTPUT"
           echo "main_sha=$LIVE_MAIN_SHA" >> "$GITHUB_OUTPUT"
           echo "EXACT_CANDIDATE_SUITE_BINDING=$binding"
+
+      - name: Run full repository test suite on transaction runtime
+        id: full-suite
+        shell: bash
+        env:
+          EXPECTED_BINDING: ${{ steps.suite-binding.outputs.binding }}
+        run: |
+          set -euo pipefail
+          python -m unittest discover -s tests -v
+          test -z "$(git status --porcelain)"
+          echo "binding=$EXPECTED_BINDING" >> "$GITHUB_OUTPUT"
 
       - name: Run All-History expansion implementation acceptance gate
         run: python tools/all_history_expansion_implementation_acceptance.py
@@ -601,6 +624,25 @@ jobs:
           fi
           echo 'PASS: no basketball data changed in the real checkout.'
 
+      - name: Rebind exact clean candidate and transaction runtime after all checks
+        id: final-runtime
+        shell: bash
+        env:
+          EXPECTED_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+          EXPECTED_BINDING: ${{ steps.suite-binding.outputs.binding }}
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^1)" = "$LIVE_MAIN_SHA"
+          test "$(git rev-parse HEAD^2)" = "$EXPECTED_HEAD_SHA"
+          test -z "$(git status --porcelain)"
+          test -n "${ImageOS:-}" && test -n "${ImageVersion:-}"
+          tree="$(git rev-parse 'HEAD^{tree}')"
+          python_version="$(python -VV)"
+          binding="$(printf '%s\n' "$LIVE_MAIN_SHA" "$EXPECTED_HEAD_SHA" "$tree" "$ImageOS" "$ImageVersion" "$RUNNER_OS" "$RUNNER_ARCH" "$python_version" | sha256sum | cut -d' ' -f1)"
+          test "$binding" = "$EXPECTED_BINDING"
+          echo "binding=$binding" >> "$GITHUB_OUTPUT"
+          echo 'EXACT_TRANSACTION_RUNTIME_STABILITY=PASS'
+
       - name: Require protected main stayed fixed during rehearsal
         run: |
           latest_main="$(git ls-remote origin refs/heads/main | awk '{print $1}')"
@@ -614,8 +656,8 @@ jobs:
           echo "LIVE_MAIN_STABILITY=PASS"
 
   rehearse:
-    # Preserve the existing check name. The expensive transaction and full
-    # repository suite execute in parallel; only this small join waits.
+    # Preserve the existing check name. Independent identity checks run
+    # in parallel; full-suite and transaction proof share one bound runtime.
     if: always()
     needs: [validate, rehearse-transaction]
     runs-on: ubuntu-latest
@@ -627,6 +669,10 @@ jobs:
           TRANSACTION_RESULT: ${{ needs.rehearse-transaction.result }}
           VALIDATE_BINDING: ${{ needs.validate.outputs.suite_binding }}
           TRANSACTION_BINDING: ${{ needs.rehearse-transaction.outputs.suite_binding }}
+          VALIDATE_CANDIDATE: ${{ needs.validate.outputs.candidate_binding }}
+          TRANSACTION_CANDIDATE: ${{ needs.rehearse-transaction.outputs.candidate_binding }}
+          FULL_SUITE_BINDING: ${{ needs.rehearse-transaction.outputs.full_suite_binding }}
+          FINAL_TRANSACTION_BINDING: ${{ needs.rehearse-transaction.outputs.transaction_binding }}
           VALIDATE_MAIN: ${{ needs.validate.outputs.main_sha }}
           TRANSACTION_MAIN: ${{ needs.rehearse-transaction.outputs.main_sha }}
           GH_TOKEN: ${{ github.token }}
@@ -635,7 +681,11 @@ jobs:
           test "$VALIDATE_RESULT" = success
           test "$TRANSACTION_RESULT" = success
           [[ "$VALIDATE_BINDING" =~ ^[0-9a-f]{64}$ ]]
-          test "$VALIDATE_BINDING" = "$TRANSACTION_BINDING"
+          [[ "$TRANSACTION_BINDING" =~ ^[0-9a-f]{64}$ ]]
+          [[ "$VALIDATE_CANDIDATE" =~ ^[0-9a-f]{64}$ ]]
+          test "$VALIDATE_CANDIDATE" = "$TRANSACTION_CANDIDATE"
+          test "$TRANSACTION_BINDING" = "$FULL_SUITE_BINDING"
+          test "$TRANSACTION_BINDING" = "$FINAL_TRANSACTION_BINDING"
           [[ "$VALIDATE_MAIN" =~ ^[0-9a-f]{40}$ ]]
           test "$VALIDATE_MAIN" = "$TRANSACTION_MAIN"
           live_main="$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)"

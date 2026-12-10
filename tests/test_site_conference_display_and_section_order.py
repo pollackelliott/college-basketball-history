@@ -109,7 +109,19 @@ class SitePresentationTests(unittest.TestCase):
             "const mobile = displayHistory.map(",
             timeline,
         )
-        self.assertEqual(timeline.count("const name = displayNames[index];"), 2)
+        # The guarded display overlay consumes the existing distinct-era
+        # names and cannot alter membership identity or collapse rows.
+        self.assertEqual(timeline.count(
+            "const cardRows = guardedConferenceCardPresentation(key, displayHistory, displayNames);"
+        ), 1)
+        self.assertEqual(timeline.count("const name = cardRows[index].name;"), 2)
+        self.assertEqual(timeline.count("esc(cardRows[index].years)"), 2)
+        overlay = SITE.split(
+            "function guardedConferenceCardPresentation(key, history, names) {", 1
+        )[1].split("\nfunction ", 1)[0]
+        self.assertIn("name: names[i], years: conferenceMembershipYearRange(membership)", overlay)
+        self.assertIn('if (!Array.isArray(patches) || !patches.length) return base;', overlay)
+        self.assertIn("const result = base.map(row => ({...row}));", overlay)
 
         expected_adjacent_eras = {
             "gonzaga": ("West Coast Athletic Conference", "WCC"),

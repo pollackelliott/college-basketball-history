@@ -1,0 +1,114 @@
+"""Positive exact-path live Stage 2 rehearsal applicability guard.
+
+Research Stage 4 transport and dedicated CI wiring have separate regressions
+and candidate proof. Unknown, mixed or empty scope retains existing rehearsal.
+Explicit dispatch retains exact-checkpoint replay. No branch-name exemption.
+"""
+import argparse
+import os
+import re
+import subprocess
+from pathlib import Path
+
+RESEARCH_PATHS = frozenset({
+    ".github/workflows/research-checkpoint-directory-transport.yml",
+    "docs/research-portable-execution.md",
+    "tests/test_research_stage4_runner.py",
+    "tools/research_stage4.py",
+    "tools/research_stage4_closeout.py",
+    "tools/research_stage4_runner.py",
+})
+
+# Exact independently rehearsed post-seal card repair for PR #790/#791.
+# Both immutable blobs must match; arbitrary site edits or mixed diffs
+# retain the ordinary live Stage 2 replay. This is not a general exemption.
+PRESENTATION_BLOBS = {
+    "site/index.html": "499ee2a80c833d984f0be7668993ce8ac7d705c8",
+    "tests/test_rice_postseal_presentation.py": "e1a066f71dc118acd4a6ea75440e9f6843d9cdf1",
+}
+
+
+# One-time bootstrap only: after the guard is on main, any change to
+# live CI routing itself retains the existing Stage 2 rehearsal.
+BOOTSTRAP_PATHS = frozenset({
+    ".github/workflows/opponent-identity-tooling-validation.yml",
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+    "tests/test_frozen_release_pr_revalidation_workflow.py",
+})
+
+
+def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=False):
+    paths = frozenset(paths)
+    applicable = bool(paths) and (paths <= RESEARCH_PATHS or
+                                  (bootstrap and paths == BOOTSTRAP_PATHS) or
+                                  (presentation_verified and paths == PRESENTATION_BLOBS.keys()))
+    return "DISJOINT" if event == "pull_request" and applicable else "REPLAY"
+
+
+def git(repo, *args):
+    return subprocess.check_output(["git", "-C", str(repo), *args])
+
+
+def exact_presentation_blobs(repo, head):
+    return all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
+               for path, blob in PRESENTATION_BLOBS.items())
+
+
+def require(condition, message):
+    if not condition:
+        raise SystemExit("FAIL: " + message)
+
+
+def exact_scope(repo, base, head, ref, event):
+    require(event == "pull_request", "scope is PR-only")
+    require(all(re.fullmatch(r"[0-9a-f]{40}", x) for x in (base, head)),
+            "invalid exact PR identity")
+    require(git(repo, "rev-parse", "HEAD").decode().strip() == head,
+            "candidate checkout mismatch")
+    # Both sides of a rename must be allowed.
+    raw = git(repo, "diff", "--no-renames", "--name-only", "-z", base + "..." + head)
+    paths = [p.decode("utf-8") for p in raw.split(b"\0") if p]
+    # Bootstrap cannot be reused once the helper exists on protected main.
+    helper_on_base = subprocess.run(
+        ["git", "-C", str(repo), "cat-file", "-e",
+         base + ":tools/ci_stage2_rehearsal_scope.py"],
+        stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode == 0
+    presentation_verified = (set(paths) == PRESENTATION_BLOBS.keys() and
+                             exact_presentation_blobs(repo, head))
+    route = route_for_paths(paths, event, bootstrap=not helper_on_base,
+                           presentation_verified=presentation_verified)
+    if route == "DISJOINT":
+        require(subprocess.run(["git", "-C", str(repo), "merge-base",
+                               "--is-ancestor", base, head]).returncode == 0,
+                "disjoint candidate not based on exact current main")
+        for remote_ref, expected in (("refs/heads/main", base),
+                                     ("refs/heads/" + ref, head)):
+            tokens = git(repo, "ls-remote", "origin", remote_ref).decode().split()
+            require(tokens == [expected, remote_ref],
+                    "disjoint candidate authority moved: " + remote_ref)
+        require(not git(repo, "status", "--porcelain"), "dirty candidate checkout")
+    print("STAGE2_REHEARSAL_SCOPE=" + route)
+    print("EXACT_SCOPE_PATHS=" + repr(sorted(paths)))
+    return route
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--repo", type=Path, required=True)
+    parser.add_argument("--base", required=True)
+    parser.add_argument("--head", required=True)
+    parser.add_argument("--ref", required=True)
+    parser.add_argument("--require-disjoint", action="store_true")
+    args = parser.parse_args()
+    route = exact_scope(args.repo, args.base, args.head, args.ref, "pull_request")
+    if args.require_disjoint:
+        require(route == "DISJOINT", "scope no longer disjoint")
+    else:
+        with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+            output.write("route=" + route + "\n")
+
+
+if __name__ == "__main__":
+    main()

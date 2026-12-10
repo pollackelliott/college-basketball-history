@@ -43,6 +43,7 @@ def verify_presentation_dual_release_boundary(
     presentation_successor_sha: str,
     source_protected_main_sha: str,
     accepted_site_blob_sha: str,
+    direct_card: dict | None = None,
 ) -> dict[str, Any]:
     """Prove G's original historical boundary and C's strict one-file overlay.
 
@@ -113,6 +114,8 @@ def verify_presentation_dual_release_boundary(
             repair_main_sha=source_protected_main_sha,
             expected_sealed_tree_sha=original_sealed_tree_sha,
             expected_asset_blob_sha=accepted_site_blob_sha,
+            **({"direct_card": direct_card, "school_key": school_key}
+               if direct_card is not None else {}),
         )
     except PresentationRefreshStop as exc:
         raise Stop("PRESENTATION_DUAL_PRESENTATION_BOUNDARY:" + str(exc)) from exc
@@ -146,6 +149,8 @@ def verify_presentation_dual_release_boundary(
         "presentation_site_sha256": asset_sha256,
         "presentation_changed_paths": [ASSET_PATH],
         "presentation_tree_equivalence": "PASS",
+        **({"direct_card_renderer_proof": presentation["direct_card_renderer_proof"]}
+           if direct_card is not None else {}),
         "full_rehearsal_changed_paths": sorted(
             set(original_changed_paths) | {ASSET_PATH}
         ),

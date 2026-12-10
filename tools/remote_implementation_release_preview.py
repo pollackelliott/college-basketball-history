@@ -279,6 +279,10 @@ def verify_release_preview_authority(
         and prior_authority["release_manifest_sha256"] == request["release_manifest_sha256"],
         "PREVIEW_READINESS_APPLY_CHAIN_MISMATCH",
     )
+    direct = (prior_authority.get("presentation_refresh") or {}).get("direct_card")
+    if direct is not None:
+        _require(request.get("pr_number") == direct["pr_number"],
+                 "DIRECT_CARD_MUST_REUSE_EXISTING_PR")
     source_main = checkpoint["protected_main_sha"]
     current_main = request["expected_protected_main_sha"]
     _require(

@@ -760,6 +760,14 @@ def validate_request(request: dict[str, Any]) -> None:
 
     # A post-seal presentation refresh is a guarded tracked operation and
     # grants no additional historical authority or Owner Gate 2 approval.
+    if "direct_card" in request:
+        _require(operation == OP_RELEASE_PRESENTATION_REFRESH,
+                 "DIRECT_CARD_WRONG_OPERATION")
+        from card_presentation import validate_direct_request
+        try:
+            validate_direct_request(school_key, request["direct_card"])
+        except (ValueError, TypeError, KeyError) as exc:
+            raise RemoteImplementationError("DIRECT_CARD_REQUEST_INVALID:" + str(exc)) from exc
     if operation == OP_RELEASE_PRESENTATION_REFRESH:
         _require(
             authority.get("release_presentation_refresh") is True,
@@ -2122,6 +2130,24 @@ def verify_request_predecessor(
     )
     request_id = request["request_id"]
     _require(not request_used(state, request_id), "REQUEST_REPLAY_REFUSED")
+    if "direct_card" in request:
+        spec = request["direct_card"]
+        last = state.get("last_operation") or {}
+        _require(
+            last.get("operation") == OP_RELEASE_PREVIEW_VERIFY
+            and last.get("fresh_runner_verification") == "PASS"
+            and last.get("remote_release_preview_equivalence") == "PASS"
+            and last.get("gate2_status") == "OWNER_GATE_2_READY"
+            and last.get("owner_gate_2_approved") is False
+            and last.get("school_key") == request["school_key"]
+            and last.get("target_branch") == request["target_branch"]
+            and last.get("target_sha") == request["target_sha"] == last.get("pr_head_sha")
+            and last.get("protected_main_sha") == live_main_sha
+            and last.get("request_id") == spec["preview_request_id"]
+            and last.get("pr_number") == spec["pr_number"]
+            and last.get("preview_deployment_id") == spec["preview_deployment_id"],
+            "DIRECT_CARD_PREVIEW_AUTHORITY_MISMATCH",
+        )
     if request["operation"] == OP_RECOVER and allow_active_recovery:
         _require(
             state.get("lifecycle_state") in {LIFECYCLE_ACTIVE, LIFECYCLE_READ_ONLY},
