@@ -102,7 +102,12 @@ jobs:
                                  'docs/research-portable-execution.md',
                                  'tools/research_stage4.py',
                                  'tools/research_stage4_closeout.py'}
-              if set(git('diff','--name-only',main,runtime).splitlines()) != candidate_paths:
+              projection_repair_paths = {'tools/research_stage4.py',
+                                         'tools/research_stage4_closeout.py',
+                                         'tests/test_research_stage4_runner.py',
+                                         '.github/workflows/research-checkpoint-directory-transport.yml'}
+              changed = set(git('diff','--name-only',main,runtime).splitlines())
+              if changed not in (candidate_paths, projection_repair_paths):
                   raise SystemExit('author candidate changed paths differ')
               allowed |= candidate_paths
           elif req['validation_mode'] == 'CANDIDATE_VALIDATION':

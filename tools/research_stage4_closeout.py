@@ -1019,8 +1019,13 @@ def expected_parent_values(row: dict[str, str]) -> dict[str, str]:
             "curated_venue_country", "country", "venue_country"
         ),
         "curated_game_type": effective_parent_game_type(row),
-        "raw_text": first_literal(row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_result_text", "guide_literal_row"),
+        "raw_text": first_literal(row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_result_text", "guide_literal_row", "source_literal_line", "literal_source_line"),
     }
+    if row.get("source_event_context", "").strip():
+        expected["event_or_tournament"] = _first_parent_value(
+            row, "event_or_tournament", "stage3b_event_or_tournament",
+            "stage3b_event_name", "stage3a3_event_name", "source_postseason_text", "source_event_context"
+        )
     expected["administrative_status"], expected["administrative_note"] = (
         project_administrative_status(row)
     )
@@ -1057,6 +1062,29 @@ def _score_result_consistent(team: int, opponent: int, result: str) -> bool:
     if result == "T":
         return team == opponent
     return False
+
+
+def accepted_dotted_source_date_iso(row: dict[str, str]) -> str:
+    """Project a literal, leading dotted month/day token within its recorded season."""
+    token = row.get("source_date_token", "").strip()
+    m = re.fullmatch(r"([NDJFMA])\.(\d{1,2})", token)
+    if not m:
+        return ""
+    literals = [row.get(field, "") for field in ("source_literal_line", "literal_source_line")
+                if row.get(field, "")]
+    if not literals or len(set(literals)) != 1 or not re.match(
+        r"^" + re.escape(token) + r"\s", literals[0]
+    ):
+        return ""
+    try:
+        from datetime import date
+        start, end = map(int, project_season_label(
+            _first_parent_value(row, "season_label", "season")
+        ).split("-"))
+        month = {"N": 11, "D": 12, "J": 1, "F": 2, "M": 3, "A": 4}[m.group(1)]
+        return date(start if month >= 9 else end, month, int(m.group(2))).isoformat()
+    except (ValueError, TypeError):
+        return ""
 
 
 def accepted_source_date_iso(row: dict[str, str]) -> str:
@@ -1097,7 +1125,7 @@ def accepted_source_date_iso(row: dict[str, str]) -> str:
 
     raw = row.get("source_date", "").strip()
     if not raw:
-        return ""
+        return accepted_dotted_source_date_iso(row)
     m = re.fullmatch(r"(\d{1,2})/(\d{1,2})/(\d{2})", raw)
     if not m:
         return ""
@@ -1398,6 +1426,7 @@ def compare_parent_semantics(
                 "curated_game_type", ""
             ).strip(),
             "raw_text": actual_row.get("raw_text", ""),
+            "event_or_tournament": actual_row.get("event_or_tournament", "").strip(),
             "administrative_status": actual_row.get("administrative_status", "").strip(),
             "administrative_note": actual_row.get("administrative_note", ""),
         }
