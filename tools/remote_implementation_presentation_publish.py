@@ -48,6 +48,8 @@ def verify_committed_presentation(
             repair_main_sha=request["repair_main_sha"],
             expected_sealed_tree_sha=request["sealed_tree_sha"],
             expected_asset_blob_sha=request["accepted_asset_blob_sha"],
+            **({"direct_card": request["direct_card"], "school_key": request["school_key"]}
+               if "direct_card" in request else {}),
         )
     except PresentationRefreshStop as exc:
         # The remote runner's STOP boundary uses the permanent Stop class.
@@ -70,6 +72,7 @@ def writeahead_contents(
         and prepared["deleted_paths"] == []
         and prepared["repair_main_sha"] == protected_main_sha
         and prepared["accepted_asset_blob_sha"] == request["accepted_asset_blob_sha"]
+        and prepared.get("direct_card") == request.get("direct_card")
         and prepared["tracked_basketball_mutation"] == "NONE"
         and prepared["branch_published"] is False,
         "PRESENTATION_WRITEAHEAD_PREPARED_AUTHORITY_INVALID",
@@ -86,6 +89,7 @@ def writeahead_contents(
         "protected_main_sha": protected_main_sha,
         "repair_main_sha": request["repair_main_sha"],
         "accepted_asset_blob_sha": request["accepted_asset_blob_sha"],
+        **({"direct_card": request["direct_card"]} if "direct_card" in request else {}),
         "sealed_tree_sha": request["sealed_tree_sha"],
         "stage2_apply_successor": request["stage2_apply_successor"],
         "stage2_apply_verification": request["stage2_apply_verification"],
@@ -120,6 +124,7 @@ def validate_presentation_intent(
         and writeahead.get("prepared_parent_sha") == request["target_sha"]
         and writeahead.get("repair_main_sha") == request["repair_main_sha"]
         and writeahead.get("accepted_asset_blob_sha") == request["accepted_asset_blob_sha"]
+        and writeahead.get("direct_card") == request.get("direct_card")
         and writeahead.get("sealed_tree_sha") == request["sealed_tree_sha"]
         and writeahead.get("stage2_apply_successor") == request["stage2_apply_successor"]
         and writeahead.get("stage2_apply_verification") == request["stage2_apply_verification"]
@@ -203,6 +208,7 @@ def finalize_presentation_refresh_successor(
         "sealed_tree_sha": request["sealed_tree_sha"],
         "repair_main_sha": request["repair_main_sha"],
         "accepted_asset_blob_sha": request["accepted_asset_blob_sha"],
+        **({"direct_card": request["direct_card"]} if "direct_card" in request else {}),
         "stage2_apply_successor": request["stage2_apply_successor"],
         "stage2_apply_verification": request["stage2_apply_verification"],
         "approved_plan_hash": request["approved_plan_hash"],

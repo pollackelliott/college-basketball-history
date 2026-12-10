@@ -78,6 +78,8 @@ def authenticate_presentation_preflight(
         repair_main_sha=request["repair_main_sha"],
         expected_sealed_tree_sha=request["sealed_tree_sha"],
         expected_asset_blob_sha=request["accepted_asset_blob_sha"],
+        **({"direct_card": request["direct_card"], "school_key": request["school_key"]}
+           if "direct_card" in request else {}),
     )
     require(
         plan["allowed_changed_paths"] == [ASSET_PATH],
@@ -106,6 +108,8 @@ def prepare_presentation_successor(
         repair_main_sha=request["repair_main_sha"],
         expected_sealed_tree_sha=request["sealed_tree_sha"],
         expected_asset_blob_sha=request["accepted_asset_blob_sha"],
+        **({"direct_card": request["direct_card"], "school_key": request["school_key"]}
+           if "direct_card" in request else {}),
     )
     require(
         checked["fresh_tree_equivalence"] == "PASS"
@@ -131,6 +135,9 @@ def prepare_presentation_successor(
         "approved_plan_hash": request["approved_plan_hash"],
         "release_manifest_sha256": request["release_manifest_sha256"],
         "plan_sha256": sha256_bytes(canonical_json_bytes(plan)),
+        **({"direct_card": request["direct_card"],
+            "direct_card_renderer_proof": plan["direct_card_renderer_proof"]}
+           if "direct_card" in request else {}),
         "tracked_basketball_mutation": "NONE",
         "branch_published": False,
         "owner_gate_2_approved": False,
