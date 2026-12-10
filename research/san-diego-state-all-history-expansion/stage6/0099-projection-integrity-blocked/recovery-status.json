@@ -1,0 +1,116 @@
+{
+  "kind": "SDSU_STAGE6_0099_PROJECTION_INTEGRITY_BLOCKED",
+  "school_key": "san-diego-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_6",
+  "status": "BLOCKED_PACKAGE_PROJECTION_INTEGRITY",
+  "protected_main_sha": "74090c3085e257fbc8984d1d4bd7a6aff25369eb",
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "parent_checkpoint": "4dd2c1de637e7c7cb37d89a98195965b49686e44",
+  "stage4_checkpoint_sha256": "0f52a94a0bfe0fa22c39924ad82c6cfc9e53da0788d04cbd7a9e5ffa6168bcea",
+  "stage4_manifest_sha256": "1e4c1e943ce41da1c7fa19be75765dbc510f2fa82458e3835c6969be3fedb32c",
+  "stage4_manifest_members_verified": 16,
+  "six_file_package_sha256": "bcbe014e611e81533031f42718fd0f61714d74dc7a914e4a56d1a674dbe94d69",
+  "source_games_csv_sha256": "0d91625babaa076f5343bb49c17507f41634bea1268aaa002bfaa39add854224",
+  "stage3b_parent_zip_sha256": "259c144497b221bdf3a660f961d4ade32013f0728a1230959692ac3dcadf4e16",
+  "stage3b_ledger_sha256": "077f64883e19a81417e3865b64d372af573ce2450cb3828905db6b997200cc53",
+  "stage5_complete": true,
+  "owner_scan": {
+    "approved": true,
+    "identities": 143,
+    "games": 577,
+    "csv_sha256": "1ed9bb3c7c6510bdaf9e861aaaffd5b59ba0b1e17e93af44e8ecaa655e8abd5a",
+    "approval_checkpoint": "4dd2c1de637e7c7cb37d89a98195965b49686e44"
+  },
+  "stage6_started": true,
+  "stage6_complete": false,
+  "stage7_started": false,
+  "expansion_research_frozen": false,
+  "historical_authority_changed": false,
+  "package_mutations": 0,
+  "comparison": {
+    "game_ids_exact": true,
+    "game_count": 1086,
+    "source_fields_preserved": [
+      "played_result",
+      "team_score",
+      "opponent_score",
+      "normalized_opponent_key",
+      "normalized_opponent_name",
+      "curated_venue_name",
+      "city",
+      "state",
+      "curated_game_type"
+    ],
+    "census_sha256": "e7b3880a3a335700820f329c445a45da194bc28dec4dbbf26ebec6ef4c88b5d6",
+    "census_algorithm": "Sort parent ledger rows by source_game_id; join exact source_game_id to package; canonical compact UTF-8 JSON array, sorted dictionary keys, ensure_ascii=False, fields source_game_id,source_date_token,date_candidate,package_game_date,source_literal_line,package_raw_text,source_event_context,package_event_or_tournament. For exact N/D/J/F/M dot day tokens, use N=11,D=12 of season start year and J=1,F=2,M=3 of end year; validate calendar; leave blank without token."
+  },
+  "material_defects": [
+    {
+      "family": "LEGACY_DATE_TOKEN_PROJECTION",
+      "parent_nonblank": 1077,
+      "package_nonblank": 0,
+      "valid_calendar_candidates": 1077,
+      "invalid_token_count": 0,
+      "missing_parent_tokens": 9,
+      "examples": [
+        {
+          "id": "SDSU-EXP-S1-1921-22-0001",
+          "token": "D.20",
+          "date_candidate": "1921-12-20"
+        },
+        {
+          "id": "SDSU-EXP-S1-1966-67-0028",
+          "token": "M.11",
+          "date_candidate": "1967-03-11"
+        }
+      ],
+      "cause": "Permanent author _legacy_date_projection does not consume source_date_token; current closeout institutional token branch is limited to another exact evidence topology. Do not infer dates for nine blank tokens."
+    },
+    {
+      "family": "LEGACY_RAW_LITERAL_PROJECTION",
+      "parent_nonblank": 1086,
+      "package_nonblank": 0,
+      "matching_parent_literal_fields": 1086,
+      "cause": "Author raw_text alias list does not include source_literal_line or literal_source_line; both immutable fields match for all rows."
+    },
+    {
+      "family": "LEGACY_EVENT_CONTEXT_PROJECTION",
+      "parent_nonblank": 62,
+      "package_nonblank": 0,
+      "postseason_rows": 43,
+      "cause": "Author event_or_tournament alias list does not include source_event_context. Preserve explicit source event context; review round handling only from accepted literal or adjudicated evidence, not modern D1 bracket assumptions."
+    }
+  ],
+  "initial_residual_accounting": {
+    "home_missing_venue": 111,
+    "home_missing_by_decade": {
+      "1920s": 72,
+      "1930s": 24,
+      "1940s": 12,
+      "1950s": 1,
+      "1960s": 2
+    },
+    "unknown_han": 76,
+    "unknown_han_by_decade": {
+      "1920s": 32,
+      "1940s": 19,
+      "1950s": 21,
+      "1960s": 4
+    },
+    "historical_regular_neutral_building_gaps": 2,
+    "postseason_exact_venue_gaps": 14,
+    "postseason_han_gaps": 4,
+    "postseason_locality_gaps": 4,
+    "accepted_college_division_ncaa_sites": 8,
+    "accepted_college_division_ncaa_site_gaps": 0,
+    "local_venue_rows": 8,
+    "previously_recorded_global_ids": 3,
+    "previously_provisional_venue_candidates": 5,
+    "unaccounted_material_site_gaps": 0,
+    "blank_score_rows": 5,
+    "source_acknowledged_unidentified_games": 3,
+    "final_class_review_complete": false
+  },
+  "disposition": "Not terminal historical debt; material legacy projection defect. Existing accepted archive and Stage 5 disposition remain immutable. Because the defect materially broadens prior Stage 4 compatibility repair and requires successor package QA, coordinate a consolidated, narrow permanent author/closeout repair with Control Center; no repeat of historical discovery. Recheck derived venue dates/chronology, provenance and event/round representations with fail-closed checks. Preserve owner scan if exact identity population unchanged. Then resume bounded Stage 6 residual audit. No Stage 7, Freeze or Implementation."
+}
