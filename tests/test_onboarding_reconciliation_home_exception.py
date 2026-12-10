@@ -370,9 +370,9 @@ class NormalizedResearchHomeVenueMarkerTests(unittest.TestCase):
     def fixture(self):
         canonical = {
             "canonical_game_id": "CBBG-1",
-            "team_a_key": "test",
-            "team_b_key": "other",
-            "site_type": "TEAM_A_HOME",
+            "team_a_key": "other",
+            "team_b_key": "test",
+            "site_type": "TEAM_B_HOME",
             "venue_key": "",
             "venue_id": "",
             "site_city": "Example City",
@@ -399,7 +399,7 @@ class NormalizedResearchHomeVenueMarkerTests(unittest.TestCase):
             "source_game_id": "TEST-1",
             "field_name": "site_type",
             "decision": "NORMALIZE_SOURCE_TO_CANONICAL",
-            "source_value": "TEAM_B_HOME",
+            "source_value": "TEAM_A_HOME",
             "source_patch": {
                 key: source[key]
                 for key in ("site_research_status", "site_research_basis")
@@ -468,7 +468,7 @@ class NormalizedResearchHomeVenueMarkerTests(unittest.TestCase):
             ("reciprocal", "curated_venue_name", "Known Arena"),
             ("review", "status", "UNDER_REVIEW"),
             ("item", "decision", "LEAVE_UNRESOLVED"),
-            ("item", "source_value", "TEAM_A_HOME"),
+            ("item", "source_value", "TEAM_B_HOME"),
             ("item", "source_patch", {}),
         )
         for component, field, value in cases:
