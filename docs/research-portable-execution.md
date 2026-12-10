@@ -231,6 +231,30 @@ pre-merge testing but is not protected-main merge or historical acceptance
 certification. Ordinary production requests require identical workflow/tool
 bytes from the bound protected-main commit.
 
+### Direct authenticated Stage 4 runner
+
+When local consumption of a genuine Git bundle is unavailable, the existing
+checkpoint-directory transport workflow also accepts a Stage 4 authoring request.
+Use the exact checkpoint-directory request fields plus the previously verified
+`checkpoint_sha256` and `validation_mode="STAGE4_AUTHOR"`. The request commit
+must directly descend from exact current protected main and change only the
+request JSON. The runner verifies the original manifested directory, materializes
+the deterministic parent ZIP, fetches full genuine main history, and invokes
+unchanged permanent authoring in a detached exact-main checkout. No history bundle
+is exported. Candidate mode `STAGE4_AUTHOR_CANDIDATE_VALIDATION` is restricted to
+the reserved author-candidate request ref and exact declared tooling-only diff.
+It invokes the same unchanged main authoring runtime; candidate success is not
+merged-runtime acceptance.
+
+The read-only workflow retains the exact parent and permanent closeout output,
+including the expansion proof, package, and terminal checkpoint. A separate job
+downloads the artifact and verifies input/output hashes, manifests, embedded
+archives, exact main/base/school identities, and the unapproved owner-scan
+boundary. Both execution and independent verification must pass; candidate
+results do not authorize Stage 5 or a Freeze. Preserve the verified terminal
+checkpoint durably before reporting completion. The existing preflight and Git
+bundle modes remain unchanged.
+
 ## Research execution efficiency and bounded transport (owner-approved 2026-11-29)
 
 This section governs **execution selection and mechanical failure recovery**, not
