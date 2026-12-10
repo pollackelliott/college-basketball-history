@@ -1,0 +1,58 @@
+{
+  "kind": "SDSU_STAGE4_0097_PROTECTED_MAIN_COMPLETE",
+  "school_key": "san-diego-state",
+  "stage": "STAGE_4",
+  "status": "COMPLETE_OWNER_NON_D1_SANITY_SCAN_READY",
+  "stage4_complete": true,
+  "stage5_started": false,
+  "owner_non_d1_scan_approved": false,
+  "protected_main_sha": "74090c3085e257fbc8984d1d4bd7a6aff25369eb",
+  "prior_recovery_commit": "96329fe5fce2d2bb9682bc0225423abb057431b7",
+  "merged_pr": 787,
+  "request_commit": "343aeaaa3a9d8451bff9cf93e88a84c8b3f43614",
+  "workflow_run_id": 48658541973,
+  "independent_verification_job_id": 149554959964,
+  "artifact": {
+    "id": 16461058357,
+    "sha256": "380e1190f3783934af21c4b28c548d502f85d31bd41877f1b2f98fabd0889bbe",
+    "expires_at": "2026-12-17T22:08:22Z"
+  },
+  "terminal_checkpoint": {
+    "filename": "san-diego-state-stage4-complete-checkpoint.zip",
+    "sha256": "0f52a94a0bfe0fa22c39924ad82c6cfc9e53da0788d04cbd7a9e5ffa6168bcea",
+    "manifest_sha256": "1e4c1e943ce41da1c7fa19be75765dbc510f2fa82458e3835c6969be3fedb32c",
+    "manifest_members_verified": 16,
+    "transport": "Exact downloaded portable checkpoint preserved as conversation attachment; ZIP bytes not committed to Git"
+  },
+  "owner_scan": {
+    "distinct_identities": 143,
+    "games": 577,
+    "csv_sha256": "1ed9bb3c7c6510bdaf9e861aaaffd5b59ba0b1e17e93af44e8ecaa655e8abd5a",
+    "approved": false
+  },
+  "historical_authority_changed": false,
+  "unaccounted_site_gap_rows": 0,
+  "researched_site_gap_rows": 191,
+  "unknown_han_rows": 76,
+  "proof": {
+    "authoring_runtime_sha": "74090c3085e257fbc8984d1d4bd7a6aff25369eb",
+    "checkpoint_commit": "f0e94391c1ec057cd9281d28429b576b17dbb265",
+    "execution_runtime_sha": "74090c3085e257fbc8984d1d4bd7a6aff25369eb",
+    "manifest_blob_sha": "0144439ce6924c746d0c76c05a798bf4290a6272",
+    "non_d1_owner_scan_distinct_identities": 143,
+    "non_d1_owner_scan_games": 577,
+    "protected_main_sha": "74090c3085e257fbc8984d1d4bd7a6aff25369eb",
+    "repository_mutations": 0,
+    "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+    "school_key": "san-diego-state",
+    "six_file_package_sha256": "bcbe014e611e81533031f42718fd0f61714d74dc7a914e4a56d1a674dbe94d69",
+    "source_games_rows": 1086,
+    "stage3b_checkpoint_sha256": "259c144497b221bdf3a660f961d4ade32013f0728a1230959692ac3dcadf4e16",
+    "stage4_checkpoint_sha256": "0f52a94a0bfe0fa22c39924ad82c6cfc9e53da0788d04cbd7a9e5ffa6168bcea",
+    "stage4_manifest_sha256": "1e4c1e943ce41da1c7fa19be75765dbc510f2fa82458e3835c6969be3fedb32c",
+    "stage5_started": false,
+    "status": "PASS",
+    "validation_mode": "STAGE4_AUTHOR"
+  },
+  "next_boundary": "Return to Research lane. Stage 5 only upon new owner continuation; present complete NON_D1 scan and obtain actual owner disposition. No Stage 6 or Freeze."
+}
