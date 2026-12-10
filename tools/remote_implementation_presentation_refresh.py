@@ -90,6 +90,8 @@ def presentation_refresh_tree_plan(
     repair_main_sha: str,
     expected_sealed_tree_sha: str,
     expected_asset_blob_sha: str,
+    direct_card: dict | None = None,
+    school_key: str | None = None,
 ) -> dict[str, object]:
     """Prepare an unreferenced candidate tree, never changing a Git ref.
 
@@ -110,6 +112,19 @@ def presentation_refresh_tree_plan(
     )
     _, source_blob = asset_entry(repo, repair_main_sha)
     _, existing_blob = asset_entry(repo, sealed_commit_sha)
+    direct_proof = None
+    if direct_card is not None:
+        from card_presentation import direct_asset
+        try:
+            candidate, direct_proof = direct_asset(
+                repo, sealed_commit_sha, repair_main_sha, school_key, direct_card,
+            )
+            source_blob = subprocess.check_output(
+                ["git", "-C", str(repo), "hash-object", "-w", "--stdin"],
+                input=candidate,
+            ).decode().strip()
+        except (ValueError, TypeError, KeyError, OSError, subprocess.SubprocessError) as exc:
+            raise PresentationRefreshStop("DIRECT_CARD_RENDERER_REJECTED:" + str(exc)) from exc
     require(
         source_blob == expected_asset_blob_sha,
         "PRESENTATION_REPAIR_SOURCE_BLOB_MISMATCH",
@@ -148,6 +163,7 @@ def presentation_refresh_tree_plan(
         "tracked_basketball_mutation": "NONE",
         "branch_published": False,
         "owner_gate_2_approved": False,
+        **({"direct_card_renderer_proof": direct_proof} if direct_card is not None else {}),
     }
 
 
@@ -159,6 +175,8 @@ def verify_presentation_successor(
     repair_main_sha: str,
     expected_sealed_tree_sha: str,
     expected_asset_blob_sha: str,
+    direct_card: dict | None = None,
+    school_key: str | None = None,
 ) -> dict[str, object]:
     """Independent exact-parent and exact-tree proof of a proposed commit.
 
@@ -172,6 +190,8 @@ def verify_presentation_successor(
         repair_main_sha=repair_main_sha,
         expected_sealed_tree_sha=expected_sealed_tree_sha,
         expected_asset_blob_sha=expected_asset_blob_sha,
+        direct_card=direct_card,
+        school_key=school_key,
     )
     successor_tree = commit_tree(Path(repo), successor_sha)
     parents = git(Path(repo), "rev-list", "--parents", "-n", "1", successor_sha).split()
