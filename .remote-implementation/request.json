@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "rice-stage2-proposal-0001",
+  "request_id": "rice-stage2-proposal-0002",
   "school_key": "rice",
   "operation": "STAGE2_PROPOSAL_REHEARSAL",
   "expected_protected_main_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
-  "previous_control_state_commit": "f3b8539f45515d774c7c326772990fdd5728a9cc",
-  "previous_control_state_sha256": "a1af2d24b2c715d1091cc73ac7a4f2677f457ea43fdfc525aa1acb3543195d9b",
+  "previous_control_state_commit": "1ce0dab80d6a246c85275b132db8a83f2bf88e01",
+  "previous_control_state_sha256": "edd9fbe011c16769bcde449a2d4836c5cf6225c8cd4c3c3b8e97e1f9058f71c8",
   "target_branch": "data/rice-onboarding",
   "target_sha": "689dd7b954467df5eb87452a0f80a2474accb048",
   "integration_freeze_sha256": "0e159e0428782c1c11d98b4ce204a8b154bee093f4bebd8a75caca7860b4b4e4",
@@ -17,8 +17,8 @@
     "sha256": "7ded85c606eaa09866c6d9232f3c5c8007c4fe6f27f5e6e13105dc4be6030a32"
   },
   "recommendation_map": {
-    "path": ".remote-implementation/requests/rice-stage2-proposal-0001/recommendation-map.json",
-    "sha256": "9085c83b6d327a3a4126c74374de6f5179389ff1882e42aa273c77c9cac9cc71"
+    "path": ".remote-implementation/requests/rice-stage2-proposal-0002/recommendation-map.json",
+    "sha256": "c14ffed886e367d5c2663458605e7f93482885cbbc7b7b06fd290546c8d560e9"
   },
   "authority": {
     "owner_gate_1": false,
@@ -43,7 +43,7 @@
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "origin": "Authenticated Rice Implementation succession from checkpoint 0029",
-    "authorization": "Existing ordinary Stage 2 proposal-rehearsal authority persists; no Owner Gate 1, no tracked mutation; exact draft consolidation with registered Auburn relationship and coupled chronology disclosure."
+    "origin": "Bounded correction of permanent proposal rehearsal 0001",
+    "authorization": "Existing Stage 2 rehearsal authority. Retain all 507 actions; replace incompatible Auburn relationship patch with exact registered canonical venue and source locality patch."
   }
 }
