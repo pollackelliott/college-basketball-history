@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-diego-state-expansion-stage2-proposal-0001",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "school_key": "san-diego-state",
+  "expected_protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "cf996a2fc61a15d4976822555b6e056c0f9513cb",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-expansion-stage2-recensus-0001/checkpoint-manifest.json",
+    "sha256": "c17d96d852e5c863f97a8bbb63ca26ef1981156046571d99aedb3af79ff5f438"
+  },
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+  "recommendation_map": {
+    "path": ".remote-implementation/requests/san-diego-state-stage2-proposal-0003/recommendation-map.json",
+    "sha256": "1eabc24a92c5ab29054781d5797a85772d6ba9825c179edc21ed6d78440e27d5"
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Existing owner Stage 2 Proceed through Owner Gate 1 readiness; read-only proposal, no owner approval.",
+    "origin": "Exact unchanged recommendation map; independently verified recensus sequence 946 restores original Phase 0 chronology authority. No new historical decisions."
+  },
+  "previous_control_state_commit": "1e14c866e1518279ba13ea8aeae8b353a8b14ebd",
+  "previous_control_state_sha256": "c67a7d673c8f46dbed775d9a60f5bdaf370a96463f2bd93a6ea02634b926ee36"
+}
