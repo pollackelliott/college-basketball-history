@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-diego-state-expansion-stage2-recensus-0001",
+  "operation": "STAGE2_CENSUS",
+  "school_key": "san-diego-state",
+  "expected_protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "cf996a2fc61a15d4976822555b6e056c0f9513cb",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-phase0-0001/successor-manifest.json",
+    "sha256": "dfa484754cf0105af700525c10ca7f404a584cd317568d44f4ecdc0184a4cdf8"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-stage2-display-0001/successor-manifest.json",
+    "sha256": "c5c2ead7447b4cb6ec0c00b42e13a53dcc4539ae3106f162ebb4f751a8defb1f"
+  },
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Existing Stage 2 Proceed; read-only post-display census under permanent procedure; no new historical decisions.",
+    "origin": "Recover original authenticated Phase 0 chronology preview through supported post-display census route after proposal run 48715903161 stopped before acceptance. Preserve exact map hash 1eabc24a92c5ab29054781d5797a85772d6ba9825c179edc21ed6d78440e27d5 and expected decision universe 0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0."
+  },
+  "previous_control_state_commit": "462214422eb0d8d7dc82d61e564145fdf7423541",
+  "previous_control_state_sha256": "2a6a8b85b49f4bb81ddc810c80505881aa5bcd66d5d1d495fa376aa487119996"
+}
