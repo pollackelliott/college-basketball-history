@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "san-diego-state-stage2-census-0001",
-  "operation": "STAGE2_CENSUS",
+  "request_id": "san-diego-state-stage2-display-0001",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
   "school_key": "san-diego-state",
   "expected_protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
   "target_branch": "data/san-diego-state-onboarding",
   "target_sha": "90cdf46d732bda59e91b73ee675a88172fdbb313",
-  "phase0_successor": {
-    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-phase0-0001/successor-manifest.json",
-    "sha256": "dfa484754cf0105af700525c10ca7f404a584cd317568d44f4ecdc0184a4cdf8"
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-stage2-census-0001/checkpoint-manifest.json",
+    "sha256": "0f865a876831b8ebc445ebe7b5f36592f712f2f320ca723e6e793d239462eb2b"
   },
   "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
   "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
@@ -24,11 +24,11 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
-    "stage2_opponent_display_normalize": false,
+    "stage2_opponent_display_normalize": true,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
@@ -36,9 +36,9 @@
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "Owner Proceed after independently verified expansion Phase 0; ordinary Stage 2 authority through Owner Gate 1 readiness, no Gate 1 approval.",
-    "origin": "Exact verified SDSU Phase 0 checkpoint, controller sequence 943."
+    "authorization": "Existing owner Stage 2 Proceed; census-bound representation-only opponent display normalization, no historical or owner gate authority.",
+    "origin": "Independently verified census sequence 944; exactly 14 display conflicts, zero warnings and decisions."
   },
-  "previous_control_state_commit": "a6337f73bf803e511153ff3c18714e105df484d6",
-  "previous_control_state_sha256": "e033a100f2e2f29628c6da6ddb19f7a7f5760ad06a6753c87c5302fc2f9b6614"
+  "previous_control_state_commit": "df803032e36902d780751f0f5396197c38f40f0f",
+  "previous_control_state_sha256": "8cb9232dec4b83bc9bd4e75911e08a3fa3df195c6445f1d8cbd0701d53820922"
 }
