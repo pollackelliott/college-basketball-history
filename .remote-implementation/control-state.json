@@ -987,18 +987,19 @@
     "rice-release-production-0001",
     "san-diego-state-expansion-phase0-0001",
     "san-diego-state-stage2-census-0001",
-    "san-diego-state-stage2-display-0001"
+    "san-diego-state-stage2-display-0001",
+    "san-diego-state-expansion-stage2-recensus-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "san-diego-state-expansion-stage2-recensus-0001",
+  "active_request_sha256": "8f7eb1632575f5f290b9e082426910d281e2d7bd68502ed13155813c3c4e586f",
+  "active_school_key": "san-diego-state",
+  "active_target_branch": "data/san-diego-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -1974,8 +1975,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/san-diego-state/san-diego-state-stage2-display-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "8bbf90501c2857492bb10fb4b906452206f17661cef6d4aab98717a6a36a71da"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "48718596095",
+  "lock_acquisition_request_commit": "8c9a1b97620e1d5f182ec979eae14571a1659e95",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
