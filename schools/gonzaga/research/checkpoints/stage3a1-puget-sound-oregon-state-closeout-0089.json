@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A1_PUGET_SOUND_OREGON_STATE_BOUNDED_CLOSEOUT_0089",
+  "school_key": "gonzaga",
+  "parent_commit": "693d048e0cbb616e89e747a4ec0da8dfd0f8618a",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "prior_project_and_target_evidence": [
+    "schools/gonzaga/research/checkpoints/stage3a1-project-evidence-closeout-0076.json",
+    "schools/gonzaga/research/checkpoints/stage3a1-institutional-source-review-0077.json"
+  ],
+  "institutional_sources": [
+    {
+      "url": "https://osubeavers.com/documents/download/2023/10/18/Full_Guide.pdf",
+      "locator": "Printed pp87–88 and 124 (PDF indices 86,87,123), visually verified",
+      "finding": "All five exact reciprocal rows have blank site columns; text extraction spuriously places H on 1926-27 row but image shows blank. No classification."
+    },
+    {
+      "url": "https://loggerathletics.com/sports/2021/5/25/sports-mbkb-archive.aspx",
+      "finding": "Early 1949–55 entries are photo galleries; no applicable game-results links. Linked record book download returned inaccessible document shell."
+    },
+    {
+      "url": "https://sounddata.pugetsound.edu/The%20Trail%2C%201947-02-06.pdf",
+      "locator": "February 6 1947 p4 indexed text",
+      "finding": "Exact score report specifies armory and series split, no explicit host."
+    },
+    {
+      "url": "https://sounddata.pugetsound.edu/The%20Trail%2C%201935-12-16.pdf",
+      "locator": "December 16 1935 p5 indexed text",
+      "finding": "Schedule and road-trip preview supply city, not host."
+    }
+  ],
+  "fallback_family": "Bounded Historic Oregon Newspapers exact score and era searches. Retained Stage 1 findings reused; no applicable new explicit host evidence.",
+  "decisions": [
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-008",
+      "season_label": "1947-48",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Mar. 2, 1948 score report: Gonzaga 46, Puget Sound 32",
+      "opponent_key": "puget-sound",
+      "basis": "Retained March 2 1948 scoreboard establishes result only; bounded Historic Oregon Newspapers search did not retrieve additional exact host evidence.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-028",
+      "season_label": "1951-52",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Dec. 17, 1951 score list: Gonzaga 74, Puget Sound 59",
+      "opponent_key": "puget-sound",
+      "url": "https://oregonnews.uoregon.edu/lccn/2026234413/1951-12-17/ed-1/seq-7.pdf",
+      "basis": "December 17 1951 La Grande Evening Observer indexed scoreboard 74-59; no host marker.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-017",
+      "season_label": "1946-47",
+      "game_date": "1947-02-05",
+      "source": "Oregon Historic Newspapers — Medford Mail Tribune + Capital Journal road-trip preview",
+      "source_locator": "Feb. 6 score College of Puget Sound 30, Gonzaga 28; Feb. 1 preview schedules Puget Sound Wednesday, fixing date 1947-02-05",
+      "opponent_key": "puget-sound",
+      "url": "https://sounddata.pugetsound.edu/The%20Trail%2C%201947-02-06.pdf",
+      "basis": "The Puget Sound Trail February 6 1947 p4 exact 30-28 account places game at the armory; earlier accepted western Washington road trip supplies date but no explicit host role. Do not infer H/A/N from locality or unidentified armory.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-XREC-002",
+      "season_label": "1946-47",
+      "game_date": "",
+      "source": "College of Puget Sound student newspaper, The Trail, 1947-02-06",
+      "source_locator": "puget-sound TRAIL-1947-02-06-SECOND-OF-TWO; The Trail, Feb. 6 1947 p.4; literal: Puget Sound's 30-28 win over Gonzaga evened their two-game season series",
+      "opponent_key": "puget-sound",
+      "url": "https://sounddata.pugetsound.edu/The%20Trail%2C%201947-02-06.pdf",
+      "basis": "February 6 1947 Trail p4 establishes two-game split; report concerns the 30-28 second game, not host of earlier Gonzaga win. No site transfer.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-NW2528-005",
+      "season_label": "1927-28",
+      "game_date": "1928-01-30",
+      "source": "Morning Register, Eugene, AP January 31, 1928 published game report",
+      "source_locator": "Jan.31 p.9 sports: 'Gonzaga Bests Puget Sound': Spokane Jan.30, Gonzaga 51 College of Puget Sound 36 that night",
+      "opponent_key": "puget-sound",
+      "basis": "Retained January 31 1928 AP Spokane dateline and exact 51-36 result establish locality but not host role. No inference from city.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-PUGETSOUND-193536-001",
+      "season_label": "1935-36",
+      "game_date": "",
+      "source": "The Puget Sound Trail original college student newspaper, January 13, 1936 page 6, indexed full PDF text (PDF screenshot unavailable HTTP 503)",
+      "source_locator": "January 13, 1936 page 6: first game of varsity holiday trip played against Gonzaga; Gonzaga up 21-20 at halftime, College of Puget Sound wins 41-39; December 16 newspaper prints prospective December 26 Gonzaga at Spokane",
+      "opponent_key": "puget-sound",
+      "url": "https://sounddata.pugetsound.edu/The%20Trail%2C%201935-12-16.pdf",
+      "basis": "December 16 1935 Trail p5 schedule specifies Gonzaga at Spokane on Eastern Washington tour; retained January 13 1936 p6 result account identifies first game, 41-39. The schedule uses opponent plus city (including home games at Tacoma), not an explicit at-opponent H/A/N convention. Retain unknown; January 13 full PDF access failed.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OSU-009",
+      "season_label": "1926-27",
+      "game_date": "",
+      "source": "Oregon State 2011-12 Men's Basketball Media Guide — yearly results/opponent series",
+      "source_locator": "GONZAGA 25-2 opponent-series table; 1926-27; OSU site blank W 36-24",
+      "opponent_key": "oregon-state",
+      "url": "https://osubeavers.com/documents/download/2023/10/18/Full_Guide.pdf",
+      "basis": "2023-24 Oregon State media guide printed pp87–88 season schedules and p124 Gonzaga series table visually verified: exact season/score reciprocal row has genuinely blank site column in both formats. H/A markers appear on other rows; blanks cannot be classified. Bounded contemporary Oregon newspaper search did not yield exact host evidence.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OSU-010",
+      "season_label": "1927-28",
+      "game_date": "",
+      "source": "Oregon State 2011-12 Men's Basketball Media Guide — yearly results/opponent series",
+      "source_locator": "GONZAGA 25-2 opponent-series table; 1927-28; OSU site blank W 44-25",
+      "opponent_key": "oregon-state",
+      "url": "https://osubeavers.com/documents/download/2023/10/18/Full_Guide.pdf",
+      "basis": "2023-24 Oregon State media guide printed pp87–88 season schedules and p124 Gonzaga series table visually verified: exact season/score reciprocal row has genuinely blank site column in both formats. H/A markers appear on other rows; blanks cannot be classified. Bounded contemporary Oregon newspaper search did not yield exact host evidence.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OSU-011",
+      "season_label": "1928-29",
+      "game_date": "",
+      "source": "Oregon State 2011-12 Men's Basketball Media Guide — yearly results/opponent series",
+      "source_locator": "GONZAGA 25-2 opponent-series table; 1928-29; OSU site blank W 36-20",
+      "opponent_key": "oregon-state",
+      "url": "https://osubeavers.com/documents/download/2023/10/18/Full_Guide.pdf",
+      "basis": "2023-24 Oregon State media guide printed pp87–88 season schedules and p124 Gonzaga series table visually verified: exact season/score reciprocal row has genuinely blank site column in both formats. H/A markers appear on other rows; blanks cannot be classified. Bounded contemporary Oregon newspaper search did not yield exact host evidence.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OSU-014",
+      "season_label": "1930-31",
+      "game_date": "",
+      "source": "Oregon State 2011-12 Men's Basketball Media Guide — yearly results/opponent series",
+      "source_locator": "GONZAGA 25-2 opponent-series table; 1930-31; OSU site blank W 47-24",
+      "opponent_key": "oregon-state",
+      "url": "https://osubeavers.com/documents/download/2023/10/18/Full_Guide.pdf",
+      "basis": "2023-24 Oregon State media guide printed pp87–88 season schedules and p124 Gonzaga series table visually verified: exact season/score reciprocal row has genuinely blank site column in both formats. H/A markers appear on other rows; blanks cannot be classified. Bounded contemporary Oregon newspaper search did not yield exact host evidence.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OSU-015",
+      "season_label": "1931-32",
+      "game_date": "",
+      "source": "Oregon State 2011-12 Men's Basketball Media Guide — yearly results/opponent series",
+      "source_locator": "GONZAGA 25-2 opponent-series table; 1931-32; OSU site blank L 24-27",
+      "opponent_key": "oregon-state",
+      "url": "https://osubeavers.com/documents/download/2023/10/18/Full_Guide.pdf",
+      "basis": "2023-24 Oregon State media guide printed pp87–88 season schedules and p124 Gonzaga series table visually verified: exact season/score reciprocal row has genuinely blank site column in both formats. H/A markers appear on other rows; blanks cannot be classified. Bounded contemporary Oregon newspaper search did not yield exact host evidence.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    }
+  ],
+  "counts": {
+    "reviewed": 11,
+    "resolved": 0,
+    "new_researched_unresolved": 11,
+    "classified": 418,
+    "researched_unresolved": 96,
+    "pending": 36,
+    "regular": 550,
+    "postseason": 18
+  },
+  "limits": "Puget Sound record book download unavailable, and some historical PDFs remain inaccessible; no claim exhaustive archival review. Oregon State site columns genuinely blank. No changes to dates, outcomes, scores, game types, venues or accepted sites.",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false
+}
