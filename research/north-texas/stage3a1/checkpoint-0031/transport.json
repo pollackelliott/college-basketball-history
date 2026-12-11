@@ -1,0 +1,59 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3A1",
+  "checkpoint": "0031",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "46b9823d4b4c6a25df209b35c530cf18250fed3e",
+  "main_unchanged_at_observation": true,
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "e57a64a05dc2bfe0289c2222862669d2d491d20d",
+  "parent_checkpoint_sha256": "0ad54599ad41d7b3b378bf7e967910b992d1a76038739e3e17a253b54440dab2",
+  "archive": "north-texas-stage3a1-0031.zip",
+  "archive_sha256": "b4283ae945ba7f7281cba0e88d86aa0134d24f48bc7fbe7a91aa4e9a8c19bf97",
+  "manifest_sha256": "ae4a0b8a6a5be0a3adc74374a0a6228fc1580ecb106156b28f7503cfd3eaecda",
+  "manifested_members": 33,
+  "structured_stage3a1_ledger_sha256": "b8a41044a53cf6c591426234ac521e733d996cf873f65b3ba5a60aa1c10a5567",
+  "pending_queue_sha256": "e753cc899a65ad2b5f7722dbbdc326bd1e7bf4e45391fd9b51eb88e094ac379c",
+  "contradiction_queue_sha256": "85792ef974e04b8a0bbd5f9006269abc284bc8f4595b3fac836410544eebc314",
+  "evidence_sha256": "0a21a40824736175f2086d9dd9d03c59e732fdfa5dd96f2e48f7e575dde35fbf",
+  "status_sha256": "549ddcdcb25d643e23368ec82bc7b1f52806c8bcbda1d85a64301d75b58b1777",
+  "regular_season_games": 2632,
+  "site_census": {
+    "HOME": 1034,
+    "AWAY": 1017,
+    "NEUTRAL": 55,
+    "UNKNOWN": 526
+  },
+  "newly_classified": 4,
+  "new_sites": {
+    "AWAY": 2,
+    "NEUTRAL": 2
+  },
+  "newly_classified_ids": [
+    "UNT-1956-57-010",
+    "UNT-1974-75-003",
+    "UNT-1939-40-003",
+    "UNT-1979-80-008"
+  ],
+  "pending_inherited_contradictions": 7,
+  "held_known_date_conflict_candidates": 8,
+  "researched_unresolved": 0,
+  "project_evidence": {
+    "current_canonical_git_blob": "88927cbfa6af00c22ba58a3b95b63f4c7b8f3d6e",
+    "current_secondary_assertion_git_blob": "3492e29999fddaa84d66beeba81e62e84ae638cb",
+    "canonical_target_rows": 652,
+    "secondary_target_rows": 85,
+    "selected_canonical_rows": 19,
+    "selected_secondary_rows": 6,
+    "scope": "Current canonical rows matching all 98 pending signatures involving current canonical opponents, plus seven inherited contradiction IDs. Secondary reciprocal evidence and matching canonical support for four accepted classifications. Eight date conflicts held; existing inherited contradictions not independently resolved."
+  },
+  "transport_limit": "Exact current-main files fetched via authenticated connector. Relevant field-content extracts and compact projection manifested; full blobs not transported. No stale source used.",
+  "historical_fields_preserved": true,
+  "postseason_unchanged": true,
+  "authoring_artifacts_preserved_byte_identical": true,
+  "external_research": false,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "transport": "Conversation-backed archive; GitHub locator only",
+  "next": "Target institutional series-table location assertions across applicable population; bounded adjudication of seven inherited site conflicts and eight date-conflicting candidates, then coherent opponent source families. No repeated project census or venue research."
+}
