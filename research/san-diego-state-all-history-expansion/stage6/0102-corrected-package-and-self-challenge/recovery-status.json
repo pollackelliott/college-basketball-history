@@ -1,0 +1,225 @@
+{
+  "kind": "SDSU_STAGE6_0102_CORRECTED_PACKAGE_SELF_CHALLENGE",
+  "stage": "STAGE_6",
+  "status": "COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS",
+  "school_key": "san-diego-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "parent_checkpoint": "1cc72776bea879f438e7bcea9c358f6dda6ae189",
+  "protected_main_sha": "3644c9e6b7c8f194f261dfb09e3404d955b0dffe",
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "prior_stage4_checkpoint_sha256": "0f52a94a0bfe0fa22c39924ad82c6cfc9e53da0788d04cbd7a9e5ffa6168bcea",
+  "superseding_stage4": {
+    "pr": 794,
+    "run_id": 48678352733,
+    "independent_job_id": 149624160663,
+    "artifact_id": 16471101634,
+    "artifact_sha256": "2d65222dac33bbf20ad956c1371892840f60363b1c7e54193911f37954474848",
+    "checkpoint_filename": "sdsu-0102-stage4-complete-checkpoint.zip",
+    "checkpoint_sha256": "02038749d596306987a23e769248f2a756168adbf86856b2246b333ac24ec51d",
+    "manifest_sha256": "fa9099ad8a16d128b05a7a1437b0d5af937420ff788d987b7ee38e4abc5cc34d",
+    "members_verified": 16,
+    "package_sha256": "93d17b5732a575fc724987ea6aaf73f33956c22bbe1e988a9419bdd5b2f0dfcd",
+    "candidate_equivalent": true,
+    "transport": "Exact downloaded terminal checkpoint retained as conversation attachment and Actions artifact; ZIP bytes not committed to Git.",
+    "restored": {
+      "dates": 1077,
+      "raw_literals": 1086,
+      "event_contexts": 62
+    },
+    "historical_authority_changed": false
+  },
+  "parent_stage3b_zip_sha256": "259c144497b221bdf3a660f961d4ade32013f0728a1230959692ac3dcadf4e16",
+  "parent_ledger_sha256": "077f64883e19a81417e3865b64d372af573ce2450cb3828905db6b997200cc53",
+  "owner_scan": {
+    "approved": true,
+    "approval_checkpoint": "4dd2c1de637e7c7cb37d89a98195965b49686e44",
+    "csv_sha256": "1ed9bb3c7c6510bdaf9e861aaaffd5b59ba0b1e17e93af44e8ecaa655e8abd5a",
+    "identities": 143,
+    "games": 577,
+    "byte_identical": true
+  },
+  "acceptance": {
+    "games": 1086,
+    "regular": 1043,
+    "postseason": 43,
+    "errors": 0,
+    "warnings": 0,
+    "unresolved_opponents": 0,
+    "home_chronology_rows_checked": 461,
+    "home_chronology_conflicts": 0,
+    "home_publication_blockers": 0,
+    "unaccounted_site_gap_rows": 0,
+    "venue_assignment_summary_groups": 8,
+    "venue_assignment_summary_mismatch_groups": 0,
+    "material_gap_rows_research_accounted": 191
+  },
+  "residual_audit": {
+    "home": {
+      "total": 111,
+      "regular": 103,
+      "postseason": 8,
+      "by_decade": {
+        "1920s": 72,
+        "1930s": 24,
+        "1940s": 12,
+        "1950s": 1,
+        "1960s": 2
+      },
+      "home_locality_gaps": 0,
+      "exact_recoveries_this_audit": 0,
+      "basis": "88 regular pre-1933 source-school HOME building blanks plus 8 local postseason HOME blanks; separate wartime 12 and one Poinsettia/two Kiwanis regular exceptions. SDSU season guides/all-time venue codes, facility histories, city/archival sources and targeted institutional series reviewed in accepted evidence. No safe extrapolation from Army-Navy YMCA, Aztec Gym, wartime high-school or Peterson Gym. Every exact HOME checked against chronology, seven explicit per-game exceptions preserved."
+    },
+    "han": {
+      "total": 76,
+      "regular": 72,
+      "postseason": 4,
+      "by_decade": {
+        "1920s": 32,
+        "1940s": 19,
+        "1950s": 21,
+        "1960s": 4
+      },
+      "current_d1_unknown": 9,
+      "reciprocal_recoveries_this_audit": 0,
+      "basis": "Largest series San Diego Marines 11, Redlands 5, Fresno State 4, Cal Poly 3, and smaller local/industrial/military/institutional sets. Earlier official whole-season parity, institutional reciprocal, wartime source-family and exact game searches exhausted. Fresno four documented edition/date/score contradictions; Cal Poly three date/score/season contradictions; Pepperdine and Indiana State one each conflicting site notation. Current Fresno published source package 1708 rows yielded no same-season reciprocal for its outstanding four games; no published source package for Cal Poly, Pepperdine or Indiana State in current-main tree. No new comparable systematic source opportunity. All surviving rows have explicit basis/status."
+    },
+    "dates": {
+      "before_projection_correction": 1086,
+      "mechanically_restored": 1077,
+      "final": 9,
+      "by_decade": {
+        "1920s": 6,
+        "1930s": 2,
+        "1940s": 1
+      },
+      "ids": [
+        "SDSU-EXP-S1-1921-22-0005",
+        "SDSU-EXP-S1-1921-22-0008",
+        "SDSU-EXP-S1-1923-24-0010",
+        "SDSU-EXP-S1-1925-26-0005",
+        "SDSU-EXP-S1-1925-26-0006",
+        "SDSU-EXP-S1-1927-28-0004",
+        "SDSU-EXP-S1-1930-31-0002",
+        "SDSU-EXP-S1-1930-31-0003",
+        "SDSU-EXP-S1-1945-46-0024"
+      ],
+      "basis": "Original literal and token census; all nine lack original exact token, all local non-D1 or military teams. Prior official SDSU historical guides and early/wartime source-family review; no concentration in a current institutional reciprocal package. No dates inferred from sequence."
+    },
+    "neutral": {
+      "modern_unresolved": 0,
+      "historical_regular_building_gaps": 2,
+      "basis": "Portland OR Tournament of Roses 1959-60 and Las Vegas NV Nevada Southern Tournament 1968-69; first-party headings and Montana institutional corroboration, historical location-first stopping rule."
+    },
+    "postseason": {
+      "total": 43,
+      "exact_sites": 29,
+      "terminal_building_gaps": 14,
+      "terminal_han_gaps": 4,
+      "terminal_locality_gaps": 4,
+      "ncaa_college_division": 8,
+      "ncaa_college_division_exact_sites": 8,
+      "naia_national": 19,
+      "naia_national_exact_sites": 19,
+      "basis": "Previously documented 11 local AAU/YMCA event-family site exhaustion, three further non-NCAA residual building gaps; exact-site national NCAA College Division and NAIA edition evidence, UNLV and UC Davis exact accepted reciprocal records. No new comparable systematic opportunity.",
+      "round_disposition": "All eight NCAA College Division games outside owner-confirmed top-level scope remain generic POSTSEASON, not D1 NCAA_TOURNAMENT. Reviewed all eight explicit FR/SR/QF/RC/SR-3rd raw labels and accepted event context, preserve without manufacturing modern D1 bracket labels. All 43 generic postseason curated round fields blank, literal source rows and event headings preserved."
+    },
+    "opponents": {
+      "authoring_rows_compared": 341,
+      "current_d1_registry_rows": 365,
+      "exact_key_or_name_mismatches": 0,
+      "published_alias_rows_reviewed": 1709,
+      "published_alias_conflicts": 0,
+      "published_alias_sources": [
+        "schools/fresno-state/opponents.csv at protected main",
+        "schools/san-diego-state/opponents.csv at research base"
+      ],
+      "modern_supplemental_rows": 0,
+      "known_current_program_key_splits": 0,
+      "ambiguous_current_program_matches": 0
+    },
+    "coverage": {
+      "source_acknowledged_unidentified_games": 3,
+      "season": "1921-22",
+      "missing_results": "1W 2L",
+      "unknown_played_score_rows": 5,
+      "disposition": "Preserve Stage 1 accepted known-result partial scores and explicit source-acknowledged unidentified-game gap; no fabricated rows."
+    }
+  },
+  "venue_identity_review": {
+    "local_physical_rows": 8,
+    "existing_reuses": 5,
+    "new_candidates": 3,
+    "ambiguous": 0,
+    "mapping": [
+      {
+        "local": "army-navy-ymca",
+        "action": "NEW_CANDIDATE"
+      },
+      {
+        "local": "aztec-gym",
+        "action": "NEW_CANDIDATE"
+      },
+      {
+        "local": "peterson-gym",
+        "action": "EXISTING_REUSE",
+        "id": "VEN-000995",
+        "key": "peterson-gym"
+      },
+      {
+        "local": "san-diego-high-school-gym",
+        "action": "NEW_CANDIDATE"
+      },
+      {
+        "local": "san-diego-sports-arena",
+        "action": "EXISTING_REUSE",
+        "id": "VEN-000182",
+        "key": "san-diego-sports-arena"
+      },
+      {
+        "local": "denver-civic-auditorium",
+        "action": "EXISTING_REUSE",
+        "id": "VEN-000479",
+        "key": "denver-auditorium",
+        "basis": "Accepted exact SDSU source Denver Civic Auditorium. Existing research-base Colorado venue row identifies Denver Auditorium as arena. Contemporary Dec 26 1957 Denver Catholic Register identifies Regis basketball at City Auditorium Arena; Denver Performing Arts Complex and Denver Center histories identify municipal auditorium sports arena, and historical AAU basketball account explicitly uses Denver Civic Auditorium. Corroborated physical identity, not geography alone. Regis 2025 record book p19 matches 3/9 score but generic regional footnote says San Diego; preserve discrepancy rather than overwrite more specific SDSU exact game venue and independent Wartburg 1957 regional Denver locality. No new game/site change.",
+        "sources": [
+          "https://archivesarchden.org/digital/collection/p17478coll1/id/81407/",
+          "https://www.artscomplex.com/history",
+          "https://www.denvercenter.org/news-center/from-basketball-to-broadway-denvers-buell-theatre-celebrates-35-years/",
+          "https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/91001531.pdf",
+          "https://www.sportspressnw.com/2118766/2011/wayback-machine-a-bakery-that-cooked-up-basketball",
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/regis.sidearmsports.com/documents/2025/7/13/MBB_Record_Book_2025.pdf#page=19",
+          "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/go-knights.net/documents/2019/7/11/MBB_RecordBook.pdf#page=9"
+        ]
+      },
+      {
+        "local": "roberts-municipal-stadium",
+        "action": "EXISTING_REUSE",
+        "id": "VEN-000177",
+        "key": "roberts-municipal-stadium",
+        "basis": "Exact research-base and current-main registry name/key/locality; accepted same physical building. Previously blank provisional ID corrected in support mapping only."
+      },
+      {
+        "local": "municipal-auditorium-kc",
+        "action": "EXISTING_REUSE",
+        "id": "VEN-000143",
+        "key": "municipal-auditorium-kc"
+      }
+    ],
+    "authority": "Research physical-identity findings bound to research_base_sha and current main. Preserve exact immutable Stage 4 six-file package bytes and accepted game venue names; apply this additive mapping during Stage 7 expansion support materialization with exact inherited/support fingerprints where applicable. No global registry mutation or ID allocation. No duplicate new venue candidates."
+  },
+  "evidence_member_hashes": {
+    "stage3a1-final-72-unknown-accounting.csv": "eb0912417100e40fbbf836f83a69d382539dc3019eb0f79b96aa23676e4202ec",
+    "stage3a2-summary.json": "7a15c553feaf54c0ee5a384e5ac8afa9f32a81ecea058665833f113812bf4615",
+    "stage3a3-summary.json": "944784b372f2202b807a87a9764d217ce4309c06aff1014ca7c8139446528f5f",
+    "stage3b-final-residual-queue.json": "b5ebf1ee2380b0dd9d803cc218487250e09f2a3368bdba6dabbe7bc37f6cfe41",
+    "stage3b-source-taxonomy-and-site-census.csv": "3a6a1ee0373be6ce6ab8436aca3e65ec319268e59ef60598ed4b4fa9281708d3",
+    "home-arena-reconciliation-requirement.json": "0a02bd7ecee1bc9e09e8d858a66c882d91cc1b1f9c1e8faa79f2a015979a6b03"
+  },
+  "home_arena": "Preserve accepted Aztec Gym 1933–1961, Peterson Gym supplemental principal era 1961–1970, exact wartime and Sports Arena exceptions. Existing owner succession presentation-reconciliation requirement preserved for inherited-baseline Implementation; no invented continuous principal tenure or new owner approval claim.",
+  "stage6_complete": true,
+  "stage7_started": false,
+  "expansion_research_frozen": false,
+  "historical_authority_changed": false,
+  "package_mutations_after_protected_main_author": 0,
+  "next_boundary": "STOP_STAGE7_REQUIRES_OWNER_PROCEED. Use permanent expansion Freeze writer/validator; bind corrected archive, approved exact scan and Stage 6 physical reuse mapping, residuals, baseline authority and season accounting. No Implementation."
+}
