@@ -1,0 +1,53 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_2",
+  "checkpoint": "0023",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "main_unchanged_at_observation": true,
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "8dffc6cb74a5853f03375b89ff146964a912dec0",
+  "prior_checkpoint_sha256": "929443ecbf5c5b0a357517f459026569a5a286ebb7d3c3fa4b9bf2cf70c52bd1",
+  "stage1_parent_sha256": "92fd8a99010fbb58e8635b9fce1add60399e207b2bf38c9603dfd89e5683df6f",
+  "archive": "north-texas-stage2-0023.zip",
+  "archive_sha256": "f46c260e982d137f80b2578a35e428b92416a9b64c8a83f40cdd147918e5bcd5",
+  "manifest_sha256": "ef881642a55e30a3b2979c8bf9ef4a55e5147485e7b5a833efb10b1fd1e01e94",
+  "manifested_members": 97,
+  "stage1_ledger_sha256": "3f0835f320ff73e05a64c244646ed6c792b942e356d7f6a8359d940934449ce5",
+  "working_ledger_sha256": "d630582e4d23112442cab375bde57af0fdd2688613cc9ca992f02623a5bcc441",
+  "label_census_sha256": "8fd2466421bd60046b0f762e8467d2d678cf1db9b817866bafa35d4ec578b75b",
+  "residuals_sha256": "bbd1f8f579031b438b7494fc7c20f08fdaf21d94eb19dafda9b91edf25543349",
+  "evidence_sha256": "cad182ec778193abfd9b9a727479e49d294b9ff0c5bdb73ef890c48f428967ab",
+  "new_authenticated_packages": {
+    "schools/oklahoma-state/opponents.csv": "044f19f17e4f7cbabbff626bbf53b87b172ca8da",
+    "schools/depaul/opponents.csv": "3c3a5f031e845580da49e95befa9a8a0a6cfacad",
+    "schools/fresno-state/opponents.csv": "6e1dc65f7de5f20dda746f9e4d6c18a50effa08e"
+  },
+  "context_review": {
+    "groups": 25,
+    "games": 265
+  },
+  "identified_games": 2738,
+  "literal_labels": 833,
+  "normalized_lookup_groups": 345,
+  "resolved": {
+    "games": 2666,
+    "labels": 771,
+    "groups": 293,
+    "canonical_keys": 263
+  },
+  "pending": {
+    "games": 72,
+    "labels": 62,
+    "groups": 52
+  },
+  "historical_ledger_mutation": "NONE",
+  "site_type_mutation": "NONE",
+  "stage1_complete": true,
+  "stage2_authorized": true,
+  "stage2_complete": false,
+  "stage3_authorized": false,
+  "transport": "Conversation-backed checkpoint; GitHub locator only",
+  "decision_scope": "Existing accepted project identity reuse with regional and era context; non-D1 local key choices do not adjudicate shared registry collisions.",
+  "next": "Bounded remaining identity adjudications, with exact reciprocal evidence for ambiguous current-program labels and early historical institutions. No Stage 3."
+}
