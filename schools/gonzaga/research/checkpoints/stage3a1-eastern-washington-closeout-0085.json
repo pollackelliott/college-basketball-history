@@ -1,0 +1,223 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A1_EWU_BOUNDED_CLOSEOUT_0085",
+  "school_key": "gonzaga",
+  "parent_commit": "7e55b42a2f54322cabcf050ccc3eb1ce1a03cf9a",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "prior_source_limits": [
+    "schools/gonzaga/research/checkpoints/stage1-ewu-1930-1958-systematic-source-limits-0001.json",
+    "schools/gonzaga/research/checkpoints/stage1-ewu-1921-1928-student-newspaper-source-audit-0001.json",
+    "schools/gonzaga/research/checkpoints/stage1-1941-1945-eastern-washington-source-limits-0001.json"
+  ],
+  "source_family": "EWU institutional source reuse and bounded contemporary Northwest press fallback; no venue research",
+  "institutional_limit": "Earlier systematic official guide and archive review established season and series aggregates only; no old itemized schedule. Original 1920s issue PDFs blocked; no recursive retry. Current target online opponent history starts 2002.",
+  "additional_sources": [
+    {
+      "url": "https://gozags.com/sports/mens-basketball/opponent-history/eastern-washington-university/72",
+      "finding": "Contemporary online opponent series starts 2002."
+    },
+    {
+      "url": "https://goeags.com/news/2016/3/14/mens-basketball-looking-back-only-previous-eastern-pepperdine-game-was-exactly-70-years-ago-today.aspx",
+      "finding": "Confirms two 1945-46 scores without sites."
+    }
+  ],
+  "decisions": [
+    {
+      "research_game_id": "GONZAGA-EXP-EWU-001",
+      "season_label": "1945-46",
+      "game_date": "",
+      "source": "Eastern Washington University Athletics Hall of Fame — 1945-46 Team",
+      "source_locator": "1945-46 team retrospective; Eastern 98-32 Gonzaga",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "EWU institutional Hall of Fame identifies 98-32 score in 1945-46 but not host or date. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles.",
+      "url": "https://goeags.com/honors/eastern-washington-university-athletics-hall-of-fame/1945-46-team-mens-basketball/76/kiosk"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-EWU-002",
+      "season_label": "1945-46",
+      "game_date": "",
+      "source": "Eastern Washington University Athletics Hall of Fame — 1945-46 Team",
+      "source_locator": "1945-46 team retrospective; Eastern 84-42 Gonzaga, following the 98-32 game",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "Same institutional retrospective establishes following 84-42 score without host or date. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles.",
+      "url": "https://goeags.com/honors/eastern-washington-university-athletics-hall-of-fame/1945-46-team-mens-basketball/76/kiosk"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-015",
+      "season_label": "1949-50",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Dec. 21, 1949 college scores: Gonzaga 61, Eastern Washington 54",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "Dec 21 1949 Evening Observer score list 61-54; no host. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles.",
+      "url": "https://oregonnews.uoregon.edu/lccn/2026234413/1949-12-21/ed-1/seq-5/ocr/"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-023",
+      "season_label": "1949-50",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Mar. 8, 1950 score list: Gonzaga 56, Eastern Washington 49",
+      "disposition": "PENDING_BOUNDARY_CORRECTION",
+      "site": "UNKNOWN",
+      "basis": "AP exact score and opponent in Tuesday night consolation finals of Washington state national intercollegiate basketball tournament, Tacoma dateline. Tuesday preceding March 8 1950 = March 7."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-024",
+      "season_label": "1950-51",
+      "game_date": "1950-12-15",
+      "source": "Oregon Historic Newspapers contemporary game report",
+      "source_locator": "Dec. 16, 1950 report: Gonzaga lost 69-42 'last night'",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "Dec 16 1950 Register-Guard AP 69-42 Eastern win, Cheney dateline; no explicit host role. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042472/1950-12-16/ed-1/seq-8/"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4446-002",
+      "season_label": "1944-45",
+      "game_date": "1945-01-12",
+      "source": "Oregon Historic Newspapers — Oregon Statesman / Associated Press",
+      "source_locator": "CHENEY, Jan. 12 report: Eastern Washington College of Education defeated Gonzaga 63-32 tonight",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "Retained Jan 12 1945 AP Cheney dispatch gives 63-32 Eastern win; locality alone cannot establish host. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-NW5558-010",
+      "season_label": "1957-58",
+      "game_date": "1957-12-05",
+      "source": "Bend Bulletin Dec6 contemporary Thursday Gonzaga game report",
+      "source_locator": "Dec6 p2 Gonzaga beat Eastern Washington 66-58 Thursday",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "Dec 6 1957 Bend Bulletin UP exact 66-58 Gonzaga win, Spokane dateline only; no home/visitor role. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn90051770/1957-12-06/ed-1/seq-2/ocr/"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-EWU4145-001",
+      "season_label": "1941-42",
+      "game_date": "1942-01-08",
+      "source": "Eugene Register-Guard, Associated Press contemporary Jan. 9, 1942 game report",
+      "source_locator": "Jan. 9, 1942 p.10: Cheney Normal defeated Gonzaga 54-39 Thursday night; article notes Gonzaga initially led 4-0 in game at Cheney.",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "Retained Jan 9 1942 report explicitly states at Cheney but not host; current direct re-open failed. Prior source text retained, no geography inference. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042472/1942-01-09/ed-1/seq-10/ocr/"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-EWU4145-002",
+      "season_label": "1943-44",
+      "game_date": "1943-12-06",
+      "source": "Eugene Register-Guard, contemporary AP/UP Dec. 7, 1943 report",
+      "source_locator": "Dec. 7, 1943 p.10, GONZAGA WINS AGAIN: Gonzaga defeated Eastern Washington College 53-42 'last night', led halftime 24-16.",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "Dec 7 1943 Register-Guard AP exact 53-42 report Spokane dateline, no host role. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042472/1943-12-07/ed-1/seq-10/ocr/"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-EWU4145-003",
+      "season_label": "1943-44",
+      "game_date": "1944-01-10",
+      "source": "Eugene Register-Guard Jan. 11, 1944 contemporary Hoop Scores",
+      "source_locator": "Jan. 11, 1944 p.5: 'Gonzaga 50, Eastern Washington 43' in Hoop Scores; Monday Jan. 10 game assigned from next-day roundup, not a 1943 Dec. 6 repeat.",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "Retained Jan 11 1944 score-only list 50-43; no host. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042472/1944-01-11/ed-1/seq-5.pdf"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-EWU4145-004",
+      "season_label": "1944-45",
+      "game_date": "1944-12-01",
+      "source": "Eugene Register-Guard, contemporaneous Associated Press season-opener report December 2, 1944",
+      "source_locator": "Dec. 2, 1944 p.6 'College Cagers Win, Lose 'Em': Eastern Washington College of Education opened its season with 72-40 win over Gonzaga the previous night.",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "Dec 2 1944 AP identifies Cheney team's season-opening 72-40 win over Spokane team; not site or host. Prior source transcription and indexed text, no new original scan inspected. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042472/1944-12-02/ed-1/seq-6.pdf"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-EWU-ARCH-001",
+      "season_label": "1925-26",
+      "game_date": "",
+      "source": "Eastern Washington University Digital Commons curated original State Normal School Journal issue description (literal front-page article headline; full page PDF inaccessible)",
+      "source_locator": "1926-01-15 issue (State Normal School Journal Vol. 10 No. 14; archive description is accessible, issue full PDF 403): \"Normal Wins Gonzaga Game by Score 27-18\"",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "Retained institutional issue catalog exact 27-18 headline only, full original issue access 403 in Stage1. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles.",
+      "url": "https://dc.ewu.edu/student_newspapers/1482/"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-EWU-ARCH-002",
+      "season_label": "1927-28",
+      "game_date": "",
+      "source": "Eastern Washington University Digital Commons curated original State Normal School Journal issue description (literal front-page article headline; full page PDF inaccessible)",
+      "source_locator": "1928-01-25 issue (State Normal School Journal Vol. 12 No. 16; archive description is accessible, issue full PDF 403): \"Savages Trim Gonzaga 43-27\"",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "Retained institutional issue catalog exact 43-27 headline only, full original issue access 403 in Stage1. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles.",
+      "url": "https://dc.ewu.edu/student_newspapers/1525/"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-EWU-ARCH-003",
+      "season_label": "1927-28",
+      "game_date": "",
+      "source": "Eastern Washington University Digital Commons curated original State Normal School Journal issue description (literal front-page article headline; full page PDF inaccessible)",
+      "source_locator": "1928-02-15 issue (State Normal School Journal Vol. 12 No. 19; archive description is accessible, issue full PDF 403): \"Savages Capture Second Game from Gonzaga by Score 40-26\"",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "site": "UNKNOWN",
+      "basis": "Retained institutional issue catalog exact 40-26 second game headline only, no host; full original issue access 403 in Stage1. Bounded institutional family exhaustion carried from Stage1, project reuse 0076 and target institutional coverage limit 0077; coherent original press fallback did not establish additional host roles.",
+      "url": "https://dc.ewu.edu/student_newspapers/1528/"
+    }
+  ],
+  "material_boundary_exception": {
+    "research_game_id": "GONZAGA-EXP-SF4752-023",
+    "season_label": "1949-50",
+    "current": {
+      "game_type": "REGULAR_SEASON",
+      "game_date": "",
+      "site_type": "UNKNOWN",
+      "played_result": "W",
+      "team_score": 56,
+      "opponent_score": 49
+    },
+    "proposed": {
+      "game_type": "POSTSEASON",
+      "game_date": "1950-03-07",
+      "site_type": "UNKNOWN",
+      "played_result": "W",
+      "team_score": 56,
+      "opponent_score": 49
+    },
+    "source_url": "https://oregonnews.uoregon.edu/lccn/sn85042472/1950-03-08/ed-1/seq-16/",
+    "source_locator": "Eugene Register-Guard March 8 1950 p16, Gonzaga Wins 56-49, lines 459-466",
+    "evidence": "AP exact score and opponent in Tuesday night consolation finals of Washington state national intercollegiate basketball tournament, Tacoma dateline. Tuesday preceding March 8 1950 = March 7.",
+    "corroboration": "Existing GONZAGA-EXP-CWU-008 March 6 1950 in Tacoma, Evergreen Conference Tournament per official CWU historical schedule, already POSTSEASON. No venue inference.",
+    "partition_delta": {
+      "regular_season": -1,
+      "postseason": 1,
+      "identified_games": 0,
+      "wins": 0,
+      "losses": 0,
+      "coverage_allocation": 0
+    },
+    "disposition": "EXACT_POSTSEASON_BOUNDARY_CORRECTION_PENDING_MECHANICAL_SUPERSESSION",
+    "reason": "Stage3A contract explicitly supports accepted boundary corrections and requires mechanically reconciled exact partition. Preserve exact verified Stage1 predecessor and account for changed downstream partition; no new game or W/L allocation. Do not change immutable Stage1 bytes or silently imply prior hash authenticates the new type."
+  },
+  "counts": {
+    "reviewed": 14,
+    "new_terminal_unknown": 13,
+    "pending_boundary": 1,
+    "classified": 417,
+    "researched_unresolved": 63,
+    "pending": 71
+  },
+  "limits": "Bounded class-level source review, not a claim every archival issue was read or no other evidence exists. Site classifications unchanged. Newly found game-type contradiction retained pending exact correction; no reopening unrelated game universe.",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false
+}
