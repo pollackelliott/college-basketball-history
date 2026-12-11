@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_OWNER_APPROVED_RESULT_CORRECTION_FORMALLY_VERIFIED_0084",
+  "school_key": "gonzaga",
+  "parent_commit": "e8626bae4195afb86f6a2315b52671158ff8d7ad",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "pr": {
+    "number": 796,
+    "head": "2c22d8abe81fd9cc80016533e3d88ffd0f7fdcd6",
+    "base": "9884906b20490872f988af804e4711f1ffb2b6a7",
+    "merge_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+    "merge_tree": "75e3b077ad2cd344a5f6e6557f4d880abad532a4",
+    "exact_parents_and_tree_verified": true,
+    "required_check_run": 48719003310,
+    "required_checks": "PASS",
+    "controller_sequence_before_merge": 948,
+    "controller_state_before_merge": "IDLE",
+    "prior_sdsu_fresh_verification": "PASS"
+  },
+  "authority": {
+    "registry_git_blob": "4dbcd7492d5c21ae568c92d296ffce1939069a0b",
+    "auditor_git_blob": "8ac79284318d96e75e9449a7967bef4269df7d12",
+    "exact_parent_git_blob": "10abaa04ebaf052a7755c4f84dbf08c6bf1e7ba7",
+    "exact_parent_sha256": "417d2a8cb27cf0dbcca728331b2ccff7f80e8a536e72ac948e09a26add8d2914",
+    "owner_approval_commit": "28d5af43eba574730bd89dc62a0696970d3a1a80",
+    "live_merged_authority": true,
+    "other_cases_unchanged": true
+  },
+  "execution": {
+    "session_id": "sbx_rNrl8otJBPDsiyVc7uSqCAKzccCC",
+    "network": "deny-all",
+    "persistent": false,
+    "stopped": true,
+    "input_hashes_verified": true,
+    "audit": "PASS",
+    "closeout": "PASS",
+    "independent_verification": "VERIFIED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT",
+    "same_candidate_audit_and_successor_hashes": true,
+    "output_exports_exact": true
+  },
+  "outputs": {
+    "audit": {
+      "path": "schools/gonzaga/research/checkpoints/stage1-permanent-audit-0084.json",
+      "blob": "74fbae44221e9386f7e6ce010d9d43dd5490368c",
+      "sha256": "949041039dd3f3f5be9007e3e792b81dca9250b2e308bffc9c4276ee64c9a57a"
+    },
+    "successor": {
+      "path": "schools/gonzaga/research/checkpoints/stage1-verified-correction-successor-0084.zip",
+      "blob": "7261765cbeca372c3f44d527eec95581987cc159",
+      "sha256": "778a6323a709e51fa375ffdc89c18929eda7c9b4687a8d2942f6adb32c16d4f3"
+    },
+    "verification": {
+      "path": "schools/gonzaga/research/checkpoints/stage1-independent-correction-verification-0084.json",
+      "blob": "3165e3b7a828d0479f1d3f02fea4e785034e4e7b",
+      "sha256": "44a5508bc0b1d3ee9dc61599ca45648986f6212956d5f26692d7fe6c41a4c665"
+    },
+    "ledger": {
+      "path": "schools/gonzaga/research/checkpoints/stage1-identified-game-ledger-corrected-0084.csv",
+      "blob": "18ed0e06390e27e442475ade305d54c636905469",
+      "sha256": "0f6f238baeb2eb1217e0814465c1d3c8d72c79f46af04bc5e589052f2c3669fb"
+    },
+    "census": {
+      "path": "schools/gonzaga/research/checkpoints/stage1-season-census-corrected-0084.csv",
+      "blob": "e6d9beff789bfce0813bc3a89dab124702d27870",
+      "sha256": "b3328f3c3a2f44c36c420a7ea41114e2196409a54e0cc1afe532ca789b3586cf"
+    },
+    "coverage": {
+      "path": "schools/gonzaga/research/checkpoints/stage4-authoring-season-coverage-corrected-0084.json",
+      "blob": "1eeb1003a62dd1cf27242407f2612a257712320e",
+      "sha256": "114d881bffccbd5dbf4a453bddf7da2172e51ffa0f0c20941312d762656ee0d2"
+    },
+    "stage2": {
+      "path": "schools/gonzaga/research/checkpoints/structured-stage2-ledger-corrected-0084.csv",
+      "blob": "9ff29101e64794a2020cc853339c8577e671a1f1",
+      "sha256": "8b133434509c9d15581b4999c05232ebb2560e425057a4950f1925a5b586491b"
+    },
+    "stage3a1": {
+      "path": "schools/gonzaga/research/checkpoints/stage3a1-working-ledger-0084.csv",
+      "blob": "7b4742541ef5d67ca5446ad424585bb0f9a50307",
+      "sha256": "fceb9320c154d65c669c3c249aae0f7b3e1c4d279d05b3b20a4cd3a69b7d4b88"
+    }
+  },
+  "counts": {
+    "identified_games": 568,
+    "record": {
+      "wins": 220,
+      "losses": 348
+    },
+    "coverage_seasons": 45,
+    "aggregate_unidentified_games": 422,
+    "accounting_contradictions": 5,
+    "site_census": {
+      "HOME": 198,
+      "NEUTRAL": 13,
+      "OPPONENT_HOME": 206,
+      "UNKNOWN": 134
+    },
+    "pending_sites": 84
+  },
+  "downstream": {
+    "correction_scope": "One exact result/score delta across carried ledgers; no opponent or game type changes; no H/A/N or residual queue changes. Original Stage2 and Stage3A0 verified archives remain immutable predecessor authority for identities/partition, not authority for superseded result/coverage. Use corrected ledger and exact verified season-coverage member at subsequent serialization. Earlier literal source notes preserved as historical evidence; correction proof controls result.",
+    "old_stage1_successor": {
+      "path": "schools/gonzaga/research/checkpoints/stage1-verified-successor-0069.zip",
+      "sha256": "e321fba6f385f89266152dca67623b2fe0294d7c416edb4e426f38cc10ccfb21"
+    },
+    "old_stage2_archive": {
+      "path": "schools/gonzaga/research/checkpoints/stage2-complete-0073.zip",
+      "sha256": "6a74d984053dabed15184eb5d5fbe4030e59ad97b8b15fd62a9b3d66d079127a"
+    },
+    "old_stage3a0_archive": {
+      "path": "schools/gonzaga/research/checkpoints/stage3a0-complete-0074.zip",
+      "sha256": "01d526ae69c3883decf93ca6be32204be7c76c363a8b283308f77e9d466c7312"
+    },
+    "old_stage2_ledger": {
+      "path": "schools/gonzaga/research/checkpoints/structured-stage2-ledger-0072.csv",
+      "git_blob": "9361af1b43492ef40c81953ac5c05a3a58f3f573",
+      "sha256": "eccc739092bcaf5cb435660edecda62554307c93e59e513bb92ee5c9b57b5395"
+    },
+    "old_stage3a1_ledger": {
+      "path": "schools/gonzaga/research/checkpoints/stage3a1-working-ledger-0079.csv",
+      "git_blob": "bc683226828c9a2d37efe27de2a979716e0b217d",
+      "sha256": "1e42df74e749d17f934c81008948023d1274ba69efb76237e1b8de8d4624413e"
+    },
+    "old_season_coverage_sha256": "b078a8690a4e4a03461ff35631e34b95aaa4111224a5d18eae9a513305f76bd8",
+    "residual_queue_unchanged": {
+      "path": "schools/gonzaga/research/checkpoints/stage3a1-residual-queue-0079.json",
+      "git_blob": "e9b5ab5d6c7fc8ac204bb901f83ee69805c9068f"
+    },
+    "new_stage2_ledger_sha256": "8b133434509c9d15581b4999c05232ebb2560e425057a4950f1925a5b586491b",
+    "new_stage3a1_ledger_sha256": "fceb9320c154d65c669c3c249aae0f7b3e1c4d279d05b3b20a4cd3a69b7d4b88",
+    "stage3a0_partition_preserved": true,
+    "stage2_mapping_preserved": true,
+    "prior_checkpoints_not_rewritten": true
+  },
+  "stage1_complete": true,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false
+}
