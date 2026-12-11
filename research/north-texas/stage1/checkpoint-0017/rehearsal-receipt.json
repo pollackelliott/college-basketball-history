@@ -1,0 +1,71 @@
+{
+  "school_key": "north-texas",
+  "checkpoint": "0017",
+  "status": "PERMANENT_AUDIT_FAIL_SINGLE_PARTIAL_SCORE_GUARD",
+  "protected_main_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "review_sha": "e16f74453f39fbd7828638b0c668a6467b821e53",
+  "pr": 799,
+  "parent_checkpoint_commit": "30dfef85212847067be2fa745761401382e3f362",
+  "candidate_sha256": "0439c4562392e01e5f0af24410c27cb9d28cdab357fb814704714e923b7d49e0",
+  "runtime_archive_sha256": "8f5bf2dc16ec9a198860f143564b0eea325a6948126a5841a371e55dc52786ab",
+  "authenticated_git_blobs": {
+    "tools/research_stage1_aggregate_coverage.py": "e76f4fa81df53f325ed3243de8dbdf1d736773dc",
+    "tools/research_stage1_early_accounting_closeout.py": "806d35ca482aac96cb133156f1537ad8f8d15dc6",
+    "tools/research_stage1_early_history_uncertainty.py": "0084e5bc7ab880accc867c6071f66e5f5f19a5ee",
+    "data/reference/early-aggregate-coverage-authorities.json": "8164c5953fa3091cea2163d325602e5804e72cf2",
+    "data/reference/early-history-accounting-authorities.json": "4dbcd7492d5c21ae568c92d296ffce1939069a0b",
+    "docs/stage1-game-universe-contract.md": "5808dfb7aecb773208ee2324f809a62d7e45d774",
+    "AGENTS.md": "600653cdfddd42384a17bfe46c510e4aa4daf941"
+  },
+  "authority_entry_sha256": "9fa1aaedda51745633f0a4a042c344761f8a2fc160f418700d47b2723e0684c7",
+  "isolated_registry_sha256": "8583bfd1fd6d9bde15c38b2020d4aee6c8179f722391b5eb1ab527d6846a4497",
+  "manifested_members": 64,
+  "identified_games": 2738,
+  "known_results": {
+    "wins": 1338,
+    "losses": 1399,
+    "ties": 1
+  },
+  "component_audit_status": "PASS",
+  "component_audit_sha256": "2ea83ea291fbbb5689c41e8940f77ca1fd8a9b709c0d213438ee62875ecc6e98",
+  "blocker_partition": {
+    "accounting": [
+      "UNT-0011-B01",
+      "UNT-0011-B02",
+      "UNT-0011-B03",
+      "UNT-0011-B04"
+    ],
+    "unquantified": [
+      "UNT-0011-B06",
+      "UNT-0011-B07",
+      "UNT-0011-B08",
+      "UNT-0011-B09"
+    ],
+    "eligibility_exclusion": [
+      "UNT-0011-B05"
+    ],
+    "aggregate": [],
+    "unknown_result": []
+  },
+  "audit_status": "FAIL",
+  "audit_exit_code": 2,
+  "audit_report_sha256": "01a2c30ab23686d4417c234c56fa3cd8b814d2811bbc6ce17f81ab3eb5a47887",
+  "underlying_defects": [
+    "ONE_SIDED_SCORE_POPULATION:UNT-1974-75-026",
+    "PARTIAL_SCORE_OUTCOME_EVIDENCE_INSUFFICIENT:UNT-1974-75-026"
+  ],
+  "outer_defects": [
+    "COMPOSITION_UNCERTAINTY_NOT_ELIGIBLE",
+    "OTHER_STAGE1_BLOCKERS",
+    "UNRELATED_STAGE1_BLOCKER"
+  ],
+  "closeout_executed": false,
+  "independent_replay_executed": false,
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "local_receipt_sha256": "887c648b2f591edfcaef448916c3ad157b440d594a10f943747f976e9d3f4c45",
+  "recovery_bundle": "north-texas-stage1-0017-rehearsal.zip",
+  "bundle_sha256": "80e5a702d562e3891264c50135ec07d2fb08bc79957637f1f0b61c5ab2d35dcf",
+  "transport": "Conversation attachment; GitHub receipt only",
+  "next": "Park. Control Center coordinate narrow literal table orientation compatibility; no historical reassessment, further execution, engineering or registry merge."
+}
