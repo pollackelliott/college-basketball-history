@@ -1,0 +1,58 @@
+{
+  "authority": {
+    "expansion_phase0": true,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_presentation_refresh": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Explicit Control Center authorization to begin All-History Expansion Implementation and execute repository-owned startup through independently verified Phase 0. Preserve all accepted historical and arena presentation authority. No Stage 2, Owner Gate 1 or 2, release, merge or Production authorization. Generic repository-owned expansion startup coordinator completed deterministic Stage 1 / Integration Freeze preparation; the child request authorizes only guarded EXPANSION_PHASE0.",
+    "origin": "San Diego State immutable accepted Research Freeze 0103 at 2dab00155bc9bc4f7c054fa0dd079d816104cf04; exact uploaded transport blob c468480d2d85af23f13f4f2cc9c5e7adc02cd0e5 matches locally reconstructed ZIP SHA-256. Global control sequence 942 IDLE / COMPLETE, Rice independent Production proof PASS. Corrected immediate-control-predecessor transport binding after startup run 48688454103 stopped before child request acceptance; exact same uploaded blob and immutable Freeze. Rebound to exact verified tooling-only merge PR #795 (9884906b20490872f988af804e4711f1ffb2b6a7), preserving the same Freeze blob at the immediate control predecessor; no child request was accepted."
+  },
+  "expansion_research_checkpoint": {
+    "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+    "sha256": "fd5aadc4daecb2065f38c47d935c41c9ca8dd0757619e7bd077a730575599f12",
+    "transport": {
+      "commit_sha": "f12cd51006d2b3db3fa7cb56065d2c526fa1f429",
+      "kind": "git_base64_parts",
+      "part_count": 1,
+      "path_prefix": ".remote-implementation/transports/san-diego-state/san-diego-state-freeze-0103.part"
+    }
+  },
+  "expected_protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "EXPANSION_PHASE0",
+  "previous_control_state_commit": "12acd8e326b7fabf586720286191767226e2f79f",
+  "previous_control_state_sha256": "13786866d2a16a8b825b806745339c2a85c2553ecc545c07ee1d8ac978a8511a",
+  "request_id": "san-diego-state-expansion-phase0-0001",
+  "research_freeze_sha256": "fd5aadc4daecb2065f38c47d935c41c9ca8dd0757619e7bd077a730575599f12",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "stage1_control_authority_sha": "040804177559c1c80894611502bfbbe1dd7ad996",
+  "stage1_independent_proof": {
+    "path": ".remote-implementation/startups/san-diego-state/san-diego-state-expansion-startup-0001/stage1-independent-proof.json",
+    "sha256": "9ee1768f67acf458bea570c0cc81d8e17b286317b46d8b53ab39193dc937c2f0"
+  },
+  "stage1_independent_proof_sha256": "9ee1768f67acf458bea570c0cc81d8e17b286317b46d8b53ab39193dc937c2f0",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "4e2cd0d260867418d2cf543154eed0585681043e"
+}
