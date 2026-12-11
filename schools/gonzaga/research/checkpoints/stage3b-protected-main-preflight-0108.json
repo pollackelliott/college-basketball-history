@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3B_PROTECTED_MAIN_PREFLIGHT_0108",
+  "school_key": "gonzaga",
+  "stage": "STAGE_3B",
+  "parent_commit": "d742a65b676e2b74917217b190a180a281830ca4",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "agents_blob": "600653cdfddd42384a17bfe46c510e4aa4daf941",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "checkpoint_commit": "09051330ba5b3f4bf7a025e3f1cbb7d5620e8491",
+  "checkpoint_path": "research/gonzaga/stage3b-preflight-0104",
+  "manifest_blob": "330f74d360a3750795a381474d5a3e8aa6637d43",
+  "ledger_blob": "0a2d1af78982e5b8708b0af34b7fb3bdc189699e",
+  "pr": 800,
+  "merge_authority": "Control Center reports exact-parent/tree verified PR #800 merge and authorizes permanent preflight and formal Stage 3B completion only.",
+  "request_commit": "e6f4ae1934e75a9eb6dbd7485d3e84003dfbfed7",
+  "request_branch": "research/checkpoint-transport-requests/gonzaga-stage3b-0108",
+  "status": "PERMANENT_PROTECTED_MAIN_PREFLIGHT_REQUESTED",
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "next": "Authenticate successful exact request run, artifact and zero-defect preflight. Then serialize final manifested Stage 3B COMPLETE checkpoint preserving all ledger/capsule members, approved chronology and historical dispositions. No Stage 4 author."
+}
