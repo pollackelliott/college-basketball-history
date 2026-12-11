@@ -1,0 +1,72 @@
+{
+  "allowed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/san-diego-state/conferences.csv",
+    "schools/san-diego-state/notes.md",
+    "schools/san-diego-state/opponents.csv",
+    "schools/san-diego-state/source-games.csv",
+    "schools/san-diego-state/source-notes.md",
+    "schools/san-diego-state/venues.csv"
+  ],
+  "changed_file_sha256": {
+    "data/reference/programs.csv": "490eb2bdf20834053f9ae8c5661de17be64349f190269d419e64db8e6ac51365",
+    "data/reference/venue-names.csv": "b3dc4d31c2c58edc5be0524fe65705c1cca1d44486c8609db9e168e3b72188ea",
+    "data/reference/venues.csv": "960f88aa7989ebc917799aba4f89e9ba2754a8ccfbc14f72acbf44da7543de0e",
+    "schools/san-diego-state/notes.md": "214f3a4d2ea39ad82e459e9e79425042672779dec2054ecc4adb8dfc30fbd759",
+    "schools/san-diego-state/opponents.csv": "4ddc3c02cf866f8b0b1e47f5ff3862215813d732e402a2d1b0d553899620cf36",
+    "schools/san-diego-state/source-games.csv": "7e5289fc675454f7c039bb210606de689e19bf256be0f5132a3ba84f2579f427",
+    "schools/san-diego-state/source-notes.md": "cb790ae9a6e8520ce29dc07b987488babfcc225c317be09436f47ae211e41db9",
+    "schools/san-diego-state/venues.csv": "19bc333fd8bc7e0537d66e4e7b7dbee8f6b44f0c503cfb03bc10952c958e02a2"
+  },
+  "changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/san-diego-state/notes.md",
+    "schools/san-diego-state/opponents.csv",
+    "schools/san-diego-state/source-games.csv",
+    "schools/san-diego-state/source-notes.md",
+    "schools/san-diego-state/venues.csv"
+  ],
+  "commit_message": "Stage san-diego-state all-history expansion Phase 0",
+  "expected_target_predecessor_sha": "4e2cd0d260867418d2cf543154eed0585681043e",
+  "global_lock_commit": "f342111a1a0e15bc5ccf21457409f27b182af8e4",
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "EXPANSION_PHASE0",
+  "owner_preintegration_correction_receipt": null,
+  "owner_preintegration_correction_sha256": "",
+  "package_member_sha256": {
+    "conferences.csv": "0bfa3fe3b2e57f686c4dc28185df595685643b39552bcba2d4e4b019b01a7e56",
+    "notes.md": "214f3a4d2ea39ad82e459e9e79425042672779dec2054ecc4adb8dfc30fbd759",
+    "opponents.csv": "4ddc3c02cf866f8b0b1e47f5ff3862215813d732e402a2d1b0d553899620cf36",
+    "source-games.csv": "7e5289fc675454f7c039bb210606de689e19bf256be0f5132a3ba84f2579f427",
+    "source-notes.md": "cb790ae9a6e8520ce29dc07b987488babfcc225c317be09436f47ae211e41db9",
+    "venues.csv": "de809ad44baae858b1825ccce29eace713a84a7e64da1cb98b51b963b63e98ff"
+  },
+  "prepared_commit_sha": "90cdf46d732bda59e91b73ee675a88172fdbb313",
+  "prepared_parent_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "prepared_tree_sha": "26d3f4a193bf8b5a2e4aaef9baf61aba65f25e26",
+  "protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "repository_validation": "PASS",
+  "request_id": "san-diego-state-expansion-phase0-0001",
+  "request_sha256": "6fb3aa8309b30337bda5e4bf7b9556ae22201e8529e5ad7e9dadbcf6b98aa643",
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "research_checkpoint_sha256": "fd5aadc4daecb2065f38c47d935c41c9ca8dd0757619e7bd077a730575599f12",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "sidecars": {
+    "expansion-stage1-reconciliation.json": "7e51aabb717be4eba522506601be63c92aa6f6168b41c403db2b2188574d5fa6",
+    "integration-freeze.json": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+    "phase0-preview.json": "9dbe407f555eb2833ae6a7e402defad5dcf48e1684c0a332f7a3e2044d79551d",
+    "stage1-independent-proof.json": "9ee1768f67acf458bea570c0cc81d8e17b286317b46d8b53ab39193dc937c2f0"
+  },
+  "stage1_control_authority_sha": "040804177559c1c80894611502bfbbe1dd7ad996",
+  "stage1_independent_proof_sha256": "9ee1768f67acf458bea570c0cc81d8e17b286317b46d8b53ab39193dc937c2f0",
+  "target_branch": "data/san-diego-state-onboarding",
+  "venue_reconciliation_sha256": ""
+}

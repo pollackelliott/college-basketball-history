@@ -991,15 +991,15 @@
   "active_lock_commit": "f342111a1a0e15bc5ccf21457409f27b182af8e4",
   "active_lock_owner": "github-actions:48700732862:1",
   "active_operation": "EXPANSION_PHASE0",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "90cdf46d732bda59e91b73ee675a88172fdbb313",
+  "active_prepared_tree_sha": "26d3f4a193bf8b5a2e4aaef9baf61aba65f25e26",
   "active_request_id": "san-diego-state-expansion-phase0-0001",
   "active_request_sha256": "6fb3aa8309b30337bda5e4bf7b9556ae22201e8529e5ad7e9dadbcf6b98aa643",
   "active_school_key": "san-diego-state",
   "active_target_branch": "data/san-diego-state-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/san-diego-state/san-diego-state-expansion-phase0-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "fcc3afffb1c9e42c83e20d3bac1bd3a203f36a17a4155116a9dda52c647dfd56",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -1970,5 +1970,5 @@
   "lock_acquisition_request_commit": "6af5fdb9532f044bda9d20bbc1f610fe38f07567",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "INPUTS_VERIFIED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
