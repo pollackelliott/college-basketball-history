@@ -1,0 +1,56 @@
+{
+  "changed_file_sha256": {
+    "data/reference/early-history-accounting-authorities.json": "09ea3377aa9cfd6a55571b7400783991a89da1b35bd65c48f09c6650a371f569"
+  },
+  "changed_paths": [
+    "data/reference/early-history-accounting-authorities.json"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "cf996a2fc61a15d4976822555b6e056c0f9513cb",
+  "main_changed_paths": [
+    "data/reference/early-history-accounting-authorities.json"
+  ],
+  "merge_base_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "overlap_paths": [],
+  "package_member_sha256": {
+    "conferences.csv": "0bfa3fe3b2e57f686c4dc28185df595685643b39552bcba2d4e4b019b01a7e56",
+    "notes.md": "214f3a4d2ea39ad82e459e9e79425042672779dec2054ecc4adb8dfc30fbd759",
+    "opponents.csv": "b5c3925eaf2beb982f8ad33790385eb3a4571d5674168e05f50a430fe6ed33d2",
+    "source-games.csv": "0c0d4c0ccd54b0d9b09b9dfa996d1a8e833c35df7d0d23547d15a6e605239dda",
+    "source-notes.md": "cb790ae9a6e8520ce29dc07b987488babfcc225c317be09436f47ae211e41db9",
+    "venues.csv": "19bc333fd8bc7e0537d66e4e7b7dbee8f6b44f0c503cfb03bc10952c958e02a2"
+  },
+  "prepared_commit_sha": "9308d192b09f3416196b9f6e8509c78be76ec8b5",
+  "prepared_parents": [
+    "cf996a2fc61a15d4976822555b6e056c0f9513cb",
+    "d5dc032ad8033290068bab350b3e4f97c492b942"
+  ],
+  "prepared_tree_sha": "48ef857b67e3375dcfcfed852d47d1726661f866",
+  "preserved_target_file_sha256": {
+    "data/reference/programs.csv": "490eb2bdf20834053f9ae8c5661de17be64349f190269d419e64db8e6ac51365",
+    "data/reference/venue-names.csv": "b3dc4d31c2c58edc5be0524fe65705c1cca1d44486c8609db9e168e3b72188ea",
+    "data/reference/venues.csv": "960f88aa7989ebc917799aba4f89e9ba2754a8ccfbc14f72acbf44da7543de0e",
+    "schools/san-diego-state/notes.md": "214f3a4d2ea39ad82e459e9e79425042672779dec2054ecc4adb8dfc30fbd759",
+    "schools/san-diego-state/opponents.csv": "b5c3925eaf2beb982f8ad33790385eb3a4571d5674168e05f50a430fe6ed33d2",
+    "schools/san-diego-state/source-games.csv": "0c0d4c0ccd54b0d9b09b9dfa996d1a8e833c35df7d0d23547d15a6e605239dda",
+    "schools/san-diego-state/source-notes.md": "cb790ae9a6e8520ce29dc07b987488babfcc225c317be09436f47ae211e41db9",
+    "schools/san-diego-state/venues.csv": "19bc333fd8bc7e0537d66e4e7b7dbee8f6b44f0c503cfb03bc10952c958e02a2"
+  },
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "repository_validation": "PASS",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/san-diego-state/notes.md",
+    "schools/san-diego-state/opponents.csv",
+    "schools/san-diego-state/source-games.csv",
+    "schools/san-diego-state/source-notes.md",
+    "schools/san-diego-state/venues.csv"
+  ]
+}
