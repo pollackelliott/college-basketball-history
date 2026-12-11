@@ -1,0 +1,78 @@
+{
+  "counts": {
+    "accounting_contradictions": 5,
+    "aggregate_unidentified_games": 422,
+    "coverage_seasons": 45,
+    "identified_games": 568
+  },
+  "durable_rebuilt_parent": {
+    "added_member": "evidence/stage3a1-whitman-result-owner-approval-0081.json",
+    "all_three_match": true,
+    "bytes": 698470,
+    "changed_original_members": [
+      "early-history-accounting-evidence.json",
+      "manifest.json",
+      "stage1-identified-game-ledger.csv",
+      "stage1-season-census.csv"
+    ],
+    "encoding": "ZIP_STORED",
+    "git_blob": "10abaa04ebaf052a7755c4f84dbf08c6bf1e7ba7",
+    "manifest_sha256": "09f762090e5968b2f48adeb4a80edb4c2c68a709606bc5adac9d340795bb3281",
+    "original_members": 37,
+    "path": "schools/gonzaga/research/checkpoints/stage1-corrected-accounting-parent-candidate-0082.zip",
+    "rehearsed_corrected_member_sha256": {
+      "identified_ledger_sha256": "0f6f238baeb2eb1217e0814465c1d3c8d72c79f46af04bc5e589052f2c3669fb",
+      "research_evidence_sha256": "b39e1e077d422758dc8664f2e79f4abf50fc5da847872b9043663e456a98b66f",
+      "season_census_sha256": "b3328f3c3a2f44c36c420a7ea41114e2196409a54e0cc1afe532ca789b3586cf"
+    },
+    "requires_exact_archive_replay": true,
+    "sha256": "417d2a8cb27cf0dbcca728331b2ccff7f80e8a536e72ac948e09a26add8d2914",
+    "successor_members": 38
+  },
+  "isolated_rehearsal": {
+    "audit": "ELIGIBLE_FOR_EARLY_HISTORY_ACCOUNTING_CLOSEOUT",
+    "audit_sha256": "f5ca010562a3eef6031848a49b8a493498c22b7f0c2752966d3630f96e6d5eb6",
+    "corrected_compressed_parent_sha256": "f409bcd8d158d2d39ed0859d623dbd18601e46f1cf855b6be94528453e283ad1",
+    "export": "Session expired during chunk export. Exact compressed candidate ZIP not durable.",
+    "formal_acceptance": false,
+    "live_registry_rejected": [
+      "AGGREGATE_RECORD_AUTHORITY_MISMATCH:1953-54",
+      "OWNER_AUTHORITY_BINDING_MISMATCH",
+      "PARTIAL_AUTHORITY_HASH_MISMATCH:identified_ledger_sha256",
+      "PARTIAL_AUTHORITY_HASH_MISMATCH:research_evidence_sha256",
+      "PARTIAL_AUTHORITY_HASH_MISMATCH:season_census_sha256"
+    ],
+    "network_policy": "deny-all",
+    "original_inputs_git_hash_verified": true,
+    "persistent": false,
+    "proposed_registry_git_blob": "3dba4d60011a226f89c0e26fc8b5b2c6e01b5985",
+    "session_id": "sbx_VuXl6zHsSwj8FKwGAfOrZwRcHgN0",
+    "successor_sha256": "6a007d67d04f098e92422e5303926eaaa2bfbcf9912087679aaf6c614f26fa31",
+    "verification": "VERIFIED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT"
+  },
+  "kind": "GONZAGA_CORRECTED_ACCOUNTING_PARENT_CANDIDATE_0082",
+  "next": "Run permanent auditor against exact stored candidate ZIP and candidate registry; retain original live authority until coordinated authorized replacement under normal PR and independent live verification. No historical reapproval.",
+  "original_parent_sha256": "395ce3badae0c54a3f3a79f0c5d0af472c47f34f45a3839f0e669da119de5258",
+  "original_registry_git_blob": "3dad860475b1ab0a2b3454b669a5673fccc47eb2",
+  "owner_approval_git_blob": "0528c336c5dfb04bd5e5cfb1e4d91d0bb8a03fff",
+  "parent_commit": "28d5af43eba574730bd89dc62a0696970d3a1a80",
+  "permanent_auditor_git_blob": "8ac79284318d96e75e9449a7967bef4269df7d12",
+  "proposed_registry": {
+    "changed_case": "gonzaga",
+    "changed_fields": [
+      "parent_checkpoint_sha256",
+      "owner_disposition",
+      "owner_approval_git_blob",
+      "identified_ledger_sha256",
+      "season_census_sha256",
+      "research_evidence_sha256",
+      "aggregate_only_seasons"
+    ],
+    "live_registry_unchanged": true,
+    "other_cases_preserved": true,
+    "path": "schools/gonzaga/research/checkpoints/stage1-accounting-registry-candidate-0082.json"
+  },
+  "protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "schema_version": 1,
+  "school_key": "gonzaga"
+}
