@@ -1,0 +1,44 @@
+{
+  "school_key": "north-texas",
+  "checkpoint": "0019",
+  "status": "AUTHORITY_ONLY_PR_OPEN_AWAITING_COORDINATED_MERGE",
+  "protected_main_sha": "be333ed31b71fd9c153c367716fd8e8a51d4ef4c",
+  "merged_shared_amendment_pr": 799,
+  "prior_checkpoint": "52f2a5492f2e210b76de3196d03ecc54c29a0239",
+  "registry_pr": 802,
+  "registry_head_sha": "e1e1a29c8f500c216d18bac881c1b4ec5a32037d",
+  "registry_tree_sha": "037de89fd372df74572494b24743eafe068caecd",
+  "registry_path": "data/reference/early-history-accounting-authorities.json",
+  "registry_predecessor_blob": "4dbcd7492d5c21ae568c92d296ffce1939069a0b",
+  "registry_successor_blob": "cb861835ce5e55a6d518909e4e8a7d2db5ed012c",
+  "registry_successor_sha256": "8583bfd1fd6d9bde15c38b2020d4aee6c8179f722391b5eb1ab527d6846a4497",
+  "registry_scope": "Exact 0018 isolated proposed registry, one additive north-texas case; all existing cases unchanged; one changed path, 296 added lines, no deletions",
+  "authority_entry_sha256": "9fa1aaedda51745633f0a4a042c344761f8a2fc160f418700d47b2723e0684c7",
+  "candidate_sha256": "0439c4562392e01e5f0af24410c27cb9d28cdab357fb814704714e923b7d49e0",
+  "verified_handoff_sha256": "7d9af9e67dd27694e48083163f875f2e2f49ef54fa098e483135f6c120f90d32",
+  "identified_games": 2738,
+  "known_results": {
+    "wins": 1338,
+    "losses": 1399,
+    "ties": 1
+  },
+  "owner_dispositions": 9,
+  "prior_isolated_verification": "PASS",
+  "protected_main_runtime_blobs_match_verified_0018": true,
+  "ci_observation": [
+    {
+      "id": 48852468988,
+      "name": "Opponent identity tooling validation",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48852468988"
+    }
+  ],
+  "main_unchanged_at_observation": true,
+  "registry_merged": false,
+  "final_protected_main_audit_executed": false,
+  "final_protected_main_closeout_executed": false,
+  "final_independent_verification_executed": false,
+  "stage2_authorized": false,
+  "next": "Control Center coordinate shared registry merge ordering. After exact-head checks and reauthentication, guarded merge only if registry predecessor and main binding remain valid; then verify actual merged registry, execute unchanged permanent audit, closeout and independent replay against authenticated protected-main state. No renewed Research or engineering."
+}
