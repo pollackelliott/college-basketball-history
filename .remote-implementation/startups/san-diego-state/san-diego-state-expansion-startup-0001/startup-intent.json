@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_EXPANSION_STARTUP",
+  "startup_id": "san-diego-state-expansion-startup-0001",
+  "phase0_request_id": "san-diego-state-expansion-phase0-0001",
+  "school_key": "san-diego-state",
+  "expected_protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "4e2cd0d260867418d2cf543154eed0585681043e",
+  "research_freeze_sha256": "fd5aadc4daecb2065f38c47d935c41c9ca8dd0757619e7bd077a730575599f12",
+  "expansion_research_checkpoint": {
+    "sha256": "fd5aadc4daecb2065f38c47d935c41c9ca8dd0757619e7bd077a730575599f12",
+    "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "f12cd51006d2b3db3fa7cb56065d2c526fa1f429",
+      "path_prefix": ".remote-implementation/transports/san-diego-state/san-diego-state-freeze-0103.part",
+      "part_count": 1
+    }
+  },
+  "creation_provenance": {
+    "origin": "San Diego State immutable accepted Research Freeze 0103 at 2dab00155bc9bc4f7c054fa0dd079d816104cf04; exact uploaded transport blob c468480d2d85af23f13f4f2cc9c5e7adc02cd0e5 matches locally reconstructed ZIP SHA-256. Global control sequence 942 IDLE / COMPLETE, Rice independent Production proof PASS. Corrected immediate-control-predecessor transport binding after startup run 48688454103 stopped before child request acceptance; exact same uploaded blob and immutable Freeze. Rebound to exact verified tooling-only merge PR #795 (9884906b20490872f988af804e4711f1ffb2b6a7), preserving the same Freeze blob at the immediate control predecessor; no child request was accepted.",
+    "authorization": "Explicit Control Center authorization to begin All-History Expansion Implementation and execute repository-owned startup through independently verified Phase 0. Preserve all accepted historical and arena presentation authority. No Stage 2, Owner Gate 1 or 2, release, merge or Production authorization."
+  }
+}
