@@ -40,10 +40,29 @@ def split_config(raw):
                 set(entry) <= {"home", "conference"}, "bad school/card scope")
         if "home" in entry:
             home = entry["home"]
-            require(isinstance(home, dict) and set(home) == {"source", "expected", "patches"} and
+            require(isinstance(home, dict) and {"source", "expected", "patches"} <= set(home) <=
+                    {"source", "expected", "patches", "inherited_projection"} and
                     home["source"] in ("accounted", "rendered") and
                     isinstance(home["expected"], list) and home["expected"] and
                     isinstance(home["patches"], list) and home["patches"], "bad home guard")
+            if "inherited_projection" in home:
+                inherited = home["inherited_projection"]
+                require(home["source"] == "rendered" and isinstance(inherited, dict)
+                        and set(inherited) == {"baseline_sha", "rows", "supplemental_rows"}
+                        and isinstance(inherited["baseline_sha"], str)
+                        and re.fullmatch(r"[0-9a-f]{40}", inherited["baseline_sha"])
+                        and all(isinstance(inherited[k], list) and inherited[k]
+                                for k in ("rows", "supplemental_rows")),
+                        "invalid inherited projection authority")
+                for row in inherited["rows"] + inherited["supplemental_rows"]:
+                    require(isinstance(row, list) and len(row) == 5
+                            and isinstance(row[0], str) and re.fullmatch(r"VEN-\d+", row[0])
+                            and isinstance(row[1], str) and row[1] and len(row[1]) <= 160
+                            and not any(x in row[1] for x in "<>")
+                            and isinstance(row[2], str)
+                            and re.fullmatch(r"\d{4}–(?:\d{4}|Present)(?:; \d{4}–(?:\d{4}|Present))*", row[2])
+                            and type(row[3]) is int and type(row[4]) is bool,
+                            "invalid inherited rendered row")
             for patch in home["patches"]:
                 require(isinstance(patch, dict) and
                         {"venue_id", "display_years", "start_year", "role"} <= set(patch) <=
@@ -75,6 +94,9 @@ def verify_delta(repo, base, head, school):
     a, b = old[2]["programs"], new[2]["programs"]
     changed = {key for key in a.keys() | b.keys() if a.get(key) != b.get(key)}
     require(changed == {school} and school in b, "not exact single-school config edit")
+    require(a.get(school, {}).get("home", {}).get("inherited_projection") ==
+            b[school].get("home", {}).get("inherited_projection"),
+            "inherited chronology requires guarded post-seal projection proof")
     require(git(repo, "rev-parse", base + ":site/data/teams/" + school + ".json") ==
             git(repo, "rev-parse", head + ":site/data/teams/" + school + ".json"),
             "published team JSON changed")
@@ -126,14 +148,14 @@ def _function(html, name):
     return marker + html.split(marker, 1)[1].split("\nfunction ", 1)[0]
 
 
-def verify_direct_renderer(repo, sealed, school, before, after, spec):
-    """Replay the actual card helpers with exact sealed public data."""
+def render_card_state(repo, sealed, school, raw, entry):
+    """Render exact committed public inputs without changing them."""
     def read(path):
         return json.loads(git(repo, "show", sealed + ":" + path))
     team = read("site/data/teams/" + school + ".json")
     require(team["program"]["program_key"] == school, "sealed program identity mismatch")
     inputs = {
-        "school": school, "entry": spec["entry"], "team": team,
+        "school": school, "entry": entry, "team": team,
         "feed": read("site/data/primary-home-history.json"),
         "periods": read("site/data/venue-name-periods.json")["venues"],
         "reference": read("site/data/manifest.json")["reference_season"],
@@ -149,13 +171,12 @@ def verify_direct_renderer(repo, sealed, school, before, after, spec):
         "historicalVenueName", "humanizeKey", "gameLocation", "normalizeGame",
         "projectCurrentConferenceHistory",
     ]
-    def render(raw):
-        html = raw.decode()
-        prefix = "const CONFERENCE_DISPLAY_ABBREVIATIONS = "
-        require(html.count(prefix) == 1, "conference renderer abbreviation contract")
-        abbrev = html.split(prefix, 1)[1].split(";\n", 1)[0]
-        sources = "\n".join(_function(html, name) for name in names)
-        js = r"""
+    html = raw.decode()
+    prefix = "const CONFERENCE_DISPLAY_ABBREVIATIONS = "
+    require(html.count(prefix) == 1, "conference renderer abbreviation contract")
+    abbrev = html.split(prefix, 1)[1].split(";\n", 1)[0]
+    sources = "\n".join(_function(html, name) for name in names)
+    js = r"""
 const input=JSON.parse(require("fs").readFileSync(0,"utf8"));
 const key=input.school, team=input.team;
 const DB={referenceSeason:input.reference,primaryHomeHistory:input.feed.teams,
@@ -185,12 +206,18 @@ for(const patch of (input.entry.conference||[])){
  if(row.name!==patch.name||row.years!==(patch.years??conferenceMembershipYearRange(history[i])))conferenceAccepted=false;
 }
 process.stdout.write(JSON.stringify({home,conference,homePatches,conferenceAccepted,
+ baselineRows:baseline.map((era,i)=>cardPresentationHomeRow(era,i,baseline)),
+ homeRows:homeArenaEras(key).map((era,i,rows)=>cardPresentationHomeRow(era,i,rows)),
  unchanged:original===JSON.stringify(DB),games:team.games.length}));
 """
-        result = subprocess.run(["node", "-e", js], input=json.dumps(inputs),
-                                text=True, capture_output=True, check=True, timeout=30)
-        return json.loads(result.stdout)
-    old, new = render(before), render(after)
+    result = subprocess.run(["node", "-e", js], input=json.dumps(inputs),
+                            text=True, capture_output=True, check=True, timeout=30)
+    return json.loads(result.stdout)
+
+
+def verify_direct_renderer(repo, sealed, school, before, after, spec):
+    old = render_card_state(repo, sealed, school, before, spec["entry"])
+    new = render_card_state(repo, sealed, school, after, spec["entry"])
     require(old["unchanged"] and new["unchanged"], "renderer mutated historical data")
     entry = spec["entry"]
     previous = split_config(before)[2]["programs"].get(school, {})
@@ -217,7 +244,16 @@ def direct_asset(repo, sealed, main, school, spec):
     require(old == git(repo, "show", main + ":" + ASSET),
             "sealed presentation renderer differs from protected main")
     candidate = make_card_asset(old, school, spec)
+    inherited_proof = None
+    if "inherited_projection" in spec["entry"].get("home", {}):
+        from inherited_card_projection import authenticate, install_renderer
+        inherited_proof = authenticate(repo, sealed, main, school, old, spec)
+        candidate = install_renderer(candidate)
     proof = verify_direct_renderer(repo, sealed, school, old, candidate, spec)
+    if inherited_proof is not None:
+        from inherited_card_projection import verify_final_card
+        proof["inherited_projection"] = inherited_proof
+        proof["final_home_rows"] = verify_final_card(repo, sealed, school, candidate, spec)
     return candidate, proof
 
 
