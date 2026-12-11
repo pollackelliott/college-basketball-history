@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE2_PORTABLE_CHECKPOINT_VERIFIED_0073",
+  "school_key": "gonzaga",
+  "stage": "STAGE_2",
+  "status": "PASS",
+  "stage1_complete": true,
+  "stage2_complete": true,
+  "stage3_authorized": false,
+  "protected_main_sha": "3644c9e6b7c8f194f261dfb09e3404d955b0dffe",
+  "immutable_research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "checkpoint_predecessor": "a6d5985d8ec753352504444bad91ede846adeb75",
+  "parent_stage1_checkpoint_sha256": "e321fba6f385f89266152dca67623b2fe0294d7c416edb4e426f38cc10ccfb21",
+  "archive": {
+    "path": "schools/gonzaga/research/checkpoints/stage2-complete-0073.zip",
+    "git_blob": "23e71c961dee8ff462b78529281b8ca402eeaa3f",
+    "sha256": "6a74d984053dabed15184eb5d5fbe4030e59ad97b8b15fd62a9b3d66d079127a",
+    "bytes": 203004
+  },
+  "manifest_sha256": "33a4f63deaaa00f168376986040caef20de44a8f298f78af13863d712299f1a4",
+  "member_count": 48,
+  "unchanged_parent_members": 38,
+  "original_manifest_preserved": true,
+  "identified_games": 568,
+  "literal_opponent_labels": 58,
+  "distinct_identities": 52,
+  "non_d1_identities": 24,
+  "non_d1_games": 104,
+  "current_d1_identities": 28,
+  "sites": {
+    "HOME": 188,
+    "AWAY": 201,
+    "NEUTRAL": 12,
+    "UNKNOWN": 167
+  },
+  "season_coverage_sha256": "b078a8690a4e4a03461ff35631e34b95aaa4111224a5d18eae9a513305f76bd8",
+  "season_coverage_byte_identical": true,
+  "coverage_dispositions": 45,
+  "accounting_contradictions": 5,
+  "structured_ledger_sha256": "eccc739092bcaf5cb435660edecda62554307c93e59e513bb92ee5c9b57b5395",
+  "opponents_sha256": "326fb91e70621b45675677c1d4f879d01bbc226802ac55ccafc4d2ce600bc189",
+  "only_stage1_field_delta": [
+    [
+      "GONZAGA-EXP-SF4147-005",
+      "site_type",
+      "UNKNOWN",
+      "AWAY"
+    ]
+  ],
+  "defects": [],
+  "transport": {
+    "type": "existing authenticated connector base64 to network-denied disposable nonpersistent Vercel sandbox",
+    "session_id": "sbx_8KGWg8O2j58Mq8BxzVgmvAUR78q2",
+    "exact_input_git_blobs_verified": true,
+    "independent_reopen_and_manifest_validation_exit_code": 0,
+    "archive_git_blob_verified": true,
+    "no_new_workflow_or_deployment": true
+  },
+  "formal_stage5_non_d1_scan_not_yet_authorized": true
+}
