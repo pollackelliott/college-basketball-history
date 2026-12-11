@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE4_PERMANENT_AUTHOR_REQUEST_0111",
+  "school_key": "gonzaga",
+  "stage": "STAGE_4",
+  "parent_commit": "07a4a4120dc1203b4ffefecd886222db62df05f5",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage3b_complete": true,
+  "stage4_authorized": true,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "terminal_parent": {
+    "commit": "201e943f51c58f32e942c8233b6a1b1653567ef8",
+    "path": "research/gonzaga/stage3b-complete-0109",
+    "manifest_blob": "27f05707d6c906072b59ee283b2e224897b5b6c1",
+    "manifest_sha256": "2fc93c87b052daac30e4d238842a1ccdbc5e51b867f2103611cf29bc3f9d2905",
+    "checkpoint_zip_sha256": "8ab144aae71ee0162220d73b4c765d7bb3b778801feeca3f94ffc6641045646b",
+    "transport_run": 48867120033,
+    "preflight": "PASS",
+    "games": 568,
+    "defects": 0,
+    "principal_relationships": 2
+  },
+  "request": {
+    "sha": "6270aa5999070d20563d387c0e4cef9f8118d1ef",
+    "branch": "research/checkpoint-transport-requests/gonzaga-stage4-author-0111",
+    "validation_mode": "STAGE4_AUTHOR",
+    "runs": [
+      {
+        "id": 48885425772,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "status": "PERMANENT_STAGE4_AUTHOR_AND_INDEPENDENT_VERIFICATION_REQUESTED",
+  "next": "Authenticate exact authoring and independent verification results, preserve verified terminal checkpoint durably, stop at Stage 5 NON_D1 owner scan boundary. No renewed Research or engineering."
+}
