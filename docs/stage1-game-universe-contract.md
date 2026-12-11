@@ -398,11 +398,20 @@ For a known-result row with exactly one surviving score, the uncertainty
 auditor may accept only exact manifested `known-result-partial-score-evidence.json`
 (schema_version 1, school_key, research_base_sha, games), hash-bound in the
 uncertainty metadata. Each entry binds research_game_id, season, result, both
-score fields (one blank), missing_field, DIRECT_OUTCOME_STATEMENT evidence_kind,
-competitive_inclusion, aggregate_result_allocation_used=false, literal source
-row and citation, direct outcome excerpt from the preserved literal, and
-historical outcome adjudication. An ambiguous score or unsupported result
-column is insufficient. Preserve the surviving score and every competing
+score fields (one blank), missing_field, competitive_inclusion,
+aggregate_result_allocation_used=false, literal source row and citation, and
+historical outcome adjudication. DIRECT_OUTCOME_STATEMENT retains the existing
+requirement for a literal direct outcome excerpt. Alternatively,
+SCORE_ASSERTIONS_AGREE requires at least two distinct complete numeric score
+claims from distinct citations, each bound to the same game/season and exact
+manifested source member SHA-256, literal excerpt, source labels and score
+order. Each literal score must independently imply the accepted outcome and
+agree with the surviving score; the claims must disagree on the blank score.
+At least one literal and citation must match the preserved ledger source.
+A named scoreboard or a numeric pair with a literal ordered-label context
+establishes orientation. Do not infer orientation from the accepted result.
+An ambiguous score, unsupported result column, single claim or conflicting
+outcome is insufficient. Preserve the surviving score and every competing
 claim; Class B still requires both scores and result genuinely unknown.
 
 Stage 4 and publication preserve both linked audit hashes and separate the
@@ -435,7 +444,14 @@ no remaining actionable leads, at least two manifested evidence members and
 literal source assertions. For a positive component-wise deficit, require a
 distinct competing historical record assertion with exact source member,
 member SHA-256, literal excerpt, citation and source authority, not merely
-arithmetic from an incomplete ledger. Preserve the assertions and the
+arithmetic from an incomplete ledger. A competing assertion may be an
+INDIVIDUAL_GAME claim rather than a second full-season record: bind its unique
+assertion_id, season, exact original accounting blocker_id, literal opponent,
+asserted result, UNRESOLVED_COMPETING_ASSERTION reconciliation status and
+explicit accounting conflict basis to the same exact owner registry and
+manifested source evidence. Such a claim carries no reconstructed season
+record; its existence is not admission of an additional game identity.
+Preserve the assertions and the
 diagnostic difference; never classify that difference as an unidentified-game
 count. Known ties remain literal T outcomes and explicit ties in accounting
 records and deltas where present; no tie is assigned or converted to a win/loss.

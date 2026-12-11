@@ -224,6 +224,45 @@ class SharedCompositionTests(unittest.TestCase):
         self.entry["competing_assertions"].pop()
         self.prepare()
         self.assertIn("POSITIVE_DEFICIT_WITHOUT_COMPETING_ASSERTION",str(self.audit()["defects"]))
+    def _individual_claims(self):
+        # Synthetic source literals exercise the UNT 0013 topology, not new
+        # UNT historical assertions. Preserve the official record unchanged.
+        self.entry["competing_assertions"] = self.entry["competing_assertions"][:1]
+        for i in range(4):
+            name = f"evidence/disputed-{i}.txt"
+            literal = f"Disputed contemporary claim: Example defeated Rival {i}."
+            self.sources[name] = literal.encode()
+            self.entry["evidence_members"].append(name)
+            self.entry["competing_assertions"].append({
+                "assertion_kind": "INDIVIDUAL_GAME", "assertion_id": f"claim-{i}",
+                "season": self.entry["season"], "blocker_id": "C1" if i < 2 else "C2",
+                "opponent_literal": f"Rival {i}", "asserted_result": "W",
+                "reconciliation_status": "UNRESOLVED_COMPETING_ASSERTION",
+                "accounting_conflict": "Competing game assertions cannot safely be reconciled to the institutional record.",
+                "source_member": name, "member_sha256": agg.digest(self.sources[name]),
+                "source_citation": name, "literal_excerpt": literal, "authority": "contemporary report"})
+    def test_individual_game_assertions_positive_deficit_replay(self):
+        self._individual_claims()
+        self.prepare(accounting_only=True)
+        payload = self.verify(self.audit())
+        entry = payload["accounting_contradictions"][0]
+        self.assertEqual(entry["competing_assertions"], self.entry["competing_assertions"])
+        self.assertEqual(entry["mechanical_delta"], self.entry["mechanical_delta"])
+        self.assertNotIn("unidentified_record", entry)
+        self.assertTrue(all("record" not in c for c in entry["competing_assertions"][1:]))
+    def test_individual_game_assertions_require_exact_conflict_and_blocker(self):
+        for key, value in (("blocker_id", "unrelated"), ("season", "1921-22"),
+                           ("accounting_conflict", ""), ("reconciliation_status", "ADMITTED"),
+                           ("asserted_result", ""), ("record", {"wins":8,"losses":3,"games":11})):
+            with self.subTest(key=key):
+                self._individual_claims()
+                self.entry["competing_assertions"][1][key] = value
+                self.prepare()
+                self.assertEqual(self.audit()["status"], "FAIL")
+    def test_individual_game_assertion_source_drift_rejected(self):
+        self._individual_claims()
+        self.prepare(mutate=lambda d: d.update({"evidence/disputed-0.txt": b"Changed"}))
+        self.assertEqual(self.audit()["status"], "FAIL")
     def test_active_scope_requires_established_varsity(self):
         self.active["varsity_eligibility_established"]=False
         self.prepare()

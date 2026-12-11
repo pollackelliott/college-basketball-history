@@ -366,8 +366,85 @@ def _policy_payload(metadata: dict[str, Any]) -> dict[str, Any]:
     return payload
 
 
+def _agreeing_score_assertions(members, item, row, school, team, opp, result):
+    """Check two or more literal, independently oriented complete score claims.
+
+    Only the disputed score remains blank. The accepted result and the surviving
+    numeric score must follow from every claim, not an aggregate or a preference.
+    Source spelling and score order are preserved rather than normalized in text.
+    """
+    claims = item.get("score_assertions")
+    if not isinstance(claims, list) or len(claims) < 2:
+        return False
+    literal = _first(row, "raw_source_row", "source_row_excerpt", "literal_evidence")
+    citation = _first(row, "source_citation", "source", "source_locator")
+    opponent = _first(row, "opponent_literal", "source_opponent_label",
+                      "source_opponent_text", "source_opponent_literal", "source_opponent_raw")
+
+    def words(value):
+        return re.findall(r"[a-z0-9]+", value.casefold())
+
+    school_words = words(school)
+    team_alias = _first(row, "source_team_label", "source_program_label", "team_literal")
+    locators, scores = set(), set()
+    anchored = False
+    for claim in claims:
+        if (not isinstance(claim, dict)
+            or not all(isinstance(claim.get(k), str) and claim[k].strip()
+                       for k in ("source_member", "member_sha256", "source_citation",
+                                 "literal_excerpt", "score_excerpt", "team_label", "opponent_label"))
+            or claim.get("research_game_id") != item["research_game_id"]
+            or claim.get("season") != item["season"]):
+            return False
+        raw = members.get(claim["source_member"])
+        excerpt = claim["literal_excerpt"]
+        score_text = claim["score_excerpt"]
+        if (not raw or sha256_bytes(raw) != claim["member_sha256"]
+            or excerpt.encode("utf-8") not in raw or score_text not in excerpt):
+            return False
+        team_label, opponent_label = claim["team_label"], claim["opponent_label"]
+        if (not school_words or not opponent or words(team_label) == words(opponent_label)
+            or not (words(team_label)[:len(school_words)] == school_words
+                    or (team_alias and words(team_label) == words(team_alias)))
+            or words(opponent_label) != words(opponent)):
+            return False
+        order = claim.get("score_order")
+        if order == ["team", "opponent"]:
+            labels = (team_label, opponent_label)
+        elif order == ["opponent", "team"]:
+            labels = (opponent_label, team_label)
+        else:
+            return False
+        # A named scoreboard is self-orienting. A bare numeric pair needs
+        # a literal ordered-label context in the same authenticated excerpt.
+        match = re.fullmatch(
+            rf"\s*{re.escape(labels[0])}\s*[: ]\s*([0-9]+)\s*[,;]\s*"
+            rf"{re.escape(labels[1])}\s*[: ]\s*([0-9]+)\s*", score_text)
+        if not match:
+            match = re.fullmatch(r"\s*([0-9]+)\s*[-–:]\s*([0-9]+)\s*", score_text)
+            context = claim.get("orientation_excerpt")
+            if (not match or not isinstance(context, str) or context not in excerpt
+                or not re.fullmatch(rf"\s*{re.escape(labels[0])}\s*[,;/|]\s*"
+                                    rf"{re.escape(labels[1])}\s*", context)):
+                return False
+        first, second = map(int, match.groups())
+        a, b = (first, second) if order[0] == "team" else (second, first)
+        if (type(claim.get("team_score")) is not int or type(claim.get("opponent_score")) is not int
+            or claim["team_score"] != a or claim["opponent_score"] != b
+            or (team and a != int(team)) or (opp and b != int(opp))
+            or ("W" if a > b else "L" if a < b else "T") != result):
+            return False
+        locator = (claim["source_citation"], excerpt)
+        if locator in locators:
+            return False
+        locators.add(locator)
+        scores.add((a, b))
+        anchored |= claim["source_citation"] == citation and excerpt in literal
+    return anchored and len(scores) >= 2 and len({citation for citation, _ in locators}) >= 2
+
+
 def _partial_score_evidence(members, metadata, ledger, school):
-    """Require a reviewed direct outcome statement from the preserved literal."""
+    """Require reviewed independent outcome evidence from preserved literals."""
     actual = {}
     for row in ledger:
         team, opp, result, known = _row_result(row, school)
@@ -397,19 +474,25 @@ def _partial_score_evidence(members, metadata, ledger, school):
             literal = _first(row, "raw_source_row", "source_row_excerpt", "literal_evidence")
             citation = _first(row, "source_citation", "source", "source_locator")
             quote = str(item.get("direct_outcome_excerpt", "")).strip()
+            kind = item.get("evidence_kind")
+            supported = (
+                kind == "DIRECT_OUTCOME_STATEMENT" and quote and quote in literal
+                and re.search(r"\b(?:won|wins?|winning|lost|loss(?:es)?|defeats?|defeated|beat|beats|beaten|victor(?:y|ies)|fell|prevailed|tied|tie|draw|[WLT])\b", quote, re.IGNORECASE)
+            )
+            if (kind == "SCORE_ASSERTIONS_AGREE" and known
+                and re.fullmatch(r"[0-9]+", team or opp)):
+                supported = _agreeing_score_assertions(members, item, row, school, team, opp, result)
             if (not known or not re.fullmatch(r"[0-9]+", team or opp)
                 or item.get("result") != result
                 or item.get("season") != _first(row, "season_label", "season")
                 or item.get("team_score") != team or item.get("opponent_score") != opp
                 or item.get("missing_field") != ("opponent_score" if team else "team_score")
-                or item.get("evidence_kind") != "DIRECT_OUTCOME_STATEMENT"
                 or item.get("competitive_inclusion") is not True
                 or item.get("aggregate_result_allocation_used") is not False
                 or not literal or not citation
                 or item.get("literal_source_row") != literal
                 or item.get("source_citation") != citation
-                or not quote or quote not in literal
-                or not re.search(r"\b(?:won|wins?|winning|lost|loss(?:es)?|defeats?|defeated|beat|beats|beaten|victor(?:y|ies)|fell|prevailed|tied|tie|draw|[WLT])\b", quote, re.IGNORECASE)
+                or not supported
                 or any(str(row.get(key, "")).strip().upper() in {"W", "L", "T"}
                        and str(row[key]).strip().upper() != result
                        for key in ("accepted_result", "played_result", "on_court_result", "source_result", "result"))

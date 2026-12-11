@@ -181,9 +181,9 @@ def validate_composed_accounting_entry(entry):
     assertions = entry.get("competing_assertions")
     if not isinstance(assertions, list) or not assertions:
         raise ValueError("COMPOSED_ACCOUNTING_ASSERTIONS_MISSING")
-    records, identities = [], set()
+    records, individual_ids, identities = [], set(), set()
+    official_assertion = False
     for assertion in assertions:
-        record = _exact_record(assertion["record"])
         if (not all(isinstance(assertion.get(k), str) and assertion[k].strip()
                     for k in ("source_member", "member_sha256", "source_citation", "literal_excerpt", "authority"))
             or len(assertion["member_sha256"]) != 64
@@ -193,15 +193,37 @@ def validate_composed_accounting_entry(entry):
         if identity in identities:
             raise ValueError("COMPOSED_ACCOUNTING_DUPLICATE_ASSERTION")
         identities.add(identity)
-        records.append(record)
-    if not any(record == official and "institutional" in assertion["authority"].lower()
-               for assertion, record in zip(assertions, records)):
+        kind = assertion.get("assertion_kind", "SEASON_RECORD")
+        if kind == "SEASON_RECORD":
+            record = _exact_record(assertion["record"])
+            records.append(record)
+            official_assertion |= record == official and "institutional" in assertion["authority"].lower()
+        elif kind == "INDIVIDUAL_GAME":
+            # An exact disputed historical assertion is not a new game row,
+            # nor a synthetic alternative annual record. Its accounting
+            # relevance is an explicit, registry-bound historical disposition.
+            claim_id = assertion.get("assertion_id")
+            if ("record" in assertion or not isinstance(claim_id, str) or not claim_id.strip()
+                or claim_id in individual_ids or assertion.get("season") != entry["season"]
+                or assertion.get("blocker_id") not in entry["blocker_ids"]
+                or assertion.get("asserted_result") not in {"W", "L", "T"}
+                or assertion.get("reconciliation_status") != "UNRESOLVED_COMPETING_ASSERTION"
+                or not isinstance(assertion.get("opponent_literal"), str)
+                or not assertion["opponent_literal"].strip()
+                or assertion["opponent_literal"] not in assertion["literal_excerpt"]
+                or not isinstance(assertion.get("accounting_conflict"), str)
+                or not assertion["accounting_conflict"].strip()):
+                raise ValueError("COMPOSED_ACCOUNTING_INDIVIDUAL_ASSERTION_INVALID")
+            individual_ids.add(claim_id)
+        else:
+            raise ValueError("COMPOSED_ACCOUNTING_ASSERTION_KIND_INVALID")
+    if not official_assertion:
         raise ValueError("COMPOSED_ACCOUNTING_OFFICIAL_ASSERTION_MISSING")
     if delta["games"] > 0 and min(delta.values()) >= 0:
         # A positive deficit alone is not competing accounting evidence.
         def signature(record):
             return tuple(record.get(key, 0) for key in ("wins","losses","ties","games"))
-        if not any(signature(record) != signature(official) for record in records):
+        if not individual_ids and not any(signature(record) != signature(official) for record in records):
             raise ValueError("COMPOSED_ACCOUNTING_POSITIVE_DEFICIT_WITHOUT_COMPETING_ASSERTION")
 
 
