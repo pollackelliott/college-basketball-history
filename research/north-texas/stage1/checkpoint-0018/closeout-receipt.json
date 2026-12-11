@@ -1,0 +1,53 @@
+{
+  "school_key": "north-texas",
+  "checkpoint": "0018",
+  "status": "VERIFIED_CLOSEOUT_UNDER_ISOLATED_PROPOSED_AUTHORITY",
+  "protected_main_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "review_parent_sha": "e16f74453f39fbd7828638b0c668a6467b821e53",
+  "review_head_sha": "1adfd1525285173a893676acfad5206cbc3c5235",
+  "review_tree_sha": "79a503ddbc55e50a9a56f4a66c900f80bd16a976",
+  "pr": 799,
+  "previous_checkpoint_commit": "1a989e0150488b12317465ac3235340b26c859ff",
+  "tested_and_committed_blobs": {
+    "tools/research_stage1_early_history_uncertainty.py": "42c242fd79052cee64454ae59032186a34c8532b",
+    "tests/test_research_stage1_known_result_partial_score.py": "abfd20b9175017b3799ec56c54cc5ff5d291bdef",
+    "docs/stage1-game-universe-contract.md": "36c50188b5015dcd2a0e0b2308b75cbb4da0256b"
+  },
+  "candidate_sha256": "0439c4562392e01e5f0af24410c27cb9d28cdab357fb814704714e923b7d49e0",
+  "authority_entry_sha256": "9fa1aaedda51745633f0a4a042c344761f8a2fc160f418700d47b2723e0684c7",
+  "isolated_registry_sha256": "8583bfd1fd6d9bde15c38b2020d4aee6c8179f722391b5eb1ab527d6846a4497",
+  "audit_sha256": "e205293e571c4e70ee4ad5459c075c01be911834cf5ac48e8f11a7ab1ecc4eae",
+  "closeout_sha256": "cc2d497fc242e6430579f61b47beb89076d37cb621f677fae5566eaf9163213d",
+  "independent_verification_sha256": "14b0a4709f79ad7af657baf8ef5202d8d39bf277e9110fac59f72ac05cdd7a4a",
+  "ledger_sha256": "3f0835f320ff73e05a64c244646ed6c792b942e356d7f6a8359d940934449ce5",
+  "closeout_manifest_sha256": "5c1de575e6cca834d12f1d270996571caf0415261792d2aae3cfd223c187fe6d",
+  "closeout_manifest_members": 68,
+  "identified_games": 2738,
+  "known_results": {
+    "wins": 1338,
+    "losses": 1399,
+    "ties": 1
+  },
+  "blockers_closed": 9,
+  "remaining_blockers": 0,
+  "audit_status": "ELIGIBLE_FOR_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+  "closeout_status": "COMPLETE",
+  "independent_verification_status": "VERIFIED_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+  "defects": [],
+  "local_regressions": {
+    "unittest_passed": 94,
+    "unittest_skipped": 38,
+    "standalone_pytest_passed": 17,
+    "partial_score_tests_passed": 13,
+    "Boise": "Existing paths unchanged; composed and ambiguous-score regression tests passed; actual Boise candidate not replayed in this lane."
+  },
+  "stage1_complete_under_isolated_proposed_authority": true,
+  "protected_main_acceptance_pending": true,
+  "stage2_authorized": false,
+  "ci_status": "in progress",
+  "ci_url": "https://github.com/pollackelliott/college-basketball-history/pull/799/checks",
+  "handoff_bundle": "north-texas-stage1-0018-verified-handoff.zip",
+  "handoff_sha256": "7d9af9e67dd27694e48083163f875f2e2f49ef54fa098e483135f6c120f90d32",
+  "local_receipt_sha256": "1bb5c8d6709a95a12f03913dd84412bcb96d711b8d5665bef3be05bbde7a8456",
+  "next": "PARK. Control Center coordinates exact-head CI and protected-main acceptance of shared amendment and exact authority. No merge, registry mutation or Stage 2."
+}
