@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "stage": "STAGE_3B",
+  "kind": "GONZAGA_STAGE3B_PREFLIGHT_FAILURE_RECEIPT_0105",
+  "parent_commit": "09051330ba5b3f4bf7a025e3f1cbb7d5620e8491",
+  "protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "checkpoint_path": "research/gonzaga/stage3b-preflight-0104",
+  "manifest_blob": "330f74d360a3750795a381474d5a3e8aa6637d43",
+  "checkpoint_zip_sha256": "684eb0251db41960aff8b2be888dfb6f6ad96e31df3c2477ca5b2f7dedcef6b8",
+  "request_commit": "fb3331075b3ac1754d73845ce209f29432f60af3",
+  "workflow": {
+    "run_id": 48842177921,
+    "url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48842177921",
+    "regression": "PASS",
+    "runtime_authentication": "PASS",
+    "manifest_transport": "PASS",
+    "preflight": "FAIL",
+    "artifact_id": 16552623948,
+    "artifact_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48842177921/artifacts/16552623948",
+    "job_id": 150185327356
+  },
+  "counts": {
+    "manifested_members": 14,
+    "ledger_rows": 568,
+    "opponent_rows": 58,
+    "defects": 1
+  },
+  "defects": [
+    {
+      "reason": "PRINCIPAL_CHRONOLOGY_ACCOUNTING_INVALID",
+      "detail": "declared principal relationship population differs from projection",
+      "missing_relationship": [
+        "gonzaga",
+        "spokane-coliseum",
+        "SOURCE_PROGRAM_HOME_WITH_EXCEPTIONS",
+        "1954-1955",
+        "1964-1965",
+        "SEASON"
+      ],
+      "classification": "MECHANICAL_LEGACY_RELATIONSHIP_PROJECTION_COMPATIBILITY"
+    }
+  ],
+  "next": "Resolve exact accepted Coliseum legacy role and chronology representation without changing approved historical tenure, date precision, inherited relationship identity or exact exceptions. A bare role normalization may expose the coarse 1954 year/1954-55 season handoff overlap; that is a predicted risk, not a second observed preflight defect. Use existing permanent representation path if sufficient; coordinate any indispensable shared tooling repair with Control Center. No suppression of the declared principal relationship, no historical reopening or speculative date change, no blind rerun.",
+  "status": "STAGE3B_DURABILITY_PREFLIGHT_BLOCKED",
+  "stage3b_complete": false,
+  "stage4_authorized": false
+}
