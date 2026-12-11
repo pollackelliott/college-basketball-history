@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A0_PORTABLE_VERIFIED_0074",
+  "school_key": "gonzaga",
+  "stage": "STAGE_3A0",
+  "status": "PASS",
+  "protected_main_sha": "3644c9e6b7c8f194f261dfb09e3404d955b0dffe",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "checkpoint_predecessor": "1daf6b82bc11421984596d43605f445ec587b314",
+  "parent_checkpoint_sha256": "6a74d984053dabed15184eb5d5fbe4030e59ad97b8b15fd62a9b3d66d079127a",
+  "archive": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a0-complete-0074.zip",
+    "git_blob": "78a1ff59782148a42313d03a530cc701f556fbfa",
+    "sha256": "01d526ae69c3883decf93ca6be32204be7c76c363a8b283308f77e9d466c7312",
+    "bytes": 96301
+  },
+  "transport_manifest_sha256": "1fd6bcabc8bb3cd2475a8f81d9acb635563fcc158833e7e19e522879375428cb",
+  "member_count": 14,
+  "permanent_status_sha256": "9434abeba988de8a300a9d9ab7af81b6deb6f55326fee36c2999561988a031fd",
+  "tool_manifest_sha256": "2278b07ad56c89f9f7fa0d7d82e74f556ffda45dd6af4d5970b474a77a5de7ae",
+  "runtime": {
+    "tool_git_blob": "17afe677c8a107935afb72f86b0eb0023f2ad76b",
+    "dependency_git_blob": "7105d291538847ca70a3b0119f3d8ea1d83221a4",
+    "command": "python tools/research_stage3a0.py gonzaga parent.zip --main-sha 3644c9e6b7c8f194f261dfb09e3404d955b0dffe --output-dir stage3a0",
+    "exit_code": 0,
+    "session_id": "sbx_RKPMXGV4J3NCrf5lgLPjKFgtinS5",
+    "session_stopped": true,
+    "network": "deny-all",
+    "persistent": false
+  },
+  "readiness": {
+    "ready": true,
+    "blocking_defects": {},
+    "date_blank_count": 242
+  },
+  "ledger_rows": 568,
+  "partition": {
+    "regular_season": 551,
+    "postseason": 17,
+    "unclassified": 0
+  },
+  "regular_season_site_census": {
+    "HOME": 187,
+    "OPPONENT_HOME": 200,
+    "NEUTRAL": 11,
+    "UNKNOWN": 153
+  },
+  "neutral_era_census": {
+    "HISTORICAL_1995_96_OR_EARLIER": 11
+  },
+  "all_input_fields_preserved": true,
+  "authoring_members_byte_identical": true,
+  "opponents_sha256": "326fb91e70621b45675677c1d4f879d01bbc226802ac55ccafc4d2ce600bc189",
+  "season_coverage_sha256": "b078a8690a4e4a03461ff35631e34b95aaa4111224a5d18eae9a513305f76bd8",
+  "defects": [],
+  "external_historical_research_used": false,
+  "project_evidence_reuse_deferred": true,
+  "stage3a1_authorized": false
+}
