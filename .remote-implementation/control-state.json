@@ -1002,18 +1002,19 @@
     "san-diego-state-expansion-release-preview-0001",
     "san-diego-state-expansion-release-readiness-0002",
     "san-diego-state-expansion-release-preview-0002",
-    "san-diego-state-expansion-release-presentation-refresh-0001"
+    "san-diego-state-expansion-release-presentation-refresh-0001",
+    "san-diego-state-expansion-release-readiness-0003"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "san-diego-state-expansion-release-readiness-0003",
+  "active_request_sha256": "d38ff5c224ef2592960c2b0ac7b583ef19d55b415df590979b9bf505e641992f",
+  "active_school_key": "san-diego-state",
+  "active_target_branch": "data/san-diego-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2005,8 +2006,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/san-diego-state/san-diego-state-expansion-release-presentation-refresh-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "d2b38c9514a078e30fb23d3eb27463d1174ff448f7bc7ee3385e9f2860fce40b"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "48837514128",
+  "lock_acquisition_request_commit": "40266b3d4afef5f57aa4924de288be3c183c6c7b",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
