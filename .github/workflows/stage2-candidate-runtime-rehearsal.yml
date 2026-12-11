@@ -97,6 +97,7 @@ jobs:
           PR_BASE: ${{ github.event.pull_request.base.sha }}
           PR_HEAD: ${{ github.event.pull_request.head.sha }}
           PR_REF: ${{ github.event.pull_request.head.ref }}
+          EXPANSION_CANDIDATE_PR_BODY: ${{ github.event.pull_request.body }}
         run: |
           # A pre-guard candidate head cannot establish disjointness.
           # Preserve its existing live replay rather than failing on an absent helper.
@@ -2159,6 +2160,7 @@ jobs:
           PR_BASE: ${{ github.event.pull_request.base.sha }}
           PR_HEAD: ${{ github.event.pull_request.head.sha }}
           PR_REF: ${{ github.event.pull_request.head.ref }}
+          EXPANSION_CANDIDATE_PR_BODY: ${{ github.event.pull_request.body }}
         run: |
           python candidate/tools/ci_stage2_rehearsal_scope.py --repo candidate \
             --base "$PR_BASE" --head "$PR_HEAD" --ref "$PR_REF" --require-disjoint
