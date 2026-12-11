@@ -1,0 +1,48 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_2",
+  "checkpoint": "0024",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "main_unchanged_at_observation": true,
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "40d619371227025666a28e5f6b22465f37ffaf66",
+  "prior_checkpoint_sha256": "f46c260e982d137f80b2578a35e428b92416a9b64c8a83f40cdd147918e5bcd5",
+  "stage1_parent_sha256": "92fd8a99010fbb58e8635b9fce1add60399e207b2bf38c9603dfd89e5683df6f",
+  "archive": "north-texas-stage2-0024.zip",
+  "archive_sha256": "33316c46a451900da76b5a13a3f562e7fa7c149b69ee39d8444beb0a53acc41c",
+  "manifest_sha256": "d99d29f5b8cbffa214af1857a656686eff54961ed66b96aa8a2967c1c0f69121",
+  "manifested_members": 98,
+  "stage1_ledger_sha256": "3f0835f320ff73e05a64c244646ed6c792b942e356d7f6a8359d940934449ce5",
+  "working_ledger_sha256": "e674645666c5a62b72e03b39fb5c45860bc20ebe6531032bfcbb49375cb619ce",
+  "label_census_sha256": "4a0d13147a133e41d8f1d6ac9c566b99acbf389c4d4432e0a57ac54b648d7c01",
+  "residuals_sha256": "be39f23c482139814767fea181802c1bda86f61ce7fff04d52e7d5eb34cb623f",
+  "evidence_sha256": "3e472c692da2aeb2c31baa8fb7aa09d97daec350e5bea551463c2b09da2a1749",
+  "context_review": {
+    "groups": 25,
+    "games": 34
+  },
+  "identified_games": 2738,
+  "literal_labels": 833,
+  "normalized_lookup_groups": 345,
+  "resolved": {
+    "games": 2700,
+    "labels": 799,
+    "groups": 318,
+    "canonical_keys": 281
+  },
+  "pending": {
+    "games": 38,
+    "labels": 34,
+    "groups": 27
+  },
+  "historical_ledger_mutation": "NONE",
+  "site_type_mutation": "NONE",
+  "stage1_complete": true,
+  "stage2_authorized": true,
+  "stage2_complete": false,
+  "stage3_authorized": false,
+  "transport": "Conversation-backed checkpoint; GitHub locator only",
+  "decision_scope": "Existing accepted local identities, identifiable transcription errors, and targeted institutional reciprocal evidence. Web evidence preserved as findings and source URLs, not full archived pages. No global identity reconciliation.",
+  "next": "Continue remaining 27 groups with exact historical identity evidence, especially Corpus Christi, early shorthand, ambiguous current-D1 labels. No Stage 3."
+}
