@@ -1,0 +1,50 @@
+{
+  "approved_plan_hash_preview": "4838539eeee3290c0a46632ce5eaa184dd6b414061e7a0675a2245d3f7852f6e",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "996c6c5f30a9026f3ccef250922e677faaa65dbab5db15eac9aebaf78d350073",
+    "implementation-stage2-status.json": "dd4446d5754ee5149ae23db93197cd631dacecb11d02bb9726801b153e95a298",
+    "last-rehearsal-site-gate.json": "1d945424540d8a101d4124bcbf5b0c2b9f6028a37f219db250c6926049c0f6ce",
+    "plan.json": "79b3b41b8e7c0b5e0aa28e703904b6646652e6e8a6e930a2d474061cc7511aa3",
+    "review.csv": "becfcd0918209d0dda902297c86500a35dbb1a18cdaeb61c774003af18307def",
+    "review.md": "fb086f0b774f18a12f2c6dd5e029446fc65aaebf167f41b626aec2107b7c1278"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "996c6c5f30a9026f3ccef250922e677faaa65dbab5db15eac9aebaf78d350073",
+    "implementation-stage2-status.json": "6f8c9d0a87804635274295dedf46a6dc3ebf5a12f1d45f9125d62d458b77edc4",
+    "last-rehearsal-site-gate.json": "1d945424540d8a101d4124bcbf5b0c2b9f6028a37f219db250c6926049c0f6ce",
+    "plan.json": "ad446d43d05ecf13f5e6db34ebbf52ee44d7b3e52b22f1b2729a5d8631829ea5",
+    "review.csv": "becfcd0918209d0dda902297c86500a35dbb1a18cdaeb61c774003af18307def",
+    "review.md": "87594cf4909cef010158f6e1a7921e2bc5bbd7683e1c315f7ea300a2f41c9cb8"
+  },
+  "capability_census_status": "PASS",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+    "runtime_decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "recommendation_map_sha256": "1eabc24a92c5ab29054781d5797a85772d6ba9825c179edc21ed6d78440e27d5",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "san-diego-state-expansion-stage2-proposal-0001",
+  "runtime_decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "cf996a2fc61a15d4976822555b6e056c0f9513cb",
+  "target_tree_sha": "ab552b2a0473083398b9d06a291a3d37f398a40c",
+  "tracked_stage2_mutation": "NONE"
+}
