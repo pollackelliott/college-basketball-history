@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE4_MERGED_RUNTIME_AUTHOR_0115",
+  "school_key": "gonzaga",
+  "stage": "STAGE_4",
+  "parent_commit": "44f3e8e0d6c3060a1d12a61eb3f5dbd2c68860b8",
+  "protected_main_sha": "61c77a8779e4384fbb3baa04040fdf94b5c16646",
+  "agents_blob": "600653cdfddd42384a17bfe46c510e4aa4daf941",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage3b_complete": true,
+  "stage4_authorized": true,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "merge": {
+    "pr": 804,
+    "sha": "61c77a8779e4384fbb3baa04040fdf94b5c16646",
+    "first_parent": "46b9823d4b4c6a25df209b35c530cf18250fed3e",
+    "second_parent": "3ed649958e1caedc2d8365c78833908196d4688f",
+    "independent_parent_verification": "PASS",
+    "head_tree_diff_count": 0,
+    "verified_scope": [
+      ".github/workflows/research-checkpoint-directory-transport.yml",
+      "tests/test_gonzaga_acceptance_ci_scope.py",
+      "tests/test_gonzaga_stage4_acceptance_compatibility.py",
+      "tools/ci_stage2_rehearsal_scope.py",
+      "tools/onboarding_hardening.py"
+    ],
+    "normal_ci": {
+      "48892177713": "PASS",
+      "48892177552": "PASS",
+      "48892177539": "PASS",
+      "48892177603": "PASS"
+    }
+  },
+  "refreshed_candidate": {
+    "run": 48892045438,
+    "runtime": "35f76c5c1fbfeb6143f98183bf1f9dd94082db58",
+    "authoring": "PASS",
+    "independent_verification": "PASS",
+    "package_sha256": "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658",
+    "stage4_checkpoint_sha256": "d4a4f93f25e7cfc4bfb408cc94f851352ad017126e01e26bf984428d9ebbd92d",
+    "stage4_manifest_sha256": "b213992d4128382b27b4d62dc05598e0bc2a05134f2d759be7e1c670d52fa4d6",
+    "artifacts": [
+      {
+        "id": 16578386726,
+        "digest": "sha256:de862ba783ae07d474543186471ba61568bd16f5aef7be63b3cbba71f6460fda"
+      }
+    ],
+    "source_games": 568,
+    "non_d1_identities": 24,
+    "non_d1_games": 104,
+    "repository_mutations": 0
+  },
+  "terminal_parent": {
+    "commit": "201e943f51c58f32e942c8233b6a1b1653567ef8",
+    "path": "research/gonzaga/stage3b-complete-0109",
+    "manifest_blob": "27f05707d6c906072b59ee283b2e224897b5b6c1",
+    "zip_sha256": "8ab144aae71ee0162220d73b4c765d7bb3b778801feeca3f94ffc6641045646b"
+  },
+  "request": {
+    "sha": "ea44bbcd551f6bfde2fdd52e77562d54dce8084a",
+    "branch": "research/checkpoint-transport-requests/gonzaga-stage4-author-0115",
+    "runs": [
+      {
+        "id": 48896903106,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "status": "MERGED_PROTECTED_MAIN_STAGE4_AUTHOR_AND_INDEPENDENT_VERIFICATION_REQUESTED",
+  "next": "Authenticate exact merged-main authoring and independent verification PASS, durably preserve verified Stage 4 checkpoint and complete NON_D1 scan, then stop at Stage 5 owner sanity-scan boundary. No renewed Research or engineering."
+}
