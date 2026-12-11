@@ -148,9 +148,71 @@ def exact_gonzaga_chronology_successor(repo, base, head, paths, body):
     return True
 
 
+# One exact pre-Integration repair witness, independently reproduced by
+# Actions run 48886263550 (including the expected fail-closed identity census).
+# The unchanged Stage 1 workflow must repeat its exact replay on the successor.
+# This route grants no identity disposition, Stage 2 or Phase 0 authority.
+FRESNO_RECONCILIATION_BASE = "6ab8e229ca10e9d24bb4ece73407edd8cb766fab"
+FRESNO_RECONCILIATION_WITNESS = "d985339847086451c22ca8173b9f0f8edaae5e89"
+FRESNO_RECONCILIATION_TREE = "67db745ed81118a1698699d60b0e9840eece1d30"
+FRESNO_RECONCILIATION_CONTROL = "836068ec0eacb7f710ef35b39ea52f7b305e49cb"
+FRESNO_RECONCILIATION_TARGET = "14dcea84f81a188f44d86c7b0ca85aac6fc6cdc4"
+FRESNO_RECONCILIATION_IDS = "CBBG-0179277,CBBG-0179302,CBBG-0179305,CBBG-0179696,CBBG-0179759,CBBG-0179873,CBBG-0180178,CBBG-0180179,CBBG-0180276,CBBG-0180283,CBBG-0180337"
+FRESNO_RECONCILIATION_RESIDUAL_IDS = "FRESNO-EXP-CAND-1922-23-011,FRESNO-EXP-CAND-1924-25-008,FRESNO-EXP-CAND-1924-25-012,FRESNO-EXP-CAND-1925-26-012,FRESNO-EXP-CAND-1925-26-014,FRESNO-EXP-CAND-1928-29-001,FRESNO-EXP-CAND-1928-29-014,FRESNO-EXP-CAND-1930-31-008,FRESNO-EXP-CAND-1934-35-002,FRESNO-EXP-CAND-1940-41-010,FRESNO-EXP-CAND-1945-46-017,FRESNO-EXP-CAND-1958-59-013,FRESNO-EXP-CAND-1959-60-003,FRESNO-EXP-CAND-1965-66-026,FRESNO-EXP-RECIP-UCD-1926-27-04,FRESNO-EXP-RECIP-UCD-1926-27-05"
+FRESNO_RECONCILIATION_BLOBS = {
+    "tools/expansion_implementation_stage1.py": "9b9c213cd199750a0046f78fb00628c83ef753f8",
+    "tests/test_expansion_inherited_canonical_authority.py": "199770db6663e109eb6580e82839f2381020dd9f",
+    "tests/test_expansion_stage1_identity_tiebreak.py": "4fccf6c61da30cff9e16260767373d33c6791388",
+    "tools/rehearse_expansion_candidate_runtime.py": "f5521c1c6c692512eb05ece6c0739a0386aba148",
+    ".github/workflows/all-history-expansion-stage1-validation.yml": "6f2faafaec6f98998f6c566f87a19f277f3303b8",
+}
+FRESNO_RECONCILIATION_ROUTING = frozenset({
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+})
+
+
+def exact_fresno_reconciliation_successor(repo, base, head, paths, body):
+    if (base != FRESNO_RECONCILIATION_BASE or
+            set(paths) != FRESNO_RECONCILIATION_BLOBS.keys() | FRESNO_RECONCILIATION_ROUTING):
+        return False
+    for key, expected in (
+        ("EXPANSION_CANDIDATE_CONTROL_SHA", FRESNO_RECONCILIATION_CONTROL),
+        ("EXPANSION_CANDIDATE_EXPECTED_IDS", FRESNO_RECONCILIATION_IDS),
+        ("EXPANSION_CANDIDATE_EXPECTED_RESIDUAL_IDS", FRESNO_RECONCILIATION_RESIDUAL_IDS),
+    ):
+        if re.findall(r"(?m)^" + key + r"=([^\n]+)\s*$", body) != [expected]:
+            return False
+    if git(repo, "rev-list", "--parents", "-n", "1", head).decode().split() != [
+            head, FRESNO_RECONCILIATION_WITNESS]:
+        return False
+    if git(repo, "rev-list", "--parents", "-n", "1", FRESNO_RECONCILIATION_WITNESS).decode().split() != [
+            FRESNO_RECONCILIATION_WITNESS, base]:
+        return False
+    if git(repo, "rev-parse", FRESNO_RECONCILIATION_WITNESS + "^{tree}").decode().strip() != FRESNO_RECONCILIATION_TREE:
+        return False
+    for older, newer, expected in (
+        (base, FRESNO_RECONCILIATION_WITNESS, FRESNO_RECONCILIATION_BLOBS.keys()),
+        (FRESNO_RECONCILIATION_WITNESS, head, FRESNO_RECONCILIATION_ROUTING),
+    ):
+        raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+        if {p.decode("utf-8") for p in raw.split(b"\0") if p} != set(expected):
+            return False
+    if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
+               for path, blob in FRESNO_RECONCILIATION_BLOBS.items()):
+        return False
+    for ref, sha in (
+        ("refs/heads/control/remote-implementation", FRESNO_RECONCILIATION_CONTROL),
+        ("refs/heads/data/fresno-state-onboarding", FRESNO_RECONCILIATION_TARGET),
+    ):
+        if git(repo, "ls-remote", "origin", ref).decode().split() != [sha, ref]:
+            return False
+    return True
+
+
 def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=False,
                     expansion_verified=False, inherited_card_verified=False,
-                    gonzaga_chronology_verified=False):
+                    gonzaga_chronology_verified=False, fresno_reconciliation_verified=False):
     paths = frozenset(paths)
     applicable = bool(paths) and (paths <= RESEARCH_PATHS or
                                   (bootstrap and paths == BOOTSTRAP_PATHS) or
@@ -158,6 +220,8 @@ def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=Fals
                                   (inherited_card_verified and paths == INHERITED_CARD_REPAIR_PATHS) or
                                   (gonzaga_chronology_verified and paths ==
                                    GONZAGA_CHRONOLOGY_BLOBS.keys() | GONZAGA_CHRONOLOGY_ROUTING) or
+                                  (fresno_reconciliation_verified and paths ==
+                                   FRESNO_RECONCILIATION_BLOBS.keys() | FRESNO_RECONCILIATION_ROUTING) or
                                   (expansion_verified and paths ==
                                    EXPANSION_REPAIR_PATHS | EXPANSION_ROUTING_PATHS))
     return "DISJOINT" if event == "pull_request" and applicable else "REPLAY"
@@ -222,6 +286,9 @@ def exact_scope(repo, base, head, ref, event):
                            presentation_verified=presentation_verified,
                            inherited_card_verified=verify_inherited_card_candidate(repo, base, paths),
                            gonzaga_chronology_verified=exact_gonzaga_chronology_successor(
+                               repo, base, head, paths,
+                               os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")),
+                           fresno_reconciliation_verified=exact_fresno_reconciliation_successor(
                                repo, base, head, paths,
                                os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")),
                            expansion_verified=exact_expansion_successor(
