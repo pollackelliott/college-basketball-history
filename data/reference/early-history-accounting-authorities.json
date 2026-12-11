@@ -1496,6 +1496,302 @@
       "research_evidence_sha256": "b39e1e077d422758dc8664f2e79f4abf50fc5da847872b9043663e456a98b66f",
       "school_key": "gonzaga",
       "season_census_sha256": "b3328f3c3a2f44c36c420a7ea41114e2196409a54e0cc1afe532ca789b3586cf"
+    },
+    {
+      "accounting_contradiction_seasons": [
+        {
+          "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+          "blocker_ids": [
+            "UNT-0011-B01",
+            "UNT-0011-B02"
+          ],
+          "competing_assertions": [
+            {
+              "authority": "target institutional detailed heading",
+              "literal_excerpt": "1920-21 (5-3)",
+              "member_sha256": "c6699bd7ad94276c65e006509024ee4122108120731fe7746e7d72eb232d9ff5",
+              "record": {
+                "games": 8,
+                "losses": 3,
+                "wins": 5
+              },
+              "source_citation": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/meangreensports.com/documents/2025/11/8/25_26UNTMBBMediaAlmanac.pdf#page=49",
+              "source_member": "evidence/almanac-pdf-page-049.txt"
+            },
+            {
+              "authority": "target institutional yearly record",
+              "literal_excerpt": "1920-21\t\nTheron J. Fouts\t\n5-3",
+              "member_sha256": "db24db5b7e1f12b7802d3e103e9ffe3d74def4871d6e0bc6af65e98e40a34161",
+              "record": {
+                "games": 8,
+                "losses": 3,
+                "wins": 5
+              },
+              "source_citation": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/meangreensports.com/documents/2025/11/8/25_26UNTMBBMediaAlmanac.pdf#page=82",
+              "source_member": "evidence/almanac-pdf-page-082.txt"
+            },
+            {
+              "accounting_conflict": "Four unadmitted institutional series wins conflict with the seven-game 4-3 ledger and 5-3 institutional annual record. Neither selection of one claim nor admission of all four is authorized.",
+              "asserted_result": "W",
+              "assertion_id": "UNT-1920-21-SERIES-CLAIM-01",
+              "assertion_kind": "INDIVIDUAL_GAME",
+              "authority": "target institutional opponent-series table",
+              "blocker_id": "UNT-0011-B01",
+              "date_assertion": "1921-01-20",
+              "disposition": "UNADMITTED_COMPETING_SERIES_CLAIM",
+              "literal_excerpt": "TEXAS STATE\nUNT LEADS 45-25\t\nDATE\t\nLOCATION\t\nW/L\t\nSCORE\n1/20/1921\t\nSan Marcos\t\nW\t\n48-8",
+              "member_sha256": "3c4a12811ced96c12b6beec85d8e6d1ef96b1c17e56c661f8eab69e01dc53eab",
+              "opponent_literal": "TEXAS STATE",
+              "opponent_score": 8,
+              "original_game_row_excerpt": "1/20/1921\t\nSan Marcos\t\nW\t\n48-8",
+              "reconciliation_status": "UNRESOLVED_COMPETING_ASSERTION",
+              "result": "W",
+              "season": "1920-21",
+              "site_type": "AWAY",
+              "source_citation": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/meangreensports.com/documents/2025/11/8/25_26UNTMBBMediaAlmanac.pdf#page=77",
+              "source_member": "evidence/almanac-pdf-page-077.txt",
+              "team_score": 48
+            },
+            {
+              "accounting_conflict": "Four unadmitted institutional series wins conflict with the seven-game 4-3 ledger and 5-3 institutional annual record. Neither selection of one claim nor admission of all four is authorized.",
+              "asserted_result": "W",
+              "assertion_id": "UNT-1920-21-SERIES-CLAIM-02",
+              "assertion_kind": "INDIVIDUAL_GAME",
+              "authority": "target institutional opponent-series table",
+              "blocker_id": "UNT-0011-B01",
+              "date_assertion": "1921-01-20",
+              "disposition": "UNADMITTED_COMPETING_SERIES_CLAIM",
+              "literal_excerpt": "TEXAS STATE\nUNT LEADS 45-25\t\nDATE\t\nLOCATION\t\nW/L\t\nSCORE\n1/20/1921\t\nSan Marcos\t\nW\t\n48-8\n1/20/1921\t\nSan Marcos\t\nW\t\n30-16",
+              "member_sha256": "3c4a12811ced96c12b6beec85d8e6d1ef96b1c17e56c661f8eab69e01dc53eab",
+              "opponent_literal": "TEXAS STATE",
+              "opponent_score": 16,
+              "original_game_row_excerpt": "1/20/1921\t\nSan Marcos\t\nW\t\n30-16",
+              "reconciliation_status": "UNRESOLVED_COMPETING_ASSERTION",
+              "result": "W",
+              "season": "1920-21",
+              "site_type": "AWAY",
+              "source_citation": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/meangreensports.com/documents/2025/11/8/25_26UNTMBBMediaAlmanac.pdf#page=77",
+              "source_member": "evidence/almanac-pdf-page-077.txt",
+              "team_score": 30
+            },
+            {
+              "accounting_conflict": "Four unadmitted institutional series wins conflict with the seven-game 4-3 ledger and 5-3 institutional annual record. Neither selection of one claim nor admission of all four is authorized.",
+              "asserted_result": "W",
+              "assertion_id": "UNT-1920-21-SERIES-CLAIM-03",
+              "assertion_kind": "INDIVIDUAL_GAME",
+              "authority": "target institutional opponent-series table",
+              "blocker_id": "UNT-0011-B01",
+              "date_assertion": "",
+              "disposition": "UNADMITTED_COMPETING_SERIES_CLAIM",
+              "literal_excerpt": "TEXAS STATE\nUNT LEADS 45-25\t\nDATE\t\nLOCATION\t\nW/L\t\nSCORE\n1/20/1921\t\nSan Marcos\t\nW\t\n48-8\n1/20/1921\t\nSan Marcos\t\nW\t\n30-16\t\n1920-21\t\nDenton\t\nW\t\n50-12",
+              "member_sha256": "3c4a12811ced96c12b6beec85d8e6d1ef96b1c17e56c661f8eab69e01dc53eab",
+              "opponent_literal": "TEXAS STATE",
+              "opponent_score": 12,
+              "original_game_row_excerpt": "1920-21\t\nDenton\t\nW\t\n50-12",
+              "reconciliation_status": "UNRESOLVED_COMPETING_ASSERTION",
+              "result": "W",
+              "season": "1920-21",
+              "site_type": "HOME",
+              "source_citation": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/meangreensports.com/documents/2025/11/8/25_26UNTMBBMediaAlmanac.pdf#page=77",
+              "source_member": "evidence/almanac-pdf-page-077.txt",
+              "team_score": 50
+            },
+            {
+              "accounting_conflict": "Four unadmitted institutional series wins conflict with the seven-game 4-3 ledger and 5-3 institutional annual record. Neither selection of one claim nor admission of all four is authorized.",
+              "asserted_result": "W",
+              "assertion_id": "UNT-1920-21-SERIES-CLAIM-04",
+              "assertion_kind": "INDIVIDUAL_GAME",
+              "authority": "target institutional opponent-series table",
+              "blocker_id": "UNT-0011-B01",
+              "date_assertion": "",
+              "disposition": "UNADMITTED_COMPETING_SERIES_CLAIM",
+              "literal_excerpt": "TEXAS STATE\nUNT LEADS 45-25\t\nDATE\t\nLOCATION\t\nW/L\t\nSCORE\n1/20/1921\t\nSan Marcos\t\nW\t\n48-8\n1/20/1921\t\nSan Marcos\t\nW\t\n30-16\t\n1920-21\t\nDenton\t\nW\t\n50-12\t\n1920-21\t\nDenton\t\nW\t\n46-16",
+              "member_sha256": "3c4a12811ced96c12b6beec85d8e6d1ef96b1c17e56c661f8eab69e01dc53eab",
+              "opponent_literal": "TEXAS STATE",
+              "opponent_score": 16,
+              "original_game_row_excerpt": "1920-21\t\nDenton\t\nW\t\n46-16",
+              "reconciliation_status": "UNRESOLVED_COMPETING_ASSERTION",
+              "result": "W",
+              "season": "1920-21",
+              "site_type": "HOME",
+              "source_citation": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/meangreensports.com/documents/2025/11/8/25_26UNTMBBMediaAlmanac.pdf#page=77",
+              "source_member": "evidence/almanac-pdf-page-077.txt",
+              "team_score": 46
+            }
+          ],
+          "evidence_members": [
+            "evidence/almanac-pdf-page-049.txt",
+            "evidence/almanac-pdf-page-077.txt",
+            "evidence/almanac-pdf-page-082.txt",
+            "evidence/reconciliation-0009.json",
+            "evidence/owner-dispositions-0010.json"
+          ],
+          "identified_record": {
+            "games": 7,
+            "losses": 3,
+            "wins": 4
+          },
+          "inferred_game_rows_or_result_allocations": false,
+          "institutional_record": {
+            "games": 8,
+            "losses": 3,
+            "wins": 5
+          },
+          "limits": "Institutional detailed and yearly records, full opponent-series claims, reciprocal Texas State historical ledger; four specific competing wins. No safe selection or additional identity from arithmetic. Previously pursued accessible systematic source families; not a claim all archival pages were accessed. No further broad search authorized. Reopen only concrete material new evidence.",
+          "mechanical_delta": {
+            "games": 1,
+            "losses": 0,
+            "wins": 1
+          },
+          "remaining_actionable_leads": [],
+          "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+          "season": "1920-21",
+          "source_note": "Printed detailed and yearly records 5-3; accepted game-derived record 4-3. Distinction owner-approved; diagnostic arithmetic only."
+        },
+        {
+          "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+          "blocker_ids": [
+            "UNT-0011-B03",
+            "UNT-0011-B04"
+          ],
+          "competing_assertions": [
+            {
+              "authority": "target institutional detailed heading",
+              "literal_excerpt": "1941-42 (11-6)",
+              "member_sha256": "be9a2ef1b847680527c7952c9a65cfb443bef229112051675be60ec2094f3a73",
+              "record": {
+                "games": 17,
+                "losses": 6,
+                "wins": 11
+              },
+              "source_citation": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/meangreensports.com/documents/2025/11/8/25_26UNTMBBMediaAlmanac.pdf#page=51",
+              "source_member": "evidence/almanac-pdf-page-051.txt"
+            },
+            {
+              "authority": "target institutional yearly record",
+              "literal_excerpt": "1941-42\t\nPete Shands\t\t\n11-6",
+              "member_sha256": "db24db5b7e1f12b7802d3e103e9ffe3d74def4871d6e0bc6af65e98e40a34161",
+              "record": {
+                "games": 17,
+                "losses": 6,
+                "wins": 11
+              },
+              "source_citation": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/meangreensports.com/documents/2025/11/8/25_26UNTMBBMediaAlmanac.pdf#page=82",
+              "source_member": "evidence/almanac-pdf-page-082.txt"
+            }
+          ],
+          "evidence_members": [
+            "evidence/almanac-pdf-page-051.txt",
+            "evidence/almanac-pdf-page-082.txt",
+            "evidence/reconciliation-0007.json",
+            "evidence/reconciliation-0009.json",
+            "evidence/owner-dispositions-0010.json"
+          ],
+          "identified_record": {
+            "games": 17,
+            "losses": 7,
+            "wins": 10
+          },
+          "inferred_game_rows_or_result_allocations": false,
+          "institutional_record": {
+            "games": 17,
+            "losses": 6,
+            "wins": 11
+          },
+          "limits": "Institutional detail/annual, reciprocal SFA, Sam Houston, East Texas A&M; recovered two games with different outcomes, no safe result reversal. Previously pursued accessible systematic source families; not a claim all archival pages were accessed. No further broad search authorized. Reopen only concrete material new evidence.",
+          "mechanical_delta": {
+            "games": 0,
+            "losses": -1,
+            "wins": 1
+          },
+          "remaining_actionable_leads": [],
+          "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+          "season": "1941-42",
+          "source_note": "Printed detailed and yearly records 11-6; accepted game-derived record 10-7. Distinction owner-approved; diagnostic arithmetic only."
+        }
+      ],
+      "active_unquantified_seasons": [
+        {
+          "blocker_id": "UNT-0011-B06",
+          "competitive_game_count_established": false,
+          "season": "1944-45",
+          "varsity_eligibility_established": true,
+          "varsity_evidence": [
+            {
+              "authority": "contemporary intercollegiate reporting",
+              "evidence_form": "PRESERVED_RESEARCH_TRANSCRIPTION_OR_SUMMARY",
+              "literal_excerpt": "Explicit season-opening intercollegiate game, UNT freshman co-captain Bill Candler, L28-73 vs Blackland Army Air Field, Waco",
+              "member_sha256": "31868e2611b7a196e90a8e66dd42de0cf6e2b8c5be9fe22395bb19b4a42eb2e6",
+              "source_citation": "https://newspapers.swco.ttu.edu/bitstreams/3b02f0a9-3c32-4354-a9c4-e2d9f1c36e5b/download#page=6",
+              "source_member": "evidence/reconciliation-0011.json"
+            },
+            {
+              "authority": "target campus newspaper",
+              "evidence_form": "PRESERVED_RESEARCH_TRANSCRIPTION_OR_SUMMARY",
+              "literal_excerpt": "1945-46 coach Shands squad; John Lee Brown lettered previous year",
+              "member_sha256": "31868e2611b7a196e90a8e66dd42de0cf6e2b8c5be9fe22395bb19b4a42eb2e6",
+              "source_citation": "https://texashistory.unt.edu/ark:/67531/metapth313420/m1/4/",
+              "source_member": "evidence/reconciliation-0011.json"
+            },
+            {
+              "authority": "target yearbook",
+              "evidence_form": "PRESERVED_RESEARCH_TRANSCRIPTION_OR_SUMMARY",
+              "literal_excerpt": "Yearbook student entry reports basketball 1944-45; supplemental evidence only",
+              "member_sha256": "31868e2611b7a196e90a8e66dd42de0cf6e2b8c5be9fe22395bb19b4a42eb2e6",
+              "source_citation": "https://digital.library.unt.edu/ark:/67531/metapth61018/m1/184/",
+              "source_member": "evidence/reconciliation-0011.json"
+            }
+          ]
+        }
+      ],
+      "aggregate_only_seasons": [],
+      "blocker_partition": {
+        "accounting": [
+          "UNT-0011-B01",
+          "UNT-0011-B02",
+          "UNT-0011-B03",
+          "UNT-0011-B04"
+        ],
+        "aggregate": [],
+        "eligibility_exclusion": [
+          "UNT-0011-B05"
+        ],
+        "unknown_result": [],
+        "unquantified": [
+          "UNT-0011-B06",
+          "UNT-0011-B07",
+          "UNT-0011-B08",
+          "UNT-0011-B09"
+        ]
+      },
+      "blocking_residuals_sha256": "9230c54424418d3884af484a77c6ba57a1f7a6b3efb785fc5aa3e5b408433b59",
+      "component_evidence_sha256": "ca6b5f62936ace45f6ab330a36eaf437f6c5496e40d85393ade91bc836441590",
+      "eligibility_exclusions": [
+        {
+          "authority": "reciprocal institutional",
+          "blocker_id": "UNT-0011-B05",
+          "candidate_id": "UNT-1943-44-001",
+          "claims_game_never_played": false,
+          "competitive_eligibility_established": false,
+          "disposition": "OWNER_APPROVED_NONADMISSION_UNRESOLVED_VARSITY_ELIGIBILITY",
+          "historical_basis": "Baylor institutional record and series corroborate result; UNT no-team statement and bounded contemporary search do not establish recognized varsity identity. Owner approves nonadmission; activity not established inactive.",
+          "literal_excerpt": "1943-44 | Waco, Texas | W | 38-35 (Baylor perspective)",
+          "member_sha256": "168ae3b611290be92ec2565b21494b22c479f0b4a1a96ff5d844b2bb136125bd",
+          "remaining_actionable_leads": [],
+          "season": "1943-44",
+          "source_citation": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/baylorbears.com/documents/2015/4/30/_bay_m_baskbl__0910-ma-full.pdf?timestamp=20180516125438#page=91",
+          "source_member": "evidence/excluded-unresolved-varsity-candidate-0012.json"
+        }
+      ],
+      "identified_ledger_sha256": "3f0835f320ff73e05a64c244646ed6c792b942e356d7f6a8359d940934449ce5",
+      "identified_rows": 2738,
+      "input_schema": "COMPOSED_COVERAGE_V2",
+      "owner_disposition": "https://github.com/pollackelliott/college-basketball-history/blob/a3ada74106b3d101eb04d82c5069bab33b46d16e/research/north-texas/stage1/checkpoint-0012/transport.json",
+      "parent_checkpoint_sha256": "0439c4562392e01e5f0af24410c27cb9d28cdab357fb814704714e923b7d49e0",
+      "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+      "schema_version": 1,
+      "school_key": "north-texas",
+      "season_census_sha256": "535226b78c69b7054d10bddd5efc33e7c39c95d508297dd28081fcf2c13a102b"
     }
   ],
   "schema_version": 1
