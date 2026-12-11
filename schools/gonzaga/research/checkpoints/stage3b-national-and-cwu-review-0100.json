@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3B_INITIAL_NATIONAL_AND_CWU_TRANCHE_0100",
+  "school_key": "gonzaga",
+  "parent_commit": "7f1d62e123923c8a6c8e6b5eed6168ea1129a0dd",
+  "protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "source_authentication_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "main_advancement": {
+    "commits": 4,
+    "merge_pr": 798,
+    "changed_paths": [
+      "docs/card-presentation-corrections.md",
+      "tests/test_ci_rehearsal_scope_and_binding.py",
+      "tests/test_expansion_inherited_card_projection.py",
+      "tools/card_presentation.py",
+      "tools/ci_stage2_rehearsal_scope.py",
+      "tools/inherited_card_projection.py"
+    ],
+    "finding": "No controlling Research policy or historical source/registry changes. Reauthenticated current main before write."
+  },
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "owner_authorization": "Proceed — direct response to Stage 3A COMPLETE checkpoint 0099",
+  "input_ledger_git_blob": "830837204f3386bc5c207f1a3c04bc6c2d1fbf3b",
+  "source_families": [
+    {
+      "url": "https://github.com/pollackelliott/college-basketball-history/blob/d5dc032ad8033290068bab350b3e4f97c492b942/schools/st-bonaventure/source-games.csv",
+      "locator": "STB-1948-49-026",
+      "finding": "Exact accepted Denver Auditorium reciprocal."
+    },
+    {
+      "url": "https://embed-rech-01.dialog.cm/playnaia/docs/mbb_championship_records_rev2024",
+      "finding": "Indexed championship record confirms Hamline result; full page unavailable."
+    },
+    {
+      "url": "https://newspaperarchive.com/la-crosse-tribune-mar-10-1948-p-17/",
+      "finding": "First-round result."
+    },
+    {
+      "url": "https://www.worldradiohistory.com/Archive-Station-Albums/WHB-Swing/Swing-1948-03.pdf#page=4",
+      "locator": "p4 lines 162–167",
+      "finding": "1948 edition expressly scheduled March 8–13 in Municipal Auditorium Arena; screenshot failed, text legible."
+    },
+    {
+      "url": "https://www.smallcollegebasketball.com/clarencewalker",
+      "finding": "1948 national tournament explicitly at Municipal Auditorium Kansas City."
+    },
+    {
+      "url": "https://wildcatsports.com/sports/mens-basketball/schedule/1948",
+      "locator": "277–285"
+    },
+    {
+      "url": "https://wildcatsports.com/sports/mens-basketball/schedule/1949",
+      "locator": "286–294"
+    },
+    {
+      "url": "https://wildcatsports.com/sports/mens-basketball/schedule/1951",
+      "locator": "273–280"
+    },
+    {
+      "url": "https://wildcatsports.com/sports/mens-basketball/schedule/1957",
+      "locator": "237–247"
+    },
+    {
+      "url": "https://www.cwu.edu/about/media-resources/news/2026/07/cwu-coaching-legend-celebrates-100th-birthday.php",
+      "finding": "Nicholson Pavilion opened 1959."
+    },
+    {
+      "url": "https://www.cwu.edu/about/offices/facilities/capital-planning-projects/health-education-project.php",
+      "finding": "Constructed 1959."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/2003260229/1952-03-05/ed-1/seq-6/",
+      "finding": "Cheney tournament result."
+    }
+  ],
+  "decisions": [
+    {
+      "research_game_id": "GONZAGA-EXP-CWU-006",
+      "site": "NEUTRAL",
+      "venue": "",
+      "key": "",
+      "city": "Yakima",
+      "state": "WA",
+      "event": "Evergreen Conference Tournament (CWU retrospective label)",
+      "complete": false,
+      "round": "",
+      "basis": "CWU 1948–49 official schedule lines 277–285 exact Mar2 L39-47 Yakima unmarked; vs/at/unmarked site convention established in checkpoint 0091. NEUTRAL from notation, not geography. Physical building active."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-CWU-008",
+      "site": "NEUTRAL",
+      "venue": "",
+      "key": "",
+      "city": "Tacoma",
+      "state": "WA",
+      "event": "Evergreen Conference Tournament (CWU retrospective label)",
+      "complete": false,
+      "round": "",
+      "basis": "CWU official 1949–50 schedule lines 286–294 exact Mar6 W44-30 Tacoma, unmarked like national tournament entries. Established convention checkpoint 0091. NEUTRAL; exact building active."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-CWU-011",
+      "site": "NEUTRAL",
+      "venue": "",
+      "key": "",
+      "city": "Cheney",
+      "state": "WA",
+      "event": "Evergreen Conference Tournament (CWU retrospective label)",
+      "complete": false,
+      "round": "",
+      "basis": "CWU official 1951–52 schedule lines 273–280 exact Mar4 L73-77 Cheney, unmarked in established site convention checkpoint 0091, corroborated by same-season neutral WSU game. March 5 1952 Roseburg report corroborates tournament game. Exact building active."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-CWU-013",
+      "site": "AWAY",
+      "venue": "",
+      "key": "",
+      "city": "Ellensburg",
+      "state": "WA",
+      "event": "Evergreen Conference Tournament (CWU retrospective label)",
+      "complete": false,
+      "round": "",
+      "basis": "CWU 1957–58 schedule lines 237–247 exact Mar1 W67-64 explicitly vs home; inherited Gonzaga AWAY preserved. Retrospective Nicholson Arena token conflicts with university's documented 1959 opening year. Actual 1958 facility remains active; do not assign anachronistic building."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-009",
+      "site": "NEUTRAL",
+      "venue": "Municipal Auditorium",
+      "key": "municipal-auditorium-kc",
+      "venue_id": "VEN-000143",
+      "city": "Kansas City",
+      "state": "MO",
+      "event": "1948 NAIB National Tournament",
+      "complete": true,
+      "round": "First round",
+      "basis": "Accepted NAIA championship exact result Gonzaga 46 Texas Wesleyan 45; March 10 1948 La Crosse Tribune first-round AP results. March 1948 Swing Kansas City event calendar p4 explicitly lists entire March 8–13 national intercollegiate basketball tournament at Municipal Auditorium Arena. National centralized event, both participants visitors. Reuse VEN-000143. Preserve date/result."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-010",
+      "site": "NEUTRAL",
+      "venue": "Municipal Auditorium",
+      "key": "municipal-auditorium-kc",
+      "venue_id": "VEN-000143",
+      "city": "Kansas City",
+      "state": "MO",
+      "event": "1948 NAIB National Tournament",
+      "complete": true,
+      "round": "",
+      "basis": "Accepted NAIA championship exact result Hamline 70 Gonzaga 55, official championship record index corroborates. Same March 1948 tournament edition expressly scheduled throughout March 8–13 at Municipal Auditorium Arena by contemporary Swing calendar p4. National centralized event, both participants visitors; reuse VEN-000143. Exact date stays blank."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-CANON-194849-001",
+      "site": "NEUTRAL",
+      "venue": "Denver Auditorium",
+      "key": "denver-auditorium",
+      "venue_id": "VEN-000479",
+      "city": "Denver",
+      "state": "CO",
+      "event": "National Catholic Invitational Tournament",
+      "complete": true,
+      "round": "",
+      "basis": "Exact authenticated reciprocal STB-1948-49-026 at d5dc032ad8033290068bab350b3e4f97c492b942, blob 69569df063c0a7ecb837c944ea444af940f4afc7, explicitly NEUTRAL Denver Auditorium Denver CO USA and literal 49-40 loss. Four intervening main commits did not touch this evidence. Preserve owner-set 49-40 and unknown date despite conflicting boxscore. Reuse VEN-000479."
+    }
+  ],
+  "counts": {
+    "postseason": 18,
+    "exact_site_complete": 3,
+    "partial_active": 4,
+    "untouched_pending": 11,
+    "active_remaining": 15,
+    "regular_preserved": 550
+  },
+  "limits": "No core date/outcome/score change. Four CWU rows remain active for exact building work; do not treat missing buildings as terminal historical neutral debt. All lower-level events remain POSTSEASON, no NCAA/NIT or accomplishment reclassification. Round text is literal context, not NCAA round. No claim of completed authoring/preflight.",
+  "stage3b_complete": false
+}
