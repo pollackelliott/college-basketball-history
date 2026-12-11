@@ -64,12 +64,46 @@ BOOTSTRAP_PATHS = frozenset({
 })
 
 
+# Exact post-seal candidate route: actual-data rehearsal replaces the
+# inapplicable blocked Stage 2 replay; ordinary candidate tests still run.
+INHERITED_CARD_REPAIR_PATHS = frozenset({
+    "tools/card_presentation.py",
+    "tools/inherited_card_projection.py",
+    "tests/test_expansion_inherited_card_projection.py",
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+    "docs/card-presentation-corrections.md",
+})
+INHERITED_CARD_BASE = "d5dc032ad8033290068bab350b3e4f97c492b942"
+INHERITED_CARD_CONTROL = "44c4be960d6464c5af125daf1c7d1f23f1fdac70"
+INHERITED_CARD_TARGET = "a626b17c0448894ca764517a9a30b35d9557e0a0"
+
+
+def verify_inherited_card_candidate(repo, base, paths):
+    if base != INHERITED_CARD_BASE or set(paths) != INHERITED_CARD_REPAIR_PATHS:
+        return False
+    bindings = (("refs/heads/control/remote-implementation", INHERITED_CARD_CONTROL),
+                ("refs/heads/data/san-diego-state-onboarding", INHERITED_CARD_TARGET))
+    for ref, sha in bindings:
+        require(git(repo, "ls-remote", "origin", ref).decode().split() == [sha, ref],
+                "inherited card candidate authority moved: " + ref)
+    require(git(repo, "rev-parse", "--is-shallow-repository").strip() == b"false",
+            "inherited card exact fixture requires full Git history")
+    subprocess.run(["python", str((repo / "tests/test_expansion_inherited_card_projection.py").resolve()), "-v"],
+                   cwd=repo, check=True)
+    for ref, sha in bindings:
+        require(git(repo, "ls-remote", "origin", ref).decode().split() == [sha, ref],
+                "inherited card candidate authority moved during proof: " + ref)
+    return True
+
+
 def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=False,
-                    expansion_verified=False):
+                    expansion_verified=False, inherited_card_verified=False):
     paths = frozenset(paths)
     applicable = bool(paths) and (paths <= RESEARCH_PATHS or
                                   (bootstrap and paths == BOOTSTRAP_PATHS) or
                                   (presentation_verified and paths == PRESENTATION_BLOBS.keys()) or
+                                  (inherited_card_verified and paths == INHERITED_CARD_REPAIR_PATHS) or
                                   (expansion_verified and paths ==
                                    EXPANSION_REPAIR_PATHS | EXPANSION_ROUTING_PATHS))
     return "DISJOINT" if event == "pull_request" and applicable else "REPLAY"
@@ -132,6 +166,7 @@ def exact_scope(repo, base, head, ref, event):
                              exact_presentation_blobs(repo, head))
     route = route_for_paths(paths, event, bootstrap=not helper_on_base,
                            presentation_verified=presentation_verified,
+                           inherited_card_verified=verify_inherited_card_candidate(repo, base, paths),
                            expansion_verified=exact_expansion_successor(
                                repo, base, head, paths,
                                os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")))

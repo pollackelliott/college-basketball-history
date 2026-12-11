@@ -155,5 +155,19 @@ class ScopeTests(unittest.TestCase):
             self.assertIn(assertion, join)
 
 
+
+class InheritedCardRouteTests(unittest.TestCase):
+    def test_exact_route_requires_actual_proof_and_exact_paths(self):
+        from ci_stage2_rehearsal_scope import INHERITED_CARD_REPAIR_PATHS
+        paths = INHERITED_CARD_REPAIR_PATHS
+        self.assertEqual(route_for_paths(paths, "pull_request"), "REPLAY")
+        self.assertEqual(route_for_paths(paths, "pull_request", inherited_card_verified=True), "DISJOINT")
+        self.assertEqual(route_for_paths(paths | {"tools/onboarding_plan.py"}, "pull_request",
+                                        inherited_card_verified=True), "REPLAY")
+        self.assertEqual(route_for_paths(paths - {"tools/inherited_card_projection.py"}, "pull_request",
+                                        inherited_card_verified=True), "REPLAY")
+        self.assertEqual(route_for_paths(paths, "workflow_dispatch",
+                                        inherited_card_verified=True), "REPLAY")
+
 if __name__ == "__main__":
     unittest.main()
