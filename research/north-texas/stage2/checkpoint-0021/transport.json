@@ -1,0 +1,52 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_2",
+  "checkpoint": "0021",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "main_unchanged_at_observation": true,
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "3e632f25abdf180213d64b90e8429b6c6e84cef1",
+  "stage1_parent_sha256": "92fd8a99010fbb58e8635b9fce1add60399e207b2bf38c9603dfd89e5683df6f",
+  "archive": "north-texas-stage2-0021.zip",
+  "archive_sha256": "c9c99d24662df3e6a02edb8d25f88a0003b332e4465e038c3f8ed489995bf845",
+  "manifest_sha256": "a01ae68fd2495a1c5245a8435bdc44c86efe94f532e77d68c8b93cdfad9549a2",
+  "manifested_members": 80,
+  "stage1_ledger_sha256": "3f0835f320ff73e05a64c244646ed6c792b942e356d7f6a8359d940934449ce5",
+  "working_ledger_sha256": "f672110a81608434cf4c270d962b1b935d08f8d9baacb50efeb1922efe8143d4",
+  "label_census_sha256": "349bdbf8509ad99a571049cdc837a1b945b3be535adb7742db88eaf4f1246891",
+  "residuals_sha256": "76866c3f9c059f7c3f7445c1d78112a4990eee55e43a488164dc01e5e702bae4",
+  "registry_source_git_blobs": {
+    "programs.csv": "fb6922278e866b6722680f8fff6323e28e6c238c",
+    "program-names.csv": "e645609aacfb749ee201c41b9c3e5d364f6552cf",
+    "program-top-level-scope.csv": "1611e155b541e3a95960259f619ce90e52d0f5f1"
+  },
+  "identified_games": 2738,
+  "literal_labels": 833,
+  "normalized_lookup_groups": 345,
+  "resolved": {
+    "games": 1928,
+    "labels": 583,
+    "groups": 192,
+    "registry_keys": 191
+  },
+  "pending": {
+    "games": 810,
+    "labels": 250,
+    "groups": 153
+  },
+  "ambiguous_bare_registry_names_held": [
+    "Pacific",
+    "Northwestern",
+    "Columbia",
+    "Southern"
+  ],
+  "historical_ledger_mutation": "NONE",
+  "site_type_mutation": "NONE",
+  "stage1_complete": true,
+  "stage2_authorized": true,
+  "stage2_complete": false,
+  "stage3_authorized": false,
+  "transport": "Conversation-backed checkpoint; GitHub locator only",
+  "next": "Reuse authenticated project opponent authorities and verified historical aliases for pending normalized groups; bounded identity review thereafter. Preserve literal labels and all Stage 1 authority. No Stage 3."
+}
