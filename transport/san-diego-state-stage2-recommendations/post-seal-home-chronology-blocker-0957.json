@@ -1,0 +1,63 @@
+{
+  "kind": "SDSU_POST_SEAL_CHRONOLOGY_PUBLICATION_BLOCKER",
+  "school_key": "san-diego-state",
+  "controller_sequence": 957,
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "control_commit": "44c4be960d6464c5af125daf1c7d1f23f1fdac70",
+  "sealed_onboarding_sha": "a626b17c0448894ca764517a9a30b35d9557e0a0",
+  "pr_number": 797,
+  "preview_deployment_id": 8474542072,
+  "preview_checkpoint_sha256": "efc58367456a9710bffdafc24acb6275e0f2ebe53b86b290b716cf0f65156371",
+  "owner_gate_2_approved": false,
+  "owner_display_approval": {
+    "quote": "I approve that preview. Proceed",
+    "scope": "Approval of the proposed four-entry consolidated card in the immediately preceding assistant message; not approval of defective deployed Preview, merge, or new historical facts.",
+    "entries": [
+      {
+        "venue_id": "VEN-001211",
+        "name": "Aztec Gym",
+        "display_years": "1933–1961"
+      },
+      {
+        "venue_id": "VEN-000995",
+        "name": "Peterson Gym",
+        "display_years": "1961–1971; 1973–1977; 1992–1995"
+      },
+      {
+        "venue_id": "VEN-000182",
+        "name": "San Diego Sports Arena",
+        "display_years": "1971–1973; 1977–1992; 1995–1997"
+      },
+      {
+        "venue_id": "VEN-000226",
+        "name": "Viejas Arena",
+        "display_years": "1997–Present",
+        "former_names": [
+          "Cox Arena"
+        ],
+        "current": true
+      }
+    ]
+  },
+  "authority": {
+    "research_freeze_commit": "2dab00155bc9bc4f7c054fa0dd079d816104cf04",
+    "research_requirement_path": "research/san-diego-state-all-history-expansion/stage3b/0095-stage3b-representation-verified-complete/home-arena-reconciliation-requirement.json",
+    "approved_plan_hash": "97a133ac07c47a3d00d25a575df9570ad1bea8bea9cfef741c5048145499630a",
+    "release_manifest_sha256": "13a08b6493241146bf8e645b585770f01deaab323ae3c3f861b7d5cb8fab1f93",
+    "original_sealed_apply_verified": true
+  },
+  "diagnosis": {
+    "observed": "Live card displays seven alternating/current Division I entries; exact Preview displays only Aztec Gym 1933–1961 and Peterson Gym 1961–1970.",
+    "cause": "tools/primary_home_history.py build_payload accounted branch projects only scoped principal rows and replaces legacy projection. tools/home_chronology_publication_authority.py archived_publication_accounting returns supplemental resolved_accounting; sealed scope expressly preserves inherited baseline. Inherited post-1970 venue rows survive as SOURCE_PROGRAM_HOME; not authority to infer all principal tenures. Browser baseHomeArenaEras suppresses legacy inference when accounted rows exist. Direct card guard cannot add missing venue/tenure rows. Existing RELEASE_PRESENTATION_REFRESH only permits site/index.html changes and forbids generated JSON changes.",
+    "status": "BLOCKED_AT_POST_SEAL_PUBLICATION_REPAIR_AUTHORITY_BOUNDARY"
+  },
+  "next": {
+    "required": "Control Center coordinate generic narrow expansion chronology preservation repair and guarded post-seal successor or other repository-approved path, exact SDSU candidate regression and independent verification, fresh Preview on same PR. Preserve existing Gate 1 and immutable historical authority. No general historical reassessment, no unguarded mutation, no new primary assignments inferred from games, no merge before explicit approval of fresh deployed Preview.",
+    "invariants": [
+      "All canonical game rows, source rows, assertions, reconciliations, venue registries, historical statistics, original approved plan and Integration Freeze unchanged",
+      "Existing supplemental chronology and authenticated inherited rendered baseline both preserved",
+      "Other schools' arena entries and all unrelated generated data unchanged",
+      "Current highlight and former name preserved; grouping is display-only"
+    ]
+  }
+}
