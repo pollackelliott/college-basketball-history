@@ -1,5 +1,6 @@
 {
-  "approved_plan_hash_preview": "ba5bf1015d51c9d041fd2174d01650222f63eee13f16076aa0dd0502c76e0ae8",
+  "approved_plan_hash": "97a133ac07c47a3d00d25a575df9570ad1bea8bea9cfef741c5048145499630a",
+  "approved_plan_sha256": "54e2b26d6b5b421179034eba4d9a2597f7bbebbf6ab512b0235503ce6f247b5a",
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -14,47 +15,40 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": true,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
+    "stage2_sealed_apply": true,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from san-diego-state-expansion-stage2-preseal-0001",
+    "authorization": "phase-persistent owner/Control Center authority inherited from san-diego-state-expansion-stage2-gate1-seal-0001",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "68faf5beb2163bb146314574fb0de713d395113f08f5cdde46337147e42aa4b1",
   "decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
-  "equivalence_sha256": "d3364e2923f2b7263d8ea56fc7367207c47ae244701dea7cbd89ba9a2c080146",
   "expected_protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
   "filled_review_sha256": "d4e3017327cc673253bc416bcd10f7bb2a3e0de01c46df2ad08cb65bc7bd5f2b",
   "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_GATE1_SEAL",
+  "operation": "STAGE2_SEALED_APPLY",
   "owner_gate_1_approval_sha256": "bf5c0fb93b708a971633b9316639f6b878e1c15848374071395681c50f450d14",
-  "phase_continuation": {
-    "apply_request_id": "san-diego-state-expansion-stage2-sealed-apply-0001",
-    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
-    "preseal_request_id": "san-diego-state-expansion-stage2-preseal-0001",
-    "seal_request_id": "san-diego-state-expansion-stage2-gate1-seal-0001"
-  },
-  "previous_control_state_commit": "44b2752b49c3e96a6df2893152f3a922329ed193",
-  "previous_control_state_sha256": "27232ff9136b7428a425f3fcf45f1014a89274d41b89e8a2d77ad7e2b6ec5702",
+  "previous_control_state_commit": "36b381776df717fade1a1f51461d59034149b4ae",
+  "previous_control_state_sha256": "e34f3db9669d5db5cd7f97a43ca4b9b8e260260abbf1dc4c03cc56568abdc556",
   "recommendation_map_sha256": "c57a310d7aa39aee80cc11bd722bbcc299ac104502b63bd67ff458611e6d634a",
-  "request_id": "san-diego-state-expansion-stage2-gate1-seal-0001",
+  "request_id": "san-diego-state-expansion-stage2-sealed-apply-0001",
   "schema_version": 1,
   "school_key": "san-diego-state",
   "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
-  "stage2_preseal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-expansion-stage2-preseal-0001/checkpoint-manifest.json",
-    "sha256": "a3437a785368bd711d96b539569cdc25aa0847492c5e3c6d232855823672252d"
+  "stage2_gate1_seal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-expansion-stage2-gate1-seal-0001/checkpoint-manifest.json",
+    "sha256": "4a893a2aa88ac6680ce1de5059c6cb6b13e8d65992833a8edde3ad5e935064aa"
   },
-  "stage2_preseal_verification": {
-    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-stage2-preseal-0001/stage2-preseal-rehearsal-verification.json",
-    "sha256": "732e4296ab8a0c024c5625e8bafb9483af52cbd89190e9abe4d5f989bdca3edd"
+  "stage2_gate1_seal_verification": {
+    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-stage2-gate1-seal-0001/stage2-gate1-seal-verification.json",
+    "sha256": "e5738c15773b17146960c023af32675c39679b89f5aa5cfaab6d9d3ff8cf3fa6"
   },
   "target_branch": "data/san-diego-state-onboarding",
   "target_sha": "9308d192b09f3416196b9f6e8509c78be76ec8b5"
