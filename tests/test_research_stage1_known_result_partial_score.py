@@ -162,3 +162,65 @@ class AgreeingScoreAssertionsTests(PartialScoreTests):
 for _name in vars(PartialScoreTests):
     if _name.startswith("test_"):
         setattr(AgreeingScoreAssertionsTests, _name, None)
+
+
+class InstitutionalTableTests(AgreeingScoreAssertionsTests):
+    def setUp(self):
+        super().setUp()
+        self.row["game_date"] = "1975-03-01"
+        self.claim = self.claims[1]
+        self.claim.update(authority="reciprocal institutional", source_citation="Official guide p167",
+                          evidence_form="VISUALLY_VERIFIED_LITERAL_TABLE_HEADER_AND_ROW",
+                          literal_opponent_label="North Texas St.",
+                          column_mapping={"UL": "Louisville", "OPP": "North Texas St."},
+                          score_order=["opponent", "team"], orientation_excerpt="UL OPP",
+                          score_excerpt="92 73")
+        self.table("Date Site UL OPP\nMar. 1 North Texas St.* (A) 92 73")
+
+    def table(self, excerpt, title="Louisville Basketball", season="1974-75 (WON 28, LOST 3)"):
+        raw = f"Official guide p167\n{title}\n{season}\n{excerpt}\n".encode()
+        self.sources["evidence/b.txt"] = raw
+        self.claim.update(literal_excerpt=excerpt, member_sha256=mod.sha256_bytes(raw))
+
+    def test_literal_institutional_table(self):
+        self.assertEqual(self.audit(), ({self.row["research_game_id"]}, []))
+        self.claim["score_excerpt"] = "92\t73"
+        self.table("Date\tSite\tUL\tOPP\nMar. 1 North Texas St.* (A) 92\t73")
+        self.assertEqual(self.audit(), ({self.row["research_game_id"]}, []))
+
+    def test_table_rejects_wrong_heading_row_or_source(self):
+        for literal in ("Date Site OPP UL\nMar. 1 North Texas St.* (A) 92 73",
+                        "Date Site XX OPP\nMar. 1 North Texas St.* (A) 92 73",
+                        "Date Site UL OPP\nMar. 2 North Texas St.* (A) 92 73",
+                        "Date Site UL OPP\nMar. 1 Different Team (A) 92 73",
+                        "Date Site UL OPP\nMar. 1 North Texas St.* (A) 92 73 11",
+                        "Date Site UL OPP\nMar. 1 North Texas St.* (A) 92 C7",
+                        "Date Site UL OPP\nMar. 1 North Texas St.* (A) 91 73\n92 73",
+                        "92 73"):
+            with self.subTest(literal=literal):
+                self.table(literal)
+                self.assertFalse(self.audit()[0])
+        self.table("Date Site UL OPP\nMar. 1 North Texas St.* (A) 92 73", title="Different Basketball")
+        self.assertFalse(self.audit()[0])
+        self.table("Date Site UL OPP\nMar. 1 North Texas St.* (A) 92 73", season="1973-74")
+        self.assertFalse(self.audit()[0])
+
+    def test_table_rejects_wrong_orientation_or_claim(self):
+        for key, value in (("column_mapping", {"UL":"North Texas St.","OPP":"Louisville"}),
+                           ("literal_opponent_label", "North Texas"),
+                           ("orientation_excerpt", "OPP UL"),
+                           ("score_order", ["team", "opponent"]),
+                           ("member_sha256", "0"*64), ("authority", "unverified"),
+                           ("opponent_score", 91), ("team_score", 93),
+                           ("source_citation", "Different source")):
+            with self.subTest(key=key):
+                old = self.claim[key]
+                self.claim[key] = value
+                self.assertFalse(self.audit()[0])
+                self.claim[key] = old
+
+
+# The table fixture is separate from the named-scoreboard fixtures.
+for _name in vars(AgreeingScoreAssertionsTests):
+    if _name.startswith("test_"):
+        setattr(InstitutionalTableTests, _name, None)

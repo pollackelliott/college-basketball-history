@@ -366,6 +366,62 @@ def _policy_payload(metadata: dict[str, Any]) -> dict[str, Any]:
     return payload
 
 
+def _institutional_table_score(raw, claim, row, labels):
+    """Read a literal dated institutional results row, not an inferred scoreboard."""
+    if claim.get("evidence_form") != "VISUALLY_VERIFIED_LITERAL_TABLE_HEADER_AND_ROW":
+        return None
+    excerpt = claim["literal_excerpt"]
+    lines = excerpt.splitlines()
+    if len(lines) != 2 or "institutional" not in str(claim.get("authority", "")).lower():
+        return None
+    header, game = lines
+    columns = re.fullmatch(r"Date[ \t]+Site[ \t]+([A-Z]{1,8})[ \t]+OPP", header)
+    if not columns:
+        return None
+    code = columns[1]
+    publisher, other = labels
+    # The publisher heading is a literal school basketball title; its score
+    # column must be the school's initials (optionally University-prefixed).
+    initials = "".join(word[0] for word in re.findall(r"[A-Za-z0-9]+", publisher)).upper()
+    if (not initials or code not in {initials, "U" + initials}
+        or code == "OPP" or claim.get("orientation_excerpt") != f"{code} OPP"):
+        return None
+    source = raw.decode("utf-8")
+    if (not re.search(rf"(?m)^{re.escape(publisher)} Basketball[ \t]*$", source)
+        or claim["source_citation"] not in source
+        or not re.search(rf"(?m)^{re.escape(claim['season'])}(?:[ \t][^\n]*)?\n"
+                         rf"{re.escape(excerpt)}(?:\n|$)", source)):
+        return None
+    literal_other = claim.get("literal_opponent_label")
+    if not isinstance(literal_other, str) or not literal_other.strip():
+        return None
+    def school_words(name):
+        return ["state" if word == "st" else word for word in re.findall(r"[a-z0-9]+", name.casefold())]
+    if (school_words(literal_other) != school_words(other)
+        or claim.get("column_mapping") != {code: publisher, "OPP": literal_other}):
+        return None
+    score = claim["score_excerpt"]
+    if not re.fullmatch(r"[0-9]+[ \t]+[0-9]+", score):
+        return None
+    # Bind the two numeric cells to this exact row, its literal opponent and
+    # the ledger date. Do not accept a score from another row or a bare pair.
+    match = re.fullmatch(
+        rf"([A-Za-z]{{3}})\.?[ \t]+([0-9]{{1,2}})[ \t]+"
+        rf"{re.escape(literal_other)}\*?[ \t]+\([HAN]\)[ \t]+"
+        rf"({re.escape(score)})[ \t]*", game)
+    if not match:
+        return None
+    months = {name: i for i, name in enumerate(
+        ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"), 1)}
+    month = months.get(match[1])
+    date = str(row.get("game_date", ""))
+    if not month or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", date):
+        return None
+    if date[5:] != f"{month:02d}-{int(match[2]):02d}":
+        return None
+    return tuple(map(int, score.split()))
+
+
 def _agreeing_score_assertions(members, item, row, school, team, opp, result):
     """Check two or more literal, independently oriented complete score claims.
 
@@ -420,14 +476,20 @@ def _agreeing_score_assertions(members, item, row, school, team, opp, result):
         match = re.fullmatch(
             rf"\s*{re.escape(labels[0])}\s*[: ]\s*([0-9]+)\s*[,;]\s*"
             rf"{re.escape(labels[1])}\s*[: ]\s*([0-9]+)\s*", score_text)
-        if not match:
-            match = re.fullmatch(r"\s*([0-9]+)\s*[-–:]\s*([0-9]+)\s*", score_text)
-            context = claim.get("orientation_excerpt")
-            if (not match or not isinstance(context, str) or context not in excerpt
-                or not re.fullmatch(rf"\s*{re.escape(labels[0])}\s*[,;/|]\s*"
-                                    rf"{re.escape(labels[1])}\s*", context)):
+        if claim.get("evidence_form") == "VISUALLY_VERIFIED_LITERAL_TABLE_HEADER_AND_ROW":
+            table_scores = _institutional_table_score(raw, claim, row, labels)
+            if table_scores is None:
                 return False
-        first, second = map(int, match.groups())
+            first, second = table_scores
+        else:
+            if not match:
+                match = re.fullmatch(r"\s*([0-9]+)\s*[-–:]\s*([0-9]+)\s*", score_text)
+                context = claim.get("orientation_excerpt")
+                if (not match or not isinstance(context, str) or context not in excerpt
+                    or not re.fullmatch(rf"\s*{re.escape(labels[0])}\s*[,;/|]\s*"
+                                        rf"{re.escape(labels[1])}\s*", context)):
+                    return False
+            first, second = map(int, match.groups())
         a, b = (first, second) if order[0] == "team" else (second, first)
         if (type(claim.get("team_score")) is not int or type(claim.get("opponent_score")) is not int
             or claim["team_score"] != a or claim["opponent_score"] != b

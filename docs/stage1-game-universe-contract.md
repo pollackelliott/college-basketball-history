@@ -409,7 +409,18 @@ order. Each literal score must independently imply the accepted outcome and
 agree with the surviving score; the claims must disagree on the blank score.
 At least one literal and citation must match the preserved ledger source.
 A named scoreboard or a numeric pair with a literal ordered-label context
-establishes orientation. Do not infer orientation from the accepted result.
+establishes orientation. A manifested institutional results table may also
+establish orientation with `VISUALLY_VERIFIED_LITERAL_TABLE_HEADER_AND_ROW`:
+require the literal publisher basketball title, source citation, season
+heading immediately preceding the exact `Date Site <school initials> OPP`
+header and dated game row, explicit column mapping and literal opposing
+school label. Match the ledger date and both school identities (including
+literal State/St. spelling equivalence), and parse exactly two whitespace-
+delimited numeric cells on that row in the declared publisher/opponent order.
+The publisher's initials may have a University prefix. The same independent
+claim, hash, surviving-score and outcome guards apply. Neither arbitrary
+column aliases nor a detached numeric pair establishes orientation.
+Do not infer orientation from the accepted result.
 An ambiguous score, unsupported result column, single claim or conflicting
 outcome is insufficient. Preserve the surviving score and every competing
 claim; Class B still requires both scores and result genuinely unknown.
