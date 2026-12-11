@@ -1,0 +1,214 @@
+{
+  "schema_version": 1,
+  "kind": "STAGE3A1_RESIDUAL_PROJECT_EVIDENCE_CLOSEOUT_0076",
+  "school_key": "gonzaga",
+  "parent_commit": "527d62bb8d778eb4ef0400c217e7ebe0bc5cfbe9",
+  "protected_main_sha": "3644c9e6b7c8f194f261dfb09e3404d955b0dffe",
+  "parent_project_evidence": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a1-project-evidence-reuse-0075.json",
+    "git_blob": "a69ec1a15f4853796d53c0e7fda447c6629c21e4"
+  },
+  "unchanged_working_ledger": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a1-working-ledger-0075.csv",
+    "git_blob": "126a10e03764ffb123226996d70ecbea63bf56a0"
+  },
+  "unchanged_queue": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a1-residual-queue-0075.json",
+    "git_blob": "07c8feae1a829c10feac93d4384cd6f9c89f501f",
+    "count": 142
+  },
+  "unchanged_canonical_census": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a1-current-canonical-census-0075.json",
+    "git_blob": "9c91c3a160ba47d0e4a6b42d8e8d9e34c75d0fde",
+    "matched": 159
+  },
+  "prior_reciprocal_census": {
+    "commit": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+    "crosswalk_blob": "fd5d0e60ddf75aec11df9d43f0822004e1021378",
+    "rows": 158,
+    "source_schools_scanned": 114
+  },
+  "residual_opponent_classes": 30,
+  "source_package_tree_comparison": {
+    "old_ref": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+    "new_ref": "3644c9e6b7c8f194f261dfb09e3404d955b0dffe",
+    "comparison": "Recursive Git tree exact source-games.csv path/blob comparison restricted to all 30 residual opponent keys; neither tree truncated; no changed or newly present residual-opponent package.",
+    "unchanged_packages": {
+      "oregon-state": "3dfe26978fc3d0f93490bb4acb77414810bd3032",
+      "utah-state": "fac694d3d74c844d936d12ed2492268d1ffee0ae"
+    },
+    "remaining_opponent_keys_without_package": 28
+  },
+  "primary_assertion_review": {
+    "path": "data/evidence/game-assertions.csv",
+    "blob": "d3c20205133e66d83e9747e8998d5e974504dde0",
+    "bounded_ranges": [
+      [
+        160001,
+        165000
+      ],
+      [
+        247000,
+        251500
+      ]
+    ],
+    "exact_residual_matches": [
+      {
+        "line": 161168,
+        "assertion_id": "ASRT-OREGON-STATE-OSU-S1-000440",
+        "canonical_game_id": "CBBG-0117696",
+        "source_program_key": "oregon-state",
+        "source_game_id": "OSU-S1-000440",
+        "curated_site_type": "UNKNOWN",
+        "raw": "ASRT-OREGON-STATE-OSU-S1-000440,CBBG-0117696,oregon-state,OSU-S1-000440,oregon_state_media_guide_through_2024_25,1926-1927,,Gonzaga,gonzaga,Gonzaga,36,24,W,0,U,UNKNOWN,,,,,,,REGULAR_SEASON,,printed page 82 (PDF page 83),Gonzaga W 36-24,resolved,,,,MATCHED,NO_SAME_SEASON_TEAM_PAIR"
+      },
+      {
+        "line": 161198,
+        "assertion_id": "ASRT-OREGON-STATE-OSU-S1-000470",
+        "canonical_game_id": "CBBG-0117718",
+        "source_program_key": "oregon-state",
+        "source_game_id": "OSU-S1-000470",
+        "curated_site_type": "UNKNOWN",
+        "raw": "ASRT-OREGON-STATE-OSU-S1-000470,CBBG-0117718,oregon-state,OSU-S1-000470,oregon_state_media_guide_through_2024_25,1927-1928,,Gonzaga,gonzaga,Gonzaga,44,25,W,0,U,UNKNOWN,,,,,,,REGULAR_SEASON,,printed page 83 (PDF page 84),Gonzaga W 44-25,resolved,,,,MATCHED,NO_SAME_SEASON_TEAM_PAIR"
+      },
+      {
+        "line": 161219,
+        "assertion_id": "ASRT-OREGON-STATE-OSU-S1-000491",
+        "canonical_game_id": "CBBG-0117733",
+        "source_program_key": "oregon-state",
+        "source_game_id": "OSU-S1-000491",
+        "curated_site_type": "UNKNOWN",
+        "raw": "ASRT-OREGON-STATE-OSU-S1-000491,CBBG-0117733,oregon-state,OSU-S1-000491,oregon_state_media_guide_through_2024_25,1928-1929,,Gonzaga,gonzaga,Gonzaga,36,20,W,0,U,UNKNOWN,,,,,,,REGULAR_SEASON,,printed page 83 (PDF page 84),Gonzaga W 36-20,resolved,,,,MATCHED,NO_SAME_SEASON_TEAM_PAIR"
+      },
+      {
+        "line": 161274,
+        "assertion_id": "ASRT-OREGON-STATE-OSU-S1-000546",
+        "canonical_game_id": "CBBG-0117766",
+        "source_program_key": "oregon-state",
+        "source_game_id": "OSU-S1-000546",
+        "curated_site_type": "UNKNOWN",
+        "raw": "ASRT-OREGON-STATE-OSU-S1-000546,CBBG-0117766,oregon-state,OSU-S1-000546,oregon_state_media_guide_through_2024_25,1930-1931,,Gonzaga,gonzaga,Gonzaga,47,24,W,0,U,UNKNOWN,,,,,,,REGULAR_SEASON,,printed page 83 (PDF page 84),Gonzaga W 47-24,resolved,,,,MATCHED,NO_SAME_SEASON_TEAM_PAIR"
+      },
+      {
+        "line": 161305,
+        "assertion_id": "ASRT-OREGON-STATE-OSU-S1-000577",
+        "canonical_game_id": "CBBG-0117778",
+        "source_program_key": "oregon-state",
+        "source_game_id": "OSU-S1-000577",
+        "curated_site_type": "UNKNOWN",
+        "raw": "ASRT-OREGON-STATE-OSU-S1-000577,CBBG-0117778,oregon-state,OSU-S1-000577,oregon_state_media_guide_through_2024_25,1931-1932,,Gonzaga,gonzaga,Gonzaga,24,27,L,0,U,UNKNOWN,,,,,,,REGULAR_SEASON,,printed page 83 (PDF page 84),Gonzaga L 24-27,resolved,,,,MATCHED,NO_SAME_SEASON_TEAM_PAIR"
+      },
+      {
+        "line": 249026,
+        "assertion_id": "ASRT-UTAH-STATE-UST-S1-00776",
+        "canonical_game_id": "CBBG-0175472",
+        "source_program_key": "utah-state",
+        "source_game_id": "UST-S1-00776",
+        "curated_site_type": "UNKNOWN",
+        "raw": "ASRT-UTAH-STATE-UST-S1-00776,CBBG-0175472,utah-state,UST-S1-00776,,1952-1953,,Gonzaga,gonzaga,Gonzaga,72,83,L,0,,UNKNOWN,,,,,,,REGULAR_SEASON,,124,Gonzaga L 72 83,RESEARCH_ACCEPTED,,,,MATCHED,NO_SAME_SEASON_TEAM_PAIR"
+      },
+      {
+        "line": 249046,
+        "assertion_id": "ASRT-UTAH-STATE-UST-S1-00796",
+        "canonical_game_id": "CBBG-0175488",
+        "source_program_key": "utah-state",
+        "source_game_id": "UST-S1-00796",
+        "curated_site_type": "UNKNOWN",
+        "raw": "ASRT-UTAH-STATE-UST-S1-00796,CBBG-0175488,utah-state,UST-S1-00796,,1952-1953,,Gonzaga,gonzaga,Gonzaga,83,64,W,0,,UNKNOWN,,,,,,,REGULAR_SEASON,,124,Gonzaga W 83 64,RESEARCH_ACCEPTED,,,,MATCHED,NO_SAME_SEASON_TEAM_PAIR"
+      },
+      {
+        "line": 249047,
+        "assertion_id": "ASRT-UTAH-STATE-UST-S1-00797",
+        "canonical_game_id": "CBBG-0175489",
+        "source_program_key": "utah-state",
+        "source_game_id": "UST-S1-00797",
+        "curated_site_type": "UNKNOWN",
+        "raw": "ASRT-UTAH-STATE-UST-S1-00797,CBBG-0175489,utah-state,UST-S1-00797,,1952-1953,,Gonzaga,gonzaga,Gonzaga,67,65,W,0,,UNKNOWN,,,,,,,REGULAR_SEASON,,124,Gonzaga W 67 65,RESEARCH_ACCEPTED,,,,MATCHED,NO_SAME_SEASON_TEAM_PAIR"
+      },
+      {
+        "line": 249101,
+        "assertion_id": "ASRT-UTAH-STATE-UST-S1-00851",
+        "canonical_game_id": "CBBG-0175531",
+        "source_program_key": "utah-state",
+        "source_game_id": "UST-S1-00851",
+        "curated_site_type": "UNKNOWN",
+        "raw": "ASRT-UTAH-STATE-UST-S1-00851,CBBG-0175531,utah-state,UST-S1-00851,,1955-1956,,Gonzaga,gonzaga,Gonzaga,92,91,W,0,,UNKNOWN,,,,,,,REGULAR_SEASON,,125,Gonzaga W 92 91,RESEARCH_ACCEPTED,,,,MATCHED,NO_SAME_SEASON_TEAM_PAIR"
+      }
+    ],
+    "coverage": "Both complete relevant source-program families lie within retrieved ranges; all nine residual canonical-linked rows have exact source-game matches. Not a whole-file assertion census."
+  },
+  "secondary_assertion_review": {
+    "path": "data/evidence/game-assertions-0002.csv",
+    "blob": "92f7588b4507db13c017b4c19927e614c9165352",
+    "lines": 26191,
+    "exact_residual_matches": 0
+  },
+  "residual_canonical_matches": [
+    {
+      "research_game_id": "GONZAGA-EXP-OSU-009",
+      "canonical_game_id": "CBBG-0117696",
+      "site": "UNKNOWN",
+      "disposition": "NO_ADDITIONAL_SITE_AUTHORITY"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OSU-010",
+      "canonical_game_id": "CBBG-0117718",
+      "site": "UNKNOWN",
+      "disposition": "NO_ADDITIONAL_SITE_AUTHORITY"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OSU-011",
+      "canonical_game_id": "CBBG-0117733",
+      "site": "UNKNOWN",
+      "disposition": "NO_ADDITIONAL_SITE_AUTHORITY"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OSU-014",
+      "canonical_game_id": "CBBG-0117766",
+      "site": "UNKNOWN",
+      "disposition": "NO_ADDITIONAL_SITE_AUTHORITY"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OSU-015",
+      "canonical_game_id": "CBBG-0117778",
+      "site": "UNKNOWN",
+      "disposition": "NO_ADDITIONAL_SITE_AUTHORITY"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-XREC-005",
+      "canonical_game_id": "CBBG-0175472",
+      "site": "UNKNOWN",
+      "disposition": "NO_ADDITIONAL_SITE_AUTHORITY"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-XREC-006",
+      "canonical_game_id": "CBBG-0175488",
+      "site": "UNKNOWN",
+      "disposition": "NO_ADDITIONAL_SITE_AUTHORITY"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-XREC-007",
+      "canonical_game_id": "CBBG-0175489",
+      "site": "UNKNOWN",
+      "disposition": "NO_ADDITIONAL_SITE_AUTHORITY"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-XREC-010",
+      "canonical_game_id": "CBBG-0175531",
+      "site": "UNKNOWN",
+      "disposition": "NO_ADDITIONAL_SITE_AUTHORITY"
+    }
+  ],
+  "project_evidence_pass_complete": true,
+  "new_resolutions": 0,
+  "accepted_regular_site_counts": {
+    "HOME": 196,
+    "OPPONENT_HOME": 200,
+    "NEUTRAL": 13,
+    "UNKNOWN": 142
+  },
+  "pending_institutional_rows": 142,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "next": "Apply remaining obvious Gonzaga institutional source paths systematically across applicable residual classes; then obvious opponent institutional families and only justified high-yield fallback; preserve explicit contradictions and terminalize proportionately. No venue research."
+}
