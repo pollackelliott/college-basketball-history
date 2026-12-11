@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A1_SEATTLE_U_BOUNDED_CLOSEOUT_0088",
+  "school_key": "gonzaga",
+  "parent_commit": "75fa1d79c8edfd76d7de84c54fe3b03a0070d0d6",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "prior_project_and_target_evidence": [
+    "schools/gonzaga/research/checkpoints/stage3a1-project-evidence-closeout-0076.json",
+    "schools/gonzaga/research/checkpoints/stage3a1-institutional-source-review-0077.json"
+  ],
+  "institutional_sources": [
+    {
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gozags.com/documents/2025/12/31/MBB16.pdf",
+      "locator": "PDF page 5 screenshot verified",
+      "finding": "Gonzaga game notes series table begins Jan 1953; narrative misdates 74-88 game to 1952 while table says 1953. No transfer of site to different scores."
+    },
+    {
+      "url": "https://goseattleu.com/mens-basketball-statistics-archive",
+      "finding": "Statistics archive stops at 2006-07."
+    },
+    {
+      "url": "https://seattleu.libraryhost.com/repositories/2/resources/33",
+      "finding": "Archival collection description includes 1945 onward statistical records and programs, but no itemized early-game site schedule in retrieved catalog; not a claim of absence of surviving records."
+    }
+  ],
+  "fallback_family": "Historic Oregon Newspapers, exact scores/date windows; retained source and bounded corroboration only.",
+  "decisions": [
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-003",
+      "season_label": "1947-48",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Jan. 14, 1948 college scores: Gonzaga 45, Seattle 42",
+      "basis": "Retained accepted score evidence establishes game identity but no host role. Project evidence and bounded institutional and contemporary newspaper family did not establish H/A/N. No geography inference.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-011",
+      "season_label": "1948-49",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Jan. 8, 1949 college scores: Gonzaga 49, Seattle 33",
+      "basis": "Retained accepted score evidence establishes game identity but no host role. Project evidence and bounded institutional and contemporary newspaper family did not establish H/A/N. No geography inference.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-012",
+      "season_label": "1948-49",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Feb. 28, 1949 college scores: Seattle 48, Gonzaga 37",
+      "basis": "Retained accepted score evidence establishes game identity but no host role. Project evidence and bounded institutional and contemporary newspaper family did not establish H/A/N. No geography inference.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-020",
+      "season_label": "1949-50",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Jan. 14, 1950 college scores: Gonzaga 64, Seattle 47",
+      "basis": "Retained accepted score evidence establishes game identity but no host role. Project evidence and bounded institutional and contemporary newspaper family did not establish H/A/N. No geography inference.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-025",
+      "season_label": "1950-51",
+      "game_date": "1951-01-12",
+      "source": "Oregon Historic Newspapers contemporary game report",
+      "source_locator": "Jan. 13, 1951 report: Gonzaga beat Seattle 72-71 'last night'",
+      "url": "https://oregonnews.uoregon.edu/lccn/2026234413/1951-01-13/ed-1/seq-10/ocr/",
+      "basis": "Jan 13 1951 UP game report exact 72-71 and last night, Seattle dateline; no explicit host role. Locality alone cannot establish H/A/N.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-030",
+      "season_label": "1951-52",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Jan. 12, 1952 score list: Gonzaga 77, Seattle 70",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088460/1952-01-12/ed-1/seq-9/ocr/",
+      "basis": "Jan 12 1952 score list exact 77-70; no host.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-031",
+      "season_label": "1951-52",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Jan. 14, 1952 score list: Seattle 89, Gonzaga 64",
+      "url": "https://oregonnews.uoregon.edu/lccn/2026234413/1952-01-14/ed-1/seq-5/ocr/",
+      "basis": "Jan 14 1952 score list exact 89-64; no host.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-035",
+      "season_label": "1951-52",
+      "game_date": "1952-02-15",
+      "source": "Oregon Historic Newspapers contemporary weekend-series report",
+      "source_locator": "Feb. 18, 1952 report: Seattle swept Gonzaga Friday and Saturday, 90-77 and 80-76",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn90051770/1952-02-18/ed-1/seq-2/ocr/",
+      "basis": "Feb 18 1952 UP report lines 564-573 explicitly says both exact-score games were played here in Seattle Friday and Saturday; locality not host role. Preserve accepted 77-90 Friday score; Feb 16 report has discordant OCR score/order, not a basis for historical correction.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-036",
+      "season_label": "1951-52",
+      "game_date": "1952-02-16",
+      "source": "Oregon Historic Newspapers contemporary weekend-series report",
+      "source_locator": "Feb. 18, 1952 report: Seattle swept Gonzaga Friday and Saturday, 90-77 and 80-76",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn90051770/1952-02-18/ed-1/seq-2/ocr/",
+      "basis": "Feb 18 1952 UP report lines 564-573 explicitly places both games in Seattle; no demonstrated host role. Preserve accepted 76-80 Saturday score; Feb 16 score/order discordance not adjudicated in this H/A/N tranche.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-016",
+      "season_label": "1946-47",
+      "game_date": "1947-02-04",
+      "source": "Oregon Historic Newspapers — Medford Mail Tribune + Capital Journal road-trip preview",
+      "source_locator": "Feb. 5 score Seattle 46, Gonzaga 30; Feb. 1 preview schedules Seattle Tuesday on four-game western Washington road trip, fixing date 1947-02-04",
+      "basis": "Previously accepted Feb 1 1947 road-trip preview and Feb 5 score fix date and result, not host role. Retain existing UNKNOWN; no new site evidence.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    }
+  ],
+  "counts": {
+    "reviewed": 10,
+    "resolved": 0,
+    "new_researched_unresolved": 10,
+    "classified": 418,
+    "researched_unresolved": 85,
+    "pending": 47,
+    "regular": 550,
+    "postseason": 18
+  },
+  "limits": "Seattle locality established for February 1952 series; January 1951 dateline not host proof. No geography-only H/A/N. No venue, score, result, date or game-type changes. Institutional archives not exhaustively digitized.",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false
+}
