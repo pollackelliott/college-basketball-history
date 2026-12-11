@@ -126,3 +126,40 @@ class RunnerTests(unittest.TestCase):
                     self.assertEqual(parser(token), count)
             for token in ("OT--", "OT-?", "OT-2", "maybe OT-", "2-OT"):
                 self.assertEqual(parser(token), token)
+
+
+    def test_legacy_dotted_date_and_literal_event_projection(self):
+        from research_stage4 import _legacy_date_projection, _projection
+        from research_stage4_closeout import expected_parent_values, compare_parent_semantics
+        parent = dict(source_game_id="sample-1", research_game_id="sample-1",
+                      season_label="1921-22", season="1921-22",
+                      source_date_token="D.20", source_literal_line="D.20 Example W 30-13",
+                      literal_source_line="D.20 Example W 30-13", source_event_context="EXAMPLE TOURNAMENT",
+                      source_opponent_label="Example", canonical_opponent_key="example",
+                      canonical_opponent_name="Example", result="W", team_score="30",
+                      opponent_score="13", curated_site_type="UNKNOWN", game_type="REGULAR_SEASON")
+        rows, defects = _projection([parent], [dict(canonical_opponent_key="example",
+                                                   canonical_opponent_name="Example")], [], school_key="sample")
+        row = rows[0]
+        self.assertEqual(row["game_date"], "1921-12-20")
+        self.assertEqual(row["raw_text"], parent["source_literal_line"])
+        self.assertEqual(row["event_or_tournament"], parent["source_event_context"])
+        for field in ("game_date", "raw_text", "event_or_tournament"):
+            self.assertEqual(expected_parent_values(parent)[field], row[field])
+            self.assertNotIn(field, {d.get("field") for d in defects})
+            lost = {**row, field: ""}
+            self.assertIn(field, {d["field"] for d in compare_parent_semantics(
+                [parent], [lost], [], school_key="sample")})
+        for token, season, iso in (("J.12", "1921-22", "1922-01-12"),
+                                   ("F.29", "1923-24", "1924-02-29")):
+            literal = token + " Example W 30-13"
+            date, _, errors = _legacy_date_projection({**parent, "season_label":season,
+                "source_date_token":token, "source_literal_line":literal,
+                "literal_source_line":literal}, "sample-1")
+            self.assertEqual(date, iso)
+            self.assertFalse(errors)
+        for bad in ({"source_date_token":"D.32"}, {"source_date_token":"D.21"},
+                    {"literal_source_line":"D.21 Example W 30-13"}):
+            self.assertTrue(_legacy_date_projection({**parent, **bad}, "sample-1")[2])
+        self.assertEqual(_legacy_date_projection({**parent, "source_date_token":""}, "sample-1"),
+                         ("", "", []))

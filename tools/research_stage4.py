@@ -44,6 +44,7 @@ from research_stage4_closeout import (
     sha256_bytes,
     stage3b_preflight_admissible_status,
     accepted_source_date_iso,
+    accepted_dotted_source_date_iso,
     validate_checkpoint_manifest,
     write_json,
 )
@@ -547,6 +548,13 @@ def _legacy_date_projection(row: dict[str, str], game_id: str) -> tuple[str, str
             return exact, f"Accepted original source_date={source_date!r}; exact date projected from explicit source year and recorded season.", []
         return "", f"Accepted original source_date={source_date!r}; no exact ISO date inferred.", []
     raw = row.get("source_date_raw", "").strip()
+    token = row.get("source_date_token", "").strip()
+    if not raw and re.match(r"^[NDJFMA]\.", token):
+        exact = accepted_dotted_source_date_iso(row)
+        if not exact:
+            return "", "", [{"reason": "LEGACY_DOTTED_DATE_TOKEN_INVALID",
+                              "source_game_id": game_id, "token": token}]
+        return exact, f"Accepted original source_date_token={token!r}; exact ISO date projected from matching literal month/day and season.", []
     if not raw:
         return "", "", []
     match = re.fullmatch(r"([NDJFMA])\s*(\d{1,2})", raw.upper())
@@ -631,7 +639,7 @@ def _legacy_score_projection(
         and not row.get("season_label", "").strip()
         and not row.get("source_program_key", "").strip()
     )
-    raw_text = first_literal(row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text")
+    raw_text = first_literal(row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text", "source_literal_line", "literal_source_line")
     literal = _LEGACY_LITERAL_SCORE_RESULT_RE.search(raw_text)
     literal_pairs = [
         (int(match.group("a")), int(match.group("b")))
@@ -1050,14 +1058,14 @@ def _projection(
                     row, "stage3b_venue_country", "stage3b_site_country", "stage3b_country", "curated_venue_country", "country", "venue_country"
                 ),
                 "event_or_tournament": _first(
-                    row, "event_or_tournament", "stage3b_event_or_tournament", "stage3b_event_name", "stage3a3_event_name", "source_postseason_text"
+                    row, "event_or_tournament", "stage3b_event_or_tournament", "stage3b_event_name", "stage3a3_event_name", "source_postseason_text", "source_event_context"
                 ),
                 "source_round": source_round,
                 "curated_game_type": effective_parent_game_type(row),
                 "curated_postseason_round": curated_round,
                 "source_page": _first(row, "source_page", "source_pdf_page", "primary_source_pdf_page", "source_locator"),
                 "raw_text": first_literal(
-                    row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text"
+                    row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text", "source_literal_line", "literal_source_line"
                 ),
                 "normalization_status": _first(row, "normalization_status")
                 or "RESEARCH_ACCEPTED",
@@ -1140,7 +1148,7 @@ def _semantic_projection_defects(
         "source_page": ("source_page", "source_pdf_page", "primary_source_pdf_page", "source_locator"),
         "overtime_periods": ("overtime_periods", "overtime", "source_overtime_token", "overtime_text"),
         "source_venue_name": ("source_venue_name", "source_venue_token"),
-        "raw_text": ("raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text"),
+        "raw_text": ("raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text", "source_literal_line", "literal_source_line"),
     }
     defects = []
     game_id = projected["source_game_id"]
@@ -1186,6 +1194,13 @@ def _semantic_projection_defects(
                         continue
             defects.append({"reason": "ACCEPTED_SOURCE_FIELD_LOST",
                             "source_game_id": game_id, "field": target})
+
+    if parent.get("source_event_context", "").strip():
+        expected_event = _first(parent, "event_or_tournament", "stage3b_event_or_tournament",
+                                "stage3b_event_name", "stage3a3_event_name",
+                                "source_postseason_text", "source_event_context")
+        if projected.get("event_or_tournament") != expected_event:
+            defects.append({"reason":"ACCEPTED_SOURCE_FIELD_LOST", "source_game_id":game_id,"field":"event_or_tournament"})
 
     accepted_source_date = accepted_source_date_iso(parent)
     if accepted_source_date and projected.get("game_date") != accepted_source_date:
