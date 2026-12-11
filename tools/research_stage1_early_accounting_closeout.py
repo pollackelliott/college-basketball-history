@@ -199,7 +199,9 @@ def validate_composed_accounting_entry(entry):
         raise ValueError("COMPOSED_ACCOUNTING_OFFICIAL_ASSERTION_MISSING")
     if delta["games"] > 0 and min(delta.values()) >= 0:
         # A positive deficit alone is not competing accounting evidence.
-        if not any(record != official for record in records):
+        def signature(record):
+            return tuple(record.get(key, 0) for key in ("wins","losses","ties","games"))
+        if not any(signature(record) != signature(official) for record in records):
             raise ValueError("COMPOSED_ACCOUNTING_POSITIVE_DEFICIT_WITHOUT_COMPETING_ASSERTION")
 
 

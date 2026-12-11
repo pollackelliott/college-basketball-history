@@ -8,6 +8,7 @@ from pathlib import Path
 import research_stage1_aggregate_coverage as agg
 import research_stage1_early_history_uncertainty as unc
 import research_stage1_early_accounting_closeout as acc
+import publish_historical_season_coverage as publish
 
 
 class SharedCompositionTests(unittest.TestCase):
@@ -113,10 +114,12 @@ class SharedCompositionTests(unittest.TestCase):
             census[0].update(source_aggregate_wins="1",source_aggregate_losses="1",source_aggregate_games="2")
         self.blockers = blockers
         partition = {"aggregate": [] if accounting_only else ["AGG"], "accounting":["C1","C2"],
-                     "unquantified":["ACTIVE"],"unknown_result":[],"eligibility_exclusion":["EX"]}
+                     "unquantified":["ACTIVE"] if self.active else [],"unknown_result":[],
+                     "eligibility_exclusion":["EX"] if self.exclusion else []}
         component = {"schema_version":1,"school_key":self.school,"research_base_sha":self.base,
                      "accounting_contradiction_seasons":[self.entry],
-                     "active_unquantified_seasons":[self.active],"eligibility_exclusions":[self.exclusion]}
+                     "active_unquantified_seasons":[self.active] if self.active else [],
+                     "eligibility_exclusions":[self.exclusion] if self.exclusion else []}
         docs = {**self.sources,
             "structured-stage1-ledger.csv":agg.csv_bytes(rows),
             "season-census.csv":agg.csv_bytes(census),
@@ -193,6 +196,30 @@ class SharedCompositionTests(unittest.TestCase):
         payload=self.verify(self.audit())
         self.assertEqual(payload["coverage"],[])
         self.assertEqual(len(payload["accounting_contradictions"]),1)
+    def test_pure_accounting_only_replay(self):
+        self.active = None
+        self.exclusion = None
+        self.class_a = []
+        self.blockers = [r for r in self.blockers if r["blocker_id"] not in {"ACTIVE","EX"}]
+        self.census[-1].update(source_aggregate_wins="1",source_aggregate_losses="0",
+                               source_aggregate_games="1",source_aggregate_ties="0")
+        self.prepare(accounting_only=True)
+        payload=self.verify(self.audit())
+        self.assertEqual(payload["coverage"],[])
+        self.assertEqual(len(payload["accounting_contradictions"]),1)
+    def test_publish_diagnostic_ties_and_assertions(self):
+        self.prepare()
+        payload=self.verify(self.audit())
+        entry=payload["accounting_contradictions"][0]
+        authority={**self.entry,"owner_disposition":self.owner,
+            "parent_checkpoint_sha256":self.sha,"research_base_sha":self.base}
+        row=publish._accounting_row(entry,authority)
+        self.assertEqual((row["official_wins"],row["official_losses"],row["official_games"]),("3","1","5"))
+        self.assertEqual((row["documented_wins"],row["documented_losses"],row["documented_games"]),("1","0","2"))
+        self.assertNotIn("unidentified_games",row)
+        authority["competing_assertions"]=[]
+        with self.assertRaises(ValueError):
+            publish._accounting_row(entry,authority)
     def test_positive_deficit_requires_competing_assertion(self):
         self.entry["competing_assertions"].pop()
         self.prepare()

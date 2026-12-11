@@ -277,6 +277,8 @@ def validated_historical_coverage(
 
         official = record("official")
         named = record("documented")
+        if authority.get("source_equivalence") is not None and row.get("source_label") != authority.get("source_description"):
+            raise ValueError("Historical coverage source equivalence mismatch")
         if authority.get("coverage_schema") == OVERLAP_SCHEMA:
             validate_overlap_record(authority, require_audit=False)
             try:

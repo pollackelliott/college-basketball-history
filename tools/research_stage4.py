@@ -1938,11 +1938,30 @@ def _aggregate_coverage_payload(
         or not isinstance(entries, list)
         or not isinstance(accounting, list)
         or not (entries or accounting)
+        or (not entries and not all(isinstance(item, dict)
+                and item.get("accounting_schema") == ACCOUNTING_SCHEMA for item in accounting))
     ):
         defects.append({"reason": "AGGREGATE_COVERAGE_INVALID_STRUCTURE"})
         entries = [] if not isinstance(entries, list) else entries
         accounting = [] if not isinstance(accounting, list) else accounting
 
+    if isinstance(payload, dict) and ("eligibility_exclusions" in payload or "composed_component_audit_sha256" in payload):
+        exclusions = payload.get("eligibility_exclusions")
+        if (not isinstance(exclusions, list) or not re.fullmatch(r"[0-9a-f]{64}",str(payload.get("composed_component_audit_sha256","")))
+            or ledger is None):
+            defects.append({"reason": "COMPOSED_EXCLUSION_PAYLOAD_INVALID"})
+        else:
+            excluded_ids = set()
+            included_ids = {project_game_id(row) for row in ledger}
+            for item in exclusions:
+                if (not isinstance(item,dict) or not item.get("candidate_id")
+                    or item["candidate_id"] in excluded_ids or item["candidate_id"] in included_ids
+                    or item.get("disposition") != "OWNER_APPROVED_NONADMISSION_UNRESOLVED_VARSITY_ELIGIBILITY"
+                    or item.get("competitive_eligibility_established") is not False
+                    or item.get("claims_game_never_played") is not False):
+                    defects.append({"reason":"COMPOSED_EXCLUSION_PAYLOAD_MISMATCH"})
+                else:
+                    excluded_ids.add(item["candidate_id"])
     years: set[str] = set()
     for item in entries:
         if not isinstance(item, dict):

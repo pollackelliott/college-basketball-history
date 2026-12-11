@@ -1165,8 +1165,11 @@ def expected_successor(
             contradictions = [{**item, "audit_sha256": audit_sha}
                               for item in components["accounting_contradictions"]]
             result[AUTHORING_MEMBER] = json_bytes({"schema_version": 1, "coverage": coverages,
-                                                   "accounting_contradictions": contradictions})
+                "accounting_contradictions": contradictions,
+                "composed_component_audit_sha256": uncertainty_audit["component_audit_sha256"],
+                "eligibility_exclusions": components["eligibility_exclusions"]})
             result[CLOSEOUT_MEMBER] = result[AUTHORING_MEMBER]
+            status["next_owner_boundary"] = "Stage 1 terminal composed coverage accepted; stop for ordinary Stage 2 owner authorization."
             status["accounting_contradiction_count"] = len(contradictions)
             manifest["accounting_contradiction_count"] = len(contradictions)
             if not coverages:
@@ -1292,6 +1295,11 @@ def verify_closeout(parent: Path, successor: Path, audit_path: Path, *,
         "school_key": report["school_key"],
         "season_coverages": report_coverages(report),
     }
+    components = (report.get("composition", {}).get("uncertainty_audit") or {}).get("component_audit")
+    if components:
+        result["accounting_contradictions"] = components["accounting_contradictions"]
+        result["eligibility_exclusions"] = components["eligibility_exclusions"]
+        result["blocker_partition"] = components["partition"]
     if len(result["season_coverages"]) == 1:
         result["season_coverage"] = result["season_coverages"][0]
     return result
