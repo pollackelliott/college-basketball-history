@@ -151,5 +151,69 @@ class PrincipalProjectionTests(unittest.TestCase):
         self.assertEqual(relationship_row_sha256(r), canonical_row_sha256(r))
 
 
+class GonzagaAcceptedLegacyChronologyTests(unittest.TestCase):
+    # Exact relationship identities, localities and precision from authenticated
+    # checkpoint 0104, including its accepted inherited exception semantics.
+    def setUp(self):
+        self.cave = row("1907", "1954", source_program_key="gonzaga",
+            venue_key="gonzaga-administration-building-gymnasium", venue_id="",
+            canonical_name="Administration Building Gymnasium", city="Spokane", state="WA",
+            aliases="The Cave; College Hall Gymnasium",
+            site_rule="Principal HOME before transition; exact later exception 1956-01-13",
+            first_assigned_game="1907-12-16", last_assigned_game="1956-01-13")
+        self.coliseum = row("1954-1955", "1964-1965", source_program_key="gonzaga",
+            venue_key="spokane-coliseum", venue_id="VEN-000640", canonical_name="Spokane Coliseum",
+            city="Spokane", state="WA", relationship_type="source_program_home_with_exceptions",
+            relationship_date_precision="season",
+            site_rule="Principal tenure; inherited exact exceptions 1977-12-13 and 1979-12-05",
+            first_assigned_game="1955-01-17", last_assigned_game="1958-02-14")
+
+    def report(self, rows):
+        return principal_chronology_report("gonzaga", rows,
+            expected_relationships=[relationship_identity(r) for r in rows])
+
+    def test_exact_accepted_handoff_and_legacy_role_without_mutation(self):
+        rows = [self.cave, self.coliseum]
+        before = [dict(r) for r in rows]
+        for order in (rows, list(reversed(rows))):
+            report = self.report(order)
+            self.assertEqual(report["status"], "MECHANICALLY_READY", report)
+            self.assertEqual(report["principal_relationship_count"], 2)
+            self.assertEqual({p["canonical_name"]: p["display_years"] for p in report["projection"]},
+                {"Administration Building Gymnasium": "1907–1954", "Spokane Coliseum": "1954–1965"})
+        self.assertEqual(rows, before)
+        self.assertIsNone(presentation_role("gonzaga", self.coliseum))
+        self.assertEqual(project_primary_rows("gonzaga", rows, require_registered=False),
+                         project_primary_rows("gonzaga", [self.cave], require_registered=False))
+
+    def test_legacy_role_scope_is_exact(self):
+        for changes in ({"venue_id": "VEN-000641"}, {"venue_key": "other-coliseum"},
+                        {"relationship_start": "1953-1954"}, {"relationship_end": "1965-1966"},
+                        {"relationship_date_precision": "year"}, {"canonical_name": "Other Arena"},
+                        {"city": "Other City"}, {"state": "ID"}, {"source_program_key": "other"}):
+            with self.subTest(changes=changes):
+                r = dict(self.coliseum, **changes)
+                self.assertEqual(self.report([self.cave, r])["status"], "BLOCKED")
+        other = dict(self.coliseum, source_program_key="example")
+        self.assertEqual(project_primary_rows("example", [other], strict=True), [])
+
+    def test_true_or_unapproved_mixed_precision_overlap_still_blocks(self):
+        for changes in ({"relationship_end": "1955"}, {"relationship_start": "1908"},
+                        {"venue_key": "another-gymnasium"}, {"relationship_date_precision": "MIXED"}):
+            with self.subTest(changes=changes):
+                cave = dict(self.cave, **changes)
+                report = self.report([cave, self.coliseum])
+                self.assertEqual(report["status"], "BLOCKED", report)
+        overlap = row("1953", "1956", source_program_key="gonzaga", venue_key="third-arena",
+                      venue_id="VEN-000002", canonical_name="Third Arena", site_rule="principal")
+        self.assertEqual(self.report([self.cave, self.coliseum, overlap])["status"], "BLOCKED")
+
+    def test_registered_boundary_still_requires_physical_identity(self):
+        report = principal_chronology_report("gonzaga", [self.cave, self.coliseum],
+            expected_relationships=[relationship_identity(self.cave), relationship_identity(self.coliseum)],
+            require_registered=True)
+        self.assertEqual(report["status"], "BLOCKED")
+
+
 if __name__ == "__main__":
     unittest.main()
