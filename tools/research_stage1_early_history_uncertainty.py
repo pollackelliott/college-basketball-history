@@ -28,6 +28,9 @@ ELIGIBLE = "ELIGIBLE_FOR_EARLY_HISTORY_UNCERTAINTY_CLOSEOUT"
 VERIFIED = "VERIFIED_EARLY_HISTORY_UNCERTAINTY_CLOSEOUT"
 METADATA = "early-history-uncertainty.json"
 AUTHORING_METADATA = "stage4-authoring/early-history-uncertainty.json"
+PARTIAL_SCORES = "known-result-partial-score-evidence.json"
+COMPOSITION = "early-history-composition.json"
+COMPOSITION_PARENT = "early-history-composition-parent.zip"
 
 
 def sha256_bytes(data: bytes) -> str:
@@ -340,7 +343,7 @@ def _blocker_refs(blocker: Any) -> tuple[str, str]:
 
 
 def _policy_payload(metadata: dict[str, Any]) -> dict[str, Any]:
-    return {
+    payload = {
         "schema_version": metadata.get("schema_version"),
         "school_key": metadata.get("school_key"),
         "research_base_sha": metadata.get("research_base_sha"),
@@ -357,14 +360,231 @@ def _policy_payload(metadata: dict[str, Any]) -> dict[str, Any]:
         "class_a": metadata.get("class_a", []),
         "class_b": metadata.get("class_b", []),
     }
+    if "known_result_partial_score_evidence_sha256" in metadata:
+        payload["known_result_partial_score_evidence_sha256"] = metadata[
+            "known_result_partial_score_evidence_sha256"]
+    return payload
 
 
-def audit_candidate(
+def _institutional_table_score(raw, claim, row, labels):
+    """Read a literal dated institutional results row, not an inferred scoreboard."""
+    if claim.get("evidence_form") != "VISUALLY_VERIFIED_LITERAL_TABLE_HEADER_AND_ROW":
+        return None
+    excerpt = claim["literal_excerpt"]
+    lines = excerpt.splitlines()
+    if len(lines) != 2 or "institutional" not in str(claim.get("authority", "")).lower():
+        return None
+    header, game = lines
+    columns = re.fullmatch(r"Date[ \t]+Site[ \t]+([A-Z]{1,8})[ \t]+OPP", header)
+    if not columns:
+        return None
+    code = columns[1]
+    publisher, other = labels
+    # The publisher heading is a literal school basketball title; its score
+    # column must be the school's initials (optionally University-prefixed).
+    initials = "".join(word[0] for word in re.findall(r"[A-Za-z0-9]+", publisher)).upper()
+    if (not initials or code not in {initials, "U" + initials}
+        or code == "OPP" or claim.get("orientation_excerpt") != f"{code} OPP"):
+        return None
+    source = raw.decode("utf-8")
+    if (not re.search(rf"(?m)^{re.escape(publisher)} Basketball[ \t]*$", source)
+        or claim["source_citation"] not in source
+        or not re.search(rf"(?m)^{re.escape(claim['season'])}(?:[ \t][^\n]*)?\n"
+                         rf"{re.escape(excerpt)}(?:\n|$)", source)):
+        return None
+    literal_other = claim.get("literal_opponent_label")
+    if not isinstance(literal_other, str) or not literal_other.strip():
+        return None
+    def school_words(name):
+        return ["state" if word == "st" else word for word in re.findall(r"[a-z0-9]+", name.casefold())]
+    if (school_words(literal_other) != school_words(other)
+        or claim.get("column_mapping") != {code: publisher, "OPP": literal_other}):
+        return None
+    score = claim["score_excerpt"]
+    if not re.fullmatch(r"[0-9]+[ \t]+[0-9]+", score):
+        return None
+    # Bind the two numeric cells to this exact row, its literal opponent and
+    # the ledger date. Do not accept a score from another row or a bare pair.
+    match = re.fullmatch(
+        rf"([A-Za-z]{{3}})\.?[ \t]+([0-9]{{1,2}})[ \t]+"
+        rf"{re.escape(literal_other)}\*?[ \t]+\([HAN]\)[ \t]+"
+        rf"({re.escape(score)})[ \t]*", game)
+    if not match:
+        return None
+    months = {name: i for i, name in enumerate(
+        ("Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"), 1)}
+    month = months.get(match[1])
+    date = str(row.get("game_date", ""))
+    if not month or not re.fullmatch(r"[0-9]{4}-[0-9]{2}-[0-9]{2}", date):
+        return None
+    if date[5:] != f"{month:02d}-{int(match[2]):02d}":
+        return None
+    return tuple(map(int, score.split()))
+
+
+def _agreeing_score_assertions(members, item, row, school, team, opp, result):
+    """Check two or more literal, independently oriented complete score claims.
+
+    Only the disputed score remains blank. The accepted result and the surviving
+    numeric score must follow from every claim, not an aggregate or a preference.
+    Source spelling and score order are preserved rather than normalized in text.
+    """
+    claims = item.get("score_assertions")
+    if not isinstance(claims, list) or len(claims) < 2:
+        return False
+    literal = _first(row, "raw_source_row", "source_row_excerpt", "literal_evidence")
+    citation = _first(row, "source_citation", "source", "source_locator")
+    opponent = _first(row, "opponent_literal", "source_opponent_label",
+                      "source_opponent_text", "source_opponent_literal", "source_opponent_raw")
+
+    def words(value):
+        return re.findall(r"[a-z0-9]+", value.casefold())
+
+    school_words = words(school)
+    team_alias = _first(row, "source_team_label", "source_program_label", "team_literal")
+    locators, scores = set(), set()
+    anchored = False
+    for claim in claims:
+        if (not isinstance(claim, dict)
+            or not all(isinstance(claim.get(k), str) and claim[k].strip()
+                       for k in ("source_member", "member_sha256", "source_citation",
+                                 "literal_excerpt", "score_excerpt", "team_label", "opponent_label"))
+            or claim.get("research_game_id") != item["research_game_id"]
+            or claim.get("season") != item["season"]):
+            return False
+        raw = members.get(claim["source_member"])
+        excerpt = claim["literal_excerpt"]
+        score_text = claim["score_excerpt"]
+        if (not raw or sha256_bytes(raw) != claim["member_sha256"]
+            or excerpt.encode("utf-8") not in raw or score_text not in excerpt):
+            return False
+        team_label, opponent_label = claim["team_label"], claim["opponent_label"]
+        if (not school_words or not opponent or words(team_label) == words(opponent_label)
+            or not (words(team_label)[:len(school_words)] == school_words
+                    or (team_alias and words(team_label) == words(team_alias)))
+            or words(opponent_label) != words(opponent)):
+            return False
+        order = claim.get("score_order")
+        if order == ["team", "opponent"]:
+            labels = (team_label, opponent_label)
+        elif order == ["opponent", "team"]:
+            labels = (opponent_label, team_label)
+        else:
+            return False
+        # A named scoreboard is self-orienting. A bare numeric pair needs
+        # a literal ordered-label context in the same authenticated excerpt.
+        match = re.fullmatch(
+            rf"\s*{re.escape(labels[0])}\s*[: ]\s*([0-9]+)\s*[,;]\s*"
+            rf"{re.escape(labels[1])}\s*[: ]\s*([0-9]+)\s*", score_text)
+        if claim.get("evidence_form") == "VISUALLY_VERIFIED_LITERAL_TABLE_HEADER_AND_ROW":
+            table_scores = _institutional_table_score(raw, claim, row, labels)
+            if table_scores is None:
+                return False
+            first, second = table_scores
+        else:
+            if not match:
+                match = re.fullmatch(r"\s*([0-9]+)\s*[-–:]\s*([0-9]+)\s*", score_text)
+                context = claim.get("orientation_excerpt")
+                if (not match or not isinstance(context, str) or context not in excerpt
+                    or not re.fullmatch(rf"\s*{re.escape(labels[0])}\s*[,;/|]\s*"
+                                        rf"{re.escape(labels[1])}\s*", context)):
+                    return False
+            first, second = map(int, match.groups())
+        a, b = (first, second) if order[0] == "team" else (second, first)
+        if (type(claim.get("team_score")) is not int or type(claim.get("opponent_score")) is not int
+            or claim["team_score"] != a or claim["opponent_score"] != b
+            or (team and a != int(team)) or (opp and b != int(opp))
+            or ("W" if a > b else "L" if a < b else "T") != result):
+            return False
+        locator = (claim["source_citation"], excerpt)
+        if locator in locators:
+            return False
+        locators.add(locator)
+        scores.add((a, b))
+        anchored |= claim["source_citation"] == citation and excerpt in literal
+    return anchored and len(scores) >= 2 and len({citation for citation, _ in locators}) >= 2
+
+
+def _partial_score_evidence(members, metadata, ledger, school):
+    """Require reviewed independent outcome evidence from preserved literals."""
+    actual = {}
+    for row in ledger:
+        team, opp, result, known = _row_result(row, school)
+        if bool(team) != bool(opp):
+            actual[row["research_game_id"]] = (row, team, opp, result, known)
+    defects = []
+    accepted = set()
+    try:
+        raw = members[PARTIAL_SCORES]
+        if metadata.get("known_result_partial_score_evidence_sha256") != sha256_bytes(raw):
+            raise ValueError("PARTIAL_SCORE_EVIDENCE_HASH_MISMATCH")
+        payload = _json(raw)
+        if (payload.get("schema_version") != 1 or payload.get("school_key") != school
+            or payload.get("research_base_sha") != metadata.get("research_base_sha")):
+            raise ValueError("PARTIAL_SCORE_EVIDENCE_AUTHORITY_MISMATCH")
+        records = payload["games"]
+        if not isinstance(records, list):
+            raise ValueError("PARTIAL_SCORE_EVIDENCE_POPULATION_MISMATCH")
+        ids = [r["research_game_id"] for r in records]
+        if len(ids) != len(set(ids)) or set(ids) != set(actual):
+            defects.append("PARTIAL_SCORE_EVIDENCE_POPULATION_MISMATCH")
+        for item in records:
+            gid = item["research_game_id"]
+            if gid not in actual:
+                continue
+            row, team, opp, result, known = actual[gid]
+            literal = _first(row, "raw_source_row", "source_row_excerpt", "literal_evidence")
+            citation = _first(row, "source_citation", "source", "source_locator")
+            quote = str(item.get("direct_outcome_excerpt", "")).strip()
+            kind = item.get("evidence_kind")
+            supported = (
+                kind == "DIRECT_OUTCOME_STATEMENT" and quote and quote in literal
+                and re.search(r"\b(?:won|wins?|winning|lost|loss(?:es)?|defeats?|defeated|beat|beats|beaten|victor(?:y|ies)|fell|prevailed|tied|tie|draw|[WLT])\b", quote, re.IGNORECASE)
+            )
+            if (kind == "SCORE_ASSERTIONS_AGREE" and known
+                and re.fullmatch(r"[0-9]+", team or opp)):
+                supported = _agreeing_score_assertions(members, item, row, school, team, opp, result)
+            if (not known or not re.fullmatch(r"[0-9]+", team or opp)
+                or item.get("result") != result
+                or item.get("season") != _first(row, "season_label", "season")
+                or item.get("team_score") != team or item.get("opponent_score") != opp
+                or item.get("missing_field") != ("opponent_score" if team else "team_score")
+                or item.get("competitive_inclusion") is not True
+                or item.get("aggregate_result_allocation_used") is not False
+                or not literal or not citation
+                or item.get("literal_source_row") != literal
+                or item.get("source_citation") != citation
+                or not supported
+                or any(str(row.get(key, "")).strip().upper() in {"W", "L", "T"}
+                       and str(row[key]).strip().upper() != result
+                       for key in ("accepted_result", "played_result", "on_court_result", "source_result", "result"))
+                or not str(item.get("outcome_adjudication", "")).strip()
+                or _first(row, "game_inclusion", "inclusion_status") not in {"INCLUDED", "COMPETITIVE_INCLUDED"}):
+                defects.append("PARTIAL_SCORE_OUTCOME_EVIDENCE_INSUFFICIENT:" + gid)
+            else:
+                accepted.add(gid)
+    except (KeyError, TypeError, ValueError, AttributeError) as exc:
+        defects.append("PARTIAL_SCORE_EVIDENCE_INVALID:" + str(exc))
+    return accepted, defects
+
+
+def audit_candidate(parent: Path, candidate: Path, *, expected_parent_sha256: str,
+                    expected_candidate_sha256: str) -> dict[str, Any]:
+    return _audit_candidate(parent, candidate,
+                            expected_parent_sha256=expected_parent_sha256,
+                            expected_candidate_sha256=expected_candidate_sha256)
+
+
+def _audit_candidate(
     parent: Path,
     candidate: Path,
     *,
     expected_parent_sha256: str,
     expected_candidate_sha256: str,
+    _aggregate_blocker_ids: frozenset[str] | None = None,
+    _accounting_blocker_ids: frozenset[str] = frozenset(),
+    _exclusion_blocker_ids: frozenset[str] = frozenset(),
+    _active_seasons: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     defects: list[str] = []
     try:
@@ -388,6 +608,9 @@ def audit_candidate(
         for item in _verify_manifest(candidate_members)
     )
 
+    composed = _aggregate_blocker_ids is not None
+    if (COMPOSITION in candidate_members) != composed:
+        defects.append("COMPOSED_CLOSEOUT_REQUIRES_AGGREGATE_AUDITOR")
     parent_ledger = _required_parent_ledger(parent_members, defects)
     candidate_ledger = _required(
         candidate_members,
@@ -529,6 +752,12 @@ def audit_candidate(
                 known_t += 1
         elif not team and not opp:
             unknown_ids.add(gid)
+    if PARTIAL_SCORES in candidate_members:
+        partial_ok, partial_defects = _partial_score_evidence(candidate_members, metadata, ledger, school)
+        defects.extend(partial_defects)
+        malformed_score_ids -= partial_ok
+    elif "known_result_partial_score_evidence_sha256" in metadata:
+        defects.append("PARTIAL_SCORE_EVIDENCE_MISSING")
     if malformed_score_ids:
         defects.append(
             "ONE_SIDED_SCORE_POPULATION:"
@@ -551,7 +780,7 @@ def audit_candidate(
     if not isinstance(class_a, list) or not isinstance(class_b, list):
         defects.append("INVALID_CLASS_COLLECTION")
         class_a, class_b = [], []
-    if not class_a and not class_b:
+    if not class_a and not class_b and not (_accounting_blocker_ids or _exclusion_blocker_ids):
         defects.append("NO_EARLY_HISTORY_UNCERTAINTY_DECLARED")
 
     census_by_season = {
@@ -578,10 +807,16 @@ def audit_candidate(
             str(item.get("founding_era_end_season", ""))
         )
         current = _season_start(season)
-        if (
-            inception is None
-            or end is None
-            or current is None
+        active = (_active_seasons or {}).get(season)
+        if active:
+            if (item.get("active_season_scope") != "OWNER_APPROVED_ACTIVE_VARSITY_V1"
+                or item.get("varsity_evidence") != active["varsity_evidence"]
+                or item.get("varsity_eligibility_established") is not True
+                or inception is None or current is None or current < inception):
+                defects.append("CLASS_A_ACTIVE_VARSITY_AUTHORITY_MISMATCH:" + season)
+        elif (
+            item.get("active_season_scope") is not None
+            or inception is None or end is None or current is None
             or not inception <= current <= end
         ):
             defects.append("CLASS_A_NOT_FOUNDING_ERA:" + season)
@@ -636,6 +871,9 @@ def audit_candidate(
                 "CLASS_A_MISSING_SEASON_CENSUS:" + season
             )
         else:
+            if _active_seasons is not None and any(str(c.get(k, "")).strip()
+                    for k in ("source_aggregate_wins", "source_aggregate_losses", "source_aggregate_games", "source_aggregate_ties")):
+                defects.append("CLASS_A_NUMERIC_SOURCE_TOTAL_PRESENT:" + season)
             try:
                 observed_count = _census_observed_count(c)
             except ValueError:
@@ -721,15 +959,44 @@ def audit_candidate(
             "CLASS_B_UNKNOWN_RESULT_POPULATION_MISMATCH"
         )
 
+    seen_a, seen_b, seen_ids = set(), set(), set()
     for index, blocker in enumerate(blockers):
         season, gid = _blocker_refs(blocker)
-        if (
-            season not in class_a_seasons
-            and gid not in class_b_ids
-        ):
-            defects.append(
-                f"UNRELATED_STAGE1_BLOCKER:{index}"
-            )
+        if composed:
+            bid = blocker.get("blocker_id") if isinstance(blocker, dict) else None
+            if not isinstance(bid, str) or not bid or bid in seen_ids:
+                defects.append("COMPOSITION_BLOCKER_ID_MISSING_OR_DUPLICATE")
+                continue
+            seen_ids.add(bid)
+            if bid in _aggregate_blocker_ids:
+                if blocker.get("class") != "FOUNDING_SEASON_PARTIAL_ROW_IDENTIFICATION":
+                    defects.append("COMPOSITION_AGGREGATE_BLOCKER_CLASS_MISMATCH")
+                continue
+            if bid in _accounting_blocker_ids:
+                if blocker.get("class") != "EARLY_DETAILED_VS_INSTITUTIONAL_ACCOUNTING_CONTRADICTION":
+                    defects.append("COMPOSITION_ACCOUNTING_BLOCKER_CLASS_MISMATCH")
+                continue
+            if bid in _exclusion_blocker_ids:
+                if blocker.get("class") != "UNRESOLVED_COMPETITIVE_ELIGIBILITY_EXCLUSION":
+                    defects.append("COMPOSITION_EXCLUSION_BLOCKER_CLASS_MISMATCH")
+                continue
+            if (blocker.get("class") == ("ACTIVE_VARSITY_SEASON_COVERAGE_UNQUANTIFIED"
+                    if season in (_active_seasons or {}) else "FOUNDING_SEASON_COVERAGE_UNQUANTIFIED")
+                and not gid and season in class_a_seasons and season not in seen_a):
+                seen_a.add(season)
+                continue
+            if (blocker.get("class") == "IDENTIFIED_GAME_RESULT_UNRESOLVED"
+                and gid in class_b_ids and gid not in seen_b
+                and season == _first(by_id.get(gid, {}), "season_label", "season")):
+                seen_b.add(gid)
+                continue
+            defects.append(f"UNRELATED_STAGE1_BLOCKER:{index}")
+        elif season not in class_a_seasons and gid not in class_b_ids:
+            defects.append(f"UNRELATED_STAGE1_BLOCKER:{index}")
+    if composed and (seen_a != class_a_seasons or seen_b != class_b_ids
+                     or not (_aggregate_blocker_ids | _accounting_blocker_ids | _exclusion_blocker_ids) <= seen_ids
+                     or not set(_active_seasons or {}) <= class_a_seasons):
+        defects.append("COMPOSITION_UNCERTAINTY_BLOCKER_POPULATION_MISMATCH")
     if len(blockers) != int(
         status.get("blocking_residual_count", len(blockers))
     ):
@@ -796,6 +1063,8 @@ def verify_closeout(
         "CLOSEOUT_" + item
         for item in _verify_manifest(closeout_members)
     )
+    if COMPOSITION in candidate_members or COMPOSITION in closeout_members:
+        defects.append("COMPOSED_CLOSEOUT_REQUIRES_AGGREGATE_VERIFIER")
     for name in (
         "structured-stage1-ledger.csv",
         "season-census.csv",
@@ -860,6 +1129,17 @@ def verify_closeout(
             "defects": sorted(set(defects)),
         }
 
+    if PARTIAL_SCORES in candidate_members or PARTIAL_SCORES in closeout_members:
+        if (candidate_members.get(PARTIAL_SCORES) != closeout_members.get(PARTIAL_SCORES)
+            or not candidate_members.get(PARTIAL_SCORES)
+            or candidate_metadata.get("known_result_partial_score_evidence_sha256")
+                != sha256_bytes(candidate_members[PARTIAL_SCORES])):
+            defects.append("PARTIAL_SCORE_EVIDENCE_DRIFT")
+        else:
+            _, partial_defects = _partial_score_evidence(
+                candidate_members, candidate_metadata, closeout_ledger,
+                str(candidate_metadata.get("school_key", "")))
+            defects.extend(partial_defects)
     if _policy_payload(candidate_metadata) != _policy_payload(
         closeout_metadata
     ):

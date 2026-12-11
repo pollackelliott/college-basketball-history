@@ -144,6 +144,242 @@ PARTIAL_OFFICIAL = "official-season-census.csv"
 PARTIAL_KEYS = ("wins", "losses", "games")
 
 
+# Explicit v2 composition reuses the existing accounting authority registry.
+# Standalone legacy and PARTIAL_COVERAGE_V1 paths remain unchanged.
+COMPOSED_SCHEMA = "COMPOSED_COVERAGE_V2"
+COMPOSED_EVIDENCE = "early-history-composed-components.json"
+ACCOUNTING_BLOCKER = "EARLY_DETAILED_VS_INSTITUTIONAL_ACCOUNTING_CONTRADICTION"
+EXCLUSION_BLOCKER = "UNRESOLVED_COMPETITIVE_ELIGIBILITY_EXCLUSION"
+ACTIVE_BLOCKER = "ACTIVE_VARSITY_SEASON_COVERAGE_UNQUANTIFIED"
+ACCOUNTING_SCHEMA = "COMPOSED_ACCOUNTING_V1"
+
+
+def _exact_record(record):
+    if (not isinstance(record, dict)
+        or set(record) not in ({"wins", "losses", "games"}, {"wins", "losses", "ties", "games"})
+        or any(type(v) is not int or v < 0 for v in record.values())
+        or record["wins"] + record["losses"] + record.get("ties", 0) != record["games"]):
+        raise ValueError("COMPOSED_ACCOUNTING_INVALID_RECORD")
+    return record
+
+
+def _delta(official, named):
+    return {key: official.get(key, 0) - named.get(key, 0)
+            for key in sorted(set(official) | set(named))}
+
+
+def validate_composed_accounting_entry(entry):
+    """Diagnostic differences, including known ties, are never missing games."""
+    if entry.get("accounting_schema") != ACCOUNTING_SCHEMA:
+        raise ValueError("COMPOSED_ACCOUNTING_SCHEMA_INVALID")
+    official = _exact_record(entry["institutional_record"])
+    named = _exact_record(entry["identified_record"])
+    delta = _delta(official, named)
+    if (entry.get("mechanical_delta") != delta or not any(delta.values())
+        or "unidentified_record" in entry):
+        raise ValueError("COMPOSED_ACCOUNTING_DELTA_INVALID")
+    assertions = entry.get("competing_assertions")
+    if not isinstance(assertions, list) or not assertions:
+        raise ValueError("COMPOSED_ACCOUNTING_ASSERTIONS_MISSING")
+    records, individual_ids, identities = [], set(), set()
+    official_assertion = False
+    for assertion in assertions:
+        if (not all(isinstance(assertion.get(k), str) and assertion[k].strip()
+                    for k in ("source_member", "member_sha256", "source_citation", "literal_excerpt", "authority"))
+            or len(assertion["member_sha256"]) != 64
+            or any(c not in "0123456789abcdef" for c in assertion["member_sha256"])):
+            raise ValueError("COMPOSED_ACCOUNTING_ASSERTION_PROVENANCE_INVALID")
+        identity = (assertion["source_member"], assertion["literal_excerpt"])
+        if identity in identities:
+            raise ValueError("COMPOSED_ACCOUNTING_DUPLICATE_ASSERTION")
+        identities.add(identity)
+        kind = assertion.get("assertion_kind", "SEASON_RECORD")
+        if kind == "SEASON_RECORD":
+            record = _exact_record(assertion["record"])
+            records.append(record)
+            official_assertion |= record == official and "institutional" in assertion["authority"].lower()
+        elif kind == "INDIVIDUAL_GAME":
+            # An exact disputed historical assertion is not a new game row,
+            # nor a synthetic alternative annual record. Its accounting
+            # relevance is an explicit, registry-bound historical disposition.
+            claim_id = assertion.get("assertion_id")
+            if ("record" in assertion or not isinstance(claim_id, str) or not claim_id.strip()
+                or claim_id in individual_ids or assertion.get("season") != entry["season"]
+                or assertion.get("blocker_id") not in entry["blocker_ids"]
+                or assertion.get("asserted_result") not in {"W", "L", "T"}
+                or assertion.get("reconciliation_status") != "UNRESOLVED_COMPETING_ASSERTION"
+                or not isinstance(assertion.get("opponent_literal"), str)
+                or not assertion["opponent_literal"].strip()
+                or assertion["opponent_literal"] not in assertion["literal_excerpt"]
+                or not isinstance(assertion.get("accounting_conflict"), str)
+                or not assertion["accounting_conflict"].strip()):
+                raise ValueError("COMPOSED_ACCOUNTING_INDIVIDUAL_ASSERTION_INVALID")
+            individual_ids.add(claim_id)
+        else:
+            raise ValueError("COMPOSED_ACCOUNTING_ASSERTION_KIND_INVALID")
+    if not official_assertion:
+        raise ValueError("COMPOSED_ACCOUNTING_OFFICIAL_ASSERTION_MISSING")
+    if delta["games"] > 0 and min(delta.values()) >= 0:
+        # A positive deficit alone is not competing accounting evidence.
+        def signature(record):
+            return tuple(record.get(key, 0) for key in ("wins","losses","ties","games"))
+        if not individual_ids and not any(signature(record) != signature(official) for record in records):
+            raise ValueError("COMPOSED_ACCOUNTING_POSITIVE_DEFICIT_WITHOUT_COMPETING_ASSERTION")
+
+
+def _literal_member(members, entry):
+    raw = members.get(entry.get("source_member"))
+    if (not raw or digest(raw) != entry.get("member_sha256")
+        or not isinstance(entry.get("literal_excerpt"), str)
+        or not entry["literal_excerpt"].strip()
+        or entry["literal_excerpt"].encode("utf-8") not in raw
+        or not str(entry.get("source_citation", "")).strip()):
+        raise ValueError("COMPOSED_LITERAL_EVIDENCE_MISMATCH")
+
+
+def audit_composed_components(members, parent_sha, school, base, residuals, registry):
+    """Validate additional exact components on the same full candidate."""
+    try:
+        raw = members[COMPOSED_EVIDENCE]
+        evidence = json.loads(raw)
+        authority = lookup_authority(school, registry)
+        if (not authority or authority.get("input_schema") != COMPOSED_SCHEMA
+            or authority.get("parent_checkpoint_sha256") != parent_sha
+            or authority.get("research_base_sha") != base
+            or not str(authority.get("owner_disposition", "")).startswith("https://github.com/")
+            or authority.get("aggregate_only_seasons", []) != []
+            or evidence.get("schema_version") != 1
+            or evidence.get("school_key") != school or evidence.get("research_base_sha") != base):
+            raise ValueError("COMPOSED_COMPONENT_AUTHORITY_MISMATCH")
+        for member, field in (("structured-stage1-ledger.csv", "identified_ledger_sha256"),
+                              ("season-census.csv", "season_census_sha256"),
+                              ("blocking-residuals.json", "blocking_residuals_sha256"),
+                              (COMPOSED_EVIDENCE, "component_evidence_sha256")):
+            if digest(members[member]) != authority.get(field):
+                raise ValueError("COMPOSED_COMPONENT_HASH_MISMATCH:" + field)
+        ledger = csv_rows(members["structured-stage1-ledger.csv"])
+        census = csv_rows(members["season-census.csv"])
+        if authority.get("identified_rows") != len(ledger):
+            raise ValueError("COMPOSED_COMPONENT_LEDGER_COUNT_MISMATCH")
+        by_id = {r["research_game_id"]: r for r in ledger}
+        by_blocker = {r["blocker_id"]: r for r in residuals}
+        by_season = {r["season_label"]: r for r in census}
+        if (len(by_id) != len(ledger) or len(by_blocker) != len(residuals)
+            or len(by_season) != len(census) or any(not gid for gid in by_id)
+            or any(not bid for bid in by_blocker)
+            or any(row.get("game_inclusion") != "INCLUDED" for row in ledger)):
+            raise ValueError("COMPOSED_COMPONENT_INVALID_POPULATION")
+        partition = {
+            "aggregate": sorted(k for k,v in by_blocker.items() if v["class"] == "FOUNDING_SEASON_PARTIAL_ROW_IDENTIFICATION"),
+            "accounting": sorted(k for k,v in by_blocker.items() if v["class"] == ACCOUNTING_BLOCKER),
+            "unquantified": sorted(k for k,v in by_blocker.items() if v["class"] in {"FOUNDING_SEASON_COVERAGE_UNQUANTIFIED", ACTIVE_BLOCKER}),
+            "unknown_result": sorted(k for k,v in by_blocker.items() if v["class"] == "IDENTIFIED_GAME_RESULT_UNRESOLVED"),
+            "eligibility_exclusion": sorted(k for k,v in by_blocker.items() if v["class"] == EXCLUSION_BLOCKER),
+        }
+        union = [gid for ids in partition.values() for gid in ids]
+        if len(union) != len(by_blocker) or set(union) != set(by_blocker) or authority.get("blocker_partition") != partition:
+            raise ValueError("COMPOSED_COMPONENT_BLOCKER_PARTITION_MISMATCH")
+        for key in ("accounting_contradiction_seasons", "active_unquantified_seasons", "eligibility_exclusions"):
+            if not isinstance(evidence.get(key), list) or evidence[key] != authority.get(key):
+                raise ValueError("COMPOSED_COMPONENT_POPULATION_MISMATCH:" + key)
+        contradictions, seen_accounting = [], set()
+        for entry in evidence["accounting_contradiction_seasons"]:
+            validate_composed_accounting_entry(entry)
+            season = entry["season"]
+            c = by_season[season]
+            official, named = entry["institutional_record"], entry["identified_record"]
+            season_rows = [row for row in ledger if row["season_label"] == season]
+            tally = {r: sum(row.get("played_result") == r for row in season_rows) for r in ("W","L","T")}
+            actual = {"wins": tally["W"], "losses": tally["L"], "games": len(season_rows)}
+            if "ties" in named:
+                actual["ties"] = tally["T"]
+            if (named != actual or tally["W"] + tally["L"] + tally["T"] != len(season_rows)
+                or tally["T"] != named.get("ties", 0)):
+                raise ValueError("COMPOSED_ACCOUNTING_LEDGER_MISMATCH:" + season)
+            for key, value in (("source_aggregate_wins", official["wins"]),
+                               ("source_aggregate_losses", official["losses"]),
+                               ("source_aggregate_games", official["games"]),
+                               ("accepted_or_identified_rows", named["games"]),
+                               ("known_played_wins", named["wins"]),
+                               ("known_played_losses", named["losses"])):
+                if c.get(key) != str(value):
+                    raise ValueError("COMPOSED_ACCOUNTING_CENSUS_MISMATCH:" + season + ":" + key)
+            if ("ties" in named and c.get("known_played_ties") != str(named["ties"])) or (
+                "ties" in official and c.get("source_aggregate_ties") != str(official["ties"])):
+                raise ValueError("COMPOSED_ACCOUNTING_TIE_CENSUS_MISMATCH:" + season)
+            bids = entry["blocker_ids"]
+            if (not isinstance(bids, list) or not bids or bids != sorted(set(bids))
+                or set(bids) & seen_accounting
+                or any(bid not in partition["accounting"] or by_blocker[bid].get("season") != season for bid in bids)):
+                raise ValueError("COMPOSED_ACCOUNTING_BLOCKER_MISMATCH:" + season)
+            seen_accounting.update(bids)
+            if (entry.get("research_disposition") != "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED"
+                or entry.get("remaining_actionable_leads") != []
+                or not str(entry.get("limits", "")).strip()
+                or not str(entry.get("source_note", "")).strip()
+                or entry.get("inferred_game_rows_or_result_allocations") is not False):
+                raise ValueError("COMPOSED_ACCOUNTING_EXHAUSTION_MISMATCH:" + season)
+            refs = entry.get("evidence_members", [])
+            if (not isinstance(refs, list) or len(set(refs)) < 2
+                or any(not isinstance(ref,str) or not members.get(ref) for ref in refs)):
+                raise ValueError("COMPOSED_ACCOUNTING_EVIDENCE_INSUFFICIENT:" + season)
+            for assertion in entry["competing_assertions"]:
+                if assertion["source_member"] not in refs:
+                    raise ValueError("COMPOSED_ACCOUNTING_ASSERTION_NOT_BOUND")
+                _literal_member(members, assertion)
+            contradictions.append({**entry, "school_key": school, "season": season,
+                "research_base_sha": base, "parent_checkpoint_sha256": parent_sha,
+                "owner_disposition": authority["owner_disposition"],
+                "source_description": entry["source_note"],
+                "terminal_classification": ACCOUNTING_TERMINAL,
+                "warning": "Competing historical accounting assertions preserved. Diagnostic difference only; not an unidentified-game count or result allocation."})
+        if seen_accounting != set(partition["accounting"]) or len({x["season"] for x in contradictions}) != len(contradictions):
+            raise ValueError("COMPOSED_ACCOUNTING_POPULATION_MISMATCH")
+        active = {}
+        for entry in evidence["active_unquantified_seasons"]:
+            season, bid = entry["season"], entry["blocker_id"]
+            if (season in active or bid not in partition["unquantified"]
+                or by_blocker[bid].get("class") != ACTIVE_BLOCKER or by_blocker[bid].get("season") != season
+                or entry.get("varsity_eligibility_established") is not True
+                or entry.get("competitive_game_count_established") is not False
+                or not isinstance(entry.get("varsity_evidence"), list)
+                or not entry["varsity_evidence"]):
+                raise ValueError("COMPOSED_ACTIVE_SEASON_AUTHORITY_MISMATCH")
+            for source in entry["varsity_evidence"]:
+                _literal_member(members, source)
+            active[season] = entry
+        if {x["blocker_id"] for x in active.values()} != {bid for bid in partition["unquantified"] if by_blocker[bid]["class"] == ACTIVE_BLOCKER}:
+            raise ValueError("COMPOSED_ACTIVE_SEASON_POPULATION_MISMATCH")
+        exclusions = []
+        seen_exclusions, candidate_ids = set(), set()
+        for entry in evidence["eligibility_exclusions"]:
+            bid, gid = entry["blocker_id"], entry["candidate_id"]
+            if (bid not in partition["eligibility_exclusion"] or bid in seen_exclusions
+                or not gid or gid in by_id or gid in candidate_ids
+                or by_blocker[bid].get("research_game_id") != gid
+                or by_blocker[bid].get("season") != entry["season"]
+                or entry.get("disposition") != "OWNER_APPROVED_NONADMISSION_UNRESOLVED_VARSITY_ELIGIBILITY"
+                or entry.get("competitive_eligibility_established") is not False
+                or entry.get("claims_game_never_played") is not False
+                or entry.get("remaining_actionable_leads") != []
+                or not str(entry.get("historical_basis", "")).strip()):
+                raise ValueError("COMPOSED_EXCLUSION_AUTHORITY_MISMATCH")
+            _literal_member(members, entry)
+            seen_exclusions.add(bid)
+            candidate_ids.add(gid)
+            exclusions.append(entry)
+        if seen_exclusions != set(partition["eligibility_exclusion"]):
+            raise ValueError("COMPOSED_EXCLUSION_POPULATION_MISMATCH")
+        if ({x["season"] for x in contradictions} & (set(active) | {
+            by_blocker[bid]["season"] for bid in partition["aggregate"] + partition["unquantified"]})):
+            raise ValueError("COMPOSED_ACCOUNTING_SEASON_OVERLAP")
+        return {"status": "PASS", "authority_sha256": digest(json_bytes(authority)),
+                "partition": partition, "accounting_contradictions": contradictions,
+                "active_unquantified_seasons": active, "eligibility_exclusions": exclusions}
+    except (KeyError, TypeError, ValueError, AttributeError, OSError, csv.Error, UnicodeError) as exc:
+        return {"status": "FAIL", "defects": ["COMPOSED_COMPONENT_INVALID:" + str(exc)]}
+
+
 def audit_partial_checkpoint(members, parent_sha, registry):
     """Validate an exact mixed population without inventing legacy club data."""
     defects = manifest_defects(members)

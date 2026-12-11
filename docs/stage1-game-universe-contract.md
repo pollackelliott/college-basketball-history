@@ -362,6 +362,147 @@ Common safeguards:
 
 This path is generic and evidence-preserving. It creates no school-specific waiver and no additional owner gate.
 
+### Composition of independently eligible early-history terminal coverage
+
+The existing aggregate-coverage audit / closeout / verify-closeout sequence may
+compose founding-era aggregate and early-history uncertainty mechanisms against
+one exact current-schema candidate. This is not another terminal class or a
+waiver. The candidate carries `early-history-composition.json` (schema_version
+1, school_key, research_base_sha, predecessor_sha256, exact sorted
+aggregate_blocker_ids) and its byte-identical manifested
+`early-history-composition-parent.zip`. All predecessor historical, ledger,
+census, source, residual and status members remain unchanged. The aggregate
+registry binds the full candidate SHA-256, identified-ledger hash/count, exact
+owner authority, approved season population and period. The uncertainty audit
+must independently validate Class A and Class B. The exact unique blocker-ID
+union covers all blockers; duplicates, omissions, unrelated blockers and
+quantified/unquantified season overlap fail closed. Independent verification
+replays both validators and compares the exact successor and both authoring
+sidecars. No eligibility audit is itself Stage 1 completion.
+
+For a quantified season containing an independently eligible Class B game,
+the additive entry schema `IDENTIFIED_UNKNOWN_RESULTS_V1` binds exact sorted
+identified_unknown_result_ids, identified_record (wins, losses, games,
+unknown_results), unidentified_record (games only), and known_result_remainder
+(wins, losses, games) to the exact registry authority. W+L+unknown_results
+equals identified games; official games minus identified games equals
+unidentified games. The official-minus-known W/L remainder includes the
+identified unknown results; it must sum to unidentified games plus identified
+unknown results and never represents the unidentified games' W/L split.
+All previous source, exhaustion, inclusion, identity, period and owner
+authority requirements remain. Ordinary and legacy records retain their
+existing schema. Both existing authoring payloads and the uncertainty audit
+bytes survive closeout.
+
+For a known-result row with exactly one surviving score, the uncertainty
+auditor may accept only exact manifested `known-result-partial-score-evidence.json`
+(schema_version 1, school_key, research_base_sha, games), hash-bound in the
+uncertainty metadata. Each entry binds research_game_id, season, result, both
+score fields (one blank), missing_field, competitive_inclusion,
+aggregate_result_allocation_used=false, literal source row and citation, and
+historical outcome adjudication. DIRECT_OUTCOME_STATEMENT retains the existing
+requirement for a literal direct outcome excerpt. Alternatively,
+SCORE_ASSERTIONS_AGREE requires at least two distinct complete numeric score
+claims from distinct citations, each bound to the same game/season and exact
+manifested source member SHA-256, literal excerpt, source labels and score
+order. Each literal score must independently imply the accepted outcome and
+agree with the surviving score; the claims must disagree on the blank score.
+At least one literal and citation must match the preserved ledger source.
+A named scoreboard or a numeric pair with a literal ordered-label context
+establishes orientation. A manifested institutional results table may also
+establish orientation with `VISUALLY_VERIFIED_LITERAL_TABLE_HEADER_AND_ROW`:
+require the literal publisher basketball title, source citation, season
+heading immediately preceding the exact `Date Site <school initials> OPP`
+header and dated game row, explicit column mapping and literal opposing
+school label. Match the ledger date and both school identities (including
+literal State/St. spelling equivalence), and parse exactly two whitespace-
+delimited numeric cells on that row in the declared publisher/opponent order.
+The publisher's initials may have a University prefix. The same independent
+claim, hash, surviving-score and outcome guards apply. Neither arbitrary
+column aliases nor a detached numeric pair establishes orientation.
+Do not infer orientation from the accepted result.
+An ambiguous score, unsupported result column, single claim or conflicting
+outcome is insufficient. Preserve the surviving score and every competing
+claim; Class B still requires both scores and result genuinely unknown.
+
+Stage 4 and publication preserve both linked audit hashes and separate the
+unidentified-game count from unknown outcomes. The existing published coverage
+CSV retains its columns; for the exact registered overlap schema only,
+unidentified W/L cells remain blank, identified unknown results are derived
+from documented games minus documented W/L, and site-data reconciles actual
+canonical counts to the exact registered record. No guessed split or zero
+substitution. Existing standalone/legacy mechanisms remain unchanged.
+
+### Exact composed accounting, active coverage, and eligibility exclusions (v2)
+
+The existing aggregate audit / closeout / independent verify-closeout path may
+also compose an independently validated accounting-contradiction population,
+including accounting-only candidates with no aggregate gap. Select composition
+schema_version 2 explicitly; the existing schema_version 1 and standalone
+paths retain their original requirements. Bind the exact whole candidate,
+immutable predecessor bytes, ledger/census/residual hashes and counts, and the
+complete unique blocker-ID partition to an exact owner-approved existing
+early-history accounting registry case with input_schema COMPOSED_COVERAGE_V2.
+The case binds the manifested early-history-composed-components.json SHA-256.
+Its accounting_contradiction_seasons, active_unquantified_seasons and
+eligibility_exclusions arrays must match the manifested component evidence
+exactly. Aggregate seasons continue to require their own ordinary exact
+aggregate registry authority. No arbitrary blocker suppression is permitted.
+
+The existing accounting validator checks each accounting season against the
+full ledger and census and exact original blocker IDs, with bounded exhaustion,
+no remaining actionable leads, at least two manifested evidence members and
+literal source assertions. For a positive component-wise deficit, require a
+distinct competing historical record assertion with exact source member,
+member SHA-256, literal excerpt, citation and source authority, not merely
+arithmetic from an incomplete ledger. A competing assertion may be an
+INDIVIDUAL_GAME claim rather than a second full-season record: bind its unique
+assertion_id, season, exact original accounting blocker_id, literal opponent,
+asserted result, UNRESOLVED_COMPETING_ASSERTION reconciliation status and
+explicit accounting conflict basis to the same exact owner registry and
+manifested source evidence. Such a claim carries no reconstructed season
+record; its existence is not admission of an additional game identity.
+Preserve the assertions and the
+diagnostic difference; never classify that difference as an unidentified-game
+count. Known ties remain literal T outcomes and explicit ties in accounting
+records and deltas where present; no tie is assigned or converted to a win/loss.
+
+A narrowly approved active varsity season outside the inception/founding
+period may use Class A only when exact owner authority, manifested literal
+varsity eligibility evidence, no established competitive count or zero-game
+finding, and ordinary Class A bounded exhaustion/observed-IDs predicates
+all hold. Use ACTIVE_VARSITY_SEASON_COVERAGE_UNQUANTIFIED and
+OWNER_APPROVED_ACTIVE_VARSITY_V1 scope. Never route an explicit counted gap
+or an unestablished varsity season through this provision. A distinct
+UNRESOLVED_COMPETITIVE_ELIGIBILITY_EXCLUSION blocker may close only with exact
+owner-approved nonadmission, bound original candidate ID, preserved literal
+source evidence, exhausted actionable leads, absence from the included ledger,
+and express nonassertion that the candidate never played. Such exclusions are
+not game rows or score/result assignments. Preserve the component audit and
+all evidence, and replay both component and ordinary validators during
+independent verification. Supported partial scores still require independent
+outcome evidence; accepted preference or ambiguous score alone is insufficient.
+
+For Boise State only, the exact owner-approved Mountain West 2024–25 and
+2025–26 annual records, supported by Boise Athletics' reported 441–346 junior-
+college aggregate, qualify as institutional-accounting equivalent authority
+under BOISE_MW_JC_OWNER_APPROVED_V1. Limit the exact quantified population
+to the 33 listed seasons 1933–34 through 1967–68 excluding 1937–38 and 1938–39;
+the unlisted inception/founding seasons remain Class A candidates separately.
+The exact approved 0028 source table Git blob and manifested SHA-256 must
+match, each annual record and era aggregate must match, and the registry must
+bind the exact 33-season population with maximum start year 1967 and original
+Boise Research base. Do not relabel the conference table as a retrieved
+primary Boise annual record. Preserve competing institutional assertions.
+No other institution or period is eligible under this equivalence.
+
+Stage 4 and publication must retain accounting-only payloads, exact competing
+assertions, and known ties separately from game-derived totals. Existing CSV
+columns may retain W/L/game counts; derive the explicit ties only for the
+exact registered composed accounting record, never for ordinary records.
+Independent verification remains mandatory; no eligibility or unverified
+successor authorizes Stage 2.
+
 ## 4. Stage 1 convergence rule
 
 Once all of the following are true:

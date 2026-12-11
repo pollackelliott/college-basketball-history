@@ -22,11 +22,16 @@ import csv
 import hashlib
 import io
 import json
+import re
 import sys
+import tempfile
 import zipfile
 from collections import Counter
 from pathlib import Path
 from typing import Any
+
+import research_stage1_early_history_uncertainty as uncertainty
+import research_stage1_early_accounting_closeout as accounting
 
 REGISTRY = Path(__file__).resolve().parents[1] / "data/reference/early-aggregate-coverage-authorities.json"
 ELIGIBLE = "ELIGIBLE_FOR_EARLY_AGGREGATE_COVERAGE_CLOSEOUT"
@@ -37,6 +42,11 @@ AUTHORING_MEMBER = "stage4-authoring/season-coverage.json"
 SOURCE_MEMBER = "founding-season-evidence-exhaustion.json"
 LEGACY_EVIDENCE_MODE = "MANIFESTED_RESIDUAL_SUMMARY"
 LEGACY_CLOSEOUT_STATUS_MEMBER = "stage1-closeout-status.json"
+OVERLAP_SCHEMA = "IDENTIFIED_UNKNOWN_RESULTS_V1"
+COMPOSED_UNCERTAINTY_AUDIT = "early-history-uncertainty-audit.json"
+BOISE_EQUIVALENT = "BOISE_MW_JC_OWNER_APPROVED_V1"
+BOISE_TABLE_BLOB = "02bcaddf65f014b32ac7cbcd56abd89fe0506f79"
+BOISE_SOURCE_DESCRIPTION = "Official Mountain West annual Boise State junior-college records; Boise Athletics confirms the era aggregate, not each individual annual entry."
 
 
 def digest(data: bytes) -> str:
@@ -667,6 +677,134 @@ def normalize_parent_members(
     return view, ledger_raw, True
 
 
+def validate_overlap_record(entry: dict, *, require_audit: bool = True) -> None:
+    """Validate the exact count-only unidentified representation without outcome allocation."""
+    if entry.get("coverage_schema") != OVERLAP_SCHEMA:
+        raise ValueError("INVALID_OVERLAP_SCHEMA")
+    official, named, missing, remainder = (entry.get(k) for k in (
+        "institutional_record", "identified_record", "unidentified_record", "known_result_remainder"))
+    for record, keys in ((official, {"wins", "losses", "games"}),
+                         (named, {"wins", "losses", "games", "unknown_results"}),
+                         (missing, {"games"}), (remainder, {"wins", "losses", "games"})):
+        if (not isinstance(record, dict) or set(record) != keys
+            or any(type(v) is not int or v < 0 for v in record.values())):
+            raise ValueError("OVERLAP_RECORD_INVALID")
+    ids = entry.get("identified_unknown_result_ids")
+    if (not isinstance(ids, list) or not ids or any(not isinstance(i, str) or not i for i in ids)
+        or ids != sorted(set(ids)) or len(ids) != named["unknown_results"]):
+        raise ValueError("OVERLAP_UNKNOWN_ID_POPULATION_INVALID")
+    if (official["wins"] + official["losses"] != official["games"]
+        or named["wins"] + named["losses"] + named["unknown_results"] != named["games"]
+        or missing["games"] <= 0
+        or official["games"] - named["games"] != missing["games"]
+        or official["wins"] - named["wins"] != remainder["wins"]
+        or official["losses"] - named["losses"] != remainder["losses"]
+        or remainder["wins"] + remainder["losses"] != remainder["games"]
+        or remainder["games"] != missing["games"] + named["unknown_results"]):
+        raise ValueError("OVERLAP_ACCOUNTING_INVALID")
+    if require_audit and not re.fullmatch(r"[a-f0-9]{64}", str(entry.get("uncertainty_audit_sha256", ""))):
+        raise ValueError("OVERLAP_UNCERTAINTY_AUDIT_HASH_INVALID")
+
+
+def validate_boise_equivalent(authority, members, season, school, record, expected_seasons):
+    if authority.get("source_equivalence") != BOISE_EQUIVALENT:
+        raise ValueError("BOISE_SOURCE_EQUIVALENCE_UNSUPPORTED")
+    allowed = {f"{y}-{(y+1)%100:02d}" for y in range(1933, 1968)} - {"1937-38", "1938-39"}
+    if (school != "boise-state" or season not in allowed or expected_seasons != allowed
+        or authority.get("maximum_eligible_season_start_year") != 1967
+        or authority.get("research_base_sha") != "1c3bb7f1d3231c604c413ed75a4afc17b0388089"
+        or authority.get("source_description") != BOISE_SOURCE_DESCRIPTION
+        or authority.get("legacy_evidence_mode")):
+        raise ValueError("BOISE_SOURCE_PERIOD_AUTHORITY_MISMATCH")
+    raw = members[authority["source_table_member"]]
+    if (digest(raw) != authority.get("source_table_sha256")
+        or hashlib.sha1(b"blob " + str(len(raw)).encode() + b"\0" + raw).hexdigest() != BOISE_TABLE_BLOB):
+        raise ValueError("BOISE_SOURCE_TABLE_HASH_MISMATCH")
+    rows = {r["season"]: {"wins": int(r["official_w"]), "losses": int(r["official_l"]),
+                          "games": int(r["official_games"])}
+            for r in as_csv(raw) if r["season"] in allowed}
+    if (set(rows) != allowed or rows[season] != record
+        or tuple(sum(r[k] for r in rows.values()) for k in ("wins","losses","games")) != (441,346,787)):
+        raise ValueError("BOISE_SOURCE_RECORD_MISMATCH")
+
+
+def _composition_report(parent, parent_sha, members, residuals, school, research_base, registry):
+    """Validate the full candidate and exact predecessor, never a historical subset."""
+    try:
+        composition = json.loads(members[uncertainty.COMPOSITION])
+        if (composition.get("schema_version") not in (1, 2) or composition.get("school_key") != school
+            or composition.get("research_base_sha") != research_base):
+            raise ValueError("COMPOSITION_AUTHORITY_MISMATCH")
+        predecessor_raw = members[uncertainty.COMPOSITION_PARENT]
+        predecessor_sha = digest(predecessor_raw)
+        if composition.get("predecessor_sha256") != predecessor_sha:
+            raise ValueError("COMPOSITION_PREDECESSOR_HASH_MISMATCH")
+        ids = [r["blocker_id"] for r in residuals]
+        if any(not isinstance(bid, str) or not bid for bid in ids) or len(ids) != len(set(ids)):
+            raise ValueError("COMPOSITION_BLOCKER_ID_MISSING_OR_DUPLICATE")
+        aggregate_ids = frozenset(r["blocker_id"] for r in residuals
+                                  if r.get("class") == "FOUNDING_SEASON_PARTIAL_ROW_IDENTIFICATION")
+        v2 = composition["schema_version"] == 2
+        if not v2 and (not aggregate_ids or len(aggregate_ids) == len(ids)):
+            raise ValueError("COMPOSITION_REQUIRES_BOTH_CLASS_POPULATIONS")
+        component = None
+        accounting_ids = exclusion_ids = frozenset()
+        active_seasons = None
+        if v2:
+            component = accounting.audit_composed_components(
+                members, parent_sha, school, research_base, residuals,
+                registry.with_name("early-history-accounting-authorities.json"))
+            if component.get("status") != "PASS":
+                return None, frozenset(), component["defects"]
+            partition = component["partition"]
+            if composition.get("blocker_partition") != partition:
+                raise ValueError("COMPOSITION_EXACT_PARTITION_MISMATCH")
+            accounting_ids = frozenset(partition["accounting"])
+            exclusion_ids = frozenset(partition["eligibility_exclusion"])
+            active_seasons = component["active_unquantified_seasons"]
+            if not aggregate_ids and not accounting_ids:
+                raise ValueError("COMPOSITION_NO_QUANTIFIED_ACCOUNTING_POPULATION")
+        if sorted(aggregate_ids) != composition.get("aggregate_blocker_ids"):
+            raise ValueError("COMPOSITION_AGGREGATE_BLOCKER_POPULATION_MISMATCH")
+        with tempfile.TemporaryDirectory() as tmp:
+            predecessor = Path(tmp) / "predecessor.zip"
+            predecessor.write_bytes(predecessor_raw)
+            old, _ = read_zip(predecessor, predecessor_sha)
+            if uncertainty._verify_manifest(old):
+                raise ValueError("COMPOSITION_PREDECESSOR_MANIFEST_INVALID")
+            prior_status = json.loads(old["stage1-status.json"])
+            if (uncertainty._is_complete(prior_status)
+                or (prior_status.get("school_key") or prior_status.get("school")) != school
+                or prior_status.get("research_base_sha") != research_base):
+                raise ValueError("COMPOSITION_PREDECESSOR_AUTHORITY_MISMATCH")
+            for name, raw in old.items():
+                if name != "stage1-manifest.json" and members.get(name) != raw:
+                    raise ValueError("COMPOSITION_PREDECESSOR_MEMBER_DRIFT:" + name)
+            if uncertainty.COMPOSITION in old or uncertainty.COMPOSITION_PARENT in old:
+                raise ValueError("COMPOSITION_NESTED_CLOSEOUT_FORBIDDEN")
+            report = uncertainty._audit_candidate(
+                predecessor, parent, expected_parent_sha256=predecessor_sha,
+                expected_candidate_sha256=parent_sha, _aggregate_blocker_ids=aggregate_ids,
+                _accounting_blocker_ids=accounting_ids, _exclusion_blocker_ids=exclusion_ids,
+                _active_seasons=active_seasons)
+        if v2:
+            report["component_audit"] = component
+            report["component_audit_sha256"] = digest(json_bytes(component))
+        if (report.get("status") != uncertainty.ELIGIBLE or report.get("stage1_complete") is not False
+            or report.get("school_key") != school or report.get("research_base_sha") != research_base
+            or report.get("candidate_checkpoint_sha256") != parent_sha):
+            return report, frozenset(), [
+                "COMPOSITION_UNCERTAINTY_NOT_ELIGIBLE",
+                *["UNCERTAINTY:" + str(d) for d in report.get("defects", [])]]
+        class_a_seasons = set(report["unquantified_coverage_seasons"])
+        aggregate_seasons = {r["season"] for r in residuals if r["blocker_id"] in aggregate_ids}
+        if class_a_seasons & aggregate_seasons:
+            raise ValueError("COMPOSITION_QUANTIFIED_UNQUANTIFIED_SEASON_OVERLAP")
+        return report, aggregate_ids, []
+    except (KeyError, ValueError, TypeError, AttributeError, OSError, zipfile.BadZipFile) as exc:
+        return None, frozenset(), ["COMPOSITION_INVALID:" + str(exc)]
+
+
 def audit_checkpoint(parent: Path, *, expected_parent_sha256: str,
                      registry: Path = REGISTRY) -> dict[str, Any]:
     raw_members, parent_sha = read_zip(parent, expected_parent_sha256)
@@ -711,11 +849,36 @@ def audit_checkpoint(parent: Path, *, expected_parent_sha256: str,
     ):
         defects.append("FABRICATED_OR_UNTYPED_GAME_ROW")
 
+    composed = uncertainty.COMPOSITION in raw_members
+    if accounting.COMPOSED_EVIDENCE in raw_members and not composed:
+        defects.append("COMPOSED_COMPONENT_REQUIRES_COMPOSITION")
+    uncertainty_report = None
+    aggregate_ids = frozenset()
+    unknown_result_ids = set()
+    if composed:
+        if legacy_parent:
+            defects.append("COMPOSITION_REQUIRES_CURRENT_PARENT")
+        if any(name in raw_members for name in
+               (CLOSEOUT_MEMBER, AUTHORING_MEMBER, uncertainty.AUTHORING_METADATA, COMPOSED_UNCERTAINTY_AUDIT)):
+            defects.append("COMPOSITION_PREEXISTING_TERMINAL_PAYLOAD")
+        uncertainty_report, aggregate_ids, composition_defects = _composition_report(
+            parent, parent_sha, raw_members, residuals, school, research_base, registry)
+        defects.extend(composition_defects)
+        if uncertainty_report and uncertainty_report.get("status") == uncertainty.ELIGIBLE:
+            unknown_result_ids = set(uncertainty_report["unknown_result_game_ids"])
+        if (status.get("blocking_residual_count") != len(residuals)
+            or manifest.get("blocking_residuals") != len(residuals)
+            or status.get("stage2_authorized") is not False):
+            defects.append("COMPOSITION_BLOCKER_OR_STAGE_BOUNDARY_MISMATCH")
     residual_seasons: list[str] = []
     coverages: list[dict[str, Any]] = []
     for residual in residuals:
         if not isinstance(residual, dict):
             defects.append("UNRELATED_STAGE1_BLOCKER")
+            continue
+        if (composed and not composition_defects and uncertainty_report
+            and uncertainty_report.get("status") == uncertainty.ELIGIBLE
+            and residual.get("blocker_id") not in aggregate_ids):
             continue
         if residual.get("class") != "FOUNDING_SEASON_PARTIAL_ROW_IDENTIFICATION":
             defects.append("UNRELATED_STAGE1_BLOCKER")
@@ -755,27 +918,44 @@ def audit_checkpoint(parent: Path, *, expected_parent_sha256: str,
         if "identified_rows" in authority and authority.get("identified_rows") != len(ledger):
             defects.append("IDENTIFIED_LEDGER_COUNT_MISMATCH")
 
+        if composed and (authority.get("identified_ledger_sha256") != digest(authority_ledger_raw)
+                         or authority.get("identified_rows") != len(ledger)
+                         or authority.get("legacy_evidence_mode")):
+            defects.append("COMPOSITION_EXACT_AUTHORITY_REQUIRED")
         rows = [row for row in ledger if row.get("season_label") == season]
         if any(row.get("game_inclusion") != "INCLUDED" for row in rows):
             defects.append("SEASON_INCLUDED_GAME_MISMATCH")
         tally = Counter(row.get("played_result", "") for row in rows)
-        if tally.get("", 0) or any(result not in ("W", "L") for result in tally):
-            defects.append("UNRESOLVED_KNOWN_GAME_OUTCOMES")
         identified = {"wins": tally["W"], "losses": tally["L"], "games": len(rows)}
+        season_unknown = sorted(row["research_game_id"] for row in rows if row.get("played_result", "") == "")
+        overlap = bool(composed and season_unknown and set(season_unknown) <= unknown_result_ids)
+        if any(result not in ("W", "L", "") for result in tally) or (tally.get("", 0) and not overlap):
+            defects.append("UNRESOLVED_KNOWN_GAME_OUTCOMES")
         record = authority.get("institutional_record", {})
+        if overlap:
+            identified["unknown_results"] = len(season_unknown)
         if identified != authority.get("identified_record"):
             defects.append("IDENTIFIED_RECORD_AUTHORITY_MISMATCH")
         if record.get("wins", -1) + record.get("losses", -1) != record.get("games", -2):
             defects.append("INSTITUTIONAL_RECORD_ARITHMETIC")
-        difference = {
-            field: record.get(field, 0) - identified.get(field, 0)
-            for field in ("wins", "losses", "games")
-        }
-        if (
-            difference != authority.get("unidentified_record")
-            or difference.get("games", 0) <= 0
-            or difference["wins"] + difference["losses"] != difference["games"]
-        ):
+        remainder = {field: record.get(field, 0) - identified.get(field, 0) for field in ("wins", "losses")}
+        remainder["games"] = remainder["wins"] + remainder["losses"]
+        difference = {"games": record.get("games", 0) - len(rows)}
+        if overlap:
+            if (authority.get("coverage_schema") != OVERLAP_SCHEMA
+                or authority.get("identified_unknown_result_ids") != season_unknown
+                or authority.get("known_result_remainder") != remainder
+                or identified["wins"] + identified["losses"] + len(season_unknown) != len(rows)
+                or remainder["wins"] < 0 or remainder["losses"] < 0
+                or remainder["games"] != difference["games"] + len(season_unknown)):
+                defects.append("COMPOSITION_UNKNOWN_RESULT_ACCOUNTING_MISMATCH")
+        else:
+            difference.update(wins=remainder["wins"], losses=remainder["losses"])
+            if (authority.get("coverage_schema") is not None
+                or "identified_unknown_result_ids" in authority or "known_result_remainder" in authority
+                or difference["wins"] + difference["losses"] != difference["games"]):
+                defects.append("AGGREGATE_RESIDUAL_ARITHMETIC_MISMATCH")
+        if difference != authority.get("unidentified_record") or difference.get("games", 0) <= 0:
             defects.append("AGGREGATE_RESIDUAL_ARITHMETIC_MISMATCH")
 
         season_census = [
@@ -786,6 +966,8 @@ def audit_checkpoint(parent: Path, *, expected_parent_sha256: str,
             defects.append("MISSING_OR_DUPLICATE_SEASON_CENSUS")
         else:
             c = season_census[0]
+            if overlap and c.get("identified_unknown_results") != str(len(season_unknown)):
+                defects.append("SEASON_CENSUS_CONFLICT:identified_unknown_results")
             for field, value in (
                 ("source_aggregate_wins", record.get("wins")),
                 ("source_aggregate_losses", record.get("losses")),
@@ -846,6 +1028,28 @@ def audit_checkpoint(parent: Path, *, expected_parent_sha256: str,
             "terminal_classification": TERMINAL,
             "warning": "Missing-game count is derived from a primary institutional aggregate, not directly stated by the institution. No unidentified game rows are represented.",
         }
+        if overlap:
+            gap.update({"coverage_schema": OVERLAP_SCHEMA,
+                        "identified_unknown_result_ids": season_unknown,
+                        "known_result_remainder": remainder,
+                        "uncertainty_audit_sha256": digest(json_bytes(uncertainty_report)),
+                        "warning": "Unidentified game count excludes identified unknown-result games. "
+                                   "Known-result remainder includes unknown outcomes; no W/L split asserted."})
+            try:
+                validate_overlap_record(gap)
+                validate_overlap_record(authority, require_audit=False)
+            except ValueError as exc:
+                defects.append(str(exc))
+        if authority.get("source_equivalence") is not None:
+            try:
+                validate_boise_equivalent(authority, raw_members, season, school, record,
+                    expected_authority_seasons(school, parent_sha, research_base, registry))
+                gap["source_equivalence"] = BOISE_EQUIVALENT
+                gap["source_description"] = BOISE_SOURCE_DESCRIPTION
+                gap["warning"] = ("Arithmetic difference from owner-approved official Mountain West annual records; "
+                                  "Boise Athletics confirms only the era aggregate. No unidentified game rows or outcomes added.")
+            except (KeyError, ValueError, TypeError, AttributeError) as exc:
+                defects.append(str(exc))
         if evidence_member:
             gap["evidence_member"] = evidence_member
         else:
@@ -870,6 +1074,10 @@ def audit_checkpoint(parent: Path, *, expected_parent_sha256: str,
         "defects": sorted(set(defects)),
         "stage1_complete": False,
     }
+    if composed:
+        report["composition"] = {"schema_version": 1, "aggregate_blocker_ids": sorted(aggregate_ids),
+                                 "uncertainty_audit": uncertainty_report,
+                                 "uncertainty_audit_sha256": digest(json_bytes(uncertainty_report))}
     if legacy_parent:
         report["legacy_parent_projection"] = True
     if len(coverages) == 1:
@@ -882,6 +1090,9 @@ def report_coverages(report: dict[str, Any]) -> list[dict[str, Any]]:
     coverages = report.get("season_coverages")
     if isinstance(coverages, list) and coverages:
         return [dict(item) for item in coverages]
+    if isinstance(coverages, list) and not coverages and (
+        report.get("composition", {}).get("uncertainty_audit") or {}).get("component_audit", {}).get("accounting_contradictions"):
+        return []
     single = report.get("season_coverage")
     if isinstance(single, dict):
         return [dict(single)]
@@ -935,6 +1146,44 @@ def expected_successor(
         else json_bytes({"schema_version": 1, "coverage": coverages})
     )
     result[AUTHORING_MEMBER] = json_bytes({"schema_version": 1, "coverage": coverages})
+    if "composition" in report:
+        combined = report["composition"]
+        uncertainty_audit = combined["uncertainty_audit"]
+        uncertainty_bytes = json_bytes(uncertainty_audit)
+        uncertainty_sha = digest(uncertainty_bytes)
+        if (uncertainty_audit.get("status") != uncertainty.ELIGIBLE
+            or uncertainty_sha != combined["uncertainty_audit_sha256"]):
+            raise ValueError("COMPOSITION_UNCERTAINTY_AUDIT_INVALID")
+        terminal_metadata = json.loads(parent_members[uncertainty.METADATA])
+        terminal_metadata.update({"audit_sha256": uncertainty_sha,
+            "terminal_classifications": {"class_a": uncertainty.TERMINAL_A, "class_b": uncertainty.TERMINAL_B}})
+        if "component_audit" in uncertainty_audit:
+            components = uncertainty_audit["component_audit"]
+            if (components.get("status") != "PASS"
+                or digest(json_bytes(components)) != uncertainty_audit["component_audit_sha256"]):
+                raise ValueError("COMPOSED_COMPONENT_AUDIT_INVALID")
+            contradictions = [{**item, "audit_sha256": audit_sha}
+                              for item in components["accounting_contradictions"]]
+            result[AUTHORING_MEMBER] = json_bytes({"schema_version": 1, "coverage": coverages,
+                "accounting_contradictions": contradictions,
+                "composed_component_audit_sha256": uncertainty_audit["component_audit_sha256"],
+                "eligibility_exclusions": components["eligibility_exclusions"]})
+            result[CLOSEOUT_MEMBER] = result[AUTHORING_MEMBER]
+            status["next_owner_boundary"] = "Stage 1 terminal composed coverage accepted; stop for ordinary Stage 2 owner authorization."
+            status["accounting_contradiction_count"] = len(contradictions)
+            manifest["accounting_contradiction_count"] = len(contradictions)
+            if not coverages:
+                status.pop("aggregate_coverage_terminal", None)
+            terminal_metadata["composed_component_audit_sha256"] = uncertainty_audit["component_audit_sha256"]
+            terminal_metadata["eligibility_exclusions"] = components["eligibility_exclusions"]
+        if terminal_metadata.get("class_a") or terminal_metadata.get("class_b"):
+            result[uncertainty.AUTHORING_METADATA] = json_bytes(terminal_metadata)
+        result[COMPOSED_UNCERTAINTY_AUDIT] = uncertainty_bytes
+        status.update({"early_history_uncertainty_audit_sha256": uncertainty_sha,
+                       "composed_early_history_closeout": True})
+        result[status_member] = json_bytes(status)
+        manifest["early_history_uncertainty_audit_sha256"] = uncertainty_sha
+        manifest["composed_early_history_closeout"] = True
     manifest.update({
         "status": "COMPLETE",
         "blocking_residuals": 0,
@@ -943,6 +1192,8 @@ def expected_successor(
         "aggregate_coverage_terminal": TERMINAL,
         "aggregate_coverage_count": len(coverages),
     })
+    if not coverages:
+        manifest.pop("aggregate_coverage_terminal", None)
     if legacy_parent:
         manifest.update({
             "legacy_parent_members_preserved": True,
@@ -1044,6 +1295,11 @@ def verify_closeout(parent: Path, successor: Path, audit_path: Path, *,
         "school_key": report["school_key"],
         "season_coverages": report_coverages(report),
     }
+    components = (report.get("composition", {}).get("uncertainty_audit") or {}).get("component_audit")
+    if components:
+        result["accounting_contradictions"] = components["accounting_contradictions"]
+        result["eligibility_exclusions"] = components["eligibility_exclusions"]
+        result["blocker_partition"] = components["partition"]
     if len(result["season_coverages"]) == 1:
         result["season_coverage"] = result["season_coverages"][0]
     return result

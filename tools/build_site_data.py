@@ -24,6 +24,9 @@ from pathlib import Path
 from game_assertion_store import read_game_assertions
 from typing import Any
 
+from research_stage1_aggregate_coverage import OVERLAP_SCHEMA, validate_overlap_record
+from research_stage1_early_accounting_closeout import ACCOUNTING_SCHEMA, validate_composed_accounting_entry
+
 from conference_reference import (
     explicit_tournament_conference_keys,
     history_errors,
@@ -274,6 +277,44 @@ def validated_historical_coverage(
 
         official = record("official")
         named = record("documented")
+        if authority.get("source_equivalence") is not None and row.get("source_label") != authority.get("source_description"):
+            raise ValueError("Historical coverage source equivalence mismatch")
+        if authority.get("coverage_schema") == OVERLAP_SCHEMA:
+            validate_overlap_record(authority, require_audit=False)
+            try:
+                unidentified = {"games": int(row["unidentified_games"])}
+            except (TypeError, ValueError, KeyError) as exc:
+                raise ValueError("Historical coverage overlap game count invalid") from exc
+            named["unknown_results"] = named["games"] - named["wins"] - named["losses"]
+            canonical_named = {k: documented[k] for k in ("wins", "losses", "games")}
+            canonical_named["unknown_results"] = documented["games"] - documented["wins"] - documented["losses"]
+            if (row.get("unidentified_wins") != "" or row.get("unidentified_losses") != ""
+                or official != authority["institutional_record"]
+                or named != authority["identified_record"] or named != canonical_named
+                or unidentified != authority["unidentified_record"]):
+                raise ValueError(f"Historical coverage arithmetic/canonical discrepancy: {program_key}/{season}")
+            source = row.get("source_label", "").strip()
+            if not source:
+                raise ValueError("Historical coverage requires institutional source")
+            result.append({
+                "season_label": canonical_season, "official_record": official,
+                "documented_record": named, "unidentified_record": unidentified,
+                "coverage_schema": OVERLAP_SCHEMA,
+                "known_result_remainder": authority["known_result_remainder"],
+                "source_label": source,
+                "note": (f"Institutional records give {official['wins']}-{official['losses']} across "
+                         f"{official['games']} games. {named['games']} games are identified here "
+                         f"({named['wins']} wins, {named['losses']} losses, "
+                         f"{named['unknown_results']} unknown results). "
+                         f"{unidentified['games']} game identities remain unrecovered. "
+                         "The aggregate does not establish the unidentified games' W/L split "
+                         "or any identified game's unknown result."),
+                "terminal_classification": "EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+                "stage1_audit_sha256": closeout_sha, "owner_disposition": row["owner_disposition"],
+            })
+            continue
+        if authority.get("coverage_schema") is not None:
+            raise ValueError("Historical coverage unsupported schema")
         unidentified = record("unidentified")
         if (
             official != authority.get("institutional_record")
@@ -417,6 +458,17 @@ def validated_historical_accounting(
                 f"Historical accounting delta is incomplete: {program_key}/{season}"
             ) from exc
 
+        composed_accounting = authority.get("accounting_schema") == ACCOUNTING_SCHEMA
+        if composed_accounting:
+            validate_composed_accounting_entry(authority)
+            for record, key in ((official, "institutional_record"), (documented, "identified_record")):
+                if "ties" in authority[key]:
+                    record["ties"] = record["games"] - record["wins"] - record["losses"]
+            if "ties" in authority["mechanical_delta"]:
+                delta["ties"] = official.get("ties", 0) - documented.get("ties", 0)
+        elif authority.get("accounting_schema") is not None:
+            raise ValueError("ACCOUNTING_UNSUPPORTED_SCHEMA")
+
         # This authority describes the frozen target-source identified ledger,
         # not the later reciprocal-enriched canonical union for the season. Canonical
         # publication state must contain the season, but its W/L/tie composition is
@@ -426,8 +478,8 @@ def validated_historical_accounting(
             official != authority.get("institutional_record")
             or documented != authority.get("identified_record")
             or delta != authority.get("mechanical_delta")
-            or official["wins"] + official["losses"] != official["games"]
-            or documented["wins"] + documented["losses"] != documented["games"]
+            or official["wins"] + official["losses"] + official.get("ties", 0) != official["games"]
+            or documented["wins"] + documented["losses"] + documented.get("ties", 0) != documented["games"]
             or any(
                 official[key] - documented[key] != delta[key]
                 for key in ("wins", "losses", "games")
@@ -443,6 +495,8 @@ def validated_historical_accounting(
                 "official_record": official,
                 "documented_record": documented,
                 "mechanical_delta": delta,
+                **({"accounting_schema": ACCOUNTING_SCHEMA,
+                    "competing_assertions": authority["competing_assertions"]} if composed_accounting else {}),
                 "source_label": row.get("source_label", "").strip(),
                 "note": row.get("public_note", "").strip()
                 or (

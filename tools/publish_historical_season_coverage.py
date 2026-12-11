@@ -11,6 +11,9 @@ import json
 import re
 from pathlib import Path
 
+from research_stage1_aggregate_coverage import OVERLAP_SCHEMA, validate_overlap_record
+from research_stage1_early_accounting_closeout import ACCOUNTING_SCHEMA, validate_composed_accounting_entry
+
 HEADING = "## Research-exhausted institutional aggregate coverage gap"
 CSV_PATH = "data/reference/historical-season-coverage.csv"
 ACCOUNTING_CSV_PATH = "data/reference/historical-season-accounting.csv"
@@ -153,6 +156,29 @@ def _entry_row(entry: dict, authority: dict) -> dict[str, str]:
         "stage1_audit_sha256": audit,
         "public_note": "",
     }
+    if (entry.get("source_equivalence") != authority.get("source_equivalence")
+        or (entry.get("source_equivalence") is not None
+            and entry.get("source_description") != authority.get("source_description"))):
+        raise ValueError("AGGREGATE_COVERAGE_SOURCE_EQUIVALENCE_MISMATCH")
+    if entry.get("coverage_schema") == OVERLAP_SCHEMA:
+        validate_overlap_record(entry)
+        validate_overlap_record(authority, require_audit=False)
+        for key in ("coverage_schema", "institutional_record", "identified_record",
+                    "unidentified_record", "identified_unknown_result_ids", "known_result_remainder"):
+            if entry.get(key) != authority.get(key):
+                raise ValueError("AGGREGATE_COVERAGE_OVERLAP_OWNER_AUTHORITY_MISMATCH")
+        if not row["source_label"]:
+            raise ValueError("AGGREGATE_COVERAGE_SOURCE_MISSING")
+        for prefix, field in (("official", "institutional_record"), ("documented", "identified_record")):
+            for key in ("wins", "losses", "games"):
+                row[prefix + "_" + key] = str(entry[field][key])
+        row.update(unidentified_wins="", unidentified_losses="",
+                   unidentified_games=str(entry["unidentified_record"]["games"]))
+        return row
+    if entry.get("coverage_schema") is not None or authority.get("coverage_schema") is not None or any(
+        key in entry for key in ("identified_unknown_result_ids", "known_result_remainder",
+                                 "uncertainty_audit_sha256")):
+        raise ValueError("AGGREGATE_COVERAGE_UNSUPPORTED_SCHEMA")
     for prefix, field in (
         ("official", "institutional_record"),
         ("documented", "identified_record"),
@@ -205,10 +231,18 @@ def _accounting_row(entry: dict, authority: dict) -> dict[str, str]:
     for value in list(official.values()) + list(documented.values()) + list(delta.values()):
         if not isinstance(value, int):
             raise ValueError("ACCOUNTING_CONTRADICTION_RECORD_INVALID")
-    if official["wins"] + official["losses"] != official["games"]:
-        raise ValueError("ACCOUNTING_CONTRADICTION_OFFICIAL_ARITHMETIC")
-    if documented["wins"] + documented["losses"] != documented["games"]:
-        raise ValueError("ACCOUNTING_CONTRADICTION_DOCUMENTED_ARITHMETIC")
+    if entry.get("accounting_schema") == ACCOUNTING_SCHEMA:
+        validate_composed_accounting_entry(entry)
+        if (authority.get("accounting_schema") != ACCOUNTING_SCHEMA
+            or entry.get("competing_assertions") != authority.get("competing_assertions")):
+            raise ValueError("COMPOSED_ACCOUNTING_ASSERTION_AUTHORITY_MISMATCH")
+    elif (entry.get("accounting_schema") is not None or authority.get("accounting_schema") is not None):
+        raise ValueError("ACCOUNTING_UNSUPPORTED_SCHEMA")
+    else:
+        if official["wins"] + official["losses"] != official["games"]:
+            raise ValueError("ACCOUNTING_CONTRADICTION_OFFICIAL_ARITHMETIC")
+        if documented["wins"] + documented["losses"] != documented["games"]:
+            raise ValueError("ACCOUNTING_CONTRADICTION_DOCUMENTED_ARITHMETIC")
     if any(
         official[key] - documented[key] != delta[key]
         for key in ("wins", "losses", "games")
@@ -256,7 +290,8 @@ def integrate_approved_coverage(repo: Path, school_key: str) -> dict:
     notes = repo / "schools" / school_key / "source-notes.md"
     if not notes.is_file():
         return {"status": "NO_AGGREGATE_COVERAGE"}
-    payload = _extract(notes.read_text(encoding="utf-8"))
+    notes_text = notes.read_text(encoding="utf-8")
+    payload = _extract(notes_text)
     if payload is None:
         return {"status": "NO_AGGREGATE_COVERAGE"}
 
@@ -276,6 +311,25 @@ def integrate_approved_coverage(repo: Path, school_key: str) -> dict:
         if not season or season in seen_coverage:
             raise ValueError("AGGREGATE_COVERAGE_DUPLICATE_SEASON")
         seen_coverage.add(season)
+        if entry.get("coverage_schema") == OVERLAP_SCHEMA:
+            heading = "## Early-history uncertainty"
+            fence = chr(96) * 3 + "json\n"
+            if notes_text.count(heading) != 1:
+                raise ValueError("OVERLAP_UNCERTAINTY_PAYLOAD_MISSING")
+            section = notes_text.split(heading, 1)[1].split("\n## ", 1)[0]
+            if section.count(fence) != 1:
+                raise ValueError("OVERLAP_UNCERTAINTY_PAYLOAD_MISSING")
+            uncertainty = json.loads(section.split(fence, 1)[1].split("\n" + chr(96) * 3, 1)[0])
+            ids = [item["research_game_id"] for item in uncertainty.get("class_b", [])]
+            if (uncertainty.get("school_key") != school_key
+                or uncertainty.get("research_base_sha") != entry.get("research_base_sha")
+                or uncertainty.get("audit_sha256") != entry.get("uncertainty_audit_sha256")
+                or len(ids) != len(set(ids))
+                or not set(entry.get("identified_unknown_result_ids", [])) <= set(ids)
+                or uncertainty.get("terminal_classifications") != {
+                    "class_a": "EARLY_HISTORY_UNQUANTIFIED_SEASON_COVERAGE",
+                    "class_b": "EARLY_HISTORY_IDENTIFIED_GAME_RESULT_UNKNOWN"}):
+                raise ValueError("OVERLAP_UNCERTAINTY_PAYLOAD_MISMATCH")
         authority = _coverage_authority(repo, school_key, season)
         if authority is None:
             raise ValueError("AGGREGATE_COVERAGE_EXACT_OWNER_AUTHORITY_REQUIRED")

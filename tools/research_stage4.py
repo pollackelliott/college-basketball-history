@@ -19,6 +19,10 @@ import json
 import re
 import shutil
 import zipfile
+
+from research_stage1_aggregate_coverage import OVERLAP_SCHEMA, validate_overlap_record
+from research_stage1_early_history_uncertainty import _row_result as early_history_row_result
+from research_stage1_early_accounting_closeout import ACCOUNTING_SCHEMA, validate_composed_accounting_entry
 from collections import Counter, defaultdict
 from pathlib import Path
 from typing import Any
@@ -1932,13 +1936,32 @@ def _aggregate_coverage_payload(
         not isinstance(payload, dict)
         or payload.get("schema_version") != 1
         or not isinstance(entries, list)
-        or not entries
         or not isinstance(accounting, list)
+        or not (entries or accounting)
+        or (not entries and not all(isinstance(item, dict)
+                and item.get("accounting_schema") == ACCOUNTING_SCHEMA for item in accounting))
     ):
         defects.append({"reason": "AGGREGATE_COVERAGE_INVALID_STRUCTURE"})
         entries = [] if not isinstance(entries, list) else entries
         accounting = [] if not isinstance(accounting, list) else accounting
 
+    if isinstance(payload, dict) and ("eligibility_exclusions" in payload or "composed_component_audit_sha256" in payload):
+        exclusions = payload.get("eligibility_exclusions")
+        if (not isinstance(exclusions, list) or not re.fullmatch(r"[0-9a-f]{64}",str(payload.get("composed_component_audit_sha256","")))
+            or ledger is None):
+            defects.append({"reason": "COMPOSED_EXCLUSION_PAYLOAD_INVALID"})
+        else:
+            excluded_ids = set()
+            included_ids = {project_game_id(row) for row in ledger}
+            for item in exclusions:
+                if (not isinstance(item,dict) or not item.get("candidate_id")
+                    or item["candidate_id"] in excluded_ids or item["candidate_id"] in included_ids
+                    or item.get("disposition") != "OWNER_APPROVED_NONADMISSION_UNRESOLVED_VARSITY_ELIGIBILITY"
+                    or item.get("competitive_eligibility_established") is not False
+                    or item.get("claims_game_never_played") is not False):
+                    defects.append({"reason":"COMPOSED_EXCLUSION_PAYLOAD_MISMATCH"})
+                else:
+                    excluded_ids.add(item["candidate_id"])
     years: set[str] = set()
     for item in entries:
         if not isinstance(item, dict):
@@ -1957,6 +1980,45 @@ def _aggregate_coverage_payload(
         official = item.get("institutional_record", {})
         named = item.get("identified_record", {})
         missing = item.get("unidentified_record", {})
+        if item.get("coverage_schema") == OVERLAP_SCHEMA:
+            try:
+                validate_overlap_record(item)
+                uncertainty_logical = AUTHORING_DIR + "/" + EARLY_HISTORY_AUTHORING_FILE
+                if uncertainty_logical not in _manifest_names(manifest) or ledger is None:
+                    raise ValueError("OVERLAP_UNCERTAINTY_AUTHORITY_MISSING")
+                uncertainty_payload = json.loads(archive.read(prefix + uncertainty_logical))
+                if (uncertainty_payload.get("school_key") != school_key
+                    or uncertainty_payload.get("research_base_sha") != research_base_sha
+                    or uncertainty_payload.get("audit_sha256") != item["uncertainty_audit_sha256"]):
+                    raise ValueError("OVERLAP_UNCERTAINTY_AUTHORITY_MISMATCH")
+                class_b_ids = {x["research_game_id"] for x in uncertainty_payload["class_b"]}
+                class_a_seasons = {project_season_label(x["season"]) for x in uncertainty_payload["class_a"]}
+                target = project_season_label(season)
+                season_rows = [row for row in ledger
+                               if project_season_label(row.get("season_label", "")) == target]
+                counts = Counter()
+                unknown_ids = []
+                for row in season_rows:
+                    team_score, opp_score, played, known = early_history_row_result(row, school_key)
+                    if known:
+                        counts[played] += 1
+                    elif not team_score and not opp_score:
+                        unknown_ids.append(project_game_id(row))
+                    else:
+                        raise ValueError("OVERLAP_PARTIAL_UNKNOWN_RESULT")
+                if (target in class_a_seasons
+                    or sorted(unknown_ids) != item["identified_unknown_result_ids"]
+                    or not set(unknown_ids) <= class_b_ids
+                    or counts["T"] or counts["W"] != named["wins"]
+                    or counts["L"] != named["losses"] or len(season_rows) != named["games"]):
+                    raise ValueError("OVERLAP_LEDGER_OR_CLASS_B_MISMATCH")
+            except (KeyError, ValueError, TypeError, AttributeError, OSError) as exc:
+                defects.append({"reason": "AGGREGATE_COVERAGE_OVERLAP_INVALID", "season": season, "detail": str(exc)})
+            continue
+        if item.get("coverage_schema") is not None or any(
+            key in item for key in ("identified_unknown_result_ids", "known_result_remainder",
+                                    "uncertainty_audit_sha256")):
+            defects.append({"reason": "AGGREGATE_COVERAGE_UNSUPPORTED_SCHEMA", "season": season})
         if (
             not all(isinstance(record, dict) for record in (official, named, missing))
             or any(
@@ -1984,6 +2046,8 @@ def _aggregate_coverage_payload(
         if not season or season in accounting_years:
             defects.append({"reason": "ACCOUNTING_CONTRADICTION_DUPLICATE_SEASON", "season": season})
         accounting_years.add(season)
+        if season in years:
+            defects.append({"reason": "HISTORICAL_ACCOUNTING_SEASON_OVERLAP", "season": season})
         if item.get("school_key") != school_key or item.get("research_base_sha") != research_base_sha:
             defects.append({"reason": "ACCOUNTING_CONTRADICTION_AUTHORITY_MISMATCH", "season": season})
         if item.get("terminal_classification") != "EARLY_HISTORY_SOURCE_ACCOUNTING_CONTRADICTION":
@@ -1993,6 +2057,22 @@ def _aggregate_coverage_payload(
         official = item.get("institutional_record", {})
         named = item.get("identified_record", {})
         delta = item.get("mechanical_delta", {})
+        if item.get("accounting_schema") == ACCOUNTING_SCHEMA:
+            try:
+                validate_composed_accounting_entry(item)
+                if ledger is None:
+                    raise ValueError("COMPOSED_ACCOUNTING_LEDGER_MISSING")
+                season_rows = [r for r in ledger if project_season_label(r.get("season_label", "")) == project_season_label(season)]
+                tally = Counter(early_history_row_result(r, school_key)[2] for r in season_rows)
+                if (len(season_rows) != named["games"] or tally["W"] != named["wins"]
+                    or tally["L"] != named["losses"] or tally["T"] != named.get("ties", 0)
+                    or tally["W"] + tally["L"] + tally["T"] != len(season_rows)):
+                    raise ValueError("COMPOSED_ACCOUNTING_LEDGER_MISMATCH")
+            except (KeyError, ValueError, TypeError, AttributeError) as exc:
+                defects.append({"reason": "COMPOSED_ACCOUNTING_INVALID", "season": season, "detail": str(exc)})
+            continue
+        if item.get("accounting_schema") is not None:
+            defects.append({"reason": "ACCOUNTING_UNSUPPORTED_SCHEMA", "season": season})
         if (
             not all(isinstance(record, dict) for record in (official, named, delta))
             or any(

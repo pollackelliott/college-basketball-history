@@ -76,6 +76,35 @@ class PublishHistoricalSeasonCoverageTests(unittest.TestCase):
         self.assertEqual(len(self.read_rows()), 1)
 
 
+    def test_overlap_does_not_publish_invented_win_loss_split(self):
+        self.case.update({
+            "coverage_schema":"IDENTIFIED_UNKNOWN_RESULTS_V1",
+            "identified_record":{"wins":3,"losses":6,"games":10,"unknown_results":1},
+            "unidentified_record":{"games":6},"identified_unknown_result_ids":["UNKNOWN-GAME"],
+            "known_result_remainder":{"wins":3,"losses":4,"games":7}})
+        (self.repo/"data/reference/early-aggregate-coverage-authorities.json").write_text(
+            json.dumps({"schema_version":1,"authority_type":"OWNER_APPROVED_EARLY_AGGREGATE_COVERAGE",
+                        "cases":[self.case]}),encoding="utf-8")
+        self.entry={**self.case,"terminal_classification":"EARLY_HISTORY_AGGREGATE_RECONCILED_GAP",
+                    "audit_sha256":"d"*64,"uncertainty_audit_sha256":"e"*64,
+                    "source_description":"Institutional record book"}
+        self.write_notes()
+        with self.assertRaisesRegex(ValueError,"OVERLAP_UNCERTAINTY_PAYLOAD_MISSING"):
+            integrate_approved_coverage(self.repo,self.school)
+        payload={"school_key":self.school,"research_base_sha":"a"*40,"audit_sha256":"e"*64,
+                 "class_b":[{"research_game_id":"UNKNOWN-GAME"}],
+                 "terminal_classifications":{"class_a":"EARLY_HISTORY_UNQUANTIFIED_SEASON_COVERAGE",
+                    "class_b":"EARLY_HISTORY_IDENTIFIED_GAME_RESULT_UNKNOWN"}}
+        with self.notes.open("a",encoding="utf-8") as handle:
+            handle.write("\n## Early-history uncertainty\n\n"+chr(96)*3+"json\n"
+                         +json.dumps(payload)+"\n"+chr(96)*3+"\n")
+        self.assertEqual(integrate_approved_coverage(self.repo,self.school)["status"],
+                         "ADDED_VERIFIED_SEASON_COVERAGE")
+        row=self.read_rows()[0]
+        self.assertEqual((row["documented_games"],row["unidentified_games"]),("10","6"))
+        self.assertEqual((row["unidentified_wins"],row["unidentified_losses"]),("",""))
+        self.assertEqual(integrate_approved_coverage(self.repo,self.school)["status"],"EXACT_ALREADY_PRESENT")
+
     def test_multi_season_mixed_accounting_publishes_atomically(self):
         base = self.repo / "data" / "reference"
         accounting_csv = base / "historical-season-accounting.csv"

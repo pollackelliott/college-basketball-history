@@ -78,6 +78,18 @@ result accounting; the independently verified closeout must preserve the accepte
 debt. Do not use this path for a source-explicit counted gap, arbitrary mid-history missing
 season, recoverable result, or aggregate W/L allocation.
 
+When independently eligible founding-era aggregate and early-history uncertainty
+classes coexist, use only the composed permanent Stage 1 contract. Preserve
+the exact blocker-ID union and both audit payloads, with no blanket evidence or
+exhaustion waiver. An identified unknown result is not an unidentified game.
+Evidence-backed known-result partial scores remain literal fields.
+
+For the exact owner-authorized composed v2 population, apply each accounting,
+active-season and eligibility-exclusion predicate in the Stage 1 contract.
+A positive arithmetic deficit is not a contradiction without distinct
+historical assertions. Preserve known ties and supported score fragments.
+Stop at independently verified Stage 1 completion; no new evidence waiver.
+
 ## 4. Stage 3A convergence
 
 `docs/stage3a-regular-season-site-research.md` controls Stage 3A responsibility and
