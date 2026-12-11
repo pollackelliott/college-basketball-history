@@ -25,6 +25,7 @@ from game_assertion_store import read_game_assertions
 from typing import Any
 
 from research_stage1_aggregate_coverage import OVERLAP_SCHEMA, validate_overlap_record
+from research_stage1_early_accounting_closeout import ACCOUNTING_SCHEMA, validate_composed_accounting_entry
 
 from conference_reference import (
     explicit_tournament_conference_keys,
@@ -455,6 +456,17 @@ def validated_historical_accounting(
                 f"Historical accounting delta is incomplete: {program_key}/{season}"
             ) from exc
 
+        composed_accounting = authority.get("accounting_schema") == ACCOUNTING_SCHEMA
+        if composed_accounting:
+            validate_composed_accounting_entry(authority)
+            for record, key in ((official, "institutional_record"), (documented, "identified_record")):
+                if "ties" in authority[key]:
+                    record["ties"] = record["games"] - record["wins"] - record["losses"]
+            if "ties" in authority["mechanical_delta"]:
+                delta["ties"] = official.get("ties", 0) - documented.get("ties", 0)
+        elif authority.get("accounting_schema") is not None:
+            raise ValueError("ACCOUNTING_UNSUPPORTED_SCHEMA")
+
         # This authority describes the frozen target-source identified ledger,
         # not the later reciprocal-enriched canonical union for the season. Canonical
         # publication state must contain the season, but its W/L/tie composition is
@@ -464,8 +476,8 @@ def validated_historical_accounting(
             official != authority.get("institutional_record")
             or documented != authority.get("identified_record")
             or delta != authority.get("mechanical_delta")
-            or official["wins"] + official["losses"] != official["games"]
-            or documented["wins"] + documented["losses"] != documented["games"]
+            or official["wins"] + official["losses"] + official.get("ties", 0) != official["games"]
+            or documented["wins"] + documented["losses"] + documented.get("ties", 0) != documented["games"]
             or any(
                 official[key] - documented[key] != delta[key]
                 for key in ("wins", "losses", "games")
@@ -481,6 +493,8 @@ def validated_historical_accounting(
                 "official_record": official,
                 "documented_record": documented,
                 "mechanical_delta": delta,
+                **({"accounting_schema": ACCOUNTING_SCHEMA,
+                    "competing_assertions": authority["competing_assertions"]} if composed_accounting else {}),
                 "source_label": row.get("source_label", "").strip(),
                 "note": row.get("public_note", "").strip()
                 or (

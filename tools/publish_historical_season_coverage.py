@@ -12,6 +12,7 @@ import re
 from pathlib import Path
 
 from research_stage1_aggregate_coverage import OVERLAP_SCHEMA, validate_overlap_record
+from research_stage1_early_accounting_closeout import ACCOUNTING_SCHEMA, validate_composed_accounting_entry
 
 HEADING = "## Research-exhausted institutional aggregate coverage gap"
 CSV_PATH = "data/reference/historical-season-coverage.csv"
@@ -155,6 +156,10 @@ def _entry_row(entry: dict, authority: dict) -> dict[str, str]:
         "stage1_audit_sha256": audit,
         "public_note": "",
     }
+    if (entry.get("source_equivalence") != authority.get("source_equivalence")
+        or (entry.get("source_equivalence") is not None
+            and entry.get("source_description") != authority.get("source_description"))):
+        raise ValueError("AGGREGATE_COVERAGE_SOURCE_EQUIVALENCE_MISMATCH")
     if entry.get("coverage_schema") == OVERLAP_SCHEMA:
         validate_overlap_record(entry)
         validate_overlap_record(authority, require_audit=False)
@@ -226,10 +231,18 @@ def _accounting_row(entry: dict, authority: dict) -> dict[str, str]:
     for value in list(official.values()) + list(documented.values()) + list(delta.values()):
         if not isinstance(value, int):
             raise ValueError("ACCOUNTING_CONTRADICTION_RECORD_INVALID")
-    if official["wins"] + official["losses"] != official["games"]:
-        raise ValueError("ACCOUNTING_CONTRADICTION_OFFICIAL_ARITHMETIC")
-    if documented["wins"] + documented["losses"] != documented["games"]:
-        raise ValueError("ACCOUNTING_CONTRADICTION_DOCUMENTED_ARITHMETIC")
+    if entry.get("accounting_schema") == ACCOUNTING_SCHEMA:
+        validate_composed_accounting_entry(entry)
+        if (authority.get("accounting_schema") != ACCOUNTING_SCHEMA
+            or entry.get("competing_assertions") != authority.get("competing_assertions")):
+            raise ValueError("COMPOSED_ACCOUNTING_ASSERTION_AUTHORITY_MISMATCH")
+    elif (entry.get("accounting_schema") is not None or authority.get("accounting_schema") is not None):
+        raise ValueError("ACCOUNTING_UNSUPPORTED_SCHEMA")
+    else:
+        if official["wins"] + official["losses"] != official["games"]:
+            raise ValueError("ACCOUNTING_CONTRADICTION_OFFICIAL_ARITHMETIC")
+        if documented["wins"] + documented["losses"] != documented["games"]:
+            raise ValueError("ACCOUNTING_CONTRADICTION_DOCUMENTED_ARITHMETIC")
     if any(
         official[key] - documented[key] != delta[key]
         for key in ("wins", "losses", "games")
