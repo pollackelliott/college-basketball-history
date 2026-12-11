@@ -50,6 +50,7 @@ class InheritedExpansionCardTest(unittest.TestCase):
         self.assertEqual(proof["inherited_projection"]["baseline_games"], 1711)
         self.assertEqual(proof["inherited_projection"]["inherited_rows"], 7)
         self.assertEqual(proof["changed_cards"], ["home"])
+        self.assertEqual(proof["data_mutation"], "NONE")
         self.assertEqual(len(proof["final_home_rows"]), 4)
         self.assertEqual(proof["final_home_rows"][-1][-1], True)
         state = render_card_state(ROOT, SEALED, SCHOOL, candidate, SPEC["entry"])

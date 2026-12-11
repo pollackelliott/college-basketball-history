@@ -94,6 +94,9 @@ def verify_delta(repo, base, head, school):
     a, b = old[2]["programs"], new[2]["programs"]
     changed = {key for key in a.keys() | b.keys() if a.get(key) != b.get(key)}
     require(changed == {school} and school in b, "not exact single-school config edit")
+    require(a.get(school, {}).get("home", {}).get("inherited_projection") ==
+            b[school].get("home", {}).get("inherited_projection"),
+            "inherited chronology requires guarded post-seal projection proof")
     require(git(repo, "rev-parse", base + ":site/data/teams/" + school + ".json") ==
             git(repo, "rev-parse", head + ":site/data/teams/" + school + ".json"),
             "published team JSON changed")
