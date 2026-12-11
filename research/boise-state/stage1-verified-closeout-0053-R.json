@@ -1,0 +1,71 @@
+{
+  "checkpoint": "0053-R",
+  "predecessor": "9631a9ba236c95e467c63e77454e541892568963",
+  "protected_main_at_start": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_at_stop": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "amendment_sha": "e16f74453f39fbd7828638b0c668a6467b821e53",
+  "pr799": {
+    "head": "e16f74453f39fbd7828638b0c668a6467b821e53",
+    "state": "open",
+    "merged": false
+  },
+  "status": "VERIFIED_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+  "execution_mode": "Exact user-supplied amendment archive; all three permanent validator Git blobs matched authenticated connector retrieval. One audit, closeout and independent verify-closeout invocation; isolated proposed authority only.",
+  "runtime_blobs": {
+    "tools/research_stage1_aggregate_coverage.py": "e76f4fa81df53f325ed3243de8dbdf1d736773dc",
+    "tools/research_stage1_early_history_uncertainty.py": "0084e5bc7ab880accc867c6071f66e5f5f19a5ee",
+    "tools/research_stage1_early_accounting_closeout.py": "806d35ca482aac96cb133156f1537ad8f8d15dc6"
+  },
+  "candidate_sha256": "a3c4f4befabd26d636d6549b62e589e433bb1971e675d3ea82ca8ddf675c69ae",
+  "proposed_registry_sha256": "37663b2d29f365313db9432d1862db3876d628e59bf7f32343cf8b1af71ee15f",
+  "audit": {
+    "status": "ELIGIBLE_FOR_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+    "sha256": "1c3772d61e9e0f1edfc6913dbc8f5331a976a019c7701c5581b8ef6027b8a9df",
+    "defects": [],
+    "bytes": 46429
+  },
+  "closeout": {
+    "sha256": "d9fb5ac4338367efe3fb5068757513b8a5f9e9542754521446f76fd75618f617",
+    "bytes": 1063934,
+    "member_count": 23,
+    "file_id": "file_0000000048948212a4a62c1301db71bf",
+    "ledger_and_census_identical": true,
+    "evidence_members_and_embedded_predecessor_identical": true,
+    "blocking_residuals": 0
+  },
+  "independent_verification": {
+    "status": "VERIFIED_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+    "sha256": "50f8d0409c5ac49af0512f8f93a469394fae7438320b5b85d7dc9cde3694db40",
+    "bytes": 44171,
+    "defects": [],
+    "stage1_complete": true
+  },
+  "accounting": {
+    "identified_games": 254,
+    "wins": 128,
+    "losses": 126,
+    "aggregate_coverage_seasons": 33,
+    "arithmetic_coverage_difference_games": 593,
+    "unquantified_seasons": [
+      "1932-33",
+      "1937-38",
+      "1938-39"
+    ],
+    "source_complete_seasons": 2,
+    "blocking_residuals": 0,
+    "coi_score": "L 59–67",
+    "photo_sha256": "8560593c0fe1577c6ba9e490f1b4e0b005d8f35eb65c441df5dfff2a02854b9c"
+  },
+  "handoff": {
+    "name": "boise-stage1-verified-closeout-handoff-0053-R.zip",
+    "file_id": "file_000000002844821284badffb3820da8f",
+    "sha256": "5559cc291e8e9fccbad905a15a230792872e2e2df52e99b0408fc1ed26388188",
+    "size": 2126821,
+    "manifest_sha256": "3d2e4e491aaaaee94f3061d1f73672e0c3851bbbc4c6c84024a477b5181b6b18",
+    "verified_members": 5,
+    "transport": "Conversation attachment; immutable exact hashes and locator in Git."
+  },
+  "limitations": "Verifier reports COMPLETE under exact isolated proposed registry and PR amendment. Registry and amendment not installed on protected main by this lane. Later exact committed evidence is referenced in candidate authority index rather than fully embedded, as disclosed in 0052-R; no substitute historical claims. Normal Control Center review/merge remains separate. Stage 2 not authorized.",
+  "stage1_complete_under_proposed_authority": true,
+  "stage2_authorized": false
+}
