@@ -1,0 +1,175 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A1_WHITWORTH_BOUNDED_CLOSEOUT_0087",
+  "school_key": "gonzaga",
+  "parent_commit": "7373c89ab2c361db00eef87fca1b996bb3fc48a8",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "prior_source_limits": {
+    "path": "schools/gonzaga/research/checkpoints/stage1-whitworth-source-limits-0001.json",
+    "git_blob": "29f66162092f4a4a2b87499188bde45e566a31c8"
+  },
+  "institutional_sources": [
+    {
+      "url": "https://whitworthpirates.com/sports/mens-basketball/opponent-history",
+      "finding": "Accessible returned page does not contain Gonzaga. No historic itemized schedule found in bounded official site search; absence of a page is not absence of games."
+    },
+    {
+      "source": "Whitworth Digital Commons Natsihi Yearbook and Whitworthian",
+      "finding": "Previously established full issue download HTTP403; inherited source-access limit, not repeated."
+    }
+  ],
+  "fallback_family": "Bounded contemporary Northwest press and already-retained local retrospective; direct contemporary quotation recovered from accessible Spokesman-Review story. No venue research.",
+  "decisions": [
+    {
+      "research_game_id": "GONZAGA-EXP-WHITWORTH-001",
+      "season_label": "1957-58",
+      "game_date": "1958-02-18",
+      "source": "Gonzaga 2026-27 Men's Basketball Record Book + Spokesman-Review historical account citing Spokane Daily Chronicle",
+      "source_locator": "Gonzaga records: Jean Claude Lefebvre 50 vs Whitworth (2-18-58); Spokesman historical account quotes Spokane Daily Chronicle closing sequence and final 75-72",
+      "url": "https://www.spokesman.com/stories/2017/feb/21/jean-claude-lefebvre-brought-national-attention-to/",
+      "basis": "Spokesman-Review February 21 2017, quoting next-day Spokane Daily Chronicle explicitly places the 75-72 game in Whitworth's gym. Exact 50-point performance, opponent, score and season identify February 18 1958 game. AWAY; original wire score conflict previously resolved in Stage1.",
+      "site": "AWAY",
+      "disposition": "RESOLVED_INSTITUTIONAL_EVIDENCE"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-WHITWORTH-002",
+      "season_label": "1952-53",
+      "game_date": "",
+      "source": "Contemporary United Press score reports via Historic Oregon Newspapers",
+      "source_locator": "Jan. 28, 1953 United Press report states Gonzaga's 80-79 win 'gave the Bulldogs a sweep of a two-game series' vs Whitworth.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088460/1953-01-28/ed-1/seq-9/",
+      "basis": "Indexed January 28 1953 UP report confirms two-game sweep, not host of first game. Direct full page access unavailable.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-WHITWORTH-003",
+      "season_label": "1952-53",
+      "game_date": "1953-01-27",
+      "source": "Contemporary United Press score reports via Historic Oregon Newspapers",
+      "source_locator": "Jan. 28, 1953 Tuesday college scores / United Press report: Gonzaga 80, Whitworth 79; article says game was last night.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088460/1953-01-28/ed-1/seq-9/",
+      "basis": "Indexed January 28 1953 UP report confirms 80-79 result at Spokane, no demonstrated host role. Direct full page access unavailable.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-WHITWORTH-004",
+      "season_label": "1954-55",
+      "game_date": "",
+      "source": "Contemporary United Press score reports via Historic Oregon Newspapers",
+      "source_locator": "Dec. 10, 1954 college-score report: Gonzaga 70, Whitworth 60.",
+      "basis": "Retained exact contemporary score-list evidence establishes game identity but not host role; bounded Whitworth institutional and contemporary-report family review did not supply an accessible systematic schedule or game-specific host evidence. No assumption from same-city geography.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-WHITWORTH-008",
+      "season_label": "1956-57",
+      "game_date": "1957-01-15",
+      "source": "Contemporary United Press score reports via Historic Oregon Newspapers",
+      "source_locator": "Jan. 16, 1957 Tuesday College Scores: Gonzaga 76, Whitworth 73.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1957-01-16/ed-1/seq-8/",
+      "basis": "Indexed January 16 1957 score list confirms 76-73; no demonstrated host.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-WHITWORTH-009",
+      "season_label": "1957-58",
+      "game_date": "",
+      "source": "Spokesman-Review historical account citing Spokane Daily Chronicle and Gonzaga archival context",
+      "source_locator": "Historical account says Feb. 18, 1958 was Gonzaga's third outing vs Whitworth that season and Gonzaga had already won the earlier games 76-49 and 80-63.",
+      "url": "https://www.spokesman.com/stories/2017/feb/21/jean-claude-lefebvre-brought-national-attention-to/",
+      "basis": "Local retrospective confirms earlier 76-49 and 80-63 games but does not establish earlier host roles; do not transfer explicit third-game gym evidence.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-WHITWORTH-010",
+      "season_label": "1957-58",
+      "game_date": "",
+      "source": "Spokesman-Review historical account citing Spokane Daily Chronicle and Gonzaga archival context",
+      "source_locator": "Historical account says Feb. 18, 1958 was Gonzaga's third outing vs Whitworth that season and Gonzaga had already won the earlier games 76-49 and 80-63.",
+      "url": "https://www.spokesman.com/stories/2017/feb/21/jean-claude-lefebvre-brought-national-attention-to/",
+      "basis": "Local retrospective confirms earlier 76-49 and 80-63 games but does not establish earlier host roles; do not transfer explicit third-game gym evidence.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-002",
+      "season_label": "1947-48",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Dec. 23, 1947 college scores: Gonzaga 51, Whitworth 45",
+      "basis": "Retained exact contemporary score-list evidence establishes game identity but not host role; bounded Whitworth institutional and contemporary-report family review did not supply an accessible systematic schedule or game-specific host evidence. No assumption from same-city geography.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-018",
+      "season_label": "1949-50",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Jan. 4, 1950 college scores: Gonzaga 50, Whitworth 46",
+      "basis": "Retained exact contemporary score-list evidence establishes game identity but not host role; bounded Whitworth institutional and contemporary-report family review did not supply an accessible systematic schedule or game-specific host evidence. No assumption from same-city geography.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-021",
+      "season_label": "1949-50",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Feb. 8, 1950 college scores: Gonzaga 70, Whitworth 59",
+      "basis": "Retained exact contemporary score-list evidence establishes game identity but not host role; bounded Whitworth institutional and contemporary-report family review did not supply an accessible systematic schedule or game-specific host evidence. No assumption from same-city geography.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-027",
+      "season_label": "1951-52",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Dec. 4, 1951 score list: Gonzaga 68, Whitworth 60",
+      "basis": "Retained exact contemporary score-list evidence establishes game identity but not host role; bounded Whitworth institutional and contemporary-report family review did not supply an accessible systematic schedule or game-specific host evidence. No assumption from same-city geography.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-010",
+      "season_label": "1943-44",
+      "game_date": "1944-01-11",
+      "source": "Oregon Historic Newspapers — Herald and News",
+      "source_locator": "Jan. 12 AP report: Gonzaga defeated Whitworth 74-44 last night; exact date 1944-01-11",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn99063813/1944-01-12/ed-1/seq-6/ocr/",
+      "basis": "Indexed January 12 1944 score list confirms 74-44; no host role established.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OWNER-194243-001",
+      "season_label": "1942-43",
+      "game_date": "1943-02-20",
+      "source": "Contemporary reports preserved in checkpoint 0061 candidate decision matrix",
+      "source_locator": "https://oregonnews.uoregon.edu/lccn/sn90066132/1943-02-22/ed-1/seq-5/ocr/",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn90066132/1943-02-22/ed-1/seq-5/ocr/",
+      "basis": "February 22 1943 AP report lines 168-175, exact 89-69 February 20 game, Spokane dateline and Dick Lewis 29 points; no host role stated.",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    }
+  ],
+  "counts": {
+    "reviewed": 13,
+    "resolved_away": 1,
+    "new_researched_unresolved": 12,
+    "classified": 418,
+    "researched_unresolved": 75,
+    "pending": 57,
+    "regular": 550,
+    "postseason": 18
+  },
+  "limits": "Partial indexed contemporary reports and inherited score-list evidence do not establish host roles. Some newspaper full page access failed; not proof of absence of evidence. No claim exhaustive archival review.",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false
+}
