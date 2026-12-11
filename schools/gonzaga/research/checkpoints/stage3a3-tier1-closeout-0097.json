@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A3_TIER1_COMPLETE_0097",
+  "school_key": "gonzaga",
+  "parent_commit": "3adadb30ae83dd872ee3312b229f92f000b3f2cf",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "authoritative_input": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a2-working-ledger-0094.csv",
+    "git_blob": "f4cf836a296ea8f13c6e71445dc5cbadb6e95afc",
+    "sha256": "7b64c6438d421c084a34704be7988b8ffa5831ea2dd8b200418eadf7e1274b7b",
+    "bytes": 527002,
+    "rows": 568,
+    "owner_attachment_verified": true
+  },
+  "snapshot": {
+    "artifact_id": 16492589039,
+    "workflow_run": 48726732022,
+    "verification": "COMPLETE",
+    "files": 125,
+    "reciprocal_packages": 122,
+    "defects": []
+  },
+  "permanent_command": "python tools/research_stage3a3_tier1.py gonzaga /mnt/data/stage3a2-working-ledger-0094.csv --repo-root . --output-dir /tmp/gonzaga-tier1-output --main-sha d5dc032ad8033290068bab350b3e4f97c492b942",
+  "execution_exit_code": 0,
+  "original_tool_output_manifest": "schools/gonzaga/research/checkpoints/stage3a3-tier1-execution-0097/manifest.json",
+  "emitted_files_byte_identity": [
+    {
+      "path": "schools/gonzaga/research/checkpoints/stage3a3-tier1-execution-0097/accepted-project-evidence.json",
+      "git_blob": "b97eade1d062a630d6603a853ce6fa4f2d721130"
+    },
+    {
+      "path": "schools/gonzaga/research/checkpoints/stage3a3-tier1-execution-0097/manifest.json",
+      "git_blob": "585699dda2239e87b7f2602cd6ddc8f268dadc1c"
+    },
+    {
+      "path": "schools/gonzaga/research/checkpoints/stage3a3-tier1-execution-0097/remaining-neutral-queue.json",
+      "git_blob": "ff28187a241cf8e8fd0b26a5dd3a648b678cdb1b"
+    },
+    {
+      "path": "schools/gonzaga/research/checkpoints/stage3a3-tier1-execution-0097/stage3a3-tier1-status.json",
+      "git_blob": "912da32b33f8aed627a94c356e38faf8af0445d5"
+    },
+    {
+      "path": "schools/gonzaga/research/checkpoints/stage3a3-tier1-execution-0097/tier1-contradictions.json",
+      "git_blob": "fe51488c7066f6687ef680d6bfaa4f7768ef205c"
+    },
+    {
+      "path": "schools/gonzaga/research/checkpoints/stage3a3-tier1-execution-0097/tier1-unresolved.json",
+      "git_blob": "55a33dd4e7a131f898f23958dc6d8979c073c237"
+    }
+  ],
+  "working_ledger": "schools/gonzaga/research/checkpoints/stage3a3-working-ledger-0097.csv",
+  "counts": {
+    "neutral": 15,
+    "locality_complete": 1,
+    "exact_building": 0,
+    "historical_building_debt": 1,
+    "pending_historical": 14,
+    "pending_modern": 0,
+    "contradictions": 0
+  },
+  "next": "Skip empty modern recurring and one-off tiers. One historical locality-enrichment pass for exact 14-row residual, preserving source-backed locality and avoiding building-only searches.",
+  "stage3a3_tier1_complete": true,
+  "stage3a3_complete": false,
+  "stage3a4_authorized": false
+}
