@@ -148,6 +148,57 @@ def exact_gonzaga_chronology_successor(repo, base, head, paths, body):
     return True
 
 
+# Exact one-use Gonzaga Stage 4 acceptance repair, independently verified by
+# run 48889613962. Both original proof and refreshed exact runtime are bound;
+# the full authoring and independent verification jobs must pass before merge.
+GONZAGA_ACCEPTANCE_BASE = "46b9823d4b4c6a25df209b35c530cf18250fed3e"
+GONZAGA_ACCEPTANCE_WITNESS = "35f76c5c1fbfeb6143f98183bf1f9dd94082db58"
+GONZAGA_ACCEPTANCE_PROOF = "48889613962:238ac8fb31fefffe20faa289c9a4a0de37b443b1:f093538aafcb54b2578c2c5079c80beddb7c61a3a9505417514db31c810b65fe"
+GONZAGA_ACCEPTANCE_REFRESH_REQUEST = "231a9033da6410a732a5b17d8e1cfd5c98caabdc"
+GONZAGA_ACCEPTANCE_BLOBS = {
+    "tools/onboarding_hardening.py": "90f02d2e6a7037a43240ac465dde347164409f87",
+    "tests/test_gonzaga_stage4_acceptance_compatibility.py": "d4cbc5e32bdec1ea853145be1645cd024f33b8d6",
+    ".github/workflows/research-checkpoint-directory-transport.yml": "d9c6157bc2d0beaf0550a1632c8306c5cc6ffc81",
+}
+GONZAGA_ACCEPTANCE_ROUTING = frozenset({
+    "tools/ci_stage2_rehearsal_scope.py", "tests/test_gonzaga_acceptance_ci_scope.py",
+})
+
+
+def exact_gonzaga_acceptance_successor(repo, base, head, paths, body):
+    if (base != GONZAGA_ACCEPTANCE_BASE or
+            set(paths) != GONZAGA_ACCEPTANCE_BLOBS.keys() | GONZAGA_ACCEPTANCE_ROUTING):
+        return False
+    for key, expected in (
+            ("GONZAGA_ACCEPTANCE_PROOF", GONZAGA_ACCEPTANCE_PROOF),
+            ("GONZAGA_ACCEPTANCE_REFRESH_REQUEST", GONZAGA_ACCEPTANCE_REFRESH_REQUEST)):
+        if re.findall(r"(?m)^" + key + r"=([^\n]+)\s*$", body) != [expected]:
+            return False
+    if git(repo, "rev-list", "--parents", "-n", "1", head).decode().split() != [
+            head, GONZAGA_ACCEPTANCE_WITNESS]:
+        return False
+    if git(repo, "rev-list", "--parents", "-n", "1", GONZAGA_ACCEPTANCE_WITNESS).decode().split() != [
+            GONZAGA_ACCEPTANCE_WITNESS, base]:
+        return False
+    for older, newer, expected in (
+            (base, GONZAGA_ACCEPTANCE_WITNESS, GONZAGA_ACCEPTANCE_BLOBS.keys()),
+            (GONZAGA_ACCEPTANCE_WITNESS, head, GONZAGA_ACCEPTANCE_ROUTING)):
+        raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+        if {p.decode("utf-8") for p in raw.split(b"\0") if p} != set(expected):
+            return False
+    if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
+               for path, blob in GONZAGA_ACCEPTANCE_BLOBS.items()):
+        return False
+    # Confirm the exact isolated refresh request still names this runtime.
+    # The separately required candidate workflow must pass before merge.
+    ref = "refs/heads/research/checkpoint-transport-requests/stage4-author-candidate-validation"
+    if git(repo, "ls-remote", "origin", ref).decode().split() != [GONZAGA_ACCEPTANCE_REFRESH_REQUEST, ref]:
+        return False
+    subprocess.run(["python", str((repo / "tests/test_gonzaga_acceptance_ci_scope.py").resolve()), "-v"],
+                   cwd=repo, check=True)
+    return True
+
+
 # One exact pre-Integration repair witness, independently reproduced by
 # Actions run 48886263550 (including the expected fail-closed identity census).
 # The unchanged Stage 1 workflow must repeat its exact replay on the successor.
@@ -212,7 +263,8 @@ def exact_fresno_reconciliation_successor(repo, base, head, paths, body):
 
 def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=False,
                     expansion_verified=False, inherited_card_verified=False,
-                    gonzaga_chronology_verified=False, fresno_reconciliation_verified=False):
+                    gonzaga_chronology_verified=False, fresno_reconciliation_verified=False,
+                    gonzaga_acceptance_verified=False):
     paths = frozenset(paths)
     applicable = bool(paths) and (paths <= RESEARCH_PATHS or
                                   (bootstrap and paths == BOOTSTRAP_PATHS) or
@@ -220,6 +272,8 @@ def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=Fals
                                   (inherited_card_verified and paths == INHERITED_CARD_REPAIR_PATHS) or
                                   (gonzaga_chronology_verified and paths ==
                                    GONZAGA_CHRONOLOGY_BLOBS.keys() | GONZAGA_CHRONOLOGY_ROUTING) or
+                                  (gonzaga_acceptance_verified and paths ==
+                                   GONZAGA_ACCEPTANCE_BLOBS.keys() | GONZAGA_ACCEPTANCE_ROUTING) or
                                   (fresno_reconciliation_verified and paths ==
                                    FRESNO_RECONCILIATION_BLOBS.keys() | FRESNO_RECONCILIATION_ROUTING) or
                                   (expansion_verified and paths ==
@@ -286,6 +340,9 @@ def exact_scope(repo, base, head, ref, event):
                            presentation_verified=presentation_verified,
                            inherited_card_verified=verify_inherited_card_candidate(repo, base, paths),
                            gonzaga_chronology_verified=exact_gonzaga_chronology_successor(
+                               repo, base, head, paths,
+                               os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")),
+                           gonzaga_acceptance_verified=exact_gonzaga_acceptance_successor(
                                repo, base, head, paths,
                                os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")),
                            fresno_reconciliation_verified=exact_fresno_reconciliation_successor(

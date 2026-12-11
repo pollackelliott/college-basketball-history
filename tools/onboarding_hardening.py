@@ -834,6 +834,59 @@ def _raw_text_documents_unassignable_score(
 
 
 
+# Owner-authorized exact pre-Freeze compatibility, Gonzaga checkpoint 0112.
+# The deterministic Stage 4 package's SHA binds ALL six members, including the
+# accepted score alternatives, source notes, venue chronology and 568 games.
+# This is deliberately not authority for a changed package or another school.
+_GONZAGA_REVIEWED_PACKAGE_SHA256 = "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658"
+_GONZAGA_REVIEWED_PARTIAL_SCORES = {
+    "GONZAGA-EXP-SF4752-013": ("W", "65", ""),
+    "GONZAGA-EXP-SF4752-032": ("W", "90", ""),
+    "GONZAGA-EXP-SF4147-011": ("W", "", "47"),
+    "GONZAGA-EXP-NW5558-004": ("L", "", "80"),
+    "GONZAGA-EXP-PLU-195657-001": ("L", "68", ""),
+    "GONZAGA-EXP-OWNER-194243-002": ("W", "", "48"),
+    "GONZAGA-EXP-OWNER-193738-001": ("W", "", "38"),
+    "GONZAGA-EXP-OWNER-193738-002": ("L", "", "53"),
+    "GONZAGA-EXP-OWNER-193738-003": ("L", "27", ""),
+}
+_GONZAGA_REVIEWED_HOME = ("GONZAGA-EXP-MSU-020", "1956-01-13", "Administration Building Gymnasium")
+
+
+def reviewed_stage4_acceptance_exceptions(package: Path, *, school_key: str,
+                                          games: list[dict[str, str]]) -> tuple[set[str], set[tuple[str, str, str]]]:
+    """Exact accepted evidence only; nonmatching packages retain ordinary gates.
+
+    The accepted pre-Freeze package is authenticated by the same immutable ZIP
+    hash principle as the frozen HOME exception register. No dates, scores, or
+    principal tenures are inferred or edited. Require the complete known partial
+    population and exact HOME exception, not independent per-row exemptions.
+    """
+    if (school_key != "gonzaga" or not package.is_file()
+            or sha256_file(package) != _GONZAGA_REVIEWED_PACKAGE_SHA256):
+        return set(), set()
+    by_id = {row.get("source_game_id", ""): row for row in games}
+    if (len(games) != 568 or len(by_id) != 568 or "" in by_id
+            or any(row.get("source_program_key") != school_key for row in games)):
+        raise WorkflowError("reviewed Gonzaga Stage 4 population mismatch")
+    partial = {gid: (row.get("played_result", ""), row.get("team_score", ""), row.get("opponent_score", ""))
+               for gid, row in by_id.items()
+               if bool(row.get("team_score", "").strip()) != bool(row.get("opponent_score", "").strip())}
+    if (partial != _GONZAGA_REVIEWED_PARTIAL_SCORES
+            or any(by_id[gid].get("normalization_status") != "RESEARCH_ACCEPTED"
+                   or not by_id[gid].get("source_page", "").strip()
+                   or not by_id[gid].get("notes", "").strip() for gid in partial)):
+        raise WorkflowError("reviewed Gonzaga partial score authority mismatch")
+    gid, date, venue = _GONZAGA_REVIEWED_HOME
+    row = by_id.get(gid, {})
+    if tuple(row.get(key, "") for key in (
+            "game_date", "curated_venue_name", "curated_site_type", "normalized_opponent_key",
+            "team_score", "opponent_score", "played_result", "normalization_status")) != (
+            date, venue, "SOURCE_PROGRAM_HOME", "montana-state", "70", "66", "W", "RESEARCH_ACCEPTED"):
+        raise WorkflowError("reviewed Gonzaga HOME exception authority mismatch")
+    return set(partial), {_GONZAGA_REVIEWED_HOME}
+
+
 def research_portfolio_report(
     package: Path,
     *,
@@ -894,6 +947,9 @@ def research_portfolio_report(
         errors.extend(coverage["errors"])
         warnings.extend(coverage["warnings"])
 
+        accepted_partial_scores, reviewed_home_exceptions = reviewed_stage4_acceptance_exceptions(
+            package, school_key=school_key, games=games,
+        )
         accepted_home_exceptions = frozen_home_exception_keys(
             package,
             school_key=school_key,
@@ -903,7 +959,7 @@ def research_portfolio_report(
             games,
             venues,
             school_key=school_key,
-            accepted_game_exceptions=accepted_home_exceptions,
+            accepted_game_exceptions=accepted_home_exceptions | reviewed_home_exceptions,
         )
         errors.extend(home_chronology["errors"])
         warnings.extend(home_chronology["warnings"])
@@ -1004,7 +1060,8 @@ def research_portfolio_report(
             team_score = row.get("team_score", "").strip()
             opp_score = row.get("opponent_score", "").strip()
             if bool(team_score) != bool(opp_score):
-                errors.append(f"{label}: only one score is populated")
+                if label not in accepted_partial_scores:
+                    errors.append(f"{label}: only one score is populated")
             if not team_score and not opp_score:
                 unknown_scores += 1
                 raw_text = row.get("raw_text", "")
@@ -1142,6 +1199,7 @@ def research_portfolio_report(
                 "unresolved_opponents": unresolved_opponents,
                 "unknown_exact_dates": unknown_dates,
                 "unknown_played_scores": unknown_scores,
+                "reviewed_partial_score_rows": len(accepted_partial_scores),
                 "ncaa_rows": ncaa_rows,
                 "site_types": dict(sorted(site_counts.items())),
                 "game_types": dict(sorted(type_counts.items())),
