@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_CORRECTED_ACCOUNTING_EXACT_REPLAY_0083",
+  "school_key": "gonzaga",
+  "parent_commit": "047d31dba4e14bf8b061c5825664bbf6158436ea",
+  "protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "owner_approval_checkpoint": "28d5af43eba574730bd89dc62a0696970d3a1a80",
+  "runtime": {
+    "auditor_git_blob": "8ac79284318d96e75e9449a7967bef4269df7d12",
+    "session_id": "sbx_aSCMjoJmalt5egg7bf5rRt5k6A8I",
+    "network": "deny-all",
+    "persistent": false,
+    "stopped": true,
+    "input_hashes_verified": true,
+    "exit_code": 0
+  },
+  "exact_candidate": {
+    "parent_sha256": "417d2a8cb27cf0dbcca728331b2ccff7f80e8a536e72ac948e09a26add8d2914",
+    "parent_git_blob": "10abaa04ebaf052a7755c4f84dbf08c6bf1e7ba7",
+    "registry_git_blob": "4dbcd7492d5c21ae568c92d296ffce1939069a0b",
+    "audit_sha256": "949041039dd3f3f5be9007e3e792b81dca9250b2e308bffc9c4276ee64c9a57a",
+    "successor_sha256": "778a6323a709e51fa375ffdc89c18929eda7c9b4687a8d2942f6adb32c16d4f3",
+    "audit": "PASS",
+    "closeout": "PASS",
+    "independent_verification": "VERIFIED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT",
+    "candidate_only": true,
+    "live_registry_rejected": true,
+    "unchanged_original_members": 33,
+    "other_cases_unchanged": true,
+    "identified_games": 568,
+    "coverage_seasons": 45,
+    "accounting_contradictions": 5,
+    "aggregate_unidentified_games": 422
+  },
+  "pr": {
+    "number": 796,
+    "url": "https://github.com/pollackelliott/college-basketball-history/pull/796",
+    "head": "2c22d8abe81fd9cc80016533e3d88ffd0f7fdcd6",
+    "base": "9884906b20490872f988af804e4711f1ffb2b6a7",
+    "changed_path": "data/reference/early-history-accounting-authorities.json",
+    "state": "OPEN_PENDING_CHECKS_AND_COORDINATION"
+  },
+  "formal_acceptance": false,
+  "next": "Check PR 796 required validation and protected-main coordination. No merge while active serialized Implementation prohibits advancement. After permitted exact merge, rerun permanent closeout and independent verification against merged registry, preserve corrected successor and downstream binding, then continue outstanding 84 H/A/N games."
+}
