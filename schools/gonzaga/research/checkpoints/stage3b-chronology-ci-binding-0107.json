@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "stage": "STAGE_3B",
+  "kind": "GONZAGA_STAGE3B_CHRONOLOGY_CI_BINDING_0107",
+  "parent_commit": "83ecf6f6f130ab67c62bb2fac39c05896e76da87",
+  "protected_main_sha": "be333ed31b71fd9c153c367716fd8e8a51d4ef4c",
+  "agents_blob": "600653cdfddd42384a17bfe46c510e4aa4daf941",
+  "checkpoint_commit": "09051330ba5b3f4bf7a025e3f1cbb7d5620e8491",
+  "manifest_blob": "330f74d360a3750795a381474d5a3e8aa6637d43",
+  "ledger_blob": "0a2d1af78982e5b8708b0af34b7fb3bdc189699e",
+  "original_candidate": {
+    "sha": "35e651278425b01b4c851a64f77964f086bdb699",
+    "request": "564721f8ec30eff408975f2ee83f507fa0ca8438",
+    "run": 48847547117,
+    "status": "PASS",
+    "artifact_digest": "sha256:799b2dace19843431b923201889edb899160c5ddeb8ecd5f45f08f8d2053dec7",
+    "owner_acceptance": "Control Center authorization accepted successful exact candidate preflight"
+  },
+  "refreshed_candidate": {
+    "witness": "0aa46c8c22f1ce7fcb8a66de78016f506c201f88",
+    "request": "0341a2354485da4a711a1f15bcfebaea7a7fa401",
+    "run": 48852588900,
+    "status": "PASS",
+    "artifact_id": 16559746323,
+    "artifact_digest": "sha256:b28db7ca79450e2c3474cefb71e599c7a1a12c31d0578d135204c8851bfdac5d",
+    "defects": 0,
+    "projected_games": 568,
+    "principal_relationships": 2,
+    "repair_blobs_unchanged": true
+  },
+  "pr": {
+    "number": 800,
+    "head": "3a60f8c2b23dc7338516b1e60c549a518de3a8cb",
+    "changed_paths": [
+      ".github/workflows/research-checkpoint-directory-transport.yml",
+      "tests/test_gonzaga_chronology_ci_scope.py",
+      "tests/test_home_chronology_contract.py",
+      "tools/ci_stage2_rehearsal_scope.py",
+      "tools/home_chronology_contract.py"
+    ],
+    "ci_runs": [
+      48852844437,
+      48852844291,
+      48852844449,
+      48852844294
+    ],
+    "status": "NORMAL_CI_PENDING",
+    "guard_scope": "Exact base, original accepted proof and digest, byte-identical repair blobs, direct refreshed witness, only routing successor, exact complete scope, exact live refresh request, negative regression. Explicit dispatch and other diffs retain replay."
+  },
+  "next": "Require final exact-head normal CI success, then checkpoint validation; report to Control Center. No merge authorized. After separately coordinated merge require protected-main preflight PASS.",
+  "stage3b_complete": false,
+  "stage4_authorized": false
+}
