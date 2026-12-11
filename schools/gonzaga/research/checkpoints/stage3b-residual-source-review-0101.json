@@ -1,0 +1,337 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3B_BOUNDED_RESIDUAL_SOURCE_REVIEW_0101",
+  "school_key": "gonzaga",
+  "parent_commit": "929b9a3636674773edc22a0c4f9e7ecf70aaa3c6",
+  "protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "parent_ledger": {
+    "path": "schools/gonzaga/research/checkpoints/stage3b-working-ledger-0100.csv",
+    "git_blob": "a2cf007b4c6f09b1f59beec4cda3c99faab0906b"
+  },
+  "parent_queue": {
+    "path": "schools/gonzaga/research/checkpoints/stage3b-residual-queue-0100.json",
+    "git_blob": "21ebf99513c2050b42c1910d32843a84d33a5299"
+  },
+  "parent_status": {
+    "path": "schools/gonzaga/research/checkpoints/stage3b-status-0100.json",
+    "git_blob": "dc9e83eb4c6509d736999ef0514742a7bbe09782"
+  },
+  "historical_scope": {
+    "games": 568,
+    "regular_preserved": 550,
+    "postseason": 18,
+    "exact_site_complete": 3,
+    "active_remaining": 15
+  },
+  "decisions": [
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-007",
+      "city": "Cheney",
+      "state": "WA",
+      "site": "UNKNOWN",
+      "event": "1948 NAIB Washington state qualifier",
+      "basis": "Capital Journal March 4 1948 p8 lines 66–75, exact W53–29 in Cheney. No building or host designation.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn90066132/1948-03-04/ed-1/seq-8/",
+      "complete": false
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-023",
+      "city": "Tacoma",
+      "state": "WA",
+      "site": "UNKNOWN",
+      "event": "1950 Washington state NAIB tournament consolation final",
+      "basis": "Register-Guard March 8 1950 p16 exact 56–49 consolation final Tacoma dateline; accepted boundary correction 0086. Both H/A/N and building remain active; no automatic same-site inference from prior CWU game.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042472/1950-03-08/ed-1/seq-16/",
+      "complete": false
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-037",
+      "city": "Cheney",
+      "state": "WA",
+      "site": "UNKNOWN",
+      "event": "1952 Washington state NAIB qualifier",
+      "basis": "Albany Democrat-Herald March 6 1952 p10 lines 481–495 explicitly reports Whitworth's 90–65 win in Cheney. No building or host designation.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn96088460/1952-03-06/ed-1/seq-10/",
+      "complete": false
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-WHITWORTH-005",
+      "city": "Spokane",
+      "state": "WA",
+      "site": "UNKNOWN",
+      "event": "1955 NAIA District 1 playoff",
+      "basis": "Medford Mail Tribune March 1 1955 p8 UP report expressly places first game in Spokane, 76–58 Whitworth. Both teams Spokane-area; no H/A/N or building inference.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1955-03-01/ed-1/seq-8/",
+      "complete": false
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-WHITWORTH-007",
+      "city": "Spokane",
+      "state": "WA",
+      "site": "UNKNOWN",
+      "event": "1955 NAIA District 1 playoff",
+      "basis": "Medford Mail Tribune March 3 1955 p12 UP Spokane dateline for exact 82–64 deciding game. No exact building or home designation; do not automatically infer middle game site.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1955-03-03/ed-1/seq-12/",
+      "complete": false
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-NW5558-003",
+      "city": "Tacoma",
+      "state": "WA",
+      "site": "UNKNOWN",
+      "event": "1956 NAIA District 1 playoff",
+      "basis": "Register-Guard March 3 1956 p6 lines 501–521 AP Tacoma dateline for exact first game 76–61. No exact building or host designation; next game announced without a site.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042472/1956-03-03/ed-1/seq-6/",
+      "complete": false
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-PLU-195657-001",
+      "city": "Spokane",
+      "state": "WA",
+      "site": "HOME",
+      "event": "1957 NAIA District 1 playoff",
+      "basis": "Oregon Statesman March 5 1957 p9 lines 480–495 Spokane dateline and expressly identifies Gonzaga as host. Preserve inherited HOME and conflicting opponent score. Spokane Coliseum is principal-era candidate, not game-specific proof; do not infer second game host.",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1957-03-05/ed-1/seq-9/",
+      "complete": false
+    }
+  ],
+  "cwu_conflict": {
+    "research_game_id": "GONZAGA-EXP-CWU-013",
+    "candidate": "Central Washington College Gymnasium (later Samuelson Union Building)",
+    "disposition": "PENDING_GAME_OR_ERA_SPECIFIC_VARSITY_USE_PROOF",
+    "basis": "University Registrar The Corner June 2024 p1 visually inspected photograph and history identifies 1926 campus gymnasium in later Samuelson Union Building (renamed 1962). Architect confirms building originated as College Gymnasium. Official Nicholson facility opened 1959, therefore exclude for March 1958. CWU Campus Crier Feb 28 and Mar 7 1958 issue landing pages located; OCR text downloads inaccessible through web; exact game use not yet established. Preserve AWAY Ellensburg.",
+    "sources": [
+      "https://www.cwu.edu/about/offices/registrar/staff-faculty-resources/the-corner-june-2024.pdf#page=1",
+      "https://ygharch.squarespace.com/work-cwus",
+      "https://wildcatsports.com/facilities/nicholson-pavilion/3",
+      "https://digitalcommons.cwu.edu/cwu_student_newspaper/885/",
+      "https://digitalcommons.cwu.edu/cwu_student_newspaper/886/"
+    ]
+  },
+  "other_source_review": [
+    {
+      "ids": [
+        "GONZAGA-EXP-WHITWORTH-006"
+      ],
+      "finding": "March 2 1955 Medford score list confirms result but no location. First and third game Spokane reports do not prove second game locality.",
+      "urls": [
+        "https://oregonnews.uoregon.edu/lccn/sn97071090/1955-03-02/ed-1/seq-11/"
+      ]
+    },
+    {
+      "ids": [
+        "GONZAGA-EXP-NW5558-004"
+      ],
+      "finding": "March 5 1956 score lists do not establish Saturday venue; 72/73 score conflict retained.",
+      "urls": [
+        "https://oregonnews.uoregon.edu/lccn/sn97071090/1956-03-05/ed-1/seq-7/",
+        "https://oregonnews.uoregon.edu/lccn/sn99063813/1956-03-05/ed-1/seq-9/"
+      ]
+    },
+    {
+      "ids": [
+        "GONZAGA-EXP-PLU-195253-001"
+      ],
+      "finding": "March 1953 score list provides championship context but no site; Gonzaga Bulletin March 20 1953 p5 index found, next target nearby earlier issue. Date remains unknown.",
+      "urls": [
+        "https://oregonnews.uoregon.edu/lccn/sn97071090/1953-03-05/ed-1/seq-10/ocr/",
+        "https://digital.gonzaga.edu/digital/collection/p16011coll5/id/2436/"
+      ]
+    },
+    {
+      "ids": [
+        "GONZAGA-EXP-PLU-195657-002"
+      ],
+      "finding": "Prior day report does not explicitly specify next day's site; keep UNKNOWN pending exact second-game evidence.",
+      "urls": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1957-03-05/ed-1/seq-9/"
+      ]
+    },
+    {
+      "ids": [
+        "GONZAGA-EXP-CWU-006",
+        "GONZAGA-EXP-CWU-008",
+        "GONZAGA-EXP-CWU-011"
+      ],
+      "finding": "No exact-building evidence added this tranche. Tacoma and Cheney later same-event reports support locality only. EWU Fieldhouse is a candidate for 1952, not established as event building. Continue targeted host sources; no assertion for 1949 Yakima.",
+      "urls": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042472/1950-03-08/ed-1/seq-16/",
+        "https://oregonnews.uoregon.edu/lccn/sn96088460/1952-03-06/ed-1/seq-10/"
+      ]
+    }
+  ],
+  "residual_queue": {
+    "schema_version": 1,
+    "school_key": "gonzaga",
+    "stage": "STAGE_3B",
+    "remaining_count": 15,
+    "complete_ids": [
+      "GONZAGA-EXP-SF4752-009",
+      "GONZAGA-EXP-SF4752-010",
+      "GONZAGA-EXP-CANON-194849-001"
+    ],
+    "rows": [
+      {
+        "research_game_id": "GONZAGA-EXP-CWU-006",
+        "season_label": "1948-49",
+        "game_date": "1949-03-02",
+        "opponent": "Central Washington",
+        "state": "PENDING_POSTSEASON_EXACT_BUILDING",
+        "site": "NEUTRAL",
+        "city": "Yakima",
+        "state_region": "WA",
+        "basis": "CWU 1948–49 official schedule lines 277–285 exact Mar2 L39-47 Yakima unmarked; vs/at/unmarked site convention established in checkpoint 0091. NEUTRAL from notation, not geography. Physical building active.",
+        "latest_review": "No exact-building evidence added this tranche. Tacoma and Cheney later same-event reports support locality only. EWU Fieldhouse is a candidate for 1952, not established as event building. Continue targeted host sources; no assertion for 1949 Yakima."
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-CWU-008",
+        "season_label": "1949-50",
+        "game_date": "1950-03-06",
+        "opponent": "Central Washington",
+        "state": "PENDING_POSTSEASON_EXACT_BUILDING",
+        "site": "NEUTRAL",
+        "city": "Tacoma",
+        "state_region": "WA",
+        "basis": "CWU official 1949–50 schedule lines 286–294 exact Mar6 W44-30 Tacoma, unmarked like national tournament entries. Established convention checkpoint 0091. NEUTRAL; exact building active.",
+        "latest_review": "No exact-building evidence added this tranche. Tacoma and Cheney later same-event reports support locality only. EWU Fieldhouse is a candidate for 1952, not established as event building. Continue targeted host sources; no assertion for 1949 Yakima."
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-CWU-011",
+        "season_label": "1951-52",
+        "game_date": "1952-03-04",
+        "opponent": "Central Washington",
+        "state": "PENDING_POSTSEASON_EXACT_BUILDING",
+        "site": "NEUTRAL",
+        "city": "Cheney",
+        "state_region": "WA",
+        "basis": "CWU official 1951–52 schedule lines 273–280 exact Mar4 L73-77 Cheney, unmarked in established site convention checkpoint 0091, corroborated by same-season neutral WSU game. March 5 1952 Roseburg report corroborates tournament game. Exact building active.",
+        "latest_review": "No exact-building evidence added this tranche. Tacoma and Cheney later same-event reports support locality only. EWU Fieldhouse is a candidate for 1952, not established as event building. Continue targeted host sources; no assertion for 1949 Yakima."
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-CWU-013",
+        "season_label": "1957-58",
+        "game_date": "1958-03-01",
+        "opponent": "Central Washington",
+        "state": "PENDING_POSTSEASON_EXACT_BUILDING",
+        "site": "AWAY",
+        "city": "Ellensburg",
+        "state_region": "WA",
+        "basis": "CWU 1957–58 schedule lines 237–247 exact Mar1 W67-64 explicitly vs home; inherited Gonzaga AWAY preserved. Retrospective Nicholson Arena token conflicts with university's documented 1959 opening year. Actual 1958 facility remains active; do not assign anachronistic building. University Registrar The Corner June 2024 p1 visually inspected photograph and history identifies 1926 campus gymnasium in later Samuelson Union Building (renamed 1962). Architect confirms building originated as College Gymnasium. Official Nicholson facility opened 1959, therefore exclude for March 1958. CWU Campus Crier Feb 28 and Mar 7 1958 issue landing pages located; OCR text downloads inaccessible through web; exact game use not yet established. Preserve AWAY Ellensburg.",
+        "candidate": "Central Washington College Gymnasium (later Samuelson Union Building)"
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-WHITWORTH-005",
+        "season_label": "1954-55",
+        "game_date": "1955-02-28",
+        "opponent": "Whitworth",
+        "state": "PENDING_POSTSEASON_SITE_AND_BUILDING",
+        "site": "UNKNOWN",
+        "city": "Spokane",
+        "state_region": "WA",
+        "basis": "Medford Mail Tribune March 1 1955 p8 UP report expressly places first game in Spokane, 76–58 Whitworth. Both teams Spokane-area; no H/A/N or building inference. https://oregonnews.uoregon.edu/lccn/sn97071090/1955-03-01/ed-1/seq-8/"
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-WHITWORTH-006",
+        "season_label": "1954-55",
+        "game_date": "1955-03-01",
+        "opponent": "Whitworth",
+        "state": "PENDING_POSTSEASON_RESEARCH",
+        "latest_review": "March 2 1955 Medford score list confirms result but no location. First and third game Spokane reports do not prove second game locality."
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-WHITWORTH-007",
+        "season_label": "1954-55",
+        "game_date": "1955-03-02",
+        "opponent": "Whitworth",
+        "state": "PENDING_POSTSEASON_SITE_AND_BUILDING",
+        "site": "UNKNOWN",
+        "city": "Spokane",
+        "state_region": "WA",
+        "basis": "Medford Mail Tribune March 3 1955 p12 UP Spokane dateline for exact 82–64 deciding game. No exact building or home designation; do not automatically infer middle game site. https://oregonnews.uoregon.edu/lccn/sn97071090/1955-03-03/ed-1/seq-12/"
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-SF4752-007",
+        "season_label": "1947-48",
+        "game_date": "1948-03-03",
+        "opponent": "Pacific Lutheran",
+        "state": "PENDING_POSTSEASON_SITE_AND_BUILDING",
+        "site": "UNKNOWN",
+        "city": "Cheney",
+        "state_region": "WA",
+        "basis": "Capital Journal March 4 1948 p8 lines 66–75, exact W53–29 in Cheney. No building or host designation. https://oregonnews.uoregon.edu/lccn/sn90066132/1948-03-04/ed-1/seq-8/"
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-SF4752-023",
+        "season_label": "1949-50",
+        "game_date": "1950-03-07",
+        "opponent": "Eastern Washington",
+        "state": "PENDING_POSTSEASON_SITE_AND_BUILDING",
+        "site": "UNKNOWN",
+        "city": "Tacoma",
+        "state_region": "WA",
+        "basis": "Register-Guard March 8 1950 p16 exact 56–49 consolation final Tacoma dateline; accepted boundary correction 0086. Both H/A/N and building remain active; no automatic same-site inference from prior CWU game. https://oregonnews.uoregon.edu/lccn/sn85042472/1950-03-08/ed-1/seq-16/"
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-SF4752-037",
+        "season_label": "1951-52",
+        "game_date": "1952-03-05",
+        "opponent": "Whitworth",
+        "state": "PENDING_POSTSEASON_SITE_AND_BUILDING",
+        "site": "UNKNOWN",
+        "city": "Cheney",
+        "state_region": "WA",
+        "basis": "Albany Democrat-Herald March 6 1952 p10 lines 481–495 explicitly reports Whitworth's 90–65 win in Cheney. No building or host designation. https://oregonnews.uoregon.edu/lccn/sn96088460/1952-03-06/ed-1/seq-10/"
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-NW5558-003",
+        "season_label": "1955-56",
+        "game_date": "1956-03-02",
+        "opponent": "Pacific Lutheran",
+        "state": "PENDING_POSTSEASON_SITE_AND_BUILDING",
+        "site": "UNKNOWN",
+        "city": "Tacoma",
+        "state_region": "WA",
+        "basis": "Register-Guard March 3 1956 p6 lines 501–521 AP Tacoma dateline for exact first game 76–61. No exact building or host designation; next game announced without a site. https://oregonnews.uoregon.edu/lccn/sn85042472/1956-03-03/ed-1/seq-6/"
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-NW5558-004",
+        "season_label": "1955-56",
+        "game_date": "1956-03-03",
+        "opponent": "Pacific Lutheran",
+        "state": "PENDING_POSTSEASON_RESEARCH",
+        "latest_review": "March 5 1956 score lists do not establish Saturday venue; 72/73 score conflict retained."
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-PLU-195253-001",
+        "season_label": "1952-53",
+        "game_date": "",
+        "opponent": "Pacific Lutheran",
+        "state": "PENDING_POSTSEASON_RESEARCH",
+        "latest_review": "March 1953 score list provides championship context but no site; Gonzaga Bulletin March 20 1953 p5 index found, next target nearby earlier issue. Date remains unknown."
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-PLU-195657-001",
+        "season_label": "1956-57",
+        "game_date": "1957-03-04",
+        "opponent": "Pacific Lutheran",
+        "state": "PENDING_POSTSEASON_EXACT_BUILDING",
+        "site": "HOME",
+        "city": "Spokane",
+        "state_region": "WA",
+        "basis": "Oregon Statesman March 5 1957 p9 lines 480–495 Spokane dateline and expressly identifies Gonzaga as host. Preserve inherited HOME and conflicting opponent score. Spokane Coliseum is principal-era candidate, not game-specific proof; do not infer second game host. https://oregonnews.uoregon.edu/lccn/sn85042470/1957-03-05/ed-1/seq-9/"
+      },
+      {
+        "research_game_id": "GONZAGA-EXP-PLU-195657-002",
+        "season_label": "1956-57",
+        "game_date": "1957-03-05",
+        "opponent": "Pacific Lutheran",
+        "state": "PENDING_POSTSEASON_RESEARCH",
+        "latest_review": "Prior day report does not explicitly specify next day's site; keep UNKNOWN pending exact second-game evidence."
+      }
+    ],
+    "stage4_authorized": false
+  },
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "limits": "Intermediate evidence checkpoint, not exhaustion or completion. Seven locality/event updates (including inherited source-locality support); no exact building newly certified. No score/date/opponent/game universe or accepted Stage3A mutation. Campus newspaper downloads unavailable; next bounded pass target host/student newspaper sources."
+}
