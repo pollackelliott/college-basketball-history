@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_EXACT_NEW_RESULT_CORRECTION_REVIEW_0080",
+  "school_key": "gonzaga",
+  "parent_commit": "ac61687f714485b1442ac98aafb1f55b07bf19e7",
+  "protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "research_game_id": "GONZAGA-EXP-WHITMAN-002",
+  "season": "1953-54",
+  "date": "1953-12-16",
+  "source_evidence": [
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn90066132/1953-12-17/ed-1/seq-17/ocr/",
+      "locator": "Capital Journal Dec 17 1953 p17, VERMILLION SCORES 44, lines 335-343",
+      "literal": "Bulldogs fell 75-73 before the Whitmsn Missionaries.",
+      "finding": "Contemporary AP report ties exact Wednesday game, opponent, scorer and 44 points to Gonzaga loss 73-75; original OCR spelling retained."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1953-12-21/ed-1/seq-9/",
+      "locator": "Oregon Statesman Dec 21 1953 p9 Jerry Stone column, lines 108-112",
+      "literal": "44 points against Whitman ... his team come out on the short end of the count",
+      "finding": "Separate contemporary column corroborates loss and 44-point performance, not exact score."
+    },
+    {
+      "url": "https://gozags.com/news/2017/10/26/GU_Athletics_Mourns_the_Passing_of_Former_Zag_Jerry_Vermillion",
+      "finding": "Gonzaga institution confirms 44 points against Whitman in 1953."
+    }
+  ],
+  "current": {
+    "played_result": "W",
+    "team_score": null,
+    "opponent_score": null,
+    "site_type": "UNKNOWN"
+  },
+  "recommended": {
+    "played_result": "L",
+    "team_score": 73,
+    "opponent_score": 75,
+    "site_type": "UNKNOWN"
+  },
+  "basis": "Exact contemporary game-specific evidence supersedes inferred result from retrospective 12-0 series aggregate. Walla Walla dateline does not independently establish host role.",
+  "accounting": {
+    "institutional": {
+      "wins": 12,
+      "losses": 16,
+      "games": 28
+    },
+    "prior_identified": {
+      "wins": 7,
+      "losses": 12,
+      "games": 19
+    },
+    "proposed_identified": {
+      "wins": 6,
+      "losses": 13,
+      "games": 19
+    },
+    "prior_unidentified": {
+      "wins": 5,
+      "losses": 4,
+      "games": 9
+    },
+    "proposed_unidentified": {
+      "wins": 6,
+      "losses": 3,
+      "games": 9
+    },
+    "prior_all_identified": {
+      "wins": 221,
+      "losses": 347,
+      "games": 568
+    },
+    "proposed_all_identified": {
+      "wins": 220,
+      "losses": 348,
+      "games": 568
+    },
+    "coverage_count_unchanged": true
+  },
+  "authority": {
+    "prior_owner_approval_path": "schools/gonzaga/research/checkpoints/stage1-terminal-coverage-owner-approval-0067.json",
+    "prior_owner_approval_blob": "2281f7bc8df508627a35665592e4ce9acfcf0cac",
+    "verified_stage1_path": "schools/gonzaga/research/checkpoints/stage1-independent-verification-0069.json",
+    "verified_stage1_blob": "dc581bfb3ac23a16c92428638fbc726633fdc6a4",
+    "verified_closeout_sha256": "e321fba6f385f89266152dca67623b2fe0294d7c416edb4e426f38cc10ccfb21",
+    "registry_path": "data/reference/early-history-accounting-authorities.json",
+    "requirement": "Existing owner-approved accounting is bound to exact original ledger/census and parent; preserve immutable predecessor. Determine supported exact correction/rebind procedure after explicit disposition of changed accounting; do not claim existing Stage 1 verification authenticates altered rows."
+  },
+  "owner_response": "Proceed after recommendation in 0079 authorized bounded adjudication. Exact changed W/L accounting consequence was not previously presented; seek explicit approval of consolidated correction and changed coverage allocation.",
+  "working_ledger": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a1-working-ledger-0079.csv",
+    "git_blob": "bc683226828c9a2d37efe27de2a979716e0b217d",
+    "unchanged": true
+  },
+  "residual_queue": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a1-residual-queue-0079.json",
+    "git_blob": "e9b5ab5d6c7fc8ac204bb901f83ee69805c9068f",
+    "unchanged": true
+  },
+  "state": "OWNER_DISPOSITION_READY",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false
+}
