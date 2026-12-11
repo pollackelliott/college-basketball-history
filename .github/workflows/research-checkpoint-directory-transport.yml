@@ -13,6 +13,8 @@ on:
       - 'tools/research_stage4_runner.py'
       - 'tests/test_research_stage4_runner.py'
       - 'tests/test_research_stage4_source_acknowledged_coverage.py'
+      - 'tools/home_chronology_contract.py'
+      - 'tests/test_home_chronology_contract.py'
 
 permissions:
   contents: read
@@ -31,6 +33,7 @@ jobs:
       - run: python -m unittest discover -s tests -p test_research_checkpoint_directory_transport.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_research_stage4*coverage.py'
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage4_runner.py
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_home_chronology_contract.py
 
   transport-preflight:
     if: github.event_name == 'push'
@@ -125,9 +128,13 @@ jobs:
               candidate_paths = {'tools/research_stage4.py',
                                  'tests/test_research_stage4_source_acknowledged_coverage.py',
                                  '.github/workflows/research-checkpoint-directory-transport.yml'}
-              if set(git('diff','--name-only',main,runtime).splitlines()) != candidate_paths:
+              chronology_repair_paths = {'tools/home_chronology_contract.py',
+                                         'tests/test_home_chronology_contract.py',
+                                         '.github/workflows/research-checkpoint-directory-transport.yml'}
+              changed = set(git('diff','--name-only',main,runtime).splitlines())
+              if changed not in (candidate_paths, chronology_repair_paths):
                   raise SystemExit('preflight candidate changed paths differ')
-              allowed |= candidate_paths
+              allowed |= changed
           else:
               raise SystemExit('invalid validation mode')
           if author:

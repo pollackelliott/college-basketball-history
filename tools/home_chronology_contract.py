@@ -188,6 +188,38 @@ PUBLIC_FIELDS = (
 )
 
 
+# Exact owner-approved expansion chronology (Gonzaga checkpoints 0094/0095/0099).
+# This compatibility is strict-accounting-only: legacy presentation must not
+# gain new rows, and the accepted inherited role and season bounds stay literal.
+_GONZAGA_COLISEUM_EXPANSION = (
+    "gonzaga", "spokane-coliseum", "SOURCE_PROGRAM_HOME_WITH_EXCEPTIONS",
+    "1954-1955", "1964-1965", "SEASON",
+)
+_GONZAGA_CAVE = (
+    "gonzaga", "gonzaga-administration-building-gymnasium", "PRIMARY_HOME",
+    "1907", "1954", "YEAR",
+)
+
+
+def _strict_legacy_role(program_key, row):
+    if (program_key == "gonzaga"
+            and _field(row, "venue_id") == "VEN-000640"
+            and _field(row, "canonical_name") == "Spokane Coliseum"
+            and _field(row, "city") == "Spokane" and _field(row, "state") == "WA"
+            and relationship_identity(row) == _GONZAGA_COLISEUM_EXPANSION):
+        return "primary"
+    return None
+
+
+def _accepted_mixed_precision_handoff(program_key, a, b):
+    # The year-level end and season-level start describe the independently
+    # accepted 1954 transition, not simultaneous principal homes. Do not
+    # generalize this to other seasons, facilities, or true overlaps.
+    return (program_key == "gonzaga" and {a, b} == {
+        _GONZAGA_CAVE, _GONZAGA_COLISEUM_EXPANSION,
+    })
+
+
 def project_primary_rows(program_key, rows, *, strict=False, require_registered=True):
     """Project the ledger without deriving tenures from game assignments.
 
@@ -197,6 +229,8 @@ def project_primary_rows(program_key, rows, *, strict=False, require_registered=
     result = []
     for row in rows:
         role = presentation_role(program_key, row)
+        if strict and role is None:
+            role = _strict_legacy_role(program_key, row)
         if strict and _field(row, "relationship_type").upper() == "TEMPORARY_PRIMARY_HOME":
             role = "temporary"
         if role is None:
@@ -320,7 +354,7 @@ def principal_chronology_report(program_key, rows, *, expected_relationships,
             handoff = (a[1] != b[1] and
                        ((a[4] == b[3] and re.fullmatch(r"\d{4}", a[4]) and a[3] < a[4] < b[4]) or
                         (b[4] == a[3] and re.fullmatch(r"\d{4}", b[4]) and b[3] < b[4] < a[4])))
-            if not handoff:
+            if not handoff and not _accepted_mixed_precision_handoff(program_key, a, b):
                 errors.append(f"unsupported principal tenure overlap: {a!r} / {b!r}")
     return {"status": "BLOCKED" if errors else "MECHANICALLY_READY",
             "errors": errors, "principal_relationship_count": len(actual),
