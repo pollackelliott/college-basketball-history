@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A1_NORTHWEST_INSTITUTIONAL_CLOSEOUT_0091",
+  "school_key": "gonzaga",
+  "parent_commit": "5e004f65c5515d832a22cf600ca8e8a0f0bb8d53",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "prior_project_and_target_evidence": [
+    "schools/gonzaga/research/checkpoints/stage3a1-project-evidence-closeout-0076.json",
+    "schools/gonzaga/research/checkpoints/stage3a1-institutional-source-review-0077.json"
+  ],
+  "institutional_sources": [
+    {
+      "url": "https://wildcatsports.com/sports/mens-basketball/schedule/1949",
+      "finding": "1949-50 exact game unmarked; at/ vs / unmarked tournament convention."
+    },
+    {
+      "url": "https://wildcatsports.com/sports/mens-basketball/schedule/1951",
+      "finding": "1951-52 exact game unmarked; at / vs / unmarked neutral schedule convention."
+    },
+    {
+      "url": "https://wildcatsports.com/sports/mens-basketball/opponent-history/washington-state/88",
+      "finding": "Feb 16 1952 WSU game explicitly Neutral Wenatchee, matching unmarked schedule entry."
+    },
+    {
+      "url": "https://golutes.com/sports/2018/5/10/mens-basketball-series-history",
+      "finding": "Gonzaga aggregate 7-9 only, no game-site table."
+    },
+    {
+      "url": "https://golutes.com/sports/2018/5/14/mens-basketball-team-records",
+      "finding": "Chuck Curtis 41 vs Gonzaga 1957; no site."
+    },
+    {
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wwuvikings.com/documents/2025/2/25/MBB_2024-25_Record_Book.pdf",
+      "locator": "Screenshots PDF indices 22 and 25",
+      "finding": "Both exact reciprocal rows, no site notation; regular-season table unmarked throughout."
+    },
+    {
+      "source": "Eastern Oregon and Lewis-Clark State official athletic site discovery",
+      "finding": "EOU results for modern exhibitions; LC State record book articles, no applicable historical site schedule surfaced."
+    }
+  ],
+  "fallback_family": "Historic Oregon Newspapers: exact dates/scores; row-specific sources in decisions. No venue research.",
+  "decisions": [
+    {
+      "research_game_id": "GONZAGA-EXP-CWU-007",
+      "season_label": "1949-50",
+      "game_date": "1949-11-29",
+      "source": "Central Washington University Athletics historical men's basketball schedules",
+      "source_locator": "Nov. 29, 1949; Gonzaga; Wilbur, WA; CWU L 54-60",
+      "opponent_key": "central-washington",
+      "site": "NEUTRAL",
+      "url": "https://wildcatsports.com/sports/mens-basketball/schedule/1949",
+      "basis": "Official CWU 1949-50 schedule lines 23–29 exact Nov 29 Gonzaga Wilbur L54-60, unmarked opponent. The same season's schedule distinguishes at and vs, and unmarked entries for the known Tacoma and Kansas City tournaments (lines 286–327); same CWU schedule family explicitly confirms neutral unmarked games through reciprocal opponent-history comparisons in 1951-52. Neutral from demonstrated notation, not Wilbur geography.",
+      "disposition": "RESOLVED_INSTITUTIONAL_EVIDENCE"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-CWU-010",
+      "season_label": "1951-52",
+      "game_date": "1951-12-17",
+      "source": "Central Washington University Athletics historical men's basketball schedules",
+      "source_locator": "Dec. 17, 1951; Gonzaga; Wapato, WA; CWU L 53-60",
+      "opponent_key": "central-washington",
+      "site": "NEUTRAL",
+      "url": "https://wildcatsports.com/sports/mens-basketball/schedule/1951",
+      "basis": "Official CWU 1951-52 schedule lines 73–78 exact Dec 17 Gonzaga Wapato L53-60 unmarked. Same schedule distinguishes vs home and at away; unmarked Feb 16 WSU L41-45 explicitly Neutral Wenatchee in CWU WSU opponent history; unmarked Dec 29 Willamette and tournament entries corroborate pattern. Neutral from established schedule convention, not Wapato geography.",
+      "disposition": "RESOLVED_INSTITUTIONAL_EVIDENCE"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-033",
+      "season_label": "1951-52",
+      "game_date": "1952-01-15",
+      "source": "Oregon Historic Newspapers contemporary game report",
+      "source_locator": "Jan. 16, 1952 report: Gonzaga 96, Eastern Oregon 62 'last night'",
+      "opponent_key": "eastern-oregon",
+      "site": "AWAY",
+      "url": "https://oregonnews.uoregon.edu/lccn/2026234413/1952-01-16/ed-1/seq-5/ocr/",
+      "basis": "La Grande Evening Observer Jan 16 1952 p5 lines 24–42 reports Eastern Oregon's 96-62 loss in the college gym last night; local EOC-focused report explicitly identifies college gym, not merely city. Exact score confirmed at end of report; OCR 86 in first paragraph is not a correction. Gonzaga AWAY.",
+      "disposition": "RESOLVED_INSTITUTIONAL_EVIDENCE"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-004",
+      "season_label": "1941-42",
+      "game_date": "1942-02-03",
+      "source": "Oregon Historic Newspapers — La Grande Evening Observer",
+      "source_locator": "Feb. 4 report: Gonzaga defeated Eastern Oregon 62-51 at Pendleton last night; exact date 1942-02-03",
+      "opponent_key": "eastern-oregon",
+      "site": "UNKNOWN",
+      "url": "https://oregonnews.uoregon.edu/lccn/2026234413/1942-02-04/ed-1/seq-5/ocr/",
+      "basis": "Feb 4 1942 La Grande Evening Observer lines 27–35,57–58 confirms Pendleton game and next game in La Grande; Feb 3 preview says Pendleton then here. No host role established for Pendleton; preserve unknown and do not transfer local next-game role.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-026",
+      "season_label": "1950-51",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Feb. 12, 1951 score list: Gonzaga 77, Northern Idaho 74",
+      "opponent_key": "lewis-clark-state",
+      "site": "UNKNOWN",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn90066132/1951-02-12/ed-1/seq-8/",
+      "basis": "Feb 12 1951 Capital Journal indexed score list confirms Gonzaga 77 Northern Idaho College; no host. Bounded LC State official athletic record-book search yielded no historical game-site table.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-001",
+      "season_label": "1941-42",
+      "game_date": "1941-12-04",
+      "source": "Oregon Historic Newspapers — La Grande Evening Observer",
+      "source_locator": "Dec. 5, 1941 UP report: Lewiston Normal upset Gonzaga 48-45 last night; exact date mechanically 1941-12-04",
+      "opponent_key": "lewis-clark-state",
+      "site": "UNKNOWN",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn90066132/1941-12-05/ed-1/seq-3/ocr/",
+      "basis": "Dec 5 1941 Capital Journal lines 337–342 exact 48-45 Lewiston Normal result at Lewiston; not explicit host role. Official LC State source search did not locate an applicable historical site table.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-014",
+      "season_label": "1946-47",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers — Medford Mail Tribune",
+      "source_locator": "Jan. 21, 1947 United Press college score: Gonzaga 56, Pacific Lutheran 37",
+      "opponent_key": "pacific-lutheran",
+      "site": "UNKNOWN",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1947-01-21/ed-1/seq-3/",
+      "basis": "Jan 21 1947 Medford Mail Tribune indexed score list 56-37, no site. Official PLU series history provides aggregate only; no itemized host.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-NW5558-011",
+      "season_label": "1957-58",
+      "game_date": "1957-12-21",
+      "source": "Medford Mail Tribune Dec22 contemporary Saturday basketball scores",
+      "source_locator": "Dec22 p1 Saturday college Gonzaga 58 Pacific Lutheran 57",
+      "opponent_key": "pacific-lutheran",
+      "site": "UNKNOWN",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1957-12-22/ed-1/seq-1/ocr/",
+      "basis": "Dec 22 1957 Medford Mail Tribune Saturday scoreboard confirms 58-57, no site. PLU official team records list Chuck Curtis scoring 41 against Gonzaga in 1957 but no host or exact date.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-NW5558-015",
+      "season_label": "1957-58",
+      "game_date": "",
+      "source": "Western Washington University official all-time 1957-58 game-by-game results",
+      "source_locator": "WWU 1957-58 53 Gonzaga 94; university game-by-game results PDF p5",
+      "opponent_key": "western-washington",
+      "site": "UNKNOWN",
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wwuvikings.com/documents/2025/2/25/MBB_2024-25_Record_Book.pdf",
+      "basis": "WWU 2024-25 record book printed p26 PDF index25 screenshot shows exact 53 Gonzaga 94 in 1957-58 table; no dates or H/A/N marks on regular-season rows. No classification from unmarked table.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-WWU-190708-001",
+      "season_label": "1907-08",
+      "game_date": "",
+      "source": "Western Washington University official 2024-25 Men's Basketball Record Book game-by-game results (printed p.23 PDF index 22), cross-identified with WWU official 1907 institutional timeline",
+      "source_locator": "WWU 1907-08 (8-4) original row '12 Gonzaga 17'; WWU timeline identifies 1907 intercollegiate opponent as 'Gonzaga College in Spokane' (then Washington State Normal School at Bellingham)",
+      "opponent_key": "western-washington",
+      "site": "UNKNOWN",
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wwuvikings.com/documents/2025/2/25/MBB_2024-25_Record_Book.pdf",
+      "basis": "WWU 2024-25 record book printed p23 PDF index22 screenshot shows 1907-08 exact 12 Gonzaga 17. No site markings. Existing institutional timeline identifies Gonzaga College in Spokane, not game host.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    }
+  ],
+  "counts": {
+    "reviewed": 10,
+    "resolved_away": 1,
+    "resolved_neutral": 2,
+    "new_researched_unresolved": 7,
+    "classified": 423,
+    "researched_unresolved": 113,
+    "pending": 14,
+    "regular": 550,
+    "postseason": 18
+  },
+  "limits": "No claim of exhaustive institutional archives. No geography-only classification. No change to date, result, score, game type or accepted sites.",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false
+}
