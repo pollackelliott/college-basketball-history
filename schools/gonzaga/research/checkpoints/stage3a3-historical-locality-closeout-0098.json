@@ -1,0 +1,347 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A3_HISTORICAL_LOCATION_ENRICHMENT_COMPLETE_0098",
+  "school_key": "gonzaga",
+  "parent_commit": "fc60857633b0fa6097ba8315cde6298ed8b6aa1f",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "prior_tier1_status": "schools/gonzaga/research/checkpoints/stage3a3-tier1-execution-0097/stage3a3-tier1-status.json",
+  "input_ledger_git_blob": "23f96a8c7e7312e82efa79caa5c99af470e73c77",
+  "source_plan": "Historical location-only pass. Reuse retained explicit locality first; Montana systematic season-level institutional footnotes; BYU exact tournament marker with contemporary press resolving conflicting online state; SJSU already-published reciprocal limitation confirmed by original guide. No building-only searches.",
+  "sources": [
+    {
+      "url": "https://gogriz.com/documents/download/2024/7/16/Records___History.pdf#page=8",
+      "locator": "p8 screenshot; 1951-52 and 1952-53 exact game markers and season-specific legends",
+      "visual_verification": "PASS"
+    },
+    {
+      "url": "https://byucougars.com/sites/default/files/Mens%20Basketball%20Menu%20Files/18-19-Mbball-Almanac1.pdf",
+      "locator": "Gonzaga opponent series lines 17851–17854 and 17935–17936",
+      "visual_verification": "SCREENSHOT_TRANSPORT_FAILED_TEXT_READABLE"
+    },
+    {
+      "url": "https://byucougars.com/sports/mens-basketball/schedule/season/1949-1950",
+      "locator": "LA Invitational heading, Dec16 Gonzaga entry lines 559–588",
+      "finding": "Conflicting generic Utah field retained, event explicitly LA Invitational"
+    },
+    {
+      "url": "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/3ea9a212-dd8d-4923-94b2-ed910aaf2f17/content#page=7",
+      "locator": "December 18 1949 Pampa paper AP recap p7 lines 4097–4109",
+      "visual_verification": "SCREENSHOT_TRANSPORT_FAILED_TEXT_READABLE"
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1949-12-18/ed-1/seq-2/",
+      "locator": "Invitational Tourney (Los Angeles) scoreboard",
+      "finding": "Corroborating exact result"
+    },
+    {
+      "url": "https://storage.googleapis.com/san-jose-state-prod/2024/10/26/buxBKtiFYxPktCrGwazDDXqB3PPgIBX2dVDs4gkK.pdf#page=65",
+      "locator": "p65 screenshot",
+      "visual_verification": "PASS",
+      "finding": "Exact game neutral; no location"
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/2026234413/1949-12-13/ed-1/seq-6/",
+      "finding": "Exact score only; no location established"
+    }
+  ],
+  "decisions": [
+    {
+      "research_game_id": "GONZAGA-EXP-MONTANA-094",
+      "season_label": "1951-52",
+      "game_date": "",
+      "opponent": "Montana",
+      "score": [
+        "56",
+        "70"
+      ],
+      "city": "Kalispell",
+      "state": "MT",
+      "country": "USA",
+      "event": "",
+      "venue_name": "",
+      "source_url": "https://gogriz.com/documents/download/2024/7/16/Records___History.pdf#page=8",
+      "retained_source": "Montana Basketball Records & History",
+      "retained_source_locator": "Series History p.29; Gonzaga series",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "2024 Montana record book p8 screenshot, 1951-52 Gonzaga^ W70-56; season footnote ^ Kalispell."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-MONTANA-095",
+      "season_label": "1951-52",
+      "game_date": "",
+      "opponent": "Montana",
+      "score": [
+        "69",
+        "62"
+      ],
+      "city": "Anaconda",
+      "state": "MT",
+      "country": "USA",
+      "event": "",
+      "venue_name": "",
+      "source_url": "https://gogriz.com/documents/download/2024/7/16/Records___History.pdf#page=8",
+      "retained_source": "Montana Basketball Records & History",
+      "retained_source_locator": "Series History p.29; Gonzaga series",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "2024 Montana record book p8 screenshot, 1951-52 Gonzaga% L69-62; season footnote % Anaconda."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-MONTANA-096",
+      "season_label": "1951-52",
+      "game_date": "",
+      "opponent": "Montana",
+      "score": [
+        "64",
+        "83"
+      ],
+      "city": "Great Falls",
+      "state": "MT",
+      "country": "USA",
+      "event": "",
+      "venue_name": "",
+      "source_url": "https://gogriz.com/documents/download/2024/7/16/Records___History.pdf#page=8",
+      "retained_source": "Montana Basketball Records & History",
+      "retained_source_locator": "Series History p.29; Gonzaga series",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "2024 Montana record book p8 screenshot, 1951-52 Gonzaga$ W83-64; season footnote $ Great Falls."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-MONTANA-097",
+      "season_label": "1952-53",
+      "game_date": "",
+      "opponent": "Montana",
+      "score": [
+        "77",
+        "69"
+      ],
+      "city": "Kalispell",
+      "state": "MT",
+      "country": "USA",
+      "event": "",
+      "venue_name": "",
+      "source_url": "https://gogriz.com/documents/download/2024/7/16/Records___History.pdf#page=8",
+      "retained_source": "Montana Basketball Records & History",
+      "retained_source_locator": "Series History p.29; Gonzaga series",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "2024 Montana record book p8 screenshot, 1952-53 Gonzaga$ L77-69; season-specific footnote $ Kalispell (not prior season's Great Falls)."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-MONTANA-098",
+      "season_label": "1952-53",
+      "game_date": "",
+      "opponent": "Montana",
+      "score": [
+        "75",
+        "89"
+      ],
+      "city": "Butte",
+      "state": "MT",
+      "country": "USA",
+      "event": "",
+      "venue_name": "",
+      "source_url": "https://gogriz.com/documents/download/2024/7/16/Records___History.pdf#page=8",
+      "retained_source": "Montana Basketball Records & History",
+      "retained_source_locator": "Series History p.29; Gonzaga series",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "2024 Montana record book p8 screenshot, 1952-53 Gonzaga^ W89-75; season-specific footnote ^ Butte (not prior season's Kalispell)."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-MSU-018",
+      "season_label": "1952-53",
+      "game_date": "1953-01-03",
+      "opponent": "Montana State",
+      "score": [
+        "82",
+        "69"
+      ],
+      "city": "Butte",
+      "state": "MT",
+      "country": "USA",
+      "event": "",
+      "venue_name": "",
+      "source_url": null,
+      "retained_source": "Montana State official men's basketball records/history",
+      "retained_source_locator": "1952-53 Montana State year-by-year; Butte",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "Accepted Stage 1 Montana State year-by-year 1952-53 exact Jan3 score and Butte locality; retained source locator. No further building-only research."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-MSU-021",
+      "season_label": "1956-57",
+      "game_date": "1956-12-13",
+      "opponent": "Montana State",
+      "score": [
+        "72",
+        "74"
+      ],
+      "city": "Helena",
+      "state": "MT",
+      "country": "USA",
+      "event": "",
+      "venue_name": "",
+      "source_url": null,
+      "retained_source": "Montana State official men's basketball records/history",
+      "retained_source_locator": "1956-57 Montana State year-by-year; Helena",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "Accepted Stage 1 Montana State year-by-year 1956-57 exact Dec13 score and Helena locality; retained source locator. No further building-only research."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-IDAHO-034",
+      "season_label": "1951-52",
+      "game_date": "1951-12-18",
+      "opponent": "Idaho",
+      "score": [
+        "67",
+        "56"
+      ],
+      "city": "Coeur d'Alene",
+      "state": "ID",
+      "country": "USA",
+      "event": "",
+      "venue_name": "",
+      "source_url": null,
+      "retained_source": "Idaho 2025-26 Men's Basketball Record Book",
+      "retained_source_locator": "1951-52 all-time results; Idaho N L 56-67; Coeur d'Alene, Idaho",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "Accepted Stage 1 Idaho 2025-26 record book, exact Dec18 N L56-67, Coeur d'Alene Idaho; retained source locator."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-CWU-007",
+      "season_label": "1949-50",
+      "game_date": "1949-11-29",
+      "opponent": "Central Washington",
+      "score": [
+        "60",
+        "54"
+      ],
+      "city": "Wilbur",
+      "state": "WA",
+      "country": "USA",
+      "event": "",
+      "venue_name": "",
+      "source_url": "https://wildcatsports.com/sports/mens-basketball/schedule/1949",
+      "retained_source": "Central Washington University Athletics historical men's basketball schedules",
+      "retained_source_locator": "Nov. 29, 1949; Gonzaga; Wilbur, WA; CWU L 54-60",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "Accepted CWU exact Nov29 1949 Wilbur locality and score; checkpoint 0091 notation proof establishes neutral independently."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-CWU-010",
+      "season_label": "1951-52",
+      "game_date": "1951-12-17",
+      "opponent": "Central Washington",
+      "score": [
+        "60",
+        "53"
+      ],
+      "city": "Wapato",
+      "state": "WA",
+      "country": "USA",
+      "event": "",
+      "venue_name": "",
+      "source_url": "https://wildcatsports.com/sports/mens-basketball/schedule/1951",
+      "retained_source": "Central Washington University Athletics historical men's basketball schedules",
+      "retained_source_locator": "Dec. 17, 1951; Gonzaga; Wapato, WA; CWU L 53-60",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "Accepted CWU exact Dec17 1951 Wapato locality and score; checkpoint 0091 notation proof establishes neutral independently."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-COI-005",
+      "season_label": "1953-54",
+      "game_date": "1954-01-30",
+      "opponent": "College of Idaho",
+      "score": [
+        "84",
+        "68"
+      ],
+      "city": "Ontario",
+      "state": "OR",
+      "country": "USA",
+      "event": "",
+      "venue_name": "",
+      "source_url": null,
+      "retained_source": "College of Idaho Athletics historical season results",
+      "retained_source_locator": "1953-54 results; 01/30/54; vs Gonzaga; C of I L 68-84; Ontario, OR",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "Accepted College of Idaho official 1953-54 results, Jan30 vs Gonzaga L68-84 Ontario OR; retained source locator and accepted neutral accounting."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-014",
+      "season_label": "1949-50",
+      "game_date": "",
+      "opponent": "San Jose State",
+      "score": [
+        "51",
+        "43"
+      ],
+      "city": "",
+      "state": "",
+      "country": "",
+      "event": "",
+      "venue_name": "",
+      "source_url": "https://storage.googleapis.com/san-jose-state-prod/2024/10/26/buxBKtiFYxPktCrGwazDDXqB3PPgIBX2dVDs4gkK.pdf#page=65",
+      "retained_source": "Oregon Historic Newspapers contemporary score report",
+      "retained_source_locator": "Dec. 13, 1949 college scores: Gonzaga 51, San Jose State 43",
+      "status": "RESEARCHED_UNRESOLVED_HISTORICAL_NEUTRAL_LOCATION",
+      "basis": "SJSU 2024-25 record book p65 screenshot exact Dec13 Gonzaga (N) L43-51, no locality/event/building. Published reciprocal SJSU-1949-50-005 already researched-unresolved; contemporary Dec13 La Grande score list gives no location. No inference from nearby Los Angeles Invitational, no further historical archive chase."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-016",
+      "season_label": "1949-50",
+      "game_date": "1949-12-16",
+      "opponent": "BYU",
+      "score": [
+        "46",
+        "41"
+      ],
+      "city": "Los Angeles",
+      "state": "CA",
+      "country": "USA",
+      "event": "Los Angeles Invitational",
+      "venue_name": "",
+      "source_url": "https://byucougars.com/sites/default/files/Mens%20Basketball%20Menu%20Files/18-19-Mbball-Almanac1.pdf",
+      "retained_source": "BYU Athletics 1949-50 men's basketball schedule",
+      "retained_source_locator": "1949-12-16 vs Gonzaga, BYU L 41-46",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "BYU 2018-19 almanac Gonzaga series lines 17851-17854 and 17935-17936 exact Dec16 L41-46 marked # Los Angeles Invitational. BYU current online schedule assigns Utah in generic state field but groups game under LA Invitational. Contemporary December 18 1949 Pampa newspaper AP recap (TTU archive p7 lines 4097-4109) explicitly identifies Los Angeles doubleheader including 46-41 Gonzaga win. Medford Mail Tribune Dec18 tournament scoreboard corroborates. Prefer explicit exact-game event and contemporary locality over conflicting retrospective generic state field; preserve contradiction in evidence. PDF screenshot attempts for BYU and TTU failed; text supports match."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-032",
+      "season_label": "1951-52",
+      "game_date": "1952-01-14",
+      "opponent": "Eastern Oregon",
+      "score": [
+        "90",
+        ""
+      ],
+      "city": "Baker City",
+      "state": "OR",
+      "country": "USA",
+      "event": "",
+      "venue_name": "",
+      "source_url": null,
+      "retained_source": "Oregon Historic Newspapers conflicting contemporary game reports",
+      "retained_source_locator": "Jan. 15, 1952 detailed report: Gonzaga won on a neutral court at Baker on Monday night; reported finals across contemporary sources include 90-63, 90-62, and 90-41",
+      "status": "RESOLVED_HISTORICAL_NEUTRAL_LOCALITY",
+      "basis": "Accepted Jan15 1952 detailed contemporary report, neutral court at Baker, Oregon (city now named Baker City); original name Baker retained in evidence. Preserve all prior score uncertainty. No further building-only research."
+    }
+  ],
+  "counts": {
+    "neutral": 15,
+    "locality_complete": 14,
+    "locality_unresolved": 1,
+    "pending": 0,
+    "exact_building": 0,
+    "historical_building_debt": 15,
+    "modern": 0
+  },
+  "prior_accepted_locality": {
+    "research_game_id": "GONZAGA-EXP-XREC-004",
+    "city": "Wallace",
+    "state": "ID",
+    "basis": "Permanent Tier 1 0097"
+  },
+  "limits": "All 15 historical neutral building fields remain blank under historical locality-first standard. SJSU locality genuinely unresolved. Dates, scores, H/A/N, game types and prior HOME decisions unchanged. No new venue registrations. Stage 3A-4 separate mechanical closeout.",
+  "stage3a3_complete": true,
+  "stage3a4_authorized": false
+}
