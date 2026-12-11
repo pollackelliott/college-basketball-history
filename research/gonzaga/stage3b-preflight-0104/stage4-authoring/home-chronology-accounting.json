@@ -1,0 +1,42 @@
+{
+  "kind": "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1",
+  "school_key": "gonzaga",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "scope_basis": "Supplemental pre-1958-59 games; owner-approved combined card 0095 and accepted combined chronology 0099. Inherited top-level tenures remain exact baseline authority.",
+  "source_classes_examined": [
+    "Accepted institutional facility history and exact-game corroboration, checkpoint 0094",
+    "Immutable Research-base venues.csv and combined chronology authority 0099"
+  ],
+  "principal_relationships": [
+    {
+      "identity": [
+        "gonzaga",
+        "gonzaga-administration-building-gymnasium",
+        "PRIMARY_HOME",
+        "1907",
+        "1954",
+        "YEAR"
+      ],
+      "evidence_basis": "Accepted 0094/0095 principal 1907-1954; preserve exact Cave exception."
+    },
+    {
+      "identity": [
+        "gonzaga",
+        "spokane-coliseum",
+        "SOURCE_PROGRAM_HOME_WITH_EXCEPTIONS",
+        "1954-1955",
+        "1964-1965",
+        "SEASON"
+      ],
+      "evidence_basis": "Accepted 0094/0095 principal 1954-1965; exact inherited role and supplemental season extension in 0099 preserved."
+    }
+  ],
+  "residuals": [
+    {
+      "period": "1954-55 transition",
+      "issue": "Two HOME venue gaps and later exact Cave exception; exact normal-home cessation day unknown.",
+      "disposition": "NONBLOCKING_RESEARCHED",
+      "evidence_basis": "Accepted checkpoints 0094 and 0099; approved year-level card."
+    }
+  ]
+}
