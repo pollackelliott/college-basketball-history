@@ -13,13 +13,13 @@
     "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
     "transport": {
       "kind": "git_base64_parts",
-      "commit_sha": "bba4f182b5ea6eda34709c8ea4c57bd4cbeca49e",
-      "path_prefix": "san-diego-state-freeze-0103.part",
+      "commit_sha": "0c769f18e24b1ad7c633e4beac0681342cb5920f",
+      "path_prefix": ".remote-implementation/transports/san-diego-state/san-diego-state-freeze-0103.part",
       "part_count": 1
     }
   },
   "creation_provenance": {
-    "origin": "San Diego State immutable accepted Research Freeze 0103 at 2dab00155bc9bc4f7c054fa0dd079d816104cf04; exact uploaded transport blob c468480d2d85af23f13f4f2cc9c5e7adc02cd0e5 matches locally reconstructed ZIP SHA-256. Global control sequence 942 IDLE / COMPLETE, Rice independent Production proof PASS.",
+    "origin": "San Diego State immutable accepted Research Freeze 0103 at 2dab00155bc9bc4f7c054fa0dd079d816104cf04; exact uploaded transport blob c468480d2d85af23f13f4f2cc9c5e7adc02cd0e5 matches locally reconstructed ZIP SHA-256. Global control sequence 942 IDLE / COMPLETE, Rice independent Production proof PASS. Corrected immediate-control-predecessor transport binding after startup run 48688454103 stopped before child request acceptance; exact same uploaded blob and immutable Freeze.",
     "authorization": "Explicit Control Center authorization to begin All-History Expansion Implementation and execute repository-owned startup through independently verified Phase 0. Preserve all accepted historical and arena presentation authority. No Stage 2, Owner Gate 1 or 2, release, merge or Production authorization."
   }
 }
