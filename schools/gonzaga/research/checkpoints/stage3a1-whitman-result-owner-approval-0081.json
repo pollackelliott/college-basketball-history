@@ -1,0 +1,120 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_EXACT_OWNER_APPROVED_RESULT_AND_COVERAGE_CORRECTION_0081",
+  "school_key": "gonzaga",
+  "parent_commit": "6cf8eb0deec0ab9265f223ce60b0535349161ea2",
+  "protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "owner_reply_literal": "Approved. Proceed",
+  "owner_decision": "Approve exact December 16 1953 Whitman result L 73-75, preserve UNKNOWN site; approve 1953-54 identified 6-13 and unidentified 6-3, official 12-16 unchanged.",
+  "approved_packet": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a1-whitman-result-correction-packet-0080.json",
+    "git_blob": "4b22bbf3a6376171da92a2a3cc9adb0174d8dfeb",
+    "commit": "6cf8eb0deec0ab9265f223ce60b0535349161ea2"
+  },
+  "exact_delta": {
+    "research_game_id": "GONZAGA-EXP-WHITMAN-002",
+    "before": {
+      "played_result": "W",
+      "team_score": null,
+      "opponent_score": null,
+      "site_type": "UNKNOWN"
+    },
+    "after": {
+      "played_result": "L",
+      "team_score": 73,
+      "opponent_score": 75,
+      "site_type": "UNKNOWN"
+    },
+    "accounting": {
+      "institutional": {
+        "wins": 12,
+        "losses": 16,
+        "games": 28
+      },
+      "prior_identified": {
+        "wins": 7,
+        "losses": 12,
+        "games": 19
+      },
+      "proposed_identified": {
+        "wins": 6,
+        "losses": 13,
+        "games": 19
+      },
+      "prior_unidentified": {
+        "wins": 5,
+        "losses": 4,
+        "games": 9
+      },
+      "proposed_unidentified": {
+        "wins": 6,
+        "losses": 3,
+        "games": 9
+      },
+      "prior_all_identified": {
+        "wins": 221,
+        "losses": 347,
+        "games": 568
+      },
+      "proposed_all_identified": {
+        "wins": 220,
+        "losses": 348,
+        "games": 568
+      },
+      "coverage_count_unchanged": true
+    }
+  },
+  "candidate": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a1-whitman-result-candidate-ledger-0081.csv",
+    "predecessor_path": "schools/gonzaga/research/checkpoints/stage3a1-working-ledger-0079.csv",
+    "predecessor_git_blob": "bc683226828c9a2d37efe27de2a979716e0b217d",
+    "rows": 568,
+    "changed_rows": 1,
+    "changed_fields": [
+      "played_result",
+      "team_score",
+      "opponent_score"
+    ],
+    "unchanged_literal_evidence": true,
+    "unchanged_HAN": true,
+    "record_before": {
+      "n": 568,
+      "all": {
+        "W": 221,
+        "L": 347
+      },
+      "season": {
+        "W": 7,
+        "L": 12
+      }
+    },
+    "record_after": {
+      "n": 568,
+      "all": {
+        "W": 220,
+        "L": 348
+      },
+      "season": {
+        "W": 6,
+        "L": 13
+      }
+    },
+    "formal_acceptance": false
+  },
+  "authority_preservation": {
+    "original_stage1_sha256": "e321fba6f385f89266152dca67623b2fe0294d7c416edb4e426f38cc10ccfb21",
+    "original_owner_approval_blob": "2281f7bc8df508627a35665592e4ce9acfcf0cac",
+    "original_verified_proof_blob": "dc581bfb3ac23a16c92428638fbc726633fdc6a4",
+    "registry_path": "data/reference/early-history-accounting-authorities.json",
+    "registry_unchanged": true,
+    "immutable_stage2_and_stage3a0": true
+  },
+  "permanent_path_assessment": {
+    "tool": "tools/research_stage1_early_accounting_closeout.py",
+    "existing_contract": "docs/stage1-game-universe-contract.md §3 multi-season early-history accounting debt",
+    "finding": "Current audit binds exact parent SHA-256 and four member SHA-256 hashes; closeout preserves identified ledger and season census byte-for-byte. Existing authority cannot be reused as proof of corrected bytes. No dedicated post-closeout rebind operation identified in the controlling tool. Need exact corrected parent derived from original, narrow target-school authority supersession under appropriate governance, permanent audit/closeout/independent verification, and mechanical downstream successor binding preserving all current H/A/N. No unverified claim of Stage 1 completion for changed bytes.",
+    "candidate_only": true
+  },
+  "next": "Prepare exact corrected parent and determine permitted target-school registry supersession under repository governance. No new owner historical decision required; no reopening other rows. Continue independent H/A/N source research without losing correction obligation.",
+  "state": "OWNER_APPROVED_EXACT_CORRECTION__FORMAL_REBIND_PENDING"
+}
