@@ -1,0 +1,62 @@
+{
+  "school_key": "north-texas",
+  "checkpoint": "0016",
+  "status": "PARKED_AWAITING_SHARED_TRANSPORT_AND_UNTESTED_TABLE_REPRESENTATION",
+  "protected_main_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "review_sha": "e16f74453f39fbd7828638b0c668a6467b821e53",
+  "pr": 799,
+  "previous_checkpoint_commit": "11db0e965a464a2bf609580941dd5c1a8af4acd6",
+  "previous_candidate_sha256": "964c83c44a626cc533532437cf46cf121e43451282eb02c291ffb8ea12abaaa4",
+  "normalized_predecessor_sha256": "9f6a5ad9bb32105b2e50bb6ec3bc61662128542b66280fc8467bd537279f25cf",
+  "candidate_archive": "north-texas-stage1-0016-rebound-candidate.zip",
+  "candidate_sha256": "0439c4562392e01e5f0af24410c27cb9d28cdab357fb814704714e923b7d49e0",
+  "candidate_manifest_sha256": "9ea371b229c156d3664893cccead374449231ed6a830c2a2412a734240eec510",
+  "manifested_members": 64,
+  "ledger_sha256": "3f0835f320ff73e05a64c244646ed6c792b942e356d7f6a8359d940934449ce5",
+  "census_sha256": "535226b78c69b7054d10bddd5efc33e7c39c95d508297dd28081fcf2c13a102b",
+  "blocking_residuals_sha256": "9230c54424418d3884af484a77c6ba57a1f7a6b3efb785fc5aa3e5b408433b59",
+  "component_evidence_sha256": "ca6b5f62936ace45f6ab330a36eaf437f6c5496e40d85393ade91bc836441590",
+  "partial_score_evidence_sha256": "28ca5cee67a0955569c249369fc599843577599486f848e89eb0216fd4b58ee5",
+  "authority_entry_sha256": "9fa1aaedda51745633f0a4a042c344761f8a2fc160f418700d47b2723e0684c7",
+  "authority_status": "PROPOSED_REBOUND_NOT_INSTALLED_NOT_MERGED",
+  "handoff_bundle": "north-texas-stage1-0016-handoff.zip",
+  "handoff_sha256": "60be67b634863d3b41194c8a6127065cbac38eed5679f258431b5d8c1dfa77e4",
+  "receipt_sha256": "c15d6b9809ac4cacf1219f7b133ebc514815ca95988f614f9a283660f1cd4e19",
+  "source": {
+    "url": "https://gocards.com/documents/download/2017/10/20/mbb_1718mg_sec8.pdf#page=35",
+    "printed_page": 167,
+    "pdf_page": 35,
+    "member": "evidence/louisville-2017-18-media-guide-p167-1974-75-mar01.txt",
+    "sha256": "ee6b357c7e451828e73c90ee32e1a391594f6ed2b30b62a6fa323d76b7ba508b",
+    "literal_header": "Date Site UL OPP",
+    "literal_row": "Mar. 1 North Texas St.* (A) 92 73",
+    "verification": "Original page image and extracted text inspected; raw PDF transfer unavailable. Selected literal transcription, not original PDF."
+  },
+  "identified_games": 2738,
+  "pending_records": 9,
+  "known_results": {
+    "wins": 1338,
+    "losses": 1399,
+    "ties": 1
+  },
+  "historical_ledger_mutation": "NONE",
+  "louisville": {
+    "id": "UNT-1974-75-026",
+    "accepted_result": "L",
+    "accepted_opponent_score": 92,
+    "accepted_team_score": null,
+    "competing_team_scores": [
+      83,
+      73
+    ],
+    "historical_orientation": "established",
+    "validator_table_representation": "not certified; existing parser expects named scoreboard or full ordered labels, not UL/OPP headings and whitespace-delimited cells"
+  },
+  "transport": "Conversation-backed handoff bundle; repository locator only",
+  "permanent_audit_executed": false,
+  "closeout_executed": false,
+  "independent_replay_executed": false,
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "next": "Park pending shared executable transport and Control Center authorization; preserve literal table without fabricated named labels or dash. No further execution attempt."
+}
