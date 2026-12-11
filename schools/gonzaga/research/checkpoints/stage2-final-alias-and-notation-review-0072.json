@@ -1,0 +1,1277 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE2_FINAL_ALIAS_AND_NOTATION_REVIEW_0072",
+  "school_key": "gonzaga",
+  "stage": "STAGE_2",
+  "protected_main_sha": "3644c9e6b7c8f194f261dfb09e3404d955b0dffe",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "predecessor": "268f5c802b3475e7f84457ba724b3b71314159e1",
+  "alias": {
+    "literal": "Levitich's Sparklers",
+    "canonical_key": "spokane-sparklers",
+    "canonical_name": "Spokane Sparklers",
+    "game_id": "GONZAGA-EXP-NW2528-002",
+    "basis": "Three contemporary Idaho Argonaut reports identify the same three-game series and nickname. Jan 13 preview names Levitch's Sparkles of Spokane city league, describes first two split games and final scheduled game. Jan 17 identifies Spokane Sparklers winning third game 29-25. Jan 27 Gonzaga preview calls the recent opponent Levitich's Sparklers and notes same club won two of three Idaho games, establishing direct alias continuity. Reuse immutable WSU key; do not change UW alternate existing non-D1 key.",
+    "sources": [
+      {
+        "url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1928-01-13.pdf#page=1",
+        "date": "1928-01-13",
+        "page": 1,
+        "access": "indexed text; screenshot attempt unavailable"
+      },
+      {
+        "url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1928-01-17.pdf#page=1",
+        "date": "1928-01-17",
+        "page": 1,
+        "access": "indexed text"
+      },
+      {
+        "url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1928-01-27.pdf#page=4",
+        "date": "1928-01-27",
+        "page": 4,
+        "access": "indexed text and page screenshot verified"
+      }
+    ],
+    "immutable_mapping_blob": "2f5dc0a73db90516a174804de365d683b6e171a7",
+    "score_and_date_unchanged": true
+  },
+  "display_consistency": {
+    "key": "seattle-u",
+    "literal_labels": [
+      "Seattle University",
+      "Seattle College"
+    ],
+    "canonical_name": "Seattle U",
+    "basis": "Immutable Gonzaga package canonical opponent name Seattle U and registry program_name Seattle U; prior working map mixed Seattle display_name and Seattle U. Align package-ready representation only.",
+    "previous_mapping_blob": "533a883d44aa59096753415b93ec2dbffba60019"
+  },
+  "site": {
+    "standard": "docs/stage3a1-source-fanout-contract.md",
+    "accepted_stage1_population": 568,
+    "known_site_preserved": 400,
+    "source_families": [
+      {
+        "source": "Washington State 2011-12 Men's Basketball Information Guide",
+        "total": 84,
+        "sites": {
+          "HOME": 44,
+          "AWAY": 40
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Washington 2011-12 Men's Basketball Record Book",
+        "total": 3,
+        "sites": {
+          "HOME": 3
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Montana Basketball Records & History",
+        "total": 103,
+        "sites": {
+          "AWAY": 52,
+          "HOME": 46,
+          "NEUTRAL": 5
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Montana Basketball Records & History + University of Montana Red Book 1936-37 varsity basketball detailed schedule",
+        "total": 2,
+        "sites": {
+          "HOME": 1,
+          "AWAY": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Montana State official men's basketball records/history",
+        "total": 21,
+        "sites": {
+          "AWAY": 12,
+          "HOME": 6,
+          "UNKNOWN": 1,
+          "NEUTRAL": 2
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-MSU-011"
+        ],
+        "disposition": "One conflicting institutional site record remains unresolved; preserve conflict."
+      },
+      {
+        "source": "Gonzaga 2026-27 Men's Basketball Record Book",
+        "total": 26,
+        "sites": {
+          "AWAY": 12,
+          "HOME": 12,
+          "UNKNOWN": 2
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-WHITMAN-001",
+          "GONZAGA-EXP-WHITMAN-002"
+        ],
+        "disposition": "Seattle series sites already established; record-statistic entries using vs. are not schedule site notation."
+      },
+      {
+        "source": "Idaho 2025-26 Men's Basketball Record Book",
+        "total": 38,
+        "sites": {
+          "AWAY": 13,
+          "HOME": 7,
+          "UNKNOWN": 17,
+          "NEUTRAL": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-IDAHO-010",
+          "GONZAGA-EXP-IDAHO-011",
+          "GONZAGA-EXP-IDAHO-012",
+          "GONZAGA-EXP-IDAHO-013",
+          "GONZAGA-EXP-IDAHO-014",
+          "GONZAGA-EXP-IDAHO-015",
+          "GONZAGA-EXP-IDAHO-016",
+          "GONZAGA-EXP-IDAHO-017",
+          "GONZAGA-EXP-IDAHO-018",
+          "GONZAGA-EXP-IDAHO-019",
+          "GONZAGA-EXP-IDAHO-020",
+          "GONZAGA-EXP-IDAHO-021",
+          "GONZAGA-EXP-IDAHO-022",
+          "GONZAGA-EXP-IDAHO-023",
+          "GONZAGA-EXP-IDAHO-026",
+          "GONZAGA-EXP-IDAHO-029",
+          "GONZAGA-EXP-IDAHO-030"
+        ],
+        "disposition": "Explicit H/A/N already inverted; remaining blank/omitted site markers cannot be interpreted as home."
+      },
+      {
+        "source": "Idaho 2025-26 Men's Basketball Record Book; Idaho Argonaut original Feb 8 1938 university game report",
+        "total": 1,
+        "sites": {
+          "HOME": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Central Washington University Athletics historical men's basketball schedules",
+        "total": 13,
+        "sites": {
+          "AWAY": 3,
+          "HOME": 5,
+          "UNKNOWN": 5
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-CWU-006",
+          "GONZAGA-EXP-CWU-007",
+          "GONZAGA-EXP-CWU-008",
+          "GONZAGA-EXP-CWU-010",
+          "GONZAGA-EXP-CWU-011"
+        ],
+        "disposition": "Explicit Home/Away already inverted; remaining location/tournament rows lack supported site markers."
+      },
+      {
+        "source": "Eastern Washington University Athletics Hall of Fame — 1945-46 Team",
+        "total": 2,
+        "sites": {
+          "UNKNOWN": 2
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-EWU-001",
+          "GONZAGA-EXP-EWU-002"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Gonzaga 2026-27 Men's Basketball Record Book + Spokesman-Review historical account citing Spokane Daily Chronicle",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-WHITWORTH-001"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+        "total": 48,
+        "sites": {
+          "UNKNOWN": 16,
+          "HOME": 16,
+          "AWAY": 16
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-PORTLAND-001",
+          "GONZAGA-EXP-PORTLAND-002",
+          "GONZAGA-EXP-PORTLAND-003",
+          "GONZAGA-EXP-PORTLAND-004",
+          "GONZAGA-EXP-PORTLAND-005",
+          "GONZAGA-EXP-PORTLAND-006",
+          "GONZAGA-EXP-PORTLAND-007",
+          "GONZAGA-EXP-PORTLAND-008",
+          "GONZAGA-EXP-PORTLAND-009",
+          "GONZAGA-EXP-PORTLAND-010",
+          "GONZAGA-EXP-PORTLAND-011",
+          "GONZAGA-EXP-PORTLAND-012",
+          "GONZAGA-EXP-PORTLAND-013",
+          "GONZAGA-EXP-PORTLAND-014",
+          "GONZAGA-EXP-PORTLAND-015",
+          "GONZAGA-EXP-PORTLAND-016"
+        ],
+        "disposition": "A/H already inverted; 16 X tokens lack a supported H/A/N interpretation."
+      },
+      {
+        "source": "Oregon State 2011-12 Men's Basketball Media Guide — yearly results/opponent series",
+        "total": 15,
+        "sites": {
+          "HOME": 6,
+          "AWAY": 4,
+          "UNKNOWN": 5
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-OSU-009",
+          "GONZAGA-EXP-OSU-010",
+          "GONZAGA-EXP-OSU-011",
+          "GONZAGA-EXP-OSU-014",
+          "GONZAGA-EXP-OSU-015"
+        ],
+        "disposition": "Explicit site tokens already inverted; series-table blank site is missing information, not a home marker."
+      },
+      {
+        "source": "Oregon State 2011-12 Men's Basketball Media Guide — yearly results/opponent series; Eugene Register-Guard original Jan 4 1931 p.8 contemporary cross-opponent report",
+        "total": 1,
+        "sites": {
+          "AWAY": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Oregon 2026-27 Men's Basketball Record Book — year-by-year results",
+        "total": 18,
+        "sites": {
+          "HOME": 1,
+          "AWAY": 8,
+          "UNKNOWN": 9
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-OREGON-003",
+          "GONZAGA-EXP-OREGON-005",
+          "GONZAGA-EXP-OREGON-007",
+          "GONZAGA-EXP-OREGON-010",
+          "GONZAGA-EXP-OREGON-012",
+          "GONZAGA-EXP-OREGON-013",
+          "GONZAGA-EXP-OREGON-014",
+          "GONZAGA-EXP-OREGON-015",
+          "GONZAGA-EXP-OREGON-018"
+        ],
+        "disposition": "Positive Oregon home marker already inverted; unmarked rows do not distinguish away from neutral."
+      },
+      {
+        "source": "Washington 2022-23 Men's Basketball Game Notes vs Gonzaga — Series History",
+        "total": 23,
+        "sites": {
+          "AWAY": 12,
+          "HOME": 11
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Idaho State University Athletics — Men's Basketball Year by Year Results",
+        "total": 5,
+        "sites": {
+          "AWAY": 4,
+          "HOME": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "College of Idaho Athletics historical season results",
+        "total": 9,
+        "sites": {
+          "HOME": 7,
+          "AWAY": 1,
+          "NEUTRAL": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Contemporary United Press score reports via Historic Oregon Newspapers",
+        "total": 7,
+        "sites": {
+          "UNKNOWN": 7
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-WHITWORTH-002",
+          "GONZAGA-EXP-WHITWORTH-003",
+          "GONZAGA-EXP-WHITWORTH-004",
+          "GONZAGA-EXP-WHITWORTH-005",
+          "GONZAGA-EXP-WHITWORTH-006",
+          "GONZAGA-EXP-WHITWORTH-007",
+          "GONZAGA-EXP-WHITWORTH-008"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Spokesman-Review historical account citing Spokane Daily Chronicle and Gonzaga archival context",
+        "total": 2,
+        "sites": {
+          "UNKNOWN": 2
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-WHITWORTH-009",
+          "GONZAGA-EXP-WHITWORTH-010"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Creighton Athletics opponent history",
+        "total": 1,
+        "sites": {
+          "AWAY": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Oregon Historic Newspapers contemporary score report",
+        "total": 22,
+        "sites": {
+          "UNKNOWN": 22
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4752-002",
+          "GONZAGA-EXP-SF4752-003",
+          "GONZAGA-EXP-SF4752-005",
+          "GONZAGA-EXP-SF4752-008",
+          "GONZAGA-EXP-SF4752-011",
+          "GONZAGA-EXP-SF4752-012",
+          "GONZAGA-EXP-SF4752-014",
+          "GONZAGA-EXP-SF4752-015",
+          "GONZAGA-EXP-SF4752-017",
+          "GONZAGA-EXP-SF4752-018",
+          "GONZAGA-EXP-SF4752-019",
+          "GONZAGA-EXP-SF4752-020",
+          "GONZAGA-EXP-SF4752-021",
+          "GONZAGA-EXP-SF4752-022",
+          "GONZAGA-EXP-SF4752-023",
+          "GONZAGA-EXP-SF4752-026",
+          "GONZAGA-EXP-SF4752-027",
+          "GONZAGA-EXP-SF4752-028",
+          "GONZAGA-EXP-SF4752-029",
+          "GONZAGA-EXP-SF4752-030",
+          "GONZAGA-EXP-SF4752-031",
+          "GONZAGA-EXP-SF4752-034"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers contemporary game report",
+        "total": 4,
+        "sites": {
+          "HOME": 1,
+          "UNKNOWN": 3
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4752-024",
+          "GONZAGA-EXP-SF4752-025",
+          "GONZAGA-EXP-SF4752-033"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers contemporary result + preseason schedule",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4752-006"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers contemporary NAIB report",
+        "total": 2,
+        "sites": {
+          "UNKNOWN": 2
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4752-007",
+          "GONZAGA-EXP-SF4752-037"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "NAIA men's basketball championship historical records",
+        "total": 2,
+        "sites": {
+          "UNKNOWN": 2
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4752-009",
+          "GONZAGA-EXP-SF4752-010"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers conflicting contemporary score reports",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4752-013"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "BYU Athletics 1949-50 men's basketball schedule",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4752-016"
+        ],
+        "disposition": "Single vs. retained without full demonstrated format convention; not enough to infer BYU home or neutral."
+      },
+      {
+        "source": "Oregon Historic Newspapers conflicting contemporary game reports",
+        "total": 1,
+        "sites": {
+          "NEUTRAL": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Oregon Historic Newspapers contemporary weekend-series report",
+        "total": 2,
+        "sites": {
+          "UNKNOWN": 2
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4752-035",
+          "GONZAGA-EXP-SF4752-036"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers — La Grande Evening Observer",
+        "total": 5,
+        "sites": {
+          "UNKNOWN": 5
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4147-001",
+          "GONZAGA-EXP-SF4147-004",
+          "GONZAGA-EXP-SF4147-005",
+          "GONZAGA-EXP-SF4147-009",
+          "GONZAGA-EXP-SF4147-012"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers — La Grande Evening Observer + Oregon Statesman schedule",
+        "total": 2,
+        "sites": {
+          "UNKNOWN": 2
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4147-002",
+          "GONZAGA-EXP-SF4147-003"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers — Eugene Register-Guard + Bend Bulletin",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4147-006"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers — Bend Bulletin",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4147-007"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers — Oregon Statesman",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4147-008"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers — Herald and News",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4147-010"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers — Bend Bulletin + La Grande Evening Observer",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4147-011"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers — Medford Mail Tribune",
+        "total": 2,
+        "sites": {
+          "UNKNOWN": 2
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4147-013",
+          "GONZAGA-EXP-SF4147-014"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers — Capital Journal",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4147-015"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers — Medford Mail Tribune + Capital Journal road-trip preview",
+        "total": 2,
+        "sites": {
+          "UNKNOWN": 2
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4147-016",
+          "GONZAGA-EXP-SF4147-017"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers — Herald and News / Associated Press",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4446-001"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Historic Newspapers — Oregon Statesman / Associated Press",
+        "total": 2,
+        "sites": {
+          "UNKNOWN": 1,
+          "AWAY": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-SF4446-002"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Authenticated protected-main published reciprocal institutional source-games.csv",
+        "total": 9,
+        "sites": {
+          "HOME": 2,
+          "NEUTRAL": 1,
+          "UNKNOWN": 4,
+          "AWAY": 2
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-XREC-005",
+          "GONZAGA-EXP-XREC-006",
+          "GONZAGA-EXP-XREC-007",
+          "GONZAGA-EXP-XREC-010"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "College of Puget Sound student newspaper, The Trail, 1947-02-06",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-XREC-002"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Gonzaga University Athletics official all-time series + indexed 1953-54 LMU reciprocal schedule",
+        "total": 1,
+        "sites": {
+          "HOME": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Siena College official 2017 record book, 1954-55 season results + indexed Gonzaga schedule + contemporary Oregon score report",
+        "total": 1,
+        "sites": {
+          "AWAY": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Gonzaga University Athletics official head-to-head 1954 meeting + indexed Seton Hall 1954-55 schedule",
+        "total": 1,
+        "sites": {
+          "AWAY": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Gonzaga University Athletics official first St Mary's series meeting + indexed Saint Mary's 1955-56 schedule",
+        "total": 1,
+        "sites": {
+          "HOME": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Saint Francis University 2023-24 institutional record book, YEAR-BY-YEAR RESULTS 1955-56 + indexed reciprocal",
+        "total": 1,
+        "sites": {
+          "HOME": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Eugene Register-Guard, contemporary Jan 21 AP/UP story",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW5558-001"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Statesman, contemporary Jan 22 basketball scores",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW5558-002"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Eugene Register-Guard, contemporary Mar 3 NAIA District 1 playoff report",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW5558-003"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Herald and News March 5 and Medford Mail Tribune March 5 contemporaneous playoff recap",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW5558-004"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "University of North Dakota official 2010-11 basketball media guide, year-by-year results",
+        "total": 1,
+        "sites": {
+          "AWAY": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "South Dakota university 2024-25 basketball media guide, year-by-year 1956-64 results",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW5558-006"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Medford Mail Tribune contemporary Feb 3 college scores + Seattle Pacific institutional historical season results",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW5558-007"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Medford Mail Tribune Feb 4 Saturday college scores and SPU historical 1956-57 season results",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW5558-008"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Medford Mail Tribune Dec 4 contemporaneous Tuesday college scoreboard",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW5558-009"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Bend Bulletin Dec6 contemporary Thursday Gonzaga game report",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW5558-010"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Medford Mail Tribune Dec22 contemporary Saturday basketball scores",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW5558-011"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Medford Mail Tribune Jan14 college scores plus Jan13 advance on host",
+        "total": 1,
+        "sites": {
+          "AWAY": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "SPU original 1957-58 institutional results + Medford Mail Tribune Feb14 Thursday scores",
+        "total": 1,
+        "sites": {
+          "HOME": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "SPU original 1957-58 institutional results + Medford Mail Tribune Feb16 Friday scores",
+        "total": 1,
+        "sites": {
+          "HOME": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Western Washington University official all-time 1957-58 game-by-game results",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW5558-015"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Eugene Register-Guard, Associated Press contemporary Jan. 9, 1942 game report",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-EWU4145-001"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Eugene Register-Guard, contemporary AP/UP Dec. 7, 1943 report",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-EWU4145-002"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Eugene Register-Guard Jan. 11, 1944 contemporary Hoop Scores",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-EWU4145-003"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Eugene Register-Guard, contemporaneous Associated Press season-opener report December 2, 1944",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-EWU4145-004"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Morning Register, Eugene, 1927-01-20, AP contemporary result/lineup",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW2528-001"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "The Idaho Argonaut, University of Idaho original campus newspaper, 1928-01-27, p.4",
+        "total": 3,
+        "sites": {
+          "UNKNOWN": 3
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW2528-002",
+          "GONZAGA-EXP-NW2528-003",
+          "GONZAGA-EXP-NW2528-004"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Morning Register, Eugene, AP January 31, 1928 published game report",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-NW2528-005"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "University of Idaho 2024-25 official men's basketball record book; contemporary 1928 campus crosscheck for two disputed fields",
+        "total": 25,
+        "sites": {
+          "UNKNOWN": 5,
+          "AWAY": 11,
+          "HOME": 9
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-IDAHOEARLY-001",
+          "GONZAGA-EXP-IDAHOEARLY-002",
+          "GONZAGA-EXP-IDAHOEARLY-003",
+          "GONZAGA-EXP-IDAHOEARLY-004",
+          "GONZAGA-EXP-IDAHOEARLY-021"
+        ],
+        "disposition": "Explicit H/A already inverted. Missing fields and one contradictory explicit H/Spokane case remain unresolved."
+      },
+      {
+        "source": "Idaho 2024-25 men's basketball record book, ALL-TIME RESULTS, printed p.23 / PDF page index 22",
+        "total": 2,
+        "sites": {
+          "AWAY": 2
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Oregon State official 2026-27 men's basketball media guide, 1928-29 year-by-year schedule, printed page 76, PDF index 75",
+        "total": 1,
+        "sites": {
+          "HOME": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Eastern Washington University Digital Commons curated original State Normal School Journal issue description (literal front-page article headline; full page PDF inaccessible)",
+        "total": 3,
+        "sites": {
+          "UNKNOWN": 3
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-EWU-ARCH-001",
+          "GONZAGA-EXP-EWU-ARCH-002",
+          "GONZAGA-EXP-EWU-ARCH-003"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "The Puget Sound Trail original college student newspaper, January 13, 1936 page 6, indexed full PDF text (PDF screenshot unavailable HTTP 503)",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-PUGETSOUND-193536-001"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Western Washington University official 2024-25 Men's Basketball Record Book game-by-game results (printed p.23 PDF index 22), cross-identified with WWU official 1907 institutional timeline",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-WWU-190708-001"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Portland State University official 2023-24 men's basketball record book (1956-57 season results) + 2025-26 men's basketball media guide (all-time Gonzaga series) + original Medford Mail Tribune Dec 11 1956 p.11 UP report",
+        "total": 1,
+        "sites": {
+          "HOME": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Medford Mail Tribune original Mar 5 1953 p.10 contemporary Washington NAIA Tournament results",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-PLU-195253-001"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Oregon Statesman original Mar 5 1957 p.9 AP game story and Albany Democrat-Herald original Mar 5 1957 p.10 score report",
+        "total": 1,
+        "sites": {
+          "HOME": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Medford Mail Tribune original Mar 6 1957 p.8 United Press Tuesday college scores; Albany Democrat-Herald original Mar 6 1957 p.11 matching score",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-PLU-195657-002"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "University of Utah official 2010-11 and 2019-20 men's basketball year-by-year record books and official 2002 Gonzaga series preview; contemporaneous La Grande Evening Observer Dec 23 1938 p.4",
+        "total": 1,
+        "sites": {
+          "HOME": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "Authenticated protected-main St. Bonaventure published source-games.csv STB-1948-49-026 plus official 2026 St. Bonaventure Men's Basketball Record Book p58 NCIT; St. Bonaventure owner-final 49-40/date-unknown directive",
+        "total": 1,
+        "sites": {
+          "NEUTRAL": 1
+        },
+        "unknown_ids": [],
+        "disposition": "All accepted rows already classified; preserve."
+      },
+      {
+        "source": "La Grande Evening Observer, 1939-02-08 p.7 (original United Press); The News and the Herald, 1939-02-08 p.8 (college scoreboard)",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-MEXICO-193839-001"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Eugene Register-Guard Jan. 16, 1943 p.6 original United Press game report",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-WHITMAN-194243-001"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "La Grande Evening Observer Jan. 9, 1943 p.6 original United Press Pasco game story; Eugene Register-Guard Jan. 9, 1943 p.6 original college scores; WSU 1942-43 and UW 1942-43 institutional schedules contextualize Pasco service-team competition",
+        "total": 1,
+        "sites": {
+          "UNKNOWN": 1
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-PASCO-NAVAL-194243-001"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      },
+      {
+        "source": "Contemporary reports preserved in checkpoint 0061 candidate decision matrix",
+        "total": 8,
+        "sites": {
+          "UNKNOWN": 8
+        },
+        "unknown_ids": [
+          "GONZAGA-EXP-OWNER-194243-001",
+          "GONZAGA-EXP-OWNER-194243-002",
+          "GONZAGA-EXP-OWNER-194243-003",
+          "GONZAGA-EXP-OWNER-194243-004",
+          "GONZAGA-EXP-OWNER-193738-001",
+          "GONZAGA-EXP-OWNER-193738-002",
+          "GONZAGA-EXP-OWNER-193738-003",
+          "GONZAGA-EXP-OWNER-193738-004"
+        ],
+        "disposition": "Retained evidence is a result/score, source-locality, incomplete notation, narrative or unresolved site record; no full institutional marking convention supporting further assignment. Review in Stage 3A-1."
+      }
+    ],
+    "changed": [
+      {
+        "research_game_id": "GONZAGA-EXP-SF4147-005",
+        "before": "UNKNOWN",
+        "after": "AWAY",
+        "basis": "Feb. 5 report: Eastern Oregon defeated Gonzaga 55-48 last night; exact date 1942-02-04; article calls Eastern Oregon host team"
+      }
+    ],
+    "pending_for_stage3a1": [
+      "GONZAGA-EXP-MSU-011",
+      "GONZAGA-EXP-IDAHO-010",
+      "GONZAGA-EXP-IDAHO-011",
+      "GONZAGA-EXP-IDAHO-012",
+      "GONZAGA-EXP-IDAHO-013",
+      "GONZAGA-EXP-IDAHO-014",
+      "GONZAGA-EXP-IDAHO-015",
+      "GONZAGA-EXP-IDAHO-016",
+      "GONZAGA-EXP-IDAHO-017",
+      "GONZAGA-EXP-IDAHO-018",
+      "GONZAGA-EXP-IDAHO-019",
+      "GONZAGA-EXP-IDAHO-020",
+      "GONZAGA-EXP-IDAHO-021",
+      "GONZAGA-EXP-IDAHO-022",
+      "GONZAGA-EXP-IDAHO-023",
+      "GONZAGA-EXP-IDAHO-026",
+      "GONZAGA-EXP-IDAHO-029",
+      "GONZAGA-EXP-IDAHO-030",
+      "GONZAGA-EXP-CWU-006",
+      "GONZAGA-EXP-CWU-007",
+      "GONZAGA-EXP-CWU-008",
+      "GONZAGA-EXP-CWU-010",
+      "GONZAGA-EXP-CWU-011",
+      "GONZAGA-EXP-EWU-001",
+      "GONZAGA-EXP-EWU-002",
+      "GONZAGA-EXP-WHITMAN-001",
+      "GONZAGA-EXP-WHITMAN-002",
+      "GONZAGA-EXP-WHITWORTH-001",
+      "GONZAGA-EXP-PORTLAND-001",
+      "GONZAGA-EXP-PORTLAND-002",
+      "GONZAGA-EXP-PORTLAND-003",
+      "GONZAGA-EXP-PORTLAND-004",
+      "GONZAGA-EXP-PORTLAND-005",
+      "GONZAGA-EXP-PORTLAND-006",
+      "GONZAGA-EXP-PORTLAND-007",
+      "GONZAGA-EXP-PORTLAND-008",
+      "GONZAGA-EXP-PORTLAND-009",
+      "GONZAGA-EXP-PORTLAND-010",
+      "GONZAGA-EXP-PORTLAND-011",
+      "GONZAGA-EXP-PORTLAND-012",
+      "GONZAGA-EXP-PORTLAND-013",
+      "GONZAGA-EXP-PORTLAND-014",
+      "GONZAGA-EXP-PORTLAND-015",
+      "GONZAGA-EXP-PORTLAND-016",
+      "GONZAGA-EXP-OSU-009",
+      "GONZAGA-EXP-OSU-010",
+      "GONZAGA-EXP-OSU-011",
+      "GONZAGA-EXP-OSU-014",
+      "GONZAGA-EXP-OSU-015",
+      "GONZAGA-EXP-OREGON-003",
+      "GONZAGA-EXP-OREGON-005",
+      "GONZAGA-EXP-OREGON-007",
+      "GONZAGA-EXP-OREGON-010",
+      "GONZAGA-EXP-OREGON-012",
+      "GONZAGA-EXP-OREGON-013",
+      "GONZAGA-EXP-OREGON-014",
+      "GONZAGA-EXP-OREGON-015",
+      "GONZAGA-EXP-OREGON-018",
+      "GONZAGA-EXP-WHITWORTH-002",
+      "GONZAGA-EXP-WHITWORTH-003",
+      "GONZAGA-EXP-WHITWORTH-004",
+      "GONZAGA-EXP-WHITWORTH-005",
+      "GONZAGA-EXP-WHITWORTH-006",
+      "GONZAGA-EXP-WHITWORTH-007",
+      "GONZAGA-EXP-WHITWORTH-008",
+      "GONZAGA-EXP-WHITWORTH-009",
+      "GONZAGA-EXP-WHITWORTH-010",
+      "GONZAGA-EXP-SF4752-002",
+      "GONZAGA-EXP-SF4752-003",
+      "GONZAGA-EXP-SF4752-005",
+      "GONZAGA-EXP-SF4752-006",
+      "GONZAGA-EXP-SF4752-007",
+      "GONZAGA-EXP-SF4752-008",
+      "GONZAGA-EXP-SF4752-009",
+      "GONZAGA-EXP-SF4752-010",
+      "GONZAGA-EXP-SF4752-011",
+      "GONZAGA-EXP-SF4752-012",
+      "GONZAGA-EXP-SF4752-013",
+      "GONZAGA-EXP-SF4752-014",
+      "GONZAGA-EXP-SF4752-015",
+      "GONZAGA-EXP-SF4752-016",
+      "GONZAGA-EXP-SF4752-017",
+      "GONZAGA-EXP-SF4752-018",
+      "GONZAGA-EXP-SF4752-019",
+      "GONZAGA-EXP-SF4752-020",
+      "GONZAGA-EXP-SF4752-021",
+      "GONZAGA-EXP-SF4752-022",
+      "GONZAGA-EXP-SF4752-023",
+      "GONZAGA-EXP-SF4752-024",
+      "GONZAGA-EXP-SF4752-025",
+      "GONZAGA-EXP-SF4752-026",
+      "GONZAGA-EXP-SF4752-027",
+      "GONZAGA-EXP-SF4752-028",
+      "GONZAGA-EXP-SF4752-029",
+      "GONZAGA-EXP-SF4752-030",
+      "GONZAGA-EXP-SF4752-031",
+      "GONZAGA-EXP-SF4752-033",
+      "GONZAGA-EXP-SF4752-034",
+      "GONZAGA-EXP-SF4752-035",
+      "GONZAGA-EXP-SF4752-036",
+      "GONZAGA-EXP-SF4752-037",
+      "GONZAGA-EXP-SF4147-001",
+      "GONZAGA-EXP-SF4147-002",
+      "GONZAGA-EXP-SF4147-003",
+      "GONZAGA-EXP-SF4147-004",
+      "GONZAGA-EXP-SF4147-006",
+      "GONZAGA-EXP-SF4147-007",
+      "GONZAGA-EXP-SF4147-008",
+      "GONZAGA-EXP-SF4147-009",
+      "GONZAGA-EXP-SF4147-010",
+      "GONZAGA-EXP-SF4147-011",
+      "GONZAGA-EXP-SF4147-012",
+      "GONZAGA-EXP-SF4147-013",
+      "GONZAGA-EXP-SF4147-014",
+      "GONZAGA-EXP-SF4147-015",
+      "GONZAGA-EXP-SF4147-016",
+      "GONZAGA-EXP-SF4147-017",
+      "GONZAGA-EXP-SF4446-001",
+      "GONZAGA-EXP-SF4446-002",
+      "GONZAGA-EXP-XREC-002",
+      "GONZAGA-EXP-XREC-005",
+      "GONZAGA-EXP-XREC-006",
+      "GONZAGA-EXP-XREC-007",
+      "GONZAGA-EXP-XREC-010",
+      "GONZAGA-EXP-NW5558-001",
+      "GONZAGA-EXP-NW5558-002",
+      "GONZAGA-EXP-NW5558-003",
+      "GONZAGA-EXP-NW5558-004",
+      "GONZAGA-EXP-NW5558-006",
+      "GONZAGA-EXP-NW5558-007",
+      "GONZAGA-EXP-NW5558-008",
+      "GONZAGA-EXP-NW5558-009",
+      "GONZAGA-EXP-NW5558-010",
+      "GONZAGA-EXP-NW5558-011",
+      "GONZAGA-EXP-NW5558-015",
+      "GONZAGA-EXP-EWU4145-001",
+      "GONZAGA-EXP-EWU4145-002",
+      "GONZAGA-EXP-EWU4145-003",
+      "GONZAGA-EXP-EWU4145-004",
+      "GONZAGA-EXP-NW2528-001",
+      "GONZAGA-EXP-NW2528-002",
+      "GONZAGA-EXP-NW2528-003",
+      "GONZAGA-EXP-NW2528-004",
+      "GONZAGA-EXP-NW2528-005",
+      "GONZAGA-EXP-IDAHOEARLY-001",
+      "GONZAGA-EXP-IDAHOEARLY-002",
+      "GONZAGA-EXP-IDAHOEARLY-003",
+      "GONZAGA-EXP-IDAHOEARLY-004",
+      "GONZAGA-EXP-IDAHOEARLY-021",
+      "GONZAGA-EXP-EWU-ARCH-001",
+      "GONZAGA-EXP-EWU-ARCH-002",
+      "GONZAGA-EXP-EWU-ARCH-003",
+      "GONZAGA-EXP-PUGETSOUND-193536-001",
+      "GONZAGA-EXP-WWU-190708-001",
+      "GONZAGA-EXP-PLU-195253-001",
+      "GONZAGA-EXP-PLU-195657-002",
+      "GONZAGA-EXP-MEXICO-193839-001",
+      "GONZAGA-EXP-WHITMAN-194243-001",
+      "GONZAGA-EXP-PASCO-NAVAL-194243-001",
+      "GONZAGA-EXP-OWNER-194243-001",
+      "GONZAGA-EXP-OWNER-194243-002",
+      "GONZAGA-EXP-OWNER-194243-003",
+      "GONZAGA-EXP-OWNER-194243-004",
+      "GONZAGA-EXP-OWNER-193738-001",
+      "GONZAGA-EXP-OWNER-193738-002",
+      "GONZAGA-EXP-OWNER-193738-003",
+      "GONZAGA-EXP-OWNER-193738-004"
+    ],
+    "new_site_research": false,
+    "pending_count": 167
+  }
+}
