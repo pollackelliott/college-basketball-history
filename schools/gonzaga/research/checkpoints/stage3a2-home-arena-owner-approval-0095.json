@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A2_HOME_ARENA_OWNER_APPROVAL_AND_COMPLETE_0095",
+  "school_key": "gonzaga",
+  "parent_commit": "596e8030cc9e1d88cee7a84b5bc76255460ee29b",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "owner_authorization": "The words “current home”\nNeed not appear on the website. Other than that, approved.",
+  "approved_preview_path": "schools/gonzaga/research/checkpoints/stage3a2-home-arena-preview-0095.txt",
+  "approved_preview_sha256": "1d9b9a8d6d39ff6318493a5cac0821ea3cbc9729481ca35a30b99e8ba400135e",
+  "prior_preview_path": "schools/gonzaga/research/checkpoints/stage3a2-home-arena-preview-0094.txt",
+  "prior_preview_sha256": "bf52175467316b2ae9cf4cc8e9262c35b8fe697cb61611c8506b5c11bb5a9b0c",
+  "prior_preview_git_blob": "6f2888b0fef67b141f071c4ec2b90a8362267707",
+  "exact_change": "Remove standalone Current home text. Retain current-arena highlighting without that label. All arena names, former-name annotation and relationship intervals unchanged.",
+  "presentation_constraint": "Do not render the words Current home in Gonzaga's Home Arena History card; preserve current-arena highlighting.",
+  "facility_chronology_path": "schools/gonzaga/research/checkpoints/stage3a2-facility-closeout-0094.json",
+  "facility_chronology_git_blob": "acb8c3c0e4b59031e7f3d626448bd143ad4689f6",
+  "authoritative_working_ledger": "schools/gonzaga/research/checkpoints/stage3a2-working-ledger-0094.csv",
+  "authoritative_working_ledger_git_blob": "f4cf836a296ea8f13c6e71445dc5cbadb6e95afc",
+  "counts": {
+    "home": 198,
+    "venue_resolved": 196,
+    "venue_unresolved": 2,
+    "locality_supported": 198,
+    "venue_pending": 0,
+    "cave": 166,
+    "coliseum": 30
+  },
+  "researched_unresolved_home_venue_ids": [
+    "GONZAGA-EXP-COI-006",
+    "GONZAGA-EXP-COI-007"
+  ],
+  "stage3a2_complete": true,
+  "stage3a3_authorized": false,
+  "notes": "Owner's approval expressly includes the exact removal. No renewed card approval needed; preserve this text and SHA-256 in Freeze evidence. No historical core, H/A/N, venue or chronology changes. Research-only; no deployment or website change."
+}
