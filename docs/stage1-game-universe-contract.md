@@ -413,6 +413,69 @@ from documented games minus documented W/L, and site-data reconciles actual
 canonical counts to the exact registered record. No guessed split or zero
 substitution. Existing standalone/legacy mechanisms remain unchanged.
 
+### Exact composed accounting, active coverage, and eligibility exclusions (v2)
+
+The existing aggregate audit / closeout / independent verify-closeout path may
+also compose an independently validated accounting-contradiction population,
+including accounting-only candidates with no aggregate gap. Select composition
+schema_version 2 explicitly; the existing schema_version 1 and standalone
+paths retain their original requirements. Bind the exact whole candidate,
+immutable predecessor bytes, ledger/census/residual hashes and counts, and the
+complete unique blocker-ID partition to an exact owner-approved existing
+early-history accounting registry case with input_schema COMPOSED_COVERAGE_V2.
+The case binds the manifested early-history-composed-components.json SHA-256.
+Its accounting_contradiction_seasons, active_unquantified_seasons and
+eligibility_exclusions arrays must match the manifested component evidence
+exactly. Aggregate seasons continue to require their own ordinary exact
+aggregate registry authority. No arbitrary blocker suppression is permitted.
+
+The existing accounting validator checks each accounting season against the
+full ledger and census and exact original blocker IDs, with bounded exhaustion,
+no remaining actionable leads, at least two manifested evidence members and
+literal source assertions. For a positive component-wise deficit, require a
+distinct competing historical record assertion with exact source member,
+member SHA-256, literal excerpt, citation and source authority, not merely
+arithmetic from an incomplete ledger. Preserve the assertions and the
+diagnostic difference; never classify that difference as an unidentified-game
+count. Known ties remain literal T outcomes and explicit ties in accounting
+records and deltas where present; no tie is assigned or converted to a win/loss.
+
+A narrowly approved active varsity season outside the inception/founding
+period may use Class A only when exact owner authority, manifested literal
+varsity eligibility evidence, no established competitive count or zero-game
+finding, and ordinary Class A bounded exhaustion/observed-IDs predicates
+all hold. Use ACTIVE_VARSITY_SEASON_COVERAGE_UNQUANTIFIED and
+OWNER_APPROVED_ACTIVE_VARSITY_V1 scope. Never route an explicit counted gap
+or an unestablished varsity season through this provision. A distinct
+UNRESOLVED_COMPETITIVE_ELIGIBILITY_EXCLUSION blocker may close only with exact
+owner-approved nonadmission, bound original candidate ID, preserved literal
+source evidence, exhausted actionable leads, absence from the included ledger,
+and express nonassertion that the candidate never played. Such exclusions are
+not game rows or score/result assignments. Preserve the component audit and
+all evidence, and replay both component and ordinary validators during
+independent verification. Supported partial scores still require independent
+outcome evidence; accepted preference or ambiguous score alone is insufficient.
+
+For Boise State only, the exact owner-approved Mountain West 2024–25 and
+2025–26 annual records, supported by Boise Athletics' reported 441–346 junior-
+college aggregate, qualify as institutional-accounting equivalent authority
+under BOISE_MW_JC_OWNER_APPROVED_V1. Limit the exact quantified population
+to the 33 listed seasons 1933–34 through 1967–68 excluding 1937–38 and 1938–39;
+the unlisted inception/founding seasons remain Class A candidates separately.
+The exact approved 0028 source table Git blob and manifested SHA-256 must
+match, each annual record and era aggregate must match, and the registry must
+bind the exact 33-season population with maximum start year 1967 and original
+Boise Research base. Do not relabel the conference table as a retrieved
+primary Boise annual record. Preserve competing institutional assertions.
+No other institution or period is eligible under this equivalence.
+
+Stage 4 and publication must retain accounting-only payloads, exact competing
+assertions, and known ties separately from game-derived totals. Existing CSV
+columns may retain W/L/game counts; derive the explicit ties only for the
+exact registered composed accounting record, never for ordinary records.
+Independent verification remains mandatory; no eligibility or unverified
+successor authorizes Stage 2.
+
 ## 4. Stage 1 convergence rule
 
 Once all of the following are true:
