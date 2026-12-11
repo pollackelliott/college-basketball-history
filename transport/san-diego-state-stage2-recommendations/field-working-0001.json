@@ -1,0 +1,70 @@
+{
+  "kind": "SDSU_STAGE2_DRAFT_RECOMMENDATIONS",
+  "checkpoint": 1,
+  "school_key": "san-diego-state",
+  "protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "control_authority_sha": "106c6503a5f2e918b960260e1c5ff4a08563675c",
+  "target_sha": "cf996a2fc61a15d4976822555b6e056c0f9513cb",
+  "decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+  "stage2_authority": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-stage2-display-0001/successor-manifest.json",
+    "sha256": "c5c2ead7447b4cb6ec0c00b42e13a53dcc4539ae3106f162ebb4f751a8defb1f"
+  },
+  "total_decisions": 27,
+  "draft_recommendations": [
+    {
+      "decision_id": "IDENTITY-SDSU-EXP-S1-1938-39-0025",
+      "recommended_action": "MATCH_CANONICAL:CBBG-0220124",
+      "resolution_basis": "Frozen SDSU media-guide p.91 literal M.3 San Jose State W 38-33; verified Stage 2 candidate evidence identifies two consecutive same-season reciprocal games with exact distinct scores 38-33 and 57-28 in the same order. Recommend one-to-one exact-score identity, preserving the January/March date discrepancy for separate review. No new canonical game."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-SDSU-EXP-S1-1938-39-0025-CBBG-0220125-GAME_DATE",
+      "recommended_action": "NOT_APPLICABLE",
+      "resolution_basis": "Conditional alternative CBBG-0220125 is not the recommended identity; CBBG-0220124 is the exact-score match. No change to the unselected canonical record."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-SDSU-EXP-S1-1938-39-0025-CBBG-0220125-SCORE",
+      "recommended_action": "NOT_APPLICABLE",
+      "resolution_basis": "Conditional alternative CBBG-0220125 is not the recommended identity; CBBG-0220124 is the exact-score match. No change to the unselected canonical record."
+    },
+    {
+      "decision_id": "IDENTITY-SDSU-EXP-S1-1938-39-0026",
+      "recommended_action": "MATCH_CANONICAL:CBBG-0220125",
+      "resolution_basis": "Frozen SDSU media-guide p.91 literal M.4 San Jose State W 57-28; verified Stage 2 candidate evidence identifies two consecutive same-season reciprocal games with exact distinct scores 38-33 and 57-28 in the same order. Recommend one-to-one exact-score identity, preserving the January/March date discrepancy for separate review. No new canonical game."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-SDSU-EXP-S1-1938-39-0026-CBBG-0220124-GAME_DATE",
+      "recommended_action": "NOT_APPLICABLE",
+      "resolution_basis": "Conditional alternative CBBG-0220124 is not the recommended identity; CBBG-0220125 is the exact-score match. No change to the unselected canonical record."
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-SDSU-EXP-S1-1938-39-0026-CBBG-0220124-SCORE",
+      "recommended_action": "NOT_APPLICABLE",
+      "resolution_basis": "Conditional alternative CBBG-0220124 is not the recommended identity; CBBG-0220125 is the exact-score match. No change to the unselected canonical record."
+    }
+  ],
+  "pending_decision_ids": [
+    "DISCREPANCY-SDSU-EXP-S1-1926-27-0005-SCORE",
+    "DISCREPANCY-SDSU-EXP-S1-1934-35-0004-OVERTIME_PERIODS",
+    "DISCREPANCY-SDSU-EXP-S1-1937-38-0007-SITE_TYPE",
+    "DISCREPANCY-SDSU-EXP-S1-1937-38-0008-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-SDSU-EXP-S1-1938-39-0025-CBBG-0220124-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-SDSU-EXP-S1-1938-39-0026-CBBG-0220125-GAME_DATE",
+    "DISCREPANCY-SDSU-EXP-S1-1939-40-0023-SCORE",
+    "IDENTITY-SDSU-EXP-S1-1940-41-0009",
+    "CONDITIONAL-DISCREPANCY-SDSU-EXP-S1-1940-41-0009-CBBG-0114617-SCORE",
+    "DISCREPANCY-SDSU-EXP-S1-1945-46-0005-GAME_DATE",
+    "DISCREPANCY-SDSU-EXP-S1-1945-46-0006-GAME_DATE",
+    "DISCREPANCY-SDSU-EXP-S1-1946-47-0011-SCORE",
+    "DISCREPANCY-SDSU-EXP-S1-1946-47-0022-SCORE",
+    "DISCREPANCY-SDSU-EXP-S1-1947-48-0005-SITE_TYPE",
+    "DISCREPANCY-SDSU-EXP-S1-1951-52-0022-SCORE",
+    "DISCREPANCY-SDSU-EXP-S1-1954-55-0017-SCORE",
+    "DISCREPANCY-SDSU-EXP-S1-1955-56-0002-SITE_TYPE",
+    "DISCREPANCY-SDSU-EXP-S1-1955-56-0009-SITE_TYPE",
+    "DISCREPANCY-SDSU-EXP-S1-1957-58-0013-SITE_TYPE",
+    "DISCREPANCY-SDSU-EXP-S1-1958-59-0005-SITE_TYPE",
+    "DISCREPANCY-SDSU-EXP-S1-1961-62-0012-SCORE"
+  ],
+  "notes": "Draft only, no Gate 1 authority. Remaining date, identity, score, and site conflicts require case-specific review. Original freeze and source evidence preserved."
+}
