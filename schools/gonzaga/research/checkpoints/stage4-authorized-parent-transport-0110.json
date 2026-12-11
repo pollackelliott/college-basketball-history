@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE4_AUTHORIZED_PARENT_TRANSPORT_0110",
+  "school_key": "gonzaga",
+  "stage": "STAGE_4",
+  "parent_commit": "201e943f51c58f32e942c8233b6a1b1653567ef8",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "agents_blob": "600653cdfddd42384a17bfe46c510e4aa4daf941",
+  "stage3b_complete": true,
+  "stage4_authorized": true,
+  "stage4_owner_authorization": "Proceed — direct response to final Stage 3B COMPLETE checkpoint 0109",
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "checkpoint": {
+    "commit": "201e943f51c58f32e942c8233b6a1b1653567ef8",
+    "path": "research/gonzaga/stage3b-complete-0109",
+    "manifest_blob": "27f05707d6c906072b59ee283b2e224897b5b6c1",
+    "manifest_sha256": "2fc93c87b052daac30e4d238842a1ccdbc5e51b867f2103611cf29bc3f9d2905",
+    "ledger_sha256": "b224e2f51bd4609da8094252c8b10f04c40a3dd985922677bceadc16258974d9",
+    "ledger_games": 568
+  },
+  "request": {
+    "sha": "bbceaedd4f6b4f38c9cb00713777464f2104e822",
+    "branch": "research/checkpoint-transport-requests/gonzaga-stage4-parent-0109",
+    "runs": [
+      {
+        "id": 48867120033,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "status": "STAGE4_AUTHORIZED_EXACT_PARENT_ZIP_BINDING_PENDING",
+  "next": "Recover exact deterministic checkpoint_zip_sha256 from successful protected-main transport request, require terminal COMPLETE preflight PASS, dispatch STAGE4_AUTHOR with exact hash and same immutable checkpoint commit/path/manifest against authenticated current main. Require independent verification and durable terminal checkpoint; stop at Stage 5 owner NON_D1 scan boundary. No renewed research or engineering."
+}
