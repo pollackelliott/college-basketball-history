@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-diego-state-stage2-census-0001",
+  "operation": "STAGE2_CENSUS",
+  "school_key": "san-diego-state",
+  "expected_protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "90cdf46d732bda59e91b73ee675a88172fdbb313",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-phase0-0001/successor-manifest.json",
+    "sha256": "dfa484754cf0105af700525c10ca7f404a584cd317568d44f4ecdc0184a4cdf8"
+  },
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Owner Proceed after independently verified expansion Phase 0; ordinary Stage 2 authority through Owner Gate 1 readiness, no Gate 1 approval.",
+    "origin": "Exact verified SDSU Phase 0 checkpoint, controller sequence 943."
+  },
+  "previous_control_state_commit": "a6337f73bf803e511153ff3c18714e105df484d6",
+  "previous_control_state_sha256": "e033a100f2e2f29628c6da6ddb19f7a7f5760ad06a6753c87c5302fc2f9b6614"
+}
