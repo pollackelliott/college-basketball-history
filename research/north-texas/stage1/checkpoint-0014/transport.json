@@ -1,0 +1,76 @@
+{
+  "school_key": "north-texas",
+  "checkpoint": "0014",
+  "status": "REPRESENTATION_PREPARED_AWAITING_SHARED_GUARD_CONTRACT_AND_RUNTIME",
+  "protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_receipt_commit": "55d7c7c4564c6b9d36a60d146a7768ddd9f720b2",
+  "immutable_checkpoint_0012_sha256": "553b1725768072bfec55503a8268f4b3453f4e0c4690bab5d38345b2864b727c",
+  "review_contract_sha": "e410f03cb61c5d4535aba44f6142a04181827f73",
+  "normalized_predecessor_sha256": "610d56d5e426c9f63dc29db5a5a237cadc1b4b75c59e73ebb26d04ebac6d3a97",
+  "candidate_archive": "north-texas-stage1-0014-v2-candidate.zip",
+  "candidate_sha256": "ba92767c1159f826d3a07d541b1387b79c076c6a1dd962fb2935312b6f956dda",
+  "candidate_manifest_sha256": "b3971e9f44becac59d948f3e12ee6bc33d2a9801fc3a98cb611b64f8e6603bff",
+  "manifested_members": 61,
+  "ledger_sha256": "3f0835f320ff73e05a64c244646ed6c792b942e356d7f6a8359d940934449ce5",
+  "census_sha256": "535226b78c69b7054d10bddd5efc33e7c39c95d508297dd28081fcf2c13a102b",
+  "blocking_residuals_sha256": "9230c54424418d3884af484a77c6ba57a1f7a6b3efb785fc5aa3e5b408433b59",
+  "component_evidence_sha256": "e45c05cd6ab17d8cd3352599ecf44b2122b3532642c1ba12968f321ba86114d9",
+  "partial_score_evidence_sha256": "03fb14c815c0ff10e92553647b1053af854dce710b16aa100b4b6fec76734f8a",
+  "authority_entry": "north-texas-stage1-0014-proposed-authority-entry.json",
+  "authority_entry_sha256": "81098f098bb711b548b235a86fbc779509262a05ae1af2770862bc0dd5f76fa9",
+  "authority_status": "PROPOSED_UNMERGED_UNINSTALLED_EXACT_FOR_THIS_CANDIDATE",
+  "handoff_bundle": "north-texas-stage1-0014-handoff.zip",
+  "handoff_bundle_sha256": "b093ba1749223946d098571792b0cf2aaca70060cbb483f83f8c8596a72b2311",
+  "handoff_receipt_sha256": "1a6b9a2d4564a432a39490a50b50eb4f4dd0acef89c6bf461951b473399a1310",
+  "execution_plan_sha256": "e66f0503f4da6565f1c1e785fab996ab19667923237f5cabd688b271f61ca9a1",
+  "transport": "Conversation-backed handoff ZIP; GitHub locator only. Bundle contains exact candidate, proposed registry case, execution plan and receipt. Candidate nests normalized predecessor and immutable 0012.",
+  "identified_games": 2738,
+  "known_results": {
+    "wins": 1338,
+    "losses": 1399,
+    "ties": 1
+  },
+  "partition": {
+    "aggregate": [],
+    "accounting": [
+      "UNT-0011-B01",
+      "UNT-0011-B02",
+      "UNT-0011-B03",
+      "UNT-0011-B04"
+    ],
+    "unquantified": [
+      "UNT-0011-B06",
+      "UNT-0011-B07",
+      "UNT-0011-B08",
+      "UNT-0011-B09"
+    ],
+    "unknown_result": [],
+    "eligibility_exclusion": [
+      "UNT-0011-B05"
+    ]
+  },
+  "historical_ledger_mutation": "NONE",
+  "provisional_guard_vocabulary": [
+    "competing_game_assertions",
+    "INDEPENDENT_SCORE_ASSERTIONS"
+  ],
+  "execution": {
+    "entrypoint": "tools/research_stage1_aggregate_coverage.py",
+    "dependency_paths": [
+      "tools/research_stage1_early_accounting_closeout.py",
+      "tools/research_stage1_early_history_uncertainty.py",
+      "data/reference/early-aggregate-coverage-authorities.json",
+      "data/reference/early-history-accounting-authorities.json"
+    ],
+    "permanent_sequence": "audit -> closeout -> independent verify-closeout; exact final review runtime and authorized registry case required",
+    "exact_runtime_materialized": false,
+    "transport_blocker": "Connector exact source readable; local github.com DNS unavailable; zero exact review push runs. No appropriate matching artifact established. Main Stage4 artifact is not review tool authority.",
+    "permanent_audit_executed": false,
+    "closeout_executed": false,
+    "independent_replay_executed": false
+  },
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "next": "Await Boise guard amendment; if schema vocabulary changes, mechanically rebind candidate and proposed authority hashes only. Control Center coordinates exact registry authorization and runnable transport. No parallel engineering or historical research."
+}
