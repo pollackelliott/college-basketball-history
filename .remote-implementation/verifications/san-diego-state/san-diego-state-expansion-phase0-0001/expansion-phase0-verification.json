@@ -1,0 +1,32 @@
+{
+  "changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/san-diego-state/notes.md",
+    "schools/san-diego-state/opponents.csv",
+    "schools/san-diego-state/source-games.csv",
+    "schools/san-diego-state/source-notes.md",
+    "schools/san-diego-state/venues.csv"
+  ],
+  "expected_target_predecessor_sha": "4e2cd0d260867418d2cf543154eed0585681043e",
+  "independent_exact_tree_equivalence": "PASS",
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "kind": "REMOTE_IMPLEMENTATION_EXPANSION_PHASE0_VERIFICATION",
+  "observed_live_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "owner_preintegration_correction_receipt": null,
+  "owner_preintegration_correction_sha256": "",
+  "prepared_tree_sha": "26d3f4a193bf8b5a2e4aaef9baf61aba65f25e26",
+  "protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "repository_validation": "PASS",
+  "request_id": "san-diego-state-expansion-phase0-0001",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "stage1_control_authority_sha": "040804177559c1c80894611502bfbbe1dd7ad996",
+  "status": "PASS",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "90cdf46d732bda59e91b73ee675a88172fdbb313",
+  "venue_reconciliation_sha256": ""
+}
