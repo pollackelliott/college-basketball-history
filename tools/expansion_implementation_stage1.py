@@ -596,6 +596,14 @@ def _sealed_canonical_decision(
     ):
         return None
     if field == "score":
+        try:
+            for row in (before, after):
+                a, b = int(row["team_a_score"]), int(row["team_b_score"])
+                winner = row["team_a_key"] if a > b else row["team_b_key"] if b > a else ""
+                if row.get("result_winner_team_key") != winner:
+                    return None
+        except (TypeError, ValueError, KeyError):
+            return None
         old_score = f"{before.get('team_a_score', '')}-{before.get('team_b_score', '')}"
         new_score = f"{after.get('team_a_score', '')}-{after.get('team_b_score', '')}"
         if (
@@ -690,11 +698,13 @@ def _completed_inherited_canonical_corrections(
                     plan.get("school_key") != school or plan.get("blockers")
                     or not approval.get("approved_by") or not approval.get("approved_at")
                     or approval.get("approved_by") == "technical-readiness-preview"
+                    or not isinstance(sealed_hash, str) or len(sealed_hash) != 64
                     or sealed_hash != sha256(canonical_bytes(unhashed)[:-1])
                     or plan_path != (
                         f"data/reconciliation/onboarding-decisions/{school}-{sealed_hash[:12]}.json"
                     )
                     or not isinstance(plan.get("decisions"), list)
+                    or any(not isinstance(item, dict) for item in plan["decisions"])
                 ):
                     continue
                 relevant = {
