@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A3_TIER1_TRANSPORT_CHECKPOINT_0096",
+  "school_key": "gonzaga",
+  "parent_commit": "b28eb6e9f482b8852e008181ff0023ebdc9109b3",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "owner_authorization": "Proceed — direct response to Stage 3A-2 COMPLETE checkpoint 0095",
+  "authoritative_input": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a2-working-ledger-0094.csv",
+    "git_blob": "f4cf836a296ea8f13c6e71445dc5cbadb6e95afc",
+    "utf8_size": 527002,
+    "rows": 568
+  },
+  "neutral_population": {
+    "historical": 15,
+    "modern": 0,
+    "stable_ids": [
+      "GONZAGA-EXP-MONTANA-094",
+      "GONZAGA-EXP-MONTANA-095",
+      "GONZAGA-EXP-MONTANA-096",
+      "GONZAGA-EXP-MONTANA-097",
+      "GONZAGA-EXP-MONTANA-098",
+      "GONZAGA-EXP-MSU-018",
+      "GONZAGA-EXP-MSU-021",
+      "GONZAGA-EXP-IDAHO-034",
+      "GONZAGA-EXP-CWU-007",
+      "GONZAGA-EXP-CWU-010",
+      "GONZAGA-EXP-COI-005",
+      "GONZAGA-EXP-SF4752-014",
+      "GONZAGA-EXP-SF4752-016",
+      "GONZAGA-EXP-SF4752-032",
+      "GONZAGA-EXP-XREC-004"
+    ]
+  },
+  "portable_snapshot": {
+    "direct_codeload": "FAILED_DNS_RESOLUTION",
+    "workflow_run_id": 48726732022,
+    "workflow_run_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48726732022",
+    "head_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+    "conclusion": "success",
+    "artifact_id": 16492589039,
+    "artifact_name": "research-stage3a3-tier1-state-d5dc032ad8033290068bab350b3e4f97c492b942",
+    "artifact_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48726732022/artifacts/16492589039",
+    "download": "SUCCESS",
+    "manifest_verification": {
+      "status": "COMPLETE",
+      "file_count": 125,
+      "published_reciprocal_file_count": 122,
+      "defects": []
+    }
+  },
+  "input_transport": {
+    "connector_read": "SUCCESS",
+    "direct_raw_transfer": "FAILED",
+    "execution_filesystem_full_ledger": "UNAVAILABLE",
+    "classification": "TRANSPORT_ENVIRONMENT",
+    "details": "Connector reads exact blob, but supplies text rather than materialized file. Direct raw download unsuccessful. Lossless manual payload transfer would be disproportionately large; do not use a row-filtered ledger or reconstruct input. Existing checkpoint directory workflow is restricted to Stage 3B/4 and does not authorize Tier 1 input transport."
+  },
+  "tier1_execution": "NOT_RUN",
+  "accepted_evidence_written": 0,
+  "external_research_used": false,
+  "stage3a3_complete": false,
+  "stage3a4_authorized": false,
+  "next": "Materialize exact input CSV and verify its Git blob identity; re-materialize/verify the same protected-main portable artifact if needed, then run permanent Tier 1 unchanged. No historical location pass before its status COMPLETE."
+}
