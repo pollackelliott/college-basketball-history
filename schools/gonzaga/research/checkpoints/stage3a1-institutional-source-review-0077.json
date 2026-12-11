@@ -1,0 +1,292 @@
+{
+  "schema_version": 1,
+  "kind": "STAGE3A1_INSTITUTIONAL_SOURCE_REVIEW_0077",
+  "school_key": "gonzaga",
+  "parent_commit": "0c8f1fc7e09a5a52e99a74b3fae1fc54eecb96c9",
+  "protected_main_sha": "3644c9e6b7c8f194f261dfb09e3404d955b0dffe",
+  "project_evidence_checkpoint": "schools/gonzaga/research/checkpoints/stage3a1-project-evidence-closeout-0076.json",
+  "target_school_family": {
+    "record_book": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gozags.com/documents/2026/8/27/2026-27_Record_Book.pdf",
+    "locator": "p.60, visually verified; year-by-year coverage starts 1958-59",
+    "opponent_history": "https://gozags.com/sports/mens-basketball/opponent-history",
+    "archive_catalog": "https://researchguides.gonzaga.edu/uasc/digital-collections",
+    "archive_item": "https://digital.gonzaga.edu/digital/collection/p15486coll1/id/1340/",
+    "archive_access": "1949-50 Spires item returns CONTENTdm shell without page text; do not treat transport/access limitation as absence of surviving evidence. No repeat shell attempts."
+  },
+  "classes": [
+    {
+      "opponent": "portland",
+      "count": 18,
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Proportional class-level convergence: exact project evidence 0076; Gonzaga record book year-by-year begins 1958-59; accepted Portland guide early rows X or omitted; modern opponent-history out of scope; WCC score table and bounded Historic Oregon Newspapers fallback give results or locality but no direct host role. No geography inference. See schools/gonzaga/research/checkpoints/stage3a1-institutional-source-review-0077.json",
+      "prior_source_limits": "schools/gonzaga/research/checkpoints/stage1-portland-source-limits-0001.json",
+      "sources": [
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/portlandpilots.com/documents/2009/11/19/2009-10_UP-MBB-Media-Guide-reduced.pdf",
+          "locator": "p.88 series table, 16 early X entries; prior accepted extraction"
+        },
+        {
+          "url": "https://portlandpilots.com/sports/mens-basketball/opponent-history/gonzaga-university/18",
+          "finding": "online series begins 2002"
+        },
+        {
+          "url": "https://gozags.com/sports/mens-basketball/opponent-history/university-of-portland/98",
+          "finding": "online series begins 2000"
+        },
+        {
+          "url": "https://s3.amazonaws.com/wccsports.com/documents/2022/12/20/23MBB_Almanac_FINAL.pdf",
+          "finding": "p.61 parsed historical scores no H/A/N; screenshot unavailable; no inference from inaccessible formatting"
+        },
+        {
+          "url": "https://oregonnews.uoregon.edu/lccn/sn96088460/1948-01-10/ed-1/seq-6/ocr/",
+          "finding": "51-50 at Portland locality, no explicit host"
+        },
+        {
+          "url": "https://oregonnews.uoregon.edu/lccn/2026234413/1949-02-12/ed-1/seq-9/ocr/",
+          "finding": "52-50 scoreboard only"
+        },
+        {
+          "url": "https://oregonnews.uoregon.edu/lccn/2026234413/1949-02-14/ed-1/seq-6/ocr/",
+          "finding": "57-32 scoreboard only"
+        },
+        {
+          "url": "https://oregonnews.uoregon.edu/lccn/sn96088460/1950-02-04/ed-1/seq-7/ocr/",
+          "finding": "71-50 Spokane dateline, no explicit host"
+        },
+        {
+          "url": "https://oregonnews.uoregon.edu/lccn/sn90051770/1942-02-21/ed-1/seq-2/ocr/",
+          "finding": "39-30 scoreboard only; prior accepted series recap contains no site"
+        }
+      ],
+      "rows": [
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-001",
+          "season_label": "1946-47",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1946-47), row 1 of 4; Portland L 41-58; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-002",
+          "season_label": "1946-47",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1946-47), row 2 of 4; Portland L 51-65; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-003",
+          "season_label": "1946-47",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1946-47), row 3 of 4; Portland W 53-41; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-004",
+          "season_label": "1946-47",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1946-47), row 4 of 4; Portland L 37-53; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-005",
+          "season_label": "1947-48",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1947-48), row 1 of 4; Portland L 50-51; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-006",
+          "season_label": "1947-48",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1947-48), row 2 of 4; Portland L 39-44; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-007",
+          "season_label": "1947-48",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1947-48), row 3 of 4; Portland W 47-40; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-008",
+          "season_label": "1947-48",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1947-48), row 4 of 4; Portland L 37-46; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-009",
+          "season_label": "1948-49",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1948-49), row 1 of 4; Portland W 60-51; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-010",
+          "season_label": "1948-49",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1948-49), row 2 of 4; Portland W 57-56; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-011",
+          "season_label": "1948-49",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1948-49), row 3 of 4; Portland L 50-52; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-012",
+          "season_label": "1948-49",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1948-49), row 4 of 4; Portland L 32-57; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-013",
+          "season_label": "1949-50",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1949-50), row 1 of 4; Portland W 75-64; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-014",
+          "season_label": "1949-50",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1949-50), row 2 of 4; Portland W 59-42; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-015",
+          "season_label": "1949-50",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1949-50), row 3 of 4; Portland L 50-71; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-PORTLAND-016",
+          "season_label": "1949-50",
+          "game_date": "",
+          "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+          "source_locator": "Series Records, Game-by-Game; Gonzaga (1949-50), row 4 of 4; Portland W 66-52; site X",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-SF4147-006",
+          "season_label": "1941-42",
+          "game_date": "1942-02-20",
+          "source": "Oregon Historic Newspapers — Eugene Register-Guard + Bend Bulletin",
+          "source_locator": "Feb. 21 score Portland 39, Gonzaga 30; Feb. 23 series recap says Portland's victory was Friday night, fixing date 1942-02-20",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-SF4147-007",
+          "season_label": "1941-42",
+          "game_date": "1942-02-21",
+          "source": "Oregon Historic Newspapers — Bend Bulletin",
+          "source_locator": "Feb. 23 report: Portland lost to Gonzaga 34-30 Saturday night after Friday Portland win; exact date 1942-02-21",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED"
+        }
+      ],
+      "limit": "Bounded class-level fallback, not a newspaper-by-newspaper exhaustive audit; explicit X and absent host role do not justify additional bespoke row searches."
+    },
+    {
+      "opponent": "idaho",
+      "count": 22,
+      "terminal_count": 1,
+      "pending_count": 21,
+      "prior_source_limits": [
+        "schools/gonzaga/research/checkpoints/stage1-idaho-source-limits-0001.json",
+        "schools/gonzaga/research/checkpoints/stage1-idaho-1909-1930-source-limits-0001.json"
+      ],
+      "sources": [
+        {
+          "url": "https://govandals.com/sports/mens-basketball/opponent-history/gonzaga-university/149",
+          "finding": "starts 1967"
+        },
+        {
+          "url": "https://objects.lib.uidaho.edu/gem/uidaho_gem_1911.pdf",
+          "finding": "printed p.114 table 26-16 Gonzago at Spokane; calendar p.188 differs 27-17; no H/A inferred; screenshot failed"
+        },
+        {
+          "url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1941-01-28.pdf",
+          "finding": "visual p.3 Gonzaga references boxing, not basketball"
+        },
+        {
+          "url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1941-12-19.pdf",
+          "finding": "access failed; not negative evidence"
+        },
+        {
+          "url": "https://oregonnews.uoregon.edu/lccn/sn85042472/1941-12-30/ed-1/seq-6/ocr/",
+          "finding": "34-31 Gonzaga win at Spokane locality only"
+        },
+        {
+          "url": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1928-03-02.pdf",
+          "finding": "prior accepted exact conflicting evidence; no new direct host authority"
+        }
+      ],
+      "rows": [
+        {
+          "research_game_id": "GONZAGA-EXP-IDAHOEARLY-021",
+          "season_label": "1927-28",
+          "game_date": "1928-02-29",
+          "source": "University of Idaho 2024-25 official men's basketball record book; contemporary 1928 campus crosscheck for two disputed fields",
+          "source_locator": "Idaho men's basketball 2024-25 record book ALL-TIME RESULTS Idaho official 2/29 W H 32-21, but original Idaho Argonaut 1928-03-02 verifies Idaho W32-21 at SPOKANE on preceding Wednesday. Venue/site contradiction Idaho H vs 'at Spokane': no H/A/N inferred",
+          "site": "UNKNOWN",
+          "disposition": "RESEARCHED_UNRESOLVED",
+          "basis": "Preserve explicit conflict: Idaho official H versus original March 2 1928 Argonaut at Spokane; no inference from locality. Prior Stage 1 adjudication preserved. See schools/gonzaga/research/checkpoints/stage3a1-institutional-source-review-0077.json"
+        }
+      ],
+      "next": "One bounded Idaho institutional archive/yearbook family for 21 survivors using season groups; no repeated sources."
+    }
+  ],
+  "counts": {
+    "new_han": 0,
+    "new_terminal_unknown": 19,
+    "regular_site_census": {
+      "HOME": 196,
+      "OPPONENT_HOME": 200,
+      "NEUTRAL": 13,
+      "UNKNOWN": 142
+    },
+    "pending": 123,
+    "accepted_classifications_preserved": 409,
+    "postseason_preserved": 17
+  },
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false
+}
