@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-diego-state-expansion-release-preview-0003",
+  "school_key": "san-diego-state",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "expected_protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "previous_control_state_commit": "28efaf37c0c1e7f0ee339edb30ea522428dc914d",
+  "previous_control_state_sha256": "368f6f4ee2552c1f19535e4404bd2b866f42b940026cc093624e4c42824209a5",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "cc839894fff541534c3c5434d37c0d6b0c59f4b5",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-expansion-release-readiness-0003/checkpoint-manifest.json",
+    "sha256": "92c1d66abfbe94140c9d5faf5a7195ec4ff3fbf10e51c97a9db7c643e507f09c"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-release-readiness-0003/release-readiness-verification.json",
+    "sha256": "04b6fd23e43b65d8e7bce7505d56cbf9edd0be69ce839754e7297959d1e0d013"
+  },
+  "approved_plan_hash": "97a133ac07c47a3d00d25a575df9570ad1bea8bea9cfef741c5048145499630a",
+  "release_manifest_sha256": "13a08b6493241146bf8e645b585770f01deaab323ae3c3f861b7d5cb8fab1f93",
+  "pr_number": 797,
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": true,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "origin": "Fresh independently verified corrected SDSU release readiness sequence 961; exact reused PR 797 with passing current-main checks on corrected successor.",
+    "authorization": "Control Center authorized chronology correction through fresh corrected Preview only. No Gate 2, merge or Production authority."
+  }
+}
