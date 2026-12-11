@@ -1,0 +1,57 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_2",
+  "checkpoint": "0025",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "main_unchanged_at_observation": true,
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "31be5a1cf49991ba609ec484b5bf3ad2f81c655e",
+  "prior_checkpoint_sha256": "33316c46a451900da76b5a13a3f562e7fa7c149b69ee39d8444beb0a53acc41c",
+  "stage1_parent_sha256": "92fd8a99010fbb58e8635b9fce1add60399e207b2bf38c9603dfd89e5683df6f",
+  "archive": "north-texas-stage2-0025.zip",
+  "archive_sha256": "341f5c1987b6230cbdb934485cca68ecfbe6a0ce4419fcc8ea2d051a259e4f98",
+  "manifest_sha256": "03af1c9ccc10b65d4aa8146246acd3db25c134c4b79ee8511ab4dde8ae73c020",
+  "manifested_members": 99,
+  "stage1_ledger_sha256": "3f0835f320ff73e05a64c244646ed6c792b942e356d7f6a8359d940934449ce5",
+  "working_ledger_sha256": "80d41ccfd2b45ab31179fd78eb731ce30afbd463e5847cb6dc705c3c8ff3e816",
+  "label_census_sha256": "659721f6d63634467d19a67f3766ad0d3fa439f16835fb626e9d4b190b623de8",
+  "residuals_sha256": "fae71af971547dbee3a61f5ee9993ce6a8e7a453e31d1f8d9a2d4039a939c3",
+  "evidence_sha256": "3e93210b34e978f8f66de1084e9244f4f0e15b78467cf4d2ecbda4ede23de45a",
+  "context_review": {
+    "groups": 21,
+    "games": 29
+  },
+  "identified_games": 2738,
+  "literal_labels": 833,
+  "normalized_lookup_groups": 345,
+  "resolved": {
+    "games": 2729,
+    "labels": 825,
+    "groups": 339,
+    "canonical_keys": 298
+  },
+  "pending": {
+    "games": 9,
+    "labels": 8,
+    "groups": 6,
+    "group_names": [
+      "Texas A&M Corpus Christi",
+      "DBU",
+      "Durant",
+      "Marysville",
+      "Phillips",
+      "Southwestern"
+    ]
+  },
+  "material_exception": "1975-12-01 125–86 Corpus Christi literal has competing secondary Kingsville attribution; retain original and perform bounded row-specific identity review. 2000 reciprocal confirmed modern Corpus Christi, remaining lineage and match distinctions held. Boston reciprocal score/date differ, identity supported; no historical field mutation.",
+  "historical_ledger_mutation": "NONE",
+  "site_type_mutation": "NONE",
+  "stage1_complete": true,
+  "stage2_authorized": true,
+  "stage2_complete": false,
+  "stage3_authorized": false,
+  "transport": "Conversation-backed checkpoint; GitHub locator only",
+  "decision_scope": "21 bounded groups; accepted project reuse, explicit names, institutional reciprocal and secondary exact series corroboration; local identities only. Source URLs/findings, not full archived pages.",
+  "next": "Resolve remaining nine games in six groups with bounded row-specific evidence and preserve explicit uncertainty; no Stage 3."
+}
