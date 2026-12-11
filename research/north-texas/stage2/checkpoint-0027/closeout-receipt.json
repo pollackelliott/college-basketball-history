@@ -1,0 +1,60 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_2",
+  "checkpoint": "0027",
+  "status": "STAGE_2_COMPLETE_INDEPENDENTLY_VERIFIED",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "main_unchanged_at_final_observation": false,
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "d38a44048df2d8d2e896a3d5d8eab890f5ad54bf",
+  "prior_checkpoint_sha256": "a346614fdc64bc7e1f0fb93ca59a5f28a0dbd0a30fe8ada65e2f5682c191ab26",
+  "stage1_parent_sha256": "92fd8a99010fbb58e8635b9fce1add60399e207b2bf38c9603dfd89e5683df6f",
+  "archive": "north-texas-stage2-0027-complete.zip",
+  "archive_sha256": "09ffa41b5fc2a80fe8049da6634c0d01f78209be4b2eb0fda9d72c85850e223f",
+  "manifest_sha256": "f97b5adb959165c6975702d16be5f8ec5cbb9aaf9221583e83315034dc8ca360",
+  "manifested_members": 103,
+  "stage1_ledger_sha256": "3f0835f320ff73e05a64c244646ed6c792b942e356d7f6a8359d940934449ce5",
+  "structured_stage2_ledger_sha256": "dda044483c3a28588da5f3b4c78ff2eb2fd14ee493939f69d641b633db31d008",
+  "opponent_authoring_sha256": "018bd4f79a76af39aeceaf6d966fa336aca46640b4b18c2f02d4f2322c278b44",
+  "closeout_audit_sha256": "63b7d96c3ac882fda2e63e0ed54d449d2443dc3bff030ffe7090e7de3e633cac",
+  "independent_verification_sha256": "f045696b9ea77240693c4b606658917cced3d3c539a86899b93b4edd55860a4d",
+  "authenticated_tools": {
+    "tools/research_authoring_capsule.py": "7105d291538847ca70a3b0119f3d8ea1d83221a4",
+    "tools/research_stage4.py": "1633a7efedc865136145c2faab7a52e902d2d53b"
+  },
+  "verification_scope": "No standalone Research Stage 2 closeout CLI in authenticated tool inventory. Contract-based closeout; exact existing schema and mapping guard functions executed unchanged in isolated namespace; permanent authoring capsule audit executed twice as separate CLI processes; independent manifest, all inherited bytes, row fields, mappings, counts and cutoff verification. No Stage 3 or Stage 4 execution.",
+  "identified_games": 2738,
+  "canonical_opponent_identities": 299,
+  "literal_labels": 833,
+  "literal_key_pairs": 834,
+  "pending_identity_games": 0,
+  "results": {
+    "W": 1338,
+    "L": 1399,
+    "T": 1
+  },
+  "site_types": {
+    "HOME": 806,
+    "AWAY": 982,
+    "NEUTRAL": 84,
+    "UNKNOWN": 866
+  },
+  "game_types": {
+    "REGULAR_SEASON": 2632,
+    "CONFERENCE_TOURNAMENT": 71,
+    "POSTSEASON": 35
+  },
+  "primary_source_historical_cutoff": "2024-25",
+  "required_completed_season_cutoff": "2025-26",
+  "stage1_fields_preserved": 31,
+  "display_standardization": "@ UTRG label: UT Rio Grande Valley -> UTRGV, exact immutable-base registry display name; no identity key or source literal change.",
+  "split_label_preserved": true,
+  "stage1_complete": true,
+  "stage2_complete": true,
+  "stage3_authorized": false,
+  "defects": [],
+  "historical_ledger_mutation": "NONE",
+  "site_type_mutation": "NONE",
+  "transport": "Conversation-backed archive; GitHub receipt only",
+  "next": "Stop at Stage 3A-0 authorization boundary."
+}
