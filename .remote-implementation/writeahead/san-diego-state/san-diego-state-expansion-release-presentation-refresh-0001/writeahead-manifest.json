@@ -1,0 +1,216 @@
+{
+  "accepted_asset_blob_sha": "b988a88768ad965335912f766f28a9d4e66935ed",
+  "approved_plan_hash": "97a133ac07c47a3d00d25a575df9570ad1bea8bea9cfef741c5048145499630a",
+  "changed_file_sha256": {
+    "site/index.html": "12310e27fe3264d3a8757ccd3db976b6c7109e3a249b06a1c38254e6e2cc4a71"
+  },
+  "changed_paths": [
+    "site/index.html"
+  ],
+  "deleted_paths": [],
+  "direct_card": {
+    "entry": {
+      "home": {
+        "expected": [
+          [
+            "VEN-001211",
+            "Aztec Gym",
+            "1933–1961",
+            1933,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1961–1970",
+            1961,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1970–1971",
+            1970,
+            false
+          ],
+          [
+            "VEN-000182",
+            "San Diego Sports Arena",
+            "1971–1973",
+            1971,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1973–1977",
+            1973,
+            false
+          ],
+          [
+            "VEN-000182",
+            "San Diego Sports Arena",
+            "1977–1992",
+            1977,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1992–1995",
+            1992,
+            false
+          ],
+          [
+            "VEN-000182",
+            "San Diego Sports Arena",
+            "1995–1997",
+            1995,
+            false
+          ],
+          [
+            "VEN-000226",
+            "Viejas Arena",
+            "1997–Present",
+            1997,
+            true
+          ]
+        ],
+        "inherited_projection": {
+          "baseline_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+          "rows": [
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1970–1971",
+              1970,
+              false
+            ],
+            [
+              "VEN-000182",
+              "San Diego Sports Arena",
+              "1971–1973",
+              1971,
+              false
+            ],
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1973–1977",
+              1973,
+              false
+            ],
+            [
+              "VEN-000182",
+              "San Diego Sports Arena",
+              "1977–1992",
+              1977,
+              false
+            ],
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1992–1995",
+              1992,
+              false
+            ],
+            [
+              "VEN-000182",
+              "San Diego Sports Arena",
+              "1995–1997",
+              1995,
+              false
+            ],
+            [
+              "VEN-000226",
+              "Viejas Arena",
+              "1997–Present",
+              1997,
+              true
+            ]
+          ],
+          "supplemental_rows": [
+            [
+              "VEN-001211",
+              "Aztec Gym",
+              "1933–1961",
+              1933,
+              false
+            ],
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1961–1970",
+              1961,
+              false
+            ]
+          ]
+        },
+        "patches": [
+          {
+            "display_years": "1933–1961",
+            "role": "primary",
+            "start_year": 1933,
+            "venue_id": "VEN-001211"
+          },
+          {
+            "display_years": "1961–1971; 1973–1977; 1992–1995",
+            "role": "primary",
+            "start_year": 1961,
+            "venue_id": "VEN-000995"
+          },
+          {
+            "display_years": "1971–1973; 1977–1992; 1995–1997",
+            "role": "primary",
+            "start_year": 1971,
+            "venue_id": "VEN-000182"
+          },
+          {
+            "display_years": "1997–Present",
+            "former_names": [
+              "Cox Arena"
+            ],
+            "role": "primary",
+            "start_year": 1997,
+            "venue_id": "VEN-000226"
+          }
+        ],
+        "source": "rendered"
+      }
+    },
+    "owner_instruction": "Owner-approved four-entry chronology, checkpoint 0957, Control Center authorization",
+    "pr_number": 797,
+    "preview_deployment_id": 8474542072,
+    "preview_request_id": "san-diego-state-expansion-release-preview-0002"
+  },
+  "expected_target_predecessor_sha": "a626b17c0448894ca764517a9a30b35d9557e0a0",
+  "global_lock_commit": "43c10f3e047b857d4bf61fe492057f414c77abe7",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "RELEASE_PRESENTATION_REFRESH",
+  "owner_gate_2_approved": false,
+  "prepared_commit_sha": "cc839894fff541534c3c5434d37c0d6b0c59f4b5",
+  "prepared_parent_sha": "a626b17c0448894ca764517a9a30b35d9557e0a0",
+  "prepared_tree_sha": "1f3981bc5e76db5f3ed7707be1ff58c2d0ebefde",
+  "protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "release_manifest_sha256": "13a08b6493241146bf8e645b585770f01deaab323ae3c3f861b7d5cb8fab1f93",
+  "repair_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "repository_validation": "PASS",
+  "request_id": "san-diego-state-expansion-release-presentation-refresh-0001",
+  "request_sha256": "d1acb6c1ca059c49869c998d36f58e440b511ab60e32b6cce7e8c9f0fcceba81",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "sealed_tree_sha": "8154be6712b7ada59f1bff75137f46965eb2b78a",
+  "sidecars": {
+    "prepared-proof.json": "0e493ad3c26d45f6f697a03931062f8aba7532ab319ed99bb4dac67d12f28c1d"
+  },
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "8eca87b68ac797176b4f81f72967710849542a55cc0e72843da9667ee801b366"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "ee7dcfdac92fe0e89b80c3146e3019e417d2e40d0a54bc15ab69a64f37d54f24"
+  },
+  "target_branch": "data/san-diego-state-onboarding"
+}

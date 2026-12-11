@@ -1,0 +1,255 @@
+{
+  "accepted_asset_blob_sha": "b988a88768ad965335912f766f28a9d4e66935ed",
+  "approved_plan_hash": "97a133ac07c47a3d00d25a575df9570ad1bea8bea9cfef741c5048145499630a",
+  "branch_published": false,
+  "changed_file_sha256": {
+    "site/index.html": "12310e27fe3264d3a8757ccd3db976b6c7109e3a249b06a1c38254e6e2cc4a71"
+  },
+  "changed_paths": [
+    "site/index.html"
+  ],
+  "deleted_paths": [],
+  "direct_card": {
+    "entry": {
+      "home": {
+        "expected": [
+          [
+            "VEN-001211",
+            "Aztec Gym",
+            "1933–1961",
+            1933,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1961–1970",
+            1961,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1970–1971",
+            1970,
+            false
+          ],
+          [
+            "VEN-000182",
+            "San Diego Sports Arena",
+            "1971–1973",
+            1971,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1973–1977",
+            1973,
+            false
+          ],
+          [
+            "VEN-000182",
+            "San Diego Sports Arena",
+            "1977–1992",
+            1977,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1992–1995",
+            1992,
+            false
+          ],
+          [
+            "VEN-000182",
+            "San Diego Sports Arena",
+            "1995–1997",
+            1995,
+            false
+          ],
+          [
+            "VEN-000226",
+            "Viejas Arena",
+            "1997–Present",
+            1997,
+            true
+          ]
+        ],
+        "inherited_projection": {
+          "baseline_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+          "rows": [
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1970–1971",
+              1970,
+              false
+            ],
+            [
+              "VEN-000182",
+              "San Diego Sports Arena",
+              "1971–1973",
+              1971,
+              false
+            ],
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1973–1977",
+              1973,
+              false
+            ],
+            [
+              "VEN-000182",
+              "San Diego Sports Arena",
+              "1977–1992",
+              1977,
+              false
+            ],
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1992–1995",
+              1992,
+              false
+            ],
+            [
+              "VEN-000182",
+              "San Diego Sports Arena",
+              "1995–1997",
+              1995,
+              false
+            ],
+            [
+              "VEN-000226",
+              "Viejas Arena",
+              "1997–Present",
+              1997,
+              true
+            ]
+          ],
+          "supplemental_rows": [
+            [
+              "VEN-001211",
+              "Aztec Gym",
+              "1933–1961",
+              1933,
+              false
+            ],
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1961–1970",
+              1961,
+              false
+            ]
+          ]
+        },
+        "patches": [
+          {
+            "display_years": "1933–1961",
+            "role": "primary",
+            "start_year": 1933,
+            "venue_id": "VEN-001211"
+          },
+          {
+            "display_years": "1961–1971; 1973–1977; 1992–1995",
+            "role": "primary",
+            "start_year": 1961,
+            "venue_id": "VEN-000995"
+          },
+          {
+            "display_years": "1971–1973; 1977–1992; 1995–1997",
+            "role": "primary",
+            "start_year": 1971,
+            "venue_id": "VEN-000182"
+          },
+          {
+            "display_years": "1997–Present",
+            "former_names": [
+              "Cox Arena"
+            ],
+            "role": "primary",
+            "start_year": 1997,
+            "venue_id": "VEN-000226"
+          }
+        ],
+        "source": "rendered"
+      }
+    },
+    "owner_instruction": "Owner-approved four-entry chronology, checkpoint 0957, Control Center authorization",
+    "pr_number": 797,
+    "preview_deployment_id": 8474542072,
+    "preview_request_id": "san-diego-state-expansion-release-preview-0002"
+  },
+  "direct_card_renderer_proof": {
+    "after_sha256": {
+      "conference": "df8f8cc639a117c902dfd536ca71aa1179bd9baa14dd15366ae19e9146e643d1",
+      "home": "3083d81f855e7a31ced0cae7b5295f12dea42c6605e8ec7d37c139a72f7ea99c"
+    },
+    "before_sha256": {
+      "conference": "df8f8cc639a117c902dfd536ca71aa1179bd9baa14dd15366ae19e9146e643d1",
+      "home": "16ee5ef70bc8683195332a43f0a7cd716f3b156f7dde55079175174b56fdefc7"
+    },
+    "changed_cards": [
+      "home"
+    ],
+    "data_mutation": "NONE",
+    "final_home_rows": [
+      [
+        "VEN-001211",
+        "Aztec Gym",
+        "1933–1961",
+        1933,
+        false
+      ],
+      [
+        "VEN-000995",
+        "Peterson Gym",
+        "1961–1971; 1973–1977; 1992–1995",
+        1961,
+        false
+      ],
+      [
+        "VEN-000182",
+        "San Diego Sports Arena",
+        "1971–1973; 1977–1992; 1995–1997",
+        1971,
+        false
+      ],
+      [
+        "VEN-000226",
+        "Viejas Arena",
+        "1997–Present",
+        1997,
+        true
+      ]
+    ],
+    "games": 2799,
+    "inherited_projection": {
+      "baseline_games": 1711,
+      "baseline_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+      "inherited_rows": 7,
+      "sealed_games": 2799,
+      "supplemental_rows": 2
+    },
+    "school_key": "san-diego-state",
+    "status": "PASS"
+  },
+  "expected_target_predecessor_sha": "a626b17c0448894ca764517a9a30b35d9557e0a0",
+  "kind": "REMOTE_IMPLEMENTATION_PRESENTATION_REFRESH_PREPARED_V1",
+  "original_apply_successor_sha256": "8eca87b68ac797176b4f81f72967710849542a55cc0e72843da9667ee801b366",
+  "original_apply_verification_sha256": "ee7dcfdac92fe0e89b80c3146e3019e417d2e40d0a54bc15ab69a64f37d54f24",
+  "owner_gate_2_approved": false,
+  "plan_sha256": "841259c9adb9b94e8481e0a205adc0f05f0ae0b1de62a9e39632b9a859cc051a",
+  "prepared_commit_sha": "cc839894fff541534c3c5434d37c0d6b0c59f4b5",
+  "prepared_parent_sha": "a626b17c0448894ca764517a9a30b35d9557e0a0",
+  "prepared_tree_sha": "1f3981bc5e76db5f3ed7707be1ff58c2d0ebefde",
+  "release_manifest_sha256": "13a08b6493241146bf8e645b585770f01deaab323ae3c3f861b7d5cb8fab1f93",
+  "repair_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "school_key": "san-diego-state",
+  "target_branch": "data/san-diego-state-onboarding",
+  "tracked_basketball_mutation": "NONE"
+}
