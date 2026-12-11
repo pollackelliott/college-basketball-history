@@ -547,7 +547,7 @@ def _canonical_rows_for_ids(
     return result
 
 
-def _sealed_canonical_decision(
+def _sealed_score_or_overtime_decision(
     before: Mapping[str, str], after: Mapping[str, str],
     school: str, decisions: list[dict[str, Any]],
 ) -> dict[str, Any] | None:
@@ -637,6 +637,103 @@ def _sealed_canonical_decision(
     }
 
 
+# Exact date corrections and explicit home-side corrections (including the
+# simultaneously sealed score correction) are the only additional families.
+SEALED_SCORE_SITE_FIELDS = frozenset({
+    "team_a_score", "team_b_score", "site_type", "designated_home_team_key",
+})
+
+
+def _sealed_canonical_decision(
+    before: Mapping[str, str], after: Mapping[str, str],
+    school: str, decisions: list[dict[str, Any]],
+) -> dict[str, Any] | None:
+    """Prove exact historical deltas, not merely an approved release.
+
+    The caller separately authenticates the sealed plan, exact merge parents,
+    before/after historical rows and independently verified Production.
+    No new historical decision or mutation is authorized here.
+    """
+    if set(before) != set(after):
+        return None
+    changed = {k for k in before if before[k] != after[k]} - CANONICAL_CURRENT_MAIN_ENRICHMENT_FIELDS
+    if changed <= {"team_a_score", "team_b_score"} or changed == {"overtime_periods"}:
+        return _sealed_score_or_overtime_decision(before, after, school, decisions)
+    game_id = before.get("canonical_game_id")
+    if not game_id or school not in (before.get("team_a_key"), before.get("team_b_key")):
+        return None
+    if changed == {"game_date"}:
+        field = "game_date"
+        old, new = before.get(field), after.get(field)
+        try:
+            if date.fromisoformat(old).isoformat() != old or date.fromisoformat(new).isoformat() != new:
+                return None
+        except (TypeError, ValueError):
+            return None
+        if "date_precision" in before and before["date_precision"] != "EXACT":
+            return None
+    elif changed <= SEALED_SCORE_SITE_FIELDS and "site_type" in changed:
+        field = "site_type"
+        old, new = before.get(field), after.get(field)
+        home_fields = {"TEAM_A_HOME": "team_a_key", "TEAM_B_HOME": "team_b_key"}
+        if old not in home_fields or new not in home_fields:
+            return None
+        for row in (before, after):
+            designated = row.get("designated_home_team_key", "")
+            if designated and designated != row[home_fields[row["site_type"]]]:
+                return None
+        if ("designated_home_team_key" in changed
+                and after.get("designated_home_team_key") != after[home_fields[new]]):
+            return None
+    else:
+        return None
+    candidates = [d for d in decisions if d.get("canonical_game_id") == game_id
+                  and d.get("field_name") == field]
+    if len(candidates) != 1:
+        return None
+    item = candidates[0]
+    if (
+        item.get("category") != "discrepancy"
+        or item.get("decision") != "USE_SOURCE"
+        or "USE_SOURCE" not in (item.get("allowed_actions") or [])
+        or not item.get("decision_id") or not item.get("source_game_id")
+        or not item.get("resolution_basis")
+        or item.get("season_label") != before.get("season_label")
+        or item.get("canonical_game_date") != before.get("game_date")
+        or item.get("source_game_date") != after.get("game_date")
+        or item.get("canonical_value") != old or item.get("source_value") != new
+        or item.get("canonical_patch") != {} or item.get("source_patch") != {}
+    ):
+        return None
+    receipts = [item]
+    if changed & {"team_a_score", "team_b_score"}:
+        projected = dict(before)
+        for key in ("team_a_score", "team_b_score"):
+            projected[key] = after[key]
+        score = _sealed_score_or_overtime_decision(before, projected, school, decisions)
+        if score is None or score["source_game_id"] != item["source_game_id"]:
+            return None
+        score_item = next(d for d in decisions if d.get("canonical_game_id") == game_id
+                          and d.get("field_name") == "score")
+        if score_item["decision_id"] == item["decision_id"]:
+            return None
+        receipts.insert(0, score_item)
+    return {
+        "decision_id": receipts[0]["decision_id"],
+        "source_game_id": item["source_game_id"],
+        "decision": "USE_SOURCE",
+        "field_name": "+".join(x["field_name"] for x in receipts),
+        "sealed_field_decisions": [
+            {"decision_id": x["decision_id"], "field_name": x["field_name"],
+             "canonical_value": x["canonical_value"], "source_value": x["source_value"]}
+            for x in receipts
+        ],
+        "historical_changed_fields": sorted(changed),
+        "before_values": {key: before[key] for key in sorted(changed)},
+        "after_values": {key: after[key] for key in sorted(changed)},
+    }
+
+
 def _completed_inherited_canonical_corrections(
     repo: Path, research_base: str, main_sha: str,
     base_by_id: Mapping[str, dict[str, str]],
@@ -657,8 +754,9 @@ def _completed_inherited_canonical_corrections(
         changed = {key for key in before if before[key] != after[key]}
         changed -= CANONICAL_CURRENT_MAIN_ENRICHMENT_FIELDS
         if not changed or not (
-            changed <= {"team_a_score", "team_b_score"}
+            changed <= SEALED_SCORE_SITE_FIELDS
             or changed == {"overtime_periods"}
+            or changed == {"game_date"}
         ):
             continue
         for school in (before.get("team_a_key"), before.get("team_b_key")):
@@ -1421,6 +1519,58 @@ def reconcile_canonical(
         other["match_method"] = "DISTINCT_FROZEN_PEER_FULL_SCORE_CANONICAL_CLAIM"
         counts["IDENTITY_REVIEW_BLOCKER"] -= 1
         counts["PROVISIONAL_NEW_CANONICAL"] += 1
+
+
+    # A single residual pair must have independent score/result corroboration
+    # after every peer is uniquely anchored by its complete score. Equal
+    # cardinality alone, repeated scores, or arbitrary ID ordering prove nothing.
+    for pair_key, pair_rows in grouped_frozen.items():
+        candidates = index[pair_key]
+        if len(pair_rows) < 2 or len(pair_rows) != len(candidates):
+            continue
+        reviewing = [(s, r) for s, r in pair_rows if r["classification"] == "IDENTITY_REVIEW_BLOCKER"]
+        reused = [(s, r) for s, r in pair_rows if r["classification"] == "REUSE_CANONICAL"]
+        if len(reviewing) != 1 or len(reused) != len(pair_rows) - 1:
+            continue
+        if any(s.get("identity_override", "").strip() for s, _ in pair_rows):
+            continue
+        claimed = {r["canonical_game_id"] for _, r in reused}
+        if len(claimed) != len(reused) or any(len(reuse_by_id[cid]) != 1 for cid in claimed):
+            continue
+        if any(
+            not scores_match(s, canonical_by_id[r["canonical_game_id"]])
+            or sum(scores_match(s, c) for c in candidates) != 1
+            for s, r in reused
+        ):
+            continue
+        remaining = [c for c in candidates if c["canonical_game_id"] not in claimed]
+        if len(remaining) != 1:
+            continue
+        source, item = reviewing[0]
+        candidate = remaining[0]
+        cid = candidate["canonical_game_id"]
+        if reuse_by_id.get(cid):
+            continue
+        src_date, can_date = source.get("game_date", ""), candidate.get("game_date", "")
+        if src_date and can_date and src_date != can_date:
+            continue
+        if any(scores_match(source, c) or (src_date and src_date == c.get("game_date"))
+               for c in candidates if c["canonical_game_id"] != cid):
+            continue
+        scores = _expansion_numeric_scores(source, candidate)
+        if scores is None:
+            continue
+        sa, sb, ca, cb = scores
+        if not ((sa == ca or sb == cb)
+                and (sa > sb) - (sa < sb) == (ca > cb) - (ca < cb)):
+            continue
+        item.update(classification="REUSE_CANONICAL", canonical_game_id=cid,
+                    candidate_canonical_game_id="",
+                    match_method="UNIQUE_RESIDUAL_PARTIAL_SCORE_AFTER_FULL_SCORE_ANCHORS",
+                    field_disagreements=compare_fields(source, candidate))
+        reuse_by_id[cid].append(source["source_game_id"])
+        counts["IDENTITY_REVIEW_BLOCKER"] -= 1
+        counts["REUSE_CANONICAL"] += 1
 
     return {
         "counts": {label: counts[label] for label in (

@@ -103,6 +103,39 @@ class SealedCanonicalDecisionTests(unittest.TestCase):
                 self.assertIsNone(_sealed_canonical_decision(*case))
 
 
+    def test_exact_date_site_and_combined_score_site(self):
+        before = row("G-1", date_precision="EXACT", designated_home_team_key="rival")
+        day = decision("G-1", "game_date", source_game_date="2001-01-02",
+                       canonical_value="2001-01-01", source_value="2001-01-02")
+        site = decision("G-1", "site_type", decision_id="DEC-SITE",
+                        canonical_value="TEAM_A_HOME", source_value="TEAM_B_HOME")
+        score = decision("G-1", "score", decision_id="DEC-SCORE")
+        shifted = dict(before, game_date="2001-01-02")
+        moved = dict(before, site_type="TEAM_B_HOME", designated_home_team_key="sample")
+        both = dict(moved, team_a_score="60", team_b_score="57")
+        self.assertEqual(_sealed_canonical_decision(before, shifted, "rival", [day])["after_values"],
+                         {"game_date": "2001-01-02"})
+        self.assertEqual(_sealed_canonical_decision(before, moved, "rival", [site])["field_name"],
+                         "site_type")
+        receipt = _sealed_canonical_decision(before, both, "rival", [score, site])
+        self.assertEqual(len(receipt["sealed_field_decisions"]), 2)
+        self.assertEqual(set(receipt["historical_changed_fields"]),
+                         {"team_a_score", "team_b_score", "site_type", "designated_home_team_key"})
+        for after, decisions in (
+            (shifted, [dict(day, source_value="2001-01-03")]),
+            (shifted, [dict(day, source_game_date="2001-01-01")]),
+            (shifted, [dict(day, decision="KEEP_CANONICAL")]),
+            (moved, [dict(site, canonical_value="TEAM_B_HOME")]),
+            (dict(moved, designated_home_team_key="rival"), [site]),
+            (both, [score]), (both, [site]), (both, [score, site, site]),
+            (both, [score, dict(site, source_game_id="OTHER")]),
+            (dict(both, result_winner_team_key="sample"), [score, site]),
+            (dict(shifted, overtime_periods="1"), [day]),
+        ):
+            with self.subTest(after=after, decisions=decisions):
+                self.assertIsNone(_sealed_canonical_decision(before, after, "rival", decisions))
+
+
 class CompletedInheritedCanonicalAuthorityTests(unittest.TestCase):
     def fixture(self, repo, *, proof="PASS", decision_mode="USE_SOURCE",
                 later_drift=False, tampered_plan=False):

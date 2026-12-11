@@ -15,7 +15,9 @@ import shutil
 import tempfile
 from pathlib import Path
 
-from all_history_expansion_integration import freeze_authority, STAGE1_REPORT
+from all_history_expansion_integration import (
+    freeze_authority, STAGE1_REPORT, IntegrationAuthorityError, KNOWN_STAGE1_BLOCKER,
+)
 from all_history_expansion_phase0_preview import preview_phase0
 from remote_implementation_expansion_phase0 import materialize_expansion_research_checkpoint
 from remote_implementation_expansion_startup import (
@@ -43,6 +45,10 @@ def main():
     control = controls[0]
     expected_ids = id_lists[0].split(",")
     require(len(expected_ids) == len(set(expected_ids)), "DUPLICATE_EXPECTED_IDS")
+    residual_specs = re.findall(r"(?m)^EXPANSION_CANDIDATE_EXPECTED_RESIDUAL_IDS=([A-Za-z0-9_-]+(?:,[A-Za-z0-9_-]+)*)\s*$", body)
+    require(len(residual_specs) <= 1, "DUPLICATE_RESIDUAL_SPEC")
+    expected_residuals = residual_specs[0].split(",") if residual_specs else []
+    require(len(expected_residuals) == len(set(expected_residuals)), "DUPLICATE_RESIDUAL_IDS")
     output = args.output.resolve()
     require(output != ROOT and ROOT not in output.parents, "EXTERNAL_OUTPUT_REQUIRED")
     output.mkdir(parents=True, exist_ok=False)
@@ -96,6 +102,48 @@ def main():
         proof_path = output / "stage1-independent-proof.json"
         proof_path.write_bytes(canonical_json_bytes(proof))
         frozen = scratch / "integration-freeze"
+        residuals = sorted(r["source_game_id"] for r in report["canonical_identity_census"]["game_rows"]
+                           if r["classification"] == "IDENTITY_REVIEW_BLOCKER")
+        require(residuals == sorted(expected_residuals), "EXACT_RESIDUAL_IDENTITY_CENSUS_MISMATCH")
+        require(not report["canonical_identity_census"]["duplicate_canonical_reuse"],
+                "CANDIDATE_DUPLICATE_CANONICAL_REUSE")
+        require(not report["canonical_identity_census"]["possible_duplicate_supplemental_rows"],
+                "CANDIDATE_DUPLICATE_SUPPLEMENTAL_ROWS")
+        if expected_residuals:
+            require({x["class"] for x in report["blockers"]} ==
+                    {KNOWN_STAGE1_BLOCKER, "AMBIGUOUS_SUPPLEMENTAL_CANONICAL_IDENTITIES"},
+                    "UNEXPECTED_CANDIDATE_BLOCKER")
+            try:
+                freeze_authority(
+                    ROOT, meta["school_key"], freeze, meta["research_freeze_sha256"],
+                    meta["research_base_sha"], main_sha, proof_path, sha256_file(proof_path), frozen,
+                )
+            except IntegrationAuthorityError as exc:
+                require(str(exc) == "STAGE1_RECONCILIATION_NOT_UNAMBIGUOUS",
+                        "WRONG_INTEGRATION_FREEZE_REJECTION")
+            else:
+                raise RuntimeError("AMBIGUOUS_IDENTITY_INTEGRATION_FREEZE_MUST_FAIL")
+            require(not frozen.exists(), "BLOCKED_CANDIDATE_PUBLISHED_FREEZE")
+            result = {
+                "status": "BLOCKED_IDENTITY_DISPOSITION_VERIFIED",
+                "school_key": meta["school_key"],
+                "runtime_head": git("rev-parse", "HEAD").stdout.strip(),
+                "runtime_tree": git("rev-parse", "HEAD^{tree}").stdout.strip(),
+                "protected_main_sha": main_sha, "control_authority_sha": control,
+                "freeze_sha256": meta["research_freeze_sha256"],
+                "accepted_canonical_ids": sorted(expected_ids),
+                "residual_source_ids": residuals,
+                "identity_counts": report["canonical_identity_census"]["counts"],
+                "stage1_independent_reproduction": "PASS",
+                "integration_freeze": "REJECTED_EXPECTED_UNRESOLVED_IDENTITIES",
+                "phase0_preview": "NOT_RUN", "mutation_authority": "NONE",
+            }
+            require(git("ls-remote", "origin", "refs/heads/main").stdout.split()[0] == main_sha,
+                    "PROTECTED_MAIN_MOVED_DURING_CANDIDATE_REPLAY")
+            require(not git("status", "--porcelain").stdout.strip(), "TRACKED_CANDIDATE_DRIFT")
+            (output / "result.json").write_bytes(canonical_json_bytes(result))
+            print(json.dumps(result, sort_keys=True))
+            return
         manifest = freeze_authority(
             ROOT, meta["school_key"], freeze, meta["research_freeze_sha256"],
             meta["research_base_sha"], main_sha, proof_path, sha256_file(proof_path),

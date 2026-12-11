@@ -169,5 +169,58 @@ class InheritedCardRouteTests(unittest.TestCase):
         self.assertEqual(route_for_paths(paths, "workflow_dispatch",
                                         inherited_card_verified=True), "REPLAY")
 
+class FresnoReconciliationRouteTests(unittest.TestCase):
+    def test_exact_witness_only_and_negative_bindings(self):
+        import ci_stage2_rehearsal_scope as guard
+        base = guard.FRESNO_RECONCILIATION_BASE
+        witness = guard.FRESNO_RECONCILIATION_WITNESS
+        head = "a" * 40
+        paths = guard.FRESNO_RECONCILIATION_BLOBS.keys() | guard.FRESNO_RECONCILIATION_ROUTING
+        body = (
+            "EXPANSION_CANDIDATE_CONTROL_SHA=" + guard.FRESNO_RECONCILIATION_CONTROL +
+            "\nEXPANSION_CANDIDATE_EXPECTED_IDS=" + guard.FRESNO_RECONCILIATION_IDS +
+            "\nEXPANSION_CANDIDATE_EXPECTED_RESIDUAL_IDS=" + guard.FRESNO_RECONCILIATION_RESIDUAL_IDS + "\n"
+        )
+        def read_git(repo, command, *args):
+            if command == "rev-list":
+                return (head + " " + witness if args[-1] == head else witness + " " + base).encode()
+            if command == "diff":
+                selected = (guard.FRESNO_RECONCILIATION_BLOBS.keys() if args[-1] ==
+                            base + ".." + witness else guard.FRESNO_RECONCILIATION_ROUTING)
+                return b"\0".join(p.encode() for p in sorted(selected)) + b"\0"
+            if command == "rev-parse":
+                if args[-1] == witness + "^{tree}":
+                    return guard.FRESNO_RECONCILIATION_TREE.encode()
+                return guard.FRESNO_RECONCILIATION_BLOBS[args[-1].split(":", 1)[1]].encode()
+            if command == "ls-remote":
+                ref = args[-1]
+                sha = (guard.FRESNO_RECONCILIATION_CONTROL if ref.endswith("remote-implementation")
+                       else guard.FRESNO_RECONCILIATION_TARGET)
+                return (sha + " " + ref).encode()
+            raise AssertionError(command)
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=read_git):
+            self.assertTrue(guard.exact_fresno_reconciliation_successor(ROOT, base, head, paths, body))
+            for b, changed, bindings in (
+                ("b" * 40, paths, body),
+                (base, paths | {"data/canonical/games.csv"}, body),
+                (base, paths - {"tools/rehearse_expansion_candidate_runtime.py"}, body),
+                (base, paths, body + body),
+                (base, paths, body.replace(guard.FRESNO_RECONCILIATION_CONTROL, "b" * 40)),
+                (base, paths, body.replace(guard.FRESNO_RECONCILIATION_IDS, "CBBG-OTHER")),
+                (base, paths, body.replace(guard.FRESNO_RECONCILIATION_RESIDUAL_IDS, "OTHER")),
+            ):
+                self.assertFalse(guard.exact_fresno_reconciliation_successor(ROOT, b, head, changed, bindings))
+        for bad in ("rev-list", "diff", "rev-parse", "ls-remote"):
+            def drift(repo, command, *args):
+                return b"wrong" if command == bad else read_git(repo, command, *args)
+            with patch("ci_stage2_rehearsal_scope.git", side_effect=drift):
+                self.assertFalse(guard.exact_fresno_reconciliation_successor(ROOT, base, head, paths, body))
+        self.assertEqual(route_for_paths(paths, "pull_request"), "REPLAY")
+        self.assertEqual(route_for_paths(paths, "pull_request", fresno_reconciliation_verified=True), "DISJOINT")
+        self.assertEqual(route_for_paths(paths, "workflow_dispatch", fresno_reconciliation_verified=True), "REPLAY")
+        self.assertEqual(route_for_paths(paths | {"tools/onboarding_plan.py"}, "pull_request",
+                                        fresno_reconciliation_verified=True), "REPLAY")
+
+
 if __name__ == "__main__":
     unittest.main()
