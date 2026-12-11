@@ -1,0 +1,280 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE2_RESIDUAL_OPPONENT_IDENTITY_REVIEW_0071",
+  "stage": "STAGE_2",
+  "school_key": "gonzaga",
+  "protected_main_sha": "3644c9e6b7c8f194f261dfb09e3404d955b0dffe",
+  "immutable_research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "previous_checkpoint": "e744fd0c3b8102c73cf971f6bb2f162b0b55041d",
+  "previous_queue_blob": "dbe8dc31dc22b8653b6703943faa570a141d1ca1",
+  "resolved_labels": 17,
+  "resolved_games": 19,
+  "dispositions": [
+    {
+      "literal": "Farragut",
+      "game_count": 2,
+      "key": "farragut-college",
+      "name": "Farragut College",
+      "d1": "No",
+      "method": "HISTORICAL_INSTITUTIONAL_ALIAS",
+      "note": "Postwar Farragut College and Technical Institute was one institution with college and technical divisions, opened 1946 and closed 1949. Accepted Gonzaga 1946-48 game evidence and 1947-48 contemporary schedule context support the college team, not the wartime naval base. Retain separate raw labels; no claim that technical and college divisions necessarily had identical internal intramural teams.",
+      "evidence": [
+        "https://cdapress.com/news/2021/oct/08/moving-history-forward-closing-idahos-largest-city/ ; https://archiveswest.orbiscascade.org/ark%3A80444/xv600025",
+        "https://oregonnews.uoregon.edu/lccn/2026234413/1948-02-04/ed-1/seq-8/",
+        "accepted Stage 1 exact game locators"
+      ]
+    },
+    {
+      "literal": "Farragut Tech",
+      "game_count": 1,
+      "key": "farragut-college",
+      "name": "Farragut College",
+      "d1": "No",
+      "method": "HISTORICAL_INSTITUTIONAL_ALIAS",
+      "note": "Postwar Farragut College and Technical Institute was one institution with college and technical divisions, opened 1946 and closed 1949. Accepted Gonzaga 1946-48 game evidence and 1947-48 contemporary schedule context support the college team, not the wartime naval base. Retain separate raw labels; no claim that technical and college divisions necessarily had identical internal intramural teams.",
+      "evidence": [
+        "https://cdapress.com/news/2021/oct/08/moving-history-forward-closing-idahos-largest-city/ ; https://archiveswest.orbiscascade.org/ark%3A80444/xv600025",
+        "https://oregonnews.uoregon.edu/lccn/2026234413/1948-02-04/ed-1/seq-8/",
+        "accepted Stage 1 exact game locators"
+      ]
+    },
+    {
+      "literal": "Farragut College",
+      "game_count": 1,
+      "key": "farragut-college",
+      "name": "Farragut College",
+      "d1": "No",
+      "method": "HISTORICAL_INSTITUTIONAL_ALIAS",
+      "note": "Postwar Farragut College and Technical Institute was one institution with college and technical divisions, opened 1946 and closed 1949. Accepted Gonzaga 1946-48 game evidence and 1947-48 contemporary schedule context support the college team, not the wartime naval base. Retain separate raw labels; no claim that technical and college divisions necessarily had identical internal intramural teams.",
+      "evidence": [
+        "https://cdapress.com/news/2021/oct/08/moving-history-forward-closing-idahos-largest-city/ ; https://archiveswest.orbiscascade.org/ark%3A80444/xv600025",
+        "https://oregonnews.uoregon.edu/lccn/2026234413/1948-02-04/ed-1/seq-8/",
+        "accepted Stage 1 exact game locators"
+      ]
+    },
+    {
+      "literal": "Texas Wesleyan",
+      "game_count": 1,
+      "key": "texas-wesleyan",
+      "name": "Texas Wesleyan",
+      "d1": "No",
+      "method": "IMMUTABLE_PUBLISHED_MAPPING_REUSE",
+      "note": "Accepted 1948 NAIA tournament result; reuse existing Oregon State and Utah non-D1 institutional key.",
+      "evidence": [
+        "schools/oregon-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 7bc4fd7ac6deeefea0c2d5ed907a36c9413271c6",
+        "schools/utah/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 321874cec3cc73263190d4ae5ac8ae488fd5caf4"
+      ]
+    },
+    {
+      "literal": "Hamline",
+      "game_count": 2,
+      "key": "hamline",
+      "name": "Hamline",
+      "d1": "No",
+      "method": "IMMUTABLE_PUBLISHED_MAPPING_REUSE",
+      "note": "Accepted NAIA 1948 national tournament and 1949 game evidence; immutable WSU, Utah and Utah State mappings agree.",
+      "evidence": [
+        "schools/washington-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 2f5dc0a73db90516a174804de365d683b6e171a7",
+        "schools/utah/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 321874cec3cc73263190d4ae5ac8ae488fd5caf4",
+        "schools/utah-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob dbbdf13291add8fa5f51a30d1dfdb882adf0532d"
+      ]
+    },
+    {
+      "literal": "Northern Idaho College of Education",
+      "game_count": 1,
+      "key": "lewis-clark-state",
+      "name": "Lewis-Clark State",
+      "d1": "No",
+      "method": "HISTORICAL_INSTITUTIONAL_ALIAS",
+      "note": "Official Lewis-Clark State milestones identify Lewiston State Normal School and 1947 rename to Northern Idaho College of Education. Reuse WSU exact historical alias and Boise State key. Utah/Utah State lewis-clark-id is a pre-existing alternate NON_D1 key; no cross-school correction or global merge authorized.",
+      "evidence": [
+        "https://www.lcsc.edu/academic-affairs/accreditation/milestones",
+        "schools/washington-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 2f5dc0a73db90516a174804de365d683b6e171a7",
+        "schools/boise-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+        "schools/utah/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 321874cec3cc73263190d4ae5ac8ae488fd5caf4",
+        "schools/utah-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob dbbdf13291add8fa5f51a30d1dfdb882adf0532d"
+      ]
+    },
+    {
+      "literal": "Lewiston Normal",
+      "game_count": 1,
+      "key": "lewis-clark-state",
+      "name": "Lewis-Clark State",
+      "d1": "No",
+      "method": "HISTORICAL_INSTITUTIONAL_ALIAS",
+      "note": "Official Lewis-Clark State milestones identify Lewiston State Normal School and 1947 rename to Northern Idaho College of Education. Reuse WSU exact historical alias and Boise State key. Utah/Utah State lewis-clark-id is a pre-existing alternate NON_D1 key; no cross-school correction or global merge authorized.",
+      "evidence": [
+        "https://www.lcsc.edu/academic-affairs/accreditation/milestones",
+        "schools/washington-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 2f5dc0a73db90516a174804de365d683b6e171a7",
+        "schools/boise-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+        "schools/utah/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 321874cec3cc73263190d4ae5ac8ae488fd5caf4",
+        "schools/utah-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob dbbdf13291add8fa5f51a30d1dfdb882adf0532d"
+      ]
+    },
+    {
+      "literal": "Carroll (Mont.)",
+      "game_count": 1,
+      "key": "carroll-college-montana",
+      "name": "Carroll College (MT)",
+      "d1": "No",
+      "method": "IMMUTABLE_PUBLISHED_MAPPING_REUSE",
+      "note": "Explicit Montana qualifier; Utah, Utah State and Boise State accepted institutional mappings agree. WSU carroll-mt is a pre-existing alternate NON_D1 key, preserved without cross-school mutation.",
+      "evidence": [
+        "schools/utah/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 321874cec3cc73263190d4ae5ac8ae488fd5caf4",
+        "schools/utah-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob dbbdf13291add8fa5f51a30d1dfdb882adf0532d",
+        "schools/boise-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+        "schools/washington-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 2f5dc0a73db90516a174804de365d683b6e171a7"
+      ]
+    },
+    {
+      "literal": "Seattle College",
+      "game_count": 1,
+      "key": "seattle-u",
+      "name": "Seattle U",
+      "d1": "Yes",
+      "method": "HISTORICAL_CURRENT_D1_ALIAS",
+      "note": "Seattle College renamed Seattle University May 28, 1948. Reuse immutable Seattle U program key and existing school mappings; no separate non-D1 identity.",
+      "evidence": [
+        "https://www.historylink.org/File/3268",
+        "data/reference/programs.csv @ immutable Research base, blob 28cc3a216573464fa15c0b54730ce2c6385d4b89"
+      ]
+    },
+    {
+      "literal": "Albina Hellships",
+      "game_count": 1,
+      "key": "albina-shipyards",
+      "name": "Albina Shipyards",
+      "d1": "No",
+      "method": "HISTORICAL_TEAM_ALIAS",
+      "note": "Oregon Historical Society photo catalog identifies Hellships as sponsored by Portland Albina Engine & Machine Works; Oregon and Oregon State accepted Albina Shipyards key. Distinct from literal Albany Hellships, whose spelling discrepancy remains outside scope.",
+      "evidence": [
+        "https://staff.digitalcollections.ohs.org/portland?languages=en&listLimit=28&listPage=8&onlyDirect=1&page=3&sf_culture=en&sort=alphabetic&sortDir=desc&subjects=766467",
+        "schools/oregon/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 077e0ea819bf0aca304b3bf9ddeb60daf182e62b",
+        "schools/oregon-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 7bc4fd7ac6deeefea0c2d5ed907a36c9413271c6"
+      ]
+    },
+    {
+      "literal": "Ephrata Air Base",
+      "game_count": 1,
+      "key": "ephrata-air-base",
+      "name": "Ephrata Air Base",
+      "d1": "No",
+      "method": "SOURCE_LITERAL_HISTORICAL_NON_D1",
+      "note": "Accepted contemporary Dec. 12 1944 AP score report identifies Ephrata Air Base military team; no current-D1 connection. Retain defensible literal base identity; do not conflate with other military units.",
+      "evidence": [
+        "accepted Stage 1 exact game GONZAGA-EXP-SF4446-001"
+      ]
+    },
+    {
+      "literal": "Multnomah Athletic Club",
+      "game_count": 1,
+      "key": "multnomah-ac",
+      "name": "Multnomah AC",
+      "d1": "No",
+      "method": "IMMUTABLE_PUBLISHED_MAPPING_REUSE",
+      "note": "Accepted contemporary AP Jan. 20 1927 Portland game with lineups; Multnomah AC accepted in Washington, WSU and Oregon. OSU multnomah-aac is a pre-existing alternate non-D1 key; no cross-school mutation.",
+      "evidence": [
+        "schools/washington-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 2f5dc0a73db90516a174804de365d683b6e171a7",
+        "schools/washington/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob d14307ea141d5f12c20fb3056db6b660a7c42fd3",
+        "schools/oregon/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 077e0ea819bf0aca304b3bf9ddeb60daf182e62b",
+        "schools/oregon-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 7bc4fd7ac6deeefea0c2d5ed907a36c9413271c6"
+      ]
+    },
+    {
+      "literal": "Spokane Athletic Club",
+      "game_count": 1,
+      "key": "spokane-athletic-club",
+      "name": "Spokane Athletic Club",
+      "d1": "No",
+      "method": "SOURCE_LITERAL_HISTORICAL_NON_D1",
+      "note": "Original Jan. 27 1928 Idaho Argonaut distinguishes club from named Sparklers and Brownson Motors. Maintain exact named city-league opponent, no unsupported institutional association.",
+      "evidence": [
+        "accepted Stage 1 exact game GONZAGA-EXP-NW2528-003"
+      ]
+    },
+    {
+      "literal": "Brownson Motors",
+      "game_count": 1,
+      "key": "brownson-motors",
+      "name": "Brownson Motors",
+      "d1": "No",
+      "method": "SOURCE_LITERAL_HISTORICAL_NON_D1",
+      "note": "Original Jan. 27 1928 Idaho Argonaut identifies distinct city-league team Brownson Motors. No current-D1 connection or supported alias.",
+      "evidence": [
+        "accepted Stage 1 exact game GONZAGA-EXP-NW2528-004"
+      ]
+    },
+    {
+      "literal": "University of Mexico",
+      "game_count": 1,
+      "key": "university-of-mexico",
+      "name": "University of Mexico",
+      "d1": "No",
+      "method": "IMMUTABLE_PUBLISHED_MAPPING_REUSE",
+      "note": "Accepted Feb. 1939 touring National University of Mexico varsity evidence; Arizona's existing accepted 1938-39 foreign university key. Not New Mexico or New Mexico State.",
+      "evidence": [
+        "schools/arizona/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob a48bf8a034cc39c4a70f1e96fb00dbfb2800abbc",
+        "https://oregonnews.uoregon.edu/lccn/2006260039/1939-02-03/ed-1/seq-5/"
+      ]
+    },
+    {
+      "literal": "Pasco Naval Flyers",
+      "game_count": 1,
+      "key": "pasco-flyers",
+      "name": "Pasco Flyers",
+      "d1": "No",
+      "method": "HISTORICAL_TEAM_ALIAS",
+      "note": "Contemporary Jan. 1943 Oregon reports use Pasco Flyers and Pasco Naval Flyers for same naval air base team; WSU accepted same-season Pasco Flyers key. UW alternate Navy Reserve (Pasco) and later Pasco Flyers/AAU mappings not changed.",
+      "evidence": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-01-07/ed-1/seq-7/ ; https://oregonnews.uoregon.edu/lccn/2026234413/1943-01-20/ed-1/seq-6/",
+        "schools/washington-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 2f5dc0a73db90516a174804de365d683b6e171a7",
+        "schools/washington/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob d14307ea141d5f12c20fb3056db6b660a7c42fd3"
+      ]
+    },
+    {
+      "literal": "Geiger Field",
+      "game_count": 1,
+      "key": "geiger-field",
+      "name": "Geiger Field",
+      "d1": "No",
+      "method": "IMMUTABLE_PUBLISHED_MAPPING_REUSE",
+      "note": "Accepted Feb. 1943 Geiger Field opponent retained as military identity; WSU historical mapping uses same key. Prior owner inclusion and source uncertainty unchanged.",
+      "evidence": [
+        "schools/washington-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 2f5dc0a73db90516a174804de365d683b6e171a7",
+        "accepted Stage 1 exact game GONZAGA-EXP-OWNER-194243-004"
+      ]
+    }
+  ],
+  "remaining": [
+    {
+      "literal_label": "Levitich's Sparklers",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-NW2528-002",
+          "season": "1927-28",
+          "source": "The Idaho Argonaut, University of Idaho original campus newspaper, 1928-01-27, p.4",
+          "source_locator": "Jan.27 p.4 'Play Gonzaga Saturday': Gonzaga recently defeated by Levitich's Sparklers; team roster listed for next day's Idaho varsity match",
+          "notes": "Original university newspaper explicitly reports a Gonzaga competitive loss in the city-league context, same Gonzaga team introduced as Idaho varsity opponent. Exact date and final score not stated, left UNKNOWN. Do not merge with Spokane Athletic Club or Brownson Motors."
+        }
+      ],
+      "existing_candidate_keys": [
+        {
+          "key": "spokane-sparklers",
+          "evidence": "schools/washington-state/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob 2f5dc0a73db90516a174804de365d683b6e171a7"
+        },
+        {
+          "key": "spokane-sparklers-aau",
+          "evidence": "schools/washington/opponents.csv @ f64ce23988faa04a304eb15d9ad96c2144ed5777, blob d14307ea141d5f12c20fb3056db6b660a7c42fd3"
+        }
+      ],
+      "additional_evidence": "University of Idaho Argonaut archive Jan. 17, 1928 indexes varsity game vs Spokane Sparklers: https://www.lib.uidaho.edu/digital/argonaut/items/arg-1928-01-17.html. Jan. 27 accepted original names Levitich's Sparklers but indexed searches for Levitich/Sparklers did not supply a direct sponsor-name equivalence. Same city, era, and uncommon nickname strongly suggest relation; do not claim equivalence until bounded adjudication.",
+      "disposition": "PENDING_ONE_BOUNDED_ALIAS_REVIEW"
+    }
+  ],
+  "no_historical_game_mutation": true,
+  "site_notation_review_complete": false,
+  "stage2_complete": false,
+  "stage3_authorized": false
+}
