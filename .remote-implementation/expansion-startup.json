@@ -1,43 +1,25 @@
 {
-  "creation_provenance": {
-    "origin": "Same existing UC Davis ALL_HISTORY_EXPANSION Implementation lane. Fresh startup against exact protected-main merge of PR #724, after successful NOT_ATTEMPTED recovery of failed Phase 0 0003. Original accepted Research Freeze 0025, owner corrections 0005, and seven-case venue reconciliation sidecar 0008 remain SHA-bound and unchanged.",
-    "authorization": "Owner Proceed for fresh same-lane current-main Stage 1 reproduction, Integration Freeze, disposable Phase 0 preview and guarded EXPANSION_PHASE0 through independent exact-tree verification. Control Center historical/venue outcomes issue #720 and issue #722 remain controlling, with generic permanent tooling PRs #719, #721, #723 and #724 merged. No new historical approval, shared mutation outside scoped school Phase 0, Owner Gate 1, Owner Gate 2, Stage 2, arbitrary release, merge, or Production authority."
-  },
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_EXPANSION_STARTUP",
+  "startup_id": "san-diego-state-expansion-startup-0001",
+  "phase0_request_id": "san-diego-state-expansion-phase0-0001",
+  "school_key": "san-diego-state",
+  "expected_protected_main_sha": "3644c9e6b7c8f194f261dfb09e3404d955b0dffe",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "4e2cd0d260867418d2cf543154eed0585681043e",
+  "research_freeze_sha256": "fd5aadc4daecb2065f38c47d935c41c9ca8dd0757619e7bd077a730575599f12",
   "expansion_research_checkpoint": {
-    "research_base_sha": "2f6a0d7525cff222cfec0f286ed8e1c456707a54",
-    "sha256": "1cd62fa8d817413a6911e37d9a93293177b3a7a4b2bbc9348349bf31827dc22f",
+    "sha256": "fd5aadc4daecb2065f38c47d935c41c9ca8dd0757619e7bd077a730575599f12",
+    "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
     "transport": {
-      "commit_sha": "a5320150cf2a86e2d996e34d6573bb6d26647e1a",
       "kind": "git_base64_parts",
-      "part_count": 1,
-      "path_prefix": ".remote-implementation/transports/uc-davis/uc-davis-expansion-0025-freeze-part-"
+      "commit_sha": "bba4f182b5ea6eda34709c8ea4c57bd4cbeca49e",
+      "path_prefix": "san-diego-state-freeze-0103.part",
+      "part_count": 1
     }
   },
-  "expected_protected_main_sha": "31cccfdac5b676bde3f914c63e7239ef7cb132d5",
-  "kind": "REMOTE_IMPLEMENTATION_EXPANSION_STARTUP",
-  "phase0_request_id": "uc-davis-expansion-phase0-0004",
-  "research_freeze_sha256": "1cd62fa8d817413a6911e37d9a93293177b3a7a4b2bbc9348349bf31827dc22f",
-  "schema_version": 1,
-  "school_key": "uc-davis",
-  "startup_id": "uc-davis-expansion-startup-0004",
-  "target_branch": "data/uc-davis-onboarding",
-  "target_sha": "f83219268b85b44314fba7b53256767f19ed3004",
-  "owner_correction": {
-    "authority_kind": "CONTROL_CENTER_OWNER_APPROVED_PREINTEGRATION_V1",
-    "approval_issue_url": "https://github.com/pollackelliott/college-basketball-history/issues/720",
-    "school_key": "uc-davis",
-    "freeze_sha256": "1cd62fa8d817413a6911e37d9a93293177b3a7a4b2bbc9348349bf31827dc22f",
-    "sha256": "70c1217646b0167584248dfecc586d5c4b03035cd423854ea29c5ce19c8b8e9e",
-    "owner_checkpoint_sha256": "70c1217646b0167584248dfecc586d5c4b03035cd423854ea29c5ce19c8b8e9e",
-    "path": ".remote-implementation/transports/uc-davis/uc-davis-owner-approved-preintegration-corrections-0005.json",
-    "approved_source_game_ids": [
-      "UC-DAVIS-EXP-1963-64-002",
-      "UC-DAVIS-EXP-1963-64-003",
-      "UC-DAVIS-EXP-1976-77-008"
-    ]
-  },
-  "venue_reconciliation": {
-    "path": ".remote-implementation/transports/uc-davis/uc-davis-expansion-distinct-venue-registration-0008.json",
-    "sha256": "c207fb50bb745e148684fe7008383bb10ba854c0aed12bb7bcaefb7a21226181"
+  "creation_provenance": {
+    "origin": "San Diego State immutable accepted Research Freeze 0103 at 2dab00155bc9bc4f7c054fa0dd079d816104cf04; exact uploaded transport blob c468480d2d85af23f13f4f2cc9c5e7adc02cd0e5 matches locally reconstructed ZIP SHA-256. Global control sequence 942 IDLE / COMPLETE, Rice independent Production proof PASS.",
+    "authorization": "Explicit Control Center authorization to begin All-History Expansion Implementation and execute repository-owned startup through independently verified Phase 0. Preserve all accepted historical and arena presentation authority. No Stage 2, Owner Gate 1 or 2, release, merge or Production authorization."
   }
 }
