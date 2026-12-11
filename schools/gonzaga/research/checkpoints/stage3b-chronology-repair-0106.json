@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3B_CHRONOLOGY_REPAIR_0106",
+  "school_key": "gonzaga",
+  "stage": "STAGE_3B",
+  "parent_commit": "ffc38505a868b46c02fc636356cb829c33909268",
+  "protected_main_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "agents_blob": "600653cdfddd42384a17bfe46c510e4aa4daf941",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "authority": "Control Center authorized bounded mechanical legacy principal chronology and mixed-precision transition repair; no renewed Research, Stage4 or uncoordinated main advancement.",
+  "prior_checkpoint": "09051330ba5b3f4bf7a025e3f1cbb7d5620e8491",
+  "prior_manifest_blob": "330f74d360a3750795a381474d5a3e8aa6637d43",
+  "prior_ledger_blob": "0a2d1af78982e5b8708b0af34b7fb3bdc189699e",
+  "repair": {
+    "pr": 800,
+    "url": "https://github.com/pollackelliott/college-basketball-history/pull/800",
+    "head_sha": "35e651278425b01b4c851a64f77964f086bdb699",
+    "base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+    "paths": [
+      "tools/home_chronology_contract.py",
+      "tests/test_home_chronology_contract.py",
+      ".github/workflows/research-checkpoint-directory-transport.yml"
+    ],
+    "scope": "Strict-only exact accepted Coliseum legacy identity and exact Cave/Coliseum year/season handoff. No role/precision change in data, no generic overlap exemption, no legacy presentation changes. Regression includes exact identities, changed bounds/key/ID/precision/name/locality, true overlaps, reverse order, registration boundary."
+  },
+  "candidate_request": {
+    "sha": "564721f8ec30eff408975f2ee83f507fa0ca8438",
+    "branch": "research/checkpoint-transport-requests/preflight-candidate-validation",
+    "prior_reserved_ref": "c23936a4e75c6afe7b99c88f7dd4674b73769a9b",
+    "runs": [
+      {
+        "id": 48847547117,
+        "status": "in_progress",
+        "conclusion": null,
+        "name": "Research checkpoint directory transport and Stage 3B preflight"
+      }
+    ],
+    "ci": [
+      {
+        "id": 48847476608,
+        "status": "in_progress",
+        "conclusion": null,
+        "name": "Research checkpoint directory transport and Stage 3B preflight"
+      },
+      {
+        "id": 48847476863,
+        "status": "in_progress",
+        "conclusion": null,
+        "name": "All-History expansion known-good conformance"
+      },
+      {
+        "id": 48847476599,
+        "status": "in_progress",
+        "conclusion": null,
+        "name": "Stage 2 candidate runtime rehearsal"
+      },
+      {
+        "id": 48847476792,
+        "status": "in_progress",
+        "conclusion": null,
+        "name": "Opponent identity tooling validation"
+      }
+    ]
+  },
+  "next": "Require exact-head normal CI and exact candidate preflight PASS against unchanged 0104. Coordinate protected-main advancement with Control Center, then authenticate merge parents and current main and rerun permanent preflight. Preserve approved combined chronology sidecar and all 568 games; do not invoke Stage 4.",
+  "status": "STAGE3B_DURABILITY_PREFLIGHT_BLOCKED_PENDING_TOOLING_VALIDATION",
+  "stage3b_complete": false,
+  "stage4_authorized": false
+}
