@@ -1,0 +1,64 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3A1",
+  "checkpoint": "0030",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "46b9823d4b4c6a25df209b35c530cf18250fed3e",
+  "main_unchanged_at_observation": true,
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "fa09443201c7500cd27571cd246aae7bf5a0109e",
+  "parent_checkpoint_sha256": "f70eb0854b44f1e1bcbfd580cd01440bb5e00f473722306267af9f5e0ca86cb8",
+  "archive": "north-texas-stage3a1-0030.zip",
+  "archive_sha256": "0ad54599ad41d7b3b378bf7e967910b992d1a76038739e3e17a253b54440dab2",
+  "manifest_sha256": "a79f00b576b3f6b51b00c707bc26e23860b9d97458ab29a5b318e5bcf964b6d5",
+  "manifested_members": 28,
+  "structured_stage3a1_ledger_sha256": "92b62c4576ad37d7d7bad52a3a7d85a90bc301cff45d9cfa97cdf9689012d79b",
+  "pending_queue_sha256": "9d3bbedf9a9e4ab697e58a2d299257b420691af6ec47e12a1345ad19187deb15",
+  "contradiction_queue_sha256": "85792ef974e04b8a0bbd5f9006269abc284bc8f4595b3fac836410544eebc314",
+  "reciprocal_evidence_sha256": "a6b07a5ff96503f837252bed5f7d3a7149003299928dc0d7a484d1b6d64e528b",
+  "notation_corrections_sha256": "12dcc65ec71059fccd329736790b703642d6fcc6addcef3d2816d884a4f369b6",
+  "status_sha256": "cb2232cccd493d18eb46e2972008fcbb719fdefc37abb3481d58e3a709c5ec30",
+  "regular_season_games": 2632,
+  "site_census": {
+    "HOME": 1034,
+    "AWAY": 1015,
+    "NEUTRAL": 53,
+    "UNKNOWN": 530
+  },
+  "newly_classified": 99,
+  "new_sites": {
+    "HOME": 45,
+    "AWAY": 44,
+    "NEUTRAL": 10
+  },
+  "resolved_notation_contradictions": [
+    "UNT-1950-51-008",
+    "UNT-2004-05-025"
+  ],
+  "pending_contradictions": [
+    "UNT-1969-70-013",
+    "UNT-1969-70-025",
+    "UNT-1972-73-024",
+    "UNT-1973-74-016",
+    "UNT-1985-86-005",
+    "UNT-1989-90-012",
+    "UNT-2025-26-010"
+  ],
+  "researched_unresolved": 0,
+  "project_evidence": {
+    "path": "data/evidence/game-assertions.csv",
+    "git_blob": "d3c20205133e66d83e9747e8998d5e974504dde0",
+    "authenticated_at": "46b9823d4b4c6a25df209b35c530cf18250fed3e",
+    "reciprocal_rows": 567,
+    "method": "Unique season/opponent/reversed scores and reciprocal result, compatible known date; regular season on both sides. Full scan of authenticated unchanged assertion file. Exact source rows manifested."
+  },
+  "transport_limit": "Current canonical games.csv and game-assertions-0002.csv changed from available authenticated archive; not used stale copies. Current exact retrieval remains pending before external evidence families.",
+  "historical_fields_preserved": true,
+  "postseason_unchanged": true,
+  "authoring_artifacts_preserved_byte_identical": true,
+  "external_research": false,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "transport": "Conversation-backed archive; GitHub locator only",
+  "next": "Retrieve exact current canonical and secondary assertions for remaining queue and seven inherited contradictions. Then target institutional series location assertions and bounded opponent-source families. No venue research."
+}
