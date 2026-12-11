@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "c3dba8022017e24746ab3e8642f69a088bb2a9e71b07f8f64b914f6430af9408",
+    "implementation-stage2-status.json": "53872f12a806d6aff597298bc22cf397098ff817eb034ba0b723409694e97482",
+    "plan.json": "90a50b71497cc4332fde9856408a52382ad7710965dd65559b2192f193452e2f",
+    "review.csv": "becfcd0918209d0dda902297c86500a35dbb1a18cdaeb61c774003af18307def",
+    "review.md": "12d7aafcdf4aa88a3b3810e01b25064ca647b7d7ec5c77699cc465dca5193d5e"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "c3dba8022017e24746ab3e8642f69a088bb2a9e71b07f8f64b914f6430af9408",
+    "implementation-stage2-status.json": "02d8960f054e2e89458b1d4a65448104d2dcfdf205c76782fe733235cd686530",
+    "plan.json": "66eac53750744615096f6d8337369fb50fed8c31a44c97ad24063184c6a205f9",
+    "review.csv": "becfcd0918209d0dda902297c86500a35dbb1a18cdaeb61c774003af18307def",
+    "review.md": "8cea2552e4cccf467b01981ceaef1bdcd0716899f598e53966be1a4505973fc3"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "san-diego-state-expansion-stage2-recensus-0002",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "9308d192b09f3416196b9f6e8509c78be76ec8b5",
+  "target_tree_sha": "48ef857b67e3375dcfcfed852d47d1726661f866",
+  "tracked_stage2_mutation": "NONE"
+}
