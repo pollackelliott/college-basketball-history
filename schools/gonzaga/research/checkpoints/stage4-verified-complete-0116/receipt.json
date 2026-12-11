@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE4_VERIFIED_COMPLETE_OWNER_SCAN_READY_0116",
+  "school_key": "gonzaga",
+  "stage": "STAGE_4",
+  "parent_commit": "1028c04fce9c6294904450e628c0be9e167c30f5",
+  "protected_main_sha": "61c77a8779e4384fbb3baa04040fdf94b5c16646",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage4_complete": true,
+  "status": "COMPLETE_OWNER_NON_D1_SANITY_SCAN_READY",
+  "stage5_started": false,
+  "owner_non_d1_scan_approved": false,
+  "owner_non_d1_scan_ready": true,
+  "workflow_run": 48896903106,
+  "authoring_job": 150378002300,
+  "independent_verification_job": 150379294066,
+  "authoring": "PASS",
+  "independent_verification": "PASS",
+  "workflow_artifact": {
+    "id": 16581725700,
+    "sha256": "9da77d05901ca412ae4be49074b67e1f8265a147aa8cda82d3e9bfa6b0a26fc3",
+    "url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48896903106/artifacts/16581725700"
+  },
+  "terminal_checkpoint": {
+    "filename": "gonzaga-stage4-complete-checkpoint-0116.zip",
+    "sha256": "7a6880a208d7232461ca234e4caef40f7d5dcf730ddf39fd0dc4550b63bc2fe1",
+    "manifest_sha256": "e09c9de62efab45f0ba435e5598ce9f7afbc2aebb78af3d1e2c55a063a8ea3ec",
+    "verified_manifest_members": 16,
+    "library_file_id": "libfile_b2a619972de88191af06a64b1de32717",
+    "storage_note": "Exact binary retained in persistent personal Library and supplied to owner; Git receipt is authoritative hash binding. No Git binary upload capability in current connector."
+  },
+  "package_sha256": "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658",
+  "stage3b_parent_sha256": "8ab144aae71ee0162220d73b4c765d7bb3b778801feeca3f94ffc6641045646b",
+  "counts": {
+    "games": 568,
+    "opponent_rows": 58,
+    "non_d1_distinct_identities": 24,
+    "non_d1_games": 104,
+    "material_site_gap_rows": 158,
+    "researched_site_gap_rows": 158,
+    "unaccounted_site_gap_rows": 0,
+    "unknown_han_rows": 133,
+    "home_chronology_conflicts": 0,
+    "repository_mutations": 0
+  },
+  "owner_scan": {
+    "path": "schools/gonzaga/research/checkpoints/stage4-verified-complete-0116/non-d1-owner-scan.csv",
+    "artifact_sha256": "63e53f62cdd696a738ded104b395a60da1afe66b1c7bb77045eb529b28c0f2e7",
+    "artifact_bytes": 2465,
+    "approval": "PENDING"
+  },
+  "next": "Present complete NON_D1 scan and stop for actual owner disposition. No Stage 6 or Freeze."
+}
