@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A_ACCEPTED_POSTSEASON_BOUNDARY_CORRECTION_0086",
+  "school_key": "gonzaga",
+  "parent_commit": "9004e718f3e57877ff5ff6cd29624ee2de83ddde",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "authority": {
+    "owner_reply_literal": "Continue",
+    "prior_recommendation_checkpoint": "9004e718f3e57877ff5ff6cd29624ee2de83ddde",
+    "contract": "docs/stage3a-regular-season-site-research.md: accepted boundary correction and full authoritative Stage 3A ledger supersession",
+    "immutable_stage1_successor_sha256": "778a6323a709e51fa375ffdc89c18929eda7c9b4687a8d2942f6adb32c16d4f3",
+    "immutable_stage1_ledger_git_blob": "18ed0e06390e27e442475ade305d54c636905469",
+    "immutable_stage2_and_stage3a0_archives_preserved": true
+  },
+  "correction": {
+    "research_game_id": "GONZAGA-EXP-SF4752-023",
+    "season_label": "1949-50",
+    "current": {
+      "game_type": "REGULAR_SEASON",
+      "game_date": "",
+      "site_type": "UNKNOWN",
+      "played_result": "W",
+      "team_score": 56,
+      "opponent_score": 49
+    },
+    "proposed": {
+      "game_type": "POSTSEASON",
+      "game_date": "1950-03-07",
+      "site_type": "UNKNOWN",
+      "played_result": "W",
+      "team_score": 56,
+      "opponent_score": 49
+    },
+    "source_url": "https://oregonnews.uoregon.edu/lccn/sn85042472/1950-03-08/ed-1/seq-16/",
+    "source_locator": "Eugene Register-Guard March 8 1950 p16, Gonzaga Wins 56-49, lines 459-466",
+    "evidence": "AP exact score and opponent in Tuesday night consolation finals of Washington state national intercollegiate basketball tournament, Tacoma dateline. Tuesday preceding March 8 1950 = March 7.",
+    "corroboration": "Existing GONZAGA-EXP-CWU-008 March 6 1950 in Tacoma, Evergreen Conference Tournament per official CWU historical schedule, already POSTSEASON. No venue inference.",
+    "partition_delta": {
+      "regular_season": -1,
+      "postseason": 1,
+      "identified_games": 0,
+      "wins": 0,
+      "losses": 0,
+      "coverage_allocation": 0
+    },
+    "disposition": "ACCEPTED_AND_WRITTEN_THROUGH_ACTIVE_STAGE3A_LEDGER",
+    "reason": "Stage3A contract explicitly supports accepted boundary corrections and requires mechanically reconciled exact partition. Preserve exact verified Stage1 predecessor and account for changed downstream partition; no new game or W/L allocation. Do not change immutable Stage1 bytes or silently imply prior hash authenticates the new type.",
+    "evidence_path": "schools/gonzaga/research/checkpoints/stage3a1-eastern-washington-closeout-0085.json",
+    "postseason_round": "Consolation final",
+    "postseason_event_literal": "Washington state national intercollegiate basketball tournament",
+    "stage3b_obligation": "Research event identity, exact venue/locality and H/A/N under Stage 3B authority; retain contemporary Tacoma locality as source evidence, not a venue conclusion."
+  },
+  "verification": {
+    "changed_rows": 1,
+    "changed_historical_fields": [
+      "game_date",
+      "game_type"
+    ],
+    "changed_research_fields": [
+      "stage3a1_site_status",
+      "stage3a1_site_basis"
+    ],
+    "all_other_row_bytes_unchanged": true,
+    "stage1_ids_equal": true,
+    "prior_stage1_partition_exact_match": true,
+    "identified_rows": 568,
+    "wins": 220,
+    "losses": 348,
+    "original_partition": {
+      "regular_season": 551,
+      "postseason": 17,
+      "unclassified": 0
+    },
+    "current_partition": {
+      "regular_season": 550,
+      "postseason": 18,
+      "unclassified": 0
+    },
+    "postseason_ids_before": [
+      "GONZAGA-EXP-CANON-194849-001",
+      "GONZAGA-EXP-CWU-006",
+      "GONZAGA-EXP-CWU-008",
+      "GONZAGA-EXP-CWU-011",
+      "GONZAGA-EXP-CWU-013",
+      "GONZAGA-EXP-NW5558-003",
+      "GONZAGA-EXP-NW5558-004",
+      "GONZAGA-EXP-PLU-195253-001",
+      "GONZAGA-EXP-PLU-195657-001",
+      "GONZAGA-EXP-PLU-195657-002",
+      "GONZAGA-EXP-SF4752-007",
+      "GONZAGA-EXP-SF4752-009",
+      "GONZAGA-EXP-SF4752-010",
+      "GONZAGA-EXP-SF4752-037",
+      "GONZAGA-EXP-WHITWORTH-005",
+      "GONZAGA-EXP-WHITWORTH-006",
+      "GONZAGA-EXP-WHITWORTH-007"
+    ],
+    "postseason_ids_after": [
+      "GONZAGA-EXP-CANON-194849-001",
+      "GONZAGA-EXP-CWU-006",
+      "GONZAGA-EXP-CWU-008",
+      "GONZAGA-EXP-CWU-011",
+      "GONZAGA-EXP-CWU-013",
+      "GONZAGA-EXP-NW5558-003",
+      "GONZAGA-EXP-NW5558-004",
+      "GONZAGA-EXP-PLU-195253-001",
+      "GONZAGA-EXP-PLU-195657-001",
+      "GONZAGA-EXP-PLU-195657-002",
+      "GONZAGA-EXP-SF4752-007",
+      "GONZAGA-EXP-SF4752-009",
+      "GONZAGA-EXP-SF4752-010",
+      "GONZAGA-EXP-SF4752-023",
+      "GONZAGA-EXP-SF4752-037",
+      "GONZAGA-EXP-WHITWORTH-005",
+      "GONZAGA-EXP-WHITWORTH-006",
+      "GONZAGA-EXP-WHITWORTH-007"
+    ],
+    "regular_season_ids_removed": [
+      "GONZAGA-EXP-SF4752-023"
+    ],
+    "regular_season_ids_added": [],
+    "site_census": {
+      "HOME": 198,
+      "AWAY": 206,
+      "NEUTRAL": 13,
+      "UNKNOWN": 133
+    },
+    "classified_regular": 417,
+    "researched_unresolved": 63,
+    "pending_regular": 70,
+    "season_accounting_unchanged": true,
+    "season_coverage_sha256": "114d881bffccbd5dbf4a453bddf7da2172e51ffa0f0c20941312d762656ee0d2",
+    "stage1_registry_unchanged": true
+  },
+  "downstream": "Use full active Stage3A ledger 0086; exact historical Stage1 and Stage2 archive bytes remain predecessors, not silently rewritten. At Stage3A closeout mechanically reconcile original Stage1 partition plus this single accepted boundary correction and carry all 18 postseason IDs to Stage3B. No independent Stage1 replay or registry supersession claimed.",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false
+}
