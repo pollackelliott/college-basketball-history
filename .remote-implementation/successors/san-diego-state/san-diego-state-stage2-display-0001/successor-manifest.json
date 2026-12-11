@@ -1,0 +1,112 @@
+{
+  "actual_published_target_sha": "cf996a2fc61a15d4976822555b6e056c0f9513cb",
+  "changed_file_sha256": {
+    "schools/san-diego-state/opponents.csv": "b5c3925eaf2beb982f8ad33790385eb3a4571d5674168e05f50a430fe6ed33d2",
+    "schools/san-diego-state/source-games.csv": "0c0d4c0ccd54b0d9b09b9dfa996d1a8e833c35df7d0d23547d15a6e605239dda"
+  },
+  "changed_paths": [
+    "schools/san-diego-state/opponents.csv",
+    "schools/san-diego-state/source-games.csv"
+  ],
+  "expected_blocker_keys": [
+    "beloit",
+    "culver-stockton",
+    "east-central-oklahoma",
+    "fullerton-college",
+    "gustavus-adolphus",
+    "humboldt-state",
+    "imperial-valley-college",
+    "loras",
+    "manchester",
+    "new-mexico-tech",
+    "pasadena-city-college",
+    "regis-colorado",
+    "west-texas-a-m",
+    "western-new-mexico"
+  ],
+  "expected_target_predecessor_sha": "90cdf46d732bda59e91b73ee675a88172fdbb313",
+  "field_level_proof_sha256": "2938179059af17f7580e3e0129d006d7129f7eb4241c203936f5568b1878a71f",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "29a04fc323b01bca306acc80f4e3c07dfffe5f68",
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "normalization_report_sha256": "aaf22375c0e5c0c06f49ec383317de893ca3c8ab819fec0a6a38ae4691aca1e7",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "post_repair_stage2": {
+    "artifact_normalized_sha256": {
+      "implementation-stage2-capability-census.json": "c3dba8022017e24746ab3e8642f69a088bb2a9e71b07f8f64b914f6430af9408",
+      "implementation-stage2-status.json": "f6b5f87ce17d2fba31351fb9312daf2bdaef177b8e280932be37fcfe7192d1cb",
+      "plan.json": "79b3b41b8e7c0b5e0aa28e703904b6646652e6e8a6e930a2d474061cc7511aa3",
+      "review.csv": "becfcd0918209d0dda902297c86500a35dbb1a18cdaeb61c774003af18307def",
+      "review.md": "fb086f0b774f18a12f2c6dd5e029446fc65aaebf167f41b626aec2107b7c1278"
+    },
+    "artifact_sha256": {
+      "implementation-stage2-capability-census.json": "c3dba8022017e24746ab3e8642f69a088bb2a9e71b07f8f64b914f6430af9408",
+      "implementation-stage2-status.json": "06d04becb3799cb1b36d13170f07d689bb31b2b8de113268db1bccaeb23cf903",
+      "plan.json": "01180c0111bcd8d5664f7e4910c56795b3478bd7e68ad388a9a7bc5112fdb00f",
+      "review.csv": "becfcd0918209d0dda902297c86500a35dbb1a18cdaeb61c774003af18307def",
+      "review.md": "4326e92f5c89c7c6f979d733103dec284521dd437fdefd39bc0f787c19439b01"
+    },
+    "blocker_count": 0,
+    "capability_census_status": "CENSUS_CAPTURED",
+    "capability_topology_groups": [
+      {
+        "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+        "count": 7,
+        "topology": "site_or_han_review_population"
+      }
+    ],
+    "command_exit_code": 0,
+    "decision_count": 27,
+    "decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+    "stage2_status": "CAPABILITY_CENSUS_READY",
+    "tracked_mutation_proof": {
+      "after_head_sha": "cf996a2fc61a15d4976822555b6e056c0f9513cb",
+      "after_status": "",
+      "after_tree_sha": "ab552b2a0473083398b9d06a291a3d37f398a40c",
+      "before_head_sha": "cf996a2fc61a15d4976822555b6e056c0f9513cb",
+      "before_status": "",
+      "before_tree_sha": "ab552b2a0473083398b9d06a291a3d37f398a40c",
+      "tracked_stage2_mutation": "NONE"
+    },
+    "warning_count": 0
+  },
+  "prepared_commit_sha": "cf996a2fc61a15d4976822555b6e056c0f9513cb",
+  "prepared_parent_sha": "90cdf46d732bda59e91b73ee675a88172fdbb313",
+  "prepared_tree_sha": "ab552b2a0473083398b9d06a291a3d37f398a40c",
+  "protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "repository_validation": "PASS",
+  "request_id": "san-diego-state-stage2-display-0001",
+  "request_sha256": "27512516a3ee821ed65818e2e6173c9f29c801364caa96c032aa3a749ef896dc",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "semantic_drift_after": {
+    "baseline_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+    "integration_base_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+    "school_key": "san-diego-state",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+    "integration_base_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+    "school_key": "san-diego-state",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "source_game_normalized_name_row_count": 21,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-stage2-census-0001/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "0f865a876831b8ebc445ebe7b5f36592f712f2f320ca723e6e793d239462eb2b",
+  "target_branch": "data/san-diego-state-onboarding",
+  "writeahead_commit": "a8fca27d3b2cb07bc0f6d497b69e6155b2186e1a",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/san-diego-state/san-diego-state-stage2-display-0001/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "8bbf90501c2857492bb10fb4b906452206f17661cef6d4aab98717a6a36a71da"
+}
