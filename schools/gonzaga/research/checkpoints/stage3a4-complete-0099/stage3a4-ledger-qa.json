@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A4_LEDGER_QA_0099",
+  "school_key": "gonzaga",
+  "parent_commit": "b37abd6b02670d0942d6cea47dfa142d8a0608b0",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage1_ledger": {
+    "path": "schools/gonzaga/research/checkpoints/stage1-identified-game-ledger-corrected-0084.csv",
+    "git_blob": "18ed0e06390e27e442475ade305d54c636905469",
+    "sha256": "0f6f238baeb2eb1217e0814465c1d3c8d72c79f46af04bc5e589052f2c3669fb",
+    "rows": 568
+  },
+  "input_ledger": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a3-working-ledger-0098.csv",
+    "git_blob": "176080a9dbe68c0ce78a8fc6d0722c0654cc6030",
+    "sha256": "1f4a938885e6e30056ece6ab054b7c7ad0cc96a5c7f3b4b2d1097b9cd53b3db1"
+  },
+  "authoritative_ledger": {
+    "path": "schools/gonzaga/research/checkpoints/stage3a4-complete-0099/stage3a4-working-ledger.csv",
+    "sha256": "19c2ec6a379336a563a5f3ba3191fb9a03846d1c79e41ba31720a38018e92a8e",
+    "rows": 568
+  },
+  "checks": {
+    "exact_stable_id_population": "PASS",
+    "core_comparison": "PASS_ONLY_ACCEPTED_0086_BOUNDARY_CORRECTION",
+    "exact_partition": "PASS",
+    "row_width": "PASS",
+    "predecessor_fields_preserved": "PASS",
+    "home_locality": "PASS_198_OF_198",
+    "home_building_debt": "PASS_2_OF_2",
+    "opponent_home_responsibility": "PASS_211_OF_211",
+    "unknown_han": "PASS_126_OF_126",
+    "neutral_historical_debt": "PASS_15_OF_15",
+    "new_external_research": false
+  },
+  "core_deltas": [
+    [
+      "GONZAGA-EXP-SF4752-023",
+      "game_date",
+      "",
+      "1950-03-07"
+    ],
+    [
+      "GONZAGA-EXP-SF4752-023",
+      "game_type",
+      "REGULAR_SEASON",
+      "POSTSEASON"
+    ]
+  ],
+  "counts": {
+    "regular": 550,
+    "postseason": 18,
+    "home": 198,
+    "away": 211,
+    "neutral": 15,
+    "unknown": 126,
+    "home_unresolved_venue": 2,
+    "neutral_historical_building_debt": 15,
+    "neutral_historical_locality_unresolved": 1,
+    "neutral_modern_building_debt": 0,
+    "home_venue_complete": 196,
+    "home_locality_complete": 198,
+    "neutral_locality_complete": 14
+  },
+  "venue_summaries": {
+    "gonzaga-administration-building-gymnasium": {
+      "name": "Administration Building Gymnasium",
+      "city": "Spokane",
+      "state": "WA",
+      "count": 166,
+      "dated": 101,
+      "first": "1907-12-16",
+      "last": "1956-01-13"
+    },
+    "spokane-coliseum": {
+      "name": "Spokane Coliseum",
+      "city": "Spokane",
+      "state": "WA",
+      "count": 30,
+      "dated": 21,
+      "first": "1955-01-17",
+      "last": "1958-02-14"
+    }
+  }
+}
