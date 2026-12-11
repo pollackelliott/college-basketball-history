@@ -437,6 +437,9 @@ def _audit_candidate(
     expected_parent_sha256: str,
     expected_candidate_sha256: str,
     _aggregate_blocker_ids: frozenset[str] | None = None,
+    _accounting_blocker_ids: frozenset[str] = frozenset(),
+    _exclusion_blocker_ids: frozenset[str] = frozenset(),
+    _active_seasons: dict[str, Any] | None = None,
 ) -> dict[str, Any]:
     defects: list[str] = []
     try:
@@ -632,7 +635,7 @@ def _audit_candidate(
     if not isinstance(class_a, list) or not isinstance(class_b, list):
         defects.append("INVALID_CLASS_COLLECTION")
         class_a, class_b = [], []
-    if not class_a and not class_b:
+    if not class_a and not class_b and not (_accounting_blocker_ids or _exclusion_blocker_ids):
         defects.append("NO_EARLY_HISTORY_UNCERTAINTY_DECLARED")
 
     census_by_season = {
@@ -659,10 +662,16 @@ def _audit_candidate(
             str(item.get("founding_era_end_season", ""))
         )
         current = _season_start(season)
-        if (
-            inception is None
-            or end is None
-            or current is None
+        active = (_active_seasons or {}).get(season)
+        if active:
+            if (item.get("active_season_scope") != "OWNER_APPROVED_ACTIVE_VARSITY_V1"
+                or item.get("varsity_evidence") != active["varsity_evidence"]
+                or item.get("varsity_eligibility_established") is not True
+                or inception is None or current is None or current < inception):
+                defects.append("CLASS_A_ACTIVE_VARSITY_AUTHORITY_MISMATCH:" + season)
+        elif (
+            item.get("active_season_scope") is not None
+            or inception is None or end is None or current is None
             or not inception <= current <= end
         ):
             defects.append("CLASS_A_NOT_FOUNDING_ERA:" + season)
@@ -717,6 +726,9 @@ def _audit_candidate(
                 "CLASS_A_MISSING_SEASON_CENSUS:" + season
             )
         else:
+            if _active_seasons is not None and any(str(c.get(k, "")).strip()
+                    for k in ("source_aggregate_wins", "source_aggregate_losses", "source_aggregate_games", "source_aggregate_ties")):
+                defects.append("CLASS_A_NUMERIC_SOURCE_TOTAL_PRESENT:" + season)
             try:
                 observed_count = _census_observed_count(c)
             except ValueError:
@@ -815,7 +827,16 @@ def _audit_candidate(
                 if blocker.get("class") != "FOUNDING_SEASON_PARTIAL_ROW_IDENTIFICATION":
                     defects.append("COMPOSITION_AGGREGATE_BLOCKER_CLASS_MISMATCH")
                 continue
-            if (blocker.get("class") == "FOUNDING_SEASON_COVERAGE_UNQUANTIFIED"
+            if bid in _accounting_blocker_ids:
+                if blocker.get("class") != "EARLY_DETAILED_VS_INSTITUTIONAL_ACCOUNTING_CONTRADICTION":
+                    defects.append("COMPOSITION_ACCOUNTING_BLOCKER_CLASS_MISMATCH")
+                continue
+            if bid in _exclusion_blocker_ids:
+                if blocker.get("class") != "UNRESOLVED_COMPETITIVE_ELIGIBILITY_EXCLUSION":
+                    defects.append("COMPOSITION_EXCLUSION_BLOCKER_CLASS_MISMATCH")
+                continue
+            if (blocker.get("class") == ("ACTIVE_VARSITY_SEASON_COVERAGE_UNQUANTIFIED"
+                    if season in (_active_seasons or {}) else "FOUNDING_SEASON_COVERAGE_UNQUANTIFIED")
                 and not gid and season in class_a_seasons and season not in seen_a):
                 seen_a.add(season)
                 continue
@@ -828,7 +849,8 @@ def _audit_candidate(
         elif season not in class_a_seasons and gid not in class_b_ids:
             defects.append(f"UNRELATED_STAGE1_BLOCKER:{index}")
     if composed and (seen_a != class_a_seasons or seen_b != class_b_ids
-                     or not _aggregate_blocker_ids <= seen_ids):
+                     or not (_aggregate_blocker_ids | _accounting_blocker_ids | _exclusion_blocker_ids) <= seen_ids
+                     or not set(_active_seasons or {}) <= class_a_seasons):
         defects.append("COMPOSITION_UNCERTAINTY_BLOCKER_POPULATION_MISMATCH")
     if len(blockers) != int(
         status.get("blocking_residual_count", len(blockers))
