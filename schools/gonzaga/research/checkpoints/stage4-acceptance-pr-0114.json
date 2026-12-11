@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE4_ACCEPTANCE_PR_0114",
+  "school_key": "gonzaga",
+  "stage": "STAGE_4",
+  "parent_commit": "09f85798af941c58ebed1d1f91c54fd757fbb8e9",
+  "protected_main_sha": "46b9823d4b4c6a25df209b35c530cf18250fed3e",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage3b_complete": true,
+  "stage4_authorized": true,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "original_candidate_proof": {
+    "runtime": "0cd06917302dd82f433a9bfdf4c8c6f47c70dc23",
+    "base": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+    "request": "238ac8fb31fefffe20faa289c9a4a0de37b443b1",
+    "run": 48889613962,
+    "artifact": 16575714039,
+    "artifact_sha256": "f093538aafcb54b2578c2c5079c80beddb7c61a3a9505417514db31c810b65fe",
+    "stage4_checkpoint_sha256": "efc90aca0a5015af77ff84e873e543ca257d46d5fe013a279fa275a73838a1cf",
+    "stage4_manifest_sha256": "16443b0ee37fadccef1d2f6538b80f9f57302d6a722291e1e8278e7da2c45fb3",
+    "package_sha256": "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658",
+    "source_games": 568,
+    "non_d1_identities": 24,
+    "non_d1_games": 104,
+    "authoring": "PASS",
+    "independent_verification": "PASS"
+  },
+  "refreshed": {
+    "witness": "35f76c5c1fbfeb6143f98183bf1f9dd94082db58",
+    "request": "231a9033da6410a732a5b17d8e1cfd5c98caabdc",
+    "run": 48892045438,
+    "repair_blobs_unchanged": true,
+    "runs": [
+      {
+        "id": 48892045438,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "pr": {
+    "number": 804,
+    "head": "3ed649958e1caedc2d8365c78833908196d4688f",
+    "base": "46b9823d4b4c6a25df209b35c530cf18250fed3e",
+    "branch": "tooling/gonzaga-stage4-acceptance-compatibility",
+    "scope": [
+      "tools/onboarding_hardening.py",
+      "tests/test_gonzaga_stage4_acceptance_compatibility.py",
+      ".github/workflows/research-checkpoint-directory-transport.yml",
+      "tools/ci_stage2_rehearsal_scope.py",
+      "tests/test_gonzaga_acceptance_ci_scope.py"
+    ],
+    "ci_runs": [
+      {
+        "id": 48892177552,
+        "name": "Opponent identity tooling validation",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 48892177603,
+        "name": "All-History expansion known-good conformance",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 48892177713,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 48892177539,
+        "name": "Stage 2 candidate runtime rehearsal",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "terminal_parent": {
+    "commit": "201e943f51c58f32e942c8233b6a1b1653567ef8",
+    "path": "research/gonzaga/stage3b-complete-0109",
+    "manifest_blob": "27f05707d6c906072b59ee283b2e224897b5b6c1",
+    "zip_sha256": "8ab144aae71ee0162220d73b4c765d7bb3b778801feeca3f94ffc6641045646b"
+  },
+  "status": "STAGE4_CANDIDATE_PASS_PR_VALIDATION_PENDING",
+  "next": "Authenticate refreshed full candidate author and independent verification PASS plus all exact-head PR checks. Under existing delegation, guard exact head/base, current main, clean mergeability and coordination with serialized Implementation; normal merge method, independently verify merge parents/tree. Execute permanent STAGE4_AUTHOR against refreshed protected-main runtime, require independent verification, durably preserve output artifact/checkpoint before Stage 5 owner sanity scan. No historical changes, no redundant Control Center relay."
+}
