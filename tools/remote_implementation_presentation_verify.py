@@ -111,6 +111,7 @@ def inspect_presentation_checkpoint(
         and request["expected_protected_main_sha"] == live_main
         and request["sealed_tree_sha"] == successor["sealed_tree_sha"]
         and request["accepted_asset_blob_sha"] == successor["accepted_asset_blob_sha"]
+        and request.get("direct_card") == successor.get("direct_card")
         and request["approved_plan_hash"] == successor["approved_plan_hash"]
         and request["release_manifest_sha256"] == successor["release_manifest_sha256"]
         and request["stage2_apply_successor"] == successor["stage2_apply_successor"]
@@ -150,7 +151,8 @@ def inspect_presentation_checkpoint(
         and saved_proof.get("prepared_tree_sha") == successor["prepared_tree_sha"]
         and saved_proof.get("branch_published") is False
         and saved_proof.get("owner_gate_2_approved") is False
-        and saved_proof.get("tracked_basketball_mutation") == "NONE",
+        and saved_proof.get("tracked_basketball_mutation") == "NONE"
+        and saved_proof.get("direct_card") == request.get("direct_card"),
         "PRESENTATION_FRESH_PREPARED_PROOF_SCOPE_MISMATCH",
     )
     # Independently regenerate complete exact child tree/blob from Git objects.
@@ -158,7 +160,8 @@ def inspect_presentation_checkpoint(
     require(
         checked["successor_sha"] == successor["prepared_commit_sha"]
         and checked["successor_tree_sha"] == successor["prepared_tree_sha"]
-        and checked["sealed_parent"] == request["target_sha"],
+        and checked["sealed_parent"] == request["target_sha"]
+        and checked.get("direct_card_renderer_proof") == saved_proof.get("direct_card_renderer_proof"),
         "PRESENTATION_FRESH_TREE_NOT_EQUIVALENT",
     )
     original = bound_doc(
@@ -203,6 +206,9 @@ def inspect_presentation_checkpoint(
         "successor_tree_sha": successor["prepared_tree_sha"],
         "protected_main_sha": live_main,
         "accepted_asset_blob_sha": request["accepted_asset_blob_sha"],
+        **({"direct_card": request["direct_card"],
+            "direct_card_renderer_proof": checked["direct_card_renderer_proof"]}
+           if "direct_card" in request else {}),
         "changed_paths": [ASSET_PATH],
         "original_sealed_apply_equivalence": "PASS",
         "fresh_presentation_tree_equivalence": "PASS",

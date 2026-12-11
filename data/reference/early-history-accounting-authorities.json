@@ -1,417 +1,416 @@
 {
-  "schema_version": 1,
   "authority_type": "OWNER_APPROVED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT",
   "cases": [
     {
-      "school_key": "fordham",
-      "parent_checkpoint_sha256": "acf5bf3e7b871d57aeabbbed6f36879afae227ab8392566077f4e17ef5dc54dc",
-      "research_base_sha": "fc3a2d4e84f8dbcb68155766568b4ffedc0d6725",
-      "owner_disposition": "https://github.com/pollackelliott/college-basketball-history/issues/452",
-      "identified_ledger_sha256": "2ef5973da2b9b64bc1416169cdadfdc031bce91b45024836dc89a8e651d99513",
-      "identified_rows": 2921,
       "accepted_nonexcluded_rows": 2917,
-      "aggregate_only_seasons": [
-        {
-          "season": "1909-10",
-          "institutional_record": {
-            "wins": 16,
-            "losses": 2,
-            "games": 18
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 0,
-            "games": 0
-          },
-          "source_note": "All games vs. Fordham Prep and Pickup Teams"
-        },
-        {
-          "season": "1910-11",
-          "institutional_record": {
-            "wins": 12,
-            "losses": 4,
-            "games": 16
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 0,
-            "games": 0
-          },
-          "source_note": "All games vs. Fordham Prep and Pickup Teams"
-        },
-        {
-          "season": "1915-16",
-          "institutional_record": {
-            "wins": 10,
-            "losses": 4,
-            "games": 14
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 0,
-            "games": 0
-          },
-          "source_note": "All Games against club teams"
-        },
-        {
-          "season": "1916-17",
-          "institutional_record": {
-            "wins": 12,
-            "losses": 3,
-            "games": 15
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 0,
-            "games": 0
-          },
-          "source_note": "All Games against club teams"
-        },
-        {
-          "season": "1917-18",
-          "institutional_record": {
-            "wins": 11,
-            "losses": 4,
-            "games": 15
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 0,
-            "games": 0
-          },
-          "source_note": "All Games against club teams"
-        }
-      ],
       "accounting_contradiction_seasons": [
         {
-          "season": "1902-03",
-          "institutional_record": {
-            "wins": 16,
-            "losses": 6,
-            "games": 22
-          },
           "identified_record": {
-            "wins": 3,
+            "games": 7,
             "losses": 4,
-            "games": 7
+            "wins": 3
+          },
+          "institutional_record": {
+            "games": 22,
+            "losses": 6,
+            "wins": 16
           },
           "mechanical_delta": {
-            "wins": 13,
+            "games": 15,
             "losses": 2,
-            "games": 15
-          }
+            "wins": 13
+          },
+          "season": "1902-03"
         },
         {
-          "season": "1903-04",
+          "identified_record": {
+            "games": 9,
+            "losses": 3,
+            "wins": 6
+          },
           "institutional_record": {
-            "wins": 23,
+            "games": 28,
             "losses": 5,
-            "games": 28
-          },
-          "identified_record": {
-            "wins": 6,
-            "losses": 3,
-            "games": 9
+            "wins": 23
           },
           "mechanical_delta": {
-            "wins": 17,
+            "games": 19,
             "losses": 2,
-            "games": 19
-          }
+            "wins": 17
+          },
+          "season": "1903-04"
         },
         {
-          "season": "1904-05",
+          "identified_record": {
+            "games": 8,
+            "losses": 3,
+            "wins": 5
+          },
           "institutional_record": {
-            "wins": 19,
+            "games": 25,
             "losses": 6,
-            "games": 25
-          },
-          "identified_record": {
-            "wins": 5,
-            "losses": 3,
-            "games": 8
+            "wins": 19
           },
           "mechanical_delta": {
-            "wins": 14,
+            "games": 17,
             "losses": 3,
-            "games": 17
-          }
+            "wins": 14
+          },
+          "season": "1904-05"
         },
         {
-          "season": "1905-06",
-          "institutional_record": {
-            "wins": 14,
-            "losses": 2,
-            "games": 16
-          },
           "identified_record": {
-            "wins": 7,
+            "games": 11,
             "losses": 4,
-            "games": 11
+            "wins": 7
+          },
+          "institutional_record": {
+            "games": 16,
+            "losses": 2,
+            "wins": 14
           },
           "mechanical_delta": {
-            "wins": 7,
+            "games": 5,
             "losses": -2,
-            "games": 5
-          }
+            "wins": 7
+          },
+          "season": "1905-06"
         },
         {
-          "season": "1906-07",
-          "institutional_record": {
-            "wins": 16,
-            "losses": 9,
-            "games": 25
-          },
           "identified_record": {
-            "wins": 6,
+            "games": 14,
             "losses": 8,
-            "games": 14
+            "wins": 6
+          },
+          "institutional_record": {
+            "games": 25,
+            "losses": 9,
+            "wins": 16
           },
           "mechanical_delta": {
-            "wins": 10,
+            "games": 11,
             "losses": 1,
-            "games": 11
-          }
+            "wins": 10
+          },
+          "season": "1906-07"
         },
         {
-          "season": "1907-08",
-          "institutional_record": {
-            "wins": 19,
-            "losses": 12,
-            "games": 31
-          },
           "identified_record": {
-            "wins": 13,
+            "games": 24,
             "losses": 11,
-            "games": 24
+            "wins": 13
           },
-          "mechanical_delta": {
-            "wins": 6,
-            "losses": 1,
-            "games": 7
-          }
-        },
-        {
-          "season": "1908-09",
           "institutional_record": {
-            "wins": 17,
+            "games": 31,
             "losses": 12,
-            "games": 29
-          },
-          "identified_record": {
-            "wins": 10,
-            "losses": 9,
-            "games": 19
+            "wins": 19
           },
           "mechanical_delta": {
-            "wins": 7,
-            "losses": 3,
-            "games": 10
-          }
+            "games": 7,
+            "losses": 1,
+            "wins": 6
+          },
+          "season": "1907-08"
         },
         {
-          "season": "1911-12",
-          "institutional_record": {
-            "wins": 20,
-            "losses": 13,
-            "games": 33
-          },
           "identified_record": {
-            "wins": 6,
+            "games": 19,
             "losses": 9,
-            "games": 15
+            "wins": 10
+          },
+          "institutional_record": {
+            "games": 29,
+            "losses": 12,
+            "wins": 17
           },
           "mechanical_delta": {
-            "wins": 14,
+            "games": 10,
+            "losses": 3,
+            "wins": 7
+          },
+          "season": "1908-09"
+        },
+        {
+          "identified_record": {
+            "games": 15,
+            "losses": 9,
+            "wins": 6
+          },
+          "institutional_record": {
+            "games": 33,
+            "losses": 13,
+            "wins": 20
+          },
+          "mechanical_delta": {
+            "games": 18,
             "losses": 4,
-            "games": 18
-          }
+            "wins": 14
+          },
+          "season": "1911-12"
         },
         {
-          "season": "1912-13",
-          "institutional_record": {
-            "wins": 18,
-            "losses": 13,
-            "games": 31
-          },
           "identified_record": {
-            "wins": 10,
+            "games": 21,
             "losses": 11,
-            "games": 21
+            "wins": 10
+          },
+          "institutional_record": {
+            "games": 31,
+            "losses": 13,
+            "wins": 18
           },
           "mechanical_delta": {
-            "wins": 8,
+            "games": 10,
             "losses": 2,
-            "games": 10
-          }
+            "wins": 8
+          },
+          "season": "1912-13"
         },
         {
-          "season": "1913-14",
-          "institutional_record": {
-            "wins": 21,
-            "losses": 8,
-            "games": 29
-          },
           "identified_record": {
-            "wins": 10,
+            "games": 18,
             "losses": 8,
-            "games": 18
+            "wins": 10
+          },
+          "institutional_record": {
+            "games": 29,
+            "losses": 8,
+            "wins": 21
           },
           "mechanical_delta": {
-            "wins": 11,
+            "games": 11,
             "losses": 0,
-            "games": 11
-          }
+            "wins": 11
+          },
+          "season": "1913-14"
         },
         {
-          "season": "1914-15",
+          "identified_record": {
+            "games": 25,
+            "losses": 12,
+            "wins": 13
+          },
           "institutional_record": {
-            "wins": 17,
+            "games": 32,
             "losses": 15,
-            "games": 32
-          },
-          "identified_record": {
-            "wins": 13,
-            "losses": 12,
-            "games": 25
+            "wins": 17
           },
           "mechanical_delta": {
-            "wins": 4,
+            "games": 7,
             "losses": 3,
-            "games": 7
-          }
+            "wins": 4
+          },
+          "season": "1914-15"
         },
         {
-          "season": "1918-19",
+          "identified_record": {
+            "games": 24,
+            "losses": 3,
+            "wins": 21
+          },
           "institutional_record": {
-            "wins": 24,
+            "games": 29,
             "losses": 5,
-            "games": 29
-          },
-          "identified_record": {
-            "wins": 21,
-            "losses": 3,
-            "games": 24
+            "wins": 24
           },
           "mechanical_delta": {
-            "wins": 3,
+            "games": 5,
             "losses": 2,
-            "games": 5
-          }
+            "wins": 3
+          },
+          "season": "1918-19"
         },
         {
-          "season": "1919-20",
-          "institutional_record": {
-            "wins": 12,
-            "losses": 9,
-            "games": 21
-          },
           "identified_record": {
-            "wins": 12,
+            "games": 20,
             "losses": 8,
-            "games": 20
+            "wins": 12
           },
-          "mechanical_delta": {
-            "wins": 0,
-            "losses": 1,
-            "games": 1
-          }
-        },
-        {
-          "season": "1920-21",
           "institutional_record": {
-            "wins": 15,
+            "games": 21,
             "losses": 9,
-            "games": 24
-          },
-          "identified_record": {
-            "wins": 15,
-            "losses": 8,
-            "games": 23
+            "wins": 12
           },
           "mechanical_delta": {
-            "wins": 0,
+            "games": 1,
             "losses": 1,
-            "games": 1
-          }
+            "wins": 0
+          },
+          "season": "1919-20"
         },
         {
-          "season": "1921-22",
-          "institutional_record": {
-            "wins": 13,
-            "losses": 7,
-            "games": 20
-          },
           "identified_record": {
-            "wins": 16,
-            "losses": 7,
-            "games": 23
+            "games": 23,
+            "losses": 8,
+            "wins": 15
+          },
+          "institutional_record": {
+            "games": 24,
+            "losses": 9,
+            "wins": 15
           },
           "mechanical_delta": {
-            "wins": -3,
+            "games": 1,
+            "losses": 1,
+            "wins": 0
+          },
+          "season": "1920-21"
+        },
+        {
+          "identified_record": {
+            "games": 23,
+            "losses": 7,
+            "wins": 16
+          },
+          "institutional_record": {
+            "games": 20,
+            "losses": 7,
+            "wins": 13
+          },
+          "mechanical_delta": {
+            "games": -3,
             "losses": 0,
-            "games": -3
-          }
+            "wins": -3
+          },
+          "season": "1921-22"
         },
         {
-          "season": "1922-23",
-          "institutional_record": {
-            "wins": 7,
-            "losses": 12,
-            "games": 19
-          },
           "identified_record": {
-            "wins": 10,
+            "games": 20,
             "losses": 10,
-            "games": 20
+            "wins": 10
+          },
+          "institutional_record": {
+            "games": 19,
+            "losses": 12,
+            "wins": 7
           },
           "mechanical_delta": {
-            "wins": -3,
+            "games": -1,
             "losses": 2,
-            "games": -1
-          }
+            "wins": -3
+          },
+          "season": "1922-23"
         },
         {
-          "season": "1923-24",
-          "institutional_record": {
-            "wins": 12,
-            "losses": 8,
-            "games": 20
-          },
           "identified_record": {
-            "wins": 12,
+            "games": 19,
             "losses": 7,
-            "games": 19
+            "wins": 12
+          },
+          "institutional_record": {
+            "games": 20,
+            "losses": 8,
+            "wins": 12
           },
           "mechanical_delta": {
-            "wins": 0,
+            "games": 1,
             "losses": 1,
-            "games": 1
-          }
+            "wins": 0
+          },
+          "season": "1923-24"
         }
       ],
       "accounting_summary": {
-        "official_season_aggregate": {
-          "wins": 344,
-          "losses": 168,
-          "games": 512
-        },
         "chronological_detail": {
-          "wins": 175,
           "losses": 125,
-          "rows": 300
+          "rows": 300,
+          "wins": 175
         },
         "club_high_school_aggregate": {
-          "wins": 185,
-          "losses": 46,
+          "distinct_labels": 36,
           "games": 231,
-          "distinct_labels": 36
+          "losses": 46,
+          "wins": 185
+        },
+        "official_season_aggregate": {
+          "games": 512,
+          "losses": 168,
+          "wins": 344
         },
         "simple_union_implied_overlap_games": 19
       },
-      "minimum_direct_result_conflicts": 5,
+      "aggregate_only_seasons": [
+        {
+          "identified_record": {
+            "games": 0,
+            "losses": 0,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 18,
+            "losses": 2,
+            "wins": 16
+          },
+          "season": "1909-10",
+          "source_note": "All games vs. Fordham Prep and Pickup Teams"
+        },
+        {
+          "identified_record": {
+            "games": 0,
+            "losses": 0,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 16,
+            "losses": 4,
+            "wins": 12
+          },
+          "season": "1910-11",
+          "source_note": "All games vs. Fordham Prep and Pickup Teams"
+        },
+        {
+          "identified_record": {
+            "games": 0,
+            "losses": 0,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 14,
+            "losses": 4,
+            "wins": 10
+          },
+          "season": "1915-16",
+          "source_note": "All Games against club teams"
+        },
+        {
+          "identified_record": {
+            "games": 0,
+            "losses": 0,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 15,
+            "losses": 3,
+            "wins": 12
+          },
+          "season": "1916-17",
+          "source_note": "All Games against club teams"
+        },
+        {
+          "identified_record": {
+            "games": 0,
+            "losses": 0,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 15,
+            "losses": 4,
+            "wins": 11
+          },
+          "season": "1917-18",
+          "source_note": "All Games against club teams"
+        }
+      ],
+      "identified_ledger_sha256": "2ef5973da2b9b64bc1416169cdadfdc031bce91b45024836dc89a8e651d99513",
+      "identified_rows": 2921,
       "maximum_eligible_season_start_year": 1923,
-      "notes": "Owner-approved Fordham multi-season early-history closeout. Aggregate-only seasons remain season-level records; detailed/accounting contradictions retain all identified rows and prohibit arithmetic fitting or inferred overlap."
+      "minimum_direct_result_conflicts": 5,
+      "notes": "Owner-approved Fordham multi-season early-history closeout. Aggregate-only seasons remain season-level records; detailed/accounting contradictions retain all identified rows and prohibit arithmetic fitting or inferred overlap.",
+      "owner_disposition": "https://github.com/pollackelliott/college-basketball-history/issues/452",
+      "parent_checkpoint_sha256": "acf5bf3e7b871d57aeabbbed6f36879afae227ab8392566077f4e17ef5dc54dc",
+      "research_base_sha": "fc3a2d4e84f8dbcb68155766568b4ffedc0d6725",
+      "school_key": "fordham"
     },
     {
       "accepted_nonexcluded_rows": 479,
@@ -529,974 +528,975 @@
       "wartime_exception_school_and_season_only": "arizona-state 1943-44"
     },
     {
-      "school_key": "gonzaga",
-      "input_schema": "PARTIAL_COVERAGE_V1",
-      "parent_checkpoint_sha256": "395ce3badae0c54a3f3a79f0c5d0af472c47f34f45a3839f0e669da119de5258",
-      "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
-      "owner_disposition": "https://github.com/pollackelliott/college-basketball-history/blob/9eacbb400599691f1c14c092d743403c1ffe483b/schools/gonzaga/research/checkpoints/stage1-terminal-coverage-owner-approval-0067.json",
-      "prior_accounting_owner_disposition": "https://github.com/pollackelliott/college-basketball-history/blob/9eacbb400599691f1c14c092d743403c1ffe483b/schools/gonzaga/research/checkpoints/stage1-five-accounting-contradictions-owner-approval-0064.json",
-      "owner_approval_git_blob": "2281f7bc8df508627a35665592e4ce9acfcf0cac",
-      "prior_owner_approval_git_blob": "93b7a8aec06e5d51d7da6668e0d6498c311c177b",
-      "identified_ledger_sha256": "94e3095a1c67788430269608a66dffadebb11da5f7c6a88d1de981e42d94bac2",
-      "identified_rows": 568,
-      "season_census_sha256": "958ef77805e6a18a18f0c75f41ce8a0379db2443500a21277fa1896347143e64",
-      "official_season_census_sha256": "6f4d21b2adba9cdf5c11a1a38210110ff6f829c13241cf858cd94617ef62b68c",
-      "research_evidence_sha256": "760e17e318654da9e36b2ce8767a6d8f0309b46ff808be6ec17a27d152efd679",
-      "aggregate_only_seasons": [
-        {
-          "season": "1907-08",
-          "institutional_record": {
-            "wins": 9,
-            "losses": 2,
-            "games": 11
-          },
-          "identified_record": {
-            "wins": 1,
-            "losses": 1,
-            "games": 2
-          },
-          "unidentified_record": {
-            "wins": 8,
-            "losses": 1,
-            "games": 9
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1908-09",
-          "institutional_record": {
-            "wins": 10,
-            "losses": 2,
-            "games": 12
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 1,
-            "games": 1
-          },
-          "unidentified_record": {
-            "wins": 10,
-            "losses": 1,
-            "games": 11
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1909-10",
-          "institutional_record": {
-            "wins": 11,
-            "losses": 3,
-            "games": 14
-          },
-          "identified_record": {
-            "wins": 1,
-            "losses": 2,
-            "games": 3
-          },
-          "unidentified_record": {
-            "wins": 10,
-            "losses": 1,
-            "games": 11
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1910-11",
-          "institutional_record": {
-            "wins": 8,
-            "losses": 1,
-            "games": 9
-          },
-          "identified_record": {
-            "wins": 1,
-            "losses": 0,
-            "games": 1
-          },
-          "unidentified_record": {
-            "wins": 7,
-            "losses": 1,
-            "games": 8
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1911-12",
-          "institutional_record": {
-            "wins": 4,
-            "losses": 2,
-            "games": 6
-          },
-          "identified_record": {
-            "wins": 2,
-            "losses": 2,
-            "games": 4
-          },
-          "unidentified_record": {
-            "wins": 2,
-            "losses": 0,
-            "games": 2
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1912-13",
-          "institutional_record": {
-            "wins": 4,
-            "losses": 2,
-            "games": 6
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 2,
-            "games": 2
-          },
-          "unidentified_record": {
-            "wins": 4,
-            "losses": 0,
-            "games": 4
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1913-14",
-          "institutional_record": {
-            "wins": 5,
-            "losses": 2,
-            "games": 7
-          },
-          "identified_record": {
-            "wins": 3,
-            "losses": 2,
-            "games": 5
-          },
-          "unidentified_record": {
-            "wins": 2,
-            "losses": 0,
-            "games": 2
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1914-15",
-          "institutional_record": {
-            "wins": 5,
-            "losses": 2,
-            "games": 7
-          },
-          "identified_record": {
-            "wins": 2,
-            "losses": 1,
-            "games": 3
-          },
-          "unidentified_record": {
-            "wins": 3,
-            "losses": 1,
-            "games": 4
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1916-17",
-          "institutional_record": {
-            "wins": 4,
-            "losses": 5,
-            "games": 9
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 3,
-            "games": 3
-          },
-          "unidentified_record": {
-            "wins": 4,
-            "losses": 2,
-            "games": 6
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1917-18",
-          "institutional_record": {
-            "wins": 3,
-            "losses": 2,
-            "games": 5
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 0,
-            "games": 0
-          },
-          "unidentified_record": {
-            "wins": 3,
-            "losses": 2,
-            "games": 5
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1918-19",
-          "institutional_record": {
-            "wins": 8,
-            "losses": 4,
-            "games": 12
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 1,
-            "games": 1
-          },
-          "unidentified_record": {
-            "wins": 8,
-            "losses": 3,
-            "games": 11
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1919-20",
-          "institutional_record": {
-            "wins": 1,
-            "losses": 13,
-            "games": 14
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 3,
-            "games": 3
-          },
-          "unidentified_record": {
-            "wins": 1,
-            "losses": 10,
-            "games": 11
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1920-21",
-          "institutional_record": {
-            "wins": 4,
-            "losses": 8,
-            "games": 12
-          },
-          "identified_record": {
-            "wins": 1,
-            "losses": 2,
-            "games": 3
-          },
-          "unidentified_record": {
-            "wins": 3,
-            "losses": 6,
-            "games": 9
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1921-22",
-          "institutional_record": {
-            "wins": 2,
-            "losses": 15,
-            "games": 17
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 11,
-            "games": 11
-          },
-          "unidentified_record": {
-            "wins": 2,
-            "losses": 4,
-            "games": 6
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1922-23",
-          "institutional_record": {
-            "wins": 10,
-            "losses": 8,
-            "games": 18
-          },
-          "identified_record": {
-            "wins": 4,
-            "losses": 6,
-            "games": 10
-          },
-          "unidentified_record": {
-            "wins": 6,
-            "losses": 2,
-            "games": 8
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1923-24",
-          "institutional_record": {
-            "wins": 9,
-            "losses": 10,
-            "games": 19
-          },
-          "identified_record": {
-            "wins": 1,
-            "losses": 9,
-            "games": 10
-          },
-          "unidentified_record": {
-            "wins": 8,
-            "losses": 1,
-            "games": 9
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1924-25",
-          "institutional_record": {
-            "wins": 9,
-            "losses": 12,
-            "games": 21
-          },
-          "identified_record": {
-            "wins": 1,
-            "losses": 9,
-            "games": 10
-          },
-          "unidentified_record": {
-            "wins": 8,
-            "losses": 3,
-            "games": 11
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1925-26",
-          "institutional_record": {
-            "wins": 16,
-            "losses": 7,
-            "games": 23
-          },
-          "identified_record": {
-            "wins": 6,
-            "losses": 5,
-            "games": 11
-          },
-          "unidentified_record": {
-            "wins": 10,
-            "losses": 2,
-            "games": 12
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1926-27",
-          "institutional_record": {
-            "wins": 8,
-            "losses": 16,
-            "games": 24
-          },
-          "identified_record": {
-            "wins": 1,
-            "losses": 9,
-            "games": 10
-          },
-          "unidentified_record": {
-            "wins": 7,
-            "losses": 7,
-            "games": 14
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1927-28",
-          "institutional_record": {
-            "wins": 9,
-            "losses": 16,
-            "games": 25
-          },
-          "identified_record": {
-            "wins": 4,
-            "losses": 11,
-            "games": 15
-          },
-          "unidentified_record": {
-            "wins": 5,
-            "losses": 5,
-            "games": 10
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1928-29",
-          "institutional_record": {
-            "wins": 14,
-            "losses": 12,
-            "games": 26
-          },
-          "identified_record": {
-            "wins": 5,
-            "losses": 7,
-            "games": 12
-          },
-          "unidentified_record": {
-            "wins": 9,
-            "losses": 5,
-            "games": 14
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1931-32",
-          "institutional_record": {
-            "wins": 4,
-            "losses": 7,
-            "games": 11
-          },
-          "identified_record": {
-            "wins": 2,
-            "losses": 7,
-            "games": 9
-          },
-          "unidentified_record": {
-            "wins": 2,
-            "losses": 0,
-            "games": 2
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1932-33",
-          "institutional_record": {
-            "wins": 4,
-            "losses": 15,
-            "games": 19
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 3,
-            "games": 3
-          },
-          "unidentified_record": {
-            "wins": 4,
-            "losses": 12,
-            "games": 16
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1933-34",
-          "institutional_record": {
-            "wins": 7,
-            "losses": 16,
-            "games": 23
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 5,
-            "games": 5
-          },
-          "unidentified_record": {
-            "wins": 7,
-            "losses": 11,
-            "games": 18
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1934-35",
-          "institutional_record": {
-            "wins": 6,
-            "losses": 14,
-            "games": 20
-          },
-          "identified_record": {
-            "wins": 3,
-            "losses": 6,
-            "games": 9
-          },
-          "unidentified_record": {
-            "wins": 3,
-            "losses": 8,
-            "games": 11
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1935-36",
-          "institutional_record": {
-            "wins": 9,
-            "losses": 10,
-            "games": 19
-          },
-          "identified_record": {
-            "wins": 2,
-            "losses": 5,
-            "games": 7
-          },
-          "unidentified_record": {
-            "wins": 7,
-            "losses": 5,
-            "games": 12
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1938-39",
-          "institutional_record": {
-            "wins": 7,
-            "losses": 10,
-            "games": 17
-          },
-          "identified_record": {
-            "wins": 2,
-            "losses": 7,
-            "games": 9
-          },
-          "unidentified_record": {
-            "wins": 5,
-            "losses": 3,
-            "games": 8
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1939-40",
-          "institutional_record": {
-            "wins": 9,
-            "losses": 15,
-            "games": 24
-          },
-          "identified_record": {
-            "wins": 2,
-            "losses": 7,
-            "games": 9
-          },
-          "unidentified_record": {
-            "wins": 7,
-            "losses": 8,
-            "games": 15
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1940-41",
-          "institutional_record": {
-            "wins": 13,
-            "losses": 14,
-            "games": 27
-          },
-          "identified_record": {
-            "wins": 3,
-            "losses": 9,
-            "games": 12
-          },
-          "unidentified_record": {
-            "wins": 10,
-            "losses": 5,
-            "games": 15
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1941-42",
-          "institutional_record": {
-            "wins": 16,
-            "losses": 13,
-            "games": 29
-          },
-          "identified_record": {
-            "wins": 5,
-            "losses": 12,
-            "games": 17
-          },
-          "unidentified_record": {
-            "wins": 11,
-            "losses": 1,
-            "games": 12
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1943-44",
-          "institutional_record": {
-            "wins": 22,
-            "losses": 4,
-            "games": 26
-          },
-          "identified_record": {
-            "wins": 14,
-            "losses": 2,
-            "games": 16
-          },
-          "unidentified_record": {
-            "wins": 8,
-            "losses": 2,
-            "games": 10
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1944-45",
-          "institutional_record": {
-            "wins": 12,
-            "losses": 19,
-            "games": 31
-          },
-          "identified_record": {
-            "wins": 4,
-            "losses": 12,
-            "games": 16
-          },
-          "unidentified_record": {
-            "wins": 8,
-            "losses": 7,
-            "games": 15
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1945-46",
-          "institutional_record": {
-            "wins": 6,
-            "losses": 14,
-            "games": 20
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 9,
-            "games": 9
-          },
-          "unidentified_record": {
-            "wins": 6,
-            "losses": 5,
-            "games": 11
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1946-47",
-          "institutional_record": {
-            "wins": 20,
-            "losses": 9,
-            "games": 29
-          },
-          "identified_record": {
-            "wins": 9,
-            "losses": 7,
-            "games": 16
-          },
-          "unidentified_record": {
-            "wins": 11,
-            "losses": 2,
-            "games": 13
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1947-48",
-          "institutional_record": {
-            "wins": 24,
-            "losses": 11,
-            "games": 35
-          },
-          "identified_record": {
-            "wins": 15,
-            "losses": 7,
-            "games": 22
-          },
-          "unidentified_record": {
-            "wins": 9,
-            "losses": 4,
-            "games": 13
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1948-49",
-          "institutional_record": {
-            "wins": 17,
-            "losses": 12,
-            "games": 29
-          },
-          "identified_record": {
-            "wins": 8,
-            "losses": 7,
-            "games": 15
-          },
-          "unidentified_record": {
-            "wins": 9,
-            "losses": 5,
-            "games": 14
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1949-50",
-          "institutional_record": {
-            "wins": 18,
-            "losses": 11,
-            "games": 29
-          },
-          "identified_record": {
-            "wins": 14,
-            "losses": 11,
-            "games": 25
-          },
-          "unidentified_record": {
-            "wins": 4,
-            "losses": 0,
-            "games": 4
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1950-51",
-          "institutional_record": {
-            "wins": 8,
-            "losses": 22,
-            "games": 30
-          },
-          "identified_record": {
-            "wins": 6,
-            "losses": 10,
-            "games": 16
-          },
-          "unidentified_record": {
-            "wins": 2,
-            "losses": 12,
-            "games": 14
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1951-52",
-          "institutional_record": {
-            "wins": 19,
-            "losses": 16,
-            "games": 35
-          },
-          "identified_record": {
-            "wins": 13,
-            "losses": 13,
-            "games": 26
-          },
-          "unidentified_record": {
-            "wins": 6,
-            "losses": 3,
-            "games": 9
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1952-53",
-          "institutional_record": {
-            "wins": 15,
-            "losses": 14,
-            "games": 29
-          },
-          "identified_record": {
-            "wins": 11,
-            "losses": 11,
-            "games": 22
-          },
-          "unidentified_record": {
-            "wins": 4,
-            "losses": 3,
-            "games": 7
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1953-54",
-          "institutional_record": {
-            "wins": 12,
-            "losses": 16,
-            "games": 28
-          },
-          "identified_record": {
-            "wins": 7,
-            "losses": 12,
-            "games": 19
-          },
-          "unidentified_record": {
-            "wins": 5,
-            "losses": 4,
-            "games": 9
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1954-55",
-          "institutional_record": {
-            "wins": 16,
-            "losses": 13,
-            "games": 29
-          },
-          "identified_record": {
-            "wins": 14,
-            "losses": 12,
-            "games": 26
-          },
-          "unidentified_record": {
-            "wins": 2,
-            "losses": 1,
-            "games": 3
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1955-56",
-          "institutional_record": {
-            "wins": 13,
-            "losses": 15,
-            "games": 28
-          },
-          "identified_record": {
-            "wins": 9,
-            "losses": 14,
-            "games": 23
-          },
-          "unidentified_record": {
-            "wins": 4,
-            "losses": 1,
-            "games": 5
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1956-57",
-          "institutional_record": {
-            "wins": 11,
-            "losses": 16,
-            "games": 27
-          },
-          "identified_record": {
-            "wins": 9,
-            "losses": 13,
-            "games": 22
-          },
-          "unidentified_record": {
-            "wins": 2,
-            "losses": 3,
-            "games": 5
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        },
-        {
-          "season": "1957-58",
-          "institutional_record": {
-            "wins": 16,
-            "losses": 10,
-            "games": 26
-          },
-          "identified_record": {
-            "wins": 12,
-            "losses": 10,
-            "games": 22
-          },
-          "unidentified_record": {
-            "wins": 4,
-            "losses": 0,
-            "games": 4
-          },
-          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only."
-        }
-      ],
       "accounting_contradiction_seasons": [
         {
-          "season": "1915-16",
+          "identified_record": {
+            "games": 9,
+            "losses": 9,
+            "wins": 0
+          },
           "institutional_record": {
-            "wins": 2,
+            "games": 9,
             "losses": 7,
-            "games": 9
-          },
-          "identified_record": {
-            "wins": 0,
-            "losses": 9,
-            "games": 9
+            "wins": 2
           },
           "mechanical_delta": {
-            "wins": 2,
+            "games": 0,
             "losses": -2,
-            "games": 0
+            "wins": 2
           },
+          "season": "1915-16",
           "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; exact row-level contradiction approved at checkpoint 0064; preserve literal official and identified records separately."
         },
         {
-          "season": "1930-31",
-          "institutional_record": {
-            "wins": 7,
-            "losses": 8,
-            "games": 15
-          },
           "identified_record": {
-            "wins": 5,
+            "games": 15,
             "losses": 10,
-            "games": 15
+            "wins": 5
+          },
+          "institutional_record": {
+            "games": 15,
+            "losses": 8,
+            "wins": 7
           },
           "mechanical_delta": {
-            "wins": 2,
+            "games": 0,
             "losses": -2,
-            "games": 0
+            "wins": 2
           },
+          "season": "1930-31",
           "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; exact row-level contradiction approved at checkpoint 0064; preserve literal official and identified records separately."
         },
         {
+          "identified_record": {
+            "games": 9,
+            "losses": 5,
+            "wins": 4
+          },
+          "institutional_record": {
+            "games": 6,
+            "losses": 5,
+            "wins": 1
+          },
+          "mechanical_delta": {
+            "games": -3,
+            "losses": 0,
+            "wins": -3
+          },
           "season": "1936-37",
-          "institutional_record": {
-            "wins": 1,
-            "losses": 5,
-            "games": 6
-          },
-          "identified_record": {
-            "wins": 4,
-            "losses": 5,
-            "games": 9
-          },
-          "mechanical_delta": {
-            "wins": -3,
-            "losses": 0,
-            "games": -3
-          },
           "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; exact row-level contradiction approved at checkpoint 0064; preserve literal official and identified records separately."
         },
         {
-          "season": "1937-38",
+          "identified_record": {
+            "games": 10,
+            "losses": 9,
+            "wins": 1
+          },
           "institutional_record": {
-            "wins": 0,
+            "games": 4,
             "losses": 4,
-            "games": 4
-          },
-          "identified_record": {
-            "wins": 1,
-            "losses": 9,
-            "games": 10
+            "wins": 0
           },
           "mechanical_delta": {
-            "wins": -1,
+            "games": -6,
             "losses": -5,
-            "games": -6
+            "wins": -1
           },
+          "season": "1937-38",
           "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; exact row-level contradiction approved at checkpoint 0064; preserve literal official and identified records separately."
         },
         {
-          "season": "1942-43",
-          "institutional_record": {
-            "wins": 2,
-            "losses": 9,
-            "games": 11
-          },
           "identified_record": {
-            "wins": 6,
+            "games": 15,
             "losses": 9,
-            "games": 15
+            "wins": 6
+          },
+          "institutional_record": {
+            "games": 11,
+            "losses": 9,
+            "wins": 2
           },
           "mechanical_delta": {
-            "wins": -4,
+            "games": -4,
             "losses": 0,
-            "games": -4
+            "wins": -4
           },
+          "season": "1942-43",
           "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; exact row-level contradiction approved at checkpoint 0064; preserve literal official and identified records separately."
         }
       ],
-      "approved_aggregate_unidentified_games": 422
+      "aggregate_only_seasons": [
+        {
+          "identified_record": {
+            "games": 2,
+            "losses": 1,
+            "wins": 1
+          },
+          "institutional_record": {
+            "games": 11,
+            "losses": 2,
+            "wins": 9
+          },
+          "season": "1907-08",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 9,
+            "losses": 1,
+            "wins": 8
+          }
+        },
+        {
+          "identified_record": {
+            "games": 1,
+            "losses": 1,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 12,
+            "losses": 2,
+            "wins": 10
+          },
+          "season": "1908-09",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 11,
+            "losses": 1,
+            "wins": 10
+          }
+        },
+        {
+          "identified_record": {
+            "games": 3,
+            "losses": 2,
+            "wins": 1
+          },
+          "institutional_record": {
+            "games": 14,
+            "losses": 3,
+            "wins": 11
+          },
+          "season": "1909-10",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 11,
+            "losses": 1,
+            "wins": 10
+          }
+        },
+        {
+          "identified_record": {
+            "games": 1,
+            "losses": 0,
+            "wins": 1
+          },
+          "institutional_record": {
+            "games": 9,
+            "losses": 1,
+            "wins": 8
+          },
+          "season": "1910-11",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 8,
+            "losses": 1,
+            "wins": 7
+          }
+        },
+        {
+          "identified_record": {
+            "games": 4,
+            "losses": 2,
+            "wins": 2
+          },
+          "institutional_record": {
+            "games": 6,
+            "losses": 2,
+            "wins": 4
+          },
+          "season": "1911-12",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 2,
+            "losses": 0,
+            "wins": 2
+          }
+        },
+        {
+          "identified_record": {
+            "games": 2,
+            "losses": 2,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 6,
+            "losses": 2,
+            "wins": 4
+          },
+          "season": "1912-13",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 4,
+            "losses": 0,
+            "wins": 4
+          }
+        },
+        {
+          "identified_record": {
+            "games": 5,
+            "losses": 2,
+            "wins": 3
+          },
+          "institutional_record": {
+            "games": 7,
+            "losses": 2,
+            "wins": 5
+          },
+          "season": "1913-14",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 2,
+            "losses": 0,
+            "wins": 2
+          }
+        },
+        {
+          "identified_record": {
+            "games": 3,
+            "losses": 1,
+            "wins": 2
+          },
+          "institutional_record": {
+            "games": 7,
+            "losses": 2,
+            "wins": 5
+          },
+          "season": "1914-15",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 4,
+            "losses": 1,
+            "wins": 3
+          }
+        },
+        {
+          "identified_record": {
+            "games": 3,
+            "losses": 3,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 9,
+            "losses": 5,
+            "wins": 4
+          },
+          "season": "1916-17",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 6,
+            "losses": 2,
+            "wins": 4
+          }
+        },
+        {
+          "identified_record": {
+            "games": 0,
+            "losses": 0,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 5,
+            "losses": 2,
+            "wins": 3
+          },
+          "season": "1917-18",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 5,
+            "losses": 2,
+            "wins": 3
+          }
+        },
+        {
+          "identified_record": {
+            "games": 1,
+            "losses": 1,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 12,
+            "losses": 4,
+            "wins": 8
+          },
+          "season": "1918-19",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 11,
+            "losses": 3,
+            "wins": 8
+          }
+        },
+        {
+          "identified_record": {
+            "games": 3,
+            "losses": 3,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 14,
+            "losses": 13,
+            "wins": 1
+          },
+          "season": "1919-20",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 11,
+            "losses": 10,
+            "wins": 1
+          }
+        },
+        {
+          "identified_record": {
+            "games": 3,
+            "losses": 2,
+            "wins": 1
+          },
+          "institutional_record": {
+            "games": 12,
+            "losses": 8,
+            "wins": 4
+          },
+          "season": "1920-21",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 9,
+            "losses": 6,
+            "wins": 3
+          }
+        },
+        {
+          "identified_record": {
+            "games": 11,
+            "losses": 11,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 17,
+            "losses": 15,
+            "wins": 2
+          },
+          "season": "1921-22",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 6,
+            "losses": 4,
+            "wins": 2
+          }
+        },
+        {
+          "identified_record": {
+            "games": 10,
+            "losses": 6,
+            "wins": 4
+          },
+          "institutional_record": {
+            "games": 18,
+            "losses": 8,
+            "wins": 10
+          },
+          "season": "1922-23",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 8,
+            "losses": 2,
+            "wins": 6
+          }
+        },
+        {
+          "identified_record": {
+            "games": 10,
+            "losses": 9,
+            "wins": 1
+          },
+          "institutional_record": {
+            "games": 19,
+            "losses": 10,
+            "wins": 9
+          },
+          "season": "1923-24",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 9,
+            "losses": 1,
+            "wins": 8
+          }
+        },
+        {
+          "identified_record": {
+            "games": 10,
+            "losses": 9,
+            "wins": 1
+          },
+          "institutional_record": {
+            "games": 21,
+            "losses": 12,
+            "wins": 9
+          },
+          "season": "1924-25",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 11,
+            "losses": 3,
+            "wins": 8
+          }
+        },
+        {
+          "identified_record": {
+            "games": 11,
+            "losses": 5,
+            "wins": 6
+          },
+          "institutional_record": {
+            "games": 23,
+            "losses": 7,
+            "wins": 16
+          },
+          "season": "1925-26",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 12,
+            "losses": 2,
+            "wins": 10
+          }
+        },
+        {
+          "identified_record": {
+            "games": 10,
+            "losses": 9,
+            "wins": 1
+          },
+          "institutional_record": {
+            "games": 24,
+            "losses": 16,
+            "wins": 8
+          },
+          "season": "1926-27",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 14,
+            "losses": 7,
+            "wins": 7
+          }
+        },
+        {
+          "identified_record": {
+            "games": 15,
+            "losses": 11,
+            "wins": 4
+          },
+          "institutional_record": {
+            "games": 25,
+            "losses": 16,
+            "wins": 9
+          },
+          "season": "1927-28",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 10,
+            "losses": 5,
+            "wins": 5
+          }
+        },
+        {
+          "identified_record": {
+            "games": 12,
+            "losses": 7,
+            "wins": 5
+          },
+          "institutional_record": {
+            "games": 26,
+            "losses": 12,
+            "wins": 14
+          },
+          "season": "1928-29",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 14,
+            "losses": 5,
+            "wins": 9
+          }
+        },
+        {
+          "identified_record": {
+            "games": 9,
+            "losses": 7,
+            "wins": 2
+          },
+          "institutional_record": {
+            "games": 11,
+            "losses": 7,
+            "wins": 4
+          },
+          "season": "1931-32",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 2,
+            "losses": 0,
+            "wins": 2
+          }
+        },
+        {
+          "identified_record": {
+            "games": 3,
+            "losses": 3,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 19,
+            "losses": 15,
+            "wins": 4
+          },
+          "season": "1932-33",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 16,
+            "losses": 12,
+            "wins": 4
+          }
+        },
+        {
+          "identified_record": {
+            "games": 5,
+            "losses": 5,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 23,
+            "losses": 16,
+            "wins": 7
+          },
+          "season": "1933-34",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 18,
+            "losses": 11,
+            "wins": 7
+          }
+        },
+        {
+          "identified_record": {
+            "games": 9,
+            "losses": 6,
+            "wins": 3
+          },
+          "institutional_record": {
+            "games": 20,
+            "losses": 14,
+            "wins": 6
+          },
+          "season": "1934-35",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 11,
+            "losses": 8,
+            "wins": 3
+          }
+        },
+        {
+          "identified_record": {
+            "games": 7,
+            "losses": 5,
+            "wins": 2
+          },
+          "institutional_record": {
+            "games": 19,
+            "losses": 10,
+            "wins": 9
+          },
+          "season": "1935-36",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 12,
+            "losses": 5,
+            "wins": 7
+          }
+        },
+        {
+          "identified_record": {
+            "games": 9,
+            "losses": 7,
+            "wins": 2
+          },
+          "institutional_record": {
+            "games": 17,
+            "losses": 10,
+            "wins": 7
+          },
+          "season": "1938-39",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 8,
+            "losses": 3,
+            "wins": 5
+          }
+        },
+        {
+          "identified_record": {
+            "games": 9,
+            "losses": 7,
+            "wins": 2
+          },
+          "institutional_record": {
+            "games": 24,
+            "losses": 15,
+            "wins": 9
+          },
+          "season": "1939-40",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 15,
+            "losses": 8,
+            "wins": 7
+          }
+        },
+        {
+          "identified_record": {
+            "games": 12,
+            "losses": 9,
+            "wins": 3
+          },
+          "institutional_record": {
+            "games": 27,
+            "losses": 14,
+            "wins": 13
+          },
+          "season": "1940-41",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 15,
+            "losses": 5,
+            "wins": 10
+          }
+        },
+        {
+          "identified_record": {
+            "games": 17,
+            "losses": 12,
+            "wins": 5
+          },
+          "institutional_record": {
+            "games": 29,
+            "losses": 13,
+            "wins": 16
+          },
+          "season": "1941-42",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 12,
+            "losses": 1,
+            "wins": 11
+          }
+        },
+        {
+          "identified_record": {
+            "games": 16,
+            "losses": 2,
+            "wins": 14
+          },
+          "institutional_record": {
+            "games": 26,
+            "losses": 4,
+            "wins": 22
+          },
+          "season": "1943-44",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 10,
+            "losses": 2,
+            "wins": 8
+          }
+        },
+        {
+          "identified_record": {
+            "games": 16,
+            "losses": 12,
+            "wins": 4
+          },
+          "institutional_record": {
+            "games": 31,
+            "losses": 19,
+            "wins": 12
+          },
+          "season": "1944-45",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 15,
+            "losses": 7,
+            "wins": 8
+          }
+        },
+        {
+          "identified_record": {
+            "games": 9,
+            "losses": 9,
+            "wins": 0
+          },
+          "institutional_record": {
+            "games": 20,
+            "losses": 14,
+            "wins": 6
+          },
+          "season": "1945-46",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 11,
+            "losses": 5,
+            "wins": 6
+          }
+        },
+        {
+          "identified_record": {
+            "games": 16,
+            "losses": 7,
+            "wins": 9
+          },
+          "institutional_record": {
+            "games": 29,
+            "losses": 9,
+            "wins": 20
+          },
+          "season": "1946-47",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 13,
+            "losses": 2,
+            "wins": 11
+          }
+        },
+        {
+          "identified_record": {
+            "games": 22,
+            "losses": 7,
+            "wins": 15
+          },
+          "institutional_record": {
+            "games": 35,
+            "losses": 11,
+            "wins": 24
+          },
+          "season": "1947-48",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 13,
+            "losses": 4,
+            "wins": 9
+          }
+        },
+        {
+          "identified_record": {
+            "games": 15,
+            "losses": 7,
+            "wins": 8
+          },
+          "institutional_record": {
+            "games": 29,
+            "losses": 12,
+            "wins": 17
+          },
+          "season": "1948-49",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 14,
+            "losses": 5,
+            "wins": 9
+          }
+        },
+        {
+          "identified_record": {
+            "games": 25,
+            "losses": 11,
+            "wins": 14
+          },
+          "institutional_record": {
+            "games": 29,
+            "losses": 11,
+            "wins": 18
+          },
+          "season": "1949-50",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 4,
+            "losses": 0,
+            "wins": 4
+          }
+        },
+        {
+          "identified_record": {
+            "games": 16,
+            "losses": 10,
+            "wins": 6
+          },
+          "institutional_record": {
+            "games": 30,
+            "losses": 22,
+            "wins": 8
+          },
+          "season": "1950-51",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 14,
+            "losses": 12,
+            "wins": 2
+          }
+        },
+        {
+          "identified_record": {
+            "games": 26,
+            "losses": 13,
+            "wins": 13
+          },
+          "institutional_record": {
+            "games": 35,
+            "losses": 16,
+            "wins": 19
+          },
+          "season": "1951-52",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 9,
+            "losses": 3,
+            "wins": 6
+          }
+        },
+        {
+          "identified_record": {
+            "games": 22,
+            "losses": 11,
+            "wins": 11
+          },
+          "institutional_record": {
+            "games": 29,
+            "losses": 14,
+            "wins": 15
+          },
+          "season": "1952-53",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 7,
+            "losses": 3,
+            "wins": 4
+          }
+        },
+        {
+          "identified_record": {
+            "games": 19,
+            "losses": 13,
+            "wins": 6
+          },
+          "institutional_record": {
+            "games": 28,
+            "losses": 16,
+            "wins": 12
+          },
+          "season": "1953-54",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 9,
+            "losses": 3,
+            "wins": 6
+          }
+        },
+        {
+          "identified_record": {
+            "games": 26,
+            "losses": 12,
+            "wins": 14
+          },
+          "institutional_record": {
+            "games": 29,
+            "losses": 13,
+            "wins": 16
+          },
+          "season": "1954-55",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 3,
+            "losses": 1,
+            "wins": 2
+          }
+        },
+        {
+          "identified_record": {
+            "games": 23,
+            "losses": 14,
+            "wins": 9
+          },
+          "institutional_record": {
+            "games": 28,
+            "losses": 15,
+            "wins": 13
+          },
+          "season": "1955-56",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 5,
+            "losses": 1,
+            "wins": 4
+          }
+        },
+        {
+          "identified_record": {
+            "games": 22,
+            "losses": 13,
+            "wins": 9
+          },
+          "institutional_record": {
+            "games": 27,
+            "losses": 16,
+            "wins": 11
+          },
+          "season": "1956-57",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 5,
+            "losses": 3,
+            "wins": 2
+          }
+        },
+        {
+          "identified_record": {
+            "games": 22,
+            "losses": 10,
+            "wins": 12
+          },
+          "institutional_record": {
+            "games": 26,
+            "losses": 10,
+            "wins": 16
+          },
+          "season": "1957-58",
+          "source_note": "Gonzaga 2026-27 Men's Basketball Record Book p.58 all-time coaching records; official season aggregate, not an explicit missing-game note. Identified rows are independent evidence; official minus identified W/L is season-level coverage only.",
+          "unidentified_record": {
+            "games": 4,
+            "losses": 0,
+            "wins": 4
+          }
+        }
+      ],
+      "approved_aggregate_unidentified_games": 422,
+      "identified_ledger_sha256": "0f6f238baeb2eb1217e0814465c1d3c8d72c79f46af04bc5e589052f2c3669fb",
+      "identified_rows": 568,
+      "input_schema": "PARTIAL_COVERAGE_V1",
+      "official_season_census_sha256": "6f4d21b2adba9cdf5c11a1a38210110ff6f829c13241cf858cd94617ef62b68c",
+      "owner_approval_git_blob": "0528c336c5dfb04bd5e5cfb1e4d91d0bb8a03fff",
+      "owner_disposition": "https://github.com/pollackelliott/college-basketball-history/blob/28d5af43eba574730bd89dc62a0696970d3a1a80/schools/gonzaga/research/checkpoints/stage3a1-whitman-result-owner-approval-0081.json",
+      "parent_checkpoint_sha256": "417d2a8cb27cf0dbcca728331b2ccff7f80e8a536e72ac948e09a26add8d2914",
+      "prior_accounting_owner_disposition": "https://github.com/pollackelliott/college-basketball-history/blob/9eacbb400599691f1c14c092d743403c1ffe483b/schools/gonzaga/research/checkpoints/stage1-five-accounting-contradictions-owner-approval-0064.json",
+      "prior_owner_approval_git_blob": "93b7a8aec06e5d51d7da6668e0d6498c311c177b",
+      "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+      "research_evidence_sha256": "b39e1e077d422758dc8664f2e79f4abf50fc5da847872b9043663e456a98b66f",
+      "school_key": "gonzaga",
+      "season_census_sha256": "b3328f3c3a2f44c36c420a7ea41114e2196409a54e0cc1afe532ca789b3586cf"
     }
-  ]
+  ],
+  "schema_version": 1
 }

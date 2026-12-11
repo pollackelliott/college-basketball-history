@@ -89,10 +89,33 @@ jobs:
           (cd candidate && python -m unittest discover -s tests \
             -p 'test_all_history_expansion_display_successor_guard.py' -v)
 
+      - name: Classify exact changed-file scope before live Implementation authority
+        if: github.event_name == 'pull_request'
+        id: scope
+        shell: bash
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+          PR_REF: ${{ github.event.pull_request.head.ref }}
+          EXPANSION_CANDIDATE_PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          # A pre-guard candidate head cannot establish disjointness.
+          # Preserve its existing live replay rather than failing on an absent helper.
+          if [[ ! -f candidate/tools/ci_stage2_rehearsal_scope.py ]]; then
+            echo 'route=REPLAY' >> "$GITHUB_OUTPUT"
+            echo 'PRE_GUARD_CANDIDATE_REQUIRES_EXISTING_REPLAY'
+          else
+            python candidate/tools/ci_stage2_rehearsal_scope.py --repo candidate \
+              --base "$PR_BASE" --head "$PR_HEAD" --ref "$PR_REF"
+            (cd candidate && python -m unittest discover -s tests -p 'test_ci_rehearsal_scope_and_binding.py' -v)
+            (cd candidate && python -m unittest discover -s tests -p 'test_frozen_release_pr_revalidation_workflow.py' -v)
+          fi
+
       - name: Resolve exact PR-head and durable blocked-proposal authority
         if: >-
-          github.event_name == 'workflow_dispatch' ||
-          !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-')
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'workflow_dispatch' ||
+            !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-'))
         id: authority
         shell: bash
         env:
@@ -609,8 +632,9 @@ jobs:
           PY
       - name: Authenticate requested commits
         if: >-
-          github.event_name == 'workflow_dispatch' ||
-          !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-')
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'workflow_dispatch' ||
+            !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-'))
         shell: bash
         run: |
           set -euo pipefail
@@ -633,8 +657,9 @@ jobs:
 
       - name: Rehearse exact Stage 1 venue-registration repair on frozen portfolio
         if: >-
-          steps.authority.outputs.mode == 'READ_ONLY_STAGE1' &&
-          startsWith(github.event.pull_request.head.ref, 'tooling/stage1-venue-registration-')
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (steps.authority.outputs.mode == 'READ_ONLY_STAGE1' &&
+            startsWith(github.event.pull_request.head.ref, 'tooling/stage1-venue-registration-'))
         shell: bash
         env:
           STAGE1_CHECKPOINT: ${{ steps.authority.outputs.proposal_checkpoint_path }}
@@ -696,7 +721,7 @@ jobs:
           PY
 
       - name: Rehearse exact pending correction census without accepting it
-        if: steps.authority.outputs.mode == 'PENDING_CORRECTION_CENSUS'
+        if: steps.scope.outputs.route != 'DISJOINT' && (steps.authority.outputs.mode == 'PENDING_CORRECTION_CENSUS')
         shell: bash
         env:
           CANDIDATE_SHA: ${{ steps.authority.outputs.candidate_sha }}
@@ -713,8 +738,9 @@ jobs:
 
       - name: Replay initial Stage 2 census from verified Phase 0 with candidate tooling
         if: >-
-          github.event_name == 'pull_request' &&
-          steps.authority.outputs.mode == 'LIVE_CENSUS_AFTER_PHASE0'
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            steps.authority.outputs.mode == 'LIVE_CENSUS_AFTER_PHASE0')
         shell: bash
         run: |
           set -euo pipefail
@@ -810,8 +836,9 @@ jobs:
 
       - name: Check out exact registered-key target for candidate route
         if: >-
-          github.event_name == 'pull_request' &&
-          steps.authority.outputs.mode == 'BLOCKED_CENSUS_REGISTERED_KEY_REBASE'
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            steps.authority.outputs.mode == 'BLOCKED_CENSUS_REGISTERED_KEY_REBASE')
         uses: actions/checkout@v4
         with:
           ref: f67371c2380b7b28255e525922e780a65737a475
@@ -821,8 +848,9 @@ jobs:
 
       - name: Replay exact authenticated registered-key case (not display sync)
         if: >-
-          github.event_name == 'pull_request' &&
-          steps.authority.outputs.mode == 'BLOCKED_CENSUS_REGISTERED_KEY_REBASE'
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            steps.authority.outputs.mode == 'BLOCKED_CENSUS_REGISTERED_KEY_REBASE')
         shell: bash
         run: |
           set -euo pipefail
@@ -849,8 +877,9 @@ jobs:
 
       - name: Replay exact blocked census with candidate tooling
         if: >-
-          github.event_name == 'pull_request' &&
-          steps.authority.outputs.mode == 'BLOCKED_CENSUS_OPPONENT_REPRESENTATION'
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            steps.authority.outputs.mode == 'BLOCKED_CENSUS_OPPONENT_REPRESENTATION')
         shell: bash
         run: |
           set -euo pipefail
@@ -1225,9 +1254,10 @@ jobs:
 
       - name: Replay live proposal after fresh census with candidate tooling
         if: >-
-          github.event_name == 'pull_request' &&
-          steps.authority.outputs.mode == 'LIVE_PROPOSAL_AFTER_CENSUS' &&
-          !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-')
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            steps.authority.outputs.mode == 'LIVE_PROPOSAL_AFTER_CENSUS' &&
+            !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-'))
         shell: bash
         run: |
           set -euo pipefail
@@ -1375,10 +1405,11 @@ jobs:
 
       - name: Replay exact blocked proposal with candidate tooling
         if: >-
-          github.event_name == 'workflow_dispatch' ||
-          (github.event_name == 'pull_request' &&
-           steps.authority.outputs.mode == 'BLOCKED_PROPOSAL' &&
-           !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-'))
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'workflow_dispatch' ||
+            (github.event_name == 'pull_request' &&
+             steps.authority.outputs.mode == 'BLOCKED_PROPOSAL' &&
+             !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-')))
         shell: bash
         env:
           PR_BODY: ${{ github.event.pull_request.body || '' }}
@@ -1406,10 +1437,11 @@ jobs:
 
       - name: Require resolved proposal, exact decision universe authority, and no tracked mutation
         if: >-
-          github.event_name == 'workflow_dispatch' ||
-          (github.event_name == 'pull_request' &&
-           steps.authority.outputs.mode == 'BLOCKED_PROPOSAL' &&
-           !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-'))
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'workflow_dispatch' ||
+            (github.event_name == 'pull_request' &&
+             steps.authority.outputs.mode == 'BLOCKED_PROPOSAL' &&
+             !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-')))
         shell: bash
         run: |
           python - <<'PY'
@@ -1442,9 +1474,10 @@ jobs:
 
       - name: Replay exact blocked pre-seal with candidate tooling
         if: >-
-          github.event_name == 'pull_request' &&
-          steps.authority.outputs.mode == 'BLOCKED_PRESEAL' &&
-          !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-')
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            steps.authority.outputs.mode == 'BLOCKED_PRESEAL' &&
+            !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-'))
         shell: bash
         run: |
           set -euo pipefail
@@ -1458,9 +1491,10 @@ jobs:
 
       - name: Require ready-to-seal pre-seal result and preserved authority
         if: >-
-          github.event_name == 'pull_request' &&
-          steps.authority.outputs.mode == 'BLOCKED_PRESEAL' &&
-          !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-')
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            steps.authority.outputs.mode == 'BLOCKED_PRESEAL' &&
+            !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-'))
         shell: bash
         run: |
           python - <<'PY'
@@ -1481,9 +1515,10 @@ jobs:
 
       - name: Replay exact live census after refresh with candidate tooling
         if: >-
-          github.event_name == 'pull_request' &&
-          steps.authority.outputs.mode == 'LIVE_CENSUS_AFTER_REFRESH' &&
-          !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-')
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            steps.authority.outputs.mode == 'LIVE_CENSUS_AFTER_REFRESH' &&
+            !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-'))
         shell: bash
         run: |
           set -euo pipefail
@@ -1577,8 +1612,9 @@ jobs:
 
       - name: Replay exact verified collision census with candidate tooling
         if: >-
-          github.event_name == 'pull_request' &&
-          steps.authority.outputs.mode == 'VERIFIED_COLLISION_CENSUS'
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            steps.authority.outputs.mode == 'VERIFIED_COLLISION_CENSUS')
         shell: bash
         run: |
           set -euo pipefail
@@ -1699,9 +1735,10 @@ jobs:
 
       - name: Replay live census after opponent-display normalization
         if: >-
-          github.event_name == 'pull_request' &&
-          steps.authority.outputs.mode == 'LIVE_CENSUS_AFTER_OPPONENT_DISPLAY' &&
-          !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-')
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            steps.authority.outputs.mode == 'LIVE_CENSUS_AFTER_OPPONENT_DISPLAY' &&
+            !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-'))
         shell: bash
         run: |
           set -euo pipefail
@@ -1879,9 +1916,10 @@ jobs:
 
       - name: Rehearse exact unpublished NIT correction from sealed predecessor
         if: >-
-          github.event_name == 'pull_request' &&
-          startsWith(github.event.pull_request.head.ref, 'tooling/unpublished-seal-nit-') &&
-          github.event.pull_request.head.ref != 'tooling/unpublished-seal-nit-supersession'
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            startsWith(github.event.pull_request.head.ref, 'tooling/unpublished-seal-nit-') &&
+            github.event.pull_request.head.ref != 'tooling/unpublished-seal-nit-supersession')
         shell: bash
         env:
           PR_BODY: ${{ github.event.pull_request.body }}
@@ -1899,8 +1937,9 @@ jobs:
 
       - name: Rehearse exact owner-approved unpublished sealed preparation
         if: >-
-          github.event_name == 'pull_request' &&
-          github.event.pull_request.head.ref == 'tooling/unpublished-seal-nit-supersession'
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            github.event.pull_request.head.ref == 'tooling/unpublished-seal-nit-supersession')
         shell: bash
         env:
           PR_BODY: ${{ github.event.pull_request.body }}
@@ -1919,8 +1958,9 @@ jobs:
 
       - name: Require control and actual PR head remained fixed
         if: >-
-          github.event_name == 'pull_request' &&
-          !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-')
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            !startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-'))
         shell: bash
         env:
           SELECTED_CONTROL: ${{ steps.authority.outputs.control_commit }}
@@ -2096,8 +2136,9 @@ jobs:
           echo 'EXACT_PR_HEAD_CONTROL_AND_MAIN_STABILITY=PASS'
       - name: Rehearse recovered census-bound opponent display repair with candidate tooling
         if: >-
-          github.event_name == 'pull_request' &&
-          startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-')
+          steps.scope.outputs.route != 'DISJOINT' &&
+          (github.event_name == 'pull_request' &&
+            startsWith(github.event.pull_request.head.ref, 'tooling/stage2-display-'))
         shell: bash
         env:
           PR_HEAD_SHA: ${{ github.event.pull_request.head.sha }}
@@ -2111,6 +2152,19 @@ jobs:
             --control-commit "$(git -C control rev-parse HEAD)" \
             --pr-head-ref "$PR_HEAD_REF" \
             --diag /tmp/stage2-candidate-runtime-rehearsal
+
+      - name: Prove disjoint Research and CI scope remained exact without live replay
+        if: steps.scope.outputs.route == 'DISJOINT'
+        shell: bash
+        env:
+          PR_BASE: ${{ github.event.pull_request.base.sha }}
+          PR_HEAD: ${{ github.event.pull_request.head.sha }}
+          PR_REF: ${{ github.event.pull_request.head.ref }}
+          EXPANSION_CANDIDATE_PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          python candidate/tools/ci_stage2_rehearsal_scope.py --repo candidate \
+            --base "$PR_BASE" --head "$PR_HEAD" --ref "$PR_REF" --require-disjoint
+          echo 'EXACT_DISJOINT_SCOPE_NO_LIVE_STAGE2_REPLAY_REQUIRED=PASS'
 
       - name: Upload candidate rehearsal diagnostics
         if: always()

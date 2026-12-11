@@ -386,11 +386,20 @@ def verify_release_readiness_authority(
         ).returncode == 0,
         "RELEASE_PRESENTATION_SOURCE_NOT_CURRENT_MAIN_ANCESTOR",
     )
+    direct = successor.get("direct_card")
+    _require(fresh.get("direct_card") == direct, "RELEASE_DIRECT_CARD_AUTHORITY_MISMATCH")
+    # Generic repair source is the approved main blob. Direct config source
+    # instead binds the original sealed renderer, never the new C blob.
+    expected_main_blob = successor.get("accepted_asset_blob_sha")
+    if direct is not None:
+        expected_main_blob = git(
+            "rev-parse", sealed_sha + ":site/index.html", cwd=source_repo,
+        ).stdout.strip()
     _require(
         git(
             "rev-parse", current_main + ":site/index.html",
             cwd=source_repo,
-        ).stdout.strip() == successor.get("accepted_asset_blob_sha"),
+        ).stdout.strip() == expected_main_blob,
         "RELEASE_PRESENTATION_ACCEPTED_BLOB_DRIFT",
     )
     # Reconstruct the full original Stage 2 sealed-release sidecars and hash
@@ -422,11 +431,13 @@ def verify_release_readiness_authority(
             repair_main_sha=original_main,
             expected_sealed_tree_sha=successor["sealed_tree_sha"],
             expected_asset_blob_sha=successor["accepted_asset_blob_sha"],
+            **({"direct_card": direct, "school_key": school} if direct is not None else {}),
         )
     except PresentationRefreshStop as exc:
         raise Stop("RELEASE_PRESENTATION_TREE_REPLAY:" + str(exc)) from exc
     _require(
-        tree_proof["successor_tree_sha"] == successor["prepared_tree_sha"],
+        tree_proof["successor_tree_sha"] == successor["prepared_tree_sha"]
+        and tree_proof.get("direct_card_renderer_proof") == fresh.get("direct_card_renderer_proof"),
         "RELEASE_PRESENTATION_SUCCESSOR_TREE_MISMATCH",
     )
     original_successor, _ = _bound_json(
@@ -447,6 +458,7 @@ def verify_release_readiness_authority(
         "original_sealed_tree_sha": successor["sealed_tree_sha"],
         "source_protected_main_sha": original_main,
         "accepted_site_blob_sha": successor["accepted_asset_blob_sha"],
+        **({"direct_card": direct} if direct is not None else {}),
         "presentation_successor_sha": target,
         "presentation_successor_tree_sha": successor["prepared_tree_sha"],
         "historical_apply_paths": original["manifest"]["changed_paths"],
@@ -548,6 +560,7 @@ def run_permanent_release_readiness(
             presentation_successor_sha=target,
             source_protected_main_sha=presentation["source_protected_main_sha"],
             accepted_site_blob_sha=presentation["accepted_site_blob_sha"],
+            **({"direct_card": presentation["direct_card"]} if "direct_card" in presentation else {}),
         )
         paths = dual_boundary["full_rehearsal_changed_paths"]
     release_school.run_gates(
@@ -578,6 +591,7 @@ def run_permanent_release_readiness(
             presentation_successor_sha=target,
             source_protected_main_sha=presentation["source_protected_main_sha"],
             accepted_site_blob_sha=presentation["accepted_site_blob_sha"],
+            **({"direct_card": presentation["direct_card"]} if "direct_card" in presentation else {}),
         )
         _require(
             second_proof == dual_boundary,

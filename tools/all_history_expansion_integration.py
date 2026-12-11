@@ -107,6 +107,14 @@ def authenticate_proof(
             "STAGE1_PROOF_OWNER_CORRECTION_BINDING_MISMATCH")
     require(proof.get("integration_freeze_authorized") is False,
             "STAGE1_PROOF_CANNOT_PREAUTHORIZE_INTEGRATION")
+    reconciliation = report.get("current_main_reconciliation") or {}
+    corrections = reconciliation.get("completed_canonical_corrections") or []
+    if corrections:
+        pinned = proof.get("control_authority_sha")
+        require(isinstance(pinned, str) and bool(SHA40.fullmatch(pinned))
+                and pinned == reconciliation.get("control_authority_sha")
+                and all(item.get("control_authority_sha") == pinned for item in corrections),
+                "STAGE1_COMPLETED_CANONICAL_CORRECTION_CONTROL_AUTHORITY_MISMATCH")
 
 
 def metadata_projection(
