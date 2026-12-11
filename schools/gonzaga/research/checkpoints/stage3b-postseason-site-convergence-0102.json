@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3B_SITE_CONVERGENCE_0102",
+  "parent_commit": "9b10e0ae8b5e244843f9f594ec272730b26b3ae5",
+  "protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "school_key": "gonzaga",
+  "parent_ledger_blob": "e8078303cdaf91f3fc6fc37b7755f2e5d26850f8",
+  "parent_queue_blob": "4a4751e7ed15f18dc9f829733ca47a9d38e03459",
+  "parent_status_blob": "14b362baaf773c380316ea7d301dd12e31ad94c3",
+  "policy": {
+    "lifecycle": "docs/all-history-expansion-lifecycle.md §8",
+    "site_policy": "tools/site_completeness.py lower_level_postseason_site_disposition",
+    "site_policy_blob": "77abadfe5d97c99bd347fa8c47fe710338489126",
+    "scope_blob": "1611e155b541e3a95960259f619ce90e52d0f5f1",
+    "programs_blob": "796a333c9f21f1e34abc5e2c9c14dfbfd403ba00",
+    "basis": "All seven generic POSTSEASON non-home pre-1958-59 rows, historical era, no shared published top-level obligation: CWU, PLU, Whitworth non-D1; EWU not published. Explicit research-accounting remains necessary. No HOME exemption. Classification only, permanent preflight not run."
+  },
+  "decisions": [
+    {
+      "research_game_id": "GONZAGA-EXP-CWU-006",
+      "site": "NEUTRAL",
+      "city": "Yakima",
+      "state": "WA",
+      "venue": "",
+      "status": "RESEARCHED_PARTIAL",
+      "basis": "Retain official CWU exact-game unmarked neutral notation, 1949 Yakima. Targeted March 1949 Yakima event/venue search and official participant schedule yielded no supported building. No local building assigned.",
+      "urls": [
+        "https://wildcatsports.com/sports/mens-basketball/schedule/1948"
+      ]
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-CWU-008",
+      "site": "NEUTRAL",
+      "city": "Tacoma",
+      "state": "WA",
+      "venue": "",
+      "status": "RESEARCHED_PARTIAL",
+      "basis": "Retain official CWU unmarked neutral exact row. Contemporary March 8 report corroborates same state event in Tacoma; Tacoma sports museum archives and targeted event/building search did not identify exact building. No venue guessed.",
+      "urls": [
+        "https://wildcatsports.com/sports/mens-basketball/schedule/1949",
+        "https://oregonnews.uoregon.edu/lccn/sn85042472/1950-03-08/ed-1/seq-16/",
+        "https://www.tacomasportsmuseum.com/college-basketball/"
+      ]
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-CWU-011",
+      "site": "NEUTRAL",
+      "city": "Cheney",
+      "state": "WA",
+      "venue": "",
+      "status": "RESEARCHED_PARTIAL",
+      "basis": "Official CWU notation retained; contemporary 1952 CWU yearbook p105 confirms centralized Cheney playoffs and Gonzaga first-round opponent, independent March 5 press report confirms four-team semifinals. EWU online newspaper index jumps from 1934 to 1954, no target issue; targeted fieldhouse searches produced no exact event building.",
+      "urls": [
+        "https://genealogytrails.com/wash/kittitas/school/1952cwcy1.html",
+        "https://oregonnews.uoregon.edu/lccn/2003260229/1952-03-05/ed-1/seq-6/",
+        "https://dc.ewu.edu/student_newspapers/index.27.html",
+        "https://dc.ewu.edu/student_newspapers/index.28.html"
+      ]
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-CWU-013",
+      "site": "AWAY",
+      "city": "Ellensburg",
+      "state": "WA",
+      "venue": "",
+      "status": "RESEARCHED_PARTIAL",
+      "basis": "Retain CWU home notation and Ellensburg. Nicholson Pavilion opened 1959, so literal retrospective 1958 arena label is rejected only as curated physical identity, preserved in original source locator. Pre-1959 college gym later Samuelson is candidate, not proven varsity game location. February 28/March 7 Campus Crier issues located, download access unavailable in predecessor. Official venue history plus targeted campus and exact-game searches provide no exact replacement. Do not infer old gym or high school gym.",
+      "urls": [
+        "https://wildcatsports.com/sports/mens-basketball/schedule/1957",
+        "https://www.cwu.edu/about/media-resources/news/nicholson-pavilion-hosting-events-again-for-first-time-in-nearly-two-years.php",
+        "https://digitalcommons.cwu.edu/cwu_student_newspaper/885/",
+        "https://digitalcommons.cwu.edu/cwu_student_newspaper/886/"
+      ]
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-007",
+      "site": "NEUTRAL",
+      "city": "Cheney",
+      "state": "WA",
+      "venue": "",
+      "status": "RESEARCHED_PARTIAL",
+      "basis": "March 4 1948 Capital Journal p8 lines 66-75 identifies state qualification contest between Gonzaga and WINCO champion Pacific Lutheran held in Cheney; both visiting institutions at a third-party state qualification event, not geographic inference alone. EWU newspaper index gap 1934 to 1954, targeted event/court search no exact building. No venue guessed.",
+      "urls": [
+        "https://oregonnews.uoregon.edu/lccn/sn90066132/1948-03-04/ed-1/seq-8/",
+        "https://dc.ewu.edu/student_newspapers/index.27.html",
+        "https://dc.ewu.edu/student_newspapers/index.28.html"
+      ]
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-023",
+      "site": "NEUTRAL",
+      "city": "Tacoma",
+      "state": "WA",
+      "venue": "",
+      "status": "RESEARCHED_PARTIAL",
+      "basis": "March 8 1950 Register-Guard p16 lines 459-466 identifies exact Gonzaga/Eastern Washington consolation final of the Washington state intercollegiate tournament in Tacoma. Prior CWU exact neutral row from same event supports centralized tournament context; both participants visiting institutions. No venue extrapolated; Tacoma event/host archive and targeted building searches did not establish exact facility.",
+      "urls": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042472/1950-03-08/ed-1/seq-16/",
+        "https://wildcatsports.com/sports/mens-basketball/schedule/1949",
+        "https://www.tacomasportsmuseum.com/college-basketball/"
+      ]
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-037",
+      "site": "NEUTRAL",
+      "city": "Cheney",
+      "state": "WA",
+      "venue": "",
+      "status": "RESEARCHED_PARTIAL",
+      "basis": "1952 CWU yearbook p105 and March 5 Roseburg report establish centralized four-team bracket at Cheney; March 6 Albany report confirms exact Gonzaga/Whitworth final there. Both institutions visitors at same tournament. EWU newspaper index gap and targeted fieldhouse/event searches do not establish exact building.",
+      "urls": [
+        "https://genealogytrails.com/wash/kittitas/school/1952cwcy1.html",
+        "https://oregonnews.uoregon.edu/lccn/2003260229/1952-03-05/ed-1/seq-6/",
+        "https://oregonnews.uoregon.edu/lccn/sn96088460/1952-03-06/ed-1/seq-10/",
+        "https://dc.ewu.edu/student_newspapers/index.28.html"
+      ]
+    }
+  ],
+  "archive_limits": [
+    {
+      "source": "https://dc.ewu.edu/student_newspapers/index.28.html",
+      "finding": "Online index resumes October 1954 after 1934; target 1948/1952 unavailable."
+    },
+    {
+      "source": "https://digitalcommons.whitworth.edu/whitworthian/28/",
+      "finding": "Full-text download inaccessible."
+    },
+    {
+      "source": "https://mastmedia.plu.edu/archives/",
+      "finding": "Archive collection link inaccessible."
+    },
+    {
+      "source": "https://digital.gonzaga.edu/digital/collection/p16011coll5/id/2436/",
+      "finding": "Indexed transcript exists, opened page exposes only CONTENTdm shell; no game-specific building evidence."
+    }
+  ],
+  "counts": {
+    "games": 568,
+    "regular_unchanged": 550,
+    "postseason": 18,
+    "exact_complete": 3,
+    "research_accounted_partial": 7,
+    "pending": 8,
+    "newly_classified_neutral": 3
+  },
+  "remaining_ids": [
+    "GONZAGA-EXP-WHITWORTH-005",
+    "GONZAGA-EXP-WHITWORTH-006",
+    "GONZAGA-EXP-WHITWORTH-007",
+    "GONZAGA-EXP-NW5558-003",
+    "GONZAGA-EXP-NW5558-004",
+    "GONZAGA-EXP-PLU-195253-001",
+    "GONZAGA-EXP-PLU-195657-001",
+    "GONZAGA-EXP-PLU-195657-002"
+  ],
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "limits": "No actual exact building newly proved. CWU literal anachronism preserved, curated venue left blank. Remaining eight 1953/1955/1956/1957 rows require final bounded institutional/source opportunity, especially explicit HOME March 4 1957; do not repeat exhausted source searches."
+}
