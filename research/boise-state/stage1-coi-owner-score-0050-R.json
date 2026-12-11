@@ -1,0 +1,61 @@
+{
+  "checkpoint": "0050-R",
+  "status": "OWNER_SCORE_CORRECTION_ACCEPTED_PHOTOGRAPH_MANIFEST_PENDING",
+  "protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "immutable_research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "research_parent": "9b0731aab031ee1779cf80dc70248acc841e4911",
+  "shared_amendment": "e16f74453f39fbd7828638b0c668a6467b821e53",
+  "owner_authority_verbatim": "OWNER EVIDENCE CONFIRMATION — BOISE STATE\n\nThe original January 17, 1951 Statesman Journal, page 8, confirms College of Idaho’s score as 67.\n\nApprove College of Idaho 67, Boise JC 59 for BOISE-EXP-S1-WEST-0007-003.\n\nManifest the attached photographic evidence alongside the existing source transcription. Preserve all other historical authority.\n\nNo further research on this game. Continue the previously authorized bounded compatibility repair.",
+  "game_id": "BOISE-EXP-S1-WEST-0007-003",
+  "original_evidence": {
+    "archive_name": "boise-state-expansion-stage1-college-idaho-1940s-0016.zip",
+    "archive_sha256": "38fdaccba94223ceeb1948fafd494e2cc3b60f6b8635d66cbcb5d4a303306e5a",
+    "member": "structured-stage1-ledger.csv",
+    "member_sha256": "3009bb837d7c81f44c996c35c572941f68f24487e090c77319874b46b3e1000b",
+    "literal_transcription": "College of Idaho C7, Boise JC 59 [scan/OCR; opponent-score tens glyph uncertain]",
+    "source_citation": "Oregon Statesman, Jan. 17, 1951, p.8, college basketball scoreboard",
+    "source_url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1951-01-17/ed-1/seq-8/ocr/",
+    "preserved_earlier_uncertainty": "Opposing score visually/OCR ambiguous C7; only Boise 59 and loss accepted. Jan 16 inferred from scoreboard chronology."
+  },
+  "owner_confirmed_transcription": "College of Idaho 67, Boise JC 59",
+  "source_attribution": "Owner's inspection of original January 17, 1951 Statesman Journal, page 8; earlier catalog citation Oregon Statesman retained.",
+  "photograph": {
+    "status": "NOT_ACCESSIBLE_IN_CURRENT_CONVERSATION",
+    "manifested": false,
+    "independently_inspected": false,
+    "sha256": null,
+    "limitation": "Current files surface and mounted attachments contain the two prior ZIP carriers only; bounded search did not recover the photograph. Owner confirmation is durable, but photograph bytes and photographic manifestation cannot be claimed. Do not reopen research or substitute another image."
+  },
+  "correction": {
+    "field": "opponent_score",
+    "old": "",
+    "new": "67",
+    "result": "L",
+    "team_score": "59",
+    "date": "1951-01-16",
+    "season": "1950-51",
+    "site": "UNKNOWN",
+    "identity_linkage": "No forced merge with reciprocal February 13 record; preserve prior date/identity uncertainty and competing source evidence.",
+    "ledger_before": {
+      "path": "research/boise-state/stage1-idaho-state-site-0040-ledger.csv",
+      "git_blob_sha": "73a52fb4997beadc06b41b12ba81a997f8d618da",
+      "row": "BOISE-EXP-S1-WEST-0007-003,1950-51,1951-01-16,College of Idaho,Contemporary newspaper; source event locality only; H/A/N unknown,UNKNOWN,L,59,,REGULAR_SEASON,,"
+    },
+    "ledger_after": {
+      "path": "research/boise-state/stage1-coi-owner-score-0050-R-ledger.csv",
+      "row": "BOISE-EXP-S1-WEST-0007-003,1950-51,1951-01-16,College of Idaho,Contemporary newspaper; source event locality only; H/A/N unknown,UNKNOWN,L,59,67,REGULAR_SEASON,,"
+    },
+    "changed_fields": 1,
+    "changed_rows": 1,
+    "accepted_games": 254,
+    "wins": 128,
+    "losses": 126
+  },
+  "closeout": {
+    "historical_outcome_disposition": "OWNER_APPROVED_FULL_SCORE; prior one-sided-score limitation superseded as historical owner disposition, photographic evidence manifestation remains pending",
+    "permanent_terminal_audit_executed": false,
+    "stage1_complete": false,
+    "stage2_authorized": false,
+    "other_requirements": "All prior owner decisions and exact registry/parent binding, UNT rehearsal and normal CI remain unchanged. 0049 bounded compatibility repair already completed; no further engineering or repeated rehearsal."
+  }
+}
