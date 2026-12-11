@@ -1,0 +1,54 @@
+{
+  "checkpoint": "0052-R",
+  "status": "CANDIDATE_AND_PROPOSED_AUTHORITY_PREPARED_EXECUTION_TRANSPORT_BLOCKED",
+  "protected_main_at_start": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "protected_main_at_stop": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "amendment_sha": "e16f74453f39fbd7828638b0c668a6467b821e53",
+  "pr799": "open; exact amendment head unchanged at stop",
+  "research_predecessor": "c79949a3141e36c467b02d9f44668bd29b7aaeca",
+  "candidate": {
+    "name": "boise-stage1-closeout-candidate-0052-R.zip",
+    "sha256": "a3c4f4befabd26d636d6549b62e589e433bb1971e675d3ea82ca8ddf675c69ae",
+    "bytes": 1057519,
+    "manifested_members": 18,
+    "file_id": "file_000000000550821299f0e05da005311e",
+    "transport": "Conversation attachment; repository exact locator only."
+  },
+  "normalized_predecessor_sha256": "37b5d7bbbcb468b669582d8a223aa3fd9bf8a2c6df8f44be5c7e8295097b213a",
+  "proposed_registry": {
+    "name": "boise-stage1-proposed-aggregate-authorities-0052-R.json",
+    "sha256": "37663b2d29f365313db9432d1862db3876d628e59bf7f32343cf8b1af71ee15f",
+    "git_blob_sha": "e1a82b68ad9f9fa312f0a117cd932799a31d967d",
+    "cases": 33,
+    "protected_main_registry_blob_at_start": "8164c5953fa3091cea2163d325602e5804e72cf2",
+    "note": "Exact isolated Boise-only proposed entries; no installation or merge."
+  },
+  "ledger_sha256": "4dfbb8d7cc91ed6203d8d993b290666c6088f97435057a221a30ddad05eded44",
+  "census_sha256": "6c730511e0c6619cc52c3b77fadd18385a320fe2f56d169fd9aedcc21ff7d946",
+  "residuals_sha256": "35838ea66aa4548a9f34e15e40ff937e8e86b2038a1d6319c20e030a72477b5a",
+  "core_fingerprint": "8a10d8a55d90d2ba",
+  "corrected_ledger_blob": "21c782cb1218c26fcd04aeba47fdf8c9eefd69d9",
+  "games": 254,
+  "wins": 128,
+  "losses": 126,
+  "quantified_seasons": 33,
+  "unquantified_seasons": 3,
+  "source_complete_seasons": 2,
+  "arithmetic_difference_games": 593,
+  "owner_score": "L 59–67",
+  "supported_partial_score": "BOISE-EXP-S1-ORE-1949-004",
+  "runtime_blobs": {
+    "tools/research_stage1_aggregate_coverage.py": "e76f4fa81df53f325ed3243de8dbdf1d736773dc",
+    "tools/research_stage1_early_history_uncertainty.py": "0084e5bc7ab880accc867c6071f66e5f5f19a5ee",
+    "tools/research_stage1_early_accounting_closeout.py": "806d35ca482aac96cb133156f1537ad8f8d15dc6"
+  },
+  "execution": {
+    "attempt": "Authenticated exact amendment source retrieval succeeded; bounded attempt to materialize executable runtime into attachment-bearing container failed. No common verified execution filesystem established. Direct connector tools accept base64, not attached file references.",
+    "permanent_audit_executed": false,
+    "closeout_executed": false,
+    "independent_verify_executed": false,
+    "limits": "Original 0016, 0042-R and 0051-R carriers embedded byte-for-byte, image and literal original evidence manifested, exact later committed evidence remains immutable in Git and is linked rather than fully embedded. 36 normalized season blocker IDs are explicitly representation IDs, not missing original 0040 residual bytes. Candidate is mechanically assembled, not fully self-contained final accepted checkpoint; exact runtime/evidence transfer remains outstanding. No substitute audit. Protected main moved during work; no refresh or repeated execution."
+  },
+  "stage1_complete": false,
+  "stage2_authorized": false
+}
