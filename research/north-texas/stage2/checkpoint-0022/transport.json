@@ -1,0 +1,48 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_2",
+  "checkpoint": "0022",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "main_unchanged_at_observation": true,
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "78ca4d4d9e4c19aefbd5abbe6b06f0df2821ab30",
+  "prior_checkpoint_sha256": "c9c99d24662df3e6a02edb8d25f88a0003b332e4465e038c3f8ed489995bf845",
+  "stage1_parent_sha256": "92fd8a99010fbb58e8635b9fce1add60399e207b2bf38c9603dfd89e5683df6f",
+  "archive": "north-texas-stage2-0022.zip",
+  "archive_sha256": "929443ecbf5c5b0a357517f459026569a5a286ebb7d3c3fa4b9bf2cf70c52bd1",
+  "manifest_sha256": "b5299dc64acf703b24ac1add4f92eeb08000d5ec7c13ed5a4af52be3a56a0634",
+  "manifested_members": 93,
+  "stage1_ledger_sha256": "3f0835f320ff73e05a64c244646ed6c792b942e356d7f6a8359d940934449ce5",
+  "working_ledger_sha256": "6dc3b88db8055a0840b405b4ae5beaf0e7ede8b98551a055edcbdacfba463c67",
+  "label_census_sha256": "32a58a79cf6c26d85efa954a457cee647aef85065c70cf8bc99523b042dbe4f3",
+  "residuals_sha256": "19e825b887eeedd6067364997c71873a21296f52b7d391625e07f059f1194d52",
+  "project_reuse_evidence_sha256": "107d7461d32f5df397109ae815ee0584e70f879c044b46770993aba062f838c6",
+  "project_reuse": {
+    "authenticated_packages": 12,
+    "groups": 76,
+    "games": 473
+  },
+  "identified_games": 2738,
+  "literal_labels": 833,
+  "normalized_lookup_groups": 345,
+  "resolved": {
+    "games": 2401,
+    "labels": 715,
+    "groups": 268,
+    "canonical_keys": 243
+  },
+  "pending": {
+    "games": 337,
+    "labels": 118,
+    "groups": 77
+  },
+  "historical_ledger_mutation": "NONE",
+  "site_type_mutation": "NONE",
+  "stage1_complete": true,
+  "stage2_authorized": true,
+  "stage2_complete": false,
+  "stage3_authorized": false,
+  "transport": "Conversation-backed checkpoint; GitHub locator only",
+  "next": "Resolve competing historical keys and ambiguous/unmatched institutional labels in bounded tranches; use authenticated project identity evidence first. No Stage 3."
+}
