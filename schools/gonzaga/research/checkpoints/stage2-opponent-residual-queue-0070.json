@@ -1,0 +1,849 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE2_BOUNDED_OPPONENT_CENSUS_0070",
+  "school_key": "gonzaga",
+  "stage": "STAGE_2",
+  "stage1_complete": true,
+  "stage2_authorized": true,
+  "stage2_complete": false,
+  "owner_authorization_literal": "Continue",
+  "owner_authorization_context": "Explicit next owner boundary stated after verified Stage 1 completion; authorizes Stage 2 only.",
+  "protected_main_sha": "3644c9e6b7c8f194f261dfb09e3404d955b0dffe",
+  "immutable_research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "verified_stage1_commit": "96974f5d6d75ffef369f1cb0c4673a822ec11ba1",
+  "stage1_verification_git_blob": "dc581bfb3ac23a16c92428638fbc726633fdc6a4",
+  "verified_parent_zip_sha256": "e321fba6f385f89266152dca67623b2fe0294d7c416edb4e426f38cc10ccfb21",
+  "inputs": {
+    "ledger": "071c196d54c60d31d1b195959d0bc72b42c0aca6",
+    "program_registry": "28cc3a216573464fa15c0b54730ce2c6385d4b89",
+    "program_alias_registry": "e645609aacfb749ee201c41b9c3e5d364f6552cf",
+    "existing_school_opponents": "7162550b1e7be5c4ec55038e938b60e957559c44"
+  },
+  "counts": {
+    "identified_games": 568,
+    "distinct_source_labels": 58,
+    "resolved_labels": 40,
+    "resolved_games": 548,
+    "pending_labels": 18,
+    "pending_games": 20,
+    "approved_stage1_aggregate_coverage": 45,
+    "approved_stage1_contradictions": 5
+  },
+  "pending_identity_review": [
+    {
+      "literal_label": "Farragut",
+      "game_count": 2,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-SF4752-005",
+          "season": "1947-48",
+          "source": "Oregon Historic Newspapers contemporary score report",
+          "source_locator": "Jan. 31, 1948 score report: Gonzaga 46, Farragut 30",
+          "notes": "Game/result/score are stable. Exact date is left blank because the score-report timing does not reconcile cleanly enough with the separate preseason schedule to assign a calendar date."
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-SF4752-006",
+          "season": "1947-48",
+          "source": "Oregon Historic Newspapers contemporary result + preseason schedule",
+          "source_locator": "Feb. 4, 1948 score report: Gonzaga 59, Farragut 30; preseason schedule separately placed Farragut on Feb. 3",
+          "notes": "Exact date is supported by the conjunction of the contemporary result and the previously published Gonzaga schedule. H/A/N remains unknown."
+        }
+      ]
+    },
+    {
+      "literal_label": "Texas Wesleyan",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-SF4752-009",
+          "season": "1947-48",
+          "source": "NAIA men's basketball championship historical records",
+          "source_locator": "1948 NAIA national tournament result: Gonzaga 46, Texas Wesleyan 45",
+          "notes": "NAIA national-tournament game; structured as POSTSEASON because Gonzaga was outside accepted top-level scope."
+        }
+      ]
+    },
+    {
+      "literal_label": "Hamline",
+      "game_count": 2,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-SF4752-010",
+          "season": "1947-48",
+          "source": "NAIA men's basketball championship historical records",
+          "source_locator": "1948 NAIA national tournament result: Hamline 70, Gonzaga 55",
+          "notes": "NAIA national-tournament game; structured as POSTSEASON. Exact date/H-A-N left unasserted in this Stage 1 row."
+        },
+        {
+          "research_game_id": "GONZAGA-EXP-SF4752-017",
+          "season": "1949-50",
+          "source": "Oregon Historic Newspapers contemporary score report",
+          "source_locator": "Dec. 16, 1949 score report: Hamline 50, Gonzaga 47",
+          "notes": "Result/score explicit; exact date and H/A/N remain unknown."
+        }
+      ]
+    },
+    {
+      "literal_label": "Northern Idaho College of Education",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-SF4752-026",
+          "season": "1950-51",
+          "source": "Oregon Historic Newspapers contemporary score report",
+          "source_locator": "Feb. 12, 1951 score list: Gonzaga 77, Northern Idaho 74",
+          "notes": "Opponent label is preserved as the historical source identity 'Northern Idaho'; no modern-program identity is inferred at Stage 1. Exact date and H/A/N remain unknown."
+        }
+      ]
+    },
+    {
+      "literal_label": "Carroll (Mont.)",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-SF4752-034",
+          "season": "1951-52",
+          "source": "Oregon Historic Newspapers contemporary score report",
+          "source_locator": "Feb. 10, 1952 score list: Carroll 68, Gonzaga 66",
+          "notes": "Result/score explicit; exact date and H/A/N remain unknown."
+        }
+      ]
+    },
+    {
+      "literal_label": "Lewiston Normal",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-SF4147-001",
+          "season": "1941-42",
+          "source": "Oregon Historic Newspapers — La Grande Evening Observer",
+          "source_locator": "Dec. 5, 1941 UP report: Lewiston Normal upset Gonzaga 48-45 last night; exact date mechanically 1941-12-04",
+          "notes": "Contemporary played-game report; site not normalized from city alone"
+        }
+      ]
+    },
+    {
+      "literal_label": "Albina Hellships",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-SF4147-011",
+          "season": "1943-44",
+          "source": "Oregon Historic Newspapers — Bend Bulletin + La Grande Evening Observer",
+          "source_locator": "Feb. 7 reports agree Gonzaga beat Portland's Albina Hellships and opponent scored 47; Gonzaga total conflicts 57 vs 54; exact date 1944-02-06",
+          "notes": "Stable game/result/date/opponent score; Gonzaga score intentionally blank because contemporary 54/57 conflict"
+        }
+      ]
+    },
+    {
+      "literal_label": "Farragut Tech",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-SF4147-013",
+          "season": "1946-47",
+          "source": "Oregon Historic Newspapers — Medford Mail Tribune",
+          "source_locator": "Jan. 15, 1947 United Press college score: Gonzaga 53, Farragut Tech 31",
+          "notes": "Score-only result admitted; exact game date not forced from publication date"
+        }
+      ]
+    },
+    {
+      "literal_label": "Farragut College",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-SF4147-015",
+          "season": "1946-47",
+          "source": "Oregon Historic Newspapers — Capital Journal",
+          "source_locator": "Feb. 1 AP road-trip preview says Gonzaga departed on heels of 59-45 triumph over Farragut college",
+          "notes": "Stable played-game identity/result; exact date not stated"
+        }
+      ]
+    },
+    {
+      "literal_label": "Seattle College",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-SF4147-016",
+          "season": "1946-47",
+          "source": "Oregon Historic Newspapers — Medford Mail Tribune + Capital Journal road-trip preview",
+          "source_locator": "Feb. 5 score Seattle 46, Gonzaga 30; Feb. 1 preview schedules Seattle Tuesday on four-game western Washington road trip, fixing date 1947-02-04",
+          "notes": "Road-trip evidence fixes date but does not by itself force H/A/N"
+        }
+      ]
+    },
+    {
+      "literal_label": "Ephrata Air Base",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-SF4446-001",
+          "season": "1944-45",
+          "source": "Oregon Historic Newspapers — Herald and News / Associated Press",
+          "source_locator": "Dec. 12, 1944 AP report: Ephrata Air Base slipped by Gonzaga 49-48 tonight",
+          "notes": "Exact date is directly established by the Spokane Dec. 12 report. Dateline/geography is not used to infer H/A/N."
+        }
+      ]
+    },
+    {
+      "literal_label": "Multnomah Athletic Club",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-NW2528-001",
+          "season": "1926-27",
+          "source": "Morning Register, Eugene, 1927-01-20, AP contemporary result/lineup",
+          "source_locator": "Jan. 20 p.8 sports: Portland Jan.19 AP, Gonzaga 18 Multnomah 17, Mel Ingram late winning basket and both team lineups",
+          "notes": "Recognized varsity Gonzaga university lineup and competitive opponent. City of Portland is supported, but H/A/N is UNKNOWN absent an explicit host/team home designation. Distinct from Gonzaga at Oregon L 17-65 on Jan.18."
+        }
+      ]
+    },
+    {
+      "literal_label": "Levitich's Sparklers",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-NW2528-002",
+          "season": "1927-28",
+          "source": "The Idaho Argonaut, University of Idaho original campus newspaper, 1928-01-27, p.4",
+          "source_locator": "Jan.27 p.4 'Play Gonzaga Saturday': Gonzaga recently defeated by Levitich's Sparklers; team roster listed for next day's Idaho varsity match",
+          "notes": "Original university newspaper explicitly reports a Gonzaga competitive loss in the city-league context, same Gonzaga team introduced as Idaho varsity opponent. Exact date and final score not stated, left UNKNOWN. Do not merge with Spokane Athletic Club or Brownson Motors."
+        }
+      ]
+    },
+    {
+      "literal_label": "Spokane Athletic Club",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-NW2528-003",
+          "season": "1927-28",
+          "source": "The Idaho Argonaut, University of Idaho original campus newspaper, 1928-01-27, p.4",
+          "source_locator": "Jan.27 p.4: distinct reported loss to Spokane Athletic club under 'Play Gonzaga Saturday' beside Gonzaga varsity lineup",
+          "notes": "Separate explicit Gonzaga varsity-era city-league loss against named Spokane Athletic Club; no score/date/site manufactured."
+        }
+      ]
+    },
+    {
+      "literal_label": "Brownson Motors",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-NW2528-004",
+          "season": "1927-28",
+          "source": "The Idaho Argonaut, University of Idaho original campus newspaper, 1928-01-27, p.4",
+          "source_locator": "Jan.27 p.4: Gonzaga stood third in Spokane city league 'by virtue of having defeated Brownson Motors'; roster for upcoming Idaho varsity game is given",
+          "notes": "Source distinguishes victory over Brownson Motors from two named city-league losses. Date/score/H-A-N remain UNKNOWN; no inference that Idaho's own prior Brownson Motors encounter was this game."
+        }
+      ]
+    },
+    {
+      "literal_label": "University of Mexico",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-MEXICO-193839-001",
+          "season": "1938-39",
+          "source": "La Grande Evening Observer, 1939-02-08 p.7 (original United Press); The News and the Herald, 1939-02-08 p.8 (college scoreboard)",
+          "source_locator": "https://oregonnews.uoregon.edu/lccn/2006260039/1939-02-08/ed-1/seq-7/ ; https://oregonnews.uoregon.edu/lccn/sn99063812/1939-02-08/ed-1/seq-8/",
+          "notes": "Original Feb.8 UP item: Gonzaga defeated touring University of Mexico basketball team 58-40 'last night' (Feb.7). Feb.8 News and Herald independent college-scoreboard publication repeats 58-40. Feb.3 La Grande Observer calls touring National University of Mexico squad university varsity; Montana official 1938-39 varsity game ledger records same opponent Feb.8 and counts result in 17-13 season, corroborating varsity competitive status but not itself Gonzaga classification. Not described as exhibition in preserved game reports. Spokane UP dateline is NOT proof of physical venue or HOME, so site_type UNKNOWN. Distinct Gonzaga Feb.7 date/opponent/score not found in 557-row ledger. Earlier source lead GONZAGA-LEAD-193839-MEXICO-001 accepted under Research identity; do not assign global key until Stage 2."
+        }
+      ]
+    },
+    {
+      "literal_label": "Pasco Naval Flyers",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-PASCO-NAVAL-194243-001",
+          "season": "1942-43",
+          "source": "La Grande Evening Observer Jan. 9, 1943 p.6 original United Press Pasco game story; Eugene Register-Guard Jan. 9, 1943 p.6 original college scores; WSU 1942-43 and UW 1942-43 institutional schedules contextualize Pasco service-team competition",
+          "source_locator": "https://oregonnews.uoregon.edu/lccn/2026234413/1943-01-09/ed-1/seq-6.pdf ; https://oregonnews.uoregon.edu/lccn/sn85042472/1943-01-09/ed-1/seq-6/",
+          "notes": "Original Pasco, Wash. Jan.9 UP report says Pasco Naval Air Station basketball team defeated Gonzaga University 'last night' (Jan.8); source's searchable original-PDF text renders Pasco 39 Gonzaga 32. Eugene Jan.9 college scoreboard instead reports Pasco Naval Flyers 36 Gonzaga 28. Those are conflicting reported score pairs for one same-date game; preserve Gonzaga L and intentionally blank BOTH exact points, never guess. 1942-43 WSU and UW official season ledgers count games vs Pasco naval/military teams, contextual evidence that such games could be legitimate basketball opponents, NOT Gonzaga-specific administrative inclusion authority. No explicit exhibition designation in contemporary Gonzaga accounts reviewed. REGULAR_SEASON as played competitive game; site_type UNKNOWN from geography/dateline. Official 2-9/11 season arithmetic aligns with the two Jan admissions but does not exclude four separately reported February candidates."
+        }
+      ]
+    },
+    {
+      "literal_label": "Geiger Field",
+      "game_count": 1,
+      "source_candidates": [],
+      "exact_game_evidence": [
+        {
+          "research_game_id": "GONZAGA-EXP-OWNER-194243-004",
+          "season": "1942-43",
+          "source": "Contemporary reports preserved in checkpoint 0061 candidate decision matrix",
+          "source_locator": "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-02-27/ed-1/seq-7.pdf",
+          "notes": "GONZAGA-HOLD-4243-004; OWNER HISTORICAL RULING — GONZAGA: COUNT all four 1937–38 Whitman games and all four February 1943 games as competitive varsity contests. Preserve conflicting institutional aggregates, source provenance and genuine score/date uncertainty. Original label: Geiger Field; near-game score: 101-55; conflicting literal: NONE_RECORDED; date precision: EXACT_ORIGINAL_REPORT; Gonzaga University basketball reported as player; military opponent alone neither proves exhibition nor institutional official inclusion"
+        }
+      ]
+    }
+  ],
+  "site_notation_review": {
+    "preserved_existing_HAN": {
+      "HOME": 188,
+      "AWAY": 200,
+      "NEUTRAL": 12,
+      "UNKNOWN": 168
+    },
+    "unknown_rows": 168,
+    "complete_population_index": [
+      {
+        "source": "Montana State official men's basketball records/history",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-MSU-011"
+        ]
+      },
+      {
+        "source": "Idaho 2025-26 Men's Basketball Record Book",
+        "game_count": 17,
+        "research_game_ids": [
+          "GONZAGA-EXP-IDAHO-010",
+          "GONZAGA-EXP-IDAHO-011",
+          "GONZAGA-EXP-IDAHO-012",
+          "GONZAGA-EXP-IDAHO-013",
+          "GONZAGA-EXP-IDAHO-014",
+          "GONZAGA-EXP-IDAHO-015",
+          "GONZAGA-EXP-IDAHO-016",
+          "GONZAGA-EXP-IDAHO-017",
+          "GONZAGA-EXP-IDAHO-018",
+          "GONZAGA-EXP-IDAHO-019",
+          "GONZAGA-EXP-IDAHO-020",
+          "GONZAGA-EXP-IDAHO-021",
+          "GONZAGA-EXP-IDAHO-022",
+          "GONZAGA-EXP-IDAHO-023",
+          "GONZAGA-EXP-IDAHO-026",
+          "GONZAGA-EXP-IDAHO-029",
+          "GONZAGA-EXP-IDAHO-030"
+        ]
+      },
+      {
+        "source": "Central Washington University Athletics historical men's basketball schedules",
+        "game_count": 5,
+        "research_game_ids": [
+          "GONZAGA-EXP-CWU-006",
+          "GONZAGA-EXP-CWU-007",
+          "GONZAGA-EXP-CWU-008",
+          "GONZAGA-EXP-CWU-010",
+          "GONZAGA-EXP-CWU-011"
+        ]
+      },
+      {
+        "source": "Eastern Washington University Athletics Hall of Fame — 1945-46 Team",
+        "game_count": 2,
+        "research_game_ids": [
+          "GONZAGA-EXP-EWU-001",
+          "GONZAGA-EXP-EWU-002"
+        ]
+      },
+      {
+        "source": "Gonzaga 2026-27 Men's Basketball Record Book",
+        "game_count": 2,
+        "research_game_ids": [
+          "GONZAGA-EXP-WHITMAN-001",
+          "GONZAGA-EXP-WHITMAN-002"
+        ]
+      },
+      {
+        "source": "Gonzaga 2026-27 Men's Basketball Record Book + Spokesman-Review historical account citing Spokane Daily Chronicle",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-WHITWORTH-001"
+        ]
+      },
+      {
+        "source": "University of Portland 2009-10 Men's Basketball Media Guide",
+        "game_count": 16,
+        "research_game_ids": [
+          "GONZAGA-EXP-PORTLAND-001",
+          "GONZAGA-EXP-PORTLAND-002",
+          "GONZAGA-EXP-PORTLAND-003",
+          "GONZAGA-EXP-PORTLAND-004",
+          "GONZAGA-EXP-PORTLAND-005",
+          "GONZAGA-EXP-PORTLAND-006",
+          "GONZAGA-EXP-PORTLAND-007",
+          "GONZAGA-EXP-PORTLAND-008",
+          "GONZAGA-EXP-PORTLAND-009",
+          "GONZAGA-EXP-PORTLAND-010",
+          "GONZAGA-EXP-PORTLAND-011",
+          "GONZAGA-EXP-PORTLAND-012",
+          "GONZAGA-EXP-PORTLAND-013",
+          "GONZAGA-EXP-PORTLAND-014",
+          "GONZAGA-EXP-PORTLAND-015",
+          "GONZAGA-EXP-PORTLAND-016"
+        ]
+      },
+      {
+        "source": "Oregon State 2011-12 Men's Basketball Media Guide — yearly results/opponent series",
+        "game_count": 5,
+        "research_game_ids": [
+          "GONZAGA-EXP-OSU-009",
+          "GONZAGA-EXP-OSU-010",
+          "GONZAGA-EXP-OSU-011",
+          "GONZAGA-EXP-OSU-014",
+          "GONZAGA-EXP-OSU-015"
+        ]
+      },
+      {
+        "source": "Oregon 2026-27 Men's Basketball Record Book — year-by-year results",
+        "game_count": 9,
+        "research_game_ids": [
+          "GONZAGA-EXP-OREGON-003",
+          "GONZAGA-EXP-OREGON-005",
+          "GONZAGA-EXP-OREGON-007",
+          "GONZAGA-EXP-OREGON-010",
+          "GONZAGA-EXP-OREGON-012",
+          "GONZAGA-EXP-OREGON-013",
+          "GONZAGA-EXP-OREGON-014",
+          "GONZAGA-EXP-OREGON-015",
+          "GONZAGA-EXP-OREGON-018"
+        ]
+      },
+      {
+        "source": "Contemporary United Press score reports via Historic Oregon Newspapers",
+        "game_count": 7,
+        "research_game_ids": [
+          "GONZAGA-EXP-WHITWORTH-002",
+          "GONZAGA-EXP-WHITWORTH-003",
+          "GONZAGA-EXP-WHITWORTH-004",
+          "GONZAGA-EXP-WHITWORTH-005",
+          "GONZAGA-EXP-WHITWORTH-006",
+          "GONZAGA-EXP-WHITWORTH-007",
+          "GONZAGA-EXP-WHITWORTH-008"
+        ]
+      },
+      {
+        "source": "Spokesman-Review historical account citing Spokane Daily Chronicle and Gonzaga archival context",
+        "game_count": 2,
+        "research_game_ids": [
+          "GONZAGA-EXP-WHITWORTH-009",
+          "GONZAGA-EXP-WHITWORTH-010"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers contemporary score report",
+        "game_count": 22,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4752-002",
+          "GONZAGA-EXP-SF4752-003",
+          "GONZAGA-EXP-SF4752-005",
+          "GONZAGA-EXP-SF4752-008",
+          "GONZAGA-EXP-SF4752-011",
+          "GONZAGA-EXP-SF4752-012",
+          "GONZAGA-EXP-SF4752-014",
+          "GONZAGA-EXP-SF4752-015",
+          "GONZAGA-EXP-SF4752-017",
+          "GONZAGA-EXP-SF4752-018",
+          "GONZAGA-EXP-SF4752-019",
+          "GONZAGA-EXP-SF4752-020",
+          "GONZAGA-EXP-SF4752-021",
+          "GONZAGA-EXP-SF4752-022",
+          "GONZAGA-EXP-SF4752-023",
+          "GONZAGA-EXP-SF4752-026",
+          "GONZAGA-EXP-SF4752-027",
+          "GONZAGA-EXP-SF4752-028",
+          "GONZAGA-EXP-SF4752-029",
+          "GONZAGA-EXP-SF4752-030",
+          "GONZAGA-EXP-SF4752-031",
+          "GONZAGA-EXP-SF4752-034"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers contemporary result + preseason schedule",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4752-006"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers contemporary NAIB report",
+        "game_count": 2,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4752-007",
+          "GONZAGA-EXP-SF4752-037"
+        ]
+      },
+      {
+        "source": "NAIA men's basketball championship historical records",
+        "game_count": 2,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4752-009",
+          "GONZAGA-EXP-SF4752-010"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers conflicting contemporary score reports",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4752-013"
+        ]
+      },
+      {
+        "source": "BYU Athletics 1949-50 men's basketball schedule",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4752-016"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers contemporary game report",
+        "game_count": 3,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4752-024",
+          "GONZAGA-EXP-SF4752-025",
+          "GONZAGA-EXP-SF4752-033"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers contemporary weekend-series report",
+        "game_count": 2,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4752-035",
+          "GONZAGA-EXP-SF4752-036"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers — La Grande Evening Observer",
+        "game_count": 5,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4147-001",
+          "GONZAGA-EXP-SF4147-004",
+          "GONZAGA-EXP-SF4147-005",
+          "GONZAGA-EXP-SF4147-009",
+          "GONZAGA-EXP-SF4147-012"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers — La Grande Evening Observer + Oregon Statesman schedule",
+        "game_count": 2,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4147-002",
+          "GONZAGA-EXP-SF4147-003"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers — Eugene Register-Guard + Bend Bulletin",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4147-006"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers — Bend Bulletin",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4147-007"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers — Oregon Statesman",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4147-008"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers — Herald and News",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4147-010"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers — Bend Bulletin + La Grande Evening Observer",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4147-011"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers — Medford Mail Tribune",
+        "game_count": 2,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4147-013",
+          "GONZAGA-EXP-SF4147-014"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers — Capital Journal",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4147-015"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers — Medford Mail Tribune + Capital Journal road-trip preview",
+        "game_count": 2,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4147-016",
+          "GONZAGA-EXP-SF4147-017"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers — Herald and News / Associated Press",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4446-001"
+        ]
+      },
+      {
+        "source": "Oregon Historic Newspapers — Oregon Statesman / Associated Press",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-SF4446-002"
+        ]
+      },
+      {
+        "source": "College of Puget Sound student newspaper, The Trail, 1947-02-06",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-XREC-002"
+        ]
+      },
+      {
+        "source": "Authenticated protected-main published reciprocal institutional source-games.csv",
+        "game_count": 4,
+        "research_game_ids": [
+          "GONZAGA-EXP-XREC-005",
+          "GONZAGA-EXP-XREC-006",
+          "GONZAGA-EXP-XREC-007",
+          "GONZAGA-EXP-XREC-010"
+        ]
+      },
+      {
+        "source": "Eugene Register-Guard, contemporary Jan 21 AP/UP story",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW5558-001"
+        ]
+      },
+      {
+        "source": "Oregon Statesman, contemporary Jan 22 basketball scores",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW5558-002"
+        ]
+      },
+      {
+        "source": "Eugene Register-Guard, contemporary Mar 3 NAIA District 1 playoff report",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW5558-003"
+        ]
+      },
+      {
+        "source": "Herald and News March 5 and Medford Mail Tribune March 5 contemporaneous playoff recap",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW5558-004"
+        ]
+      },
+      {
+        "source": "South Dakota university 2024-25 basketball media guide, year-by-year 1956-64 results",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW5558-006"
+        ]
+      },
+      {
+        "source": "Medford Mail Tribune contemporary Feb 3 college scores + Seattle Pacific institutional historical season results",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW5558-007"
+        ]
+      },
+      {
+        "source": "Medford Mail Tribune Feb 4 Saturday college scores and SPU historical 1956-57 season results",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW5558-008"
+        ]
+      },
+      {
+        "source": "Medford Mail Tribune Dec 4 contemporaneous Tuesday college scoreboard",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW5558-009"
+        ]
+      },
+      {
+        "source": "Bend Bulletin Dec6 contemporary Thursday Gonzaga game report",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW5558-010"
+        ]
+      },
+      {
+        "source": "Medford Mail Tribune Dec22 contemporary Saturday basketball scores",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW5558-011"
+        ]
+      },
+      {
+        "source": "Western Washington University official all-time 1957-58 game-by-game results",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW5558-015"
+        ]
+      },
+      {
+        "source": "Eugene Register-Guard, Associated Press contemporary Jan. 9, 1942 game report",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-EWU4145-001"
+        ]
+      },
+      {
+        "source": "Eugene Register-Guard, contemporary AP/UP Dec. 7, 1943 report",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-EWU4145-002"
+        ]
+      },
+      {
+        "source": "Eugene Register-Guard Jan. 11, 1944 contemporary Hoop Scores",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-EWU4145-003"
+        ]
+      },
+      {
+        "source": "Eugene Register-Guard, contemporaneous Associated Press season-opener report December 2, 1944",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-EWU4145-004"
+        ]
+      },
+      {
+        "source": "Morning Register, Eugene, 1927-01-20, AP contemporary result/lineup",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW2528-001"
+        ]
+      },
+      {
+        "source": "The Idaho Argonaut, University of Idaho original campus newspaper, 1928-01-27, p.4",
+        "game_count": 3,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW2528-002",
+          "GONZAGA-EXP-NW2528-003",
+          "GONZAGA-EXP-NW2528-004"
+        ]
+      },
+      {
+        "source": "Morning Register, Eugene, AP January 31, 1928 published game report",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-NW2528-005"
+        ]
+      },
+      {
+        "source": "University of Idaho 2024-25 official men's basketball record book; contemporary 1928 campus crosscheck for two disputed fields",
+        "game_count": 5,
+        "research_game_ids": [
+          "GONZAGA-EXP-IDAHOEARLY-001",
+          "GONZAGA-EXP-IDAHOEARLY-002",
+          "GONZAGA-EXP-IDAHOEARLY-003",
+          "GONZAGA-EXP-IDAHOEARLY-004",
+          "GONZAGA-EXP-IDAHOEARLY-021"
+        ]
+      },
+      {
+        "source": "Eastern Washington University Digital Commons curated original State Normal School Journal issue description (literal front-page article headline; full page PDF inaccessible)",
+        "game_count": 3,
+        "research_game_ids": [
+          "GONZAGA-EXP-EWU-ARCH-001",
+          "GONZAGA-EXP-EWU-ARCH-002",
+          "GONZAGA-EXP-EWU-ARCH-003"
+        ]
+      },
+      {
+        "source": "The Puget Sound Trail original college student newspaper, January 13, 1936 page 6, indexed full PDF text (PDF screenshot unavailable HTTP 503)",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-PUGETSOUND-193536-001"
+        ]
+      },
+      {
+        "source": "Western Washington University official 2024-25 Men's Basketball Record Book game-by-game results (printed p.23 PDF index 22), cross-identified with WWU official 1907 institutional timeline",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-WWU-190708-001"
+        ]
+      },
+      {
+        "source": "Medford Mail Tribune original Mar 5 1953 p.10 contemporary Washington NAIA Tournament results",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-PLU-195253-001"
+        ]
+      },
+      {
+        "source": "Medford Mail Tribune original Mar 6 1957 p.8 United Press Tuesday college scores; Albany Democrat-Herald original Mar 6 1957 p.11 matching score",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-PLU-195657-002"
+        ]
+      },
+      {
+        "source": "La Grande Evening Observer, 1939-02-08 p.7 (original United Press); The News and the Herald, 1939-02-08 p.8 (college scoreboard)",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-MEXICO-193839-001"
+        ]
+      },
+      {
+        "source": "Eugene Register-Guard Jan. 16, 1943 p.6 original United Press game report",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-WHITMAN-194243-001"
+        ]
+      },
+      {
+        "source": "La Grande Evening Observer Jan. 9, 1943 p.6 original United Press Pasco game story; Eugene Register-Guard Jan. 9, 1943 p.6 original college scores; WSU 1942-43 and UW 1942-43 institutional schedules contextualize Pasco service-team competition",
+        "game_count": 1,
+        "research_game_ids": [
+          "GONZAGA-EXP-PASCO-NAVAL-194243-001"
+        ]
+      },
+      {
+        "source": "Contemporary reports preserved in checkpoint 0061 candidate decision matrix",
+        "game_count": 8,
+        "research_game_ids": [
+          "GONZAGA-EXP-OWNER-194243-001",
+          "GONZAGA-EXP-OWNER-194243-002",
+          "GONZAGA-EXP-OWNER-194243-003",
+          "GONZAGA-EXP-OWNER-194243-004",
+          "GONZAGA-EXP-OWNER-193738-001",
+          "GONZAGA-EXP-OWNER-193738-002",
+          "GONZAGA-EXP-OWNER-193738-003",
+          "GONZAGA-EXP-OWNER-193738-004"
+        ]
+      }
+    ],
+    "systematic_convention_pass_complete": false,
+    "reason": "No new H/A/N values assigned in opponent census. Review complete applicable accepted institutional source populations under current notation policy; retain accepted site values and defer unsupported conventions to Stage 3A-1."
+  },
+  "no_stage1_historical_mutation": true,
+  "stage3_authorized": false
+}
