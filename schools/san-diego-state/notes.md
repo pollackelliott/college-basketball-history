@@ -43,3 +43,59 @@
 ## Integration staging
 
 Current-main shared-reference rebase completed against `integration_base_sha=619daf5a96e9acfc80a8fc74b381f50bdc0599fc` from `research_base_sha=90084b27a4a357ea5c88ccab9d729d489fc2c912`. The authoritative final venue-ID mapping is recorded in the ignored `.onboarding/<school>/integration-freeze.json` manifest. Status: **INTEGRATION_FROZEN**.
+
+---
+
+## Accepted supplemental All-History expansion
+
+# san-diego-state research package notes
+
+## Stage 4 deterministic authoring
+
+- Stage 3B checkpoint SHA-256: 259c144497b221bdf3a660f961d4ade32013f0728a1230959692ac3dcadf4e16
+- Research base SHA: 5b840a354fb5cd792239ff8b93cba223a18dd87a
+- Stage 3B status: COMPLETE
+- Competitive games: 1,086
+- Primary-source historical results cutoff: 2025-2026
+- Required completed-season cutoff: 2025-2026
+- Coverage cutoffs are explicit Research declarations; media-guide titles and filenames are not coverage inference rules.
+- Package authoring was mechanical from durable Stage 3B state; no historical research or reinterpretation was performed by Stage 4.
+
+## Final game census
+
+- POSTSEASON: 43
+- REGULAR_SEASON: 1,043
+
+## Final H/A/N census
+
+- NEUTRAL: 24
+- OPPONENT_HOME: 414
+- SOURCE_PROGRAM_HOME: 572
+- UNKNOWN: 76
+
+## Stage 7 expansion Research Freeze authority
+
+- Research base SHA: 5b840a354fb5cd792239ff8b93cba223a18dd87a
+- Authenticated protected main: 3644c9e6b7c8f194f261dfb09e3404d955b0dffe
+- Researched institutional inception: 1921-1922; accepted top-level scope 1970-71+ unchanged.
+- Inherited baseline: 1,709 source games from 1970-71 through 2025-26; untouched.
+- Supplemental: 1,086 identified competitive games, 49 active seasons from 1921-22 through 1969-70; 1,043 regular season and 43 generic postseason. No inherited source IDs repeated.
+- 40 named exclusions and five administrative nonplayed forfeit awards separately accounted. Three source-acknowledged unidentified 1921-22 games remain explicitly outside the identified population; 1W/2L.
+- Stage 5 owner approval: 4dd2c1de637e7c7cb37d89a98195965b49686e44, all 143 identities and 577 games.
+- Stage 6 complete: b079e70383f13923ce92ab00a02c1a6336dbce04; corrected Stage 4 archive SHA-256 02038749d596306987a23e769248f2a756168adbf86856b2246b333ac24ec51d; all 16 members verified; exact source-game CSV preserved without edits.
+- The Freeze certifies supplemental Research only. No shared reference, canonical, inherited package, publication, or implementation authority is changed.
+
+### Venue support and deferred presentation
+
+- Preserve accepted Stage 3A-2 chronology and more precise accepted findings; original Dual Gymnasium / Aztec Gym 1933-1961.
+- Peterson Gym principal beginning 1961; reconcile documented later use and inherited Sports Arena alternating HOME use through 1997 without assuming uninterrupted overlapping principal tenures.
+- Viejas Arena 1997-present, formerly Cox Arena; concise former-name annotations and minimal notes.
+- SOURCE_PROGRAM_HOME does not automatically produce principal chronology; preserve recognized principal relationship semantics where appropriate, separate exact-game/alternate/temporary roles, and carry unresolved representation reconciliation into Implementation.
+- Army-Navy YMCA and Jenny Craig Pavilion not automatically principal; preserve pre-1933 unresolved HOME building findings, wartime exceptions, H/A/N and exact individual game facts.
+- Inherited published baseline and shared-reference authority safeguards apply; no inherited mutation or indiscriminate reclassification.
+
+Five physical global reuses, three genuinely new physical candidates. School-local support has six new anchors (three of those are global reuses), and two hash-bound additional inherited relationships. Distinct supplemental Peterson principal tenure ends at the supplemental boundary, not a claim of venue closure. Sports Arena and high-school exact HOME assignments are represented as per-game roles, not continuous principal tenures. Denver Civic Auditorium aliases the accepted global Denver Auditorium (VEN-000479); Roberts Municipal Stadium reuses VEN-000177. The supplemental game venue labels remain unchanged.
+
+### Stage 6 terminal researched debt
+
+111 HOME building gaps; 76 UNKNOWN H/A/N; two historical regular-season neutral building gaps; 14 postseason exact venue gaps, four postseason H/A/N and four locality gaps. All eight College Division NCAA and nineteen NAIA national games have accepted exact sites. 191 site-accounted rows, nine unknown exact dates, five known-result partial scores and one season-level unidentified-game coverage gap are separately recorded. No unaccounted material gaps, chronology conflicts, unresolved opponent identities or ambiguous physical venue identities. No D1 NCAA bracket round inference for pre-top-level postseason.
