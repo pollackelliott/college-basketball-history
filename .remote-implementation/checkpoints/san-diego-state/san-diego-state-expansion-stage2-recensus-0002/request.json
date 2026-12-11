@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-diego-state-expansion-stage2-recensus-0002",
+  "operation": "STAGE2_CENSUS",
+  "school_key": "san-diego-state",
+  "expected_protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "9308d192b09f3416196b9f6e8509c78be76ec8b5",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-phase0-0001/successor-manifest.json",
+    "sha256": "dfa484754cf0105af700525c10ca7f404a584cd317568d44f4ecdc0184a4cdf8"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-stage2-display-0001/successor-manifest.json",
+    "sha256": "c5c2ead7447b4cb6ec0c00b42e13a53dcc4539ae3106f162ebb4f751a8defb1f"
+  },
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Existing approved SDSU Stage 2 reconciliation; read-only census of independently verified disjoint refresh.",
+    "origin": "Sequence 949 exact refreshed successor. Preserve owner-approved map c57a310d7aa39aee80cc11bd722bbcc299ac104502b63bd67ff458611e6d634a and expected decision universe 0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0. No new historical adjudication or Gate 1 fill authority."
+  },
+  "previous_control_state_commit": "e6b91c7bf7e6c3b7fccf593bc36086e17edcebf8",
+  "previous_control_state_sha256": "ac44f8f080a1ba9e3ff41ae1cdae81cd65c3cb59d29bcfb977f21ebce4a29944",
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-stage2-refresh-0001/successor-manifest.json",
+    "sha256": "6314009110099c99b50c0a825ca4dc7066bafce5a722d9f91b6796e51c3688fd"
+  }
+}

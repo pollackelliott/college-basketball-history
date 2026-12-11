@@ -1,0 +1,117 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "c3dba8022017e24746ab3e8642f69a088bb2a9e71b07f8f64b914f6430af9408",
+    "implementation-stage2-status.json": "53872f12a806d6aff597298bc22cf397098ff817eb034ba0b723409694e97482",
+    "plan.json": "90a50b71497cc4332fde9856408a52382ad7710965dd65559b2192f193452e2f",
+    "review.csv": "becfcd0918209d0dda902297c86500a35dbb1a18cdaeb61c774003af18307def",
+    "review.md": "12d7aafcdf4aa88a3b3810e01b25064ca647b7d7ec5c77699cc465dca5193d5e"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "c3dba8022017e24746ab3e8642f69a088bb2a9e71b07f8f64b914f6430af9408",
+    "implementation-stage2-status.json": "02d8960f054e2e89458b1d4a65448104d2dcfdf205c76782fe733235cd686530",
+    "plan.json": "13847e4800ee897fc35d3312b5a1a6f3da440a0f0c456ab87ce9afcd0124e98b",
+    "review.csv": "becfcd0918209d0dda902297c86500a35dbb1a18cdaeb61c774003af18307def",
+    "review.md": "7fd0faed51dc8fbcc8e162843628ea006b8d3997d84c8df50b787e7d1936659e"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "c3dba8022017e24746ab3e8642f69a088bb2a9e71b07f8f64b914f6430af9408",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 7,
+      "discrepancy": 17,
+      "identity": 3
+    },
+    "decision_count": 27,
+    "decision_fields": {
+      "game_date": 6,
+      "game_identity": 3,
+      "overtime_periods": 1,
+      "score": 10,
+      "site_type": 7
+    },
+    "site_or_han_review_decision_ids": [
+      "DISCREPANCY-SDSU-EXP-S1-1937-38-0007-SITE_TYPE",
+      "DISCREPANCY-SDSU-EXP-S1-1937-38-0008-SITE_TYPE",
+      "DISCREPANCY-SDSU-EXP-S1-1947-48-0005-SITE_TYPE",
+      "DISCREPANCY-SDSU-EXP-S1-1955-56-0002-SITE_TYPE",
+      "DISCREPANCY-SDSU-EXP-S1-1955-56-0009-SITE_TYPE",
+      "DISCREPANCY-SDSU-EXP-S1-1957-58-0013-SITE_TYPE",
+      "DISCREPANCY-SDSU-EXP-S1-1958-59-0005-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 7,
+      "topology": "site_or_han_review_population"
+    }
+  ],
+  "command_exit_code": 0,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "san-diego-state"
+  ],
+  "phase0_protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "phase0_successor_path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-phase0-0001/successor-manifest.json",
+  "phase0_successor_sha256": "dfa484754cf0105af700525c10ca7f404a584cd317568d44f4ecdc0184a4cdf8",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 7,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 7,
+      "discrepancy": 17,
+      "identity": 3
+    },
+    "decision_count": 27,
+    "decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+    "discrepancies_to_add": 17,
+    "existing_game_matches": 1811,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 981,
+    "plan_path": ".onboarding/san-diego-state/plan.json",
+    "review_path": ".onboarding/san-diego-state/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "request_id": "san-diego-state-expansion-stage2-recensus-0002",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "stage2_current_main_refresh_successor_path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-stage2-refresh-0001/successor-manifest.json",
+  "stage2_current_main_refresh_successor_sha256": "6314009110099c99b50c0a825ca4dc7066bafce5a722d9f91b6796e51c3688fd",
+  "stage2_current_main_refresh_verification_path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-stage2-refresh-0001/stage2-current-main-refresh-verification.json",
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": ".remote-implementation/successors/san-diego-state/san-diego-state-stage2-display-0001/successor-manifest.json",
+  "stage2_opponent_display_successor_sha256": "c5c2ead7447b4cb6ec0c00b42e13a53dcc4539ae3106f162ebb4f751a8defb1f",
+  "stage2_opponent_display_verification_path": ".remote-implementation/verifications/san-diego-state/san-diego-state-stage2-display-0001/stage2-opponent-display-verification.json",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "9308d192b09f3416196b9f6e8509c78be76ec8b5",
+  "target_tree_sha": "48ef857b67e3375dcfcfed852d47d1726661f866",
+  "tracked_mutation_proof": {
+    "after_head_sha": "9308d192b09f3416196b9f6e8509c78be76ec8b5",
+    "after_status": "",
+    "after_tree_sha": "48ef857b67e3375dcfcfed852d47d1726661f866",
+    "before_head_sha": "9308d192b09f3416196b9f6e8509c78be76ec8b5",
+    "before_status": "",
+    "before_tree_sha": "48ef857b67e3375dcfcfed852d47d1726661f866",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
