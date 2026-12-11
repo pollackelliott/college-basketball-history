@@ -15,6 +15,8 @@ on:
       - 'tests/test_research_stage4_source_acknowledged_coverage.py'
       - 'tools/home_chronology_contract.py'
       - 'tests/test_home_chronology_contract.py'
+      - 'tools/onboarding_hardening.py'
+      - 'tests/test_gonzaga_stage4_acceptance_compatibility.py'
 
 permissions:
   contents: read
@@ -34,6 +36,7 @@ jobs:
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_research_stage4*coverage.py'
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage4_runner.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_home_chronology_contract.py
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_gonzaga_stage4_acceptance_compatibility.py
 
   transport-preflight:
     if: github.event_name == 'push'
@@ -110,9 +113,12 @@ jobs:
                                          'tests/test_research_stage4_runner.py',
                                          '.github/workflows/research-checkpoint-directory-transport.yml'}
               changed = set(git('diff','--name-only',main,runtime).splitlines())
-              if changed not in (candidate_paths, projection_repair_paths):
+              acceptance_compatibility_paths = {'tools/onboarding_hardening.py',
+                                                'tests/test_gonzaga_stage4_acceptance_compatibility.py',
+                                                '.github/workflows/research-checkpoint-directory-transport.yml'}
+              if changed not in (candidate_paths, projection_repair_paths, acceptance_compatibility_paths):
                   raise SystemExit('author candidate changed paths differ')
-              allowed |= candidate_paths
+              allowed |= changed
           elif req['validation_mode'] == 'CANDIDATE_VALIDATION':
               if os.environ['GITHUB_REF_NAME'] != 'research/checkpoint-transport-requests/candidate-validation':
                   raise SystemExit('candidate outside reserved ref')
