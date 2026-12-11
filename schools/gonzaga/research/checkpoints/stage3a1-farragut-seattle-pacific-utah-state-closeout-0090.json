@@ -1,0 +1,196 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE3A1_FARRAGUT_SEATTLE_PACIFIC_UTAH_STATE_BOUNDED_CLOSEOUT_0090",
+  "school_key": "gonzaga",
+  "parent_commit": "1af0686a5a0749431ba491a6127802272427a445",
+  "protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "prior_project_and_target_evidence": [
+    "schools/gonzaga/research/checkpoints/stage3a1-project-evidence-closeout-0076.json",
+    "schools/gonzaga/research/checkpoints/stage3a1-institutional-source-review-0077.json"
+  ],
+  "institutional_sources": [
+    {
+      "url": "https://www.yumpu.com/en/document/view/26542586/historical-records-seattle-pacific-university",
+      "locator": "Previously accepted Seattle Pacific University Historical Records, All-Time Results, 1956-57 and 1957-58, indexed text of institutional reproduction",
+      "finding": "1956-57 notation distinguishes unmarked home, at-opponent away and special-site parenthetical labels. Two reciprocal entries establish Gonzaga AWAY. Exact 1955-56 rows not retrieved; download unavailable. Provenance is previously accepted institutional publication, not a new aggregator."
+    },
+    {
+      "url": "https://utahstateaggies.com/sports/mens-basketball/opponent-history/gonzaga/142",
+      "finding": "Starts 1970; inherited published reciprocal package has four UNKNOWN assertions (0076)."
+    },
+    {
+      "url": "https://gozags.com/news/2017/11/16/MBB_Welcomes_Utah_State_Saturday",
+      "finding": "Three 1952-53 results confirmed, no host."
+    },
+    {
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/utahstateaggies.com/documents/2024/12/3/2024-25_MBB_Media_Guide.pdf",
+      "finding": "Current media guide visual inspection unavailable; prior accepted source assertions UNKNOWN; no new notation inferred."
+    },
+    {
+      "url": "https://usu-clone.libraryhost.com/repositories/2/resources/315/collection_organization",
+      "finding": "Indexed archival program February 28 1953; opened finding aid lacks item text and host role."
+    },
+    {
+      "url": "https://cdapress.com/news/2021/oct/08/moving-history-forward-closing-idahos-largest-city/",
+      "finding": "Local history confirms Farragut College closure in 1949; no institutional itemized schedule located in bounded discovery."
+    }
+  ],
+  "fallback_family": "Historic Oregon Newspapers, retained exact result and schedule evidence plus bounded class-level retrieval. No venue research.",
+  "decisions": [
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-005",
+      "season_label": "1947-48",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Jan. 31, 1948 score report: Gonzaga 46, Farragut 30",
+      "opponent_key": "farragut-college",
+      "site": "UNKNOWN",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042472/1948-01-31/ed-1/seq-8/",
+      "basis": "January 31 1948 score report 46-30; November 19 schedule names other fixtures, not host of this result.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-006",
+      "season_label": "1947-48",
+      "game_date": "1948-02-03",
+      "source": "Oregon Historic Newspapers contemporary result + preseason schedule",
+      "source_locator": "Feb. 4, 1948 score report: Gonzaga 59, Farragut 30; preseason schedule separately placed Farragut on Feb. 3",
+      "opponent_key": "farragut-college",
+      "site": "UNKNOWN",
+      "url": "https://oregonnews.uoregon.edu/lccn/2026234413/1947-11-19/ed-1/seq-2.pdf",
+      "basis": "November 19 1947 UP schedule visually verified: adds February 3 game against Farragut, without host marker. November 25 at Farragut is a different fixture. Accepted February 4 score 59-30 does not establish host.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-013",
+      "season_label": "1946-47",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers — Medford Mail Tribune",
+      "source_locator": "Jan. 15, 1947 United Press college score: Gonzaga 53, Farragut Tech 31",
+      "opponent_key": "farragut-college",
+      "site": "UNKNOWN",
+      "basis": "Retained January 15 1947 score 53-31; no institutional itemized site source located for closed Farragut College and no exact host corroboration in bounded newspaper search.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-015",
+      "season_label": "1946-47",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers — Capital Journal",
+      "source_locator": "Feb. 1 AP road-trip preview says Gonzaga departed on heels of 59-45 triumph over Farragut college",
+      "opponent_key": "farragut-college",
+      "site": "UNKNOWN",
+      "basis": "Retained February 1 1947 AP road trip preview says Gonzaga departed after beating Farragut 59-45; does not state who hosted preceding game.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-NW5558-001",
+      "season_label": "1955-56",
+      "game_date": "1956-01-20",
+      "source": "Eugene Register-Guard, contemporary Jan 21 AP/UP story",
+      "source_locator": "1956-01-21 p7: Gonzaga defeated Seattle Pacific Friday 77-65",
+      "opponent_key": "seattle-pacific",
+      "site": "UNKNOWN",
+      "url": "https://www.yumpu.com/en/document/view/26542586/historical-records-seattle-pacific-university",
+      "basis": "Retained January 21 1956 contemporary 77-65 report does not establish host. Previously accepted SPU institutional record reproduction accessible in indexed excerpts only; exact 1955-56 notation not recovered. No inference from later series.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-NW5558-002",
+      "season_label": "1955-56",
+      "game_date": "1956-01-21",
+      "source": "Oregon Statesman, contemporary Jan 22 basketball scores",
+      "source_locator": "1956-01-22 p8 Saturday: Gonzaga 57 Seattle Pacific 56",
+      "opponent_key": "seattle-pacific",
+      "site": "UNKNOWN",
+      "url": "https://www.yumpu.com/en/document/view/26542586/historical-records-seattle-pacific-university",
+      "basis": "Retained January 22 1956 57-56 scoreboard does not establish host. Previously accepted SPU institutional record reproduction accessible in indexed excerpts only; exact 1955-56 notation not recovered.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-NW5558-007",
+      "season_label": "1956-57",
+      "game_date": "1957-02-01",
+      "source": "Medford Mail Tribune contemporary Feb 3 college scores + Seattle Pacific institutional historical season results",
+      "source_locator": "Feb 3 Friday college scores: SPU 67 Gonzaga 66; SPU institutional original lists 66 Gonzaga 65",
+      "opponent_key": "seattle-pacific",
+      "site": "AWAY",
+      "url": "https://www.yumpu.com/en/document/view/26542586/historical-records-seattle-pacific-university",
+      "basis": "Retained Seattle Pacific institutional Historical Records, All-Time Results, 1956-57, indexed literal 66 Gonzaga 65 immediately followed by 75 Gonzaga 88. Same season distinguishes at Eastern Oregon, at Western Washington, at Puget Sound, and Seattle University (at Arena); next season explicitly at Gonzaga. Unmarked opponent denotes SPU home. Distinct February 1 loss already accepted despite one-point score conflict; preserve both scores UNKNOWN.",
+      "disposition": "RESOLVED_INSTITUTIONAL_EVIDENCE"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-NW5558-008",
+      "season_label": "1956-57",
+      "game_date": "1957-02-02",
+      "source": "Medford Mail Tribune Feb 4 Saturday college scores and SPU historical 1956-57 season results",
+      "source_locator": "Feb4 p8 Saturday: Gonzaga 88 Seattle Pacific 75; SPU official season entry 75 Gonzaga 88",
+      "opponent_key": "seattle-pacific",
+      "site": "AWAY",
+      "url": "https://www.yumpu.com/en/document/view/26542586/historical-records-seattle-pacific-university",
+      "basis": "Retained Seattle Pacific institutional Historical Records, All-Time Results, 1956-57, indexed literal 75 Gonzaga 88. Same source-season explicit at-opponent and special-site notation establishes unmarked home convention, thus Gonzaga AWAY. Exact reciprocal score and next-day game corroborated by retained February 4 report.",
+      "disposition": "RESOLVED_INSTITUTIONAL_EVIDENCE"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-XREC-005",
+      "season_label": "1952-53",
+      "game_date": "",
+      "source": "Authenticated protected-main published reciprocal institutional source-games.csv",
+      "source_locator": "utah-state UST-S1-00776; 124; literal: Gonzaga L 72 83",
+      "opponent_key": "utah-state",
+      "site": "UNKNOWN",
+      "url": "https://gozags.com/news/2017/11/16/MBB_Welcomes_Utah_State_Saturday",
+      "basis": "Official Gonzaga series recap confirms 83-72 first meeting in 1952; no host specified. Published reciprocal assertion UNKNOWN and official opponent-history starts in 1970. No aggregator-only site acceptance.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-XREC-006",
+      "season_label": "1952-53",
+      "game_date": "",
+      "source": "Authenticated protected-main published reciprocal institutional source-games.csv",
+      "source_locator": "utah-state UST-S1-00796; 124; literal: Gonzaga W 83 64",
+      "opponent_key": "utah-state",
+      "site": "UNKNOWN",
+      "url": "https://usu-clone.libraryhost.com/repositories/2/resources/315/collection_organization",
+      "basis": "Official Gonzaga recap confirms 83-64 first of two consecutive Utah State wins. Utah State archive indexed February 28 1953 Gonzaga program but accessible finding aid lacks host or program image. Do not infer host from collection location; reciprocal assertion UNKNOWN.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-XREC-007",
+      "season_label": "1952-53",
+      "game_date": "",
+      "source": "Authenticated protected-main published reciprocal institutional source-games.csv",
+      "source_locator": "utah-state UST-S1-00797; 124; literal: Gonzaga W 67 65",
+      "opponent_key": "utah-state",
+      "site": "UNKNOWN",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1953-03-01/ed-1/seq-17/ocr/",
+      "basis": "Official Gonzaga recap confirms 67-65 second of consecutive Utah State wins, contemporary March 1 scoreboard confirms score without host. Reciprocal assertion UNKNOWN.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-XREC-010",
+      "season_label": "1955-56",
+      "game_date": "",
+      "source": "Authenticated protected-main published reciprocal institutional source-games.csv",
+      "source_locator": "utah-state UST-S1-00851; 125; literal: Gonzaga W 92 91",
+      "opponent_key": "utah-state",
+      "site": "UNKNOWN",
+      "url": "https://oregonnews.uoregon.edu/lccn/sn90066132/1955-12-08/ed-1/seq-51.pdf",
+      "basis": "December 8 1955 Capital Journal AP story, visually verified, Spokane dateline and touring Aggies 92-91; no explicit host or neutral exclusion. Retain UNKNOWN rather than infer from geography; headline inconsistent but body exact, no score correction.",
+      "disposition": "RESEARCHED_UNRESOLVED"
+    }
+  ],
+  "counts": {
+    "reviewed": 12,
+    "resolved_away": 2,
+    "new_researched_unresolved": 10,
+    "classified": 420,
+    "researched_unresolved": 106,
+    "pending": 24,
+    "regular": 550,
+    "postseason": 18
+  },
+  "limits": "Seattle Pacific early full record book access limited to indexed institutional reproduction; Utah State guide screenshots inaccessible. No claim exhaustive archival review. Score conflict for 1957-02-01 preserved. No change to dates, outcomes, scores, game types, venues or earlier accepted sites.",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false
+}
