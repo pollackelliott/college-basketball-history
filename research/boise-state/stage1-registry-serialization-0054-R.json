@@ -1,0 +1,46 @@
+{
+  "checkpoint": "0054-R",
+  "predecessor": "ffdf10fea1f4750dfca6029e4fa7a7ac254b7a77",
+  "protected_main_sha": "be333ed31b71fd9c153c367716fd8e8a51d4ef4c",
+  "merged_amendment": {
+    "pr": 799,
+    "head": "1adfd1525285173a893676acfad5206cbc3c5235",
+    "merge": "be333ed31b71fd9c153c367716fd8e8a51d4ef4c"
+  },
+  "status": "REGISTRY_SERIALIZED_PR_PENDING_CONTROL_CENTER_MERGE",
+  "verified_handoff_sha256": "5559cc291e8e9fccbad905a15a230792872e2e2df52e99b0408fc1ed26388188",
+  "verified_handoff_members": 5,
+  "candidate_sha256": "a3c4f4befabd26d636d6549b62e589e433bb1971e675d3ea82ca8ddf675c69ae",
+  "proposed_registry_sha256": "37663b2d29f365313db9432d1862db3876d628e59bf7f32343cf8b1af71ee15f",
+  "registry_pr": {
+    "number": 801,
+    "url": "https://github.com/pollackelliott/college-basketball-history/pull/801",
+    "base": "be333ed31b71fd9c153c367716fd8e8a51d4ef4c",
+    "head": "a40e5fdb2de2b3dcd2f1f48380fbbfaf7b5cc30f",
+    "tree": "4e5dceb96039abd3e6e142bc15076bf8e223a405",
+    "registry_blob": "d9d00e6da50336926cd6185b7c921c8e210af15f",
+    "branch": "authority/boise-stage1-closeout-0053-r",
+    "changed_paths": [
+      "data/reference/early-aggregate-coverage-authorities.json"
+    ],
+    "prior_cases_preserved": 8,
+    "exact_boise_cases_added": 33,
+    "normal_ci": [
+      {
+        "name": "Opponent identity tooling validation",
+        "status": "in_progress",
+        "conclusion": null,
+        "url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48852345886"
+      }
+    ]
+  },
+  "merged_main_runtime_blobs": {
+    "tools/research_stage1_aggregate_coverage.py": "e76f4fa81df53f325ed3243de8dbdf1d736773dc",
+    "tools/research_stage1_early_history_uncertainty.py": "42c242fd79052cee64454ae59032186a34c8532b",
+    "tools/research_stage1_early_accounting_closeout.py": "806d35ca482aac96cb133156f1537ad8f8d15dc6"
+  },
+  "stage1_complete_under_proposed_authority": true,
+  "stage1_complete_under_protected_main_authority": false,
+  "stage2_authorized": false,
+  "next": "Coordinate registry merge with Control Center after exact-head normal CI. Authenticate exact protected-main successor and installed 33 entries, then invoke permanent audit/closeout/verify-closeout using protected-main registry and current exact validator files. No historical or tooling change."
+}
