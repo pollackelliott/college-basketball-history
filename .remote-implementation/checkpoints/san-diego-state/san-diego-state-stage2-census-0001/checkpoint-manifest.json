@@ -1,0 +1,95 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "9212aca9e475918f74ae9c327cec0fab2bdc232399131c5b9b7c675395b336c0",
+    "implementation-stage2-status.json": "537483f94f4029ca818cda76afb65580253fbee39e39b32eeda7327b71e92c45",
+    "plan.json": "0427b918f39b9314f3212e349006381fb256fff85f0cd324554bca6043a43c4b",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "21c0ca6bd9901a21eeafd8fa2e6f37e91700acafb981ba9fbdf1ad640c2feb8c"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "9212aca9e475918f74ae9c327cec0fab2bdc232399131c5b9b7c675395b336c0",
+    "implementation-stage2-status.json": "fa75385bb4d7c5bc8a39e8d7931f859ca5803c6ccbbb25ef801d914e484166f5",
+    "plan.json": "303fa11e6510cc8d12c8a3a244da09cb300ca482b08ca9b9230a286f00910264",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "bce0569b1fbd934410b0c0cc51b50df924f50b0f77cf9008284c139581f4be02"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "9212aca9e475918f74ae9c327cec0fab2bdc232399131c5b9b7c675395b336c0",
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "capability_preflight": {
+    "blocker_count": 14,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_fields": {},
+    "site_or_han_review_decision_ids": [],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 14,
+      "topology": "preflight_blockers"
+    }
+  ],
+  "command_exit_code": 1,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "san-diego-state"
+  ],
+  "phase0_protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "phase0_successor_path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-phase0-0001/successor-manifest.json",
+  "phase0_successor_sha256": "dfa484754cf0105af700525c10ca7f404a584cd317568d44f4ecdc0184a4cdf8",
+  "preflight": {
+    "blocker_count": 14,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/san-diego-state/plan.json",
+    "review_path": ".onboarding/san-diego-state/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "request_id": "san-diego-state-stage2-census-0001",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "stage2_current_main_refresh_successor_path": null,
+  "stage2_current_main_refresh_successor_sha256": null,
+  "stage2_current_main_refresh_verification_path": null,
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "BLOCKED",
+  "target_authority_kind": "PHASE0_SUCCESSOR",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "90cdf46d732bda59e91b73ee675a88172fdbb313",
+  "target_tree_sha": "26d3f4a193bf8b5a2e4aaef9baf61aba65f25e26",
+  "tracked_mutation_proof": {
+    "after_head_sha": "90cdf46d732bda59e91b73ee675a88172fdbb313",
+    "after_status": "",
+    "after_tree_sha": "26d3f4a193bf8b5a2e4aaef9baf61aba65f25e26",
+    "before_head_sha": "90cdf46d732bda59e91b73ee675a88172fdbb313",
+    "before_status": "",
+    "before_tree_sha": "26d3f4a193bf8b5a2e4aaef9baf61aba65f25e26",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
