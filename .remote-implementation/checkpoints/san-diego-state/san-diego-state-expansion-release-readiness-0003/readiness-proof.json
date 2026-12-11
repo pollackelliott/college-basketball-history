@@ -1,0 +1,148 @@
+{
+  "apply_protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "apply_request_id": "san-diego-state-expansion-stage2-sealed-apply-0001",
+  "approved_plan_hash": "97a133ac07c47a3d00d25a575df9570ad1bea8bea9cfef741c5048145499630a",
+  "changed_path_count": 24,
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_READINESS",
+  "owner_gate_2": false,
+  "permanent_release_gates": "PASS",
+  "pr_created": false,
+  "presentation_dual_boundary": {
+    "approved_plan_hash": "97a133ac07c47a3d00d25a575df9570ad1bea8bea9cfef741c5048145499630a",
+    "direct_card_renderer_proof": {
+      "after_sha256": {
+        "conference": "df8f8cc639a117c902dfd536ca71aa1179bd9baa14dd15366ae19e9146e643d1",
+        "home": "3083d81f855e7a31ced0cae7b5295f12dea42c6605e8ec7d37c139a72f7ea99c"
+      },
+      "before_sha256": {
+        "conference": "df8f8cc639a117c902dfd536ca71aa1179bd9baa14dd15366ae19e9146e643d1",
+        "home": "16ee5ef70bc8683195332a43f0a7cd716f3b156f7dde55079175174b56fdefc7"
+      },
+      "changed_cards": [
+        "home"
+      ],
+      "data_mutation": "NONE",
+      "final_home_rows": [
+        [
+          "VEN-001211",
+          "Aztec Gym",
+          "1933–1961",
+          1933,
+          false
+        ],
+        [
+          "VEN-000995",
+          "Peterson Gym",
+          "1961–1971; 1973–1977; 1992–1995",
+          1961,
+          false
+        ],
+        [
+          "VEN-000182",
+          "San Diego Sports Arena",
+          "1971–1973; 1977–1992; 1995–1997",
+          1971,
+          false
+        ],
+        [
+          "VEN-000226",
+          "Viejas Arena",
+          "1997–Present",
+          1997,
+          true
+        ]
+      ],
+      "games": 2799,
+      "inherited_projection": {
+        "baseline_games": 1711,
+        "baseline_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+        "inherited_rows": 7,
+        "sealed_games": 2799,
+        "supplemental_rows": 2
+      },
+      "school_key": "san-diego-state",
+      "status": "PASS"
+    },
+    "full_rehearsal_changed_paths": [
+      "data/canonical/games.csv",
+      "data/evidence/game-assertions-0002.csv",
+      "data/reconciliation/discrepancies.csv",
+      "data/reconciliation/onboarding-decisions/san-diego-state-97a133ac07c4.json",
+      "site/data/manifest.json",
+      "site/data/primary-home-history.json",
+      "site/data/programs.json",
+      "site/data/teams/arizona-state.json",
+      "site/data/teams/arizona.json",
+      "site/data/teams/byu.json",
+      "site/data/teams/california.json",
+      "site/data/teams/colorado-state.json",
+      "site/data/teams/iowa-state.json",
+      "site/data/teams/minnesota.json",
+      "site/data/teams/nevada.json",
+      "site/data/teams/san-diego-state.json",
+      "site/data/teams/san-jose-state.json",
+      "site/data/teams/stanford.json",
+      "site/data/teams/uc-davis.json",
+      "site/data/teams/ucla.json",
+      "site/data/teams/unlv.json",
+      "site/data/teams/usc.json",
+      "site/data/teams/utep.json",
+      "site/index.html"
+    ],
+    "kind": "REMOTE_IMPLEMENTATION_PRESENTATION_DUAL_RELEASE_BOUNDARY_V1",
+    "original_apply_base_sha": "9308d192b09f3416196b9f6e8509c78be76ec8b5",
+    "original_apply_path_hash_equivalence": "PASS",
+    "original_manifest_modified": false,
+    "original_release_changed_path_count": 23,
+    "original_release_changed_paths": [
+      "data/canonical/games.csv",
+      "data/evidence/game-assertions-0002.csv",
+      "data/reconciliation/discrepancies.csv",
+      "data/reconciliation/onboarding-decisions/san-diego-state-97a133ac07c4.json",
+      "site/data/manifest.json",
+      "site/data/primary-home-history.json",
+      "site/data/programs.json",
+      "site/data/teams/arizona-state.json",
+      "site/data/teams/arizona.json",
+      "site/data/teams/byu.json",
+      "site/data/teams/california.json",
+      "site/data/teams/colorado-state.json",
+      "site/data/teams/iowa-state.json",
+      "site/data/teams/minnesota.json",
+      "site/data/teams/nevada.json",
+      "site/data/teams/san-diego-state.json",
+      "site/data/teams/san-jose-state.json",
+      "site/data/teams/stanford.json",
+      "site/data/teams/uc-davis.json",
+      "site/data/teams/ucla.json",
+      "site/data/teams/unlv.json",
+      "site/data/teams/usc.json",
+      "site/data/teams/utep.json"
+    ],
+    "original_sealed_sha": "a626b17c0448894ca764517a9a30b35d9557e0a0",
+    "original_sealed_tree_sha": "8154be6712b7ada59f1bff75137f46965eb2b78a",
+    "owner_gate_2_approved": false,
+    "presentation_accepted_site_blob_sha": "b988a88768ad965335912f766f28a9d4e66935ed",
+    "presentation_changed_paths": [
+      "site/index.html"
+    ],
+    "presentation_site_sha256": "12310e27fe3264d3a8757ccd3db976b6c7109e3a249b06a1c38254e6e2cc4a71",
+    "presentation_source_protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+    "presentation_successor_sha": "cc839894fff541534c3c5434d37c0d6b0c59f4b5",
+    "presentation_successor_tree_sha": "1f3981bc5e76db5f3ed7707be1ff58c2d0ebefde",
+    "presentation_tree_equivalence": "PASS",
+    "school_key": "san-diego-state",
+    "tracked_basketball_mutation_after_seal": "NONE"
+  },
+  "preview_verified": false,
+  "protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "release_manifest_sha256": "13a08b6493241146bf8e645b585770f01deaab323ae3c3f861b7d5cb8fab1f93",
+  "school_key": "san-diego-state",
+  "status": "RELEASE_READINESS_PASS",
+  "successor_sha256": "8eca87b68ac797176b4f81f72967710849542a55cc0e72843da9667ee801b366",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "cc839894fff541534c3c5434d37c0d6b0c59f4b5",
+  "tracked_mutation": "NONE",
+  "verification_sha256": "ee7dcfdac92fe0e89b80c3146e3019e417d2e40d0a54bc15ab69a64f37d54f24",
+  "writeahead_sha256": "c247f75a9bdd6e9132e2bb04ece8e680ccbcd313f6fc26902288a9c9e3869525"
+}

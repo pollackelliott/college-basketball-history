@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-diego-state-expansion-release-readiness-0003",
+  "school_key": "san-diego-state",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "787e71fc4d5027f3aac22585532eab4d8b937d52",
+  "previous_control_state_sha256": "51db3b370e402def11862b91db40f4ad36d5e2904d14a14e55421620a2a92394",
+  "expected_protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "cc839894fff541534c3c5434d37c0d6b0c59f4b5",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "8eca87b68ac797176b4f81f72967710849542a55cc0e72843da9667ee801b366"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "ee7dcfdac92fe0e89b80c3146e3019e417d2e40d0a54bc15ab69a64f37d54f24"
+  },
+  "presentation_refresh_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-release-presentation-refresh-0001/successor-manifest.json",
+    "sha256": "13f95d358adee8478511317e41fcaae9213deda386bd5c10bbe7ec0b4c437fb3"
+  },
+  "presentation_refresh_verification": {
+    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-release-presentation-refresh-0001/presentation-refresh-verification.json",
+    "sha256": "c884397ef9e4117f3ec540d61f19834b28c46e60275799a20d7a52cc9662202d"
+  },
+  "approved_plan_hash": "97a133ac07c47a3d00d25a575df9570ad1bea8bea9cfef741c5048145499630a",
+  "release_manifest_sha256": "13a08b6493241146bf8e645b585770f01deaab323ae3c3f861b7d5cb8fab1f93",
+  "authority": {
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "stage2_reconciliation_diagnostic": false,
+    "release_presentation_refresh": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "release_readiness": true
+  },
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "san-diego-state-expansion-release-preview-0003"
+  },
+  "creation_provenance": {
+    "origin": "Fresh independently verified SDSU inherited chronology presentation refresh sequence 960, checkpoint 0957 and Control Center authorization",
+    "authorization": "Continue through fresh corrected Preview verification only; preserve Gate 1, exact sealed history and Integration Freeze. No Gate 2, merge or Production authority."
+  }
+}
