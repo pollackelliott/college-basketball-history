@@ -1,0 +1,301 @@
+{
+  "schema_version": 1,
+  "kind": "STAGE3A1_WHITMAN_INSTITUTIONAL_CLOSEOUT_0079",
+  "school_key": "gonzaga",
+  "parent_commit": "86253f2847de5153922f30c5e14dcc9ef2803918",
+  "protected_main_sha": "9884906b20490872f988af804e4711f1ffb2b6a7",
+  "parent_review": "schools/gonzaga/research/checkpoints/stage3a1-idaho-institutional-closeout-0078.json",
+  "project_evidence_checkpoint": "schools/gonzaga/research/checkpoints/stage3a1-project-evidence-closeout-0076.json",
+  "source_family": "Whitman official institutional archive and one original Northwest press fallback family (Historic Oregon Newspapers); no venue work",
+  "sources": [
+    {
+      "url": "https://whitmanblues.com/sports/2015/2/17/MBB_0217153659.aspx",
+      "finding": "Historical statistics archive reaches 1950-51, season aggregate table, no relevant game-specific host column."
+    },
+    {
+      "url": "https://library.whitman.edu/archives/digital-projects/",
+      "finding": "Links Arminda archive; https://arminda.whitman.edu/ inaccessible through web; earlier collection access and record-book limits documented in checkpoint 0060. Not evidence of absence."
+    },
+    {
+      "url": "https://www.whitman.edu/whitman-stories/2019/digital-newspaper-archives",
+      "finding": "Digitized Pioneer coverage broadly 1896-2009."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1942-01-08/ed-1/seq-7/",
+      "finding": "Jan 7 Whitman special dispatch explicitly schedules Gonzaga here on Monday and Tuesday."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1944-01-08/ed-1/seq-7/",
+      "finding": "Jan 7 game first of two at Whitman, AP report describes Gonzaga appearing here."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/2026234413/1944-01-10/ed-1/seq-8/ocr/",
+      "finding": "Jan 8 Whitman victory, second night of same series."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/2026234413/1944-02-12/ed-1/seq-6/ocr/",
+      "finding": "Spokane locality for 57-32, no explicit host beyond locality."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042472/1943-01-16/ed-1/seq-6/ocr/",
+      "finding": "Walla Walla locality for 53-40."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-02-23/ed-1/seq-2/",
+      "finding": "Spokane dateline, 79-48."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn90051770/1943-02-24/ed-1/seq-9/",
+      "finding": "89-68 score list."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/2006260039/1937-12-15/ed-1/seq-6/ocr/",
+      "finding": "Spokane dateline paired scores."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/2006260039/1938-01-08/ed-1/seq-4/ocr/",
+      "finding": "Walla Walla dateline only."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn90066132/1953-12-17/ed-1/seq-17/ocr/",
+      "finding": "Material contradictory result for exact 1953 individual record game."
+    },
+    {
+      "url": "https://oregonnews.uoregon.edu/lccn/sn97071090/1957-12-04/ed-1/seq-6/ocr/",
+      "finding": "79-55 score list."
+    }
+  ],
+  "prior_archive_limits": "schools/gonzaga/research/checkpoints/stage1-1917-1918-whitman-archive-source-limit-checkpoint-20261127.md",
+  "decisions": [
+    {
+      "research_game_id": "GONZAGA-EXP-WHITMAN-001",
+      "season_label": "1950-51",
+      "game_date": "1951-01-13",
+      "source": "Gonzaga 2026-27 Men's Basketball Record Book",
+      "source_locator": "Records p.30; Biggest Margin of Victory: Whitman, 1-13-51 (90-39)",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Existing accepted score/record evidence contains no direct H/A/N; indexed bounded family review yielded no additional host support."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-WHITMAN-002",
+      "season_label": "1953-54",
+      "game_date": "1953-12-16",
+      "source": "Gonzaga 2026-27 Men's Basketball Record Book",
+      "source_locator": "Records p.27: Jerry Vermillion 44 vs. Whitman (12-16-53); all-time opponent record p.42: Whitman 12-0",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Dec 17 1953 Capital Journal AP account of exact Vermillion 44-point game reports Gonzaga L73-75, contradicting inherited W inferred from modern 12-0 series aggregate. Walla Walla dateline alone does not establish H/A/N. Separate material result discrepancy registered for bounded follow-up before freeze; no core field changed."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-013",
+      "season_label": "1949-50",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers conflicting contemporary score reports",
+      "source_locator": "Dec. 8, 1949 score reports agree Gonzaga won and scored 65; Whitman total appears as 20 in one OCR/source rendering and 29 in another",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Existing accepted score/record evidence contains no direct H/A/N; indexed bounded family review yielded no additional host support."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-019",
+      "season_label": "1949-50",
+      "game_date": "1950-01-30",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Jan. 31, 1950 article labels Monday's results: Gonzaga 77, Whitman 32",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Existing accepted score/record evidence contains no direct H/A/N; indexed bounded family review yielded no additional host support."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4752-029",
+      "season_label": "1951-52",
+      "game_date": "",
+      "source": "Oregon Historic Newspapers contemporary score report",
+      "source_locator": "Dec. 15, 1951 score list: Gonzaga 64, Whitman 41",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Existing accepted score/record evidence contains no direct H/A/N; indexed bounded family review yielded no additional host support."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-002",
+      "season_label": "1941-42",
+      "game_date": "1942-01-12",
+      "source": "Oregon Historic Newspapers — La Grande Evening Observer + Oregon Statesman schedule",
+      "source_locator": "Jan. 13 score Gonzaga 56, Whitman 46; Jan. 8 Whitman schedule says Gonzaga here next Monday and Tuesday, fixing first game to Jan. 12",
+      "site": "AWAY",
+      "basis": "Whitman College special Jan 7 dispatch explicitly says Whitman will meet Gonzaga here next Monday and Tuesday, contrasting the preceding Portland trip. Exact Jan 12 result/date already established in accepted ledger. Whitman hosts ordinary two-game series, not inference from city.",
+      "urls": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1942-01-08/ed-1/seq-7/",
+        "https://oregonnews.uoregon.edu/lccn/2026234413/1942-01-13/ed-1/seq-4/ocr/"
+      ],
+      "disposition": "RESOLVED_INSTITUTIONAL_EVIDENCE"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-003",
+      "season_label": "1941-42",
+      "game_date": "1942-01-13",
+      "source": "Oregon Historic Newspapers — La Grande Evening Observer + Oregon Statesman schedule",
+      "source_locator": "Jan. 14 score Gonzaga 37, Whitman 35; Jan. 8 schedule fixes second game of Monday/Tuesday series to Jan. 13",
+      "site": "AWAY",
+      "basis": "Same explicit Whitman-host series schedule; Jan 14 score listing confirms Gonzaga 37 Whitman 35 on second night.",
+      "urls": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1942-01-08/ed-1/seq-7/",
+        "https://oregonnews.uoregon.edu/lccn/2026234413/1942-01-14/ed-1/seq-6/ocr/"
+      ],
+      "disposition": "RESOLVED_INSTITUTIONAL_EVIDENCE"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-008",
+      "season_label": "1943-44",
+      "game_date": "1944-01-07",
+      "source": "Oregon Historic Newspapers — Oregon Statesman",
+      "source_locator": "Jan. 8 report: Gonzaga defeated Whitman 49-34 last night in first game of series; exact date 1944-01-07",
+      "site": "AWAY",
+      "basis": "Jan 8 AP report says visiting Gonzaga quintet appeared here and won 49-34 in first of two-game series at Whitman; ordinary host series, no neutral event.",
+      "urls": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1944-01-08/ed-1/seq-7/"
+      ],
+      "disposition": "RESOLVED_INSTITUTIONAL_EVIDENCE"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-009",
+      "season_label": "1943-44",
+      "game_date": "1944-01-08",
+      "source": "Oregon Historic Newspapers — La Grande Evening Observer",
+      "source_locator": "Jan. 10 report: Whitman broke Gonzaga's 11-game streak Saturday night 53-48; exact date 1944-01-08",
+      "site": "AWAY",
+      "basis": "Second night of exact two-game series described in Jan 8 AP report; Jan 10 UP report from Walla Walla confirms Whitman 53-48 on Saturday and the same streak broken. Host role from paired series context, not dateline alone.",
+      "urls": [
+        "https://oregonnews.uoregon.edu/lccn/sn85042470/1944-01-08/ed-1/seq-7/",
+        "https://oregonnews.uoregon.edu/lccn/2026234413/1944-01-10/ed-1/seq-8/ocr/"
+      ],
+      "disposition": "RESOLVED_INSTITUTIONAL_EVIDENCE"
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-SF4147-012",
+      "season_label": "1943-44",
+      "game_date": "1944-02-11",
+      "source": "Oregon Historic Newspapers — La Grande Evening Observer",
+      "source_locator": "Feb. 12 UP report: Gonzaga turned back Whitman 57-32 last night; exact date 1944-02-11",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Feb 12 1944 UP report says 57-32 game here in Spokane; lacks explicit home role or visiting-series context beyond locality; preserve UNKNOWN."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-NW5558-009",
+      "season_label": "1957-58",
+      "game_date": "1957-12-03",
+      "source": "Medford Mail Tribune Dec 4 contemporaneous Tuesday college scoreboard",
+      "source_locator": "Dec4 p6 Tuesday college basketball Gonzaga 79 Whitman 55",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Dec 4 1957 score list only."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-WHITMAN-194243-001",
+      "season_label": "1942-43",
+      "game_date": "1943-01-15",
+      "source": "Eugene Register-Guard Jan. 16, 1943 p.6 original United Press game report",
+      "source_locator": "https://oregonnews.uoregon.edu/lccn/sn85042472/1943-01-16/ed-1/seq-6/ocr/ ; 'ZAGS FINALLY WIN' Walla Walla Jan.16 UP, Gonzaga beat Whitman 53-40 last night",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Jan 16 1943 UP report says 53-40 game here at Walla Walla; no independent explicit host role; preserve UNKNOWN."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OWNER-194243-002",
+      "season_label": "1942-43",
+      "game_date": "1943-02-22",
+      "source": "Contemporary reports preserved in checkpoint 0061 candidate decision matrix",
+      "source_locator": "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-02-23/ed-1/seq-2/",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Feb 23 1943 AP report describes 79-48 at Spokane dateline only; no host role."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OWNER-194243-003",
+      "season_label": "1942-43",
+      "game_date": "",
+      "source": "Contemporary reports preserved in checkpoint 0061 candidate decision matrix",
+      "source_locator": "https://oregonnews.uoregon.edu/lccn/sn90051770/1943-02-24/ed-1/seq-9/",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Feb 24 1943 UP score list only, 89-68."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OWNER-193738-001",
+      "season_label": "1937-38",
+      "game_date": "1937-12-13",
+      "source": "Contemporary reports preserved in checkpoint 0061 candidate decision matrix",
+      "source_locator": "https://oregonnews.uoregon.edu/lccn/2006260039/1937-12-14/ed-1/seq-6/ocr/ ; https://oregonnews.uoregon.edu/lccn/sn90066132/1937-12-15/ed-1/seq-8/ ; https://oregonnews.uoregon.edu/lccn/2006260039/1938-02-21/ed-1/seq-4/",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Dec 14 report 43-38 and Dec 15 series recap Spokane dateline only."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OWNER-193738-002",
+      "season_label": "1937-38",
+      "game_date": "1937-12-14",
+      "source": "Contemporary reports preserved in checkpoint 0061 candidate decision matrix",
+      "source_locator": "https://oregonnews.uoregon.edu/lccn/sn90066132/1937-12-15/ed-1/seq-8/ ; https://oregonnews.uoregon.edu/lccn/2006260039/1938-02-21/ed-1/seq-4/",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Dec 15 report 53-46 and previous night result, Spokane dateline only."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OWNER-193738-003",
+      "season_label": "1937-38",
+      "game_date": "1938-01-07",
+      "source": "Contemporary reports preserved in checkpoint 0061 candidate decision matrix",
+      "source_locator": "https://oregonnews.uoregon.edu/lccn/2006260039/1938-01-08/ed-1/seq-4/ocr/ ; https://oregonnews.uoregon.edu/lccn/2006260039/1938-02-21/ed-1/seq-4/",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Jan 8 report Whitman 54-27 Walla Walla dateline only."
+    },
+    {
+      "research_game_id": "GONZAGA-EXP-OWNER-193738-004",
+      "season_label": "1937-38",
+      "game_date": "1938-01-08",
+      "source": "Contemporary reports preserved in checkpoint 0061 candidate decision matrix",
+      "source_locator": "https://oregonnews.uoregon.edu/lccn/sn90066132/1938-01-10/ed-1/seq-3/ocr/ ; https://oregonnews.uoregon.edu/lccn/2006260039/1938-02-21/ed-1/seq-4/",
+      "site": "UNKNOWN",
+      "disposition": "RESEARCHED_UNRESOLVED",
+      "basis": "Project reuse complete 0076; target year-by-year scope limit 0077; opponent statistics archive gives season aggregates rather than relevant game-level hosts; Arminda original newspaper archive inaccessible; bounded original Oregon press review and accepted prior reports do not establish additional host roles. Preserve uncertainty, not proof of archival absence. Jan 9 score list and accepted prior reports do not establish explicit host."
+    }
+  ],
+  "material_new_core_exception": {
+    "research_game_id": "GONZAGA-EXP-WHITMAN-002",
+    "date": "1953-12-16",
+    "current_result": "W",
+    "current_scores": [
+      "",
+      ""
+    ],
+    "new_source_result": "L",
+    "new_source_scores": [
+      73,
+      75
+    ],
+    "source_url": "https://oregonnews.uoregon.edu/lccn/sn90066132/1953-12-17/ed-1/seq-17/ocr/",
+    "source_locator": "Capital Journal, December 17 1953, page 17, Vermillion Scores 44",
+    "identity_basis": "Exact opponent, date (Wednesday night), scorer and 44-point individual record agree with Gonzaga official record and 2017 obituary https://gozags.com/news/2017/10/26/GU_Athletics_Mourns_the_Passing_of_Former_Zag_Jerry_Vermillion; modern aggregate series record is not game-specific.",
+    "disposition": "MATERIAL_NEW_RESULT_CONTRADICTION_PENDING_BOUNDED_ADJUDICATION_BEFORE_FREEZE",
+    "core_fields_changed": false
+  },
+  "counts": {
+    "reviewed": 18,
+    "new_resolutions": 4,
+    "new_terminal_unknown": 14,
+    "regular_site_census": {
+      "HOME": 198,
+      "OPPONENT_HOME": 206,
+      "NEUTRAL": 13,
+      "UNKNOWN": 134
+    },
+    "pending": 84,
+    "cumulative_researched_unresolved": 50
+  },
+  "limits": "Proportionate institutional and coherent newspaper fallback; not exhaustive issue-level scan. H/A/N only; no dates/results/scores/venues altered. New result contradiction remains open separately, not waived by site convergence.",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false
+}
