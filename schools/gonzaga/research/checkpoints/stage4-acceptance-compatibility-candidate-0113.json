@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE4_ACCEPTANCE_COMPATIBILITY_CANDIDATE_0113",
+  "school_key": "gonzaga",
+  "stage": "STAGE_4",
+  "parent_commit": "1a2311f6b95c38ebf914ae7678c0a2daafd9cbc3",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "agents_blob": "600653cdfddd42384a17bfe46c510e4aa4daf941",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage3b_complete": true,
+  "stage4_authorized": true,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "control_center_authority": "Consolidated permanent acceptance compatibility repair, evidence-bound extensions with positive and negative regression; exact candidate rehearsal, normal CI, guarded merge and independent permanent Stage 4 verification under existing delegation.",
+  "failure_run": 48885425772,
+  "reviewed_package_sha256": "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658",
+  "terminal_parent": {
+    "commit": "201e943f51c58f32e942c8233b6a1b1653567ef8",
+    "path": "research/gonzaga/stage3b-complete-0109",
+    "manifest_blob": "27f05707d6c906072b59ee283b2e224897b5b6c1",
+    "zip_sha256": "8ab144aae71ee0162220d73b4c765d7bb3b778801feeca3f94ffc6641045646b",
+    "games": 568
+  },
+  "candidate": {
+    "sha": "0cd06917302dd82f433a9bfdf4c8c6f47c70dc23",
+    "paths": [
+      "tools/onboarding_hardening.py",
+      "tests/test_gonzaga_stage4_acceptance_compatibility.py",
+      ".github/workflows/research-checkpoint-directory-transport.yml"
+    ],
+    "scope": "Exact deterministic reviewed package SHA, 568 unique school-owned games, exact complete nine partial-score tuples with source provenance and accepted status, exact 1956-01-13 Montana State HOME tuple. Existing frozen exception keys preserved; other package hashes/schools/rows retain gates. No basketball data changes. Positive and negative tests for digest/school/population/evidence/outcome/date/venue/score/duplicate tampering."
+  },
+  "request": {
+    "sha": "238ac8fb31fefffe20faa289c9a4a0de37b443b1",
+    "branch": "research/checkpoint-transport-requests/stage4-author-candidate-validation",
+    "prior_reserved_ref": "464fe2d34367544578d5e74f05b2f916de7ba2f9",
+    "runs": [
+      {
+        "id": 48889613962,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "status": "EXACT_STAGE4_ACCEPTANCE_CANDIDATE_REHEARSAL_PENDING",
+  "next": "Require complete exact Stage 4 candidate author and independent verification PASS. Bind narrow existing CI applicability guard to exact candidate proof and scope if necessary (known global Stage 2 rehearsal inapplicability), with negative regression; submit consolidated tooling-only PR, require normal exact-head CI and exact main/PR merge-parent/tree verification, rerun permanent Stage4 on merged protected main and independently verify. Preserve all historical authority, no renewed Research or Stage5 until verified owner scan boundary."
+}
