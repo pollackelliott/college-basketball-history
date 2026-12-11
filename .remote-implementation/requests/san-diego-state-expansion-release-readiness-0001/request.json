@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-diego-state-expansion-release-readiness-0001",
+  "school_key": "san-diego-state",
+  "operation": "RELEASE_READINESS",
+  "expected_protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "previous_control_state_commit": "d7d5fff2855e00416795dad6bd898076dbd8e353",
+  "previous_control_state_sha256": "6ee367a973bfdd1db3b953bfba6216a6dc17d9271b0cb5ce347ea7f3f15fe5d6",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "a626b17c0448894ca764517a9a30b35d9557e0a0",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "8eca87b68ac797176b4f81f72967710849542a55cc0e72843da9667ee801b366"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "ee7dcfdac92fe0e89b80c3146e3019e417d2e40d0a54bc15ab69a64f37d54f24"
+  },
+  "approved_plan_hash": "97a133ac07c47a3d00d25a575df9570ad1bea8bea9cfef741c5048145499630a",
+  "release_manifest_sha256": "13a08b6493241146bf8e645b585770f01deaab323ae3c3f861b7d5cb8fab1f93",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": true,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "san-diego-state-expansion-release-preview-0001"
+  },
+  "creation_provenance": {
+    "origin": "Owner Proceed following independently verified sealed apply at sequence 955.",
+    "authorization": "Release preparation through exact PR/CI/Preview and OWNER_GATE_2_READY; no Gate 2, merge or Production authority."
+  }
+}
