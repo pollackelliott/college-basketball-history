@@ -97,13 +97,67 @@ def verify_inherited_card_candidate(repo, base, paths):
     return True
 
 
+# One exact, independently preflight-verified chronology repair. The approved
+# proof binds the unchanged three-file repair; the refreshed witness is a direct
+# child of the explicitly authorized main, followed only by this routing repair.
+GONZAGA_CHRONOLOGY_BASE = "be333ed31b71fd9c153c367716fd8e8a51d4ef4c"
+GONZAGA_CHRONOLOGY_WITNESS = "0aa46c8c22f1ce7fcb8a66de78016f506c201f88"
+GONZAGA_CHRONOLOGY_PROOF = "48847547117:564721f8ec30eff408975f2ee83f507fa0ca8438:799b2dace19843431b923201889edb899160c5ddeb8ecd5f45f08f8d2053dec7"
+GONZAGA_CHRONOLOGY_REFRESH_REQUEST = "0341a2354485da4a711a1f15bcfebaea7a7fa401"
+GONZAGA_CHRONOLOGY_BLOBS = {
+    "tools/home_chronology_contract.py": "482b5e4c78288b76040bd92247a8e957ddb7834d",
+    "tests/test_home_chronology_contract.py": "11a22d9a4b697d8164e4b1f2f49c09518688211c",
+    ".github/workflows/research-checkpoint-directory-transport.yml": "465b0c3905843afcebde24937a375f1042cd3df0",
+}
+GONZAGA_CHRONOLOGY_ROUTING = frozenset({
+    "tools/ci_stage2_rehearsal_scope.py", "tests/test_gonzaga_chronology_ci_scope.py",
+})
+
+
+def exact_gonzaga_chronology_successor(repo, base, head, paths, body):
+    if (base != GONZAGA_CHRONOLOGY_BASE or
+            set(paths) != GONZAGA_CHRONOLOGY_BLOBS.keys() | GONZAGA_CHRONOLOGY_ROUTING):
+        return False
+    for key, expected in (
+            ("GONZAGA_CHRONOLOGY_PROOF", GONZAGA_CHRONOLOGY_PROOF),
+            ("GONZAGA_CHRONOLOGY_REFRESH_REQUEST", GONZAGA_CHRONOLOGY_REFRESH_REQUEST)):
+        if re.findall(r"(?m)^" + key + r"=([^\n]+)\s*$", body) != [expected]:
+            return False
+    if git(repo, "rev-list", "--parents", "-n", "1", head).decode().split() != [
+            head, GONZAGA_CHRONOLOGY_WITNESS]:
+        return False
+    if git(repo, "rev-list", "--parents", "-n", "1", GONZAGA_CHRONOLOGY_WITNESS).decode().split() != [
+            GONZAGA_CHRONOLOGY_WITNESS, base]:
+        return False
+    for older, newer, expected in (
+            (base, GONZAGA_CHRONOLOGY_WITNESS, GONZAGA_CHRONOLOGY_BLOBS.keys()),
+            (GONZAGA_CHRONOLOGY_WITNESS, head, GONZAGA_CHRONOLOGY_ROUTING)):
+        raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+        if {p.decode("utf-8") for p in raw.split(b"\0") if p} != set(expected):
+            return False
+    if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
+               for path, blob in GONZAGA_CHRONOLOGY_BLOBS.items()):
+        return False
+    # Confirm the exact isolated refresh request still names this runtime.
+    # The separately required candidate workflow must pass before merge.
+    ref = "refs/heads/research/checkpoint-transport-requests/preflight-candidate-validation"
+    if git(repo, "ls-remote", "origin", ref).decode().split() != [GONZAGA_CHRONOLOGY_REFRESH_REQUEST, ref]:
+        return False
+    subprocess.run(["python", str((repo / "tests/test_gonzaga_chronology_ci_scope.py").resolve()), "-v"],
+                   cwd=repo, check=True)
+    return True
+
+
 def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=False,
-                    expansion_verified=False, inherited_card_verified=False):
+                    expansion_verified=False, inherited_card_verified=False,
+                    gonzaga_chronology_verified=False):
     paths = frozenset(paths)
     applicable = bool(paths) and (paths <= RESEARCH_PATHS or
                                   (bootstrap and paths == BOOTSTRAP_PATHS) or
                                   (presentation_verified and paths == PRESENTATION_BLOBS.keys()) or
                                   (inherited_card_verified and paths == INHERITED_CARD_REPAIR_PATHS) or
+                                  (gonzaga_chronology_verified and paths ==
+                                   GONZAGA_CHRONOLOGY_BLOBS.keys() | GONZAGA_CHRONOLOGY_ROUTING) or
                                   (expansion_verified and paths ==
                                    EXPANSION_REPAIR_PATHS | EXPANSION_ROUTING_PATHS))
     return "DISJOINT" if event == "pull_request" and applicable else "REPLAY"
@@ -167,6 +221,9 @@ def exact_scope(repo, base, head, ref, event):
     route = route_for_paths(paths, event, bootstrap=not helper_on_base,
                            presentation_verified=presentation_verified,
                            inherited_card_verified=verify_inherited_card_candidate(repo, base, paths),
+                           gonzaga_chronology_verified=exact_gonzaga_chronology_successor(
+                               repo, base, head, paths,
+                               os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")),
                            expansion_verified=exact_expansion_successor(
                                repo, base, head, paths,
                                os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")))
