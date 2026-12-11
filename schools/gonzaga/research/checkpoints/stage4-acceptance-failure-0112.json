@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE4_ACCEPTANCE_FAILURE_0112",
+  "school_key": "gonzaga",
+  "stage": "STAGE_4",
+  "parent_commit": "a5f5bc37130b1cd528eae78f0127769749864742",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage3b_complete": true,
+  "stage4_authorized": true,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "request_commit": "6270aa5999070d20563d387c0e4cef9f8118d1ef",
+  "workflow_run_id": 48885425772,
+  "job_id": 150338281118,
+  "artifact_id": 16574216980,
+  "artifact_sha256": "e6be968847a02401a9f675d1c6d124dd8422dfcbe4d0ceae25be5215fd514709",
+  "artifact_verified_locally": true,
+  "report_path": "stage4/closeout/stage4-research-check.json",
+  "report_sha256": "1de618c3d60b6a82b16ff488e3c8034f14d1d0430dd265b47a1daa5cf517f601",
+  "failed_package_sha256": "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658",
+  "parent_zip_sha256": "8ab144aae71ee0162220d73b4c765d7bb3b778801feeca3f94ffc6641045646b",
+  "counts": {
+    "games": 568,
+    "regular_season": 550,
+    "postseason": 18,
+    "opponents": 58,
+    "venue_rows": 4,
+    "unresolved_opponents": 0,
+    "site_material_gaps": 158,
+    "site_researched_gaps": 158,
+    "unaccounted_site_gaps": 0,
+    "home_publication_blockers": 0,
+    "principal_chronology_errors": 0,
+    "acceptance_errors": 10
+  },
+  "passed": [
+    "regression",
+    "transport",
+    "preflight",
+    "expansion coverage proof",
+    "principal chronology accounting",
+    "venue summary consistency"
+  ],
+  "defects": {
+    "home_exception": {
+      "source_game_id": "GONZAGA-EXP-MSU-020",
+      "date": "1956-01-13",
+      "venue": "Administration Building Gymnasium",
+      "score": "70-66",
+      "result": "W",
+      "cause": "Exact accepted later HOME exception not recognized by package HOME chronology validator; permanent frozen exception registry is package-hash-specific and not assumed applicable before Freeze."
+    },
+    "partial_score_rows": [
+      {
+        "id": "GONZAGA-EXP-SF4752-013",
+        "result": "W",
+        "team_score": "65",
+        "opponent_score": "",
+        "conflicting_score_evidence": "20/29"
+      },
+      {
+        "id": "GONZAGA-EXP-SF4752-032",
+        "result": "W",
+        "team_score": "90",
+        "opponent_score": "",
+        "conflicting_score_evidence": "63/62/41"
+      },
+      {
+        "id": "GONZAGA-EXP-SF4147-011",
+        "result": "W",
+        "team_score": "",
+        "opponent_score": "47",
+        "conflicting_score_evidence": "54/57"
+      },
+      {
+        "id": "GONZAGA-EXP-NW5558-004",
+        "result": "L",
+        "team_score": "",
+        "opponent_score": "80",
+        "conflicting_score_evidence": "72/73"
+      },
+      {
+        "id": "GONZAGA-EXP-PLU-195657-001",
+        "result": "L",
+        "team_score": "68",
+        "opponent_score": "",
+        "conflicting_score_evidence": "78/72"
+      },
+      {
+        "id": "GONZAGA-EXP-OWNER-194243-002",
+        "result": "W",
+        "team_score": "",
+        "opponent_score": "48",
+        "conflicting_score_evidence": "78/79"
+      },
+      {
+        "id": "GONZAGA-EXP-OWNER-193738-001",
+        "result": "W",
+        "team_score": "",
+        "opponent_score": "38",
+        "conflicting_score_evidence": "42/43"
+      },
+      {
+        "id": "GONZAGA-EXP-OWNER-193738-002",
+        "result": "L",
+        "team_score": "",
+        "opponent_score": "53",
+        "conflicting_score_evidence": "40/46"
+      },
+      {
+        "id": "GONZAGA-EXP-OWNER-193738-003",
+        "result": "L",
+        "team_score": "27",
+        "opponent_score": "",
+        "conflicting_score_evidence": "54/64"
+      }
+    ],
+    "score_cause": "onboarding_hardening.py unconditionally rejects one populated score; exact package preserves accepted stable side and competing-score notes. Need determine existing protected-main known-result/partial-score authority path applicability before any change."
+  },
+  "classification": "Full-package acceptance representation incompatibilities with already accepted history. No new source research justified by these errors alone; no score/date/tenure change authorized.",
+  "status": "STAGE4_ACCEPTANCE_BLOCKED",
+  "next": "Coordinate bounded resolution using existing exact authority paths where applicable, preserving both defect families and all prior approved data; if indispensable narrowly scoped consolidated tooling/authority repair under Control Center direction. No blind retry, new historical adjudication, stage5 or freeze."
+}
