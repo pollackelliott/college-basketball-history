@@ -1,0 +1,146 @@
+{
+  "kind": "EXPANSION_INHERITED_CANONICAL_DRIFT_AUTHENTICATION",
+  "status": "AUTHORITY_AUDIT_COMPLETE_TOOLING_REPAIR_PENDING",
+  "school_key": "san-diego-state",
+  "protected_main_sha": "3644c9e6b7c8f194f261dfb09e3404d955b0dffe",
+  "control_authority_sha": "f12cd51006d2b3db3fa7cb56065d2c526fa1f429",
+  "controller_sequence": 942,
+  "research_base_sha": "5b840a354fb5cd792239ff8b93cba223a18dd87a",
+  "research_freeze_sha256": "fd5aadc4daecb2065f38c47d935c41c9ca8dd0757619e7bd077a730575599f12",
+  "blocked_run_id": 48689002803,
+  "diagnostic_artifact_id": 16475253079,
+  "authority_statement": "Audit evidence only. No new historical approval or canonical write authority. Current values were compared with exact research-base, first-parent pre-merge and merged canonical rows; all three completed merges are descendants of research base and ancestors of current main. Owner-approved decision archive and independent Production checkpoint/verification located. New Mexico original PR 763, not later correction PR 773.",
+  "releases": [
+    {
+      "school": "new-mexico",
+      "pr": 763,
+      "merge": "26968b88175ae0efbc19843a8bf829d471461825",
+      "parent_main": "4027923842f5a9102945ffb68a965698efb1f93a",
+      "head": "4c23efc7eea51bda9e3c2feb5499a0284137495f",
+      "production_request": "new-mexico-release-production-0001",
+      "production_verification_blob": "f9cfa440f11f0259c09e4b1e75554a92791cbb0e",
+      "approved_plan_hash": "81ea3e820d14c1a5efc6f17b08709a626e5d431f759ef2b9ff17f7682a9d9693",
+      "decisions": [
+        {
+          "id": "CBBG-0180773",
+          "decision_id": "LITERAL-OVERTIME-NM-1985-86-0028",
+          "decision": "APPLY_LITERAL_OVERTIME_PATCH",
+          "before": {
+            "overtime_periods": ""
+          },
+          "after": {
+            "overtime_periods": "1"
+          }
+        },
+        {
+          "id": "CBBG-0180936",
+          "decision_id": "LITERAL-OVERTIME-NM-1994-95-0014",
+          "decision": "APPLY_LITERAL_OVERTIME_PATCH",
+          "before": {
+            "overtime_periods": ""
+          },
+          "after": {
+            "overtime_periods": "1"
+          }
+        },
+        {
+          "id": "CBBG-0181169",
+          "decision_id": "LITERAL-OVERTIME-NM-2006-07-0028",
+          "decision": "APPLY_LITERAL_OVERTIME_PATCH",
+          "before": {
+            "overtime_periods": ""
+          },
+          "after": {
+            "overtime_periods": "1"
+          }
+        },
+        {
+          "id": "CBBG-0181227",
+          "decision_id": "LITERAL-OVERTIME-NM-2009-10-0024",
+          "decision": "APPLY_LITERAL_OVERTIME_PATCH",
+          "before": {
+            "overtime_periods": ""
+          },
+          "after": {
+            "overtime_periods": "1"
+          }
+        },
+        {
+          "id": "CBBG-0181352",
+          "decision_id": "LITERAL-OVERTIME-NM-2015-16-0023",
+          "decision": "APPLY_LITERAL_OVERTIME_PATCH",
+          "before": {
+            "overtime_periods": ""
+          },
+          "after": {
+            "overtime_periods": "1"
+          }
+        }
+      ]
+    },
+    {
+      "school": "air-force",
+      "pr": 759,
+      "merge": "8ef5af5f6e5b9eae9933c59e2ccc03d736dd139d",
+      "parent_main": "db575b1533f194e83936b330c81ed6967e361106",
+      "head": "3b512ac11dadb0cb7cc6a940f1566491dd3330f6",
+      "production_request": "air-force-release-production-proof-0001",
+      "production_verification_blob": "1e2b3aa3b39ceaa095d0065e3c79fc6d96b79606",
+      "approved_plan_hash": "ebe8770dc3f55e19e3e45526a52ca46fdc922174b5e7885af5717c7ef49ea7b1",
+      "decisions": [
+        {
+          "id": "CBBG-0181374",
+          "decision_id": "DISCREPANCY-AF-2016-17-021-SCORE",
+          "decision": "USE_SOURCE",
+          "before": {
+            "team_a_score": "70",
+            "team_b_score": "67"
+          },
+          "after": {
+            "team_a_score": "60",
+            "team_b_score": "57"
+          }
+        }
+      ]
+    },
+    {
+      "school": "nevada",
+      "pr": 735,
+      "merge": "242370fc551fd749c157c74d92917ddfafbe40e0",
+      "parent_main": "0181255ebb1a91d624cc62ef80a3edb6453d2fd0",
+      "head": "0c53b5aada5bc3435d8a74ee4fbf2dfc6d308bf9",
+      "production_request": "nevada-release-production-proof-0001",
+      "production_verification_blob": "379f8b39e44cfbd335c7ca94187cba6500efc0bd",
+      "approved_plan_hash": "d842daa2ee517e5ab00da4d8a96312b7dc501cca20ad3d5e4fe6aa69acbd8d91",
+      "decisions": [
+        {
+          "id": "CBBG-0181444",
+          "decision_id": "DISCREPANCY-NEVADA-2020-21-013-SCORE",
+          "decision": "USE_SOURCE",
+          "before": {
+            "team_a_score": "67",
+            "team_b_score": "68"
+          },
+          "after": {
+            "team_a_score": "67",
+            "team_b_score": "69"
+          }
+        },
+        {
+          "id": "CBBG-0181453",
+          "decision_id": "DISCREPANCY-NEVADA-2020-21-026-SCORE",
+          "decision": "USE_SOURCE",
+          "before": {
+            "team_a_score": "66",
+            "team_b_score": "69"
+          },
+          "after": {
+            "team_a_score": "70",
+            "team_b_score": "77"
+          }
+        }
+      ]
+    }
+  ],
+  "next": "Permanent tooling-only repair in expansion_implementation_stage1.py using exact pinned control request/checkpoint/independent Production and Gate 2 verification, sealed plan hash and row transition; narrow score/OT only; unrelated drift remains blocking. Extend startup control-authority binding to new evidence, regressions and exact SDSU candidate rehearsal in existing expansion validation workflow. No merge until exact candidate and required CI pass. No new owner approval. Existing startup authority persists."
+}
