@@ -1,0 +1,30 @@
+{
+  "approval_proof_sha256": "d64f84d87d5cc36b4d57b88dc651fe38599a98ca6c6a5d43ba524222263b6440",
+  "approved_plan_hash": "97a133ac07c47a3d00d25a575df9570ad1bea8bea9cfef741c5048145499630a",
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "san-diego-state-expansion-release-production-0001"
+  },
+  "gate2_merge_packet_path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-expansion-release-gate2-0001/gate2-merge-packet.json",
+  "gate2_merge_packet_sha256": "d4efb6ca9015901ef71f945b52982925082c86ea84d7e21c08c0835a93570003",
+  "kind": "REMOTE_IMPLEMENTATION_OWNER_GATE_2_APPROVED_CHECKPOINT",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "cc839894fff541534c3c5434d37c0d6b0c59f4b5",
+  "pr_number": 797,
+  "preview_checkpoint_sha256": "0b6af54680ac1e48dd23a6ebaad3491de31edaed6cf29935839c3336e6b48d80",
+  "preview_deployment_id": 8478117362,
+  "preview_url": "https://college-basketball-history-8m9h39pxv-elliott-pollacks-projects.vercel.app",
+  "preview_verification_sha256": "be47dcbf7e52fefb8a66011d6af0b894535b3d2b4c81ff63800550829c69ed3a",
+  "production_proof": false,
+  "production_request_id": "san-diego-state-expansion-release-production-0001",
+  "protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "release_manifest_sha256": "13a08b6493241146bf8e645b585770f01deaab323ae3c3f861b7d5cb8fab1f93",
+  "request_id": "san-diego-state-expansion-release-gate2-0001",
+  "request_sha256": "1d55f847d2cf565810371a0fa007fdbacc59faa865baf97c5f4c6806e726ca0e",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "status": "OWNER_GATE_2_APPROVED",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "cc839894fff541534c3c5434d37c0d6b0c59f4b5"
+}
