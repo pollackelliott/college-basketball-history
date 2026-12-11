@@ -1,0 +1,2196 @@
+{
+  "checkpoint": {
+    "checkpoint": "0056",
+    "status": "STAGE_2_IN_PROGRESS_ONE_LITERAL_IDENTITY_RESIDUAL",
+    "school_key": "boise-state",
+    "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+    "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+    "parent_checkpoint": "c90a5db83433595214db6b1278430c1c762c6929",
+    "verified_stage1_handoff_sha256": "5770b0f2af582b23b3d784f7cacfeaead844086676c9c238a6461228be4ae9f0",
+    "stage1_closeout_sha256": "bdfa3e0f6b0adeff3347738e530bfb86885040e5fd1cdb5109526ace0c9b7d66",
+    "stage1_ledger_sha256": "4dfbb8d7cc91ed6203d8d993b290666c6088f97435057a221a30ddad05eded44",
+    "scope": "Supplemental 254 games only; 1970-71+ top-level baseline untouched. No historical field mutation. Existing Stage 1 terminal accounting and uncertainty payloads must carry byte-for-byte.",
+    "population": {
+      "literal_labels": 67,
+      "games": 254,
+      "resolved_labels": 66,
+      "resolved_games": 252,
+      "resolved_identities": 54,
+      "resolved_current_d1_games": 74,
+      "resolved_non_d1_games": 178,
+      "residual_labels": 1,
+      "residual_games": 2
+    },
+    "source_authority": {
+      "immutable_program_registry_blob": "d0a01522af829c3debe543d9de250a92dfd8605a",
+      "current_main_project_sources": [
+        {
+          "path": "schools/boise-state/opponents.csv",
+          "blob": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4"
+        },
+        {
+          "path": "schools/byu/opponents.csv",
+          "blob": "7c50c708c98e34e0cac8e1169a4e3829dd985ada"
+        },
+        {
+          "path": "schools/gonzaga/opponents.csv",
+          "blob": "7162550b1e7be5c4ec55038e938b60e957559c44"
+        },
+        {
+          "path": "schools/unlv/opponents.csv",
+          "blob": "c2d4d34f682c4ef3c00e1c80dbb0127d03f1b38f"
+        },
+        {
+          "path": "schools/utah-state/opponents.csv",
+          "blob": "dbbdf13291add8fa5f51a30d1dfdb882adf0532d"
+        },
+        {
+          "path": "schools/nevada/opponents.csv",
+          "blob": "f03794185490308536b1f4951b92f6d7ad9a2a67"
+        },
+        {
+          "path": "schools/oregon-state/opponents.csv",
+          "blob": "7bc4fd7ac6deeefea0c2d5ed907a36c9413271c6"
+        },
+        {
+          "path": "schools/south-carolina/opponents.csv",
+          "blob": "5d3c4a3b9c36b978c37d0965138e89e9f5b10919"
+        },
+        {
+          "path": "schools/california/opponents.csv",
+          "blob": "127c00a2d8d330e39fa26a5683de5d4519d3bd17"
+        },
+        {
+          "path": "schools/new-mexico/opponents.csv",
+          "blob": "1a283d03eb026ada63ef161b2a476e7b1f4d9029"
+        },
+        {
+          "path": "schools/grand-canyon/opponents.csv",
+          "blob": "70fc752ab205519faa6f214f52c9866ce86d6f7c"
+        }
+      ],
+      "core_ledger_git_blob": "21c782cb1218c26fcd04aeba47fdf8c9eefd69d9"
+    },
+    "residual": {
+      "label": "Pacific",
+      "ids": [
+        "BOISE-EXP-S1-1969-002",
+        "BOISE-EXP-S1-1969-003"
+      ],
+      "dates": [
+        "1969-12-05",
+        "1969-12-06"
+      ],
+      "scores": [
+        "W 94–67",
+        "W 99–52"
+      ],
+      "sources": [
+        {
+          "url": "https://broncosports.com/documents/download/2019/4/16/Record_Book_4_16_19_.pdf#page=34",
+          "finding": "Boise annual series includes both results in generic Pacific series; not specific institutional identification.",
+          "grade": "INSTITUTIONAL"
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/pacifictigers.com/documents/2025/7/22/2025_Record_Book.pdf#page=18",
+          "finding": "Stockton Pacific official 1969–70 results list Dec 6 at Western Michigan W77–75, Dec8 at Drake; no Boise in displayed opening schedule. Indexed text inspected; screenshot retrieval failed.",
+          "grade": "INSTITUTIONAL"
+        },
+        {
+          "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF265/PDF/1969_12_07.pdf#page=17",
+          "finding": "Indexed scoreboard includes Pacific U. but conflicting Boise scores, so not reliable same-game identity. Screenshot unavailable.",
+          "grade": "CONTEMPORARY_INDEXED_TEXT"
+        },
+        {
+          "url": "https://goboxers.com/story.aspx?file_date=11-5-2014&filename=MBX_1105140242&path=mbball",
+          "finding": "Oregon Pacific Boxer athletics references later Boise exhibition, not 1969 exact game.",
+          "grade": "INSTITUTIONAL"
+        }
+      ],
+      "next": "One bounded positive-identification pass for Pacific University (Oregon) 1969–70 schedule or contemporary Boise/Forest Grove match, preserving accepted 1969 scores. No renewed research of resolved mappings. Do not assign Stockton from aggregated Boise series or secondary mcubed label. Then serialize complete structured-stage2-ledger.csv and package-ready stage4-authoring/opponents.csv, retain all Stage 1 manifests and independently verify; stop at Stage 3A boundary."
+    },
+    "limitations": "This is a Stage 2 working map, not a complete Stage 2 package. New distinct historical keys are provisional school Research identities only; no shared registry or canonical changes. Some institutional source results accessed as indexed text; visual PDF retrieval failure recorded. No Stage 3A advancement.",
+    "stage2_complete": false,
+    "stage3a_authorized": false
+  },
+  "source_label_mappings": [
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Arkansas City Junior College (KS)",
+      "canonical_opponent_key": "cowley-college",
+      "canonical_opponent_name": "Cowley College",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1956-57",
+      "last_season": "1956-57",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Arkansas City Kansas, not University of Arkansas. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1956-002"
+      ],
+      "evidence": [
+        {
+          "url": "https://cowley.edu/about/index.html",
+          "finding": "Founded as Arkansas City Junior College in 1922.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Arkansas State–Beebe",
+      "canonical_opponent_key": "arkansas-state-beebe",
+      "canonical_opponent_name": "Arkansas State–Beebe",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1955-56",
+      "last_season": "1955-56",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Separate branch college, not Jonesboro varsity. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1955-003"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.asub.edu/mission-and-history/",
+          "finding": "Beebe branch established 1955; operationally separate institution.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Branch Aggies (Branch Agricultural College)",
+      "canonical_opponent_key": "southern-utah",
+      "canonical_opponent_name": "Southern Utah",
+      "current_d1": "Yes",
+      "games_with_source_label": 1,
+      "first_season": "1950-51",
+      "last_season": "1950-51",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Distinct Cedar City institution, not Utah State varsity or Carbon College.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-WEBER-SCRAP-1950-001"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "southern-utah",
+          "program_name": "Southern Utah",
+          "display_name": "Southern Utah",
+          "current_d1": "Yes"
+        },
+        {
+          "url": "https://www.suu.edu/general/history.html",
+          "finding": "Branch Agricultural College 1913–1953; College of Southern Utah thereafter, direct SUU lineage.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Brewton–Parker Junior College (GA)",
+      "canonical_opponent_key": "brewton-parker",
+      "canonical_opponent_name": "Brewton-Parker",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1956-57",
+      "last_season": "1956-57",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Georgia institutional identity retained under historic name; no unnecessary modern genealogy. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1956-005"
+      ],
+      "evidence": [
+        {
+          "url": "https://dlg.usg.edu/record/dlg_ggpd_y-ga-be300-b-ps1-bd5-b1946",
+          "finding": "Georgia education directory explicitly lists Brewton-Parker Junior College.",
+          "grade": "GOVERNMENT_ARCHIVE"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Carbon College",
+      "canonical_opponent_key": "utah-state-eastern",
+      "canonical_opponent_name": "Utah State University Eastern",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1955-56",
+      "last_season": "1955-56",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Separate Price campus identity, not Utah State varsity or Cedar City Branch Agricultural College.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1955-002"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/byu/opponents.csv",
+          "git_blob_sha": "7c50c708c98e34e0cac8e1169a4e3829dd985ada",
+          "source_opponent_label": "Carbon College",
+          "canonical_opponent_key": "utah-state-eastern",
+          "canonical_opponent_name": "Utah State University Eastern",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Stage 2 identity research complete; formal owner NON_D1 sanity scan remains pending Stage 5."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Carroll College",
+      "canonical_opponent_key": "carroll-college-montana",
+      "canonical_opponent_name": "Carroll College (MT)",
+      "current_d1": "No",
+      "games_with_source_label": 3,
+      "first_season": "1968-69",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Regional series consistent with accepted Boise Carroll Montana identity; exact December 13 1968 82–75 OT game appears in secondary series; do not conflate other Carroll schools.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-006",
+        "BOISE-EXP-S1-1969-019",
+        "BOISE-EXP-S1-1969-020"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "Carroll College",
+          "canonical_opponent_key": "carroll-college-montana",
+          "canonical_opponent_name": "Carroll College (MT)",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Carroll College (Montana) confirmed by Boise 2013-14 official schedule. Literal source label with rank/tournament notation retained; normalized root: Carroll College."
+        },
+        {
+          "url": "https://mcubed.net/ncaab/series/boisest/nd1_carrollcollege.shtml",
+          "finding": "Secondary series includes exact 1968-12-13 82–75 OT result.",
+          "grade": "SECONDARY"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Chico State",
+      "canonical_opponent_key": "chico-state",
+      "canonical_opponent_name": "Chico State",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1969-70",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1969-007"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "Chico State",
+          "canonical_opponent_key": "chico-state",
+          "canonical_opponent_name": "Chico State",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Published-project analogous opponent identity or official institutional source; not current-D1. Literal source label with rank/tournament notation retained; normalized root: Chico State."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Coffeyville College (KS)",
+      "canonical_opponent_key": "coffeyville-community-college",
+      "canonical_opponent_name": "Coffeyville Community College",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1954-55",
+      "last_season": "1954-55",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Kansas college literal and institutional history. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1954-003"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.coffeyville.edu/about-us/history-of-ccc",
+          "finding": "Founded as Coffeyville Junior College.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "College of Great Falls",
+      "canonical_opponent_key": "university-of-providence-montana",
+      "canonical_opponent_name": "University of Providence (MT)",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1969-70",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1969-015"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "College of Great Falls",
+          "canonical_opponent_key": "university-of-providence-montana",
+          "canonical_opponent_name": "University of Providence (MT)",
+          "resolution_status": "RESOLVED",
+          "audit_note": "College of Great Falls => University of Great Falls => University of Providence (Montana); institution and athletics renaming confirmed. Literal source label with rank/tournament notation retained; normalized root: College of Great Falls."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "College of Idaho",
+      "canonical_opponent_key": "college-of-idaho",
+      "canonical_opponent_name": "College of Idaho",
+      "current_d1": "No",
+      "games_with_source_label": 42,
+      "first_season": "1933-34",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-003",
+        "BOISE-EXP-S1-1968-015",
+        "BOISE-EXP-S1-1968-021",
+        "BOISE-EXP-S1-1969-014",
+        "BOISE-EXP-S1-1969-022",
+        "BOISE-EXP-S1-ORE-1939-002",
+        "BOISE-EXP-S1-ORE-1939-003",
+        "BOISE-EXP-S1-WEST-0007-001",
+        "BOISE-EXP-S1-WEST-0007-003",
+        "BOISE-EXP-S1-WEST-0007-004",
+        "BOISE-EXP-S1-WEST-0007-008",
+        "BOISE-EXP-S1-HON-0008-004",
+        "BOISE-EXP-S1-HON-0008-005",
+        "BOISE-EXP-S1-COI-1949-001",
+        "BOISE-EXP-S1-COI-1950-001",
+        "BOISE-EXP-S1-COI-1951-001",
+        "BOISE-EXP-S1-COI-1952-001",
+        "BOISE-EXP-S1-COI-1952-002",
+        "BOISE-EXP-S1-COI-1956-001",
+        "BOISE-EXP-S1-COI-1957-001",
+        "BOISE-EXP-S1-COI-1957-002",
+        "BOISE-EXP-S1-COI-1941-001",
+        "BOISE-EXP-S1-COI-1941-002",
+        "BOISE-EXP-S1-COI-1941-003",
+        "BOISE-EXP-S1-COI-1941-004",
+        "BOISE-EXP-S1-COI-1942-001",
+        "BOISE-EXP-S1-COI-1942-002",
+        "BOISE-EXP-S1-COI-1933-001",
+        "BOISE-EXP-S1-COI-1933-002",
+        "BOISE-EXP-S1-COI-1933-003",
+        "BOISE-EXP-S1-COI-1933-004",
+        "BOISE-EXP-S1-COI-1933-005",
+        "BOISE-EXP-S1-COI-1933-006",
+        "BOISE-EXP-S1-COI-1934-001",
+        "BOISE-EXP-S1-COI-1936-001",
+        "BOISE-EXP-S1-COI-1938-001",
+        "BOISE-EXP-S1-COI-1938-002",
+        "BOISE-EXP-S1-COI-1938-003",
+        "BOISE-EXP-S1-COI-1938-004",
+        "BOISE-EXP-S1-COI-1939-001",
+        "BOISE-EXP-S1-COI-1939-002",
+        "BOISE-EXP-S1-COI-1939-003"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "College of Idaho",
+          "canonical_opponent_key": "college-of-idaho",
+          "canonical_opponent_name": "College of Idaho",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Published-project analogous opponent identity or official institutional source; not current-D1. Literal source label with rank/tournament notation retained; normalized root: College of Idaho."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "College of Idaho (Coyotes)",
+      "canonical_opponent_key": "college-of-idaho",
+      "canonical_opponent_name": "College of Idaho",
+      "current_d1": "No",
+      "games_with_source_label": 10,
+      "first_season": "1945-46",
+      "last_season": "1948-49",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-COI-1945-001",
+        "BOISE-EXP-S1-COI-1945-002",
+        "BOISE-EXP-S1-COI-1945-003",
+        "BOISE-EXP-S1-COI-1945-004",
+        "BOISE-EXP-S1-COI-1946-001",
+        "BOISE-EXP-S1-COI-1946-002",
+        "BOISE-EXP-S1-COI-1947-001",
+        "BOISE-EXP-S1-COI-1947-002",
+        "BOISE-EXP-S1-COI-1948-001",
+        "BOISE-EXP-S1-COI-1948-002"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "College of Idaho",
+          "canonical_opponent_key": "college-of-idaho",
+          "canonical_opponent_name": "College of Idaho",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Published-project analogous opponent identity or official institutional source; not current-D1. Literal source label with rank/tournament notation retained; normalized root: College of Idaho."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "College of Idaho Coyotes",
+      "canonical_opponent_key": "college-of-idaho",
+      "canonical_opponent_name": "College of Idaho",
+      "current_d1": "No",
+      "games_with_source_label": 3,
+      "first_season": "1944-45",
+      "last_season": "1944-45",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-COI-1944-001",
+        "BOISE-EXP-S1-COI-1944-002",
+        "BOISE-EXP-S1-COI-1944-003"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "College of Idaho",
+          "canonical_opponent_key": "college-of-idaho",
+          "canonical_opponent_name": "College of Idaho",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Published-project analogous opponent identity or official institutional source; not current-D1. Literal source label with rank/tournament notation retained; normalized root: College of Idaho."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "College of Southern Idaho",
+      "canonical_opponent_key": "college-of-southern-idaho",
+      "canonical_opponent_name": "College of Southern Idaho",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1967-68",
+      "last_season": "1967-68",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "1968 NJCAA regional game explicitly names college; distinct from Albion. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1967-004"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.csi.edu/about/administration/president.aspx",
+          "finding": "Institution founded 1965.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "College of Southern Utah",
+      "canonical_opponent_key": "southern-utah",
+      "canonical_opponent_name": "Southern Utah",
+      "current_d1": "Yes",
+      "games_with_source_label": 1,
+      "first_season": "1954-55",
+      "last_season": "1954-55",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Distinct Cedar City institution, not Utah State varsity or Carbon College.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1954-001"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "southern-utah",
+          "program_name": "Southern Utah",
+          "display_name": "Southern Utah",
+          "current_d1": "Yes"
+        },
+        {
+          "url": "https://www.suu.edu/general/history.html",
+          "finding": "Branch Agricultural College 1913–1953; College of Southern Utah thereafter, direct SUU lineage.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Columbia Basin (Hawks)",
+      "canonical_opponent_key": "columbia-basin-college",
+      "canonical_opponent_name": "Columbia Basin College",
+      "current_d1": "No",
+      "games_with_source_label": 2,
+      "first_season": "1966-67",
+      "last_season": "1966-67",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Exact Stage 1 literal and institution's Hawks identity. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-CBC-1966-001",
+        "BOISE-EXP-S1-CBC-1966-002"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.columbiabasin.edu/library",
+          "finding": "Institutional archive dates college to 1955.",
+          "grade": "INSTITUTIONAL"
+        },
+        {
+          "url": "https://www.columbiabasin.edu/i-am/hawk-for-life/cbc-alumni.html",
+          "finding": "Hawks institutional identity.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Denver",
+      "canonical_opponent_key": "denver",
+      "canonical_opponent_name": "Denver",
+      "current_d1": "Yes",
+      "games_with_source_label": 1,
+      "first_season": "1939-40",
+      "last_season": "1939-40",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_EXACT",
+      "user_choice": "",
+      "audit_note": "Exact current-program identity; no assertion that the historical opponent was top-level in this season.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-RECIP-1939-003"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "denver",
+          "program_name": "Denver",
+          "display_name": "Denver",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Dodge City College (KS)",
+      "canonical_opponent_key": "dodge-city-community-college",
+      "canonical_opponent_name": "Dodge City Community College",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1966-67",
+      "last_season": "1966-67",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Exact historical institution name. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1966-001"
+      ],
+      "evidence": [
+        {
+          "url": "https://dc3.edu/about/history/",
+          "finding": "Former names Dodge City Junior College, Dodge City College.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Eastern Arizona College",
+      "canonical_opponent_key": "eastern-arizona-college",
+      "canonical_opponent_name": "Eastern Arizona College",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1952-53",
+      "last_season": "1952-53",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1952-002"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/byu/opponents.csv",
+          "git_blob_sha": "7c50c708c98e34e0cac8e1169a4e3829dd985ada",
+          "source_opponent_label": "Gila College",
+          "canonical_opponent_key": "eastern-arizona-college",
+          "canonical_opponent_name": "Eastern Arizona College",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Stage 2 identity research complete; formal owner NON_D1 sanity scan remains pending Stage 5."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Eastern Montana",
+      "canonical_opponent_key": "montana-state-billings",
+      "canonical_opponent_name": "Montana State Billings",
+      "current_d1": "No",
+      "games_with_source_label": 2,
+      "first_season": "1969-70",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1969-004",
+        "BOISE-EXP-S1-1969-012"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "Eastern Montana",
+          "canonical_opponent_key": "montana-state-billings",
+          "canonical_opponent_name": "Montana State Billings",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Eastern Montana College => Montana State Billings; accepted in Colorado and Washington State project opponent histories. Literal source label with rank/tournament notation retained; normalized root: Eastern Montana."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Eastern Oregon",
+      "canonical_opponent_key": "eastern-oregon",
+      "canonical_opponent_name": "Eastern Oregon",
+      "current_d1": "No",
+      "games_with_source_label": 4,
+      "first_season": "1968-69",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "College and short forms denote same La Grande institution; preserve accepted reciprocal evidence.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-002",
+        "BOISE-EXP-S1-1968-013",
+        "BOISE-EXP-S1-1969-008",
+        "BOISE-EXP-S1-1969-011"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "Eastern Oregon",
+          "canonical_opponent_key": "eastern-oregon",
+          "canonical_opponent_name": "Eastern Oregon",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Published-project analogous opponent identity or official institutional source; not current-D1. Literal source label with rank/tournament notation retained; normalized root: Eastern Oregon."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Eastern Oregon College",
+      "canonical_opponent_key": "eastern-oregon",
+      "canonical_opponent_name": "Eastern Oregon",
+      "current_d1": "No",
+      "games_with_source_label": 20,
+      "first_season": "1939-40",
+      "last_season": "1949-50",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "College and short forms denote same La Grande institution; preserve accepted reciprocal evidence.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-ORE-1939-001",
+        "BOISE-EXP-S1-ORE-1939-004",
+        "BOISE-EXP-S1-ORE-1942-001",
+        "BOISE-EXP-S1-ORE-1942-002",
+        "BOISE-EXP-S1-ORE-1942-003",
+        "BOISE-EXP-S1-ORE-1945-001",
+        "BOISE-EXP-S1-ORE-1945-002",
+        "BOISE-EXP-S1-ORE-1945-003",
+        "BOISE-EXP-S1-ORE-1945-004",
+        "BOISE-EXP-S1-ORE-1947-001",
+        "BOISE-EXP-S1-ORE-1947-002",
+        "BOISE-EXP-S1-ORE-1947-003",
+        "BOISE-EXP-S1-ORE-1947-004",
+        "BOISE-EXP-S1-ORE-1948-001",
+        "BOISE-EXP-S1-ORE-1948-002",
+        "BOISE-EXP-S1-ORE-1949-001",
+        "BOISE-EXP-S1-ORE-1949-002",
+        "BOISE-EXP-S1-ORE-1949-003",
+        "BOISE-EXP-S1-ORE-1949-004",
+        "BOISE-EXP-S1-HON-0008-001"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "Eastern Oregon",
+          "canonical_opponent_key": "eastern-oregon",
+          "canonical_opponent_name": "Eastern Oregon",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Published-project analogous opponent identity or official institutional source; not current-D1. Literal source label with rank/tournament notation retained; normalized root: Eastern Oregon."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Eastern Washington",
+      "canonical_opponent_key": "eastern-washington",
+      "canonical_opponent_name": "Eastern Washington",
+      "current_d1": "Yes",
+      "games_with_source_label": 1,
+      "first_season": "1968-69",
+      "last_season": "1968-69",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_EXACT",
+      "user_choice": "",
+      "audit_note": "Exact current-program identity; no assertion that the historical opponent was top-level in this season.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-018"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "eastern-washington",
+          "program_name": "Eastern Washington",
+          "display_name": "Eastern Washington",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Gonzaga",
+      "canonical_opponent_key": "gonzaga",
+      "canonical_opponent_name": "Gonzaga",
+      "current_d1": "Yes",
+      "games_with_source_label": 1,
+      "first_season": "1969-70",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_EXACT",
+      "user_choice": "",
+      "audit_note": "Exact current-program identity; no assertion that the historical opponent was top-level in this season.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1969-006"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "gonzaga",
+          "program_name": "Gonzaga",
+          "display_name": "Gonzaga",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Graceland College (IA)",
+      "canonical_opponent_key": "graceland",
+      "canonical_opponent_name": "Graceland",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1955-56",
+      "last_season": "1955-56",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Lamoni Iowa institution; not similarly named D1. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1955-005"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.graceland.edu/about/history/",
+          "finding": "Iowa institutional history and junior college accreditation.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Hardin-Simmons",
+      "canonical_opponent_key": "hardin-simmons",
+      "canonical_opponent_name": "Hardin-Simmons",
+      "current_d1": "No",
+      "games_with_source_label": 2,
+      "first_season": "1968-69",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-004",
+        "BOISE-EXP-S1-1969-025"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "Hardin-Simmons",
+          "canonical_opponent_key": "hardin-simmons",
+          "canonical_opponent_name": "Hardin-Simmons",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Published-project analogous opponent identity or official institutional source; not current-D1. Literal source label with rank/tournament notation retained; normalized root: Hardin-Simmons."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Hiram Scott",
+      "canonical_opponent_key": "hiram-scott-college",
+      "canonical_opponent_name": "Hiram Scott College",
+      "current_d1": "No",
+      "games_with_source_label": 4,
+      "first_season": "1968-69",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Hiram Scott College, distinct from Hiram College in Ohio.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-023",
+        "BOISE-EXP-S1-1968-024",
+        "BOISE-EXP-S1-1969-023",
+        "BOISE-EXP-S1-1969-024"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/unlv/opponents.csv",
+          "git_blob_sha": "c2d4d34f682c4ef3c00e1c80dbb0127d03f1b38f",
+          "source_opponent_label": "HIRAM SCOTT COLLEGE",
+          "canonical_opponent_key": "hiram-scott-college",
+          "canonical_opponent_name": "Hiram Scott College",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Distinct historical college opponent; immutable-base current-D1 registry absence reviewed."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Howard County Junior College (TX)",
+      "canonical_opponent_key": "howard-college",
+      "canonical_opponent_name": "Howard College",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1954-55",
+      "last_season": "1954-55",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Texas Howard County junior college district; not Howard University. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1954-004"
+      ],
+      "evidence": [
+        {
+          "url": "https://howardcollege.edu/about/history-of-howard-college.html",
+          "finding": "Institutional Howard County Junior College District history.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Idaho State",
+      "canonical_opponent_key": "idaho-state",
+      "canonical_opponent_name": "Idaho State",
+      "current_d1": "Yes",
+      "games_with_source_label": 4,
+      "first_season": "1968-69",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Accepted Stage 1 institutional reciprocal matches; the former Southern Branch is Pocatello Idaho State, not Moscow Idaho varsity. No new contemporary-name assertion.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-001",
+        "BOISE-EXP-S1-1968-012",
+        "BOISE-EXP-S1-1969-001",
+        "BOISE-EXP-S1-1969-017"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "idaho-state",
+          "program_name": "Idaho State",
+          "display_name": "Idaho State",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Idaho State (contemporary institutional name not asserted)",
+      "canonical_opponent_key": "idaho-state",
+      "canonical_opponent_name": "Idaho State",
+      "current_d1": "Yes",
+      "games_with_source_label": 9,
+      "first_season": "1941-42",
+      "last_season": "1946-47",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Accepted Stage 1 institutional reciprocal matches; the former Southern Branch is Pocatello Idaho State, not Moscow Idaho varsity. No new contemporary-name assertion.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-ISU-1941-001",
+        "BOISE-EXP-S1-ISU-1941-002",
+        "BOISE-EXP-S1-ISU-1942-001",
+        "BOISE-EXP-S1-ISU-1944-001",
+        "BOISE-EXP-S1-ISU-1945-001",
+        "BOISE-EXP-S1-ISU-1945-002",
+        "BOISE-EXP-S1-ISU-1945-003",
+        "BOISE-EXP-S1-ISU-1946-001",
+        "BOISE-EXP-S1-ISU-1946-002"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "idaho-state",
+          "program_name": "Idaho State",
+          "display_name": "Idaho State",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Idaho State (then University of Idaho Southern Branch)",
+      "canonical_opponent_key": "idaho-state",
+      "canonical_opponent_name": "Idaho State",
+      "current_d1": "Yes",
+      "games_with_source_label": 6,
+      "first_season": "1934-35",
+      "last_season": "1939-40",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Accepted Stage 1 institutional reciprocal matches; the former Southern Branch is Pocatello Idaho State, not Moscow Idaho varsity. No new contemporary-name assertion.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-RECIP-1934-001",
+        "BOISE-EXP-S1-RECIP-1934-002",
+        "BOISE-EXP-S1-RECIP-1934-003",
+        "BOISE-EXP-S1-RECIP-1934-004",
+        "BOISE-EXP-S1-RECIP-1939-001",
+        "BOISE-EXP-S1-RECIP-1939-002"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "idaho-state",
+          "program_name": "Idaho State",
+          "display_name": "Idaho State",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Iowa Central Community College",
+      "canonical_opponent_key": "iowa-central-community-college",
+      "canonical_opponent_name": "Iowa Central Community College",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1967-68",
+      "last_season": "1967-68",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Distinct community college, not Iowa or Iowa State. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1967-007"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.iowacentral.edu/about/history.asp",
+          "finding": "Organized in 1966.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Lewiston Normal School",
+      "canonical_opponent_key": "lewis-clark-state",
+      "canonical_opponent_name": "Lewis-Clark State",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1941-42",
+      "last_season": "1941-42",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Lewiston historical normal school; separate from Lewis & Clark College in Oregon.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-HON-0008-003"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "Lewis-Clark State",
+          "canonical_opponent_key": "lewis-clark-state",
+          "canonical_opponent_name": "Lewis-Clark State",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Published-project analogous opponent identity or official institutional source; not current-D1. Literal source label with rank/tournament notation retained; normalized root: Lewis-Clark State."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Linfield ^",
+      "canonical_opponent_key": "linfield",
+      "canonical_opponent_name": "Linfield",
+      "current_d1": "No",
+      "games_with_source_label": 2,
+      "first_season": "1968-69",
+      "last_season": "1968-69",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-026",
+        "BOISE-EXP-S1-1968-027"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/oregon-state/opponents.csv",
+          "git_blob_sha": "7bc4fd7ac6deeefea0c2d5ed907a36c9413271c6",
+          "source_opponent_label": "Linfield",
+          "canonical_opponent_key": "linfield",
+          "canonical_opponent_name": "Linfield",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Historical/non-D1 identity retained after current-program registry and source-context review. Historical/non-D1 identity resolved by lineage or exact reciprocal evidence."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Miami-Dade Junior College (FL)",
+      "canonical_opponent_key": "miami-dade-college",
+      "canonical_opponent_name": "Miami Dade College",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1967-68",
+      "last_season": "1967-68",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Not Miami (FL) varsity or Miami (OH). Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1967-005"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.mymdc.net/archives/college-archives/default.aspx",
+          "finding": "1963 Miami-Dade Junior College seal.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Missouri Baptist College",
+      "canonical_opponent_key": "missouri-baptist",
+      "canonical_opponent_name": "Missouri Baptist",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1967-68",
+      "last_season": "1967-68",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1967-006"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/new-mexico/opponents.csv",
+          "git_blob_sha": "1a283d03eb026ada63ef161b2a476e7b1f4d9029",
+          "source_opponent_label": "Missouri Baptist",
+          "canonical_opponent_key": "missouri-baptist",
+          "canonical_opponent_name": "Missouri Baptist",
+          "resolution_status": "RESOLVED",
+          "audit_note": "IMMUTABLE_RESEARCH_BASE_REGISTRY_OR_ACCEPTED_PUBLISHED_IDENTITY_OR_LITERAL_DISTINCT_HISTORICAL_TEAM; exact underlying Stage 1 source preserved"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Moberly Junior College (MO)",
+      "canonical_opponent_key": "moberly-area-community-college",
+      "canonical_opponent_name": "Moberly Area Community College",
+      "current_d1": "No",
+      "games_with_source_label": 2,
+      "first_season": "1955-56",
+      "last_season": "1966-67",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Distinct Missouri junior college; no Missouri varsity conflation. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1966-002",
+        "BOISE-EXP-S1-1955-004"
+      ],
+      "evidence": [
+        {
+          "url": "https://macc.smartcatalogiq.com/en/2026-2027/moberly-area-community-college-catalog-2026-2027/about-macc",
+          "finding": "1990 name change to Moberly Area Community College.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Montana",
+      "canonical_opponent_key": "montana",
+      "canonical_opponent_name": "Montana",
+      "current_d1": "Yes",
+      "games_with_source_label": 1,
+      "first_season": "1969-70",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_EXACT",
+      "user_choice": "",
+      "audit_note": "Exact current-program identity; no assertion that the historical opponent was top-level in this season.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1969-013"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "montana",
+          "program_name": "Montana",
+          "display_name": "Montana",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Montana State",
+      "canonical_opponent_key": "montana-state",
+      "canonical_opponent_name": "Montana State",
+      "current_d1": "Yes",
+      "games_with_source_label": 1,
+      "first_season": "1969-70",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_EXACT",
+      "user_choice": "",
+      "audit_note": "Exact current-program identity; no assertion that the historical opponent was top-level in this season.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1969-005"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "montana-state",
+          "program_name": "Montana State",
+          "display_name": "Montana State",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "New Mexico State (5)",
+      "canonical_opponent_key": "new-mexico-state",
+      "canonical_opponent_name": "New Mexico State",
+      "current_d1": "Yes",
+      "games_with_source_label": 1,
+      "first_season": "1969-70",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Retain parenthetical source marker; no historical status inference.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1969-026"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "new-mexico-state",
+          "program_name": "New Mexico State",
+          "display_name": "New Mexico State",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "North Greenville Junior College (SC)",
+      "canonical_opponent_key": "north-greenville",
+      "canonical_opponent_name": "North Greenville",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1956-57",
+      "last_season": "1956-57",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "South Carolina junior-college literal identifies the North Greenville institution; not a D1 program.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1956-004"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/south-carolina/opponents.csv",
+          "git_blob_sha": "5d3c4a3b9c36b978c37d0965138e89e9f5b10919",
+          "source_opponent_label": "North Greenville",
+          "canonical_opponent_key": "north-greenville",
+          "canonical_opponent_name": "North Greenville",
+          "resolution_status": "RESOLVED",
+          "audit_note": ""
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Northwest Junior College (WY)",
+      "canonical_opponent_key": "northwest-college-wyoming",
+      "canonical_opponent_name": "Northwest College (WY)",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1966-67",
+      "last_season": "1966-67",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Powell Wyoming junior college; not Northwest University Washington or University of Wyoming varsity. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1966-003"
+      ],
+      "evidence": [
+        {
+          "url": "https://www.nwc.edu/about/history.html",
+          "finding": "University of Wyoming Northwest Center established in Powell, renamed Northwest Community College 1953.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Northwest Nazarene",
+      "canonical_opponent_key": "northwest-nazarene",
+      "canonical_opponent_name": "Northwest Nazarene",
+      "current_d1": "No",
+      "games_with_source_label": 5,
+      "first_season": "1968-69",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve 31 admitted rows only; separately owner-declined 1957–58 candidate remains excluded.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-014",
+        "BOISE-EXP-S1-1968-019",
+        "BOISE-EXP-S1-1968-020",
+        "BOISE-EXP-S1-1969-016",
+        "BOISE-EXP-S1-1969-021"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "Northwest Nazarene",
+          "canonical_opponent_key": "northwest-nazarene",
+          "canonical_opponent_name": "Northwest Nazarene",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Published-project analogous opponent identity or official institutional source; not current-D1. Literal source label with rank/tournament notation retained; normalized root: Northwest Nazarene."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Northwest Nazarene College",
+      "canonical_opponent_key": "northwest-nazarene",
+      "canonical_opponent_name": "Northwest Nazarene",
+      "current_d1": "No",
+      "games_with_source_label": 26,
+      "first_season": "1937-38",
+      "last_season": "1959-60",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve 31 admitted rows only; separately owner-declined 1957–58 candidate remains excluded.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1937-001",
+        "BOISE-EXP-S1-1944-001",
+        "BOISE-EXP-S1-1944-002",
+        "BOISE-EXP-S1-1944-003",
+        "BOISE-EXP-S1-1944-004",
+        "BOISE-EXP-S1-1944-005",
+        "BOISE-EXP-S1-1944-006",
+        "BOISE-EXP-S1-1953-001",
+        "BOISE-EXP-S1-1955-006",
+        "BOISE-EXP-S1-1955-007",
+        "BOISE-EXP-S1-WEST-0007-005",
+        "BOISE-EXP-S1-NNC-1956-001",
+        "BOISE-EXP-S1-NNC-1956-002",
+        "BOISE-EXP-S1-NNC-1956-003",
+        "BOISE-EXP-S1-NNC-1959-001",
+        "BOISE-EXP-S1-NNC-1950-001",
+        "BOISE-EXP-S1-NNC-1950-002",
+        "BOISE-EXP-S1-NNC-1950-003",
+        "BOISE-EXP-S1-NNC-1950-004",
+        "BOISE-EXP-S1-NNC-1951-001",
+        "BOISE-EXP-S1-NNC-1951-002",
+        "BOISE-EXP-S1-NNC-1951-003",
+        "BOISE-EXP-S1-NNC-1953-002",
+        "BOISE-EXP-S1-NNC-1949-001",
+        "BOISE-EXP-S1-NNC-1949-002",
+        "BOISE-EXP-S1-NNC-1949-003"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "Northwest Nazarene",
+          "canonical_opponent_key": "northwest-nazarene",
+          "canonical_opponent_name": "Northwest Nazarene",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Published-project analogous opponent identity or official institutional source; not current-D1. Literal source label with rank/tournament notation retained; normalized root: Northwest Nazarene."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Oregon Tech",
+      "canonical_opponent_key": "oregon-tech",
+      "canonical_opponent_name": "Oregon Tech",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1955-56",
+      "last_season": "1955-56",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-WEST-0007-006"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/nevada/opponents.csv",
+          "git_blob_sha": "f03794185490308536b1f4951b92f6d7ad9a2a67",
+          "source_opponent_label": "Oregon Tech",
+          "canonical_opponent_key": "oregon-tech",
+          "canonical_opponent_name": "Oregon Tech",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Published TCU opponent ledger resolves Oregon Tech as non-current-D1. Historical identity: RESOLVED; Global registration: PENDING_CURRENT_MAIN_REBASE where a shared non-current identity is not already authoritative."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Pacific",
+      "canonical_opponent_key": "",
+      "canonical_opponent_name": "",
+      "current_d1": "",
+      "games_with_source_label": 2,
+      "first_season": "1969-70",
+      "last_season": "1969-70",
+      "resolution_status": "RESEARCH_PENDING",
+      "resolution_method": "MATERIAL_AMBIGUITY",
+      "user_choice": "",
+      "audit_note": "Stockton Pacific excluded for Dec 6 by its own contemporaneous season record; Boise source groups dates under ambiguous label, do not assume Stockton or Forest Grove until exact same-game evidence.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1969-002",
+        "BOISE-EXP-S1-1969-003"
+      ],
+      "evidence": []
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Portland State",
+      "canonical_opponent_key": "portland-state",
+      "canonical_opponent_name": "Portland State",
+      "current_d1": "Yes",
+      "games_with_source_label": 2,
+      "first_season": "1968-69",
+      "last_season": "1968-69",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_EXACT",
+      "user_choice": "",
+      "audit_note": "Exact current-program identity; no assertion that the historical opponent was top-level in this season.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-007",
+        "BOISE-EXP-S1-1968-016"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "portland-state",
+          "program_name": "Portland State",
+          "display_name": "Portland State",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Pueblo Junior College (CO)",
+      "canonical_opponent_key": "csu-pueblo",
+      "canonical_opponent_name": "CSU Pueblo",
+      "current_d1": "No",
+      "games_with_source_label": 2,
+      "first_season": "1954-55",
+      "last_season": "1956-57",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Athletic institutional lineage to CSU Pueblo; source explicitly identifies Pueblo Junior College national-tournament teams. Existing alternate keys colorado-state-pueblo and southern-colorado-csu-pueblo noted; no cross-school rekey authorized.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1954-005",
+        "BOISE-EXP-S1-1956-003"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/oregon-state/opponents.csv",
+          "git_blob_sha": "7bc4fd7ac6deeefea0c2d5ed907a36c9413271c6",
+          "source_opponent_label": "Southern Colorado",
+          "canonical_opponent_key": "csu-pueblo",
+          "canonical_opponent_name": "CSU Pueblo",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Historical/non-D1 identity retained after current-program registry and source-context review. Historical/non-D1 identity resolved by lineage or exact reciprocal evidence."
+        },
+        {
+          "url": "https://gothunderwolves.com/news/2023/1/25/csu-pueblo-mens-basketball-to-celebrate-60th-anniversary-of-1962-63-team",
+          "finding": "Institutional athletics history identifies Pueblo Junior College teams and 1955 and 1957 Region IX titles.",
+          "grade": "INSTITUTIONAL"
+        },
+        {
+          "url": "https://www.csupueblo.edu/archives-and-special-collections/university.html",
+          "finding": "Institutional history identifies PJC predecessor.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Ricks College",
+      "canonical_opponent_key": "byu-idaho",
+      "canonical_opponent_name": "BYU-Idaho",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1956-57",
+      "last_season": "1956-57",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Ricks institutional lineage, not BYU varsity.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1956-001"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/byu/opponents.csv",
+          "git_blob_sha": "7c50c708c98e34e0cac8e1169a4e3829dd985ada",
+          "source_opponent_label": "BYU-Idaho",
+          "canonical_opponent_key": "byu-idaho",
+          "canonical_opponent_name": "BYU-Idaho",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Stage 2 identity research complete; formal owner NON_D1 sanity scan remains pending Stage 5."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Sacramento State ^",
+      "canonical_opponent_key": "sacramento-state",
+      "canonical_opponent_name": "Sacramento State",
+      "current_d1": "Yes",
+      "games_with_source_label": 1,
+      "first_season": "1969-70",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Retain source notation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1969-028"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "sacramento-state",
+          "program_name": "Sacramento State",
+          "display_name": "Sacramento State",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Snow College",
+      "canonical_opponent_key": "snow-college",
+      "canonical_opponent_name": "Snow College",
+      "current_d1": "No",
+      "games_with_source_label": 2,
+      "first_season": "1952-53",
+      "last_season": "1955-56",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1952-001",
+        "BOISE-EXP-S1-1955-001"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/byu/opponents.csv",
+          "git_blob_sha": "7c50c708c98e34e0cac8e1169a4e3829dd985ada",
+          "source_opponent_label": "Snow Academy",
+          "canonical_opponent_key": "snow-college",
+          "canonical_opponent_name": "Snow College",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Stage 2 identity research complete; formal owner NON_D1 sanity scan remains pending Stage 5."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Southern Idaho",
+      "canonical_opponent_key": "southern-idaho-college-of-education",
+      "canonical_opponent_name": "Southern Idaho College of Education",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1949-50",
+      "last_season": "1949-50",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Exact 56–46 contemporary result establishes Albion institution; distinct from later CSI. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-WEST-0007-002"
+      ],
+      "evidence": [
+        {
+          "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF153/PDF/1950_02_09.pdf#page=13",
+          "finding": "Feb 9 1950 p.13 indexed article explicitly names Southern Idaho College of Education in Boise JC 56–46 win; screenshot retrieval failed; text inspected.",
+          "grade": "CONTEMPORARY_INDEXED_TEXT"
+        },
+        {
+          "url": "https://www.isu.edu/news/2016-spring/albion-state-normal-school-records-available-online-at-isu-oboler-library.html",
+          "finding": "Albion State Normal renamed Southern Idaho College of Education 1947.",
+          "grade": "INSTITUTIONAL"
+        },
+        {
+          "url": "https://www.csi.edu/about/history-mission.aspx",
+          "finding": "CSI established in 1960s, separate later institution.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Southern Oregon ^",
+      "canonical_opponent_key": "southern-oregon",
+      "canonical_opponent_name": "Southern Oregon",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1968-69",
+      "last_season": "1968-69",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-025"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/utah-state/opponents.csv",
+          "git_blob_sha": "dbbdf13291add8fa5f51a30d1dfdb882adf0532d",
+          "source_opponent_label": "Southern Oregon",
+          "canonical_opponent_key": "southern-oregon",
+          "canonical_opponent_name": "Southern Oregon",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Distinct historical, club, military, secondary, formerly D1, or non-D1 opponent; does not assert modern D1 equivalence."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Tyler Junior College (TX)",
+      "canonical_opponent_key": "tyler-junior-college",
+      "canonical_opponent_name": "Tyler Junior College",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1954-55",
+      "last_season": "1954-55",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Texas institution explicitly named. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1954-006"
+      ],
+      "evidence": [
+        {
+          "url": "https://atlas.thc.texas.gov/Details/5423012516",
+          "finding": "Texas Historical Commission: founded 1926.",
+          "grade": "GOVERNMENT_ARCHIVE"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "UC Riverside ^",
+      "canonical_opponent_key": "uc-riverside",
+      "canonical_opponent_name": "UC Riverside",
+      "current_d1": "Yes",
+      "games_with_source_label": 1,
+      "first_season": "1969-70",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Retain source notation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1969-027"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "uc-riverside",
+          "program_name": "UC Riverside",
+          "display_name": "UC Riverside",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "University of Idaho freshmen (Idaho Frosh)",
+      "canonical_opponent_key": "idaho-freshmen",
+      "canonical_opponent_name": "Idaho Freshmen",
+      "current_d1": "No",
+      "games_with_source_label": 3,
+      "first_season": "1956-57",
+      "last_season": "1960-61",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Explicit distinct freshman squad, 16 accepted games. Not Idaho varsity; no reclassification of Boise game inclusion. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1960-001",
+        "BOISE-EXP-S1-1960-002",
+        "BOISE-EXP-S1-WEST-0007-007"
+      ],
+      "evidence": [
+        {
+          "ref": "c90a5db83433595214db6b1278430c1c762c6929",
+          "path": "research/boise-state/stage1-coi-owner-score-0050-R-ledger.csv",
+          "git_blob_sha": "21c782cb1218c26fcd04aeba47fdf8c9eefd69d9",
+          "finding": "Three exact accepted freshman labels; separately labeled varsity games."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "University of Idaho freshmen (Idaho Vandal Babes)",
+      "canonical_opponent_key": "idaho-freshmen",
+      "canonical_opponent_name": "Idaho Freshmen",
+      "current_d1": "No",
+      "games_with_source_label": 4,
+      "first_season": "1961-62",
+      "last_season": "1962-63",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Explicit distinct freshman squad, 16 accepted games. Not Idaho varsity; no reclassification of Boise game inclusion. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-IDF-1961-001",
+        "BOISE-EXP-S1-IDF-1961-002",
+        "BOISE-EXP-S1-IDF-1962-001",
+        "BOISE-EXP-S1-IDF-1962-002"
+      ],
+      "evidence": [
+        {
+          "ref": "c90a5db83433595214db6b1278430c1c762c6929",
+          "path": "research/boise-state/stage1-coi-owner-score-0050-R-ledger.csv",
+          "git_blob_sha": "21c782cb1218c26fcd04aeba47fdf8c9eefd69d9",
+          "finding": "Three exact accepted freshman labels; separately labeled varsity games."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "University of Idaho freshmen (Vandal Babes)",
+      "canonical_opponent_key": "idaho-freshmen",
+      "canonical_opponent_name": "Idaho Freshmen",
+      "current_d1": "No",
+      "games_with_source_label": 9,
+      "first_season": "1955-56",
+      "last_season": "1966-67",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "PROVISIONAL_DISTINCT_HISTORICAL_IDENTITY",
+      "user_choice": "",
+      "audit_note": "Explicit distinct freshman squad, 16 accepted games. Not Idaho varsity; no reclassification of Boise game inclusion. Research identity only; pending ordinary shared-reference review during current-main integration.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-IDF-1955-001",
+        "BOISE-EXP-S1-IDF-1955-002",
+        "BOISE-EXP-S1-IDF-1955-003",
+        "BOISE-EXP-S1-IDF-1955-004",
+        "BOISE-EXP-S1-IDF-1957-001",
+        "BOISE-EXP-S1-IDF-1963-001",
+        "BOISE-EXP-S1-IDF-1963-002",
+        "BOISE-EXP-S1-IDF-1966-001",
+        "BOISE-EXP-S1-IDF-1966-002"
+      ],
+      "evidence": [
+        {
+          "ref": "c90a5db83433595214db6b1278430c1c762c6929",
+          "path": "research/boise-state/stage1-coi-owner-score-0050-R-ledger.csv",
+          "git_blob_sha": "21c782cb1218c26fcd04aeba47fdf8c9eefd69d9",
+          "finding": "Three exact accepted freshman labels; separately labeled varsity games."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "University of Idaho varsity",
+      "canonical_opponent_key": "idaho",
+      "canonical_opponent_name": "Idaho",
+      "current_d1": "Yes",
+      "games_with_source_label": 1,
+      "first_season": "1940-41",
+      "last_season": "1940-41",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Explicit varsity label, not freshman squad.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-IDAHO-1940-001"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "idaho",
+          "program_name": "Idaho",
+          "display_name": "Idaho",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "University of Idaho varsity (Vandals)",
+      "canonical_opponent_key": "idaho",
+      "canonical_opponent_name": "Idaho",
+      "current_d1": "Yes",
+      "games_with_source_label": 2,
+      "first_season": "1946-47",
+      "last_season": "1948-49",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Explicit varsity label, not freshman squad.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-UIVAR-1946-001",
+        "BOISE-EXP-S1-UIVAR-1948-001"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "idaho",
+          "program_name": "Idaho",
+          "display_name": "Idaho",
+          "current_d1": "Yes"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Warner Pacific",
+      "canonical_opponent_key": "warner-pacific",
+      "canonical_opponent_name": "Warner Pacific",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1968-69",
+      "last_season": "1968-69",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-017"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/gonzaga/opponents.csv",
+          "git_blob_sha": "7162550b1e7be5c4ec55038e938b60e957559c44",
+          "source_opponent_label": "WARNER PACIFIC",
+          "canonical_opponent_key": "warner-pacific",
+          "canonical_opponent_name": "Warner Pacific",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Distinct historical or non-current-D1 institution; literal source/target institution reconciled, not forced into current-program registry."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Weber",
+      "canonical_opponent_key": "weber-state",
+      "canonical_opponent_name": "Weber State",
+      "current_d1": "Yes",
+      "games_with_source_label": 1,
+      "first_season": "1961-62",
+      "last_season": "1961-62",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Institutional continuity; 23 prior provenance dispositions remain unchanged.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-HON-0008-006"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "weber-state",
+          "program_name": "Weber State",
+          "display_name": "Weber State",
+          "current_d1": "Yes"
+        },
+        {
+          "url": "https://exhibits.weber.edu/s/WeberCentury/page/1960s",
+          "finding": "1963 Weber College became Weber State College.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Weber College",
+      "canonical_opponent_key": "weber-state",
+      "canonical_opponent_name": "Weber State",
+      "current_d1": "Yes",
+      "games_with_source_label": 36,
+      "first_season": "1948-49",
+      "last_season": "1961-62",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Institutional continuity; 23 prior provenance dispositions remain unchanged.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1954-002",
+        "BOISE-EXP-S1-WEBER-1948-001",
+        "BOISE-EXP-S1-WEBER-1948-002",
+        "BOISE-EXP-S1-WEBER-1948-003",
+        "BOISE-EXP-S1-WEBER-1948-004",
+        "BOISE-EXP-S1-WEBER-1949-001",
+        "BOISE-EXP-S1-WEBER-1949-002",
+        "BOISE-EXP-S1-WEBER-1949-003",
+        "BOISE-EXP-S1-WEBER-1949-004",
+        "BOISE-EXP-S1-WEBER-1949-005",
+        "BOISE-EXP-S1-WEBER-1950-001",
+        "BOISE-EXP-S1-WEBER-1950-002",
+        "BOISE-EXP-S1-WEBER-1950-003",
+        "BOISE-EXP-S1-WEBER-1950-004",
+        "BOISE-EXP-S1-WEBER-1952-001",
+        "BOISE-EXP-S1-WEBER-1952-002",
+        "BOISE-EXP-S1-WEBER-1952-003",
+        "BOISE-EXP-S1-WEBER-1952-004",
+        "BOISE-EXP-S1-WEBER-1954-001",
+        "BOISE-EXP-S1-WEBER-1954-002",
+        "BOISE-EXP-S1-WEBER-1955-001",
+        "BOISE-EXP-S1-WEBER-1955-002",
+        "BOISE-EXP-S1-WEBER-1957-001",
+        "BOISE-EXP-S1-WEBER-1957-002",
+        "BOISE-EXP-S1-WEBER-1958-001",
+        "BOISE-EXP-S1-WEBER-1958-002",
+        "BOISE-EXP-S1-WEBER-1959-001",
+        "BOISE-EXP-S1-WEBER-1959-002",
+        "BOISE-EXP-S1-WEBER-1959-003",
+        "BOISE-EXP-S1-WEBER-1959-004",
+        "BOISE-EXP-S1-WEBER-1960-001",
+        "BOISE-EXP-S1-WEBER-1960-002",
+        "BOISE-EXP-S1-WEBER-1961-001",
+        "BOISE-EXP-S1-WEBER-1961-002",
+        "BOISE-EXP-S1-WEBER-1961-003",
+        "BOISE-EXP-S1-WEBER-1961-004"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "weber-state",
+          "program_name": "Weber State",
+          "display_name": "Weber State",
+          "current_d1": "Yes"
+        },
+        {
+          "url": "https://exhibits.weber.edu/s/WeberCentury/page/1960s",
+          "finding": "1963 Weber College became Weber State College.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Weber State",
+      "canonical_opponent_key": "weber-state",
+      "canonical_opponent_name": "Weber State",
+      "current_d1": "Yes",
+      "games_with_source_label": 3,
+      "first_season": "1968-69",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "IMMUTABLE_BASE_CURRENT_PROGRAM_ALIAS",
+      "user_choice": "",
+      "audit_note": "Institutional continuity; 23 prior provenance dispositions remain unchanged.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-009",
+        "BOISE-EXP-S1-1969-010",
+        "BOISE-EXP-S1-1969-018"
+      ],
+      "evidence": [
+        {
+          "ref": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+          "path": "data/reference/programs.csv",
+          "git_blob_sha": "d0a01522af829c3debe543d9de250a92dfd8605a",
+          "program_key": "weber-state",
+          "program_name": "Weber State",
+          "display_name": "Weber State",
+          "current_d1": "Yes"
+        },
+        {
+          "url": "https://exhibits.weber.edu/s/WeberCentury/page/1960s",
+          "finding": "1963 Weber College became Weber State College.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Western Montana",
+      "canonical_opponent_key": "montana-western",
+      "canonical_opponent_name": "Montana Western",
+      "current_d1": "No",
+      "games_with_source_label": 2,
+      "first_season": "1968-69",
+      "last_season": "1968-69",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-010",
+        "BOISE-EXP-S1-1968-011"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/boise-state/opponents.csv",
+          "git_blob_sha": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4",
+          "source_opponent_label": "Western Montana",
+          "canonical_opponent_key": "montana-western",
+          "canonical_opponent_name": "Montana Western",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Published-project analogous opponent identity or official institutional source; not current-D1. Literal source label with rank/tournament notation retained; normalized root: Western Montana."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Westminster College",
+      "canonical_opponent_key": "westminster-utah",
+      "canonical_opponent_name": "Westminster",
+      "current_d1": "No",
+      "games_with_source_label": 2,
+      "first_season": "1968-69",
+      "last_season": "1968-69",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Regional Utah institution; secondary Boise series explicitly identifies Utah and both exact 1969 results; do not conflate PA or MO schools.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-008",
+        "BOISE-EXP-S1-1968-022"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/byu/opponents.csv",
+          "git_blob_sha": "7c50c708c98e34e0cac8e1169a4e3829dd985ada",
+          "source_opponent_label": "Westminster",
+          "canonical_opponent_key": "westminster-utah",
+          "canonical_opponent_name": "Westminster",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Stage 2 identity research complete; formal owner NON_D1 sanity scan remains pending Stage 5."
+        },
+        {
+          "url": "https://mcubed.net/ncaab/series/boisest/nd1series8.shtml",
+          "finding": "Secondary series Westminster (UT), Jan 3 and Feb 10 1969, 1–1.",
+          "grade": "SECONDARY"
+        },
+        {
+          "url": "https://westminsteru.edu/about/history.html",
+          "finding": "Salt Lake City institution named Westminster College from 1902.",
+          "grade": "INSTITUTIONAL"
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Whitworth",
+      "canonical_opponent_key": "whitworth",
+      "canonical_opponent_name": "Whitworth",
+      "current_d1": "No",
+      "games_with_source_label": 2,
+      "first_season": "1968-69",
+      "last_season": "1969-70",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-1968-005",
+        "BOISE-EXP-S1-1969-009"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/gonzaga/opponents.csv",
+          "git_blob_sha": "7162550b1e7be5c4ec55038e938b60e957559c44",
+          "source_opponent_label": "WHITWORTH",
+          "canonical_opponent_key": "whitworth",
+          "canonical_opponent_name": "Whitworth",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Distinct historical or non-current-D1 institution; literal source/target institution reconciled, not forced into current-program registry."
+        }
+      ]
+    },
+    {
+      "source_program_key": "boise-state",
+      "source_opponent_label": "Willamette University",
+      "canonical_opponent_key": "willamette-university",
+      "canonical_opponent_name": "Willamette University",
+      "current_d1": "No",
+      "games_with_source_label": 1,
+      "first_season": "1941-42",
+      "last_season": "1941-42",
+      "resolution_status": "RESOLVED",
+      "resolution_method": "REUSE_ACCEPTED_PROJECT_NON_D1",
+      "user_choice": "",
+      "audit_note": "Preserve literal source label; accepted project identity reused; no global mutation.",
+      "research_game_ids": [
+        "BOISE-EXP-S1-HON-0008-002"
+      ],
+      "evidence": [
+        {
+          "ref": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+          "path": "schools/california/opponents.csv",
+          "git_blob_sha": "127c00a2d8d330e39fa26a5683de5d4519d3bd17",
+          "source_opponent_label": "Williamette",
+          "canonical_opponent_key": "willamette-university",
+          "canonical_opponent_name": "Willamette University",
+          "resolution_status": "RESOLVED",
+          "audit_note": "Source spelling normalized to Willamette University; non-D1. Representative raw labels: Williamette"
+        }
+      ]
+    }
+  ]
+}
