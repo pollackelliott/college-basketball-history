@@ -1,42 +1,30 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "san-diego-state-expansion-release-gate2-0001",
+  "request_id": "san-diego-state-expansion-release-production-0001",
   "school_key": "san-diego-state",
-  "operation": "RELEASE_GATE2_APPROVAL",
-  "previous_control_state_commit": "9c89365929330844408ae798b5ca7ed66a95ea0a",
-  "previous_control_state_sha256": "539ffadcbca4667fe98d0feeb8a93ba285b618f771e77e701e02343bb40d9ed4",
-  "expected_protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "184886f0b5b972787447380ea51253d6d5a892ab",
+  "previous_control_state_sha256": "7e7b1657fbc6964b4d70e354422bdd0a0f7d111ed05db79dd4344ad8d946d979",
+  "expected_protected_main_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
   "target_branch": "data/san-diego-state-onboarding",
   "target_sha": "cc839894fff541534c3c5434d37c0d6b0c59f4b5",
-  "release_preview_checkpoint": {
-    "path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-expansion-release-preview-0003/checkpoint-manifest.json",
-    "sha256": "0b6af54680ac1e48dd23a6ebaad3491de31edaed6cf29935839c3336e6b48d80"
+  "merge_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-expansion-release-gate2-0001/checkpoint-manifest.json",
+    "sha256": "5273e1454e69587cc15c84e129417bb9f4e8c134fdaf1e7d105c3fffe1c1ae1c"
   },
-  "release_preview_verification": {
-    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-release-preview-0003/release-preview-verification.json",
-    "sha256": "be47dcbf7e52fefb8a66011d6af0b894535b3d2b4c81ff63800550829c69ed3a"
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-release-gate2-0001/gate2-approval-verification.json",
+    "sha256": "656582ff66e14dd0ce2233f6a4308d2551667c5e52a76296fff42b61bb77a187"
   },
-  "approved_plan_hash": "97a133ac07c47a3d00d25a575df9570ad1bea8bea9cfef741c5048145499630a",
-  "release_manifest_sha256": "13a08b6493241146bf8e645b585770f01deaab323ae3c3f861b7d5cb8fab1f93",
   "pr_number": 797,
-  "preview_deployment_id": 8478117362,
-  "preview_url": "https://college-basketball-history-8m9h39pxv-elliott-pollacks-projects.vercel.app",
-  "owner_gate_2_approval": {
-    "approved": true,
-    "approval_basis": "Owner explicitly approved the independently verified corrected SDSU Preview: Approved. Proceed",
-    "pr_number": 797,
-    "pr_head_sha": "cc839894fff541534c3c5434d37c0d6b0c59f4b5",
-    "preview_deployment_id": 8478117362,
-    "preview_url": "https://college-basketball-history-8m9h39pxv-elliott-pollacks-projects.vercel.app",
-    "preview_checkpoint_sha256": "0b6af54680ac1e48dd23a6ebaad3491de31edaed6cf29935839c3336e6b48d80",
-    "preview_verification_sha256": "be47dcbf7e52fefb8a66011d6af0b894535b3d2b4c81ff63800550829c69ed3a"
-  },
   "authority": {
     "phase0": false,
     "phase0_scope_supersession": false,
     "recovery": false,
     "owner_gate_1": false,
+    "owner_gate_2": false,
     "release": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
@@ -50,17 +38,12 @@
     "release_presentation_refresh": false,
     "release_readiness": false,
     "release_preview_verify": false,
-    "release_production_proof": false,
+    "release_gate2_approval": false,
     "venue_identity_maintenance": false,
-    "owner_gate_2": true,
-    "release_gate2_approval": true
-  },
-  "final_release_continuation": {
-    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
-    "production_request_id": "san-diego-state-expansion-release-production-0001"
+    "release_production_proof": true
   },
   "creation_provenance": {
-    "origin": "Owner approval of exact independently verified corrected SDSU Preview at sequence 962",
-    "authorization": "Explicit Approved. Proceed authorizes Gate 2, guarded exact-head merge following independent Gate 2 PASS, and mandatory independent Production proof."
+    "origin": "Exact independently verified SDSU Gate 2 merge packet and verified two-parent merge",
+    "authorization": "Owner Approved. Proceed; persisted RELEASE_GATE2_TO_PRODUCTION_V1 continuation authorizes mandatory independent Production proof only."
   }
 }
