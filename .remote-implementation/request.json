@@ -1,37 +1,7 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "san-diego-state-expansion-stage2-gate1-fill-0001",
-  "school_key": "san-diego-state",
-  "operation": "STAGE2_GATE1_FILL",
-  "expected_protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
-  "previous_control_state_commit": "ac7818f4028b1d26b9d299cdf104e3f3a4dc45d4",
-  "previous_control_state_sha256": "5debf0f45c364483225999f7d12d907dff13ae66c800cb25ef0b606734b2d14f",
-  "target_branch": "data/san-diego-state-onboarding",
-  "target_sha": "9308d192b09f3416196b9f6e8509c78be76ec8b5",
-  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
-  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
-  "decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
-  "recommendation_map_sha256": "c57a310d7aa39aee80cc11bd722bbcc299ac104502b63bd67ff458611e6d634a",
   "approved_plan_hash_preview": "ba5bf1015d51c9d041fd2174d01650222f63eee13f16076aa0dd0502c76e0ae8",
-  "stage2_proposal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-expansion-stage2-proposal-0003/checkpoint-manifest.json",
-    "sha256": "d7b0719c7f43a79e539b830bcb2ac4fd43b57e22e8b0d560e354ea9f49d536b1"
-  },
-  "stage2_proposal_verification": {
-    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-stage2-proposal-0003/stage2-proposal-rehearsal-verification.json",
-    "sha256": "fbfb547bdd89f63b0c6beadc7b2d423cc276810f2c766520c252dd626842778b"
-  },
-  "owner_gate_1_approval": {
-    "approved": true,
-    "approval_basis": "Owner explicitly replied 'Approved. Proceed' to the complete SDSU 27-decision Gate 1 packet at sequence 948 (proposal 0002, checkpoint SHA256 d4f49614cc48307b48f871592892c343b5d887a03212bdade67d2852416bf8c0, preview eab8f7381145092130f44479df29118db2ebada7d93394beaa487f27f54e41d3), including seven unresolved discrepancies with canonical retention and owner-confirmed Holliday Hall. Owner subsequently directed Continue for disjoint current-main refresh and received explicit notices of preserved approval. Fresh proposal 0003 has identical decision universe, byte-identical recommendation map and exactly equal plan decision objects; technical preview hash rebinds refreshed repository inputs only. Carry existing substantive approval without inventing new historical authority. Authorizes fill, preseal, seal and sealed apply only; Gate 2 and independent Production proof remain mandatory.",
-    "proposal_checkpoint_sha256": "d7b0719c7f43a79e539b830bcb2ac4fd43b57e22e8b0d560e354ea9f49d536b1",
-    "decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
-    "recommendation_map_sha256": "c57a310d7aa39aee80cc11bd722bbcc299ac104502b63bd67ff458611e6d634a",
-    "approved_plan_hash_preview": "ba5bf1015d51c9d041fd2174d01650222f63eee13f16076aa0dd0502c76e0ae8"
-  },
   "authority": {
-    "owner_gate_1": true,
+    "owner_gate_1": false,
     "owner_gate_2": false,
     "phase0": false,
     "phase0_scope_supersession": false,
@@ -43,23 +13,47 @@
     "release_readiness": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": true,
+    "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
+    "stage2_preseal_rehearsal": true,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from san-diego-state-expansion-stage2-gate1-fill-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_id_set_sha256": "68faf5beb2163bb146314574fb0de713d395113f08f5cdde46337147e42aa4b1",
+  "decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+  "expected_protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "filled_review_sha256": "d4e3017327cc673253bc416bcd10f7bb2a3e0de01c46df2ad08cb65bc7bd5f2b",
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PRESEAL_REHEARSAL",
   "phase_continuation": {
+    "apply_request_id": "san-diego-state-expansion-stage2-sealed-apply-0001",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "san-diego-state-expansion-stage2-preseal-0001",
-    "seal_request_id": "san-diego-state-expansion-stage2-gate1-seal-0001",
-    "apply_request_id": "san-diego-state-expansion-stage2-sealed-apply-0001"
+    "seal_request_id": "san-diego-state-expansion-stage2-gate1-seal-0001"
   },
-  "creation_provenance": {
-    "origin": "Owner Gate 1 approval at sequence 948; exact historical equivalence verified at sequence 951 after disjoint current-main refresh.",
-    "authorization": "Existing explicit approval and subsequent Continue; permanent technical continuation only."
-  }
+  "previous_control_state_commit": "ef5f029a8060d3da98445154c98bfdab85c5ab01",
+  "previous_control_state_sha256": "d925fe09c33cea2c666f98086d6d1a8c811480be10f30047ff84933c94dae190",
+  "recommendation_map_sha256": "c57a310d7aa39aee80cc11bd722bbcc299ac104502b63bd67ff458611e6d634a",
+  "request_id": "san-diego-state-expansion-stage2-preseal-0001",
+  "schema_version": 1,
+  "school_key": "san-diego-state",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "stage2_gate1_fill_checkpoint": {
+    "path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-expansion-stage2-gate1-fill-0001/checkpoint-manifest.json",
+    "sha256": "d8f5750d4afb9d390e3f9b2f64b165dc33e86eaaff3c768de98a773b45d45b24"
+  },
+  "stage2_gate1_fill_verification": {
+    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-stage2-gate1-fill-0001/stage2-gate1-fill-verification.json",
+    "sha256": "dd4960b7a7ea953493fb94abd26edad2eebf3c4a925dfb89e4c70d1be34189b8"
+  },
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "9308d192b09f3416196b9f6e8509c78be76ec8b5"
 }
