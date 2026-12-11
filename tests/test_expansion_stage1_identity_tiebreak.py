@@ -133,5 +133,33 @@ class ExpansionStage1IdentityTiebreakTests(unittest.TestCase):
         self.assertEqual(result["counts"]["IDENTITY_REVIEW_BLOCKER"], 1)
 
 
+    def test_residual_requires_unique_full_score_peers_and_independent_score_agreement(self):
+        src = [
+            source("S-1", "1930-1931", "1931-01-01", "north", 27, 26),
+            source("S-2", "1930-1931", "", "north", 31, 44),
+        ]
+        can = [
+            canonical("C-1", "1930-1931", "1931-01-01", "north", 27, 26, "island"),
+            canonical("C-2", "1930-1931", "1931-01-02", "north", 30, 44, "north"),
+        ]
+        result = reconcile_canonical("island", src, can)
+        self.assertEqual(result["counts"]["REUSE_CANONICAL"], 2)
+        self.assertEqual(result["game_rows"][1]["match_method"],
+                         "UNIQUE_RESIDUAL_PARTIAL_SCORE_AFTER_FULL_SCORE_ANCHORS")
+        self.assertEqual(result["game_rows"][1]["field_disagreements"], ["score"])
+        self.assertEqual(result["duplicate_canonical_reuse"], {})
+        for sources, candidates in (
+            ([src[0], dict(src[1], team_score="32", opponent_score="45")], can),
+            ([dict(src[0], team_score="28"), src[1]], can),
+            ([src[0], dict(src[1], game_date="1931-01-03")], can),
+            (src, can + [dict(can[1], canonical_game_id="C-3")]),
+            ([src[0], dict(src[1], team_score="27", opponent_score="26")], can),
+        ):
+            with self.subTest(sources=sources, candidates=candidates):
+                result = reconcile_canonical("island", sources, candidates)
+                self.assertNotIn("UNIQUE_RESIDUAL_PARTIAL_SCORE_AFTER_FULL_SCORE_ANCHORS",
+                                 [r["match_method"] for r in result["game_rows"]])
+
+
 if __name__ == "__main__":
     unittest.main()

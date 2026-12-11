@@ -5,6 +5,9 @@ on:
     paths:
       - 'tools/expansion_implementation_stage1.py'
       - 'tests/test_expansion_implementation_stage1.py'
+      - 'tests/test_expansion_inherited_canonical_authority.py'
+      - 'tests/test_expansion_stage1_identity_tiebreak.py'
+      - 'tools/rehearse_expansion_candidate_runtime.py'
       - 'tools/all_history_expansion_venue_guard.py'
       - 'tests/test_all_history_expansion_venue_guard.py'
       - 'tools/stage1_venue_reconciliation.py'
@@ -52,6 +55,22 @@ jobs:
           python-version: '3.11'
       - name: Expansion Stage 1 focused regression
         run: python -m unittest discover -s tests -p 'test_expansion_implementation_stage1.py' -v
+      - name: Sealed historical inheritance and residual identity regressions
+        run: |
+          python -m unittest discover -s tests -p 'test_expansion_inherited_canonical_authority.py' -v
+          python -m unittest discover -s tests -p 'test_expansion_stage1_identity_tiebreak.py' -v
+      - name: Exact bound expansion candidate replay (read-only)
+        if: github.event_name == 'pull_request' && contains(github.event.pull_request.body, 'EXPANSION_CANDIDATE_CONTROL_SHA=')
+        env:
+          EXPANSION_CANDIDATE_PR_BODY: ${{ github.event.pull_request.body }}
+        run: python tools/rehearse_expansion_candidate_runtime.py --output /tmp/expansion-exact-candidate
+      - name: Preserve exact expansion candidate diagnostics
+        if: always() && github.event_name == 'pull_request' && contains(github.event.pull_request.body, 'EXPANSION_CANDIDATE_CONTROL_SHA=')
+        uses: actions/upload-artifact@v4
+        with:
+          name: expansion-exact-candidate
+          path: /tmp/expansion-exact-candidate
+          if-no-files-found: warn
       - name: Expansion venue identity and remote transaction pure-contract regressions
         run: |
           python -m unittest discover -s tests -p 'test_all_history_expansion_venue_guard.py' -v
