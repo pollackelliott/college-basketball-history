@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-diego-state-expansion-stage2-proposal-0003",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "school_key": "san-diego-state",
+  "expected_protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "9308d192b09f3416196b9f6e8509c78be76ec8b5",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-expansion-stage2-recensus-0002/checkpoint-manifest.json",
+    "sha256": "f6c536388e237e51206a413eb6f2ef4968f65e7736b3b0e07ed85f81806b6df5"
+  },
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "decision_universe_sha256": "0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0",
+  "recommendation_map": {
+    "path": ".remote-implementation/requests/san-diego-state-expansion-stage2-proposal-0002/recommendation-map.json",
+    "sha256": "c57a310d7aa39aee80cc11bd722bbcc299ac104502b63bd67ff458611e6d634a"
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Owner approved exact 27-decision reconciliation packet at sequence 948; Stage 2 revalidation only, no new adjudication or fill authority.",
+    "origin": "Exact unchanged owner-approved recommendation map and decision universe; disjoint refresh sequence 949 and fresh recensus sequence 950. Preserve approval and verify refreshed proposal."
+  },
+  "previous_control_state_commit": "e75fde330857d0e7263f9e9620cbc67f19279a11",
+  "previous_control_state_sha256": "33fe56a6213a2a9c6b72d363cba981fe7b0cef07e660ce58febbbaa328f3339a"
+}
