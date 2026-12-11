@@ -1,0 +1,62 @@
+{
+  "kind": "SDSU_STAGE6_0101_PROJECTION_REPAIR_MERGED_AUTHOR_REQUEST",
+  "stage": "STAGE_6",
+  "status": "MERGED_MAIN_AUTHOR_REQUEST_SUBMITTED",
+  "school_key": "san-diego-state",
+  "parent_checkpoint": "05afd0e4514037bd041560ac9dc74d5528c16d14",
+  "protected_main_sha": "3644c9e6b7c8f194f261dfb09e3404d955b0dffe",
+  "merge": {
+    "pr": 794,
+    "parents": [
+      "74090c3085e257fbc8984d1d4bd7a6aff25369eb",
+      "ae6baf7ec82498b5e0676e818e17b234226247d6"
+    ],
+    "exact_candidate_tree": "8e9d43638c919f74ac72ed8a12d5ef43304dcade",
+    "ci": "PASS"
+  },
+  "candidate": {
+    "run": 48671519812,
+    "independent_job": 149600000111,
+    "artifact_id": 16466024222,
+    "artifact_sha256": "9a6962bf517b8c7d4cf46ced04f36b4b6395eafae3055f8b91986d6d6adfee14",
+    "checkpoint_sha256": "1b2b2070b2f127c254e19b23bcbfcaee0f8bebbb3ad3416752179e1c27c958e9",
+    "manifest_sha256": "7c631e561178059998311035f9fd2b366ed35da5b235177a821497cb3ad48501",
+    "six_file_package_sha256": "93d17b5732a575fc724987ea6aaf73f33956c22bbe1e988a9419bdd5b2f0dfcd",
+    "local_archive_hash_and_member_verification": "PASS",
+    "parent_exact_row_reconciliation": "PASS",
+    "changed_game_fields": {
+      "game_date": 1077,
+      "raw_text": 1086,
+      "notes": 1077,
+      "event_or_tournament": 62
+    },
+    "unchanged_game_fields": "All others, including exact ordered game IDs",
+    "venue_summary_changes": {
+      "first_assigned_game": 8,
+      "last_assigned_game": 8,
+      "assignment_counts_changed": 0
+    },
+    "opponents_and_conferences_byte_identical": true,
+    "owner_scan_byte_identical": true
+  },
+  "parent_stage3b_checkpoint": "f0e94391c1ec057cd9281d28429b576b17dbb265",
+  "parent_zip_sha256": "259c144497b221bdf3a660f961d4ade32013f0728a1230959692ac3dcadf4e16",
+  "prior_immutable_stage4_checkpoint_sha256": "0f52a94a0bfe0fa22c39924ad82c6cfc9e53da0788d04cbd7a9e5ffa6168bcea",
+  "owner_approval_checkpoint": "4dd2c1de637e7c7cb37d89a98195965b49686e44",
+  "owner_scan_sha256": "1ed9bb3c7c6510bdaf9e861aaaffd5b59ba0b1e17e93af44e8ecaa655e8abd5a",
+  "owner_scan_approved": true,
+  "author_request": "df513936d2540d202c2f2d36fef4e4e9fc80211b",
+  "author_runs": [
+    {
+      "id": 48678352733,
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48678352733"
+    }
+  ],
+  "stage6_complete": false,
+  "stage7_started": false,
+  "freeze": false,
+  "historical_authority_changed": false,
+  "next": "Verify protected-main permanent author and independent proof, download exact archive, require candidate-equivalent package hash and byte-identical owner scan. Preserve successor checkpoint and continue bounded Stage 6 class-level residual audit. No repeated Stage 5 or Stage 7."
+}
