@@ -1,49 +1,227 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "san-diego-state-expansion-release-preview-0002",
+  "request_id": "san-diego-state-expansion-release-presentation-refresh-0001",
   "school_key": "san-diego-state",
-  "operation": "RELEASE_PREVIEW_VERIFY",
+  "operation": "RELEASE_PRESENTATION_REFRESH",
+  "previous_control_state_commit": "19f11c899d92c7f02116ddfee92533fff0bb1b93",
+  "previous_control_state_sha256": "1515e8a8c7f8710769e4d09038fa4e63477b48ea3c92c1ef1689ee6194e69db4",
   "expected_protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
-  "previous_control_state_commit": "a49618f7db190343bd2ca453aff1d78cab5c37fe",
-  "previous_control_state_sha256": "bc3f23671f26fec4ddbac31efce30abb7766933ef44bbd3ad268439c94b16e5c",
   "target_branch": "data/san-diego-state-onboarding",
   "target_sha": "a626b17c0448894ca764517a9a30b35d9557e0a0",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/san-diego-state/san-diego-state-expansion-release-readiness-0002/checkpoint-manifest.json",
-    "sha256": "95e8e72612ad98c8c711af9d8cfb3f112e336514daca46674996afc5c8f3727c"
+  "sealed_tree_sha": "8154be6712b7ada59f1bff75137f46965eb2b78a",
+  "repair_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "accepted_asset_blob_sha": "b988a88768ad965335912f766f28a9d4e66935ed",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "8eca87b68ac797176b4f81f72967710849542a55cc0e72843da9667ee801b366"
   },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-release-readiness-0002/release-readiness-verification.json",
-    "sha256": "a1a32cb51dd1229f52edbb5ef0c9e253e8c93c4c45bbacc6a8baa4a38e2811d3"
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/san-diego-state/san-diego-state-expansion-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "ee7dcfdac92fe0e89b80c3146e3019e417d2e40d0a54bc15ab69a64f37d54f24"
   },
   "approved_plan_hash": "97a133ac07c47a3d00d25a575df9570ad1bea8bea9cfef741c5048145499630a",
   "release_manifest_sha256": "13a08b6493241146bf8e645b585770f01deaab323ae3c3f861b7d5cb8fab1f93",
-  "pr_number": 797,
   "authority": {
-    "owner_gate_1": false,
-    "owner_gate_2": false,
     "phase0": false,
     "phase0_scope_supersession": false,
     "recovery": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": true,
-    "release_production_proof": false,
-    "release_readiness": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
+    "stage2_reconciliation_diagnostic": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": false,
+    "release_presentation_refresh": true
   },
   "creation_provenance": {
-    "origin": "Fresh verified read-only readiness sequence 958 and exact reused PR 797 with current-main checks; checkpoint 0957",
-    "authorization": "Technical revalidation of original unapproved Preview to enable authorized inherited chronology repair. No Gate 2, merge or Production authority."
+    "origin": "Checkpoint 0957; Control Center explicit authorization; exact regression PR 798; fresh current-main Preview sequence 959",
+    "authorization": "Guarded presentation-only inherited chronology restoration, no historical changes, no Gate 2 approval, merge or Production authority."
+  },
+  "direct_card": {
+    "owner_instruction": "Owner-approved four-entry chronology, checkpoint 0957, Control Center authorization",
+    "preview_request_id": "san-diego-state-expansion-release-preview-0002",
+    "pr_number": 797,
+    "preview_deployment_id": 8474542072,
+    "entry": {
+      "home": {
+        "source": "rendered",
+        "expected": [
+          [
+            "VEN-001211",
+            "Aztec Gym",
+            "1933–1961",
+            1933,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1961–1970",
+            1961,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1970–1971",
+            1970,
+            false
+          ],
+          [
+            "VEN-000182",
+            "San Diego Sports Arena",
+            "1971–1973",
+            1971,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1973–1977",
+            1973,
+            false
+          ],
+          [
+            "VEN-000182",
+            "San Diego Sports Arena",
+            "1977–1992",
+            1977,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1992–1995",
+            1992,
+            false
+          ],
+          [
+            "VEN-000182",
+            "San Diego Sports Arena",
+            "1995–1997",
+            1995,
+            false
+          ],
+          [
+            "VEN-000226",
+            "Viejas Arena",
+            "1997–Present",
+            1997,
+            true
+          ]
+        ],
+        "patches": [
+          {
+            "venue_id": "VEN-001211",
+            "display_years": "1933–1961",
+            "start_year": 1933,
+            "role": "primary"
+          },
+          {
+            "venue_id": "VEN-000995",
+            "display_years": "1961–1971; 1973–1977; 1992–1995",
+            "start_year": 1961,
+            "role": "primary"
+          },
+          {
+            "venue_id": "VEN-000182",
+            "display_years": "1971–1973; 1977–1992; 1995–1997",
+            "start_year": 1971,
+            "role": "primary"
+          },
+          {
+            "venue_id": "VEN-000226",
+            "display_years": "1997–Present",
+            "start_year": 1997,
+            "role": "primary",
+            "former_names": [
+              "Cox Arena"
+            ]
+          }
+        ],
+        "inherited_projection": {
+          "baseline_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+          "rows": [
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1970–1971",
+              1970,
+              false
+            ],
+            [
+              "VEN-000182",
+              "San Diego Sports Arena",
+              "1971–1973",
+              1971,
+              false
+            ],
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1973–1977",
+              1973,
+              false
+            ],
+            [
+              "VEN-000182",
+              "San Diego Sports Arena",
+              "1977–1992",
+              1977,
+              false
+            ],
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1992–1995",
+              1992,
+              false
+            ],
+            [
+              "VEN-000182",
+              "San Diego Sports Arena",
+              "1995–1997",
+              1995,
+              false
+            ],
+            [
+              "VEN-000226",
+              "Viejas Arena",
+              "1997–Present",
+              1997,
+              true
+            ]
+          ],
+          "supplemental_rows": [
+            [
+              "VEN-001211",
+              "Aztec Gym",
+              "1933–1961",
+              1933,
+              false
+            ],
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1961–1970",
+              1961,
+              false
+            ]
+          ]
+        }
+      }
+    }
   }
 }
