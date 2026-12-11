@@ -330,21 +330,21 @@ def _git_lines(repo: Path, *args: str) -> list[str]:
     return [line.strip() for line in cp.stdout.splitlines() if line.strip()]
 
 
-def _completed_post_freeze_package_correction_authorities(
+def _completed_post_freeze_release_authorities(
     repo: Path,
     school: str,
     research_base_sha: str,
     main_sha: str,
-    member: str,
-    current_raw: bytes,
+    *,
+    member: str | None = None,
+    current_raw: bytes | None = None,
 ) -> list[dict[str, Any]]:
-    """Authenticate exact completed correction authority for one inherited package member.
+    """Authenticate completed, independently verified Production releases.
 
-    Expansion Research remains immutable.  A later package member may be inherited only
-    when control preserves a completed correction Production proof, its independent
-    verification passes, the exact two-parent correction merge is after the Research
-    base and an ancestor of current main, the correction merge changed this exact school
-    package path, and current main still contains byte-identical correction output.
+    A member selects the existing package-only correction contract. Without a
+    member, accept only ordinary onboarding release authority, with additional
+    exact owner-gate, consumed-request and protected first-parent history checks.
+    The caller must still prove the exact sealed canonical decision and row delta.
     """
     if not research_base_sha:
         return []
@@ -352,13 +352,31 @@ def _completed_post_freeze_package_correction_authorities(
         control_sha = git_revision(repo, "refs/remotes/origin/remote-control")
     except Stage1Stop:
         return []
+    onboarding = member is None
+    if onboarding:
+        try:
+            state = json.loads(git_bytes(
+                repo, control_sha, ".remote-implementation/control-state.json"
+            ))
+        except (Stage1Stop, ValueError, TypeError):
+            return []
+        if not isinstance(state, dict):
+            return []
+        accepted = set(state.get("accepted_request_ids") or [])
+        consumed = set(state.get("consumed_request_ids") or [])
+        abandoned = set(state.get("abandoned_request_ids") or [])
+        first_parent_merges = set(_git_lines(
+            repo, "rev-list", "--first-parent", f"{research_base_sha}..{main_sha}"
+        ))
     prefix = f".remote-implementation/checkpoints/{school}"
     paths = _git_lines(
         repo, "ls-tree", "-r", "--name-only", control_sha, "--", prefix
     )
     request_paths = sorted(
         path for path in paths
-        if path.endswith("/request.json") and "release-production-proof" in path
+        if path.endswith("/request.json") and (
+            onboarding or "release-production-proof" in path
+        )
     )
     member_path = f"schools/{school}/{member}"
     matches: list[dict[str, Any]] = []
@@ -375,7 +393,9 @@ def _completed_post_freeze_package_correction_authorities(
             request.get("kind") != "REMOTE_IMPLEMENTATION_REQUEST"
             or request.get("operation") != "RELEASE_PRODUCTION_PROOF"
             or request.get("school_key") != school
-            or request.get("target_branch") != f"data/{school}-correction"
+            or request.get("target_branch") != (
+                f"data/{school}-onboarding" if onboarding else f"data/{school}-correction"
+            )
             or len(merge_sha) != 40
             or len(target_sha) != 40
         ):
@@ -421,6 +441,17 @@ def _completed_post_freeze_package_correction_authorities(
             != checkpoint.get("production_deployment_id")
         ):
             continue
+        if onboarding and (
+            request_id not in accepted or request_id not in consumed
+            or request_id in abandoned
+            or merge_sha not in first_parent_merges
+            or request.get("expected_protected_main_sha") != merge_sha
+            or checkpoint.get("protected_main_sha") != merge_sha
+            or checkpoint.get("owner_gate_2_approved") is not True
+            or verification.get("owner_gate_2_approved") is not True
+            or request.get("pr_number") != checkpoint.get("pr_number")
+        ):
+            continue
         ancestry_after_base = subprocess.run(
             ["git", "-C", str(repo), "merge-base", "--is-ancestor",
              research_base_sha, merge_sha],
@@ -447,23 +478,33 @@ def _completed_post_freeze_package_correction_authorities(
             or checkpoint.get("pr_head_sha") != parent_target
         ):
             continue
-        changed_paths = set(
-            _git_lines(
+        if onboarding:
+            if not _git_lines(
+                repo, "diff", "--name-only", parent_main, merge_sha,
+                "--", "data/canonical/games.csv",
+            ):
+                continue
+            member_receipt = {"source_school_key": school}
+        else:
+            changed_paths = set(_git_lines(
                 repo, "diff", "--name-only", parent_main, merge_sha,
                 "--", f"schools/{school}",
-            )
-        )
-        if member_path not in changed_paths:
-            continue
-        try:
-            corrected_raw = git_bytes(repo, merge_sha, member_path)
-        except Stage1Stop:
-            continue
-        if corrected_raw != current_raw:
-            continue
+            ))
+            if member_path not in changed_paths:
+                continue
+            try:
+                corrected_raw = git_bytes(repo, merge_sha, member_path)
+            except Stage1Stop:
+                continue
+            if corrected_raw != current_raw:
+                continue
+            member_receipt = {
+                "member": member,
+                "path": member_path,
+                "member_sha256": sha256(corrected_raw),
+            }
         matches.append({
-            "member": member,
-            "path": member_path,
+            **member_receipt,
             "control_authority_sha": control_sha,
             "request_id": request_id,
             "merge_sha": merge_sha,
@@ -474,9 +515,242 @@ def _completed_post_freeze_package_correction_authorities(
             "production_deployment_id": checkpoint.get("production_deployment_id"),
             "checkpoint_sha256": sha256(checkpoint_raw),
             "verification_sha256": sha256(verification_raw),
-            "member_sha256": sha256(corrected_raw),
         })
     return matches
+
+
+def _completed_post_freeze_package_correction_authorities(
+    repo: Path, school: str, research_base_sha: str, main_sha: str,
+    member: str, current_raw: bytes,
+) -> list[dict[str, Any]]:
+    return _completed_post_freeze_release_authorities(
+        repo, school, research_base_sha, main_sha,
+        member=member, current_raw=current_raw,
+    )
+
+
+def _canonical_rows_for_ids(
+    repo: Path, commit: str, ids: set[str],
+) -> dict[str, dict[str, str]]:
+    """Read only the relevant canonical rows; duplicate IDs cannot prove authority."""
+    raw = git_bytes(repo, commit, "data/canonical/games.csv")
+    result: dict[str, dict[str, str]] = {}
+    for row in csv.DictReader(io.StringIO(raw.decode("utf-8-sig"), newline="")):
+        game_id = row.get("canonical_game_id")
+        if game_id not in ids:
+            continue
+        if game_id in result or None in row or any(
+            not isinstance(value, str) for value in row.values()
+        ):
+            raise Stage1Stop("Ambiguous canonical correction row")
+        result[game_id] = row
+    return result
+
+
+def _sealed_canonical_decision(
+    before: Mapping[str, str], after: Mapping[str, str],
+    school: str, decisions: list[dict[str, Any]],
+) -> dict[str, Any] | None:
+    """Allow only exact sealed score corrections or positive literal OT fills.
+
+    These initial capabilities do not authorize identity, winner, date,
+    administrative, site, event, or other historical changes. Score values in
+    the permanent plan are in canonical team-A/team-B orientation.
+    """
+    if set(before) != set(after):
+        return None
+    game_id = before.get("canonical_game_id")
+    if not game_id or school not in {
+        before.get("team_a_key"), before.get("team_b_key")
+    }:
+        return None
+    changed = {
+        key for key in before if before[key] != after[key]
+    } - CANONICAL_CURRENT_MAIN_ENRICHMENT_FIELDS
+    if changed and changed <= {"team_a_score", "team_b_score"}:
+        field = "score"
+        action = "USE_SOURCE"
+        category = "discrepancy"
+    elif changed == {"overtime_periods"}:
+        field = "overtime_periods"
+        action = "APPLY_LITERAL_OVERTIME_PATCH"
+        category = "literal_overtime_patch"
+    else:
+        return None
+    candidates = [
+        item for item in decisions
+        if item.get("canonical_game_id") == game_id
+        and item.get("field_name") == field
+    ]
+    if len(candidates) != 1:
+        return None
+    item = candidates[0]
+    if (
+        item.get("category") != category or item.get("decision") != action
+        or action not in (item.get("allowed_actions") or [])
+        or not item.get("decision_id") or not item.get("source_game_id")
+        or not item.get("resolution_basis")
+        or item.get("season_label") != before.get("season_label")
+        or item.get("canonical_game_date") != before.get("game_date")
+        or item.get("source_game_date") != before.get("game_date")
+    ):
+        return None
+    if field == "score":
+        try:
+            for row in (before, after):
+                a, b = int(row["team_a_score"]), int(row["team_b_score"])
+                winner = row["team_a_key"] if a > b else row["team_b_key"] if b > a else ""
+                if row.get("result_winner_team_key") != winner:
+                    return None
+        except (TypeError, ValueError, KeyError):
+            return None
+        old_score = f"{before.get('team_a_score', '')}-{before.get('team_b_score', '')}"
+        new_score = f"{after.get('team_a_score', '')}-{after.get('team_b_score', '')}"
+        if (
+            item.get("canonical_value") != old_score
+            or item.get("source_value") != new_score
+            or item.get("canonical_patch") != {}
+            or item.get("source_patch") != {}
+        ):
+            return None
+    else:
+        old_ot, new_ot = before.get("overtime_periods"), after.get("overtime_periods")
+        if (
+            old_ot != "" or not new_ot or not new_ot.isascii()
+            or not new_ot.isdigit() or int(new_ot) <= 0
+            or item.get("literal_overtime_expected") != new_ot
+            or item.get("literal_overtime_canonical_values") != {game_id: old_ot}
+            or item.get("literal_overtime_identity_review") is not False
+            or not item.get("literal_overtime_frozen_raw")
+            or item.get("canonical_patch") != {"overtime_periods": new_ot}
+            or item.get("source_patch") != {"overtime_periods": new_ot}
+        ):
+            return None
+    return {
+        "decision_id": item["decision_id"],
+        "source_game_id": item["source_game_id"],
+        "decision": action,
+        "field_name": field,
+        "historical_changed_fields": sorted(changed),
+        "before_values": {key: before[key] for key in sorted(changed)},
+        "after_values": {key: after[key] for key in sorted(changed)},
+    }
+
+
+def _completed_inherited_canonical_corrections(
+    repo: Path, research_base: str, main_sha: str,
+    base_by_id: Mapping[str, dict[str, str]],
+    main_by_id: Mapping[str, dict[str, str]],
+    unresolved_ids: list[str],
+) -> list[dict[str, Any]]:
+    """Prove exact previously sealed and published canonical deltas, read-only.
+
+    Require a unique release whose protected-main before/after historical
+    projection equals the Research-base/current-main pair, with an authenticated
+    sealed plan and matching decision. Unproven or ambiguous IDs remain blocked.
+    """
+    by_school: dict[str, set[str]] = defaultdict(set)
+    for game_id in unresolved_ids:
+        before, after = base_by_id.get(game_id), main_by_id.get(game_id)
+        if before is None or after is None or set(before) != set(after):
+            continue
+        changed = {key for key in before if before[key] != after[key]}
+        changed -= CANONICAL_CURRENT_MAIN_ENRICHMENT_FIELDS
+        if not changed or not (
+            changed <= {"team_a_score", "team_b_score"}
+            or changed == {"overtime_periods"}
+        ):
+            continue
+        for school in (before.get("team_a_key"), before.get("team_b_key")):
+            if school:
+                by_school[school].add(game_id)
+
+    matches: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for school, ids in sorted(by_school.items()):
+        for authority in _completed_post_freeze_release_authorities(
+            repo, school, research_base, main_sha
+        ):
+            merge = authority["merge_sha"]
+            parent = authority["merge_parent_main"]
+            target = authority["merge_parent_correction"]
+            plan_paths = [
+                path for path in _git_lines(
+                    repo, "diff", "--name-only", "--diff-filter=A", parent, merge,
+                    "--", "data/reconciliation/onboarding-decisions",
+                )
+                if path.startswith(f"data/reconciliation/onboarding-decisions/{school}-")
+                and path.endswith(".json")
+            ]
+            if len(plan_paths) != 1:
+                continue
+            plan_path = plan_paths[0]
+            try:
+                raw = git_bytes(repo, merge, plan_path)
+                if raw != git_bytes(repo, target, plan_path):
+                    continue
+                plan = json.loads(raw)
+                if not isinstance(plan, dict):
+                    continue
+                unhashed = dict(plan)
+                sealed_hash = unhashed.pop("approved_plan_hash", "")
+                approval = plan.get("approval") or {}
+                if (
+                    plan.get("school_key") != school or plan.get("blockers")
+                    or not approval.get("approved_by") or not approval.get("approved_at")
+                    or approval.get("approved_by") == "technical-readiness-preview"
+                    or not isinstance(sealed_hash, str) or len(sealed_hash) != 64
+                    or sealed_hash != sha256(canonical_bytes(unhashed)[:-1])
+                    or plan_path != (
+                        f"data/reconciliation/onboarding-decisions/{school}-{sealed_hash[:12]}.json"
+                    )
+                    or not isinstance(plan.get("decisions"), list)
+                    or any(not isinstance(item, dict) for item in plan["decisions"])
+                ):
+                    continue
+                relevant = {
+                    item.get("canonical_game_id") for item in plan["decisions"]
+                    if isinstance(item, dict)
+                    and item.get("decision") in {"USE_SOURCE", "APPLY_LITERAL_OVERTIME_PATCH"}
+                } & ids
+                if not relevant:
+                    continue
+                before_rows = _canonical_rows_for_ids(repo, parent, relevant)
+                after_rows = _canonical_rows_for_ids(repo, merge, relevant)
+            except (Stage1Stop, ValueError, TypeError, KeyError, AttributeError):
+                continue
+            for game_id in sorted(relevant):
+                before, after = before_rows.get(game_id), after_rows.get(game_id)
+                frozen, current = base_by_id[game_id], main_by_id[game_id]
+                if before is None or after is None or not (
+                    set(before) == set(after) == set(frozen) == set(current)
+                ):
+                    continue
+                historical = set(before) - CANONICAL_CURRENT_MAIN_ENRICHMENT_FIELDS
+                if any(
+                    before[key] != frozen[key] or after[key] != current[key]
+                    for key in historical
+                ):
+                    continue
+                decision = _sealed_canonical_decision(
+                    before, after, school, plan["decisions"]
+                )
+                if decision is None:
+                    continue
+                matches[game_id].append({
+                    **authority,
+                    **decision,
+                    "canonical_game_id": game_id,
+                    "approved_plan_hash": sealed_hash,
+                    "approved_plan_path": plan_path,
+                    "approved_plan_sha256": sha256(raw),
+                    "research_base_row_sha256": canonical_row_sha256(frozen),
+                    "current_main_row_sha256": canonical_row_sha256(current),
+                    "release_before_row_sha256": canonical_row_sha256(before),
+                    "release_after_row_sha256": canonical_row_sha256(after),
+                })
+    return [
+        items[0] for game_id, items in sorted(matches.items()) if len(items) == 1
+    ]
 
 
 def _season_sort_key(value: str) -> tuple[int, str]:
@@ -1326,6 +1600,28 @@ def stage1(repo: Path, school: str, artifact: Path, expected_sha: str,
     )
     current_main_reconciliation["accepted_canonical_enrichment"] = accepted_enrichment
     if unresolved_canonical_drift:
+        completed_corrections = _completed_inherited_canonical_corrections(
+            repo, research_base, main_sha, base_by_id, main_by_id,
+            unresolved_canonical_drift,
+        )
+        if completed_corrections:
+            control_shas = {
+                item["control_authority_sha"] for item in completed_corrections
+            }
+            existing_control = current_main_reconciliation.get("control_authority_sha")
+            if existing_control:
+                control_shas.add(existing_control)
+            if len(control_shas) != 1:
+                raise Stage1Stop("Completed canonical correction control authority mismatch")
+            current_main_reconciliation["control_authority_sha"] = next(iter(control_shas))
+            current_main_reconciliation["completed_canonical_corrections"] = completed_corrections
+            accepted_ids = {item["canonical_game_id"] for item in completed_corrections}
+            current_main_reconciliation["accepted_canonical_game_ids"] = sorted(accepted_ids)
+            unresolved_canonical_drift = [
+                game_id for game_id in unresolved_canonical_drift
+                if game_id not in accepted_ids
+            ]
+    if unresolved_canonical_drift:
         if current_main_reconciliation.get("status") == (
             "APPLIED_RESOLVED_EXTERNAL_IDENTITY_CORRECTION"
         ):
@@ -1369,8 +1665,9 @@ def stage1(repo: Path, school: str, artifact: Path, expected_sha: str,
                     "accepted_nonhistorical_enrichment": accepted_enrichment,
                 })
             else:
-                current_main_reconciliation["accepted_canonical_game_ids"] = (
-                    unresolved_canonical_drift
+                current_main_reconciliation["accepted_canonical_game_ids"] = sorted(
+                    set(current_main_reconciliation["accepted_canonical_game_ids"])
+                    | set(unresolved_canonical_drift)
                 )
         else:
             blockers.append({

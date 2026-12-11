@@ -302,9 +302,12 @@ def require_stage1_control_authority(
     report: dict[str, Any],
     expected_control_sha: str,
 ) -> None:
-    """Bind any inherited post-Freeze package correction to exact startup control."""
+    """Bind inherited post-Freeze package and canonical corrections to exact control."""
     reconciliation = report.get("current_main_reconciliation") or {}
-    corrections = reconciliation.get("completed_package_corrections") or []
+    corrections = (
+        (reconciliation.get("completed_package_corrections") or [])
+        + (reconciliation.get("completed_canonical_corrections") or [])
+    )
     if not corrections:
         return
     consumed = str(reconciliation.get("control_authority_sha") or "")

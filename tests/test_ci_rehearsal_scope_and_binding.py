@@ -8,7 +8,10 @@ from unittest.mock import patch
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "tools"))
 from ci_stage2_rehearsal_scope import (RESEARCH_PATHS, BOOTSTRAP_PATHS, PRESENTATION_BLOBS,
-                                      route_for_paths, exact_scope, exact_presentation_blobs)
+                                      route_for_paths, exact_scope, exact_presentation_blobs,
+                                      exact_expansion_successor, EXPANSION_BASE,
+                                      EXPANSION_WITNESS, EXPANSION_CONTROL, EXPANSION_IDS,
+                                      EXPANSION_REPAIR_PATHS, EXPANSION_ROUTING_PATHS)
 
 
 class ScopeTests(unittest.TestCase):
@@ -45,6 +48,47 @@ class ScopeTests(unittest.TestCase):
         for wrong in (b"", b"0" * 40):
             with patch("ci_stage2_rehearsal_scope.git", return_value=wrong):
                 self.assertFalse(exact_presentation_blobs(ROOT, head))
+
+    def test_exact_expansion_startup_successor_only(self):
+        paths = EXPANSION_REPAIR_PATHS | EXPANSION_ROUTING_PATHS
+        head = "a" * 40
+        body = ("EXPANSION_CANDIDATE_CONTROL_SHA=" + EXPANSION_CONTROL +
+                "\nEXPANSION_CANDIDATE_EXPECTED_IDS=" + EXPANSION_IDS + "\n")
+        ref = "refs/heads/control/remote-implementation"
+        def read_git(repo, command, *args):
+            if command == "rev-list":
+                return (head + " " + EXPANSION_WITNESS).encode()
+            if command == "diff":
+                selected = (EXPANSION_REPAIR_PATHS if args[-1] ==
+                            EXPANSION_BASE + ".." + EXPANSION_WITNESS else
+                            EXPANSION_ROUTING_PATHS)
+                return b"\0".join(p.encode() for p in sorted(selected)) + b"\0"
+            if command == "ls-remote":
+                return (EXPANSION_CONTROL + " " + ref).encode()
+            raise AssertionError(command)
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=read_git):
+            self.assertTrue(exact_expansion_successor(ROOT, EXPANSION_BASE, head, paths, body))
+            for base, changed, bindings in (
+                    ("b" * 40, paths, body),
+                    (EXPANSION_BASE, paths | {"tools/onboarding_plan.py"}, body),
+                    (EXPANSION_BASE, paths - {next(iter(EXPANSION_REPAIR_PATHS))}, body),
+                    (EXPANSION_BASE, paths, ""),
+                    (EXPANSION_BASE, paths, body + body),
+                    (EXPANSION_BASE, paths, body.replace(EXPANSION_CONTROL, "b" * 40))):
+                self.assertFalse(exact_expansion_successor(ROOT, base, head, changed, bindings))
+        for wrong in (b"wrong parent", b"wrong scope", b"wrong control"):
+            calls = [read_git(ROOT, "rev-list"), read_git(ROOT, "diff", EXPANSION_BASE + ".." + EXPANSION_WITNESS),
+                     read_git(ROOT, "diff", EXPANSION_WITNESS + ".." + head),
+                     read_git(ROOT, "ls-remote")]
+            index = {b"wrong parent": 0, b"wrong scope": 2, b"wrong control": 3}[wrong]
+            calls[index] = wrong
+            with patch("ci_stage2_rehearsal_scope.git", side_effect=calls):
+                self.assertFalse(exact_expansion_successor(ROOT, EXPANSION_BASE, head, paths, body))
+        self.assertEqual(route_for_paths(paths, "pull_request"), "REPLAY")
+        self.assertEqual(route_for_paths(paths, "pull_request", expansion_verified=True), "DISJOINT")
+        self.assertEqual(route_for_paths(paths, "workflow_dispatch", expansion_verified=True), "REPLAY")
+        self.assertEqual(route_for_paths(paths | {"tools/onboarding_plan.py"}, "pull_request",
+                                         expansion_verified=True), "REPLAY")
 
     def test_mixed_unknown_empty_and_explicit_dispatch_replay(self):
         for path in ("tools/onboarding_plan.py", "tools/remote_implementation_control.py",

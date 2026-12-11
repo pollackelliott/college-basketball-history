@@ -232,6 +232,20 @@ jobs:
       - name: Run All-History expansion implementation acceptance gate
         run: python tools/all_history_expansion_implementation_acceptance.py
 
+      - name: Rehearse exact authorized expansion candidate runtime
+        if: ${{ contains(github.event.pull_request.body, 'EXPANSION_CANDIDATE_CONTROL_SHA=') }}
+        env:
+          EXPANSION_CANDIDATE_PR_BODY: ${{ github.event.pull_request.body }}
+        run: python tools/rehearse_expansion_candidate_runtime.py --output /tmp/expansion-candidate-rehearsal
+
+      - name: Preserve expansion candidate rehearsal proof
+        if: ${{ always() && contains(github.event.pull_request.body, 'EXPANSION_CANDIDATE_CONTROL_SHA=') }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: expansion-candidate-rehearsal
+          path: /tmp/expansion-candidate-rehearsal
+          if-no-files-found: ignore
+
       - name: Run transaction fixture tests
         run: python -m unittest discover -s tests -p 'test_opponent_identity_transaction.py' -v
 

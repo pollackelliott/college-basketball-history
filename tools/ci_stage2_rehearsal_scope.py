@@ -28,6 +28,31 @@ PRESENTATION_BLOBS = {
 }
 
 
+# One-use expansion startup applicability witness. The exact prior candidate
+# passed independent Stage 1, Integration Freeze, disposable Phase 0 and
+# full-suite validation. Only the immediate CI-routing successor at the same
+# protected main/control authority qualifies. The required opponent-identity
+# workflow repeats the exact expansion candidate replay on the successor.
+EXPANSION_WITNESS = "53954ab41b90bb0e78c89048d7df0e41a365fe3a"
+EXPANSION_BASE = "3644c9e6b7c8f194f261dfb09e3404d955b0dffe"
+EXPANSION_CONTROL = "f12cd51006d2b3db3fa7cb56065d2c526fa1f429"
+EXPANSION_IDS = ("CBBG-0180773,CBBG-0180936,CBBG-0181169,CBBG-0181227,"
+                 "CBBG-0181352,CBBG-0181374,CBBG-0181444,CBBG-0181453")
+EXPANSION_REPAIR_PATHS = frozenset({
+    ".github/workflows/opponent-identity-tooling-validation.yml",
+    "tests/test_expansion_inherited_canonical_authority.py",
+    "tools/all_history_expansion_integration.py",
+    "tools/expansion_implementation_stage1.py",
+    "tools/rehearse_expansion_candidate_runtime.py",
+    "tools/remote_implementation_expansion_startup.py",
+})
+EXPANSION_ROUTING_PATHS = frozenset({
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+})
+
+
 # One-time bootstrap only: after the guard is on main, any change to
 # live CI routing itself retains the existing Stage 2 rehearsal.
 BOOTSTRAP_PATHS = frozenset({
@@ -39,11 +64,14 @@ BOOTSTRAP_PATHS = frozenset({
 })
 
 
-def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=False):
+def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=False,
+                    expansion_verified=False):
     paths = frozenset(paths)
     applicable = bool(paths) and (paths <= RESEARCH_PATHS or
                                   (bootstrap and paths == BOOTSTRAP_PATHS) or
-                                  (presentation_verified and paths == PRESENTATION_BLOBS.keys()))
+                                  (presentation_verified and paths == PRESENTATION_BLOBS.keys()) or
+                                  (expansion_verified and paths ==
+                                   EXPANSION_REPAIR_PATHS | EXPANSION_ROUTING_PATHS))
     return "DISJOINT" if event == "pull_request" and applicable else "REPLAY"
 
 
@@ -54,6 +82,31 @@ def git(repo, *args):
 def exact_presentation_blobs(repo, head):
     return all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
                for path, blob in PRESENTATION_BLOBS.items())
+
+
+def exact_expansion_successor(repo, base, head, paths, body):
+    if (base != EXPANSION_BASE or
+            set(paths) != EXPANSION_REPAIR_PATHS | EXPANSION_ROUTING_PATHS):
+        return False
+    # Require exactly the bindings consumed by the independent expansion
+    # rehearsal, not a branch-name or broad expansion-path exemption.
+    for key, expected in (("EXPANSION_CANDIDATE_CONTROL_SHA", EXPANSION_CONTROL),
+                          ("EXPANSION_CANDIDATE_EXPECTED_IDS", EXPANSION_IDS)):
+        values = re.findall(r"(?m)^" + key + r"=([^\n]+)\s*$", body)
+        if values != [expected]:
+            return False
+    if git(repo, "rev-list", "--parents", "-n", "1", head).decode().split() != [
+            head, EXPANSION_WITNESS]:
+        return False
+    for older, newer, expected in (
+            (base, EXPANSION_WITNESS, EXPANSION_REPAIR_PATHS),
+            (EXPANSION_WITNESS, head, EXPANSION_ROUTING_PATHS)):
+        raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+        if {p.decode("utf-8") for p in raw.split(b"\0") if p} != expected:
+            return False
+    remote_ref = "refs/heads/control/remote-implementation"
+    return git(repo, "ls-remote", "origin", remote_ref).decode().split() == [
+        EXPANSION_CONTROL, remote_ref]
 
 
 def require(condition, message):
@@ -78,7 +131,10 @@ def exact_scope(repo, base, head, ref, event):
     presentation_verified = (set(paths) == PRESENTATION_BLOBS.keys() and
                              exact_presentation_blobs(repo, head))
     route = route_for_paths(paths, event, bootstrap=not helper_on_base,
-                           presentation_verified=presentation_verified)
+                           presentation_verified=presentation_verified,
+                           expansion_verified=exact_expansion_successor(
+                               repo, base, head, paths,
+                               os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")))
     if route == "DISJOINT":
         require(subprocess.run(["git", "-C", str(repo), "merge-base",
                                "--is-ancestor", base, head]).returncode == 0,
