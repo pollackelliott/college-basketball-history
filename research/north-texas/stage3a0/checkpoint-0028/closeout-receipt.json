@@ -1,0 +1,51 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3A0",
+  "checkpoint": "0028",
+  "status": "STAGE_3A0_COMPLETE",
+  "protected_main_sha": "46b9823d4b4c6a25df209b35c530cf18250fed3e",
+  "main_unchanged_at_observation": true,
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "1fd3f10917f94798cf7805b041b8166969bf35e2",
+  "parent_checkpoint_sha256": "09ffa41b5fc2a80fe8049da6634c0d01f78209be4b2eb0fda9d72c85850e223f",
+  "archive": "north-texas-stage3a0-0028-complete.zip",
+  "archive_sha256": "6057314a1a4c7287e853f5d2cc7fb67261fd994ffae850468cea7775af1fbf55",
+  "manifest_sha256": "4668b21c612131595b798ad27e7661ddfb9cfc0624018bc63379928ee8ce74b6",
+  "manifested_members": 17,
+  "receipt_sha256": "1429c4bb4861be3b8df163e8639bb5ef7fda01ae772ad972b4aeb85f1b081232",
+  "permanent_manifest_sha256": "e21787dd4875cae505f7af90cde453b5d5176a4efbc36b0935f6d72134b352cc",
+  "permanent_status_sha256": "cab86232129c62a2c101a71e822e6d4af0dd199f91284e0d6bcfcc12a80c4182",
+  "permanent_manifest_entries_verified": 14,
+  "authoring_members_verified_byte_identical": 4,
+  "input_ledger_sha256": "dda044483c3a28588da5f3b4c78ff2eb2fd14ee493939f69d641b633db31d008",
+  "input_ledger_verified_byte_identical": true,
+  "permanent_tool_blobs": {
+    "tools/research_stage3a0.py": "17afe677c8a107935afb72f86b0eb0023f2ad76b",
+    "tools/research_authoring_capsule.py": "7105d291538847ca70a3b0119f3d8ea1d83221a4"
+  },
+  "partition": {
+    "postseason": 106,
+    "regular_season": 2632,
+    "unclassified": 0
+  },
+  "regular_season_site_census": {
+    "HOME": 806,
+    "NEUTRAL": 43,
+    "OPPONENT_HOME": 969,
+    "UNKNOWN": 814
+  },
+  "neutral_era_census": {
+    "HISTORICAL_1995_96_OR_EARLIER": 8,
+    "MODERN_1996_97_PLUS": 35
+  },
+  "readiness": {
+    "blocking_defects": {},
+    "date_blank_count": 482,
+    "ready": true
+  },
+  "external_research": false,
+  "project_evidence_reuse": false,
+  "stage3a1_authorized": false,
+  "next_action": "STOP_AT_STAGE_3A0_BOUNDARY",
+  "transport": "Conversation-backed archive, GitHub receipt only. Permanent output paths preserved relative to runtime root; exact parent Stage 2 archive embedded."
+}
