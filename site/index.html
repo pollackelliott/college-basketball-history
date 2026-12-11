@@ -1579,6 +1579,19 @@ function baseHomeArenaEras(key) {
     });
   }
   eras.sort((a, b) => a.start - b.start || (a.end ?? 9999) - (b.end ?? 9999));
+  // EXPANSION_INHERITED_CARD_PROJECTION_V1
+  const inherited = typeof cardPresentationConfig === "function"
+    ? cardPresentationConfig().programs[key]?.home?.inherited_projection : null;
+  if (inherited && !DB.annotationHomeHistory?.[key]?.length
+      && primaryRows.every(row => row.display_contract === "PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1")
+      && JSON.stringify(eras.map((era, i) => cardPresentationHomeRow(era, i, eras)))
+          === JSON.stringify(inherited.supplemental_rows)) {
+    for (const [id, name, years, start, current] of inherited.rows) {
+      eras.push({id, venueId: id, name, start, end: null, displayYears: years,
+        ongoing: current, authoritative: true, concurrent: false, formerNames: []});
+    }
+    eras.sort((a,b) => a.start - b.start);
+  }
   return eras;
 }
 
@@ -1738,6 +1751,175 @@ function cardPresentationConfig() {
             "role": "temporary"
           }
         ]
+      }
+    },
+    "san-diego-state": {
+      "home": {
+        "expected": [
+          [
+            "VEN-001211",
+            "Aztec Gym",
+            "1933–1961",
+            1933,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1961–1970",
+            1961,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1970–1971",
+            1970,
+            false
+          ],
+          [
+            "VEN-000182",
+            "San Diego Sports Arena",
+            "1971–1973",
+            1971,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1973–1977",
+            1973,
+            false
+          ],
+          [
+            "VEN-000182",
+            "San Diego Sports Arena",
+            "1977–1992",
+            1977,
+            false
+          ],
+          [
+            "VEN-000995",
+            "Peterson Gym",
+            "1992–1995",
+            1992,
+            false
+          ],
+          [
+            "VEN-000182",
+            "San Diego Sports Arena",
+            "1995–1997",
+            1995,
+            false
+          ],
+          [
+            "VEN-000226",
+            "Viejas Arena",
+            "1997–Present",
+            1997,
+            true
+          ]
+        ],
+        "inherited_projection": {
+          "baseline_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+          "rows": [
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1970–1971",
+              1970,
+              false
+            ],
+            [
+              "VEN-000182",
+              "San Diego Sports Arena",
+              "1971–1973",
+              1971,
+              false
+            ],
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1973–1977",
+              1973,
+              false
+            ],
+            [
+              "VEN-000182",
+              "San Diego Sports Arena",
+              "1977–1992",
+              1977,
+              false
+            ],
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1992–1995",
+              1992,
+              false
+            ],
+            [
+              "VEN-000182",
+              "San Diego Sports Arena",
+              "1995–1997",
+              1995,
+              false
+            ],
+            [
+              "VEN-000226",
+              "Viejas Arena",
+              "1997–Present",
+              1997,
+              true
+            ]
+          ],
+          "supplemental_rows": [
+            [
+              "VEN-001211",
+              "Aztec Gym",
+              "1933–1961",
+              1933,
+              false
+            ],
+            [
+              "VEN-000995",
+              "Peterson Gym",
+              "1961–1970",
+              1961,
+              false
+            ]
+          ]
+        },
+        "patches": [
+          {
+            "display_years": "1933–1961",
+            "role": "primary",
+            "start_year": 1933,
+            "venue_id": "VEN-001211"
+          },
+          {
+            "display_years": "1961–1971; 1973–1977; 1992–1995",
+            "role": "primary",
+            "start_year": 1961,
+            "venue_id": "VEN-000995"
+          },
+          {
+            "display_years": "1971–1973; 1977–1992; 1995–1997",
+            "role": "primary",
+            "start_year": 1971,
+            "venue_id": "VEN-000182"
+          },
+          {
+            "display_years": "1997–Present",
+            "former_names": [
+              "Cox Arena"
+            ],
+            "role": "primary",
+            "start_year": 1997,
+            "venue_id": "VEN-000226"
+          }
+        ],
+        "source": "rendered"
       }
     }
   }
