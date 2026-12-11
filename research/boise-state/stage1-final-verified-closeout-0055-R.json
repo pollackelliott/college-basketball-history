@@ -1,0 +1,75 @@
+{
+  "checkpoint": "0055-R",
+  "predecessor": "513158f3ee625dbb65bc15770709fd3dc2c115da",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "registry_pr": {
+    "number": 801,
+    "merge": "172ffb601005d7561dabc0bae534f799b0bcf2b8",
+    "head": "7705e105f74d42a2c4dc763c3e7088bc626669f5",
+    "installed_registry_blob": "d9d00e6da50336926cd6185b7c921c8e210af15f",
+    "installed_registry_sha256": "3ee57124d77451bfc86554b610811331afc6a73530d37838cfebea4635566b82",
+    "cases": 41,
+    "exact_boise_cases": 33,
+    "other_cases_preserved": 8,
+    "boise_entries_exactly_equal_0052_R": true
+  },
+  "runtime_blobs": {
+    "tools/research_stage1_aggregate_coverage.py": "e76f4fa81df53f325ed3243de8dbdf1d736773dc",
+    "tools/research_stage1_early_history_uncertainty.py": "42c242fd79052cee64454ae59032186a34c8532b",
+    "tools/research_stage1_early_accounting_closeout.py": "806d35ca482aac96cb133156f1537ad8f8d15dc6"
+  },
+  "execution": "Recovered exact 0053-R handoff, 5/5 members. Materialized authenticated protected-main files using preserved archive and exact fetched changed source segment and registry bytes; all Git blob hashes match. Ran unchanged permanent audit, closeout and verify-closeout separately using installed default registry, no isolated proposed authority or algorithm edits.",
+  "candidate_sha256": "a3c4f4befabd26d636d6549b62e589e433bb1971e675d3ea82ca8ddf675c69ae",
+  "audit": {
+    "status": "ELIGIBLE_FOR_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+    "sha256": "1c3772d61e9e0f1edfc6913dbc8f5331a976a019c7701c5581b8ef6027b8a9df",
+    "defects": [],
+    "bytes": 46429
+  },
+  "closeout": {
+    "sha256": "bdfa3e0f6b0adeff3347738e530bfb86885040e5fd1cdb5109526ace0c9b7d66",
+    "bytes": 1063934,
+    "members": 23,
+    "changed_original_members": [
+      "blocking-residuals.json",
+      "stage1-manifest.json",
+      "stage1-status.json"
+    ],
+    "all_historical_members_byte_identical": true
+  },
+  "independent_verification": {
+    "status": "VERIFIED_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+    "sha256": "c535843f278767f8cfd31bf1f3e36c2a47792d2b440dfb81ebc769adbacc4344",
+    "bytes": 44171,
+    "defects": [],
+    "stage1_complete": true
+  },
+  "accounting": {
+    "identified_games": 254,
+    "wins": 128,
+    "losses": 126,
+    "aggregate_coverage_seasons": 33,
+    "arithmetic_coverage_difference_games": 593,
+    "unquantified_seasons": [
+      "1932-33",
+      "1937-38",
+      "1938-39"
+    ],
+    "source_complete_seasons": 2,
+    "blocking_residuals": 0,
+    "coi_score": "L 59–67"
+  },
+  "handoff": {
+    "name": "boise-stage1-final-verified-handoff-0055-R.zip",
+    "file_id": "file_00000000cbd48212898498ad0e0d142e",
+    "sha256": "5770b0f2af582b23b3d784f7cacfeaead844086676c9c238a6461228be4ae9f0",
+    "size": 2128153,
+    "manifest_sha256": "da7829fd6c17ba5e38dd093a9025bfb91d11ed763ba22a2e537d8b7d96ebc68b",
+    "verified_members": 5
+  },
+  "limitations": "Exact previously disclosed later committed source evidence remains preserved by repository reference, not all locally embedded. No historical change or new evidence claim. Registry now installed and verifier COMPLETE under protected-main authority.",
+  "stage1_complete": true,
+  "stage2_authorized": false,
+  "status": "STAGE_1_COMPLETE_VERIFIED_PROTECTED_MAIN_AUTHORITY",
+  "next_owner_boundary": "Ordinary Stage 2 authorization; stop."
+}
