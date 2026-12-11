@@ -1,0 +1,133 @@
+{
+  "school_key": "north-texas",
+  "checkpoint": "0013",
+  "status": "BLOCKED_PREFLIGHT_NOT_PERMANENT_AUDIT",
+  "protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "review_sha": "e410f03cb61c5d4535aba44f6142a04181827f73",
+  "review_branch": "review/shared-stage1-closeout-0048",
+  "candidate_locator_commit": "a3ada74106b3d101eb04d82c5069bab33b46d16e",
+  "candidate_sha256": "553b1725768072bfec55503a8268f4b3453f4e0c4690bab5d38345b2864b727c",
+  "verified_bindings": {
+    "manifest_sha256": "678104358318f60dd361c736415ff1ae903b9c7a959ffc0ead0228e285f0ef79",
+    "manifested_members": 54,
+    "parent_sha256": "ad9739f2c3bfa332de1940bb8aeb7c03708acdd1d689952b3ce4435fe2bec7cf",
+    "ledger_sha256": "3f0835f320ff73e05a64c244646ed6c792b942e356d7f6a8359d940934449ce5",
+    "census_sha256": "67c2475df074326b7db5f14de9b25ac0113931a7d2955566cb4889edba6ce8d9",
+    "blocking_residuals_sha256": "3d6d4886784507b6866df6ace3a9202100fb5b33dae1c43d9fff30896713a552",
+    "owner_dispositions_sha256": "40ef402b8eee21ccd864736159af4e68fa7274dc475a6a29c1d6ebbf7446dd57",
+    "convergence_sha256": "3ac1867fa8d3711a404779619e28e6f792a2e6dcd285a850e85c4cd69053eb9b"
+  },
+  "observed": {
+    "included_unique_games": 2738,
+    "wins": 1338,
+    "losses": 1399,
+    "ties": 1,
+    "known_tie": {
+      "id": "UNT-1939-40-013",
+      "score": "18-18",
+      "result": "T"
+    },
+    "partial_score": {
+      "id": "UNT-1974-75-026",
+      "result": "L",
+      "team_score": null,
+      "opponent_score": 92,
+      "literal": "Louisville 92, North Texas State 83; March 1 1975",
+      "competing_score_assertions": [
+        "92-83",
+        "92-73"
+      ]
+    },
+    "admitted_1944_45_ids": [
+      "UNT-1944-45-001",
+      "UNT-1944-45-002",
+      "UNT-1944-45-003",
+      "UNT-1944-45-004",
+      "UNT-1944-45-005",
+      "UNT-1944-45-006",
+      "UNT-1944-45-007"
+    ],
+    "excluded_id": "UNT-1943-44-001",
+    "owner_dispositions": 10
+  },
+  "exact_blocker_review": [
+    {
+      "ids": [
+        "UNT-0011-B01",
+        "UNT-0011-B02"
+      ],
+      "season": "1920-21",
+      "finding": "Accounting class recognized; positive deficit competing assertion guard requires distinct full record; four literal disputed game assertions are not a second independent full-season record. No fabricated 8-3 record."
+    },
+    {
+      "ids": [
+        "UNT-0011-B03",
+        "UNT-0011-B04"
+      ],
+      "season": "1941-42",
+      "finding": "Accounting class recognized; substantive negative component delta supported. Requires v2 serialization and exact registry."
+    },
+    {
+      "ids": [
+        "UNT-0011-B05"
+      ],
+      "season": "1943-44",
+      "finding": "Existing candidate class VARSITY_ELIGIBILITY_UNRESOLVED_EXCLUDED not recognized; v2 expects UNRESOLVED_COMPETITIVE_ELIGIBILITY_EXCLUSION and research_game_id UNT-1943-44-001, currently blank. Preserve exclusion literal."
+    },
+    {
+      "ids": [
+        "UNT-0011-B06"
+      ],
+      "season": "1944-45",
+      "finding": "Existing class ACTIVE_SEASON_COVERAGE_UNQUANTIFIED not recognized; v2 expects ACTIVE_VARSITY_SEASON_COVERAGE_UNQUANTIFIED and exact active authority evidence."
+    },
+    {
+      "ids": [
+        "UNT-0011-B07",
+        "UNT-0011-B08",
+        "UNT-0011-B09"
+      ],
+      "seasons": [
+        "1913-14",
+        "1914-15",
+        "1915-16"
+      ],
+      "finding": "Founding class recognized; exact Class A metadata absent. No historical expansion required."
+    }
+  ],
+  "material_incompatibilities": [
+    {
+      "class": "REPRESENTATION",
+      "detail": "Exact 0012 lacks early-history-composition.json, early-history-composition-parent.zip, early-history-composed-components.json, early-history-uncertainty.json, known-result-partial-score-evidence.json. Status not RESEARCH_BLOCKED_SOURCE_COVERAGE; manifest game_rows and status total_candidate_game_rows absent; accounting census source_aggregate_* / accepted_or_identified_rows / known_played_* aliases absent. Need immutable 0012 parent and hash-bound normalized adapter/predecessor then additive v2 composition; no historical ledger/result changes."
+    },
+    {
+      "class": "AUTHORITY",
+      "detail": "No North Texas case in review SHA early-history-accounting-authorities.json; COMPOSED_COVERAGE_V2 requires exact candidate SHA, ledger/census/residual/component hashes, exact partition and registry-bound evidence. No registry mutation authorized."
+    },
+    {
+      "class": "POSITIVE_DEFICIT_GUARD",
+      "detail": "1920-21 4-3 documented vs 5-3 institutional; present distinct competing historical game assertions but no independently stated second full-season W/L/game aggregate in the reviewed evidence. Validator requires differing full-record signature; cannot label constructed 8-3 as historical assertion."
+    },
+    {
+      "class": "PARTIAL_SCORE_GUARD",
+      "detail": "Known Louisville loss from both score assertions but literal scoreboard lacks required direct outcome word/token; no verbatim excerpt. Current guard supports DIRECT_OUTCOME_STATEMENT only. Need evidence-preserving score-assertion outcome support or already preserved qualifying direct excerpt, not guessed score."
+    }
+  ],
+  "source_tool_blobs": {
+    "tools/research_stage1_aggregate_coverage.py": "e76f4fa81df53f325ed3243de8dbdf1d736773dc",
+    "tools/research_stage1_early_accounting_closeout.py": "4e52d1de459aef5031dffd198b050dc78f001ce9",
+    "data/reference/early-history-accounting-authorities.json": "4dbcd7492d5c21ae568c92d296ffce1939069a0b",
+    "docs/stage1-game-universe-contract.md": "380603405f32d90a054d3fec6e294f902bf01809"
+  },
+  "execution": {
+    "bounded_preflight": "PASS input hash/population verification; FAIL exact permanent input prerequisites",
+    "permanent_audit_executed": false,
+    "closeout_executed": false,
+    "independent_replay_executed": false,
+    "reason": "Fail-closed missing exact v2 candidate and registry authority. Authenticated source inspected via connector; no executable checkout in local runtime and GitHub network unavailable. No substitute auditor or fabricated success."
+  },
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "next": "Control Center shared amendment coordination: resolve exact source guard and candidate schema/authority prerequisites before one permanent audit and independent verification. No renewed historical Research."
+}
