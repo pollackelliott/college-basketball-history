@@ -1,0 +1,81 @@
+{
+  "checkpoint": "0057",
+  "school_key": "boise-state",
+  "status": "STAGE_2_BLOCKED_UNRESOLVED_OPPONENT_IDENTITY",
+  "parent_checkpoint": "4bc69380009fe35184b8a9038d690ce35dd333e3",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "parent_authority": {
+    "evidence_blob": "82879522045d80bb56cbecc35978d85e8e906085",
+    "working_map_blob": "02f1a52f46ebcbcccd967972cf693f2751d48b42",
+    "verified_stage1_handoff_sha256": "5770b0f2af582b23b3d784f7cacfeaead844086676c9c238a6461228be4ae9f0",
+    "stage1_ledger_sha256": "4dfbb8d7cc91ed6203d8d993b290666c6088f97435057a221a30ddad05eded44"
+  },
+  "counts": {
+    "accepted_games": 254,
+    "resolved_games": 252,
+    "resolved_labels": 66,
+    "total_labels": 67,
+    "resolved_distinct_identities": 54,
+    "unresolved_games": 2
+  },
+  "bounded_positive_identification_pass": {
+    "status": "EXHAUSTED_AVAILABLE_BOUNDED_PATHS_NO_POSITIVE_IDENTIFICATION",
+    "games": [
+      {
+        "id": "BOISE-EXP-S1-1969-002",
+        "date": "1969-12-05",
+        "literal": "Pacific",
+        "accepted_score": "W 94-67"
+      },
+      {
+        "id": "BOISE-EXP-S1-1969-003",
+        "date": "1969-12-06",
+        "literal": "Pacific",
+        "accepted_score": "W 99-52"
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/pacifictigers.com/documents/2019/6/5/Pacific_MBB_Record_Book_2012-13.pdf#page=16",
+        "finding": "Indexed institutional results place Stockton Pacific at Hayward State December 1 and Western Michigan December 6, then Drake December 8; no Boise pair. Corroborates checkpoint 0056. Not positive Oregon identification."
+      },
+      {
+        "url": "https://www.sports-reference.com/cbb/schools/pacific/men/1970-schedule.html",
+        "finding": "Secondary corroboration of Stockton's December 6 Western Michigan 77-75 game."
+      },
+      {
+        "url": "https://goboxers.com/sports/2011/3/1/MBX_0301113724.aspx",
+        "finding": "Pacific University institutional records page does not supply exact 1969 Boise results in retrieved material."
+      },
+      {
+        "url": "https://www.lib.pacificu.edu/archives/archive-collections/",
+        "finding": "Institutional archives catalog sports and yearbooks; no exact 1969 match identified in available indexed sources."
+      },
+      {
+        "url": "https://scholarworks.boisestate.edu/student_newspapers/1595/",
+        "finding": "Boise State student newspaper Arbiter, December 12, 1969, cataloged; linked PDF article=2584 inaccessible through web retrieval. Contents not verified."
+      },
+      {
+        "url": "https://scholarworks.boisestate.edu/student_newspapers/1596/",
+        "finding": "Arbiter, December 5, 1969, cataloged; linked PDF article=2583 inaccessible through web retrieval. Contents not verified."
+      },
+      {
+        "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF265/PDF/1969_12_07.pdf#page=17",
+        "finding": "Indexed contemporary scores use Pacific U. but conflict with both accepted scores; page screenshot attempt failed. Cannot use as reliable positive match or change scores."
+      },
+      {
+        "url": "https://broncosports.com/news/2008/11/14/Boise_State_Opens_Season_With_100_66_Win_Over_Pacific",
+        "finding": "Official 2008 report calls the opponent Division III Boxers; Boise all-time Pacific series includes a 2008 entry alongside Stockton games, demonstrating why aggregated series label is unsafe for 1969 identity. This later game does not establish the 1969 opponent."
+      }
+    ],
+    "disposition": "Pacific University (Forest Grove, Oregon) plausible but not positively established. Do not assign either Stockton Pacific or Oregon Pacific or invent a resolved key. Preserve literal, scores, dates, and 252 resolved assignments unchanged."
+  },
+  "closeout": {
+    "status": "NOT_COMPLETE",
+    "reason": "AGENTS.md requires a resolved opponent key on every game and accepted package-ready opponent mapping. Two identities remain unassigned; no authorized alternative terminal identity disposition established. No permanent closeout execution or independent closeout pass claimed.",
+    "next": "Escalate only the material residual identity/authorized representation question to Control Center or owner; no further general research, no Stage 3A."
+  },
+  "stage2_complete": false,
+  "stage3a_authorized": false
+}
