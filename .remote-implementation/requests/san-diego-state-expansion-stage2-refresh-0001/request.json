@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "san-diego-state-expansion-stage2-refresh-0001",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "school_key": "san-diego-state",
+  "expected_protected_main_sha": "d5dc032ad8033290068bab350b3e4f97c492b942",
+  "target_branch": "data/san-diego-state-onboarding",
+  "target_sha": "cf996a2fc61a15d4976822555b6e056c0f9513cb",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-expansion-phase0-0001/successor-manifest.json",
+    "sha256": "dfa484754cf0105af700525c10ca7f404a584cd317568d44f4ecdc0184a4cdf8"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/san-diego-state/san-diego-state-stage2-display-0001/successor-manifest.json",
+    "sha256": "c5c2ead7447b4cb6ec0c00b42e13a53dcc4539ae3106f162ebb4f751a8defb1f"
+  },
+  "integration_freeze_sha256": "eac01ec5a664d95bb34938d88d096258fd9e64aea558f566108e4fda2432a07b",
+  "semantic_snapshot_sha256": "16377b13bfbd4fab3c2f5dc943db6c282583df73301709aba525b62367fbaec6",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": true,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "Existing authorized SDSU Stage 2; PR #796 changed only data/reference/early-history-accounting-authorities.json. Keyed canonical comparison establishes only Gonzaga case changed; no SDSU case, no schema or authority type changes. Target-only eight paths disjoint. Require permanent proof."
+  },
+  "creation_provenance": {
+    "authorization": "Owner approved exact 27-decision Gate 1 packet ('Approved. Proceed'); subsequently instructed Continue. Preserve approval evidence only, no Gate 1 fill authority on this refresh.",
+    "origin": "Approval bound to proposal .remote-implementation/checkpoints/san-diego-state/san-diego-state-expansion-stage2-proposal-0002/checkpoint-manifest.json SHA256 d4f49614cc48307b48f871592892c343b5d887a03212bdade67d2852416bf8c0, decision universe 0d136cd6ef4235539a06e78a5f4b52aad6b2b396b9b1359521471cae3941bcc0, map c57a310d7aa39aee80cc11bd722bbcc299ac104502b63bd67ff458611e6d634a, approved-plan preview eab8f7381145092130f44479df29118db2ebada7d93394beaa487f27f54e41d3. Revalidate after shared-file but school-disjoint advance; no tooling-only automatic continuation."
+  },
+  "previous_control_state_commit": "058e895299f0719a7076eb333eca4d626e2599a9",
+  "previous_control_state_sha256": "7ed1eda5f3af7442ce2f0f741cf18ad5d9a44399dcbc8c8a51bf8732b628d470"
+}
