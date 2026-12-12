@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0048",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_4",
+  "status": "CANDIDATE_INDEPENDENTLY_VERIFIED_MERGE_COORDINATION_HOLD",
+  "parent_receipt": "84d690ebbbca2e4095951c6c97bccafd80134c46",
+  "protected_main_observed": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "candidate": {
+    "pr": 817,
+    "head": "fd91655135f170d05d92000f1a9c59dbace45580",
+    "tree": "98e37d37393a8f3a161cdb38d2354ce2740c6f47",
+    "bound_main": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+    "request": "bf6673deae7ac9ded960fed18549879708375d0c",
+    "run": 49025698928,
+    "jobs": {
+      "regression": 150797560693,
+      "transport_preflight": 150797760208,
+      "independent_verification": 150801937923
+    },
+    "all_jobs": "success",
+    "normal_ci_pass": [
+      49025655927,
+      49025655972,
+      49025655987
+    ],
+    "normal_ci_skipped": [
+      49025655991
+    ],
+    "artifact": {
+      "id": 16639606377,
+      "sha256": "4cafeb3917079ab2e81cea63b1790dae1e548dadd5cc254f68c7c76d5ddbd9cc",
+      "expires_at": "2026-12-19T21:14:01Z"
+    },
+    "verification": {
+      "status": "PASS",
+      "source_games_rows": 1462,
+      "non_d1_owner_scan_distinct_identities": 115,
+      "non_d1_owner_scan_games": 813,
+      "repository_mutations": 0,
+      "stage5_started": false,
+      "stage3b_checkpoint_sha256": "a7f3047b3c739b767d561dbe1e9d3f55bda286620c874486ed67900e68e306a7",
+      "six_file_package_sha256": "00373b8289d31c97c22bf8674fb53d44ee2c66f9196f308d50ecb3f1783f3e9d",
+      "stage4_checkpoint_sha256": "64b68b3172cecc7f4cb5f5e0f9a3420e7583bbd009472e4ed02226c7e3755cec",
+      "stage4_manifest_sha256": "dff0895ee2321b588cbaf0d34f8045b66dfd9be9de43105110ef0b95112a23ef",
+      "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+      "checkpoint_commit": "03c4d7bef1b6d062977c7a8aafcbe0f3bf276401",
+      "manifest_blob_sha": "b513c19edb4913870552e75ca35a29b66f3bf9e9",
+      "expected_package_match": true
+    }
+  },
+  "intervening_main": {
+    "ahead": 3,
+    "behind": 0,
+    "changed_paths": [
+      "tests/test_ci_rehearsal_scope_and_binding.py",
+      "tests/test_expansion_implementation_stage1.py",
+      "tests/test_expansion_inherited_canonical_authority.py",
+      "tools/ci_stage2_rehearsal_scope.py",
+      "tools/expansion_implementation_stage1.py",
+      "tools/rehearse_expansion_candidate_runtime.py"
+    ],
+    "candidate_changed_path_overlap": 0,
+    "pr_reported_mergeable": false
+  },
+  "coordination": {
+    "control_ref_sha": "868c540162b7fa50228d8931466ef8b3644df7ff",
+    "control_sequence": 988,
+    "control_state": "IDLE",
+    "startup_intent": "gonzaga-expansion-startup-0001",
+    "exclusive_authority": "Gonzaga retains Control Center-assigned serialized Implementation priority despite idle control lock; no coordinated protected-main merge window granted in this lane.",
+    "merge_hold": true
+  },
+  "historical_changes": false,
+  "protected_main_mutations_by_this_lane": false,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "next": "Obtain coordinated safe protected-main merge window; reauthenticate main/control, refresh candidate against exact then-current main preserving original PR review history and all safeguards, complete exact-head CI/candidate proof, guarded merge with independent exact-parent/tree verification, run permanent Stage 4 authoring and independent verification on merged protected main, preserve terminal artifact durably; stop at Stage 5. Do not repeat transport or reopen Research."
+}
