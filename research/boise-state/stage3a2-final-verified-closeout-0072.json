@@ -1,0 +1,49 @@
+{
+  "checkpoint": "0072",
+  "school_key": "boise-state",
+  "status": "STAGE_3A2_COMPLETE_VERIFIED",
+  "parent_checkpoint": "eaa11881e2311fd1be48a876fd3e23e304730394",
+  "protected_main_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season": 219,
+    "postseason": 35,
+    "home": 79,
+    "home_venues_resolved": 33,
+    "home_researched_unresolved": 46,
+    "home_geography_complete": 79,
+    "pending": 0,
+    "neutral_regular_season": 1
+  },
+  "owner_approval": {
+    "response": "Approved. Proceed",
+    "approved_checkpoint": "eaa11881e2311fd1be48a876fd3e23e304730394",
+    "model_sha256": "df4de354025e24c56f80171fd6aacb1519c359bb301e72c0aab550cfefaaa36a",
+    "preview_sha256": "9189d0f60c6a25e49796db4a1b4aa13c8515344c38fb2c9adfa17fc62ef16336",
+    "approval_member_sha256": "6ed82a4b81982789c7cd8aaa8245feaddd362771d007d9ffd9a880db682747fd",
+    "permanent_helper_blob": "7f35ce984962209c45c134bb305eb8b844b67969",
+    "permanent_preview": "PASS"
+  },
+  "artifact": {
+    "name": "boise-state-stage3a2-checkpoint-0072.zip",
+    "sha256": "d0db2d04622edefbd935597389072dd89fdbaea96fdb24fc30a272310495cb51",
+    "bytes": 14471891,
+    "library_file_id": "libfile_139dd03fe0208191b551cfac96433237",
+    "file_id": "file_0000000077d082128e2de68dbb4de115",
+    "library_path": "/boise-state-stage3a2-checkpoint-0072.zip",
+    "manifested_members": 20,
+    "members": 21,
+    "manifest_sha256": "a33749c6be0f59c9bc6887d5e32780cd16a84611651f9ffc6bf59b9c252b09cf",
+    "status_sha256": "b76a966a41cfc38ce48c35186f8b63ff3ad9a01c70be5b14f3f6d522174590e3",
+    "ledger_sha256": "be935d8f161b88f5fcb0acd994e61fdb74fb7c1ac8695992753f3fcf248e5f3d",
+    "venue_sidecar_sha256": "2b31b1ae56e4f217d984a9460c4cc885a1e1e05fd9ae955cf11b9828d2e6b9f2"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Exact permanent presentation helper rerun after Git blob verification, deterministic serialization and separate executable persistent Library readback; 20 manifested members, exact embedded 0070 parent, 15 unchanged parent members, unchanged 254-row ledger and all authoring sidecars, exact approved model and preview, 79 complete HOME geography rows, 33 assigned and 46 researched-unresolved, no historical changes."
+  },
+  "stage3a2_complete": true,
+  "stage3a3_authorized": false,
+  "next_owner_boundary": "Stage 3A-3 — one historical regular-season NEUTRAL game, location-first tiered research. Preserve 35 postseason rows for Stage 3B."
+}
