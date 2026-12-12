@@ -1,0 +1,62 @@
+{
+  "checkpoint": "0066",
+  "school_key": "boise-state",
+  "status": "STAGE_3A1_IN_PROGRESS",
+  "parent_checkpoint": "9639e0c57b6accf3a269dddc608e5bc1ded884fb",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season": 219,
+    "postseason": 35,
+    "new_classifications": 4,
+    "new_home": 1,
+    "new_opponent_home": 2,
+    "new_neutral": 1,
+    "cumulative_new_classifications": 59,
+    "regular_season_sites": {
+      "HOME": 78,
+      "OPPONENT_HOME": 86,
+      "NEUTRAL": 1,
+      "UNKNOWN": 54
+    },
+    "researched_unresolved": 29,
+    "pending": 25
+  },
+  "completed_classes": [
+    {
+      "opponent_key": "northwest-nazarene",
+      "input": 16,
+      "resolved": 1,
+      "researched_unresolved": 15
+    },
+    {
+      "opponent_key": "idaho-freshmen",
+      "input": 10,
+      "resolved": 3,
+      "researched_unresolved": 7
+    }
+  ],
+  "source_limits": "Accepted Stage 1 evidence and exact official history/first-party Crusader and Argonaut archive paths checked; original facsimiles inspected where accessible. Some original PDFs unavailable, no claim exhaustive archival search. Unmarked vs., locality-only descriptions and ambiguous score/date joins remain UNKNOWN. No historical fields changed apart from 4 evidence-backed regular-season site classifications.",
+  "artifact": {
+    "name": "boise-state-stage3a1-checkpoint-0066.zip",
+    "sha256": "0353a73f76e6d1d850ca8392574d12f9fd8029b1dd8adb0df105608e8c8aeef8",
+    "bytes": 7049321,
+    "library_path": "/boise-state-stage3a1-checkpoint-0066.zip",
+    "library_file_id": "libfile_85de479b490c819193b51fafdb2c535a",
+    "file_id": "file_000000009d308212b5c1c99c2acc5874",
+    "members": 10,
+    "manifested_members": 9,
+    "ledger_sha256": "35646352f88868b840bd3f27837204b5e8f09078737ac376db2776aaa5dbeb31",
+    "evidence_sha256": "681319fcedc30cfa69285183a478553bb89d74a296826e5b0257dac8011c5f13",
+    "pending_sha256": "5d7a687fd2476aea3569e65684ea213cda548bd6e239cb42118354f14e0b5a30",
+    "researched_unresolved_sha256": "c1ee550efbfbc6495142cbb49226b641c8715db7b85ef7d54f56468825bef78d"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent materialized Library readback: all 9 manifested members exact sizes/hashes, original parent byte identity, 254 rows and every non-site field unchanged, exactly 4 regular-season UNKNOWN-to-known changes, previous 55 evidence and 7 unresolved records unchanged, exact 25 pending/29 exhausted disjoint partition of 54 UNKNOWN, all 3 authoring sidecars byte-identical."
+  },
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "next": "Resume 25 pending rows, College of Idaho and remaining coherent small classes. No repeat exhausted Northwest Nazarene, Idaho freshmen or Eastern Oregon paths without new concrete evidence."
+}
