@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0027",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "prior_checkpoint_receipt": "d7a73a260070a798f3686e5d2d0633b975311384",
+  "parent_checkpoint_sha256": "501e54af3368882f3082cd1d47bd350940f39bb5942529b1e7ab5744262879a8",
+  "portable_checkpoint": "texas-state-stage3a1-checkpoint-0027.zip",
+  "portable_checkpoint_sha256": "2d284f3a12a16a0395f9b841477a74a8848ac75163e4a4a2c5b450496a675bc3",
+  "manifest_sha256": "0518831c6eac8ad1fac7e8fda8226e317b89ac85dfd53714e219fbf22a090547",
+  "manifest_verified_members": 77,
+  "working_ledger_sha256": "91950eec6254761b6c2cb7fbd54d860270c88b1613340e3f9fa5aac0e2f2e20d",
+  "residual_queue_sha256": "a059d0df0b2390077e71e136d562bfe8d3be6d73f911ff3281d06a8546b3adf4",
+  "reciprocal_evidence_sha256": "1efcd86f524988b9be1ab63c76d115d833e6b9f1e1e69f941409e2add33f50db",
+  "status_sha256": "beb2ea9382fb469c47c627eb98e233c653dcf6f65dd634c74948867766a299e0",
+  "games": 1462,
+  "regular_season": 1405,
+  "postseason": 57,
+  "regular_season_site_census": {
+    "HOME": 466,
+    "AWAY": 492,
+    "NEUTRAL": 59,
+    "UNKNOWN": 388
+  },
+  "new_resolutions": 2,
+  "cumulative_new_resolutions": 236,
+  "reciprocal_resolutions_by_opponent": {
+    "abilene-christian": 1,
+    "daniel-baker": 1
+  },
+  "exact_changes": [
+    [
+      "TXST-EXP-S1-000128",
+      "AWAY",
+      "College Star Jan 30 1929 p1"
+    ],
+    [
+      "TXST-EXP-S1-000381",
+      "HOME",
+      "Abilene Reporter-News Jan 6 1942 p2"
+    ]
+  ],
+  "prior_conflict_queue_preserved": 17,
+  "new_site_conflicts": 0,
+  "additional_score_conflicts": "Daniel Baker 1928-29 ledger L22-35 vs contemporary L22-37; no change to second row. ACU/McMurry reciprocal differences recorded in evidence.",
+  "families_reviewed": [
+    [
+      "howard-payne",
+      16,
+      0,
+      16
+    ],
+    [
+      "abilene-christian",
+      13,
+      1,
+      12
+    ],
+    [
+      "mcmurry",
+      10,
+      0,
+      10
+    ],
+    [
+      "daniel-baker",
+      8,
+      1,
+      7
+    ],
+    [
+      "austin-college",
+      7,
+      0,
+      7
+    ]
+  ],
+  "source_limits": "ACU/McMurry early guides visually inspected; no usable site marks. Other early series not located in bounded discovery. Prospective 1929 itinerary not promoted as played site. No exhaustive archive claim.",
+  "historical_non_site_fields_unchanged": true,
+  "accepted_site_values_unchanged": true,
+  "external_historical_research_used": true,
+  "terminal_researched_unresolved": 0,
+  "stage3a1_authorized": true,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "next": "Proportional convergence of historical queue and 17 inherited site contradictions; distinguish unexhausted high-yield source opportunities from homogeneous ancient residual. No repeat broad search or venue research."
+}
