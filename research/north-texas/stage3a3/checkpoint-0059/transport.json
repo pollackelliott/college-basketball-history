@@ -1,0 +1,33 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3A3",
+  "checkpoint": "0059",
+  "status": "OWNER_LOCALITY_DISPOSITION_PENDING",
+  "protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "eb2a3058e5a6fb757394fcc223d5cc31a0d986fe",
+  "parent_checkpoint_sha256": "75d3a988beacb054308030e75fc3ebab41c38d215275ea35eaa7639fe6033a85",
+  "archive": "north-texas-stage3a3-0059.zip",
+  "archive_sha256": "6c8af7b83bb680cba53fa2184e992ed55b9ba52359d073be5804f32021bbf45d",
+  "manifest_sha256": "6c71b665deb7557b45c7d17143ef9be0652106469a11ec157add6601eb7fd004",
+  "manifested_members": 95,
+  "structured_stage3a3_ledger_sha256": "d66f585d41cbf11d6b8b70970675056b273f75cf5e5d8c2fc69d85a3e3a630cd",
+  "status_sha256": "5b78f76c32877002150e3d4d86daea11bd5005e29e56ec832ed2f428b1d10694",
+  "owner_packet_sha256": "3ebfeccc95cdf7e8a3f2a09b094511ee87c225b25cccc5f926e8640bf9b00057",
+  "owner_recommendation": {
+    "id": "UNT-1937-38-003",
+    "date": "1937-12-28",
+    "opponent": "Rice",
+    "score": "W 43-23",
+    "existing": "Houston TX",
+    "proposed": "Oklahoma City OK",
+    "source": "UNT 2025-26 almanac PDF page 50 exact marked game and Oklahoma Collegiate Tournament footnote, visually verified; four surrounding marked games already Oklahoma City",
+    "contradictions": "Rice published reciprocal rice-1937-38-004 Houston, HOME, L 33-43, explicit older Rice locality evidence preserved; defer all reciprocal reconciliation to Implementation",
+    "scope": "Locality only, no exact building, score or H/A/N changes",
+    "approval": "PENDING"
+  },
+  "verification": "PASS: 95 manifested members; 2738 unique identities; 132 supported neutral localities, one disputed; empty research queue; only status/manifest changed among inherited members. Ledger and authoring unchanged. No new research.",
+  "stage3a3_complete": false,
+  "transport": "Conversation-backed archive; GitHub locator only",
+  "next": "Owner disposition then independent Stage 3A-3 closeout; no further historical research."
+}
