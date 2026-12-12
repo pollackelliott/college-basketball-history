@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "fresno-state-expansion-stage2-census-0001",
-  "operation": "STAGE2_CENSUS",
+  "request_id": "fresno-state-expansion-stage2-display-0001",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
   "school_key": "fresno-state",
   "expected_protected_main_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
   "target_branch": "data/fresno-state-onboarding",
   "target_sha": "f8e1e4034f8b397b57913ec2cac5fd89bc17f824",
-  "phase0_successor": {
-    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-phase0-0002/successor-manifest.json",
-    "sha256": "e568da2f7bed26bf5cbdf11726c339c84ba85fedb13263bca9e22f457a1a7ce8"
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/fresno-state/fresno-state-expansion-stage2-census-0001/checkpoint-manifest.json",
+    "sha256": "e3aae0dfb2324f626f4bd7b282a09865bbbabb60fd1a2a715d855e9c830cc486"
   },
   "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
   "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
@@ -24,11 +24,11 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
-    "stage2_opponent_display_normalize": false,
+    "stage2_opponent_display_normalize": true,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
@@ -36,9 +36,9 @@
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "Explicit owner Stage 2 authorization following independently verified Fresno State Phase 0. Read-only capability census only; preserve immutable Freeze 0097 and ten exact identity bindings, six deferred evidence-only claims. No Gate 1, Gate 2, apply or release.",
-    "origin": "Verified Phase 0 successor f8e1e4034f8b397b57913ec2cac5fd89bc17f824 at control sequence 965, control d7495371cc3d095a2917f766b5f6cb5a20782365."
+    "authorization": "Existing owner Stage 2 authorization; census-bound representation-only opponent display normalization, no historical or owner gate authority.",
+    "origin": "Independently verified Fresno State census sequence 966; four historical opponent display conflicts, zero warnings and owner decisions. Preserve Freeze 0097, ten exact identity assignments, six deferred evidence-only claims."
   },
-  "previous_control_state_commit": "d7495371cc3d095a2917f766b5f6cb5a20782365",
-  "previous_control_state_sha256": "ffde4b5492e1b1a8bbc00bc7e8d090e3030350494c29eac31462712769ddbf27"
+  "previous_control_state_commit": "c4185fd3723c6dbc0deb1806f6993766926308ba",
+  "previous_control_state_sha256": "4f3bd8d30fc36c97d7a330e8a8ffb3bd3ec39474d1936e66a81b3f5bd23a157b"
 }
