@@ -1,0 +1,52 @@
+{
+  "checkpoint": "0068",
+  "school_key": "boise-state",
+  "status": "STAGE_3A1_COMPLETE_VERIFIED",
+  "parent_checkpoint": "7c3f11422fb7f2c1eaccf482cf9a64d559d15675",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season": 219,
+    "postseason": 35,
+    "classified": 168,
+    "cumulative_new_classifications": 62,
+    "regular_season_sites": {
+      "HOME": 79,
+      "OPPONENT_HOME": 88,
+      "NEUTRAL": 1,
+      "UNKNOWN": 51
+    },
+    "researched_unresolved": 51,
+    "pending": 0
+  },
+  "final_tranche": {
+    "input": 14,
+    "resolved": 0,
+    "researched_unresolved": 14,
+    "scope": "Population-level convergence under current Stage 3A policy; bounded institutional and accepted newspaper evidence, no further bespoke historical searches.",
+    "limitations": "Weber 1949 score table unmarked, Idaho State vs. ambiguous, Idaho touring and practice evidence insufficient to distinguish host from neutral, other scoreboard and archival access limitations. Reciprocal school game package path checks returned 404, no independent full canonical join claimed. No new historical assignment."
+  },
+  "artifact": {
+    "name": "boise-state-stage3a1-checkpoint-0068.zip",
+    "sha256": "3d43e5f2e6fb22e9a38634f3859f4113273a1d8e04e333711cf29587213cfef0",
+    "bytes": 7134600,
+    "library_path": "/boise-state-stage3a1-checkpoint-0068.zip",
+    "library_file_id": "libfile_2cc88e6bf064819183ef6d8b2a77add0",
+    "file_id": "file_00000000ac508212b2c570aeb0a52e83",
+    "members": 10,
+    "manifested_members": 9,
+    "manifest_sha256": "b179f5acfb32388f1e685c4c4eb13033bf3ec88a56830196fc7e8edd591c59b8",
+    "ledger_sha256": "5170597a4c6f64a3d337b83e62ede03f166e1047b4f9a5327bf1c51d1454eb40",
+    "evidence_sha256": "3320c7744bad70f2ac3f588c1512fe9dadb92c7418f4ee0b5c8a58acfd5350ed",
+    "researched_unresolved_sha256": "792ca4ef07f86e82e67ecee622e16c3ba5388e5b8c255c6d92dd1e7382426ae5",
+    "status_sha256": "9c9b3a7dfda2d7b28c3679a9127085e7cff811ee16cd9411cb53b49c725b0dd0"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent executable persistent Library readback; exact embedded 0067 parent, all nine manifested member hashes and sizes, 254 unique IDs, complete ledger and prior accepted site evidence and three authoring sidecars byte-identical, prior 37 residuals exact and 14 added dispositions exactly match pending IDs, all 51 regular-season UNKNOWN explicitly accounted, zero pending, required owner boundary preserved."
+  },
+  "stage3a1_complete": true,
+  "stage3a2_authorized": false,
+  "next_owner_boundary": "Stage 3A-2 authorization — HOME chronology and venue research for 79 HOME regular-season games; 1 historical neutral reserved for Stage 3A-3, 35 postseason reserved for Stage 3B."
+}
