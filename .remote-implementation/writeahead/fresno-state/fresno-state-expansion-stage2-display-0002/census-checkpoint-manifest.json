@@ -1,0 +1,95 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "6812f97eb784e4b800c2c445408267b936f1d40184b8bc8532c6a1b3314dc524",
+    "implementation-stage2-status.json": "8c51e18a2abad2cfa56d3639a00529c9496a11014ee8e9a6ee94e02e6bdfa11b",
+    "plan.json": "c40e1890dcfae7e8d8011fd49e5bf06380c9106f880ad145dc5f0d0817c49d5c",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "2ef1c6fa30bda0b86d0883b8074b8e9438418d0260cd3ce43310ce26abb0b005"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "6812f97eb784e4b800c2c445408267b936f1d40184b8bc8532c6a1b3314dc524",
+    "implementation-stage2-status.json": "38356d399f09e86a17087b9f7579ca31001b6e2f342355944131e64b93bde231",
+    "plan.json": "841615060a6103b912233cbb058150878fb5e546d31d8a97713ef842442c56e3",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "ad720b0ffc81ae088b2f891cc1eadbceb86dcd7e4ac68055ae357fef44bfcd00"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "6812f97eb784e4b800c2c445408267b936f1d40184b8bc8532c6a1b3314dc524",
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "capability_preflight": {
+    "blocker_count": 4,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_fields": {},
+    "site_or_han_review_decision_ids": [],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 4,
+      "topology": "preflight_blockers"
+    }
+  ],
+  "command_exit_code": 1,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "fresno-state"
+  ],
+  "phase0_protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "phase0_successor_path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-phase0-0002/successor-manifest.json",
+  "phase0_successor_sha256": "e568da2f7bed26bf5cbdf11726c339c84ba85fedb13263bca9e22f457a1a7ce8",
+  "preflight": {
+    "blocker_count": 4,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/fresno-state/plan.json",
+    "review_path": ".onboarding/fresno-state/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "request_id": "fresno-state-expansion-stage2-census-0002",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "stage2_current_main_refresh_successor_path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-current-main-refresh-0001/successor-manifest.json",
+  "stage2_current_main_refresh_successor_sha256": "4f6116142aceb1d2a8bb3915ca76b3557cbefad0499c36984ccf1103e3334d0e",
+  "stage2_current_main_refresh_verification_path": ".remote-implementation/verifications/fresno-state/fresno-state-expansion-stage2-current-main-refresh-0001/stage2-current-main-refresh-verification.json",
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "BLOCKED",
+  "target_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_sha": "b4039143b60e0df0e8f8177d46e92dd79852471a",
+  "target_tree_sha": "8ed9b2c93dfc2dff07965f9b1323751389b2f14d",
+  "tracked_mutation_proof": {
+    "after_head_sha": "b4039143b60e0df0e8f8177d46e92dd79852471a",
+    "after_status": "",
+    "after_tree_sha": "8ed9b2c93dfc2dff07965f9b1323751389b2f14d",
+    "before_head_sha": "b4039143b60e0df0e8f8177d46e92dd79852471a",
+    "before_status": "",
+    "before_tree_sha": "8ed9b2c93dfc2dff07965f9b1323751389b2f14d",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
