@@ -19,10 +19,11 @@ from program_history import (
 
 
 PRE_INCEPTION = "PRE_INCEPTION"
+OUTSIDE_RESEARCH_COVERAGE = "OUTSIDE_RESEARCH_COVERAGE"
 BASELINE_PUBLISHED = "BASELINE_PUBLISHED"
 EXPANSION_REQUIRED = "EXPANSION_REQUIRED"
 EXPANSION_SEASON_DISPOSITIONS = frozenset(
-    {PRE_INCEPTION, BASELINE_PUBLISHED, EXPANSION_REQUIRED}
+    {PRE_INCEPTION, BASELINE_PUBLISHED, EXPANSION_REQUIRED, OUTSIDE_RESEARCH_COVERAGE}
 )
 
 
@@ -118,18 +119,23 @@ def expansion_season_disposition(
     season_label: str,
     baseline_program: Mapping[str, str],
     researched_inception_season: str,
+    *, coverage_origin_season: str = "",
 ) -> str:
     """Classify publication authority for one season without inferring team activity."""
 
     validate_expansion_baseline_program(baseline_program)
     season = _valid_season(season_label, "season_label")
-    inception = _validate_researched_inception(
-        baseline_program,
-        researched_inception_season,
-    )
-
-    if season < inception:
-        return PRE_INCEPTION
+    if coverage_origin_season:
+        origin = _valid_season(coverage_origin_season, "coverage_origin_season")
+        if (researched_inception_season or _text_field(baseline_program, "program_inception_season")
+            or origin > _text_field(baseline_program, "history_start_season")):
+            raise ExpansionResearchAuthorityError("uncertain coverage conflicts with exact inception or baseline scope")
+        if season < origin:
+            return OUTSIDE_RESEARCH_COVERAGE
+    else:
+        inception = _validate_researched_inception(baseline_program, researched_inception_season)
+        if season < inception:
+            return PRE_INCEPTION
 
     if season_is_published_history(season, dict(baseline_program)):
         return BASELINE_PUBLISHED

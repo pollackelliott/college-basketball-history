@@ -239,3 +239,132 @@ def extract_coverage_block(notes: str) -> bytes | None:
     if not sep:
         raise ValueError("UNCERTAIN_INCEPTION_UNTERMINATED_NOTES_BLOCK")
     return (raw + "\n").encode("utf-8")
+
+
+AUTHORITY_PATH = "data/reference/early-history-accounting-authorities.json"
+
+
+def registered_coverage_case(repo, school: str, base: str | None = None) -> dict | None:
+    """Read exact school authority from the authenticated repository snapshot."""
+    from pathlib import Path
+    if repo is None:
+        return None
+    path = Path(repo) / AUTHORITY_PATH
+    if not path.is_file():
+        return None
+    registry = json.loads(path.read_bytes())
+    if (registry.get("schema_version") != 1
+        or registry.get("authority_type") != "OWNER_APPROVED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT"):
+        raise ValueError("UNCERTAIN_INCEPTION_INVALID_REGISTRY")
+    cases = [c for c in registry["cases"] if c.get("school_key") == school]
+    if len(cases) > 1:
+        raise ValueError("UNCERTAIN_INCEPTION_DUPLICATE_REGISTRY_CASE")
+    if not cases or "uncertain_inception_coverage" not in cases[0]:
+        return None
+    case = cases[0]
+    a = case["uncertain_inception_coverage"]
+    if (case.get("input_schema") != "COMPOSED_COVERAGE_V2"
+        or a.get("coverage_schema") != "UNCERTAIN_COMPETITIVE_INCEPTION_V1"
+        or a.get("school_key") != school
+        or a.get("research_base_sha") != case.get("research_base_sha")
+        or not case.get("owner_disposition") or a.get("owner_disposition") != case["owner_disposition"]
+        or not re.fullmatch(r"[0-9a-f]{64}", a.get("coverage_payload_sha256", ""))
+        or not re.fullmatch(r"[0-9a-f]{64}", case.get("parent_checkpoint_sha256", ""))):
+        raise ValueError("UNCERTAIN_INCEPTION_INVALID_REGISTRY_CASE")
+    if base is not None and case.get("research_base_sha") != base:
+        raise ValueError("UNCERTAIN_INCEPTION_REGISTRY_BASE_MISMATCH")
+    return case
+
+
+def registered_coverage_summary(case: Mapping) -> dict:
+    """Derive only the exact approved coverage positions, never an inception."""
+    a = case["uncertain_inception_coverage"]
+    origin, first, end = (_year(a[k]) for k in ("organizational_origin_season",
+                       "earliest_identified_competitive_season", "supplemental_cutoff"))
+    unknown, dormant = a["unestablished_activity_seasons"], a["established_dormant_seasons"]
+    positions = {f"{y:04d}-{y+1:04d}" for y in range(origin, end + 1)}
+    if (not origin < first <= end or not unknown
+        or len(set(unknown)) != len(unknown) or len(set(dormant)) != len(dormant)
+        or set(unknown) & set(dormant) or not set(unknown + dormant) <= positions
+        or a["earliest_identified_competitive_season"] in unknown + dormant
+        or type(case.get("identified_rows")) is not int or case["identified_rows"] <= 0):
+        raise ValueError("UNCERTAIN_INCEPTION_INVALID_REGISTERED_POPULATION")
+    counts = {ACTIVE: len(positions)-len(unknown)-len(dormant), UNESTABLISHED:len(unknown)}
+    if dormant:
+        counts[DORMANT] = len(dormant)
+    return {"status":"PASS", "coverage_payload_sha256":a["coverage_payload_sha256"],
+            "organizational_origin_season":a["organizational_origin_season"],
+            "competitive_varsity_inception_season":None,
+            "earliest_identified_competitive_season":a["earliest_identified_competitive_season"],
+            "identified_game_count":case["identified_rows"], "activity_counts":counts,
+            "unestablished_activity_seasons":sorted(unknown)}
+
+
+def validate_registered_coverage(raw: bytes, *, case: Mapping, school: str, base: str,
+                                 identified_games: Sequence[tuple[str,str]]) -> dict:
+    """Rebind the carried payload to installed authority at Freeze and publication."""
+    a = case["uncertain_inception_coverage"]
+    proof = registered_coverage_summary(case)
+    result = validate_carried_coverage(raw, proof=proof, school=school, base=base,
+                                      identified_games=identified_games)
+    p = json.loads(raw)
+    if (case.get("school_key") != school or case.get("research_base_sha") != base
+        or p["season_positions"][-1]["season_label"] != a["supplemental_cutoff"]
+        or sorted(r["season_label"] for r in p["season_positions"] if r["activity_disposition"] == DORMANT)
+            != sorted(a["established_dormant_seasons"])):
+        raise ValueError("UNCERTAIN_INCEPTION_REGISTERED_RANGE_MISMATCH")
+    for key in ("original_checkpoint_sha256", "original_ledger_sha256", "original_census_sha256",
+                "original_queue_sha256", "owner_approval_sha256", "owner_disposition"):
+        if p.get(key) != a.get(key):
+            raise ValueError("UNCERTAIN_INCEPTION_REGISTERED_BINDING_MISMATCH:" + key)
+    return {**result, "supplemental_cutoff":a["supplemental_cutoff"],
+            "established_dormant_seasons":sorted(a["established_dormant_seasons"]),
+            "registry_case_sha256":_sha(json.dumps(case,sort_keys=True,separators=(",", ":"),ensure_ascii=False).encode())}
+
+
+def validate_composed_notes(notes: str, *, case: Mapping, coverage: bytes) -> None:
+    """Preserve the independently accepted companion dispositions in package notes."""
+    def read(heading):
+        if notes.count(heading) != 1:
+            raise ValueError("UNCERTAIN_INCEPTION_COMPANION_AUTHORITY_MISSING_OR_DUPLICATE")
+        section = notes.split(heading,1)[1].split("\n## ",1)[0]
+        fence = "```json\n"
+        if section.count(fence) != 1:
+            raise ValueError("UNCERTAIN_INCEPTION_COMPANION_JSON_MISSING_OR_DUPLICATE")
+        raw, sep, _ = section.split(fence,1)[1].partition("\n```")
+        if not sep:
+            raise ValueError("UNCERTAIN_INCEPTION_COMPANION_JSON_UNTERMINATED")
+        return json.loads(raw)
+    early = read("## Early-history uncertainty")
+    accounting = read("## Research-exhausted institutional aggregate coverage gap")
+    proof = registered_coverage_summary(case)
+    if (early.get("uncertain_inception_coverage") != proof
+        or early.get("school_key") != case["school_key"]
+        or early.get("research_base_sha") != case["research_base_sha"]
+        or not re.fullmatch(r"[0-9a-f]{64}", early.get("parent_checkpoint_sha256", ""))
+        or early.get("eligibility_exclusions") != case["eligibility_exclusions"]
+        or accounting.get("eligibility_exclusions") != case["eligibility_exclusions"]
+        or accounting.get("coverage") != []
+        or early.get("class_b") != []
+        or not re.fullmatch(r"[0-9a-f]{64}", early.get("composed_component_audit_sha256", ""))
+        or accounting.get("composed_component_audit_sha256") != early["composed_component_audit_sha256"]):
+        raise ValueError("UNCERTAIN_INCEPTION_COMPANION_AUTHORITY_MISMATCH")
+    approved = case["accounting_contradiction_seasons"]
+    carried = accounting.get("accounting_contradictions", [])
+    if (len(carried) != len(approved)
+        or any(any(actual.get(k) != v for k,v in expected.items())
+               or actual.get("owner_disposition") != case["owner_disposition"]
+               or actual.get("parent_checkpoint_sha256") != case["parent_checkpoint_sha256"]
+               for actual, expected in zip(carried,approved))):
+        raise ValueError("UNCERTAIN_INCEPTION_ACCOUNTING_ASSERTION_DRIFT")
+    approved_active = {x["season"]:x for x in case["active_unquantified_seasons"]}
+    class_a = early.get("class_a", [])
+    observed = {x["season_label"]:x["observed_identified_game_ids"] for x in json.loads(coverage)["season_positions"]}
+    if (len(class_a) != len(approved_active) or {x["season"] for x in class_a} != set(approved_active)
+        or any(x.get("program_inception_season", "missing") is not None
+               or x.get("competitive_game_count_established") is not False
+               or x.get("zero_competitive_games_established") is not False
+               or x.get("varsity_eligibility_established") is not True
+               or x.get("varsity_evidence") != approved_active[x["season"]]["varsity_evidence"]
+               or x.get("observed_identified_game_ids") != observed[x["season"]] for x in class_a)):
+        raise ValueError("UNCERTAIN_INCEPTION_ACTIVE_UNQUANTIFIED_COVERAGE_DRIFT")
