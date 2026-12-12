@@ -1,0 +1,41 @@
+{
+  "accepted_asset_blob_sha": "830950827f52fae4ea76aa7219049822cc9ab424",
+  "approved_plan_hash": "952be10d291ee4ca5d8a9829bc70a623db704cb062a3acaa12b13383ea59505c",
+  "changed_file_sha256": {
+    "site/index.html": "2fddf5df6f6337cc380444931681c30459c1cd4e98244dae555c28463dcad02f"
+  },
+  "changed_paths": [
+    "site/index.html"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "4a94448e0103c0003646bf8edf2ff217452a5e67",
+  "global_lock_commit": "1e0a1a8139a20bd9f966bb1996dbcd7d8ffc7132",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "RELEASE_PRESENTATION_REFRESH",
+  "owner_gate_2_approved": false,
+  "prepared_commit_sha": "be1fbc567e2e5cc237237d20f7dceb285d9a6f97",
+  "prepared_parent_sha": "4a94448e0103c0003646bf8edf2ff217452a5e67",
+  "prepared_tree_sha": "7d85f0db187800951489138cefeae20f74e2fda6",
+  "protected_main_sha": "2cc1793265b04c07a9b3496a3f24c6e809a5ac6e",
+  "release_manifest_sha256": "8943c4db9da800a19042f2641782934913c35c520e3db4ddad0422f80e770751",
+  "repair_main_sha": "2cc1793265b04c07a9b3496a3f24c6e809a5ac6e",
+  "repository_validation": "PASS",
+  "request_id": "fresno-state-expansion-release-presentation-refresh-0001",
+  "request_sha256": "7e1f4617cd0520956c4e06cb7ef4aa3a029cb2f8017c99eac61e03a597292df0",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "sealed_tree_sha": "b0db51e60faff70d28e473dabc7ac9503152f322",
+  "sidecars": {
+    "prepared-proof.json": "2052f7b9ec8138b07e2e510383ba95610d7743f6fd78ec754c99b109094b7fca"
+  },
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "1358af742ce2e658a812a938caa29d1351b476cf32de970b321f265d89fc248c"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/fresno-state/fresno-state-expansion-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "09462119ce4e3622252e6d2aa713de4c4558ecb28f3b2cb8be9429cb3899d44e"
+  },
+  "target_branch": "data/fresno-state-onboarding"
+}
