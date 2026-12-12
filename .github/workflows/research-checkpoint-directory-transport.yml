@@ -18,6 +18,7 @@ on:
       - 'tests/test_home_chronology_contract.py'
       - 'tools/onboarding_hardening.py'
       - 'tests/test_gonzaga_stage4_acceptance_compatibility.py'
+      - 'tests/test_research_stage4_acceptance_projection.py'
 
 permissions:
   contents: read
@@ -39,6 +40,7 @@ jobs:
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage4_runner.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_home_chronology_contract.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_gonzaga_stage4_acceptance_compatibility.py
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage4_acceptance_projection.py
 
   transport-preflight:
     if: github.event_name == 'push'
@@ -102,8 +104,6 @@ jobs:
           elif req['validation_mode'] == 'STAGE4_AUTHOR_CANDIDATE_VALIDATION':
               if os.environ['GITHUB_REF_NAME'] != 'research/checkpoint-transport-requests/stage4-author-candidate-validation':
                   raise SystemExit('author candidate outside reserved ref')
-              if git('cat-file','-p',runtime).splitlines()[1] != 'parent ' + main:
-                  raise SystemExit('author candidate must directly descend from exact main')
               candidate_paths = {'tools/research_stage4_runner.py',
                                  'tests/test_research_stage4_runner.py',
                                  '.github/workflows/research-checkpoint-directory-transport.yml',
@@ -125,8 +125,29 @@ jobs:
                                               'tests/test_research_checkpoint_original_zip_transport.py',
                                               '.github/workflows/research-checkpoint-directory-transport.yml',
                                               'docs/research-portable-execution.md'}
-              if changed not in (candidate_paths, projection_repair_paths, acceptance_compatibility_paths, original_zip_transport_paths):
-                  raise SystemExit('author candidate changed paths differ')
+              acceptance_projection_paths = {'tools/research_stage4.py',
+                                             'tools/research_stage4_closeout.py',
+                                             'tools/onboarding_hardening.py',
+                                             'tests/test_research_stage4_acceptance_projection.py',
+                                             '.github/workflows/research-checkpoint-directory-transport.yml'}
+              # A dependent correction to the original-ZIP candidate may retain
+              # the first repair commit rather than force-push its review history.
+              parents = [x[7:] for x in git('cat-file','-p',runtime).splitlines()[1:]
+                         if x.startswith('parent ')]
+              if changed == original_zip_transport_paths | acceptance_projection_paths:
+                  if len(parents) != 1:
+                      raise SystemExit('candidate successor requires one exact parent')
+                  predecessor = parents[0]
+                  subprocess.run(['git','fetch','--no-tags','--depth=1','origin',predecessor],check=True)
+                  predecessor_parents = [x[7:] for x in git('cat-file','-p',predecessor).splitlines()[1:]
+                                         if x.startswith('parent ')]
+                  if (predecessor_parents != [main]
+                      or set(git('diff','--name-only',main,predecessor).splitlines()) != original_zip_transport_paths
+                      or set(git('diff','--name-only',predecessor,runtime).splitlines()) != acceptance_projection_paths):
+                      raise SystemExit('dependent candidate ancestry or exact repair paths differ')
+              elif (parents != [main] or changed not in (
+                  candidate_paths, projection_repair_paths, acceptance_compatibility_paths, original_zip_transport_paths)):
+                  raise SystemExit('author candidate changed paths or ancestry differ')
               allowed |= changed
           elif req['validation_mode'] == 'CANDIDATE_VALIDATION':
               if os.environ['GITHUB_REF_NAME'] != 'research/checkpoint-transport-requests/candidate-validation':

@@ -1,0 +1,129 @@
+"""Fail-closed Stage 4 compatibility for accepted literal, locality and partial evidence."""
+import hashlib
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+import onboarding_hardening as hardening
+from research_stage4 import _legacy_score_projection, _known_result_partial_score_evidence
+from research_stage4_closeout import (
+    accepted_legacy_source_score_alias, accepted_contested_neutral_locality,
+    _accepted_legacy_literal_enrichment_equivalent, project_administrative_status,
+)
+
+
+class Stage4AcceptanceProjectionTests(unittest.TestCase):
+    def test_literal_score_alias_and_independent_comparison(self):
+        row = dict(research_game_id="test", source_citation="source", game_inclusion="INCLUDED",
+                   game_universe_state="IDENTIFIED_COMPETITIVE_GAME", source_result="W",
+                   played_result="W", source_score="31-18", raw_text="Team W 31-18",
+                   raw_source_row="Team W 31-18")
+        team, opp, note, defects = _legacy_score_projection(row, game_id="test")
+        self.assertEqual((team, opp, defects), ("31", "18", []))
+        self.assertIn("source_score='31-18'", note)
+        package = dict(team_score=team, opponent_score=opp, played_result="W")
+        self.assertTrue(_accepted_legacy_literal_enrichment_equivalent(row, package, "team_score"))
+        self.assertFalse(_accepted_legacy_literal_enrichment_equivalent(row, dict(package, opponent_score="19"), "team_score"))
+        for changed in (dict(raw_source_row="Team W 31-19"), dict(source_result="L"),
+                        dict(team_score="99"), dict(source_citation=""), dict(administrative_status="FORFEIT"),
+                        dict(source_score="18-31", raw_text="Team W 18-31", raw_source_row="Team W 18-31"),
+                        dict(raw_text="Team 32-19 W 31-18", raw_source_row="Team 32-19 W 31-18")):
+            self.assertIsNone(accepted_legacy_source_score_alias(dict(row, **changed)))
+
+    def test_contested_neutral_locality(self):
+        terminal = "RESEARCHED_UNRESOLVED_NEUTRAL_LOCATION"
+        row = dict(stage3a_final_site_type="NEUTRAL", stage3a_final_venue_state="TX",
+                   stage3a3_venue_state="TX", stage3a_final_disposition=terminal,
+                   stage3a3_historical_status=terminal, site_research_status=terminal,
+                   stage3a_site_research_status="RESEARCHED_UNRESOLVED",
+                   stage3a_site_research_basis="two accepted sources",
+                   stage3a3_historical_evidence_basis="two accepted sources",
+                   stage3a_final_research_basis="two accepted sources",
+                   stage3a3_historical_notes="Competing cities; no exact city",
+                   site_research_basis="two accepted sources; Competing cities; no exact city")
+        self.assertEqual(accepted_contested_neutral_locality(row), ("TX", "two accepted sources", "Competing cities; no exact city"))
+        package = dict(city="", state="", curated_site_type="NEUTRAL", curated_venue_name="",
+                       site_research_status="RESEARCHED_UNRESOLVED", site_research_basis="two accepted sources",
+                       notes="state='TX'; two accepted sources; accepted adjudication=Competing cities; no exact city")
+        self.assertTrue(_accepted_legacy_literal_enrichment_equivalent(row, package, "state"))
+        self.assertFalse(_accepted_legacy_literal_enrichment_equivalent(row, dict(package, city="Edinburg"), "state"))
+        for changed in (dict(stage3a_final_site_type="HOME"), dict(stage3a_final_disposition="ACTIVE"),
+                        dict(stage3a3_venue_city="Edinburg"), dict(curated_venue_name="Gym"),
+                        dict(curated_venue_state="OK"), dict(stage3a3_historical_notes=""),
+                        dict(stage3a_final_research_basis="different")):
+            self.assertIsNone(accepted_contested_neutral_locality(dict(row, **changed)))
+
+    def test_forfeit_direction_and_play_preserved(self):
+        row = dict(administrative_status="OPPONENT_FORFEIT",
+                   administrative_note="Institutional 2–0 W is later award; played result L 62–71.",
+                   source_result="W", source_score="2-0", played_result="L",
+                   team_score="62", opponent_score="71", raw_text="Team W 2-0",
+                   raw_source_row="Team W 2-0")
+        before = dict(row)
+        status, note = project_administrative_status(row)
+        self.assertEqual(status, "FORFEIT")
+        self.assertIn(row["administrative_note"], note)
+        self.assertIn("OPPONENT_FORFEIT", note)
+        self.assertIn("played_result=L and score=62-71 unchanged", note)
+        self.assertEqual(row, before)
+        for changed in (dict(administrative_note=""), dict(played_result="W"),
+                        dict(source_result="L"), dict(team_score="63"), dict(raw_source_row="different")):
+            self.assertEqual(project_administrative_status(dict(row, **changed))[0], "OPPONENT_FORFEIT")
+
+    def test_partial_evidence_population_and_literal_binding(self):
+        row = dict(research_game_id="test", season_label="1917-1918", team_score="14",
+                   opponent_score="", played_result="L", raw_text="Opponent defeated Team",
+                   game_inclusion="INCLUDED", source_citation="source")
+        item = dict(research_game_id="test", season="1917-1918", team_score="14", opponent_score="",
+                    result="L", missing_field="opponent_score", evidence_kind="DIRECT_OUTCOME_STATEMENT",
+                    aggregate_result_allocation_used=False, competitive_inclusion=True,
+                    source_citation="source", literal_source_row=row["raw_text"],
+                    direct_outcome_excerpt="defeated Team", outcome_adjudication="Winning score unknown")
+        evidence = dict(schema_version=1, school_key="test", research_base_sha="a"*40, games=[item])
+        def verify(value=evidence, ledger=None):
+            return _known_result_partial_score_evidence(
+                json.dumps(value).encode(), school_key="test", research_base_sha="a"*40,
+                ledger=[row] if ledger is None else ledger)
+        self.assertEqual(verify(), evidence)
+        for changed in (dict(result="W"), dict(team_score="15"), dict(opponent_score="30"),
+                        dict(aggregate_result_allocation_used=True), dict(source_citation="other"),
+                        dict(direct_outcome_excerpt="absent"), dict(missing_field="team_score")):
+            with self.assertRaises(ValueError):
+                verify(dict(evidence, games=[dict(item, **changed)]))
+        for items in ([], [item, item]):
+            with self.assertRaises(ValueError):
+                verify(dict(evidence, games=items))
+
+    def test_exact_package_only_partial_exception(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "candidate.zip"
+            p.write_bytes(b"exact fixture")
+            digest = hashlib.sha256(p.read_bytes()).hexdigest()
+            rows = [dict(source_game_id=gid, source_program_key="texas-state",
+                         played_result=result, team_score=team, opponent_score=opp,
+                         normalization_status="RESEARCH_ACCEPTED", source_page="source",
+                         notes="Accepted original source_score='partial'.", raw_text="literal")
+                    for gid, (result, team, opp) in hardening._TEXAS_STATE_REVIEWED_PARTIAL_SCORES.items()]
+            rows += [dict(source_game_id=f"other-{i}", source_program_key="texas-state",
+                          team_score="10", opponent_score="20") for i in range(1460)]
+            with patch.object(hardening, "_TEXAS_STATE_REVIEWED_PACKAGE_SHA256", digest):
+                verify = lambda: hardening.reviewed_stage4_acceptance_exceptions(p, school_key="texas-state", games=rows)
+                self.assertEqual(verify(), (set(hardening._TEXAS_STATE_REVIEWED_PARTIAL_SCORES), set()))
+                for changed in (dict(team_score="99"), dict(played_result="W"), dict(opponent_score="20"),
+                                dict(notes=""), dict(source_page=""), dict(raw_text="")):
+                    before = dict(rows[0])
+                    rows[0].update(changed)
+                    with self.assertRaises(hardening.WorkflowError):
+                        verify()
+                    rows[0] = before
+                rows[-1]["team_score"] = ""
+                with self.assertRaises(hardening.WorkflowError):
+                    verify()
+                rows[-1]["team_score"] = "10"
+                p.write_bytes(b"changed fixture")
+                self.assertEqual(verify(), (set(), set()))
+
+
+if __name__ == "__main__":
+    unittest.main()
