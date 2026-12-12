@@ -1,4 +1,4 @@
-"""Exact one-use Gonzaga Stage 4 acceptance CI route; no general Stage 2 exemption."""
+"""Exact one-use Gonzaga Stage 6 successor acceptance CI route; no general Stage 2 exemption."""
 import sys
 import unittest
 from pathlib import Path
@@ -46,6 +46,11 @@ class GonzagaAcceptanceScopeTests(unittest.TestCase):
         self.assertTrue(self.verify())
         self.assertEqual(scope.route_for_paths(self.paths, "pull_request",
             gonzaga_acceptance_verified=True), "DISJOINT")
+
+    def test_prior_consumed_acceptance_route_cannot_be_replayed(self):
+        self.assertFalse(self.verify(base="46b9823d4b4c6a25df209b35c530cf18250fed3e"))
+        self.assertFalse(self.verify(body=self.body.replace(scope.GONZAGA_ACCEPTANCE_REFRESH_REQUEST,
+            "231a9033da6410a732a5b17d8e1cfd5c98caabdc")))
 
     def test_no_general_bypass(self):
         self.assertEqual(scope.route_for_paths(self.paths, "pull_request"), "REPLAY")

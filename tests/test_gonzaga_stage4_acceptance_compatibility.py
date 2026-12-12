@@ -44,6 +44,30 @@ class GonzagaStage4AcceptanceCompatibilityTests(unittest.TestCase):
         self.assertEqual(home, {hardening._GONZAGA_REVIEWED_HOME})
         self.assertEqual(self.rows, before)
 
+    def test_exact_original_and_date_only_successor_digests(self):
+        self.assertEqual(hardening._GONZAGA_REVIEWED_PACKAGE_SHA256,
+                         "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658")
+        self.assertEqual(hardening._GONZAGA_REVIEWED_DATE_SUCCESSOR_SHA256,
+                         "808e7a987c0362ed91a390c527d530a86ac704b5caa14dacce013bad64c5ac73")
+        for digest in (hardening._GONZAGA_REVIEWED_PACKAGE_SHA256,
+                       hardening._GONZAGA_REVIEWED_DATE_SUCCESSOR_SHA256):
+            with self.subTest(digest=digest), patch.object(hardening, "sha256_file", return_value=digest):
+                partial, home = hardening.reviewed_stage4_acceptance_exceptions(
+                    self.package, school_key="gonzaga", games=self.rows)
+                self.assertEqual(partial, set(hardening._GONZAGA_REVIEWED_PARTIAL_SCORES))
+                self.assertEqual(home, {hardening._GONZAGA_REVIEWED_HOME})
+                self.rows[0]["team_score"] = "99"
+                try:
+                    with self.assertRaises(hardening.WorkflowError):
+                        hardening.reviewed_stage4_acceptance_exceptions(
+                            self.package, school_key="gonzaga", games=self.rows)
+                finally:
+                    self.rows[0]["team_score"] = hardening._GONZAGA_REVIEWED_PARTIAL_SCORES[
+                        self.rows[0]["source_game_id"]][1]
+        with patch.object(hardening, "sha256_file", return_value="f" * 64):
+            self.assertEqual(hardening.reviewed_stage4_acceptance_exceptions(
+                self.package, school_key="gonzaga", games=self.rows), (set(), set()))
+
     def test_wrong_school_wrong_package_and_directory_not_eligible(self):
         self.assertEqual(self.verify("other"), (set(), set()))
         self.assertEqual(self.verify(package=Path(self.temp.name)), (set(), set()))
