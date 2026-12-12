@@ -1,0 +1,54 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3A1",
+  "checkpoint": "0037",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "d8a8f90f215b34195df1f92b6c4836624336e059",
+  "parent_checkpoint_sha256": "17ee36bbfe489c90d364172198689e742b2925bd49fb6e36570afa5fccc454ce",
+  "archive": "north-texas-stage3a1-0037.zip",
+  "archive_sha256": "c4029d6174f12d4e6fd828e64d780157e773b348cc25d0278b8b7c3858cc0c17",
+  "manifest_sha256": "0ed6ad379ca6d9e8ac4c9d85162f0fb9cf6d78a57fce22681503bd02c91d2bbe",
+  "manifested_members": 43,
+  "structured_stage3a1_ledger_sha256": "d08667861e4905088a79d8feaf184f82dafd4b071ca84b93c56c00373ce723de",
+  "pending_queue_sha256": "ff945dc1b2c8ec5bcfd99fb07f59ae236506da6da7a1e9061b9c14461eb8b6bd",
+  "researched_unresolved_sha256": "7ff454dd5c5a8715e2ab7f8a753139ca34d4c524bedb26f16cbf72ad5d487d82",
+  "status_sha256": "41a1645241b82af0cb60bfefae4652ea00335f66bf7705ba974aba9ec8fcbe2d",
+  "reciprocal_evidence_sha256": "269ad95c0e6df1081859d2750a26b1ec9c4e72a993d9d16749bf390f84a6b8ac",
+  "regular_season_games": 2632,
+  "site_census": {
+    "HOME": 1120,
+    "AWAY": 1050,
+    "NEUTRAL": 104,
+    "UNKNOWN": 358
+  },
+  "pending": 170,
+  "researched_unresolved": 188,
+  "pending_inherited_contradictions": 0,
+  "newly_classified": 0,
+  "newly_researched_unresolved": 52,
+  "source_families": {
+    "tcu": {
+      "unresolved": 18,
+      "reason": "No compatible reciprocal score and result; differing assertions preserved"
+    },
+    "hardin_simmons": {
+      "unresolved": 22,
+      "reason": "Accessible institutional men's basketball archive lacks applicable early game-level records"
+    },
+    "howard_payne": {
+      "unresolved": 12,
+      "reason": "Record book annual aggregates; earliest past statistics 1964–65"
+    }
+  },
+  "held_source_access": {
+    "austin_college": 36,
+    "west_texas_a_m": 15
+  },
+  "historical_ledger_byte_identical": true,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "transport": "Conversation-backed archive; GitHub locator only",
+  "next": "Remaining institutional families; prioritize high-yield and modern cases; Austin College and West Texas A&M access held, no repeated exhausted paths."
+}
