@@ -1,0 +1,66 @@
+{
+  "checkpoint": "0061",
+  "school_key": "boise-state",
+  "status": "STAGE_2_COMPLETE_VERIFIED",
+  "parent_checkpoint": "69566d5a59af6cc91ee4a94b215b613cd77c906b",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "accepted_games": 254,
+    "resolved_games": 254,
+    "unresolved_games": 0,
+    "prior_assignments_preserved": 252,
+    "literal_labels": 67,
+    "distinct_opponent_keys": 55,
+    "wins": 128,
+    "losses": 126
+  },
+  "stage1_authority": {
+    "verified_commit": "c90a5db83433595214db6b1278430c1c762c6929",
+    "original_handoff": {
+      "name": "boise-stage1-final-verified-handoff-0055-R.zip",
+      "sha256": "5770b0f2af582b23b3d784f7cacfeaead844086676c9c238a6461228be4ae9f0",
+      "bytes": 2128153,
+      "library_file_id": "libfile_3b613b02d11c8191866b8ed90308c666",
+      "file_id": "file_000000005c1482129bbb719cdcae8e92",
+      "library_path": "/boise-stage1-final-verified-handoff-0055-R.zip"
+    },
+    "closeout_sha256": "bdfa3e0f6b0adeff3347738e530bfb86885040e5fd1cdb5109526ace0c9b7d66",
+    "independent_verification_sha256": "c535843f278767f8cfd31bf1f3e36c2a47792d2b440dfb81ebc769adbacc4344",
+    "ledger_sha256": "4dfbb8d7cc91ed6203d8d993b290666c6088f97435057a221a30ddad05eded44",
+    "installed_registry_blob": "d9d00e6da50336926cd6185b7c921c8e210af15f",
+    "registry_cases_unchanged": 33
+  },
+  "stage2_artifact": {
+    "name": "boise-state-stage2-checkpoint-0061.zip",
+    "sha256": "f44edcc7dc2d2fc1341b6120cfa6ea54d173f670db2afdd49866140d04c81bad",
+    "bytes": 3432537,
+    "library_file_id": "libfile_af52693f524081918c0fc176f92072f0",
+    "file_id": "file_000000005e708212921f25b27efce2fa",
+    "library_path": "/boise-state-stage2-checkpoint-0061.zip",
+    "member_count": 31,
+    "ledger_sha256": "a1db872554627025bfdf5621a0ebf50e8063568b729488c0e5457508dd206006",
+    "opponents_sha256": "b544c43a2efeb553a40c3015356280ebcf7b293d16078d50c89cdfc8a3de62b1",
+    "opponents_git_blob": "212072138edd3a0eaf2ffcdaa7fe6824a79ce0c8",
+    "season_coverage_sha256": "c62e73b8cc43bb8d84c8fd37eea625dc32636cce406ed4fe5544a477a39d6dbf",
+    "early_history_uncertainty_sha256": "69d13ec9c2a69253576382e030df9914fa00f85b25c12c58df9586a24708a7e1",
+    "pacific_screenshot_sha256": "8dd8618b94f5ea846d5b9f61af4531547349706916268226b4e4f3771d69c329"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent fresh executable readback of exact persistent Library ZIP and exact original handoff; manifest, historical member, field, ID, label-count and assignment reconciliation",
+    "manifested_members_verified": 30,
+    "original_stage1_members_byte_identical": 23,
+    "original_stage1_ledger_fields_preserved": 20,
+    "original_games_preserved": 254,
+    "all_assignments_match_0058_and_0059": true,
+    "opponent_table_exact_git_blob": true,
+    "season_accounting_unchanged": true,
+    "pacific_home_retained": true,
+    "screenshot_embedded": true
+  },
+  "execution_scope": "Current AGENTS Stage 2 complete-ledger and authoring-capsule contract satisfied by deterministic serialization and independent verification. No dedicated Research Stage 2 closeout command identified in current policy; no permanent Stage 1 rerun claimed. Previously independent verified Stage 1 handoff authenticated against exact manifest, hash, and unchanged installed registry. No Stage 3A command executed.",
+  "stage2_complete": true,
+  "stage3a_authorized": false,
+  "next_owner_boundary": "Stage 3A-0 authorization"
+}
