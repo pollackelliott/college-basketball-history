@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0010",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "prior_checkpoint_receipt": "47dbf589e831608c13b99c07b0dfdb7c53cbcb73",
+  "prior_checkpoint_sha256": "b9bb6efbedb082698dee0f2c1cf4c34e4512963995db91bf021ae3ab1645c178",
+  "portable_checkpoint_sha256": "dae43325679095916ad340f1f8a3833b24c47ae6625ef421b25c517b4b270015",
+  "manifest_sha256": "76155ce62a534f919ecc880c24759a6f09915c68e467c7a7c7534d63533db0b6",
+  "manifest_verified_members": 16,
+  "status_sha256": "ad87df146075f636cdf4327e84a701f1fa507a732895769d1bf4818043d60e32",
+  "tooling_branch": "fix/expansion-uncertain-coverage",
+  "tooling_head": "df8dcc22fe3b784ad18621ad24c143906d5f51a7",
+  "exact_tested_committed_blobs": 7,
+  "composed_candidate_sha256": "826b1ac64f56f5c1e55d12aa847d16290dea12f8e90d545bbdd1b73883b4b508",
+  "rehearsed_closeout_sha256": "5aa306e4b0911d8c55d95deee540374d5aae3bcc192b6aa89f02d7df1d202016",
+  "coverage_payload_sha256": "eccb9206e0d17571cfbba47b758ccdace9219160ba76bfe517ad772c5d89842c",
+  "local_rehearsal": {
+    "authoring": "PASS",
+    "freeze_coverage_subcontract": "PASS",
+    "companion_notes": "PASS",
+    "negative_checks": 24,
+    "permanent_regression_methods": 4,
+    "full_freeze_executed": false
+  },
+  "logs": {
+    "authoring": "67d64e423abb95c4b811b15990db79bdf3106efc6e6080abb2601001adeb65de",
+    "freeze_coverage": "15617d8f64e2c00d53da87809766b0d965dcc34c0c2f598549539ab70e555472",
+    "companion_notes": "847159efacfa6104dcc3303436579ee95a8e785ead038b14fedcc33b2458b527",
+    "permanent_regression": "22286fed84237af29af10840b9d1f15b4ffc8e1be3c2565387750c4075969e60"
+  },
+  "identified_games": 1462,
+  "known_record": {
+    "wins": 855,
+    "losses": 606,
+    "ties": 1
+  },
+  "inherited_games": 1249,
+  "owner_dispositions": 4,
+  "activity": {
+    "active": 66,
+    "dormant": 1,
+    "unestablished": 13
+  },
+  "competitive_inception": null,
+  "organizational_origin": "1904-1905",
+  "earliest_identified_competitive_season": "1915-1916",
+  "registry_installed": false,
+  "ci_complete": false,
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "status": "DOWNSTREAM_AUTHORING_AND_FREEZE_SUBCONTRACT_REHEARSAL_PASS_PUBLICATION_METADATA_PENDING",
+  "next": "Complete exact authority-bound Integration and publication metadata projection. No fake inception; no zero or inferred participation for 13 unestablished positions. Preserve companion evidence, install registry, update against current main, normal CI and guarded merge, permanent audit closeout independent verification. No regenerated Stage 1 candidate or historical Research."
+}
