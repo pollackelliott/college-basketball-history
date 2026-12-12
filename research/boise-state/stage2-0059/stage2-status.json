@@ -1,0 +1,209 @@
+{
+  "checkpoint": "0059",
+  "status": "STAGE2_IDENTITY_RESOLVED_CLOSEOUT_PENDING",
+  "school_key": "boise-state",
+  "parent_checkpoint": "885f5d14d023ea8f8d8a713f136aca0aae4730e2",
+  "protected_main_sha": "288a71346cb85a3d3bf34d8d1be7a75a6d4a53f3",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "resolved": 254,
+    "unresolved": 0,
+    "labels": 67,
+    "distinct_identities": 55,
+    "previous_assignments_unchanged": 252
+  },
+  "pacific_mapping": {
+    "source_program_key": "boise-state",
+    "source_opponent_label": "Pacific",
+    "canonical_opponent_key": "pacific-oregon",
+    "canonical_opponent_name": "Pacific (Oregon)",
+    "current_d1": "No",
+    "games_with_source_label": 2,
+    "first_season": "1969-70",
+    "last_season": "1969-70",
+    "resolution_status": "RESOLVED",
+    "resolution_method": "OWNER_SUPPLIED_CONTEMPORARY_EVIDENCE_AND_CONSECUTIVE_GAME_CORROBORATION",
+    "user_choice": "OWNER_ACCEPTED_DEC5; DEC6_SUPPORTED_INFERENCE",
+    "audit_note": "December 5: owner-supplied contemporary Idaho Statesman, 1969-12-06 p.10, identifies the visitors from Forest Grove, Oregon, as Pacific; owner clarified that Forest Grove describes the visitors, not the game site. December 6: supported inference from consecutive same-literal games in Boise institutional results and Stockton Pacific independently playing Western Michigan December 6. Not a separate directly identified clipping. Reuse owner-approved published pacific-oregon identity/display (Washington); older aliases recorded for later shared-reference review. Retain original H / SOURCE_PROGRAM_HOME for both games. No site contradiction remains from this clipping.",
+    "research_game_ids": [
+      "BOISE-EXP-S1-1969-002",
+      "BOISE-EXP-S1-1969-003"
+    ],
+    "evidence": [
+      {
+        "publication": "The Idaho Statesman",
+        "date": "1969-12-06",
+        "page": 10,
+        "platform": "Newspapers.com",
+        "owner_attachment": "IMG_6129.jpeg",
+        "file_id": "file_0000000013288212a9d1bf185345f5b8",
+        "sha256": "8dd8618b94f5ea846d5b9f61af4531547349706916268226b4e4f3771d69c329",
+        "bytes": 230893,
+        "observed": "Cropped caption shows Boise State, Pacific, partial score 94-6 and suffix est Grove, Ore., Friday. Owner clarified full phrase describes the visitors from Forest Grove, not the game location."
+      },
+      {
+        "ref": "288a71346cb85a3d3bf34d8d1be7a75a6d4a53f3",
+        "path": "schools/washington/opponents.csv",
+        "blob": "d14307ea141d5f12c20fb3056db6b660a7c42fd3",
+        "finding": "Owner NON_D1 scan approved 2026-09-02; implementation normalization explicitly identifies existing project-wide display Pacific (Oregon), key pacific-oregon."
+      },
+      {
+        "ref": "288a71346cb85a3d3bf34d8d1be7a75a6d4a53f3",
+        "path": "schools/oregon/opponents.csv",
+        "blob": "077e0ea819bf0aca304b3bf9ddeb60daf182e62b",
+        "finding": "Existing pacific-oregon identity and display."
+      },
+      {
+        "ref": "cbf1206c457d1368123dd1be86ca934fba3aa6d0",
+        "path": "research/boise-state/stage2-pacific-residual-0057.json",
+        "blob": "59a14b1ab3e4e3248d0bf4c4df0ae9c89275d32e",
+        "finding": "Stockton Pacific's official schedule excludes it December 6; consecutive Boise literal dates and scores retained."
+      }
+    ]
+  },
+  "source_image_preservation": {
+    "original_attachment_id": "file_0000000013288212a9d1bf185345f5b8",
+    "sha256": "8dd8618b94f5ea846d5b9f61af4531547349706916268226b4e4f3771d69c329",
+    "git_blob_expected": "78cf683e72da87614262e9812275ca0875782f12",
+    "bytes": 230893,
+    "limitation": "Original screenshot is preserved in the conversation attachment; the GitHub connector cannot ingest the opaque file pointer or access the local container bytes. This record binds the original exact bytes by hash; binary has not been committed."
+  },
+  "stage1_authority": {
+    "checkpoint": "0056",
+    "status": "STAGE_2_IN_PROGRESS_ONE_LITERAL_IDENTITY_RESIDUAL",
+    "school_key": "boise-state",
+    "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+    "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+    "parent_checkpoint": "c90a5db83433595214db6b1278430c1c762c6929",
+    "verified_stage1_handoff_sha256": "5770b0f2af582b23b3d784f7cacfeaead844086676c9c238a6461228be4ae9f0",
+    "stage1_closeout_sha256": "bdfa3e0f6b0adeff3347738e530bfb86885040e5fd1cdb5109526ace0c9b7d66",
+    "stage1_ledger_sha256": "4dfbb8d7cc91ed6203d8d993b290666c6088f97435057a221a30ddad05eded44",
+    "scope": "Supplemental 254 games only; 1970-71+ top-level baseline untouched. No historical field mutation. Existing Stage 1 terminal accounting and uncertainty payloads must carry byte-for-byte.",
+    "population": {
+      "literal_labels": 67,
+      "games": 254,
+      "resolved_labels": 66,
+      "resolved_games": 252,
+      "resolved_identities": 54,
+      "resolved_current_d1_games": 74,
+      "resolved_non_d1_games": 178,
+      "residual_labels": 1,
+      "residual_games": 2
+    },
+    "source_authority": {
+      "immutable_program_registry_blob": "d0a01522af829c3debe543d9de250a92dfd8605a",
+      "current_main_project_sources": [
+        {
+          "path": "schools/boise-state/opponents.csv",
+          "blob": "711be5a2c6aa3449dae3676ab4a140e05e6a93e4"
+        },
+        {
+          "path": "schools/byu/opponents.csv",
+          "blob": "7c50c708c98e34e0cac8e1169a4e3829dd985ada"
+        },
+        {
+          "path": "schools/gonzaga/opponents.csv",
+          "blob": "7162550b1e7be5c4ec55038e938b60e957559c44"
+        },
+        {
+          "path": "schools/unlv/opponents.csv",
+          "blob": "c2d4d34f682c4ef3c00e1c80dbb0127d03f1b38f"
+        },
+        {
+          "path": "schools/utah-state/opponents.csv",
+          "blob": "dbbdf13291add8fa5f51a30d1dfdb882adf0532d"
+        },
+        {
+          "path": "schools/nevada/opponents.csv",
+          "blob": "f03794185490308536b1f4951b92f6d7ad9a2a67"
+        },
+        {
+          "path": "schools/oregon-state/opponents.csv",
+          "blob": "7bc4fd7ac6deeefea0c2d5ed907a36c9413271c6"
+        },
+        {
+          "path": "schools/south-carolina/opponents.csv",
+          "blob": "5d3c4a3b9c36b978c37d0965138e89e9f5b10919"
+        },
+        {
+          "path": "schools/california/opponents.csv",
+          "blob": "127c00a2d8d330e39fa26a5683de5d4519d3bd17"
+        },
+        {
+          "path": "schools/new-mexico/opponents.csv",
+          "blob": "1a283d03eb026ada63ef161b2a476e7b1f4d9029"
+        },
+        {
+          "path": "schools/grand-canyon/opponents.csv",
+          "blob": "70fc752ab205519faa6f214f52c9866ce86d6f7c"
+        }
+      ],
+      "core_ledger_git_blob": "21c782cb1218c26fcd04aeba47fdf8c9eefd69d9"
+    },
+    "residual": {
+      "label": "Pacific",
+      "ids": [
+        "BOISE-EXP-S1-1969-002",
+        "BOISE-EXP-S1-1969-003"
+      ],
+      "dates": [
+        "1969-12-05",
+        "1969-12-06"
+      ],
+      "scores": [
+        "W 94–67",
+        "W 99–52"
+      ],
+      "sources": [
+        {
+          "url": "https://broncosports.com/documents/download/2019/4/16/Record_Book_4_16_19_.pdf#page=34",
+          "finding": "Boise annual series includes both results in generic Pacific series; not specific institutional identification.",
+          "grade": "INSTITUTIONAL"
+        },
+        {
+          "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/pacifictigers.com/documents/2025/7/22/2025_Record_Book.pdf#page=18",
+          "finding": "Stockton Pacific official 1969–70 results list Dec 6 at Western Michigan W77–75, Dec8 at Drake; no Boise in displayed opening schedule. Indexed text inspected; screenshot retrieval failed.",
+          "grade": "INSTITUTIONAL"
+        },
+        {
+          "url": "https://tfpl.sfo2.digitaloceanspaces.com/Newspapers/Times-News_TF265/PDF/1969_12_07.pdf#page=17",
+          "finding": "Indexed scoreboard includes Pacific U. but conflicting Boise scores, so not reliable same-game identity. Screenshot unavailable.",
+          "grade": "CONTEMPORARY_INDEXED_TEXT"
+        },
+        {
+          "url": "https://goboxers.com/story.aspx?file_date=11-5-2014&filename=MBX_1105140242&path=mbball",
+          "finding": "Oregon Pacific Boxer athletics references later Boise exhibition, not 1969 exact game.",
+          "grade": "INSTITUTIONAL"
+        }
+      ],
+      "next": "One bounded positive-identification pass for Pacific University (Oregon) 1969–70 schedule or contemporary Boise/Forest Grove match, preserving accepted 1969 scores. No renewed research of resolved mappings. Do not assign Stockton from aggregated Boise series or secondary mcubed label. Then serialize complete structured-stage2-ledger.csv and package-ready stage4-authoring/opponents.csv, retain all Stage 1 manifests and independently verify; stop at Stage 3A boundary."
+    },
+    "limitations": "This is a Stage 2 working map, not a complete Stage 2 package. New distinct historical keys are provisional school Research identities only; no shared registry or canonical changes. Some institutional source results accessed as indexed text; visual PDF retrieval failure recorded. No Stage 3A advancement.",
+    "stage2_complete": false,
+    "stage3a_authorized": false,
+    "source_label_mapping_authority_commit": "4bc69380009fe35184b8a9038d690ce35dd333e3"
+  },
+  "source_core_ledger_git_blob": "21c782cb1218c26fcd04aeba47fdf8c9eefd69d9",
+  "retained_stage1_closeout": "c90a5db83433595214db6b1278430c1c762c6929",
+  "closeout": {
+    "status": "PENDING",
+    "reason": "Full original verified Stage 1 handoff not visible in current files surface; original hash and repository authority retained. Permanent closeout and independent executable verification not yet run."
+  },
+  "stage3a_authorized": false,
+  "site_disposition": {
+    "ids": [
+      "BOISE-EXP-S1-1969-002",
+      "BOISE-EXP-S1-1969-003"
+    ],
+    "source_site_token": "H",
+    "site_type": "SOURCE_PROGRAM_HOME",
+    "owner_clarification": "The sentence says the visitors from Forest Grove, not that the game was in Forest Grove. Retain Boise HOME.",
+    "supersedes": "0058 known_site_conflict and contrary audit note; no site adjudication pending on this basis."
+  },
+  "inherited_structured_ledger": {
+    "commit": "885f5d14d023ea8f8d8a713f136aca0aae4730e2",
+    "path": "research/boise-state/stage2-0058/structured-stage2-ledger.csv",
+    "git_blob": "faa31b61501e31c6dbc0a088a1b731b0a4280988"
+  }
+}
