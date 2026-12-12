@@ -1013,18 +1013,19 @@
     "fresno-state-expansion-stage2-census-0002",
     "fresno-state-expansion-stage2-display-0002",
     "fresno-state-expansion-stage2-census-0003",
-    "fresno-state-expansion-stage2-proposal-0002"
+    "fresno-state-expansion-stage2-proposal-0002",
+    "fresno-state-expansion-stage2-current-main-refresh-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "68afbe77acd0b5f746a09fbcbbf893856a976b62",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:48928138927:1",
+  "active_operation": "STAGE2_CURRENT_MAIN_REFRESH",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "fresno-state-expansion-stage2-current-main-refresh-0002",
+  "active_request_sha256": "1fb81e781e11c9eafa7c9c4305ada565f47ee4ad654f06e140c2a161f4e5b19e",
+  "active_school_key": "fresno-state",
+  "active_target_branch": "data/fresno-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2029,8 +2030,11 @@
     "target_branch": "data/fresno-state-onboarding",
     "target_sha": "cc76a6856bf31f2f794ea0f29297febeebc4c953"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "48928138927",
+  "lock_acquisition_request_commit": "a2363aab80c01ab2bd929af40e1737e267de1347",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
