@@ -132,6 +132,15 @@ def project_dispositions(
         assertions[(a.get("source_program_key"), a.get("source_game_id"))].append(a)
     assignments = []
     claims = []
+    frozen_ordinals = {row["source_game_id"]: i for i, row in enumerate(frozen_rows)}
+    ordinal_cohorts = defaultdict(set)
+    for sid in approved:
+        d = declared[sid]
+        if d.get("category") == "AUTHENTICATED_EXISTING_ASSERTION_BINDING":
+            require(len(d["reciprocal_candidates"]) == 1
+                    and bool(d["reciprocal_candidates"][0].get("assertion_id")),
+                    "ORDINAL_ASSERTION_AUTHORITY_MISSING:" + sid)
+            ordinal_cohorts[(d["opponent"], d["season"])].add(d["approved_canonical_game_id"])
     for sid, d in declared.items():
         row, item = original[sid], census[sid]
         opponent, season = d["opponent"], d["season"]
@@ -156,8 +165,11 @@ def project_dispositions(
                 "CANONICAL_PAIR_SEASON_DRIFT:" + sid)
         candidates = unique_index(d["reciprocal_candidates"], "canonical_game_id")
         anchored = unique_index(d["anchored_peers"], "canonical_game_id")
+        sibling_assertions = (ordinal_cohorts[(opponent, season)]
+                              if d.get("category") == "AUTHENTICATED_EXISTING_ASSERTION_BINDING"
+                              else set())
         require(not (set(candidates) & set(anchored))
-                and set(pair) == set(candidates) | set(anchored)
+                and set(pair) == set(candidates) | set(anchored) | sibling_assertions
                 and len(pair) == item.get("same_pair_season_candidate_count"),
                 "CANDIDATE_POPULATION_DRIFT:" + sid)
         for cid, peer in anchored.items():
@@ -166,10 +178,14 @@ def project_dispositions(
                     and peer_item.get("canonical_game_id") == cid
                     and peer_item.get("match_method") == peer["match_method"],
                     "ANCHOR_DRIFT:" + sid)
+        require(not assertions[(school, sid)], "PREEXISTING_TARGET_ASSERTION:" + sid)
         if sid in approved:
             cid = d.get("approved_canonical_game_id")
             require(set(candidates) == {cid} and cid in current,
                     "APPROVED_TARGET_NOT_EXACT:" + sid)
+            require(not any(a.get("source_program_key") == school
+                            and a.get("canonical_game_id") == cid for a in current_assertions),
+                    "CANONICAL_ALREADY_ASSIGNED_TO_TARGET:" + sid)
             reciprocal = candidates[cid]
             source_id = reciprocal.get("reciprocal_source_game_id")
             require(isinstance(source_id, str) and bool(source_id),
@@ -199,6 +215,7 @@ def project_dispositions(
                     "DEFERRED_CLAIM_HAS_CANONICAL_TARGET:" + sid)
             claims.append({
                 "source_game_id": sid,
+                "frozen_source_ordinal": frozen_ordinals[sid],
                 "immutable_frozen_source_row": copy.deepcopy(row),
                 "source_row_sha256": digest(canonical_bytes(row)),
                 "original_identity_census_row": copy.deepcopy(item),
@@ -233,6 +250,7 @@ def project_dispositions(
         "identity_assignments": sorted(assignments, key=lambda a: a["source_game_id"]),
         "deferred_claims": sorted(claims, key=lambda a: a["source_game_id"]),
         "original_source_population_sha256": digest(canonical_bytes(frozen_rows)),
+        "effective_source_population_sha256": digest(canonical_bytes(effective_rows)),
         "admitted_source_population_sha256": digest(canonical_bytes(admitted)),
         "owner_gate_1_approval": False, "owner_gate_2_approval": False,
         "tracked_mutation": "NONE",
@@ -270,7 +288,8 @@ def validate_disposition_reference(reference, *, school, freeze_sha):
 
 def append_receipt(notes: bytes, receipt: dict) -> bytes:
     require(NOTES_MARKER.encode() not in notes, "PREEXISTING_RECEIPT")
-    return (notes.rstrip(b"\n") + b"\n\n## Owner-approved identity claim dispositions\n\n"
+    return (notes + (b"" if notes.endswith(b"\n") else b"\n")
+            + b"\n## Owner-approved identity claim dispositions\n\n"
             + b"Deferred claims below are preserved historical evidence; they are not "
             + b"independent canonical games or publication counts. Existing canonical "
             + b"games remain intact. Identity-only assignments do not resolve field conflicts.\n\n"
@@ -284,7 +303,7 @@ def notes_receipt(notes: bytes):
     return json.loads(matches[0]) if matches else None
 
 
-def validate_receipt_population(receipt, school, sources, notes):
+def validate_receipt_population(receipt, school, sources, notes, *, exact=False):
     require(receipt.get("kind") == RECEIPT_KIND and receipt.get("school_key") == school
             and receipt.get("owner_approved") is True
             and receipt.get("owner_gate_1_approval") is False
@@ -314,6 +333,25 @@ def validate_receipt_population(receipt, school, sources, notes):
                 and claim["publication_count"] is False
                 and claim["approved_evidence"]["disposition"] == DEFER,
                 "DEFERRED_EVIDENCE_DRIFT:" + sid)
+    if exact:
+        require(len(sources) == counts["admitted_combined_source_games"],
+                "ACTIVE_SOURCE_COUNT_DRIFT")
+        supplemental = sources[counts["inherited_source_games"]:]
+        require(digest(canonical_bytes(supplemental)) == receipt["admitted_source_population_sha256"],
+                "ADMITTED_SOURCE_HASH_DRIFT")
+        restored = list(supplemental)
+        ordinals = [c["frozen_source_ordinal"] for c in deferred.values()]
+        require(len(set(ordinals)) == len(ordinals)
+                and all(type(i) is int and 0 <= i < counts["original_supplemental_claims"] for i in ordinals),
+                "DEFERRED_ORDINAL_DRIFT")
+        for claim in sorted(deferred.values(), key=lambda c: c["frozen_source_ordinal"]):
+            restored.insert(claim["frozen_source_ordinal"], claim["immutable_frozen_source_row"])
+        require(len(restored) == counts["original_supplemental_claims"]
+                and digest(canonical_bytes(restored)) == receipt["effective_source_population_sha256"],
+                "FROZEN_SOURCE_PARTITION_RECONSTRUCTION_DRIFT")
+        for sid, binding in admitted.items():
+            require(binding["source_row_sha256"] == digest(canonical_bytes(src[sid])),
+                    "APPROVED_SOURCE_HASH_DRIFT:" + sid)
     return admitted, deferred
 
 
@@ -356,6 +394,10 @@ def load_frozen_identity_bindings(repo: Path, school: str, sources, canonical, a
         require(len(reciprocal) == 1 and reciprocal[0].get("canonical_game_id") == cid
                 and reciprocal[0].get("assertion_id") == binding["reciprocal_assertion_id"],
                 "BOUND_RECIPROCAL_DRIFT:" + sid)
+        require(not any(a.get("source_program_key") == school
+                        and a.get("canonical_game_id") == cid
+                        and a.get("source_game_id") != sid for a in assertions),
+                "DUPLICATE_TARGET_CANONICAL_BINDING:" + sid)
         existing = assertion_index[(school, sid)]
         if existing:
             require(len(existing) == 1 and existing[0].get("canonical_game_id") == cid,

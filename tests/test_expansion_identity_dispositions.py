@@ -7,7 +7,7 @@ from pathlib import Path
 from tools.expansion_identity_dispositions import (
     APPROVED, BLOCKED, DEFER, DEFERRED, KIND, REUSE, IdentityDispositionStop,
     canonical_bytes, digest, project_dispositions, append_receipt,
-    load_frozen_identity_bindings, validate_disposition_reference,
+    load_frozen_identity_bindings, validate_disposition_reference, validate_receipt_population,
 )
 
 
@@ -148,6 +148,7 @@ class ExpansionIdentityDispositionTests(unittest.TestCase):
                 owner_preintegration_correction=receipt,
                 owner_preintegration_correction_sha256=receipt["artifact_sha256"],
                 package_member_sha256={"source-notes.md": digest(path.read_bytes())})))
+            validate_receipt_population(receipt, "school", sources, path.read_bytes(), exact=True)
             args = (repo, "school", sources, k["current_canonical"], k["current_assertions"])
             self.assertEqual(load_frozen_identity_bindings(*args), {"a": "c1"})
             with self.assertRaisesRegex(IdentityDispositionStop, "RECEIPT_PARTITION_DRIFT"):
@@ -159,6 +160,36 @@ class ExpansionIdentityDispositionTests(unittest.TestCase):
             k["current_assertions"].append(dict(source_program_key="school", source_game_id="a",
                                                 canonical_game_id="c1"))
             self.assertEqual(load_frozen_identity_bindings(*args), {"a": "c1"})
+
+    def test_two_indistinguishable_games_use_exact_distinct_assertion_ids(self):
+        p, r, k = self.fixture()
+        # Both games have the same pair/season and no distinguishing score/date;
+        # ordinal-specific reciprocal assertions, not ordering, bind identity.
+        row = k["frozen_rows"][1]
+        row["normalized_opponent_key"] = "opp-a"
+        k["effective_rows"][1] = copy.deepcopy(row)
+        for rows in (k["approval_canonical"], k["current_canonical"]):
+            rows[1]["team_b_key"] = "opp-a"
+        for j, d in enumerate(p["rows"]):
+            d.update(opponent="opp-a", disposition=APPROVED,
+                     category="AUTHENTICATED_EXISTING_ASSERTION_BINDING",
+                     approved_canonical_game_id="c"+str(j+1))
+            d["reciprocal_candidates"][0]["assertion_id"] = "asrt"+str(j+1)
+            k["identity"]["game_rows"][j]["same_pair_season_candidate_count"] = 2
+            d["verified_stage1_row"] = copy.deepcopy(k["identity"]["game_rows"][j])
+        k["current_assertions"][0]["assertion_id"] = "asrt1"
+        k["current_assertions"].append(dict(assertion_id="asrt2", source_program_key="opp-a",
+                                             source_game_id="rb", canonical_game_id="c2",
+                                             normalized_opponent_key="school", season_label="1930-1931"))
+        r.update(approved_identity_source_ids=["a","b"], deferred_source_ids=[])
+        p["counts"].update(approved_identity_only=2, deferred_claims=0,
+                           admitted_supplemental_claims=2, admitted_combined_source_games=9)
+        _, result, receipt = self.invoke(p, r, k)
+        self.assertEqual(result["counts"][REUSE], 2)
+        self.assertEqual([x["canonical_game_id"] for x in receipt["identity_assignments"]], ["c1","c2"])
+        k["current_assertions"][1]["canonical_game_id"] = "c1"
+        with self.assertRaisesRegex(IdentityDispositionStop, "RECIPROCAL_ASSERTION_DRIFT"):
+            self.invoke(p, r, k)
 
     def test_artifact_cannot_self_authorize(self):
         p, r, k = self.fixture()

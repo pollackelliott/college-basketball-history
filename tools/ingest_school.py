@@ -2189,6 +2189,8 @@ def main() -> int:
         elif len(prior_ids) > 1:
             status, game_id, method = REVIEW, "", "SOURCE_ASSERTION_LINKS_MULTIPLE_CANONICAL_GAMES"
         elif source_pair[1] in frozen_identity_bindings:
+            if args.apply and sealed_identity_plan is None:
+                raise ValueError("Expansion identity bindings require sealed Gate 1 ingestion")
             game_id = frozen_identity_bindings[source_pair[1]]
             sealed_decision = sealed_identity_decisions.get(source_pair[1])
             if sealed_decision and sealed_decision != "MATCH_CANONICAL:" + game_id:

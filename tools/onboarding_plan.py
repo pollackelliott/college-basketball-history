@@ -23,7 +23,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 import ingest_school
-from expansion_identity_dispositions import load_frozen_identity_bindings
+from expansion_identity_dispositions import RECEIPT_KIND, load_frozen_identity_bindings
 from game_assertion_store import assertion_paths, read_game_assertions, rewrite_game_assertions
 from frozen_venue_authority import (
     FrozenVenueSplitAuthorityError,
@@ -870,6 +870,11 @@ def plan_input_paths(repo: Path, school_key: str) -> list[Path]:
                 paths.append(freeze_path)
             if "venue_relationship_contract" in manifest:
                 paths.append(freeze_path.with_name("phase0-preview.json"))
+            receipt = manifest.get("owner_preintegration_correction") or {}
+            if receipt.get("kind") == RECEIPT_KIND:
+                if freeze_path not in paths:
+                    paths.append(freeze_path)
+                paths.append(repo / "tools/expansion_identity_dispositions.py")
         except (ValueError, KeyError, TypeError, IndexError) as exc:
             raise WorkflowError(f"invalid relationship authority for plan fingerprint: {exc}") from exc
     return paths
@@ -2187,6 +2192,12 @@ def _represent_confident_identity_collisions(
         if len(members) <= 1:
             continue
 
+        if any(member.get("method") == "OWNER_APPROVED_EXPANSION_IDENTITY_ONLY"
+               for member in members):
+            blockers.append({"canonical_game_id": canonical_game_id,
+                             "source_game_ids": sorted(members_by_source),
+                             "reason": "COLLISION_WITH_OWNER_APPROVED_EXPANSION_IDENTITY"})
+            continue
         durable = [
             member
             for member in members

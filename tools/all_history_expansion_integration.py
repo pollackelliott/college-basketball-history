@@ -391,7 +391,7 @@ def freeze_authority(
         if isinstance(receipt, dict) and receipt.get("kind") == RECEIPT_KIND:
             _, active_sources = csv_rows((candidate / "source-games.csv").read_bytes(), "admitted sources")
             validate_receipt_population(receipt, school, active_sources,
-                                        (candidate / "source-notes.md").read_bytes())
+                                        (candidate / "source-notes.md").read_bytes(), exact=True)
             require(receipt["counts"]["admitted_combined_source_games"] == len(active_sources)
                     and counts.get(DEFERRED) == receipt["counts"]["deferred_claims"],
                     "DEFERRED_CLAIM_POPULATION_DRIFT")
@@ -616,7 +616,7 @@ def verify_manifest_bytes(manifest_bytes: bytes, candidate: Path) -> dict[str, A
         if receipt.get("kind") == RECEIPT_KIND:
             _, active_sources = csv_rows((candidate / "source-games.csv").read_bytes(), "admitted sources")
             validate_receipt_population(receipt, manifest["school_key"], active_sources,
-                                        (candidate / "source-notes.md").read_bytes())
+                                        (candidate / "source-notes.md").read_bytes(), exact=True)
             require(len(active_sources) == receipt["counts"]["admitted_combined_source_games"]
                     and manifest["source_preservation"].get("identity_disposition_population") == receipt["counts"]
                     and manifest["canonical_identity_counts"].get(DEFERRED) == receipt["counts"]["deferred_claims"]
