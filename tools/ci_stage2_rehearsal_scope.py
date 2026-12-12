@@ -148,17 +148,17 @@ def exact_gonzaga_chronology_successor(repo, base, head, paths, body):
     return True
 
 
-# Exact one-use Gonzaga Stage 4 acceptance repair, independently verified by
-# run 48889613962. Both original proof and refreshed exact runtime are bound;
-# the full authoring and independent verification jobs must pass before merge.
-GONZAGA_ACCEPTANCE_BASE = "46b9823d4b4c6a25df209b35c530cf18250fed3e"
-GONZAGA_ACCEPTANCE_WITNESS = "35f76c5c1fbfeb6143f98183bf1f9dd94082db58"
-GONZAGA_ACCEPTANCE_PROOF = "48889613962:238ac8fb31fefffe20faa289c9a4a0de37b443b1:f093538aafcb54b2578c2c5079c80beddb7c61a3a9505417514db31c810b65fe"
-GONZAGA_ACCEPTANCE_REFRESH_REQUEST = "231a9033da6410a732a5b17d8e1cfd5c98caabdc"
+# Exact one-use Gonzaga Stage 6 successor digest repair, independently verified
+# by run 48915516357. Exact witness, proof and isolated candidate request are
+# bound; no ordinary Stage 2 or historical authority is granted.
+GONZAGA_ACCEPTANCE_BASE = "f0388f9544e53dd13fd97d1c860814143a486931"
+GONZAGA_ACCEPTANCE_WITNESS = "5c03a5b72b5832c15b5623f3fb3a3e1f5b5e7aec"
+GONZAGA_ACCEPTANCE_PROOF = "48915516357:3943a04da265f23e769310867b68654053d94be9:d3ca405a9e9c21e843eb934f2f339184d2684b1890d740a0b7eb682b6442c1b2"
+GONZAGA_ACCEPTANCE_REFRESH_REQUEST = "3943a04da265f23e769310867b68654053d94be9"
 GONZAGA_ACCEPTANCE_BLOBS = {
-    "tools/onboarding_hardening.py": "90f02d2e6a7037a43240ac465dde347164409f87",
-    "tests/test_gonzaga_stage4_acceptance_compatibility.py": "d4cbc5e32bdec1ea853145be1645cd024f33b8d6",
-    ".github/workflows/research-checkpoint-directory-transport.yml": "d9c6157bc2d0beaf0550a1632c8306c5cc6ffc81",
+    "tools/onboarding_hardening.py": "af46aaada62b965585c4f1e6eef65e0ba0e278de",
+    "tests/test_gonzaga_stage4_acceptance_compatibility.py": "87858c4924fde785437e70f07ac13ac2cb48af10",
+    ".github/workflows/research-checkpoint-directory-transport.yml": "5d335c6093298859f27db3016078b88abb3a97ce",
 }
 GONZAGA_ACCEPTANCE_ROUTING = frozenset({
     "tools/ci_stage2_rehearsal_scope.py", "tests/test_gonzaga_acceptance_ci_scope.py",
