@@ -166,3 +166,76 @@ def validate_coverage(raw: bytes, *, authority: Mapping, school: str, base: str,
             "earliest_identified_competitive_season": p["earliest_identified_competitive_season"],
             "activity_counts": dict(counts), "identified_game_count": len(seen_ids),
             "unestablished_activity_seasons": sorted(unknown)}
+
+
+COVERAGE_BASENAME = "uncertain-inception-coverage.json"
+COVERAGE_HEADING = "## Uncertain competitive varsity inception and season activity"
+COVERAGE_PREFIX = COVERAGE_HEADING + "\n\n```json\n"
+
+
+def validate_carried_coverage(raw: bytes, *, proof: Mapping, school: str, base: str,
+                              identified_games: Sequence[tuple[str, str]]) -> dict:
+    """Check Stage 1's exact payload and game population, not new historical authority.
+
+    The caller authenticates the manifested Stage 1 proof via the checkpoint chain.
+    Later Freeze validation must also bind the payload to the installed registry.
+    """
+    p = json.loads(raw)
+    if (not isinstance(proof, dict) or proof.get("status") != "PASS"
+        or proof.get("coverage_payload_sha256") != _sha(raw)
+        or p.get("schema_version") != 1 or p.get("school_key") != school
+        or p.get("research_base_sha") != base
+        or p.get("competitive_varsity_inception_season", "missing") is not None
+        or proof.get("competitive_varsity_inception_season", "missing") is not None):
+        raise ValueError("CARRIED_UNCERTAIN_INCEPTION_AUTHORITY_MISMATCH")
+    for key in ("organizational_origin_season", "earliest_identified_competitive_season"):
+        if p[key] != proof.get(key):
+            raise ValueError("CARRIED_UNCERTAIN_INCEPTION_MILESTONE_MISMATCH")
+    origin = _year(p["organizational_origin_season"])
+    first = _year(p["earliest_identified_competitive_season"])
+    positions = p["season_positions"]
+    if not isinstance(positions, list) or not positions or not origin < first:
+        raise ValueError("CARRIED_UNCERTAIN_INCEPTION_RANGE_INVALID")
+    years = [_year(r["season_label"]) for r in positions]
+    if years != list(range(origin, max(years) + 1)):
+        raise ValueError("CARRIED_UNCERTAIN_INCEPTION_POSITION_POPULATION_MISMATCH")
+    counts, unknown, expected = Counter(), [], []
+    for row in positions:
+        season, state = row["season_label"], row["activity_disposition"]
+        ids, total = row["observed_identified_game_ids"], row["competitive_game_count"]
+        if not isinstance(ids, list) or any(not isinstance(i, str) or not i for i in ids):
+            raise ValueError("CARRIED_UNCERTAIN_INCEPTION_IDENTITY_INVALID")
+        if state == UNESTABLISHED and not ids and total is None:
+            unknown.append(season)
+        elif state == ACTIVE and ids and total is None:
+            expected.extend((i, season) for i in ids)
+        elif not (state == DORMANT and not ids and type(total) is int and total == 0):
+            raise ValueError("CARRIED_UNCERTAIN_INCEPTION_ACTIVITY_INVALID")
+        counts[state] += 1
+    if (not expected or min(_year(s) for _, s in expected) != first
+        or len({i for i, _ in expected}) != len(expected)
+        or Counter(expected) != Counter(identified_games)
+        or len(expected) != proof.get("identified_game_count")
+        or dict(counts) != proof.get("activity_counts")
+        or sorted(unknown) != proof.get("unestablished_activity_seasons")):
+        raise ValueError("CARRIED_UNCERTAIN_INCEPTION_GAME_OR_ACTIVITY_POPULATION_MISMATCH")
+    return dict(proof)
+
+
+def coverage_block(raw: bytes) -> str:
+    """Embed exact UTF-8 bytes in the existing source-notes package member."""
+    text = raw.decode("utf-8")
+    if not text.endswith("\n") or "\n```" in text or COVERAGE_HEADING in text:
+        raise ValueError("UNCERTAIN_INCEPTION_UNSAFE_NOTES_ENCODING")
+    return "\n" + COVERAGE_PREFIX + text + "```\n"
+
+
+def extract_coverage_block(notes: str) -> bytes | None:
+    if COVERAGE_HEADING not in notes:
+        return None
+    if notes.count(COVERAGE_HEADING) != 1 or notes.count(COVERAGE_PREFIX) != 1:
+        raise ValueError("UNCERTAIN_INCEPTION_AMBIGUOUS_NOTES_BLOCK")
+    raw, sep, _ = notes.split(COVERAGE_PREFIX, 1)[1].partition("\n```\n")
+    if not sep:
+        raise ValueError("UNCERTAIN_INCEPTION_UNTERMINATED_NOTES_BLOCK")
+    return (raw + "\n").encode("utf-8")
