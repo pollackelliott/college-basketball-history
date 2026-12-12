@@ -1,0 +1,137 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_7",
+  "checkpoint": "0072",
+  "status": "RESEARCH_FROZEN",
+  "research_frozen": true,
+  "workflow_kind": "ORDINARY_SCHOOL_RESEARCH",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "54ae981cbe7ff369f0a407188a3d1f60146a32ef",
+  "parent_checkpoint_sha256": "2a97848ca56d81fdf5b867e4ceb3de0eb6180dd0bedf8b958f3e26d9658d232d",
+  "stage7_owner_authorization": "Proceed",
+  "archive": "north-texas-research-freeze.zip",
+  "archive_sha256": "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429",
+  "archive_bytes": 1541071,
+  "manifest_sha256": "511c2c84d98fd6db18b0e6d0f6142130e116cdd3d1d30fbb0232ff5357d98b74",
+  "manifested_members": 6,
+  "files": [
+    {
+      "name": "conferences.csv",
+      "bytes": 2875,
+      "sha256": "4d8c6c8f02aac38f79d85afc7dc49e73c21fa869201becf14d0f0f1d5add56f5"
+    },
+    {
+      "name": "notes.md",
+      "bytes": 2614,
+      "sha256": "f4a2d866752e4fb8f3c85982b10b4eda42734436b486aa66995b7a6d7dc6decb"
+    },
+    {
+      "name": "opponents.csv",
+      "bytes": 348519,
+      "sha256": "94f30ed737c576c3ac808d6e4deef2298a66a153125d4dfed3cc3b916f68fd48"
+    },
+    {
+      "name": "source-games.csv",
+      "bytes": 1107702,
+      "sha256": "a7aa2a901fe309928f1135bd7b5d4e89809cd35af047ac4ca4ed0f8ab9d0d072"
+    },
+    {
+      "name": "source-notes.md",
+      "bytes": 50140,
+      "sha256": "a0d7073810db3de71b6a9cba46be02ab6d265d5bcb33bda2aa8a2eff22896fe9"
+    },
+    {
+      "name": "venues.csv",
+      "bytes": 28589,
+      "sha256": "7c5e8ae54cb8c41451464f4d1b737eb4cfb4d7a80a23c2b772316c69092a8ad5"
+    }
+  ],
+  "coverage": {
+    "program_inception": "1913-14",
+    "last_completed_season": "2025-26",
+    "accepted_top_level_scope": "1957-58+",
+    "publication_universe": "INCEPTION_THROUGH_PRESENT",
+    "transition_mode": "NEW_LANE",
+    "scope_evidence_sha256": "e7fe347038e5e78fe1c5427669cee4c3da25f17878d9c22df684e4bf7b55bcb2"
+  },
+  "game_rows": 2738,
+  "opponent_rows": 834,
+  "distinct_opponent_identities": 299,
+  "venue_relationship_rows": 68,
+  "distinct_physical_keys": 67,
+  "conference_rows": 11,
+  "game_types": {
+    "REGULAR_SEASON": 2632,
+    "CONFERENCE_TOURNAMENT": 71,
+    "NCAA_TOURNAMENT": 5,
+    "NIT": 13,
+    "POSTSEASON": 17
+  },
+  "site_types": {
+    "SOURCE_PROGRAM_HOME": 1145,
+    "OPPONENT_HOME": 1071,
+    "NEUTRAL": 207,
+    "UNKNOWN": 315
+  },
+  "research_acceptance": "PASS",
+  "acceptance_errors": 0,
+  "acceptance_warnings": 0,
+  "unresolved_opponent_identities": 0,
+  "known_current_program_key_splits": 0,
+  "ambiguous_current_program_matches": 0,
+  "ambiguous_physical_venue_identities": 0,
+  "home_publication_blockers": 0,
+  "home_chronology_conflicts": 0,
+  "ncaa_site_gaps": 0,
+  "unaccounted_site_gaps": 0,
+  "researched_site_gaps": 533,
+  "unknown_exact_dates": 392,
+  "unknown_scores": 0,
+  "unresolved_home_buildings": 133,
+  "historical_regular_neutral_building_gaps": 82,
+  "non_ncaa_postseason_building_gaps": 3,
+  "owner_scan": {
+    "approval_commit": "20c50d1288adc2c4bae7e24cee11de193221e95b",
+    "scan_sha256": "0fc50a99da5a3976ebae482e445f97e9022ec9586f8bec50d2e041598021e16b",
+    "identities": 88,
+    "games": 521,
+    "disposition": "APPROVED_AS_PRESENTED"
+  },
+  "self_challenge": {
+    "status": "PASS",
+    "checkpoint_commit": "54ae981cbe7ff369f0a407188a3d1f60146a32ef",
+    "summary_sha256": "e468ebbeb4afc92926126459192582d60d1187020ede3298a1a30adb72f63eff",
+    "date_recoveries": 90
+  },
+  "home_chronology": {
+    "owner_approval_sha256": "df02c692a6408628078ca4a5c95ae89cb19658b6bc02b85da8c56fe810e9421c",
+    "preview_sha256": "875c3e13551fb429f3100fa09186deb8de2f805154706edd91613bc3bd72c61f",
+    "principal_relationships": 2,
+    "accounting": "MECHANICALLY_READY",
+    "mens_gym_relationships_preserved": true
+  },
+  "verification": {
+    "runtime_artifact": 16635144275,
+    "runtime_workflow": 49019799111,
+    "runtime_files": 166,
+    "stage6_manifest_members_verified": 14,
+    "bound_historical_evidence_members_verified": 22,
+    "independent_library_readback": "PASS",
+    "independent_research_check_replay": "PASS_BYTE_IDENTICAL",
+    "research_check_log_sha256": "c37dee86519484d07d71e50f8e23daee599716648ddb86fe39ec7aa450cd890b",
+    "package_bytes_identical_to_stage6": true
+  },
+  "limitations": "Terminal historical residuals and archived competing assertions preserved. Stage 6 records inaccessible archival paths separately, four unexpanded abbreviated date tokens, prior date holds, and deferred incidental canonical discrepancies and global Fant-Ewing duplicate / Cajundome current-main rebase. No new research or historical field changes in Stage 7.",
+  "transport": {
+    "kind": "HASH_BOUND_LIBRARY_COPY",
+    "library_path": "/north-texas-research-freeze.zip",
+    "library_file_id": "libfile_440651aadf3c81918d98641d1a64b043",
+    "file_id": "file_00000000e184821295854813c7936e07",
+    "verified_rematerialized_sha256": "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429"
+  },
+  "current_main_rebase_required_before_tracked_phase0": true,
+  "implementation_authorized": false,
+  "implementation_started": false,
+  "next": "TERMINAL RESEARCH; hold for Control Center serialized ordinary Implementation authorization."
+}
