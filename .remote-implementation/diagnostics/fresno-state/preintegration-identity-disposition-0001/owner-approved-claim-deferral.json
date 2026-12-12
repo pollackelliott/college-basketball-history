@@ -1,0 +1,795 @@
+{
+  "kind": "CONTROL_CENTER_OWNER_APPROVED_EXPANSION_IDENTITY_DISPOSITIONS_V1",
+  "status": "OWNER_APPROVED_NOT_EXECUTABLE_UNTIL_PERMANENT_VALIDATION",
+  "school_key": "fresno-state",
+  "freeze_sha256": "70d777c706daa2f27281c95db0b3efeb462b4ab994005a64b7c323d5e748a76b",
+  "research_freeze_checkpoint": "dd35b26600e1c87f21009f3cdd4590e6fb59cc41",
+  "prior_approval_commit": "b54fb0bf38b74589365c81c8a6cd474a578cb158",
+  "prior_approval_blob": "4052dce4ef022535db2a536d9bfa6785d7279b70",
+  "disposition_packet_commit": "2d0b5b3861ad4fe4294faf4737cbcd5fb5309bbd",
+  "disposition_packet_blob": "5c058ef5c5e854ac7a90982f5c14250b0b9b57c9",
+  "evidence_blob": "7e1b9b7c9b66684798c66afe72345383f3a5e7a5",
+  "prior_diagnostic_blob": "598c29c7c5aeb74b43384814c9f46fdb12e943e2",
+  "observed_protected_main_sha": "61c77a8779e4384fbb3baa04040fdf94b5c16646",
+  "observed_control_sha": "836068ec0eacb7f710ef35b39ea52f7b305e49cb",
+  "source_population": {
+    "frozen": 1011,
+    "inherited": 1708
+  },
+  "authorization": "OWNER APPROVED: Preserve six unresolved identity claims as durable historical evidence while deferring independent canonical admission and publication counting until identity is established. Authorize one consolidated permanent, narrowly guarded mechanism covering the ten previously approved identity assignments and six deferred claims. Preserve immutable Freeze 0097, all original evidence, existing canonical games and historical fields. Require explicit population accounting, end-to-end validation, rejection of unauthorized deferrals and duplicate assignments, regression coverage, exact Fresno rehearsal, normal CI and guarded merge. No general acceptance bypass. Preserve all downstream owner gates.",
+  "owner_gate_1_approval": false,
+  "owner_gate_2_approval": false,
+  "counts": {
+    "approved_identity_only": 10,
+    "deferred_claims": 6,
+    "original_supplemental_claims": 1011,
+    "inherited_source_games": 1708,
+    "admitted_supplemental_claims": 1005,
+    "admitted_combined_source_games": 2713
+  },
+  "rows": [
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1922-23-011",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1922-1923",
+      "opponent": "san-jose-state",
+      "frozen": {
+        "date": "",
+        "team_score": "18",
+        "opponent_score": "30",
+        "result": "L",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "San Jose State L 30-18",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 41; extracted line 34; source entry FRESNO-EXP-CAND-1922-23-011"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0219872",
+          "fresno_score": 18,
+          "fresno_site": "AWAY",
+          "game_date": "1923-02-03",
+          "opponent_score": 20,
+          "reciprocal_source_game_id": "SJSU-1922-23-009"
+        }
+      ],
+      "anchored_peers": [],
+      "distinguishing_evidence": "Single candidate; same Fresno score and loss; opponent score and home side disagree.",
+      "recommendation": "Recommend identity-only reuse for explicit owner disposition; no historical field selection, mutation, or implicit approval.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "CBBG-0219872",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "UNIQUE_PAIR_SEASON_ONLY",
+        "same_pair_season_candidate_count": 1,
+        "source_game_id": "FRESNO-EXP-CAND-1922-23-011"
+      },
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "approved_canonical_game_id": "CBBG-0219872"
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1924-25-008",
+      "category": "WEAK_PROPOSED_MATCH",
+      "season": "1924-1925",
+      "opponent": "uc-davis",
+      "frozen": {
+        "date": "",
+        "team_score": "29",
+        "opponent_score": "18",
+        "result": "W",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "UC Davis W 29-18",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 41; extracted line 74; source entry FRESNO-EXP-CAND-1924-25-008"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0214072",
+          "fresno_score": 28,
+          "fresno_site": "AWAY",
+          "game_date": null,
+          "opponent_score": 19,
+          "reciprocal_source_game_id": "UC-DAVIS-EXP-1924-25-004"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0214071",
+          "frozen_date": "",
+          "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE",
+          "opponent_score": "28",
+          "source_game_id": "FRESNO-EXP-CAND-1924-25-007",
+          "team_score": "19"
+        }
+      ],
+      "distinguishing_evidence": "Other game uniquely full-score matched; residual candidate agrees on win but both scores and home side differ.",
+      "recommendation": "Do not approve on existing evidence alone. Preserve as blocked absent explicit supported owner disposition.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "FRESNO-EXP-CAND-1924-25-008"
+      },
+      "disposition": "DEFER_CANONICAL_ADMISSION_AND_PUBLICATION_COUNT",
+      "approved_canonical_game_id": null
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1924-25-012",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1924-1925",
+      "opponent": "nevada",
+      "frozen": {
+        "date": "",
+        "team_score": "16",
+        "opponent_score": "27",
+        "result": "L",
+        "site": "OPPONENT_HOME",
+        "raw_text": "at Nevada L 27-16",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 41; extracted line 78; source entry FRESNO-EXP-CAND-1924-25-012"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0215941",
+          "fresno_score": 15,
+          "fresno_site": "AWAY",
+          "game_date": null,
+          "opponent_score": 28,
+          "reciprocal_source_game_id": "nevada-1924-19-011"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0215940",
+          "frozen_date": "",
+          "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE",
+          "opponent_score": "23",
+          "source_game_id": "FRESNO-EXP-CAND-1924-25-011",
+          "team_score": "20"
+        }
+      ],
+      "distinguishing_evidence": "Other game uniquely full-score matched; residual agrees on loss and away site; both scores differ.",
+      "recommendation": "Recommend identity-only reuse for explicit owner disposition; no historical field selection, mutation, or implicit approval.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "FRESNO-EXP-CAND-1924-25-012"
+      },
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "approved_canonical_game_id": "CBBG-0215941"
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1925-26-012",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1925-1926",
+      "opponent": "uc-davis",
+      "frozen": {
+        "date": "",
+        "team_score": "43",
+        "opponent_score": "17",
+        "result": "W",
+        "site": "OPPONENT_HOME",
+        "raw_text": "at UC Davis W 43-17",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 41; extracted line 102; source entry FRESNO-EXP-CAND-1925-26-012"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0214087",
+          "fresno_score": null,
+          "fresno_site": "AWAY",
+          "game_date": null,
+          "opponent_score": null,
+          "reciprocal_source_game_id": "UC-DAVIS-EXP-1925-26-009"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0214086",
+          "frozen_date": "",
+          "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE",
+          "opponent_score": "13",
+          "source_game_id": "FRESNO-EXP-CAND-1925-26-011",
+          "team_score": "37"
+        }
+      ],
+      "distinguishing_evidence": "Other game uniquely full-score matched; residual agrees on win and away site, reciprocal score unavailable.",
+      "recommendation": "Recommend identity-only reuse for explicit owner disposition; no historical field selection, mutation, or implicit approval.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "FRESNO-EXP-CAND-1925-26-012"
+      },
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "approved_canonical_game_id": "CBBG-0214087"
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1925-26-014",
+      "category": "WEAK_PROPOSED_MATCH",
+      "season": "1925-1926",
+      "opponent": "nevada",
+      "frozen": {
+        "date": "",
+        "team_score": "36",
+        "opponent_score": "16",
+        "result": "W",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Nevada W 36-16",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 41; extracted line 104; source entry FRESNO-EXP-CAND-1925-26-014"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0215955",
+          "fresno_score": 34,
+          "fresno_site": "AWAY",
+          "game_date": null,
+          "opponent_score": 18,
+          "reciprocal_source_game_id": "nevada-1925-19-018"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0215954",
+          "frozen_date": "",
+          "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE",
+          "opponent_score": "14",
+          "source_game_id": "FRESNO-EXP-CAND-1925-26-013",
+          "team_score": "28"
+        }
+      ],
+      "distinguishing_evidence": "Other game uniquely full-score matched; residual agrees on win but both scores and home side differ.",
+      "recommendation": "Do not approve on existing evidence alone. Preserve as blocked absent explicit supported owner disposition.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "FRESNO-EXP-CAND-1925-26-014"
+      },
+      "disposition": "DEFER_CANONICAL_ADMISSION_AND_PUBLICATION_COUNT",
+      "approved_canonical_game_id": null
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1928-29-001",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1928-1929",
+      "opponent": "uc-davis",
+      "frozen": {
+        "date": "",
+        "team_score": "41",
+        "opponent_score": "24",
+        "result": "W",
+        "site": "OPPONENT_HOME",
+        "raw_text": "at UC Davis W 41-24",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 41; extracted line 155; source entry FRESNO-EXP-CAND-1928-29-001"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0214116",
+          "fresno_score": 39,
+          "fresno_site": "AWAY",
+          "game_date": null,
+          "opponent_score": 22,
+          "reciprocal_source_game_id": "UC-DAVIS-EXP-1928-29-003"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0214117",
+          "frozen_date": "",
+          "match_method": "UNIQUE_PAIR_SEASON_PARTIAL_SCORE_AND_HOME",
+          "opponent_score": "16",
+          "source_game_id": "FRESNO-EXP-CAND-1928-29-003",
+          "team_score": "49"
+        }
+      ],
+      "distinguishing_evidence": "Other game has accepted unique partial-score/home match; remaining candidate agrees on win and away site but both scores differ.",
+      "recommendation": "Recommend identity-only reuse for explicit owner disposition; no historical field selection, mutation, or implicit approval.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "FRESNO-EXP-CAND-1928-29-001"
+      },
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "approved_canonical_game_id": "CBBG-0214116"
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1928-29-014",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1928-1929",
+      "opponent": "usc",
+      "frozen": {
+        "date": "",
+        "team_score": "27",
+        "opponent_score": "42",
+        "result": "L",
+        "site": "OPPONENT_HOME",
+        "raw_text": "at USC L 42-27",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 41; extracted line 168; source entry FRESNO-EXP-CAND-1928-29-014"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0067912",
+          "fresno_score": 23,
+          "fresno_site": "UNKNOWN",
+          "game_date": "1928-12-29",
+          "opponent_score": 42,
+          "reciprocal_source_game_id": "USCRAW-00328"
+        }
+      ],
+      "anchored_peers": [],
+      "distinguishing_evidence": "Single candidate; same opponent score and Fresno loss; Fresno score differs; reciprocal site unknown.",
+      "recommendation": "Recommend identity-only reuse for explicit owner disposition; no historical field selection, mutation, or implicit approval.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "CBBG-0067912",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "UNIQUE_PAIR_SEASON_ONLY",
+        "same_pair_season_candidate_count": 1,
+        "source_game_id": "FRESNO-EXP-CAND-1928-29-014"
+      },
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "approved_canonical_game_id": "CBBG-0067912"
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1930-31-008",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1930-1931",
+      "opponent": "san-jose-state",
+      "frozen": {
+        "date": "",
+        "team_score": "31",
+        "opponent_score": "26",
+        "result": "W",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "San Jose State W 31-26",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 41; extracted line 204; source entry FRESNO-EXP-CAND-1930-31-008"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0220004",
+          "fresno_score": 35,
+          "fresno_site": "HOME",
+          "game_date": "1931-01-31",
+          "opponent_score": 29,
+          "reciprocal_source_game_id": "SJSU-1930-31-012"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0220003",
+          "frozen_date": "1931-01-30",
+          "match_method": "UNIQUE_PAIR_SEASON_DATE",
+          "opponent_score": "54",
+          "source_game_id": "FRESNO-EXP-CAND-1930-31-007",
+          "team_score": "22"
+        }
+      ],
+      "distinguishing_evidence": "Other game exact date/full-score matched; residual agrees on win and home side, both scores differ.",
+      "recommendation": "Recommend identity-only reuse for explicit owner disposition; no historical field selection, mutation, or implicit approval.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "FRESNO-EXP-CAND-1930-31-008"
+      },
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "approved_canonical_game_id": "CBBG-0220004"
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1934-35-002",
+      "category": "WEAK_PROPOSED_MATCH",
+      "season": "1934-1935",
+      "opponent": "ucla",
+      "frozen": {
+        "date": "",
+        "team_score": "21",
+        "opponent_score": "36",
+        "result": "L",
+        "site": "OPPONENT_HOME",
+        "raw_text": "at UCLA L 36-21",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 42; extracted line 267; source entry FRESNO-EXP-CAND-1934-35-002"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0073635",
+          "fresno_score": 31,
+          "fresno_site": "HOME",
+          "game_date": null,
+          "opponent_score": 35,
+          "reciprocal_source_game_id": "UCLARAW-00244"
+        }
+      ],
+      "anchored_peers": [],
+      "distinguishing_evidence": "Single candidate; loss agrees, both scores and site disagree. Weak identity evidence.",
+      "recommendation": "Do not approve on existing evidence alone. Preserve as blocked absent explicit supported owner disposition.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "CBBG-0073635",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "UNIQUE_PAIR_SEASON_ONLY",
+        "same_pair_season_candidate_count": 1,
+        "source_game_id": "FRESNO-EXP-CAND-1934-35-002"
+      },
+      "disposition": "DEFER_CANONICAL_ADMISSION_AND_PUBLICATION_COUNT",
+      "approved_canonical_game_id": null
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1940-41-010",
+      "category": "UNRESOLVED_SDSU",
+      "season": "1940-1941",
+      "opponent": "san-diego-state",
+      "frozen": {
+        "date": "",
+        "team_score": "31",
+        "opponent_score": "45",
+        "result": "L",
+        "site": "OPPONENT_HOME",
+        "raw_text": "at San Diego State L 45-31",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 42; extracted line 423; source entry FRESNO-EXP-CAND-1940-41-010"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0226739",
+          "fresno_score": 31,
+          "fresno_site": "AWAY",
+          "game_date": "1941-01-10",
+          "opponent_score": 45,
+          "reciprocal_source_game_id": "SDSU-EXP-S1-1940-41-0010"
+        },
+        {
+          "canonical_game_id": "CBBG-0226740",
+          "fresno_score": 31,
+          "fresno_site": "AWAY",
+          "game_date": "1941-01-11",
+          "opponent_score": 45,
+          "reciprocal_source_game_id": "SDSU-EXP-S1-1940-41-0011"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0226741",
+          "frozen_date": "1941-01-24",
+          "match_method": "UNIQUE_PAIR_SEASON_DATE",
+          "opponent_score": "46",
+          "source_game_id": "FRESNO-EXP-CAND-1940-41-009",
+          "team_score": "39"
+        },
+        {
+          "canonical_game_id": "CBBG-0226742",
+          "frozen_date": "1941-01-25",
+          "match_method": "UNIQUE_PAIR_SEASON_DATE",
+          "opponent_score": "52",
+          "source_game_id": "FRESNO-EXP-CAND-1940-41-013",
+          "team_score": "38"
+        }
+      ],
+      "distinguishing_evidence": "Two published dates have identical scores and site. One undated frozen Fresno source row cannot distinguish them. Preserve both published games; do not choose either date arbitrarily.",
+      "recommendation": "Retain as blocked. Preserve every frozen and published game; no forced match, new canonical assignment, or exclusion.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_PAIR_SEASON_SCORE_CANDIDATES",
+        "same_pair_season_candidate_count": 4,
+        "source_game_id": "FRESNO-EXP-CAND-1940-41-010"
+      },
+      "disposition": "DEFER_CANONICAL_ADMISSION_AND_PUBLICATION_COUNT",
+      "approved_canonical_game_id": null
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1945-46-017",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1945-1946",
+      "opponent": "san-diego-state",
+      "frozen": {
+        "date": "",
+        "team_score": "32",
+        "opponent_score": "36",
+        "result": "L",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "San Diego State L 36-32",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 43; extracted line 523; source entry FRESNO-EXP-CAND-1945-46-017"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0226847",
+          "fresno_score": 33,
+          "fresno_site": "HOME",
+          "game_date": "1946-02-08",
+          "opponent_score": 38,
+          "reciprocal_source_game_id": "SDSU-EXP-S1-1945-46-0016"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0226841",
+          "frozen_date": "1946-01-18",
+          "match_method": "UNIQUE_PAIR_SEASON_DATE",
+          "opponent_score": "48",
+          "source_game_id": "FRESNO-EXP-CAND-1945-46-005",
+          "team_score": "29"
+        },
+        {
+          "canonical_game_id": "CBBG-0226842",
+          "frozen_date": "1946-01-19",
+          "match_method": "UNIQUE_PAIR_SEASON_DATE",
+          "opponent_score": "57",
+          "source_game_id": "FRESNO-EXP-CAND-1945-46-006",
+          "team_score": "33"
+        },
+        {
+          "canonical_game_id": "CBBG-0226848",
+          "frozen_date": "1946-02-09",
+          "match_method": "UNIQUE_PAIR_SEASON_DATE",
+          "opponent_score": "52",
+          "source_game_id": "FRESNO-EXP-CAND-1945-46-018",
+          "team_score": "40"
+        }
+      ],
+      "distinguishing_evidence": "Three other games exact date/full-score matched; residual agrees on loss and home side, both scores differ.",
+      "recommendation": "Recommend identity-only reuse for explicit owner disposition; no historical field selection, mutation, or implicit approval.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 4,
+        "source_game_id": "FRESNO-EXP-CAND-1945-46-017"
+      },
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "approved_canonical_game_id": "CBBG-0226847"
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1958-59-013",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1958-1959",
+      "opponent": "san-diego-state",
+      "frozen": {
+        "date": "",
+        "team_score": "78",
+        "opponent_score": "76",
+        "result": "W",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "San Diego State W 78-76",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 45; extracted line 926; source entry FRESNO-EXP-CAND-1958-59-013"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0227129",
+          "fresno_score": 73,
+          "fresno_site": "HOME",
+          "game_date": "1959-01-30",
+          "opponent_score": 59,
+          "reciprocal_source_game_id": "SDSU-EXP-S1-1958-59-0017"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0227134",
+          "frozen_date": "1959-02-20",
+          "match_method": "UNIQUE_PAIR_SEASON_DATE",
+          "opponent_score": "74",
+          "source_game_id": "FRESNO-EXP-CAND-1958-59-018",
+          "team_score": "69"
+        }
+      ],
+      "distinguishing_evidence": "Other game exact date/full-score matched; residual agrees on win and home side, both scores differ.",
+      "recommendation": "Recommend identity-only reuse for explicit owner disposition; no historical field selection, mutation, or implicit approval.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "FRESNO-EXP-CAND-1958-59-013"
+      },
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "approved_canonical_game_id": "CBBG-0227129"
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1959-60-003",
+      "category": "WEAK_PROPOSED_MATCH",
+      "season": "1959-1960",
+      "opponent": "uc-davis",
+      "frozen": {
+        "date": "",
+        "team_score": "74",
+        "opponent_score": "58",
+        "result": "W",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "UC Davis W 74-58",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 45; extracted line 943; source entry FRESNO-EXP-CAND-1959-60-003"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0214687",
+          "fresno_score": 78,
+          "fresno_site": "AWAY",
+          "game_date": null,
+          "opponent_score": 54,
+          "reciprocal_source_game_id": "UC-DAVIS-EXP-1959-60-004"
+        }
+      ],
+      "anchored_peers": [],
+      "distinguishing_evidence": "Single candidate; win agrees, both scores and site disagree. Weak identity evidence.",
+      "recommendation": "Do not approve on existing evidence alone. Preserve as blocked absent explicit supported owner disposition.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "CBBG-0214687",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "UNIQUE_PAIR_SEASON_ONLY",
+        "same_pair_season_candidate_count": 1,
+        "source_game_id": "FRESNO-EXP-CAND-1959-60-003"
+      },
+      "disposition": "DEFER_CANONICAL_ADMISSION_AND_PUBLICATION_COUNT",
+      "approved_canonical_game_id": null
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1965-66-026",
+      "category": "UNRESOLVED_SDSU",
+      "season": "1965-1966",
+      "opponent": "san-diego-state",
+      "frozen": {
+        "date": "",
+        "team_score": "67",
+        "opponent_score": "63",
+        "result": "W",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "San Diego State W 67-63",
+        "source_page": "Fresno institutional year-by-year guide PDF p. 46; extracted line 1172; source entry FRESNO-EXP-CAND-1965-66-026"
+      },
+      "reciprocal_candidates": [],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0227291",
+          "frozen_date": "",
+          "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE",
+          "opponent_score": "49",
+          "source_game_id": "FRESNO-EXP-CAND-1965-66-013",
+          "team_score": "86"
+        },
+        {
+          "canonical_game_id": "CBBG-0227300",
+          "frozen_date": "1966-02-18",
+          "match_method": "UNIQUE_PAIR_SEASON_DATE",
+          "opponent_score": "69",
+          "source_game_id": "FRESNO-EXP-CAND-1965-66-017",
+          "team_score": "66"
+        }
+      ],
+      "distinguishing_evidence": "Two published candidates already uniquely matched by other frozen source rows. Extra frozen score has no exact date. Preserve the claim; do not manufacture a third canonical game or duplicate a match.",
+      "recommendation": "Retain as blocked. Preserve every frozen and published game; no forced match, new canonical assignment, or exclusion.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "FRESNO-EXP-CAND-1965-66-026"
+      },
+      "disposition": "DEFER_CANONICAL_ADMISSION_AND_PUBLICATION_COUNT",
+      "approved_canonical_game_id": null
+    },
+    {
+      "source_game_id": "FRESNO-EXP-RECIP-UCD-1926-27-04",
+      "category": "AUTHENTICATED_EXISTING_ASSERTION_BINDING",
+      "season": "1926-1927",
+      "opponent": "uc-davis",
+      "frozen": {
+        "date": "",
+        "team_score": "",
+        "opponent_score": "",
+        "result": "W",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Fresno State | L",
+        "source_page": "https://ucdavisaggies.com/sports/2026/5/19/mens-basketball-record-book.aspx; UC Davis complete year-by-year results: opponent Fresno State, ordinal 4 /10, UC Davis L, no score/date; source entry FRESNO-EXP-RECIP-UCD-1926-27-04"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0214095",
+          "fresno_score": null,
+          "fresno_site": "HOME",
+          "game_date": null,
+          "opponent_score": null,
+          "reciprocal_source_game_id": "UC-DAVIS-EXP-1926-27-004",
+          "assertion_id": "ASRT-UC-DAVIS-UC-DAVIS-EXP-1926-27-004"
+        }
+      ],
+      "anchored_peers": [],
+      "distinguishing_evidence": "Exact frozen source ordinal 4 and corresponding published UC Davis source ID and assertion row; no ordering-based guess. Existing two-game count and unassigned conflicting scored claims unchanged.",
+      "recommendation": "Recognize existing ordinal-specific reciprocal assertion binding, subject to explicit disposition and permanent replay; preserve two wins, unknown scores/dates, and unassigned scored claims.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "FRESNO-EXP-RECIP-UCD-1926-27-04"
+      },
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "approved_canonical_game_id": "CBBG-0214095"
+    },
+    {
+      "source_game_id": "FRESNO-EXP-RECIP-UCD-1926-27-05",
+      "category": "AUTHENTICATED_EXISTING_ASSERTION_BINDING",
+      "season": "1926-1927",
+      "opponent": "uc-davis",
+      "frozen": {
+        "date": "",
+        "team_score": "",
+        "opponent_score": "",
+        "result": "W",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Fresno State | L",
+        "source_page": "https://ucdavisaggies.com/sports/2026/5/19/mens-basketball-record-book.aspx; UC Davis complete year-by-year results: opponent Fresno State, ordinal 5 /10, UC Davis L, no score/date; source entry FRESNO-EXP-RECIP-UCD-1926-27-05"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0214096",
+          "fresno_score": null,
+          "fresno_site": "HOME",
+          "game_date": null,
+          "opponent_score": null,
+          "reciprocal_source_game_id": "UC-DAVIS-EXP-1926-27-005",
+          "assertion_id": "ASRT-UC-DAVIS-UC-DAVIS-EXP-1926-27-005"
+        }
+      ],
+      "anchored_peers": [],
+      "distinguishing_evidence": "Exact frozen source ordinal 5 and corresponding published UC Davis source ID and assertion row; no ordering-based guess. Existing two-game count and unassigned conflicting scored claims unchanged.",
+      "recommendation": "Recognize existing ordinal-specific reciprocal assertion binding, subject to explicit disposition and permanent replay; preserve two wins, unknown scores/dates, and unassigned scored claims.",
+      "historical_field_changes": [],
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "FRESNO-EXP-RECIP-UCD-1926-27-05"
+      },
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "approved_canonical_game_id": "CBBG-0214096"
+    }
+  ]
+}
