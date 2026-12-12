@@ -1,0 +1,55 @@
+{
+  "checkpoint": "0064",
+  "school_key": "boise-state",
+  "status": "STAGE_3A1_IN_PROGRESS",
+  "parent_checkpoint": "00bb2e35c3a072951711a79b731a66a9e01ff322",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season": 219,
+    "postseason": 35,
+    "prior_classified": 106,
+    "new_classifications": 42,
+    "new_home": 20,
+    "new_opponent_home": 22,
+    "regular_season_sites": {
+      "HOME": 72,
+      "OPPONENT_HOME": 76,
+      "NEUTRAL": 0,
+      "UNKNOWN": 71
+    },
+    "researched_unresolved": 0,
+    "pending": 71
+  },
+  "new_by_opponent": {
+    "weber-state": 27,
+    "college-of-idaho": 7,
+    "northwest-nazarene": 8
+  },
+  "artifact": {
+    "name": "boise-state-stage3a1-checkpoint-0064.zip",
+    "sha256": "51134854ca2aa9d97ddf1df5050fe1eff4a39d2b8046735e1dbf7c58912a237c",
+    "bytes": 6962969,
+    "library_path": "/boise-state-stage3a1-checkpoint-0064.zip",
+    "library_file_id": "libfile_13d0e9a756548191b803788e6bd673ee",
+    "file_id": "file_0000000050948212b16bfbd7342525a4",
+    "members": 9,
+    "manifested_members": 8,
+    "ledger_sha256": "99bc777c02959faffd3b61b8c887292397dfb4ef9143b80f9a83cd45e672701c",
+    "evidence_sha256": "6911bc387e59587c39085621491577ad2d351c4267adf51d8a25ab7290325b26",
+    "pending_sha256": "259b736fd9c0227b6fc34fefae6b09876467cdafb9026adb1f03051e4bcacb18"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent materialized persistent Library ZIP readback; exact embedded parent hash, all eight manifested members, all 254 IDs and all non-site fields unchanged, exactly 42 evidenced UNKNOWN-to-known changes, exact 71-row remaining queue, three authoring sidecars byte-identical."
+  },
+  "evidence_limits": [
+    "Weber secondary reconstruction previously accepted for these games; regular-season at/vs convention rechecked in its two source articles. Original Signpost pages not independently authenticated for every row; archive PDF inaccessible.",
+    "College of Idaho conflicting at Boise/Caldwell 1956-12-22 entry held UNKNOWN. Prior established values preserved.",
+    "No geography-only inference, venue assignments or changed dates, scores, opponents or postseason classifications."
+  ],
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "next": "Continue bounded Stage 3A-1 residual evidence classes from exact pending queue; remaining NNC, Eastern Oregon, Idaho freshmen, College of Idaho, Weber and small classes. No repeat exhausted paths or venue research."
+}
