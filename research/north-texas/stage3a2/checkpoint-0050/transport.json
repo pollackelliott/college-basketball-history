@@ -1,0 +1,71 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3A2",
+  "checkpoint": "0050",
+  "status": "OWNER_ARENA_PREVIEW_PENDING",
+  "protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "fe2c515d6e6594e5126205c287c0f3120a90d680",
+  "parent_checkpoint_sha256": "4733c1dfe6a8d0db925a60d665bb6b1eb00faf4c01eb5dadf61a20cad6942c79",
+  "archive": "north-texas-stage3a2-0050.zip",
+  "archive_sha256": "eb0bef8dd8b19e3534d5e0ab9a8b991e36d2aaf47efd59bfaaf056d36ca0c341",
+  "manifest_sha256": "343a38838c8f253163893b3fbec2a97b9936a2a64af4c23d90c3af43607df66a",
+  "manifested_members": 72,
+  "structured_stage3a2_ledger_sha256": "3b2dbf9e74b010846097252834cf837929ee89738bb755942043ebce428e4090",
+  "pending_queue_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "status_sha256": "e3a952adc2fb9edf23094d371cdd867a7fbdb1a2335a87f308db477643cc3b5d",
+  "owner_approval_sha256": "ffeee54e34ae09c2ccd436a9e0bc37ef2bb3c38ce8c8bb69aece3c5ab1ae53fe",
+  "preview_sha256": "e4f5bda56e112a61e77579bad9510cc030126f71b21ed21e116e00352625b3c8",
+  "preview_metadata_sha256": "59050e282abb6c1f9a32ad5bc888dc19e1e3af0a1dced439c03031f8fc96078c",
+  "downstream_populations_sha256": "7c23c0711abfd9d3834200538d7466e27e1a281c5440ff697b03a702e879ca7e",
+  "authoring_venues_sha256": "d582460d86205524e0ab9bba0b50e948b97ce07dff8e7eaf7d9d9299b7457271",
+  "owner_exact_text": "I approve all four. Thank you. Proceed",
+  "approved_site_changes": [
+    [
+      "UNT-1976-77-002",
+      "HOME",
+      "NEUTRAL"
+    ],
+    [
+      "UNT-1977-78-008",
+      "AWAY",
+      "NEUTRAL"
+    ],
+    [
+      "UNT-1982-83-009",
+      "HOME",
+      "NEUTRAL"
+    ],
+    [
+      "UNT-1982-83-010",
+      "HOME",
+      "NEUTRAL"
+    ]
+  ],
+  "regular_season_census": {
+    "HOME": 1129,
+    "AWAY": 1057,
+    "NEUTRAL": 132,
+    "UNKNOWN": 314
+  },
+  "regular_home": 1129,
+  "resolved": 996,
+  "researched_unresolved_home_venue": 133,
+  "pending": 0,
+  "home_locality_pending": 0,
+  "owner_site_recommendations_pending": 0,
+  "downstream": {
+    "neutral_modern": 39,
+    "neutral_historical": 93,
+    "postseason": 106
+  },
+  "preview_exact_text": "Home Arena History\n\nUNT Coliseum (Super Pit)\nDenton, TX · 1973–present\n\nMen’s Gym (Snake Pit; now Ken Bahnsen Gym)\nDenton, TX · 1950–1973\n",
+  "preview_approval": "PENDING",
+  "uncertainty": "Pre-1950 principal tenures unestablished; 133 unresolved exact HOME buildings with supported Denton TX locality; Harriss exact 1946 game and occasional 2008 and 2025 HOME sites preserved outside principal tenure card.",
+  "independent_verification": "PASS: 72 manifested members, 2738 identical IDs, exact four approved site-only row deltas, all other prior authoring/evidence members byte-identical, HOME locality closed, exact disjoint downstream partition, preview hash verified. Local verification, not deployed Preview or publication proof.",
+  "scope": "Research ledger only. No published canonical/reciprocal modifications, no additional reconciliation, no neutral venue research.",
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "transport": "Conversation-backed archive; GitHub locator only",
+  "next": "Owner review of exact arena card; formal Stage 3A-2 closeout and independent verification before Stage 3A-3."
+}
