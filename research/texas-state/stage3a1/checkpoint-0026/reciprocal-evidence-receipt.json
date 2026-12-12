@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0026",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "prior_checkpoint_receipt": "bb5d8dbbf51a2513502c788fb157e48686e61b5a",
+  "parent_checkpoint_sha256": "5d9154199f487b5a46c8de18c8d25abb51cf3ea456bf25cbdceaa5838fdfada1",
+  "portable_checkpoint": "texas-state-stage3a1-checkpoint-0026.zip",
+  "portable_checkpoint_sha256": "501e54af3368882f3082cd1d47bd350940f39bb5942529b1e7ab5744262879a8",
+  "manifest_sha256": "151f67d74beef7d87cfd885ce252b3993d17268690ed2d5f5a5d4a907557774f",
+  "manifest_verified_members": 74,
+  "working_ledger_sha256": "83be5940cc3b969f5ae10d1828616416149734f1ca0c771c716d8177c619f892",
+  "residual_queue_sha256": "80ba84263d406d40c423a15e64fbf501587b9db11e3d35f6bd94baa6e533b5d8",
+  "reciprocal_evidence_sha256": "b5a12738ca6f41ba72fb95b3db01d88ce3ecf3bae0254988e6983d928740e1fe",
+  "status_sha256": "95d6fad40c897c3e3cd33181a590a0b447ebbaf4da6dc9e2279a537bcfe958e6",
+  "games": 1462,
+  "regular_season": 1405,
+  "postseason": 57,
+  "regular_season_site_census": {
+    "HOME": 465,
+    "AWAY": 491,
+    "NEUTRAL": 59,
+    "UNKNOWN": 390
+  },
+  "new_resolutions": 19,
+  "cumulative_new_resolutions": 234,
+  "reciprocal_resolutions_by_opponent": {
+    "st-mary-s-texas": 16,
+    "st-edward-s": 3
+  },
+  "reciprocal_claims": {
+    "resolved": 19,
+    "no_exact_score_match": 3,
+    "source_site_unsupported": 5
+  },
+  "prior_conflict_queue_preserved": 17,
+  "new_site_conflicts": 0,
+  "terminal_researched_unresolved": 0,
+  "historical_non_site_fields_unchanged": true,
+  "accepted_site_values_unchanged": true,
+  "external_historical_research_used": true,
+  "source_limits": [
+    "St Mary's 2023–24 record book printed pp.16–17 visually verified. Three reciprocal score mismatches retained.",
+    "St Edward's 2026–27 all-time results text accessible; screenshot transport unavailable. Five unmarked early claims not promoted.",
+    "Kingsville 2013–14 guide printed pp.36–37 visually inspected; relevant early scores lack usable site notation.",
+    "Southwestern NCAA results start 1992–93. Trinity and Schreiner discovery found recent tables only; no applicable early series located; no claim of exhaustive archive determination."
+  ],
+  "families_reviewed": [
+    [
+      "southwestern-texas",
+      42,
+      0,
+      42
+    ],
+    [
+      "st-edward-s",
+      30,
+      3,
+      27
+    ],
+    [
+      "st-mary-s-texas",
+      19,
+      16,
+      3
+    ],
+    [
+      "trinity-texas",
+      18,
+      0,
+      18
+    ],
+    [
+      "schreiner",
+      18,
+      0,
+      18
+    ],
+    [
+      "texas-a-m-kingsville",
+      18,
+      0,
+      18
+    ]
+  ],
+  "stage3a1_authorized": true,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "next": "Next high-yield reciprocal families: Howard Payne, Abilene Christian, McMurry, Daniel Baker, Austin College. Then bounded ancient residual review and contradiction disposition. No repeat of prior institutional paths or venue research."
+}
