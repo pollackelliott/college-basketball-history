@@ -1,0 +1,40 @@
+{
+  "kind": "GONZAGA_STAGE3B_PREFLIGHT_CANDIDATE_0104",
+  "parent_commit": "0bb4da7b69bc18959a8b4106d0a5fde949f42427",
+  "protected_main_sha": "e1346a902554025ed9e02c3dc6947fd10498ccf5",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "parent_ledger_blob": "0a2d1af78982e5b8708b0af34b7fb3bdc189699e",
+  "parent_status_blob": "56835c2052e2077591956604448d57560237acd4",
+  "conference_authority": {
+    "path": "schools/gonzaga/conferences.csv",
+    "research_base": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+    "git_blob": "ecf8a6759bf55a8afebc8fcb56eda74c7e807f13",
+    "supplemental_rows": 0,
+    "basis": "Expansion lifecycle §9: inherited top-level chronology untouched; no lower-level membership added."
+  },
+  "coverage_cutoffs": {
+    "source": "schools/gonzaga/notes.md at immutable Research base",
+    "primary_source_historical_cutoff": "2025-2026",
+    "required_completed_season_cutoff": "2025-2026"
+  },
+  "chronology": "Preserve both exact supplemental principal rows and original legacy role. The independently declared principal population must be compared by permanent preflight; potential strict projection incompatibility is not new historical authority. Combined projection proof pending.",
+  "postseason_venues_added": [
+    "VEN-000143",
+    "VEN-000479"
+  ],
+  "prior_source_reviews": [
+    "schools/gonzaga/research/checkpoints/stage3b-national-and-cwu-review-0100.json",
+    "schools/gonzaga/research/checkpoints/stage3b-residual-source-review-0101.json",
+    "schools/gonzaga/research/checkpoints/stage3b-postseason-site-convergence-0102.json"
+  ],
+  "counts": {
+    "games": 568,
+    "regular": 550,
+    "postseason": 18,
+    "exact_sites": 3,
+    "prior_partial": 7,
+    "proposed_accounted": 8
+  },
+  "stage3b_complete": false,
+  "stage4_authorized": false
+}

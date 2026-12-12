@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "stage": "STAGE_3B",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "protected_main_sha": "61c77a8779e4384fbb3baa04040fdf94b5c16646",
+  "parent_commit": "8580adc7425fbd8132ddc740448d0008eeeb04bd",
+  "files": {
+    "stage3a4-opponent-home-outside-responsibility.json": {
+      "bytes": 68938,
+      "sha256": "3d627aba4efd7cb25069e8dfd983a4f9297676bcb71a7fe96421cf5f5ed424e0"
+    },
+    "stage4-authoring/regular-season-expansion-venue-support.csv": {
+      "bytes": 6082,
+      "sha256": "5117b8be398f2ba732c595ffd05d143271d3b6b8f49fc5dbb37e8b1e698b00ce"
+    },
+    "stage4-authoring/approved-combined-chronology-authority.json": {
+      "bytes": 11153,
+      "sha256": "4e565ef9a51305165c66a32b0dae34cafbb54848d98e4c24361f56d6cffa015b"
+    },
+    "stage4-authoring/approved-home-arena-preview.txt": {
+      "bytes": 221,
+      "sha256": "1d9b9a8d6d39ff6318493a5cac0821ea3cbc9729481ca35a30b99e8ba400135e"
+    },
+    "stage4-authoring/opponents.csv": {
+      "bytes": 21820,
+      "sha256": "326fb91e70621b45675677c1d4f879d01bbc226802ac55ccafc4d2ce600bc189"
+    },
+    "stage4-authoring/season-coverage.json": {
+      "bytes": 65476,
+      "sha256": "114d881bffccbd5dbf4a453bddf7da2172e51ffa0f0c20941312d762656ee0d2"
+    },
+    "stage4-authoring/venues.csv": {
+      "bytes": 4614,
+      "sha256": "cd5a9b2a7885e58f386ea9adf52b694ba22eb1a49227d7bc40999570c587d77b"
+    },
+    "stage4-authoring/conferences.csv": {
+      "bytes": 110,
+      "sha256": "c2b79720d50aff3f818d3ab350a456db5088cafaadc60d4f1911387045f4ea5d"
+    },
+    "stage4-authoring/home-chronology-accounting.json": {
+      "bytes": 1515,
+      "sha256": "8d03dd6931f91b77919732a9d7063d5050bd31d9fedb7315c742c083ea3e2ba7"
+    },
+    "stage3b-working-ledger.csv": {
+      "bytes": 844319,
+      "sha256": "39fe3a5e923b8e6580d7ae6321fec06e12b3368246d2ea75163a3bd403d67a52"
+    },
+    "stage3b-residual-queue.json": {
+      "bytes": 1079,
+      "sha256": "31bc61902373eef9edfa555f61b3d5161365b3cc71fe310bba1df2b3e1625b85"
+    },
+    "stage3b-final-bounded-source-review-0103.json": {
+      "bytes": 11755,
+      "sha256": "f12eadc1cc0b008f933d6a130f6f6cba549c35d806caef9e6060bfe47188b7b7"
+    },
+    "stage3b-closeout-representation.json": {
+      "bytes": 1812,
+      "sha256": "034184dbf5ee7bbc410b3cc21032bb3c98d1a568a9ea2662e6d9bad6468f5c9f"
+    },
+    "stage3b-status.json": {
+      "bytes": 18748,
+      "sha256": "e65be6092aaa629948bd0a05af9cfc595aa8db460c9495260f53ccfea3d30336"
+    },
+    "stage3b-protected-main-preflight-receipt.json": {
+      "bytes": 5969,
+      "sha256": "3897ac1602f3a6d08846e438442c6080946852c575fe45f304c125c52ac7cbdd"
+    },
+    "stage6-date-reconciliation-receipt.json": {
+      "bytes": 4693,
+      "sha256": "97aca4fb4bdd12b0f2b85036e80bde6d6326cd397ca32fb286c1f32a93e073e5"
+    }
+  },
+  "status": "COMPLETE",
+  "stage3b_complete": true,
+  "durable_stage3b_complete": true,
+  "stage4_authorized": false,
+  "stage4_started": false,
+  "preflight_status": "PENDING_SUCCESSOR_PREFLIGHT",
+  "preflight_run_id": 48860066247,
+  "stage6_reconciliation_pending_acceptance": true,
+  "prior_stage3b_checkpoint_commit": "201e943f51c58f32e942c8233b6a1b1653567ef8"
+}

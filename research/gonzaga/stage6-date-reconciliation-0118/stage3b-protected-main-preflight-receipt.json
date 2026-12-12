@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "kind": "PROTECTED_MAIN_PERMANENT_STAGE3B_PREFLIGHT_RECEIPT",
+  "school_key": "gonzaga",
+  "protected_main_sha": "6ab8e229ca10e9d24bb4ece73407edd8cb766fab",
+  "request_commit": "e6f4ae1934e75a9eb6dbd7485d3e84003dfbfed7",
+  "workflow_run_id": 48860066247,
+  "workflow_url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/48860066247",
+  "job_id": 150248654720,
+  "artifact_id": 16560773755,
+  "artifact_digest": "sha256:8f7c510ffe9fe3ff22a8b88e1d94455a53193114e8b47a00ab09223f5b51ad21",
+  "transport": {
+    "checkpoint_commit": "09051330ba5b3f4bf7a025e3f1cbb7d5620e8491",
+    "checkpoint_path": "research/gonzaga/stage3b-preflight-0104",
+    "checkpoint_zip_sha256": "684eb0251db41960aff8b2be888dfb6f6ad96e31df3c2477ca5b2f7dedcef6b8",
+    "manifest_blob_sha": "330f74d360a3750795a381474d5a3e8aa6637d43",
+    "manifest_sha256": "c206b939894c374db0fbf9aaa321de156d36ccdf73b06d42b4a1a76a53478174",
+    "manifested_members": 14,
+    "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+    "school_key": "gonzaga",
+    "status": "PASS",
+    "zip_members": 15
+  },
+  "preflight": {
+    "authoring_members": {
+      "conferences.csv": "stage4-authoring/conferences.csv",
+      "opponents.csv": "stage4-authoring/opponents.csv",
+      "venues.csv": "stage4-authoring/venues.csv"
+    },
+    "authoring_opponent_rows": 58,
+    "conference_rows": 0,
+    "coverage": {
+      "primary_source_historical_cutoff": "2025-2026",
+      "required_completed_season_cutoff": "2025-2026"
+    },
+    "defects": [],
+    "early_history_uncertainty": {
+      "present": false
+    },
+    "historical_season_coverage": {
+      "accounting_contradiction_seasons": [
+        "1915-16",
+        "1930-31",
+        "1936-37",
+        "1937-38",
+        "1942-43"
+      ],
+      "present": true,
+      "seasons": [
+        "1907-08",
+        "1908-09",
+        "1909-10",
+        "1910-11",
+        "1911-12",
+        "1912-13",
+        "1913-14",
+        "1914-15",
+        "1916-17",
+        "1917-18",
+        "1918-19",
+        "1919-20",
+        "1920-21",
+        "1921-22",
+        "1922-23",
+        "1923-24",
+        "1924-25",
+        "1925-26",
+        "1926-27",
+        "1927-28",
+        "1928-29",
+        "1931-32",
+        "1932-33",
+        "1933-34",
+        "1934-35",
+        "1935-36",
+        "1938-39",
+        "1939-40",
+        "1940-41",
+        "1941-42",
+        "1943-44",
+        "1944-45",
+        "1945-46",
+        "1946-47",
+        "1947-48",
+        "1948-49",
+        "1949-50",
+        "1950-51",
+        "1951-52",
+        "1952-53",
+        "1953-54",
+        "1954-55",
+        "1955-56",
+        "1956-57",
+        "1957-58"
+      ],
+      "sha256": "114d881bffccbd5dbf4a453bddf7da2172e51ffa0f0c20941312d762656ee0d2",
+      "unidentified_games": 422
+    },
+    "ledger_rows": 568,
+    "legacy_opponent_compatibility": {
+      "authoring_opponent_rows": 58,
+      "legacy_literal_mapping_rows_added": 0,
+      "package_opponent_rows": 58
+    },
+    "legacy_opponent_schema_compatibility": {
+      "legacy_schema_detected": false,
+      "projected_canonical_columns": [],
+      "projection_is_in_memory_only": true,
+      "source_opponent_rows": 58
+    },
+    "missing_authoring_files": [],
+    "opponent_rows": 58,
+    "principal_chronology_accounting": {
+      "blocking_historical_residual_count": 0,
+      "errors": [],
+      "historical_residual_count": 1,
+      "historical_source_exhaustion_verified": false,
+      "missing_relationships": [],
+      "principal_relationship_count": 2,
+      "principal_relationships": [
+        [
+          "gonzaga",
+          "gonzaga-administration-building-gymnasium",
+          "PRIMARY_HOME",
+          "1907",
+          "1954",
+          "YEAR"
+        ],
+        [
+          "gonzaga",
+          "spokane-coliseum",
+          "SOURCE_PROGRAM_HOME_WITH_EXCEPTIONS",
+          "1954-1955",
+          "1964-1965",
+          "SEASON"
+        ]
+      ],
+      "projection": [
+        {
+          "aliases": "The Cave; College Hall Gymnasium",
+          "canonical_name": "Administration Building Gymnasium",
+          "display_role": "primary",
+          "display_start_year": 1907,
+          "display_years": "1907–1954",
+          "first_assigned_game": "1907-12-16",
+          "last_assigned_game": "1956-01-13",
+          "relationship_date_precision": "YEAR",
+          "relationship_end": "1954",
+          "relationship_start": "1907",
+          "venue_id": ""
+        },
+        {
+          "aliases": "",
+          "canonical_name": "Spokane Coliseum",
+          "display_role": "primary",
+          "display_start_year": 1954,
+          "display_years": "1954–1965",
+          "first_assigned_game": "1955-01-17",
+          "last_assigned_game": "1958-02-14",
+          "relationship_date_precision": "season",
+          "relationship_end": "1964-1965",
+          "relationship_start": "1954-1955",
+          "venue_id": "VEN-000640"
+        }
+      ],
+      "status": "MECHANICALLY_READY",
+      "unexpected_relationships": [],
+      "unknown_bound_relationships": [],
+      "unresolved_overlap_pairs": []
+    },
+    "projected_source_games": 568,
+    "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+    "schema_version": 1,
+    "school_key": "gonzaga",
+    "stage": "STAGE_4_AUTHORING_PREFLIGHT",
+    "stage3a4_opponent_home_responsibility": {
+      "declared_stage3a4_rows": null,
+      "ledger_regular_season_opponent_home_rows": 211,
+      "material_literal_source_gap_rows": 0,
+      "present": true,
+      "reconciled": true,
+      "sidecar_rows": 211
+    },
+    "stage3b_checkpoint_sha256": "684eb0251db41960aff8b2be888dfb6f6ad96e31df3c2477ca5b2f7dedcef6b8",
+    "stage3b_parent_topology": "CURRENT_ROOT",
+    "stage3b_status": "STAGE3B_PREFLIGHT_READY",
+    "status": "PASS",
+    "venue_rows": 4
+  },
+  "accepted_research_checkpoint": "09051330ba5b3f4bf7a025e3f1cbb7d5620e8491",
+  "accepted_repair_pr": 800
+}
