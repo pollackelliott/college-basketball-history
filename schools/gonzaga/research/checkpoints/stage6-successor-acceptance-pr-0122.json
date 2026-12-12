@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE6_EXACT_SUCCESSOR_ACCEPTANCE_PR_0122",
+  "school_key": "gonzaga",
+  "stage": "STAGE_6",
+  "parent_commit": "31cc25f63881983e3a02d2a632586553323084b3",
+  "protected_main_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "agents_blob": "600653cdfddd42384a17bfe46c510e4aa4daf941",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage5_complete": true,
+  "stage6_authorized": true,
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "original_package_sha256": "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658",
+  "successor_package_sha256": "808e7a987c0362ed91a390c527d530a86ac704b5caa14dacce013bad64c5ac73",
+  "candidate": {
+    "sha": "5c03a5b72b5832c15b5623f3fb3a3e1f5b5e7aec",
+    "request": "3943a04da265f23e769310867b68654053d94be9",
+    "run": 48915516357,
+    "artifact": 16591225437,
+    "artifact_sha256": "d3ca405a9e9c21e843eb934f2f339184d2684b1890d740a0b7eb682b6442c1b2",
+    "stage4_checkpoint_sha256": "0dcd408f8d8793016a78930aa41d29e5e3f53f3b1c4b202dcd7a838ccc44f87d",
+    "stage4_manifest_sha256": "df759c26af2b2a580da795a5f75a356caa08ea4f31214a720c8d61b11de3367b",
+    "authoring": "PASS",
+    "independent_verification": "PASS",
+    "games": 568,
+    "owner_scan_identities": 24,
+    "owner_scan_games": 104,
+    "repository_mutations": 0
+  },
+  "successor_parent": {
+    "commit": "197932b06b5b3bfa776045945146e277d544a16b",
+    "path": "research/gonzaga/stage6-date-reconciliation-0118",
+    "manifest_blob": "1f7a6f662515115fcd190b536c6029ff6989c4d9",
+    "zip_sha256": "a3f3a13811e24c931575f41cc7ae5238bee5d7b05d8dde43df37f6824f341ec4"
+  },
+  "pr": {
+    "number": 806,
+    "base": "f0388f9544e53dd13fd97d1c860814143a486931",
+    "head": "4c2a4716100cb444e61ba8da381bae516488cc96",
+    "branch": "tooling/gonzaga-stage6-successor-acceptance",
+    "scope": [
+      "tools/onboarding_hardening.py",
+      "tests/test_gonzaga_stage4_acceptance_compatibility.py",
+      ".github/workflows/research-checkpoint-directory-transport.yml",
+      "tools/ci_stage2_rehearsal_scope.py",
+      "tests/test_gonzaga_acceptance_ci_scope.py"
+    ],
+    "runs": [
+      {
+        "id": 48916168154,
+        "name": "All-History expansion known-good conformance",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 48916167718,
+        "name": "Opponent identity tooling validation",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 48916167743,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 48916167735,
+        "name": "Stage 2 candidate runtime rehearsal",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "status": "EXACT_SUCCESSOR_CANDIDATE_PASS_NORMAL_CI_PENDING",
+  "next": "Verify all exact-head normal checks and current protected main, guard merge and independently verify exact parents/tree under existing bounded authorization. Execute permanent successor acceptance and independent verification. Finish remaining Stage 6 class-level challenge, preserve durable terminal checkpoint and stop before Stage 7."
+}
