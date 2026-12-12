@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0045",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_4",
+  "status": "TRANSPORT_REPAIR_CANDIDATE_CI_PENDING",
+  "prior_receipt": "e30752e9af7f613173ccc6cf1c1b3272e4ecc523",
+  "control_center_authorization": "One bounded permanent checkpoint transport compatibility solution; preserve original 0040 bytes; positive/negative regressions, exact candidate, CI, guarded merge, coordination around Gonzaga; Stage 5 boundary.",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "current_main_observed": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "stage3b_checkpoint_sha256": "a7f3047b3c739b767d561dbe1e9d3f55bda286620c874486ed67900e68e306a7",
+  "original_checkpoint_bytes": 26530588,
+  "original_manifest_sha256": "c32540408fd649100d38ff7b46c069590e3e900a9919c1f261ca40f31aacd0e4",
+  "original_manifested_members": 185,
+  "original_zip_members": 186,
+  "transport": {
+    "kind": "ORIGINAL_STAGE3B_ZIP_PARTS_V1",
+    "branch": "research/texas-state-0040-original-zip",
+    "commit": "03c4d7bef1b6d062977c7a8aafcbe0f3bf276401",
+    "tree": "51f6164f300a48c1a6869c2b7bb306ad055518dc",
+    "parent": "e30752e9af7f613173ccc6cf1c1b3272e4ecc523",
+    "directory": "research/texas-state/stage3b/original-checkpoint-0040",
+    "manifest_blob": "b513c19edb4913870552e75ca35a29b66f3bf9e9",
+    "manifest_sha256": "95d171b46f06e95c256084066a5e24040a88a6d2ba346ab5127c3442431bd734",
+    "parts": 34,
+    "all_part_git_blob_ids_match_original": true,
+    "commit_compare": "exact one commit; 35 added paths only",
+    "original_zip_locally_verified": true,
+    "transfer": "programmatic Library text bridge to authenticated Git blobs, no owner/manual transport",
+    "remote_independent_reconstruction": "PENDING"
+  },
+  "repair": {
+    "pr": 817,
+    "head": "8027ffecbc240ea16785dd54e236ff2c0b42d0f7",
+    "tree": "03d59a94ca61a9019be10eafd6a365834fc5beb6",
+    "branch": "maintenance/research-stage4-original-zip-transport",
+    "changed_paths": [
+      ".github/workflows/research-checkpoint-directory-transport.yml",
+      "docs/research-portable-execution.md",
+      "tests/test_research_checkpoint_original_zip_transport.py",
+      "tools/research_checkpoint_directory_transport.py",
+      "tools/research_stage4_runner.py"
+    ],
+    "local_tests": {
+      "count": 8,
+      "result": "PASS"
+    },
+    "candidate_request_ref": "research/checkpoint-transport-requests/stage4-author-candidate-validation",
+    "prior_disposable_request": "3943a04da265f23e769310867b68654053d94be9",
+    "candidate_request_commit": "dc4c9ae22d5b5977aee35d96649cb4fbb4d8e5a5",
+    "candidate_run_id": 49023035051,
+    "candidate_status": "in_progress",
+    "normal_ci": [
+      {
+        "run": 49023055132,
+        "result": "success"
+      },
+      {
+        "run": 49023055125,
+        "result": "in_progress"
+      },
+      {
+        "run": 49023055147,
+        "result": "skipped"
+      },
+      {
+        "run": 49023055153,
+        "result": "in_progress"
+      }
+    ]
+  },
+  "coordination": {
+    "control_commit": "868c540162b7fa50228d8931466ef8b3644df7ff",
+    "control_sequence": 988,
+    "control_lifecycle": "IDLE",
+    "last_school": "fresno-state",
+    "merge_hold": "Gonzaga exclusive serialized Implementation; obtain coordinated safe protected-main merge window, reauthenticate control and main before guarded merge. No mutation attempted."
+  },
+  "historical_changes": false,
+  "protected_main_mutations": false,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "next": "Authenticate candidate execution and independent verification artifact (exact original parent digest, all 1462 rows, permanent acceptance) and normal exact-head CI. Coordinate merge window with Control Center/Gonzaga. Guarded merge with independent exact-parent/tree proof, then production STAGE4_AUTHOR request using original transport ref/manifest/hash on refreshed main. Stop at Stage 5 authorization boundary."
+}
