@@ -1,0 +1,60 @@
+{
+  "checkpoint": "0063",
+  "school_key": "boise-state",
+  "status": "STAGE_3A0_COMPLETE_VERIFIED",
+  "parent_checkpoint": "5df7e8592125b964a817be7a2d7212e53a3cc854",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "permanent_execution": {
+    "workflow_run": 49019799054,
+    "artifact_id": 16636111848,
+    "artifact_sha256": "f2b6d3bd68a571a717e2749fbc23d78752dab8ee0bf5c31122981d16449bc4f4",
+    "tool_blob": "17afe677c8a107935afb72f86b0eb0023f2ad76b",
+    "bundle_verification": "COMPLETE",
+    "command": "python tools/research_stage3a0.py boise-state <exact-0062.zip> --main-sha 3b21c427e6574255dcb3c2e08fe5953a473f9226",
+    "status": "COMPLETE",
+    "exit_code": 0,
+    "status_sha256": "140398ab4baf86a496197a7b67673ba33da57297fa654601feeb1d548a229baa",
+    "input_artifact_sha256": "b5ac5e62712fa4d1008a032e78ffa4e0d844280a3c0bb047f33ea39c88de3e5e",
+    "source_ledger_sha256": "f82bd447f283b4c57ee0cda5ecef0bb0206d0327031974020cd20d1197ab7ed1",
+    "output_ledger_sha256": "062fd244bb0a9ce63abd8d2536c1505fe8bc8ad92f422ab1e8cbecde9de26975",
+    "readiness_defects": 0,
+    "external_historical_research_used": false
+  },
+  "counts": {
+    "games": 254,
+    "regular_season": 219,
+    "postseason": 35,
+    "unclassified": 0,
+    "regular_season_sites": {
+      "HOME": 52,
+      "OPPONENT_HOME": 54,
+      "NEUTRAL": 0,
+      "UNKNOWN": 113
+    },
+    "date_blank_count": 83
+  },
+  "artifact": {
+    "name": "boise-state-stage3a0-checkpoint-0063.zip",
+    "sha256": "3c9caaee695f596815c3a7e379846c30b45be349cb32dc83f1d85e992b429860",
+    "bytes": 6922482,
+    "library_file_id": "libfile_5cd39821526c8191be311b215cafbfa4",
+    "file_id": "file_00000000a4688212a62b4ddbaf3632e7",
+    "library_path": "/boise-state-stage3a0-checkpoint-0063.zip",
+    "manifest_sha256": "af89b1ae29d1eb0b873049374492c4333f6cea4d4a8b4e5fbbe4deb19609887d",
+    "members": 16,
+    "manifested_members": 15
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent reopened ZIP verification of tool manifest, exact embedded 0062 parent, all output hashes and sizes, identical full ledger rows, exact disjoint complete queue populations, three byte-identical authoring sidecars, and both Pacific HOME assignments; persistent Library readback byte-identical.",
+    "rows_exact": 254,
+    "distinct_partition_ids": 254,
+    "authoring_sidecars_exact": 3,
+    "pacific_home_retained": true,
+    "historical_changes": 0
+  },
+  "stage3a0_complete": true,
+  "stage3a1_authorized": false,
+  "next_owner_boundary": "Stage 3A-1 authorization — H/A/N completion for the 113 UNKNOWN regular-season games"
+}
