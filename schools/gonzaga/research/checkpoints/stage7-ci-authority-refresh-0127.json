@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE7_CI_AUTHORITY_REFRESH_0127",
+  "school_key": "gonzaga",
+  "stage": "STAGE_7",
+  "status": "EXACT_CANDIDATE_PASS_REQUIRED_CI_REPLAY_PENDING",
+  "parent_commit": "4dde7195f8bce9c4bf08cc374f190168ade7dba9",
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "pr": 807,
+  "head": "504547310378f0c69505709a4f9b241e493e7266",
+  "candidate_zip_sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60",
+  "ci": {
+    "passed": [
+      48920550886,
+      48920550697
+    ],
+    "failed_run": 48920550684,
+    "failed_job": 150458410713,
+    "failed_step": "Replay live census after opponent-display normalization",
+    "error": "STAGE2_OPPONENT_DISPLAY_SUCCESSOR_PREDECESSOR_MISMATCH",
+    "authenticated_control_at_failure": "1d8924193250e452d370d92f3446cbf7da784481",
+    "failure_mode": "LIVE_CENSUS_AFTER_OPPONENT_DISPLAY",
+    "current_control": "090fb53c0fc200fd1a72ecada7fc68ccda12f7b8",
+    "current_control_operation": "STAGE2_CENSUS",
+    "current_control_status": "CAPABILITY_CENSUS_READY",
+    "fresh_runner_verification": "PASS",
+    "current_control_target": "cc76a6856bf31f2f794ea0f29297febeebc4c953",
+    "replay_rationale": "Material independent Fresno Implementation state transition to a fresh-verified census changes the live CI authority mode to LIVE_PROPOSAL_AFTER_CENSUS under existing workflow. One failed-jobs rerun requested on unchanged exact PR head; no CI routing edits or other-school mutation.",
+    "rerun_status": "in_progress"
+  },
+  "research_frozen": false,
+  "implementation_authorized": false,
+  "historical_mutations": 0,
+  "next": "Authenticate rerun result; if PASS and all required checks green, authenticate current main and PR head/mergeability, guarded merge and independently verify exact parents/tree; then permanent Freeze replay. If new failure, classify without repetitive retries or broadening repair."
+}
