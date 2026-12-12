@@ -151,6 +151,14 @@ def main():
         # Only a read-only candidate replay may rebind the old intent to the
         # exact newly approved current main. The original transport is unchanged.
         intent = dict(intent, expected_protected_main_sha=disposition_ref["approval_main_sha"])
+    # A read-only replay may explicitly bind a stale diagnostic intent to a
+    # newer protected main. Do not change its transport or any live request.
+    replay_main = body_value(body, "EXPANSION_CANDIDATE_MAIN_SHA", "[0-9a-f]{40}")
+    if replay_main is not None and disposition_ref is None:
+        require(git("merge-base", "--is-ancestor",
+                    intent["expected_protected_main_sha"], replay_main,
+                    check=False).returncode == 0, "CANDIDATE_MAIN_NOT_DESCENDANT")
+        intent = dict(intent, expected_protected_main_sha=replay_main)
     meta = validate_startup_intent(intent)
     main_sha = meta["expected_protected_main_sha"]
     require(git("rev-parse", "refs/remotes/origin/main").stdout.strip() == main_sha,
@@ -206,6 +214,15 @@ def main():
         residuals = sorted(r["source_game_id"] for r in report["canonical_identity_census"]["game_rows"]
                            if r["classification"] == "IDENTITY_REVIEW_BLOCKER")
         require(residuals == sorted(expected_residuals), "EXACT_RESIDUAL_IDENTITY_CENSUS_MISMATCH")
+        distinct = body_value(body, "EXPANSION_CANDIDATE_EXPECTED_DISTINCT_IDS",
+                              "[A-Za-z0-9_-]+(?:,[A-Za-z0-9_-]+)*")
+        if distinct is not None:
+            expected_distinct = distinct.split(",")
+            actual_distinct = sorted(r["source_game_id"] for r in report["canonical_identity_census"]["game_rows"]
+                                     if r["classification"] == "PROVISIONAL_NEW_CANONICAL"
+                                     and r["match_method"] == "DISTINCT_FROZEN_COHORT_FULL_SCORE_CLAIMS")
+            require(actual_distinct == sorted(set(expected_distinct)),
+                    "EXACT_DISTINCT_COHORT_CENSUS_MISMATCH")
         if disposition_ref is not None:
             disposition_receipt = report["owner_preintegration_correction"]
             require(disposition_receipt["counts"] == disposition_packet["counts"], "EXACT_DISPOSITION_COUNTS_MISMATCH")
