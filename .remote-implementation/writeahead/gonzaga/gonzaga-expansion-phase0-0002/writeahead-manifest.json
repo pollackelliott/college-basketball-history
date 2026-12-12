@@ -1,0 +1,72 @@
+{
+  "allowed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/gonzaga/conferences.csv",
+    "schools/gonzaga/notes.md",
+    "schools/gonzaga/opponents.csv",
+    "schools/gonzaga/source-games.csv",
+    "schools/gonzaga/source-notes.md",
+    "schools/gonzaga/venues.csv"
+  ],
+  "changed_file_sha256": {
+    "data/reference/programs.csv": "42809ceb2d76252aace27b8ac0250f729d3e5db58a74fbf746c5c5117f429170",
+    "data/reference/venue-names.csv": "e438c755aef08b7b1f47003aefa446c8cd7514213111965f81711b2142bb84c5",
+    "data/reference/venues.csv": "b2502440471b9bb3467a770d87267176df0b6268ef41992d58c649e915aa7cbb",
+    "schools/gonzaga/notes.md": "d7dcb1ce97d4652b1d7d1e6b0cd281fe7f90cd1aae5e67367a5d8439e28b3303",
+    "schools/gonzaga/opponents.csv": "6f4ab32ad0b9dc4eca0a72358652f558892151721ac988543ee46f59cd7bc620",
+    "schools/gonzaga/source-games.csv": "72061573d123b083ddc11ab339eb7675a204f622ba7099c6313ebdfb27c6eab0",
+    "schools/gonzaga/source-notes.md": "e1b6bcb0ba0891f726bef760bc82464c2c73b35dc12ee6d5d43b29b6c9dad36b",
+    "schools/gonzaga/venues.csv": "a73b546b4330c1124eca8a7e06b62e1816e2dc3e454f5fc2d7b2d589e54cbd12"
+  },
+  "changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/gonzaga/notes.md",
+    "schools/gonzaga/opponents.csv",
+    "schools/gonzaga/source-games.csv",
+    "schools/gonzaga/source-notes.md",
+    "schools/gonzaga/venues.csv"
+  ],
+  "commit_message": "Stage gonzaga all-history expansion Phase 0",
+  "expected_target_predecessor_sha": "f124b9098c68d53127dc7671bb9eb0604dd20b0b",
+  "global_lock_commit": "c46536330eb196f1b2db561e3264c296725cedaf",
+  "integration_freeze_sha256": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "EXPANSION_PHASE0",
+  "owner_preintegration_correction_receipt": null,
+  "owner_preintegration_correction_sha256": "",
+  "package_member_sha256": {
+    "conferences.csv": "73645dc8061576bacaa48732e052ff01a37fc76b1849620bcf22d72a110c5ea0",
+    "notes.md": "d7dcb1ce97d4652b1d7d1e6b0cd281fe7f90cd1aae5e67367a5d8439e28b3303",
+    "opponents.csv": "6f4ab32ad0b9dc4eca0a72358652f558892151721ac988543ee46f59cd7bc620",
+    "source-games.csv": "72061573d123b083ddc11ab339eb7675a204f622ba7099c6313ebdfb27c6eab0",
+    "source-notes.md": "e1b6bcb0ba0891f726bef760bc82464c2c73b35dc12ee6d5d43b29b6c9dad36b",
+    "venues.csv": "3097a57544ec8144bb6e5614d01d7ae4e01962e549f9756acdf7f1d7c8cc93ff"
+  },
+  "prepared_commit_sha": "d3156241be8c1c2328c5d2d59bd21d56a46cbf92",
+  "prepared_parent_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "prepared_tree_sha": "763c434b6c67fcbed7463e8a4f195657731064dd",
+  "protected_main_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "repository_validation": "PASS",
+  "request_id": "gonzaga-expansion-phase0-0002",
+  "request_sha256": "3fddebb3279ce395a8741713b709b1deb0b223f2b8d96a8830db08e986afd204",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "research_checkpoint_sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60",
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "sidecars": {
+    "expansion-stage1-reconciliation.json": "0a5e3a2e3a9a4c78a960941139de515af7b8f3f894b7df700dea7b195e6dc2c0",
+    "integration-freeze.json": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
+    "phase0-preview.json": "c5a800c50702c414b455150adb3ff5aed6c9e2b2b06c87fa5a26ea60020cad64",
+    "stage1-independent-proof.json": "9cb97074f36589ddc9864d8827ab942f8af9885da404045befc3cd6a3c4ddfcb"
+  },
+  "stage1_control_authority_sha": "9a7cacf8dcea4d24b0448f6565ae806a77b67cb5",
+  "stage1_independent_proof_sha256": "9cb97074f36589ddc9864d8827ab942f8af9885da404045befc3cd6a3c4ddfcb",
+  "target_branch": "data/gonzaga-onboarding",
+  "venue_reconciliation_sha256": ""
+}
