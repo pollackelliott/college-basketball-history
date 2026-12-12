@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "fresno-state-expansion-stage2-current-main-refresh-0001",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "school_key": "fresno-state",
+  "expected_protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_sha": "f8e1e4034f8b397b57913ec2cac5fd89bc17f824",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-phase0-0002/successor-manifest.json",
+    "sha256": "e568da2f7bed26bf5cbdf11726c339c84ba85fedb13263bca9e22f457a1a7ce8"
+  },
+  "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
+  "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "Existing owner-authorized Fresno State expansion Stage 2. Normalization request failed before acceptance on stale-main guard. Exact merge base f0388f9544e53dd13fd97d1c860814143a486931: eight target-only paths; five main-only paths limited to research checkpoint workflow, Gonzaga regression tests, CI rehearsal scope and onboarding hardening; zero overlap and no Fresno package changes. Preserve exact Freeze 0097, ten identity assignments and six deferred claims; permanent disjoint-path and package preservation checks required."
+  },
+  "authority": {
+    "expansion_phase0": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": true,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "origin": "Verified Stage 2 census sequence 966 and unaccepted stale-main normalization request f9e4033d8dda63d3774fe32f593428c9f9d00ec1.",
+    "authorization": "Owner Proceed; guarded disjoint refresh only, no owner gate or publication."
+  },
+  "previous_control_state_commit": "f9e4033d8dda63d3774fe32f593428c9f9d00ec1",
+  "previous_control_state_sha256": "4f3bd8d30fc36c97d7a330e8a8ffb3bd3ec39474d1936e66a81b3f5bd23a157b"
+}
