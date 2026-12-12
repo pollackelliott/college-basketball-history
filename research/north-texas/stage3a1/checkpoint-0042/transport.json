@@ -1,0 +1,45 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3A1",
+  "checkpoint": "0042",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "42db522733601093d879a649402e72d3737a7b15",
+  "parent_checkpoint_sha256": "00c5dec67f3f9fbc404eeb613744f5d3e4546d0d90ed9ecb8e34967896ceeb79",
+  "archive": "north-texas-stage3a1-0042.zip",
+  "archive_sha256": "f0312cb3c1d91b849e06dd999a315af90d948bda7e51ab4c3391be8c253b41dd",
+  "manifest_sha256": "ae4ae1db1bb10102e908406adadcac279d4c796d83875295f5b97512ed6f426e",
+  "manifested_members": 48,
+  "structured_stage3a1_ledger_sha256": "919b036966f1dba4ee6093e8c2b69fb5f49b64f7c58058d9401e99e07f5ca61b",
+  "pending_queue_sha256": "2aa04a8937b4181f764d03eaf8852fb942896f9d66113d88204264614a218266",
+  "researched_unresolved_sha256": "15d29dbe13380f8a83ae240037c2754a34402beffdcef1cec72dcadcc9b8b875",
+  "evidence_sha256": "b9b5ea2b79663413f27277a02d84e4541ae93f80276d44e2337182ef16aacb72",
+  "status_sha256": "2bf286c1415b734fe90e89c7525a0858ae12a4271e2f637563aaa4f249c4ade2",
+  "regular_season_games": 2632,
+  "site_census": {
+    "HOME": 1130,
+    "AWAY": 1055,
+    "NEUTRAL": 123,
+    "UNKNOWN": 324
+  },
+  "pending": 117,
+  "researched_unresolved": 207,
+  "pending_inherited_contradictions": 0,
+  "newly_classified": 10,
+  "newly_researched_unresolved": 5,
+  "source_families": {
+    "west_texas_a_m": "10 exact compatible reciprocal score/result/site rows; 5 incompatible score assertions retained as researched-unresolved. Accepted same-series location categories and examples used; PDF screenshot retrieval failed, extracted institutional table available."
+  },
+  "held_source_access": {
+    "austin_college": 36,
+    "central_oklahoma": 8,
+    "mcmurry": 7
+  },
+  "historical_fields_other_than_ten_new_sites_preserved": true,
+  "postseason_unchanged": true,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "transport": "Conversation-backed archive; GitHub locator only",
+  "next": "Target remaining high-yield institutional families Decatur Baptist, Daniel Baker, Texas A&M-Kingsville and others. Central Oklahoma service interruption and McMurry search failure are access limitations, not historical exhaustion. No repeated exhausted paths."
+}
