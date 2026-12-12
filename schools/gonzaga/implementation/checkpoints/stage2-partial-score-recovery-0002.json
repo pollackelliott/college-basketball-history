@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE2_PARTIAL_SCORE_COMPATIBILITY_RECOVERY",
+  "status": "CONTROL_CENTER_SCOPE_AUTHORIZATION_REQUIRED",
+  "school_key": "gonzaga",
+  "previous_recovery_checkpoint": "8078033ff807c5a87ceef8e5f134930c02f2146c",
+  "research_freeze_checkpoint": "bd916a687c6a713796bb8a44eb9ff1c3a575845d",
+  "freeze_sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60",
+  "protected_main_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "verified_phase0_target": "d3156241be8c1c2328c5d2d59bd21d56a46cbf92",
+  "phase0_verification": "d2c5d7695fdab03eaa07e056eb6f60cf7415ddb5",
+  "control_commit": "becc46ee0174f6abf2a71adb0bf72d5463afcbe1",
+  "control_sequence": 990,
+  "census_request": "gonzaga-expansion-stage2-census-0001",
+  "census_checkpoint_sha256": "298d0db2df57e746e4ce905c2a9c8581f4887bafcd901bd771501e559b241311",
+  "census_independent_verification": "PASS",
+  "census_status": "BLOCKED",
+  "source_package_blobs": {
+    "source-games.csv": "58f2c065491fe21f80ff3e3e0005a02b00f7b869",
+    "source-notes.md": "014253f38e4ef299431a4bbe3b1727579211ba71"
+  },
+  "population": {
+    "total": 2621,
+    "partial_score": 9,
+    "exhibition_wording_warnings": 6,
+    "semantic_drift": 0,
+    "tracked_mutation": "NONE"
+  },
+  "evidence_ledger": {
+    "commit": "197932b06b5b3bfa776045945146e277d544a16b",
+    "git_blob": "dea45f07b20d9654ae0346e0ab5a294fc0d3ebd2",
+    "sha256": "39fe3a5e923b8e6580d7ae6321fec06e12b3368246d2ea75163a3bd403d67a52",
+    "representation": "LEGACY_SOURCE_LOCATOR",
+    "rows": 568
+  },
+  "claims": [
+    {
+      "source_game_id": "GONZAGA-EXP-SF4752-013",
+      "season": "1949-1950",
+      "game_date": "",
+      "opponent_key": "whitman",
+      "team_score": "65",
+      "opponent_score": "",
+      "played_result": "W",
+      "frozen_source_row_sha256": "9994855b0e4b22e94f908cf574062409aa69b65d16ae8eb7639cea35a9ca27ae",
+      "source_locator": "Dec. 8, 1949 score reports agree Gonzaga won and scored 65; Whitman total appears as 20 in one OCR/source rendering and 29 in another"
+    },
+    {
+      "source_game_id": "GONZAGA-EXP-SF4752-032",
+      "season": "1951-1952",
+      "game_date": "1952-01-14",
+      "opponent_key": "eastern-oregon",
+      "team_score": "90",
+      "opponent_score": "",
+      "played_result": "W",
+      "frozen_source_row_sha256": "bcfc20e5ec4ca077842cb422338cd7d9ee67d2b0effef186935ad0d872b2795a",
+      "source_locator": "Jan. 15, 1952 detailed report: Gonzaga won on a neutral court at Baker on Monday night; reported finals across contemporary sources include 90-63, 90-62, and 90-41"
+    },
+    {
+      "source_game_id": "GONZAGA-EXP-SF4147-011",
+      "season": "1943-1944",
+      "game_date": "1944-02-06",
+      "opponent_key": "albina-shipyards",
+      "team_score": "",
+      "opponent_score": "47",
+      "played_result": "W",
+      "frozen_source_row_sha256": "6a40359e048c65116e08beb499bfea2c09ead5f8107321f1c6ed3c6494f26654",
+      "source_locator": "Feb. 7 reports agree Gonzaga beat Portland's Albina Hellships and opponent scored 47; Gonzaga total conflicts 57 vs 54; exact date 1944-02-06"
+    },
+    {
+      "source_game_id": "GONZAGA-EXP-NW5558-004",
+      "season": "1955-1956",
+      "game_date": "1956-03-03",
+      "opponent_key": "pacific-lutheran",
+      "team_score": "",
+      "opponent_score": "80",
+      "played_result": "L",
+      "frozen_source_row_sha256": "168cb2ceb4f70a72558f3812db901bcf56d8ef987292b3671e4a22dc14ad7738",
+      "source_locator": "Two contemporary accounts identify Saturday second NAIA District 1 playoff loss: PLU 80; Gonzaga 73 vs 72 disagreement"
+    },
+    {
+      "source_game_id": "GONZAGA-EXP-PLU-195657-001",
+      "season": "1956-1957",
+      "game_date": "1957-03-04",
+      "opponent_key": "pacific-lutheran",
+      "team_score": "68",
+      "opponent_score": "",
+      "played_result": "L",
+      "frozen_source_row_sha256": "8f4160c4352d2abe92e13699278f093cb95678d59ce2f560406b9654606b0b16",
+      "source_locator": "Mar 5 Oregon Statesman 'SPOKANE, March 4 ... Pacific Lutheran ... whipping the host Gonzaga ... 78-68'; Mar 5 Albany Democrat-Herald 'NAIA Tournament / Pacific Lutheran 72, Gonzaga 68'"
+    },
+    {
+      "source_game_id": "GONZAGA-EXP-OWNER-194243-002",
+      "season": "1942-1943",
+      "game_date": "1943-02-22",
+      "opponent_key": "whitman",
+      "team_score": "",
+      "opponent_score": "48",
+      "played_result": "W",
+      "frozen_source_row_sha256": "d4e94b5b72f5fa16fa006c3c6c772ad164bef827c82a08a43621e7038c2bcf93",
+      "source_locator": "https://oregonnews.uoregon.edu/lccn/sn85042470/1943-02-23/ed-1/seq-2/"
+    },
+    {
+      "source_game_id": "GONZAGA-EXP-OWNER-193738-001",
+      "season": "1937-1938",
+      "game_date": "1937-12-13",
+      "opponent_key": "whitman",
+      "team_score": "",
+      "opponent_score": "38",
+      "played_result": "W",
+      "frozen_source_row_sha256": "b23acb968b3abd6aa9670d22af919a778ccaea5d69687cdc0b80c2092e08a5d7",
+      "source_locator": "https://oregonnews.uoregon.edu/lccn/2006260039/1937-12-14/ed-1/seq-6/ocr/ ; https://oregonnews.uoregon.edu/lccn/sn90066132/1937-12-15/ed-1/seq-8/ ; https://oregonnews.uoregon.edu/lccn/2006260039/1938-02-21/ed-1/seq-4/"
+    },
+    {
+      "source_game_id": "GONZAGA-EXP-OWNER-193738-002",
+      "season": "1937-1938",
+      "game_date": "1937-12-14",
+      "opponent_key": "whitman",
+      "team_score": "",
+      "opponent_score": "53",
+      "played_result": "L",
+      "frozen_source_row_sha256": "55b12930e1424301b53a209a8cbdbbdb2af5ba486f5f1f131418554f1ced5ce4",
+      "source_locator": "https://oregonnews.uoregon.edu/lccn/sn90066132/1937-12-15/ed-1/seq-8/ ; https://oregonnews.uoregon.edu/lccn/2006260039/1938-02-21/ed-1/seq-4/"
+    },
+    {
+      "source_game_id": "GONZAGA-EXP-OWNER-193738-003",
+      "season": "1937-1938",
+      "game_date": "1938-01-07",
+      "opponent_key": "whitman",
+      "team_score": "27",
+      "opponent_score": "",
+      "played_result": "L",
+      "frozen_source_row_sha256": "e71711c8b126b8a1b54ee73d2b1acfc18c77a245dadef41ff37f7eae3e627da7",
+      "source_locator": "https://oregonnews.uoregon.edu/lccn/2006260039/1938-01-08/ed-1/seq-4/ocr/ ; https://oregonnews.uoregon.edu/lccn/2006260039/1938-02-21/ed-1/seq-4/"
+    }
+  ],
+  "diagnosis": [
+    {
+      "path": "tools/onboarding_plan.py",
+      "blob": "1a3de7ec00002f9f802f00a5e3c1c3d1ab92ef64",
+      "line": 1695,
+      "issue": "Rejects any single populated score."
+    },
+    {
+      "path": "tools/validate_data.py",
+      "blob": "4e72535348d0b91e57cf05aca70522e05bcaed24",
+      "line": 491,
+      "issue": "Canonical score-pair invariant rejects every partial score, irrespective of exact accepted outcome evidence."
+    },
+    {
+      "path": "tools/ingest_school.py",
+      "issue": "build_new_canonical already projects oriented score components and winner; audit every reconciliation and assertion path, not only new row creation."
+    },
+    {
+      "path": "tools/build_site_data.py",
+      "issue": "perspective_game already preserves null and integer independently, with result from winner; score_known means complete pair."
+    },
+    {
+      "path": "site/index.html",
+      "blob": "830950827f52fae4ea76aa7219049822cc9ab424",
+      "line": 357,
+      "issue": "scoreText suppresses known component when score_known false; comparative rendering similarly gates individual components. User-visible publication semantics require explicit scope beyond generic tools-only school delegation."
+    }
+  ],
+  "proposed_scope": "One consolidated permanent evidence-bound known-result partial-score representation mechanism; reuse existing Stage 1 evidence contract and authenticated legacy locator Freeze compatibility where applicable. Require exact source identity, accepted known component, separately established W/L, exact frozen source-row/ledger authority, linked assertion and canonical orientation. Unknown components remain blank/null, never zero or inferred; no general incomplete-score bypass. Preserve complete-score and both-blank behavior, score_known meaning and all identity/owner gates; display known component and explicit unknown component while never using incomplete scores for margin/complete-score analyses. Reject altered score/outcome, missing or ambiguous authority, unauthorized partial score, contradictory evidence/identity and fabricated completion. Exact target-school Stage 2 candidate rehearsal and end-to-end synthetic ingestion/publication regression, normal CI, guarded merge, independent parent/tree proof and fresh Stage 2 census against installed authority.",
+  "authority_boundary": "School-lane generic repair delegation is tools/tests/workflows/docs only and prohibits policy-authority/publication mutation. Existing invariant changes across canonical validation and actual site display require explicit bounded Control Center authorization before broadening the repair. No renewed Research, new historical approval, canonical mutation, owner gate approval, or publication authorized.",
+  "next": "Request one Control Center scope authorization, then implement and validate the consolidated permanent repair; retain exclusive Gonzaga implementation authority."
+}
