@@ -1,0 +1,19 @@
+{
+  "kind": "OWNER_AUTHORIZED_CHECKPOINT_RECOVERY",
+  "school_key": "north-texas",
+  "stage": "STAGE_3B",
+  "protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "recovery_checkpoint_commit": "510a75223358ba5f61ad6fc86cc9d26a0fba7113",
+  "recovery_archive_sha256": "5fd75c72fb0b9a1ba8ce6ab720474791a2aed2e8a1d614d1dc91f88e93e7a787",
+  "recovery_ledger_sha256": "0ecaa30b1ca256707a9d56b6357437339671b56f83fb5773211503e6d25dbf29",
+  "manifest_verification": "PASS 109 members, exact sizes and SHA-256, 2738 ledger rows",
+  "superseded_unavailable_checkpoint": "df273753c6d3526d6e47e8df425587541ba56583",
+  "superseded_archive_sha256": "086d25e6c4bfe2b7473aa79c4705303d4cb7f9bcc431094641bc5e103f7a366c",
+  "owner_text": "I do not have it. My last chat maxed out at 63. We will have to make do. You  have my approval to proceed from the point of 63, even if that means superseding, or in all likelihood repeating, the work done for 64",
+  "preserve_evidence_commits": [
+    "b477e3cdc987ae4969d2284a8d9bd5aabf4d6795",
+    "cc17a72ef47d6555f5ebedf0669e60772e1507cd"
+  ],
+  "authority": "Reconstruct only the Stage 3B successor from verified 0063. Preserve 0064 immutable as prior transport record, reuse independently supported findings, preserve literal assertions and both approved date/opponent corrections. No Stage 4 advancement or protected-main changes.",
+  "status": "RECOVERY_AUTHORIZED_NOT_COMPLETE"
+}
