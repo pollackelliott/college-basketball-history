@@ -25,6 +25,7 @@ from game_assertion_store import read_game_assertions
 from typing import Any
 
 from research_stage1_aggregate_coverage import OVERLAP_SCHEMA, validate_overlap_record
+from publish_historical_season_coverage import terminal_accounting_for_publication
 from research_stage1_early_accounting_closeout import ACCOUNTING_SCHEMA, validate_composed_accounting_entry
 
 from conference_reference import (
@@ -511,6 +512,29 @@ def validated_historical_accounting(
             }
         )
     return sorted(result, key=lambda item: item["season_label"])
+
+
+def validated_terminal_accounting(repo_root: Path, program_key: str, seasons: dict) -> list[dict]:
+    """Publish diagnostic source accounting without treating it as game counts."""
+    result = []
+    for record in terminal_accounting_for_publication(repo_root, program_key):
+        season = normalize_scope_season(record["season"])
+        if season not in seasons:
+            raise ValueError(
+                "Terminal source accounting season lacks documented canonical games: "
+                + program_key + "/" + season
+            )
+        result.append({
+            "season_label": season,
+            "terminal_classification": record["terminal_class"],
+            "reported_institutional_record": record["reported_institutional"],
+            "identified_source_record": record["identified_competitive"],
+            "independent_additional_loss_possible": True,
+            "unidentified_game_count_asserted": False,
+            "note": record["publication_caveat"],
+            "owner_disposition": record["owner_disposition"],
+        })
+    return result
 
 
 def json_text(payload: Any) -> str:
@@ -1224,6 +1248,10 @@ def main() -> int:
             seasons,
             accounting_authority_cases,
         )
+        terminal_accounting = validated_terminal_accounting(repo_root, program_key, seasons)
+        terminal_accounting_by_season = {
+            item["season_label"]: item for item in terminal_accounting
+        }
         coverage_by_season = {item["season_label"]: item for item in coverage}
         accounting_by_season = {
             item["season_label"]: item for item in accounting
@@ -1247,6 +1275,9 @@ def main() -> int:
                        if season_label in coverage_by_season else {}),
                     **({"historical_accounting": accounting_by_season[season_label]}
                        if season_label in accounting_by_season else {}),
+                    **({"terminal_source_accounting_uncertainty":
+                        terminal_accounting_by_season[season_label]}
+                       if season_label in terminal_accounting_by_season else {}),
                 }
             )
 
@@ -1336,6 +1367,8 @@ def main() -> int:
             "seasons": season_summaries,
             **({"historical_season_coverage": coverage} if coverage else {}),
             **({"historical_season_accounting": accounting} if accounting else {}),
+            **({"terminal_source_accounting_uncertainties": terminal_accounting}
+               if terminal_accounting else {}),
             "opponents": opponent_summaries,
             "games": perspective_games,
             **conference_metadata,
