@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE6_PRE_FREEZE_SELF_CHALLENGE_0124",
+  "school_key": "gonzaga",
+  "stage": "STAGE_6",
+  "status": "COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS",
+  "parent_commit": "cc2182b20ab90660e4218ac6c93ea3ea6fa3fba8",
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "policy": {
+    "agents": "600653cdfddd42384a17bfe46c510e4aa4daf941",
+    "self_challenge": "36a30a99bf9dece72cb102e6519e63e9cbcb8864",
+    "convergence": "91e4e72b4125728100ce721da4fef993f149a4b2"
+  },
+  "stage5_complete": true,
+  "stage6_complete": true,
+  "stage7_authorized": false,
+  "research_frozen": false,
+  "acceptance": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "authoring_run": 48917424429,
+    "authoring_job": 150448018067,
+    "independent_job": 150448714580,
+    "independent_verification": "PASS",
+    "artifact_id": 16591857900,
+    "artifact_sha256": "10b905393aa7e3b1745f10194724dbdfe72c6d3695dfcbf3bddfd19e93e3a26f",
+    "checkpoint_sha256": "5396c748c8534e0683d507bd9a04a0fd5444c5292a02d80b78144a9ff8882c12",
+    "manifest_sha256": "a1f5a8cba25cbc9824c28ff65bd780e2e270c7a44198ca55636547b8cc25e7f8",
+    "manifest_members_verified": 16,
+    "library_file_id": "libfile_711735a6fb0c8191a49e5f2856851688",
+    "archive_name": "gonzaga-stage6-verified-successor-checkpoint-0124.zip",
+    "six_file_package_sha256": "808e7a987c0362ed91a390c527d530a86ac704b5caa14dacce013bad64c5ac73",
+    "supersedes_package_sha256": "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658",
+    "stage3b_successor_commit": "197932b06b5b3bfa776045945146e277d544a16b",
+    "stage3b_successor_zip_sha256": "a3f3a13811e24c931575f41cc7ae5238bee5d7b05d8dde43df37f6824f341ec4",
+    "stage3b_semantic_reconciliation": "PASS",
+    "opponent_home_sidecar_rows": 211,
+    "owner_scan_approval_commit": "8580adc7425fbd8132ddc740448d0008eeeb04bd",
+    "owner_scan_sha256": "63e53f62cdd696a738ded104b395a60da1afe66b1c7bb77045eb529b28c0f2e7",
+    "owner_scan_byte_identical": true,
+    "owner_scan_identities": 24,
+    "owner_scan_games": 104
+  },
+  "historical_population": {
+    "supplemental_games": 568,
+    "regular_season": 550,
+    "postseason": 18,
+    "inherited_source_rows": 2053,
+    "unidentified_aggregate_gap": 422,
+    "aggregate_gap_is_not_inferred_game_population": true,
+    "known_partial_scores": 9,
+    "both_scores_unknown": 9,
+    "home": 199,
+    "away": 212,
+    "neutral": 24,
+    "unknown": 133,
+    "accepted_top_level_scope": "1958-59+",
+    "scope_disposition": "CONFIRM_REUSABLE_BASELINE",
+    "scope_basis": "Exact accepted scope authenticated by permanent expansion coverage proof; no new scope supersession. Supplemental population does not clip the complete institutional history.",
+    "historical_fields_changed_in_stage6": [
+      "Three previously blank exact dates; append-only evidence citations"
+    ],
+    "all_other_fields_preserved": true
+  },
+  "self_challenge": {
+    "exact_dates": {
+      "working_blank_count": 241,
+      "recovered": 3,
+      "final_blank_count": 238,
+      "decades": {
+        "1900s": 2,
+        "1910s": 13,
+        "1920s": 42,
+        "1930s": 30,
+        "1940s": 85,
+        "1950s": 66
+      },
+      "largest_classes": {
+        "montana": 103,
+        "portland": 48,
+        "idaho": 22,
+        "oregon-state": 14,
+        "whitworth": 8,
+        "eastern-washington": 6,
+        "seattle-u": 6
+      },
+      "recoveries": [
+        "GONZAGA-EXP-OSU-007 1925-02-14",
+        "GONZAGA-EXP-OSU-016 1957-12-14",
+        "GONZAGA-EXP-SF4752-014 1949-12-13"
+      ],
+      "reconciliation_commit": "197932b06b5b3bfa776045945146e277d544a16b",
+      "retained_conflict": "Utah 1938-12-23 official reciprocal date versus contemporary December 23 report 'last night'; do not resolve by inference.",
+      "basis": [
+        "Reused 159 exact project canonical matches and 158 prior reciprocal source crosswalk rows from 114 school packages; screened the four dated canonical/blank working candidates and checked exact institutional reciprocal source rows. Three accepted; Utah conflict preserved.",
+        "103 Montana blanks originate in official Gonzaga series table, not lost date transcription. Bounded final check of Montana 2024 institutional Records & History game-by-game and series tables confirms early game-by-game records omit exact days (visual p.6) and series structure is season/site/result/score.",
+        "48 Portland blanks trace to the official 2009-10 guide p.88 four-per-season game-by-game table; primary and WCC series tables do not supply days. Prior Stage 1 source-limit and Stage 3A institutional evidence document scope and early limitations. Secondary Sports-Reference schedules may offer leads, but a surfaced date is not independently corroborated institutional authority; no unsupported row recovery or second per-game search cycle.",
+        "Idaho, Oregon State and other residual families were reviewed through prior source-limit checkpoints, official year-by-year/series tables, available reciprocal rows and bounded contemporary searches. Remaining gaps concentrated entirely in 1907-58."
+      ],
+      "source_links": [
+        "https://gogriz.com/documents/download/2024/7/16/Records___History.pdf",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/portlandpilots.com/documents/2009/11/19/2009-10_UP-MBB-Media-Guide-reduced.pdf",
+        "https://s3.amazonaws.com/wccsports.com/documents/2017/11/16/_west_m_baskbl_2017_18_misc_non_event__18MBB_WCC_Almanac.pdf",
+        "https://scholarworks.umt.edu/grizzlybasketball_yearbooks/"
+      ],
+      "access_limits": "Montana 1955, 1956 and 1957 yearbook downloads failed at repository PDF transport; Portland p.88 screenshot failed, parsed table and prior exact source authority available. These are access limitations, not claims the documents or historical dates do not exist.",
+      "disposition": "TERMINAL_RESEARCHED_HISTORICAL_DEBT"
+    },
+    "unknown_han": {
+      "count": 133,
+      "decades": {
+        "1900s": 2,
+        "1920s": 13,
+        "1930s": 12,
+        "1940s": 70,
+        "1950s": 36
+      },
+      "largest_classes": {
+        "idaho": 18,
+        "portland": 18,
+        "whitworth": 15,
+        "whitman": 14,
+        "eastern-washington": 13,
+        "seattle-u": 10
+      },
+      "accounted_rows": 133,
+      "stage6_recoveries": 0,
+      "basis": "Prior completed 0075/0076 exact project evidence census and nine linked unresolved canonical/assertion matches; 0077 and subsequent class-level institutional reviews closed 126 regular-season cases. Seven additional postseason unknowns have explicit Stage 3B source accounting. Current main comparison from 0076 evidence base: 53 commits, 77 changed paths, only SDSU published source/opponent package changed; SDSU does not occur in residual opponent population. No new comparable reciprocal opportunity identified. Preserve conflicting Idaho and other source claims; no site inference by geography or scheduling.",
+      "evidence_paths": [
+        "schools/gonzaga/research/checkpoints/stage3a1-current-canonical-census-0075.json",
+        "schools/gonzaga/research/checkpoints/stage3a1-project-evidence-closeout-0076.json",
+        "schools/gonzaga/research/checkpoints/stage3a1-institutional-source-review-0077.json"
+      ],
+      "disposition": "TERMINAL_RESEARCHED_HISTORICAL_DEBT"
+    },
+    "home": {
+      "exact_rows_chronology_checked": 196,
+      "exact_conflicts": 0,
+      "unresolved_venue_rows": 3,
+      "unresolved_locality": 0,
+      "publication_blockers": 0,
+      "era_concentration": {
+        "1954-1955": 2,
+        "1956-1957": 1
+      },
+      "recoveries": 0,
+      "ids": [
+        "GONZAGA-EXP-COI-006",
+        "GONZAGA-EXP-COI-007",
+        "GONZAGA-EXP-PLU-195657-001"
+      ],
+      "basis": "College of Idaho December 1954 pair falls within immediate Coliseum opening transition, Gonzaga retrospective and institutional results support Spokane not exact gym. March 1957 PLU playoff contemporary Oregon Statesman explicitly names Gonzaga host and Spokane but not building. Institutional Cave/Coliseum history, original Montana State two-venue evidence, earlier bounded venue and tournament research show residual alternate-facility possibility; no forced principal assignment. January 13 1956 exact Cave exception and principal chronology unchanged.",
+      "approved_chronology_receipt": "schools/gonzaga/research/checkpoints/stage3a2-home-arena-owner-approval-0095.json",
+      "approved_preview_sha256": "1d9b9a8d6d39ff6318493a5cac0821ea3cbc9729481ca35a30b99e8ba400135e",
+      "disposition": "TERMINAL_RESEARCHED_HISTORICAL_DEBT"
+    },
+    "venue_identity": {
+      "local_rows": 4,
+      "definite_reuses": 3,
+      "reuses": [
+        "VEN-000640",
+        "VEN-000143",
+        "VEN-000479"
+      ],
+      "new_candidates": 1,
+      "new_candidate": "Administration Building Gymnasium (The Cave; College Hall Gymnasium), Spokane WA, 1905; one physical building; no corresponding registry identity at base/current main; provisional until guarded Implementation",
+      "ambiguous_identities": 0,
+      "research_base_registry_blob": "a8fe070d235a3aa26568f2bbc1cbd15c612d5983",
+      "current_registry_blob": "7af7fb7aa5fc52c5e36b961686a5660061e1e708",
+      "venue_summary_consistency": "PASS"
+    },
+    "neutral_postseason": {
+      "regular_neutral_historical_building_gaps": 15,
+      "regular_neutral_location_gaps": 1,
+      "modern_regular_neutral_building_gaps": 0,
+      "postseason_total": 18,
+      "postseason_exact_building_gaps": 15,
+      "postseason_location_gaps": 4,
+      "material_site_gap_rows": 158,
+      "researched_site_gap_rows": 158,
+      "unaccounted_site_gap_rows": 0,
+      "basis": "Same-game reciprocal and official event/host/participant class challenges previously completed in Stages 3A3 and 3B; 1949 SJSU neutral row exact date recovered without locality/venue inference. Prior bounded 0103 review documents CWU, Cheney, Tacoma, Whitworth, PLU and other district tournament evidence, literal conflicts, available contemporary results and access limitations. No NCAA games in supplemental population. Historical location-first regular-season standard; no extra building-only searches where locality established. Non-NCAA postseason unresolved retained only with documented event-specific source exhaustion within accessible evidence.",
+      "disposition": "TERMINAL_RESEARCHED_HISTORICAL_DEBT"
+    },
+    "ncaa_rounds": {
+      "supplemental_rows": 0,
+      "inherited_rows_reviewed": 76,
+      "populated": 76,
+      "blank": 0,
+      "inherited_source_blob": "341318bb63535a04d2a73a457a3d1e5c90356b54",
+      "counts": {
+        "R64": 28,
+        "R32": 24,
+        "Sweet Sixteen": 14,
+        "Elite Eight": 6,
+        "Final Four": 2,
+        "Championship": 2
+      },
+      "site_gaps": 0,
+      "source": "https://gozags.com/sports/2018/6/12/trads-gonz-ncaa-appearances-html",
+      "basis": "All 28 actual men's tournament appearance sequences 1995 and 1999-2026 excluding canceled 2020 verified against institutional men's NCAA appearance history; bracket-based R64/R32 nomenclature preserved even where contemporary 2012-2015 label is second/third rounds. No pre-1979 R64; no round conflicts or supported corrections."
+    },
+    "opponents": {
+      "mapping_rows": 58,
+      "distinct_identities": 52,
+      "current_registry_rows": 365,
+      "registry_blob": "ef925f04011e63b68f0b8e8ec1b95784bc55f613",
+      "unresolved": 0,
+      "obvious_current_program_splits": 0,
+      "ambiguous_current_program_matches": 0,
+      "modern_non_d1_rows": 0,
+      "owner_approved_non_d1_identities": 24,
+      "basis": "Compared normalized exact local source/canonical labels and keys to current global program registry; no current-D1 key/flag mismatch or exact current-program label split. Prior accepted identity decisions and exact byte-identical owner scan preserved. Current source package changes concern SDSU only, no new residual-opponent evidence."
+    }
+  },
+  "limitations": [
+    "Accessible source-family convergence rather than claim of exhaustive every-newspaper or archive search. Failed yearbook downloads and prior archival transport limits remain documented.",
+    "No unsupported dates, scores, venues, host roles or aggregate games inferred. Secondary date leads without corroborating evidence retained as uncertainty; no new engineering."
+  ],
+  "pre_freeze_self_challenge": "PASS",
+  "next": "STOP at Stage 7 authorization boundary. On explicit Proceed, authenticate terminal 0124 receipt and exact verified successor; use permanent immutable Research Freeze tooling only. Do not reopen completed stages or initiate Implementation."
+}
