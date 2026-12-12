@@ -1007,18 +1007,19 @@
     "san-diego-state-expansion-release-preview-0003",
     "san-diego-state-expansion-release-gate2-0001",
     "san-diego-state-expansion-release-production-0001",
-    "fresno-state-expansion-phase0-0002"
+    "fresno-state-expansion-phase0-0002",
+    "fresno-state-expansion-stage2-census-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "fresno-state-expansion-stage2-census-0001",
+  "active_request_sha256": "d66bde2d72a8470fa8ab9c947b2eb2c045e338c10ef36b0815d361355006290b",
+  "active_school_key": "fresno-state",
+  "active_target_branch": "data/fresno-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2724,8 +2725,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/fresno-state/fresno-state-expansion-phase0-0002/writeahead-manifest.json",
     "writeahead_manifest_sha256": "1decfc15b6c8f983bcd11b7f5a427c263506caa076c071b7a7ba8f248dd0865d"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "48916504955",
+  "lock_acquisition_request_commit": "6b8124713f64ee65ed14e0d4850a3f8e23a3affe",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
