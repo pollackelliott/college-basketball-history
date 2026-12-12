@@ -184,5 +184,67 @@ class UncertainInceptionCoverageTests(unittest.TestCase):
                 coverage.validate_registered_coverage(jb(self.payload),case=case,school=self.school,base=self.base,
                     identified_games=[("G1","1900-1901")])
 
+    def test_registered_inception_metadata_and_publication(self):
+        from all_history_expansion_integration import metadata_projection
+        from program_history import history_coverage_errors, publication_history_start, season_is_published_history
+        from validate_data import generated_publication_scope_errors
+        raw = jb(self.payload)
+        case = {"school_key":self.school,"research_base_sha":self.base,"identified_rows":1,
+                "input_schema":"COMPOSED_COVERAGE_V2","owner_disposition":self.authority["owner_disposition"],
+                "parent_checkpoint_sha256":"b"*64,"uncertain_inception_coverage":self.authority,
+                "accounting_contradiction_seasons":[],"active_unquantified_seasons":[],"eligibility_exclusions":[]}
+        proof = coverage.validate_registered_coverage(raw, case=case, school=self.school,base=self.base,
+            identified_games=[("G1","1901-1902")])
+        program = {"program_key":self.school,"public_page_enabled":"Yes","history_coverage_status":"LEGACY_TOP_LEVEL_ONLY",
+            "program_inception_season":"","history_start_season":"1903-1904","history_scope_status":"OWNER_CONFIRMED",
+            "history_scope_basis":"FIRST_TOP_LEVEL_SEASON","history_scope_intervals":"","history_scope_notes":"synthetic"}
+        baseline = {"program":program,"scope_row":{"top_level_scope":"1903-04+"}}
+        report = {"researched_inception_season":"","uncertain_inception_coverage":proof}
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            path = root/coverage.AUTHORITY_PATH; path.parent.mkdir(parents=True)
+            path.write_bytes(jb({"schema_version":1,"authority_type":"OWNER_APPROVED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT","cases":[case]}))
+            projected, scope, changed = metadata_projection(baseline,report,repo_root=root)
+            self.assertEqual(projected,{**program,"history_coverage_status":"COMPLETE_INSTITUTIONAL"})
+            self.assertEqual(scope,baseline["scope_row"])
+            self.assertFalse(changed)
+            self.assertEqual(history_coverage_errors(projected,True,repo_root=root),[])
+            self.assertEqual(publication_history_start(projected,repo_root=root),"1901-1902")
+            for season, expected in (("1899-1900",False),("1900-1901",False),("1901-1902",True),("1902-1903",False),("1903-1904",True)):
+                self.assertEqual(season_is_published_history(season,projected,repo_root=root),expected)
+            for bad in ({**report,"researched_inception_season":"1900-1901"},
+                        {**report,"uncertain_inception_coverage":{**proof,"coverage_payload_sha256":"0"*64}}):
+                with self.assertRaises(ValueError):
+                    metadata_projection(baseline,bad,repo_root=root)
+            self.assertTrue(history_coverage_errors({**projected,"program_inception_season":"1900-1901"},True,repo_root=root))
+            package = root/"schools"/self.school; package.mkdir(parents=True)
+            early = {"uncertain_inception_coverage":coverage.registered_coverage_summary(case),"school_key":self.school,
+                "research_base_sha":self.base,"parent_checkpoint_sha256":"c"*64,"eligibility_exclusions":[],
+                "class_a":[],"class_b":[],"composed_component_audit_sha256":"d"*64}
+            companion = {"coverage":[],"accounting_contradictions":[],"eligibility_exclusions":[],
+                         "composed_component_audit_sha256":"d"*64}
+            fence = chr(96)*3
+            notes = "## Early-history uncertainty\n\n"+fence+"json\n"+jb(early).decode()+fence+"\n\n"
+            notes += "## Research-exhausted institutional aggregate coverage gap\n\n"+fence+"json\n"+jb(companion).decode()+fence+"\n"
+            notes += coverage.coverage_block(raw)
+            (package/"source-notes.md").write_text(notes)
+            (package/"source-games.csv").write_text("source_game_id,season_label\nG1,1901-1902\nI1,1903-1904\n")
+            published = coverage.verify_published_coverage(root,self.school,required=True)
+            self.assertIsNone(published["competitive_varsity_inception_season"])
+            self.assertIsNone(published["season_positions"][0]["competitive_game_count"])
+            self.assertEqual(published["season_positions"][2]["competitive_game_count"],0)
+            document={"program":{"history_start_season":"1903-1904"},"games":[{"season_label":"1901-1902"}],
+                "seasons":[{"season_label":"1901-1902"}],"institutional_coverage_uncertainty":published}
+            self.assertEqual(generated_publication_scope_errors(projected,document,repo_root=root),[])
+            self.assertTrue(generated_publication_scope_errors(projected,{**document,"seasons":[{"season_label":"1900-1901"}]},repo_root=root))
+            self.assertTrue(generated_publication_scope_errors(projected,{**document,"institutional_coverage_uncertainty":{}},repo_root=root))
+            (package/"source-games.csv").write_text("source_game_id,season_label\nG1,1901-1902\nBAD,1900-1901\n")
+            with self.assertRaises(ValueError):
+                coverage.verify_published_coverage(root,self.school,required=True)
+            path.unlink()
+            self.assertTrue(history_coverage_errors(projected,True,repo_root=root))
+            with self.assertRaises(ValueError):
+                metadata_projection(baseline,report,repo_root=root)
+
 if __name__ == "__main__":
     unittest.main()
