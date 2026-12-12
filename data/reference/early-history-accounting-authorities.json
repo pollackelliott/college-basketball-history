@@ -1792,6 +1792,281 @@
       "schema_version": 1,
       "school_key": "north-texas",
       "season_census_sha256": "535226b78c69b7054d10bddd5efc33e7c39c95d508297dd28081fcf2c13a102b"
+    },
+    {
+      "accounting_contradiction_seasons": [
+        {
+          "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+          "blocker_ids": [
+            "TXST-BLOCK-ACCOUNTING",
+            "TXST-BLOCK-RECIPROCAL"
+          ],
+          "competing_assertions": [
+            {
+              "assertion_kind": "SEASON_RECORD",
+              "authority": "institutional",
+              "literal_excerpt": "1921–22 (5-10-1)",
+              "member_sha256": "4966b99755b59de621d8a49df5a5c012de8582864bab2ff0883710c005aaa275",
+              "record": {
+                "games": 16,
+                "losses": 10,
+                "ties": 1,
+                "wins": 5
+              },
+              "source_citation": "https://dc.library.txstate.edu/sites/default/files/2025-01/UA_BSK-2002.pdf#page=67",
+              "source_member": "source-assertions-0005.csv"
+            },
+            {
+              "assertion_kind": "SEASON_RECORD",
+              "authority": "institutional",
+              "literal_excerpt": "1921-22 | 5-9-1",
+              "member_sha256": "f1b4c3d6f151a6bcddec2c065de655522c5631767f8f5778448295c30156d11a",
+              "record": {
+                "games": 15,
+                "losses": 9,
+                "ties": 1,
+                "wins": 5
+              },
+              "source_citation": "https://txst.com/sports/2010/8/16/MBB_0816105126.aspx",
+              "source_member": "source-assertions-0003.csv"
+            },
+            {
+              "accounting_conflict": "San Antonio uncertain played status; UNT annual publisher win is TXST loss but 2025–26 series assigns same scores to 1920–21. No new game/season admission.",
+              "asserted_result": "W",
+              "assertion_id": "TXST-CLAIM-01",
+              "assertion_kind": "INDIVIDUAL_GAME",
+              "authority": "institutional",
+              "blocker_id": "TXST-BLOCK-ACCOUNTING",
+              "literal_excerpt": "W | San Antonio Ind. | L",
+              "member_sha256": "4966b99755b59de621d8a49df5a5c012de8582864bab2ff0883710c005aaa275",
+              "opponent_literal": "San Antonio Ind.",
+              "reconciliation_status": "UNRESOLVED_COMPETING_ASSERTION",
+              "season": "1921-1922",
+              "source_citation": "https://dc.library.txstate.edu/sites/default/files/2025-01/UA_BSK-2002.pdf#page=67",
+              "source_member": "source-assertions-0005.csv"
+            },
+            {
+              "accounting_conflict": "San Antonio uncertain played status; UNT annual publisher win is TXST loss but 2025–26 series assigns same scores to 1920–21. No new game/season admission.",
+              "asserted_result": "L",
+              "assertion_id": "TXST-CLAIM-02",
+              "assertion_kind": "INDIVIDUAL_GAME",
+              "authority": "institutional",
+              "blocker_id": "TXST-BLOCK-RECIPROCAL",
+              "literal_excerpt": "Southwest Texas W 50-12",
+              "member_sha256": "4966b99755b59de621d8a49df5a5c012de8582864bab2ff0883710c005aaa275",
+              "opponent_literal": "Southwest Texas",
+              "reconciliation_status": "UNRESOLVED_COMPETING_ASSERTION",
+              "season": "1921-1922",
+              "source_citation": "https://meangreensports.com/documents/download/2013/6/25/_ntex_m_baskbl_2010_11_misc_non_event__record-book.pdf#page=56",
+              "source_member": "source-assertions-0005.csv"
+            },
+            {
+              "accounting_conflict": "San Antonio uncertain played status; UNT annual publisher win is TXST loss but 2025–26 series assigns same scores to 1920–21. No new game/season admission.",
+              "asserted_result": "L",
+              "assertion_id": "TXST-CLAIM-03",
+              "assertion_kind": "INDIVIDUAL_GAME",
+              "authority": "institutional",
+              "blocker_id": "TXST-BLOCK-RECIPROCAL",
+              "literal_excerpt": "Southwest Texas W 46-16",
+              "member_sha256": "4966b99755b59de621d8a49df5a5c012de8582864bab2ff0883710c005aaa275",
+              "opponent_literal": "Southwest Texas",
+              "reconciliation_status": "UNRESOLVED_COMPETING_ASSERTION",
+              "season": "1921-1922",
+              "source_citation": "https://meangreensports.com/documents/download/2013/6/25/_ntex_m_baskbl_2010_11_misc_non_event__record-book.pdf#page=56",
+              "source_member": "source-assertions-0005.csv"
+            }
+          ],
+          "evidence_members": [
+            "source-assertions-0003.csv",
+            "source-assertions-0005.csv"
+          ],
+          "identified_record": {
+            "games": 15,
+            "losses": 9,
+            "ties": 1,
+            "wins": 5
+          },
+          "inferred_game_rows_or_result_allocations": false,
+          "institutional_record": {
+            "games": 16,
+            "losses": 10,
+            "ties": 1,
+            "wins": 5
+          },
+          "limits": "Archived newspaper access failed; target guides and UNT annual vs series remain contradictory; no supported additional identities or season assignment.",
+          "mechanical_delta": {
+            "games": 1,
+            "losses": 1,
+            "ties": 0,
+            "wins": 0
+          },
+          "remaining_actionable_leads": [],
+          "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+          "season": "1921-1922",
+          "source_note": "Earlier institutional 5–10–1 assertion compared with current 5–9–1 and 15 named games. Neither assertion creates any additional game."
+        }
+      ],
+      "active_unquantified_seasons": [
+        {
+          "blocker_id": "TXST-ACTIVE-1915-1916",
+          "competitive_game_count_established": false,
+          "season": "1915-1916",
+          "varsity_eligibility_established": true,
+          "varsity_evidence": [
+            {
+              "literal_excerpt": "easy victory over Normal In the Initial bame of the season",
+              "member_sha256": "4234ae64aec839c8c2bcb9d7a1bc8c5909f5b8f1468fd37066b0f2c400d75a54",
+              "source_citation": "https://texashistory.unt.edu/ark:/67531/metapth433027/m1/8/",
+              "source_member": "source-assertions-0004.csv"
+            }
+          ]
+        },
+        {
+          "blocker_id": "TXST-ACTIVE-1917-1918",
+          "competitive_game_count_established": false,
+          "season": "1917-1918",
+          "varsity_eligibility_established": true,
+          "varsity_evidence": [
+            {
+              "literal_excerpt": "Southwestern basket ball team defeated Southwest Texas normal",
+              "member_sha256": "4234ae64aec839c8c2bcb9d7a1bc8c5909f5b8f1468fd37066b0f2c400d75a54",
+              "source_citation": "https://texashistory.unt.edu/ark:/67531/metapth609231/m1/2/",
+              "source_member": "source-assertions-0004.csv"
+            }
+          ]
+        },
+        {
+          "blocker_id": "TXST-ACTIVE-1919-1920",
+          "competitive_game_count_established": false,
+          "season": "1919-1920",
+          "varsity_eligibility_established": true,
+          "varsity_evidence": [
+            {
+              "literal_excerpt": "SOUTHWEST TEXAS W 29-6",
+              "member_sha256": "4234ae64aec839c8c2bcb9d7a1bc8c5909f5b8f1468fd37066b0f2c400d75a54",
+              "source_citation": "https://gobearkats.com/documents/download/2025/8/12/records_menbb_2025.pdf#page=30",
+              "source_member": "source-assertions-0004.csv"
+            }
+          ]
+        }
+      ],
+      "aggregate_only_seasons": [],
+      "blocker_partition": {
+        "accounting": [
+          "TXST-BLOCK-ACCOUNTING",
+          "TXST-BLOCK-RECIPROCAL"
+        ],
+        "aggregate": [],
+        "eligibility_exclusion": [
+          "TXST-BLOCK-CORONAL",
+          "TXST-BLOCK-PLAYED"
+        ],
+        "unestablished_activity": [
+          "TXST-ACTIVITY-1904-1905",
+          "TXST-ACTIVITY-1905-1906",
+          "TXST-ACTIVITY-1906-1907",
+          "TXST-ACTIVITY-1907-1908",
+          "TXST-ACTIVITY-1908-1909",
+          "TXST-ACTIVITY-1909-1910",
+          "TXST-ACTIVITY-1910-1911",
+          "TXST-ACTIVITY-1911-1912",
+          "TXST-ACTIVITY-1912-1913",
+          "TXST-ACTIVITY-1913-1914",
+          "TXST-ACTIVITY-1914-1915",
+          "TXST-ACTIVITY-1916-1917",
+          "TXST-ACTIVITY-1918-1919"
+        ],
+        "unknown_result": [],
+        "unquantified": [
+          "TXST-ACTIVE-1915-1916",
+          "TXST-ACTIVE-1917-1918",
+          "TXST-ACTIVE-1919-1920"
+        ]
+      },
+      "blocking_residuals_sha256": "c21eb4fa08cdaa10c141c09c3270fdbbfcbdf7cdcee36ae1fe015c14aa291dd8",
+      "component_evidence_sha256": "a2be77af7525f2cfb431c5f0f07966721c0490b1559e8aca7bea011ebb978ef4",
+      "eligibility_exclusions": [
+        {
+          "authority": "institutional",
+          "blocker_id": "TXST-BLOCK-PLAYED",
+          "candidate_id": "TXST-UNADMITTED-SAN-ANTONIO-1921-22",
+          "claims_game_never_played": false,
+          "competitive_eligibility_established": false,
+          "disposition": "OWNER_APPROVED_NONADMISSION_UNRESOLVED_VARSITY_ELIGIBILITY",
+          "historical_basis": "Current unknown played status and older W/L marker; no supported competitive inclusion.",
+          "literal_excerpt": "San Antonio Independent - N/A",
+          "member_sha256": "2e1d0d0b717e98981dc201d7efd4ed154ad33a2602e8c1d3079bd85433aab18f",
+          "remaining_actionable_leads": [],
+          "season": "1921-1922",
+          "source_citation": "Txst record book.pdf, PDF p.39, col.1",
+          "source_member": "literal-source-lines.csv"
+        },
+        {
+          "authority": "institutional",
+          "blocker_id": "TXST-BLOCK-CORONAL",
+          "candidate_id": "TXST-UNADMITTED-CORONAL-1916",
+          "claims_game_never_played": false,
+          "competitive_eligibility_established": false,
+          "disposition": "OWNER_APPROVED_NONADMISSION_UNRESOLVED_VARSITY_ELIGIBILITY",
+          "historical_basis": "Unestablished men’s varsity eligibility and contradictory outcome.",
+          "literal_excerpt": "Coronal 20 Normal 11. ... in favor of Normal.",
+          "member_sha256": "4234ae64aec839c8c2bcb9d7a1bc8c5909f5b8f1468fd37066b0f2c400d75a54",
+          "remaining_actionable_leads": [],
+          "season": "1915-1916",
+          "source_citation": "https://texashistory.unt.edu/ark:/67531/metapth610646/m1/3/",
+          "source_member": "source-assertions-0004.csv"
+        }
+      ],
+      "identified_ledger_sha256": "036b9c98fe4e6754a8f8461bedeeb6d2d013b6c5b0398c0e6798e1c70058bb16",
+      "identified_rows": 1462,
+      "input_schema": "COMPOSED_COVERAGE_V2",
+      "owner_disposition": "https://github.com/pollackelliott/college-basketball-history/commit/302d01aabda7749479c0895657f0c7428925c597",
+      "parent_checkpoint_sha256": "826b1ac64f56f5c1e55d12aa847d16290dea12f8e90d545bbdd1b73883b4b508",
+      "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+      "schema_version": 1,
+      "school_key": "texas-state",
+      "season_census_sha256": "259fe773fa58f5b440c33796ade590a6c8d16b58c8e0a039b89f75a54360231c",
+      "uncertain_inception_coverage": {
+        "coverage_payload_sha256": "eccb9206e0d17571cfbba47b758ccdace9219160ba76bfe517ad772c5d89842c",
+        "coverage_schema": "UNCERTAIN_COMPETITIVE_INCEPTION_V1",
+        "earliest_identified_competitive_season": "1915-1916",
+        "established_dormant_seasons": [
+          "1943-1944"
+        ],
+        "organizational_origin_season": "1904-1905",
+        "original_census_sha256": "9201d44ae84ea6dc7bf02a683a0e9161aaa5b3be78874cf80996534a58a811e1",
+        "original_checkpoint_sha256": "a6eb4a19a0d99b2bcbae519cbc77ab5eb8a85220fc6adb3d2b5651047a0e4890",
+        "original_ledger_sha256": "a57701f3d1e6a5594c4fc9eef5e3db84bb9ef691abb00321e6427e4c7252d0e0",
+        "original_manifest_member": "checkpoint-manifest-0007.json",
+        "original_manifest_sha256": "d08cd58493c4eba9e7a1a7cbc85abd20565c99f89c2a5a04817257bbdd18fa97",
+        "original_queue_sha256": "828d21deeea1ff9e400869444a0887d599c1ff55c91fe0d40c6896bff5a8d01a",
+        "original_source_members": {
+          "original_census_sha256": "season-census.csv",
+          "original_ledger_sha256": "stage1-working-ledger.csv",
+          "original_queue_sha256": "pre-record-book-season-queue.csv",
+          "owner_approval_sha256": "owner-approval-0007.json"
+        },
+        "owner_approval_sha256": "fc0288f8a0a6074e2155a1bff94a081d3309b5d45cebc1aa04b24e0b961509bb",
+        "owner_disposition": "https://github.com/pollackelliott/college-basketball-history/commit/302d01aabda7749479c0895657f0c7428925c597",
+        "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+        "school_key": "texas-state",
+        "supplemental_cutoff": "1983-1984",
+        "unestablished_activity_seasons": [
+          "1904-1905",
+          "1905-1906",
+          "1906-1907",
+          "1907-1908",
+          "1908-1909",
+          "1909-1910",
+          "1910-1911",
+          "1911-1912",
+          "1912-1913",
+          "1913-1914",
+          "1914-1915",
+          "1916-1917",
+          "1918-1919"
+        ]
+      }
     }
   ],
   "schema_version": 1
