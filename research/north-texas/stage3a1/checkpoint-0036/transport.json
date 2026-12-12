@@ -1,0 +1,51 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3A1",
+  "checkpoint": "0036",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "feca10c0aac2d77b1090427b137c4f96421efb80",
+  "parent_checkpoint_sha256": "24c553649fa4dbeb3c6b6108385d0a4b8894f33a5baee49e3ed5594b8a46feef",
+  "archive": "north-texas-stage3a1-0036.zip",
+  "archive_sha256": "17ee36bbfe489c90d364172198689e742b2925bd49fb6e36570afa5fccc454ce",
+  "manifest_sha256": "d9e8706bd507c33c1cd24f7a2feba61c865917c89cba038d08d7bf5ba18fd640",
+  "manifested_members": 42,
+  "structured_stage3a1_ledger_sha256": "d08667861e4905088a79d8feaf184f82dafd4b071ca84b93c56c00373ce723de",
+  "pending_queue_sha256": "b2be170f4647a8491a526fe57a5ea24ebdc13d515f3e9cbdad8cf3f0dad8dfaf",
+  "researched_unresolved_sha256": "1e844791c1b7a491e9564dc8ae63f6b6c1aeec5722c842806ed3da7280f91a13",
+  "status_sha256": "f9d007b0ee9effe3c6b8e9f2f79779341d43ad17f2ff872b8c89f88b83081c68",
+  "reciprocal_evidence_sha256": "f99764250ae697560bf9134cf061235ac1fa2097a7d98f0c843945d2a168a7b8",
+  "contradiction_queue_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "regular_season_games": 2632,
+  "site_census": {
+    "HOME": 1120,
+    "AWAY": 1050,
+    "NEUTRAL": 104,
+    "UNKNOWN": 358
+  },
+  "pending": 222,
+  "researched_unresolved": 136,
+  "pending_inherited_contradictions": 0,
+  "newly_classified": 0,
+  "newly_researched_unresolved": 43,
+  "source_families": {
+    "abilene_christian": {
+      "unresolved": 21,
+      "reason": "Original year-by-year score tables have no site notation"
+    },
+    "trinity_texas": {
+      "unresolved": 22,
+      "reason": "Official archive lacks applicable early game-level records"
+    }
+  },
+  "held_source_access": {
+    "austin_college": 36,
+    "hardin_simmons": 22
+  },
+  "historical_ledger_byte_identical": true,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "transport": "Conversation-backed archive; GitHub locator only",
+  "next": "Remaining coherent institutional source families; Austin College retrieval failure is not historical exhaustion; Hardin-Simmons discovery pending."
+}
