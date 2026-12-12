@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE7_MERGE_ORDER_REFRESH_0128",
+  "school_key": "gonzaga",
+  "stage": "STAGE_7",
+  "status": "IMPLEMENTATION_HOLD_LIFTED_ARENA_PR_MERGE_ORDER_PENDING",
+  "parent_commit": "ffba396dcf8966cb6d6c62989e1076b8e98d08ec",
+  "protected_main_sha": "b3acbb9485e40e876c537c94d2cdb70564115e46",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "authority": "Control Center authorizes resume of PR 807 and Stage 7 after Fresno COMPLETE sequence 988; coordinate merge order with PR 811; no Implementation.",
+  "control": {
+    "commit": "d62a26bff26edd5fdfc96106ecd9d86e1196034e",
+    "sequence": 988,
+    "lifecycle": "IDLE",
+    "transaction": "COMPLETE",
+    "active_school": null,
+    "production_proof": "PASS",
+    "school": "fresno-state",
+    "merge_sha": "b3acbb9485e40e876c537c94d2cdb70564115e46"
+  },
+  "policy": {
+    "agents": "600653cdfddd42384a17bfe46c510e4aa4daf941",
+    "expansion": "79f96aed29b49d68b47a9d8cf089034a85f31bc4",
+    "portable": "9462b21c4ff60d0121e732965e9eb195a08a15de"
+  },
+  "candidate": {
+    "pr": 807,
+    "prior_head": "504547310378f0c69505709a4f9b241e493e7266",
+    "prior_base": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+    "prior_candidate_zip_sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60",
+    "candidate_library_file_id": "libfile_66d24a26d0148191aa10b9f4019c0b71",
+    "intervening_main_commits": 26,
+    "overlap": [
+      "tools/all_history_expansion_freeze.py"
+    ],
+    "current_main_tool_blob": "fd20e682e18f44461a55211bd24b89a4f53c84a2",
+    "prepared_combined_tool_blob": "bb3c59148af72809f14ca39a17171827895f7f30",
+    "regression_blob": "40b7f28b8047a8a9e991248bb98098d4a2762533",
+    "current_main_test_blob": "a5e22d37c5b36f7de6d39c893b5ccd63d13f7b58",
+    "preparation": "Reapplied exact legacy helper and manifest binding to new main while preserving the uncertain-inception coverage parameters and gates. Blob prepared only; not yet tested or attached to refreshed PR. No claim of refreshed candidate PASS."
+  },
+  "coordination": {
+    "priority": "PR 811 first, PR 807 second",
+    "reason": "PR 811 already undergoing refreshed checks; avoid invalidating both exact main-bound candidate rehearsals through competing merges.",
+    "pr811_head": "5c944964be17ea9e93c8d07dfa442bc13bdf7b4b",
+    "pr811_comment_id": 7655662439,
+    "pending_runs": [
+      48998318890,
+      48998318868
+    ],
+    "pr807_branch_unchanged": true
+  },
+  "historical_mutations": 0,
+  "research_frozen": false,
+  "implementation_authorized": false,
+  "next": "After PR 811 merges and independent exact-parent/tree proof is available, authenticate latest main and compare the two changed paths to prepared base. Reuse prepared combined blob if exact base file matches; refresh PR 807 against exact main, run normal CI and exact candidate rehearsal, guarded merge and independent proof, permanent writer/fresh verify. No new CI engineering or historical changes."
+}
