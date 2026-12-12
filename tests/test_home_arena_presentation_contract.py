@@ -157,11 +157,58 @@ class HomeArenaContractTest(unittest.TestCase):
         fine["precision_exceptions"]["V"] = "1923 to 1930"
         with self.assertRaises(ValueError):
             preview_text(fine)
+        for label in ("1923-24–1930-04", "1923-00–1930-04", "1923-02-29–1930-04",
+                      "1923-02–1930-04-31", "1923-1924–1930-1931"):
+            with self.subTest(exception=label), self.assertRaises(ValueError):
+                invalid = model(row("V", "Gym", label, 1923))
+                invalid["precision_exceptions"] = {"V": label}
+                preview_text(invalid)
         actual = self.actual("northwestern")
-        bad = copy.deepcopy(actual)
-        bad["home"] = bad["home"].replace("1910–1939", "1910-1939")
-        with self.assertRaises(ValueError):
-            verify_rendered(NORTHWESTERN, bad)
+        for label in ("1910-1939", "1910 to 1939", "1910–39", "1910-11–1938-39"):
+            with self.subTest(rendered=label):
+                for layout in ("desktop", "mobile"):
+                    bad = copy.deepcopy(actual)
+                    # Alter exactly one layout, leaving the structured rows intact.
+                    if layout == "desktop":
+                        bad["home"] = bad["home"].replace("1910–1939", label, 1)
+                    else:
+                        before, sep, after = bad["home"].rpartition("1910–1939")
+                        self.assertTrue(sep)
+                        bad["home"] = before + label + after
+                    with self.assertRaisesRegex(ValueError, layout):
+                        verify_rendered(NORTHWESTERN, bad)
+                # Even matching malformed preview and public output cannot pass.
+                bad = copy.deepcopy(actual)
+                bad["home"] = bad["home"].replace("1910–1939", label)
+                bad["homeRows"][0][2] = label
+                invalid = copy.deepcopy(NORTHWESTERN)
+                invalid["rows"][0]["years"] = label
+                with self.assertRaisesRegex(ValueError, "range format"):
+                    verify_rendered(invalid, bad)
+
+    def test_season_endpoints_project_without_historical_mutation(self):
+        from home_chronology_contract import project_primary_rows
+        for first, last, expected in (
+            ("1923-24", "1929-30", "1923–1930"),
+            ("1951-1952", "1955-1956", "1951–1956"),
+            ("1956-57", "1981-82", "1956–1982"),
+            ("1982-83", "PRESENT", "1982–Present"),
+        ):
+            with self.subTest(first=first, last=last):
+                ledger = {"source_program_key": "fixture", "venue_id": "V",
+                          "venue_key": "gym", "canonical_name": "Gym",
+                          "relationship_type": "PRIMARY_HOME",
+                          "relationship_start": first, "relationship_end": last,
+                          "relationship_date_precision": "season"}
+                unchanged = copy.deepcopy(ledger)
+                result, = project_primary_rows("fixture", [ledger], strict=True)
+                self.assertEqual(result["display_years"], expected)
+                self.assertEqual(ledger, unchanged)
+                self.assertEqual(result["relationship_start"], first)
+                self.assertEqual(result["relationship_end"], last)
+                self.assertIn(expected, preview_text(model(row(
+                    "V", "Gym", result["display_years"], result["display_start_year"],
+                    last == "PRESENT"))))
 
     def test_explicit_empty_chronology_does_not_invent_a_card(self):
         empty = model()

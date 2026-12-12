@@ -6,6 +6,7 @@ No historical inference, data mutation, owner approval or deployment claim.
 from __future__ import annotations
 
 import argparse
+import datetime as dt
 import hashlib
 import json
 import re
@@ -27,6 +28,19 @@ def require(ok, message):
 
 def nonblank(value):
     return isinstance(value, str) and bool(value.strip()) and value == value.strip() and "\n" not in value
+
+
+def valid_precision_endpoint(value):
+    """A finer endpoint is a real calendar year/month/day, never a season."""
+    if not re.fullmatch(r"[0-9]{4}(?:-[0-9]{2}(?:-[0-9]{2})?)?", value):
+        return False
+    parts = value.split("-")
+    try:
+        dt.date(int(parts[0]), int(parts[1]) if len(parts) > 1 else 1,
+                int(parts[2]) if len(parts) > 2 else 1)
+    except ValueError:
+        return False
+    return True
 
 
 def validate_model(model):
@@ -60,11 +74,12 @@ def validate_model(model):
         if row["venue_id"] in exceptions:
             require(exceptions[row["venue_id"]] == row["years"], "precision exception mismatch")
             # Only explicit month/day precision, never season labels or malformed year ranges.
-            endpoint = r"(?:[0-9]{4}(?:-[0-9]{2}(?:-[0-9]{2})?)?)"
-            require(all(re.fullmatch(endpoint + r"–(?:" + endpoint + r"|Present)", v)
-                        for v in spans) and any(re.search(r"[0-9]{4}-[0-9]{2}(?:-|–|$)", v)
-                                                for v in spans),
-                    "exception must retain explicit finer precision")
+            pairs = [v.split("–") for v in spans]
+            require(all(len(pair) == 2 and valid_precision_endpoint(pair[0])
+                        and (pair[1] == "Present" or valid_precision_endpoint(pair[1]))
+                        for pair in pairs)
+                    and any("-" in endpoint for pair in pairs for endpoint in pair),
+                    "exception must retain valid calendar finer precision")
         elif row["years"] == "Dates not established":
             require(row["start_year"] == 0 and not row["current"], "unknown dates mismatch")
         else:

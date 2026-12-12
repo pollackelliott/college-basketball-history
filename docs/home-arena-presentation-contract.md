@@ -54,7 +54,9 @@ card is a projection, not a source of game assignments or continuous tenancy.
     interrupted ranges and genuine uncertainty. Explicitly owner-approved
     finer-precision exceptions must be bound to the exact venue and exact
     range in the approved model's optional `precision_exceptions` mapping;
-    this is not permission to bypass standard formatting.
+    the exception must use valid calendar month/day precision (ISO year-month
+    or year-month-day endpoints), not season notation or invalid dates. This
+    is not permission to bypass standard formatting.
 
 The owner-directed examples are Illinois (Formerly Assembly Hall), Northwestern
 (temporary/interim/shared interim homes and grouped Welsh-Ryan Arena stints),
