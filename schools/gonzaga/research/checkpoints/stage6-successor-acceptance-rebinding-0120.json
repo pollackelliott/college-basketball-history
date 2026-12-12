@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE6_EXACT_SUCCESSOR_ACCEPTANCE_REBINDING_0120",
+  "school_key": "gonzaga",
+  "stage": "STAGE_6",
+  "parent_commit": "185877d19a7862523d5090dec8dff20399c8bdb1",
+  "protected_main_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage5_complete": true,
+  "stage6_authorized": true,
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "original": {
+    "package_sha256": "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658",
+    "workflow_run": 48896903106,
+    "artifact": 16581725700,
+    "artifact_sha256": "9da77d05901ca412ae4be49074b67e1f8265a147aa8cda82d3e9bfa6b0a26fc3"
+  },
+  "successor": {
+    "package_sha256": "808e7a987c0362ed91a390c527d530a86ac704b5caa14dacce013bad64c5ac73",
+    "workflow_run": 48914621016,
+    "artifact": 16590637206,
+    "artifact_sha256": "1f3ed46d4d0713097fa5b031006118d553fa23964d89e9d0856d35b1a2c08782",
+    "parent_zip_sha256": "a3f3a13811e24c931575f41cc7ae5238bee5d7b05d8dde43df37f6824f341ec4",
+    "source_games_sha256": "4200d92b8824f8611184a045eb9d9101626d86a13b30e9b5e611da67cc6f6304",
+    "notes_sha256": "a670e16cb3d4b5d81fbec954c6b689b1c9b7b4dc080173fbe70730008a5f8a68"
+  },
+  "verified_diff": {
+    "games": 568,
+    "changed_rows": [
+      {
+        "id": "GONZAGA-EXP-OSU-007",
+        "date": "1925-02-14"
+      },
+      {
+        "id": "GONZAGA-EXP-OSU-016",
+        "date": "1957-12-14"
+      },
+      {
+        "id": "GONZAGA-EXP-SF4752-014",
+        "date": "1949-12-13"
+      }
+    ],
+    "changed_fields": [
+      "game_date",
+      "append-only provenance notes"
+    ],
+    "unchanged_package_members": [
+      "opponents.csv",
+      "venues.csv",
+      "conferences.csv",
+      "source-notes.md"
+    ],
+    "notes_md_change": "Only Stage 3B checkpoint SHA-256",
+    "other_historical_changes": 0,
+    "acceptance_errors": 10,
+    "partial_score_errors": 9,
+    "home_exception_errors": 1,
+    "other_errors": 0,
+    "warnings": 0,
+    "blank_dates": 238,
+    "site_debt": 158,
+    "unaccounted_site_debt": 0
+  },
+  "status": "EXACT_SUCCESSOR_HASH_REBINDING_REQUIRED",
+  "next": "Use existing exact package-bound acceptance compatibility mechanism only: retain original digest and add exact authenticated successor digest; existing complete partial-score population, provenance, exact HOME row and school/population requirements unchanged. Negative regression for third unapproved digest, and exact successor positive proof. Coordinate maintenance merge under existing delegation; no further historical mutation."
+}
