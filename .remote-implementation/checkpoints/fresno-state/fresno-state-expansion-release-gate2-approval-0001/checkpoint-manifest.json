@@ -1,0 +1,30 @@
+{
+  "approval_proof_sha256": "995388af465f6964fe5e1ce45654c73950ed133f680781436a69796e13a0f027",
+  "approved_plan_hash": "952be10d291ee4ca5d8a9829bc70a623db704cb062a3acaa12b13383ea59505c",
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "fresno-state-expansion-release-production-proof-0001"
+  },
+  "gate2_merge_packet_path": ".remote-implementation/checkpoints/fresno-state/fresno-state-expansion-release-gate2-approval-0001/gate2-merge-packet.json",
+  "gate2_merge_packet_sha256": "eb8f9b084bf9204264c5bdb990c5d2a031f698f4aca84c3b9b6121f82e9c8346",
+  "kind": "REMOTE_IMPLEMENTATION_OWNER_GATE_2_APPROVED_CHECKPOINT",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "be1fbc567e2e5cc237237d20f7dceb285d9a6f97",
+  "pr_number": 812,
+  "preview_checkpoint_sha256": "badd1456bd318ae7275674ba550076b924e89a46166ca3a95d22a1e786d20277",
+  "preview_deployment_id": 8497076198,
+  "preview_url": "https://college-basketball-history-duymqp9e9-elliott-pollacks-projects.vercel.app",
+  "preview_verification_sha256": "da570faff4a8409c5e2fcdc942c328b63a69a53b891684a880876bf4d564ed9c",
+  "production_proof": false,
+  "production_request_id": "fresno-state-expansion-release-production-proof-0001",
+  "protected_main_sha": "2cc1793265b04c07a9b3496a3f24c6e809a5ac6e",
+  "release_manifest_sha256": "8943c4db9da800a19042f2641782934913c35c520e3db4ddad0422f80e770751",
+  "request_id": "fresno-state-expansion-release-gate2-approval-0001",
+  "request_sha256": "3652cd99ea0c3be118ef9e8c69e0d2b14e37518d675191e6ce6372a475031f5f",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "status": "OWNER_GATE_2_APPROVED",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_sha": "be1fbc567e2e5cc237237d20f7dceb285d9a6f97"
+}
