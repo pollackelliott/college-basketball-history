@@ -570,6 +570,79 @@ class ExpansionFreezeTests(unittest.TestCase):
             with self.assertRaisesRegex(ExpansionFreezeError, "required chronology accounting absent"):
                 verify_expansion(self.repo, self.output)
 
+    def _legacy_locator_fixture(self):
+        rows = self._rows("expansion-source-games.csv")
+        for row in rows:
+            row["raw_text"] = ""
+        self._rewrite("expansion-source-games.csv", SOURCE_FIELDS, rows)
+        source = self.delta / "expansion-source-games.csv"
+        notes = self.delta / "expansion-source-notes.md"
+        evidence = {"rows": [{
+            "source_game_id": row["source_game_id"], "source": "Fixture archive",
+            "locator": row["source_page"], "representation": "LEGACY_SOURCE_LOCATOR",
+            "source_row_sha256": canonical_row_sha256(row),
+        } for row in rows]}
+        raw = canonical_json_bytes(evidence)
+        notes.write_bytes(notes.read_bytes() + b"\n" + freeze._LEGACY_LOCATOR_HEADING.encode()
+                          + b"\n\n```json\n" + raw + b"```\n")
+        binding = ("legacy", self.base, freeze.sha256_file(source), freeze.sha256_bytes(raw), len(rows))
+        return binding, evidence
+
+    def test_legacy_locator_requires_exact_bound_population_and_fresh_verify(self):
+        binding, _ = self._legacy_locator_fixture()
+        with self.assertRaisesRegex(ExpansionFreezeError, "unauthorized legacy"):
+            self._freeze()
+        with patch.object(freeze, "_LEGACY_LOCATOR_BINDING", binding):
+            self._freeze()
+            self.assertEqual(verify_expansion(self.repo, self.output)["status"],
+                             "VERIFIED_EXPANSION_RESEARCH_FROZEN")
+            self.assertEqual(self._manifest()["expansion"]["legacy_source_locator_evidence"]["count"], 2)
+        with self.assertRaisesRegex(ExpansionFreezeError, "unauthorized legacy"):
+            verify_expansion(self.repo, self.output)
+
+    def test_legacy_locator_rejects_changed_rows_or_evidence(self):
+        binding, _ = self._legacy_locator_fixture()
+        source = self.delta / "expansion-source-games.csv"
+        original = source.read_bytes()
+        notes = self.delta / "expansion-source-notes.md"
+        original_notes = notes.read_bytes()
+        with patch.object(freeze, "_LEGACY_LOCATOR_BINDING", binding):
+            rows = self._rows("expansion-source-games.csv")
+            for field, value in (("source_page", "changed locator"), ("team_score", "999"),
+                                 ("raw_text", "fabricated literal"), ("source_game_id", "EXP-2")):
+                changed = [dict(row) for row in rows]
+                changed[0][field] = value
+                self._rewrite("expansion-source-games.csv", SOURCE_FIELDS, changed)
+                with self.subTest(field=field), self.assertRaisesRegex(ExpansionFreezeError, "unauthorized legacy"):
+                    self._freeze()
+            source.write_bytes(original)
+            for altered in (original_notes.replace(b"Fixture archive", b"Unverified archive"),
+                            original_notes + b"\n" + freeze._LEGACY_LOCATOR_HEADING.encode() + b"\n"):
+                notes.write_bytes(altered)
+                with self.assertRaisesRegex(ExpansionFreezeError, "legacy source-locator"):
+                    self._freeze()
+            notes.write_bytes(original_notes.split(freeze._LEGACY_LOCATOR_HEADING.encode())[0])
+            with self.assertRaisesRegex(ExpansionFreezeError, "must preserve literal raw_text"):
+                self._freeze()
+
+    def test_legacy_locator_requires_row_level_bijection_even_with_bound_fixture_digest(self):
+        binding, evidence = self._legacy_locator_fixture()
+        notes = self.delta / "expansion-source-notes.md"
+        prefix = notes.read_bytes().split(freeze._LEGACY_LOCATOR_HEADING.encode())[0]
+        for defect in ("duplicate", "locator", "row_digest", "source", "representation"):
+            changed = json.loads(json.dumps(evidence))
+            first = changed["rows"][0]
+            if defect == "duplicate":
+                first["source_game_id"] = changed["rows"][1]["source_game_id"]
+            else:
+                field = "source_row_sha256" if defect == "row_digest" else defect
+                first[field] = ""
+            raw = canonical_json_bytes(changed)
+            notes.write_bytes(prefix + freeze._LEGACY_LOCATOR_HEADING.encode() + b"\n\n```json\n" + raw + b"```\n")
+            with self.subTest(defect=defect), patch.object(freeze, "_LEGACY_LOCATOR_BINDING", (*binding[:3], freeze.sha256_bytes(raw), binding[4])):
+                with self.assertRaisesRegex(ExpansionFreezeError, "legacy source-locator"):
+                    self._freeze()
+
     def test_02_identical_inputs_produce_identical_zip(self):
         second = self.root / "freeze-2.zip"
         one = self._freeze()
