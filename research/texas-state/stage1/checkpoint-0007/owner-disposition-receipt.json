@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "current_main_observed": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "parent_checkpoint": "0006",
+  "parent_checkpoint_sha256": "3cdebb5e7a54614f378b120c697e7f6b4751fdc155d518528365ece58af42fc9",
+  "proposal_sha256": "421e414c672736186abbac521b8034ee1f894012f3ae72c3ac40418b4c9fe96e",
+  "owner_reply_verbatim": "I approve. Proceed",
+  "owner_reply_local_date": "2026-12-11",
+  "approved_dispositions": [
+    {
+      "id": "TXST-EARLY-01",
+      "disposition": "Recognize 1904–05 organizational origin; preserve uncertainty about competitive varsity inception and early season coverage. No unsupported zero or schedule."
+    },
+    {
+      "id": "TXST-EARLY-02",
+      "disposition": "Do not admit Coronal Institute game without evidence of men's varsity participation; preserve conflicting results."
+    },
+    {
+      "id": "TXST-EARLY-03",
+      "disposition": "Retain 15 identified 1921–22 games and 5–9–1; preserve possible additional San Antonio Independent game and competing institutional totals."
+    },
+    {
+      "id": "TXST-EARLY-04",
+      "disposition": "Retain two established North Texas identities; preserve four competing reciprocal assertions without adding unsupported identities or assigning disputed seasons."
+    }
+  ],
+  "checkpoint": "0007",
+  "portable_checkpoint_sha256": "a6eb4a19a0d99b2bcbae519cbc77ab5eb8a85220fc6adb3d2b5651047a0e4890",
+  "manifest_sha256": "d08cd58493c4eba9e7a1a7cbc85abd20565c99f89c2a5a04817257bbdd18fa97",
+  "approval_member_sha256": "fc0288f8a0a6074e2155a1bff94a081d3309b5d45cebc1aa04b24e0b961509bb",
+  "assessment_member_sha256": "718120a039590434d654d6a1021685d018274824c1cbf9ff4cc5b21f16d0d944",
+  "ledger_sha256": "a57701f3d1e6a5594c4fc9eef5e3db84bb9ef691abb00321e6427e4c7252d0e0",
+  "identified_games": 1462,
+  "known_record": {
+    "wins": 855,
+    "losses": 606,
+    "ties": 1
+  },
+  "baseline_games": 1249,
+  "top_level_scope": "1984-85+",
+  "status": "OWNER_DISPOSITIONS_APPROVED_PERMANENT_CLOSEOUT_BLOCKED",
+  "blocker": "Exact competitive varsity inception and 13 unconfirmed activity season positions cannot be asserted under current expansion active/dormant contract. Current COMPOSED_COVERAGE_V2 may support separate accounting and eligibility exclusions but requires exact candidate/registry binding and validation; no Texas State case installed. Two known-result partial scores also require exact evidence binding.",
+  "stage1_complete": false,
+  "permanent_audit_executed": false,
+  "transport": "Only this receipt is Git-committed; full portable checkpoint remains conversation artifact.",
+  "next": "Control Center disposition of inception/unknown season activity representation, preserving owner-approved dispositions. Prepare permanent exact composed candidate only after that boundary is resolved."
+}
