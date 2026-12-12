@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE6_PERMANENT_SUCCESSOR_AUTHOR_0123",
+  "school_key": "gonzaga",
+  "stage": "STAGE_6",
+  "parent_commit": "43a4e67a52eb46fb698becd28f5e357c87ea2833",
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage5_complete": true,
+  "stage6_authorized": true,
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "merge": {
+    "pr": 806,
+    "sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+    "first_parent": "f0388f9544e53dd13fd97d1c860814143a486931",
+    "second_parent": "4c2a4716100cb444e61ba8da381bae516488cc96",
+    "independent_parent_verification": "PASS",
+    "head_tree_diff_count": 0,
+    "normal_ci": {
+      "48916167743": "PASS",
+      "48916167735": "PASS",
+      "48916167718": "PASS",
+      "48916168154": "PASS"
+    }
+  },
+  "original_package_sha256": "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658",
+  "successor_package_sha256": "808e7a987c0362ed91a390c527d530a86ac704b5caa14dacce013bad64c5ac73",
+  "candidate": {
+    "run": 48915516357,
+    "authoring": "PASS",
+    "independent_verification": "PASS",
+    "games": 568,
+    "owner_scan_identities": 24,
+    "owner_scan_games": 104,
+    "repository_mutations": 0
+  },
+  "successor_parent": {
+    "commit": "197932b06b5b3bfa776045945146e277d544a16b",
+    "path": "research/gonzaga/stage6-date-reconciliation-0118",
+    "manifest_blob": "1f7a6f662515115fcd190b536c6029ff6989c4d9",
+    "zip_sha256": "a3f3a13811e24c931575f41cc7ae5238bee5d7b05d8dde43df37f6824f341ec4"
+  },
+  "request": {
+    "sha": "2b2a8c2066c3bbca3d9c004c306e95cbe0d27114",
+    "branch": "research/checkpoint-transport-requests/gonzaga-stage6-permanent-author-0123",
+    "runs": [
+      {
+        "id": 48917424429,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "status": "MERGED_PROTECTED_MAIN_SUCCESSOR_AUTHOR_AND_INDEPENDENT_VERIFICATION_REQUESTED",
+  "next": "Authenticate exact permanent successor authoring and independent verification. Preserve verified artifact and Stage 5 scan approval, complete remaining bounded Stage 6 class-level self-challenge (including era distributions and terminal debt evidence, venue identity and NCAA round audit); durably record terminal PASS only if all requirements satisfied. Stop before Stage 7. No renewed engineering or historical adjudication without concrete material defect."
+}
