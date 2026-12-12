@@ -126,5 +126,63 @@ class UncertainInceptionCoverageTests(unittest.TestCase):
             self.assertEqual(run(case,m={**members,"uncertain-inception-original.zip":self.original+b" "})["status"],"FAIL")
 
 
+    def test_downstream_authoring_and_freeze_accounting(self):
+        from collections import Counter
+        from research_authoring_capsule import carry_authoring_capsule
+        from research_stage4 import _uncertain_inception_payload
+        from all_history_expansion_freeze import _validate_season_accounting
+        raw = jb(self.payload)
+        proof = self.validate()
+        self.assertEqual(coverage.extract_coverage_block(coverage.coverage_block(raw)), raw)
+        with self.assertRaises(ValueError):
+            coverage.extract_coverage_block(coverage.coverage_block(raw) * 2)
+        member = "stage4-authoring/" + coverage.COVERAGE_BASENAME
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as z:
+            z.writestr(member, raw)
+        manifest = {"files": {member: {"sha256": digest(raw)}}}
+        kw = dict(school_key=self.school, research_base_sha=self.base, ledger=self.ledger,
+                  early_history={"uncertain_inception_coverage": proof}, institutional_scope=None)
+        with zipfile.ZipFile(buf) as z, tempfile.TemporaryDirectory() as d:
+            self.assertEqual(_uncertain_inception_payload(z, "", manifest, **kw)[0], raw)
+            carry_authoring_capsule(z, Path(d))
+            self.assertEqual((Path(d)/member).read_bytes(), raw)
+            self.assertTrue(_uncertain_inception_payload(z, "", {"files":{}}, **kw)[1])
+            self.assertTrue(_uncertain_inception_payload(z, "", manifest,
+                **{**kw, "institutional_scope":{"program_inception_season":"1900-1901"}})[1])
+            self.assertTrue(_uncertain_inception_payload(z, "", manifest, **{**kw,"ledger":[]})[1])
+        positions = {r["season_label"]:r["activity_disposition"] for r in self.payload["season_positions"]}
+        counts = Counter({"1901-1902":1})
+        rows = [dict(season_label=s, activity_disposition=v, accounting_basis="approved evidence",
+                     identified_competitive_game_count="" if v == coverage.UNESTABLISHED else str(counts[s]))
+                for s,v in positions.items()]
+        _validate_season_accounting(rows, list(positions), counts, coverage_positions=positions)
+        with self.assertRaises(ValueError):
+            _validate_season_accounting(rows, list(positions), counts)
+        for field,value in (("identified_competitive_game_count","0"),("activity_disposition",coverage.DORMANT)):
+            bad = copy.deepcopy(rows); bad[0][field] = value
+            with self.assertRaises(ValueError):
+                _validate_season_accounting(bad,list(positions),counts,coverage_positions=positions)
+
+    def test_registered_coverage_exact_binding(self):
+        case = {"school_key":self.school,"research_base_sha":self.base,"identified_rows":1,
+                "input_schema":"COMPOSED_COVERAGE_V2","owner_disposition":self.authority["owner_disposition"],
+                "parent_checkpoint_sha256":"b"*64,"uncertain_inception_coverage":self.authority}
+        with tempfile.TemporaryDirectory() as d:
+            path=Path(d)/coverage.AUTHORITY_PATH; path.parent.mkdir(parents=True)
+            path.write_bytes(jb({"schema_version":1,"authority_type":"OWNER_APPROVED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT","cases":[case]}))
+            self.assertEqual(coverage.registered_coverage_case(d,self.school,self.base),case)
+            result=coverage.validate_registered_coverage(jb(self.payload),case=case,school=self.school,base=self.base,
+                identified_games=[("G1","1901-1902")])
+            self.assertIsNone(result["competitive_varsity_inception_season"])
+            with self.assertRaises(ValueError):
+                coverage.registered_coverage_case(d,self.school,"c"*40)
+            with self.assertRaises(ValueError):
+                coverage.validate_registered_coverage(jb(self.payload)+b" ",case=case,school=self.school,base=self.base,
+                    identified_games=[("G1","1901-1902")])
+            with self.assertRaises(ValueError):
+                coverage.validate_registered_coverage(jb(self.payload),case=case,school=self.school,base=self.base,
+                    identified_games=[("G1","1900-1901")])
+
 if __name__ == "__main__":
     unittest.main()
