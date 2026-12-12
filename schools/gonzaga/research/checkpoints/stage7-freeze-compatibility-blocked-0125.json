@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE7_FREEZE_COMPATIBILITY_BLOCKED_0125",
+  "school_key": "gonzaga",
+  "stage": "STAGE_7",
+  "status": "BLOCKED_PERMANENT_FREEZE_LITERAL_EVIDENCE_REPRESENTATION",
+  "parent_commit": "f8c0dde29cc72198b3b5f39b59b2e8789c10fe51",
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage7_authority": "Owner: authorize Stage 7 permanent Expansion Research Freeze and independent verification; no renewed Research or engineering",
+  "stage6_complete": true,
+  "stage7_authorized": true,
+  "research_frozen": false,
+  "implementation_authorized": false,
+  "transport": {
+    "request_commit": "6defbe99c74e8fe0778e573a944b4d6c2b8c2c89",
+    "run_id": 48918907975,
+    "job_id": 150452839270,
+    "conclusion": "success",
+    "artifact_id": 16592222372,
+    "artifact_sha256": "3cef6a9a0e7cf4f291009e0764521173b98f93984f1f245db1402d8e06f4e0f0",
+    "bundle_sha256": "3b6e88aaeb62c59677f4b0f613d790976c55b261482f2578982b35351b0a5df3",
+    "local_import": "PASS",
+    "exact_base_ancestor": "PASS"
+  },
+  "parent": {
+    "library_file_id": "libfile_711735a6fb0c8191a49e5f2856851688",
+    "checkpoint_sha256": "5396c748c8534e0683d507bd9a04a0fd5444c5292a02d80b78144a9ff8882c12",
+    "verified_manifest_members": 16,
+    "package_sha256": "808e7a987c0362ed91a390c527d530a86ac704b5caa14dacce013bad64c5ac73",
+    "source_games_sha256": "4200d92b8824f8611184a045eb9d9101626d86a13b30e9b5e611da67cc6f6304",
+    "stage3b_checkpoint_sha256": "a3f3a13811e24c931575f41cc7ae5238bee5d7b05d8dde43df37f6824f341ec4",
+    "owner_scan_sha256": "63e53f62cdd696a738ded104b395a60da1afe66b1c7bb77045eb529b28c0f2e7"
+  },
+  "accounting": {
+    "supplemental_games": 568,
+    "inherited_source_games": 2053,
+    "inherited_published_canonical_games": 2053,
+    "expansion_seasons": 51,
+    "first_season": "1907-1908",
+    "last_season": "1957-1958",
+    "terminal_aggregate_gap": 422,
+    "unknown_dates": 238,
+    "unknown_han": 133,
+    "postseason_building_gaps": 15,
+    "raw_text_blank": 568,
+    "source_locator_populated": 568
+  },
+  "blocker": {
+    "classification": "MECHANICAL_TOOLING_REPRESENTATION",
+    "tool": "tools/all_history_expansion_freeze.py",
+    "operation": "unchanged _validate_source_games using authenticate_baseline and exact verified source-games.csv",
+    "observed_error": "expansion-source-games.csv line 2 must preserve literal raw_text",
+    "source_ledger_commit": "e48b07c9d9c57e344259da289f1c78f651f3a6c3",
+    "source_ledger_path": "schools/gonzaga/research/checkpoints/stage1-identified-game-ledger-0039.csv",
+    "source_ledger_blob": "071c196d54c60d31d1b195959d0bc72b42c0aca6",
+    "basis": "Original Stage 1 and verified Stage 3B ledger carry source, source_locator and notes rather than a dedicated verbatim raw_text field. All 568 source_page values are populated. Some locators are only page or series references; they must not be copied as purported literal text. No assertion that no additional literal excerpts exist elsewhere. Stage 4 permanent acceptance passed; Stage 7 writer independently rejects this representation. Full Freeze validation not yet completed; no inference that this is the sole blocker."
+  },
+  "historical_fields_changed": 0,
+  "protected_main_mutation": false,
+  "tooling_changed": false,
+  "next": "Control Center disposition for bounded evidence-preserving permanent compatibility, or authenticated existing literal evidence projection if sufficient. No fabricated literal text, renewed Research, automatic engineering, or Implementation. Resume from 0125 and exact Git transport if still valid."
+}
