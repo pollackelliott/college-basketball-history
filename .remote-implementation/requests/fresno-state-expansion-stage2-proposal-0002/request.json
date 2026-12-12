@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "fresno-state-expansion-stage2-proposal-0002",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "school_key": "fresno-state",
+  "expected_protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_sha": "cc76a6856bf31f2f794ea0f29297febeebc4c953",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/fresno-state/fresno-state-expansion-stage2-census-0003/checkpoint-manifest.json",
+    "sha256": "776029f23f7c17d57cff32a7bc6745e400dd8d6a713fdfeca4b45e79aa92307d"
+  },
+  "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
+  "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "decision_universe_sha256": "a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e",
+  "recommendation_map": {
+    "path": ".remote-implementation/requests/fresno-state-expansion-stage2-proposal-0002/recommendation-map.json",
+    "sha256": "cce3714f5d0ac998acb1fb0dcafb2f07c70e92f9c5f4d49a999baba62314078a"
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "origin": "Fresh-verified post-normalization recensus sequence 970; exact decision universe and unchanged 129-decision recommendation map from proposal 0001. Original Phase 0 chronology authority restored via supported census path.",
+    "authorization": "Existing owner-authorized Stage 2 proposal rehearsal only. No Gate 1, Gate 2, seal, apply, release or historical mutation."
+  },
+  "previous_control_state_commit": "090fb53c0fc200fd1a72ecada7fc68ccda12f7b8",
+  "previous_control_state_sha256": "1c5fb9bbac1c1a03de9ba68dc9610c669d5b81faac2ee0e87f5ef61574db589c"
+}
