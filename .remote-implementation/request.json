@@ -1,6 +1,5 @@
 {
   "authority": {
-    "expansion_phase0": true,
     "owner_gate_1": false,
     "owner_gate_2": false,
     "phase0": false,
@@ -8,11 +7,10 @@
     "recovery": false,
     "release": false,
     "release_gate2_approval": false,
-    "release_presentation_refresh": false,
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": false,
+    "stage2_census": true,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
@@ -24,36 +22,29 @@
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "Explicit Control Center authorization: Gonzaga exclusive serialized Implementation; all prior coordination holds lifted; recover immutable Research Freeze checkpoint 0133 bd916a687c6a713796bb8a44eb9ff1c3a575845d; pass exact-current-main expansion acceptance gate; permanent startup through independently verified guarded Phase 0. Same phase authority persists. No Stage 2 or owner-gate authority. Owner-approved distinct Oregon State admission in durable checkpoint 8078033ff807c5a87ceef8e5f134930c02f2146c; exact-head PR #816 passed all validation, merged and independently exact-parent/tree verified at b59170fa6456d8352e97791eaaadeeb8e3892e4b. Resume permanent startup with fresh IDs, preserving original Freeze bytes and all accepted evidence. Phase 0 only. Generic repository-owned expansion startup coordinator completed deterministic Stage 1 / Integration Freeze preparation; the child request authorizes only guarded EXPANSION_PHASE0.",
-    "origin": "Gonzaga Expansion Implementation school lane, GitHub connector"
-  },
-  "expansion_research_checkpoint": {
-    "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
-    "sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60",
-    "transport": {
-      "commit_sha": "868c540162b7fa50228d8931466ef8b3644df7ff",
-      "kind": "git_base64_parts",
-      "part_count": 35,
-      "path_prefix": ".remote-implementation/inputs/gonzaga-expansion-startup-0001/research-freeze.zip.b64.part",
-      "sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60"
-    }
+    "authorization": "Explicit owner Proceed to Stage 2 after independently verified Phase 0. Read-only capability census and existing narrowly guarded census-bound representation-only display normalization/recensus continuation if indicated. Preserve immutable Research Freeze 0133, all 2621 source games, accepted evidence and historical uncertainty. No Owner Gate 1, Gate 2, sealed apply or release authority.",
+    "origin": "Verified Gonzaga expansion Phase 0 successor d3156241be8c1c2328c5d2d59bd21d56a46cbf92; control sequence 989; control d2c5d7695fdab03eaa07e056eb6f60cf7415ddb5."
   },
   "expected_protected_main_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
   "integration_freeze_sha256": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "EXPANSION_PHASE0",
-  "previous_control_state_commit": "461094deffb0dc900edb5ac04a9e9e8066e4d25b",
-  "previous_control_state_sha256": "3de243e23d9051c6da6166897b65419d2aa9ca0c53daf6de04d66f195f780f61",
-  "request_id": "gonzaga-expansion-phase0-0002",
-  "research_freeze_sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/gonzaga/gonzaga-expansion-phase0-0002/successor-manifest.json",
+    "sha256": "89e085c32490d31e020184a68184828bb492b91fde73e970df5dedbbf947c965"
+  },
+  "phase_continuation": {
+    "display_request_id": "gonzaga-expansion-stage2-display-0001",
+    "initial_census_request_id": "gonzaga-expansion-stage2-census-0001",
+    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
+    "recensus_request_id": "gonzaga-expansion-stage2-census-0002"
+  },
+  "previous_control_state_commit": "d2c5d7695fdab03eaa07e056eb6f60cf7415ddb5",
+  "previous_control_state_sha256": "351b6a04ec29092394ce1aa1c2189969dadb1b9b46902709b9d8624e9e87d5c5",
+  "request_id": "gonzaga-expansion-stage2-census-0001",
   "schema_version": 1,
   "school_key": "gonzaga",
-  "stage1_control_authority_sha": "9a7cacf8dcea4d24b0448f6565ae806a77b67cb5",
-  "stage1_independent_proof": {
-    "path": ".remote-implementation/startups/gonzaga/gonzaga-expansion-startup-0002/stage1-independent-proof.json",
-    "sha256": "9cb97074f36589ddc9864d8827ab942f8af9885da404045befc3cd6a3c4ddfcb"
-  },
-  "stage1_independent_proof_sha256": "9cb97074f36589ddc9864d8827ab942f8af9885da404045befc3cd6a3c4ddfcb",
+  "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
   "target_branch": "data/gonzaga-onboarding",
-  "target_sha": "f124b9098c68d53127dc7671bb9eb0604dd20b0b"
+  "target_sha": "d3156241be8c1c2328c5d2d59bd21d56a46cbf92"
 }
