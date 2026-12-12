@@ -280,13 +280,13 @@ a faithful preview of the public Home Arena History card derived from the
 accepted facility chronology and supported relationship intervals. This applies
 to ordinary and All-History Expansion Research. For expansions show the full
 proposed public history, including inherited accepted intervals, not merely the
-supplemental years. Follow the existing publication semantics in
-`docs/school-onboarding-fast-path.md`: principal tenures, supported names and
-former-name annotations, locations, chronological intervals and transitions,
-and explicit uncertainty; distinguish occasional HOME sites and unresolved
-buildings from principal tenures rather than inventing or displaying unsupported
-tenures. Explain any material difference between the research preview and the
-expected public rendering. A preview is not a deployed Preview or publication proof.
+supplemental years. Follow the controlling
+`docs/home-arena-presentation-contract.md` for the exact structured model and
+deterministic preview, alongside the historical authority and feed proof in
+`docs/school-onboarding-fast-path.md`. Preserve underlying locality, but omit it
+from the card; distinguish occasional HOME sites and unresolved buildings from
+principal tenures. Require actual desktop/mobile equivalence at the existing
+publication boundary. A Research preview is not a deployed Preview or publication proof.
 
 Consolidate this review with outstanding Stage 3A-2 historical decisions.
 Obtain explicit owner approval of the final card content at the existing
