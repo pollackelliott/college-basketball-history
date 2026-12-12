@@ -1,0 +1,60 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3B",
+  "checkpoint": "0067",
+  "status": "COMPLETE",
+  "protected_main_sha": "288a71346cb85a3d3bf34d8d1be7a75a6d4a53f3",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "b223edbb8085c3313839dd184de14782a5a6df72",
+  "parent_checkpoint_sha256": "009da3079686693a727072fefd6c9bcc1de60c210f4ea95b091f369f27ac39c5",
+  "archive": "north-texas-stage3b-0067.zip",
+  "archive_sha256": "67ca9c92d073158b3a77c862a533b88675dc2e0b32f307b5d5c9b34f075f714a",
+  "manifest_sha256": "4bb2cd5c2b9848a0c684305bbf8598903605a583a18aff3936d893af0a866ba2",
+  "manifested_members": 121,
+  "status_sha256": "14b4be4539f0c499f2cb4260709a51da22da12cf58297696accf89024d9c204f",
+  "structured_stage3b_ledger_sha256": "c15bf2bb54abcc0412abdb4a0d8fce725c35482254806b16b862777eb6475387",
+  "authoring_venues_sha256": "55894843b6b61f6bf796e1bc6fd799b0727466af1924fd0ddcdf41617b2ad9e1",
+  "home_chronology_accounting_sha256": "808ac6e332972490284b01d5bc9665cb41e9ac8d1e7ec8b19119c21ee11475e2",
+  "conferences_sha256": "4d8c6c8f02aac38f79d85afc7dc49e73c21fa869201becf14d0f0f1d5add56f5",
+  "game_rows": 2738,
+  "postseason": 106,
+  "venue_accepted": 103,
+  "conference_venue_accepted": 71,
+  "other_venue_accepted": 32,
+  "han_accepted": 105,
+  "han_unresolved": 1,
+  "stage3b_historical_research_complete": true,
+  "stage3b_complete": true,
+  "stage4_started": false,
+  "stage4_preflight_ready": true,
+  "stage4_preflight_status": "PASS",
+  "stage4_preflight_defect_count": 0,
+  "merge_proof": {
+    "pr": 814,
+    "head": "1e1e055f524aba61522e533879c603de358a959c",
+    "parents": [
+      "adeaa873859afa749eab14dc2c1d9cde35f21fd8",
+      "1e1e055f524aba61522e533879c603de358a959c"
+    ],
+    "tree": "ce4ff9185d772395cc14db8bafcd0b799c3a08cf",
+    "proof_sha256": "f3ff02ff626874cf2f9c3106b7d1e548bd7be125eee6b36d4f3c2d56945ac481",
+    "normal_ci_success": [
+      48988606211,
+      48988606282,
+      48988606289
+    ],
+    "portable_run": 49017294687,
+    "portable_artifact": 16635072725,
+    "merged_parent_preflight_sha256": "421fbc135c27b1f63c2d6eb36b102fc21d395ab12b3aecb72e12b270fb4dfce4",
+    "complete_preflight_sha256": "3bbeb4fe5eda97bbd5d73d52424e5a13f33dcd85fef403235769679dff7a9f58"
+  },
+  "verification": "PASS exact merge parents/tree; exact portable runtime verified 166 files; immutable 0066 preflight PASS; 0067 preflight PASS; all parent non-lifecycle bytes identical, including all authoring members and historical evidence; 2738 unique identities; Men’s Gym 281 principal / 1 occasional; permanent capsule continuity PASS. Fresh Library readback all 121 members and exact ZIP SHA verified; independent preflight byte-identical.",
+  "transport": {
+    "kind": "HASH_BOUND_LIBRARY_COPY",
+    "library_path": "/north-texas-stage3b-0067.zip",
+    "library_file_id": "libfile_74973a16dd4881919425eaa32a21388a",
+    "file_id": "file_00000000704c8212a0a64f3d55ae42df",
+    "verified_rematerialized_sha256": "67ca9c92d073158b3a77c862a533b88675dc2e0b32f307b5d5c9b34f075f714a"
+  },
+  "next": "STOP: Stage 4 authorization boundary; Stage 4 not started."
+}
