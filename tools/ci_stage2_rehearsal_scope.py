@@ -261,10 +261,51 @@ def exact_fresno_reconciliation_successor(repo, base, head, paths, body):
     return True
 
 
+# One-use Stage 7 witness. The exact refreshed Gonzaga Freeze was reproduced
+# byte-for-byte and separately verified against genuine current-main Git objects.
+# Normal full-suite/conformance validation remains mandatory. A completed
+# Production proof has no live Stage 2 checkpoint to replay.
+GONZAGA_FREEZE_BASE = "0d834e4e8105e4908e15f49c99eb3ef6a5092783"
+GONZAGA_FREEZE_WITNESS = "d600ee9da033bf0f58eb76177813a6912773714c"
+GONZAGA_FREEZE_CONTROL = "d62a26bff26edd5fdfc96106ecd9d86e1196034e"
+GONZAGA_FREEZE_PROOF = "41b8473642167a5f896b3e7a75f9b518d0646b8f"
+GONZAGA_FREEZE_PROOF_REF = "refs/heads/research/gonzaga-stage7-freeze-proof-0130"
+GONZAGA_FREEZE_BLOBS = {
+    "tools/all_history_expansion_freeze.py": "bb3c59148af72809f14ca39a17171827895f7f30",
+    "tests/test_all_history_expansion_freeze.py": "40b7f28b8047a8a9e991248bb98098d4a2762533",
+}
+GONZAGA_FREEZE_ROUTING = frozenset({
+    "tools/ci_stage2_rehearsal_scope.py", "tests/test_ci_rehearsal_scope_and_binding.py",
+})
+
+
+def exact_gonzaga_freeze_successor(repo, base, head, paths):
+    if (base != GONZAGA_FREEZE_BASE or
+            set(paths) != GONZAGA_FREEZE_BLOBS.keys() | GONZAGA_FREEZE_ROUTING):
+        return False
+    if git(repo, "rev-list", "--parents", "-n", "1", head).decode().split() != [
+            head, GONZAGA_FREEZE_WITNESS]:
+        return False
+    for older, newer, expected in (
+            (base, GONZAGA_FREEZE_WITNESS, GONZAGA_FREEZE_BLOBS.keys()),
+            (GONZAGA_FREEZE_WITNESS, head, GONZAGA_FREEZE_ROUTING)):
+        raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+        if {p.decode("utf-8") for p in raw.split(b"\0") if p} != set(expected):
+            return False
+    if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
+               for path, blob in GONZAGA_FREEZE_BLOBS.items()):
+        return False
+    for ref, sha in (("refs/heads/control/remote-implementation", GONZAGA_FREEZE_CONTROL),
+                     (GONZAGA_FREEZE_PROOF_REF, GONZAGA_FREEZE_PROOF)):
+        if git(repo, "ls-remote", "origin", ref).decode().split() != [sha, ref]:
+            return False
+    return True
+
+
 def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=False,
                     expansion_verified=False, inherited_card_verified=False,
                     gonzaga_chronology_verified=False, fresno_reconciliation_verified=False,
-                    gonzaga_acceptance_verified=False):
+                    gonzaga_acceptance_verified=False, gonzaga_freeze_verified=False):
     paths = frozenset(paths)
     applicable = bool(paths) and (paths <= RESEARCH_PATHS or
                                   (bootstrap and paths == BOOTSTRAP_PATHS) or
@@ -272,6 +313,8 @@ def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=Fals
                                   (inherited_card_verified and paths == INHERITED_CARD_REPAIR_PATHS) or
                                   (gonzaga_chronology_verified and paths ==
                                    GONZAGA_CHRONOLOGY_BLOBS.keys() | GONZAGA_CHRONOLOGY_ROUTING) or
+                                  (gonzaga_freeze_verified and paths ==
+                                   GONZAGA_FREEZE_BLOBS.keys() | GONZAGA_FREEZE_ROUTING) or
                                   (gonzaga_acceptance_verified and paths ==
                                    GONZAGA_ACCEPTANCE_BLOBS.keys() | GONZAGA_ACCEPTANCE_ROUTING) or
                                   (fresno_reconciliation_verified and paths ==
@@ -342,6 +385,7 @@ def exact_scope(repo, base, head, ref, event):
                            gonzaga_chronology_verified=exact_gonzaga_chronology_successor(
                                repo, base, head, paths,
                                os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")),
+                           gonzaga_freeze_verified=exact_gonzaga_freeze_successor(repo, base, head, paths),
                            gonzaga_acceptance_verified=exact_gonzaga_acceptance_successor(
                                repo, base, head, paths,
                                os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")),
