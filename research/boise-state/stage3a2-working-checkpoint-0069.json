@@ -1,0 +1,54 @@
+{
+  "checkpoint": "0069",
+  "school_key": "boise-state",
+  "status": "STAGE_3A2_IN_PROGRESS",
+  "parent_checkpoint": "03289ea30c520ad3ec0c67aff002c54e4395fc67",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season": 219,
+    "postseason": 35,
+    "home": 79,
+    "home_venues_resolved": 33,
+    "pending": 46,
+    "researched_unresolved": 0
+  },
+  "chronology": {
+    "inherited_venue_table_blob": "603b1bac7535d9040014757c3745ea5a00b83638",
+    "bronco_gym": {
+      "venue_key": "bronco-gym",
+      "venue_id": "VEN-000974",
+      "first_competitive_game": "1956-01-13",
+      "proposed_start": "1956-01-13",
+      "inherited_end": "1982-02-27",
+      "assigned_supplemental_games": 33,
+      "authority": "https://broncosports.com/facilities/bronco-gym/6"
+    },
+    "early_venue_limit": "Converted hangar and Boise High gym existence documented; competitive primary-home tenure not yet established. Webb Hangar practice evidence is not game-site authority. Institutional athletics-history chapter PDFs inaccessible.",
+    "inherited_other_home_relationships_preserved": true,
+    "owner_card_approval_pending": true
+  },
+  "artifact": {
+    "name": "boise-state-stage3a2-checkpoint-0069.zip",
+    "sha256": "2e80c739e12da70163c7705d96635efb8cc83465f6945db0d4abe330cc514c4b",
+    "bytes": 7181815,
+    "library_path": "/boise-state-stage3a2-checkpoint-0069.zip",
+    "library_file_id": "libfile_6efdf2f90fbc8191bbf55e157d3c02b1",
+    "file_id": "file_00000000448c8212ada05047dc75a976",
+    "members": 13,
+    "manifested_members": 12,
+    "manifest_sha256": "35123e6ae9282400d311a634d39c6ff7e8a70f17f4143d5d66200dbd1e8bc7d9",
+    "ledger_sha256": "f854ddbca840b1a3ab5b9b06d6e0385854be077d5f0787343bdb05a2dd080d08",
+    "evidence_sha256": "d8ec60f14a0123e450dbc3ad6d3dddab2cb8309dca266bcded331bd93f36e502",
+    "pending_sha256": "22ff106cccf5b0f5ae9c982b5da77e9b7e4379ffa2426a3d98b23c1c84168be3",
+    "chronology_sha256": "0c2103d631e0aec04f5177e6ca428d711bb6a65a387e23b4fcd55d493c1dfe04"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent materialized Library readback, 12 exact manifested members, 254 original ledger rows preserved by field, 33 evidence-backed chronology default assignments and 46 pending HOME IDs exactly partition 79 HOME rows, prior evidence and all three authoring sidecars byte-identical."
+  },
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "next": "Continue 46 pre-January-1956 HOME games. Prioritize one coherent early competitive-facility source pass, supported geography, explicit alternate venues; avoid repeat inaccessible chapter downloads without a new route. Finalize package-ready venue sidecar, then owner card preview using complete inherited chronology."
+}
