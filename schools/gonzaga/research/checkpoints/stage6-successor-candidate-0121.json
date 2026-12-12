@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE6_EXACT_SUCCESSOR_ACCEPTANCE_CANDIDATE_0121",
+  "school_key": "gonzaga",
+  "stage": "STAGE_6",
+  "parent_commit": "1a78450d2fc82dc6e3891fa8e69bfe2e91e4be75",
+  "protected_main_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "agents_blob": "600653cdfddd42384a17bfe46c510e4aa4daf941",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage5_complete": true,
+  "stage6_authorized": true,
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "original_package_sha256": "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658",
+  "successor_package_sha256": "808e7a987c0362ed91a390c527d530a86ac704b5caa14dacce013bad64c5ac73",
+  "successor_parent": {
+    "commit": "197932b06b5b3bfa776045945146e277d544a16b",
+    "path": "research/gonzaga/stage6-date-reconciliation-0118",
+    "manifest_blob": "1f7a6f662515115fcd190b536c6029ff6989c4d9",
+    "zip_sha256": "a3f3a13811e24c931575f41cc7ae5238bee5d7b05d8dde43df37f6824f341ec4",
+    "games": 568,
+    "blank_dates": 238
+  },
+  "candidate": {
+    "sha": "5c03a5b72b5832c15b5623f3fb3a3e1f5b5e7aec",
+    "paths": [
+      "tools/onboarding_hardening.py",
+      "tests/test_gonzaga_stage4_acceptance_compatibility.py",
+      ".github/workflows/research-checkpoint-directory-transport.yml"
+    ],
+    "scope": "Add only exact reviewed successor SHA-256 to the existing exact digest check. Original digest and full nine-row partial-score and exact HOME authority checks unchanged. Regression asserts both exact digests, rejection of an unknown third digest, and tampered partial score rejection for both digests. Workflow comment clarifies existing exact three-path guard; no functional workflow change."
+  },
+  "request": {
+    "sha": "3943a04da265f23e769310867b68654053d94be9",
+    "branch": "research/checkpoint-transport-requests/stage4-author-candidate-validation",
+    "runs": [
+      {
+        "id": 48915516357,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "status": "EXACT_SUCCESSOR_CANDIDATE_REHEARSAL_PENDING",
+  "next": "Require candidate authoring and independent verification PASS with exact successor digest, 568 rows, unchanged 24/104 owner scan. Submit tooling-only PR using exact proof-bound CI scope if needed; guard current main, exact head, normal CI and merge parents/tree. Rerun permanent successor acceptance and independent verification. Complete remaining class-level Stage 6 audit and stop before Stage 7."
+}
