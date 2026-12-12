@@ -1,0 +1,357 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "d1a30584ff94e971a66b60fd97bdce787e258d9c6cbb66c40c8188f1fec96e41",
+    "implementation-stage2-status.json": "6a4c29ca346729e1bb14f14e4858bec8b3027058215b57fb38b461cb68aa9456",
+    "plan.json": "da041736300f0c1c7a3cb0d39caf67f2b7f6ac21622a7493215a0ee36975ac8a",
+    "review.csv": "a0f89d8cf62e21c0f12809292d6a19a134d468a0e2d79101a4b1cce20fa8cc3b",
+    "review.md": "475878b2fc0f385dde6541b5b1a5f7d2ecf3ff177542dff9c0ed22ef45fae0ef"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "d1a30584ff94e971a66b60fd97bdce787e258d9c6cbb66c40c8188f1fec96e41",
+    "implementation-stage2-status.json": "1c6ab1a6f5d46f98b1785577f76742902d983dcfb53bbb4c71d6444f40845ba7",
+    "plan.json": "a8ba1d9b8cf35d04a95ff2075401d1ef6b93c4298aaf90d16ab0ee818f93b31a",
+    "review.csv": "a0f89d8cf62e21c0f12809292d6a19a134d468a0e2d79101a4b1cce20fa8cc3b",
+    "review.md": "1930ba5a6d8ed2d8ae87654976cd226d4067ee6301e759d25bb7214ec80686b6"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "d1a30584ff94e971a66b60fd97bdce787e258d9c6cbb66c40c8188f1fec96e41",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 61,
+      "discrepancy": 45,
+      "identity": 23
+    },
+    "decision_count": 129,
+    "decision_fields": {
+      "game_date": 2,
+      "game_identity": 23,
+      "game_type": 6,
+      "result_winner_team_key": 8,
+      "score": 49,
+      "site_type": 41
+    },
+    "site_or_han_review_decision_ids": [
+      "CONDITIONAL-DISCREPANCY-FRESNO-EXP-CAND-1927-28-010-CBBG-0214108-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-FRESNO-EXP-CAND-1931-32-012-CBBG-0220017-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-FRESNO-EXP-CAND-1933-34-002-CBBG-0220044-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-FRESNO-EXP-CAND-1933-34-002-CBBG-0220045-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-FRESNO-EXP-CAND-1937-38-014-CBBG-0216109-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-FRESNO-EXP-CAND-1937-38-014-CBBG-0216110-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-FRESNO-EXP-CAND-1946-47-018-CBBG-0220286-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-FRESNO-EXP-CAND-1948-49-019-CBBG-0220343-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-FRESNO-EXP-CAND-1954-55-016-CBBG-0227042-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-FRESNO-EXP-CAND-1969-70-020-CBBG-0227394-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1922-23-011-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1926-27-016-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1927-28-002-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1927-28-004-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1927-28-009-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1928-29-014-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1929-30-014-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1931-32-013-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1933-34-001-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1934-35-017-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1934-35-018-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1936-37-003-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1936-37-004-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1938-39-014-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1940-41-014-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1940-41-015-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1941-42-011-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1941-42-012-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1941-42-013-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1945-46-015-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1945-46-016-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1945-46-019-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1945-46-020-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1946-47-015-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1946-47-016-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1946-47-017-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1953-54-008-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1958-59-022-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1960-61-017-SITE_TYPE",
+      "DISCREPANCY-FRESNO-EXP-CAND-1960-61-024-SITE_TYPE",
+      "DISCREPANCY-FRESNO-S1-1955-56-021-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 41,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0114596",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1938-39-001"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1938-39-002"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0214046",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1922-23-010"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1922-23-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0214108",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1927-28-009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1927-28-010"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0214116",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1928-29-001"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1928-29-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0214196",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1932-33-010"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1932-33-009"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0214266",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1936-37-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1936-37-013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0214362",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1941-42-010"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1941-42-009"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0215993",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1928-29-004"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1928-29-005"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0216109",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1937-38-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1937-38-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0219990",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1929-30-009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1929-30-010"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0220018",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1931-32-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1931-32-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0220044",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1933-34-001"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1933-34-002"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0220286",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1946-47-015"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1946-47-018"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0220343",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1948-49-025"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1948-49-019"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0223024",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1947-48-009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1947-48-008"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0227042",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1954-55-020"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1954-55-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0227058",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-S1-1955-56-018"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-S1-1955-56-017"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0227394",
+          "fixed_confident_source_game_ids": [
+            "FRESNO-EXP-CAND-1969-70-015"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "FRESNO-EXP-CAND-1969-70-020"
+          ]
+        }
+      ],
+      "count": 18,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "command_exit_code": 0,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "fresno-state"
+  ],
+  "phase0_protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "phase0_successor_path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-phase0-0002/successor-manifest.json",
+  "phase0_successor_sha256": "e568da2f7bed26bf5cbdf11726c339c84ba85fedb13263bca9e22f457a1a7ce8",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 61,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 61,
+      "discrepancy": 45,
+      "identity": 23
+    },
+    "decision_count": 129,
+    "decision_universe_sha256": "a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e",
+    "discrepancies_to_add": 45,
+    "existing_game_matches": 1965,
+    "identity_cardinality_constraints": 18,
+    "new_canonical_games": 725,
+    "plan_path": ".onboarding/fresno-state/plan.json",
+    "review_path": ".onboarding/fresno-state/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "request_id": "fresno-state-expansion-stage2-census-0006",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "stage2_current_main_refresh_successor_path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-current-main-refresh-0004/successor-manifest.json",
+  "stage2_current_main_refresh_successor_sha256": "24e923b75d45d42b8a2894d021f1c7bd2f5b088eafaa350ea3e857f1daf90036",
+  "stage2_current_main_refresh_verification_path": ".remote-implementation/verifications/fresno-state/fresno-state-expansion-stage2-current-main-refresh-0004/stage2-current-main-refresh-verification.json",
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-display-0002/successor-manifest.json",
+  "stage2_opponent_display_successor_sha256": "47bf26d82aad50d069bc64623d55ffab7cc01c24c2bcf7fb11e78f604505372b",
+  "stage2_opponent_display_verification_path": ".remote-implementation/verifications/fresno-state/fresno-state-expansion-stage2-display-0002/stage2-opponent-display-verification.json",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_sha": "a83a0c060b96d327ac7350599ffa252efef48d1a",
+  "target_tree_sha": "586d6809badd353ce82aebb6719b0a188719102c",
+  "tracked_mutation_proof": {
+    "after_head_sha": "a83a0c060b96d327ac7350599ffa252efef48d1a",
+    "after_status": "",
+    "after_tree_sha": "586d6809badd353ce82aebb6719b0a188719102c",
+    "before_head_sha": "a83a0c060b96d327ac7350599ffa252efef48d1a",
+    "before_status": "",
+    "before_tree_sha": "586d6809badd353ce82aebb6719b0a188719102c",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
