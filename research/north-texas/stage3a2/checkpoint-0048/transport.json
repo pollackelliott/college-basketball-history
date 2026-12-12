@@ -1,0 +1,83 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3A2",
+  "checkpoint": "0048",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "68afbe77acd0b5f746a09fbcbbf893856a976b62",
+  "authenticated_main_at_transport": "d74deb2890ed83c92484b3244e02c410b3fbf197",
+  "main_advancement": "Disjoint Texas State coverage tooling/policy changes, no protected-main basketball data or Stage 3A-2 controlling policy changes; checkpoint preserves research-time SHA; refresh applicable current runtime before deterministic closeout.",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "df27b3515075f42944cc2dcdbb7e48929a8614e3",
+  "parent_checkpoint_sha256": "e54e93f3fbc030ff3d223d226ec58b2366c1f36e21c2739a378bbd72d4869d9b",
+  "archive": "north-texas-stage3a2-0048.zip",
+  "archive_sha256": "990d57be6cb70e56510437f3b919398ce5253eb546790bba7cda609f59dd8abc",
+  "manifest_sha256": "ce05173b919ff9629aaeb6cb21408da787edbd6bb0f891e36a1cf8dfac8f3a07",
+  "manifested_members": 65,
+  "structured_stage3a2_ledger_sha256": "90625a07f549501180fffdfc74361b97d1175614f5762225d40853bc9b790cfe",
+  "pending_queue_sha256": "c415496bc3bba8dbbd9b63910382f844cd1632922423f0f423ad9b6c399af231",
+  "status_sha256": "d30a5bd1f1d68d4d4be9882e43a8b9e70dd45482c1497a1e108f68ab8ad02ed0",
+  "evidence_sha256": "a6cfb3f065de0a65c93833efdf6b2d993a0eb27bd680bc8a96eb595927a04aaf",
+  "owner_recommendations_sha256": "69d5d2ddc86328da4c53e3199520a80c538d4983edf67a32d055e00a3e0a5f69",
+  "authoring_venues_sha256": "d582460d86205524e0ab9bba0b50e948b97ce07dff8e7eaf7d9d9299b7457271",
+  "regular_home": 1132,
+  "resolved": 996,
+  "pending": 136,
+  "newly_resolved": 85,
+  "resolved_by_venue": {
+    "north-texas-mens-gym-1950": 282,
+    "unt-coliseum": 712,
+    "dickies-arena": 1,
+    "north-texas-harriss-gymnasium": 1
+  },
+  "pending_pre1950": 133,
+  "pending_home_site_conflicts": 3,
+  "owner_recommendations": [
+    {
+      "id": "UNT-1976-77-002",
+      "date": "1976-12-03",
+      "opponent": "Saint Louis",
+      "score": "62–60",
+      "from": "HOME",
+      "to": "NEUTRAL",
+      "evidence": "Exact SLU reciprocal neutral Columbia (Hearnes Center); UNT Show-Me Classic footnote",
+      "url": "https://slubillikens.com/sports/mens-basketball/opponent-history/university-of-north-texas/668"
+    },
+    {
+      "id": "UNT-1982-83-009",
+      "date": "1982-12-28",
+      "opponent": "Samford",
+      "score": "94–101",
+      "from": "HOME",
+      "to": "NEUTRAL",
+      "evidence": "UNT four-team Tampa tournament preview; USF event schedule and UMass exact reciprocal same-event corroboration",
+      "url": "https://digital.library.unt.edu/ark:/67531/metadc98899/m1/15/"
+    },
+    {
+      "id": "UNT-1982-83-010",
+      "date": "1982-12-29",
+      "opponent": "UMass",
+      "score": "110–104",
+      "from": "HOME",
+      "to": "NEUTRAL",
+      "evidence": "Exact UMass neutral Tampa tournament reciprocal",
+      "url": "https://umassathletics.com/sports/2016/7/1/sports-m-baskbl-archive-020110aau-html"
+    },
+    {
+      "id": "UNT-1977-78-008",
+      "date": "1977-12-16",
+      "opponent": "Rice",
+      "score": "80–66",
+      "from": "AWAY",
+      "to": "NEUTRAL",
+      "evidence": "Explicit Rice neutral series; older guide p153 exact reciprocal score and Bluebonnet Classic Hofheinz Pavilion; newer competing 88–66 retained",
+      "url": "https://riceowls.com/documents/download/2018/7/23/History.pdf#page=19"
+    }
+  ],
+  "source_review": "Seven older exception seasons reviewed, 85 ordinary HOME venue defaults applied; non-specific aggregate discrepancies retained. Three HOME cases held, one incidental AWAY contradiction held. No historical edits. Early 1929 institutional catalog separately names original Men's Gym and Harriss; early outdoor courts documented; principal varsity tenure not established. Contemporary Jan 24 1947 article distinguishes two gyms; no forced Texas State game identity. Seven old schedules and one catalog page inaccessible; incorrect USF text-only response discarded.",
+  "historical_fields_preserved": true,
+  "prior_nonvenue_authoring_members_byte_identical": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "transport": "Conversation-backed archive; GitHub locator only",
+  "next": "Four exact site-only owner dispositions; remaining early HOME geography and supported chronology; final arena card preview."
+}
