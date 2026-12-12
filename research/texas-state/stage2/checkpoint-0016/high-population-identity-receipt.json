@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0016",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_2",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "prior_checkpoint_receipt": "2ddc65481996f38c59a54dce9369879ad3f3e4ae",
+  "parent_stage2_checkpoint_sha256": "24c6cad5fac93add3a9b9ed5a7d9c3c6abc94a9572b50fb8677d9a9fc7956ea4",
+  "portable_checkpoint": "texas-state-stage2-checkpoint-0016.zip",
+  "portable_checkpoint_sha256": "74c609294ea87c0f33665b8adb0c4a3625f350b75f4ace7389577eb849bd3721",
+  "manifest_sha256": "77061a1aeeae668d32b79d0815df0ce8ed94282b016509f169063a4f50740488",
+  "manifest_verified_members": 31,
+  "stage2_ledger_sha256": "b4f9ebb0ee2769e0cec58e913462408899cf2329608b060a2d4a5349050c021f",
+  "opponent_mapping_sha256": "30201540f75c32b0828891419c2229024ba334696fe92720acabb8233336db3b",
+  "residual_queue_sha256": "0fcdf1d3020b1b7aa8ac32a81c8bb539b5f81fcf7c557b7d85aa3402efe7967c",
+  "identity_evidence_sha256": "9ff008cbc18e97af814c40e57c432984e052c72eb0a5c6348e4abaf7ea7ed0ba",
+  "working_opponents_sha256": "1dd0aa58e8fa65e768817b218ef52e64e7e971bbd0dd76d1d61f7f5162961368",
+  "games": 1462,
+  "resolved_games": 1305,
+  "unresolved_games": 157,
+  "new_resolved_games": 134,
+  "comparison_labels": 186,
+  "resolved_comparison_labels": 88,
+  "unresolved_comparison_labels": 98,
+  "resolved_literal_labels": 201,
+  "distinct_resolved_keys": 74,
+  "resolved_non_d1_keys": 34,
+  "new_families": [
+    {
+      "identity": "St. Mary's University (Texas)",
+      "key": "st-mary-s-texas",
+      "games": 66
+    },
+    {
+      "identity": "Trinity (TX)",
+      "key": "trinity-texas",
+      "games": 42
+    },
+    {
+      "identity": "Brooke Medical Center",
+      "key": "brooke-medical-center",
+      "games": 26
+    }
+  ],
+  "incidental_discrepancies": "Existing alternate St. Mary's and Trinity keys recorded for serialized Implementation reconciliation; 1976-77 St. Mary's reciprocal score conflict recorded, no historical changes.",
+  "historical_ledger_and_site_fields_unchanged": true,
+  "inherited_games": 1249,
+  "owner_dispositions": 4,
+  "unestablished_activity_positions": 13,
+  "stage1_complete": true,
+  "stage2_authorized": true,
+  "stage2_complete": false,
+  "stage3a_authorized": false,
+  "next": "Continue bounded remaining identity families: San Marcos Academy, Cameron, Midwestern State, University of Corpus Christi, Wisconsin-Eau Claire. No repeat research, shared registry mutation, or Stage 3A advancement."
+}
