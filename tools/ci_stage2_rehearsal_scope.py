@@ -261,6 +261,69 @@ def exact_fresno_reconciliation_successor(repo, base, head, paths, body):
     return True
 
 
+# One exact pre-Integration repair witness, independently reproduced by
+# Actions run 49024656954 (artifact 16638332065, result SHA-256
+# 2e6d7b8484e7e82adfb16a8b114a4f1144e42d8b9d9d532dc15fb970ad654546).
+# The unchanged Stage 1 workflow must repeat its exact replay on the successor.
+# This route grants no identity disposition, Stage 2 or Phase 0 authority.
+GONZAGA_STARTUP_BASE = "3b21c427e6574255dcb3c2e08fe5953a473f9226"
+GONZAGA_STARTUP_WITNESS = "0b0c4c5c1a26e24d4c764d7d18b65e20411bef3c"
+GONZAGA_STARTUP_TREE = "9ee1f9b9ea4d18de22cb93b65b85743b6c1eb94c"
+GONZAGA_STARTUP_CONTROL = "868c540162b7fa50228d8931466ef8b3644df7ff"
+GONZAGA_STARTUP_TARGET = "f124b9098c68d53127dc7671bb9eb0604dd20b0b"
+GONZAGA_STARTUP_IDS = "CBBG-0173767,CBBG-0174393,CBBG-0174422"
+GONZAGA_STARTUP_DISTINCT_IDS = "GONZAGA-EXP-OSU-012"
+GONZAGA_STARTUP_BLOBS = {
+    "tests/test_expansion_implementation_stage1.py": "8bd264de46b570d051e5debc5d93a96b69ef4e3e",
+    "tests/test_expansion_inherited_canonical_authority.py": "38fad3829f81e67b6ca896a4f3176f71eaf1d947",
+    "tools/expansion_implementation_stage1.py": "9f55ff38ed1aa56cc05d4691b609618770b19790",
+    "tools/rehearse_expansion_candidate_runtime.py": "fd41a2afb7b0bd1131e8786723691df56525772c",
+}
+GONZAGA_STARTUP_ROUTING = frozenset({
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+})
+
+
+def exact_gonzaga_startup_successor(repo, base, head, paths, body):
+    if (base != GONZAGA_STARTUP_BASE or
+            set(paths) != GONZAGA_STARTUP_BLOBS.keys() | GONZAGA_STARTUP_ROUTING):
+        return False
+    for key, expected in (
+        ("EXPANSION_CANDIDATE_CONTROL_SHA", GONZAGA_STARTUP_CONTROL),
+        ("EXPANSION_CANDIDATE_EXPECTED_IDS", GONZAGA_STARTUP_IDS),
+        ("EXPANSION_CANDIDATE_MAIN_SHA", GONZAGA_STARTUP_BASE),
+        ("EXPANSION_CANDIDATE_EXPECTED_DISTINCT_IDS", GONZAGA_STARTUP_DISTINCT_IDS),
+    ):
+        if re.findall(r"(?m)^" + key + r"=([^\n]+)\s*$", body) != [expected]:
+            return False
+    if git(repo, "rev-list", "--parents", "-n", "1", head).decode().split() != [
+            head, GONZAGA_STARTUP_WITNESS]:
+        return False
+    if git(repo, "rev-list", "--parents", "-n", "1", GONZAGA_STARTUP_WITNESS).decode().split() != [
+            GONZAGA_STARTUP_WITNESS, base]:
+        return False
+    if git(repo, "rev-parse", GONZAGA_STARTUP_WITNESS + "^{tree}").decode().strip() != GONZAGA_STARTUP_TREE:
+        return False
+    for older, newer, expected in (
+        (base, GONZAGA_STARTUP_WITNESS, GONZAGA_STARTUP_BLOBS.keys()),
+        (GONZAGA_STARTUP_WITNESS, head, GONZAGA_STARTUP_ROUTING),
+    ):
+        raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+        if {p.decode("utf-8") for p in raw.split(b"\0") if p} != set(expected):
+            return False
+    if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
+               for path, blob in GONZAGA_STARTUP_BLOBS.items()):
+        return False
+    for ref, sha in (
+        ("refs/heads/control/remote-implementation", GONZAGA_STARTUP_CONTROL),
+        ("refs/heads/data/gonzaga-onboarding", GONZAGA_STARTUP_TARGET),
+    ):
+        if git(repo, "ls-remote", "origin", ref).decode().split() != [sha, ref]:
+            return False
+    return True
+
+
 # One-use Stage 7 witness. The exact refreshed Gonzaga Freeze was reproduced
 # byte-for-byte and separately verified against genuine current-main Git objects.
 # Normal full-suite/conformance validation remains mandatory. A completed
@@ -305,7 +368,8 @@ def exact_gonzaga_freeze_successor(repo, base, head, paths):
 def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=False,
                     expansion_verified=False, inherited_card_verified=False,
                     gonzaga_chronology_verified=False, fresno_reconciliation_verified=False,
-                    gonzaga_acceptance_verified=False, gonzaga_freeze_verified=False):
+                    gonzaga_acceptance_verified=False, gonzaga_freeze_verified=False,
+                    gonzaga_startup_verified=False):
     paths = frozenset(paths)
     applicable = bool(paths) and (paths <= RESEARCH_PATHS or
                                   (bootstrap and paths == BOOTSTRAP_PATHS) or
@@ -319,6 +383,8 @@ def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=Fals
                                    GONZAGA_ACCEPTANCE_BLOBS.keys() | GONZAGA_ACCEPTANCE_ROUTING) or
                                   (fresno_reconciliation_verified and paths ==
                                    FRESNO_RECONCILIATION_BLOBS.keys() | FRESNO_RECONCILIATION_ROUTING) or
+                                  (gonzaga_startup_verified and paths ==
+                                   GONZAGA_STARTUP_BLOBS.keys() | GONZAGA_STARTUP_ROUTING) or
                                   (expansion_verified and paths ==
                                    EXPANSION_REPAIR_PATHS | EXPANSION_ROUTING_PATHS))
     return "DISJOINT" if event == "pull_request" and applicable else "REPLAY"
@@ -390,6 +456,9 @@ def exact_scope(repo, base, head, ref, event):
                                repo, base, head, paths,
                                os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")),
                            fresno_reconciliation_verified=exact_fresno_reconciliation_successor(
+                               repo, base, head, paths,
+                               os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")),
+                           gonzaga_startup_verified=exact_gonzaga_startup_successor(
                                repo, base, head, paths,
                                os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")),
                            expansion_verified=exact_expansion_successor(

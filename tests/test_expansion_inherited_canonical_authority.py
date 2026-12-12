@@ -80,6 +80,30 @@ class SealedCanonicalDecisionTests(unittest.TestCase):
             )["after_values"], {"overtime_periods": "1"},
         )
 
+    def test_combined_neutral_home_literal_ot_and_exact_site_clear(self):
+        before = row("G-1", site_type="NEUTRAL", designated_home_team_key="",
+                     venue_key="old-arena", venue_id="V-1", site_city="City", site_state="ST")
+        after = dict(before, site_type="TEAM_B_HOME", designated_home_team_key="sample",
+                     overtime_periods="1", venue_key="", venue_id="", site_city="", site_state="")
+        site = decision("G-1", "site_type", decision_id="DEC-SITE",
+                        canonical_value="NEUTRAL", source_value="TEAM_B_HOME")
+        ot = decision("G-1", "overtime_periods", decision_id="DEC-OT")
+        receipt = _sealed_canonical_decision(before, after, "rival", [site, ot])
+        self.assertEqual(receipt["field_name"], "site_type+overtime_periods")
+        self.assertEqual(receipt["site_projection_before"]["venue_id"], "V-1")
+        self.assertEqual(receipt["site_projection_after"]["venue_id"], "")
+        for target, decisions in (
+            (after, [site]), (after, [ot]), (after, [site, ot, ot]),
+            (after, [site, dict(ot, source_game_id="OTHER")]),
+            (after, [site, dict(ot, literal_overtime_expected="2")]),
+            (dict(after, designated_home_team_key="rival"), [site, ot]),
+            (dict(after, venue_id="V-2"), [site, ot]),
+            (dict(after, site_city="Different"), [site, ot]),
+            (dict(after, team_a_score="71"), [site, ot]),
+        ):
+            with self.subTest(target=target, decisions=decisions):
+                self.assertIsNone(_sealed_canonical_decision(before, target, "rival", decisions))
+
     def test_unapproved_or_mismatched_decisions_fail_closed(self):
         before = row("G-1")
         after = row("G-1", team_a_score="60", team_b_score="57")

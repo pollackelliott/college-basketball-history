@@ -650,6 +650,75 @@ SEALED_SCORE_SITE_FIELDS = frozenset({
 })
 
 
+# Combined neutral-to-home and positive literal overtime correction. This
+# is a replay of two independently sealed field decisions, not new authority.
+SEALED_NEUTRAL_HOME_OT_FIELDS = frozenset({
+    "site_type", "designated_home_team_key", "overtime_periods",
+})
+SEALED_SITE_PROJECTION_FIELDS = frozenset({
+    "venue_key", "venue_id", "site_city", "site_state",
+})
+
+
+def _sealed_neutral_home_overtime_decision(before, after, school, decisions):
+    game_id = before.get("canonical_game_id")
+    home_fields = {"TEAM_A_HOME": "team_a_key", "TEAM_B_HOME": "team_b_key"}
+    new_site = after.get("site_type")
+    if (before.get("site_type") != "NEUTRAL" or new_site not in home_fields
+            or before.get("designated_home_team_key", "")
+            or after.get("designated_home_team_key") != after.get(home_fields[new_site])
+            or not after.get("designated_home_team_key")):
+        return None
+    # A site transition can invalidate the prior site projection. Accept
+    # only complete clearing, not a new venue/locality inference.
+    projection = sorted(SEALED_SITE_PROJECTION_FIELDS)
+    if not all(k in before and k in after for k in projection):
+        return None
+    if any(after[k] for k in projection):
+        return None
+    candidates = [d for d in decisions if d.get("canonical_game_id") == game_id
+                  and d.get("field_name") == "site_type"]
+    if len(candidates) != 1:
+        return None
+    site = candidates[0]
+    if (site.get("category") != "discrepancy" or site.get("decision") != "USE_SOURCE"
+            or "USE_SOURCE" not in (site.get("allowed_actions") or [])
+            or not site.get("decision_id") or not site.get("source_game_id")
+            or not site.get("resolution_basis")
+            or site.get("season_label") != before.get("season_label")
+            or site.get("canonical_game_date") != before.get("game_date")
+            or site.get("source_game_date") != after.get("game_date")
+            or site.get("canonical_value") != "NEUTRAL"
+            or site.get("source_value") != new_site
+            or site.get("canonical_patch") != {} or site.get("source_patch") != {}):
+        return None
+    ot_projection = dict(before, overtime_periods=after.get("overtime_periods"))
+    ot = _sealed_score_or_overtime_decision(before, ot_projection, school, decisions)
+    if (ot is None or ot["source_game_id"] != site["source_game_id"]
+            or ot["decision_id"] == site["decision_id"]):
+        return None
+    changed = sorted(k for k in before if before[k] != after[k]
+                     and k not in CANONICAL_CURRENT_MAIN_ENRICHMENT_FIELDS)
+    return {
+        "decision_id": site["decision_id"],
+        "source_game_id": site["source_game_id"],
+        "decision": "USE_SOURCE",
+        "field_name": "site_type+overtime_periods",
+        "sealed_field_decisions": [
+            {"decision_id": site["decision_id"], "field_name": "site_type",
+             "canonical_value": "NEUTRAL", "source_value": new_site},
+            {"decision_id": ot["decision_id"], "field_name": "overtime_periods",
+             "canonical_value": before["overtime_periods"],
+             "source_value": after["overtime_periods"]},
+        ],
+        "historical_changed_fields": changed,
+        "before_values": {k: before[k] for k in changed},
+        "after_values": {k: after[k] for k in changed},
+        "site_projection_before": {k: before[k] for k in projection},
+        "site_projection_after": {k: after[k] for k in projection},
+    }
+
+
 def _sealed_canonical_decision(
     before: Mapping[str, str], after: Mapping[str, str],
     school: str, decisions: list[dict[str, Any]],
@@ -668,6 +737,9 @@ def _sealed_canonical_decision(
     game_id = before.get("canonical_game_id")
     if not game_id or school not in (before.get("team_a_key"), before.get("team_b_key")):
         return None
+    if (changed <= SEALED_NEUTRAL_HOME_OT_FIELDS
+            and {"site_type", "overtime_periods"} <= changed):
+        return _sealed_neutral_home_overtime_decision(before, after, school, decisions)
     if changed == {"game_date"}:
         field = "game_date"
         old, new = before.get(field), after.get(field)
@@ -763,6 +835,8 @@ def _completed_inherited_canonical_corrections(
             changed <= SEALED_SCORE_SITE_FIELDS
             or changed == {"overtime_periods"}
             or changed == {"game_date"}
+            or (changed <= SEALED_NEUTRAL_HOME_OT_FIELDS
+                and {"site_type", "overtime_periods"} <= changed)
         ):
             continue
         for school in (before.get("team_a_key"), before.get("team_b_key")):
@@ -839,6 +913,11 @@ def _completed_inherited_canonical_corrections(
                     before, after, school, plan["decisions"]
                 )
                 if decision is None:
+                    continue
+                if "site_projection_before" in decision and (
+                    any(frozen[k] != value for k, value in decision["site_projection_before"].items())
+                    or any(current[k] != value for k, value in decision["site_projection_after"].items())
+                ):
                     continue
                 matches[game_id].append({
                     **authority,
@@ -1526,6 +1605,63 @@ def reconcile_canonical(
         counts["IDENTITY_REVIEW_BLOCKER"] -= 1
         counts["PROVISIONAL_NEW_CANONICAL"] += 1
 
+
+    # One extra frozen game after every member of a multi-candidate reciprocal
+    # cohort is uniquely claimed by complete scores. This is provisional only:
+    # ordinary Stage 2 identity review and sealed FORCE_NEW remain mandatory.
+    # Where a single score component overlaps, require independent opposite
+    # home designations; different scores alone do not prove separate games.
+    for pair_key, pair_rows in grouped_frozen.items():
+        candidates = index[pair_key]
+        if len(candidates) < 2 or len(pair_rows) != len(candidates) + 1:
+            continue
+        reused = [(s, r) for s, r in pair_rows if r["classification"] == "REUSE_CANONICAL"]
+        reviewing = [(s, r) for s, r in pair_rows if r["classification"] == "IDENTITY_REVIEW_BLOCKER"]
+        if len(reused) != len(candidates) or len(reviewing) != 1:
+            continue
+        source, item = reviewing[0]
+        if item["match_method"] != "MULTIPLE_SAME_SEASON_CANDIDATES":
+            continue
+        if any(s.get("identity_override", "").strip()
+               or s.get("normalization_status") != "RESEARCH_ACCEPTED"
+               or not s.get("source_page", "").strip() for s, _ in pair_rows):
+            continue
+        if len({s["source_page"].strip() for s, _ in pair_rows}) != len(pair_rows):
+            continue
+        claimed = {r["canonical_game_id"] for _, r in reused}
+        if (claimed != {c["canonical_game_id"] for c in candidates}
+                or any(len(reuse_by_id[cid]) != 1 for cid in claimed)
+                or any(not scores_match(s, canonical_by_id[r["canonical_game_id"]])
+                       or sum(scores_match(s, c) for c in candidates) != 1
+                       for s, r in reused)):
+            continue
+        safe = True
+        for peer, binding in reused:
+            candidate = canonical_by_id[binding["canonical_game_id"]]
+            scores = _expansion_numeric_scores(source, candidate)
+            if scores is None:
+                safe = False
+                break
+            sa, sb, ca, cb = scores
+            if (sa == ca and sb == cb
+                    or (source.get("game_date") and source["game_date"] in
+                        {peer.get("game_date"), candidate.get("game_date")})):
+                safe = False
+                break
+            if sa == ca or sb == cb:
+                src_home = _expansion_known_source_home(source)
+                can_home = _expansion_known_canonical_home(candidate)
+                if (not src_home or not can_home or src_home == can_home
+                        or _expansion_known_source_home(peer) != can_home):
+                    safe = False
+                    break
+        if not safe:
+            continue
+        item.update(classification="PROVISIONAL_NEW_CANONICAL",
+                    candidate_canonical_game_id="",
+                    match_method="DISTINCT_FROZEN_COHORT_FULL_SCORE_CLAIMS")
+        counts["IDENTITY_REVIEW_BLOCKER"] -= 1
+        counts["PROVISIONAL_NEW_CANONICAL"] += 1
 
     # A single residual pair must have independent score/result corroboration
     # after every peer is uniquely anchored by its complete score. Equal
