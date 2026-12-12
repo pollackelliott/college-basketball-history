@@ -240,6 +240,7 @@ def resolved_assertion_venue_key(
 def generated_publication_scope_errors(
     program: dict[str, str],
     document: dict[str, Any],
+    *, repo_root=None,
 ) -> list[str]:
     """Validate generated team JSON against publication and top-level authority.
 
@@ -263,7 +264,7 @@ def generated_publication_scope_errors(
         for game in document.get("games", [])
         if not season_is_published_history(
             str(game.get("season_label", "")),
-            program,
+            program, repo_root=repo_root,
         )
     ]
     if invalid_game_ids:
@@ -272,7 +273,20 @@ def generated_publication_scope_errors(
             + ", ".join(invalid_game_ids[:10])
         )
 
-    published_start = publication_history_start(program)
+    published_start = publication_history_start(program, repo_root=repo_root)
+    from program_history import uncertain_publication_authority
+    authority = uncertain_publication_authority(program, repo_root=repo_root)
+    if authority is not None:
+        from pathlib import Path
+        from research_uncertain_inception_coverage import verify_published_coverage
+        proof = verify_published_coverage(repo_root or Path(__file__).resolve().parents[1], program_key, required=True)
+        if document.get("institutional_coverage_uncertainty") != proof:
+            errors.append(f"{program_key}: generated uncertain inception coverage differs from exact authority.")
+        nonactive = set(proof["unestablished_activity_seasons"]) | set(proof["established_dormant_seasons"])
+        if any(s.get("season_label") in nonactive for s in document.get("seasons", [])):
+            errors.append(f"{program_key}: nonactive or unestablished position represented as a season record.")
+    elif "institutional_coverage_uncertainty" in document:
+        errors.append(f"{program_key}: unexpected generated uncertain inception authority.")
     invalid_intervals = [
         row.get("conference_key", "")
         for row in document.get("conference_history", [])
@@ -705,7 +719,7 @@ def main() -> int:
             )
 
         for problem in history_coverage_errors(
-            row, public=public_page_enabled == "Yes"
+            row, public=public_page_enabled == "Yes", repo_root=repo_root,
         ):
             errors.append(f"{label}: {problem}.")
 
@@ -786,7 +800,7 @@ def main() -> int:
         except (OSError, json.JSONDecodeError) as exc:
             errors.append(f"{team_json_path}: cannot validate generated scope: {exc}")
             continue
-        errors.extend(generated_publication_scope_errors(program, document))
+        errors.extend(generated_publication_scope_errors(program, document, repo_root=repo_root))
 
     membership_keys = [
         f"{r.get('program_key', '')}::{r.get('season_label', '')}"

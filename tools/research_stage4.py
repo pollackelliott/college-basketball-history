@@ -28,6 +28,9 @@ from pathlib import Path
 from typing import Any
 
 from research_authoring_capsule import checkpoint_continuity_defects
+from research_uncertain_inception_coverage import (
+    COVERAGE_BASENAME, coverage_block, validate_carried_coverage,
+)
 from home_chronology_accounting import accounting_block, accounting_report, checkpoint_accounting
 from research_stage3a4_accounting import (
     reconcile_opponent_home_outside_responsibility,
@@ -2211,6 +2214,24 @@ def _early_history_payload(
     )
 
 
+def _uncertain_inception_payload(archive, prefix, manifest, *, school_key, research_base_sha, ledger, early_history, institutional_scope):
+    logical = AUTHORING_DIR + "/" + COVERAGE_BASENAME
+    member = prefix + logical
+    proof = (early_history or {}).get("uncertain_inception_coverage")
+    if proof is None and member not in archive.namelist():
+        return None, [], {"present": False}
+    try:
+        if (proof is None or logical not in _manifest_names(manifest)
+            or archive.namelist().count(member) != 1 or institutional_scope is not None):
+            raise ValueError("CARRIED_UNCERTAIN_INCEPTION_MISSING_OR_CONFLICTING_AUTHORITY")
+        raw = archive.read(member)
+        summary = validate_carried_coverage(raw, proof=proof, school=school_key, base=research_base_sha,
+            identified_games=[(project_game_id(r), project_season_label(r.get("season_label", ""))) for r in ledger])
+        return raw, [], {"present": True, **summary}
+    except (ValueError, TypeError, KeyError, AttributeError, UnicodeError) as exc:
+        return None, [{"reason": "UNCERTAIN_INCEPTION_COVERAGE_INVALID", "detail": str(exc)}], {"present": True}
+
+
 def inspect_checkpoint(
     school_key: str,
     checkpoint: Path,
@@ -2278,6 +2299,11 @@ def inspect_checkpoint(
             school_key=school_key, research_base_sha=research_base_sha,
         )
 
+        _, uncertain_defects, uncertain_summary = _uncertain_inception_payload(
+            archive, layout["prefix"], manifest, school_key=school_key,
+            research_base_sha=research_base_sha, ledger=ledger,
+            early_history=early_history, institutional_scope=institutional_scope,
+        )
         members = {
             filename: layout["prefix"] + AUTHORING_DIR + "/" + filename
             for filename in AUTHORING_FILES
@@ -2302,6 +2328,7 @@ def inspect_checkpoint(
             "missing_authoring_files": missing,
             "coverage": coverage,
             "early_history_uncertainty": early_history_summary,
+            **({"uncertain_inception_coverage": uncertain_summary} if uncertain_summary["present"] else {}),
             "stage3a4_opponent_home_responsibility": (
                 opponent_home_responsibility_summary
             ),
@@ -2314,6 +2341,7 @@ def inspect_checkpoint(
                 + early_history_defects
                 + aggregate_coverage_defects
                 + institutional_scope_defects
+                + uncertain_defects
                 + opponent_home_responsibility_defects
                 + continuity_defects
             ),
@@ -2648,7 +2676,9 @@ def author(
                 early_history,
                 aggregate_coverage,
                 institutional_scope,
-            ) + accounting_block(chronology),
+            ) + (coverage_block(archive.read(layout["prefix"] + AUTHORING_DIR + "/" + COVERAGE_BASENAME))
+                 if preflight.get("uncertain_inception_coverage", {}).get("present") else "")
+              + accounting_block(chronology),
             encoding="utf-8",
         )
 
@@ -2668,6 +2698,8 @@ def author(
         "research_base_sha": preflight["research_base_sha"],
         "coverage": preflight["coverage"],
         "early_history_uncertainty": preflight["early_history_uncertainty"],
+        **({"uncertain_inception_coverage": preflight["uncertain_inception_coverage"]}
+           if "uncertain_inception_coverage" in preflight else {}),
         "venue_summary_refresh": venue_summary_refresh,
         "package_dir": str(package),
         "closeout": closeout_status,

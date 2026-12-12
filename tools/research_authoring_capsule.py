@@ -27,6 +27,7 @@ AUTHORING_BASENAMES = frozenset(
         "venues.csv",
         "conferences.csv",
         "early-history-uncertainty.json",
+        "uncertain-inception-coverage.json",
         "season-coverage.json",
         "institutional-scope.json",
         "home-chronology-accounting.json",

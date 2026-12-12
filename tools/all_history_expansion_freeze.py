@@ -25,6 +25,7 @@ from all_history_expansion_research import (
     BASELINE_PUBLISHED,
     EXPANSION_REQUIRED,
     PRE_INCEPTION,
+    OUTSIDE_RESEARCH_COVERAGE,
     ExpansionResearchAuthorityError,
     expansion_season_disposition,
     validate_expansion_baseline_program,
@@ -32,6 +33,10 @@ from all_history_expansion_research import (
 from expansion_venue_relationships import CONTRACT as VENUE_RELATIONSHIP_CONTRACT, materialize_venue_relationships
 from home_chronology_accounting import accounting_report, read_accounting_block
 from home_chronology_applicability import EXPANSION, chronology_applicability
+from research_uncertain_inception_coverage import (
+    UNESTABLISHED, extract_coverage_block, registered_coverage_case, validate_registered_coverage,
+    validate_composed_notes,
+)
 from program_history import (
     parse_history_scope_intervals,
     publication_history_games,
@@ -485,10 +490,11 @@ def expected_expansion_seasons(
     baseline_program: Mapping[str, str],
     researched_inception_season: str,
     baseline_terminal_season: str,
+    *, coverage_origin_season: str = "",
 ) -> list[str]:
     """Enumerate the exact finite EXPANSION_REQUIRED season authority."""
 
-    start = _season_start(researched_inception_season)
+    start = _season_start(coverage_origin_season or researched_inception_season)
     end = _season_start(baseline_terminal_season)
     if end < start:
         raise ExpansionFreezeError(
@@ -503,12 +509,13 @@ def expected_expansion_seasons(
                 season,
                 baseline_program,
                 researched_inception_season,
+                coverage_origin_season=coverage_origin_season,
             )
         except ExpansionResearchAuthorityError as exc:
             raise ExpansionFreezeError(str(exc)) from exc
         if disposition == EXPANSION_REQUIRED:
             expected.append(season)
-        elif disposition not in {BASELINE_PUBLISHED, PRE_INCEPTION}:
+        elif disposition not in {BASELINE_PUBLISHED, PRE_INCEPTION, OUTSIDE_RESEARCH_COVERAGE}:
             raise ExpansionFreezeError(
                 f"unknown expansion season disposition {disposition!r}"
             )
@@ -836,6 +843,7 @@ def _validate_source_games(
     baseline: dict[str, Any],
     school_key: str,
     researched_inception_season: str,
+    *, coverage_origin_season: str = "",
 ) -> tuple[list[str], Counter[str], Counter[str]]:
     if fields != baseline["source_fields"]:
         raise ExpansionFreezeError(
@@ -871,6 +879,7 @@ def _validate_source_games(
                 season,
                 baseline["program"],
                 researched_inception_season,
+                coverage_origin_season=coverage_origin_season,
             )
         except ExpansionResearchAuthorityError as exc:
             raise ExpansionFreezeError(f"{label}: {exc}") from exc
@@ -1096,6 +1105,7 @@ def _validate_season_accounting(
     rows: list[dict[str, str]],
     expected_seasons: list[str],
     per_season_games: Counter[str],
+    *, coverage_positions: dict[str,str] | None = None,
 ) -> None:
     by_season: dict[str, dict[str, str]] = {}
     for index, row in enumerate(rows, start=2):
@@ -1105,6 +1115,14 @@ def _validate_season_accounting(
         basis = row["accounting_basis"].strip()
         if season in by_season or not valid_season_label(season):
             raise ExpansionFreezeError(f"{label} has invalid/duplicate season")
+        if coverage_positions is not None and activity != coverage_positions.get(season):
+            raise ExpansionFreezeError(f"{label} differs from exact activity authority")
+        if activity == UNESTABLISHED and coverage_positions is not None:
+            if (row["identified_competitive_game_count"].strip() or per_season_games.get(season, 0)
+                or not basis):
+                raise ExpansionFreezeError(f"{label} unestablished activity cannot assert zero games or participation")
+            by_season[season] = row
+            continue
         if activity not in ACTIVITY_DISPOSITIONS:
             raise ExpansionFreezeError(f"{label} has invalid activity disposition")
         if not basis:
@@ -1140,6 +1158,7 @@ def _validate_exclusions(
     rows: list[dict[str, str]],
     baseline: dict[str, Any],
     inception: str,
+    *, coverage_origin_season: str = "",
 ) -> None:
     ids: set[str] = set()
     for index, row in enumerate(rows, start=2):
@@ -1151,7 +1170,8 @@ def _validate_exclusions(
         ids.add(rid)
         try:
             disposition = expansion_season_disposition(
-                season, baseline["program"], inception
+                season, baseline["program"], inception,
+                    coverage_origin_season=coverage_origin_season,
             )
         except ExpansionResearchAuthorityError as exc:
             raise ExpansionFreezeError(f"{label}: {exc}") from exc
@@ -1170,6 +1190,7 @@ def _validate_residuals(
     baseline: dict[str, Any],
     inception: str,
     source_by_id: dict[str, dict[str, str]],
+    *, coverage_origin_season: str = "",
 ) -> dict[str, int]:
     ids: set[str] = set()
     summary: Counter[str] = Counter()
@@ -1203,7 +1224,8 @@ def _validate_residuals(
         if season:
             try:
                 disposition = expansion_season_disposition(
-                    season, baseline["program"], inception
+                    season, baseline["program"], inception,
+                    coverage_origin_season=coverage_origin_season,
                 )
             except ExpansionResearchAuthorityError as exc:
                 raise ExpansionFreezeError(f"{label}: {exc}") from exc
@@ -1312,7 +1334,8 @@ def _validate_notes(
     if not notes.strip() or not source_notes.strip():
         raise ExpansionFreezeError("expansion notes/source-notes must be nonblank")
     folded = notes.casefold()
-    if research_base_sha not in notes or inception not in notes:
+    if (research_base_sha not in notes or (inception and inception not in notes)
+        or (not inception and "competitive varsity inception: unknown" not in folded)):
         raise ExpansionFreezeError(
             "expansion-notes.md must state research_base_sha and researched inception"
         )
@@ -1329,6 +1352,7 @@ def validate_delta_payload(
     researched_inception_season: str,
     *,
     require_chronology_accounting: bool = True,
+    repo: Path | None = None,
 ) -> dict[str, Any]:
     """Validate supplemental payload; legacy mode is structural replay only.
 
@@ -1340,10 +1364,20 @@ def validate_delta_payload(
     if not v2 and set(payload) != set(PAYLOAD_MEMBERS):
         raise ExpansionFreezeError("supplemental payload member population mismatch")
 
+    coverage_raw = extract_coverage_block(payload["expansion-source-notes.md"].decode("utf-8"))
+    coverage_case = registered_coverage_case(repo, school_key, baseline["research_base_sha"])
+    coverage_origin = ""
+    coverage_summary = None
+    coverage_positions = None
+    if coverage_raw is not None or coverage_case is not None:
+        if coverage_raw is None or coverage_case is None or researched_inception_season or v2:
+            raise ExpansionFreezeError("uncertain inception requires exact registered coverage, no exact inception or scope supersession")
+        coverage_origin = coverage_case["uncertain_inception_coverage"]["organizational_origin_season"]
     expected_seasons = expected_expansion_seasons(
         baseline["program"],
         researched_inception_season,
         baseline["baseline_terminal_season"],
+        coverage_origin_season=coverage_origin,
     )
 
     source_fields, source_rows = _csv_bytes(
@@ -1356,7 +1390,18 @@ def validate_delta_payload(
         baseline,
         school_key,
         researched_inception_season,
+        coverage_origin_season=coverage_origin,
     )
+    if coverage_raw is not None:
+        coverage_summary = validate_registered_coverage(coverage_raw, case=coverage_case,
+            school=school_key, base=baseline["research_base_sha"],
+            identified_games=[(r["source_game_id"].strip(),r["season_label"].strip()) for r in source_rows])
+        validate_composed_notes(payload["expansion-source-notes.md"].decode("utf-8"),
+                                case=coverage_case, coverage=coverage_raw)
+        coverage_positions = {r["season_label"]:r["activity_disposition"]
+                              for r in json.loads(coverage_raw)["season_positions"]}
+        if set(coverage_positions) != set(expected_seasons):
+            raise ExpansionFreezeError("uncertain inception coverage population differs from exact supplemental scope")
     source_by_id = {
         row["source_game_id"].strip(): row for row in source_rows
     }
@@ -1441,6 +1486,7 @@ def validate_delta_payload(
         accounting_rows,
         expected_seasons,
         per_season,
+        coverage_positions=coverage_positions,
     )
 
     exclusion_fields, exclusion_rows = _csv_bytes(
@@ -1454,6 +1500,7 @@ def validate_delta_payload(
         exclusion_rows,
         baseline,
         researched_inception_season,
+        coverage_origin_season=coverage_origin,
     )
 
     residual_fields, residual_rows = _csv_bytes(
@@ -1468,6 +1515,7 @@ def validate_delta_payload(
         baseline,
         researched_inception_season,
         source_by_id,
+        coverage_origin_season=coverage_origin,
     )
 
     scan_fields, scan_rows = _csv_bytes(
@@ -1504,6 +1552,7 @@ def validate_delta_payload(
         "schema_version": SCHEMA_VERSION_V2 if v2 else SCHEMA_VERSION,
         "inherited_source_references": reused_references,
         "scope_authority": scope_authority,
+        **({"uncertain_inception_coverage": coverage_summary} if coverage_summary is not None else {}),
         "expected_expansion_seasons": expected_seasons,
         "source_rows": source_rows,
         "source_ids": source_ids,
@@ -1630,6 +1679,8 @@ def build_manifest(
             "supersession is historical authority for later serialized "
             "Implementation only; this freeze never applies it."
         )
+    if "uncertain_inception_coverage" in validated:
+        manifest["uncertain_inception_coverage"] = validated["uncertain_inception_coverage"]
     if validated.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT:
         manifest["venue_relationship_contract"] = VENUE_RELATIONSHIP_CONTRACT
     manifest["manifest_self_fingerprint_sha256"] = manifest_self_fingerprint(
@@ -1667,6 +1718,7 @@ def freeze_expansion(
         baseline,
         school_key,
         researched_inception_season,
+        repo=repo,
     )
     manifest = build_manifest(
         baseline,
@@ -1794,6 +1846,7 @@ def verify_expansion(repo: Path, artifact: Path) -> dict[str, Any]:
         school_key,
         inception,
         require_chronology_accounting=applicability["accounting_required"],
+        repo=repo.resolve(),
     )
     expected_manifest = build_manifest(
         baseline,
@@ -1836,7 +1889,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     freeze.add_argument("school_key")
     freeze.add_argument("delta_dir", type=Path)
     freeze.add_argument("--research-base", required=True)
-    freeze.add_argument("--researched-inception-season", required=True)
+    freeze.add_argument("--researched-inception-season", required=True,
+                        help="Exact competitive inception, or empty string only with registered uncertain-inception coverage")
     freeze.add_argument("--output", required=True, type=Path)
 
     verify = sub.add_parser("verify")

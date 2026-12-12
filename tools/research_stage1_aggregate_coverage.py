@@ -786,7 +786,9 @@ def _composition_report(parent, parent_sha, members, residuals, school, research
                 predecessor, parent, expected_parent_sha256=predecessor_sha,
                 expected_candidate_sha256=parent_sha, _aggregate_blocker_ids=aggregate_ids,
                 _accounting_blocker_ids=accounting_ids, _exclusion_blocker_ids=exclusion_ids,
-                _active_seasons=active_seasons)
+                _active_seasons=active_seasons,
+                _unestablished_activity_ids=frozenset(component["partition"].get("unestablished_activity", [])) if component else frozenset(),
+                _uncertain_inception=component.get("uncertain_inception_coverage") if component else None)
         if v2:
             report["component_audit"] = component
             report["component_audit_sha256"] = digest(json_bytes(component))
@@ -850,7 +852,8 @@ def audit_checkpoint(parent: Path, *, expected_parent_sha256: str,
         defects.append("FABRICATED_OR_UNTYPED_GAME_ROW")
 
     composed = uncertainty.COMPOSITION in raw_members
-    if accounting.COMPOSED_EVIDENCE in raw_members and not composed:
+    if (accounting.COMPOSED_EVIDENCE in raw_members or
+        {"uncertain-inception-coverage.json", "uncertain-inception-original.zip"} & set(raw_members)) and not composed:
         defects.append("COMPOSED_COMPONENT_REQUIRES_COMPOSITION")
     uncertainty_report = None
     aggregate_ids = frozenset()
@@ -1176,6 +1179,15 @@ def expected_successor(
                 status.pop("aggregate_coverage_terminal", None)
             terminal_metadata["composed_component_audit_sha256"] = uncertainty_audit["component_audit_sha256"]
             terminal_metadata["eligibility_exclusions"] = components["eligibility_exclusions"]
+            if "uncertain_inception_coverage" in components:
+                coverage_raw = parent_members["uncertain-inception-coverage.json"]
+                coverage_proof = components["uncertain_inception_coverage"]
+                if digest(coverage_raw) != coverage_proof["coverage_payload_sha256"]:
+                    raise ValueError("UNCERTAIN_INCEPTION_CLOSEOUT_HASH_MISMATCH")
+                result["stage4-authoring/uncertain-inception-coverage.json"] = coverage_raw
+                terminal_metadata["uncertain_inception_coverage"] = coverage_proof
+                status["uncertain_inception_coverage_sha256"] = digest(coverage_raw)
+                manifest["uncertain_inception_coverage_sha256"] = digest(coverage_raw)
         if terminal_metadata.get("class_a") or terminal_metadata.get("class_b"):
             result[uncertainty.AUTHORING_METADATA] = json_bytes(terminal_metadata)
         result[COMPOSED_UNCERTAINTY_AUDIT] = uncertainty_bytes
@@ -1300,6 +1312,8 @@ def verify_closeout(parent: Path, successor: Path, audit_path: Path, *,
         result["accounting_contradictions"] = components["accounting_contradictions"]
         result["eligibility_exclusions"] = components["eligibility_exclusions"]
         result["blocker_partition"] = components["partition"]
+        if "uncertain_inception_coverage" in components:
+            result["uncertain_inception_coverage"] = components["uncertain_inception_coverage"]
     if len(result["season_coverages"]) == 1:
         result["season_coverage"] = result["season_coverages"][0]
     return result

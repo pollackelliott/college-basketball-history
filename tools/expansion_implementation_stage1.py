@@ -264,6 +264,11 @@ def build_candidate(baseline: Mapping[str, Any], payload: Mapping[str, bytes],
         "notes.md": append_notes("notes.md", "expansion-notes.md"),
         "source-notes.md": append_notes("source-notes.md", "expansion-source-notes.md"),
     }
+    if "uncertain_inception_coverage" in validated:
+        from research_uncertain_inception_coverage import extract_coverage_block
+        raw = extract_coverage_block(candidate["source-notes.md"].decode("utf-8"))
+        if raw is None or sha256(raw) != validated["uncertain_inception_coverage"]["coverage_payload_sha256"]:
+            raise Stage1Stop("Projected uncertain inception coverage authority missing or changed")
     # Reparse the projected source ledger to prove byte roundtrip and exact inheritance.
     _, check = csv_rows(candidate["source-games.csv"], "projected source-games.csv")
     if check != combined_sources or check[:len(baseline["source_rows"])] != baseline["source_rows"]:
@@ -1696,6 +1701,7 @@ def stage1(repo: Path, school: str, artifact: Path, expected_sha: str,
     validated = validate_delta_payload(
         payload, baseline, school, manifest["researched_inception_season"],
         require_chronology_accounting=verified["principal_chronology_applicability"]["accounting_required"],
+        repo=repo,
     )
     materialization_baseline, materialized_validated, current_main_reconciliation, rebase_blockers = (
         prepare_current_main_identity_rebase(
@@ -1897,6 +1903,8 @@ def stage1(repo: Path, school: str, artifact: Path, expected_sha: str,
         "research_base_sha": research_base, "expansion_freeze_sha256": expected_sha,
         "freeze_manifest_sha256": sha256(members["expansion-freeze.json"]),
         "researched_inception_season": manifest["researched_inception_season"],
+        **({"uncertain_inception_coverage": validated["uncertain_inception_coverage"]}
+           if "uncertain_inception_coverage" in validated else {}),
         "baseline_package_member_sha256": baseline["package_member_sha256"],
         "candidate_member_sha256": {k: sha256(v) for k,v in sorted(candidate.items())},
         "season_accounting_count": len(validated["season_accounting_rows"]),

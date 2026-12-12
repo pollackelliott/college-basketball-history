@@ -353,6 +353,8 @@ def integrate_approved_coverage(repo: Path, school_key: str) -> dict:
     if not notes.is_file():
         return {"status": "NO_AGGREGATE_COVERAGE"}
     notes_text = notes.read_text(encoding="utf-8")
+    from research_uncertain_inception_coverage import verify_published_coverage
+    verify_published_coverage(repo, school_key)
     payload = _extract(notes_text)
     if payload is None:
         return {"status": "NO_AGGREGATE_COVERAGE"}

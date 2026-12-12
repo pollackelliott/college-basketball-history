@@ -503,6 +503,29 @@ exact registered composed accounting record, never for ordinary records.
 Independent verification remains mandatory; no eligibility or unverified
 successor authorizes Stage 2.
 
+### Exact composed uncertain competitive inception and season activity
+
+An exact owner-approved `COMPOSED_COVERAGE_V2` registry case may include
+`uncertain_inception_coverage` with coverage schema
+`UNCERTAIN_COMPETITIVE_INCEPTION_V1`. This is not an ordinary Class A
+active-season finding. Bind the original manifested checkpoint, ledger, census,
+early source queue, approval and literal organizational-origin evidence; verify
+the normalized projections and exact season and identified-game populations.
+Preserve organizational origin, earliest identified competitive season and
+unknown competitive varsity inception as separate facts. Each supplemental
+position has its exact established active, established dormant, or
+`UNESTABLISHED_VARSITY_ACTIVITY` disposition. Unestablished positions have no
+identified rows and no asserted competitive count, including zero. Established
+dormancy requires evidence, not merely absence of rows. Active positions retain
+their established games; unquantified active coverage remains independently
+eligible under the existing Class A predicates. The exact separate
+unestablished-activity blocker partition must be owner-authorized and
+independently replayed; neither a generic waiver nor an unrelated blocker may
+enter it. Preserve the exact coverage payload in the independently verified
+closeout and Stage 4 authoring capsule, together with all accounting, eligibility
+and score evidence. All existing acceptance, owner and independent verification
+boundaries remain in force.
+
 ## 4. Stage 1 convergence rule
 
 Once all of the following are true:
