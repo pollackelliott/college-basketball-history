@@ -276,6 +276,26 @@ def audit_composed_components(members, parent_sha, school, base, residuals, regi
             "unknown_result": sorted(k for k,v in by_blocker.items() if v["class"] == "IDENTIFIED_GAME_RESULT_UNRESOLVED"),
             "eligibility_exclusion": sorted(k for k,v in by_blocker.items() if v["class"] == EXCLUSION_BLOCKER),
         }
+        coverage = None
+        coverage_member = "uncertain-inception-coverage.json"
+        coverage_original = "uncertain-inception-original.zip"
+        coverage_authority = authority.get("uncertain_inception_coverage")
+        if coverage_authority is not None or coverage_member in members or coverage_original in members:
+            from research_uncertain_inception_coverage import validate_coverage
+            if not isinstance(coverage_authority, dict):
+                raise ValueError("UNCERTAIN_INCEPTION_EXACT_AUTHORITY_REQUIRED")
+            if coverage_authority.get("owner_disposition") != authority["owner_disposition"]:
+                raise ValueError("UNCERTAIN_INCEPTION_OWNER_MISMATCH")
+            coverage = validate_coverage(members[coverage_member], authority=coverage_authority,
+                school=school, base=base, ledger=ledger, census=census,
+                original_checkpoint=members[coverage_original])
+            unknown = sorted(k for k,v in by_blocker.items()
+                             if v["class"] == "UNESTABLISHED_VARSITY_ACTIVITY")
+            seasons = [by_blocker[k].get("season") for k in unknown]
+            if (sorted(seasons) != coverage["unestablished_activity_seasons"]
+                or any(by_blocker[k].get("research_game_id") for k in unknown)):
+                raise ValueError("UNCERTAIN_INCEPTION_BLOCKER_POPULATION_MISMATCH")
+            partition["unestablished_activity"] = unknown
         union = [gid for ids in partition.values() for gid in ids]
         if len(union) != len(by_blocker) or set(union) != set(by_blocker) or authority.get("blocker_partition") != partition:
             raise ValueError("COMPOSED_COMPONENT_BLOCKER_PARTITION_MISMATCH")
@@ -373,10 +393,13 @@ def audit_composed_components(members, parent_sha, school, base, residuals, regi
         if ({x["season"] for x in contradictions} & (set(active) | {
             by_blocker[bid]["season"] for bid in partition["aggregate"] + partition["unquantified"]})):
             raise ValueError("COMPOSED_ACCOUNTING_SEASON_OVERLAP")
-        return {"status": "PASS", "authority_sha256": digest(json_bytes(authority)),
+        report = {"status": "PASS", "authority_sha256": digest(json_bytes(authority)),
                 "partition": partition, "accounting_contradictions": contradictions,
                 "active_unquantified_seasons": active, "eligibility_exclusions": exclusions}
-    except (KeyError, TypeError, ValueError, AttributeError, OSError, csv.Error, UnicodeError) as exc:
+        if coverage is not None:
+            report["uncertain_inception_coverage"] = coverage
+        return report
+    except (KeyError, TypeError, ValueError, AttributeError, OSError, csv.Error, UnicodeError, zipfile.BadZipFile) as exc:
         return {"status": "FAIL", "defects": ["COMPOSED_COMPONENT_INVALID:" + str(exc)]}
 
 
