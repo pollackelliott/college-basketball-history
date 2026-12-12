@@ -1,0 +1,46 @@
+{
+  "accepted_asset_blob_sha": "830950827f52fae4ea76aa7219049822cc9ab424",
+  "actual_published_target_sha": "be1fbc567e2e5cc237237d20f7dceb285d9a6f97",
+  "approved_plan_hash": "952be10d291ee4ca5d8a9829bc70a623db704cb062a3acaa12b13383ea59505c",
+  "changed_file_sha256": {
+    "site/index.html": "2fddf5df6f6337cc380444931681c30459c1cd4e98244dae555c28463dcad02f"
+  },
+  "changed_paths": [
+    "site/index.html"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "4a94448e0103c0003646bf8edf2ff217452a5e67",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "1e0a1a8139a20bd9f966bb1996dbcd7d8ffc7132",
+  "kind": "REMOTE_IMPLEMENTATION_PRESENTATION_REFRESH_SUCCESSOR",
+  "operation": "RELEASE_PRESENTATION_REFRESH",
+  "owner_gate_2_approved": false,
+  "prepared_commit_sha": "be1fbc567e2e5cc237237d20f7dceb285d9a6f97",
+  "prepared_parent_sha": "4a94448e0103c0003646bf8edf2ff217452a5e67",
+  "prepared_tree_sha": "7d85f0db187800951489138cefeae20f74e2fda6",
+  "protected_main_sha": "2cc1793265b04c07a9b3496a3f24c6e809a5ac6e",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "release_manifest_sha256": "8943c4db9da800a19042f2641782934913c35c520e3db4ddad0422f80e770751",
+  "repair_main_sha": "2cc1793265b04c07a9b3496a3f24c6e809a5ac6e",
+  "repository_validation": "PASS",
+  "request_id": "fresno-state-expansion-release-presentation-refresh-0001",
+  "request_sha256": "7e1f4617cd0520956c4e06cb7ef4aa3a029cb2f8017c99eac61e03a597292df0",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "sealed_tree_sha": "b0db51e60faff70d28e473dabc7ac9503152f322",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "1358af742ce2e658a812a938caa29d1351b476cf32de970b321f265d89fc248c"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/fresno-state/fresno-state-expansion-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "09462119ce4e3622252e6d2aa713de4c4558ecb28f3b2cb8be9429cb3899d44e"
+  },
+  "target_branch": "data/fresno-state-onboarding",
+  "tracked_basketball_mutation": "NONE",
+  "writeahead_commit": "41c505c30f314b15faf5971679678508dafe35bd",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/fresno-state/fresno-state-expansion-release-presentation-refresh-0001/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "f9db39661bae88bbe99f71467969dd0547b264399f1c035f7a6e99821f0ccbc2"
+}
