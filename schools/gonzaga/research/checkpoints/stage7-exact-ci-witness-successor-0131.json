@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE7_EXACT_CI_WITNESS_SUCCESSOR_0131",
+  "school_key": "gonzaga",
+  "stage": "STAGE_7",
+  "status": "EXACT_WITNESS_ROUTING_CORRECTION_CI_PENDING",
+  "parent_commit": "41b8473642167a5f896b3e7a75f9b518d0646b8f",
+  "protected_main_sha": "0d834e4e8105e4908e15f49c99eb3ef6a5092783",
+  "control_sha": "d62a26bff26edd5fdfc96106ecd9d86e1196034e",
+  "control_sequence": 988,
+  "active_school": null,
+  "pr": 807,
+  "head": "1c2025e45a6be7deadcb0dad16278d7ce7b41cd9",
+  "tree": "0d6eb41eeeed2b20d945fe858345de0be4941593",
+  "exact_witness": "d600ee9da033bf0f58eb76177813a6912773714c",
+  "proof_ref": "research/gonzaga-stage7-freeze-proof-0130",
+  "proof_commit": "41b8473642167a5f896b3e7a75f9b518d0646b8f",
+  "proof": {
+    "arena_merge_exact_parent_tree": "PASS",
+    "refreshed_freeze_writer": "PASS",
+    "fresh_verifier": "PASS",
+    "zip_byte_equality": "PASS",
+    "zip_sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60",
+    "library_file_id": "libfile_66d24a26d0148191aa10b9f4019c0b71",
+    "prior_full_suite_tests": 2753,
+    "prior_full_suite_run": 49002048670,
+    "prior_known_good_run": 49002048768
+  },
+  "changed_paths": {
+    "tools/all_history_expansion_freeze.py": "bb3c59148af72809f14ca39a17171827895f7f30",
+    "tests/test_all_history_expansion_freeze.py": "40b7f28b8047a8a9e991248bb98098d4a2762533",
+    "tools/ci_stage2_rehearsal_scope.py": "4af1790549f9bb022535d9fe1a02b709ea9228dd",
+    "tests/test_ci_rehearsal_scope_and_binding.py": "9f828e9804a05cabeb2978398943ade1e26eec67"
+  },
+  "routing": {
+    "rationale": "Exact refreshed candidate failed Stage 2 authority-mode selection after Production completion; no active Implementation exists. One-use existing exact-witness pattern, not branch renaming or general skip. Exact parent, changed-path population, two rehearsed Freeze blobs, immutable proof ref and vacant control SHA required; all other candidates and explicit dispatch retain ordinary replay. Full-suite and conformance still mandatory.",
+    "local_scope_suite": 10,
+    "status": "PASS",
+    "negative_cases": [
+      "wrong base",
+      "wrong parent",
+      "mixed or missing paths",
+      "wrong blobs",
+      "moved control",
+      "moved proof",
+      "explicit dispatch"
+    ],
+    "normal_ci_runs": [
+      49007400056,
+      49007400044
+    ],
+    "conformance_run": "await exact-head workflow discovery"
+  },
+  "historical_mutations": 0,
+  "research_frozen": false,
+  "implementation_authorized": false,
+  "next": "Authenticate all exact-head CI, including conformance, and require exact current main/control/PR head/mergeability. Guarded merge; authenticated Git transport independent exact parents and tree; permanent Freeze writer and fresh verifier require byte-equality to preserved candidate. Stop at Implementation authorization boundary. If routing correction fails, preserve exact blocker without iterative CI engineering."
+}
