@@ -23,6 +23,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 import ingest_school
+from partial_score_authority import source_score_authority
 from expansion_identity_dispositions import RECEIPT_KIND, load_frozen_identity_bindings
 from game_assertion_store import assertion_paths, read_game_assertions, rewrite_game_assertions
 from frozen_venue_authority import (
@@ -1591,6 +1592,8 @@ def validate_package(repo: Path, school_key: str) -> dict[str, Any]:
         }
 
     game_fields, games = read_csv_table(school / "source-games.csv")
+    _, partial_score_errors = source_score_authority(repo, school_key, games)
+    errors.extend(partial_score_errors)
     _, opponents = read_csv_table(school / "opponents.csv")
     _, venues = read_csv_table(school / "venues.csv")
     _, conferences = read_csv_table(school / "conferences.csv")
@@ -1691,8 +1694,7 @@ def validate_package(repo: Path, school_key: str) -> dict[str, Any]:
 
         team_score = row.get("team_score", "").strip()
         opponent_score = row.get("opponent_score", "").strip()
-        if bool(team_score) != bool(opponent_score):
-            errors.append(f"{label}: only one score is populated")
+        # Partial scores are allowed only by the exact authority check above.
         if team_score and opponent_score:
             try:
                 team_number = int(team_score)
