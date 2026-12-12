@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "stage": "STAGE_3A1",
+  "owner_reply": "Approved. Proceed",
+  "approval": "APPROVED",
+  "proposal_commit": "1253e5b3e51d118f3a2e84c6eef6924ee1fbea0d",
+  "proposal_blob": "7c4b8d817acea2357f3ed2736174530aa807b27f",
+  "disposition_packet_sha256": "9ffe49d6aaec822ade882bc9e8c9b4312be2d34d93e843e123e67cf9517505c2",
+  "parent_checkpoint_sha256": "c0b5374f7faaa3ad8f52cdbeeeb6cd814a96a6fa748de37971c67c66aead5145",
+  "protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "approved": [
+    {
+      "research_game_id": "TXST-EXP-S1-000988",
+      "date": "1967-02-13",
+      "opponent_key": "sul-ross-state",
+      "result": "L",
+      "team_score": 63,
+      "opponent_score": 65,
+      "from": "HOME",
+      "to": "AWAY"
+    },
+    {
+      "research_game_id": "TXST-EXP-S1-001007",
+      "date": "1968-01-29",
+      "opponent_key": "sul-ross-state",
+      "result": "W",
+      "team_score": 85,
+      "opponent_score": 73,
+      "from": "HOME",
+      "to": "AWAY"
+    }
+  ],
+  "authority_limit": "Exact two site corrections; no other historical field change, no Stage 3A-2 advancement."
+}
