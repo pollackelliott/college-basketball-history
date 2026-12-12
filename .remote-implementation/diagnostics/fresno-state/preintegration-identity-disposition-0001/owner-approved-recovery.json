@@ -1,0 +1,194 @@
+{
+  "kind": "FRESNO_STATE_PREINTEGRATION_OWNER_APPROVAL_RECOVERY_V1",
+  "status": "OWNER_APPROVAL_RECORDED_NOT_EXECUTABLE",
+  "checkpoint_parent": "2d0b5b3861ad4fe4294faf4737cbcd5fb5309bbd",
+  "owner_packet_git_blob": "5c058ef5c5e854ac7a90982f5c14250b0b9b57c9",
+  "evidence_git_blob": "7e1b9b7c9b66684798c66afe72345383f3a5e7a5",
+  "prior_diagnostic_git_blob": "598c29c7c5aeb74b43384814c9f46fdb12e943e2",
+  "protected_main_observed": "61c77a8779e4384fbb3baa04040fdf94b5c16646",
+  "control_sha_observed": "836068ec0eacb7f710ef35b39ea52f7b305e49cb",
+  "control_sequence": 964,
+  "control_state": "IDLE / COMPLETE",
+  "freeze_checkpoint": "dd35b26600e1c87f21009f3cdd4590e6fb59cc41",
+  "freeze_sha256": "70d777c706daa2f27281c95db0b3efeb462b4ab994005a64b7c323d5e748a76b",
+  "game_population": {
+    "frozen": 1011,
+    "inherited": 1708
+  },
+  "authorization": "OWNER APPROVED: Eight corroborated identity assignments, two authenticated UC Davis bindings and preservation of six unresolved cases. Control Center authorizes one consolidated, narrowly guarded permanent mechanism implementing these exact dispositions. Preserve immutable Freeze 0097, all historical fields and unresolved evidence. No forced matches, duplication or exclusion.",
+  "approved_identity_only": [
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1922-23-011",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1922-1923",
+      "opponent": "san-jose-state",
+      "canonical_game_id": "CBBG-0219872",
+      "reciprocal_source_game_id": "SJSU-1922-23-009",
+      "assertion_id": null,
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1924-25-012",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1924-1925",
+      "opponent": "nevada",
+      "canonical_game_id": "CBBG-0215941",
+      "reciprocal_source_game_id": "nevada-1924-19-011",
+      "assertion_id": null,
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1925-26-012",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1925-1926",
+      "opponent": "uc-davis",
+      "canonical_game_id": "CBBG-0214087",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1925-26-009",
+      "assertion_id": null,
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1928-29-001",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1928-1929",
+      "opponent": "uc-davis",
+      "canonical_game_id": "CBBG-0214116",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1928-29-003",
+      "assertion_id": null,
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1928-29-014",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1928-1929",
+      "opponent": "usc",
+      "canonical_game_id": "CBBG-0067912",
+      "reciprocal_source_game_id": "USCRAW-00328",
+      "assertion_id": null,
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1930-31-008",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1930-1931",
+      "opponent": "san-jose-state",
+      "canonical_game_id": "CBBG-0220004",
+      "reciprocal_source_game_id": "SJSU-1930-31-012",
+      "assertion_id": null,
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1945-46-017",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1945-1946",
+      "opponent": "san-diego-state",
+      "canonical_game_id": "CBBG-0226847",
+      "reciprocal_source_game_id": "SDSU-EXP-S1-1945-46-0016",
+      "assertion_id": null,
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1958-59-013",
+      "category": "CORROBORATED_PROPOSED_MATCH",
+      "season": "1958-1959",
+      "opponent": "san-diego-state",
+      "canonical_game_id": "CBBG-0227129",
+      "reciprocal_source_game_id": "SDSU-EXP-S1-1958-59-0017",
+      "assertion_id": null,
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-RECIP-UCD-1926-27-04",
+      "category": "AUTHENTICATED_EXISTING_ASSERTION_BINDING",
+      "season": "1926-1927",
+      "opponent": "uc-davis",
+      "canonical_game_id": "CBBG-0214095",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1926-27-004",
+      "assertion_id": "ASRT-UC-DAVIS-UC-DAVIS-EXP-1926-27-004",
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-RECIP-UCD-1926-27-05",
+      "category": "AUTHENTICATED_EXISTING_ASSERTION_BINDING",
+      "season": "1926-1927",
+      "opponent": "uc-davis",
+      "canonical_game_id": "CBBG-0214096",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1926-27-005",
+      "assertion_id": "ASRT-UC-DAVIS-UC-DAVIS-EXP-1926-27-005",
+      "historical_field_changes": []
+    }
+  ],
+  "preserve_unresolved": [
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1924-25-008",
+      "category": "WEAK_PROPOSED_MATCH",
+      "season": "1924-1925",
+      "opponent": "uc-davis",
+      "canonical_candidates": [
+        "CBBG-0214072"
+      ],
+      "disposition": "RETAIN_UNASSIGNED_EVIDENCE_NO_NEW_GAME_NO_EXCLUSION",
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1925-26-014",
+      "category": "WEAK_PROPOSED_MATCH",
+      "season": "1925-1926",
+      "opponent": "nevada",
+      "canonical_candidates": [
+        "CBBG-0215955"
+      ],
+      "disposition": "RETAIN_UNASSIGNED_EVIDENCE_NO_NEW_GAME_NO_EXCLUSION",
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1934-35-002",
+      "category": "WEAK_PROPOSED_MATCH",
+      "season": "1934-1935",
+      "opponent": "ucla",
+      "canonical_candidates": [
+        "CBBG-0073635"
+      ],
+      "disposition": "RETAIN_UNASSIGNED_EVIDENCE_NO_NEW_GAME_NO_EXCLUSION",
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1940-41-010",
+      "category": "UNRESOLVED_SDSU",
+      "season": "1940-1941",
+      "opponent": "san-diego-state",
+      "canonical_candidates": [
+        "CBBG-0226739",
+        "CBBG-0226740"
+      ],
+      "disposition": "RETAIN_UNASSIGNED_EVIDENCE_NO_NEW_GAME_NO_EXCLUSION",
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1959-60-003",
+      "category": "WEAK_PROPOSED_MATCH",
+      "season": "1959-1960",
+      "opponent": "uc-davis",
+      "canonical_candidates": [
+        "CBBG-0214687"
+      ],
+      "disposition": "RETAIN_UNASSIGNED_EVIDENCE_NO_NEW_GAME_NO_EXCLUSION",
+      "historical_field_changes": []
+    },
+    {
+      "source_game_id": "FRESNO-EXP-CAND-1965-66-026",
+      "category": "UNRESOLVED_SDSU",
+      "season": "1965-1966",
+      "opponent": "san-diego-state",
+      "canonical_candidates": [],
+      "disposition": "RETAIN_UNASSIGNED_EVIDENCE_NO_NEW_GAME_NO_EXCLUSION",
+      "historical_field_changes": []
+    }
+  ],
+  "remaining_acceptance_boundary": {
+    "file": "tools/all_history_expansion_integration.py",
+    "condition": "counts['IDENTITY_REVIEW_BLOCKER'] == 0",
+    "error": "CANONICAL_IDENTITY_UNRESOLVED",
+    "note": "Six explicit unresolved cases remain hard blockers under current contract. No policy bypass, forced identity, provisional new canonical, or exclusion is authorized. Approval record only; no executable repair, candidate rehearsal, CI, merge or Phase 0 claimed."
+  }
+}
