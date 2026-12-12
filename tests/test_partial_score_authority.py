@@ -142,6 +142,12 @@ process.stdout.write(JSON.stringify([scoreText(a),scoreText(b),scoreText(full),
 
 
 class CandidateScopeTest(unittest.TestCase):
+    def test_blocked_census_replay_transports_authenticated_preview(self):
+        workflow = (ROOT / ".github/workflows/stage2-candidate-runtime-rehearsal.yml").read_text()
+        marker = "print('EXACT_NINE_PARTIAL_SCORE_INGESTION_AND_PUBLIC_PROJECTION=PASS')"
+        invocation = workflow.split(marker, 1)[1].split("          finally:", 1)[0]
+        self.assertIn("phase0_preview_bytes=authority.get('phase0_preview_bytes')", invocation)
+
     def test_scope_exact_and_negative(self):
         req = {"school_key":"gonzaga", "request_id":"gonzaga-expansion-stage2-census-0001",
                "target_sha":"d3156241be8c1c2328c5d2d59bd21d56a46cbf92", "expected_protected_main_sha":"b59170fa6456d8352e97791eaaadeeb8e3892e4b"}

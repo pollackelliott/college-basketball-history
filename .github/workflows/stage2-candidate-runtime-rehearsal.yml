@@ -1028,6 +1028,7 @@ jobs:
                   authority['freeze_bytes'],
                   Path('/tmp/stage2-candidate-runtime-rehearsal/candidate-census'),
                   tool_repo=candidate,
+                  phase0_preview_bytes=authority.get('phase0_preview_bytes'),
               )
           finally:
               subprocess.run(
