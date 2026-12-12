@@ -1,0 +1,66 @@
+{
+  "checkpoint": "0060",
+  "school_key": "boise-state",
+  "status": "STAGE2_IDENTITY_RESOLVED_CLOSEOUT_TRANSPORT_BLOCKED",
+  "parent_checkpoint": "5b6894b6812e8aa6c8af9d4300978e8bc0fd3249",
+  "protected_main_sha": "288a71346cb85a3d3bf34d8d1be7a75a6d4a53f3",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "resolved": 254,
+    "unresolved": 0,
+    "labels": 67,
+    "distinct_identities": 55,
+    "previous_assignments_unchanged": 252
+  },
+  "site_disposition": {
+    "ids": [
+      "BOISE-EXP-S1-1969-002",
+      "BOISE-EXP-S1-1969-003"
+    ],
+    "source_site_token": "H",
+    "site_type": "SOURCE_PROGRAM_HOME",
+    "owner_clarification": "The sentence says the visitors from Forest Grove, not that the game was in Forest Grove. Retain Boise HOME.",
+    "supersedes": "0058 known_site_conflict and contrary audit note; no site adjudication pending on this basis."
+  },
+  "accepted_state": {
+    "status_path": "research/boise-state/stage2-0059/stage2-status.json",
+    "status_blob": "b077a03cbeb5bd9228b05ca3b46fd1a4485e39ea",
+    "opponents_path": "research/boise-state/stage2-0059/stage4-authoring/opponents.csv",
+    "opponents_blob": "212072138edd3a0eaf2ffcdaa7fe6824a79ce0c8",
+    "structured_ledger": {
+      "commit": "885f5d14d023ea8f8d8a713f136aca0aae4730e2",
+      "path": "research/boise-state/stage2-0058/structured-stage2-ledger.csv",
+      "git_blob": "faa31b61501e31c6dbc0a088a1b731b0a4280988"
+    }
+  },
+  "source_image_preservation": {
+    "publication": "The Idaho Statesman, December 6, 1969, p. 10",
+    "original_attachment": "file_0000000013288212a9d1bf185345f5b8",
+    "library_path": "/boise-state-pacific-idaho-statesman-1969-12-06-p10.jpeg",
+    "library_file_id": "libfile_ebf6a717aaac81918eba540ae74fdb41",
+    "file_id": "file_000000009b588212845c58682c55c058",
+    "bytes": 230893,
+    "sha256": "8dd8618b94f5ea846d5b9f61af4531547349706916268226b4e4f3771d69c329",
+    "verification": "Library upload succeeded; independently materialized exact returned file_id and computed SHA-256 matching original screenshot. Binary preserved in persistent Library, not committed to Git."
+  },
+  "closeout": {
+    "status": "BLOCKED_TRANSPORT",
+    "stage1_checkpoint": "c90a5db83433595214db6b1278430c1c762c6929",
+    "required_handoff": {
+      "name": "boise-stage1-final-verified-handoff-0055-R.zip",
+      "file_id": "file_00000000cbd48212898498ad0e0d142e",
+      "sha256": "5770b0f2af582b23b3d784f7cacfeaead844086676c9c238a6461228be4ae9f0",
+      "bytes": 2128153
+    },
+    "recovery_attempts": [
+      "Original file_id materialization returned not visible in requested surface in preceding turn.",
+      "Exact title and Boise title search across conversation and Library returned no matching archive.",
+      "Bounded Library listing found no matching Stage 1 handoff. Earlier Git checkpoints retain metadata and identify the predecessor as a conversation attachment, not a Git-stored archive."
+    ],
+    "reason": "Cannot authenticate exact original paired Stage 1 handoff bytes or carry season-coverage and all manifested authority forward under docs/stage1-game-universe-contract.md. No permanent closeout or executable independent verification claimed.",
+    "next": "Recover original exact 0055-R ZIP from predecessor conversation; verify hash and permanent handoff before Stage 2 closeout. Do not reconstruct accepted history from summary, change historical fields, or reopen Research."
+  },
+  "stage2_complete": false,
+  "stage3a_authorized": false
+}
