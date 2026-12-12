@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "fresno-state-expansion-stage2-current-main-refresh-0004",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "school_key": "fresno-state",
+  "expected_protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_sha": "61c385c8d8b71cb8972dc5541fd36734fad07c4b",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-phase0-0002/successor-manifest.json",
+    "sha256": "e568da2f7bed26bf5cbdf11726c339c84ba85fedb13263bca9e22f457a1a7ce8"
+  },
+  "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
+  "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "Existing Fresno Stage 2 authority. Unaccepted refresh 0003 stopped at stale-main guard before any mutation. Current main advances linearly from verified runtime 68afbe77 through 20 disjoint paths (19 tooling/docs, one registry adding only Texas State case with four prior cases unchanged); eight target-only paths, zero overlap. Preserve exact Integration Freeze, semantic snapshot and 129-decision map."
+  },
+  "authority": {
+    "expansion_phase0": false,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": true,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "origin": "Sequence 974 remains IDLE, run 48931674735 failed before acceptance on protected-main change to 6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+    "authorization": "Existing Stage 2 authority; no Gate 1, Gate 2, seal, apply, release or historical changes."
+  },
+  "previous_control_state_commit": "ecb2c60db1eadf4ede3fe178d66b989ffcc1ebad",
+  "previous_control_state_sha256": "ab8618cd1d1faff44a395b8b3c57cf27412e7595558af3eba5daeafb3adebf2b",
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-current-main-refresh-0002/successor-manifest.json",
+    "sha256": "fc9834f6a62e8e360c1465333308235968f62a36a1436ff1e33ee38d02a8e87b"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-display-0002/successor-manifest.json",
+    "sha256": "47bf26d82aad50d069bc64623d55ffab7cc01c24c2bcf7fb11e78f604505372b"
+  },
+  "phase_continuation": {
+    "kind": "STAGE2_REFRESH_CENSUS_PROPOSAL_V1",
+    "census_request_id": "fresno-state-expansion-stage2-census-0006",
+    "proposal_request_id": "fresno-state-expansion-stage2-proposal-0005",
+    "expected_decision_universe_sha256": "a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e",
+    "recommendation_map": {
+      "path": ".remote-implementation/requests/fresno-state-expansion-stage2-proposal-0002/recommendation-map.json",
+      "sha256": "cce3714f5d0ac998acb1fb0dcafb2f07c70e92f9c5f4d49a999baba62314078a"
+    }
+  }
+}
