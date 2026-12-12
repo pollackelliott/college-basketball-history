@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0047",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_4",
+  "status": "CONSOLIDATED_ACCEPTANCE_COMPATIBILITY_CANDIDATE_DISPATCHED",
+  "parent_receipt": "d78b187b4ad49ed983302a4fa98a7007f56b6531",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "original_parent": {
+    "commit": "03c4d7bef1b6d062977c7a8aafcbe0f3bf276401",
+    "sha256": "a7f3047b3c739b767d561dbe1e9d3f55bda286620c874486ed67900e68e306a7",
+    "manifested_members": 185,
+    "transport": "PASS from prior exact candidate",
+    "original_bytes_reused": true
+  },
+  "failed_candidate": {
+    "run": 49023035051,
+    "artifact": 16637349290,
+    "package_sha256": "63f58c5a9680fd2502a6a6799d32789b3c7fa228d211c5fa843d8f0b8ec39b0c",
+    "errors": 7
+  },
+  "candidate": {
+    "pr": 817,
+    "branch": "maintenance/research-stage4-original-zip-transport",
+    "prior_head": "8027ffecbc240ea16785dd54e236ff2c0b42d0f7",
+    "head": "fd91655135f170d05d92000f1a9c59dbace45580",
+    "tree": "98e37d37393a8f3a161cdb38d2354ce2740c6f47",
+    "change_path_scope": [
+      ".github/workflows/research-checkpoint-directory-transport.yml",
+      "tests/test_research_stage4_acceptance_projection.py",
+      "tools/onboarding_hardening.py",
+      "tools/research_stage4.py",
+      "tools/research_stage4_closeout.py"
+    ],
+    "branch_update": "fast-forward expected predecessor; exact one-commit five-path compare verified",
+    "request_ref": "research/checkpoint-transport-requests/stage4-author-candidate-validation",
+    "request_prior": "dc4c9ae22d5b5977aee35d96649cb4fbb4d8e5a5",
+    "request": "bf6673deae7ac9ded960fed18549879708375d0c",
+    "request_tree": "10354164e789f11c037fed536f8c84e8e46f8955",
+    "request_update": "CAS on reserved disposable candidate ref only; one exact request path above exact PR head",
+    "candidate_run_id": null,
+    "candidate_status": "DISPATCHED_RUN_NOT_YET_VISIBLE",
+    "normal_ci": [
+      {
+        "id": 49025655927,
+        "status": "in_progress"
+      },
+      {
+        "id": 49025655987,
+        "status": "in_progress"
+      },
+      {
+        "id": 49025655991,
+        "status": "skipped"
+      },
+      {
+        "id": 49025655972,
+        "status": "in_progress"
+      }
+    ],
+    "regression": "Five positive/negative test methods added; remote execution pending. No local full-runtime test claimed."
+  },
+  "expected_package": {
+    "sha256": "00373b8289d31c97c22bf8674fb53d44ee2c66f9196f308d50ecb3f1783f3e9d",
+    "derivation": "Reproduced original failed package ZIP byte-for-byte with repository deterministic ZIP format; projected only seven exact rows and appended original validated partial evidence to source notes. Expected digest is fail-closed and not claimed as permanent authored output until remote proof.",
+    "population": 1462,
+    "unchanged_members": 4,
+    "changed_members": {
+      "source-games.csv": "e8ad56b094eb52df2ad70fd5863da31225ea5203f3b84d43bf385a1f14c2fbf7",
+      "source-notes.md": "5a8e167bec4502adb75012f8d7621667b45e775a8c1d370820e0f42b39ad9019"
+    },
+    "row_fields": {
+      "TXST-EXP-S1-000171": [
+        "team_score",
+        "opponent_score",
+        "notes"
+      ],
+      "TXST-EXP-S1-000847": [
+        "state",
+        "notes"
+      ],
+      "TXST-EXP-S1-000848": [
+        "state",
+        "notes"
+      ],
+      "TXST-EXP-S1-001408": [
+        "state",
+        "notes"
+      ],
+      "TXST-EXP-S1-001391": [
+        "administrative_status",
+        "administrative_note"
+      ],
+      "TXST-EXP-S1-001461": [
+        "notes"
+      ],
+      "TXST-EXP-S1-001462": [
+        "notes"
+      ]
+    },
+    "known_result_evidence_member_sha256": "426b84dc73ff89baff9d3be8994e0d2d512ab085bd4243b3fdbc4df9c0e60c53"
+  },
+  "repair": "Existing guarded projection and independent semantic comparison, exact six-file hash-bound partial acceptance, entire accepted partial population crosscheck, preserve original transport. Candidate ancestry accepts only exact two-commit tooling path sets, retaining original review commit; no protected-main or shared branch force-push.",
+  "historical_authority_changes": false,
+  "protected_main_mutations": false,
+  "merge_hold": "Gonzaga exclusive serialized Implementation. Exact candidate and independent verification plus normal exact-head CI must pass, then reauthenticate main and coordinate merge; no merge attempted.",
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "next": "Authenticate exact candidate run and independent verification once stopped; exact expected package SHA and 1462 rows, original parent digest, complete CI. If blocked, preserve exact diagnostics and classify rather than repeat transport. Coordinate guarded merge; permanent Stage 4 independently verified on merged runtime; stop at Stage 5."
+}
