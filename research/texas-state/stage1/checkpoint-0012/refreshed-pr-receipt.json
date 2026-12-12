@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0012",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "prior_checkpoint_receipt": "a3a41b4223d661953307359cdd9b4fdf4837e119",
+  "prior_checkpoint_sha256": "0a69f082916e237ec9ebe1a1d81e76f8c6231069856b9468ce7a174eaf27ea25",
+  "pr_number": 808,
+  "protected_main_sha": "68afbe77acd0b5f746a09fbcbbf893856a976b62",
+  "previous_pr_head": "5a51bd6c64b3591a44f7eb2761d74ecd452b28fc",
+  "tooling_head": "f9729398adc6f825cb9fdac8145c993dc9ce9855",
+  "tree_sha": "b700c5fab0e14c0abc677b368e547978cf7aefff",
+  "refresh": {
+    "intervening_main_commits": 2,
+    "changed_paths": 19,
+    "unchanged_candidate_blobs": 17,
+    "overlap_resolved": {
+      "tools/build_site_data.py": "5ee6af554848d18cf6fbd39a354e0bd9c41836ac",
+      "tools/publish_historical_season_coverage.py": "2d31118159d2d341d6fc2965c2bb192dcfed64d8"
+    },
+    "behind": 0,
+    "mergeable": true,
+    "prior_checks": "all executed checks passed; conditional exact-candidate job skipped"
+  },
+  "identified_games": 1462,
+  "inherited_games": 1249,
+  "owner_dispositions": 4,
+  "unestablished_activity_positions": 13,
+  "coverage_payload_sha256": "eccb9206e0d17571cfbba47b758ccdace9219160ba76bfe517ad772c5d89842c",
+  "exact_candidate_sha256": "826b1ac64f56f5c1e55d12aa847d16290dea12f8e90d545bbdd1b73883b4b508",
+  "stage1_complete": false,
+  "registry_installed": false,
+  "status": "REFRESHED_TOOLING_PR_EXACT_HEAD_CI_PENDING",
+  "next": "Require refreshed exact-head CI, current-main authentication and guarded merge; retain local exact candidate rehearsal proof and ensure refreshed compatibility, then exact registry serialization and permanent Stage 1 audit/closeout/independent verification. No renewed research or Stage 2."
+}
