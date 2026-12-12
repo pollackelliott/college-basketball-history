@@ -1023,18 +1023,19 @@
     "fresno-state-expansion-stage2-gate1-fill-0001",
     "fresno-state-expansion-stage2-preseal-0001",
     "fresno-state-expansion-stage2-gate1-seal-0001",
-    "fresno-state-expansion-stage2-sealed-apply-0001"
+    "fresno-state-expansion-stage2-sealed-apply-0001",
+    "fresno-state-expansion-release-readiness-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "fresno-state-expansion-release-readiness-0001",
+  "active_request_sha256": "34121958c189726365f1882489f5e83ca96f045572c6befb57b4ded09515d6c7",
+  "active_school_key": "fresno-state",
+  "active_target_branch": "data/fresno-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2045,8 +2046,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/fresno-state/fresno-state-expansion-stage2-sealed-apply-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "d8e46e4f38f07d15605397d5125fae7732cc801658d434a90fce956a0470bdfa"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "48978006618",
+  "lock_acquisition_request_commit": "1e0e3e2b99a56d29a6afad5a55a80059500fa13c",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
