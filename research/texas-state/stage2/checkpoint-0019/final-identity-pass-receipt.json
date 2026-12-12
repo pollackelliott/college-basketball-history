@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0019",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_2",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "prior_checkpoint_receipt": "9cdb714b259b5afe64ae136664b551ee6f36f6d4",
+  "parent_stage2_checkpoint_sha256": "b4ed432dcff01e197b480e072b98a6d6397a7d34dbbea908385a306fa3f5e7f6",
+  "portable_checkpoint": "texas-state-stage2-checkpoint-0019.zip",
+  "portable_checkpoint_sha256": "a825c790a9142d5b61fb9245560a481ea1d629741a62c79482dae36be2270191",
+  "manifest_sha256": "161a2cf66225c0434116870c6da7cb2591803f755b3c009a388c55a908ba21ad",
+  "manifest_verified_members": 37,
+  "stage2_ledger_sha256": "921db2e7fb4655c7060702af747cf851950289c23bae08ba9f0886828a79fc9a",
+  "opponent_mapping_sha256": "08396068e4a55102f15bb72be36b973c9afc74f7784683d38a5dae90a69f5946",
+  "residual_queue_sha256": "3d359624a3dffbfb1403197d3d183afbfc006569127e705fcf16a2e64ff518fa",
+  "identity_evidence_sha256": "4b11d5398823314e3134c7507cd233facb0c00140f0a1e75436b7330d0452861",
+  "working_opponents_sha256": "6f5e0cbc0f23a903edd04cd929336016f22162d0667b43d6fba64863e76c63d1",
+  "games": 1462,
+  "resolved_games": 1450,
+  "unresolved_games": 12,
+  "new_resolved_games": 28,
+  "comparison_labels": 186,
+  "resolved_comparison_labels": 177,
+  "unresolved_comparison_labels": 9,
+  "resolved_literal_labels": 304,
+  "distinct_resolved_keys": 150,
+  "resolved_non_d1_keys": 106,
+  "historical_ledger_and_site_fields_unchanged": true,
+  "inherited_games": 1249,
+  "owner_dispositions": 4,
+  "unestablished_activity_positions": 13,
+  "stage1_complete": true,
+  "stage2_authorized": true,
+  "stage2_complete": false,
+  "stage3a_authorized": false,
+  "remaining": [
+    [
+      "Staples",
+      1
+    ],
+    [
+      "Kauffman",
+      1
+    ],
+    [
+      "International Club",
+      1
+    ],
+    [
+      "Univ. of Mexico",
+      1
+    ],
+    [
+      "Cotulla",
+      2
+    ],
+    [
+      "Shiner",
+      2
+    ],
+    [
+      "Dale",
+      1
+    ],
+    [
+      "Dallas",
+      1
+    ],
+    [
+      "Nuevo Leon",
+      2
+    ]
+  ],
+  "limitations": "Source-defined team identities limited to source and era, no inferred affiliation. St. Thomas exact target series and Summit League placement identify Minnesota; no reciprocal confirmation. Regis and Hamilton Quigley score differences preserved. Original Baptist Academy newspaper inaccessible this turn; carried accepted Stage 1 and institutional history. Ward Island Navy contemporary counterpart guide indexed text accessible, screenshot unavailable. Stage 2 package-ready authoring table not complete.",
+  "next": "Prepare one consolidated disposition of nine remaining labels (12 games), using exact residual evidence, distinguish genuine institutional ambiguity from source-defined historical identities; no broad further historical research. Complete permanent Stage 2 closeout only if eligible. No Stage 3A advancement."
+}
