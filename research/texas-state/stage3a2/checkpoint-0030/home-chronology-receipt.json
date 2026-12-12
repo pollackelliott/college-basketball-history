@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0030",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_3A2",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "prior_checkpoint_receipt": "2131dc9a0672273bdc3a1cbb953c8fe202487fe6",
+  "owner_authorization": "Proceed",
+  "parent_checkpoint_sha256": "4516fa9e41d4b9c1916ef89c1ae48ab895bfa3eca3e342dd4e9aa0bd2db659a8",
+  "portable_checkpoint": "texas-state-stage3a2-checkpoint-0030.zip",
+  "portable_checkpoint_sha256": "acc1a8addee7720c3cc79d76af3a00fb0820484ec6102dae1f938f5946cc5f70",
+  "manifest_sha256": "9f17d3e26a0a753ad992d8c932f4016eac0f32812d68bb07ed94ab555cf7865b",
+  "manifest_verified_members": 98,
+  "parent_members_preserved": 93,
+  "working_ledger_sha256": "9e3022c7b2b2aa09ae69917bc10303442bf325a0f1c0db61c30dcee7cf47036f",
+  "pending_queue_sha256": "b46d2ea8c98694e89aa89164a17b0228418afc73ffbea0000cb57f7504b993f3",
+  "chronology_evidence_sha256": "6cf7d3cea5f962a6b36b8971191bf62ff6970d7484ca41eaea1731d14bd79218",
+  "authoring_venues_sha256": "2d9c73567333f7c58b80edd7af1f91ea72026c8a6185553f958aff7ae8894061",
+  "status_sha256": "b277dc9b7cdb5e5d32bc9732609aebd70e0d816631912f74f488df0e3ab6734d",
+  "games": 1462,
+  "regular_season_home": 464,
+  "assigned": 316,
+  "pending": 148,
+  "assignments": [
+    {
+      "key": "texas-state-strahan-gymnasium-1956",
+      "name": "Strahan Gymnasium",
+      "start": "1956-1957",
+      "end": "1981-1982",
+      "count": 289
+    },
+    {
+      "key": "strahan-arena-at-the-university-events-center",
+      "venue_id": "VEN-001008",
+      "historical_name": "Strahan Coliseum",
+      "start": "1982-1983",
+      "end": "2025-2026",
+      "supplemental_count": 27,
+      "inherited_start": "1984-1985"
+    }
+  ],
+  "inherited_venues_blob": "60cf006b3bd86305a9683e23befec82a9c6c954c",
+  "immutable_venue_registry_blob": "7af7fb7aa5fc52c5e36b961686a5660061e1e708",
+  "early_findings": "Original frame gym present by 1922–23, burned by Oct. 15, 1930. Feb. 27, 1932 new gym inaugural game corroborated by wire report. 1937 boys-gym construction correspondence requires boundary check. 1956 new men's gym distinct; old gym later burned 1969. 1955–56 transition unresolved.",
+  "pending_owner_proposal": {
+    "game_id": "TXST-EXP-S1-000191",
+    "old_date": null,
+    "old_site": "UNKNOWN",
+    "proposed_date": "1932-02-27",
+    "proposed_site": "HOME",
+    "opponent": "Sam Houston",
+    "result": "L 24–26",
+    "source": "Pampa Daily News Feb. 28, 1932 p.4, AP report dated Feb. 27",
+    "url": "https://newspapers.swco.ttu.edu/server/api/core/bitstreams/8957c515-c034-46fa-b2f8-a4a3f03f36ba/content#page=4",
+    "status": "PENDING_CONSOLIDATED_OWNER_DISPOSITION"
+  },
+  "neutral_handoff": "TXST-EXP-S1-001408 Nov. 25 1982 W96–66 Sul Ross, original NEUTRAL tournament notation unchanged; possible Strahan Coliseum building evidence for Stage 3A-3.",
+  "pending_events": [
+    "TXST-EXP-S1-001330",
+    "TXST-EXP-S1-001331"
+  ],
+  "original_historical_fields_unchanged": true,
+  "all_prior_authoring_members_preserved": true,
+  "limitations": "Some archival PDF screenshots failed; text findings retained with source locators. Earlier tenures and 1955–56 transition held. No final arena preview or Stage 3A-2 closeout.",
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "next": "Complete bounded pre-1956 chronology and transition, check 1980 two-game event, consolidate exact new historical correction and final arena preview. No repeat research or neutral-stage advancement."
+}
