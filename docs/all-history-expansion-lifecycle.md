@@ -452,6 +452,29 @@ Preview, Gate 2, and exact Production proof. A malformed or missing v2 scope
 authority, a different scope expression, an unrelated global-row change, or
 any drift from the authenticated predecessor fails closed.
 
+### 13.4 Exact registered uncertainty of competitive inception and activity
+
+For the narrowly registered Stage 1 composed uncertain-inception coverage
+contract, the organizational origin bounds the researched positions but is
+not competitive varsity inception. Seasons before that coverage boundary are
+outside researched coverage, not proven pre-inception. The exact source-notes
+coverage payload, registered authority and companion accounting/exclusion
+evidence must survive authoring, Freeze verification, Integration and publication.
+The Freeze's exact inception field remains blank; a fabricated inception, an
+unregistered payload or conflicting scope supersession fails closed.
+`UNESTABLISHED_VARSITY_ACTIVITY` requires a blank identified competitive-game
+count in Freeze accounting and no included rows; it is not dormant or active.
+Established active and dormant positions retain their ordinary rules. The
+future guarded metadata projection may set `COMPLETE_INSTITUTIONAL` while
+leaving competitive inception blank only against this exact registered
+coverage. Existing top-level scope is unchanged. Publication begins with the
+earliest identified competitive season, retains the separate organizational
+origin and activity position payload with null competitive counts where
+unestablished, and does not create zero-game season records for those
+positions. All identified source games and companion historical assertions
+remain evidence-bound. No existing school is migrated by this representation
+change alone; ordinary Freeze and Implementation gates still apply.
+
 ## 14. Supplemental Stage 4 acceptance (Research compatibility)
 
 Current-policy Stage 4 mechanical authoring can produce the ordinary flat

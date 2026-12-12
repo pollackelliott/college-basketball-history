@@ -113,6 +113,8 @@ jobs:
                                          'tests/test_research_stage4_runner.py',
                                          '.github/workflows/research-checkpoint-directory-transport.yml'}
               changed = set(git('diff','--name-only',main,runtime).splitlines())
+              # Exact three-path acceptance compatibility rehearsal, including
+              # an evidence-bound successor digest; no historical files allowed.
               acceptance_compatibility_paths = {'tools/onboarding_hardening.py',
                                                 'tests/test_gonzaga_stage4_acceptance_compatibility.py',
                                                 '.github/workflows/research-checkpoint-directory-transport.yml'}
