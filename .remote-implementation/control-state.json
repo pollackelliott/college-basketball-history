@@ -1020,15 +1020,15 @@
   "active_lock_commit": "168a3c7d51fb8b8ff2a8b00d06ce8d30dc0f4c2e",
   "active_lock_owner": "github-actions:48928138927:1",
   "active_operation": "STAGE2_CURRENT_MAIN_REFRESH",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "61c385c8d8b71cb8972dc5541fd36734fad07c4b",
+  "active_prepared_tree_sha": "2599c94a93e997dbb9fcdcbc4e214991a77010e2",
   "active_request_id": "fresno-state-expansion-stage2-current-main-refresh-0002",
   "active_request_sha256": "1fb81e781e11c9eafa7c9c4305ada565f47ee4ad654f06e140c2a161f4e5b19e",
   "active_school_key": "fresno-state",
   "active_target_branch": "data/fresno-state-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/fresno-state/fresno-state-expansion-stage2-current-main-refresh-0002/writeahead-manifest.json",
+  "active_writeahead_sha256": "fbff80b8169d178ffe52b3dddd04f3bbb1ffc28e4d0e5b48b4e121a6e73b5d2c",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2036,5 +2036,5 @@
   "lock_acquisition_request_commit": "a2363aab80c01ab2bd929af40e1737e267de1347",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
