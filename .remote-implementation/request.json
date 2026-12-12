@@ -1,18 +1,23 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "fresno-state-expansion-stage2-census-0003",
-  "operation": "STAGE2_CENSUS",
+  "request_id": "fresno-state-expansion-stage2-proposal-0002",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
   "school_key": "fresno-state",
   "expected_protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
   "target_branch": "data/fresno-state-onboarding",
   "target_sha": "cc76a6856bf31f2f794ea0f29297febeebc4c953",
-  "phase0_successor": {
-    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-phase0-0002/successor-manifest.json",
-    "sha256": "e568da2f7bed26bf5cbdf11726c339c84ba85fedb13263bca9e22f457a1a7ce8"
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/fresno-state/fresno-state-expansion-stage2-census-0003/checkpoint-manifest.json",
+    "sha256": "776029f23f7c17d57cff32a7bc6745e400dd8d6a713fdfeca4b45e79aa92307d"
   },
   "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
   "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "decision_universe_sha256": "a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e",
+  "recommendation_map": {
+    "path": ".remote-implementation/requests/fresno-state-expansion-stage2-proposal-0002/recommendation-map.json",
+    "sha256": "cce3714f5d0ac998acb1fb0dcafb2f07c70e92f9c5f4d49a999baba62314078a"
+  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -24,29 +29,21 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "origin": "Fresh-verified Stage 2 display successor sequence 969, following disjoint refresh. Proposal 0001 stopped before acceptance because display write-ahead omits original Phase 0 chronology preview.",
-    "authorization": "Existing Stage 2 authority: permanent post-display census with exact original Phase 0 and refresh/display successors. Preserve exact 129-decision recommendation map and expected universe a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e. No owner gates, historical mutation or publication."
+    "origin": "Fresh-verified post-normalization recensus sequence 970; exact decision universe and unchanged 129-decision recommendation map from proposal 0001. Original Phase 0 chronology authority restored via supported census path.",
+    "authorization": "Existing owner-authorized Stage 2 proposal rehearsal only. No Gate 1, Gate 2, seal, apply, release or historical mutation."
   },
-  "previous_control_state_commit": "18c771ad5bef134d98dbcf9413e1322e6eab193c",
-  "previous_control_state_sha256": "1f412d0178c64ca6180279c725fbf61a9c9680f926b74ed2e3d9c0d5243601aa",
-  "stage2_current_main_refresh_successor": {
-    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-current-main-refresh-0001/successor-manifest.json",
-    "sha256": "4f6116142aceb1d2a8bb3915ca76b3557cbefad0499c36984ccf1103e3334d0e"
-  },
-  "stage2_opponent_display_successor": {
-    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-display-0002/successor-manifest.json",
-    "sha256": "47bf26d82aad50d069bc64623d55ffab7cc01c24c2bcf7fb11e78f604505372b"
-  }
+  "previous_control_state_commit": "090fb53c0fc200fd1a72ecada7fc68ccda12f7b8",
+  "previous_control_state_sha256": "1c5fb9bbac1c1a03de9ba68dc9610c669d5b81faac2ee0e87f5ef61574db589c"
 }
