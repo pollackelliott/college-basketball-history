@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0009",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "prior_checkpoint_receipt": "4462d23a28c13c3fd075a5cdae6a366a1d72e465",
+  "owner_receipt": "302d01aabda7749479c0895657f0c7428925c597",
+  "portable_checkpoint_sha256": "b9bb6efbedb082698dee0f2c1cf4c34e4512963995db91bf021ae3ab1645c178",
+  "manifest_sha256": "e0eb8194b0b23445554f292fcd932d4f791cad0b3e2392a0b909f6ed65971791",
+  "manifest_verified_members": 16,
+  "status_member_sha256": "401ce9e638ea65bde52b17fad5de464e1e9cf54b1ee122f99d3f4195c943a9af",
+  "tooling_branch": "fix/expansion-uncertain-coverage",
+  "tooling_head": "824c3d049689984951fed4a72f06ce011996c6cd",
+  "exact_committed_tested_blobs": 5,
+  "original_checkpoint_sha256": "a6eb4a19a0d99b2bcbae519cbc77ab5eb8a85220fc6adb3d2b5651047a0e4890",
+  "structured_ledger_sha256": "036b9c98fe4e6754a8f8461bedeeb6d2d013b6c5b0398c0e6798e1c70058bb16",
+  "candidate_sha256": "826b1ac64f56f5c1e55d12aa847d16290dea12f8e90d545bbdd1b73883b4b508",
+  "audit_sha256": "6b9aac191d57253ea34916e4b9b2886bbd057b43e478ab097e3c5c566e7962b1",
+  "candidate_closeout_sha256": "5aa306e4b0911d8c55d95deee540374d5aae3bcc192b6aa89f02d7df1d202016",
+  "candidate_verification_sha256": "58f82fae28146a35a0d285404aa15013426d43564a8ac9420ce624d83669bbf9",
+  "registry_case_proposal_sha256": "504d6d2a0d0a01554df2b81cd0983ab13093e232d3b819fb063fce5649349a50",
+  "composed_regression_sha256": "5e21a6e23fb9f85c07b71d4f1736ef2d0d71b4897385b31c79a39b26a7db2721",
+  "coverage_sidecar_sha256": "eccb9206e0d17571cfbba47b758ccdace9219160ba76bfe517ad772c5d89842c",
+  "owner_dispositions": 4,
+  "identified_games": 1462,
+  "known_results": {
+    "wins": 855,
+    "losses": 606,
+    "ties": 1
+  },
+  "inherited_games": 1249,
+  "activity": {
+    "active": 66,
+    "dormant": 1,
+    "unestablished": 13
+  },
+  "competitive_inception": null,
+  "organizational_origin": "1904-1905",
+  "earliest_identified_competitive_season": "1915-1916",
+  "blocker_partition": {
+    "accounting": 2,
+    "eligibility_exclusion": 2,
+    "unquantified": 3,
+    "unestablished_activity": 13,
+    "aggregate": 0,
+    "unknown_result": 0
+  },
+  "local_rehearsal": {
+    "audit": "ELIGIBLE_FOR_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+    "verification": "VERIFIED_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+    "positive": 2,
+    "negative": 9,
+    "synthetic_unittest_methods": 2,
+    "registry": "LOCAL_PROPOSED_CASE_ONLY"
+  },
+  "status": "COMPOSED_STAGE1_CANDIDATE_REHEARSAL_PASS_DOWNSTREAM_AND_CI_PENDING",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "next": "Downstream Stage 4 authoring / Freeze / Implementation / publication preservation of uncertain inception and unestablished activity, then exact registry installation, normal CI, guarded merge, permanent independent Stage 1 audit/closeout/verification. Do not regenerate the exact candidate or reopen historical research."
+}
