@@ -1,0 +1,57 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3A1",
+  "checkpoint": "0034",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "fa3dad97b09aa3fc51b88c935bf541911afa84ee",
+  "parent_checkpoint_sha256": "e766a8310923331fb51ed7de8d95a0423cf13292ff20ba530c251494fa408b85",
+  "archive": "north-texas-stage3a1-0034.zip",
+  "archive_sha256": "be6a8b0beb4d8af8ea85f65c8b33eeecf52442451f94c9649c2ccaf948df1f0c",
+  "manifest_sha256": "64863272d7b540ebe1ce7a531ec30865c05c1ed40f62c1b094af461ca6946fbd",
+  "manifested_members": 40,
+  "structured_stage3a1_ledger_sha256": "9a5559a03684935805651d8a32f57a6211fd83eefa85733c481443bd32fbe6c6",
+  "pending_queue_sha256": "ad5f8324fc912925d230c7d02ee85c3a16e9550a0b1b446dd28b44e38a270638",
+  "contradiction_queue_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "researched_unresolved_sha256": "d6c46cb3aabce3101f0d4d0897910e20a99d094fe27f221a37e33c7d1e00c07b",
+  "status_sha256": "ec1edbbbc7ae5944c0138a7a47bfe9901fd7553489de67d85105c4fd6c416cff",
+  "owner_disposition_evidence_sha256": "b74138e6a015580bbc48e4e32fde63ccd14930633aaa975eec17f0f75a2971bd",
+  "texas_state_evidence_sha256": "2e964d36a329e4d7e89309e2b2f1a12d905b7c13c5634357637fa9da0898b606",
+  "regular_season_games": 2632,
+  "site_census": {
+    "HOME": 1107,
+    "AWAY": 1031,
+    "NEUTRAL": 104,
+    "UNKNOWN": 390
+  },
+  "pending": 332,
+  "researched_unresolved": 58,
+  "pending_inherited_contradictions": 0,
+  "owner_approval": "Approved. Proceed",
+  "approved_site_corrections": [
+    [
+      "UNT-1969-70-025",
+      "AWAY",
+      "HOME"
+    ],
+    [
+      "UNT-1989-90-012",
+      "AWAY",
+      "NEUTRAL"
+    ],
+    [
+      "UNT-2025-26-010",
+      "NEUTRAL",
+      "HOME"
+    ]
+  ],
+  "texas_state_class": "44 researched-unresolved: official 2023–24 record book PDF pages 27–28 visually confirmed blank site column throughout relevant early era; no inference from score or geography. Prior project and target paths exhausted; no specific decisive fallback identified.",
+  "newly_classified": 0,
+  "historical_fields_other_than_three_approved_sites_preserved": true,
+  "postseason_unchanged": true,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "transport": "Conversation-backed archive; GitHub locator only",
+  "next": "Austin College, SFA, Sam Houston and remaining coherent institutional source families; no repeated Texas State or East Texas A&M paths."
+}
