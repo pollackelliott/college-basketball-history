@@ -1,5 +1,6 @@
 {
-  "approved_plan_hash_preview": "9bc80c33d2ef15b292fecad2cc34315836e5a57567ef52610ad573cce72679a2",
+  "approved_plan_hash": "952be10d291ee4ca5d8a9829bc70a623db704cb062a3acaa12b13383ea59505c",
+  "approved_plan_sha256": "70a607a7c68983e102a1d0539567e522c9d40c16da761404e8f5da7fb682217c",
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -14,47 +15,40 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": true,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
+    "stage2_sealed_apply": true,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from fresno-state-expansion-stage2-preseal-0001",
+    "authorization": "phase-persistent owner/Control Center authority inherited from fresno-state-expansion-stage2-gate1-seal-0001",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "77b74a08ad927d23168772ade719f56753e6d854378f24501341ed308beece96",
   "decision_universe_sha256": "a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e",
-  "equivalence_sha256": "4364a193f9c6335ca432a982e208a91f7fe13f00c2583d7fd3fd643c7fba99cc",
   "expected_protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
   "filled_review_sha256": "7f2acac21f3dfa4d3053f65fd996eb5c6b29a5d63c59418a88b0fdcf0677d729",
   "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_GATE1_SEAL",
+  "operation": "STAGE2_SEALED_APPLY",
   "owner_gate_1_approval_sha256": "f42c84ed1c1386fa461cfbc7ebe618a80a74fd31f5c95b60da3a7068b4241fd5",
-  "phase_continuation": {
-    "apply_request_id": "fresno-state-expansion-stage2-sealed-apply-0001",
-    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
-    "preseal_request_id": "fresno-state-expansion-stage2-preseal-0001",
-    "seal_request_id": "fresno-state-expansion-stage2-gate1-seal-0001"
-  },
-  "previous_control_state_commit": "a1b0eba13f67b07860ddbdaa12ce575b6058b7da",
-  "previous_control_state_sha256": "af86585cbdd78151f0a0299a391714d131c72b2fdaf353fce3065536b58970d6",
+  "previous_control_state_commit": "6629c673644664e9eca042f8553817a3de2a859a",
+  "previous_control_state_sha256": "06d04400966aed436368ca0f3f41f87a8cc6a8c0aef1ab0008656ba90a23b4ab",
   "recommendation_map_sha256": "cce3714f5d0ac998acb1fb0dcafb2f07c70e92f9c5f4d49a999baba62314078a",
-  "request_id": "fresno-state-expansion-stage2-gate1-seal-0001",
+  "request_id": "fresno-state-expansion-stage2-sealed-apply-0001",
   "schema_version": 1,
   "school_key": "fresno-state",
   "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
-  "stage2_preseal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/fresno-state/fresno-state-expansion-stage2-preseal-0001/checkpoint-manifest.json",
-    "sha256": "b13344211c280aa23809e4b0799c536a8b594b113ed49298330ceaa240a1ed8f"
+  "stage2_gate1_seal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/fresno-state/fresno-state-expansion-stage2-gate1-seal-0001/checkpoint-manifest.json",
+    "sha256": "97b46e52c35c24f4accb34c436aba3a23f75481bcd3f14f74664e5f96b6fedc9"
   },
-  "stage2_preseal_verification": {
-    "path": ".remote-implementation/verifications/fresno-state/fresno-state-expansion-stage2-preseal-0001/stage2-preseal-rehearsal-verification.json",
-    "sha256": "4a2cf9f54ca2164dffc1179e8e74059d875c5691406f1f798c254ce157894bd1"
+  "stage2_gate1_seal_verification": {
+    "path": ".remote-implementation/verifications/fresno-state/fresno-state-expansion-stage2-gate1-seal-0001/stage2-gate1-seal-verification.json",
+    "sha256": "5595c6228a0a9fcdad2b547870aeca6807c7605a57ff8269653636ccea4ac1bd"
   },
   "target_branch": "data/fresno-state-onboarding",
   "target_sha": "a83a0c060b96d327ac7350599ffa252efef48d1a"
