@@ -830,12 +830,60 @@ def _validate_venue_support(
     return by_key
 
 
+# Exact accepted legacy representation: Gonzaga Stage 6 checkpoint 0124,
+# Stage 7 checkpoint 0125, and Control Center evidence-compatibility authorization.
+# Independently fetched Git ledger blob dea45f07b20d9654ae0346e0ab5a294fc0d3ebd2
+# at 197932b06b5b3bfa776045945146e277d544a16b matches the transported ledger.
+# No new source population, excerpt, or generalized literal-evidence waiver.
+_LEGACY_LOCATOR_HEADING = "## Authenticated legacy source-locator evidence"
+_LEGACY_LOCATOR_BINDING = (
+    "gonzaga", "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+    "4200d92b8824f8611184a045eb9d9101626d86a13b30e9b5e611da67cc6f6304",
+    "5d75bb6226d9a597f106d24270bc709eff3f22583ca862aadd011c3bb421db94", 568,
+)
+
+
+def _authenticated_legacy_locator_ids(payload, baseline, school_key, rows):
+    notes = payload["expansion-source-notes.md"].decode("utf-8")
+    lines = notes.splitlines()
+    positions = [i for i, line in enumerate(lines) if line == _LEGACY_LOCATOR_HEADING]
+    if not positions:
+        return set()
+    school, base, source_digest, evidence_digest, count = _LEGACY_LOCATOR_BINDING
+    if (len(positions) != 1 or school_key != school or baseline["research_base_sha"] != base
+            or sha256_bytes(payload["expansion-source-games.csv"]) != source_digest
+            or len(rows) != count):
+        raise ExpansionFreezeError("unauthorized legacy source-locator population")
+    i = positions[0]
+    if lines[i+1:i+3] != ["", "```json"] or i+4 >= len(lines) or lines[i+4] != "```":
+        raise ExpansionFreezeError("invalid legacy source-locator evidence block")
+    raw = (lines[i+3] + "\n").encode("utf-8")
+    if sha256_bytes(raw) != evidence_digest:
+        raise ExpansionFreezeError("legacy source-locator evidence digest mismatch")
+    evidence = json.loads(raw)
+    records = evidence["rows"]
+    if len(records) != count or len({r["source_game_id"] for r in records}) != count:
+        raise ExpansionFreezeError("legacy source-locator evidence population mismatch")
+    by_id = {r["source_game_id"]: r for r in records}
+    if set(by_id) != {r["source_game_id"] for r in rows}:
+        raise ExpansionFreezeError("legacy source-locator evidence ID mismatch")
+    for row in rows:
+        record = by_id[row["source_game_id"]]
+        if (record["representation"] != "LEGACY_SOURCE_LOCATOR"
+                or not record["source"].strip() or not record["locator"].strip()
+                or record["locator"] != row["source_page"] or row["raw_text"].strip()
+                or record["source_row_sha256"] != canonical_row_sha256(row)):
+            raise ExpansionFreezeError("legacy source-locator row evidence mismatch")
+    return set(by_id)
+
+
 def _validate_source_games(
     fields: list[str],
     rows: list[dict[str, str]],
     baseline: dict[str, Any],
     school_key: str,
     researched_inception_season: str,
+    *, legacy_locator_ids: frozenset[str] = frozenset(),
 ) -> tuple[list[str], Counter[str], Counter[str]]:
     if fields != baseline["source_fields"]:
         raise ExpansionFreezeError(
@@ -893,7 +941,7 @@ def _validate_source_games(
             )
         if "EXHIBITION" in row.get("administrative_status", "").upper():
             raise ExpansionFreezeError(f"{label} is marked as an exhibition")
-        if not row.get("raw_text", "").strip():
+        if not row.get("raw_text", "").strip() and source_id not in legacy_locator_ids:
             raise ExpansionFreezeError(f"{label} must preserve literal raw_text")
         if not row.get("source_page", "").strip():
             raise ExpansionFreezeError(f"{label} must preserve a source locator")
@@ -1350,12 +1398,14 @@ def validate_delta_payload(
         payload["expansion-source-games.csv"],
         "expansion-source-games.csv",
     )
+    legacy_locator_ids = _authenticated_legacy_locator_ids(payload, baseline, school_key, source_rows)
     source_ids, per_season, per_opponent = _validate_source_games(
         source_fields,
         source_rows,
         baseline,
         school_key,
         researched_inception_season,
+        legacy_locator_ids=frozenset(legacy_locator_ids),
     )
     source_by_id = {
         row["source_game_id"].strip(): row for row in source_rows
@@ -1504,6 +1554,7 @@ def validate_delta_payload(
         "schema_version": SCHEMA_VERSION_V2 if v2 else SCHEMA_VERSION,
         "inherited_source_references": reused_references,
         "scope_authority": scope_authority,
+        "legacy_locator_count": len(legacy_locator_ids),
         "expected_expansion_seasons": expected_seasons,
         "source_rows": source_rows,
         "source_ids": source_ids,
@@ -1630,6 +1681,13 @@ def build_manifest(
             "supersession is historical authority for later serialized "
             "Implementation only; this freeze never applies it."
         )
+    if validated.get("legacy_locator_count"):
+        manifest["expansion"]["legacy_source_locator_evidence"] = {
+            "count": validated["legacy_locator_count"],
+            "evidence_sha256": _LEGACY_LOCATOR_BINDING[3],
+            "source_games_sha256": _LEGACY_LOCATOR_BINDING[2],
+            "ledger_git_blob": "dea45f07b20d9654ae0346e0ab5a294fc0d3ebd2",
+        }
     if validated.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT:
         manifest["venue_relationship_contract"] = VENUE_RELATIONSHIP_CONTRACT
     manifest["manifest_self_fingerprint_sha256"] = manifest_self_fingerprint(
