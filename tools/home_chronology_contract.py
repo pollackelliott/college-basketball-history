@@ -299,6 +299,66 @@ def _tenure_bounds(row):
     return start, end
 
 
+def select_physical_venue_relationship(rows, *, game_date, site_type, season_label=""):
+    """Resolve a repeated physical key without collapsing institutional relationships.
+
+    Single-row legacy keys keep their existing semantics. Repeated keys require
+    identical physical identity fields, distinct documented relationship identities,
+    and exactly one relationship covering the accepted date (or entire accepted
+    season if undated) and site. No
+    chronology, geography, or H/A/N is inferred from the venue.
+    """
+    if len(rows) == 1:
+        return rows[0]
+    if not rows:
+        raise ValueError("accepted physical venue key absent")
+    identity_fields = (
+        "source_program_key", "venue_key", "venue_id", "canonical_name",
+        "aliases", "city", "state", "venue_type", "known_opened",
+        "known_closed", "venue_date_precision",
+    )
+    first = rows[0]
+    if not all(_field(first, field) for field in (
+        "source_program_key", "venue_key", "canonical_name", "city", "state",
+    )) or any(
+        _field(row, field) != _field(first, field)
+        for row in rows[1:] for field in identity_fields
+    ):
+        raise ValueError("conflicting or incomplete physical venue identity")
+    require_distinct_relationships(rows)
+    site_aliases = {"HOME": "SOURCE_PROGRAM_HOME", "AWAY": "OPPONENT_HOME", "N": "NEUTRAL"}
+    def normalized_site(value):
+        value = value.strip().upper()
+        return site_aliases.get(value, value)
+    site = normalized_site(site_type)
+    valid_sites = {"SOURCE_PROGRAM_HOME", "OPPONENT_HOME", "NEUTRAL"}
+    if site not in valid_sites:
+        raise ValueError("repeated venue key requires accepted game site")
+    if game_date:
+        if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", game_date):
+            raise ValueError("invalid accepted exact game date")
+        first_day = last_day = dt.date.fromisoformat(game_date)
+    else:
+        season = _bound_token(season_label, "SEASON")
+        if not re.fullmatch(r"\d{4}-\d{4}", season) or int(season[5:]) != int(season[:4]) + 1:
+            raise ValueError("repeated venue key requires exact game date or accepted season")
+        first_day, last_day = _date_window(season, "SEASON")
+    applicable = []
+    fully_covered = []
+    for row in rows:
+        rule = normalized_site(_field(row, "site_rule"))
+        start, end = _tenure_bounds(row)
+        if rule not in valid_sites or not start or not end or not _field(row, "source_basis"):
+            raise ValueError("repeated venue key requires documented, bounded site relationships")
+        if rule == site and start[0] <= last_day and first_day <= end[1]:
+            applicable.append(row)
+            if start[0] <= first_day and last_day <= end[1]:
+                fully_covered.append(row)
+    if len(applicable) != 1 or len(fully_covered) != 1:
+        raise ValueError("accepted game has absent or ambiguous venue relationship")
+    return fully_covered[0]
+
+
 def principal_chronology_report(program_key, rows, *, expected_relationships,
                                 require_registered=False):
     """Mechanical readiness against an independently authored relationship list.
