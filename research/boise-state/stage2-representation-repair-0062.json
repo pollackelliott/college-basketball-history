@@ -1,0 +1,55 @@
+{
+  "checkpoint": "0062",
+  "school_key": "boise-state",
+  "status": "STAGE2_REPRESENTATION_REPAIR_VERIFIED_STAGE3A0_RETRY_PENDING",
+  "parent_checkpoint": "050e5fa0ad268bead5aaa21bfab8a3daa75698c4",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "permanent_stage3a0_attempt": {
+    "workflow_run": 49019799054,
+    "artifact_id": 16636111848,
+    "artifact_sha256": "f2b6d3bd68a571a717e2749fbc23d78752dab8ee0bf5c31122981d16449bc4f4",
+    "tool_blob": "17afe677c8a107935afb72f86b0eb0023f2ad76b",
+    "bundle_verification": "COMPLETE",
+    "status": "STAGE_3A0_INPUT_NOT_READY",
+    "exit_code": 2,
+    "sole_defect": "unrecognized_site_type",
+    "affected_rows": 52,
+    "failed_status_sha256": "bec1c1d7aaefe871626de1185f50c506dce51c992a73f73a70593e10eecdd69a"
+  },
+  "repair": {
+    "scope": "Prior-stage representation only; SOURCE_PROGRAM_HOME -> HOME exactly for the 52 IDs rejected by permanent readiness gate; preserve literal tokens, site meaning, all other fields and assignments.",
+    "old_ledger_sha256": "a1db872554627025bfdf5621a0ebf50e8063568b729488c0e5457508dd206006",
+    "new_ledger_sha256": "f82bd447f283b4c57ee0cda5ecef0bb0206d0327031974020cd20d1197ab7ed1",
+    "historical_change": false,
+    "accepted_games": 254,
+    "opponent_assignments_preserved": 254,
+    "pacific_home_retained": true
+  },
+  "artifact": {
+    "name": "boise-state-stage2-checkpoint-0062.zip",
+    "sha256": "b5ac5e62712fa4d1008a032e78ffa4e0d844280a3c0bb047f33ea39c88de3e5e",
+    "bytes": 6866099,
+    "library_file_id": "libfile_85b7557a5bd88191a86a735702045a28",
+    "file_id": "file_00000000b6b482128ebd6237be7d9935",
+    "library_path": "/boise-state-stage2-checkpoint-0062.zip",
+    "manifested_members": 32,
+    "original_checkpoint_embedded_sha256": "f44edcc7dc2d2fc1341b6120cfa6ea54d173f670db2afdd49866140d04c81bad"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent persistent Library readback; exact parent archive, all member hashes, exact rejected row IDs, only site_type field changed, all 254 assignments unchanged",
+    "parent_members_unchanged": 28,
+    "parent_members_replaced": [
+      "stage2-manifest.json",
+      "stage2-status.json",
+      "structured-stage2-ledger.csv"
+    ],
+    "historical_fields_changed": 0
+  },
+  "stage2_complete": true,
+  "stage3a0_authority_persists": true,
+  "stage3a0_complete": false,
+  "stage3a1_authorized": false,
+  "next": "Under docs/stage3a0-local-only-contract.md section 6 stop after bounded prior-stage repair. Resume the already-authorized permanent Stage 3A-0 entrypoint on exact 0062 ZIP, with authenticated current-main exact tool transport. No new research or owner historical approval."
+}
