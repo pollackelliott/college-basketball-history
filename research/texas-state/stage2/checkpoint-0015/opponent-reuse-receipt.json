@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0015",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_2",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "prior_checkpoint_receipt": "f6347592c6f1ebfbc0b540a3ad064d271688c24e",
+  "stage1_complete": true,
+  "stage2_authorized": true,
+  "owner_authorization": "Proceed",
+  "stage2_complete": false,
+  "stage3a_authorized": false,
+  "parent_stage1_closeout_sha256": "10032255a707a4f188797ef97e8e756bd0b0e43cb1a285c557a3a86970b669aa",
+  "portable_checkpoint": "texas-state-stage2-checkpoint-0015.zip",
+  "portable_checkpoint_sha256": "24c6cad5fac93add3a9b9ed5a7d9c3c6abc94a9572b50fb8677d9a9fc7956ea4",
+  "manifest_sha256": "b29252942b2e2b81717ad8139527aa738490c3d46845da008aff1585b057479d",
+  "manifest_verified_members": 29,
+  "stage2_ledger_sha256": "479358eacabcb66a6a20b5e1a98aee42ba28427ffd141624e8be6dd5f0886d8b",
+  "opponent_mapping_sha256": "d2acac9e36ec11d71a5dbf05fc7fee96ff5d9b6144d9ce8923c07b796875eda8",
+  "residual_queue_sha256": "4726592c616e9f8b0568a0ba341cf4ddfd07e74715885d88c2e80d90719b994b",
+  "site_evidence_sha256": "17ae5dbbd3e248394b0497a624861c4eee2a72db916026de4a435e51c7a3db1d",
+  "working_opponents_sha256": "43cd98e0a24b9dfcbcd262b9ea3948cbdc656088a9a22100ab71a4fb3108293d",
+  "games": 1462,
+  "resolved_games": 1171,
+  "unresolved_games": 291,
+  "comparison_labels": 186,
+  "resolved_comparison_labels": 84,
+  "unresolved_comparison_labels": 102,
+  "literal_labels": 313,
+  "resolved_literal_labels": 186,
+  "distinct_resolved_keys": 71,
+  "resolved_non_d1_keys": 31,
+  "known_record": {
+    "wins": 855,
+    "losses": 606,
+    "ties": 1
+  },
+  "inherited_games": 1249,
+  "owner_dispositions": 4,
+  "unestablished_activity_positions": 13,
+  "historical_stage1_members_preserved_byte_for_byte": true,
+  "site_notation_counts": {
+    "HOME": 320,
+    "AWAY": 417,
+    "NEUTRAL": 90,
+    "UNKNOWN": 635
+  },
+  "site_notation_consistency": {
+    "consistent_seasons": 27,
+    "contradictory_seasons": 7
+  },
+  "site_notation_basis": "Complete dated institutional source token census with 27 corroborating season H/A/N W/L headings; literal at/established vs. classification, unmarked home only in concordant season populations. No inference from geography or new venue research.",
+  "accepted_project_evidence": {
+    "programs": "ef925f04011e63b68f0b8e8ec1b95784bc55f613",
+    "texas_state": "c109a3471bb76069498f8553e680a8d3eadba830",
+    "texas": "f1d680f2e4052e946cfd99eaa0c7819f09b606cf",
+    "rice": "e3695e199c34efa361c73408c9613a90da76d9e9",
+    "houston": "3ede8bd7176240e75c41a03fb18b95671204639b",
+    "utep": "20aa9044465160f3b6da73e1bde2659370053141",
+    "texas_tech": "057b5e57ea8ac3b36c33ff1c783509ebea3b335b"
+  },
+  "residual_priority": [
+    [
+      "St. Mary's",
+      65
+    ],
+    [
+      "Trinity",
+      42
+    ],
+    [
+      "Brooke Army",
+      26
+    ]
+  ],
+  "exceptions": "St. Thomas current-program collision; historical University of Corpus Christi lineage requires bounded review; St. Mary's and Trinity have differing published project key variants; no shared identity mutation. North Texas immutable base package unavailable; no forced match. Complete package-ready opponents.csv not yet certified.",
+  "next": "Recover portable 0015 and continue Stage 2 residual identity families, high-population first. No repeat of resolved mappings or Stage 1. Complete exact opponent authoring table and permanent Stage 2 closeout, stop at Stage 3A authorization boundary."
+}
