@@ -1,0 +1,70 @@
+{
+  "checkpoint": "0073",
+  "school_key": "boise-state",
+  "status": "STAGE_3A3_COMPLETE_VERIFIED",
+  "parent_checkpoint": "a6415528c454cfd299b22c4f6041138692bcb9f1",
+  "protected_main_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season": 219,
+    "postseason": 35,
+    "regular_season_sites": {
+      "HOME": 79,
+      "OPPONENT_HOME": 88,
+      "NEUTRAL": 1,
+      "UNKNOWN": 51
+    },
+    "modern_neutral": 0,
+    "historical_neutral": 1,
+    "historical_locality_complete": 1,
+    "historical_building_debt": 1,
+    "pending": 0
+  },
+  "tier1": {
+    "workflow_run": 49027898575,
+    "artifact_id": 16640130127,
+    "artifact_sha256": "d9f03f318306b4737ac7fc4caa0b49435156046ba1db0179d01b988fc7241be2",
+    "permanent_snapshot_verification": "COMPLETE",
+    "verified_files": 125,
+    "published_reciprocal_files": 122,
+    "permanent_status": "COMPLETE",
+    "status_sha256": "b1666a24d21842b50d08644e9e4039c252f9e25983d5437bcbce6b11320c0ec5",
+    "accepted": 0,
+    "contradictions": 0,
+    "remaining_historical": 1
+  },
+  "neutral_resolution": {
+    "id": "BOISE-EXP-S1-WEST-0007-007",
+    "date": "1956-12-14",
+    "opponent": "Idaho freshmen",
+    "event": "Lewis-Clark Normal School tournament",
+    "city": "Lewiston",
+    "state": "ID",
+    "venue": null,
+    "status": "RESEARCHED_PARTIAL",
+    "source": "https://objects.lib.uidaho.edu/argonaut/pdf/arg-1956-12-14.pdf#page=2",
+    "basis": "Reinspection of original institutional newspaper facsimile confirms exact opponent, tournament and locality; prior accepted completed result unchanged. No building named. Terminal historical building enrichment debt under location-first policy."
+  },
+  "artifact": {
+    "name": "boise-state-stage3a3-checkpoint-0073.zip",
+    "sha256": "384116bc1e0e19b013c5a1414f69e8e34f5b922bbe0a667630bc9e144a38cc61",
+    "bytes": 14553381,
+    "library_file_id": "libfile_ffa17ce532a88191830904096fbebff0",
+    "file_id": "file_00000000704c8212bdca39ac45ad0ce1",
+    "library_path": "/boise-state-stage3a3-checkpoint-0073.zip",
+    "members": 31,
+    "manifested_members": 30,
+    "manifest_sha256": "d3d4b64289b4c95ba075067af36525855b5d1c6ba3bf4ecf4f7402c5aa057650",
+    "status_sha256": "06e54ac9f2bde89a788f1a3b966ac5c5be9a163a6414854ed7e20c33e680c33f",
+    "ledger_sha256": "91529f002e38dfaf0580ee10cb3486e3171b4ac70faee9a780b0f2984f672d60",
+    "neutral_evidence_sha256": "a5255c70ad1a996d6231a6b2b74d1833d7c0bcfb39cd975500c7d99821f3629a"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent executable verification of persistent Library readback, all 30 manifested member hashes and sizes, exact embedded 0072 parent, all 18 nonarchive parent members byte-identical, 254 exact IDs and all prior historical fields unchanged except supported locality enrichment for single neutral row. New event, research status and basis fields written through to authoritative working ledger. Owner-approved card and all authoring sidecars unchanged. Zero pending neutral rows."
+  },
+  "stage3a3_complete": true,
+  "stage3a4_authorized": false,
+  "next_owner_boundary": "Stage 3A-4 mechanical closeout and QA; no further historical research."
+}
