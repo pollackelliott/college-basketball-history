@@ -20,7 +20,8 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 from game_assertion_store import read_game_assertions_at_git
-from expansion_preintegration_owner_corrections import project_effective_source_rows
+from expansion_preintegration_owner_corrections import project_effective_source_rows, validate_reference
+from expansion_identity_dispositions import KIND as IDENTITY_DISPOSITION_KIND, project_dispositions, append_receipt
 from typing import Any, Mapping
 
 from all_history_expansion_freeze import (
@@ -1709,7 +1710,9 @@ def stage1(repo: Path, school: str, artifact: Path, expected_sha: str,
     owner_receipt: dict[str, Any] | None = None
     if (owner_correction_path is None) != (owner_correction_reference is None):
         raise Stage1Stop("OWNER_PREINTEGRATION_CORRECTION_REFERENCE_PAIR_REQUIRED")
-    if owner_correction_path is not None:
+    identity_disposition = (owner_correction_reference is not None and
+                            owner_correction_reference.get("authority_kind") == IDENTITY_DISPOSITION_KIND)
+    if owner_correction_path is not None and not identity_disposition:
         effective_rows, owner_receipt = project_effective_source_rows(
             owner_correction_path.read_bytes(),
             owner_correction_reference,
@@ -1854,6 +1857,27 @@ def stage1(repo: Path, school: str, artifact: Path, expected_sha: str,
         repo=repo,
         research_base=research_base,
     )
+    if identity_disposition:
+        validate_reference(owner_correction_reference, school=school, freeze_sha=expected_sha)
+        approval_main = owner_correction_reference["approval_main_sha"]
+        if subprocess.run(["git", "merge-base", "--is-ancestor", approval_main, main_sha],
+                          cwd=repo, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL).returncode:
+            raise Stage1Stop("DISPOSITION_APPROVAL_MAIN_NOT_ANCESTOR")
+        admitted, identity, owner_receipt = project_dispositions(
+            owner_correction_path.read_bytes(), owner_correction_reference,
+            school=school, freeze_sha=expected_sha, approval_main_sha=approval_main,
+            inherited_count=len(materialization_baseline["source_rows"]),
+            frozen_rows=validated["source_rows"],
+            effective_rows=materialized_validated["source_rows"], identity=identity,
+            approval_canonical=read_csv_at_git(repo, approval_main, "data/canonical/games.csv"),
+            current_canonical=main_canonical,
+            current_assertions=read_game_assertions_at_git(repo, main_sha, read_csv_at_git),
+            compare_fields=compare_fields,
+        )
+        materialized_validated = dict(materialized_validated, source_rows=admitted)
+        candidate, census = build_candidate(materialization_baseline, payload, materialized_validated)
+        candidate["source-notes.md"] = append_receipt(candidate["source-notes.md"], owner_receipt)
+        census["identity_disposition_population"] = owner_receipt["counts"]
     if identity["counts"]["IDENTITY_REVIEW_BLOCKER"]:
         blockers.append({"class": "AMBIGUOUS_SUPPLEMENTAL_CANONICAL_IDENTITIES", "source_game_ids": [
             r["source_game_id"] for r in identity["game_rows"] if r["classification"] == "IDENTITY_REVIEW_BLOCKER"]})

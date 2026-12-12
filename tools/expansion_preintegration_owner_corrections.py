@@ -17,6 +17,7 @@ import json
 import re
 from datetime import date
 from typing import Any
+from expansion_identity_dispositions import KIND as IDENTITY_DISPOSITION_KIND, validate_disposition_reference
 
 ALLOWED = frozenset({
     "game_date", "team_score", "opponent_score", "curated_site_type",
@@ -49,6 +50,9 @@ def digest(data: bytes) -> str:
 def validate_reference(reference: dict[str, Any], *, school: str, freeze_sha: str) -> None:
     """Validate the control-branch hash/scope envelope independently of Git transport."""
     require(isinstance(reference, dict), "REFERENCE_INVALID")
+    if reference.get("authority_kind") == IDENTITY_DISPOSITION_KIND:
+        validate_disposition_reference(reference, school=school, freeze_sha=freeze_sha)
+        return
     require(reference.get("authority_kind") == AUTHORITY_KIND,
             "AUTHORITY_KIND_INVALID")
     require(bool(ISSUE.fullmatch(str(reference.get("approval_issue_url") or ""))),
@@ -81,6 +85,7 @@ def project_effective_source_rows(
 ) -> tuple[list[dict[str, str]], dict[str, Any]]:
     """Validate exact original->approved deltas, then project only candidate rows."""
     validate_reference(reference, school=school, freeze_sha=freeze_sha)
+    require(reference.get("authority_kind") == AUTHORITY_KIND, "FIELD_CORRECTION_KIND_REQUIRED")
     require(digest(artifact_bytes) == reference["sha256"],
             "ARTIFACT_SHA_MISMATCH")
     require(bool(SHA40.fullmatch(research_base)), "RESEARCH_BASE_INVALID")

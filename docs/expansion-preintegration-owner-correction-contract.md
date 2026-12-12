@@ -107,3 +107,36 @@ authority input to Stage 1; it approves **nothing else**.
 This narrow exception was approved as a one-scope control remedy. Its general
 mechanism remains school-agnostic, but an operator must independently secure
 owner/Control Center historical authority for any other use.
+
+
+## 5. Exceptional owner-approved identity-only and deferred-claim dispositions
+
+The separate `CONTROL_CENTER_OWNER_APPROVED_EXPANSION_IDENTITY_DISPOSITIONS_V1`
+authority kind uses the same guarded, hash-bound sidecar transport. It requires
+explicit Control Center and owner authorization of the exact source IDs,
+approval checkpoint/blob identity, immutable Research Freeze digest, approval
+main and disjoint assignment/deferral populations. The raw pre-disposition
+Stage 1 census, pair/season candidate universe, reciprocal assertions and
+anchored peers must replay exactly. Any unrelated unresolved identity or drift
+remains an ordinary hard blocker.
+
+An approved assignment links only the source identity; all conflicting
+historical fields remain subject to the ordinary reconciliation and Gate 1
+contract. An approved deferral retains the entire original source row, original
+census entry, evidence, original ordinal and exact hash in a durable receipt
+appended to the candidate's source-notes.md. A deferred claim is not an active
+source row, a new canonical game, an assertion or a publication-counted game.
+Existing published canonical games are never removed. Original supplemental
+claims must partition exactly into admitted rows and deferred evidence; the
+receipt and Integration Freeze account for both populations and reconstruct
+the full effective source population. The untouched Research Freeze remains
+the original evidence authority.
+
+The Integration Freeze still requires zero unapproved identity blockers and
+zero duplicate assignments. It binds the full receipt and source-notes hash.
+The shared Stage 2/ingestion resolver requires the exact frozen receipt and
+reciprocal assertion before a new binding, and an existing exact target
+assertion after publication. Duplicate target identities, stale canonical
+rows, missing authority, and a deferred claim entering ingestion all fail
+closed. New bindings cannot be applied without ordinary sealed Gate 1
+ingestion; no downstream owner gate or release authority is implied.

@@ -29,6 +29,7 @@ from expansion_implementation_stage1 import (
     PACKAGE_FILES, Stage1Stop, canonical_bytes, csv_rows,
     git_bytes, git_revision, sha256, stage1,
 )
+from expansion_identity_dispositions import RECEIPT_KIND, DEFERRED, validate_receipt_population
 from integration_freeze_guard import (
     build_source_game_semantic_snapshot,
     semantic_snapshot_sha256,
@@ -386,6 +387,19 @@ def freeze_authority(
             report,
             {},
         )
+        receipt = report.get("owner_preintegration_correction")
+        if isinstance(receipt, dict) and receipt.get("kind") == RECEIPT_KIND:
+            _, active_sources = csv_rows((candidate / "source-games.csv").read_bytes(), "admitted sources")
+            validate_receipt_population(receipt, school, active_sources,
+                                        (candidate / "source-notes.md").read_bytes(), exact=True)
+            require(receipt["counts"]["admitted_combined_source_games"] == len(active_sources)
+                    and counts.get(DEFERRED) == receipt["counts"]["deferred_claims"],
+                    "DEFERRED_CLAIM_POPULATION_DRIFT")
+            require(sum(counts.values()) == receipt["counts"]["original_supplemental_claims"],
+                    "FROZEN_CLAIM_ACCOUNTING_DRIFT")
+            guard["identity_disposition_population"] = receipt["counts"]
+        else:
+            require(not counts.get(DEFERRED), "UNAUTHORIZED_DEFERRED_CLAIMS")
         expected, projected_scope, scope_mutation_authorized = metadata_projection(
             baseline, report
         )
@@ -599,6 +613,15 @@ def verify_manifest_bytes(manifest_bytes: bytes, candidate: Path) -> dict[str, A
         require(sidecar.is_file() and sha256(sidecar.read_bytes()) == correction_sha,
                 "INTEGRATION_FREEZE_OWNER_CORRECTION_SIDECAR_CHANGED")
         check_sha(correction_sha, 64)
+        if receipt.get("kind") == RECEIPT_KIND:
+            _, active_sources = csv_rows((candidate / "source-games.csv").read_bytes(), "admitted sources")
+            validate_receipt_population(receipt, manifest["school_key"], active_sources,
+                                        (candidate / "source-notes.md").read_bytes(), exact=True)
+            require(len(active_sources) == receipt["counts"]["admitted_combined_source_games"]
+                    and manifest["source_preservation"].get("identity_disposition_population") == receipt["counts"]
+                    and manifest["canonical_identity_counts"].get(DEFERRED) == receipt["counts"]["deferred_claims"]
+                    and sum(manifest["canonical_identity_counts"].values()) == receipt["counts"]["original_supplemental_claims"],
+                    "DEFERRED_CLAIM_MANIFEST_ACCOUNTING_DRIFT")
     else:
         require(correction_sha == ""
                 and not (candidate / "owner-preintegration-correction.json").exists(),

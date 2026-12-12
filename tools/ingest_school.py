@@ -39,6 +39,7 @@ import sys
 from collections import Counter, defaultdict
 from pathlib import Path
 from game_assertion_store import append_game_assertions, read_game_assertions
+from expansion_identity_dispositions import load_frozen_identity_bindings
 from zero_delta_expansion_stage2 import (
     normalized_inherited_discrepancies,
     ZERO_DELTA_DISCREPANCY_AUDIT_MARKER,
@@ -1976,6 +1977,8 @@ def main() -> int:
         )
         canonical = read_csv(canonical_path)
         _, assertions = read_game_assertions(repo_root)
+        frozen_identity_bindings = load_frozen_identity_bindings(
+            repo_root, args.school_key, all_sources, canonical, assertions)
         discrepancies = read_csv(discrepancies_path)
     except (FileNotFoundError, ValueError) as exc:
         print(f"FAIL: invalid ingestion inputs: {exc}")
@@ -2185,6 +2188,14 @@ def main() -> int:
             status, game_id, method = CONFIDENT, prior_ids[0], "EXISTING_SOURCE_ASSERTION"
         elif len(prior_ids) > 1:
             status, game_id, method = REVIEW, "", "SOURCE_ASSERTION_LINKS_MULTIPLE_CANONICAL_GAMES"
+        elif source_pair[1] in frozen_identity_bindings:
+            if args.apply and sealed_identity_plan is None:
+                raise ValueError("Expansion identity bindings require sealed Gate 1 ingestion")
+            game_id = frozen_identity_bindings[source_pair[1]]
+            sealed_decision = sealed_identity_decisions.get(source_pair[1])
+            if sealed_decision and sealed_decision != "MATCH_CANONICAL:" + game_id:
+                raise ValueError("Sealed identity conflicts with approved expansion binding: " + source_pair[1])
+            status, method = CONFIDENT, "OWNER_APPROVED_EXPANSION_IDENTITY_ONLY"
         else:
             sealed_decision = sealed_identity_decisions.get(
                 source.get("source_game_id", "").strip()

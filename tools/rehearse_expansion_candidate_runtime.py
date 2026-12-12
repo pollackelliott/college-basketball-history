@@ -8,6 +8,9 @@ coordinator: it cannot queue a request, acquire a lock, publish or merge.
 from __future__ import annotations
 
 import argparse
+import hashlib
+import subprocess
+import sys
 import json
 import os
 import re
@@ -27,11 +30,95 @@ from remote_implementation_expansion_startup import (
 )
 from remote_implementation_control import canonical_json_bytes, sha256_file
 from remote_implementation_io import ROOT, git
+from expansion_identity_dispositions import (
+    KIND as DISPOSITION_KIND, DEFERRED, load_frozen_identity_bindings,
+    validate_disposition_reference,
+)
+from expansion_implementation_stage1 import PACKAGE_FILES, read_csv_at_git
+from game_assertion_store import read_game_assertions_at_git
 
 
 def require(condition, reason):
     if not condition:
         raise RuntimeError(reason)
+
+
+def body_value(body, key, pattern, *, required=False):
+    values = re.findall(r"(?m)^" + key + r"=(" + pattern + r")\s*$", body)
+    require(len(values) <= 1 and (not required or len(values) == 1), "EXACT_BINDING_REQUIRED:" + key)
+    return values[0] if values else None
+
+
+def read_disposition_authority(body, intent):
+    commit = body_value(body, "EXPANSION_CANDIDATE_DISPOSITION_COMMIT", "[0-9a-f]{40}")
+    if commit is None:
+        return None, None, None
+    blob = body_value(body, "EXPANSION_CANDIDATE_DISPOSITION_BLOB", "[0-9a-f]{40}", required=True)
+    path = body_value(body, "EXPANSION_CANDIDATE_DISPOSITION_PATH", "[A-Za-z0-9_./-]+", required=True)
+    main = body_value(body, "EXPANSION_CANDIDATE_MAIN_SHA", "[0-9a-f]{40}", required=True)
+    approved = body_value(body, "EXPANSION_CANDIDATE_APPROVED_SOURCE_IDS", "[A-Za-z0-9_,-]+", required=True).split(",")
+    deferred = body_value(body, "EXPANSION_CANDIDATE_DEFERRED_SOURCE_IDS", "[A-Za-z0-9_,-]+", required=True).split(",")
+    require(".." not in path and path.startswith(".remote-implementation/diagnostics/"),
+            "DISPOSITION_APPROVAL_PATH_INVALID")
+    git("fetch", "--no-tags", "origin", commit)
+    require(git("rev-parse", commit + ":" + path).stdout.strip() == blob,
+            "DISPOSITION_APPROVAL_BLOB_MISMATCH")
+    raw = git("show", commit + ":" + path, text=False).stdout
+    packet = json.loads(raw)
+    require(packet.get("observed_protected_main_sha") == main
+            and packet.get("observed_control_sha") == body_value(body, "EXPANSION_CANDIDATE_CONTROL_SHA", "[0-9a-f]{40}", required=True)
+            and packet.get("school_key") == intent["school_key"]
+            and packet.get("freeze_sha256") == intent["research_freeze_sha256"],
+            "DISPOSITION_APPROVAL_AUTHORITY_MISMATCH")
+    digest = hashlib.sha256(raw).hexdigest()
+    reference = dict(authority_kind=DISPOSITION_KIND, school_key=intent["school_key"],
+                     freeze_sha256=intent["research_freeze_sha256"], approval_main_sha=main,
+                     path=path, sha256=digest, owner_checkpoint_sha256=digest,
+                     approval_checkpoint_commit=commit, approval_checkpoint_git_blob=blob,
+                     approved_identity_source_ids=sorted(approved), deferred_source_ids=sorted(deferred),
+                     approved_source_game_ids=sorted(approved + deferred))
+    validate_disposition_reference(reference, school=intent["school_key"], freeze_sha=intent["research_freeze_sha256"])
+    return raw, reference, packet
+
+
+def verify_projected_dispositions(preview_dir, manifest, preview, output, main):
+    school = manifest["school_key"]
+    receipt = manifest["owner_preintegration_correction"]
+    with tempfile.TemporaryDirectory(prefix="expansion-disposition-validation-") as temp:
+        candidate = Path(temp) / "candidate"
+        git("worktree", "add", "--detach", str(candidate), main)
+        try:
+            for name in PACKAGE_FILES:
+                shutil.copyfile(preview_dir / name, candidate / "schools" / school / name)
+            for relative in preview["global_reference_preview_sha256"]:
+                shutil.copyfile(preview_dir / "references" / Path(relative).name, candidate / relative)
+            manifest_path = candidate / ".onboarding" / school / "integration-freeze.json"
+            manifest_path.parent.mkdir(parents=True, exist_ok=True)
+            manifest_path.write_bytes(canonical_json_bytes(manifest))
+            # This is the exact shared resolver used by Stage 2 and sealed ingest.
+            from expansion_implementation_stage1 import csv_rows
+            sources = csv_rows((preview_dir / "source-games.csv").read_bytes(), "preview sources")[1]
+            canonical = read_csv_at_git(ROOT, main, "data/canonical/games.csv")
+            assertions = read_game_assertions_at_git(ROOT, main, read_csv_at_git)
+            bindings = load_frozen_identity_bindings(candidate, school, sources, canonical, assertions)
+            expected = {row["source_game_id"]: row["canonical_game_id"] for row in receipt["identity_assignments"]}
+            require(bindings == expected, "DOWNSTREAM_IDENTITY_BINDINGS_MISMATCH")
+            require(len(sources) == receipt["counts"]["admitted_combined_source_games"],
+                    "DOWNSTREAM_ADMITTED_POPULATION_MISMATCH")
+            if preview.get("scope_mutation_authorized"):
+                cp = subprocess.run([sys.executable, str(ROOT / "tools" / "build_site_data.py"), str(candidate),
+                                     "--apply", "--pending-opponent-display-school", school],
+                                    capture_output=True, text=True)
+                (output / "scope-projection.log").write_text(cp.stdout + cp.stderr)
+                require(cp.returncode == 0, "CANDIDATE_SCOPE_PROJECTION_FAILED")
+            cp = subprocess.run([sys.executable, str(ROOT / "tools" / "validate_data.py"), str(candidate)],
+                                capture_output=True, text=True)
+            (output / "repository-validation.log").write_text(cp.stdout + cp.stderr)
+            require(cp.returncode == 0 and "PASS" in cp.stdout, "CANDIDATE_REPOSITORY_VALIDATION_FAILED")
+            return {"bindings": len(bindings), "deferred": len(receipt["deferred_claims"]),
+                    "admitted_source_count": len(sources), "repository_validation": "PASS"}
+        finally:
+            git("worktree", "remove", "--force", str(candidate))
 
 
 def main():
@@ -59,6 +146,11 @@ def main():
                 "refs/remotes/origin/remote-control-live", check=False).returncode == 0,
             "CONTROL_AUTHORITY_NOT_IN_LIVE_HISTORY")
     intent = json.loads(git("show", control + ":.remote-implementation/expansion-startup.json").stdout)
+    disposition_raw, disposition_ref, disposition_packet = read_disposition_authority(body, intent)
+    if disposition_ref is not None:
+        # Only a read-only candidate replay may rebind the old intent to the
+        # exact newly approved current main. The original transport is unchanged.
+        intent = dict(intent, expected_protected_main_sha=disposition_ref["approval_main_sha"])
     meta = validate_startup_intent(intent)
     main_sha = meta["expected_protected_main_sha"]
     require(git("rev-parse", "refs/remotes/origin/main").stdout.strip() == main_sha,
@@ -85,8 +177,17 @@ def main():
         kw = dict(school=meta["school_key"], freeze=freeze,
                   freeze_sha=meta["research_freeze_sha256"],
                   research_base=meta["research_base_sha"], main_sha=main_sha)
-        _run_stage1(**kw, output=a)
-        report = _run_stage1(**kw, output=b)
+        sidecar_kwargs = {}
+        stage1_sidecar_kwargs = {}
+        if disposition_ref is not None:
+            owner_path = scratch / "owner-dispositions.json"
+            owner_path.write_bytes(disposition_raw)
+            ref_path = scratch / "owner-reference.json"
+            ref_path.write_bytes(canonical_json_bytes(disposition_ref))
+            sidecar_kwargs = dict(owner_correction_path=owner_path, owner_correction_reference=disposition_ref)
+            stage1_sidecar_kwargs = dict(owner_correction_path=owner_path, owner_correction_reference_path=ref_path)
+        _run_stage1(**kw, output=a, **stage1_sidecar_kwargs)
+        report = _run_stage1(**kw, output=b, **stage1_sidecar_kwargs)
         _require_deterministic_stage1(a, b)
         require_stage1_control_authority(report, control)
         shutil.copyfile(b / STAGE1_REPORT, output / STAGE1_REPORT)
@@ -105,6 +206,13 @@ def main():
         residuals = sorted(r["source_game_id"] for r in report["canonical_identity_census"]["game_rows"]
                            if r["classification"] == "IDENTITY_REVIEW_BLOCKER")
         require(residuals == sorted(expected_residuals), "EXACT_RESIDUAL_IDENTITY_CENSUS_MISMATCH")
+        if disposition_ref is not None:
+            disposition_receipt = report["owner_preintegration_correction"]
+            require(disposition_receipt["counts"] == disposition_packet["counts"], "EXACT_DISPOSITION_COUNTS_MISMATCH")
+            require(sorted(row["source_game_id"] for row in disposition_receipt["identity_assignments"]) == disposition_ref["approved_identity_source_ids"], "EXACT_APPROVED_IDENTITY_POPULATION_MISMATCH")
+            require(sorted(row["source_game_id"] for row in disposition_receipt["deferred_claims"]) == disposition_ref["deferred_source_ids"], "EXACT_DEFERRED_CLAIM_POPULATION_MISMATCH")
+            require(report["canonical_identity_census"]["counts"][DEFERRED] == len(disposition_ref["deferred_source_ids"]), "DEFERRED_IDENTITY_COUNT_MISMATCH")
+            (output / "owner-disposition-receipt.json").write_bytes(canonical_json_bytes(disposition_receipt))
         require(not report["canonical_identity_census"]["duplicate_canonical_reuse"],
                 "CANDIDATE_DUPLICATE_CANONICAL_REUSE")
         require(not report["canonical_identity_census"]["possible_duplicate_supplemental_rows"],
@@ -147,9 +255,12 @@ def main():
         manifest = freeze_authority(
             ROOT, meta["school_key"], freeze, meta["research_freeze_sha256"],
             meta["research_base_sha"], main_sha, proof_path, sha256_file(proof_path),
-            frozen,
+            frozen, **sidecar_kwargs,
         )
-        preview = preview_phase0(ROOT, frozen, scratch / "preview")
+        preview_dir = scratch / "preview"
+        preview = preview_phase0(ROOT, frozen, preview_dir)
+        disposition_validation = (verify_projected_dispositions(preview_dir, manifest, preview, output, main_sha)
+                                  if disposition_ref is not None else None)
         (output / "integration-freeze.json").write_bytes(canonical_json_bytes(manifest))
         (output / "phase0-preview.json").write_bytes(canonical_json_bytes(preview))
         require(preview.get("status") == "DISPOSABLE_ONLY_NOT_PUBLISHED",
@@ -166,6 +277,8 @@ def main():
             "stage1_independent_reproduction": "PASS",
             "integration_freeze": manifest["status"],
             "phase0_preview": preview["status"],
+            **({"identity_disposition_validation": disposition_validation}
+               if disposition_validation is not None else {}),
             "mutation_authority": "NONE",
         }
         require(git("ls-remote", "origin", "refs/heads/main").stdout.split()[0] == main_sha,
