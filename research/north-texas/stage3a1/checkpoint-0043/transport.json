@@ -1,0 +1,49 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3A1",
+  "checkpoint": "0043",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "64cf5aee1d28a651a25fcb22f96f433cc30b01d9",
+  "parent_checkpoint_sha256": "f0312cb3c1d91b849e06dd999a315af90d948bda7e51ab4c3391be8c253b41dd",
+  "archive": "north-texas-stage3a1-0043.zip",
+  "archive_sha256": "75cd7e4c5e5b135e10972a0ed23cf4f23faf7e7b40982091c877b23de5295ac1",
+  "manifest_sha256": "7aa4dbd64ced462625d63e3a6b7a686fee79b9ab393a7ba3ded81cfb36c352f9",
+  "manifested_members": 49,
+  "structured_stage3a1_ledger_sha256": "c09879442b957bd5edfd17066b6e716f3e363b8add9ff8c716471765404e293e",
+  "pending_queue_sha256": "2d61895281b7fd7127e2ac0aefcb5c369bec0f294ae5965d4ecdf5ef385f1041",
+  "researched_unresolved_sha256": "a4e9e64eea1f1bd772532896e61f4c820e693ebf77d9651bfbaa09fafe9065fd",
+  "evidence_sha256": "8b359c181fe9074e563f557006289088fdbe84d607b0247519a2ea5cc964ce98",
+  "status_sha256": "4e913ec8b1de0b489046aff9b45a2fac3b07259063b4b85bd9a2a571d1011748",
+  "regular_season_games": 2632,
+  "site_census": {
+    "HOME": 1131,
+    "AWAY": 1056,
+    "NEUTRAL": 125,
+    "UNKNOWN": 320
+  },
+  "pending": 109,
+  "researched_unresolved": 211,
+  "pending_inherited_contradictions": 0,
+  "newly_classified": 4,
+  "newly_researched_unresolved": 4,
+  "source_families": {
+    "texas": "2 site-only resolutions with competing scores preserved; unique remaining season loss after exact reciprocal win match",
+    "enid_1949": "2 neutral sites corroborated by UNT, Louisiana, Washburn",
+    "texas_a_m_kingsville": "4 researched-unresolved; visually verified lack of early site notation"
+  },
+  "held_source_access": {
+    "austin_college": 36,
+    "central_oklahoma": 8,
+    "mcmurry": 7,
+    "decatur_baptist": 13,
+    "daniel_baker": 8
+  },
+  "historical_fields_other_than_four_new_sites_preserved": true,
+  "postseason_unchanged": true,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "transport": "Conversation-backed archive; GitHub locator only",
+  "next": "37 other early cases plus 72 archive-limited cases. Continue remaining institutional families; avoid repeated failed paths. Permanent closeout only after residual dispositions."
+}
