@@ -1,0 +1,68 @@
+{
+  "changed_file_sha256": {
+    ".github/workflows/research-checkpoint-directory-transport.yml": "edd134b93772730751332300999efe528cfeaa89a456b1018a960d922879d8d7",
+    "tests/test_gonzaga_acceptance_ci_scope.py": "106fcecbd31dd6589093c2c3b55e75f92511376d3c933bcf5adf8fd4f3840026",
+    "tests/test_gonzaga_stage4_acceptance_compatibility.py": "9ab97c7a3130a31bc825391a123d2b10f7869e1afd5ebe331fd9f8de98724f89",
+    "tools/ci_stage2_rehearsal_scope.py": "3c1541bab32e57c18d0f93d3daa04f49896056cb893a1d37d7f124086d8d8f89",
+    "tools/onboarding_hardening.py": "43ef0e39194906c7bb282c8a8a8ed20f482a56cd05634783a532f4e6f2f38496"
+  },
+  "changed_paths": [
+    ".github/workflows/research-checkpoint-directory-transport.yml",
+    "tests/test_gonzaga_acceptance_ci_scope.py",
+    "tests/test_gonzaga_stage4_acceptance_compatibility.py",
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tools/onboarding_hardening.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "f8e1e4034f8b397b57913ec2cac5fd89bc17f824",
+  "main_changed_paths": [
+    ".github/workflows/research-checkpoint-directory-transport.yml",
+    "tests/test_gonzaga_acceptance_ci_scope.py",
+    "tests/test_gonzaga_stage4_acceptance_compatibility.py",
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tools/onboarding_hardening.py"
+  ],
+  "merge_base_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "overlap_paths": [],
+  "package_member_sha256": {
+    "conferences.csv": "f8281a5553fb872372fc673e1af9c451325c7e630f2c1f92825d56391d288c38",
+    "notes.md": "a4eb98d091580c1609e43b67b792e0dc27076ee36b1bc33e37d4b441f29f1bb8",
+    "opponents.csv": "7dc1a538e1159b63ed9e570bc851b18b9d0f97caea824c13cf585e1504292329",
+    "source-games.csv": "44cf9bf64c641de3eb582b15bb74fd48162d9a8f0cd5d1f557e00d87e1f37c98",
+    "source-notes.md": "ccb7c159d5e91d3fa3c4c53bf2b45cc304c5fc864a48b0ee9e5e5c73dae0b4c8",
+    "venues.csv": "1e21f7252d1af10b8c17990c7e24dd38af4ae892ea542fff8cbd124f091b6e39"
+  },
+  "prepared_commit_sha": "b4039143b60e0df0e8f8177d46e92dd79852471a",
+  "prepared_parents": [
+    "f8e1e4034f8b397b57913ec2cac5fd89bc17f824",
+    "9684608d9a9860bada02b2b9f6ba89fcecb70fe7"
+  ],
+  "prepared_tree_sha": "8ed9b2c93dfc2dff07965f9b1323751389b2f14d",
+  "preserved_target_file_sha256": {
+    "data/reference/programs.csv": "9976b332810534f81dee7992c5149128d6f1771ad5edda216493e78a6b0948b3",
+    "data/reference/venue-names.csv": "fcc7f89988100f9be0646e7e40b6f082821b1bce7a361090c37def7e0db5bb71",
+    "data/reference/venues.csv": "682b759e5389f7fbe848ca5ea24c8969c3d5c7d73dc58e64e22724bef5162f52",
+    "schools/fresno-state/notes.md": "a4eb98d091580c1609e43b67b792e0dc27076ee36b1bc33e37d4b441f29f1bb8",
+    "schools/fresno-state/opponents.csv": "7dc1a538e1159b63ed9e570bc851b18b9d0f97caea824c13cf585e1504292329",
+    "schools/fresno-state/source-games.csv": "44cf9bf64c641de3eb582b15bb74fd48162d9a8f0cd5d1f557e00d87e1f37c98",
+    "schools/fresno-state/source-notes.md": "ccb7c159d5e91d3fa3c4c53bf2b45cc304c5fc864a48b0ee9e5e5c73dae0b4c8",
+    "schools/fresno-state/venues.csv": "1e21f7252d1af10b8c17990c7e24dd38af4ae892ea542fff8cbd124f091b6e39"
+  },
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "repository_validation": "PASS",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/fresno-state/notes.md",
+    "schools/fresno-state/opponents.csv",
+    "schools/fresno-state/source-games.csv",
+    "schools/fresno-state/source-notes.md",
+    "schools/fresno-state/venues.csv"
+  ]
+}
