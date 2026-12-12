@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE7_EXACT_FREEZE_COMPATIBILITY_CANDIDATE_0126",
+  "school_key": "gonzaga",
+  "stage": "STAGE_7",
+  "status": "CANDIDATE_FREEZE_AND_FRESH_VERIFICATION_PASS_NORMAL_CI_PENDING",
+  "parent_commit": "61650b748dac79e25e0e8a9b393386b709beb487",
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "authority": "Control Center: bounded permanent Freeze evidence-representation compatibility, exact locator evidence only, no fabricated raw_text, exact rehearsal/regression/CI/guarded merge; Stage 7 existing authority persists.",
+  "stage7_authorized": true,
+  "research_frozen": false,
+  "implementation_authorized": false,
+  "provenance": {
+    "stage6_commit": "f8c0dde29cc72198b3b5f39b59b2e8789c10fe51",
+    "stage6_package_sha256": "808e7a987c0362ed91a390c527d530a86ac704b5caa14dacce013bad64c5ac73",
+    "stage6_library_file_id": "libfile_711735a6fb0c8191a49e5f2856851688",
+    "ledger_commit": "197932b06b5b3bfa776045945146e277d544a16b",
+    "ledger_path": "research/gonzaga/stage6-date-reconciliation-0118/stage3b-working-ledger.csv",
+    "ledger_git_blob": "dea45f07b20d9654ae0346e0ab5a294fc0d3ebd2",
+    "ledger_sha256": "39fe3a5e923b8e6580d7ae6321fec06e12b3368246d2ea75163a3bd403d67a52",
+    "git_blob_independent_connector_match": true,
+    "source_csv_sha256": "4200d92b8824f8611184a045eb9d9101626d86a13b30e9b5e611da67cc6f6304",
+    "row_evidence_sha256": "5d75bb6226d9a597f106d24270bc709eff3f22583ca862aadd011c3bb421db94",
+    "exact_id_and_locator_matches": 568,
+    "blank_ledger_source_names": 0,
+    "dedicated_literal_excerpt_fields": 0,
+    "raw_text_fabricated": 0,
+    "legacy_locator_evidence_rows": 568,
+    "source_csv_byte_identical": true
+  },
+  "candidate": {
+    "pr": 807,
+    "head": "504547310378f0c69505709a4f9b241e493e7266",
+    "tree": "0d107de6dd053a44eae7832e630d75121780449b",
+    "paths": {
+      "tools/all_history_expansion_freeze.py": "3cc9f2354d729c039b833e453a0f17cf63169141",
+      "tests/test_all_history_expansion_freeze.py": "40b7f28b8047a8a9e991248bb98098d4a2762533"
+    },
+    "local_blob_matches": 2,
+    "focused_tests": 51,
+    "focused_test_status": "PASS",
+    "writer_status": "EXPANSION_RESEARCH_FROZEN",
+    "independent_verifier_status": "VERIFIED_EXPANSION_RESEARCH_FROZEN",
+    "candidate_zip_sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60",
+    "candidate_manifest_sha256": "17648055d584fd7d76ae09f4c9039b0697a70141f4de82697f83289943d69fae",
+    "library_file_id": "libfile_66d24a26d0148191aa10b9f4019c0b71",
+    "file_name": "gonzaga-stage7-candidate-rehearsal-0126.zip",
+    "not_final_freeze": true,
+    "normal_ci": [
+      {
+        "run_id": 48920550684,
+        "status": "queued"
+      },
+      {
+        "run_id": 48920550697,
+        "status": "in_progress"
+      },
+      {
+        "run_id": 48920550886,
+        "status": "in_progress"
+      }
+    ]
+  },
+  "accounting": {
+    "supplemental": 568,
+    "inherited": 2053,
+    "expansion_seasons": 51,
+    "opponent_support": 58,
+    "venue_support": 4,
+    "owner_scan_identities": 24,
+    "owner_scan_games": 104,
+    "terminal_aggregate_gap": 422,
+    "unknown_dates": 238,
+    "unknown_han": 133,
+    "postseason_building_gaps": 15,
+    "nonblocking_residual_records": 477,
+    "blocking_residuals": 0,
+    "historical_field_changes": 0
+  },
+  "projection": "Exact source CSV retained byte-for-byte. Mechanical expansion support projection from accepted Stage 4 opponents/venues, additive baseline-bound support; original source notes and owner scan retained; Stage 1 season-level accounting separated from identified games; 1917-18 active with zero identified rows, not zero played games. Two resolved held-candidate nonadmission/duplicate representations carried, no additional games inferred. No historical adjudication or claim that literal excerpts do not exist elsewhere. Candidate is not immutable final authority.",
+  "protected_main_mutation": false,
+  "next": "After exact head normal CI is complete, reauthenticate protected main and exact PR head/mergeability; guarded merge using normal method and independently verify merge parents and tree. Refresh main, run permanent writer from candidate ZIP payload and independently verify with fresh clean runtime, require exact byte equality to candidate if inputs unchanged. Preserve final immutable ZIP and manifest/hash-bound checkpoint; STOP before Implementation."
+}
