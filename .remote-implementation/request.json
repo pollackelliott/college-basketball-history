@@ -1,32 +1,44 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "fresno-state-expansion-release-preview-0002",
-  "operation": "RELEASE_PREVIEW_VERIFY",
+  "request_id": "fresno-state-expansion-release-gate2-approval-0001",
+  "operation": "RELEASE_GATE2_APPROVAL",
   "school_key": "fresno-state",
   "expected_protected_main_sha": "2cc1793265b04c07a9b3496a3f24c6e809a5ac6e",
   "target_branch": "data/fresno-state-onboarding",
   "target_sha": "be1fbc567e2e5cc237237d20f7dceb285d9a6f97",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/fresno-state/fresno-state-expansion-release-readiness-0002/checkpoint-manifest.json",
-    "sha256": "b59b1d5e7dd58fbb036ca1c08a434dfc09be66d4729d2aad63a333600eb112aa"
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/fresno-state/fresno-state-expansion-release-preview-0002/checkpoint-manifest.json",
+    "sha256": "badd1456bd318ae7275674ba550076b924e89a46166ca3a95d22a1e786d20277"
   },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/fresno-state/fresno-state-expansion-release-readiness-0002/release-readiness-verification.json",
-    "sha256": "471c14b394d96b1945b1ddb6350a8afebf9184af354ee667288951eba6c72207"
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/fresno-state/fresno-state-expansion-release-preview-0002/release-preview-verification.json",
+    "sha256": "da570faff4a8409c5e2fcdc942c328b63a69a53b891684a880876bf4d564ed9c"
   },
   "approved_plan_hash": "952be10d291ee4ca5d8a9829bc70a623db704cb062a3acaa12b13383ea59505c",
   "release_manifest_sha256": "8943c4db9da800a19042f2641782934913c35c520e3db4ddad0422f80e770751",
   "pr_number": 812,
+  "preview_deployment_id": 8497076198,
+  "preview_url": "https://college-basketball-history-duymqp9e9-elliott-pollacks-projects.vercel.app",
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly responded 'Approved. Proceed' to the exact corrected Fresno State Preview and Gate 2 packet at control sequence 986, commit 883045ebee584c9d77da093e7320c6bcb32daca3. Approval applies solely to PR #812, corrected head and exact Preview; no new historical authority.",
+    "pr_number": 812,
+    "pr_head_sha": "be1fbc567e2e5cc237237d20f7dceb285d9a6f97",
+    "preview_deployment_id": 8497076198,
+    "preview_url": "https://college-basketball-history-duymqp9e9-elliott-pollacks-projects.vercel.app",
+    "preview_checkpoint_sha256": "badd1456bd318ae7275674ba550076b924e89a46166ca3a95d22a1e786d20277",
+    "preview_verification_sha256": "da570faff4a8409c5e2fcdc942c328b63a69a53b891684a880876bf4d564ed9c"
+  },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": false,
+    "owner_gate_2": true,
     "phase0": false,
     "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": true,
+    "release_gate2_approval": true,
+    "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
     "stage2_census": false,
@@ -42,9 +54,13 @@
     "release_presentation_refresh": false
   },
   "creation_provenance": {
-    "origin": "Fresh verified sequence 985 and existing exact refreshed PR #812",
-    "authorization": "Control Center-authorized terminal source accounting presentation repair; verify corrected exact Preview, stop at Owner Gate 2. No Gate 2 approval, merge or Production."
+    "origin": "Fresh verified sequence 986 and exact owner 'Approved. Proceed'",
+    "authorization": "Explicit Gate 2 approval of corrected Preview. Guarded connector merge only after independent Gate 2 approval verification and exact packet, then mandatory independent Production proof. Preserve original seal and all 129 decisions."
   },
-  "previous_control_state_commit": "12170aae7cd6d8f4d1ed7c609ceb85abe61dc790",
-  "previous_control_state_sha256": "70f1e7afef01eb7fbba8bab304216928c5feb38cfd5db2ed5c4c95058407fec3"
+  "previous_control_state_commit": "883045ebee584c9d77da093e7320c6bcb32daca3",
+  "previous_control_state_sha256": "f59914e5d80888906359f331db7b114ae0779e8330235513ad4001a7013f14e3",
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "fresno-state-expansion-release-production-proof-0001"
+  }
 }
