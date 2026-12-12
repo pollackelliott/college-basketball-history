@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0046",
+  "stage": "STAGE_4",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "status": "ACCEPTANCE_COMPATIBILITY_BLOCKED_DIAGNOSED",
+  "parent_receipt": "56913d9c5777ed9f41d93fe4728bfe377d62accf",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "candidate": {
+    "pr": 817,
+    "head": "8027ffecbc240ea16785dd54e236ff2c0b42d0f7",
+    "request": "dc4c9ae22d5b5977aee35d96649cb4fbb4d8e5a5",
+    "run": 49023035051,
+    "failed_job": 150789145238,
+    "artifact": 16637349290,
+    "artifact_sha256": "83d69d0645a8e3a2aa09b4e625c12da1b15532e3a9b65175099621662be518ce",
+    "failed_package_sha256": "63f58c5a9680fd2502a6a6799d32789b3c7fa228d211c5fa843d8f0b8ec39b0c",
+    "ci_pass": [
+      49023055132,
+      49023055125,
+      49023055153
+    ],
+    "ci_skipped": [
+      49023055147
+    ],
+    "independent_verification": "SKIPPED"
+  },
+  "original_parent": {
+    "sha256": "a7f3047b3c739b767d561dbe1e9d3f55bda286620c874486ed67900e68e306a7",
+    "commit": "03c4d7bef1b6d062977c7a8aafcbe0f3bf276401",
+    "manifested_members": 185,
+    "transport_status": "PASS",
+    "downloaded_artifact_parent_hash_verified": true,
+    "ledger_sha256": "c7aa8db65e63dd590b3e8dde68edf63042d9fc1b22ddc6f8788cc3639ee2c172"
+  },
+  "counts": {
+    "supplemental_games": 1462,
+    "unaccounted_site_gaps": 0,
+    "home_chronology_conflicts": 0,
+    "coverage": "PASS",
+    "acceptance_errors": 7
+  },
+  "diagnostics": [
+    {
+      "id": "TXST-EXP-S1-000171",
+      "error": "structured scores are blank but raw_text contains explicit score-like evidence (31-18); preserve or resolve the score fields before RESEARCH_FROZEN",
+      "authority": "Every carried ledger including Stage 1 and Stage 3B preserves source_score=31-18, source_result=W, played_result=W and exact raw_text Texas A&M-Kingsville W 31-18; both structured scores blank. Existing _legacy_score_projection only reads source_score_raw/source_line_raw.",
+      "repair": "Guarded equivalent literal score alias projection, exact token/result agreement; W 31-18; no inferred score or overwrite."
+    },
+    {
+      "id": "TXST-EXP-S1-000847",
+      "error": "normalized city/state must be both populated or both blank",
+      "authority": "Accepted neutral Pan American College Holiday Tournament; state TX; Edinburg versus McAllen competing evidence.",
+      "repair": "Extend existing contested-locality representation guard to exact accepted researched-unresolved neutral topology, retain TX and competing cities in evidence, never choose city."
+    },
+    {
+      "id": "TXST-EXP-S1-000848",
+      "error": "normalized city/state must be both populated or both blank",
+      "authority": "Accepted neutral Pan American College Holiday Tournament; state TX; Edinburg versus McAllen competing evidence.",
+      "repair": "Extend existing contested-locality representation guard to exact accepted researched-unresolved neutral topology, retain TX and competing cities in evidence, never choose city."
+    },
+    {
+      "id": "TXST-EXP-S1-001408",
+      "error": "normalized city/state must be both populated or both blank",
+      "authority": "Accepted neutral Mat-Dog Tournament; state TX; conflicting San Marcos versus Seguin.",
+      "repair": "Extend existing contested-locality representation guard to exact accepted researched-unresolved neutral topology, retain TX and competing cities in evidence, never choose city."
+    },
+    {
+      "id": "TXST-EXP-S1-001391",
+      "error": "invalid administrative_status 'OPPONENT_FORFEIT'; allowed values are blank, FORFEIT, VACATED_GAME, or VACATED_WIN",
+      "authority": "1982-01-11 Howard Payne; played L 62-71; source W 2-0; administrative note Institutional 2–0 W is later award; played result L 62–71.",
+      "repair": "Guarded equivalent FORFEIT spelling with original direction and note retained; no score/result change."
+    },
+    {
+      "id": "TXST-EXP-S1-001461",
+      "error": "only one score is populated",
+      "authority": "Known-result evidence: Southwestern defeat of Texas State, L, 14 known, OCR winning score unresolved.",
+      "repair": "Use authenticated known-result-partial-score-evidence.json and exact package/parent binding; preserve missing opponent_score and accepted outcome; no general exception."
+    },
+    {
+      "id": "TXST-EXP-S1-001462",
+      "error": "only one score is populated",
+      "authority": "Known-result evidence: Sam Houston reciprocal W, Texas State L, 6 known; 29 versus 19 winning score contested.",
+      "repair": "Use authenticated known-result-partial-score-evidence.json and exact package/parent binding; preserve missing opponent_score and accepted outcome; no general exception."
+    }
+  ],
+  "partial_evidence_sha256": "426b84dc73ff89baff9d3be8994e0d2d512ab085bd4243b3fdbc4df9c0e60c53",
+  "classification": "Dependent Stage 4 acceptance representation topology only observable after exact original ZIP reconstruction; four narrow mechanisms; no historical research or approval needed for unchanged accepted facts. No implementation started.",
+  "next": "Consolidate guarded projection/acceptance changes and positive/negative regression coverage in PR 817; exact candidate authoring and independent verification with original transport; normal exact-head CI; coordinate guarded merge around Gonzaga; permanent Stage 4 and independent verification; stop Stage 5 boundary.",
+  "merge_hold": "Gonzaga exclusive Implementation; reauthenticate main/control and coordinate before merge.",
+  "historical_changes": false,
+  "protected_main_mutations": false,
+  "stage4_complete": false,
+  "stage5_authorized": false
+}
