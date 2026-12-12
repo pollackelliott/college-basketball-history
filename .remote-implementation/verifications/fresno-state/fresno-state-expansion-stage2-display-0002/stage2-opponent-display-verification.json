@@ -1,0 +1,49 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "d1a30584ff94e971a66b60fd97bdce787e258d9c6cbb66c40c8188f1fec96e41",
+    "implementation-stage2-status.json": "5c11a24ed81476b7901efff77e14d3b138dd4d6204cddfc653cb15622fe7e501",
+    "plan.json": "3e289141bf2577c3c70dc444869e51478c2b658781bc957b1469c10228c86a72",
+    "review.csv": "a0f89d8cf62e21c0f12809292d6a19a134d468a0e2d79101a4b1cce20fa8cc3b",
+    "review.md": "b9a3ecc044b02f41fdff330b3f4a8887a1f6824bab7e17cd240a98bc3ad9da94"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "d1a30584ff94e971a66b60fd97bdce787e258d9c6cbb66c40c8188f1fec96e41",
+    "implementation-stage2-status.json": "67d06249dcf7b7a19ffdd2a75046a472a6c12a23f5ea33f2ee7c292a52955530",
+    "plan.json": "cbba9adc2277ae4cac8c0ea1056115b80b87991c02327922a8540e1c80d70829",
+    "review.csv": "a0f89d8cf62e21c0f12809292d6a19a134d468a0e2d79101a4b1cce20fa8cc3b",
+    "review.md": "7984429f7339fdee4c76b28bc044ffebc75be7ec806e7ef4f4b10050ffd4ee5c"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "changed_paths": [
+    "schools/fresno-state/opponents.csv",
+    "schools/fresno-state/source-games.csv"
+  ],
+  "decision_universe_sha256": "a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e",
+  "expected_blocker_keys": [
+    "chapman",
+    "national-autonomous-university-of-mexico",
+    "pacific-coast-club-long-beach",
+    "wheaton-illinois"
+  ],
+  "field_level_proof_sha256": "5208c5e296e8477a6ae842deead120a22e3c07a67c4f7734b5ff3a2fe9d2c978",
+  "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_VERIFICATION",
+  "normalization_report_sha256": "b054423f2e3498b3a7620ef389aaac8058935bbd42fa353929acd784a872945a",
+  "normalized_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "remote_stage2_opponent_display_equivalence": "PASS",
+  "request_id": "fresno-state-expansion-stage2-display-0002",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_predecessor_sha": "b4039143b60e0df0e8f8177d46e92dd79852471a",
+  "target_sha": "cc76a6856bf31f2f794ea0f29297febeebc4c953",
+  "target_tree_sha": "b68a8995273132cb7363ed777f59d8e3d57ceb61",
+  "tracked_stage2_mutation": "NONE"
+}
