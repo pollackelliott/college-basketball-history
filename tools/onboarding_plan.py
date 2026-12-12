@@ -23,6 +23,7 @@ from pathlib import Path
 from typing import Any, Iterable
 
 import ingest_school
+from expansion_identity_dispositions import load_frozen_identity_bindings
 from game_assertion_store import assertion_paths, read_game_assertions, rewrite_game_assertions
 from frozen_venue_authority import (
     FrozenVenueSplitAuthorityError,
@@ -4259,6 +4260,8 @@ def build_plan(
     for row in canonical:
         canonical_index[(row["team_a_key"], row["team_b_key"], row["season_label"])].append(row)
     canonical_exact_fingerprint_index = _canonical_exact_fingerprint_index(canonical)
+    frozen_identity_bindings = load_frozen_identity_bindings(
+        repo, school_key, all_sources, canonical, assertions)
 
     assertions_by_source: dict[tuple[str, str], list[dict[str, str]]] = defaultdict(list)
     assertions_by_game: dict[str, list[dict[str, str]]] = defaultdict(list)
@@ -4376,6 +4379,9 @@ def build_plan(
             status, game_id, method = ingest_school.CONFIDENT, prior_ids[0], "EXISTING_SOURCE_ASSERTION"
         elif len(prior_ids) > 1:
             status, game_id, method = ingest_school.REVIEW, "", "SOURCE_ASSERTION_LINKS_MULTIPLE_CANONICAL_GAMES"
+        elif source_id in frozen_identity_bindings:
+            status, game_id, method = (ingest_school.CONFIDENT,
+                frozen_identity_bindings[source_id], "OWNER_APPROVED_EXPANSION_IDENTITY_ONLY")
         else:
             override = ingest_school.resolve_identity_override(
                 source,

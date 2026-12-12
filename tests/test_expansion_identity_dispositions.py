@@ -1,10 +1,13 @@
 import copy
 import json
 import unittest
+import tempfile
+from pathlib import Path
 
 from tools.expansion_identity_dispositions import (
     APPROVED, BLOCKED, DEFER, DEFERRED, KIND, REUSE, IdentityDispositionStop,
-    canonical_bytes, digest, project_dispositions,
+    canonical_bytes, digest, project_dispositions, append_receipt,
+    load_frozen_identity_bindings, validate_disposition_reference,
 )
 
 
@@ -125,6 +128,37 @@ class ExpansionIdentityDispositionTests(unittest.TestCase):
         k["effective_rows"][1]["raw_text"] = "changed"
         with self.assertRaisesRegex(IdentityDispositionStop, "DISPOSITION_SOURCE_DRIFT"):
             self.invoke(p, r, k)
+
+    def test_durable_evidence_and_binding_survive_planning(self):
+        p, r, k = self.fixture()
+        admitted, _, receipt = self.invoke(p, r, k)
+        inherited = [{"source_game_id": "inherited-"+str(n)} for n in range(7)]
+        sources = inherited + admitted
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            package = repo / "schools" / "school"
+            package.mkdir(parents=True)
+            path = package / "source-notes.md"
+            path.write_bytes(append_receipt(b"original notes\\n", receipt))
+            manifest = repo / ".onboarding" / "school" / "integration-freeze.json"
+            manifest.parent.mkdir(parents=True)
+            manifest.write_text(json.dumps(dict(kind="ALL_HISTORY_EXPANSION_INTEGRATION_FREEZE",
+                status="INTEGRATION_FROZEN", school_key="school",
+                research_freeze_zip_sha256=k["freeze_sha"],
+                owner_preintegration_correction=receipt,
+                owner_preintegration_correction_sha256=receipt["artifact_sha256"],
+                package_member_sha256={"source-notes.md": digest(path.read_bytes())})))
+            args = (repo, "school", sources, k["current_canonical"], k["current_assertions"])
+            self.assertEqual(load_frozen_identity_bindings(*args), {"a": "c1"})
+            with self.assertRaisesRegex(IdentityDispositionStop, "RECEIPT_PARTITION_DRIFT"):
+                load_frozen_identity_bindings(repo, "school", sources + [k["frozen_rows"][1]],
+                                              k["current_canonical"], k["current_assertions"])
+            manifest.unlink()
+            with self.assertRaisesRegex(IdentityDispositionStop, "UNAUTHENTICATED_NEW_BINDING"):
+                load_frozen_identity_bindings(*args)
+            k["current_assertions"].append(dict(source_program_key="school", source_game_id="a",
+                                                canonical_game_id="c1"))
+            self.assertEqual(load_frozen_identity_bindings(*args), {"a": "c1"})
 
     def test_artifact_cannot_self_authorize(self):
         p, r, k = self.fixture()

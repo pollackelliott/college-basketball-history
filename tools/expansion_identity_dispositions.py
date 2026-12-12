@@ -11,6 +11,8 @@ from __future__ import annotations
 import copy
 import hashlib
 import json
+import re
+from pathlib import Path
 from collections import Counter, defaultdict
 from typing import Any, Callable
 
@@ -21,6 +23,8 @@ DEFERRED = "DEFERRED_IDENTITY_CLAIM"
 BLOCKED = "IDENTITY_REVIEW_BLOCKER"
 REUSE = "REUSE_CANONICAL"
 NEW = "PROVISIONAL_NEW_CANONICAL"
+RECEIPT_KIND = "EXPANSION_IDENTITY_DISPOSITION_RECEIPT_V1"
+NOTES_MARKER = "EXPANSION_IDENTITY_DISPOSITION_RECEIPT_V1: "
 FROZEN_FIELDS = {
     "date": "game_date", "team_score": "team_score",
     "opponent_score": "opponent_score", "result": "played_result",
@@ -186,6 +190,7 @@ def project_dispositions(
                 "source_game_id": sid, "canonical_game_id": cid,
                 "reciprocal_source_game_id": source_id,
                 "reciprocal_assertion_id": hits[0].get("assertion_id"),
+                "opponent_key": opponent, "season_label": season,
                 "canonical_row_sha256": digest(canonical_bytes(current[cid])),
                 "source_row_sha256": digest(canonical_bytes(row)),
             })
@@ -220,7 +225,7 @@ def project_dispositions(
                 if r["source_game_id"] not in deferred]
     require(len(admitted) + len(claims) == len(original), "PARTITION_COUNT_DRIFT")
     receipt = {
-        "schema_version": 1, "kind": "EXPANSION_IDENTITY_DISPOSITION_RECEIPT_V1",
+        "schema_version": 1, "kind": RECEIPT_KIND,
         "owner_approved": True, "artifact_sha256": digest(artifact_bytes),
         "school_key": school, "freeze_sha256": freeze_sha,
         "approval_main_sha": approval_main_sha,
@@ -233,3 +238,139 @@ def project_dispositions(
         "tracked_mutation": "NONE",
     }
     return admitted, result, receipt
+
+
+def validate_disposition_reference(reference, *, school, freeze_sha):
+    require(isinstance(reference, dict) and reference.get("authority_kind") == KIND,
+            "INVALID_REFERENCE_KIND")
+    require(reference.get("school_key") == school
+            and reference.get("freeze_sha256") == freeze_sha,
+            "REFERENCE_SCHOOL_OR_FREEZE")
+    for key in ("sha256", "owner_checkpoint_sha256"):
+        require(bool(re.fullmatch(r"[0-9a-f]{64}", str(reference.get(key, "")))),
+                "INVALID_HASH:" + key)
+    require(reference["sha256"] == reference["owner_checkpoint_sha256"],
+            "CHECKPOINT_HASH_MISMATCH")
+    require(bool(re.fullmatch(r"[0-9a-f]{40}", str(reference.get("approval_main_sha", "")))),
+            "INVALID_APPROVAL_MAIN")
+    path = reference.get("path")
+    require(isinstance(path, str) and path.startswith(".remote-implementation/")
+            and ".." not in path and path.endswith(".json"), "INVALID_CONTROL_PATH")
+    sets = []
+    for key in ("approved_identity_source_ids", "deferred_source_ids"):
+        ids = reference.get(key)
+        require(isinstance(ids, list) and bool(ids)
+                and all(isinstance(x, str) and x.strip() for x in ids)
+                and ids == sorted(set(ids)), "INVALID_ID_SET:" + key)
+        sets.append(set(ids))
+    require(not sets[0] & sets[1], "OVERLAPPING_DISPOSITIONS")
+    require(reference.get("approved_source_game_ids") == sorted(sets[0] | sets[1]),
+            "REFERENCE_POPULATION_MISMATCH")
+
+
+def append_receipt(notes: bytes, receipt: dict) -> bytes:
+    require(NOTES_MARKER.encode() not in notes, "PREEXISTING_RECEIPT")
+    return (notes.rstrip(b"\n") + b"\n\n## Owner-approved identity claim dispositions\n\n"
+            + b"Deferred claims below are preserved historical evidence; they are not "
+            + b"independent canonical games or publication counts. Existing canonical "
+            + b"games remain intact. Identity-only assignments do not resolve field conflicts.\n\n"
+            + NOTES_MARKER.encode() + canonical_bytes(receipt))
+
+
+def notes_receipt(notes: bytes):
+    matches = [line[len(NOTES_MARKER):] for line in notes.decode("utf-8").splitlines()
+               if line.startswith(NOTES_MARKER)]
+    require(len(matches) <= 1, "MULTIPLE_DURABLE_RECEIPTS")
+    return json.loads(matches[0]) if matches else None
+
+
+def validate_receipt_population(receipt, school, sources, notes):
+    require(receipt.get("kind") == RECEIPT_KIND and receipt.get("school_key") == school
+            and receipt.get("owner_approved") is True
+            and receipt.get("owner_gate_1_approval") is False
+            and receipt.get("owner_gate_2_approval") is False
+            and receipt.get("tracked_mutation") == "NONE", "INVALID_RECEIPT")
+    require(notes_receipt(notes) == receipt, "NOTES_RECEIPT_MISMATCH")
+    counts = receipt["counts"]
+    src = unique_index(sources, "source_game_id")
+    admitted = unique_index(receipt["identity_assignments"], "source_game_id")
+    deferred = unique_index(receipt["deferred_claims"], "source_game_id")
+    require(set(admitted) <= set(src) and not (set(deferred) & set(src))
+            and not (set(admitted) & set(deferred)), "RECEIPT_PARTITION_DRIFT")
+    require(len({a["canonical_game_id"] for a in admitted.values()}) == len(admitted),
+            "DUPLICATE_RECEIPT_TARGET")
+    require(counts["approved_identity_only"] == len(admitted)
+            and counts["deferred_claims"] == len(deferred)
+            and counts["original_supplemental_claims"] ==
+                counts["admitted_supplemental_claims"] + len(deferred)
+            and counts["admitted_combined_source_games"] ==
+                counts["inherited_source_games"] + counts["admitted_supplemental_claims"],
+            "RECEIPT_COUNT_DRIFT")
+    for sid, claim in deferred.items():
+        row = claim["immutable_frozen_source_row"]
+        require(row["source_game_id"] == sid and row["source_program_key"] == school
+                and claim["source_row_sha256"] == digest(canonical_bytes(row))
+                and claim["canonical_admission"] is False
+                and claim["publication_count"] is False
+                and claim["approved_evidence"]["disposition"] == DEFER,
+                "DEFERRED_EVIDENCE_DRIFT:" + sid)
+    return admitted, deferred
+
+
+def load_frozen_identity_bindings(repo: Path, school: str, sources, canonical, assertions):
+    """Use only receipt-bound identities; never select any historical field.
+
+    The normal plan fingerprint and sealed apply still govern all field changes.
+    Before a new assertion, require the exact frozen notes and unchanged canonical
+    row. After publication the existing assertion is the durable identity link;
+    the historical notes alone cannot authorize a new assertion.
+    """
+    notes_path = repo / "schools" / school / "source-notes.md"
+    notes = notes_path.read_bytes() if notes_path.is_file() else b""
+    receipt = notes_receipt(notes)
+    manifest_path = repo / ".onboarding" / school / "integration-freeze.json"
+    manifest = json.loads(manifest_path.read_bytes()) if manifest_path.is_file() else {}
+    frozen = manifest.get("owner_preintegration_correction")
+    if receipt is None:
+        require(not isinstance(frozen, dict) or frozen.get("kind") != RECEIPT_KIND,
+                "MISSING_DURABLE_RECEIPT")
+        return {}
+    admitted, deferred = validate_receipt_population(receipt, school, sources, notes)
+    src = unique_index(sources, "source_game_id")
+    canon = unique_index(canonical, "canonical_game_id")
+    assertion_index = defaultdict(list)
+    for row in assertions:
+        assertion_index[(row.get("source_program_key"), row.get("source_game_id"))].append(row)
+    for sid in deferred:
+        require(not assertion_index[(school, sid)], "DEFERRED_CLAIM_ALREADY_ASSERTED:" + sid)
+    for sid, binding in admitted.items():
+        row, cid = src[sid], binding["canonical_game_id"]
+        can = canon.get(cid)
+        opp, season = binding["opponent_key"], binding["season_label"]
+        require(can is not None and {can.get("team_a_key"), can.get("team_b_key")} == {school, opp}
+                and can.get("season_label") == season
+                and row.get("source_program_key") == school
+                and row.get("normalized_opponent_key") == opp
+                and row.get("season_label") == season, "BOUND_IDENTITY_DRIFT:" + sid)
+        reciprocal = assertion_index[(opp, binding["reciprocal_source_game_id"])]
+        require(len(reciprocal) == 1 and reciprocal[0].get("canonical_game_id") == cid
+                and reciprocal[0].get("assertion_id") == binding["reciprocal_assertion_id"],
+                "BOUND_RECIPROCAL_DRIFT:" + sid)
+        existing = assertion_index[(school, sid)]
+        if existing:
+            require(len(existing) == 1 and existing[0].get("canonical_game_id") == cid,
+                    "BOUND_EXISTING_ASSERTION_DRIFT:" + sid)
+        else:
+            require(manifest.get("kind") == "ALL_HISTORY_EXPANSION_INTEGRATION_FREEZE"
+                    and manifest.get("status") == "INTEGRATION_FROZEN"
+                    and manifest.get("school_key") == school
+                    and manifest.get("research_freeze_zip_sha256") == receipt["freeze_sha256"]
+                    and frozen == receipt
+                    and manifest.get("owner_preintegration_correction_sha256") == receipt["artifact_sha256"]
+                    and manifest.get("package_member_sha256", {}).get("source-notes.md") == digest(notes),
+                    "UNAUTHENTICATED_NEW_BINDING:" + sid)
+            require(len(src) == receipt["counts"]["admitted_combined_source_games"],
+                    "ACTIVE_SOURCE_COUNT_DRIFT")
+            require(binding["canonical_row_sha256"] == digest(canonical_bytes(can)),
+                    "BOUND_CANONICAL_ROW_DRIFT:" + sid)
+    return {sid: binding["canonical_game_id"] for sid, binding in admitted.items()}
