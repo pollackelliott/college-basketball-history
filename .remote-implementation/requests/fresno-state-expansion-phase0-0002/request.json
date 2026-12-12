@@ -1,0 +1,107 @@
+{
+  "authority": {
+    "expansion_phase0": true,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_presentation_refresh": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Existing Control Center authority persists through permanent startup and independent guarded Phase 0 only. Ten exact identity bindings; six evidence-only deferred claims; preserve all 1,011 original supplemental claims and 1,708 inherited source rows, all historical fields and downstream gates. No Stage 2, Gate 1, Gate 2, release or Production authority. Generic repository-owned expansion startup coordinator completed deterministic Stage 1 / Integration Freeze preparation; the child request authorizes only guarded EXPANSION_PHASE0.",
+    "origin": "Authenticated Freeze 0097 original nine unchanged Git transport blobs, owner approval checkpoint 8624ea72ee26270849fff92877f4e9287e460398 and independently exact-parent/tree verified PR #805 merge f0388f9544e53dd13fd97d1c860814143a486931."
+  },
+  "expansion_research_checkpoint": {
+    "research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+    "sha256": "70d777c706daa2f27281c95db0b3efeb462b4ab994005a64b7c323d5e748a76b",
+    "transport": {
+      "commit_sha": "bfd07c916bb692ce32844521efa21b2bb2abec94",
+      "kind": "git_base64_parts",
+      "part_count": 9,
+      "path_prefix": ".remote-implementation/transports/fresno-state/fresno-state-freeze-0097.part"
+    }
+  },
+  "expected_protected_main_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "EXPANSION_PHASE0",
+  "owner_correction": {
+    "approval_checkpoint_commit": "8624ea72ee26270849fff92877f4e9287e460398",
+    "approval_checkpoint_git_blob": "62ffd35bec244664fe500bceb95e776105cd2622",
+    "approval_main_sha": "61c77a8779e4384fbb3baa04040fdf94b5c16646",
+    "approved_identity_source_ids": [
+      "FRESNO-EXP-CAND-1922-23-011",
+      "FRESNO-EXP-CAND-1924-25-012",
+      "FRESNO-EXP-CAND-1925-26-012",
+      "FRESNO-EXP-CAND-1928-29-001",
+      "FRESNO-EXP-CAND-1928-29-014",
+      "FRESNO-EXP-CAND-1930-31-008",
+      "FRESNO-EXP-CAND-1945-46-017",
+      "FRESNO-EXP-CAND-1958-59-013",
+      "FRESNO-EXP-RECIP-UCD-1926-27-04",
+      "FRESNO-EXP-RECIP-UCD-1926-27-05"
+    ],
+    "approved_source_game_ids": [
+      "FRESNO-EXP-CAND-1922-23-011",
+      "FRESNO-EXP-CAND-1924-25-008",
+      "FRESNO-EXP-CAND-1924-25-012",
+      "FRESNO-EXP-CAND-1925-26-012",
+      "FRESNO-EXP-CAND-1925-26-014",
+      "FRESNO-EXP-CAND-1928-29-001",
+      "FRESNO-EXP-CAND-1928-29-014",
+      "FRESNO-EXP-CAND-1930-31-008",
+      "FRESNO-EXP-CAND-1934-35-002",
+      "FRESNO-EXP-CAND-1940-41-010",
+      "FRESNO-EXP-CAND-1945-46-017",
+      "FRESNO-EXP-CAND-1958-59-013",
+      "FRESNO-EXP-CAND-1959-60-003",
+      "FRESNO-EXP-CAND-1965-66-026",
+      "FRESNO-EXP-RECIP-UCD-1926-27-04",
+      "FRESNO-EXP-RECIP-UCD-1926-27-05"
+    ],
+    "authority_kind": "CONTROL_CENTER_OWNER_APPROVED_EXPANSION_IDENTITY_DISPOSITIONS_V1",
+    "deferred_source_ids": [
+      "FRESNO-EXP-CAND-1924-25-008",
+      "FRESNO-EXP-CAND-1925-26-014",
+      "FRESNO-EXP-CAND-1934-35-002",
+      "FRESNO-EXP-CAND-1940-41-010",
+      "FRESNO-EXP-CAND-1959-60-003",
+      "FRESNO-EXP-CAND-1965-66-026"
+    ],
+    "freeze_sha256": "70d777c706daa2f27281c95db0b3efeb462b4ab994005a64b7c323d5e748a76b",
+    "owner_checkpoint_sha256": "4993c04b0dcfcd868d9007a2c682a41e991224bee52f7eedb4efedeaf8861e4f",
+    "path": ".remote-implementation/diagnostics/fresno-state/preintegration-identity-disposition-0001/owner-approved-claim-deferral.json",
+    "school_key": "fresno-state",
+    "sha256": "4993c04b0dcfcd868d9007a2c682a41e991224bee52f7eedb4efedeaf8861e4f"
+  },
+  "previous_control_state_commit": "d79ed126e14c163a5aea7bc720e5d3f38c4db45c",
+  "previous_control_state_sha256": "c9b587b3304437513b82fab76065ad4ca982ecc6fd9e7f30046b7fd68f55e9dd",
+  "request_id": "fresno-state-expansion-phase0-0002",
+  "research_freeze_sha256": "70d777c706daa2f27281c95db0b3efeb462b4ab994005a64b7c323d5e748a76b",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "stage1_control_authority_sha": "6cb6eb4b32f06099629d040ec797048eb3eaabf2",
+  "stage1_independent_proof": {
+    "path": ".remote-implementation/startups/fresno-state/fresno-state-expansion-startup-0002/stage1-independent-proof.json",
+    "sha256": "78c70e0c1cf670d6f92a9cae6a01a128fa94bba59a9f236fb6ccf04763dd7732"
+  },
+  "stage1_independent_proof_sha256": "78c70e0c1cf670d6f92a9cae6a01a128fa94bba59a9f236fb6ccf04763dd7732",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_sha": "14dcea84f81a188f44d86c7b0ca85aac6fc6cdc4"
+}
