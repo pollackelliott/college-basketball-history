@@ -1,0 +1,69 @@
+{
+  "actual_published_target_sha": "61c385c8d8b71cb8972dc5541fd36734fad07c4b",
+  "changed_file_sha256": {
+    "tests/test_terminal_source_accounting_publication.py": "a6410a0f5ce80d0fbdd083a46368456d8dfafae35d892c2af1427ed086c067aa",
+    "tools/build_site_data.py": "9359d80a1da564772aea33bb36c96e0bd0888bcc1a62f4aec4cc1be8fd670246",
+    "tools/publish_historical_season_coverage.py": "3649aa8b01bf402d34388f8deca1ebb501c0b9058af9ec7328b519a1c3f8c0b6"
+  },
+  "changed_paths": [
+    "tests/test_terminal_source_accounting_publication.py",
+    "tools/build_site_data.py",
+    "tools/publish_historical_season_coverage.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "cc76a6856bf31f2f794ea0f29297febeebc4c953",
+  "final_transaction_state": "COMPLETE",
+  "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "main_changed_paths": [
+    "tests/test_terminal_source_accounting_publication.py",
+    "tools/build_site_data.py",
+    "tools/publish_historical_season_coverage.py"
+  ],
+  "merge_base_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "package_member_sha256": {
+    "conferences.csv": "f8281a5553fb872372fc673e1af9c451325c7e630f2c1f92825d56391d288c38",
+    "notes.md": "a4eb98d091580c1609e43b67b792e0dc27076ee36b1bc33e37d4b441f29f1bb8",
+    "opponents.csv": "a2e0ede3e7b256a6d869a174c38b5bda912212119ef16d6037bee3b7bf3e8ceb",
+    "source-games.csv": "994ddf5b57ae27f861cc659597741a11418512dea681ec442d9530c80e99bd72",
+    "source-notes.md": "ccb7c159d5e91d3fa3c4c53bf2b45cc304c5fc864a48b0ee9e5e5c73dae0b4c8",
+    "venues.csv": "1e21f7252d1af10b8c17990c7e24dd38af4ae892ea542fff8cbd124f091b6e39"
+  },
+  "predecessor_authority_kind": "STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "prepared_commit_sha": "61c385c8d8b71cb8972dc5541fd36734fad07c4b",
+  "prepared_main_parent_sha": "68afbe77acd0b5f746a09fbcbbf893856a976b62",
+  "prepared_parent_sha": "cc76a6856bf31f2f794ea0f29297febeebc4c953",
+  "prepared_parents": [
+    "cc76a6856bf31f2f794ea0f29297febeebc4c953",
+    "68afbe77acd0b5f746a09fbcbbf893856a976b62"
+  ],
+  "prepared_tree_sha": "2599c94a93e997dbb9fcdcbc4e214991a77010e2",
+  "prior_refresh_successor_path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-current-main-refresh-0001/successor-manifest.json",
+  "prior_refresh_successor_sha256": "4f6116142aceb1d2a8bb3915ca76b3557cbefad0499c36984ccf1103e3334d0e",
+  "protected_main_sha": "68afbe77acd0b5f746a09fbcbbf893856a976b62",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "refresh_proof_sha256": "40efa45cb241009fbd2b0d19ae73cc5910918e4b3e29f9ac3999519945c33d3f",
+  "repository_validation": "PASS",
+  "request_id": "fresno-state-expansion-stage2-current-main-refresh-0002",
+  "request_sha256": "1fb81e781e11c9eafa7c9c4305ada565f47ee4ad654f06e140c2a161f4e5b19e",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/fresno-state/notes.md",
+    "schools/fresno-state/opponents.csv",
+    "schools/fresno-state/source-games.csv",
+    "schools/fresno-state/source-notes.md",
+    "schools/fresno-state/venues.csv"
+  ],
+  "writeahead_commit": "2e9d72fbbd48c87da8c51c03699829909fa6363a",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/fresno-state/fresno-state-expansion-stage2-current-main-refresh-0002/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "fbff80b8169d178ffe52b3dddd04f3bbb1ffc28e4d0e5b48b4e121a6e73b5d2c"
+}
