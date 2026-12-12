@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_4",
+  "checkpoint": "0042",
+  "status": "BLOCKED_LOCAL_GIT_OBJECT_IMPORT",
+  "classification": "TRANSPORT_ENVIRONMENT",
+  "prior_receipt": "f0d016387bedf137c277cefe17c4b4f6e0f5d290",
+  "protected_main_sha": "288a71346cb85a3d3bf34d8d1be7a75a6d4a53f3",
+  "current_main_observed": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "stage3b_checkpoint_sha256": "a7f3047b3c739b767d561dbe1e9d3f55bda286620c874486ed67900e68e306a7",
+  "transport_request_commit": "a9da7c2ab05f97513fa270042c46bc12ee9383db",
+  "transport_run_id": 49018021729,
+  "transport_conclusion": "success",
+  "transport_artifact_id": 16635042953,
+  "transport_artifact_sha256": "8b3d97e2673aab035b4e57be58179fe94e47e1d6fa5ab3041bae1e0f3a8b89d7",
+  "bundle_sha256": "ba03e5fa5a270517a818c03a618feacc045ce5fe091cfb6fbbe94010e2680f9c",
+  "bundle_bytes": 394046674,
+  "bundle_head_ref": "refs/heads/stage4-transport-immutable-main",
+  "artifact_expiry": "2026-12-19T19:46:05Z",
+  "runtime_manifest_files_verified": 166,
+  "checkpoint_hash_verified": true,
+  "bundle_manifest_verified": true,
+  "local_execution": {
+    "permanent_consumer_attempt": "timed out with no output",
+    "diagnostic": "git index-pack --fix-thin --stdin exceeded 12-second diagnostic bound",
+    "bounded_recovery": "same permanent consumer with pack.threads=1; timeout 120s; exit 124",
+    "stage4_authoring_result": "NOT_EMITTED",
+    "process_terminated": true
+  },
+  "alternative_direct_runner": {
+    "workflow": ".github/workflows/research-checkpoint-directory-transport.yml",
+    "runtime_available": true,
+    "blocker": "Exact manifested Git checkpoint directory not present at checkpoint 0040 receipt; checkpoint-manifest.json fetch returned 404. A receipt is not a directory transport input. No synthetic reconstruction or unverified transfer."
+  },
+  "historical_changes": false,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "next": "Recover verified bundle without repeating successful remote transport if usable; or materialize exact original checkpoint directory via supported byte-preserving Git transport, then use existing STAGE4_AUTHOR runner and independent verification. Do not reopen historical research."
+}
