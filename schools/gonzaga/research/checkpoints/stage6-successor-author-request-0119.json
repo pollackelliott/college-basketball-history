@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE6_SUCCESSOR_AUTHOR_REQUEST_0119",
+  "school_key": "gonzaga",
+  "stage": "STAGE_6",
+  "parent_commit": "197932b06b5b3bfa776045945146e277d544a16b",
+  "protected_main_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "agents_blob": "600653cdfddd42384a17bfe46c510e4aa4daf941",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "stage5_complete": true,
+  "stage6_authorized": true,
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "successor": {
+    "commit": "197932b06b5b3bfa776045945146e277d544a16b",
+    "path": "research/gonzaga/stage6-date-reconciliation-0118",
+    "manifest_blob": "1f7a6f662515115fcd190b536c6029ff6989c4d9",
+    "manifest_sha256": "3cd6a53f45db4ff13ff19d9c70a007c3324bf26abac8bc499944bbb167e57a54",
+    "ledger_sha256": "39fe3a5e923b8e6580d7ae6321fec06e12b3368246d2ea75163a3bd403d67a52",
+    "zip_sha256": "a3f3a13811e24c931575f41cc7ae5238bee5d7b05d8dde43df37f6824f341ec4",
+    "preflight_run": 48912193844,
+    "preflight_status": "PASS",
+    "games": 568,
+    "defects": 0,
+    "blank_dates": 238
+  },
+  "request": {
+    "sha": "ecb3ae07c0910014d908ab3f6f4d634151a01e48",
+    "branch": "research/checkpoint-transport-requests/gonzaga-stage6-successor-author-0119",
+    "runs": [
+      {
+        "id": 48914621016,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "status": "SUCCESSOR_PACKAGE_IDENTITY_PENDING",
+  "expected_limitation": "The previous exact reviewed package hash binds the ten approved exceptions; the successor changes three dates and append-only provenance. The unchanged authoring command is intentionally used once to materialize the deterministic corrected package and diagnostic acceptance report, not to claim a pass or blindly retry. A new exact hash will require tightly scoped successor authority after verifying semantic differences. Preserve original binding.",
+  "next": "Recover actual authoring result and package artifact. Compare against Stage 4 verified original, require only three supported dates plus citations and necessary derived metadata. Authenticate exact new digest and remaining defects; prefer existing narrow hash-bound mechanism, no general bypass. Complete permanent acceptance, independent verification and remaining class-level audit; stop before Stage 7."
+}
