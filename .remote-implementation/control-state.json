@@ -1030,18 +1030,19 @@
     "fresno-state-expansion-release-readiness-0002",
     "fresno-state-expansion-release-preview-0002",
     "fresno-state-expansion-release-gate2-approval-0001",
-    "fresno-state-expansion-release-production-proof-0001"
+    "fresno-state-expansion-release-production-proof-0001",
+    "gonzaga-expansion-phase0-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:49028356082:1",
+  "active_operation": "EXPANSION_PHASE0",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "gonzaga-expansion-phase0-0002",
+  "active_request_sha256": "3fddebb3279ce395a8741713b709b1deb0b223f2b8d96a8830db08e986afd204",
+  "active_school_key": "gonzaga",
+  "active_target_branch": "data/gonzaga-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2055,8 +2056,11 @@
     "request_id": "fresno-state-expansion-release-production-proof-0001",
     "school_key": "fresno-state"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49028356082",
+  "lock_acquisition_request_commit": "c42a43eb1b0d0904fbd502ceb45ca888be84e71f",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
