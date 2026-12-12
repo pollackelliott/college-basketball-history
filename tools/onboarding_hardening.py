@@ -36,6 +36,7 @@ from typing import Any
 
 import onboard_school
 from home_chronology_accounting import accounting_report, read_accounting_block
+from home_chronology_contract import select_physical_venue_relationship
 from home_chronology_applicability import ORDINARY, chronology_applicability
 from administrative_status import administrative_status_errors
 from integration_freeze_guard import (
@@ -264,6 +265,38 @@ def refresh_venue_assignment_summaries(
             )
         split_assignments[group] = keyed
 
+    # With authoritative game keys, distinguish repeated relationships for
+    # the same physical building rather than crediting all games to one row.
+    relationship_assignments: dict[int, list[dict[str, str]]] = defaultdict(list)
+    relationship_indexes: set[int] = set()
+    if accepted_venue_keys_by_game is not None:
+        for group, indexes in groups.items():
+            by_key: dict[str, list[int]] = defaultdict(list)
+            for index in indexes:
+                by_key[venues[index].get("venue_key", "").strip()].append(index)
+            for key, repeated in by_key.items():
+                if not key or len(repeated) < 2:
+                    continue
+                relationship_indexes.update(repeated)
+                candidates = [venues[index] for index in repeated]
+                for game in assignments.get(group, []):
+                    game_id = game.get("source_game_id", "").strip()
+                    game_key = accepted_venue_keys_by_game.get(game_id, "").strip()
+                    if not game_key:
+                        raise WorkflowError("repeated venue relationship requires accepted game key: " + game_id)
+                    if game_key != key:
+                        continue
+                    try:
+                        chosen = select_physical_venue_relationship(
+                            candidates, game_date=game.get("game_date", "").strip(),
+                            site_type=game.get("curated_site_type", "").strip(),
+                            season_label=game.get("season_label", "").strip(),
+                        )
+                    except ValueError as exc:
+                        raise WorkflowError(f"venue relationship assignment {game_id}: {exc}") from exc
+                    index = next(i for i in repeated if venues[i] is chosen)
+                    relationship_assignments[index].append(game)
+
     changed_fields = {
         "games_currently_assigned",
         "first_assigned_game",
@@ -292,6 +325,8 @@ def refresh_venue_assignment_summaries(
                     keyed_owners.add(key)
                 else:
                     current_games = []
+            if index in relationship_indexes:
+                current_games = relationship_assignments[index]
             current_dates = [game.get("game_date", "").strip() for game in current_games]
             complete_dates = bool(current_games) and all(current_dates)
             row["games_currently_assigned"] = str(len(current_games))

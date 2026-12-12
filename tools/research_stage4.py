@@ -32,6 +32,7 @@ from research_uncertain_inception_coverage import (
     COVERAGE_BASENAME, coverage_block, validate_carried_coverage,
 )
 from home_chronology_accounting import accounting_block, accounting_report, checkpoint_accounting
+from home_chronology_contract import select_physical_venue_relationship
 from research_stage3a4_accounting import (
     reconcile_opponent_home_outside_responsibility,
 )
@@ -874,21 +875,31 @@ def _projection(
         source_round, curated_round, round_note = _round_projection(row)
         literal_opponent_home = explicit_opponent_home_site(row)
 
+        projected_date, date_note, date_defects = _legacy_date_projection(row, game_id)
+        defects.extend(date_defects)
+        projected_site = normalize_site(_first(
+            row, "curated_site_type", "stage3b_site_type", "stage3a_final_site_type",
+            "stage3a_final_han", "site_type",
+        ))
         accepted_venue_key = _first(row, "accepted_venue_key")
         accepted_venue: dict[str, str] = {}
         if accepted_venue_key:
             candidates = venues_by_key.get(accepted_venue_key, [])
-            if len(candidates) != 1:
+            try:
+                accepted_venue = select_physical_venue_relationship(
+                    candidates, game_date=projected_date, site_type=projected_site,
+                    season_label=_first(row, "season_label", "season"),
+                )
+            except ValueError as exc:
                 defects.append(
                     {
                         "reason": "ACCEPTED_VENUE_KEY_NOT_UNIQUE",
                         "source_game_id": game_id,
                         "accepted_venue_key": accepted_venue_key,
                         "matches": len(candidates),
+                        "detail": str(exc),
                     }
                 )
-            else:
-                accepted_venue = candidates[0]
 
         if not research_status:
             supplemental = opponent_home_outside_responsibility.get(game_id)
@@ -922,8 +933,6 @@ def _projection(
             _legacy_score_projection(row, game_id=game_id)
         )
         defects.extend(score_defects)
-        projected_date, date_note, date_defects = _legacy_date_projection(row, game_id)
-        defects.extend(date_defects)
         literal_type = _first(row, "game_type", "structured_game_type")
         type_note = (
             f"Accepted original postseason game type={literal_type!r}; "

@@ -30,6 +30,7 @@ from typing import Any
 
 from onboarding_hardening import research_portfolio_report
 from home_chronology_accounting import checkpoint_accounting, verify_package_accounting
+from home_chronology_contract import select_physical_venue_relationship
 from expansion_stage4_coverage import (
     ExpansionStage4CoverageError,
     prove_expansion_stage4_coverage,
@@ -1221,10 +1222,14 @@ def _package_venue_matches_parent_key(
     venue_rows: list[dict[str, str]],
 ) -> bool:
     candidates = venue_rows_by_key.get(expected_venue_key, [])
-    if len(candidates) != 1:
+    try:
+        venue_row = select_physical_venue_relationship(
+            candidates, game_date=package_row.get("game_date", "").strip(),
+            site_type=package_row.get("curated_site_type", "").strip(),
+            season_label=package_row.get("season_label", "").strip(),
+        )
+    except ValueError:
         return False
-
-    venue_row = candidates[0]
     package_name = _normalized_venue_name(
         package_row.get("curated_venue_name", "")
     )
