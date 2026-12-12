@@ -1,0 +1,49 @@
+{
+  "blockers": [
+    "GONZAGA-EXP-SF4752-013: only one score is populated",
+    "GONZAGA-EXP-SF4752-032: only one score is populated",
+    "GONZAGA-EXP-SF4147-011: only one score is populated",
+    "GONZAGA-EXP-NW5558-004: only one score is populated",
+    "GONZAGA-EXP-PLU-195657-001: only one score is populated",
+    "GONZAGA-EXP-OWNER-194243-002: only one score is populated",
+    "GONZAGA-EXP-OWNER-193738-001: only one score is populated",
+    "GONZAGA-EXP-OWNER-193738-002: only one score is populated",
+    "GONZAGA-EXP-OWNER-193738-003: only one score is populated"
+  ],
+  "branch": "remote-stage2-census/gonzaga-d3156241be8c",
+  "capability_census": {
+    "path": ".onboarding/gonzaga/implementation-stage2-capability-census.json",
+    "status": "PREFLIGHT_BLOCKED",
+    "topology_group_count": 2
+  },
+  "head_sha": "d3156241be8c1c2328c5d2d59bd21d56a46cbf92",
+  "integration_base_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "integration_semantic_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "next_action": "Classify the complete durable capability census before the first generic tooling repair. Resolve the authoritative preflight blockers as one coherent repair scope where they share a topology, then rerun this same Stage-2 command.",
+  "origin_main_sha_at_integration_freeze": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "preflight": {
+    "blocker_count": 9,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/gonzaga/plan.json",
+    "review_path": ".onboarding/gonzaga/review.csv",
+    "warning_count": 6
+  },
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "BLOCKED"
+}
