@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_STAGE7_EXACT_REFRESH_PROOF_0130",
+  "school_key": "gonzaga",
+  "stage": "STAGE_7",
+  "status": "EXACT_REFRESH_FREEZE_PASS_STAGE2_CI_APPLICABILITY_BLOCKED",
+  "parent_commit": "ccc8455ffc9cf22900c986c85bc2c011ecc2d309",
+  "protected_main_sha": "0d834e4e8105e4908e15f49c99eb3ef6a5092783",
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "authority": "Existing Control Center Stage 7 compatibility/guarded merge authority; no general CI waiver or Implementation",
+  "arena_merge": {
+    "pr": 811,
+    "merge": "0d834e4e8105e4908e15f49c99eb3ef6a5092783",
+    "ordered_parents": [
+      "b3acbb9485e40e876c537c94d2cdb70564115e46",
+      "5c944964be17ea9e93c8d07dfa442bc13bdf7b4b"
+    ],
+    "merge_tree": "c35a2208d5cae2e5070035048e9931ea93f20099",
+    "head_tree": "c35a2208d5cae2e5070035048e9931ea93f20099",
+    "independent_exact_parent_tree_proof": "PASS",
+    "proof_transport": {
+      "run": 49002075408,
+      "artifact": 16628656986,
+      "archive_sha256": "483137e2a1f755050cc0213c7ea72f8ae7bf9be27960cbe1511a728f7053bd14",
+      "bundle_sha256": "2354d24cc26dc11a1bcab7c4f0611e5443b25b545433ad9bea2c01f11e3eb6a5"
+    }
+  },
+  "candidate": {
+    "pr": 807,
+    "head": "d600ee9da033bf0f58eb76177813a6912773714c",
+    "validator_blob": "bb3c59148af72809f14ca39a17171827895f7f30",
+    "tests_blob": "40b7f28b8047a8a9e991248bb98098d4a2762533",
+    "genuine_base_ancestry": "PASS",
+    "exact_local_validator_blob_match": true,
+    "writer": "PASS",
+    "separate_verifier": "PASS",
+    "byte_equal_prior_candidate": true,
+    "zip_sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60",
+    "library_file_id": "libfile_66d24a26d0148191aa10b9f4019c0b71",
+    "supplemental": 568,
+    "inherited": 2053,
+    "historical_mutations": 0,
+    "full_suite": {
+      "run": 49002048670,
+      "job": 150720857738,
+      "tests": 2753,
+      "status": "PASS",
+      "head": "d600ee9da033bf0f58eb76177813a6912773714c",
+      "live_main": "0d834e4e8105e4908e15f49c99eb3ef6a5092783"
+    },
+    "known_good_conformance": {
+      "run": 49002048768,
+      "status": "PASS"
+    }
+  },
+  "remaining_ci": {
+    "run": 49002048654,
+    "job": 150720857964,
+    "step": "Resolve exact PR-head and durable blocked-proposal authority",
+    "error": "latest operation has no authenticated candidate-runtime authority mode",
+    "control_commit": "d62a26bff26edd5fdfc96106ecd9d86e1196034e",
+    "control_sequence": 988,
+    "active_school": null,
+    "operation": "RELEASE_PRODUCTION_PROOF",
+    "fresh_verification": "PASS",
+    "reason": "Existing workflow has no live Stage 2 authority for an already-completed Production proof. No historical or Freeze failure. Exact-witness research applicability route needed; preserve mandatory full-suite and conformance, require exact candidate parent/path/blob and vacant control bindings; no branch-name bypass or general skip."
+  },
+  "research_frozen": false,
+  "implementation_authorized": false,
+  "next": "One narrow exact-witness routing correction on existing PR 807; test positive/negative cases and rerun normal CI. No broad CI engineering. Guarded merge only after exact validation and stable main/control."
+}
