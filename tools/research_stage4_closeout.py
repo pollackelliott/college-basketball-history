@@ -1020,12 +1020,12 @@ def expected_parent_values(row: dict[str, str]) -> dict[str, str]:
             "curated_venue_country", "country", "venue_country"
         ),
         "curated_game_type": effective_parent_game_type(row),
-        "raw_text": first_literal(row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_result_text", "guide_literal_row", "source_literal_line", "literal_source_line"),
+        "raw_text": first_literal(row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_result_text", "guide_literal_row", "source_literal_line", "literal_source_line", "raw_source_row", "literal_source"),
     }
-    if row.get("source_event_context", "").strip():
+    if row.get("source_event_context", "").strip() or row.get("event", "").strip():
         expected["event_or_tournament"] = _first_parent_value(
             row, "event_or_tournament", "stage3b_event_or_tournament",
-            "stage3b_event_name", "stage3a3_event_name", "source_postseason_text", "source_event_context"
+            "stage3b_event_name", "stage3a3_event_name", "source_postseason_text", "source_event_context", "event"
         )
     expected["administrative_status"], expected["administrative_note"] = (
         project_administrative_status(row)
@@ -1373,6 +1373,32 @@ def _accepted_legacy_literal_enrichment_equivalent(
     return False
 
 
+def accepted_stage3a_han_debt(row: dict[str, str]) -> tuple[str, str] | None:
+    """Recognize the exact terminal Stage 3A H/A/N accounting vocabulary.
+
+    None means unrelated vocabulary; an empty pair means an invalid shape.
+    Preserve the accepted research basis verbatim and never infer a site.
+    """
+    if row.get("stage3a_site_research_status", "").strip().upper() != "RESEARCHED_UNRESOLVED_HAN":
+        return None
+    site = normalize_site(_first_parent_value(
+        row, "curated_site_type", "stage3b_site_type", "stage3a_final_site_type",
+        "stage3a_final_han", "site_type",
+    ))
+    basis = row.get("stage3a_site_research_basis", "").strip()
+    venue = _first_parent_value(
+        row, "stage3b_venue_key", "stage3a_final_venue_key", "accepted_venue_key",
+        "stage3b_physical_venue_name", "stage3b_curated_venue_name",
+        "stage3a_final_physical_venue_name", "stage3a_final_venue_name",
+        "accepted_venue_name", "stage3a_curated_venue_name",
+        "stage3a2_physical_venue_name", "stage3a3_physical_venue_name",
+        "curated_venue_name", "venue_name",
+    )
+    if effective_parent_game_type(row) == "REGULAR_SEASON" and site == "UNKNOWN" and not venue and basis:
+        return "RESEARCHED_UNRESOLVED", basis
+    return "", ""
+
+
 def compare_parent_semantics(
     parent_rows: list[dict[str, str]],
     package_rows: list[dict[str, str]],
@@ -1435,6 +1461,24 @@ def compare_parent_semantics(
             "administrative_status": actual_row.get("administrative_status", "").strip(),
             "administrative_note": actual_row.get("administrative_note", ""),
         }
+        han_debt = accepted_stage3a_han_debt(parent[game_id])
+        if han_debt is not None:
+            if not all(han_debt):
+                mismatches.append({"source_game_id": game_id, "field": "site_research_status",
+                                   "parent_value": "invalid accepted H/A/N research accounting shape",
+                                   "package_value": actual_row.get("site_research_status", "")})
+            else:
+                for field, value in zip(("site_research_status", "site_research_basis"), han_debt):
+                    if actual_row.get(field, "").strip() != value:
+                        mismatches.append({"source_game_id": game_id, "field": field,
+                                           "parent_value": value, "package_value": actual_row.get(field, "")})
+        locator = parent[game_id].get("source_locator", "").strip()
+        if locator and (parent[game_id].get("raw_source_row") or parent[game_id].get("literal_source")):
+            if locator != actual_row.get("source_page", "") and (
+                "Accepted source locator: " + repr(locator) not in actual_row.get("notes", "")
+            ):
+                mismatches.append({"source_game_id": game_id, "field": "source_locator",
+                                   "parent_value": locator, "package_value": actual_row.get("notes", "")})
         for field in expected:
             if field == "venue_key":
                 if not expected[field]:
