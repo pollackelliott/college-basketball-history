@@ -1,0 +1,44 @@
+{
+  "blockers": [
+    "historical opponent display conflict: chapman: ['Chapman', 'Chapman University']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: national-autonomous-university-of-mexico: ['National Autonomous University of Mexico', 'National University of Mexico (UNAM)']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: pacific-coast-club-long-beach: ['Pacific Coast Club', 'Pacific Coast Club (Long Beach)']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: wheaton-illinois: ['Wheaton (IL)', 'Wheaton College (Illinois)']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "branch": "remote-stage2-census/fresno-state-f8e1e4034f8b",
+  "capability_census": {
+    "path": ".onboarding/fresno-state/implementation-stage2-capability-census.json",
+    "status": "PREFLIGHT_BLOCKED",
+    "topology_group_count": 1
+  },
+  "head_sha": "f8e1e4034f8b397b57913ec2cac5fd89bc17f824",
+  "integration_base_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "integration_semantic_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "next_action": "Classify the complete durable capability census before the first generic tooling repair. Resolve the authoritative preflight blockers as one coherent repair scope where they share a topology, then rerun this same Stage-2 command.",
+  "origin_main_sha_at_integration_freeze": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "preflight": {
+    "blocker_count": 4,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/fresno-state/plan.json",
+    "review_path": ".onboarding/fresno-state/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "087ac5dedc65780b65b7ae8d61e239d2033e2eea",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "BLOCKED"
+}
