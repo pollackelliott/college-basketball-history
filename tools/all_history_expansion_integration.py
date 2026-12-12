@@ -119,11 +119,12 @@ def authenticate_proof(
 
 
 def metadata_projection(
-    baseline: dict[str, Any], report: dict[str, Any]
+    baseline: dict[str, Any], report: dict[str, Any], *, repo_root=None,
 ) -> tuple[dict[str, str], dict[str, str], bool]:
     """Project only freeze-authenticated target metadata and scope authority."""
     projected_program = project_complete_institutional_program_row(
-        baseline["program"], report["researched_inception_season"]
+        baseline["program"], report["researched_inception_season"],
+        uncertain_inception_coverage=report.get("uncertain_inception_coverage"), repo_root=repo_root,
     )
     projected_scope = dict(baseline["scope_row"])
     allowed_program_changes = {
@@ -401,7 +402,7 @@ def freeze_authority(
         else:
             require(not counts.get(DEFERRED), "UNAUTHORIZED_DEFERRED_CLAIMS")
         expected, projected_scope, scope_mutation_authorized = metadata_projection(
-            baseline, report
+            baseline, report, repo_root=repo
         )
         current_program_rows = csv_rows(git_bytes(repo, main_sha,
             "data/reference/programs.csv"), "current programs")[1]
@@ -504,6 +505,8 @@ def freeze_authority(
             "baseline_program_row_sha256": canonical_row_sha256(baseline["program"]),
             "frozen_program_projection_sha256": canonical_row_sha256(expected),
             "frozen_program_projection": expected,
+            **({"uncertain_inception_coverage": report["uncertain_inception_coverage"]}
+               if "uncertain_inception_coverage" in report else {}),
             "top_level_scope_row_sha256": baseline["scope_row_sha256"],
             "frozen_scope_projection_sha256": canonical_row_sha256(projected_scope),
             "frozen_scope_projection": projected_scope,
@@ -563,6 +566,15 @@ def verify_manifest_bytes(manifest_bytes: bytes, candidate: Path) -> dict[str, A
             manifest["stage1_report_sha256"],
             "INTEGRATION_FREEZE_STAGE1_REPORT_CHANGED")
     stage1_report = read_json(candidate / STAGE1_REPORT)
+    coverage = stage1_report.get("uncertain_inception_coverage")
+    require(manifest.get("uncertain_inception_coverage") == coverage,
+            "INTEGRATION_FREEZE_UNCERTAIN_INCEPTION_AUTHORITY_DRIFT")
+    if coverage is not None:
+        from research_uncertain_inception_coverage import extract_coverage_block
+        raw = extract_coverage_block((candidate / "source-notes.md").read_text(encoding="utf-8"))
+        require(raw is not None and sha256(raw) == coverage["coverage_payload_sha256"]
+                and not manifest["frozen_program_projection"]["program_inception_season"],
+                "INTEGRATION_FREEZE_UNCERTAIN_INCEPTION_EVIDENCE_DRIFT")
     census = stage1_report.get("census", {})
     if census.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT:
         require(manifest.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT

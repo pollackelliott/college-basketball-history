@@ -41,7 +41,9 @@ from program_history import (
     publication_history_games,
     publication_history_start,
     publication_conference_timeline,
+    uncertain_publication_authority,
 )
+from research_uncertain_inception_coverage import verify_published_coverage
 from primary_home_history import build_lifecycle_payload as build_primary_home_history
 from venue_reference import (
     canonical_venue_geography_errors,
@@ -1121,7 +1123,7 @@ def main() -> int:
                     row.get("history_start_season", "").strip() or None
                 ),
                 "published_history_start_season": (
-                    publication_history_start(row) or None
+                    publication_history_start(row, repo_root=repo_root) or None
                     if yes(row["public_page_enabled"])
                     else None
                 ),
@@ -1178,10 +1180,13 @@ def main() -> int:
             for row in canonical_rows
             if program_key in {row["team_a_key"], row["team_b_key"]}
         ]
+        uncertain_authority = uncertain_publication_authority(program, repo_root=repo_root)
+        uncertain_coverage = (verify_published_coverage(repo_root, program_key, required=True)
+                              if uncertain_authority is not None else None)
         scoped_canonical = publication_history_games(
             all_program_games,
             program_key,
-            program,
+            program, repo_root=repo_root,
         )
         scope_exclusion_counts[program_key] = (
             len(all_program_games) - len(scoped_canonical)
@@ -1215,6 +1220,10 @@ def main() -> int:
             seasons[game["season_label"]].append(game)
             opponents[game["opponent_key"]].append(game)
 
+        if uncertain_coverage is not None:
+            for position in uncertain_coverage["season_positions"]:
+                if len(seasons.get(position["season_label"], [])) != position["identified_game_count"]:
+                    raise ValueError("UNCERTAIN_INCEPTION_PUBLICATION_GAME_COUNT_MISMATCH:" + position["season_label"])
         coverage = validated_historical_coverage(
             historical_coverage_rows, program_key, seasons, authority_cases
         )
@@ -1234,7 +1243,7 @@ def main() -> int:
         public_conference_history = publication_conference_timeline(
             conference_history,
             program,
-            season_labels,
+            season_labels, repo_root=repo_root,
         )
         season_summaries = []
         for season_label in sorted(season_labels, reverse=True):
@@ -1312,7 +1321,7 @@ def main() -> int:
                 "primary_hex": program.get("primary_hex", ""),
                 "secondary_hex": program.get("secondary_hex", ""),
                 "history_start_season": history_start,
-                "published_history_start_season": publication_history_start(program),
+                "published_history_start_season": publication_history_start(program, repo_root=repo_root),
                 "d1_since_season": (
                     current_top_level_stint_start(history_start, history_intervals) or None
                 ),
@@ -1334,6 +1343,7 @@ def main() -> int:
                 "opponents": len(opponents),
             },
             "seasons": season_summaries,
+            **({"institutional_coverage_uncertainty": uncertain_coverage} if uncertain_coverage is not None else {}),
             **({"historical_season_coverage": coverage} if coverage else {}),
             **({"historical_season_accounting": accounting} if accounting else {}),
             "opponents": opponent_summaries,

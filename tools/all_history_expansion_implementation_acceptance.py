@@ -126,7 +126,7 @@ def read_csv(path: Path) -> list[dict[str, str]]:
         return list(csv.DictReader(handle))
 
 
-def portfolio_errors(programs: Iterable[Mapping[str, str]]) -> tuple[list[str], dict[str, int]]:
+def portfolio_errors(programs: Iterable[Mapping[str, str]], *, repo_root=None) -> tuple[list[str], dict[str, int]]:
     rows = [dict(row) for row in programs]
     published = [
         row for row in rows
@@ -178,7 +178,7 @@ def portfolio_errors(programs: Iterable[Mapping[str, str]]) -> tuple[list[str], 
     for row in published:
         key = str(row.get("program_key", "")).strip() or "<missing>"
         try:
-            coverage = history_coverage_errors(row, public=True)
+            coverage = history_coverage_errors(row, public=True, repo_root=repo_root)
             scope = history_scope_errors(row, required=True)
         except (AttributeError, TypeError, ValueError) as exc:
             errors.append(f"{key}: malformed history metadata: {exc}")
@@ -188,7 +188,7 @@ def portfolio_errors(programs: Iterable[Mapping[str, str]]) -> tuple[list[str], 
 
         status = str(row.get("history_coverage_status", "")).strip()
         try:
-            start = publication_history_start(row)
+            start = publication_history_start(row, repo_root=repo_root)
         except ValueError as exc:
             errors.append(f"{key}: publication history start invalid: {exc}")
             continue
@@ -196,7 +196,13 @@ def portfolio_errors(programs: Iterable[Mapping[str, str]]) -> tuple[list[str], 
         if status == "COMPLETE_INSTITUTIONAL":
             inception = str(row.get("program_inception_season", "")).strip()
             if not inception:
-                errors.append(f"{key}: COMPLETE_INSTITUTIONAL missing inception")
+                from program_history import uncertain_publication_authority
+                try:
+                    authority = uncertain_publication_authority(row, repo_root=repo_root)
+                    if authority is None or start != authority["earliest_identified_competitive_season"]:
+                        errors.append(f"{key}: COMPLETE_INSTITUTIONAL missing exact uncertain-inception authority")
+                except ValueError as exc:
+                    errors.append(f"{key}: {exc}")
             elif start != inception:
                 errors.append(
                     f"{key}: COMPLETE_INSTITUTIONAL publication start {start} "
@@ -325,7 +331,7 @@ def stale_test_contract_errors(root: Path) -> list[str]:
 
 def evaluate_repository(root: Path = ROOT) -> tuple[list[str], dict[str, object]]:
     portfolio, summary = portfolio_errors(
-        read_csv(root / "data/reference/programs.csv")
+        read_csv(root / "data/reference/programs.csv"), repo_root=root
     )
     workflow = workflow_contract_errors(root)
     stale = stale_test_contract_errors(root)

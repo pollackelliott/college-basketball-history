@@ -145,10 +145,28 @@ def expansion_season_disposition(
 def project_complete_institutional_program_row(
     baseline_program: Mapping[str, str],
     researched_inception_season: str,
+    *, uncertain_inception_coverage: dict | None = None, repo_root=None,
 ) -> dict[str, str]:
     """Return the exact future COMPLETE_INSTITUTIONAL metadata projection."""
 
     validate_expansion_baseline_program(baseline_program)
+    if uncertain_inception_coverage is not None:
+        from program_history import uncertain_publication_authority
+        from research_uncertain_inception_coverage import registered_coverage_case, registered_coverage_summary
+        from pathlib import Path
+        import hashlib, json
+        case = registered_coverage_case(repo_root or Path(__file__).resolve().parents[1], baseline_program["program_key"])
+        if case is None or researched_inception_season or _text_field(baseline_program, "program_inception_season"):
+            raise ExpansionResearchAuthorityError("UNCERTAIN_INCEPTION_PROJECTION_AUTHORITY_REQUIRED")
+        a = case["uncertain_inception_coverage"]
+        expected = {**registered_coverage_summary(case), "supplemental_cutoff":a["supplemental_cutoff"],
+            "established_dormant_seasons":sorted(a["established_dormant_seasons"]),
+            "registry_case_sha256":hashlib.sha256(json.dumps(case,sort_keys=True,separators=(",", ":"),ensure_ascii=False).encode()).hexdigest()}
+        if uncertain_inception_coverage != expected:
+            raise ExpansionResearchAuthorityError("UNCERTAIN_INCEPTION_PROJECTION_AUTHORITY_DRIFT")
+        projected = dict(baseline_program, history_coverage_status="COMPLETE_INSTITUTIONAL")
+        uncertain_publication_authority(projected, repo_root=repo_root)
+        return projected
     inception = _validate_researched_inception(
         baseline_program,
         researched_inception_season,

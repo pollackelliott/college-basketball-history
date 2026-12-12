@@ -257,6 +257,8 @@ def registered_coverage_case(repo, school: str, base: str | None = None) -> dict
         or registry.get("authority_type") != "OWNER_APPROVED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT"):
         raise ValueError("UNCERTAIN_INCEPTION_INVALID_REGISTRY")
     cases = [c for c in registry["cases"] if c.get("school_key") == school]
+    if not any("uncertain_inception_coverage" in c for c in cases):
+        return None
     if len(cases) > 1:
         raise ValueError("UNCERTAIN_INCEPTION_DUPLICATE_REGISTRY_CASE")
     if not cases or "uncertain_inception_coverage" not in cases[0]:
@@ -368,3 +370,29 @@ def validate_composed_notes(notes: str, *, case: Mapping, coverage: bytes) -> No
                or x.get("varsity_evidence") != approved_active[x["season"]]["varsity_evidence"]
                or x.get("observed_identified_game_ids") != observed[x["season"]] for x in class_a)):
         raise ValueError("UNCERTAIN_INCEPTION_ACTIVE_UNQUANTIFIED_COVERAGE_DRIFT")
+
+
+def verify_published_coverage(repo, school: str, *, required: bool = False) -> dict | None:
+    """Independently rebind carried notes and all supplemental source identities."""
+    from pathlib import Path
+    package = Path(repo) / "schools" / school
+    notes = (package / "source-notes.md").read_text(encoding="utf-8")
+    raw = extract_coverage_block(notes)
+    case = registered_coverage_case(repo, school)
+    if raw is None and not required:
+        return None
+    if raw is None or case is None:
+        raise ValueError("UNCERTAIN_INCEPTION_PUBLICATION_AUTHORITY_MISSING")
+    a = case["uncertain_inception_coverage"]
+    with (package / "source-games.csv").open(encoding="utf-8-sig", newline="") as f:
+        pairs = [(r["source_game_id"], r["season_label"]) for r in csv.DictReader(f)
+                 if r["season_label"] <= a["supplemental_cutoff"]]
+    proof = validate_registered_coverage(raw, case=case, school=school,
+        base=case["research_base_sha"], identified_games=pairs)
+    validate_composed_notes(notes, case=case, coverage=raw)
+    p = json.loads(raw)
+    return {**proof, "season_positions": [
+        {"season_label": r["season_label"], "activity_disposition": r["activity_disposition"],
+         "competitive_game_count": r["competitive_game_count"],
+         "identified_game_count": len(r["observed_identified_game_ids"])}
+        for r in p["season_positions"]]}
