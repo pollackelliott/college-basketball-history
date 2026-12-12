@@ -8,6 +8,7 @@ on:
     paths:
       - 'tools/research_checkpoint_directory_transport.py'
       - 'tests/test_research_checkpoint_directory_transport.py'
+      - 'tests/test_research_checkpoint_original_zip_transport.py'
       - '.github/workflows/research-checkpoint-directory-transport.yml'
       - 'tools/research_stage4.py'
       - 'tools/research_stage4_runner.py'
@@ -33,6 +34,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: python -m unittest discover -s tests -p test_research_checkpoint_directory_transport.py
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_checkpoint_original_zip_transport.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p 'test_research_stage4*coverage.py'
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage4_runner.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_home_chronology_contract.py
@@ -118,7 +120,12 @@ jobs:
               acceptance_compatibility_paths = {'tools/onboarding_hardening.py',
                                                 'tests/test_gonzaga_stage4_acceptance_compatibility.py',
                                                 '.github/workflows/research-checkpoint-directory-transport.yml'}
-              if changed not in (candidate_paths, projection_repair_paths, acceptance_compatibility_paths):
+              original_zip_transport_paths = {'tools/research_checkpoint_directory_transport.py',
+                                              'tools/research_stage4_runner.py',
+                                              'tests/test_research_checkpoint_original_zip_transport.py',
+                                              '.github/workflows/research-checkpoint-directory-transport.yml',
+                                              'docs/research-portable-execution.md'}
+              if changed not in (candidate_paths, projection_repair_paths, acceptance_compatibility_paths, original_zip_transport_paths):
                   raise SystemExit('author candidate changed paths differ')
               allowed |= changed
           elif req['validation_mode'] == 'CANDIDATE_VALIDATION':
