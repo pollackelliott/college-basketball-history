@@ -53,6 +53,7 @@ from research_stage4_closeout import (
     stage3b_preflight_admissible_status,
     accepted_source_date_iso,
     accepted_dotted_source_date_iso,
+    accepted_stage3a_han_debt,
     validate_checkpoint_manifest,
     write_json,
 )
@@ -258,6 +259,10 @@ def _research_accounting(
         return "RESEARCHED_UNRESOLVED_HOME_VENUE", _first(
             row, "site_research_basis", "stage3a_site_research_basis"
         )
+
+    accepted_han = accepted_stage3a_han_debt(row)
+    if accepted_han is not None:
+        return accepted_han
 
     candidates = (
         (
@@ -647,7 +652,7 @@ def _legacy_score_projection(
         and not row.get("season_label", "").strip()
         and not row.get("source_program_key", "").strip()
     )
-    raw_text = first_literal(row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text", "source_literal_line", "literal_source_line")
+    raw_text = first_literal(row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text", "source_literal_line", "literal_source_line", "raw_source_row", "literal_source")
     literal = _LEGACY_LITERAL_SCORE_RESULT_RE.search(raw_text)
     literal_pairs = [
         (int(match.group("a")), int(match.group("b")))
@@ -1074,14 +1079,14 @@ def _projection(
                     row, "stage3b_venue_country", "stage3b_site_country", "stage3b_country", "curated_venue_country", "country", "venue_country"
                 ),
                 "event_or_tournament": _first(
-                    row, "event_or_tournament", "stage3b_event_or_tournament", "stage3b_event_name", "stage3a3_event_name", "source_postseason_text", "source_event_context"
+                    row, "event_or_tournament", "stage3b_event_or_tournament", "stage3b_event_name", "stage3a3_event_name", "source_postseason_text", "source_event_context", "event"
                 ),
                 "source_round": source_round,
                 "curated_game_type": effective_parent_game_type(row),
                 "curated_postseason_round": curated_round,
                 "source_page": _first(row, "source_page", "source_pdf_page", "primary_source_pdf_page", "source_locator"),
                 "raw_text": first_literal(
-                    row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text", "source_literal_line", "literal_source_line"
+                    row, "raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text", "source_literal_line", "literal_source_line", "raw_source_row", "literal_source"
                 ),
                 "normalization_status": _first(row, "normalization_status")
                 or "RESEARCH_ACCEPTED",
@@ -1090,6 +1095,12 @@ def _projection(
                 "notes": " ".join(part for part in (
                     _first(row, "notes", "stage1_notes"), round_note, score_note,
                     date_note, raw_score_note, type_note, location_note, source_postseason_note,
+                    (
+                        "Accepted source locator: " + repr(_first(row, "source_locator"))
+                        if _first(row, "source_locator") and (row.get("raw_source_row") or row.get("literal_source"))
+                        and _first(row, "source_locator") != _first(row, "source_page", "source_pdf_page", "primary_source_pdf_page", "source_locator")
+                        else ""
+                    ),
                     (
                         "Accepted literal overtime token: " + repr(_first(row, "source_overtime_token", "overtime_text", "overtime_periods", "overtime")) + "."
                         if re.fullmatch(r"(?:(\d+))?OT-", _first(row, "overtime_periods", "overtime", "source_overtime_token", "overtime_text").strip().upper()) else ""
@@ -1164,10 +1175,26 @@ def _semantic_projection_defects(
         "source_page": ("source_page", "source_pdf_page", "primary_source_pdf_page", "source_locator"),
         "overtime_periods": ("overtime_periods", "overtime", "source_overtime_token", "overtime_text"),
         "source_venue_name": ("source_venue_name", "source_venue_token"),
-        "raw_text": ("raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text", "source_literal_line", "literal_source_line"),
+        "raw_text": ("raw_text", "source_raw_text", "source_entry_literal", "source_raw_line", "source_line_raw", "guide_literal_row", "source_result_text", "source_literal_line", "literal_source_line", "raw_source_row", "literal_source"),
     }
     defects = []
     game_id = projected["source_game_id"]
+    accepted_han = accepted_stage3a_han_debt(parent)
+    if accepted_han is not None and (
+        not all(accepted_han) or accepted_han != (
+            projected["site_research_status"], projected["site_research_basis"]
+        )
+    ):
+        defects.append({"reason": "ACCEPTED_SITE_RESEARCH_ACCOUNTING_LOST",
+                        "source_game_id": game_id, "field": "stage3a_site_research_status"})
+    event = _first(parent, "event_or_tournament", "stage3b_event_or_tournament", "stage3b_event_name", "stage3a3_event_name", "source_postseason_text", "source_event_context", "event")
+    if parent.get("event", "").strip() and projected["event_or_tournament"] != event:
+        defects.append({"reason": "ACCEPTED_SOURCE_FIELD_LOST", "source_game_id": game_id, "field": "event_or_tournament"})
+    locator = _first(parent, "source_locator")
+    if locator and (parent.get("raw_source_row") or parent.get("literal_source")) and (
+        locator != projected["source_page"] and "Accepted source locator: " + repr(locator) not in projected["notes"]
+    ):
+        defects.append({"reason": "ACCEPTED_SOURCE_FIELD_LOST", "source_game_id": game_id, "field": "source_locator"})
     for target, aliases in pairs.items():
         original = (
             first_literal(parent, *aliases)
