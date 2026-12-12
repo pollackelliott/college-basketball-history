@@ -1,0 +1,1074 @@
+{
+  "schema_version": 1,
+  "kind": "FRESNO_STAGE2_IDENTITY_REVIEW_CHECKPOINT",
+  "status": "IDENTITY_RECOMMENDATIONS_PREPARED_DISCREPANCY_REVIEW_PENDING",
+  "school_key": "fresno-state",
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "control_sha": "1d8924193250e452d370d92f3446cbf7da784481",
+  "target_sha": "cc76a6856bf31f2f794ea0f29297febeebc4c953",
+  "decision_universe_sha256": "a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e",
+  "plan_git_blob": "59059497f18b554bff12dc950a96f6ffca3bc6fa",
+  "plan_path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-display-0002/plan.json",
+  "source_game_blobs": {
+    "fresno-state": "67339473c621869e378b16cd3830bb51e8499821",
+    "uc-davis": "43d7672a23f93c2206c1c9af7613b576b49aa4dd",
+    "nevada": "6f786c4a6e82efdf28e47ffaf072cd8b1ea609da",
+    "san-jose-state": "2fc63a4af7533b699ad90e068f2a563458e2fd60",
+    "stanford": "ca05dc844f5cbcbd729de77cbfb90e2f8a36aadc",
+    "new-mexico": "b70e9b9095d45c0289ba3d55bd00b1165569ecd4",
+    "san-diego-state": "2d5f8c7c689b32e40584138b93d3488755b5c53c"
+  },
+  "source_game_ref_by_school": {
+    "fresno_state": "cc76a6856bf31f2f794ea0f29297febeebc4c953",
+    "reciprocal": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7"
+  },
+  "counts": {
+    "all_decisions": 129,
+    "identity_reviewed": 23,
+    "proposed_match": 22,
+    "proposed_force_new": 1,
+    "cardinality_constraints_pass": 18,
+    "discrepancy_review_remaining": 106
+  },
+  "identity_cardinality_constraints": [
+    {
+      "canonical_game_id": "CBBG-0114596",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1938-39-001"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1938-39-002"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0214046",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1922-23-010"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1922-23-007"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0214108",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1927-28-009"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1927-28-010"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0214116",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1928-29-001"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1928-29-003"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0214196",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1932-33-010"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1932-33-009"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0214266",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1936-37-012"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1936-37-013"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0214362",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1941-42-010"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1941-42-009"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0215993",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1928-29-004"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1928-29-005"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0216109",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1937-38-013"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1937-38-014"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0219990",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1929-30-009"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1929-30-010"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0220018",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1931-32-013"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1931-32-012"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0220044",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1933-34-001"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1933-34-002"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0220286",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1946-47-015"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1946-47-018"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0220343",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1948-49-025"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1948-49-019"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0223024",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1947-48-009"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1947-48-008"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0227042",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1954-55-020"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1954-55-016"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0227058",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-S1-1955-56-018"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-S1-1955-56-017"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    },
+    {
+      "canonical_game_id": "CBBG-0227394",
+      "fixed_confident_source_game_ids": [
+        "FRESNO-EXP-CAND-1969-70-015"
+      ],
+      "review_source_game_ids": [
+        "FRESNO-EXP-CAND-1969-70-020"
+      ],
+      "required_total_target_matches": 1,
+      "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES"
+    }
+  ],
+  "identity_recommendations": [
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1921-22-006",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1921-22-006",
+      "season_label": "1921-1922",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown]",
+      "matchup": "fresno-state vs uc-davis",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=28-36",
+      "canonical_value": "CBBG-0214038",
+      "relevant_evidence": "CBBG-0214038 1921-1922 [unknown] 28-37 sources=uc-davis",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0214038",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1921-1922",
+        "game_date": "",
+        "normalized_opponent_key": "uc-davis",
+        "normalized_opponent_name": "UC Davis"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "UNIQUE_PAIR_SEASON_ONLY",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0214038",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1921-22-005",
+      "identity_evidence_basis": "Single reciprocal game, same result and 28 points, one-point difference on opponent score.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1922-23-007",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1922-23-007",
+      "season_label": "1922-1923",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown];[unknown]",
+      "matchup": "fresno-state vs uc-davis",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=45-15",
+      "canonical_value": "CBBG-0214045;CBBG-0214046",
+      "relevant_evidence": "CBBG-0214045 1922-1923 [unknown] 42-15 sources=uc-davis; CBBG-0214046 1922-1923 [unknown] 17-30 sources=uc-davis",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0214045",
+        "MATCH_CANONICAL:CBBG-0214046",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1922-1923",
+        "game_date": "",
+        "normalized_opponent_key": "uc-davis",
+        "normalized_opponent_name": "UC Davis"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0214045",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1922-23-005",
+      "identity_evidence_basis": "Other reciprocal game already exactly matched to -010; remaining win 45-15 vs 42-15.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1927-28-010",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1927-28-010",
+      "season_label": "1927-1928",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown];[unknown]",
+      "matchup": "fresno-state vs uc-davis",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=31-24",
+      "canonical_value": "CBBG-0214108;CBBG-0214109",
+      "relevant_evidence": "CBBG-0214108 1927-1928 [unknown] 43-19 sources=uc-davis; CBBG-0214109 1927-1928 [unknown] 29-24 sources=uc-davis",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0214108",
+        "MATCH_CANONICAL:CBBG-0214109",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1927-1928",
+        "game_date": "",
+        "normalized_opponent_key": "uc-davis",
+        "normalized_opponent_name": "UC Davis"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0214109",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1927-28-009",
+      "identity_evidence_basis": "-009 exact 43-19 match; remaining 31-24 vs 29-24, consistent away site.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1928-29-003",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1928-29-003",
+      "season_label": "1928-1929",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown];[unknown]",
+      "matchup": "fresno-state vs uc-davis",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=49-16",
+      "canonical_value": "CBBG-0214116;CBBG-0214117",
+      "relevant_evidence": "CBBG-0214116 1928-1929 [unknown] 39-22 sources=uc-davis; CBBG-0214117 1928-1929 [unknown] 47-16 sources=uc-davis",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0214116",
+        "MATCH_CANONICAL:CBBG-0214117",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1928-1929",
+        "game_date": "",
+        "normalized_opponent_key": "uc-davis",
+        "normalized_opponent_name": "UC Davis"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0214117",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1928-29-004",
+      "identity_evidence_basis": "-001 exact owner-approved identity to 0214116; remaining 49-16 vs 47-16, away site agrees.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1928-29-005",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1928-29-005",
+      "season_label": "1928-1929",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown];[unknown]",
+      "matchup": "fresno-state vs nevada",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=17-32",
+      "canonical_value": "CBBG-0215993;CBBG-0215994",
+      "relevant_evidence": "CBBG-0215993 1928-1929 [unknown] 28-27 sources=nevada; CBBG-0215994 1928-1929 [unknown] 17-33 sources=nevada",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0215993",
+        "MATCH_CANONICAL:CBBG-0215994",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1928-1929",
+        "game_date": "",
+        "normalized_opponent_key": "nevada",
+        "normalized_opponent_name": "Nevada"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0215994",
+      "reciprocal_source_game_id": "nevada-1928-19-013",
+      "identity_evidence_basis": "-004 exact 28-27 match; remaining loss 17-32 vs 17-33, away agrees.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1929-30-010",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1929-30-010",
+      "season_label": "1929-1930",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1930-01-31;1930-02-01",
+      "matchup": "fresno-state vs san-jose-state",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=27-37",
+      "canonical_value": "CBBG-0219990;CBBG-0219991",
+      "relevant_evidence": "CBBG-0219990 1929-1930 1930-01-31 26-33 sources=san-jose-state; CBBG-0219991 1929-1930 1930-02-01 25-37 sources=san-jose-state",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0219990",
+        "MATCH_CANONICAL:CBBG-0219991",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1929-1930",
+        "game_date": "",
+        "normalized_opponent_key": "san-jose-state",
+        "normalized_opponent_name": "San Jose State"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0219991",
+      "reciprocal_source_game_id": "SJSU-1929-30-010",
+      "identity_evidence_basis": "-009 dated exact-score match January 31; following source row agrees with February 1 opponent score 37 and away site.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1931-32-012",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1931-32-012",
+      "season_label": "1931-1932",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1932-02-19;1932-02-20",
+      "matchup": "fresno-state vs san-jose-state",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=31-44",
+      "canonical_value": "CBBG-0220017;CBBG-0220018",
+      "relevant_evidence": "CBBG-0220017 1931-1932 1932-02-19 30-44 sources=san-jose-state; CBBG-0220018 1931-1932 1932-02-20 27-26 sources=san-jose-state",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0220017",
+        "MATCH_CANONICAL:CBBG-0220018",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1931-1932",
+        "game_date": "",
+        "normalized_opponent_key": "san-jose-state",
+        "normalized_opponent_name": "San Jose State"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0220017",
+      "reciprocal_source_game_id": "SJSU-1931-32-015",
+      "identity_evidence_basis": "-013 exact dated February 20 win; remaining February 19 loss 31-44 vs 30-44; home-side conflict separate.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1932-33-009",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1932-33-009",
+      "season_label": "1932-1933",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown];[unknown]",
+      "matchup": "fresno-state vs uc-davis",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=38-33",
+      "canonical_value": "CBBG-0214195;CBBG-0214196",
+      "relevant_evidence": "CBBG-0214195 1932-1933 [unknown] 37-33 sources=uc-davis; CBBG-0214196 1932-1933 [unknown] 28-32 sources=uc-davis",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0214195",
+        "MATCH_CANONICAL:CBBG-0214196",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1932-1933",
+        "game_date": "",
+        "normalized_opponent_key": "uc-davis",
+        "normalized_opponent_name": "UC Davis"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0214195",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1932-33-017",
+      "identity_evidence_basis": "-010 exact 28-32 match; remaining 38-33 vs 37-33, home agrees.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1933-34-002",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1933-34-002",
+      "season_label": "1933-1934",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1934-02-16;1934-02-17",
+      "matchup": "fresno-state vs san-jose-state",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=18-33",
+      "canonical_value": "CBBG-0220044;CBBG-0220045",
+      "relevant_evidence": "CBBG-0220044 1933-1934 1934-02-16 13-51 sources=san-jose-state; CBBG-0220045 1933-1934 1934-02-17 18-38 sources=san-jose-state",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0220044",
+        "MATCH_CANONICAL:CBBG-0220045",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1933-1934",
+        "game_date": "",
+        "normalized_opponent_key": "san-jose-state",
+        "normalized_opponent_name": "San Jose State"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0220045",
+      "reciprocal_source_game_id": "SJSU-1933-34-017",
+      "identity_evidence_basis": "-001 exact February 16 match; remaining February 17 loss 18-33 vs 18-38; site conflict separate.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1936-37-013",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1936-37-013",
+      "season_label": "1936-1937",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown];[unknown]",
+      "matchup": "fresno-state vs uc-davis",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=44-40",
+      "canonical_value": "CBBG-0214266;CBBG-0214267",
+      "relevant_evidence": "CBBG-0214266 1936-1937 [unknown] 49-50 sources=uc-davis; CBBG-0214267 1936-1937 [unknown] 43-40 sources=uc-davis",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0214266",
+        "MATCH_CANONICAL:CBBG-0214267",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1936-1937",
+        "game_date": "",
+        "normalized_opponent_key": "uc-davis",
+        "normalized_opponent_name": "UC Davis"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0214267",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1936-37-017",
+      "identity_evidence_basis": "-012 exact 49-50 match; remaining win 44-40 vs 43-40; home agrees.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1937-38-014",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1937-38-014",
+      "season_label": "1937-1938",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown];[unknown]",
+      "matchup": "fresno-state vs nevada",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=37-42",
+      "canonical_value": "CBBG-0216109;CBBG-0216110",
+      "relevant_evidence": "CBBG-0216109 1937-1938 [unknown] 46-44 sources=nevada; CBBG-0216110 1937-1938 [unknown] 37-46 sources=nevada",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0216109",
+        "MATCH_CANONICAL:CBBG-0216110",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1937-1938",
+        "game_date": "",
+        "normalized_opponent_key": "nevada",
+        "normalized_opponent_name": "Nevada"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0216110",
+      "reciprocal_source_game_id": "nevada-1937-19-017",
+      "identity_evidence_basis": "-013 exact 46-44 win; remaining loss 37-42 vs 37-46; Fresno site unknown, reciprocal Fresno home.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1938-39-002",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1938-39-002",
+      "season_label": "1938-1939",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown]",
+      "matchup": "fresno-state vs stanford",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=27-38",
+      "canonical_value": "CBBG-0114596",
+      "relevant_evidence": "CBBG-0114596 1938-1939 [unknown] 32-60 sources=stanford",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0114596",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1938-1939",
+        "game_date": "",
+        "normalized_opponent_key": "stanford",
+        "normalized_opponent_name": "Stanford"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "UNIQUE_PAIR_SEASON_ONLY",
+      "proposed_action": "FORCE_NEW",
+      "reciprocal_source_game_id": null,
+      "identity_evidence_basis": "Fresno institutional guide lists consecutive distinct 32-60 and 27-38 away losses (p.42 lines 368–369). Stanford's official series lists only 60-32; that exact game already belongs to -001. Fresno opponent-series table independently presents 27-38 within same institutional source family; mcubed includes both but flags 38-27 with **, not independent corroboration. Recommend distinct admission based on frozen Fresno positive evidence, not forced duplicate; preserve reciprocal omission and unknown exact date.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1940-41-022",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1940-41-022",
+      "season_label": "1940-1941",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown];[unknown]",
+      "matchup": "fresno-state vs uc-davis",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=44-27",
+      "canonical_value": "CBBG-0214347;CBBG-0214348",
+      "relevant_evidence": "CBBG-0214347 1940-1941 [unknown] 44-29 sources=uc-davis; CBBG-0214348 1940-1941 [unknown] 45-38 sources=uc-davis",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0214347",
+        "MATCH_CANONICAL:CBBG-0214348",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1940-1941",
+        "game_date": "",
+        "normalized_opponent_key": "uc-davis",
+        "normalized_opponent_name": "UC Davis"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0214347",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1940-41-015",
+      "identity_evidence_basis": "Two reciprocal losses for Davis; matching 44-27 vs 44-29 and 46-38 vs 45-38 gives distinct pair with each one matching score component; home and ordered cohort agree.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1940-41-023",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1940-41-023",
+      "season_label": "1940-1941",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown];[unknown]",
+      "matchup": "fresno-state vs uc-davis",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=46-38",
+      "canonical_value": "CBBG-0214347;CBBG-0214348",
+      "relevant_evidence": "CBBG-0214347 1940-1941 [unknown] 44-29 sources=uc-davis; CBBG-0214348 1940-1941 [unknown] 45-38 sources=uc-davis",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0214347",
+        "MATCH_CANONICAL:CBBG-0214348",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1940-1941",
+        "game_date": "",
+        "normalized_opponent_key": "uc-davis",
+        "normalized_opponent_name": "UC Davis"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0214348",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1940-41-016",
+      "identity_evidence_basis": "Joint two-game cohort: 46-38 vs 45-38; other row matches 44-29; home and ordered cohort agree.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1941-42-009",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1941-42-009",
+      "season_label": "1941-1942",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown];[unknown]",
+      "matchup": "fresno-state vs uc-davis",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=29-18",
+      "canonical_value": "CBBG-0214361;CBBG-0214362",
+      "relevant_evidence": "CBBG-0214361 1941-1942 [unknown] 29-19 sources=uc-davis; CBBG-0214362 1941-1942 [unknown] 44-33 sources=uc-davis",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0214361",
+        "MATCH_CANONICAL:CBBG-0214362",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1941-1942",
+        "game_date": "",
+        "normalized_opponent_key": "uc-davis",
+        "normalized_opponent_name": "UC Davis"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0214361",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1941-42-006",
+      "identity_evidence_basis": "-010 exact 44-33; remaining 29-18 vs 29-19, home agrees.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1946-47-018",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1946-47-018",
+      "season_label": "1946-1947",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1947-02-08;1947-02-21",
+      "matchup": "fresno-state vs san-jose-state",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=42-20",
+      "canonical_value": "CBBG-0220286;CBBG-0220291",
+      "relevant_evidence": "CBBG-0220286 1946-1947 1947-02-08 31-49 sources=san-jose-state; CBBG-0220291 1946-1947 1947-02-21 42-40 sources=san-jose-state",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0220286",
+        "MATCH_CANONICAL:CBBG-0220291",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1946-1947",
+        "game_date": "",
+        "normalized_opponent_key": "san-jose-state",
+        "normalized_opponent_name": "San Jose State"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0220291",
+      "reciprocal_source_game_id": "SJSU-1946-47-026",
+      "identity_evidence_basis": "-015 exact February 8 loss; remaining February 21 win 42-20 vs 42-40, same team score and home site. Large opponent-score conflict remains explicit; identity recommendation only.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1947-48-008",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1947-48-008",
+      "season_label": "1947-1948",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1947-12-29;1947-12-30",
+      "matchup": "fresno-state vs new-mexico",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=57-50",
+      "canonical_value": "CBBG-0223023;CBBG-0223024",
+      "relevant_evidence": "CBBG-0223023 1947-1948 1947-12-29 57-49 sources=new-mexico; CBBG-0223024 1947-1948 1947-12-30 47-43 sources=new-mexico",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0223023",
+        "MATCH_CANONICAL:CBBG-0223024",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1947-1948",
+        "game_date": "",
+        "normalized_opponent_key": "new-mexico",
+        "normalized_opponent_name": "New Mexico"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0223023",
+      "reciprocal_source_game_id": "NM-1947-48-0011",
+      "identity_evidence_basis": "-009 exact December 30 match; remaining December 29 win 57-50 vs 57-49, home agrees.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1948-49-004",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1948-49-004",
+      "season_label": "1948-1949",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown]",
+      "matchup": "fresno-state vs stanford",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=29-46",
+      "canonical_value": "CBBG-0114694",
+      "relevant_evidence": "CBBG-0114694 1948-1949 [unknown] 26-46 sources=stanford",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0114694",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1948-1949",
+        "game_date": "",
+        "normalized_opponent_key": "stanford",
+        "normalized_opponent_name": "Stanford"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "UNIQUE_PAIR_SEASON_ONLY",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0114694",
+      "reciprocal_source_game_id": "STAN-R-0730",
+      "identity_evidence_basis": "Single reciprocal game, same 46-point opponent score, loss and away site; Fresno 29 vs Stanford 26.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1948-49-019",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1948-49-019",
+      "season_label": "1948-1949",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1949-01-21;1949-02-15",
+      "matchup": "fresno-state vs san-jose-state",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=43-66",
+      "canonical_value": "CBBG-0220334;CBBG-0220343",
+      "relevant_evidence": "CBBG-0220334 1948-1949 1949-01-21 43-69 sources=san-jose-state; CBBG-0220343 1948-1949 1949-02-15 52-54 sources=san-jose-state",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0220334",
+        "MATCH_CANONICAL:CBBG-0220343",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1948-1949",
+        "game_date": "",
+        "normalized_opponent_key": "san-jose-state",
+        "normalized_opponent_name": "San Jose State"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0220334",
+      "reciprocal_source_game_id": "SJSU-1948-49-018",
+      "identity_evidence_basis": "-025 exact February 15 match; remaining January 21 loss 43-66 vs 43-69, away agrees.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1954-55-016",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1954-55-016",
+      "season_label": "1954-1955",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1955-01-29;1955-02-11",
+      "matchup": "fresno-state vs san-diego-state",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=65-73",
+      "canonical_value": "CBBG-0227038;CBBG-0227042",
+      "relevant_evidence": "CBBG-0227038 1954-1955 1955-01-29 56-73 sources=san-diego-state; CBBG-0227042 1954-1955 1955-02-11 64-82 sources=san-diego-state",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0227038",
+        "MATCH_CANONICAL:CBBG-0227042",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1954-1955",
+        "game_date": "",
+        "normalized_opponent_key": "san-diego-state",
+        "normalized_opponent_name": "San Diego State"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0227038",
+      "reciprocal_source_game_id": "SDSU-EXP-S1-1954-55-0018",
+      "identity_evidence_basis": "-020 exact February 11 match; remaining January 29 loss 65-73 vs 56-73, home agrees. Score disagreement separate.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-S1-1955-56-003",
+      "category": "identity",
+      "source_game_id": "FRESNO-S1-1955-56-003",
+      "season_label": "1955-1956",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "[unknown]",
+      "matchup": "fresno-state vs uc-davis",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=68-53",
+      "canonical_value": "CBBG-0214599",
+      "relevant_evidence": "CBBG-0214599 1955-1956 [unknown] 68-55 sources=uc-davis",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0214599",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1955-1956",
+        "game_date": "",
+        "normalized_opponent_key": "uc-davis",
+        "normalized_opponent_name": "UC Davis"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "UNIQUE_PAIR_SEASON_ONLY",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0214599",
+      "reciprocal_source_game_id": "UC-DAVIS-EXP-1955-56-004",
+      "identity_evidence_basis": "Single reciprocal game, same 68 points, win and away site; 53 vs 55 opponent points.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-S1-1955-56-017",
+      "category": "identity",
+      "source_game_id": "FRESNO-S1-1955-56-017",
+      "season_label": "1955-1956",
+      "source_game_date": "1956-02-27",
+      "canonical_game_date": "1956-01-27;1956-01-28",
+      "matchup": "fresno-state vs san-diego-state",
+      "field_name": "game_identity",
+      "source_value": "date=1956-02-27; score=88-96",
+      "canonical_value": "CBBG-0227057;CBBG-0227058",
+      "relevant_evidence": "CBBG-0227057 1955-1956 1956-01-27 88-96 sources=san-diego-state; CBBG-0227058 1955-1956 1956-01-28 88-86 sources=san-diego-state",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0227057",
+        "MATCH_CANONICAL:CBBG-0227058",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1955-1956",
+        "game_date": "1956-02-27",
+        "normalized_opponent_key": "san-diego-state",
+        "normalized_opponent_name": "San Diego State"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "UNIQUE_PAIR_SEASON_SCORE_DATE_CONFLICT_REQUIRES_REVIEW",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0227057",
+      "reciprocal_source_game_id": "SDSU-EXP-S1-1955-56-0016",
+      "identity_evidence_basis": "Exact 88-96 loss and home site; -018 exact January 28 win; source date February 27 conflicts with reciprocal January 27. No date change pre-approved.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    },
+    {
+      "decision_id": "IDENTITY-FRESNO-EXP-CAND-1969-70-020",
+      "category": "identity",
+      "source_game_id": "FRESNO-EXP-CAND-1969-70-020",
+      "season_label": "1969-1970",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1970-01-30;1970-02-13",
+      "matchup": "fresno-state vs san-diego-state",
+      "field_name": "game_identity",
+      "source_value": "date=[unknown]; score=110-91",
+      "canonical_value": "CBBG-0227394;CBBG-0227399",
+      "relevant_evidence": "CBBG-0227394 1969-1970 1970-01-30 88-86 sources=san-diego-state; CBBG-0227399 1969-1970 1970-02-13 100-91 sources=san-diego-state",
+      "recommended_action": "REVIEW_REQUIRED",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0227394",
+        "MATCH_CANONICAL:CBBG-0227399",
+        "FORCE_NEW"
+      ],
+      "decision": "PENDING",
+      "resolution_basis": "",
+      "canonical_patch_json": "{}",
+      "source_patch_json": "{}",
+      "source_identity_expected": {
+        "season_label": "1969-1970",
+        "game_date": "",
+        "normalized_opponent_key": "san-diego-state",
+        "normalized_opponent_name": "San Diego State"
+      },
+      "cross_season_source_patch_by_action": {},
+      "cross_opponent_source_patch_by_action": {},
+      "notes": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0227399",
+      "reciprocal_source_game_id": "SDSU-EXP-S1-1969-70-0022",
+      "identity_evidence_basis": "-015 exact January 30 win; remaining February 13 win 110-91 vs 100-91, home agrees. Ten-point discrepancy remains explicit.",
+      "disposition_status": "RECOMMENDATION_ONLY_PENDING_CONSOLIDATED_GATE1"
+    }
+  ],
+  "external_evidence": [
+    {
+      "url": "https://gostanford.com/news/2014/09/26/records-vs-opponents-4",
+      "finding": "Stanford official Fresno series shows only 60-32 in 1938-39."
+    },
+    {
+      "url": "https://www.mcubed.net/ncaab/series/stanford/fresnost.shtml",
+      "finding": "Lists 60-32 and 38-27, latter marked **; secondary and possible Fresno-source dependence."
+    },
+    {
+      "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gobulldogs.com/documents/2026/7/7/NEW_25-26_MBB_Media_Guide_V2.pdf#page=69",
+      "finding": "Indexed institutional opponent series table supports Fresno 27-38 away in 1938-39; same institutional family as Freeze."
+    }
+  ],
+  "remaining": "Review all direct and applicable conditional discrepancies with field-specific evidence, especially site, score, game type and date. Mark rejected-candidate conditions NOT_APPLICABLE using permanent map semantics. No historical authority changed; no Gate 1 approval, rehearsal submission, package mutation or new canonical admission."
+}
