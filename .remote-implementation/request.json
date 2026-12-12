@@ -1,5 +1,25 @@
 {
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "fresno-state-expansion-stage2-current-main-refresh-0003",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "school_key": "fresno-state",
+  "expected_protected_main_sha": "d74deb2890ed83c92484b3244e02c410b3fbf197",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_sha": "61c385c8d8b71cb8972dc5541fd36734fad07c4b",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-phase0-0002/successor-manifest.json",
+    "sha256": "e568da2f7bed26bf5cbdf11726c339c84ba85fedb13263bca9e22f457a1a7ce8"
+  },
+  "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
+  "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "Existing owner-authorized Fresno State Stage 2 succession; after verified Gate 1 readiness sequence 974 protected main advanced through PR #808. Nineteen intervening tooling/documentation paths disjoint from eight target-only paths; no Fresno school package or shared basketball state changes. Preserve Integration Freeze, semantic snapshot, approved uncertainty and exact 129 recommendations."
+  },
   "authority": {
+    "expansion_phase0": false,
     "owner_gate_1": false,
     "owner_gate_2": false,
     "phase0": false,
@@ -11,39 +31,38 @@
     "release_production_proof": false,
     "release_readiness": false,
     "stage2_census": false,
-    "stage2_current_main_refresh": false,
+    "stage2_current_main_refresh": true,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": true,
+    "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from fresno-state-expansion-stage2-census-0004",
-    "origin": "repository-owned Stage 2 phase continuation"
+    "origin": "Fresh-verified control sequence 974; current-main advance d74deb2890ed83c92484b3244e02c410b3fbf197",
+    "authorization": "Existing Stage 2 authority only; no Gate 1, Gate 2, seal, apply, release or historical changes."
   },
-  "decision_universe_sha256": "a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e",
-  "expected_protected_main_sha": "68afbe77acd0b5f746a09fbcbbf893856a976b62",
-  "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_PROPOSAL_REHEARSAL",
-  "previous_control_state_commit": "881bc9481dd9d82ee4ed6960eba09a3accfa144b",
-  "previous_control_state_sha256": "bbdb5d7c10ba1d4d7cf5fa2159ebffa13f50652181a809953c1a4f90b18f7588",
-  "recommendation_map": {
-    "path": ".remote-implementation/requests/fresno-state-expansion-stage2-proposal-0002/recommendation-map.json",
-    "sha256": "cce3714f5d0ac998acb1fb0dcafb2f07c70e92f9c5f4d49a999baba62314078a"
+  "previous_control_state_commit": "c1cbb07c1418826d85dfe2b68641f955dc71bb77",
+  "previous_control_state_sha256": "ab8618cd1d1faff44a395b8b3c57cf27412e7595558af3eba5daeafb3adebf2b",
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-current-main-refresh-0002/successor-manifest.json",
+    "sha256": "fc9834f6a62e8e360c1465333308235968f62a36a1436ff1e33ee38d02a8e87b"
   },
-  "request_id": "fresno-state-expansion-stage2-proposal-0003",
-  "schema_version": 1,
-  "school_key": "fresno-state",
-  "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
-  "stage2_authority": {
-    "path": ".remote-implementation/checkpoints/fresno-state/fresno-state-expansion-stage2-census-0004/checkpoint-manifest.json",
-    "sha256": "3f72afd66735d83a78b65e40e1b6af66a4eee68b8f97a9e07843b660dd2eaa6b"
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-display-0002/successor-manifest.json",
+    "sha256": "47bf26d82aad50d069bc64623d55ffab7cc01c24c2bcf7fb11e78f604505372b"
   },
-  "target_branch": "data/fresno-state-onboarding",
-  "target_sha": "61c385c8d8b71cb8972dc5541fd36734fad07c4b"
+  "phase_continuation": {
+    "kind": "STAGE2_REFRESH_CENSUS_PROPOSAL_V1",
+    "census_request_id": "fresno-state-expansion-stage2-census-0005",
+    "proposal_request_id": "fresno-state-expansion-stage2-proposal-0004",
+    "expected_decision_universe_sha256": "a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e",
+    "recommendation_map": {
+      "path": ".remote-implementation/requests/fresno-state-expansion-stage2-proposal-0002/recommendation-map.json",
+      "sha256": "cce3714f5d0ac998acb1fb0dcafb2f07c70e92f9c5f4d49a999baba62314078a"
+    }
+  }
 }
