@@ -1,0 +1,61 @@
+{
+  "checkpoint": "0067",
+  "school_key": "boise-state",
+  "status": "STAGE_3A1_IN_PROGRESS",
+  "parent_checkpoint": "93a612e17e6e4bd4980ff2fd586ac85a2bcc61bf",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season": 219,
+    "postseason": 35,
+    "new_classifications": 3,
+    "new_home": 1,
+    "new_opponent_home": 2,
+    "cumulative_new_classifications": 62,
+    "regular_season_sites": {
+      "HOME": 79,
+      "OPPONENT_HOME": 88,
+      "NEUTRAL": 1,
+      "UNKNOWN": 51
+    },
+    "researched_unresolved": 37,
+    "pending": 14
+  },
+  "completed_classes": [
+    {
+      "opponent_key": "college-of-idaho",
+      "input": 10,
+      "resolved": 2,
+      "researched_unresolved": 8
+    },
+    {
+      "opponent_key": "willamette-university",
+      "input": 1,
+      "resolved": 1,
+      "researched_unresolved": 0
+    }
+  ],
+  "source_limits": "Exact earlier Stage 1 authority and College of Idaho institutional tables rechecked, accepted contemporary newspaper family reused. Prior possible same-game joins, date/score conflicts and conflicting at Boise/Caldwell locality remain unresolved. Willamette road itinerary explicitly identifies opponent and date, paired with accepted completed result; original completed-result page reaccess failed. No venue inference or historical field changes apart from three site classifications.",
+  "artifact": {
+    "name": "boise-state-stage3a1-checkpoint-0067.zip",
+    "sha256": "12599e089bb8baa950cfea90455e86e2770e5de4972d0f4c9049edde625ecf27",
+    "bytes": 7092285,
+    "library_path": "/boise-state-stage3a1-checkpoint-0067.zip",
+    "library_file_id": "libfile_04a93118a48481919f1701661f65eddd",
+    "file_id": "file_000000008f4882129070c52f174a3bb5",
+    "members": 10,
+    "manifested_members": 9,
+    "ledger_sha256": "5170597a4c6f64a3d337b83e62ede03f166e1047b4f9a5327bf1c51d1454eb40",
+    "evidence_sha256": "3320c7744bad70f2ac3f588c1512fe9dadb92c7418f4ee0b5c8a58acfd5350ed",
+    "pending_sha256": "fbaf749053369c5ab291385c7d72c8641294be55e454cc8dcf3cb1efaf7ec04f",
+    "researched_unresolved_sha256": "d92f10da918436c4648a6cd7111fee40d383c2f66b8acb5d8183c6243883101e"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent materialized persistent Library readback; all nine manifested members verified; exact embedded 0066 parent; all 254 rows and all non-site fields unchanged; exactly three regular-season UNKNOWN-to-known site changes; prior 59 evidence and 29 residual records unchanged; 37 exhausted/14 pending partition exactly the 51 UNKNOWN rows; three authoring sidecars byte-identical."
+  },
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "next": "Resume exact 14 pending rows, Weber yearbook and small opponent classes. Preserve completed COI, NNC, Idaho freshmen and Eastern Oregon research without reopening absent concrete new evidence."
+}
