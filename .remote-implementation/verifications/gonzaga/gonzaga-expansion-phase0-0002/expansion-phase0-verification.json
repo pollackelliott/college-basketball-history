@@ -1,0 +1,32 @@
+{
+  "changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/gonzaga/notes.md",
+    "schools/gonzaga/opponents.csv",
+    "schools/gonzaga/source-games.csv",
+    "schools/gonzaga/source-notes.md",
+    "schools/gonzaga/venues.csv"
+  ],
+  "expected_target_predecessor_sha": "f124b9098c68d53127dc7671bb9eb0604dd20b0b",
+  "independent_exact_tree_equivalence": "PASS",
+  "integration_freeze_sha256": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
+  "kind": "REMOTE_IMPLEMENTATION_EXPANSION_PHASE0_VERIFICATION",
+  "observed_live_main_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "owner_preintegration_correction_receipt": null,
+  "owner_preintegration_correction_sha256": "",
+  "prepared_tree_sha": "763c434b6c67fcbed7463e8a4f195657731064dd",
+  "protected_main_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "repository_validation": "PASS",
+  "request_id": "gonzaga-expansion-phase0-0002",
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "stage1_control_authority_sha": "9a7cacf8dcea4d24b0448f6565ae806a77b67cb5",
+  "status": "PASS",
+  "target_branch": "data/gonzaga-onboarding",
+  "target_sha": "d3156241be8c1c2328c5d2d59bd21d56a46cbf92",
+  "venue_reconciliation_sha256": ""
+}
