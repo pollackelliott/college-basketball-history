@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0013",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "prior_checkpoint_receipt": "e5447893dc208040f62baceea2cf729df732d50c",
+  "portable_recovery_checkpoint": "0011",
+  "portable_recovery_sha256": "0a69f082916e237ec9ebe1a1d81e76f8c6231069856b9468ce7a174eaf27ea25",
+  "tooling_pr": 808,
+  "tooling_merge": "d74deb2890ed83c92484b3244e02c410b3fbf197",
+  "merge_parents": [
+    "68afbe77acd0b5f746a09fbcbbf893856a976b62",
+    "f9729398adc6f825cb9fdac8145c993dc9ce9855"
+  ],
+  "merge_tree": "b700c5fab0e14c0abc677b368e547978cf7aefff",
+  "exact_parent_tree_verification": "PASS",
+  "ci": {
+    "success": 13,
+    "skipped": 9,
+    "conditional_remote_candidate_rehearsal": "SKIPPED; exact local candidate rehearsal retained"
+  },
+  "authority_pr": 810,
+  "authority_head": "2eff71070fa93ebca8f777a53bfe8a1e5704b6d9",
+  "authority_tree": "dbbea5c58997456e664995a929228f67dd0bf662",
+  "authority_case_blob": "8b6e1e443ecc7a4e8c920884468a80c32ac1d3be",
+  "authority_case_sha256": "504d6d2a0d0a01554df2b81cd0983ab13093e232d3b819fb063fce5649349a50",
+  "authority_registry_blob": "a4caa025e2fc42a5ad999fe7500cd70e4710e60c",
+  "prior_cases_preserved": 4,
+  "exact_candidate_sha256": "826b1ac64f56f5c1e55d12aa847d16290dea12f8e90d545bbdd1b73883b4b508",
+  "identified_games": 1462,
+  "inherited_games": 1249,
+  "owner_dispositions": 4,
+  "unestablished_activity_positions": 13,
+  "competitive_inception": null,
+  "registry_installed": false,
+  "stage1_complete": false,
+  "status": "TOOLING_MERGED_VERIFIED_AUTHORITY_PR_OPEN",
+  "next": "Authenticate exact authority PR checks and current main, guarded merge and exact-parent verification; execute installed-authority permanent audit, closeout and independent verification. Stop at Stage 2 authorization boundary."
+}
