@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "kind": "GONZAGA_EXPANSION_STARTUP_RECOVERY_OWNER_DISPOSITION",
+  "status": "OWNER_APPROVED_DISTINCT_ADMISSION_PENDING_PERMANENT_VALIDATION",
+  "school_key": "gonzaga",
+  "research_checkpoint": "bd916a687c6a713796bb8a44eb9ff1c3a575845d",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "observed_failed_runtime_sha": "288a71346cb85a3d3bf34d8d1be7a75a6d4a53f3",
+  "control_sha": "868c540162b7fa50228d8931466ef8b3644df7ff",
+  "freeze_sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60",
+  "transport_commit": "b5f1bae8482eda4de77a39924b5a2697297452c4",
+  "target_predecessor": "f124b9098c68d53127dc7671bb9eb0604dd20b0b",
+  "diagnostics": {
+    "workflow_run": 49019373049,
+    "job": 150777076226,
+    "artifact": 16636006929,
+    "artifact_sha256": "ce6348f0fbd1e27c0dd14abf8407b1628f80d6dc936b536faad4c16686619ae0",
+    "stage1_report_sha256": "7d091c51380d8fa6eaff7ce30a559fbf4b11a0afcf36f093ff399639bc047b8d",
+    "independent_proof_sha256": "8ab9c2ce9f9d667c80ee2a286436b0a59c8ccb573e1ef00660e11061acce4f5b",
+    "acceptance": "PASS",
+    "identity_counts": {
+      "IDENTITY_REVIEW_BLOCKER": 1,
+      "PROVISIONAL_NEW_CANONICAL": 408,
+      "REUSE_CANONICAL": 159
+    }
+  },
+  "authorization": "OWNER APPROVED: Approved. Proceed — explicit response to distinct admission of the frozen 1930-31 Oregon State 30-32 HOME loss, preserving both existing canonical identities; no date, score, site, or evidence change. Existing exclusive Phase 0 authorization persists. No Gate 1 or Gate 2 approval.",
+  "owner_gate_1_approval": false,
+  "owner_gate_2_approval": false,
+  "distinct_admission": {
+    "source_game_id": "GONZAGA-EXP-OSU-012",
+    "season_label": "1930-1931",
+    "opponent_key": "oregon-state",
+    "game_date": "",
+    "team_score": "30",
+    "opponent_score": "32",
+    "played_result": "L",
+    "curated_site_type": "SOURCE_PROGRAM_HOME",
+    "curated_venue_name": "Administration Building Gymnasium",
+    "source_page": "GONZAGA 25-2 opponent-series table; 1930-31; OSU A W 32-30",
+    "raw_text": "",
+    "disposition": "APPROVED_DISTINCT_SUPPLEMENTAL_ADMISSION",
+    "canonical_game_id": null,
+    "prior_census": {
+      "candidate_canonical_game_id": "",
+      "canonical_game_id": "",
+      "classification": "IDENTITY_REVIEW_BLOCKER",
+      "field_disagreements": [],
+      "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+      "same_pair_season_candidate_count": 2,
+      "source_game_id": "GONZAGA-EXP-OSU-012"
+    },
+    "anchored_peers": [
+      {
+        "source_game_id": "GONZAGA-EXP-OSU-013",
+        "canonical_game_id": "CBBG-0117762",
+        "reciprocal_source_game_id": "OSU-S1-000540",
+        "score": "30-43",
+        "date": "1931-01-02",
+        "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE"
+      },
+      {
+        "source_game_id": "GONZAGA-EXP-OSU-014",
+        "canonical_game_id": "CBBG-0117766",
+        "reciprocal_source_game_id": "OSU-S1-000546",
+        "score": "24-47",
+        "date": "",
+        "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE"
+      }
+    ],
+    "historical_field_changes": []
+  },
+  "inherited_drift": {
+    "canonical_game_id": "CBBG-0174393",
+    "source_game_id": "NM-2000-01-0011",
+    "date": "2001-01-02",
+    "sealed_plan_path": "data/reconciliation/onboarding-decisions/new-mexico-81ea3e820d14.json",
+    "sealed_plan_blob": "39eb63917141cde40b94a270ebdf9e88729d8316",
+    "sealed_plan_hash": "81ea3e820d14c1a5efc6f17b08709a626e5d431f759ef2b9ff17f7682a9d9693",
+    "owner_approved_decisions": [
+      "DISCREPANCY-NM-2000-01-0011-SITE_TYPE",
+      "LITERAL-OVERTIME-NM-2000-01-0011"
+    ],
+    "merge": "26968b88175ae0efbc19843a8bf829d471461825",
+    "production_verification_path": ".remote-implementation/verifications/new-mexico/new-mexico-release-production-0001/production-verification.json",
+    "production_verification_blob": "f9cfa440f11f0259c09e4b1e75554a92791cbb0e",
+    "production_deployment_id": 8329282219,
+    "site_and_overtime_authority": "RECOVERED",
+    "venue_removal": "REQUIRES_EXACT_DELTA_ACCOUNTING; not a new owner-approved historical field change"
+  },
+  "preserve": {
+    "supplemental": 568,
+    "inherited": 2053,
+    "combined": 2621,
+    "nonblocking_residuals": 477,
+    "unidentified_gap": 422
+  },
+  "next": "Implement consolidated narrow permanent tooling compatibility for exact approved distinct new identity, including downstream Stage 2/ingestion persistence, and completed sealed neutral-to-home plus literal OT correction with exact site-projection delta proof. Positive and negative regressions, exact candidate rehearsal, normal CI, guarded merge and exact parent/tree proof. Refresh startup with new IDs only after permanent validation. No renewed Research, no protected-main direct mutation."
+}
