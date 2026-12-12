@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0025",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "prior_checkpoint_receipt": "1177268b6c3bf522abc0b83720365462f5446bf6",
+  "parent_checkpoint_sha256": "c709ecb7c0cdbc561303b81d27623473518d85787b6f13dca05cfd39d0200aae",
+  "portable_checkpoint": "texas-state-stage3a1-checkpoint-0025.zip",
+  "portable_checkpoint_sha256": "5d9154199f487b5a46c8de18c8d25abb51cf3ea456bf25cbdceaa5838fdfada1",
+  "manifest_sha256": "a5165882379fbd2f452993ab745d8e3a948941b4d38e00ee75987127231adff5",
+  "manifest_verified_members": 70,
+  "working_ledger_sha256": "489aac2609486431db87c66608e0f4bfe6d9648ef4bfc5b052059441bd10a4a1",
+  "residual_queue_sha256": "8785fee44259762c640e666d8d30c44e9fb4c2c559930e01ffd5d7066bebe909",
+  "reciprocal_evidence_sha256": "ec00441a03b8122ab1fabbfeb487d45fdd24a82513c8f15ed4534f5d446aaabc",
+  "status_sha256": "8b191aa3bd56aa80ba91d4aa5739c78b2b028fd6a816b0d5d06c96caa0e5fdba",
+  "games": 1462,
+  "regular_season": 1405,
+  "postseason": 57,
+  "regular_season_site_census": {
+    "HOME": 453,
+    "AWAY": 484,
+    "NEUTRAL": 59,
+    "UNKNOWN": 409
+  },
+  "new_resolutions": 95,
+  "cumulative_new_resolutions": 215,
+  "reciprocal_resolutions_by_opponent": {
+    "east-texas-a-m": 34,
+    "stephen-f-austin": 31,
+    "north-texas": 17,
+    "sam-houston": 13
+  },
+  "reciprocal_claims": {
+    "resolved": 95,
+    "corroborated": 2,
+    "no_exact_score_match": 24
+  },
+  "prior_conflict_queue_preserved": 17,
+  "new_site_conflicts": 0,
+  "historical_non_site_fields_unchanged": true,
+  "accepted_site_values_unchanged": true,
+  "external_historical_research_used": true,
+  "terminal_researched_unresolved": 0,
+  "source_limits": [
+    "North Texas 2010–11 guide printed pp.53–55 visually inspected; 2018–19 screenshot unavailable; unmarked and conflicting early claims excluded.",
+    "SFA 2024–25 institutional series textual table accessible, screenshot transport failed; inconsistent notation and nonmatching scores excluded.",
+    "Sam Houston 2026 annual results explicit marked entries only; unknown-location entries excluded.",
+    "East Texas A&M institutional all-time results exact season and score matches only."
+  ],
+  "source_families": "First bounded pass, not a claim that all deeper historical evidence is exhausted.",
+  "stage3a1_authorized": true,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "next": "Next high-yield reciprocal families: Southwestern, St. Edward's, St. Mary's, Trinity, Schreiner, Texas A&M-Kingsville. No repeat of completed project or source passes, venue research, or Stage 3A-2 advancement."
+}
