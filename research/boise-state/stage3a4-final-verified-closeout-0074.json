@@ -1,0 +1,64 @@
+{
+  "checkpoint": "0074",
+  "school_key": "boise-state",
+  "status": "STAGE_3A_COMPLETE_VERIFIED",
+  "parent_checkpoint": "e08b693dd85153d5e9fcdbdf048907d63d66cd7e",
+  "protected_main_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season": 219,
+    "postseason_deferred": 35,
+    "regular_season_sites": {
+      "HOME": 79,
+      "OPPONENT_HOME": 88,
+      "NEUTRAL": 1,
+      "UNKNOWN": 51
+    },
+    "home_buildings_resolved": 33,
+    "home_unresolved_buildings": 46,
+    "home_geography_complete": 79,
+    "historical_neutral_locality_complete": 1,
+    "historical_neutral_building_debt": 1,
+    "modern_neutral": 0,
+    "han_researched_unresolved": 51,
+    "ambiguous_physical_venue_identities": 0,
+    "pending": 0
+  },
+  "artifact": {
+    "name": "boise-state-stage3a4-checkpoint-0074.zip",
+    "sha256": "f3bf400392fce9dc1a5cfc18f23422d80b2e07020593c00e557062636e3fb3d1",
+    "bytes": 14667807,
+    "library_file_id": "libfile_8c149c53ea148191b5ece14c7aaff746",
+    "file_id": "file_0000000062f88212ace26fa63dab083e",
+    "library_path": "/boise-state-stage3a4-checkpoint-0074.zip",
+    "members": 37,
+    "manifested_members": 36,
+    "manifest_sha256": "702fefac6b537217f20e17fbfc88cbd9d25d0587d888b1ddca682e6ec0ae0bcb",
+    "ledger_sha256": "bbf8090831156117fcc84934aaee724a21cf72dde571b47c02442c29a0e3bf48",
+    "status_sha256": "cfd225d327964fe4857c6e63774ccd1cb52e73f01819e52c0f2b3ceeae107e3e",
+    "opponent_home_sidecar_sha256": "84c5c4c6de3fa46dc3ca7dc1ad20d7ec33d104eb9e56177105298f14832d67b4",
+    "postseason_handoff_sha256": "707ae39171fcfb88bf5afeb0ad14bf8ca837998ab48331f54217910cee707208"
+  },
+  "permanent_qa": {
+    "tool_bundle_workflow": 49027898554,
+    "artifact_id": 16639871098,
+    "artifact_sha256": "15890f6718a6a16e7c1457c7bf1c2a36df20d118b5376fb24644dcb3664aca28",
+    "bundle_verification": "COMPLETE",
+    "files": 166,
+    "opponent_home_accounting": "PASS",
+    "sidecar_rows": 88,
+    "material_literal_source_gap_rows": 2,
+    "research_accounting_projection": "PASS",
+    "owner_preview_equivalence": "PASS"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Exact independent persistent Library readback, 36 manifested members, exact embedded 0073 parent, all 254 IDs and all 30 prior ledger fields preserved, Stage 3A-0 universe comparison verifies exactly 62 authorized H/A/N changes and no other original field changes, exact 35 postseason IDs, all four authoring sidecars and owner card unchanged; permanent opponent-home reconciliation repeated successfully."
+  },
+  "scope_decision": "Two already accepted NNC source building references (Central and Central auditorium) mechanically preserved as literal source venue tokens with RESEARCHED_PARTIAL accounting; no new physical facility registration or locality inference. Other 86 opponent-home building blanks outside responsibility. Historical building debts and all 51 researched UNKNOWN sites preserved. No historical research or Stage 3B preflight conducted.",
+  "stage3a_complete": true,
+  "stage3a4_complete": true,
+  "stage3b_authorized": false,
+  "next_owner_boundary": "Stage 3B — exact 35-game postseason queue; serialize required conference chronology and complete permanent Stage 4 preflight before Stage 3B closeout."
+}
