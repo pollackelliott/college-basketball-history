@@ -44,7 +44,7 @@ def require(condition, reason):
 
 
 def body_value(body, key, pattern, *, required=False):
-    values = re.findall(r"(?m)^" + key + r"=(" + pattern + r")\\s*$", body)
+    values = re.findall(r"(?m)^" + key + r"=(" + pattern + r")\s*$", body)
     require(len(values) <= 1 and (not required or len(values) == 1), "EXACT_BINDING_REQUIRED:" + key)
     return values[0] if values else None
 
@@ -74,6 +74,7 @@ def read_disposition_authority(body, intent):
     reference = dict(authority_kind=DISPOSITION_KIND, school_key=intent["school_key"],
                      freeze_sha256=intent["research_freeze_sha256"], approval_main_sha=main,
                      path=path, sha256=digest, owner_checkpoint_sha256=digest,
+                     approval_checkpoint_commit=commit, approval_checkpoint_git_blob=blob,
                      approved_identity_source_ids=sorted(approved), deferred_source_ids=sorted(deferred),
                      approved_source_game_ids=sorted(approved + deferred))
     validate_disposition_reference(reference, school=intent["school_key"], freeze_sha=intent["research_freeze_sha256"])

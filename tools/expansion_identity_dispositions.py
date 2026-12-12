@@ -87,6 +87,10 @@ def project_dispositions(
             and reference.get("approval_main_sha") == approval_main_sha
             and reference.get("sha256") == digest(artifact_bytes),
             "AUTHORITY_REFERENCE_MISMATCH")
+    if "approval_checkpoint_git_blob" in reference:
+        header = ("blob " + str(len(artifact_bytes)) + "\0").encode("ascii")
+        require(hashlib.sha1(header + artifact_bytes).hexdigest() == reference["approval_checkpoint_git_blob"],
+                "APPROVAL_GIT_BLOB_MISMATCH")
     packet = json.loads(artifact_bytes)
     require(packet.get("kind") == KIND
             and packet.get("status") == "OWNER_APPROVED_NOT_EXECUTABLE_UNTIL_PERMANENT_VALIDATION"
@@ -96,6 +100,8 @@ def project_dispositions(
             and packet.get("owner_gate_1_approval") is False
             and packet.get("owner_gate_2_approval") is False,
             "PACKET_BINDING_MISMATCH")
+    require(isinstance(packet.get("authorization"), str) and packet["authorization"].startswith("OWNER APPROVED:"),
+            "EXPLICIT_OWNER_APPROVAL_MISSING")
     declared = unique_index(packet["rows"], "source_game_id")
     approved = sorted(sid for sid, d in declared.items() if d.get("disposition") == APPROVED)
     deferred = sorted(sid for sid, d in declared.items() if d.get("disposition") == DEFER)
@@ -246,6 +252,8 @@ def project_dispositions(
         "owner_approved": True, "artifact_sha256": digest(artifact_bytes),
         "school_key": school, "freeze_sha256": freeze_sha,
         "approval_main_sha": approval_main_sha,
+        "approval_checkpoint_commit": reference.get("approval_checkpoint_commit"),
+        "approval_checkpoint_git_blob": reference.get("approval_checkpoint_git_blob"),
         "counts": expected_counts,
         "identity_assignments": sorted(assignments, key=lambda a: a["source_game_id"]),
         "deferred_claims": sorted(claims, key=lambda a: a["source_game_id"]),
@@ -271,17 +279,20 @@ def validate_disposition_reference(reference, *, school, freeze_sha):
             "CHECKPOINT_HASH_MISMATCH")
     require(bool(re.fullmatch(r"[0-9a-f]{40}", str(reference.get("approval_main_sha", "")))),
             "INVALID_APPROVAL_MAIN")
+    for key in ("approval_checkpoint_commit", "approval_checkpoint_git_blob"):
+        require(bool(re.fullmatch(r"[0-9a-f]{40}", str(reference.get(key, "")))),
+                "INVALID_APPROVAL_LOCATOR:" + key)
     path = reference.get("path")
     require(isinstance(path, str) and path.startswith(".remote-implementation/")
             and ".." not in path and path.endswith(".json"), "INVALID_CONTROL_PATH")
     sets = []
     for key in ("approved_identity_source_ids", "deferred_source_ids"):
         ids = reference.get(key)
-        require(isinstance(ids, list) and bool(ids)
+        require(isinstance(ids, list)
                 and all(isinstance(x, str) and x.strip() for x in ids)
                 and ids == sorted(set(ids)), "INVALID_ID_SET:" + key)
         sets.append(set(ids))
-    require(not sets[0] & sets[1], "OVERLAPPING_DISPOSITIONS")
+    require(bool(sets[0] | sets[1]) and not sets[0] & sets[1], "EMPTY_OR_OVERLAPPING_DISPOSITIONS")
     require(reference.get("approved_source_game_ids") == sorted(sets[0] | sets[1]),
             "REFERENCE_POPULATION_MISMATCH")
 

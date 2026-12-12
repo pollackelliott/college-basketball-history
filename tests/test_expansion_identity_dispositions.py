@@ -47,6 +47,7 @@ class ExpansionIdentityDispositionTests(unittest.TestCase):
         packet = dict(kind=KIND, status="OWNER_APPROVED_NOT_EXECUTABLE_UNTIL_PERMANENT_VALIDATION",
                       school_key=school, freeze_sha256=freeze, observed_protected_main_sha=main,
                       owner_gate_1_approval=False, owner_gate_2_approval=False,
+                      authorization="OWNER APPROVED: exact fixture dispositions.",
                       source_population=dict(frozen=2, inherited=7),
                       counts=dict(approved_identity_only=1, deferred_claims=1,
                                   original_supplemental_claims=2, inherited_source_games=7,
@@ -190,6 +191,23 @@ class ExpansionIdentityDispositionTests(unittest.TestCase):
         k["current_assertions"][1]["canonical_game_id"] = "c1"
         with self.assertRaisesRegex(IdentityDispositionStop, "RECIPROCAL_ASSERTION_DRIFT"):
             self.invoke(p, r, k)
+
+    def test_reference_requires_exact_checkpoint_and_partition(self):
+        p, r, k = self.fixture()
+        raw = canonical_bytes(p)
+        from hashlib import sha1
+        blob = sha1(("blob " + str(len(raw)) + "\0").encode("ascii") + raw).hexdigest()
+        r.update(sha256=digest(raw), owner_checkpoint_sha256=digest(raw),
+                 approval_checkpoint_commit="c"*40, approval_checkpoint_git_blob=blob,
+                 path=".remote-implementation/approved/disposition.json",
+                 approved_source_game_ids=["a", "b"])
+        validate_disposition_reference(r, school="school", freeze_sha=k["freeze_sha"])
+        project_dispositions(raw, r, **k)
+        with self.assertRaisesRegex(IdentityDispositionStop, "APPROVAL_GIT_BLOB_MISMATCH"):
+            project_dispositions(raw, dict(r, approval_checkpoint_git_blob="d"*40), **k)
+        with self.assertRaisesRegex(IdentityDispositionStop, "REFERENCE_POPULATION_MISMATCH"):
+            validate_disposition_reference(dict(r, approved_source_game_ids=["a"]),
+                                           school="school", freeze_sha=k["freeze_sha"])
 
     def test_artifact_cannot_self_authorize(self):
         p, r, k = self.fixture()
