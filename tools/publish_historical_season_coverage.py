@@ -6,6 +6,7 @@ opponent-series row is created. The site builder independently reconciles counts
 from __future__ import annotations
 
 import csv
+import hashlib
 import io
 import json
 import re
@@ -13,6 +14,7 @@ from pathlib import Path
 
 from research_stage1_aggregate_coverage import OVERLAP_SCHEMA, validate_overlap_record
 from research_stage1_early_accounting_closeout import ACCOUNTING_SCHEMA, validate_composed_accounting_entry
+from research_stage1_owner_source_accounting import canonical, terminal_record
 
 HEADING = "## Research-exhausted institutional aggregate coverage gap"
 CSV_PATH = "data/reference/historical-season-coverage.csv"
@@ -286,6 +288,66 @@ def _write_csv(path: Path, fields: list[str], rows: list[dict[str, str]]) -> Non
     path.write_text(out.getvalue(), encoding="utf-8")
 
 
+# Exact Stage 1 closeout / Stage 4 handoff authority, already verified by
+# research_stage4. This is not a numeric aggregate gap or a general waiver.
+TERMINAL_ACCOUNTING_AUTHORITY = "data/governance/research-stage1-owner-source-accounting-authorities.json"
+TERMINAL_ACCOUNTING_PAYLOAD_SHA256 = "b492f7ee8955ce37aa34fb5330f2ed96d67247bf9e3a392a555991aa004f9278"
+
+
+def validate_terminal_accounting(repo: Path, school_key: str, payload: dict) -> list[dict]:
+    if "terminal_source_accounting_uncertainties" not in payload:
+        return []
+    # The entire semantic payload, including the no-inference flags and exact
+    # publication caveat, must equal the verified Stage 4 handoff. Re-encoding
+    # canonical JSON is needed because source-notes embeds parsed JSON.
+    record = terminal_record()
+    expected = {
+        "schema_version": 1,
+        "school_key": record["school_key"],
+        "terminal_source_accounting_uncertainties": [record],
+        "identified_games_only": True,
+        "carry_through_research_freeze_implementation_and_publication": True,
+    }
+    if (
+        school_key != record["school_key"]
+        or canonical(payload) != canonical(expected)
+        or hashlib.sha256(canonical(payload)).hexdigest()
+        != TERMINAL_ACCOUNTING_PAYLOAD_SHA256
+    ):
+        raise ValueError("TERMINAL_SOURCE_ACCOUNTING_PAYLOAD_AUTHORITY_MISMATCH")
+    path = repo / TERMINAL_ACCOUNTING_AUTHORITY
+    if not path.is_file():
+        raise ValueError("TERMINAL_SOURCE_ACCOUNTING_OWNER_AUTHORITY_MISSING")
+    registry = _read_registry(path, "EXACT_OWNER_STAGE1_SOURCE_ACCOUNTING_UNCERTAINTY")
+    cases = registry.get("cases", [])
+    if not isinstance(cases, list) or len(cases) != 1:
+        raise ValueError("TERMINAL_SOURCE_ACCOUNTING_OWNER_AUTHORITY_MISMATCH")
+    case = cases[0]
+    if (
+        not isinstance(case, dict)
+        or case.get("school_key") != school_key
+        or case.get("season") != record["season"]
+        or case.get("owner_disposition_issue") != record["owner_disposition"]
+        or case.get("reported_institutional_record") != record["reported_institutional"]
+        or case.get("identified_record") != record["identified_competitive"]
+        or case.get("uncertainty") != "POSSIBLE_UNIDENTIFIED_ADDITIONAL_REAL_LOSS_NOT_PROVEN"
+        or case.get("source_explicit_missing_game_count") is not False
+    ):
+        raise ValueError("TERMINAL_SOURCE_ACCOUNTING_OWNER_AUTHORITY_MISMATCH")
+    return [record]
+
+
+def terminal_accounting_for_publication(repo: Path, school_key: str) -> list[dict]:
+    """Independently authenticate the immutable source-note record for public JSON."""
+    notes = repo / "schools" / school_key / "source-notes.md"
+    if not notes.is_file():
+        return []
+    payload = _extract(notes.read_text(encoding="utf-8"))
+    if payload is None:
+        return []
+    return validate_terminal_accounting(repo, school_key, payload)
+
+
 def integrate_approved_coverage(repo: Path, school_key: str) -> dict:
     notes = repo / "schools" / school_key / "source-notes.md"
     if not notes.is_file():
@@ -296,6 +358,20 @@ def integrate_approved_coverage(repo: Path, school_key: str) -> dict:
     payload = _extract(notes_text)
     if payload is None:
         return {"status": "NO_AGGREGATE_COVERAGE"}
+
+    terminal = validate_terminal_accounting(repo, school_key, payload)
+    if terminal:
+        # Exact, already frozen uncertainty; no aggregate/delta registry row,
+        # no synthetic game, and no tracked mutation. The site builder reads
+        # the same authenticated input independently.
+        return {
+            "status": "VERIFIED_TERMINAL_SOURCE_ACCOUNTING_UNCERTAINTY",
+            "terminal_source_accounting_uncertainty_seasons": [
+                record["season"] for record in terminal
+            ],
+            "anonymous_games_created": 0,
+            "unidentified_game_count_asserted": False,
+        }
 
     coverage = payload.get("coverage", [])
     contradictions = payload.get("accounting_contradictions", [])
