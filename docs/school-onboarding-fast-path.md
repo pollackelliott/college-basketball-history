@@ -426,8 +426,13 @@ unsealed declaration or the final ledger itself. Retain distinct supported
 relationship intervals, explicit uncertainty and empty accounted histories;
 exclude occasional HOME relationships. Existing accepted display decisions
 may be carried only where compatible with independently supported intervals;
-conflicts block rather than silently alter historical authority. Use concise
-supported former-name annotations, not new explanatory paragraphs.
+conflicts block rather than silently alter historical authority. The controlling
+`docs/home-arena-presentation-contract.md` defines the prospective public card:
+tenure-appropriate names, concise subtext, grouped interrupted tenures, oldest
+first, and no visible locality or redundant current-home label. Use its exact
+approved-model comparison at existing Preview and Production verification
+boundaries; the existing guarded configuration path handles display-only
+differences without rewriting the historical feed.
 
 Authenticated legacy Freezes retain their established projection and immutable
 bytes; missing current-contract authority is not a legacy exemption. A

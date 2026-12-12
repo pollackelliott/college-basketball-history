@@ -36,6 +36,7 @@ Read these process documents together before onboarding work:
 - `docs/site-completeness-protocol.md`
 - `docs/stage1-game-universe-contract.md`
 - `docs/stage3a-regular-season-site-research.md`
+- `docs/home-arena-presentation-contract.md` (Research preview and public-card equivalence)
 - `docs/stage3a0-local-only-contract.md`
 - `docs/research-portable-execution.md`
 - `docs/research-stage4-authoring-contract.md`
