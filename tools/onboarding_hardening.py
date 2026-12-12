@@ -837,8 +837,12 @@ def _raw_text_documents_unassignable_score(
 # Owner-authorized exact pre-Freeze compatibility, Gonzaga checkpoint 0112.
 # The deterministic Stage 4 package's SHA binds ALL six members, including the
 # accepted score alternatives, source notes, venue chronology and 568 games.
-# This is deliberately not authority for a changed package or another school.
+# Only these exact reviewed packages are eligible, never arbitrary changes.
 _GONZAGA_REVIEWED_PACKAGE_SHA256 = "b381f695be214779e9617ca5c561c13e2d9593f79feeb5edec6f6b5ef18d7658"
+# Stage 6 checkpoint 0120: exactly three supported blank-to-date additions,
+# append-only citations, and mechanical parent-hash note update. No other
+# historical fields or exception evidence changed. Original authority remains.
+_GONZAGA_REVIEWED_DATE_SUCCESSOR_SHA256 = "808e7a987c0362ed91a390c527d530a86ac704b5caa14dacce013bad64c5ac73"
 _GONZAGA_REVIEWED_PARTIAL_SCORES = {
     "GONZAGA-EXP-SF4752-013": ("W", "65", ""),
     "GONZAGA-EXP-SF4752-032": ("W", "90", ""),
@@ -863,7 +867,8 @@ def reviewed_stage4_acceptance_exceptions(package: Path, *, school_key: str,
     population and exact HOME exception, not independent per-row exemptions.
     """
     if (school_key != "gonzaga" or not package.is_file()
-            or sha256_file(package) != _GONZAGA_REVIEWED_PACKAGE_SHA256):
+            or sha256_file(package) not in (_GONZAGA_REVIEWED_PACKAGE_SHA256,
+                                            _GONZAGA_REVIEWED_DATE_SUCCESSOR_SHA256)):
         return set(), set()
     by_id = {row.get("source_game_id", ""): row for row in games}
     if (len(games) != 568 or len(by_id) != 568 or "" in by_id
