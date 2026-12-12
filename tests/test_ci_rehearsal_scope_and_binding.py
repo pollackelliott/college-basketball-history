@@ -90,6 +90,54 @@ class ScopeTests(unittest.TestCase):
         self.assertEqual(route_for_paths(paths | {"tools/onboarding_plan.py"}, "pull_request",
                                          expansion_verified=True), "REPLAY")
 
+    def test_exact_gonzaga_freeze_witness_only(self):
+        from ci_stage2_rehearsal_scope import (
+            exact_gonzaga_freeze_successor, GONZAGA_FREEZE_BASE, GONZAGA_FREEZE_WITNESS,
+            GONZAGA_FREEZE_BLOBS, GONZAGA_FREEZE_ROUTING, GONZAGA_FREEZE_CONTROL,
+            GONZAGA_FREEZE_PROOF_REF, GONZAGA_FREEZE_PROOF,
+        )
+        paths = GONZAGA_FREEZE_BLOBS.keys() | GONZAGA_FREEZE_ROUTING
+        head = "a" * 40
+        def read_git(repo, command, *args):
+            if command == "rev-list":
+                return (head + " " + GONZAGA_FREEZE_WITNESS).encode()
+            if command == "diff":
+                selected = (GONZAGA_FREEZE_BLOBS.keys() if args[-1] ==
+                            GONZAGA_FREEZE_BASE + ".." + GONZAGA_FREEZE_WITNESS else
+                            GONZAGA_FREEZE_ROUTING)
+                return b"\0".join(p.encode() for p in sorted(selected)) + b"\0"
+            if command == "rev-parse":
+                return GONZAGA_FREEZE_BLOBS[args[0].split(":", 1)[1]].encode()
+            if command == "ls-remote":
+                ref = args[-1]
+                sha = GONZAGA_FREEZE_PROOF if ref == GONZAGA_FREEZE_PROOF_REF else GONZAGA_FREEZE_CONTROL
+                return (sha + " " + ref).encode()
+            raise AssertionError(command)
+        def check():
+            return exact_gonzaga_freeze_successor(ROOT, GONZAGA_FREEZE_BASE, head, paths)
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=read_git):
+            self.assertTrue(check())
+            self.assertFalse(exact_gonzaga_freeze_successor(ROOT, "b" * 40, head, paths))
+            for altered in (paths | {"tools/onboarding_plan.py"}, paths - {next(iter(GONZAGA_FREEZE_ROUTING))}):
+                self.assertFalse(exact_gonzaga_freeze_successor(ROOT, GONZAGA_FREEZE_BASE, head, altered))
+        for defect in ("parent", "witness_paths", "routing_paths", "blob", "control", "proof"):
+            def altered_git(repo, command, *args):
+                if ((defect == "parent" and command == "rev-list") or
+                    (defect == "witness_paths" and command == "diff" and args[-1].endswith(GONZAGA_FREEZE_WITNESS)) or
+                    (defect == "routing_paths" and command == "diff" and args[-1].endswith(head)) or
+                    (defect == "blob" and command == "rev-parse") or
+                    (defect == "control" and command == "ls-remote" and args[-1] == "refs/heads/control/remote-implementation") or
+                    (defect == "proof" and command == "ls-remote" and args[-1] == GONZAGA_FREEZE_PROOF_REF)):
+                    return b"changed"
+                return read_git(repo, command, *args)
+            with self.subTest(defect=defect), patch("ci_stage2_rehearsal_scope.git", side_effect=altered_git):
+                self.assertFalse(check())
+        self.assertEqual(route_for_paths(paths, "pull_request"), "REPLAY")
+        self.assertEqual(route_for_paths(paths, "pull_request", gonzaga_freeze_verified=True), "DISJOINT")
+        self.assertEqual(route_for_paths(paths, "workflow_dispatch", gonzaga_freeze_verified=True), "REPLAY")
+        self.assertEqual(route_for_paths(paths | {"tools/onboarding_plan.py"}, "pull_request",
+                                         gonzaga_freeze_verified=True), "REPLAY")
+
     def test_mixed_unknown_empty_and_explicit_dispatch_replay(self):
         for path in ("tools/onboarding_plan.py", "tools/remote_implementation_control.py",
                      "tools/research_stage5.py", "data/canonical/games.csv",
