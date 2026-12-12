@@ -1,0 +1,72 @@
+{
+  "checkpoint": "0071",
+  "school_key": "boise-state",
+  "status": "STAGE_3A2_OWNER_CARD_APPROVAL_REQUIRED",
+  "parent_checkpoint": "fac92a32970d3fa72558425df348088698c9a5fb",
+  "protected_main_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "parent_artifact": {
+    "name": "boise-state-stage3a2-checkpoint-0070.zip",
+    "sha256": "894751fc704b0e113ec0761184ab40d259a772dec50fc9cb574ee93fdfa1bbee",
+    "library_file_id": "libfile_26ab63c3a8488191916789d90dd9eac2",
+    "file_id": "file_0000000058f88212ad66a9e311caf95f",
+    "manifest_sha256": "11a9ed46fddbecee0f4ccf876f4cf55ab9a77b6d9eb2673c0f652f9ff5c674f4",
+    "manifested_members_verified": 16,
+    "chronology_member_sha256": "96ff7235de969d44c9d036a5c17247f380828de97ffcca53d2792a3efb926fdd",
+    "ledger_sha256": "be935d8f161b88f5fcb0acd994e61fdb74fb7c1ac8695992753f3fcf248e5f3d",
+    "venue_sidecar_sha256": "2b31b1ae56e4f217d984a9460c4cc885a1e1e05fd9ae955cf11b9828d2e6b9f2"
+  },
+  "permanent_preview": {
+    "tool_path": "tools/home_arena_presentation.py",
+    "tool_git_blob": "7f35ce984962209c45c134bb305eb8b844b67969",
+    "tool_transport_verification": "Exact Git blob hash verified locally before unchanged Python execution",
+    "command": "python tools/home_arena_presentation.py preview MODEL.json",
+    "status": "PASS",
+    "model_member": "home-arena-presentation-model-draft.json",
+    "model_sha256": "df4de354025e24c56f80171fd6aacb1519c359bb301e72c0aab550cfefaaa36a",
+    "model": {
+      "note": "",
+      "rows": [
+        {
+          "alternate_names": [],
+          "current": false,
+          "former_names": [],
+          "name": "Bronco Gym",
+          "role": "primary",
+          "start_year": 1956,
+          "venue_id": "bronco-gym",
+          "years": "1956–1982"
+        },
+        {
+          "alternate_names": [],
+          "current": true,
+          "former_names": [
+            "BSU Pavilion",
+            "Taco Bell Arena"
+          ],
+          "name": "ExtraMile Arena",
+          "role": "primary",
+          "start_year": 1982,
+          "venue_id": "extramile-arena",
+          "years": "1982–Present"
+        }
+      ]
+    },
+    "preview_text": "Home Arena History\n\nBronco Gym\n1956–1982\n\nExtraMile Arena\n1982–Present\nFormerly BSU Pavilion / Taco Bell Arena\n",
+    "preview_sha256": "9189d0f60c6a25e49796db4a1b4aa13c8515344c38fb2c9adfa17fc62ef16336"
+  },
+  "counts": {
+    "games": 254,
+    "home": 79,
+    "assigned": 33,
+    "researched_unresolved_home_venue": 46,
+    "home_geography_complete": 79,
+    "pending": 0
+  },
+  "presentation_scope": "Full principal-home chronology including inherited accepted intervals; no city/state or redundant current-home text; no invented pre-1956 tenure; exclude Idaho Center occasional HOME appearance from card, preserve relationship and all underlying alias/date evidence.",
+  "owner_approval": null,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "next": "Explicit owner approval of this exact preview and converged HOME dispositions, then permanent Stage 3A-2 closeout and independent verification. Do not reopen research or advance Stage 3A-3 without authorization.",
+  "storage": "Exact model and chronology remain in immutable parent 0070 ZIP; exact generated preview and model projection serialized in this Git receipt to avoid a redundant archive."
+}
