@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "checkpoint": "0008",
+  "status": "PARTIAL_CANDIDATE_EXTENSION_LOCAL_VALIDATION_PASS_NOT_INTEGRATED",
+  "stage1_complete": false,
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_sha": "f0388f9544e53dd13fd97d1c860814143a486931",
+  "parent_checkpoint_sha256": "a6eb4a19a0d99b2bcbae519cbc77ab5eb8a85220fc6adb3d2b5651047a0e4890",
+  "parent_owner_receipt": "302d01aabda7749479c0895657f0c7428925c597",
+  "portable_checkpoint_sha256": "4709866a93459aa275f45b5db4312fd669caeccb13f5a3b6d7b50143b93d7a6c",
+  "manifest_sha256": "fb85019c71bfcc76380b58d31e5c32ff8e76608420c319cc33b850f6269a0ced",
+  "manifest_members": 13,
+  "original_manifest_verified_members": 30,
+  "control_center_authority": "Authorized one consolidated evidence-bound extension with no inferred varsity inception, participation or zero games; reuse existing composed coverage and partial-score authorities; require downstream preservation, full rehearsal, normal CI, guarded merge and independent Stage 1 closeout.",
+  "original_ledger_sha256": "a57701f3d1e6a5594c4fc9eef5e3db84bb9ef691abb00321e6427e4c7252d0e0",
+  "structured_ledger_sha256": "036b9c98fe4e6754a8f8461bedeeb6d2d013b6c5b0398c0e6798e1c70058bb16",
+  "coverage_payload_sha256": "eccb9206e0d17571cfbba47b758ccdace9219160ba76bfe517ad772c5d89842c",
+  "coverage_authority_proposal_sha256": "3de732f75429a527912d47dd2c3e127cc0d64592d1b3dca616a8db880b9a5115",
+  "owner_dispositions_preserved": 4,
+  "identified_games": 1462,
+  "known_record": {
+    "wins": 855,
+    "losses": 606,
+    "ties": 1
+  },
+  "inherited_games": 1249,
+  "activity": {
+    "active": 66,
+    "dormant": 1,
+    "unestablished": 13
+  },
+  "competitive_inception": null,
+  "organizational_origin": "1904-1905",
+  "earliest_identified_competitive_season": "1915-1916",
+  "runtime_artifact_id": 16590746217,
+  "tooling_candidate": {
+    "branch": "fix/expansion-uncertain-coverage",
+    "commit": "0ffe5b1d0a19bffeef1b8f2951471f5a2c73878c",
+    "blob": "796cdfaafac9c6f20f77a1413e7bc81072f026e5",
+    "sha256": "3cebd49018a5d1cf32c7b87abf519edf23b35547506bee784b0f9d5a335dc9c1",
+    "integrated": false
+  },
+  "local_tests": {
+    "positive": 1,
+    "negative": 11,
+    "log_sha256": "75983ccce0356b24a88d07291f5c0f38c0ecf9e28f703c7f7fc7d27d4010db52"
+  },
+  "existing_partial_score_validator_accepted": [
+    "TXST-EXP-S1-001461",
+    "TXST-EXP-S1-001462"
+  ],
+  "existing_composed_accounting_entry_validator": "PASS",
+  "full_composed_audit": false,
+  "normal_ci": false,
+  "merge": false,
+  "next": "Integrate guard into composed audit/closeout and preserve through downstream contracts; build exact candidate and registry authority; repository regression tests and full candidate rehearsal, CI and guarded merge. No renewed research or approval."
+}
