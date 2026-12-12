@@ -254,10 +254,43 @@ def scope_canonical_games(
     )
 
 
+def uncertain_publication_authority(program: dict[str, str], *, repo_root=None) -> dict | None:
+    """Registered coverage is not competitive inception or evidence of zero games."""
+    if program.get("history_coverage_status", "").strip() != "COMPLETE_INSTITUTIONAL":
+        return None
+    if program.get("program_inception_season", "").strip():
+        return None
+    from pathlib import Path
+    from research_uncertain_inception_coverage import registered_coverage_case, registered_coverage_summary
+    case = registered_coverage_case(repo_root or Path(__file__).resolve().parents[1], program.get("program_key", ""))
+    if case is None:
+        raise ValueError("COMPLETE_INSTITUTIONAL requires valid program_inception_season or exact uncertain-inception authority")
+    proof = registered_coverage_summary(case)
+    a = case["uncertain_inception_coverage"]
+    if (program.get("history_scope_basis") != "FIRST_TOP_LEVEL_SEASON"
+        or program.get("history_scope_status") != "OWNER_CONFIRMED"
+        or program.get("history_scope_intervals", "").strip()
+        or program.get("history_start_season") != _next_season_label(a["supplemental_cutoff"])):
+        raise ValueError("UNCERTAIN_INCEPTION_PUBLICATION_SCOPE_MISMATCH")
+    return {**proof, "supplemental_cutoff": a["supplemental_cutoff"],
+            "established_dormant_seasons": sorted(a["established_dormant_seasons"])}
+
+
+def _uncertain_season_published(season: str, program: dict[str, str], proof: dict) -> bool:
+    if not valid_season_label(season):
+        return False
+    if season <= proof["supplemental_cutoff"]:
+        return (season >= proof["earliest_identified_competitive_season"]
+                and season not in proof["unestablished_activity_seasons"]
+                and season not in proof["established_dormant_seasons"])
+    return season_is_top_level(season, program["history_start_season"], program.get("history_scope_intervals", ""))
+
+
 def publication_history_games(
     games: Iterable[dict[str, Any]],
     program_key: str,
     program: dict[str, str],
+    *, repo_root=None,
 ) -> list[dict[str, Any]]:
     """Select the currently authorized publication history for one program.
 
@@ -277,6 +310,11 @@ def publication_history_games(
             program.get("history_scope_intervals", "").strip(),
         )
     if status == "COMPLETE_INSTITUTIONAL":
+        proof = uncertain_publication_authority(program, repo_root=repo_root)
+        if proof is not None:
+            return [game for game in games
+                    if program_key in {game.get("team_a_key"), game.get("team_b_key")}
+                    and _uncertain_season_published(str(game.get("season_label", "")), program, proof)]
         inception = program.get("program_inception_season", "").strip()
         if not valid_season_label(inception):
             raise ValueError(
@@ -292,7 +330,7 @@ def publication_history_games(
     raise ValueError(f"unknown history_coverage_status {status!r}")
 
 
-def publication_history_start(program: dict[str, str]) -> str:
+def publication_history_start(program: dict[str, str], *, repo_root=None) -> str:
     """Return the currently authorized first published season, or blank if none."""
     status = program.get("history_coverage_status", "").strip()
     if status == "UNMIGRATED":
@@ -305,6 +343,9 @@ def publication_history_start(program: dict[str, str]) -> str:
             )
         return start
     if status == "COMPLETE_INSTITUTIONAL":
+        proof = uncertain_publication_authority(program, repo_root=repo_root)
+        if proof is not None:
+            return proof["earliest_identified_competitive_season"]
         inception = program.get("program_inception_season", "").strip()
         if not valid_season_label(inception):
             raise ValueError(
@@ -480,6 +521,7 @@ def trim_conference_history(
 def season_is_published_history(
     season_label: str,
     program: dict[str, str],
+    *, repo_root=None,
 ) -> bool:
     """Return whether one active season is inside the authorized public history."""
     status = program.get("history_coverage_status", "").strip()
@@ -492,6 +534,9 @@ def season_is_published_history(
             program.get("history_scope_intervals", "").strip(),
         )
     if status == "COMPLETE_INSTITUTIONAL":
+        proof = uncertain_publication_authority(program, repo_root=repo_root)
+        if proof is not None:
+            return _uncertain_season_published(season_label, program, proof)
         inception = program.get("program_inception_season", "").strip()
         if not valid_season_label(inception):
             raise ValueError(
@@ -513,6 +558,7 @@ def publication_conference_timeline(
     history_rows: Iterable[dict[str, str]],
     program: dict[str, str],
     active_published_seasons: Iterable[str],
+    *, repo_root=None,
 ) -> list[dict[str, str]]:
     """Project real top-level membership plus active published Non-D1 seasons."""
     history_start = program.get("history_start_season", "").strip()
@@ -529,7 +575,7 @@ def publication_conference_timeline(
         if not valid_season_label(season):
             raise ValueError(f"invalid active published season {season!r}")
         if (
-            season_is_published_history(season, program)
+            season_is_published_history(season, program, repo_root=repo_root)
             and not season_is_top_level(season, history_start, history_intervals)
         ):
             non_d1_seasons.append(season)
@@ -563,6 +609,7 @@ def publication_conference_timeline(
 def history_coverage_errors(
     program: dict[str, str],
     public: bool,
+    *, repo_root=None,
 ) -> list[str]:
     """Validate institutional-publication coverage metadata independently of top-level scope."""
     errors: list[str] = []
@@ -576,10 +623,19 @@ def history_coverage_errors(
     if inception and not valid_season_label(inception):
         errors.append("program_inception_season must be a valid season")
 
-    if status == "COMPLETE_INSTITUTIONAL" and not valid_season_label(inception):
-        errors.append(
-            "COMPLETE_INSTITUTIONAL requires valid program_inception_season"
-        )
+    if status == "COMPLETE_INSTITUTIONAL":
+        try:
+            if not valid_season_label(inception):
+                uncertain_publication_authority(program, repo_root=repo_root)
+                if inception:
+                    raise ValueError("invalid competitive inception")
+            else:
+                from pathlib import Path
+                from research_uncertain_inception_coverage import registered_coverage_case
+                if registered_coverage_case(repo_root or Path(__file__).resolve().parents[1], program.get("program_key", "")) is not None:
+                    raise ValueError("UNCERTAIN_INCEPTION_CANNOT_ASSERT_EXACT_INCEPTION")
+        except (ValueError, TypeError, KeyError, OSError) as exc:
+            errors.append(str(exc))
 
     if public and status == "UNMIGRATED":
         errors.append("public program cannot have history_coverage_status=UNMIGRATED")

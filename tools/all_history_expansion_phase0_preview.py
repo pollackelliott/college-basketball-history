@@ -95,6 +95,13 @@ def preview_phase0(repo: Path, frozen: Path, output: Path) -> dict:
             "PHASE0_PREVIEW_PROTECTED_METADATA_CHANGED")
     require(projected["history_coverage_status"]=="COMPLETE_INSTITUTIONAL",
             "PHASE0_PREVIEW_COVERAGE_NOT_COMPLETE")
+    from all_history_expansion_integration import metadata_projection
+    if manifest.get("uncertain_inception_coverage") is not None:
+        report = json.loads((frozen / STAGE1_REPORT).read_bytes())
+        expected, _, _ = metadata_projection({"program": before[0], "scope_row": manifest["frozen_scope_projection"]}, report, repo_root=repo)
+        require(projected == expected, "PHASE0_PREVIEW_UNCERTAIN_INCEPTION_PROJECTION_DRIFT")
+    else:
+        require(bool(projected["program_inception_season"]), "PHASE0_PREVIEW_EXACT_INCEPTION_MISSING")
     require(canonical_row_sha256(projected)==
             manifest["frozen_program_projection_sha256"],
             "PHASE0_PREVIEW_PROGRAM_PROJECTION_HASH_CHANGED")
