@@ -1,0 +1,49 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from fresno-state-expansion-stage2-census-0006",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_universe_sha256": "a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e",
+  "expected_protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "43de8f81f702236d922750621e69a799efee3e91",
+  "previous_control_state_sha256": "752f1386eda595dba65b5717a191a878ff3eb22f93fb9f9d32ae06bae84de701",
+  "recommendation_map": {
+    "path": ".remote-implementation/requests/fresno-state-expansion-stage2-proposal-0002/recommendation-map.json",
+    "sha256": "cce3714f5d0ac998acb1fb0dcafb2f07c70e92f9c5f4d49a999baba62314078a"
+  },
+  "request_id": "fresno-state-expansion-stage2-proposal-0005",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/fresno-state/fresno-state-expansion-stage2-census-0006/checkpoint-manifest.json",
+    "sha256": "397f2cfe1bcb34fbe759c8f9d95c5670a6cabb0a3d68955c503217268a82bc87"
+  },
+  "target_branch": "data/fresno-state-onboarding",
+  "target_sha": "a83a0c060b96d327ac7350599ffa252efef48d1a"
+}
