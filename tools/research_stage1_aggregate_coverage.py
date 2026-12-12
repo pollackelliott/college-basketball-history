@@ -852,7 +852,8 @@ def audit_checkpoint(parent: Path, *, expected_parent_sha256: str,
         defects.append("FABRICATED_OR_UNTYPED_GAME_ROW")
 
     composed = uncertainty.COMPOSITION in raw_members
-    if accounting.COMPOSED_EVIDENCE in raw_members and not composed:
+    if (accounting.COMPOSED_EVIDENCE in raw_members or
+        {"uncertain-inception-coverage.json", "uncertain-inception-original.zip"} & set(raw_members)) and not composed:
         defects.append("COMPOSED_COMPONENT_REQUIRES_COMPOSITION")
     uncertainty_report = None
     aggregate_ids = frozenset()

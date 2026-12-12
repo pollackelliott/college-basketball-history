@@ -370,6 +370,12 @@ def audit_composed_components(members, parent_sha, school, base, residuals, regi
             active[season] = entry
         if {x["blocker_id"] for x in active.values()} != {bid for bid in partition["unquantified"] if by_blocker[bid]["class"] == ACTIVE_BLOCKER}:
             raise ValueError("COMPOSED_ACTIVE_SEASON_POPULATION_MISMATCH")
+        if coverage is not None:
+            coverage_positions = json.loads(members[coverage_member])["season_positions"]
+            exact_active = {r["season_label"] for r in coverage_positions
+                            if r["activity_disposition"] == "ACTIVE" and r["early_source_queue_row"] is not None}
+            if set(active) != exact_active or set(active) & set(coverage["unestablished_activity_seasons"]):
+                raise ValueError("UNCERTAIN_INCEPTION_ACTIVE_COVERAGE_POPULATION_MISMATCH")
         exclusions = []
         seen_exclusions, candidate_ids = set(), set()
         for entry in evidence["eligibility_exclusions"]:
