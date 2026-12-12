@@ -1,0 +1,42 @@
+{
+  "school_key": "north-texas",
+  "stage": "STAGE_3A1",
+  "checkpoint": "0039",
+  "status": "IN_PROGRESS",
+  "protected_main_sha": "9684608d9a9860bada02b2b9f6ba89fcecb70fe7",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "prior_checkpoint_commit": "f1696d06c91925ff3fcf6daaa655622226bfa0b3",
+  "parent_checkpoint_sha256": "b113f2dc391e97c9e3a43d4deb06b25de55853a923974ee7c3fef3f500fb16c7",
+  "archive": "north-texas-stage3a1-0039.zip",
+  "archive_sha256": "771d252c333aa8cb89708f2f277af58a4217cecdd93c63e8d142b91ed6a06ca1",
+  "manifest_sha256": "3f245311e69fd32250a8350b99f61a0a7b3ca7efbc02df297df45db58be87193",
+  "manifested_members": 45,
+  "structured_stage3a1_ledger_sha256": "e55b6360e15620aef435e2e41485915477e0f54c9363a815313937709d61916b",
+  "pending_queue_sha256": "996878487acd77dbcb776653b323d6d0767ff1174715bba644f469fd768b6fc7",
+  "researched_unresolved_sha256": "7ff454dd5c5a8715e2ab7f8a753139ca34d4c524bedb26f16cbf72ad5d487d82",
+  "evidence_sha256": "14fb9f1807a8fdd9a7cacfd7805778ceadd5cd01c032a5d3c7fd5392581857c3",
+  "status_sha256": "19aa9cb7e429f59a0033f748d9f4d7a0c8a82ebb1e3d1026db3c6c51cf5d00e1",
+  "regular_season_games": 2632,
+  "site_census": {
+    "HOME": 1120,
+    "AWAY": 1050,
+    "NEUTRAL": 118,
+    "UNKNOWN": 344
+  },
+  "pending": 156,
+  "researched_unresolved": 188,
+  "pending_inherited_contradictions": 0,
+  "newly_classified": 6,
+  "newly_researched_unresolved": 0,
+  "source_families": "Six modern neutral assignments: Long Beach State, Fairfield, Arkansas State, Charlotte, Texas Southern, Appalachian State. Exact game evidence and conflicting date/score assertions preserved. PDF screenshots failed; relied on explicit extracted text and event corroboration.",
+  "held_source_access": {
+    "austin_college": 36,
+    "west_texas_a_m": 15
+  },
+  "historical_fields_other_than_six_new_sites_preserved": true,
+  "postseason_unchanged": true,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "transport": "Conversation-backed archive; GitHub locator only",
+  "next": "Four remaining modern cases: Saint Francis contradictory site, Santa Clara score conflict, ULM and McNeese site evidence incomplete. Then remaining early source families; no repeated exhausted paths."
+}
