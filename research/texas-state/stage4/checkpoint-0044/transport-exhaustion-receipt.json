@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0044",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_4",
+  "status": "BLOCKED_EXECUTION_TRANSPORT",
+  "prior_receipt": "fe9fe2c19b4c7add6626f8c4649cf15e395f8ed4",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "current_main_observed": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "stage3b_checkpoint_sha256": "a7f3047b3c739b767d561dbe1e9d3f55bda286620c874486ed67900e68e306a7",
+  "transport_run_id": 49020431554,
+  "transport_conclusion": "success",
+  "transport_artifact_id": 16636252361,
+  "transport_artifact_sha256": "20a374b1b222c9502f977de4fa5de9830527bbfec365d34143b9672bfe1d760d",
+  "bundle_sha256": "08d15ad2d76d85fdf5909af10e34d98d5b757a19e7d4cd66c3cac17b3e2244db",
+  "bundle_bytes": 392502732,
+  "runtime_manifest_files_verified": 166,
+  "checkpoint_hash_verified": true,
+  "permanent_preflight_prior_receipt": "PASS",
+  "local_execution": {
+    "interactive_session": "StreamingExecNotEnabledContainerError",
+    "permanent_consumer": "timeout at 300000 ms tool limit",
+    "stage4_output_directory": "empty",
+    "authoring_result": "NOT_EMITTED",
+    "retry_disposition": "Do not repeat local full-bundle import without materially changed execution capability."
+  },
+  "alternative_remote_runner": {
+    "workflow": ".github/workflows/research-checkpoint-directory-transport.yml",
+    "blocker": "Requires exact Git directory containing checkpoint-manifest.json and deterministic ZIP hash. Original checkpoint 0040 is a descriptive-root ZIP with manifest.json and noncanonical member timestamps; no such Git directory exists at receipt. Cannot claim byte-identical recreation or transport through available tools.",
+    "required_next": "Control Center bounded decision on lossless original-ZIP transport to existing permanent authoring runner, or exact mechanically superseding manifested checkpoint with independent parent equivalence and supported byte transfer. No historical changes."
+  },
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "historical_changes": false
+}
