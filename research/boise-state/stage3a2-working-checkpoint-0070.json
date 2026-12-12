@@ -1,0 +1,42 @@
+{
+  "checkpoint": "0070",
+  "school_key": "boise-state",
+  "status": "STAGE_3A2_RESEARCH_CONVERGED_OWNER_PREVIEW_PENDING",
+  "parent_checkpoint": "7d8eb3a93d3e303604ee5babca28809e2fafff61",
+  "protected_main_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season": 219,
+    "postseason": 35,
+    "home": 79,
+    "home_venues_resolved": 33,
+    "home_researched_unresolved": 46,
+    "home_geography_complete": 79,
+    "pending": 0
+  },
+  "early_research_disposition": "Systematic institutional/facility and accepted reciprocal evidence, bounded original archive attempts. No competitive tenure established before Jan 13 1956. Three representative Les Bois athletics PDF downloads failed; NNC and Argonaut game-specific source reaccess failed. Scheduled 1951-02-20 Boise High gym candidate retained without claiming actual building. 46 already-established HOME rows have Boise ID geography on the institutional home-era default with no accepted alternate locality marker; all 46 building blanks explicitly RESEARCHED_UNRESOLVED_HOME_VENUE. No invented chronology or game sites.",
+  "artifact": {
+    "name": "boise-state-stage3a2-checkpoint-0070.zip",
+    "sha256": "894751fc704b0e113ec0761184ab40d259a772dec50fc9cb574ee93fdfa1bbee",
+    "bytes": 7235040,
+    "library_path": "/boise-state-stage3a2-checkpoint-0070.zip",
+    "library_file_id": "libfile_26ab63c3a8488191916789d90dd9eac2",
+    "file_id": "file_0000000058f88212ad66a9e311caf95f",
+    "members": 17,
+    "manifested_members": 16,
+    "manifest_sha256": "11a9ed46fddbecee0f4ccf876f4cf55ab9a77b6d9eb2673c0f652f9ff5c674f4",
+    "ledger_sha256": "be935d8f161b88f5fcb0acd994e61fdb74fb7c1ac8695992753f3fcf248e5f3d",
+    "researched_unresolved_sha256": "9b41a32d48818aadd6ebffc6bd9bce5ecc9fc2121ac21ac62b7e71fa109b797d",
+    "venues_sha256": "2b31b1ae56e4f217d984a9460c4cc885a1e1e05fd9ae955cf11b9828d2e6b9f2",
+    "draft_model_sha256": "df4de354025e24c56f80171fd6aacb1519c359bb301e72c0aab550cfefaaa36a",
+    "status_sha256": "b10b13ae9977f157c6bce8a75c6d4619613ab150e52ba6375a7f8a2a22a051e5"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Reopened ZIP and parent validation of all 16 manifested members, exact parent, all 254 unique IDs, exactly 46 allowed venue-geography/status updates, all prior H/A/N and evidence fields unchanged, 79 complete HOME geography rows, 33 assigned Bronco Gym rows match supplemental authoring count, inherited authoring and Stage 3A-1 evidence byte-identical. Persistent Library readback cmp and SHA-256 exact."
+  },
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "next": "Generate exact deterministic owner preview from draft model with authenticated permanent home_arena_presentation.py at protected main. Bind model and preview hash to checkpoint; explicit owner approval before 3A-2 closeout. No renewed early facility research."
+}
