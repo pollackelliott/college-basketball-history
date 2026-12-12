@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "fresno-state-expansion-release-readiness-0001",
+  "operation": "RELEASE_READINESS",
+  "school_key": "fresno-state",
+  "expected_protected_main_sha": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_sha": "4a94448e0103c0003646bf8edf2ff217452a5e67",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/fresno-state/fresno-state-expansion-stage2-sealed-apply-0001/successor-manifest.json",
+    "sha256": "1358af742ce2e658a812a938caa29d1351b476cf32de970b321f265d89fc248c"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/fresno-state/fresno-state-expansion-stage2-sealed-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "09462119ce4e3622252e6d2aa713de4c4558ecb28f3b2cb8be9429cb3899d44e"
+  },
+  "approved_plan_hash": "952be10d291ee4ca5d8a9829bc70a623db704cb062a3acaa12b13383ea59505c",
+  "release_manifest_sha256": "8943c4db9da800a19042f2641782934913c35c520e3db4ddad0422f80e770751",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": true,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "origin": "Exact independently verified sealed apply control sequence 981, commit c3980ab6d9f1bbbf91e826b3a8dff35a04a41ba6",
+    "authorization": "Owner Proceed authorizes release preparation only: readiness and connector-owned PR/Preview verification. Preserve sealed historical decisions; resolve publication presentation obligations before Gate 2. No Gate 2 approval, merge or Production."
+  },
+  "previous_control_state_commit": "c3980ab6d9f1bbbf91e826b3a8dff35a04a41ba6",
+  "previous_control_state_sha256": "bbeeefdd9e9ec2f90c3f806695b4e712ec6b2b7c8c8f4848c68a2b031018386a",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "fresno-state-expansion-release-preview-0001"
+  }
+}
