@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "d1a30584ff94e971a66b60fd97bdce787e258d9c6cbb66c40c8188f1fec96e41",
+    "implementation-stage2-status.json": "fc4018f5eedda6987fea422b417b48a0721828f30d3106712e505dddd927e1b8",
+    "plan.json": "4ad3258516ba054794d74683a69453643b829a7effcd2c4069ed8c774b761ba7",
+    "review.csv": "a0f89d8cf62e21c0f12809292d6a19a134d468a0e2d79101a4b1cce20fa8cc3b",
+    "review.md": "4ba069954ae5923128d248f84d107713de04afb18d6dc07278e1fa5b8a3fb836"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "d1a30584ff94e971a66b60fd97bdce787e258d9c6cbb66c40c8188f1fec96e41",
+    "implementation-stage2-status.json": "676b06dad1d0769551b41ac1d8794765fb1cfa8a1785c3fa5a367f2594348660",
+    "plan.json": "489a9296690e035c8a28a6419bab4aade637dad121050fcb3ad957163a17c4c3",
+    "review.csv": "a0f89d8cf62e21c0f12809292d6a19a134d468a0e2d79101a4b1cce20fa8cc3b",
+    "review.md": "a9446581255dc01745d9b0de8a043a14222a5221dd1dc3d5964eae076efb93bb"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_sha256": "a87b9484319d2457e309f8bb4a14e91e9abfc889ac673019797fc29a041eae7e",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "575d7423f2eff8f7318fa7569c5887b4c6481ca669bf0a84f3a51b28a48f21de",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "68afbe77acd0b5f746a09fbcbbf893856a976b62",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "fresno-state-expansion-stage2-census-0004",
+  "schema_version": 1,
+  "school_key": "fresno-state",
+  "semantic_snapshot_sha256": "0c7269f89ed3a8aeaff2b257aed9260da0b3cbb230359483383fe072e3d1de51",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/fresno-state-onboarding",
+  "target_sha": "61c385c8d8b71cb8972dc5541fd36734fad07c4b",
+  "target_tree_sha": "2599c94a93e997dbb9fcdcbc4e214991a77010e2",
+  "tracked_stage2_mutation": "NONE"
+}
