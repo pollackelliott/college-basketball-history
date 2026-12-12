@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_EXPANSION_STARTUP",
-  "startup_id": "gonzaga-expansion-startup-0001",
-  "phase0_request_id": "gonzaga-expansion-phase0-0001",
+  "startup_id": "gonzaga-expansion-startup-0002",
+  "phase0_request_id": "gonzaga-expansion-phase0-0002",
   "school_key": "gonzaga",
-  "expected_protected_main_sha": "288a71346cb85a3d3bf34d8d1be7a75a6d4a53f3",
+  "expected_protected_main_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
   "target_branch": "data/gonzaga-onboarding",
   "target_sha": "f124b9098c68d53127dc7671bb9eb0604dd20b0b",
   "research_freeze_sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60",
@@ -13,7 +13,7 @@
     "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
     "transport": {
       "kind": "git_base64_parts",
-      "commit_sha": "b5f1bae8482eda4de77a39924b5a2697297452c4",
+      "commit_sha": "868c540162b7fa50228d8931466ef8b3644df7ff",
       "path_prefix": ".remote-implementation/inputs/gonzaga-expansion-startup-0001/research-freeze.zip.b64.part",
       "part_count": 35,
       "sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60"
@@ -21,6 +21,6 @@
   },
   "creation_provenance": {
     "origin": "Gonzaga Expansion Implementation school lane, GitHub connector",
-    "authorization": "Explicit Control Center authorization: Gonzaga exclusive serialized Implementation; all prior coordination holds lifted; recover immutable Research Freeze checkpoint 0133 bd916a687c6a713796bb8a44eb9ff1c3a575845d; pass exact-current-main expansion acceptance gate; permanent startup through independently verified guarded Phase 0. Same phase authority persists. No Stage 2 or owner-gate authority."
+    "authorization": "Explicit Control Center authorization: Gonzaga exclusive serialized Implementation; all prior coordination holds lifted; recover immutable Research Freeze checkpoint 0133 bd916a687c6a713796bb8a44eb9ff1c3a575845d; pass exact-current-main expansion acceptance gate; permanent startup through independently verified guarded Phase 0. Same phase authority persists. No Stage 2 or owner-gate authority. Owner-approved distinct Oregon State admission in durable checkpoint 8078033ff807c5a87ceef8e5f134930c02f2146c; exact-head PR #816 passed all validation, merged and independently exact-parent/tree verified at b59170fa6456d8352e97791eaaadeeb8e3892e4b. Resume permanent startup with fresh IDs, preserving original Freeze bytes and all accepted evidence. Phase 0 only."
   }
 }
