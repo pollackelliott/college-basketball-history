@@ -1,0 +1,54 @@
+{
+  "checkpoint": "0065",
+  "school_key": "boise-state",
+  "status": "STAGE_3A1_IN_PROGRESS",
+  "parent_checkpoint": "98e83978aa2cef2001835170bd4dc02a3f82662a",
+  "protected_main_sha": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season": 219,
+    "postseason": 35,
+    "new_classifications": 13,
+    "new_home": 5,
+    "new_opponent_home": 8,
+    "cumulative_new_classifications": 55,
+    "regular_season_sites": {
+      "HOME": 77,
+      "OPPONENT_HOME": 84,
+      "NEUTRAL": 0,
+      "UNKNOWN": 58
+    },
+    "researched_unresolved": 7,
+    "pending": 51
+  },
+  "completed_class": {
+    "opponent_key": "eastern-oregon",
+    "input": 20,
+    "resolved": 13,
+    "researched_unresolved": 7,
+    "source_family": "Historic Oregon Newspapers; accepted Stage 1 report paths; contemporary completed reports and corroborated exact series context",
+    "limitations": "Two institutional index paths yielded no direct matching early site records; not exhaustive archive search. Jan 3 1948 and Feb 2 1948 OCR reaccess failed; accepted exact results preserved. Baker host designation, locality-only cases and insufficient game-specific site evidence retained UNKNOWN. No inferred dates, scores, building assignments or historical changes beyond evidenced site completion."
+  },
+  "artifact": {
+    "name": "boise-state-stage3a1-checkpoint-0065.zip",
+    "sha256": "31e2af547528d371d876ac57064b683ea3b3ff56333af8f939075139f115dd03",
+    "bytes": 7005834,
+    "library_path": "/boise-state-stage3a1-checkpoint-0065.zip",
+    "library_file_id": "libfile_c97d095dfc448191911907422e09faa7",
+    "file_id": "file_0000000029208212bab448aa4608b1dd",
+    "members": 10,
+    "manifested_members": 9,
+    "ledger_sha256": "c3234811f00d52b855cf9c003a3747bd5b43c367afa3d2950889bd244834961f",
+    "evidence_sha256": "c29a64351293f06b199e524df959e37dafbe0fc0a46bee6b94a93723ea8ea5d1",
+    "pending_sha256": "f5f65d4c2f540b58b6e4ed598ed1c36a015a2925665f9cee80d25fc02d20c14d",
+    "researched_unresolved_sha256": "e99cf0553803dbc02baf87c37ac7fb5bc17e14f0c9130320b57b6d7363d48d3e"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent materialized Library readback: exact embedded parent and all 9 manifested member hashes/sizes; all 254 unique IDs and non-site fields unchanged; exactly 13 UNKNOWN-to-known changes; previous 42 evidence records intact; disjoint pending 51 and researched-unresolved 7 exactly equal UNKNOWN population; 3 authoring sidecars byte-identical."
+  },
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "next": "Resume 51-game exact pending queue. Next coherent classes Northwest Nazarene and Idaho freshmen. No repeat Eastern Oregon paths, venue research, or unrelated work."
+}
