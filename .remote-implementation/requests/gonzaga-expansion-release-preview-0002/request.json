@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "gonzaga-expansion-release-preview-0002",
+  "school_key": "gonzaga",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "93402f70040552c6327277d03f47cdaad5fbe8ef",
+  "previous_control_state_sha256": "6f738f557ad0a8cbe8afb1111ca6c2af0a8cdfde1f83aa4ab3fec27abf85e3d5",
+  "expected_protected_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
+  "target_branch": "data/gonzaga-onboarding",
+  "target_sha": "16d13f886843e72c771e884a572be368c1276248",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": true,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "origin": "Fresh verified current-main readiness sequence 1002; exact reused PR #820 with unchanged original sealed head and body; independently verified PR #821 contained-overlap restoration compatibility.",
+    "authorization": "Existing Control Center authorized inherited chronology restoration; read-only revalidation of original defective unapproved Preview on current main solely to enable guarded restoration. No Gate 2 approval, historical change, merge or Production authority."
+  },
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/gonzaga/gonzaga-expansion-release-readiness-0002/checkpoint-manifest.json",
+    "sha256": "1dc0481faf1b57d1b376417d3a65798aec8d6d47b820efa758b1df530804c3e5"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-release-readiness-0002/release-readiness-verification.json",
+    "sha256": "793bcd9b709f428c468d7233086100907c6210d30dc23a5d56a67ee5fb4d7626"
+  },
+  "approved_plan_hash": "e714af05dfc7fecf183c69b76d9adfd7122e879e6d9d653abae69a07fa8aa1f5",
+  "release_manifest_sha256": "3f95b2e990b090c042451ecf3225b5ad448f397442077a42b294a7cb1362258f",
+  "pr_number": 820
+}

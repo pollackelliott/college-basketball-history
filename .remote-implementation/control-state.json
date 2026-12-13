@@ -1044,18 +1044,19 @@
     "gonzaga-expansion-stage2-apply-0001",
     "gonzaga-expansion-release-readiness-0001",
     "gonzaga-expansion-release-preview-0001",
-    "gonzaga-expansion-release-readiness-0002"
+    "gonzaga-expansion-release-readiness-0002",
+    "gonzaga-expansion-release-preview-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_PREVIEW_VERIFY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "gonzaga-expansion-release-preview-0002",
+  "active_request_sha256": "6ce45bd4334f68d7660be6b56fc538428be33221db9c6093c28b9f63b025bf06",
+  "active_school_key": "gonzaga",
+  "active_target_branch": "data/gonzaga-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2082,8 +2083,11 @@
     "target_branch": "data/gonzaga-onboarding",
     "target_sha": "16d13f886843e72c771e884a572be368c1276248"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49176683182",
+  "lock_acquisition_request_commit": "9d06273587059fc890426134ed62ea2a717e8b57",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_PREVIEW_RUNNING"
 }
