@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "checkpoint": "0002",
+  "school_key": "tulsa",
+  "status": "STAGE_1_INCOMPLETE_BOUNDED_DISCREPANCY_REPAIR",
+  "stage1_complete": false,
+  "parent_checkpoint": {
+    "commit": "b0a3d83d940755a1fdd9488c634e138fb319ce08",
+    "zip_sha256": "7d028029935ba76aa8ae8c5097df512aacde2501d4a1d3fa4ea0ff3e72148262",
+    "artifact": {
+      "filename": "tulsa-stage1-checkpoint-0001.zip",
+      "library_file_id": "libfile_57f2afe7a78881918766a8df0d149b97",
+      "file_id": "file_000000001bd08212ae6413810dccaf96",
+      "bytes": 113130,
+      "roundtrip_byte_equality": true
+    }
+  },
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "authority": {
+    "research_only": true,
+    "implementation_authorized": false,
+    "owner_stage1_authority_persists": true
+  },
+  "artifact": {
+    "filename": "tulsa-stage1-checkpoint-0002.zip",
+    "sha256": "535d9bc46512f15d6d79940f76fc155fb15065f4f9c37b826b691b7d932d806e",
+    "bytes": 115881,
+    "library_file_id": "libfile_e61a3df7df008191a89da526a9c5f7c4",
+    "file_id": "file_0000000058408212a0c7bca3969388fe",
+    "storage": "Persistent personal Library raw ZIP; byte-identical materialization verified. Git receipt binds artifact; no Git-native ZIP transport claimed.",
+    "manifested_members": 9,
+    "all_member_hashes_verified": true
+  },
+  "counts": {
+    "candidate_rows": 2829,
+    "active_seasons": 115,
+    "dormant_seasons": 4,
+    "candidate_wins": 1558,
+    "candidate_losses": 1271,
+    "canonical_target_team_rows": 1091,
+    "residual_records": 113,
+    "open_residuals": 112,
+    "resolved_working_residuals": 1,
+    "excluded_cancelled_candidates": 10
+  },
+  "ledger_sha256": "70cc86495d304c88fa7a1e5a6b997ed5bfb6c65bf76e49e3d14839eed73cf2cf",
+  "working_correction": {
+    "game_id": "TULSA-S1-2019-012",
+    "game_date": "2019-12-21",
+    "opponent": "Colorado State",
+    "prior": "W 111-104",
+    "corrected": "L 104-111 (3OT)",
+    "original_literal": "Dec. 21 vs. Colorado State# 111-104/3OTBOK Center",
+    "sources": [
+      "https://tulsahurricane.com/sports/mens-basketball/schedule/2019-20",
+      "https://tulsahurricane.com/sports/mens-basketball/stats/2019-20"
+    ],
+    "status": "EVIDENCE_SUPPORTED_WORKING_CANDIDATE_CORRECTION_NOT_FINAL_STAGE_ACCEPTANCE"
+  },
+  "next": "Continue remaining two season-count and three season-result discrepancies, forfeit participation, canonical reconciliation and taxonomy under Stage 1. Permanent audit/closeout and independent verification still required. No Stage 2 or Implementation authority."
+}
