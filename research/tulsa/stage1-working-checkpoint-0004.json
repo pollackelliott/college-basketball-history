@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "checkpoint": "0004",
+  "school_key": "tulsa",
+  "status": "STAGE_1_INCOMPLETE_BOUNDED_DISCREPANCY_REPAIR",
+  "stage1_complete": false,
+  "parent_checkpoint": {
+    "commit": "d3e9d1e196cc3015c4f2e254440f9d5bdfaf080f",
+    "zip_sha256": "99b3c97f446e82c336bc9633fb3b13ef5841434df67a892139868107c3d3b5fa"
+  },
+  "protected_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "authority": {
+    "research_only": true,
+    "implementation_authorized": false,
+    "owner_stage1_authority_persists": true
+  },
+  "artifact": {
+    "filename": "tulsa-stage1-checkpoint-0004.zip",
+    "sha256": "844627d07d75931d164915552c1710d300298fa616626fea92bdffef07236bb4",
+    "bytes": 119125,
+    "library_file_id": "libfile_8d54365ae41c8191bb52b17614cc5444",
+    "file_id": "file_00000000bcd08212b9937549c092d439",
+    "conversation_file_id": "file_000000004c70821285c58207eb640a81",
+    "storage": "Manifested local ZIP and exact exported conversation snapshot; Library upload succeeded but roundtrip materialization visibility failed. No independent remote transport proof.",
+    "manifested_members": 11,
+    "all_member_hashes_verified": true
+  },
+  "counts": {
+    "candidate_rows": 2831,
+    "unchanged_parent_rows": 2830,
+    "corrected_rows": 1,
+    "candidate_wins": 1560,
+    "candidate_losses": 1271,
+    "active_seasons": 115,
+    "dormant_seasons": 4,
+    "canonical_target_team_rows": 1091,
+    "open_residuals": 109,
+    "resolved_working_residuals": 4
+  },
+  "ledger_sha256": "b1b9103292513e0a59c4b566a043ce3211cb961d5fac96f13d5cfe953ffad67e",
+  "working_correction": {
+    "game_id": "TULSA-S1-1935-010",
+    "date": "1936-01-16",
+    "opponent": "Washburn",
+    "prior": "L 24-26",
+    "corrected": "W 26-24",
+    "source": "https://static.wusports.com/custompages/mbball/Media%20Guide/2002-03/2002-03MBBGuideComplete.pdf#page=52",
+    "status": "EVIDENCE_SUPPORTED_WORKING_CANDIDATE_CORRECTION"
+  },
+  "remaining": {
+    "season_1916_17": "18 identified games, detailed 10-8 vs heading 11-7. Bounded opponent source pass supports losses; no forced reversal. Original yearbook/season recap targeted next.",
+    "season_1942_43": "Both schools record administrative 0-2 forfeit; participation unestablished; no inferred exclusion or admission. Older series date conflicts with current Jan 9."
+  },
+  "next": "Targeted historical adjudication of remaining two cases, canonical reconciliation and taxonomy, then permanent closeout and independent verification. No Stage 2 authority."
+}
