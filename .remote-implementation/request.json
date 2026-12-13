@@ -1,16 +1,7 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "gonzaga-expansion-stage2-gate1-fill-0001",
-  "school_key": "gonzaga",
-  "operation": "STAGE2_GATE1_FILL",
-  "previous_control_state_commit": "e4406f2eee524277cd1a88520727341bcf4ff76f",
-  "previous_control_state_sha256": "3ee91a46cf59f73230df22951dfb3969299319e0dcbc553d658706292573349c",
-  "expected_protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
-  "target_branch": "data/gonzaga-onboarding",
-  "target_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d",
+  "approved_plan_hash_preview": "6efcf888f73e469db33b85942a0edfa9a3ef67765e96ee4ee676380787a056b3",
   "authority": {
-    "owner_gate_1": true,
+    "owner_gate_1": false,
     "owner_gate_2": false,
     "phase0": false,
     "phase0_scope_supersession": false,
@@ -22,44 +13,47 @@
     "release_readiness": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": true,
+    "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
+    "stage2_preseal_rehearsal": true,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "origin": "Control sequence 995, independently verified OWNER_GATE_1_READY proposal gonzaga-expansion-stage2-proposal-0002; owner responded exactly APPROVED. Proceed to the consolidated six-decision packet.",
-    "authorization": "Explicit Owner Gate 1 approval of KEEP_CANONICAL Texas State neutral site, FORCE_NEW Oregon State 30-32 loss, and four conditional NOT_APPLICABLE decisions. Existing phase authority includes guarded fill/preseal/seal/apply and independent verification. No site-accounting waiver, Gate 2, release, or Production authority."
+    "authorization": "phase-persistent owner/Control Center authority inherited from gonzaga-expansion-stage2-gate1-fill-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
   },
-  "stage2_proposal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/gonzaga/gonzaga-expansion-stage2-proposal-0002/checkpoint-manifest.json",
-    "sha256": "7c9252f7d9570b7d44300a1c94ccc849aa2914a1408479c437c73695b5f47b51"
-  },
-  "stage2_proposal_verification": {
-    "path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-stage2-proposal-0002/stage2-proposal-rehearsal-verification.json",
-    "sha256": "b143a62df077fd8419554ff1d991486ff45044b6a57262f4d410294be9939ea2"
-  },
-  "integration_freeze_sha256": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
-  "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "decision_id_set_sha256": "aff1791824497fc423ad24386204139156b60eae4f0c8747596dcdd99bf0100a",
   "decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
-  "recommendation_map_sha256": "42dc148dea8b5ed445e5b22cf9741e833dcdb8bf598c5388503ce2ef0a3ebbc1",
-  "approved_plan_hash_preview": "6efcf888f73e469db33b85942a0edfa9a3ef67765e96ee4ee676380787a056b3",
-  "owner_gate_1_approval": {
-    "approved": true,
-    "approval_basis": "Owner exact response: APPROVED. Proceed. to the sequence 995 reconciliation packet (two substantive recommendations and four conditional NOT_APPLICABLE decisions); no waiver of downstream site accounting.",
-    "proposal_checkpoint_sha256": "7c9252f7d9570b7d44300a1c94ccc849aa2914a1408479c437c73695b5f47b51",
-    "decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
-    "recommendation_map_sha256": "42dc148dea8b5ed445e5b22cf9741e833dcdb8bf598c5388503ce2ef0a3ebbc1",
-    "approved_plan_hash_preview": "6efcf888f73e469db33b85942a0edfa9a3ef67765e96ee4ee676380787a056b3"
-  },
+  "expected_protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "filled_review_sha256": "4869a07cc2c03cdf582d9a6a606facc3c1399f3139cf717174693f28514ef4d9",
+  "integration_freeze_sha256": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PRESEAL_REHEARSAL",
   "phase_continuation": {
+    "apply_request_id": "gonzaga-expansion-stage2-apply-0001",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "gonzaga-expansion-stage2-preseal-0001",
-    "seal_request_id": "gonzaga-expansion-stage2-seal-0001",
-    "apply_request_id": "gonzaga-expansion-stage2-apply-0001"
-  }
+    "seal_request_id": "gonzaga-expansion-stage2-seal-0001"
+  },
+  "previous_control_state_commit": "9a03ac0d5683ac227227f6a818b6e6c8ad3fbda1",
+  "previous_control_state_sha256": "a27364933547224d92b466e3f3496004af196c3c6fb08b3cc0b94587b36b61a6",
+  "recommendation_map_sha256": "42dc148dea8b5ed445e5b22cf9741e833dcdb8bf598c5388503ce2ef0a3ebbc1",
+  "request_id": "gonzaga-expansion-stage2-preseal-0001",
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "stage2_gate1_fill_checkpoint": {
+    "path": ".remote-implementation/checkpoints/gonzaga/gonzaga-expansion-stage2-gate1-fill-0001/checkpoint-manifest.json",
+    "sha256": "df71c4cc200091be680ddb4ef5bb9d0ec11d87f841a9ef9add6657434a7ef8a8"
+  },
+  "stage2_gate1_fill_verification": {
+    "path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-stage2-gate1-fill-0001/stage2-gate1-fill-verification.json",
+    "sha256": "071383297fb4bcd898f8e6cc1cc8c5b457ff12f73d9d7a18aba69d41d6baf689"
+  },
+  "target_branch": "data/gonzaga-onboarding",
+  "target_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d"
 }
