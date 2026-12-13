@@ -77,6 +77,27 @@ class HistoricalCoverageBuildTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "arithmetic/canonical discrepancy"):
             self.build(seasons=games)
 
+    def test_coverage_mismatch_reports_all_seasons_and_exact_bindings_without_admitting_games(self):
+        second = dict(self.row, season_label="1920-21")
+        authority = dict(self.authority)
+        authority[("example", "1920-21")] = self.authority[("example", "1919-20")]
+        canonical = {"1919-1920": [{"canonical_game_id": "EXTRA", "result": "W"}],
+                     "1920-1921": []}
+        sources = [{"source_game_id": "SOURCE", "season_label": "1919-1920",
+                    "played_result": "L"}]
+        assertions = [{"source_program_key": "example", "source_game_id": "SOURCE",
+                       "canonical_game_id": "OTHER"}]
+        with self.assertRaisesRegex(ValueError, "arithmetic/canonical discrepancy") as raised:
+            validated_historical_coverage(
+                [self.row, second], "example", canonical, authority,
+                source_rows=sources, assertion_rows=assertions)
+        details = json.loads(str(raised.exception).split("HISTORICAL_COVERAGE_MISMATCH_DETAILS=", 1)[1])
+        self.assertEqual([item["season"] for item in details], ["1919-20", "1920-21"])
+        self.assertEqual(details[0]["canonical_games"][0][0], "EXTRA")
+        self.assertEqual(details[0]["source_games"][0][0], "SOURCE")
+        self.assertEqual(details[0]["assertion_bindings"], [["example", "SOURCE", "OTHER"]])
+        self.assertEqual(canonical["1919-1920"][0]["result"], "W")
+
     def test_unauthorized_season_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "lacks owner authority"):
             self.build(authority={})

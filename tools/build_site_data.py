@@ -207,10 +207,48 @@ def validated_historical_coverage(
     program_key: str,
     seasons: dict[str, list[dict[str, Any]]],
     authority_cases: dict[tuple[str, str], dict[str, Any]],
+    *,
+    source_rows: list[dict[str, str]] | None = None,
+    assertion_rows: list[dict[str, str]] | None = None,
 ) -> list[dict[str, Any]]:
     """Season notes are separate from canonical games and never alter opponent series."""
     result = []
     used = set()
+    mismatches = []
+
+    def coverage_mismatch(season, canonical_season, official, named, unidentified, authority, documented):
+        # Diagnostic only: census exact discrepant populations; never admit a game.
+        games = seasons.get(canonical_season, [])
+        sources = [
+            row for row in (source_rows or [])
+            if row.get("season_label") in {season, canonical_season}
+        ]
+        source_ids = {row.get("source_game_id") for row in sources}
+        canonical_ids = {row.get("canonical_game_id") for row in games}
+        bindings = [
+            [row.get("source_program_key"), row.get("source_game_id"), row.get("canonical_game_id")]
+            for row in (assertion_rows or [])
+            if row.get("canonical_game_id") in canonical_ids
+            or (row.get("source_program_key") == program_key and row.get("source_game_id") in source_ids)
+        ]
+        mismatches.append({
+            "season": season, "official": official, "identified": named,
+            "unidentified": unidentified, "canonical": documented,
+            "authority_records": {key: authority.get(key) for key in (
+                "institutional_record", "identified_record", "unidentified_record")},
+            "canonical_games": [
+                [game.get(key) for key in ("canonical_game_id", "game_date", "opponent_key", "result",
+                                           "team_score", "opponent_score")]
+                for game in games
+            ],
+            "source_games": [
+                [row.get(key) for key in ("source_game_id", "game_date", "normalized_opponent_key",
+                                          "played_result", "team_score", "opponent_score")]
+                for row in sources
+            ],
+            "assertion_bindings": bindings,
+        })
+
     normalized_authority_cases: dict[tuple[str, str], dict[str, Any]] = {}
     for (authority_program, authority_season), authority in authority_cases.items():
         try:
@@ -295,7 +333,8 @@ def validated_historical_coverage(
                 or official != authority["institutional_record"]
                 or named != authority["identified_record"] or named != canonical_named
                 or unidentified != authority["unidentified_record"]):
-                raise ValueError(f"Historical coverage arithmetic/canonical discrepancy: {program_key}/{season}")
+                coverage_mismatch(season, canonical_season, official, named, unidentified, authority, documented)
+                continue
             source = row.get("source_label", "").strip()
             if not source:
                 raise ValueError("Historical coverage requires institutional source")
@@ -334,10 +373,8 @@ def validated_historical_coverage(
                 for k in ("wins", "losses", "games")
             )
         ):
-            raise ValueError(
-                f"Historical coverage arithmetic/canonical discrepancy: "
-                f"{program_key}/{season}"
-            )
+            coverage_mismatch(season, canonical_season, official, named, unidentified, authority, documented)
+            continue
         source = row.get("source_label", "").strip()
         if not source:
             raise ValueError(
@@ -364,6 +401,13 @@ def validated_historical_coverage(
                 "stage1_audit_sha256": closeout_sha,
                 "owner_disposition": row["owner_disposition"],
             }
+        )
+    if mismatches:
+        raise ValueError(
+            "Historical coverage arithmetic/canonical discrepancy: "
+            + program_key + "/" + ",".join(item["season"] for item in mismatches)
+            + "\nHISTORICAL_COVERAGE_MISMATCH_DETAILS="
+            + json.dumps(mismatches, sort_keys=True, separators=(",", ":"))
         )
     return sorted(result, key=lambda item: item["season_label"])
 
@@ -1248,8 +1292,14 @@ def main() -> int:
             for position in uncertain_coverage["season_positions"]:
                 if len(seasons.get(position["season_label"], [])) != position["identified_game_count"]:
                     raise ValueError("UNCERTAIN_INCEPTION_PUBLICATION_GAME_COUNT_MISMATCH:" + position["season_label"])
+        coverage_source_path = repo_root / "schools" / program_key / "source-games.csv"
         coverage = validated_historical_coverage(
-            historical_coverage_rows, program_key, seasons, authority_cases
+            historical_coverage_rows, program_key, seasons, authority_cases,
+            source_rows=(read_csv(coverage_source_path)
+                         if coverage_source_path.is_file() and any(
+                             row.get("program_key") == program_key
+                             for row in historical_coverage_rows) else None),
+            assertion_rows=assertion_rows,
         )
         accounting = validated_historical_accounting(
             historical_accounting_rows,
