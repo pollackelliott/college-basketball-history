@@ -1035,18 +1035,19 @@
     "gonzaga-expansion-stage2-census-0001",
     "gonzaga-expansion-stage2-main-refresh-0001",
     "gonzaga-expansion-stage2-census-0003",
-    "gonzaga-expansion-stage2-main-refresh-0002"
+    "gonzaga-expansion-stage2-main-refresh-0002",
+    "gonzaga-expansion-stage2-census-0005"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "gonzaga-expansion-stage2-census-0005",
+  "active_request_sha256": "256c30148a6fcf5c98a2f2e46a5b38c895eac2c69fe198275f15a3d869cc3927",
+  "active_school_key": "gonzaga",
+  "active_target_branch": "data/gonzaga-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2063,8 +2064,11 @@
     "target_predecessor_sha": "46759ab82d039538debb97b64640246f9d979e4f",
     "target_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49080281027",
+  "lock_acquisition_request_commit": "30271c52c603ef2b6257d19a0c1e9ad3dd45e060",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
