@@ -1,0 +1,50 @@
+{
+  "changed_file_sha256": {
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml": "6ef0429f1050d91f55bf63f054d83b8aa33690ab6dd9ef174d702664b71c83ac",
+    "site/index.html": "9ad3e5af751f91bf5d62e459d970341603bc5de88c126d5142714f8de0284cf5",
+    "tests/test_partial_score_authority.py": "e2b3e67d00a9cf4a8b29e6521f75664f522ed13bc54613c19fccc28cbfda1ed2",
+    "tools/ingest_school.py": "70eec966101d360b959ff86d9423e5153067b0fa681e578e2efb0763a7d48cc6",
+    "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+    "tools/partial_score_authority.py": "0ddc354f1993f003048c95218daac393d31d937be4fbb7191f9d44d5df3d9c65",
+    "tools/validate_data.py": "9c117b7980814261f270ac89b52d661b675cbe5b7f9bc4718f62eb9686ca3dbc"
+  },
+  "changed_paths": [
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "site/index.html",
+    "tests/test_partial_score_authority.py",
+    "tools/ingest_school.py",
+    "tools/onboarding_plan.py",
+    "tools/partial_score_authority.py",
+    "tools/validate_data.py"
+  ],
+  "deleted_paths": [],
+  "integration_freeze_sha256": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CURRENT_MAIN_REFRESH_VERIFICATION",
+  "merge_base_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "observed_live_main_sha": "7d6d4ef2d465ed5b74da55737d515fe785b91284",
+  "package_member_sha256": {
+    "conferences.csv": "73645dc8061576bacaa48732e052ff01a37fc76b1849620bcf22d72a110c5ea0",
+    "notes.md": "d7dcb1ce97d4652b1d7d1e6b0cd281fe7f90cd1aae5e67367a5d8439e28b3303",
+    "opponents.csv": "6f4ab32ad0b9dc4eca0a72358652f558892151721ac988543ee46f59cd7bc620",
+    "source-games.csv": "72061573d123b083ddc11ab339eb7675a204f622ba7099c6313ebdfb27c6eab0",
+    "source-notes.md": "e1b6bcb0ba0891f726bef760bc82464c2c73b35dc12ee6d5d43b29b6c9dad36b",
+    "venues.csv": "a73b546b4330c1124eca8a7e06b62e1816e2dc3e454f5fc2d7b2d589e54cbd12"
+  },
+  "prepared_parents": [
+    "d3156241be8c1c2328c5d2d59bd21d56a46cbf92",
+    "7d6d4ef2d465ed5b74da55737d515fe785b91284"
+  ],
+  "protected_main_sha": "7d6d4ef2d465ed5b74da55737d515fe785b91284",
+  "remote_stage2_current_main_refresh_equivalence": "PASS",
+  "repository_validation": "PASS",
+  "request_id": "gonzaga-expansion-stage2-main-refresh-0001",
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "target_branch": "data/gonzaga-onboarding",
+  "target_predecessor_sha": "d3156241be8c1c2328c5d2d59bd21d56a46cbf92",
+  "target_sha": "46759ab82d039538debb97b64640246f9d979e4f",
+  "target_tree_sha": "05a25cbdcf1c47596a5a810686078a17aaf3c07c",
+  "tracked_stage2_mutation": "EXACT_CURRENT_MAIN_REFRESH_SUCCESSOR"
+}
