@@ -1,22 +1,14 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "gonzaga-expansion-release-readiness-0001",
-  "operation": "RELEASE_READINESS",
+  "request_id": "gonzaga-expansion-release-preview-0001",
   "school_key": "gonzaga",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "deed1b8a66edd60aa2138c0cb95d3e64933938bf",
+  "previous_control_state_sha256": "e98e8265f79031e5b3f305025ac098efc078e9bd9d4b5985b1b507aea7a1cb2d",
   "expected_protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
   "target_branch": "data/gonzaga-onboarding",
   "target_sha": "16d13f886843e72c771e884a572be368c1276248",
-  "stage2_apply_successor": {
-    "path": ".remote-implementation/successors/gonzaga/gonzaga-expansion-stage2-apply-0001/successor-manifest.json",
-    "sha256": "65e04fd29118c48cd6107c5366e6c6ed88c7f2408ca640cb1c082776a3321381"
-  },
-  "stage2_apply_verification": {
-    "path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-stage2-apply-0001/stage2-sealed-apply-verification.json",
-    "sha256": "0cb1d76462b84dc5955b769fe51845b9b730126f9f2374fe5b8c95d0376138a5"
-  },
-  "approved_plan_hash": "e714af05dfc7fecf183c69b76d9adfd7122e879e6d9d653abae69a07fa8aa1f5",
-  "release_manifest_sha256": "3f95b2e990b090c042451ecf3225b5ad448f397442077a42b294a7cb1362258f",
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -25,9 +17,9 @@
     "recovery": false,
     "release": false,
     "release_gate2_approval": false,
-    "release_preview_verify": false,
+    "release_preview_verify": true,
     "release_production_proof": false,
-    "release_readiness": true,
+    "release_readiness": false,
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
@@ -40,13 +32,18 @@
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "origin": "Independently verified sealed apply sequence 999, control 7ef99be844cb4e73b9bc94deb846905aecd34bc9",
-    "authorization": "Owner Success. Continue authorizes read-only release readiness and connector-owned PR/Preview verification. Preserve exact seal, historical decisions and all mandatory publication validations; no Gate 2 approval, merge or Production."
+    "origin": "Fresh verified release readiness control sequence 1000 and exact connector-created PR #820; packet and body hashes independently matched.",
+    "authorization": "Existing owner release-preparation authority. Read-only exact PR/CI/Preview verification through Owner Gate 2 ready only; no approval, merge, Production or mutation."
   },
-  "previous_control_state_commit": "7ef99be844cb4e73b9bc94deb846905aecd34bc9",
-  "previous_control_state_sha256": "b2921c076073f27cbc09af70d7ca172d2584983c759273467e18c07a7fc04c74",
-  "release_phase_continuation": {
-    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
-    "preview_request_id": "gonzaga-expansion-release-preview-0001"
-  }
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/gonzaga/gonzaga-expansion-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "fd3ccdce081e1ffcd14949cf53da67e8a5010f253cd1eb57d9f3ce4aa96ee1a8"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "1e2603ff6f14aaeb968757ce8119d0e8497db2be818a280537e4050f073fe45b"
+  },
+  "approved_plan_hash": "e714af05dfc7fecf183c69b76d9adfd7122e879e6d9d653abae69a07fa8aa1f5",
+  "release_manifest_sha256": "3f95b2e990b090c042451ecf3225b5ad448f397442077a42b294a7cb1362258f",
+  "pr_number": 820
 }
