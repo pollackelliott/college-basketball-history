@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "gonzaga-expansion-release-preview-0001",
+  "school_key": "gonzaga",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "deed1b8a66edd60aa2138c0cb95d3e64933938bf",
+  "previous_control_state_sha256": "e98e8265f79031e5b3f305025ac098efc078e9bd9d4b5985b1b507aea7a1cb2d",
+  "expected_protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "target_branch": "data/gonzaga-onboarding",
+  "target_sha": "16d13f886843e72c771e884a572be368c1276248",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": true,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "origin": "Fresh verified release readiness control sequence 1000 and exact connector-created PR #820; packet and body hashes independently matched.",
+    "authorization": "Existing owner release-preparation authority. Read-only exact PR/CI/Preview verification through Owner Gate 2 ready only; no approval, merge, Production or mutation."
+  },
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/gonzaga/gonzaga-expansion-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "fd3ccdce081e1ffcd14949cf53da67e8a5010f253cd1eb57d9f3ce4aa96ee1a8"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "1e2603ff6f14aaeb968757ce8119d0e8497db2be818a280537e4050f073fe45b"
+  },
+  "approved_plan_hash": "e714af05dfc7fecf183c69b76d9adfd7122e879e6d9d653abae69a07fa8aa1f5",
+  "release_manifest_sha256": "3f95b2e990b090c042451ecf3225b5ad448f397442077a42b294a7cb1362258f",
+  "pr_number": 820
+}

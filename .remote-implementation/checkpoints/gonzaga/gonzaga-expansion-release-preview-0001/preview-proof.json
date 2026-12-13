@@ -1,0 +1,32 @@
+{
+  "approved_plan_hash": "e714af05dfc7fecf183c69b76d9adfd7122e879e6d9d653abae69a07fa8aa1f5",
+  "checks": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_PR_PREVIEW_VERIFICATION",
+  "mergeability": "MERGEABLE",
+  "merged": false,
+  "owner_gate_2_approved": false,
+  "pr_body_sha256": "e5a9cfbd44117ce2dd05dba9daa8d0176a66ad4bf8297c415be4d187f6b91d66",
+  "pr_created_by_runner": false,
+  "pr_number": 820,
+  "pr_url": "https://github.com/pollackelliott/college-basketball-history/pull/820",
+  "preview_deployment_id": 8515317063,
+  "preview_deployment_sha": "16d13f886843e72c771e884a572be368c1276248",
+  "preview_status": "success",
+  "preview_url": "https://college-basketball-history-mfngpcvu5-elliott-pollacks-projects.vercel.app",
+  "principal_chronology_preview": {
+    "feed_sha256": "cadecccc414d01d36d98d4d42e37baa2337670544ae89c541f3997a16dfaea55",
+    "mode": "ACCOUNTED_PROJECTION",
+    "principal_relationship_count": 2,
+    "status": "PASS"
+  },
+  "production_proof": false,
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "readiness_checkpoint_sha256": "fd3ccdce081e1ffcd14949cf53da67e8a5010f253cd1eb57d9f3ce4aa96ee1a8",
+  "readiness_request_id": "gonzaga-expansion-release-readiness-0001",
+  "readiness_verification_sha256": "1e2603ff6f14aaeb968757ce8119d0e8497db2be818a280537e4050f073fe45b",
+  "release_manifest_sha256": "3f95b2e990b090c042451ecf3225b5ad448f397442077a42b294a7cb1362258f",
+  "school_key": "gonzaga",
+  "status": "OWNER_GATE_2_READY",
+  "target_branch": "data/gonzaga-onboarding",
+  "target_sha": "16d13f886843e72c771e884a572be368c1276248"
+}
