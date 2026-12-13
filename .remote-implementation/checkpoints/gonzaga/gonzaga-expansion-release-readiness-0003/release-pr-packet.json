@@ -1,0 +1,18 @@
+{
+  "approved_plan_hash": "e714af05dfc7fecf183c69b76d9adfd7122e879e6d9d653abae69a07fa8aa1f5",
+  "authority_statement": "Exact connector-owned PR creation packet after fresh release readiness. The school Implementation lane may create or reuse only this exact head/base/body PR (using new_pr_title when creating a new PR), then queue the bound Preview verification request. This packet grants no Owner Gate 2, merge, Production, or tracked mutation authority.",
+  "base_branch": "main",
+  "body_checkpoint_path": ".remote-implementation/checkpoints/gonzaga/gonzaga-expansion-release-readiness-0003/pr-body.md",
+  "body_sha256": "e5a9cfbd44117ce2dd05dba9daa8d0176a66ad4bf8297c415be4d187f6b91d66",
+  "head_branch": "data/gonzaga-onboarding",
+  "head_sha": "108ee2d21fb1df1de46a7f2a7dcf5451cef9be9a",
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_PR_PACKET",
+  "new_pr_title": "Ingest and publish Gonzaga history",
+  "owner_gate_2": false,
+  "pr_created_by_runner": false,
+  "preview_request_id": "gonzaga-expansion-release-preview-0003",
+  "readiness_request_id": "gonzaga-expansion-release-readiness-0003",
+  "release_manifest_sha256": "3f95b2e990b090c042451ecf3225b5ad448f397442077a42b294a7cb1362258f",
+  "schema_version": 1,
+  "school_key": "gonzaga"
+}
