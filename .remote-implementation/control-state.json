@@ -1033,18 +1033,19 @@
     "fresno-state-expansion-release-production-proof-0001",
     "gonzaga-expansion-phase0-0002",
     "gonzaga-expansion-stage2-census-0001",
-    "gonzaga-expansion-stage2-main-refresh-0001"
+    "gonzaga-expansion-stage2-main-refresh-0001",
+    "gonzaga-expansion-stage2-census-0003"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "7d6d4ef2d465ed5b74da55737d515fe785b91284",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "gonzaga-expansion-stage2-census-0003",
+  "active_request_sha256": "4339c4ff471573ff6b9448e0ef84f89a04e8d1e0e52dabc516687946357f61a5",
+  "active_school_key": "gonzaga",
+  "active_target_branch": "data/gonzaga-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2059,8 +2060,11 @@
     "target_predecessor_sha": "d3156241be8c1c2328c5d2d59bd21d56a46cbf92",
     "target_sha": "46759ab82d039538debb97b64640246f9d979e4f"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49056982487",
+  "lock_acquisition_request_commit": "03800dc1c3f952626199fb67c2d6e98aed602c4e",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
