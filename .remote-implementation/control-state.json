@@ -1040,18 +1040,19 @@
     "gonzaga-expansion-stage2-proposal-0002",
     "gonzaga-expansion-stage2-gate1-fill-0001",
     "gonzaga-expansion-stage2-preseal-0001",
-    "gonzaga-expansion-stage2-seal-0001"
+    "gonzaga-expansion-stage2-seal-0001",
+    "gonzaga-expansion-stage2-apply-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:49130371104:1",
+  "active_operation": "STAGE2_SEALED_APPLY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "gonzaga-expansion-stage2-apply-0001",
+  "active_request_sha256": "b9938b730b62a0c920ae6a793089ff9c1433abbb900a91bd0a2c8b9f6ef54d60",
+  "active_school_key": "gonzaga",
+  "active_target_branch": "data/gonzaga-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2084,8 +2085,11 @@
     "target_branch": "data/gonzaga-onboarding",
     "target_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49130371104",
+  "lock_acquisition_request_commit": "7e4f0bb1e8dc1e5e677c6d1feb470fdb028dff3b",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
