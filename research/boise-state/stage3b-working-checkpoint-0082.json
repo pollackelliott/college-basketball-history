@@ -1,0 +1,72 @@
+{
+  "checkpoint": "0082",
+  "school_key": "boise-state",
+  "status": "STAGE_3B_VENUE_RESEARCH_COMPLETE_PREFLIGHT_PENDING",
+  "parent_checkpoint": "efadeecf7ca64b34a8098a1c0cb9d212760e4644",
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "authority": "Control Center authorized completion after exact NCAA evidence; owner supplied original program screenshot.",
+  "counts": {
+    "games": 254,
+    "regular_season_preserved": 219,
+    "postseason": 35,
+    "exact_site_resolved": 23,
+    "researched_unresolved": 12,
+    "pending_mandatory_exact_site": 0,
+    "owner_score_disposition_pending": 0
+  },
+  "evidence": {
+    "source": "https://www.tacomasportsmuseum.org/2004-01-23/",
+    "member": "evidence/1970-west-regional-owner-program-draw.jpeg",
+    "sha256": "223b454760c08609c39c4021ecca64db0d1fcf58e74a172153809664bb17c757",
+    "bytes": 113541,
+    "assignments": [
+      {
+        "id": "BOISE-EXP-S1-1969-027",
+        "date": "1970-03-05",
+        "opponent": "uc-riverside",
+        "score": "L 71-83",
+        "site": "NEUTRAL",
+        "venue": "Olson Auditorium",
+        "city": "Parkland",
+        "state": "WA",
+        "round": "Regional semifinal",
+        "literal": "Olson Auditorium, PLU"
+      },
+      {
+        "id": "BOISE-EXP-S1-1969-028",
+        "date": "1970-03-07",
+        "opponent": "sacramento-state",
+        "score": "W 63-61",
+        "site": "NEUTRAL",
+        "venue": "Memorial Fieldhouse",
+        "city": "Tacoma",
+        "state": "WA",
+        "round": "Third place",
+        "literal": "UPS Fieldhouse"
+      }
+    ],
+    "limitations": "Program establishes the scheduled site for each session; accepted game results and dates corroborate bracket identity. Prior Sacramento date assertion preserved. PLU and UPS institutional facility histories authenticate physical names and Parkland locality. Current-main two Puget Sound registry keys are flagged for serialized identity reconciliation; no shared reference mutation. No numeric IDs assigned for venues absent from immutable base."
+  },
+  "artifact": {
+    "name": "boise-state-stage3b-checkpoint-0082.zip",
+    "sha256": "3d095dcc6c57d99ef9ffcadc35f95d3f010e87a5866cc6f3d58f838536ea8727",
+    "bytes": 14946088,
+    "library_file_id": "libfile_36e912c5685081918511e8590420e618",
+    "file_id": "file_000000005b1c8212b3661f42806da942",
+    "members": 50,
+    "manifested_members": 49,
+    "manifest_sha256": "33bfc07f4084df4b673127f54a8b94a4e86b6a0e8c577c17b82ca363c75b9ce4",
+    "ledger_sha256": "8ec02f5e1db9ae5506434e2bc22d9142c110087fe18e2167899f3629d95891e1",
+    "venues_sha256": "faf14ca3fd12d75e8c1504523c60dc2f65eb6de1541aab78b79f04fde2c74f10",
+    "evidence_sha256": "612ca9a09baf8b2a926b60a0cf81b43263b5307fa2e0025eacc53df8c439c07e",
+    "status_sha256": "d7bafe1adca46123915f9291417c82d2f005910fa6cefc29d69338a350aa0cea"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Separate persistent Library readback byte-identical and all 49 manifest members checked; 254 rows, exactly two postseason rows changed only Stage3B fields; 43 prior members unchanged; all 12 residual dispositions, owner approvals, Denver score and regular-season evidence preserved."
+  },
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "next": "Complete conference authoring chronology and permanent Stage4 preflight, independently verify Stage3B closeout. No renewed venue research."
+}
