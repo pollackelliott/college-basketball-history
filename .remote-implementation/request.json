@@ -10,8 +10,8 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": false,
-    "stage2_current_main_refresh": true,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
@@ -22,28 +22,33 @@
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "Continue authorized Stage 2 after exact partial-score compatibility repair. Mechanical disjoint current-main refresh only, no Owner Gate 1, Gate 2, sealed apply or release.",
-    "origin": "Verified blocked census sequence 990, control becc46ee0174f6abf2a71adb0bf72d5463afcbe1; verified PR #818 merge 7d6d4ef2d465ed5b74da55737d515fe785b91284."
-  },
-  "current_main_refresh_authorization": {
-    "approved": true,
-    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
-    "authorization_basis": "Existing Stage 2 Proceed and explicit Control Center partial-score repair authorization, checkpoint 0002. PR #818 exact candidate passed; merge parents/tree independently verified. Eight target-only and seven main-only paths disjoint; permanent refresh must independently prove disjointness and preserve Integration Freeze. No new historical authority."
+    "authorization": "Existing Stage 2 authority and explicit Control Center partial-score repair authorization, checkpoint 0002. Fresh permanent Stage 2 capability census after independently verified disjoint main refresh; ordinary narrowly guarded display normalization and recensus if indicated. No Gate 1, Gate 2, apply or release authority.",
+    "origin": "Verified Stage 2 current-main refresh sequence 991, control 45922f2cae76ab8267a6805ce023b7c7e03f456c; verified PR #818 merge 7d6d4ef2d465ed5b74da55737d515fe785b91284."
   },
   "expected_protected_main_sha": "7d6d4ef2d465ed5b74da55737d515fe785b91284",
   "integration_freeze_sha256": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "operation": "STAGE2_CENSUS",
   "phase0_successor": {
     "path": ".remote-implementation/successors/gonzaga/gonzaga-expansion-phase0-0002/successor-manifest.json",
     "sha256": "89e085c32490d31e020184a68184828bb492b91fde73e970df5dedbbf947c965"
   },
-  "previous_control_state_commit": "becc46ee0174f6abf2a71adb0bf72d5463afcbe1",
-  "previous_control_state_sha256": "5c8894d5785ab872477019e0a16afb9a5954d712490c706a217162e6472be0cd",
-  "request_id": "gonzaga-expansion-stage2-main-refresh-0001",
+  "phase_continuation": {
+    "display_request_id": "gonzaga-expansion-stage2-display-0002",
+    "initial_census_request_id": "gonzaga-expansion-stage2-census-0003",
+    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
+    "recensus_request_id": "gonzaga-expansion-stage2-census-0004"
+  },
+  "previous_control_state_commit": "45922f2cae76ab8267a6805ce023b7c7e03f456c",
+  "previous_control_state_sha256": "fc9b3e37eac14b357c1d9502c084389cd9b33ccdb30c785fd86b5064b18afe56",
+  "request_id": "gonzaga-expansion-stage2-census-0003",
   "schema_version": 1,
   "school_key": "gonzaga",
   "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/gonzaga/gonzaga-expansion-stage2-main-refresh-0001/successor-manifest.json",
+    "sha256": "795b4176428a4895c03fc575bfafc2a95a676daaa9d0f9d88bb8b9ed71f32176"
+  },
   "target_branch": "data/gonzaga-onboarding",
-  "target_sha": "d3156241be8c1c2328c5d2d59bd21d56a46cbf92"
+  "target_sha": "46759ab82d039538debb97b64640246f9d979e4f"
 }
