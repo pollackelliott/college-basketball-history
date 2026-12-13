@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "checkpoint": "0005",
+  "school_key": "tulsa",
+  "status": "STAGE_1_INCOMPLETE_OWNER_ACCOUNTING_AND_PARTICIPATION_REFERRAL",
+  "stage1_complete": false,
+  "parent_checkpoint": {
+    "commit": "f6e4b96aa9a20f7430eb7154f4c9e06250c4c032",
+    "zip_sha256": "844627d07d75931d164915552c1710d300298fa616626fea92bdffef07236bb4"
+  },
+  "protected_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "authority": {
+    "research_only": true,
+    "implementation_authorized": false,
+    "owner_stage1_authority_persists": true
+  },
+  "artifact": {
+    "filename": "tulsa-stage1-checkpoint-0005.zip",
+    "sha256": "a807ce163b4b01e1929d0b86cb1552bb6e61139a15fd3dcf6e60c13a541287b5",
+    "bytes": 118788,
+    "library_file_id": "libfile_6805ce417a5c8191817be1287a663c92",
+    "file_id": "file_0000000020348212b74aa9dfdbc623bf",
+    "conversation_file_id": "file_000000004d0c8212b2a0cd485515d5e9",
+    "manifested_members": 12,
+    "all_member_hashes_verified": true,
+    "unchanged_parent_payload_members": 11,
+    "storage": "Local exact ZIP and exported snapshot, Library upload succeeded; independent Library retrieval not claimed."
+  },
+  "counts": {
+    "candidate_rows": 2831,
+    "unchanged_parent_rows": 2831,
+    "historical_changes": 0,
+    "candidate_wins": 1560,
+    "candidate_losses": 1271,
+    "open_residuals": 109
+  },
+  "ledger_sha256": "b1b9103292513e0a59c4b566a043ce3211cb961d5fac96f13d5cfe953ffad67e",
+  "evidence_member_sha256": "4e93f95af1f3549d07006bcc47cce0d3de6570f35da605b8e810f23d1a9ee9cf",
+  "blockers": {
+    "1916-17": {
+      "identified_games": 18,
+      "identified_record": "10-8",
+      "institutional_heading": "11-7",
+      "recommendation": "Preserve detailed ledger and competing aggregate; no forced reversal. Control Center exact accounting disposition required.",
+      "sources": [
+        "https://utulsa.libanswers.com/SpecColl/faq/436083",
+        "https://digitalcoll.utulsa.edu/search?c=Yearbooks&cc=Yearbooks&ln=en",
+        "https://gateway.okhistory.org/ark:/67531/metadc1783206/m1/1/",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/tulsahurricane.com/documents/2015/10/27/TU_MBBall_2015.pdf?timestamp=20151027042810#page=127"
+      ],
+      "limits": "Original yearbook inaccessible; older guide repeats contradiction; screenshot unavailable."
+    },
+    "1942-43": {
+      "game_id": "TULSA-S1-1942-001",
+      "assertion": "0-2 administrative forfeit, Jan 9 vs older Jan 19",
+      "participation": "UNESTABLISHED",
+      "new_source": "https://newspaperarchive.com/daily-capital-news-jan-15-1943-p-1/",
+      "limits": "Indexed summary reports three days practice before later road trip; full article behind subscription; no proof of participation or cancellation.",
+      "recommendation": "Preserve administrative assertion; no inferred admission/exclusion. Exact archival proof or Control Center authorized eligibility treatment required."
+    }
+  },
+  "next": "Control Center disposition; no repeated broad research. Canonical reconciliation and taxonomy remain; permanent audit and independent verification before Stage 2."
+}
