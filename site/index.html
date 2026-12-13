@@ -354,11 +354,13 @@ function gameSortValue(game) {
 }
 
 function scoreText(game) {
-  if (!game.scoreKnown || game.teamScore == null || game.oppScore == null) return "—";
+  if (game.teamScore == null && game.oppScore == null) return "—";
+  const teamScore = game.teamScore ?? "?";
+  const opponentScore = game.oppScore ?? "?";
   const overtime = game.overtimePeriods > 0
     ? ` (${game.overtimePeriods === 1 ? "OT" : `${game.overtimePeriods}OT`})`
     : "";
-  return `${game.teamScore}–${game.oppScore}${overtime}`;
+  return `${teamScore}–${opponentScore}${overtime}`;
 }
 
 function resolvedConferenceMembership(game, teamKey) {
@@ -2550,7 +2552,7 @@ function longestStreakSpanText(streak) {
 
 function largestVictoryFor(games, teamKey, teamA, teamB) {
   return [...games]
-    .filter((game) => game.scoreKnown && canonicalWinnerKey(game, teamA, teamB) === teamKey)
+    .filter((game) => game.scoreKnown && game.scores[teamA] != null && game.scores[teamB] != null && canonicalWinnerKey(game, teamA, teamB) === teamKey)
     .map((game) => ({ game, margin: Math.abs(game.scores[teamA] - game.scores[teamB]) }))
     .sort((a, b) => b.margin - a.margin || gameSortValue(b.game).localeCompare(gameSortValue(a.game)))[0]?.game || null;
 }
@@ -2618,14 +2620,14 @@ function matchupHistoryMarkup(teamA, teamB, games) {
   const teamBProgram = opponentProfile(teamA, teamB);
   const sorted = [...games].sort((a, b) => gameSortValue(b).localeCompare(gameSortValue(a)));
   const rows = sorted.map((game) => {
-    const scoreA = game.scoreKnown && game.scores[teamA] != null ? game.scores[teamA] : "—";
-    const scoreB = game.scoreKnown && game.scores[teamB] != null ? game.scores[teamB] : "—";
+    const scoreA = game.scores[teamA] ?? "—";
+    const scoreB = game.scores[teamB] ?? "—";
     const winner = canonicalWinnerKey(game, teamA, teamB);
     return `<tr><td>${esc(formatGameDate(game))}</td><td>${seriesScoreMarkup(scoreA, teamAProgram, winner, teamA)}</td><td>${seriesScoreMarkup(scoreB, teamBProgram, winner, teamB)}</td><td>${esc(game.site || "Unknown")}</td><td>${esc(game.venue || "—")}</td><td>${esc(game.location || "—")}</td><td>${esc(gameTypeLabel(game, teamA))}</td><td>${administrativeChip(game)}</td></tr>`;
   }).join("");
   const mobileRows = sorted.map((game) => {
-    const scoreA = game.scoreKnown && game.scores[teamA] != null ? game.scores[teamA] : "—";
-    const scoreB = game.scoreKnown && game.scores[teamB] != null ? game.scores[teamB] : "—";
+    const scoreA = game.scores[teamA] ?? "—";
+    const scoreB = game.scores[teamB] ?? "—";
     const outcome = game.results?.[teamA] || "—";
     const winner = canonicalWinnerKey(game, teamA, teamB);
     const scoreAMarkup = seriesScoreMarkup(scoreA, teamAProgram, winner, teamA);
