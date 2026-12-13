@@ -1047,15 +1047,15 @@
   "active_lock_commit": "ca8eabc353e375c514ec0f123a4fc88ce43f7ee8",
   "active_lock_owner": "github-actions:49130371104:1",
   "active_operation": "STAGE2_SEALED_APPLY",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "16d13f886843e72c771e884a572be368c1276248",
+  "active_prepared_tree_sha": "8e38cd4f10563e8ddcb00b2c11de11eaa8fe804d",
   "active_request_id": "gonzaga-expansion-stage2-apply-0001",
   "active_request_sha256": "b9938b730b62a0c920ae6a793089ff9c1433abbb900a91bd0a2c8b9f6ef54d60",
   "active_school_key": "gonzaga",
   "active_target_branch": "data/gonzaga-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/gonzaga/gonzaga-expansion-stage2-apply-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "e98fd6a795c301620ef00d4ba513d09e2f666b6e96f4d20269faa3ca9e020cec",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2091,5 +2091,5 @@
   "lock_acquisition_request_commit": "7e4f0bb1e8dc1e5e677c6d1feb470fdb028dff3b",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
