@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "checkpoint": "0006",
+  "school_key": "tulsa",
+  "status": "STAGE_1_INCOMPLETE_OWNER_DISPOSITIONS_RECORDED_TAXONOMY_REPAIRED",
+  "stage1_complete": false,
+  "parent_checkpoint": {
+    "commit": "1fab3b3ad14440a70dd83e2a6049f0638bba7f9d",
+    "zip_sha256": "a807ce163b4b01e1929d0b86cb1552bb6e61139a15fd3dcf6e60c13a541287b5"
+  },
+  "protected_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "authority": {
+    "research_only": true,
+    "implementation_authorized": false,
+    "owner_stage1_authority_persists": true,
+    "owner_dispositions_recorded": true,
+    "permanent_registry_bound": false,
+    "owner_authority_member_sha256": "763a2fe42a5a3651af25979fe039437989643546aeab05e0b32395770594d71d",
+    "source": "Explicit CONTROL CENTER AUTHORIZATION — TULSA in current school Research conversation, 2026-12-13",
+    "dispositions": {
+      "1916-17": "Retain all 18 identified games and their 10–8 record. Preserve the institutional 11–7 assertion as unresolved source-accounting contradiction.",
+      "1942-43": "Approve competitive-game nonadmission due to unestablished participation. Preserve the administrative forfeit, competing dates and literal evidence without asserting that the game never occurred."
+    }
+  },
+  "artifact": {
+    "filename": "tulsa-stage1-checkpoint-0006.zip",
+    "sha256": "d5b5ffb71ca752df2c0bcbf51f4f9b4fd1a90d13c93fd8209319a9a2e4d0d460",
+    "bytes": 229235,
+    "conversation_file_id": "file_0000000090d882128d08e28358745944",
+    "file_id": "file_00000000a8348212bb77e7a7e6053160",
+    "library_file_id": "libfile_6982c298a734819182d77cbfa0fc5384",
+    "manifested_members": 16,
+    "all_member_hashes_verified": true,
+    "original_parent_payload_members_preserved": 12,
+    "original_manifest_preserved_under_overlay": true,
+    "storage": "Exact local ZIP and exported snapshot; Library upload succeeded, no independent roundtrip claim"
+  },
+  "counts": {
+    "preserved_candidate_rows": 2831,
+    "working_included_rows": 2830,
+    "owner_approved_nonadmission": 1,
+    "taxonomy_changes": 133,
+    "previous_unknown_resolved": 98,
+    "other_taxonomy_corrections": 35,
+    "working_taxonomy_counts": {
+      "REGULAR_SEASON": 2670,
+      "POSTSEASON": 35,
+      "NCAA_TOURNAMENT": 28,
+      "CONFERENCE_TOURNAMENT": 97
+    }
+  },
+  "original_candidate_ledger_sha256": "b1b9103292513e0a59c4b566a043ce3211cb961d5fac96f13d5cfe953ffad67e",
+  "working_included_ledger_sha256": "0825bfc392b95c26e602de1b7ec403a9bbf1be151847a02429e0f833ce540f00",
+  "taxonomy_evidence_sha256": "b8ec3664858190feb3345d1dbd191c60678df706c6621036ec23c341fb173bb2",
+  "canonical_recovery": {
+    "source_ref": "48b09fb01543638f66e898663d2b114b140a4d6b",
+    "blob_sha": "ee2ea74d4a536ca64f67a912dd495867a426ac85",
+    "candidate_target_line_count": 1091,
+    "status": "PINNED_SOURCE_RETRIEVABLE_VIA_CONNECTOR_NOT_RECONCILED",
+    "local_codeload": "DNS failure; do not repeat identical attempt"
+  },
+  "next": "Complete canonical reconciliation and final taxonomy review; construct exact COMPOSED_COVERAGE_V2 candidate and registry binding, coordinate any protected-main merge with Control Center; permanent audit/closeout/independent verification. No Stage 2 authorization."
+}
