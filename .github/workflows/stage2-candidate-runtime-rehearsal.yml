@@ -1375,6 +1375,7 @@ jobs:
                   scratch / 'candidate-census',
                   tool_repo=candidate,
                   historical_game_type_challenge_path=challenge_path,
+                  phase0_preview_bytes=authority.get('phase0_preview_bytes'),
               )
               candidate_universe = candidate_census_decision_universe(census)
               preflight = (census.get('status') or {}).get('preflight') or {}
@@ -1399,6 +1400,7 @@ jobs:
                   scratch / 'candidate-proposal',
                   tool_repo=candidate,
                   historical_game_type_challenge_path=challenge_path,
+                  phase0_preview_bytes=authority.get('phase0_preview_bytes'),
                   venue_reconciliation_bytes=authority.get(
                       'venue_reconciliation_bytes'
                   ),

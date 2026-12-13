@@ -332,6 +332,70 @@ class RemoteStage2ProposalTests(unittest.TestCase):
         with self.assertRaises(Stop):
             check(plan, bad)
 
+    def test_frozen_competitive_warning_population_exact_and_fail_closed(self):
+        receipt = next(iter(proposal.FROZEN_COMPETITIVE_WARNING_RECEIPTS.values()))
+        games = receipt["games"]
+        freeze = {
+            "kind": proposal.EXPANSION_FREEZE_KIND,
+            "status": "INTEGRATION_FROZEN",
+            "school_key": receipt["school_key"],
+            "research_freeze_zip_sha256": receipt["research_freeze_zip_sha256"],
+            "package_member_sha256": {k: receipt[k] for k in
+                                      ("source-games.csv", "source-notes.md")},
+            "source_game_semantic_guard": {
+                "snapshot_sha256": receipt["semantic_snapshot_sha256"],
+                "snapshot": {"rows": {
+                    sid: dict(zip(("team_score","opponent_score","played_result"), scores),
+                              curated_game_type="REGULAR_SEASON")
+                    for sid, scores in games.items()}},
+            },
+        }
+        raw = canonical_json_bytes(freeze)
+        warnings = [f"{sid}: exhibition-like wording requires manual confirmation" for sid in games]
+        plan = {"warnings": warnings, "blockers": [], "package": {"warnings": warnings, "errors": []}}
+        authority = {"school_key": receipt["school_key"], "stage2_status": "CAPABILITY_CENSUS_READY",
+                     "preflight": {"blocker_count": 0}, "integration_freeze_sha256": sha(raw),
+                     "semantic_snapshot_sha256": receipt["semantic_snapshot_sha256"],
+                     "artifact_sha256": {"plan.json": sha(canonical_json_bytes(plan))}}
+        kind = "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT"
+
+        def check(doc=plan, frozen=freeze, auth=authority, count=len(warnings), bind=True):
+            data = canonical_json_bytes(doc)
+            context = dict(auth, artifact_sha256={"plan.json": sha(data)})
+            bindings = {sha(raw): receipt} if bind else {}
+            with patch.object(proposal, "FROZEN_COMPETITIVE_WARNING_RECEIPTS", bindings), \
+                    patch.object(proposal, "git_show_bytes", return_value=data):
+                return proposal._accepted_expansion_legacy_warnings(
+                    kind=kind, authority=context, authority_path="census/checkpoint-manifest.json",
+                    warning_count=count, freeze_bytes=canonical_json_bytes(frozen),
+                    control_commit="a"*40, source_repo=ROOT)
+        self.assertEqual(check(), warnings)
+        for altered in (warnings[:-1], warnings + ["OTHER: exhibition-like wording requires manual confirmation"],
+                        [warnings[0]] * len(warnings), warnings[:-1] + ["OTHER: unrelated warning"]):
+            with self.subTest(warnings=altered):
+                with self.assertRaisesRegex(Stop, "WARNINGS_PRESENT"):
+                    check(dict(plan, warnings=altered, package={"warnings": altered, "errors": []}),
+                          count=len(altered))
+        for changed in (dict(freeze, school_key="other"), dict(freeze, research_freeze_zip_sha256="0"*64),
+                        dict(freeze, package_member_sha256={}), dict(freeze, status="OTHER")):
+            with self.assertRaisesRegex(Stop, "WARNINGS_PRESENT"):
+                check(frozen=changed)
+        for changed in (dict(authority, school_key="other"),
+                        dict(authority, preflight={"blocker_count":1}),
+                        dict(authority, integration_freeze_sha256="0"*64)):
+            with self.assertRaisesRegex(Stop, "WARNINGS_PRESENT"):
+                check(auth=changed)
+        with self.assertRaisesRegex(Stop, "WARNINGS_PRESENT"):
+            check(bind=False)
+        with self.assertRaisesRegex(Stop, "WARNING_SET_MISMATCH"):
+            check(dict(plan, package={"warnings": [], "errors": []}))
+
+    def test_live_proposal_candidate_preserves_authenticated_chronology_preview(self):
+        workflow = (ROOT / ".github/workflows/stage2-candidate-runtime-rehearsal.yml").read_text()
+        route = workflow.split("steps.authority.outputs.mode == 'LIVE_PROPOSAL_AFTER_CENSUS' &&", 1)[1]
+        route = route.split("print('EXACT_LIVE_PROPOSAL_AFTER_CENSUS_REPLAY=PASS')", 1)[0]
+        self.assertEqual(route.count("phase0_preview_bytes=authority.get('phase0_preview_bytes')"), 2)
+
     def test_expansion_census_legacy_warning_is_authenticated(self):
         warning = (
             "LEGACY-001: curated venue 'Allen Fieldhouse' absent from venues.csv "
