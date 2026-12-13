@@ -1,0 +1,64 @@
+{
+  "checkpoint": "0080",
+  "school_key": "boise-state",
+  "status": "STAGE_3B_BLOCKED_MANDATORY_NCAA_EXACT_SITE",
+  "parent_checkpoint": "af42779e8a8d62fa03fd5201794006ded770a48a",
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season_preserved": 219,
+    "postseason": 35,
+    "exact_site_resolved": 21,
+    "researched_unresolved": 12,
+    "pending_mandatory_exact_site": 2,
+    "owner_score_disposition_pending": 0,
+    "owner_score_corrections_applied": 1
+  },
+  "owner_approval": {
+    "response": "Approved. Proceed",
+    "approved_checkpoint": "af42779e8a8d62fa03fd5201794006ded770a48a",
+    "game_id": "BOISE-EXP-S1-RECIP-1939-003",
+    "date": "1940-03-18",
+    "opponent": "Denver",
+    "before": "L 35-77",
+    "after": "L 38-77",
+    "proposal_sha256": "17bf822782453a268df17b80c3171fd323cf21ece8da4fe85f331e0c9f9ab259",
+    "approval_member_sha256": "763c5d44fb25eab29152837d83223b3284d7303db2e75d5ecd03eda3d05b813b",
+    "status": "APPLIED; original source assertion and all evidence preserved"
+  },
+  "blocker": {
+    "ids": [
+      "BOISE-EXP-S1-1969-027",
+      "BOISE-EXP-S1-1969-028"
+    ],
+    "location": "Tacoma, WA",
+    "candidate": "Memorial Fieldhouse (unconfirmed)",
+    "original_program": "https://www.tacomasportsmuseum.org/2004-01-23/",
+    "archival_locator": "Dick Kunkle, Red-Hot Californians Shock Loggers 83-72, Tacoma News Tribune, March 8, 1970, Doug McArthur scrapbooks, University of Puget Sound archives",
+    "locator_source": "https://historylink.org/File/23627",
+    "control_center_packet_sha256": "309a589e0d9df6212f893902863f7f624f29159b0085cd2c431cbb54360f1f2b",
+    "status": "CONTROL_CENTER_DIRECTION_REQUIRED; no exact venue assigned; no acceptance bypass"
+  },
+  "artifact": {
+    "name": "boise-state-stage3b-checkpoint-0080.zip",
+    "sha256": "bb1dd3b856e487c0f64667a981561762c914c9d5e5fb46bfaad3ed726b64f248",
+    "bytes": 14832822,
+    "library_file_id": "libfile_f89d54eae7b48191a66c35e07ee7eef1",
+    "file_id": "file_000000004cb0821297835260cdc5c615",
+    "library_path": "/boise-state-stage3b-checkpoint-0080.zip",
+    "members": 48,
+    "manifested_members": 47,
+    "manifest_sha256": "14a6ce2b3a8c2b68bb33395bf5148d73e341f6d5506460235d4142cbfd4c78d3",
+    "ledger_sha256": "6854cb260928380d19655bc487a76e031256a6e5c6464deee4804123f9ac415e",
+    "status_sha256": "32cecd0f1ae2c85db0769faece09996b22579f7c0d26d259517df33b946ba5dc",
+    "pending_sha256": "6ea998743aeeb30c246f95bec57efcb3ab5f96d8bb56b597ecf9161e32da3780"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Separate executable persistent Library readback verified all 47 manifested members and exact parent SHA; 43 parent members byte-identical, 254 IDs unchanged, exactly one authorized historical field correction plus appended provenance, all 219 regular-season rows and original source literals unchanged, exact 21/12/2 partition and pending queue unchanged, owner approval hash-bound."
+  },
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "next": "Control Center direction for exact NCAA venue evidence or applicable governing authority. No repeated research, no waiver. Conference chronology and permanent Stage 4 preflight remain pending at Stage 3B closeout."
+}
