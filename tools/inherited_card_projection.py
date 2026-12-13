@@ -35,6 +35,32 @@ def install_renderer(raw):
     return raw[:start] + part.replace(anchor, code + anchor) + raw[end:]
 
 
+def validate_scope_boundary(inherited, supplemental, boundary):
+    """Permit only an exactly contained continuation of one physical tenure.
+
+    The immutable renderer populations have already been authenticated. A
+    supplemental interval crossing the D1 boundary must end with the same
+    single, finite inherited interval, starting exactly at that boundary.
+    No conflicting physical tenure may intersect that overlap.
+    """
+    require(all(row[3] >= boundary for row in inherited),
+            "inherited and supplemental scope overlap")
+    for row in supplemental:
+        end = row[2].split("–")[-1]
+        require(not row[4] and row[3] < boundary and end.isdigit(),
+                "inherited and supplemental scope overlap")
+        end = int(end)
+        if end <= boundary:
+            continue
+        require(row[2] == f"{row[3]}–{end}", "unsupported supplemental overlap")
+        matches = [old for old in inherited if old[3] < end]
+        require(len(matches) == 1, "conflicting inherited overlap")
+        old = matches[0]
+        require(old[0] == row[0] and old[1] == row[1] and not old[4]
+                and old[3] == boundary and old[2] == f"{boundary}–{end}",
+                "unsupported same-facility overlap")
+
+
 def authenticate(repo, sealed, main, school, old, spec):
     home = spec["entry"]["home"]
     inherited = home["inherited_projection"]
@@ -62,12 +88,7 @@ def authenticate(repo, sealed, main, school, old, spec):
             and supplemental["homeRows"] == inherited["supplemental_rows"],
             "exact inherited or supplemental renderer mismatch")
     boundary = int(pp["d1_since_season"][:4])
-    require(all(row[3] >= boundary for row in inherited["rows"])
-            and all(not row[4] and row[3] < boundary
-                    and row[2].split("–")[-1].isdigit()
-                    and int(row[2].split("–")[-1]) <= boundary
-                    for row in inherited["supplemental_rows"]),
-            "inherited and supplemental scope overlap")
+    validate_scope_boundary(inherited["rows"], inherited["supplemental_rows"], boundary)
     combined = sorted(inherited["supplemental_rows"] + inherited["rows"], key=lambda r:r[3])
     require(home["expected"] == combined
             and {p["venue_id"] for p in home["patches"]} == {row[0] for row in combined},

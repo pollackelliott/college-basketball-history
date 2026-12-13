@@ -217,6 +217,18 @@ class InheritedCardRouteTests(unittest.TestCase):
         self.assertEqual(route_for_paths(paths, "workflow_dispatch",
                                         inherited_card_verified=True), "REPLAY")
 
+class GonzagaInheritedCardRouteTests(unittest.TestCase):
+    def test_exact_route_and_negative_scope(self):
+        import ci_stage2_rehearsal_scope as guard
+        paths = guard.GONZAGA_INHERITED_CARD_PATHS
+        self.assertEqual(route_for_paths(paths, "pull_request"), "REPLAY")
+        self.assertEqual(route_for_paths(paths, "pull_request", inherited_card_verified=True), "DISJOINT")
+        for altered in (paths | {"tools/onboarding_plan.py"}, paths - {"tools/inherited_card_projection.py"}):
+            self.assertEqual(route_for_paths(altered, "pull_request", inherited_card_verified=True), "REPLAY")
+        self.assertEqual(route_for_paths(paths, "workflow_dispatch", inherited_card_verified=True), "REPLAY")
+        self.assertFalse(guard.verify_inherited_card_candidate(ROOT, "0"*40, paths))
+
+
 class FresnoReconciliationRouteTests(unittest.TestCase):
     def test_exact_witness_only_and_negative_bindings(self):
         import ci_stage2_rehearsal_scope as guard

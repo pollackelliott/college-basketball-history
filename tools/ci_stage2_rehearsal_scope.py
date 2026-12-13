@@ -79,11 +79,29 @@ INHERITED_CARD_CONTROL = "44c4be960d6464c5af125daf1c7d1f23f1fdac70"
 INHERITED_CARD_TARGET = "a626b17c0448894ca764517a9a30b35d9557e0a0"
 
 
+# This exact second topology is independently rehearsed against the original
+# unapproved Gonzaga Preview. No branch-name or general post-seal exemption.
+GONZAGA_INHERITED_CARD_PATHS = frozenset({
+    "tools/inherited_card_projection.py",
+    "tests/test_expansion_inherited_card_projection.py",
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+    "docs/card-presentation-corrections.md",
+})
+GONZAGA_INHERITED_CARD_BASE = "48b09fb01543638f66e898663d2b114b140a4d6b"
+GONZAGA_INHERITED_CARD_CONTROL = "10c41a0e6f7ddc329c05b07ef5325523b8383d2f"
+GONZAGA_INHERITED_CARD_TARGET = "16d13f886843e72c771e884a572be368c1276248"
+
+
 def verify_inherited_card_candidate(repo, base, paths):
-    if base != INHERITED_CARD_BASE or set(paths) != INHERITED_CARD_REPAIR_PATHS:
+    if base == INHERITED_CARD_BASE and set(paths) == INHERITED_CARD_REPAIR_PATHS:
+        bindings = (("refs/heads/control/remote-implementation", INHERITED_CARD_CONTROL),
+                    ("refs/heads/data/san-diego-state-onboarding", INHERITED_CARD_TARGET))
+    elif base == GONZAGA_INHERITED_CARD_BASE and set(paths) == GONZAGA_INHERITED_CARD_PATHS:
+        bindings = (("refs/heads/control/remote-implementation", GONZAGA_INHERITED_CARD_CONTROL),
+                    ("refs/heads/data/gonzaga-onboarding", GONZAGA_INHERITED_CARD_TARGET))
+    else:
         return False
-    bindings = (("refs/heads/control/remote-implementation", INHERITED_CARD_CONTROL),
-                ("refs/heads/data/san-diego-state-onboarding", INHERITED_CARD_TARGET))
     for ref, sha in bindings:
         require(git(repo, "ls-remote", "origin", ref).decode().split() == [sha, ref],
                 "inherited card candidate authority moved: " + ref)
@@ -374,7 +392,8 @@ def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=Fals
     applicable = bool(paths) and (paths <= RESEARCH_PATHS or
                                   (bootstrap and paths == BOOTSTRAP_PATHS) or
                                   (presentation_verified and paths == PRESENTATION_BLOBS.keys()) or
-                                  (inherited_card_verified and paths == INHERITED_CARD_REPAIR_PATHS) or
+                                  (inherited_card_verified and paths in
+                                   (INHERITED_CARD_REPAIR_PATHS, GONZAGA_INHERITED_CARD_PATHS)) or
                                   (gonzaga_chronology_verified and paths ==
                                    GONZAGA_CHRONOLOGY_BLOBS.keys() | GONZAGA_CHRONOLOGY_ROUTING) or
                                   (gonzaga_freeze_verified and paths ==
