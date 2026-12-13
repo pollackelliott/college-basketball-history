@@ -1,0 +1,38 @@
+{
+  "checkpoint": "0084",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "status": "STAGE_4_WAITING_AUTHENTICATED_GIT_TRANSPORT",
+  "parent_checkpoint": "e867d28fd38caa6c4f798d8935fbc30a638d8d40",
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "stage4_authority": "Owner Proceed after verified Stage 3B 0083",
+  "parent_artifact": {
+    "name": "boise-state-stage3b-checkpoint-0083.zip",
+    "sha256": "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0",
+    "file_id": "file_0000000045a88212ae2d4be878fb6847",
+    "library_file_id": "libfile_42ad926bb0d8819183cda5dc79c527bd",
+    "verified_manifested_members": 55
+  },
+  "tools": {
+    "artifact_id": 16661590306,
+    "sha256": "3f77edf4b19665e5c46d5039b91fa77c32c6979735ab07c9e6b5f581b0642c21",
+    "verification": "COMPLETE",
+    "file_count": 167
+  },
+  "transport": {
+    "branch": "research/stage4-git-requests/boise-state-0083",
+    "request_commit": "5000d9e4bb8d5cf236aada0e9c2e1d024111c797",
+    "request_path": ".github/stage4-git-request.json",
+    "validation_mode": "PROTECTED_MAIN",
+    "run_id": 49129113517,
+    "url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/49129113517",
+    "last_observed_status": "in_progress",
+    "conclusion": null
+  },
+  "scope": "Existing generic authenticated Git-object transport per research-portable-execution.md. No new workflow files, no school data or shared registry mutations, no reconstructed historical Git state. Original 0083 archive preserved exactly. Stage4 authoring not yet executed.",
+  "next": "Recover this receipt; inspect exact run once. On successful exact artifact, download and invoke unchanged verified tools/research_stage4_git_transport.py run against original 0083 archive with bound main/base/school/checkpoint SHA; independently verify terminal Stage4 checkpoint; stop at owner NON_D1 scan. If failure, classify exact failure before any retry. If main moved, follow current-main guard rather than silently rebinding.",
+  "stage3b_complete": true,
+  "stage4_complete": false,
+  "stage5_authorized": false
+}
