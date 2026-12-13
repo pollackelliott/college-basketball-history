@@ -1,0 +1,72 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 4,
+      "discrepancy": 1,
+      "identity": 1
+    },
+    "decision_count": 6,
+    "decision_fields": {
+      "game_identity": 1,
+      "score": 2,
+      "site_type": 3
+    },
+    "site_or_han_review_decision_ids": [
+      "CONDITIONAL-DISCREPANCY-GONZAGA-EXP-OSU-012-CBBG-0117762-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-GONZAGA-EXP-OSU-012-CBBG-0117766-SITE_TYPE",
+      "DISCREPANCY-GONZAGA-1990-91-004-SITE_TYPE"
+    ],
+    "warning_count": 6
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {},
+    "examples": {},
+    "status": ""
+  },
+  "status": "CENSUS_CAPTURED",
+  "topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 6,
+      "topology": "preflight_warnings"
+    },
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 3,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0117762",
+          "fixed_confident_source_game_ids": [
+            "GONZAGA-EXP-OSU-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "GONZAGA-EXP-OSU-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0117766",
+          "fixed_confident_source_game_ids": [
+            "GONZAGA-EXP-OSU-014"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "GONZAGA-EXP-OSU-012"
+          ]
+        }
+      ],
+      "count": 2,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ]
+}
