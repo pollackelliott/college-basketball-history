@@ -1,0 +1,41 @@
+{
+  "checkpoint": "0076",
+  "school_key": "boise-state",
+  "status": "STAGE_3B_IN_PROGRESS",
+  "parent_checkpoint": "17bfb94968e9a8ab2499b803a8f988b291074aa7",
+  "protected_main_sha": "7d6d4ef2d465ed5b74da55737d515fe785b91284",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season_preserved": 219,
+    "postseason": 35,
+    "exact_site_resolved": 19,
+    "new_exact_sites": 2,
+    "pending": 16,
+    "pending_with_locality": 2
+  },
+  "findings": "1969 Linfield two away games Riley Gym, McMinnville OR; direct retrospective corroborated by official playoff results and facility history, original game report not retrieved. 1970 NCAA College Division two neutral games Tacoma WA from NCAA News and reciprocal institutions; exact building not accepted. Sacramento official March 8 conflicts with accepted March 7; preserve both assertions, no date change. Southern Oregon site still pending.",
+  "artifact": {
+    "name": "boise-state-stage3b-checkpoint-0076.zip",
+    "sha256": "82754dbf120841ece041817bd68e62e2513cfc1cc4495831eaf5cc5cb0409467",
+    "bytes": 14817874,
+    "library_file_id": "libfile_59c81ebacd208191b95243ecd29be230",
+    "file_id": "file_00000000ef2c82129ef8917be62cd5f9",
+    "library_path": "/boise-state-stage3b-checkpoint-0076.zip",
+    "members": 42,
+    "manifested_members": 41,
+    "manifest_sha256": "38f8a8133f944db01db8b8bb510262d8bdb47fce12db555f722792d6058edc02",
+    "ledger_sha256": "391bad7c2f93d4076e676136dbcd8910e416360303310452ceac0ef5eb36ea3b",
+    "pending_sha256": "a89be0b90b39ba2a5dbe574e2e07f7fe349953db2401b33513bd3f19e5e1109e",
+    "evidence_sha256": "63cb8a1932bcd4f3848af16bda4bb25675672eef82ca30030179bbeea72a7088",
+    "status_sha256": "36f44e24600ec6f3b974699e81bace73bbca63088b6f55286f4d226052887af5",
+    "venues_sha256": "89cb7346a803a8415fdb5e282f6789bac4c2605dd361741d389ee2c5a53027e9"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent materialized persistent Library readback, all 41 manifested members, exact 254 IDs and all non-Stage3B fields unchanged, only four postseason rows changed, exact disjoint 19 resolved/16 pending partition, remaining prior evidence and authoring members unchanged."
+  },
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "next": "Continue 16 pending; exact-edition Tacoma tournament program or contemporary host source (museum embed inaccessible; no repeat generic searches), Southern Oregon and regional/AAU. Conference chronology and permanent Stage4 preflight pending."
+}
