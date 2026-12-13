@@ -1,0 +1,59 @@
+{
+  "checkpoint": "0078",
+  "school_key": "boise-state",
+  "status": "STAGE_3B_IN_PROGRESS",
+  "parent_checkpoint": "7944fa34596ec15cf7d54e7ed0c3ff2b9042e520",
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season_preserved": 219,
+    "postseason": 35,
+    "exact_site_resolved": 21,
+    "new_exact_sites": 1,
+    "pending": 14,
+    "pending_with_locality": 6,
+    "owner_score_disposition_pending": 1
+  },
+  "finding": {
+    "id": "BOISE-EXP-S1-WEBER-SCRAP-1950-001",
+    "season": "1950-51",
+    "opponent": "Branch Aggies",
+    "result": "W 51-49",
+    "site": "NEUTRAL",
+    "venue": "Ogden High School Gymnasium",
+    "city": "Ogden",
+    "state": "UT",
+    "round": "Third place",
+    "date": null,
+    "sources": [
+      "https://digital.weber.edu/details?id=153754",
+      "https://digital.weber.edu/details?id=153755"
+    ],
+    "basis": "Contemporary Charles Kreher report in institutional scrapbook p291 names title-game venue and explicitly links the Boise game to the same doubleheader/session, p292 corroborates championship venue. Archival OCR text inspected; original facsimile not independently inspected in this turn. No inferred date or new tenure."
+  },
+  "limits": "Four Weber regional series rows remain pending: ambiguous vs notation; institutional Signpost locator inaccessible and indexed archive queries no exact report. Tacoma original program embed inaccessible; no stronger venue evidence. Do not repeat those same source paths. Pending Denver score proposal unchanged.",
+  "artifact": {
+    "name": "boise-state-stage3b-checkpoint-0078.zip",
+    "sha256": "a3fbb07696fa8838f89f89a6c944405e3f520058b82d531e547e9ab6cf9c0938",
+    "bytes": 14824034,
+    "library_file_id": "libfile_8c456076a1508191ae955a3dc4affb09",
+    "file_id": "file_00000000bba082128bf097471fe63c40",
+    "library_path": "/boise-state-stage3b-checkpoint-0078.zip",
+    "members": 44,
+    "manifested_members": 43,
+    "manifest_sha256": "a14214ab6137c2e60449cd03bc0db7887af4991c3c3cee2cf7f6bf9f303f7cb4",
+    "ledger_sha256": "6b812da3f610590f2ddf802897f03fa5c878cf5733c5abd41e62386a73527039",
+    "pending_sha256": "6eb439be5d7a90f4daba0165a8087101df9193fb5f3c8e140befc9d6c0f46e5b",
+    "evidence_sha256": "9ae11c5e068c89f906c31163b6776ae5fee12458728b7244abf8214b17bfc119",
+    "status_sha256": "b566745bf3c6843e88d8e97e09c7acd86d83c745107a0ef0799f45bd7f70951d",
+    "venues_sha256": "64276bbcfd0683b56fe337491e7a620f712128ac9f255d36c7e5534a05461b3f"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent executable persistent Library readback; 43 manifested members and exact parent hash, 254 unique IDs, one postseason row changed only Stage3B fields, exact 21 resolved/14 pending partition, prior evidence and approval unchanged, one provisional venue append."
+  },
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "next": "Continue remaining 14 postseason games with not-yet-exhausted regional source families, new concrete access route only for Tacoma/Weber; consolidated Denver disposition, conference chronology and permanent Stage 4 preflight remain pending."
+}
