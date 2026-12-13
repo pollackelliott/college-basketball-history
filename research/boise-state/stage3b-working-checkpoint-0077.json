@@ -1,0 +1,52 @@
+{
+  "checkpoint": "0077",
+  "school_key": "boise-state",
+  "status": "STAGE_3B_IN_PROGRESS",
+  "parent_checkpoint": "29b15d3d04f5391da9fb5d176f840388657d9d71",
+  "protected_main_sha": "7d6d4ef2d465ed5b74da55737d515fe785b91284",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season_preserved": 219,
+    "postseason": 35,
+    "exact_site_resolved": 20,
+    "new_exact_sites": 1,
+    "pending": 15,
+    "pending_with_locality": 6,
+    "owner_score_disposition_pending": 1
+  },
+  "findings": "1940 Denver AAU exact venue Denver Auditorium VEN-000479; NEUTRAL, contemporary national AAU evidence. 1953 Snow-host regional two games Ephraim UT (opponent home vs Snow; neutral vs Eastern Arizona); 1956 Oregon Tech regional final neutral Cedar City UT; 1968 CSI final Boise ID, H/A/N remains unknown. Four new localities, all exact-building research pending. Tacoma NCAA exact buildings unresolved; bounded host-source search and UC Davis accepted reciprocal check yielded no new evidence.",
+  "score_disposition": {
+    "id": "BOISE-EXP-S1-RECIP-1939-003",
+    "date": "1940-03-18",
+    "opponent": "Denver",
+    "accepted": "L 35-77",
+    "proposed": "L 38-77",
+    "basis": "Denver 2020-21 media guide p91 facsimile and contemporary Eugene Register-Guard March 19 1940 report vs prior Denver online 77-35; no score change before explicit disposition.",
+    "status": "PENDING"
+  },
+  "incidental_lead": "1956-03-12 Dixie College semifinal 84-69 in AP preview; recorded only, no Stage 1 reopening or new game admission.",
+  "artifact": {
+    "name": "boise-state-stage3b-checkpoint-0077.zip",
+    "sha256": "21d11ca5da726e5c19a64e970d5ab1550d00517f4a077d08b428acca7542fa50",
+    "bytes": 14822111,
+    "library_file_id": "libfile_bfb04a3785d08191b688f839e0545b86",
+    "file_id": "file_00000000a4cc82129c1746e9f55bbac0",
+    "library_path": "/boise-state-stage3b-checkpoint-0077.zip",
+    "members": 43,
+    "manifested_members": 42,
+    "manifest_sha256": "eb36796de06b86f53c53b74c7de7b451e9a004d75aa83acdc217fe70c99aac79",
+    "ledger_sha256": "e0c2a104b5ec1f21936e7f3da85d7766cc61890f7ba86f9f288e5c0c6a7d9b53",
+    "pending_sha256": "d4555f31676d382a568bb422f6c7b7ac7a155d601aeac6ca96c08ea0f4555677",
+    "evidence_sha256": "a9563f78e274df010c68e015e3f7ca566501c4b35592ba219699ab96b1441785",
+    "status_sha256": "6f559e57016d66d8046154332d5f17276d32b445f5a52cc539418fafd6a8d2a2",
+    "venues_sha256": "b368081339a157aacc7abfa95a53b5c94ee58a682f648d1b26015948b7c591df"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Separate executable persistent Library readback, all 42 manifested members verified, exact parent archive hash, 254 unique IDs and original fields unchanged, only five postseason rows changed in stage3b columns, exact disjoint 20 resolved/15 pending, six pending locality complete, all prior evidence and other authoring sidecars unchanged."
+  },
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "next": "Continue exact remaining 15 rows, no repeat exhausted source paths; consolidated owner score disposition before final closeout. Mandatory Tacoma NCAA venue unresolved. Conference chronology and Stage 4 preflight pending."
+}
