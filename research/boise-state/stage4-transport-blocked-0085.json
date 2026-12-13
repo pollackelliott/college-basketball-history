@@ -1,0 +1,42 @@
+{
+  "checkpoint": "0085",
+  "school_key": "boise-state",
+  "status": "STAGE_4_BLOCKED_LOCAL_GIT_MATERIALIZATION_TIMEOUT",
+  "parent_checkpoint": "115f639adfa7d8cf530cdcf510e2eb1bb5a17995",
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "parent_artifact": {
+    "checkpoint": "0083",
+    "sha256": "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0",
+    "file_id": "file_0000000045a88212ae2d4be878fb6847",
+    "library_file_id": "libfile_42ad926bb0d8819183cda5dc79c527bd"
+  },
+  "transport": {
+    "run_id": 49129113517,
+    "conclusion": "success",
+    "artifact_id": 16682238715,
+    "artifact_sha256": "2ae8dc34e6c843323db3f53888b86908ac7662114867a366205db450d2172241",
+    "artifact_bytes": 394147458,
+    "bundle_sha256": "3afef558f7ed47c6d394871ca9e67be39b9d06cc045397c5eb7113edd02c2173",
+    "bundle_bytes": 394377032,
+    "downloaded_file_id": "file_0000000043288212bf5e12c16567137f",
+    "manifest_identity": "Exact main/base/school/original checkpoint confirmed",
+    "portable_tool_verification": "COMPLETE; 167 files"
+  },
+  "execution": {
+    "classification": "TRANSPORT_ENVIRONMENT",
+    "initial": "Local permanent Git transport consumer timed out at 180-second container execution boundary; no retained authoring outputs.",
+    "traced": "One bounded recovery invocation using unchanged consumer, Git trace and pack.threads=2; 90-second timeout, exit 124, trace conclusively ends in git clone/index-pack before authoring. No process remains active. No acceptance report or historical rejection.",
+    "diagnostics": {
+      "file_id": "file_000000004d2c8212a04fe0f539d6cd93",
+      "library_file_id": "libfile_5cd58f8cbe588191b92c726827e60eba",
+      "sha256": "326a78bf8a05123caf2c4a02ffccbb657648500ac88338dfdd8aeff713e3d213"
+    }
+  },
+  "alternative": "Existing direct authenticated Stage4 runner requires a manifested checkpoint directory stored in actual Git objects and its deterministic original ZIP hash. The current 0083 durable receipt points to Library ZIP, not such a directory; largest binary member is the 14667807-byte preserved Stage3A4 ancestor ZIP. Available connector text transport does not establish lossless directory availability. Do not create reconstructed parent, repeat timed-out local invocation, or alter permanent acceptance.",
+  "stage3b_complete": true,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "next": "Control Center bounded transport direction: enable exact 0083 archive input to existing remote authoring and independent verification mechanism or independently verified lossless equivalent transport; reuse generic capability where available. Preserve all historical evidence and original ZIP. No new school-specific workflow or protected-main mutation under this receipt."
+}
