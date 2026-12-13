@@ -246,6 +246,66 @@ def _accepted_correction_locality_warnings(
     return warnings
 
 
+# These are warning receipts for already accepted competitive-game inclusion,
+# not new classifications or a general exhibition-warning waiver. The exact
+# Integration Freeze binds the complete six-file package, accepted Research
+# Freeze, and semantic snapshot; any other freeze must fail closed.
+FROZEN_COMPETITIVE_WARNING_RECEIPTS = {
+    "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4": {
+        "school_key": "gonzaga",
+        "research_freeze_zip_sha256": "ab8e26d22f4fde8ade2d94db256fdb4ac0076669846bba6efd8688f40db9eb60",
+        "source-games.csv": "72061573d123b083ddc11ab339eb7675a204f622ba7099c6313ebdfb27c6eab0",
+        "source-notes.md": "e1b6bcb0ba0891f726bef760bc82464c2c73b35dc12ee6d5d43b29b6c9dad36b",
+        "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+        # Accepted frozen game rows, including the separately owner-adjudicated
+        # Whitworth and Geiger Field games. The practice-game phrase for Utah
+        # does not supersede its established official season/series inclusion.
+        "games": {
+            "GONZAGA-EXP-EWU4145-004": ("40", "72", "L"),
+            "GONZAGA-EXP-UTAH-193839-001": ("29", "50", "L"),
+            "GONZAGA-EXP-MEXICO-193839-001": ("58", "40", "W"),
+            "GONZAGA-EXP-PASCO-NAVAL-194243-001": ("", "", "L"),
+            "GONZAGA-EXP-OWNER-194243-001": ("89", "69", "W"),
+            "GONZAGA-EXP-OWNER-194243-004": ("101", "55", "W"),
+        },
+    },
+}
+
+
+def _accepted_frozen_competitive_warnings(
+    *, kind, authority, freeze_bytes, freeze, plan, warnings,
+) -> bool:
+    """Accept only the complete registered, immutable inclusion-warning set."""
+    receipt = FROZEN_COMPETITIVE_WARNING_RECEIPTS.get(sha256_bytes(freeze_bytes))
+    if not receipt:
+        return False
+    package = freeze.get("package_member_sha256") or {}
+    guard = freeze.get("source_game_semantic_guard") or {}
+    rows = (guard.get("snapshot") or {}).get("rows") or {}
+    games = receipt["games"]
+    expected = {f"{sid}: exhibition-like wording requires manual confirmation"
+                for sid in games}
+    return (
+        kind == "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT"
+        and authority.get("stage2_status") == "CAPABILITY_CENSUS_READY"
+        and (authority.get("preflight") or {}).get("blocker_count") == 0
+        and authority.get("school_key") == freeze.get("school_key") == receipt["school_key"]
+        and freeze.get("status") == "INTEGRATION_FROZEN"
+        and freeze.get("research_freeze_zip_sha256") == receipt["research_freeze_zip_sha256"]
+        and authority.get("integration_freeze_sha256") == sha256_bytes(freeze_bytes)
+        and authority.get("semantic_snapshot_sha256") == guard.get("snapshot_sha256")
+            == receipt["semantic_snapshot_sha256"]
+        and all(package.get(k) == receipt[k] for k in ("source-games.csv", "source-notes.md"))
+        and not plan.get("blockers") and not (plan.get("package") or {}).get("errors")
+        and all(isinstance(w, str) for w in warnings)
+        and len(warnings) == len(expected) and set(warnings) == expected
+        and all(rows.get(sid, {}).get("curated_game_type") == "REGULAR_SEASON"
+                and tuple(rows.get(sid, {}).get(k) for k in
+                          ("team_score", "opponent_score", "played_result")) == scores
+                for sid, scores in games.items())
+    )
+
+
 def _accepted_expansion_legacy_warnings(
     *,
     kind: str,
@@ -292,13 +352,16 @@ def _accepted_expansion_legacy_warnings(
     package_warnings = list((plan.get("package") or {}).get("warnings") or [])
     if len(warnings) != warning_count or package_warnings != warnings:
         raise Stop("STAGE2_PROPOSAL_AUTHORITY_WARNING_SET_MISMATCH")
-    for warning in warnings:
-        if not isinstance(warning, str) or not any(
-            pattern.fullmatch(warning)
-            for pattern in EXPANSION_LEGACY_WARNING_RES
-        ):
-            raise Stop("STAGE2_PROPOSAL_AUTHORITY_WARNINGS_PRESENT")
-    return warnings
+    if all(isinstance(warning, str) and any(
+        pattern.fullmatch(warning) for pattern in EXPANSION_LEGACY_WARNING_RES
+    ) for warning in warnings):
+        return warnings
+    if _accepted_frozen_competitive_warnings(
+        kind=kind, authority=authority, freeze_bytes=freeze_bytes,
+        freeze=freeze, plan=plan, warnings=warnings,
+    ):
+        return warnings
+    raise Stop("STAGE2_PROPOSAL_AUTHORITY_WARNINGS_PRESENT")
 
 
 def _expected_venue_reconciliation_sha256(freeze: dict[str, Any]) -> str | None:

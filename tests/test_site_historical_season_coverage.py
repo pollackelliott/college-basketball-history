@@ -77,6 +77,78 @@ class HistoricalCoverageBuildTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "arithmetic/canonical discrepancy"):
             self.build(seasons=games)
 
+    def test_coverage_mismatch_reports_all_seasons_and_exact_bindings_without_admitting_games(self):
+        second = dict(self.row, season_label="1920-21")
+        authority = dict(self.authority)
+        authority[("example", "1920-21")] = self.authority[("example", "1919-20")]
+        canonical = {"1919-1920": [{"canonical_game_id": "EXTRA", "result": "W"}],
+                     "1920-1921": []}
+        sources = [{"source_game_id": "SOURCE", "season_label": "1919-1920",
+                    "played_result": "L"}]
+        assertions = [{"source_program_key": "example", "source_game_id": "SOURCE",
+                       "canonical_game_id": "OTHER"}]
+        with self.assertRaisesRegex(ValueError, "arithmetic/canonical discrepancy") as raised:
+            validated_historical_coverage(
+                [self.row, second], "example", canonical, authority,
+                source_rows=sources, assertion_rows=assertions)
+        details = json.loads(str(raised.exception).split("HISTORICAL_COVERAGE_MISMATCH_DETAILS=", 1)[1])
+        self.assertEqual([item["season"] for item in details], ["1919-20", "1920-21"])
+        self.assertEqual(details[0]["canonical_games"][0][0], "EXTRA")
+        self.assertEqual(details[0]["source_games"][0][0], "SOURCE")
+        self.assertEqual(details[0]["assertion_bindings"], [["example", "SOURCE", "OTHER"]])
+        self.assertEqual(canonical["1919-1920"][0]["result"], "W")
+
+    def test_reciprocal_extension_preserves_frozen_arithmetic_and_requires_exact_evidence(self):
+        # Exact shape of the Gonzaga 1935-36 failure: 2-5 frozen, 3-5 canonical.
+        named = {"wins": 2, "losses": 5, "games": 7}
+        official = {"wins": 9, "losses": 10, "games": 19}
+        remainder = {"wins": 7, "losses": 5, "games": 12}
+        authority = {("example", "1919-20"): {
+            **self.authority[("example", "1919-20")],
+            "institutional_record": official, "identified_record": named,
+            "unidentified_record": remainder}}
+        row = dict(self.row)
+        for prefix, record in (("official", official), ("documented", named), ("unidentified", remainder)):
+            row.update({prefix + "_" + key: str(value) for key, value in record.items()})
+        sources = [{"source_program_key": "example", "source_game_id": str(i),
+                    "season_label": "1919-1920", "played_result": result,
+                    "normalized_opponent_key": "opponent"}
+                   for i, result in enumerate(["W"] * 2 + ["L"] * 5)]
+        games = [{"canonical_game_id": "C" + row["source_game_id"],
+                  "opponent_key": "opponent", "result": row["played_result"]}
+                 for row in sources]
+        games.append({"canonical_game_id": "RECIPROCAL", "opponent_key": "other", "result": "W"})
+        assertions = [{"source_program_key": "example", "source_game_id": row["source_game_id"],
+                       "canonical_game_id": "C" + row["source_game_id"]} for row in sources]
+        assertions.append({"source_program_key": "other", "source_game_id": "R",
+                           "canonical_game_id": "RECIPROCAL"})
+
+        def run(g=games, a=assertions, s=sources, coverage=row):
+            return validated_historical_coverage(
+                [coverage], "example", {"1919-1920": g}, authority,
+                source_rows=s, assertion_rows=a)[0]
+
+        actual = run()
+        self.assertEqual(actual["documented_record"], named)
+        self.assertEqual(actual["unidentified_record"], remainder)
+        self.assertEqual(actual["canonical_record"], {"wins": 3, "losses": 5, "games": 8})
+        self.assertIn("not a current count", actual["note"])
+        self.assertIn("Canonical game record: 3-5 (8 games)", actual["note"])
+        for g, a, s, coverage in (
+            (games, assertions[:-1], sources, row),
+            (games, assertions + [dict(assertions[0])], sources, row),
+            (games, assertions[1:], sources, row),
+            ([dict(games[0], result="L")] + games[1:], assertions, sources, row),
+            (games, assertions, sources[:-1], row),
+            (games, assertions, sources, dict(row, unidentified_wins="6")),
+            (games, assertions[:-1] + [dict(assertions[-1], source_program_key="unrelated")], sources, row),
+            (games, assertions + [{"source_program_key":"example","source_game_id":"EXTRA",
+                                   "canonical_game_id":"RECIPROCAL"}], sources, row),
+        ):
+            with self.subTest(g=g, a=a, s=s, coverage=coverage):
+                with self.assertRaisesRegex(ValueError, "arithmetic/canonical discrepancy"):
+                    run(g, a, s, coverage)
+
     def test_unauthorized_season_is_rejected(self):
         with self.assertRaisesRegex(ValueError, "lacks owner authority"):
             self.build(authority={})
