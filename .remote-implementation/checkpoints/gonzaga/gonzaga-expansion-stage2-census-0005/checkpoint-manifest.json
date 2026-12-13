@@ -1,0 +1,145 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "704bcfcdc821cf4f0b04a4a6b6ceaaed65ba8c599da0fde950f4eca6f8d7e816",
+    "implementation-stage2-status.json": "6eda65469f858aeab3448b9142ce4df23ac3db1f04497af47d0b23d36d6c4d3a",
+    "plan.json": "1833b2e6fc8a922df97a2c6301fd2011d23e9dc5e5afcf8a0d4655a224735c38",
+    "review.csv": "4eba2d05374c7d97dd0b13011581b9b0ac51970007523d83a4ddb7a081b0b54c",
+    "review.md": "87296f90df7510daca8a8ad01260391d9ab81e6e248d988edf94fa8d613095f2"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "704bcfcdc821cf4f0b04a4a6b6ceaaed65ba8c599da0fde950f4eca6f8d7e816",
+    "implementation-stage2-status.json": "8a975d4d39cd68edbeb6cb1056bde2a77c262dda8b870db1f335493bba973303",
+    "plan.json": "7b8d12b6206f9f518c84193fd23b2307dfc094d4499c7e5e6766b6287eb2e4a2",
+    "review.csv": "4eba2d05374c7d97dd0b13011581b9b0ac51970007523d83a4ddb7a081b0b54c",
+    "review.md": "4e51f018f965ec039795b36ab57ba79ce8d94d61a4f158a43a9c0e781ed80e72"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "704bcfcdc821cf4f0b04a4a6b6ceaaed65ba8c599da0fde950f4eca6f8d7e816",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 4,
+      "discrepancy": 1,
+      "identity": 1
+    },
+    "decision_count": 6,
+    "decision_fields": {
+      "game_identity": 1,
+      "score": 2,
+      "site_type": 3
+    },
+    "site_or_han_review_decision_ids": [
+      "CONDITIONAL-DISCREPANCY-GONZAGA-EXP-OSU-012-CBBG-0117762-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-GONZAGA-EXP-OSU-012-CBBG-0117766-SITE_TYPE",
+      "DISCREPANCY-GONZAGA-1990-91-004-SITE_TYPE"
+    ],
+    "warning_count": 6
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 6,
+      "topology": "preflight_warnings"
+    },
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 3,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0117762",
+          "fixed_confident_source_game_ids": [
+            "GONZAGA-EXP-OSU-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "GONZAGA-EXP-OSU-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0117766",
+          "fixed_confident_source_game_ids": [
+            "GONZAGA-EXP-OSU-014"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "GONZAGA-EXP-OSU-012"
+          ]
+        }
+      ],
+      "count": 2,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "command_exit_code": 0,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "gonzaga"
+  ],
+  "phase0_protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "phase0_successor_path": ".remote-implementation/successors/gonzaga/gonzaga-expansion-phase0-0002/successor-manifest.json",
+  "phase0_successor_sha256": "89e085c32490d31e020184a68184828bb492b91fde73e970df5dedbbf947c965",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 4,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 4,
+      "discrepancy": 1,
+      "identity": 1
+    },
+    "decision_count": 6,
+    "decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+    "discrepancies_to_add": 1,
+    "existing_game_matches": 2212,
+    "identity_cardinality_constraints": 2,
+    "new_canonical_games": 408,
+    "plan_path": ".onboarding/gonzaga/plan.json",
+    "review_path": ".onboarding/gonzaga/review.csv",
+    "warning_count": 6
+  },
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "request_id": "gonzaga-expansion-stage2-census-0005",
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "stage2_current_main_refresh_successor_path": ".remote-implementation/successors/gonzaga/gonzaga-expansion-stage2-main-refresh-0002/successor-manifest.json",
+  "stage2_current_main_refresh_successor_sha256": "5f377cb540c34ec401de8d88a84d030352b464ce7cc7a45587b30d8cc3c9d63e",
+  "stage2_current_main_refresh_verification_path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-stage2-main-refresh-0002/stage2-current-main-refresh-verification.json",
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "target_branch": "data/gonzaga-onboarding",
+  "target_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d",
+  "target_tree_sha": "6b80ecee1ce5aac7e8d5c4240fcf0567a3b8deb8",
+  "tracked_mutation_proof": {
+    "after_head_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d",
+    "after_status": "",
+    "after_tree_sha": "6b80ecee1ce5aac7e8d5c4240fcf0567a3b8deb8",
+    "before_head_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d",
+    "before_status": "",
+    "before_tree_sha": "6b80ecee1ce5aac7e8d5c4240fcf0567a3b8deb8",
+    "tracked_stage2_mutation": "NONE"
+  }
+}

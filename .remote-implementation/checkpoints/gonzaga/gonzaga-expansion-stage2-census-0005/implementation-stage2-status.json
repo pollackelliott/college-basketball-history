@@ -1,0 +1,42 @@
+{
+  "branch": "remote-stage2-census/gonzaga-0a1391b27357",
+  "capability_census": {
+    "path": ".onboarding/gonzaga/implementation-stage2-capability-census.json",
+    "status": "CENSUS_CAPTURED",
+    "topology_group_count": 3
+  },
+  "head_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d",
+  "integration_base_sha": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "integration_semantic_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "next_action": "Review the durable capability census, complete the bounded deterministic/adversarial review and supported historical recommendations, then write one compact recommendation map and rerun this command with --map <path>. Do not merge the first generic tooling repair until the complete currently detected repair scope is classified.",
+  "origin_main_sha_at_integration_freeze": "b59170fa6456d8352e97791eaaadeeb8e3892e4b",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 4,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 4,
+      "discrepancy": 1,
+      "identity": 1
+    },
+    "decision_count": 6,
+    "decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+    "discrepancies_to_add": 1,
+    "existing_game_matches": 2212,
+    "identity_cardinality_constraints": 2,
+    "new_canonical_games": 408,
+    "plan_path": ".onboarding/gonzaga/plan.json",
+    "review_path": ".onboarding/gonzaga/review.csv",
+    "warning_count": 6
+  },
+  "research_base_sha": "f64ce23988faa04a304eb15d9ad96c2144ed5777",
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "CAPABILITY_CENSUS_READY"
+}
