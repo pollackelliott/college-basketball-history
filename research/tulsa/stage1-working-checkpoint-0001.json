@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "checkpoint": "0001",
+  "school_key": "tulsa",
+  "status": "STAGE_1_INCOMPLETE_CANDIDATE_EXTRACTION",
+  "stage1_complete": false,
+  "parent_checkpoint": null,
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "scope": {
+    "publication_universe": "INCEPTION_THROUGH_PRESENT",
+    "top_level_scope": "INCEPTION+",
+    "program_inception_season": "1907-1908",
+    "transition_mode": "NEW_LANE"
+  },
+  "authority": {
+    "research_only": true,
+    "implementation_authorized": false,
+    "owner_stage1_authority_persists": true
+  },
+  "source": {
+    "name": "Tulsa Men's Basketball 2026-27 Media Guide & Record Book",
+    "sha256": "0526cc730888053a6708be7f6f8f9cd263f0a17585d9dbf31f42feab2158edbc",
+    "pdf_pages": 164,
+    "results_pdf_pages": "144-161",
+    "primary_results_cutoff": "2025-2026",
+    "required_completed_season_cutoff": "2025-2026"
+  },
+  "artifact": {
+    "filename": "tulsa-stage1-checkpoint-0001.zip",
+    "sha256": "7d028029935ba76aa8ae8c5097df512aacde2501d4a1d3fa4ea0ff3e72148262",
+    "bytes": 113130,
+    "storage": "Conversation attachment; ZIP member hashes locally checked; repository receipt is not a copy of ZIP; permanent independent closeout not performed"
+  },
+  "counts": {
+    "candidate_rows": 2829,
+    "active_seasons": 115,
+    "dormant_seasons": 4,
+    "raw_candidate_wins": 1559,
+    "raw_candidate_losses": 1270,
+    "explicit_cancelled_candidates": 10,
+    "canonical_target_team_rows": 1091
+  },
+  "canonical_inventory": {
+    "path": "data/canonical/games.csv",
+    "blob_sha": "ee2ea74d4a536ca64f67a912dd495867a426ac85",
+    "filter": "team_a_key == tulsa OR team_b_key == tulsa",
+    "season_count": 107,
+    "exact_dates": 1064,
+    "status": "INVENTORIED_NOT_RECONCILED"
+  },
+  "residuals": {
+    "season_count": [
+      "1939-40",
+      "1988-89"
+    ],
+    "season_result_arithmetic": [
+      "1916-17",
+      "1935-36",
+      "1976-77",
+      "2019-20"
+    ],
+    "institutional_aggregate_conflict": "Quick facts 1566-1269; year-by-year 1562-1269; raw detailed candidates 1559-1270. No anonymous or aggregate-derived games.",
+    "date_precision": 7,
+    "administrative_participation": 1,
+    "game_type_marker": 98
+  },
+  "next": "Stage 1 bounded universe count/result discrepancy repair, forfeit participation and canonical reconciliation; complete taxonomy and permanent closeout before Stage 2; preserve source evidence. No main or Implementation mutation."
+}
