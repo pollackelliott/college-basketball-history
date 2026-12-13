@@ -1375,6 +1375,7 @@ jobs:
                   scratch / 'candidate-census',
                   tool_repo=candidate,
                   historical_game_type_challenge_path=challenge_path,
+                  phase0_preview_bytes=authority.get('phase0_preview_bytes'),
               )
               candidate_universe = candidate_census_decision_universe(census)
               preflight = (census.get('status') or {}).get('preflight') or {}
@@ -1399,10 +1400,24 @@ jobs:
                   scratch / 'candidate-proposal',
                   tool_repo=candidate,
                   historical_game_type_challenge_path=challenge_path,
+                  phase0_preview_bytes=authority.get('phase0_preview_bytes'),
                   venue_reconciliation_bytes=authority.get(
                       'venue_reconciliation_bytes'
                   ),
               )
+              if result['stage2_status'] != 'OWNER_GATE_1_READY':
+                  # Retain the permanent coordinator's actual output before
+                  # the disposable worktree is removed. Failure is still fatal.
+                  out = Path('/tmp/stage2-candidate-runtime-rehearsal')
+                  out.mkdir(parents=True, exist_ok=True)
+                  log = scratch / 'candidate-proposal' / 'stage2-proposal-rehearsal.log'
+                  if log.is_file():
+                      raw = log.read_bytes()
+                      (out / log.name).write_bytes(raw)
+                      print(raw.decode('utf-8', errors='replace')[-24000:], flush=True)
+                  (out / 'failed-proposal-result.json').write_text(
+                      json.dumps(result, indent=2, sort_keys=True) + '\n'
+                  )
               assert result['stage2_status'] == 'OWNER_GATE_1_READY', result
               proposal_proof = result.get('tracked_mutation_proof') or {}
               assert (
