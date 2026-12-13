@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "gonzaga-expansion-release-readiness-0003",
+  "operation": "RELEASE_READINESS",
+  "school_key": "gonzaga",
+  "expected_protected_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
+  "target_branch": "data/gonzaga-onboarding",
+  "target_sha": "108ee2d21fb1df1de46a7f2a7dcf5451cef9be9a",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/gonzaga/gonzaga-expansion-stage2-apply-0001/successor-manifest.json",
+    "sha256": "65e04fd29118c48cd6107c5366e6c6ed88c7f2408ca640cb1c082776a3321381"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "0cb1d76462b84dc5955b769fe51845b9b730126f9f2374fe5b8c95d0376138a5"
+  },
+  "approved_plan_hash": "e714af05dfc7fecf183c69b76d9adfd7122e879e6d9d653abae69a07fa8aa1f5",
+  "release_manifest_sha256": "3f95b2e990b090c042451ecf3225b5ad448f397442077a42b294a7cb1362258f",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": true,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false,
+    "release_presentation_refresh": false
+  },
+  "creation_provenance": {
+    "origin": "Independently verified presentation-only successor, control sequence 1004; exact PR #820 restored head; prior original seal retained.",
+    "authorization": "Control Center existing Gonzaga restoration and release-preparation authority. Repeat dual release readiness and exact Preview; no Owner Gate 2 approval, merge, Production or historical changes."
+  },
+  "previous_control_state_commit": "6714e1a56af4b63f7c75b1b8fbf61357f7b2d1e6",
+  "previous_control_state_sha256": "0bef71f4f38cd39287f9008814b4325a1ca98c3c957984d69144684d06ccefc7",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "gonzaga-expansion-release-preview-0003"
+  },
+  "presentation_refresh_successor": {
+    "path": ".remote-implementation/successors/gonzaga/gonzaga-expansion-release-presentation-refresh-0001/successor-manifest.json",
+    "sha256": "6cabcf37b231ce772d6f2bb88f5df5bcbdb65bdbbe79f17cd43f92d13857ad4a"
+  },
+  "presentation_refresh_verification": {
+    "path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-release-presentation-refresh-0001/presentation-refresh-verification.json",
+    "sha256": "69b61b3c29d85239b8e4c855be23c7d101db20b8622459a8509234bdfbc98144"
+  }
+}

@@ -1046,18 +1046,19 @@
     "gonzaga-expansion-release-preview-0001",
     "gonzaga-expansion-release-readiness-0002",
     "gonzaga-expansion-release-preview-0002",
-    "gonzaga-expansion-release-presentation-refresh-0001"
+    "gonzaga-expansion-release-presentation-refresh-0001",
+    "gonzaga-expansion-release-readiness-0003"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "gonzaga-expansion-release-readiness-0003",
+  "active_request_sha256": "5899ade559ddf1e20dae8e18e770225536316f8b963fe05385e438671264f343",
+  "active_school_key": "gonzaga",
+  "active_target_branch": "data/gonzaga-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2093,8 +2094,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/gonzaga/gonzaga-expansion-release-presentation-refresh-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "cc25f91563b53b22d1cd061282c0c71100412a02a9e574845fc05f01b057a675"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49179383751",
+  "lock_acquisition_request_commit": "b7a58e12a915509dd5b74bbefda46c4f01046d7f",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
