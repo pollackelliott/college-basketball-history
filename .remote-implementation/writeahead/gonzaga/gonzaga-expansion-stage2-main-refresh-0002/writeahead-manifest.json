@@ -1,0 +1,77 @@
+{
+  "changed_file_sha256": {
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml": "e28597cb6d7239acf828f70bcd35df21c8d6fd98afed9e397e17274cbc00c6dd",
+    "tests/test_expansion_relationship_display_inverse.py": "0b6e99498e59777634b9ff3317fc9781895c0f0aa5a28554c19254deaf2d4199",
+    "tests/test_remote_implementation_stage2_proposal.py": "78c16facf257e9863162bf681b28f5553da550f80c777f68433fcaeb624f2ac3",
+    "tests/test_site_historical_season_coverage.py": "fb4755c666e3c79e84cb3aedae6553763ee9294161c73c11b20b07a87b744961",
+    "tools/all_history_expansion_display_successor_guard.py": "5129c5414421248f4eb6ab6e9b9f316f5c852308acbc0ab87ab9374284ca9b33",
+    "tools/build_site_data.py": "7f09104c43c549a07282bf775a523c1ca49e6ba6b948182af73d27349cc71f01",
+    "tools/remote_implementation_stage2_proposal.py": "1fe0b6b9208667eee7d9a9c684d870c9cc1c8cec1f47b31ec8348fe0cf57007f"
+  },
+  "changed_paths": [
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "tests/test_expansion_relationship_display_inverse.py",
+    "tests/test_remote_implementation_stage2_proposal.py",
+    "tests/test_site_historical_season_coverage.py",
+    "tools/all_history_expansion_display_successor_guard.py",
+    "tools/build_site_data.py",
+    "tools/remote_implementation_stage2_proposal.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "46759ab82d039538debb97b64640246f9d979e4f",
+  "global_lock_commit": "3bcecb75a56c9061a8d563b8eb941b7d02696a37",
+  "integration_freeze_sha256": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "main_changed_paths": [
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "tests/test_expansion_relationship_display_inverse.py",
+    "tests/test_remote_implementation_stage2_proposal.py",
+    "tests/test_site_historical_season_coverage.py",
+    "tools/all_history_expansion_display_successor_guard.py",
+    "tools/build_site_data.py",
+    "tools/remote_implementation_stage2_proposal.py"
+  ],
+  "merge_base_sha": "7d6d4ef2d465ed5b74da55737d515fe785b91284",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "package_member_sha256": {
+    "conferences.csv": "73645dc8061576bacaa48732e052ff01a37fc76b1849620bcf22d72a110c5ea0",
+    "notes.md": "d7dcb1ce97d4652b1d7d1e6b0cd281fe7f90cd1aae5e67367a5d8439e28b3303",
+    "opponents.csv": "6f4ab32ad0b9dc4eca0a72358652f558892151721ac988543ee46f59cd7bc620",
+    "source-games.csv": "72061573d123b083ddc11ab339eb7675a204f622ba7099c6313ebdfb27c6eab0",
+    "source-notes.md": "e1b6bcb0ba0891f726bef760bc82464c2c73b35dc12ee6d5d43b29b6c9dad36b",
+    "venues.csv": "a73b546b4330c1124eca8a7e06b62e1816e2dc3e454f5fc2d7b2d589e54cbd12"
+  },
+  "predecessor_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "prepared_commit_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d",
+  "prepared_main_parent_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "prepared_parent_sha": "46759ab82d039538debb97b64640246f9d979e4f",
+  "prepared_parents": [
+    "46759ab82d039538debb97b64640246f9d979e4f",
+    "48b09fb01543638f66e898663d2b114b140a4d6b"
+  ],
+  "prepared_tree_sha": "6b80ecee1ce5aac7e8d5c4240fcf0567a3b8deb8",
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "refresh_proof_sha256": "591e1349be0f5f0198ac7fc433178541dc19b87bd0ba2de772bda3d08bbefa00",
+  "repository_validation": "PASS",
+  "request_id": "gonzaga-expansion-stage2-main-refresh-0002",
+  "request_sha256": "fe9f41ab7e0695c5c96a4c029b3dbba7abdc735453e85c5d30187d52894c61ad",
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "sidecars": {
+    "integration-freeze.json": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
+    "refresh-proof.json": "591e1349be0f5f0198ac7fc433178541dc19b87bd0ba2de772bda3d08bbefa00"
+  },
+  "target_branch": "data/gonzaga-onboarding",
+  "target_changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/gonzaga/notes.md",
+    "schools/gonzaga/opponents.csv",
+    "schools/gonzaga/source-games.csv",
+    "schools/gonzaga/source-notes.md",
+    "schools/gonzaga/venues.csv"
+  ]
+}
