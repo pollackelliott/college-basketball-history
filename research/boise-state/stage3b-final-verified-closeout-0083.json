@@ -1,0 +1,71 @@
+{
+  "checkpoint": "0083",
+  "school_key": "boise-state",
+  "status": "STAGE_3B_COMPLETE_VERIFIED",
+  "parent_checkpoint": "57f2b54b15b9791b193cd89a8fc4f37989abceaa",
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "counts": {
+    "games": 254,
+    "regular_season_preserved": 219,
+    "postseason": 35,
+    "exact_site_resolved": 23,
+    "researched_unresolved": 12,
+    "pending_mandatory_exact_site": 0,
+    "owner_score_disposition_pending": 0
+  },
+  "conference_authority": {
+    "inherited_table_git_blob": "133a1b7509efe927d0140783be67adaa620cea43",
+    "inherited_rows": 4,
+    "top_level_scope": "1970-71+",
+    "scope_reference_git_blob": "1611e155b541e3a95960259f619ce90e52d0f5f1",
+    "disposition": "Verbatim inherited real conference history; supplemental pre-top-level seasons use permanent synthetic Non-D1 classification under expansion lifecycle §9. No inferred lower-level conference membership.",
+    "primary_source_historical_cutoff": "1969-1970",
+    "required_completed_season_cutoff": "2025-2026",
+    "inherited_required_season_source_rows": 32,
+    "inherited_source_games_blob": "72a6e95cb87101a24c609e427a2c543a365fa860"
+  },
+  "artifact": {
+    "name": "boise-state-stage3b-checkpoint-0083.zip",
+    "sha256": "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0",
+    "bytes": 14955985,
+    "library_file_id": "libfile_42ad926bb0d8819183cda5dc79c527bd",
+    "file_id": "file_0000000045a88212ae2d4be878fb6847",
+    "library_path": "/boise-state-stage3b-checkpoint-0083.zip",
+    "members": 56,
+    "manifested_members": 55,
+    "manifest_sha256": "64ec9b004f27130bf80de8916212f2aab57f2040698f309aaa7bd93a093c60e4",
+    "ledger_sha256": "8ec02f5e1db9ae5506434e2bc22d9142c110087fe18e2167899f3629d95891e1",
+    "conferences_sha256": "7260551e24aa445bd872215c0119a5e2063dd7b771b7f0d5b930e2c04b660664",
+    "venues_sha256": "c748923e051adfe790d48a0a497b546150297cd7468bcad78ba1865038c89d2d",
+    "home_chronology_accounting_sha256": "b4da04a0b35215109e0224d5b01ba0df782b504f892ca5c1115f6e6bbb2006ce",
+    "status_sha256": "6ae9f5b9e75d368fd4881707fbb899b46bf7f348b60d55def8fe3ea3ae69657b"
+  },
+  "permanent_preflight": {
+    "command": "python tools/research_stage4.py preflight boise-state <checkpoint>",
+    "tool_bundle_workflow": 49078048470,
+    "artifact_id": 16661590306,
+    "bundle_sha256": "3f77edf4b19665e5c46d5039b91fa77c32c6979735ab07c9e6b5f581b0642c21",
+    "bundle_verification": "COMPLETE",
+    "bundle_files": 167,
+    "candidate_sha256": "b233ddc89f13d31f0d21a90043489a4340d33911b5d207c6fa4a625cd27e8eda",
+    "candidate_report_sha256": "d68e9fc040a547c11d145c00243c3b1500828f1198e568cb88025618c5da6ae3",
+    "final_and_independent_report_sha256": "5c1d638c6a1b4b2d7be115e1de73d8dac1e5f870a5ceb77585faeb39a1e4aa2b",
+    "status": "PASS",
+    "defects": 0,
+    "projected_source_games": 254,
+    "opponent_rows": 67,
+    "venue_rows": 7,
+    "conference_rows": 4,
+    "principal_chronology_accounting": "MECHANICALLY_READY"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent executable permanent preflight on fresh persistent Library materialization, exact terminal archive hash, byte-identical final report, all 55 manifested members, 47 unchanged prior members, full game ledger byte-identical to 0082; exact 219/23/12 partition and original tournament screenshot, approved Denver correction, owner card and historical residuals retained."
+  },
+  "mechanical_decisions": "Normalize only Bronco Gym relationship_type from source_program_home to PRIMARY_HOME to serialize approved principal chronology; dates, identity and every other existing venue field unchanged. Add principal chronology accounting and exact inherited conference table, retaining inherited ExtraMile card authority separately. No shared registry mutation. Puget Sound alias reconciliation deferred to serialized Implementation as previously recorded. No new historical changes.",
+  "stage3b_complete": true,
+  "stage4_authorized": false,
+  "next_owner_boundary": "Stage 4 deterministic authoring and independent verification under ALL_HISTORY_EXPANSION workflow; stop at existing Stage 5 NON_D1 sanity-scan boundary. Stage 4 not started."
+}
