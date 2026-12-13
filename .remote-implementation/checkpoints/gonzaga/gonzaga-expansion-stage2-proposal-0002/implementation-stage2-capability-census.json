@@ -1,0 +1,206 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 4,
+      "discrepancy": 1,
+      "identity": 1
+    },
+    "decision_count": 6,
+    "decision_fields": {
+      "game_identity": 1,
+      "score": 2,
+      "site_type": 3
+    },
+    "site_or_han_review_decision_ids": [
+      "CONDITIONAL-DISCREPANCY-GONZAGA-EXP-OSU-012-CBBG-0117762-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-GONZAGA-EXP-OSU-012-CBBG-0117766-SITE_TYPE",
+      "DISCREPANCY-GONZAGA-1990-91-004-SITE_TYPE"
+    ],
+    "warning_count": 6
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_both": 2,
+      "home_missing_location": 2,
+      "home_missing_venue": 5,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "lower_level_postseason_researched_nonblocking": 14,
+      "neutral_missing_location": 2,
+      "neutral_missing_venue": 80,
+      "postseason_missing_location": 4,
+      "postseason_missing_venue": 15,
+      "public_gap_rows": 343,
+      "reciprocal_research_accounted_gap": 1,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 3,
+      "researched_unresolved_home_venue_rows": 3,
+      "strict_home_gap": 2,
+      "strict_home_gap_rows": 2,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2622,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap": 2,
+      "unaccounted_public_gap_rows": 2,
+      "unknown_site_type": 257
+    },
+    "examples": {
+      "home_missing_both": [
+        "CBBG-0174393",
+        "CBBG-0174610"
+      ],
+      "home_missing_location": [
+        "CBBG-0174393",
+        "CBBG-0174610"
+      ],
+      "home_missing_venue": [
+        "CBBG-0174393",
+        "CBBG-0174610",
+        "CBBG-0228395",
+        "CBBG-0228396",
+        "CBBG-0228525"
+      ],
+      "lower_level_postseason_researched_nonblocking": [
+        "CBBG-0228323",
+        "CBBG-0228325",
+        "CBBG-0228328",
+        "CBBG-0228330",
+        "CBBG-0228402",
+        "CBBG-0228403",
+        "CBBG-0228404",
+        "CBBG-0228413",
+        "CBBG-0228427",
+        "CBBG-0228441",
+        "CBBG-0228469",
+        "CBBG-0228470"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0062947",
+        "CBBG-0220354"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0051110",
+        "CBBG-0053380",
+        "CBBG-0062947",
+        "CBBG-0072241",
+        "CBBG-0100141",
+        "CBBG-0103068",
+        "CBBG-0107334",
+        "CBBG-0116935",
+        "CBBG-0116956",
+        "CBBG-0148993",
+        "CBBG-0159353",
+        "CBBG-0173412"
+      ],
+      "postseason_missing_location": [
+        "CBBG-0228403",
+        "CBBG-0228470",
+        "CBBG-0228524",
+        "CBBG-0228526"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0228323",
+        "CBBG-0228325",
+        "CBBG-0228328",
+        "CBBG-0228330",
+        "CBBG-0228402",
+        "CBBG-0228403",
+        "CBBG-0228404",
+        "CBBG-0228413",
+        "CBBG-0228427",
+        "CBBG-0228441",
+        "CBBG-0228469",
+        "CBBG-0228470"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0173593"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0228395",
+        "CBBG-0228396",
+        "CBBG-0228525"
+      ],
+      "strict_home_gap": [
+        "CBBG-0174393",
+        "CBBG-0174610"
+      ],
+      "unaccounted_public_gap": [
+        "CBBG-0174393",
+        "CBBG-0174610"
+      ],
+      "unknown_site_type": [
+        "CBBG-0117696",
+        "CBBG-0117718",
+        "CBBG-0117733",
+        "CBBG-0117766",
+        "CBBG-0117778",
+        "CBBG-0171900",
+        "CBBG-0173393",
+        "CBBG-0173394",
+        "CBBG-0173401",
+        "CBBG-0173406",
+        "CBBG-0173414",
+        "CBBG-0173415"
+      ]
+    },
+    "status": "FAIL"
+  },
+  "status": "PASS",
+  "topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 6,
+      "topology": "preflight_warnings"
+    },
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 3,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0117762",
+          "fixed_confident_source_game_ids": [
+            "GONZAGA-EXP-OSU-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "GONZAGA-EXP-OSU-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0117766",
+          "fixed_confident_source_game_ids": [
+            "GONZAGA-EXP-OSU-014"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "GONZAGA-EXP-OSU-012"
+          ]
+        }
+      ],
+      "count": 2,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    },
+    {
+      "classification": "UNCLASSIFIED_CAPABILITY_OR_HISTORY",
+      "count": 2,
+      "examples": [],
+      "topology": "strict_home_gap_rows"
+    },
+    {
+      "classification": "UNCLASSIFIED_CAPABILITY_OR_HISTORY",
+      "count": 2,
+      "examples": [],
+      "topology": "unaccounted_public_gap_rows"
+    }
+  ]
+}

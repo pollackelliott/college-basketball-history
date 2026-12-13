@@ -1,0 +1,327 @@
+{
+  "action_counts": {
+    "FORCE_NEW": 1,
+    "KEEP_CANONICAL": 1,
+    "NOT_APPLICABLE": 4
+  },
+  "approved_plan_hash_preview": "6efcf888f73e469db33b85942a0edfa9a3ef67765e96ee4ee676380787a056b3",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "f0a70fa1a3d42068936399ee41630bce7c817515bc2f60e8c8f0c7ab33a47424",
+    "implementation-stage2-status.json": "698aaa2b4a0137fd77ac22bf988240d3a7deaf355b5ddd15edbd9e614d47fd1f",
+    "last-rehearsal-site-gate.json": "a340936c7bfda16f5a61762a2c587b95488a388b5440b6c543891d3215482b7b",
+    "plan.json": "1833b2e6fc8a922df97a2c6301fd2011d23e9dc5e5afcf8a0d4655a224735c38",
+    "review.csv": "4eba2d05374c7d97dd0b13011581b9b0ac51970007523d83a4ddb7a081b0b54c",
+    "review.md": "87296f90df7510daca8a8ad01260391d9ab81e6e248d988edf94fa8d613095f2"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "f0a70fa1a3d42068936399ee41630bce7c817515bc2f60e8c8f0c7ab33a47424",
+    "implementation-stage2-status.json": "0861de5c95a900f32890028633edaa80d0673eb83bd9840da49b57c4a0998a0b",
+    "last-rehearsal-site-gate.json": "a340936c7bfda16f5a61762a2c587b95488a388b5440b6c543891d3215482b7b",
+    "plan.json": "70171e0a3c1ec7dc41ba3b971f3bac0ce2a7ba2c40253941389086e159e66163",
+    "review.csv": "4eba2d05374c7d97dd0b13011581b9b0ac51970007523d83a4ddb7a081b0b54c",
+    "review.md": "c112d513d57cda57dd686789ec367a4ad5c63cbfa68058e31e2b0cbd73b5e271"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "PASS",
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 6,
+      "topology": "preflight_warnings"
+    },
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 3,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0117762",
+          "fixed_confident_source_game_ids": [
+            "GONZAGA-EXP-OSU-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "GONZAGA-EXP-OSU-012"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0117766",
+          "fixed_confident_source_game_ids": [
+            "GONZAGA-EXP-OSU-014"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "GONZAGA-EXP-OSU-012"
+          ]
+        }
+      ],
+      "count": 2,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    },
+    {
+      "classification": "UNCLASSIFIED_CAPABILITY_OR_HISTORY",
+      "count": 2,
+      "examples": [],
+      "topology": "strict_home_gap_rows"
+    },
+    {
+      "classification": "UNCLASSIFIED_CAPABILITY_OR_HISTORY",
+      "count": 2,
+      "examples": [],
+      "topology": "unaccounted_public_gap_rows"
+    }
+  ],
+  "changed_path_count": 22,
+  "command_exit_code": 0,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+    "runtime_decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "gonzaga",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 4,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 4,
+      "discrepancy": 1,
+      "identity": 1
+    },
+    "decision_count": 6,
+    "decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+    "discrepancies_to_add": 1,
+    "existing_game_matches": 2212,
+    "identity_cardinality_constraints": 2,
+    "new_canonical_games": 408,
+    "plan_path": ".onboarding/gonzaga/plan.json",
+    "review_path": ".onboarding/gonzaga/review.csv",
+    "warning_count": 6
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "FORCE_NEW": 1,
+      "KEEP_CANONICAL": 1,
+      "NOT_APPLICABLE": 4
+    },
+    "approved_plan_hash_preview": "6efcf888f73e469db33b85942a0edfa9a3ef67765e96ee4ee676380787a056b3",
+    "changed_path_count": 22
+  },
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "recommendation_map": {
+    "action_counts": {
+      "FORCE_NEW": 1,
+      "KEEP_CANONICAL": 1,
+      "NOT_APPLICABLE": 4
+    },
+    "approved_plan_hash_preview": "6efcf888f73e469db33b85942a0edfa9a3ef67765e96ee4ee676380787a056b3",
+    "decision_count": 6,
+    "path": "/tmp/remote-stage2-proposal-map-li2g5zhn/recommendation-map.json",
+    "sha256": "42dc148dea8b5ed445e5b22cf9741e833dcdb8bf598c5388503ce2ef0a3ebbc1"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/gonzaga/gonzaga-expansion-stage2-proposal-0002/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/requests/gonzaga-expansion-stage2-proposal-0001/recommendation-map.json",
+  "recommendation_map_sha256": "42dc148dea8b5ed445e5b22cf9741e833dcdb8bf598c5388503ce2ef0a3ebbc1",
+  "request_id": "gonzaga-expansion-stage2-proposal-0002",
+  "request_sha256": "33a32b278953839cbfe8a513a15ac4088dedc9bd02a05aed7f1e3b2fc3505e4a",
+  "runtime_commit_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "runtime_decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "8cdcbb5a0f4a6dd1feeb23e292a9e9a7c46dfa407735b0b2e23994e0198718d3",
+    "tools/onboarding_hardening.py": "78cc6eb59b15c1e49ca352d2457fec016e1fb61223c8178b39eebdaeef53d50d",
+    "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_both": 2,
+      "home_missing_location": 2,
+      "home_missing_venue": 5,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "lower_level_postseason_researched_nonblocking": 14,
+      "neutral_missing_location": 2,
+      "neutral_missing_venue": 80,
+      "postseason_missing_location": 4,
+      "postseason_missing_venue": 15,
+      "public_gap_rows": 343,
+      "reciprocal_research_accounted_gap": 1,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 3,
+      "researched_unresolved_home_venue_rows": 3,
+      "strict_home_gap": 2,
+      "strict_home_gap_rows": 2,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2622,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap": 2,
+      "unaccounted_public_gap_rows": 2,
+      "unknown_site_type": 257
+    },
+    "errors": [
+      "2 in-scope target HOME canonical game(s) are missing venue and/or complete location without a valid researched-unresolved HOME venue exception or exact protected-main owner-authorized HOME locality exception. Ordinary research statuses remain nonwaivable.",
+      "2 canonical public site-gap game(s) are not backed by explicit research-accounting metadata or field-specific reconciliation provenance."
+    ],
+    "examples": {
+      "home_missing_both": [
+        "CBBG-0174393",
+        "CBBG-0174610"
+      ],
+      "home_missing_location": [
+        "CBBG-0174393",
+        "CBBG-0174610"
+      ],
+      "home_missing_venue": [
+        "CBBG-0174393",
+        "CBBG-0174610",
+        "CBBG-0228395",
+        "CBBG-0228396",
+        "CBBG-0228525"
+      ],
+      "lower_level_postseason_researched_nonblocking": [
+        "CBBG-0228323",
+        "CBBG-0228325",
+        "CBBG-0228328",
+        "CBBG-0228330",
+        "CBBG-0228402",
+        "CBBG-0228403",
+        "CBBG-0228404",
+        "CBBG-0228413",
+        "CBBG-0228427",
+        "CBBG-0228441",
+        "CBBG-0228469",
+        "CBBG-0228470"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0062947",
+        "CBBG-0220354"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0051110",
+        "CBBG-0053380",
+        "CBBG-0062947",
+        "CBBG-0072241",
+        "CBBG-0100141",
+        "CBBG-0103068",
+        "CBBG-0107334",
+        "CBBG-0116935",
+        "CBBG-0116956",
+        "CBBG-0148993",
+        "CBBG-0159353",
+        "CBBG-0173412"
+      ],
+      "postseason_missing_location": [
+        "CBBG-0228403",
+        "CBBG-0228470",
+        "CBBG-0228524",
+        "CBBG-0228526"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0228323",
+        "CBBG-0228325",
+        "CBBG-0228328",
+        "CBBG-0228330",
+        "CBBG-0228402",
+        "CBBG-0228403",
+        "CBBG-0228404",
+        "CBBG-0228413",
+        "CBBG-0228427",
+        "CBBG-0228441",
+        "CBBG-0228469",
+        "CBBG-0228470"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0173593"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0228395",
+        "CBBG-0228396",
+        "CBBG-0228525"
+      ],
+      "strict_home_gap": [
+        "CBBG-0174393",
+        "CBBG-0174610"
+      ],
+      "unaccounted_public_gap": [
+        "CBBG-0174393",
+        "CBBG-0174610"
+      ],
+      "unknown_site_type": [
+        "CBBG-0117696",
+        "CBBG-0117718",
+        "CBBG-0117733",
+        "CBBG-0117766",
+        "CBBG-0117778",
+        "CBBG-0171900",
+        "CBBG-0173393",
+        "CBBG-0173394",
+        "CBBG-0173401",
+        "CBBG-0173406",
+        "CBBG-0173414",
+        "CBBG-0173415"
+      ]
+    },
+    "history_start_season": "1958-1959",
+    "school_key": "gonzaga",
+    "source_site_counts": {
+      "home_missing_venue": 3,
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 339,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 77,
+      "postseason_missing_location": 4,
+      "postseason_missing_venue": 15,
+      "researched_gap_rows": 339,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 3,
+      "unaccounted_gap_rows": 0,
+      "unknown_site_type": 258
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 2621
+    },
+    "status": "FAIL",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/gonzaga/gonzaga-expansion-stage2-census-0005/checkpoint-manifest.json",
+  "stage2_authority_sha256": "de8db2c5328fca6cc1e112df4c1bea0c3c4475db56b0ea525fca07903f22a661",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/gonzaga-onboarding",
+  "target_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d",
+  "target_tree_sha": "6b80ecee1ce5aac7e8d5c4240fcf0567a3b8deb8",
+  "tracked_mutation_proof": {
+    "after_head_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d",
+    "after_status": "",
+    "after_tree_sha": "6b80ecee1ce5aac7e8d5c4240fcf0567a3b8deb8",
+    "before_head_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d",
+    "before_status": "",
+    "before_tree_sha": "6b80ecee1ce5aac7e8d5c4240fcf0567a3b8deb8",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
