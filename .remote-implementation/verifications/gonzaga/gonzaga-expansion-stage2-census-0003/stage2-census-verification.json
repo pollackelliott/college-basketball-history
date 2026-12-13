@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "704bcfcdc821cf4f0b04a4a6b6ceaaed65ba8c599da0fde950f4eca6f8d7e816",
+    "implementation-stage2-status.json": "ee3d29c2a80804a60e93ba74ad0d3ce2f121758ac7a608b049ac411a93e5a849",
+    "plan.json": "4179b5561364d48d8f31f99d5d04f906544638e93b19191890231ab0c65a916d",
+    "review.csv": "4eba2d05374c7d97dd0b13011581b9b0ac51970007523d83a4ddb7a081b0b54c",
+    "review.md": "0165d874718e10a59fa4b82b21a05ef6d2ad7d8321e009edd4f26f91bcce36f4"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "704bcfcdc821cf4f0b04a4a6b6ceaaed65ba8c599da0fde950f4eca6f8d7e816",
+    "implementation-stage2-status.json": "21bcf39e0b2fa310d38dfd5aff1bf954090d2523ffa7d04ef6fa66df42a79e34",
+    "plan.json": "fe1368c564dadb38d00946e5b9ce63141458c9560bbfea115d85e7d379568c62",
+    "review.csv": "4eba2d05374c7d97dd0b13011581b9b0ac51970007523d83a4ddb7a081b0b54c",
+    "review.md": "495f37fc4748d1d916f60307acaf941a58952759c6b6c323bb8217fef890e362"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "7d6d4ef2d465ed5b74da55737d515fe785b91284",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "gonzaga-expansion-stage2-census-0003",
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/gonzaga-onboarding",
+  "target_sha": "46759ab82d039538debb97b64640246f9d979e4f",
+  "target_tree_sha": "05a25cbdcf1c47596a5a810686078a17aaf3c07c",
+  "tracked_stage2_mutation": "NONE"
+}
