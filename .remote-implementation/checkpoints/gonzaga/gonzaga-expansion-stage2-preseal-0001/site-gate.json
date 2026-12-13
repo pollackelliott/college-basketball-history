@@ -1,0 +1,152 @@
+{
+  "counts": {
+    "home_missing_both": 2,
+    "home_missing_location": 2,
+    "home_missing_venue": 5,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "lower_level_postseason_researched_nonblocking": 14,
+    "neutral_missing_location": 2,
+    "neutral_missing_venue": 80,
+    "postseason_missing_location": 4,
+    "postseason_missing_venue": 15,
+    "public_gap_rows": 343,
+    "reciprocal_research_accounted_gap": 1,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 3,
+    "researched_unresolved_home_venue_rows": 3,
+    "strict_home_gap": 2,
+    "strict_home_gap_rows": 2,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 2622,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap": 2,
+    "unaccounted_public_gap_rows": 2,
+    "unknown_site_type": 257
+  },
+  "errors": [
+    "2 in-scope target HOME canonical game(s) are missing venue and/or complete location without a valid researched-unresolved HOME venue exception or exact protected-main owner-authorized HOME locality exception. Ordinary research statuses remain nonwaivable.",
+    "2 canonical public site-gap game(s) are not backed by explicit research-accounting metadata or field-specific reconciliation provenance."
+  ],
+  "examples": {
+    "home_missing_both": [
+      "CBBG-0174393",
+      "CBBG-0174610"
+    ],
+    "home_missing_location": [
+      "CBBG-0174393",
+      "CBBG-0174610"
+    ],
+    "home_missing_venue": [
+      "CBBG-0174393",
+      "CBBG-0174610",
+      "CBBG-0228395",
+      "CBBG-0228396",
+      "CBBG-0228525"
+    ],
+    "lower_level_postseason_researched_nonblocking": [
+      "CBBG-0228323",
+      "CBBG-0228325",
+      "CBBG-0228328",
+      "CBBG-0228330",
+      "CBBG-0228402",
+      "CBBG-0228403",
+      "CBBG-0228404",
+      "CBBG-0228413",
+      "CBBG-0228427",
+      "CBBG-0228441",
+      "CBBG-0228469",
+      "CBBG-0228470"
+    ],
+    "neutral_missing_location": [
+      "CBBG-0062947",
+      "CBBG-0220354"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0051110",
+      "CBBG-0053380",
+      "CBBG-0062947",
+      "CBBG-0072241",
+      "CBBG-0100141",
+      "CBBG-0103068",
+      "CBBG-0107334",
+      "CBBG-0116935",
+      "CBBG-0116956",
+      "CBBG-0148993",
+      "CBBG-0159353",
+      "CBBG-0173412"
+    ],
+    "postseason_missing_location": [
+      "CBBG-0228403",
+      "CBBG-0228470",
+      "CBBG-0228524",
+      "CBBG-0228526"
+    ],
+    "postseason_missing_venue": [
+      "CBBG-0228323",
+      "CBBG-0228325",
+      "CBBG-0228328",
+      "CBBG-0228330",
+      "CBBG-0228402",
+      "CBBG-0228403",
+      "CBBG-0228404",
+      "CBBG-0228413",
+      "CBBG-0228427",
+      "CBBG-0228441",
+      "CBBG-0228469",
+      "CBBG-0228470"
+    ],
+    "reciprocal_research_accounted_gap": [
+      "CBBG-0173593"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0228395",
+      "CBBG-0228396",
+      "CBBG-0228525"
+    ],
+    "strict_home_gap": [
+      "CBBG-0174393",
+      "CBBG-0174610"
+    ],
+    "unaccounted_public_gap": [
+      "CBBG-0174393",
+      "CBBG-0174610"
+    ],
+    "unknown_site_type": [
+      "CBBG-0117696",
+      "CBBG-0117718",
+      "CBBG-0117733",
+      "CBBG-0117766",
+      "CBBG-0117778",
+      "CBBG-0171900",
+      "CBBG-0173393",
+      "CBBG-0173394",
+      "CBBG-0173401",
+      "CBBG-0173406",
+      "CBBG-0173414",
+      "CBBG-0173415"
+    ]
+  },
+  "history_start_season": "1958-1959",
+  "school_key": "gonzaga",
+  "source_site_counts": {
+    "home_missing_venue": 3,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 339,
+    "neutral_missing_location": 1,
+    "neutral_missing_venue": 77,
+    "postseason_missing_location": 4,
+    "postseason_missing_venue": 15,
+    "researched_gap_rows": 339,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 3,
+    "unaccounted_gap_rows": 0,
+    "unknown_site_type": 258
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 2621
+  },
+  "status": "FAIL",
+  "warnings": []
+}
