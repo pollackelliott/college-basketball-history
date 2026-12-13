@@ -1,0 +1,56 @@
+{
+  "checkpoint": "0075",
+  "school_key": "boise-state",
+  "status": "STAGE_3B_IN_PROGRESS",
+  "parent_checkpoint": "df88329604bfeaeb864b1de70b138e1cfec186f3",
+  "protected_main_sha": "7d6d4ef2d465ed5b74da55737d515fe785b91284",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season_preserved": 219,
+    "postseason": 35,
+    "exact_site_resolved": 17,
+    "pending": 18,
+    "by_edition": {
+      "1955": 4,
+      "1956": 3,
+      "1957": 4,
+      "1967": 3,
+      "1968": 3
+    }
+  },
+  "site": {
+    "name": "Hutchinson Sports Arena",
+    "city": "Hutchinson",
+    "state": "KS",
+    "site_type": "NEUTRAL",
+    "venue_key": "hutchinson-sports-arena",
+    "identity_status": "PROVISIONAL_RESEARCH_KEY",
+    "base_registry_blob": "880ed098a2da2bb18b720b8c16d80a65e0be28e2",
+    "current_registry_blob": "b46295323f03302146d6c601179cb7fa7c3999cd"
+  },
+  "artifact": {
+    "name": "boise-state-stage3b-checkpoint-0075.zip",
+    "sha256": "78087c1652cfd5ec32870793e9f2983cc4e4fffbaeedc9a0d810dab3a256f0f4",
+    "bytes": 14815134,
+    "library_file_id": "libfile_6d038219b3c881919e6d92b520b97616",
+    "file_id": "file_00000000971882128eb90051f4fd49fd",
+    "library_path": "/boise-state-stage3b-checkpoint-0075.zip",
+    "members": 41,
+    "manifested_members": 40,
+    "manifest_sha256": "870d94a80cabb80d5e23aa644e64b60ab3456934bfccf6ad52d4e60ceb713220",
+    "ledger_sha256": "20993df76619ecef484bf9fa2960206475e1cbb2768927db5201ed9829fd0e85",
+    "evidence_sha256": "a2644b06ae16e92f41aec3654b9d97f458b0048b0b6a7095d58b2faa863528af",
+    "pending_sha256": "71ade64ba152db0b5b3d3ebc54b054c18cc9a780d71802f9a8c71db078dcd80b",
+    "status_sha256": "22bd1aaa815df370d4318b3d1213ec91695e582933ea1666fb6b104699ca33fc",
+    "venues_sha256": "70d8226d84397fdb7b153a56768288c678800ef5a03c9c5b4a043cb8e6f098ec"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Separate executable check of materialized persistent Library bytes, exact parent, all 40 manifested members, all 254 rows and every original field unchanged, 17 resolved and 18 pending exact disjoint postseason partition, accepted card and other authoring members unchanged, new venue assignment count 17."
+  },
+  "limits": "Reused accepted secondary bracket reconstruction; original brackets not independently acquired. Organizer/architect history distinguishes 1952 arena from 1949 host city. No inferred round labels beyond explicit placement rounds. Venue registration remains for serialized Implementation. Conference chronology and Stage 4 preflight pending.",
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "next": "Resume exact 18-game queue; prioritize NCAA Division II and NAIA exact venues, then regional and AAU. Finish conference chronology, remaining round accounting and Stage 4 preflight at ordinary Stage 3B closeout."
+}
