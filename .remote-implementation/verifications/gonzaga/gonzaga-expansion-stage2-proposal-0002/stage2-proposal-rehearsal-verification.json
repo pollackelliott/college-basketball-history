@@ -1,0 +1,50 @@
+{
+  "approved_plan_hash_preview": "6efcf888f73e469db33b85942a0edfa9a3ef67765e96ee4ee676380787a056b3",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "f0a70fa1a3d42068936399ee41630bce7c817515bc2f60e8c8f0c7ab33a47424",
+    "implementation-stage2-status.json": "698aaa2b4a0137fd77ac22bf988240d3a7deaf355b5ddd15edbd9e614d47fd1f",
+    "last-rehearsal-site-gate.json": "a340936c7bfda16f5a61762a2c587b95488a388b5440b6c543891d3215482b7b",
+    "plan.json": "1833b2e6fc8a922df97a2c6301fd2011d23e9dc5e5afcf8a0d4655a224735c38",
+    "review.csv": "4eba2d05374c7d97dd0b13011581b9b0ac51970007523d83a4ddb7a081b0b54c",
+    "review.md": "87296f90df7510daca8a8ad01260391d9ab81e6e248d988edf94fa8d613095f2"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "f0a70fa1a3d42068936399ee41630bce7c817515bc2f60e8c8f0c7ab33a47424",
+    "implementation-stage2-status.json": "27dfb9a3652ba5b68ff886baaef13b73a168fe9b3e1b1cc834172f736166fe5f",
+    "last-rehearsal-site-gate.json": "a340936c7bfda16f5a61762a2c587b95488a388b5440b6c543891d3215482b7b",
+    "plan.json": "0811369cd4d1e533004610c4e0cb0e38344cfa1c3bc660df5ca022f904c4cd77",
+    "review.csv": "4eba2d05374c7d97dd0b13011581b9b0ac51970007523d83a4ddb7a081b0b54c",
+    "review.md": "28c8d73fc352c5bd80093f72c8ef25078b4a0607684c67ecc9f730b2469436e1"
+  },
+  "capability_census_status": "PASS",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+    "runtime_decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "e0d028f9421f2baabf3a90630a39777db5804e4d71635b41b204f0481d5101d4",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "recommendation_map_sha256": "42dc148dea8b5ed445e5b22cf9741e833dcdb8bf598c5388503ce2ef0a3ebbc1",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "gonzaga-expansion-stage2-proposal-0002",
+  "runtime_decision_universe_sha256": "c2528f7093e9eec77b6c9c4d93160eb9b16a323a3baa9bf3b5628ee3ace4c69a",
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "semantic_snapshot_sha256": "6d9a1583e10b13e67c003446b803082d108a617ee4b7d6c03eb1f7a72b37c983",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/gonzaga-onboarding",
+  "target_sha": "0a1391b27357be2d61745d176f748cdfa1aafe7d",
+  "target_tree_sha": "6b80ecee1ce5aac7e8d5c4240fcf0567a3b8deb8",
+  "tracked_stage2_mutation": "NONE"
+}
