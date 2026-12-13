@@ -1,0 +1,64 @@
+{
+  "checkpoint": "0079",
+  "school_key": "boise-state",
+  "status": "STAGE_3B_BLOCKED_MANDATORY_NCAA_EXACT_SITE_AND_OWNER_SCORE_DISPOSITION",
+  "parent_checkpoint": "fe6382dacfd8d2ab2cc90218b219b416b230e412",
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "counts": {
+    "games": 254,
+    "regular_season_preserved": 219,
+    "postseason": 35,
+    "exact_site_resolved": 21,
+    "researched_unresolved": 12,
+    "researched_unresolved_with_locality": 4,
+    "researched_unresolved_without_locality": 8,
+    "pending_mandatory_exact_site": 2,
+    "owner_score_disposition_pending": 1
+  },
+  "source_limits": "Reasonable accessible institutional/archival pathways converged for 12 non-NCAA cases, not proof of exhaustive surviving archival universe. New Southern Utah thesis full text and Ricks Scroll viewer inaccessible; opponent institutional histories do not name exact games/sites. Previous sources and evidence preserved. No site classifications, score, game type, date or physical venue changes.",
+  "mandatory_blocker": {
+    "ids": [
+      "BOISE-EXP-S1-1969-027",
+      "BOISE-EXP-S1-1969-028"
+    ],
+    "site": "Tacoma, WA",
+    "candidate": "Memorial Fieldhouse (unconfirmed)",
+    "new_archive_locator": "Dick Kunkle, Red-Hot Californians Shock Loggers 83-72, Tacoma News Tribune, March 8, 1970, Doug McArthur scrapbooks, University of Puget Sound archives",
+    "locator_source": "https://historylink.org/File/23627",
+    "original_program": "https://www.tacomasportsmuseum.org/2004-01-23/",
+    "limits": "Original program viewer inaccessible; no original archival report acquired. Mandatory NCAA exact-building requirement not waived; no more identical searches."
+  },
+  "score_disposition": {
+    "id": "BOISE-EXP-S1-RECIP-1939-003",
+    "date": "1940-03-18",
+    "opponent": "Denver",
+    "accepted": "L 35-77",
+    "proposed": "L 38-77",
+    "basis": "Previously inspected Denver 2020-21 guide p91 and contemporary Eugene Register-Guard March 19 1940 report versus Denver online 77-35",
+    "status": "PENDING_OWNER_APPROVAL"
+  },
+  "artifact": {
+    "name": "boise-state-stage3b-checkpoint-0079.zip",
+    "sha256": "95cad3af886bf7fae00f5a9ea62ec96cd685dce45c35c0ceb554b1b4a2b5b966",
+    "bytes": 14830159,
+    "library_file_id": "libfile_9bb341dd3df88191bc1c83a6a7ec8616",
+    "file_id": "file_000000004a9c82128b054a55403fe69a",
+    "library_path": "/boise-state-stage3b-checkpoint-0079.zip",
+    "members": 46,
+    "manifested_members": 45,
+    "manifest_sha256": "3b09a79f465b91822e421d185cc5e30f421246dd214c5c91f3302d2563eb9d2e",
+    "ledger_sha256": "3c969a6df38e82f97986308c59c2a0e3534c4134969f72559f2cebf222d6f97f",
+    "pending_sha256": "6ea998743aeeb30c246f95bec57efcb3ab5f96d8bb56b597ecf9161e32da3780",
+    "residual_dispositions_sha256": "5db09b7074ced8f658d9089d19781681a535e1b6e4259cb77f684f0055e37652",
+    "score_packet_sha256": "17bf822782453a268df17b80c3171fd323cf21ece8da4fe85f331e0c9f9ab259",
+    "status_sha256": "6a5f31085a49a406447922f78b78f780c901eea629e6f15161f8e36ecec9d17f"
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Independent executable persistent Library readback; exact parent archive hash, all 45 manifested members verified, 40 unchanged prior members, all 254 unique IDs preserved, only research accounting fields of 14 pending rows changed, exact disjoint 21 resolved/12 terminal/2 mandatory partition, Denver score unchanged, all authoring and owner card unchanged."
+  },
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "next": "Owner score disposition and exact original NCAA building evidence or Control Center route; finish conference chronology and permanent Stage 4 preflight only within current Research authority. No renewal of exhausted paths."
+}
