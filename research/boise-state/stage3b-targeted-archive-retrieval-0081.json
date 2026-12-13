@@ -1,0 +1,85 @@
+{
+  "checkpoint": "0081",
+  "school_key": "boise-state",
+  "status": "STAGE_3B_BLOCKED_OWNER_ARCHIVAL_EVIDENCE_REQUIRED",
+  "parent_checkpoint": "11145aa9454531c045421f2716d9b4cb62674ce4",
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "authority": "Control Center authorized one narrowly targeted retrieval pass for 1970 NCAA College Division West Regional, with mandatory stop if unresolved.",
+  "counts": {
+    "games": 254,
+    "regular_season_preserved": 219,
+    "postseason": 35,
+    "exact_site_resolved": 21,
+    "researched_unresolved": 12,
+    "pending_mandatory_exact_site": 2,
+    "owner_score_disposition_pending": 0
+  },
+  "parent_artifact": {
+    "name": "boise-state-stage3b-checkpoint-0080.zip",
+    "sha256": "bb1dd3b856e487c0f64667a981561762c914c9d5e5fb46bfaad3ed726b64f248",
+    "library_file_id": "libfile_f89d54eae7b48191a66c35e07ee7eef1",
+    "file_id": "file_000000004cb0821297835260cdc5c615",
+    "manifest_sha256": "14a6ce2b3a8c2b68bb33395bf5148d73e341f6d5506460235d4142cbfd4c78d3",
+    "ledger_sha256": "6854cb260928380d19655bc487a76e031256a6e5c6464deee4804123f9ac415e",
+    "pending_sha256": "6ea998743aeeb30c246f95bec57efcb3ab5f96d8bb56b597ecf9161e32da3780"
+  },
+  "retrieval_pass": [
+    {
+      "source": "https://historylink.org/File/23627",
+      "result": "Reconfirmed exact Dick Kunkle March 8, 1970 News Tribune clipping and Doug McArthur scrapbook provenance. Locator only; no clipping acquired."
+    },
+    {
+      "source": "https://pugetsound.libraryhost.com/repositories/2/resources/42",
+      "result": "RG-14-01 public preliminary scrapbook inventory inspected; displayed item list does not identify McArthur collection or March 1970 clipping. Not a claim of absence in archives."
+    },
+    {
+      "source": "https://library.pugetsound.edu/c.php?g=1243995&p=11620205",
+      "result": "Institutional digital collections guide links The Trail JSTOR collection. Collection landing page accessible, 1969-79 subcollection represented; click exposes cover image rather than issue list. Scoped March 1970 and Riverside searches returned inaccessible pages; no issue retrieved."
+    },
+    {
+      "source": "https://oregonnews.uoregon.edu/lccn/sn99063813/1970-03-02/ed-1/seq-9.pdf",
+      "result": "Original one-page facsimile inspected. UPI 'Clubs Join NCAA Regional Tourney', p9, confirms Tacoma and four teams, Thursday/Saturday tournament schedule, no named building."
+    },
+    {
+      "source": "https://oregonnews.uoregon.edu/lccn/sn99063813/1970-03-05/ed-1/seq-15.pdf",
+      "result": "Original one-page facsimile inspected. UPI 'Regional NCAA Action on Tap', p15, confirms tournament and pairings at Tacoma, no named building."
+    }
+  ],
+  "blocker": {
+    "games": [
+      {
+        "id": "BOISE-EXP-S1-1969-027",
+        "date": "1970-03-05",
+        "opponent": "uc-riverside",
+        "result": "L 71-83"
+      },
+      {
+        "id": "BOISE-EXP-S1-1969-028",
+        "date": "1970-03-07",
+        "opponent": "sacramento-state",
+        "result": "W 63-61"
+      }
+    ],
+    "site": "NEUTRAL",
+    "city": "Tacoma",
+    "state": "WA",
+    "candidate": "Memorial Fieldhouse — unconfirmed",
+    "required_evidence": "Original 1970 West Regional program cover/site/schedule page explicitly naming building for both sessions; or contemporary host/press material naming site for whole edition or both exact games. Prior Sacramento date discrepancy remains preserved.",
+    "owner_access_primary": "https://www.tacomasportsmuseum.org/2004-01-23/",
+    "owner_access_alternative": {
+      "email": "archives@pugetsound.edu",
+      "contact_source": "https://library.pugetsound.edu/asc/archives",
+      "request": "Doug McArthur athletics scrapbooks, Dick Kunkle, Red-Hot Californians Shock Loggers 83-72, Tacoma News Tribune March 8, 1970, and any March 5-7 tournament preview/schedule or venue-bearing report for Boise State vs UC Riverside and Sacramento State; alternatively March 1970 The Trail tournament coverage.",
+      "note": "No contact sent. A clipping must actually name venue and establish coverage of both games; locator alone insufficient."
+    }
+  },
+  "verification": {
+    "status": "PASS",
+    "mode": "Read-only fresh materialized 0080 archive SHA-256 exact; 47/47 manifested sizes and hashes verified; 254 unique ledger IDs, exact 21/12/2 postseason partition, Denver score 38-77, both NCAA physical venue fields blank. No ledger, archive or historical changes."
+  },
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "next": "Owner supplies exact venue-bearing archival evidence. Do not repeat this pass or prior broad searches. Conference chronology and mandatory Stage 4 preflight remain pending at Stage 3B closeout.",
+  "storage": "Git-only supplemental retrieval receipt; unchanged authenticated 0080 archive remains authoritative. No redundant archive."
+}
