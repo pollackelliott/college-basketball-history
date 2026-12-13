@@ -1,0 +1,157 @@
+{
+  "accepted_asset_blob_sha": "c49f8ffca1989a79bb43dfdfcf6eded0c6e9de21",
+  "approved_plan_hash": "e714af05dfc7fecf183c69b76d9adfd7122e879e6d9d653abae69a07fa8aa1f5",
+  "changed_file_sha256": {
+    "site/index.html": "52e529679dfe3c129dbcfd2f03aec5f85e1c7d14c0a2dcffc627a1e0538d6517"
+  },
+  "changed_paths": [
+    "site/index.html"
+  ],
+  "deleted_paths": [],
+  "direct_card": {
+    "entry": {
+      "home": {
+        "expected": [
+          [
+            "VEN-001215",
+            "Administration Building Gymnasium",
+            "1907–1954",
+            1907,
+            false
+          ],
+          [
+            "VEN-000640",
+            "Spokane Coliseum",
+            "1954–1965",
+            1954,
+            false
+          ],
+          [
+            "VEN-000640",
+            "Spokane Coliseum",
+            "1958–1965",
+            1958,
+            false
+          ],
+          [
+            "VEN-000982",
+            "Charlotte Y. Martin Centre",
+            "1965–2004",
+            1965,
+            false
+          ],
+          [
+            "VEN-000983",
+            "McCarthey Athletic Center",
+            "2004–Present",
+            2004,
+            true
+          ]
+        ],
+        "inherited_projection": {
+          "baseline_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+          "rows": [
+            [
+              "VEN-000640",
+              "Spokane Coliseum",
+              "1958–1965",
+              1958,
+              false
+            ],
+            [
+              "VEN-000982",
+              "Charlotte Y. Martin Centre",
+              "1965–2004",
+              1965,
+              false
+            ],
+            [
+              "VEN-000983",
+              "McCarthey Athletic Center",
+              "2004–Present",
+              2004,
+              true
+            ]
+          ],
+          "supplemental_rows": [
+            [
+              "VEN-001215",
+              "Administration Building Gymnasium",
+              "1907–1954",
+              1907,
+              false
+            ],
+            [
+              "VEN-000640",
+              "Spokane Coliseum",
+              "1954–1965",
+              1954,
+              false
+            ]
+          ]
+        },
+        "patches": [
+          {
+            "display_years": "1907–1954",
+            "role": "primary",
+            "start_year": 1907,
+            "venue_id": "VEN-001215"
+          },
+          {
+            "display_years": "1954–1965",
+            "role": "primary",
+            "start_year": 1954,
+            "venue_id": "VEN-000640"
+          },
+          {
+            "display_years": "1965–2004",
+            "role": "primary",
+            "start_year": 1965,
+            "venue_id": "VEN-000982"
+          },
+          {
+            "display_years": "2004–Present",
+            "role": "primary",
+            "start_year": 2004,
+            "venue_id": "VEN-000983"
+          }
+        ],
+        "source": "rendered"
+      }
+    },
+    "owner_instruction": "Control Center and owner authorized complete four-arena chronology: Administration Building Gymnasium 1907–1954; Spokane Coliseum 1954–1965; Charlotte Y. Martin Centre 1965–2004; McCarthey Athletic Center 2004–Present. Sequence 1001; current-main Preview sequence 1003.",
+    "pr_number": 820,
+    "preview_deployment_id": 8515317063,
+    "preview_request_id": "gonzaga-expansion-release-preview-0002"
+  },
+  "expected_target_predecessor_sha": "16d13f886843e72c771e884a572be368c1276248",
+  "global_lock_commit": "ff7d18b3e88bfe6a9d7de9f9d67a6d03626ef185",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "RELEASE_PRESENTATION_REFRESH",
+  "owner_gate_2_approved": false,
+  "prepared_commit_sha": "108ee2d21fb1df1de46a7f2a7dcf5451cef9be9a",
+  "prepared_parent_sha": "16d13f886843e72c771e884a572be368c1276248",
+  "prepared_tree_sha": "8a0d25009ff014572d6983c178119bddf06013d9",
+  "protected_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
+  "release_manifest_sha256": "3f95b2e990b090c042451ecf3225b5ad448f397442077a42b294a7cb1362258f",
+  "repair_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
+  "repository_validation": "PASS",
+  "request_id": "gonzaga-expansion-release-presentation-refresh-0001",
+  "request_sha256": "5a76b95027d19294a425876bf36c7a00fbd60d33214df98e73911292370bccb3",
+  "schema_version": 1,
+  "school_key": "gonzaga",
+  "sealed_tree_sha": "8e38cd4f10563e8ddcb00b2c11de11eaa8fe804d",
+  "sidecars": {
+    "prepared-proof.json": "496bd57f69808952dce96ba171d64ba9981846e1c57c5cb0d75d7c7acc90832d"
+  },
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/gonzaga/gonzaga-expansion-stage2-apply-0001/successor-manifest.json",
+    "sha256": "65e04fd29118c48cd6107c5366e6c6ed88c7f2408ca640cb1c082776a3321381"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "0cb1d76462b84dc5955b769fe51845b9b730126f9f2374fe5b8c95d0376138a5"
+  },
+  "target_branch": "data/gonzaga-onboarding"
+}

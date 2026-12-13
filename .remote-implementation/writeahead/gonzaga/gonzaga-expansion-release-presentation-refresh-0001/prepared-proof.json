@@ -1,0 +1,196 @@
+{
+  "accepted_asset_blob_sha": "c49f8ffca1989a79bb43dfdfcf6eded0c6e9de21",
+  "approved_plan_hash": "e714af05dfc7fecf183c69b76d9adfd7122e879e6d9d653abae69a07fa8aa1f5",
+  "branch_published": false,
+  "changed_file_sha256": {
+    "site/index.html": "52e529679dfe3c129dbcfd2f03aec5f85e1c7d14c0a2dcffc627a1e0538d6517"
+  },
+  "changed_paths": [
+    "site/index.html"
+  ],
+  "deleted_paths": [],
+  "direct_card": {
+    "entry": {
+      "home": {
+        "expected": [
+          [
+            "VEN-001215",
+            "Administration Building Gymnasium",
+            "1907–1954",
+            1907,
+            false
+          ],
+          [
+            "VEN-000640",
+            "Spokane Coliseum",
+            "1954–1965",
+            1954,
+            false
+          ],
+          [
+            "VEN-000640",
+            "Spokane Coliseum",
+            "1958–1965",
+            1958,
+            false
+          ],
+          [
+            "VEN-000982",
+            "Charlotte Y. Martin Centre",
+            "1965–2004",
+            1965,
+            false
+          ],
+          [
+            "VEN-000983",
+            "McCarthey Athletic Center",
+            "2004–Present",
+            2004,
+            true
+          ]
+        ],
+        "inherited_projection": {
+          "baseline_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+          "rows": [
+            [
+              "VEN-000640",
+              "Spokane Coliseum",
+              "1958–1965",
+              1958,
+              false
+            ],
+            [
+              "VEN-000982",
+              "Charlotte Y. Martin Centre",
+              "1965–2004",
+              1965,
+              false
+            ],
+            [
+              "VEN-000983",
+              "McCarthey Athletic Center",
+              "2004–Present",
+              2004,
+              true
+            ]
+          ],
+          "supplemental_rows": [
+            [
+              "VEN-001215",
+              "Administration Building Gymnasium",
+              "1907–1954",
+              1907,
+              false
+            ],
+            [
+              "VEN-000640",
+              "Spokane Coliseum",
+              "1954–1965",
+              1954,
+              false
+            ]
+          ]
+        },
+        "patches": [
+          {
+            "display_years": "1907–1954",
+            "role": "primary",
+            "start_year": 1907,
+            "venue_id": "VEN-001215"
+          },
+          {
+            "display_years": "1954–1965",
+            "role": "primary",
+            "start_year": 1954,
+            "venue_id": "VEN-000640"
+          },
+          {
+            "display_years": "1965–2004",
+            "role": "primary",
+            "start_year": 1965,
+            "venue_id": "VEN-000982"
+          },
+          {
+            "display_years": "2004–Present",
+            "role": "primary",
+            "start_year": 2004,
+            "venue_id": "VEN-000983"
+          }
+        ],
+        "source": "rendered"
+      }
+    },
+    "owner_instruction": "Control Center and owner authorized complete four-arena chronology: Administration Building Gymnasium 1907–1954; Spokane Coliseum 1954–1965; Charlotte Y. Martin Centre 1965–2004; McCarthey Athletic Center 2004–Present. Sequence 1001; current-main Preview sequence 1003.",
+    "pr_number": 820,
+    "preview_deployment_id": 8515317063,
+    "preview_request_id": "gonzaga-expansion-release-preview-0002"
+  },
+  "direct_card_renderer_proof": {
+    "after_sha256": {
+      "conference": "a9e3c5db2b69057d29dc78bb8608972446a99773f92193ce2b7173e853f8ddcf",
+      "home": "e75fcf853bc1c497b7b8b0a1c902bc2c97df1548fe61f453972f1e7fa97c35c6"
+    },
+    "before_sha256": {
+      "conference": "a9e3c5db2b69057d29dc78bb8608972446a99773f92193ce2b7173e853f8ddcf",
+      "home": "321a7458e2d3aab8707ac7dd2e7b88547b9cc7b8859abdda0a0fffd959f03ddf"
+    },
+    "changed_cards": [
+      "home"
+    ],
+    "data_mutation": "NONE",
+    "final_home_rows": [
+      [
+        "VEN-001215",
+        "Administration Building Gymnasium",
+        "1907–1954",
+        1907,
+        false
+      ],
+      [
+        "VEN-000640",
+        "Spokane Coliseum",
+        "1954–1965",
+        1954,
+        false
+      ],
+      [
+        "VEN-000982",
+        "Charlotte Y. Martin Centre",
+        "1965–2004",
+        1965,
+        false
+      ],
+      [
+        "VEN-000983",
+        "McCarthey Athletic Center",
+        "2004–Present",
+        2004,
+        true
+      ]
+    ],
+    "games": 2622,
+    "inherited_projection": {
+      "baseline_games": 2053,
+      "baseline_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+      "inherited_rows": 3,
+      "sealed_games": 2622,
+      "supplemental_rows": 2
+    },
+    "school_key": "gonzaga",
+    "status": "PASS"
+  },
+  "expected_target_predecessor_sha": "16d13f886843e72c771e884a572be368c1276248",
+  "kind": "REMOTE_IMPLEMENTATION_PRESENTATION_REFRESH_PREPARED_V1",
+  "original_apply_successor_sha256": "65e04fd29118c48cd6107c5366e6c6ed88c7f2408ca640cb1c082776a3321381",
+  "original_apply_verification_sha256": "0cb1d76462b84dc5955b769fe51845b9b730126f9f2374fe5b8c95d0376138a5",
+  "owner_gate_2_approved": false,
+  "plan_sha256": "a3ac218995cff513a2d3fc9adfb2b51c9b9ebe9480398d8988e64acce6e5b39d",
+  "prepared_commit_sha": "108ee2d21fb1df1de46a7f2a7dcf5451cef9be9a",
+  "prepared_parent_sha": "16d13f886843e72c771e884a572be368c1276248",
+  "prepared_tree_sha": "8a0d25009ff014572d6983c178119bddf06013d9",
+  "release_manifest_sha256": "3f95b2e990b090c042451ecf3225b5ad448f397442077a42b294a7cb1362258f",
+  "repair_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
+  "school_key": "gonzaga",
+  "target_branch": "data/gonzaga-onboarding",
+  "tracked_basketball_mutation": "NONE"
+}
