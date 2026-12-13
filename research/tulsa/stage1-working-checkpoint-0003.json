@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "checkpoint": "0003",
+  "school_key": "tulsa",
+  "status": "STAGE_1_INCOMPLETE_BOUNDED_DISCREPANCY_REPAIR",
+  "stage1_complete": false,
+  "parent_checkpoint": {
+    "commit": "f9608ff801dfb4e36fcc3644e98d4b2302e62cb8",
+    "zip_sha256": "535d9bc46512f15d6d79940f76fc155fb15065f4f9c37b826b691b7d932d806e"
+  },
+  "protected_main_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "authority": {
+    "research_only": true,
+    "implementation_authorized": false,
+    "owner_stage1_authority_persists": true
+  },
+  "artifact": {
+    "filename": "tulsa-stage1-checkpoint-0003.zip",
+    "sha256": "99b3c97f446e82c336bc9633fb3b13ef5841434df67a892139868107c3d3b5fa",
+    "bytes": 115350,
+    "library_file_id": "libfile_9750fb3b9be48191b91fafb881707bd4",
+    "file_id": "file_000000003e448212bdb4a348a13d8578",
+    "conversation_file_id": "file_0000000054548212aca9467633a2df5a",
+    "storage": "Original local ZIP manifest verified; Library upload reported success; immediate Library materialization failed visibility check. Do not claim roundtrip verification. Conversation ZIP also preserved.",
+    "manifested_members": 10,
+    "all_member_hashes_verified": true
+  },
+  "counts": {
+    "candidate_rows": 2831,
+    "unchanged_parent_rows": 2829,
+    "supplemental_rows": 2,
+    "active_seasons": 115,
+    "dormant_seasons": 4,
+    "candidate_wins": 1559,
+    "candidate_losses": 1272,
+    "canonical_target_team_rows": 1091,
+    "resolved_working_residuals": 3,
+    "open_residuals": 110,
+    "administratively_explained_pending_audit": 1,
+    "excluded_cancelled_candidates": 10
+  },
+  "ledger_sha256": "f9881a475a0235ac2bfd14a7f16b8d9d9491dbeff662baa7045a7a7215f6988e",
+  "supplements": [
+    {
+      "game_id": "TULSA-S1-1939-027",
+      "date": "1940-02-07",
+      "opponent": "Oklahoma A&M",
+      "result": "L 22-36",
+      "site": "HOME",
+      "source": "https://okstate.com/sports/mbball/opponent-history/tulsa/18"
+    },
+    {
+      "game_id": "TULSA-S1-1988-031",
+      "date": "1989-01-19",
+      "opponent": "Western Kentucky",
+      "result": "W 64-56",
+      "site": "HOME",
+      "source": "https://wkusports.com/documents/download/2025/12/18/WKU-Tulsa_Game_Notes.pdf#page=1"
+    }
+  ],
+  "administrative_accounting": {
+    "game_id": "TULSA-S1-1976-003",
+    "played": "L 81-86",
+    "played_season": "6-21",
+    "adjusted_season": "7-20",
+    "literal": "#OSU forfeited for use of an ineligible player",
+    "pdf_page": 152,
+    "status": "EXPLAINED_PENDING_PERMANENT_AUDIT"
+  },
+  "next": "Recover exact ZIP, resolve 1916-17 and 1935-36 result discrepancies and 1942-43 participation, canonical reconciliation and taxonomy. Permanent audit and independent verification required. No Stage 2 authority."
+}
