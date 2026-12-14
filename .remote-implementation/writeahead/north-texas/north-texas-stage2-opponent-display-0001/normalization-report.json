@@ -1,0 +1,84 @@
+{
+  "ambiguous": [],
+  "ambiguous_key_count": 0,
+  "change_key_count": 3,
+  "change_row_count": 3,
+  "changes": [
+    {
+      "authority_names": [
+        "Avila"
+      ],
+      "authority_signature": "avila",
+      "canonical_opponent_key": "avila",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Avila University"
+      ],
+      "target_row_count": 1,
+      "to_name": "Avila"
+    },
+    {
+      "authority_names": [
+        "Jarvis Christian"
+      ],
+      "authority_signature": "jarvischristian",
+      "canonical_opponent_key": "jarvis-christian",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Jarvis Christian University"
+      ],
+      "target_row_count": 1,
+      "to_name": "Jarvis Christian"
+    },
+    {
+      "authority_names": [
+        "York (Neb.)"
+      ],
+      "authority_signature": "yorkneb",
+      "canonical_opponent_key": "york-nebraska",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "York (Nebraska)"
+      ],
+      "target_row_count": 1,
+      "to_name": "York (Neb.)"
+    }
+  ],
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "source_game_display_change_keys": 3,
+  "source_game_display_change_rows": 4,
+  "source_game_display_changes": [
+    {
+      "from_name": "York (Nebraska)",
+      "normalized_opponent_key": "york-nebraska",
+      "source_game_id": "UNT-1942-43-022",
+      "to_name": "York (Neb.)"
+    },
+    {
+      "from_name": "Avila University",
+      "normalized_opponent_key": "avila",
+      "source_game_id": "UNT-1994-95-001",
+      "to_name": "Avila"
+    },
+    {
+      "from_name": "Jarvis Christian University",
+      "normalized_opponent_key": "jarvis-christian",
+      "source_game_id": "UNT-2006-07-012",
+      "to_name": "Jarvis Christian"
+    },
+    {
+      "from_name": "Jarvis Christian University",
+      "normalized_opponent_key": "jarvis-christian",
+      "source_game_id": "UNT-2015-16-001",
+      "to_name": "Jarvis Christian"
+    }
+  ],
+  "status": "PASS"
+}

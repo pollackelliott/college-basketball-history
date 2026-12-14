@@ -1,0 +1,68 @@
+{
+  "allowed_paths": [
+    "schools/north-texas/opponents.csv",
+    "schools/north-texas/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/north-texas/opponents.csv": "3d1909e44c87201a33d4da7a31601f644ae523195724d18b5676483b2a80f62a",
+    "schools/north-texas/source-games.csv": "ad88752108483d04d59ea51363c2dd10c9ec02032efae15b6ac2784106d83b0c"
+  },
+  "changed_paths": [
+    "schools/north-texas/opponents.csv",
+    "schools/north-texas/source-games.csv"
+  ],
+  "commit_message": "Normalize north-texas historical opponent display representation",
+  "expected_blocker_keys": [
+    "avila",
+    "jarvis-christian",
+    "york-nebraska"
+  ],
+  "expected_target_predecessor_sha": "925416d7b6735252b67104158aaaca56e71a8284",
+  "field_level_proof_sha256": "395a938e929a1752fe2e962fe0f07bd8169774a32562eeb202e1800b6320a38b",
+  "global_lock_commit": "50a43069a82d51d5b749676c01f54c1b97b8099d",
+  "integration_freeze_sha256": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "b7caa93e58a89c341778c0e38aea6595a3c0503ac15a60205592db7da87d1175",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+  "prepared_parent_sha": "925416d7b6735252b67104158aaaca56e71a8284",
+  "prepared_tree_sha": "0e676d658ef5fc06581a018161b5802bdc2fdac6",
+  "protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "repository_validation": "PASS",
+  "request_id": "north-texas-stage2-opponent-display-0001",
+  "request_sha256": "2352cc7395742c64e27f9309353df84784d0ebb09e5cd0c49438daf9b3529b13",
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "semantic_drift_after": {
+    "baseline_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+    "integration_base_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+    "school_key": "north-texas",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+    "integration_base_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+    "school_key": "north-texas",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "e288613cd8d81902e290f43dd070e9bcbf9f4f51a5293e09d5a40257324d90f0",
+    "field-level-proof.json": "395a938e929a1752fe2e962fe0f07bd8169774a32562eeb202e1800b6320a38b",
+    "integration-freeze.json": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
+    "normalization-report.json": "b7caa93e58a89c341778c0e38aea6595a3c0503ac15a60205592db7da87d1175",
+    "semantic-drift-proof.json": "e6552f06ed93e6e82cca8c55faf73a08aef29fb8564bab09f4b5165e55684a23"
+  },
+  "source_game_normalized_name_row_count": 4,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/north-texas/north-texas-stage2-census-0002/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "e288613cd8d81902e290f43dd070e9bcbf9f4f51a5293e09d5a40257324d90f0",
+  "sync_current_d1": false,
+  "target_branch": "data/north-texas-onboarding"
+}
