@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "stage": "STAGE_7",
+  "checkpoint": "0063",
+  "parent_receipt": "3cf40201e5f7c226d98bff28265ef4ec27dc38c2",
+  "status": "MECHANICAL_ACCOUNTING_PROJECTION_CORRECTED",
+  "failed_run": 49313411540,
+  "failed_job": 151737530487,
+  "reason": "Prepared accounting CSV used null aggregate counts for established active seasons instead of exact identified-game counts. Permanent writer correctly rejected line 13; no validator failure.",
+  "parent_input_sha256": "0364c1ca5e3f2bf1f5f6b3892d861d96e380a6ede9811eaa57a7100459794fef",
+  "parent_input_blob": "bbcab6df0fe6fa1a8e72cfdbac839d0c46bb9975",
+  "successor_input_sha256": "b969c981b3f5384608c994ea846f60deba37f9d766ad9472b9d6976d851b9b6e",
+  "successor_input_blob": "aca0d73765a6c59c851dcc13d185694e51580fba",
+  "successor_input_bytes": 685125,
+  "changed_member": "expansion-season-accounting.csv",
+  "changed_member_sha256": "b227a03369a77a5bec76153b08e845a806ae72afd3f569ca5b8b5c81710a4c45",
+  "other_10_members_preserved_byte_for_byte": true,
+  "projection": {
+    "active_seasons_corrected": 66,
+    "identified_games": 1462,
+    "unestablished_activity_positions_blank": 13,
+    "documented_dormant_positions_zero": 1,
+    "all_other_accounting_fields_unchanged": true
+  },
+  "historical_changes": 0,
+  "freeze_emitted": false,
+  "implementation_authorized": false
+}
