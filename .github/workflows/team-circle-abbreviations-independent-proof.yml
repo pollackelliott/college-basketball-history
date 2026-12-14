@@ -1,0 +1,129 @@
+name: Independent exact team-circle Preview proof
+on:
+  push:
+    branches: [verification/team-circle-abbreviations-833]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - name: Install independent browser
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Exact scope, deployed byte equivalence, desktop and mobile proof
+        env:
+          PREVIEW_BYPASS: ${{ secrets.CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET }}
+        run: |
+          python - <<'PY'
+          import concurrent.futures, csv, hashlib, io, json, os, subprocess, urllib.request
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from playwright.sync_api import sync_playwright
+          
+          base, head = '6c54997a7aa8e519259e611b8c5c1ddefa6e13d3', 'feff032332f74da74f7022d573f3862145534ac3'
+          origin = 'https://college-basketball-history-klw6gcfxa-elliott-pollacks-projects.vercel.app'
+          requested = [["abilene-christian","ACU","AC"],["alabama-a-m","AAMU","AA&M"],["american-university","AU","A"],["app-state","ASU","A"],["auburn","AU","A"],["boise-state","BSU","B"],["buffalo","UB","B"],["california-baptist","CBU","CB"],["cincinnati","UC","C"],["colorado","CU","C"],["cal-state-northridge","CSUN","N"],["east-carolina","ECU","EC"],["florida","UF","F"],["george-mason","GMU","GM"],["georgia-southern","GSU","GS"],["houston-christian","HCU","HC"],["incarnate-word","UIW","IW"],["indiana","IU","I"],["iu-indianapolis","IUI","I"],["james-madison","JMU","JM"],["kansas","KU","K"],["kentucky","UK","K"],["long-beach-state","LBSU","LB"],["loyola-chicago","LUC","L"],["new-orleans","LSUN","NO"],["mississippi-valley-state","MVSU","V"],["morehead-state","MSU","M"],["mount-st-mary-s","MSM","M"],["murray-state","MSU","M"],["north-carolina","UNC","NC"],["north-texas","UNT","NT"],["oklahoma","OU","O"],["portland-state","PSU","PS"],["purdue-fort-wayne","PFW","FW"],["san-jose-state","SJSU","SJ"],["south-carolina","USC","SC"],["ut-arlington","UTA","A"],["ut-martin","UTM","M"],["ut-rio-grande-valley","UTRGV","V"],["western-carolina","WCU","WC"],["wichita-state","WSU","W"],["youngstown-state","YSU","Y"]]
+          def git(*args):
+              return subprocess.check_output(['git', *args])
+          assert git('show','-s','--format=%P','HEAD').decode().strip() == head
+          assert git('merge-base',base,head).decode().strip() == base
+          assert set(git('diff','--name-only',base,head).decode().splitlines()) == {
+              'data/reference/program-display-labels.csv',
+              'site/data/program-display-labels.json',
+              'tests/test_program_display_labels.py'
+          }
+          assert git('ls-remote','origin','refs/heads/main').decode().split()[0] == base
+          labelpath='site/data/program-display-labels.json'
+          def payload(ref,path): return json.loads(git('show',ref+':'+path))
+          before, after = (payload(ref,labelpath)['programs'] for ref in (base,head))
+          assert len(before)==len(after)==365 and set(before)==set(after)
+          assert all(before[k]['header_short']==after[k]['header_short'] for k in before)
+          actual={k:(before[k]['badge_initialism'],after[k]['badge_initialism']) for k in before if before[k]!=after[k]}
+          assert len(requested)==42 and actual=={k:(old,new) for k,old,new in requested}
+          rows=list(csv.DictReader(io.StringIO(git('show',head+':data/reference/program-display-labels.csv').decode())))
+          assert len(rows)==365
+          assert {r['program_key']:{'header_short':r['header_short'],'badge_initialism':r['badge_initialism']} for r in rows}==after
+          programs=payload(head,'site/data/programs.json')['programs']
+          published=[p['program_key'] for p in programs if p['public_page_enabled'] and p['program_key'] in actual]
+          assert len(published)==15
+          controls=[p['program_key'] for p in programs if p['public_page_enabled'] and p['program_key'] not in actual][:2]
+          assert len(controls)==2
+          secret=os.environ.get('PREVIEW_BYPASS','')
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs):
+                  raise RuntimeError('Unexpected Preview redirect')
+          def fetch(path):
+              headers={'Cache-Control':'no-cache'}
+              if secret: headers['x-vercel-protection-bypass']=secret
+              with urllib.request.build_opener(NoRedirect()).open(urllib.request.Request(origin+path,headers=headers),timeout=45) as response:
+                  assert response.status==200
+                  return response.read()
+          paths=['site/index.html']+[p for p in git('ls-tree','-r','--name-only',head,'site/data').decode().splitlines() if p.endswith('.json')]
+          def verify(p):
+              data=git('show',head+':'+p)
+              urlpath='/' if p=='site/index.html' else '/'+p.removeprefix('site/')
+              assert fetch(urlpath)==data,p
+              return p,hashlib.sha256(data).hexdigest()
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+              hashes=dict(pool.map(verify,paths))
+          out=Path('abbreviation-proof')
+          out.mkdir(exist_ok=True)
+          browser_results=[]
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for width,height in ((1440,900),(390,844)):
+                  ctx=browser.new_context(viewport={'width':width,'height':height},reduced_motion='reduce',is_mobile=False)
+                  def authenticate(route):
+                      request=route.request
+                      headers=request.headers.copy()
+                      if secret and urlsplit(request.url).netloc==urlsplit(origin).netloc:
+                          headers['x-vercel-protection-bypass']=secret
+                      route.continue_(headers=headers)
+                  ctx.route('**/*',authenticate)
+                  page=ctx.new_page()
+                  page.goto(origin+'/#home',wait_until='domcontentloaded',timeout=90000)
+                  page.wait_for_selector('.program-card',timeout=120000)
+                  page.evaluate('async () => { await document.fonts.ready; return true; }')
+                  rendered=page.evaluate("""keys => Object.fromEntries(keys.map(k => {
+                    const program=programByKey(k);
+                    const t=document.createElement('template');
+                    t.innerHTML=teamLogo(program);
+                    return [k,[program.headerShort,t.content.querySelector('.logo-initialism').textContent]];
+                  }))""",list(after))
+                  assert rendered=={k:[v['header_short'],v['badge_initialism']] for k,v in after.items()}
+                  checked=[]
+                  for key in published+controls:
+                      expected=after[key]['badge_initialism']
+                      page.evaluate('(key) => goTeam(key)',key)
+                      page.wait_for_function("""([key,badge]) => location.hash==='#team/'+key &&
+                          document.querySelector('.team-hero .logo-disc')?.getAttribute('aria-label')===programByKey(key).name &&
+                          document.querySelector('.team-hero .logo-initialism')?.textContent===badge""",arg=[key,expected],timeout=30000)
+                      page.evaluate('async () => { await document.fonts.ready; fitLogoBadgeText(); return true; }')
+                      metrics=page.locator('.team-hero .logo-disc').evaluate("""disc => {
+                        const label=disc.querySelector('.logo-initialism');
+                        return {badge:label.textContent,textWidth:label.getBoundingClientRect().width,available:disc.clientWidth-8,visible:disc.getBoundingClientRect().width>0&&label.getBoundingClientRect().height>0};
+                      }""")
+                      assert metrics['badge']==expected and metrics['visible'] and metrics['textWidth']<=metrics['available']+1,(width,key,metrics)
+                      checked.append(key)
+                      if key in ('north-carolina','north-texas'):
+                          page.locator('.team-hero').screenshot(path=str(out/f'{width}-{key}.png'))
+                  browser_results.append({'viewport':[width,height],'registry_renderer_labels':len(rendered),'actual_published_routes':len(published),'unchanged_control_routes':len(controls),'route_keys':checked,'text_fit':'PASS'})
+                  ctx.close()
+              browser.close()
+          assert git('ls-remote','origin','refs/heads/main').decode().split()[0]==base
+          proof={'base':base,'head':head,'preview_origin':origin,'deployment_id':'dpl_2aKWAsybVy7pbrdHqsMbPGf1Rg67','exact_requested_changes':42,'unchanged_badges':323,'unchanged_headers':365,'published_changes':15,'unpublished_changes':27,'json_files':len(paths)-1,'asset_and_data_sha256':hashes,'browser':browser_results,'status':'PASS'}
+          (out/'proof.json').write_text(json.dumps(proof,indent=2))
+          print(json.dumps({k:v for k,v in proof.items() if k!='asset_and_data_sha256'}))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: team-circle-abbreviation-preview-proof-833
+          path: abbreviation-proof/
