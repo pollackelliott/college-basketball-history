@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "north-texas-release-preview-0001",
+  "school_key": "north-texas",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "850d5851c106a747be66e0ff4be4fc771dc3d754",
+  "previous_control_state_sha256": "c18f2e06a937f0e0c5eefaf75646714ef803cd6fda1c75847dc44796c6b24c0b",
+  "expected_protected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+  "creation_provenance": {
+    "origin": "Fresh-verified release readiness checkpoint 1024 and exact packet-bound connector-created PR #830.",
+    "authorization": "Existing owner-authorized release preparation continuation; verify exact PR CI and Preview only; no Gate 2 approval, merge or Production."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": true
+  },
+  "target_branch": "data/north-texas-onboarding",
+  "target_sha": "611e5e19d9fe66be2c82e5941ef24131dfaa01be",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/north-texas/north-texas-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "2333413fa1c303e8546181b045962b34ec74c960b46428ffad0a026cc5ceec29"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/north-texas/north-texas-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "cce617fe399054dedd850c21a3da85f39dcd71306ba594a04fb7cd3e9a060d6d"
+  },
+  "approved_plan_hash": "49ece851e6eb6a638569545c087bc40f0237cbe92c4eaed79b56d83fc85aceaa",
+  "release_manifest_sha256": "37e9b1bd357ea2298475547c041958f63ac7b7f343c8345372e31e279c406b71",
+  "pr_number": 830
+}
