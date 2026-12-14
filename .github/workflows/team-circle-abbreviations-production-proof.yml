@@ -1,0 +1,69 @@
+name: Independent team-circle Production proof
+on:
+  push:
+    branches: [verification/team-circle-abbreviations-833-production]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - name: Verify exact merge and deployed public bytes
+        env:
+          PREVIEW_BYPASS: ${{ secrets.CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET }}
+        run: |
+          python - <<'PY'
+          import concurrent.futures, hashlib, json, os, subprocess, time, urllib.request
+          from pathlib import Path
+          base, head, merge = '6c54997a7aa8e519259e611b8c5c1ddefa6e13d3', 'feff032332f74da74f7022d573f3862145534ac3', 'f4fe5cb61243862eadbd8c761a538dd88dae4049'
+          origin, live = 'https://college-basketball-history-6t97t9m1h-elliott-pollacks-projects.vercel.app', 'https://college-basketball-history-elliott-pollacks-projects.vercel.app'
+          def git(*args): return subprocess.check_output(['git',*args])
+          assert git('show','-s','--format=%P',merge).decode().strip().split()==[base,head]
+          assert git('rev-parse',merge+'^{tree}')==git('rev-parse',head+'^{tree}')
+          assert set(git('diff','--name-only',base,merge).decode().splitlines())=={'data/reference/program-display-labels.csv','site/data/program-display-labels.json','tests/test_program_display_labels.py'}
+          assert git('ls-remote','origin','refs/heads/main').decode().split()[0]==merge
+          label='site/data/program-display-labels.json'
+          before,after=(json.loads(git('show',ref+':'+label))['programs'] for ref in (base,merge))
+          assert len(before)==len(after)==365 and set(before)==set(after)
+          assert all(before[k]['header_short']==after[k]['header_short'] for k in before)
+          assert sum(before[k]['badge_initialism']!=after[k]['badge_initialism'] for k in before)==42
+          secret=os.environ.get('PREVIEW_BYPASS','')
+          def fetch(url):
+              headers={'Cache-Control':'no-cache'}
+              if secret: headers['x-vercel-protection-bypass']=secret
+              with urllib.request.urlopen(urllib.request.Request(url,headers=headers),timeout=30) as response:
+                  assert response.status==200
+                  return response.read()
+          paths=[p for p in git('ls-tree','-r','--name-only',merge,'site/data').decode().splitlines() if p.endswith('.json')]
+          assert len(paths)==128
+          assert all(git('show',base+':'+p)==git('show',merge+':'+p) for p in paths if p!=label)
+          asset=git('show',merge+':site/index.html')
+          assert git('show',base+':site/index.html')==asset
+          for attempt in range(30):
+              try:
+                  if all(fetch(host+'/data/program-display-labels.json')==git('show',merge+':'+label) and fetch(host+'/')==asset for host in (origin,live)): break
+              except Exception: pass
+              time.sleep(10)
+          else: raise AssertionError('Exact Production deployment and production alias not serving approved labels')
+          def verify(p):
+              expected=git('show',merge+':'+p)
+              for host in (origin,live):
+                  assert fetch(host+'/'+p.removeprefix('site/'))==expected,p
+              return p,hashlib.sha256(expected).hexdigest()
+          with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+              checked=dict(pool.map(verify,paths))
+          assert git('ls-remote','origin','refs/heads/main').decode().split()[0]==merge
+          proof={'base':base,'head':head,'merge':merge,'deployment':'dpl_CDiPtQVWwrpbEo13iPX1sJXYCWVH','production_origin':origin,'production_alias':live,'parents_tree':'PASS','exact_scope':'PASS','preview_tree_equivalence':'PASS','changed_badges':42,'unchanged_badges':323,'unchanged_headers':365,'unchanged_other_public_json':127,'production_json_count':len(checked),'html_sha256':hashlib.sha256(asset).hexdigest(),'json_sha256':checked,'status':'PASS'}
+          out=Path('production-proof');out.mkdir(exist_ok=True)
+          (out/'proof.json').write_text(json.dumps(proof,indent=2))
+          print(json.dumps({k:v for k,v in proof.items() if k!='json_sha256'}))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: team-circle-abbreviation-production-proof-833
+          path: production-proof/
