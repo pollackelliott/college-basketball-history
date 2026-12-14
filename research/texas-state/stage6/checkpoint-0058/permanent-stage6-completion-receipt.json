@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0058",
+  "parent_receipt": "bc96049b4d15986319f46fea8c120a05612bec1c",
+  "stage": "STAGE_6",
+  "status": "COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS",
+  "protected_main_sha": "a13485ca55aeb041b63a33df35e34992cafe37a7",
+  "coordination": {
+    "control_sha": "6216f6cfe5142ef956be929c79ec7fbee9c3c496",
+    "sequence": 1010,
+    "transaction": "COMPLETE",
+    "lifecycle": "IDLE",
+    "owner_authorized_bounded_merge_window": true,
+    "north_texas_exclusive_implementation_retained": true,
+    "merge_window_completed": true
+  },
+  "merge": {
+    "pr": 826,
+    "sha": "a13485ca55aeb041b63a33df35e34992cafe37a7",
+    "parents": [
+      "49393e3b430559200a5b06f44637a8e48390d1d4",
+      "a239ea5b095165e1d45404bfae071587a01cb6d3"
+    ],
+    "tree": "ddabee083ef28072e7a1a1f3bafb1e909b552228",
+    "exact_parents_and_tree": "PASS",
+    "changed_paths": [
+      "tools/onboarding_hardening.py",
+      "tests/test_research_stage4_acceptance_projection.py"
+    ],
+    "merged_tool_blob": "e4113f6e2d08d04b767d72fb2b4dd010647d29c9",
+    "ci_pass": [
+      49212129878,
+      49212129870,
+      49212129840
+    ]
+  },
+  "permanent_acceptance": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "verified_runtime_files": 167,
+    "method": "Exact portable snapshot authenticated; 166 unchanged files and exact merged validator Git blob independently verified; fresh permanent acceptance functions executed, inherited coverage reconciled using exact original independently verified expansion proof and unchanged ID/season population. No renewed Git-history proof run or candidate-only acceptance substitution.",
+    "serialized_candidate_report_equivalence": true,
+    "report_sha256": "1c327986c0da5eacec1ef3a78dd92968df68867655ac84d2ad6e6508c0dfa69a",
+    "games": 1462,
+    "recovered_dates": 103,
+    "remaining_unknown_exact_dates": 439,
+    "partial_score_rows_preserved": 2,
+    "unaccounted_site_gaps": 0,
+    "home_publication_blockers": 0,
+    "unresolved_opponents": 0,
+    "ncaa_site_gaps": 0
+  },
+  "independent_readback": {
+    "status": "PASS",
+    "parent_manifested_members": 185,
+    "stage4_manifested_members": 16,
+    "source_claims": 136,
+    "date_changes": 103,
+    "other_game_fields_unchanged_except_additive_notes": true,
+    "venue_summary_only_changes": 1,
+    "all_original_evidence_preserved": true
+  },
+  "owner_scan_approval": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad",
+  "self_challenge_authority": "22500772a335b2b3a9bc073930f402fe6b2774de",
+  "terminal_checkpoint": {
+    "name": "texas-state-stage6-complete-checkpoint.zip",
+    "sha256": "1a72e9765b9fc676398e1dabaf3d637eb137f0daaed032dfa7b1dff62bc0bc03",
+    "bytes": 29480177,
+    "manifest_sha256": "605a91b77a86eaa9a0b9def27526c879b531dd5e4aeeb1072ce34b138df774f9",
+    "manifested_members": 6,
+    "serialized_independent_readback": "PASS",
+    "original_stage4_sha256": "d427ffd3ca45be4010924dc677db7f298acd4ead32674215448ad49152b831d6",
+    "accepted_six_file_sha256": "663ed3f63654e4f10976b6319e2a5c6d13830e3e2c8430aaada786318811d9d7",
+    "date_evidence_sha256": "9fdbb6eab52626f7678776922c930dc4e28ab6a5806c0f181d865931308b0eac",
+    "library": {
+      "path": "/texas-state-stage6-complete-checkpoint.zip",
+      "file_id": "file_00000000ac608212a80d904cc6fce908",
+      "library_file_id": "libfile_3ffde48fde948191b5050117fb930672",
+      "upload": "succeeded"
+    }
+  },
+  "stage6_complete": true,
+  "stage7_authorized": false,
+  "freeze_emitted": false,
+  "next": "STOP at Stage 7 authorization boundary. Control Center may resume North Texas serialized Implementation; no further Texas State protected-main mutation pending."
+}
