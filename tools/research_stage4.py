@@ -40,6 +40,7 @@ from onboarding_hardening import refresh_venue_assignment_summaries
 
 from research_stage4_closeout import (
     closeout,
+    boise_source_locator_evidence,
     first_literal,
     normalize_game_type,
     effective_parent_game_type,
@@ -2767,6 +2768,9 @@ def author(
             games, venues, accepted_venue_keys_by_game=accepted_venue_keys_by_game
         )
         write_json(output_dir / "stage4-venue-summary-refresh.json", venue_summary_refresh)
+        locator_evidence = boise_source_locator_evidence(
+            school_key, sha256_bytes(parent), ledger, games,
+        )
         _write_csv(package / "source-games.csv", SOURCE_GAME_FIELDS, games)
         _write_csv(package / "opponents.csv", opp_fields, package_opponents)
         _write_csv(package / "venues.csv", venue_fields, refreshed_venues)
@@ -2794,7 +2798,7 @@ def author(
                 institutional_scope,
             ) + (coverage_block(archive.read(layout["prefix"] + AUTHORING_DIR + "/" + COVERAGE_BASENAME))
                  if preflight.get("uncertain_inception_coverage", {}).get("present") else "")
-              + accounting_block(chronology),
+              + accounting_block(chronology) + locator_evidence,
             encoding="utf-8",
         )
 

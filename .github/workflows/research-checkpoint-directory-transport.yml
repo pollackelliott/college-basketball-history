@@ -136,6 +136,16 @@ jobs:
                                                  'docs/research-portable-execution.md'}
               boise_score_compatibility_paths = original_zip_current_root_paths | {
                   'tools/onboarding_hardening.py', 'tests/test_research_stage4_acceptance_projection.py'}
+              source_locator_repair_paths = {
+                  'tools/research_stage4.py',
+                  'tools/research_stage4_closeout.py',
+                  'tools/research_stage4_runner.py',
+                  'tools/onboarding_hardening.py',
+                  'tools/all_history_expansion_freeze.py',
+                  'tests/test_research_stage4_acceptance_projection.py',
+                  'tests/test_all_history_expansion_freeze.py',
+                  '.github/workflows/research-checkpoint-directory-transport.yml'
+              }
               acceptance_projection_paths = {'tools/research_stage4.py',
                                              'tools/research_stage4_closeout.py',
                                              'tools/onboarding_hardening.py',
@@ -158,7 +168,7 @@ jobs:
                       raise SystemExit('dependent candidate ancestry or exact repair paths differ')
               elif (parents != [main] or changed not in (
                   candidate_paths, projection_repair_paths, acceptance_compatibility_paths, original_zip_transport_paths,
-                  original_zip_current_root_paths, boise_score_compatibility_paths)):
+                  original_zip_current_root_paths, boise_score_compatibility_paths, source_locator_repair_paths)):
                   raise SystemExit('author candidate changed paths or ancestry differ')
               allowed |= changed
           elif req['validation_mode'] == 'CANDIDATE_VALIDATION':
