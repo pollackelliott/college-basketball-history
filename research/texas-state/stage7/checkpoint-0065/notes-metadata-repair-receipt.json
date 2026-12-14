@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0065",
+  "parent_receipt": "edb6aeb6cd1e5975e4310a3f8d0a154a379c936d",
+  "stage": "STAGE_7",
+  "status": "NOTES_METADATA_PROJECTION_REPAIRED_EXACT_REHEARSAL_SUBMITTED",
+  "protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "control_sha": "a48bab67a9912a602383af12cf385f0616e65ee5",
+  "failed_candidate": {
+    "request": "607ddbadcdad4c0a30e212a3ed8fb39235e322e7",
+    "run": 49316284848,
+    "job": 151747789033,
+    "regression": "PASS",
+    "writer": "FAIL: expansion-notes.md must state research_base_sha and researched inception",
+    "independent_verification": "SKIPPED",
+    "reached": "Final notes validation after corrected season accounting and all other prior payload validation",
+    "cause": "Original runner copied ordinary notes verbatim without required explicit Freeze metadata."
+  },
+  "repair": {
+    "previous_head": "6362a575030eb0e6801cb8e670c991196e7a4dc7",
+    "head": "8c76d3f7fac9274f5b6b7f9e57329bf1d916dbf4",
+    "tree": "bb20b7b150f40223d60ba88864c0c1d846ec3485",
+    "pr": 828,
+    "changed_paths_from_previous_candidate": [
+      "tools/research_stage7_runner.py",
+      "tests/test_research_stage7_runner.py",
+      "docs/research-portable-execution.md"
+    ],
+    "method": "Append deterministic request-bound metadata to general notes only; retain every original byte, exact source games and source notes. Permanent writer still authenticates registered uncertainty and base. Regression checks exact and unknown inception, wrong base/inception rejection, original byte prefix. No validator change.",
+    "new_head_direct_parent_exact_main": true,
+    "prior_head_preserved_by_immutable_receipt": true,
+    "isolated_pr_ref_CAS": true,
+    "ci": [
+      {
+        "id": 49318568286,
+        "name": "Stage 2 candidate runtime rehearsal",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49318567746,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49318567751,
+        "name": "Opponent identity tooling validation",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49318567845,
+        "name": "All-History expansion known-good conformance",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "candidate": {
+    "request": "51d6fa23faeab9960bf6927b6753e4149ef5b2be",
+    "tree": "9f03d8ebd40fead3ed396ed2a1cbb52fab1ef275",
+    "input_commit": "df9d2362b5b912c340d1cc2ac8c248378d2e5c58",
+    "input_sha256": "b969c981b3f5384608c994ea846f60deba37f9d766ad9472b9d6976d851b9b6e",
+    "unchanged_input": true,
+    "runs": [
+      {
+        "id": 49318602621,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "preservation": {
+    "games": 1462,
+    "recovered_dates": 103,
+    "unestablished_activity_positions": 13,
+    "owner_scan_approval": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad",
+    "historical_changes": 0
+  },
+  "remaining_ci_applicability": "Prior exact Research-only path scope routes to unrelated live Stage 2 replay; resolve only after independent candidate proof; no waiver.",
+  "north_texas_exclusive_implementation_retained": true,
+  "protected_main_mutations": false,
+  "stage7_complete": false,
+  "freeze_emitted": false,
+  "candidate_ready": false,
+  "implementation_authorized": false,
+  "next": "Recover corrected rehearsal and CI exact-head results; preserve independent successful proof if emitted; resolve demonstrated CI applicability issue without waiver. Hold merge; stop candidate-ready."
+}
