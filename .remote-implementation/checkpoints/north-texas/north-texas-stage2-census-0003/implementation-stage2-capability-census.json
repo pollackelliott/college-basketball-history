@@ -1,0 +1,278 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 96,
+      "discrepancy": 36,
+      "identity": 26,
+      "publication": 1
+    },
+    "decision_count": 160,
+    "decision_fields": {
+      "game_date": 20,
+      "game_identity": 26,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 10,
+      "score": 61,
+      "site_type": 41
+    },
+    "site_or_han_review_decision_ids": [
+      "CONDITIONAL-DISCREPANCY-UNT-1916-17-004-CBBG-0102417-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1916-17-005-CBBG-0102417-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1918-19-004-CBBG-0099082-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1922-23-002-CBBG-0102450-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1922-23-002-CBBG-0102451-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1922-23-002-CBBG-0102458-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1922-23-002-CBBG-0102459-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1922-23-011-CBBG-0102450-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1922-23-011-CBBG-0102451-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1922-23-011-CBBG-0102458-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1922-23-011-CBBG-0102459-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1928-29-009-CBBG-0102517-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1930-31-003-CBBG-0102536-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1930-31-003-CBBG-0102541-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1931-32-007-CBBG-0102550-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1931-32-007-CBBG-0102555-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1934-35-003-CBBG-0102584-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1934-35-003-CBBG-0102586-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1938-39-006-CBBG-0225460-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1938-39-016-CBBG-0102616-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1939-40-005-CBBG-0102631-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1939-40-005-CBBG-0102638-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1942-43-003-CBBG-0102666-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1942-43-003-CBBG-0102667-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1942-43-003-CBBG-0102668-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1942-43-003-CBBG-0102669-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1945-46-004-CBBG-0099425-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1945-46-004-CBBG-0099426-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1948-49-005-CBBG-0102745-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1948-49-005-CBBG-0102746-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1963-64-014-CBBG-0100915-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UNT-1997-98-020-CBBG-0172577-SITE_TYPE",
+      "DISCREPANCY-UNT-1937-38-003-SITE_TYPE",
+      "DISCREPANCY-UNT-1946-47-008-SITE_TYPE",
+      "DISCREPANCY-UNT-1953-54-002-SITE_TYPE",
+      "DISCREPANCY-UNT-1969-70-013-SITE_TYPE",
+      "DISCREPANCY-UNT-1972-73-024-SITE_TYPE",
+      "DISCREPANCY-UNT-1973-74-016-SITE_TYPE",
+      "DISCREPANCY-UNT-1976-77-002-SITE_TYPE",
+      "DISCREPANCY-UNT-1977-78-006-SITE_TYPE",
+      "DISCREPANCY-UNT-1985-86-005-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {},
+    "examples": {},
+    "status": ""
+  },
+  "status": "CENSUS_CAPTURED",
+  "topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 41,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0058805",
+          "fixed_confident_source_game_ids": [
+            "UNT-1918-19-003"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1918-19-002"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0059033",
+          "fixed_confident_source_game_ids": [
+            "UNT-1930-31-002"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1930-31-001"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0099425",
+          "fixed_confident_source_game_ids": [
+            "UNT-1945-46-003"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1945-46-004"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0100915",
+          "fixed_confident_source_game_ids": [
+            "UNT-1963-64-004"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1963-64-014"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102450",
+          "fixed_confident_source_game_ids": [
+            "UNT-1922-23-001"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1922-23-002",
+            "UNT-1922-23-011"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102459",
+          "fixed_confident_source_game_ids": [
+            "UNT-1922-23-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1922-23-002",
+            "UNT-1922-23-011"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102541",
+          "fixed_confident_source_game_ids": [
+            "UNT-1930-31-005"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1930-31-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102555",
+          "fixed_confident_source_game_ids": [
+            "UNT-1931-32-008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1931-32-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102586",
+          "fixed_confident_source_game_ids": [
+            "UNT-1934-35-004"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1934-35-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102616",
+          "fixed_confident_source_game_ids": [
+            "UNT-1938-39-003"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1938-39-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102638",
+          "fixed_confident_source_game_ids": [
+            "UNT-1939-40-019"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1939-40-005"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102667",
+          "fixed_confident_source_game_ids": [
+            "UNT-1942-43-004"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1942-43-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102668",
+          "fixed_confident_source_game_ids": [
+            "UNT-1942-43-005"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1942-43-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102669",
+          "fixed_confident_source_game_ids": [
+            "UNT-1942-43-006"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1942-43-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0102746",
+          "fixed_confident_source_game_ids": [
+            "UNT-1948-49-006"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1948-49-005"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0145508",
+          "fixed_confident_source_game_ids": [
+            "UNT-1931-32-009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1931-32-010"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0172577",
+          "fixed_confident_source_game_ids": [
+            "UNT-1997-98-022"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "UNT-1997-98-020"
+          ]
+        }
+      ],
+      "count": 17,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ]
+}
