@@ -26,9 +26,9 @@ class ProgramDisplayLabelTests(unittest.TestCase):
         self.assertEqual(rendered["programs"]["miami"],
                          {"header_short": "MIAMI", "badge_initialism": "M"})
         self.assertEqual(rendered["programs"]["north-carolina"],
-                         {"header_short": "UNC", "badge_initialism": "UNC"})
+                         {"header_short": "UNC", "badge_initialism": "NC"})
         self.assertEqual(rendered["programs"]["new-orleans"],
-                         {"header_short": "UNO", "badge_initialism": "LSUN"})
+                         {"header_short": "UNO", "badge_initialism": "NO"})
         self.assertEqual(rendered["programs"]["west-florida"],
                          {"header_short": "WFLA", "badge_initialism": "WF"})
         self.assertNotIn("saint-francis", rendered["programs"])
