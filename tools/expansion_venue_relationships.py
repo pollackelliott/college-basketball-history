@@ -19,6 +19,34 @@ ACTIONS = ("NEW_SUPPLEMENTAL", "REUSE_INHERITED", "EXTEND_INHERITED",
            "ADD_INHERITED_RELATIONSHIP", "ADD_SUPPLEMENTAL_RELATIONSHIP")
 
 
+# Exact owner-approved Boise State expansion chronology (checkpoint 0072).
+# The original inherited row, accepted supplemental package and exact support
+# input are preserved in Stage 7 recovery checkpoint 0098. Only this pair
+# normalizes an already-accepted principal home relationship while extending
+# its earlier bound; it is not general authority to change a relationship role.
+_BOISE_REVIEWED_ROLE_PAIR = (
+    "1e7b05cb1dd762a689566cf72c7fa51d33c4c931c7183410eb713cf1235f7430",
+    "60d5d0bec109a5fe16978d5c83971afa9118591cb9daf98cd2724a330e3de621",
+)
+
+
+def _reviewed_role_normalization(school_key, original, candidate):
+    return (
+        school_key == "boise-state"
+        and original.get("source_program_key") == candidate.get("source_program_key") == school_key
+        and original.get("venue_key") == candidate.get("venue_key") == "bronco-gym"
+        and original.get("venue_id") == candidate.get("venue_id") == "VEN-000974"
+        and original.get("relationship_type") == "source_program_home"
+        and candidate.get("relationship_type") == "PRIMARY_HOME"
+        and original.get("relationship_start") == "1970-12-01"
+        and candidate.get("relationship_start") == "1956-01-13"
+        and original.get("relationship_end") == candidate.get("relationship_end") == "1982-02-27"
+        and original.get("relationship_date_precision") == candidate.get("relationship_date_precision") == "EXACT"
+        and (relationship_row_sha256(original), relationship_row_sha256(candidate))
+            == _BOISE_REVIEWED_ROLE_PAIR
+    )
+
+
 def materialize_venue_relationships(inherited, fields, support, extensions, school_key):
     """Append new tenures, replace only exact extensions, retain all other rows.
 
@@ -81,7 +109,8 @@ def materialize_venue_relationships(inherited, fields, support, extensions, scho
                     raise ValueError("extension discards accepted evidence")
                 chronology_fields = {"relationship_start", "relationship_end", "relationship_date_precision", "relationship_type"}
                 if diff & chronology_fields:
-                    if original["relationship_type"] != candidate["relationship_type"]:
+                    if (original["relationship_type"] != candidate["relationship_type"]
+                            and not _reviewed_role_normalization(school_key, original, candidate)):
                         raise ValueError("extension changes accepted relationship classification")
                     before_start, before_end = _tenure_bounds(original)
                     after_start, after_end = _tenure_bounds(candidate)

@@ -8,7 +8,8 @@ from unittest.mock import patch
 
 from research_stage7_runner import (
     bind_inputs, validate_request, sha, zip_members, independent_verify,
-    REQ_KEYS, STATUS, CANDIDATE_REF, CANDIDATE_PATHS, authenticate_runtime,
+    REQ_KEYS, STATUS, CANDIDATE_REF, CANDIDATE_PATHS,
+    VENUE_ROLE_COMPATIBILITY_PATHS, authenticate_runtime,
 )
 
 
@@ -142,7 +143,10 @@ class Stage7RunnerTests(unittest.TestCase):
         req["runtime_sha"] = "c"*40
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
-            paths = CANDIDATE_PATHS | {"tools/all_history_expansion_freeze.py"}
+            paths = CANDIDATE_PATHS | VENUE_ROLE_COMPATIBILITY_PATHS | {
+                "tools/all_history_expansion_freeze.py", "tools/expansion_venue_relationships.py"
+            }
+            changed = CANDIDATE_PATHS
             for path in paths:
                 p = repo/path
                 p.parent.mkdir(parents=True,exist_ok=True)
@@ -154,13 +158,22 @@ class Stage7RunnerTests(unittest.TestCase):
                 if args == ("diff","--name-only","c"*40,"HEAD"):
                     return ".github/research-stage7-freeze-request.json"
                 if args == ("diff","--name-only","a"*40,"c"*40):
-                    return "\n".join(sorted(CANDIDATE_PATHS))
+                    return "\n".join(sorted(changed))
                 raise AssertionError(args)
             with patch("research_stage7_runner.live_main",return_value="a"*40), \
                  patch("research_stage7_runner.gittext",side_effect=fake), \
                  patch("research_stage7_runner.git",return_value=b"exact"), \
                  patch("research_stage7_runner.subprocess.run"):
                 authenticate_runtime(repo,req,CANDIDATE_REF)
+                changed = VENUE_ROLE_COMPATIBILITY_PATHS
+                authenticate_runtime(repo,req,CANDIDATE_REF)
+                changed = VENUE_ROLE_COMPATIBILITY_PATHS | {"schools/boise-state/venues.csv"}
+                with self.assertRaisesRegex(ValueError, "candidate changed paths differ"):
+                    authenticate_runtime(repo,req,CANDIDATE_REF)
+                changed = VENUE_ROLE_COMPATIBILITY_PATHS - {"tests/test_expansion_venue_relationships.py"}
+                with self.assertRaisesRegex(ValueError, "candidate changed paths differ"):
+                    authenticate_runtime(repo,req,CANDIDATE_REF)
+                changed = CANDIDATE_PATHS
                 with self.assertRaises(ValueError):
                     authenticate_runtime(repo,req,CANDIDATE_REF+"-wrong")
                 with patch("research_stage7_runner.live_main",return_value="d"*40):

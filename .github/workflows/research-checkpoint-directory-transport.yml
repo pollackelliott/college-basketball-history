@@ -12,6 +12,8 @@ on:
       - '.github/workflows/research-checkpoint-directory-transport.yml'
       - 'tools/research_stage7_runner.py'
       - 'tests/test_research_stage7_runner.py'
+      - 'tools/expansion_venue_relationships.py'
+      - 'tests/test_expansion_venue_relationships.py'
       - 'docs/research-portable-execution.md'
       - 'tools/research_stage4.py'
       - 'tools/research_stage4_runner.py'
@@ -45,6 +47,7 @@ jobs:
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_gonzaga_stage4_acceptance_compatibility.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage4_acceptance_projection.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage7_runner.py
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_expansion_venue_relationships.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_all_history_expansion_freeze.py
 
   transport-preflight:

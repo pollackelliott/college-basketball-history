@@ -34,6 +34,13 @@ CANDIDATE_PATHS = {
     ".github/workflows/research-checkpoint-directory-transport.yml",
     "docs/research-portable-execution.md",
 }
+VENUE_ROLE_COMPATIBILITY_PATHS = {
+    "tools/expansion_venue_relationships.py",
+    "tests/test_expansion_venue_relationships.py",
+    "tools/research_stage7_runner.py",
+    "tests/test_research_stage7_runner.py",
+    ".github/workflows/research-checkpoint-directory-transport.yml",
+}
 STATUS = "COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS"
 SHA = re.compile("[0-9a-f]{40}")
 DIGEST = re.compile("[0-9a-f]{64}")
@@ -115,17 +122,21 @@ def authenticate_runtime(repo, req, ref):
             "request must have exactly the bound runtime parent")
     require(set(gittext(repo, "diff", "--name-only", runtime, "HEAD").splitlines()) == {REQUEST},
             "request commit contains extraneous changes")
+    changed = set()
     if req["mode"] == "STAGE7_FREEZE":
         require(runtime == main and ref != CANDIDATE_REF, "production runtime mismatch")
     else:
         require(ref == CANDIDATE_REF, "candidate outside reserved ref")
         require(gittext(repo, "show", "-s", "--format=%P", runtime) == main,
                 "candidate must directly descend from exact main")
-        require(set(gittext(repo, "diff", "--name-only", main, runtime).splitlines())
-                == CANDIDATE_PATHS, "candidate changed paths differ")
+        changed = set(gittext(repo, "diff", "--name-only", main, runtime).splitlines())
+        require(changed in (CANDIDATE_PATHS, VENUE_ROLE_COMPATIBILITY_PATHS),
+                "candidate changed paths differ")
     # Authenticate every tracked runtime file by the exact request-only diff,
     # plus direct byte checks of the orchestration and permanent writer.
-    for path in CANDIDATE_PATHS | {"tools/all_history_expansion_freeze.py"}:
+    for path in CANDIDATE_PATHS | changed | {
+        "tools/all_history_expansion_freeze.py", "tools/expansion_venue_relationships.py"
+    }:
         require((repo / path).read_bytes() == git(repo, "show", runtime + ":" + path),
                 "runtime bytes differ: " + path)
     subprocess.run(["git", "-C", str(repo), "merge-base", "--is-ancestor",
