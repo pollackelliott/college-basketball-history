@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0003",
+  "status": "STAGE1_OWNER_ELIGIBILITY_DISPOSITIONS_PENDING",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "parent_commit": "a1a527c62ab13b90f938b55de91102e98f290ebb",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "parent_zip_sha256": "c937cdd8f1afd34a94a7b085536eb0a8019e364450220d013863894f19ee4abb",
+  "candidate_rows_preserved": 3006,
+  "accepted_top_level_scope": "1945-46+",
+  "owner_scope_authority_unchanged": true,
+  "initial_residuals": 23,
+  "candidate_dispositions": 21,
+  "remaining_owner_eligibility_cases": 2,
+  "score_orientation_candidates": [
+    {
+      "id": "WICH-1913-14-013",
+      "result": "L",
+      "wichita": 31,
+      "opponent": 35
+    },
+    {
+      "id": "WICH-1921-22-016",
+      "result": "L",
+      "wichita": 20,
+      "opponent": 28
+    }
+  ],
+  "owner_proposals": [
+    {
+      "id": "WICH-1906-07-005",
+      "disposition": "Competitive nonadmission due to unestablished participation; retain administrative forfeit and source 3-6 aggregate versus identified 2-6 if approved."
+    },
+    {
+      "season": "1933-34",
+      "disposition": "Nonadmission of separate AAU/industrial population absent recognized varsity eligibility; retain suspension, 20-13, older inclusion, narrative record and uncertainty."
+    }
+  ],
+  "artifact": {
+    "filename": "wichita-state-stage1-checkpoint-0003.zip",
+    "sha256": "37a4df2a25d84fd5dcf9a11112b5621db36661cee5a2445dd47da85dcdb83d3e",
+    "bytes": 943810,
+    "manifested_members": 39,
+    "file_id": "file_000000003c088212b71b93c64fd864d1",
+    "library_file_id": "libfile_4c73ac07560c81919c0ea8206d81a93f"
+  },
+  "verification": "Local SHA-256 member checks; exact parent ZIP and original candidate ledger retained; permanent acceptance and independent proof outstanding.",
+  "next": "Obtain two owner eligibility decisions; validate extraction, structured taxonomy and canonical reconciliation; permanent Stage 1 closeout and independent verification. No Stage 2 or protected-main mutation."
+}
