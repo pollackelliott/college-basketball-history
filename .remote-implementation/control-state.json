@@ -1063,18 +1063,19 @@
     "north-texas-stage2-census-0003",
     "north-texas-stage2-proposal-0003",
     "north-texas-stage2-gate1-fill-0001",
-    "north-texas-stage2-preseal-0001"
+    "north-texas-stage2-preseal-0001",
+    "north-texas-stage2-seal-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_GATE1_SEAL",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "north-texas-stage2-seal-0001",
+  "active_request_sha256": "a2b9115101f79660e544940639618d97e1a40d3eaf98e0af2baf010327c3e11c",
+  "active_school_key": "north-texas",
+  "active_target_branch": "data/north-texas-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2130,8 +2131,11 @@
     "target_branch": "data/north-texas-onboarding",
     "target_sha": "0f590401ff0f83a13d1cfa89f9853d0628d9892e"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49342857279",
+  "lock_acquisition_request_commit": "b2f266d8c5cac3bff2769a0dfc51efa6da2cb35d",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_GATE1_SEAL_RUNNING"
 }
