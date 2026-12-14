@@ -1,0 +1,49 @@
+{
+  "checkpoint": "0094",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_7",
+  "status": "EXACT_SOURCE_LOCATOR_COMPATIBILITY_CANDIDATE_SUBMITTED",
+  "parent_checkpoint": "e09e3ac76ce008db570bdd390da98bf0447f7788",
+  "protected_main_sha": "52700c6efb77a4e0769eb9513c3e1ea09efa11e2",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "original_authority": {
+    "stage6_receipt": "b8b1d7d6acabadd64e5c907f9c463ba42aab94cc",
+    "stage6_checkpoint_sha256": "5b8ddd47034c03effcb7b3c8a3a4354b8e3af2055c49fb68d8cbce2decae94c3",
+    "six_file_package_sha256": "15a59fccfa22ed84af2797ed0cede718b6318800b9de6011afe4336105664bf5",
+    "owner_scan_receipt": "bfb6fa5bcd3322dc4a7743e9f224f12c443e6353",
+    "owner_scan_sha256": "8c72cfe6c81d86b29791e442d3b7a5b99b89e8c6a54bb3d51ea54d2981f9402f",
+    "parent_zip_sha256": "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0",
+    "parent_ledger_sha256": "8ec02f5e1db9ae5506434e2bc22d9142c110087fe18e2167899f3629d95891e1"
+  },
+  "candidate": {
+    "pr": 831,
+    "head": "07aae266ca84159ac9f9792d670fed7e22f8dbeb",
+    "request": "0aa4f4260dde2b665ceda38ca688c7ff8425a93f",
+    "run_id": 49388423611,
+    "ci_runs": [
+      49388368449,
+      49388368390,
+      49388368487
+    ],
+    "expected_package_sha256": "5de1b107352fff956176030f333d299dd5e707391c1ad8194c9c109592512e92",
+    "source_games_sha256": "a5229931e9a2a0c56f215fdef33317614edb164f4161e14638353bd1d1f98825",
+    "source_notes_sha256": "2c118bd3898ff64e016cfb2a63841f8e9fdb5087ceb375a4b10c42477000bf6b",
+    "legacy_locator_evidence_sha256": "d257ace220d138c72dfbba7e231faea5537549847fda4fdd82dfd247ae45dd5b",
+    "source_games_rows": 254,
+    "restored_source_citations": 254,
+    "preserved_original_literals": 192,
+    "authenticated_unavailable_literals": 62,
+    "mechanical_changes": "source_page only plus append-only exact 62-record source-notes evidence block; 4 other package members unchanged; preserve previous score safeguards for old and exact successor hashes",
+    "local_derivation": "Deterministic independent derivation from the exact embedded original Stage 3B and accepted six-file predecessor; not permanent acceptance.",
+    "permanent_candidate": "PENDING",
+    "independent_candidate": "PENDING"
+  },
+  "stage6_original_complete": true,
+  "stage7_authorized": true,
+  "freeze_dispatched": false,
+  "expansion_research_frozen": false,
+  "repository_basketball_mutations": 0,
+  "historical_changes": 0,
+  "next": "Recover exact candidate and CI outcomes, require unchanged scan and expected package hash, guard merge and verify parents/tree, rerun permanent Stage 4 and independent verification to authenticate the exact mechanical successor; carry existing Stage 5 approval and Stage 6 audit forward without repeating historical Research, then use permanent Stage 7 Freeze runner. Coordinate any overlapping protected-main mutation. Stop on new authority-changing defect."
+}
