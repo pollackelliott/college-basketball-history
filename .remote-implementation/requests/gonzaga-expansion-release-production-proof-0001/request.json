@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "gonzaga-expansion-release-production-proof-0001",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "school_key": "gonzaga",
+  "expected_protected_main_sha": "dfb3ddfe6a0bed2aed24000ca965d53ac13beb75",
+  "target_branch": "data/gonzaga-onboarding",
+  "target_sha": "108ee2d21fb1df1de46a7f2a7dcf5451cef9be9a",
+  "merge_sha": "dfb3ddfe6a0bed2aed24000ca965d53ac13beb75",
+  "pr_number": 820,
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/gonzaga/gonzaga-expansion-release-gate2-approval-0001/checkpoint-manifest.json",
+    "sha256": "c7ba551efab602529e4afd28e96db79b9f4160d3fc366947045447340cfd6471"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-release-gate2-approval-0001/gate2-approval-verification.json",
+    "sha256": "dab0be9bfe984e07f898a59bfd50122bfa749709a418a76dff0782d1ae32bdbb"
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": true,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false,
+    "release_presentation_refresh": false
+  },
+  "creation_provenance": {
+    "origin": "Fresh verified sequence 1007; guarded connector merge PR #820 with exact expected head and merge method; merged PR and live main match exact merge SHA, both approved ancestors confirmed. Connector omits parent metadata; permanent direct-Git Production runner must authenticate exact ordered parents and all release requirements. Exact committed renderer produced the approved four arena rows and current-home highlighting in both desktop and mobile markup; live-browser inspection not claimed.",
+    "authorization": "Owner Approved. Proceed on exact restored Preview; mandatory independent Production proof only, no further mutation."
+  },
+  "previous_control_state_commit": "e64c6fedcc5f4a006a7ab66ceb9b9d0b3ebf9a5f",
+  "previous_control_state_sha256": "bd9197afa60984101277905eaf8ffd4b0c9567eeb07ad7684c1a9c9056a0d1f7"
+}
