@@ -1,0 +1,61 @@
+{
+  "checkpoint": "0099",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_7",
+  "status": "EXACT_INHERITED_ROLE_COMPATIBILITY_AND_FULL_FREEZE_CANDIDATE_SUBMITTED",
+  "parent_checkpoint": "5eca85d639e45eaf85ce747e5d89c7b4a6a5f7e9",
+  "protected_main_sha": "632435aa62c66640ce3da1040951bb9b1fb1e6ef",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "authority": {
+    "stage6_receipt": "6237e6f8a75a6c462ab90a036aa863eba8249370",
+    "stage6_receipt_blob": "9145b1f30c210d6f8f0033b831ae8aa8eb59c4cf",
+    "stage6_checkpoint_sha256": "68f00ae376ce62782ec247a76e7b056e22a50aacc03d5a2147c5a383df7f3282",
+    "six_file_package_sha256": "5de1b107352fff956176030f333d299dd5e707391c1ad8194c9c109592512e92",
+    "owner_scan_approval": "bfb6fa5bcd3322dc4a7743e9f224f12c443e6353",
+    "owner_scan_blob": "b31e0aae3410f264888229eac60733e1c3fa5c22",
+    "games": 254
+  },
+  "input": {
+    "commit": "5eca85d639e45eaf85ce747e5d89c7b4a6a5f7e9",
+    "path": "research/boise-state/stage7/provisional-input-0098.zip",
+    "blob": "eb2a2e3339ac54567aa1ed21107bb449e2edc481",
+    "sha256": "c30f86ff452c74a555dfcf824fe3716f9210885d3f18b2564124fce9cefb3e90",
+    "bytes": 67285,
+    "transport": "PASS exact Git blob creation and separate tree lookup",
+    "seasons": 38,
+    "opponents": 67,
+    "venues": 7,
+    "scan_identities": 42,
+    "scan_games": 180,
+    "exclusions": 2,
+    "score_questions": 1
+  },
+  "repair": {
+    "pr": 832,
+    "head": "b45063a0084d492eb15ff987d6ec58f97e8085a2",
+    "tree": "4db28f968500b71a6f6246d54c31f6a99af08792",
+    "exact_paths": 5,
+    "predecessor_row_sha256": "1e7b05cb1dd762a689566cf72c7fa51d33c4c931c7183410eb713cf1235f7430",
+    "successor_row_sha256": "60d5d0bec109a5fe16978d5c83971afa9118591cb9daf98cd2724a330e3de621",
+    "role": "source_program_home -> PRIMARY_HOME exact pair only; existing physical identity and containment/evidence checks retained",
+    "normal_ci": {
+      "49395391450": "PASS",
+      "49395392838": "IN_PROGRESS",
+      "49395391674": "IN_PROGRESS"
+    }
+  },
+  "candidate": {
+    "request_commit": "a13876bb8cabf1f14292fe94dc328bf2884cf3dd",
+    "branch": "research/checkpoint-transport-requests/stage7/candidate-validation",
+    "validation_mode": "STAGE7_FREEZE_CANDIDATE_VALIDATION",
+    "status": "SUBMITTED_RUN_NOT_YET_VISIBLE",
+    "prior_completed_reserved_ref": "07d629968cbaa73ae25e1e9e476aea37ad9db847"
+  },
+  "stage7_authorized": true,
+  "permanent_freeze_dispatched": false,
+  "expansion_research_frozen": false,
+  "historical_changes": 0,
+  "repository_basketball_mutations": 0,
+  "next": "Adopt exact candidate and normal CI results. If all pass, coordinate protected-main merge with Control Center, authenticate exact merge parents/tree, run permanent Stage 7 with identical authenticated input and separate independent verification. Stop on failure family broadening; no repeated transport or renewed Research. No Implementation authority."
+}
