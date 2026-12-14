@@ -69,6 +69,47 @@ class ExpansionRelationshipTests(unittest.TestCase):
         self.assertEqual(rows, self.inherited + [candidate])
         self.assertEqual(counts["EXTEND_INHERITED"], 1)
 
+    def test_reviewed_role_normalization_requires_exact_inherited_and_successor_rows(self):
+        prior = row("1970-12-01", "1982-02-27",
+                    source_program_key="boise-state", venue_key="bronco-gym",
+                    venue_id="VEN-000974", canonical_name="Bronco Gym",
+                    relationship_type="source_program_home",
+                    relationship_date_precision="EXACT")
+        accepted = dict(prior, relationship_type="PRIMARY_HOME",
+                        relationship_start="1956-01-13",
+                        source_basis=prior["source_basis"] + "; reviewed institutional evidence",
+                        notes=prior["notes"] + "; owner-approved continuous tenure")
+        changes = "relationship_type;relationship_start;source_basis;notes"
+        pair = tuple(freeze.canonical_row_sha256(r) for r in (prior, accepted))
+
+        def materialize(old, new, school="boise-state"):
+            actual_changes = ";".join(k for k in old if old[k] != new[k])
+            return materialize_venue_relationships(
+                [old], list(old),
+                [support(new, "EXTEND_INHERITED", old, changed=actual_changes)],
+                freeze.VENUE_EXTENSION_FIELDS, school)
+
+        # A fixture is not historical authority even when dates and labels match.
+        with self.assertRaisesRegex(ValueError, "relationship classification"):
+            materialize(prior, accepted)
+        with patch("expansion_venue_relationships._BOISE_REVIEWED_ROLE_PAIR", pair):
+            result, counts, _ = materialize(prior, accepted)
+            self.assertEqual(result, [accepted])
+            self.assertEqual(counts["EXTEND_INHERITED"], 1)
+            for old, new in (
+                (dict(prior, notes="unreviewed"), dict(accepted, notes="unreviewed; owner-approved")),
+                (prior, dict(accepted, notes=accepted["notes"]+"; unreviewed")),
+                (prior, dict(accepted, relationship_start="1955-01-01")),
+                (prior, dict(accepted, relationship_end="1982-02-26")),
+                (prior, dict(accepted, relationship_type="TEMPORARY_PRIMARY_HOME")),
+                (prior, dict(accepted, venue_id="VEN-999999")),
+            ):
+                with self.subTest(old=old, new=new), self.assertRaises(ValueError):
+                    materialize(old, new)
+            with self.assertRaises(ValueError):
+                materialize(dict(prior, source_program_key="other"),
+                            dict(accepted, source_program_key="other"), "other")
+
     def test_ambiguous_or_wrong_inherited_hash_rejected(self):
         for inherited in ([self.middle, self.later, self.later], [self.middle]):
             with self.assertRaisesRegex(ValueError, "absent or ambiguous"):
