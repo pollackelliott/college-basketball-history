@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0011",
+  "status": "COMPOSED_CANDIDATE_PREPARED_AUTHORITY_PR_OPEN",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "parent_commit": "360908aa2642d6a1ffa5e17867d2a796bc1a7012",
+  "protected_main_sha": "6340578331e45485a1bbbd0bb953788d533d4994",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "artifact": {
+    "filename": "tulsa-stage1-composed-candidate-0011.zip",
+    "sha256": "b56fd50a3bd9ad09eed5a8af43e06257092cff1d0f49e6144a0da81078413818",
+    "bytes": 10221613,
+    "manifested_members": 44,
+    "all_manifest_members_verified": true,
+    "embedded_current_schema_parent_sha256": "5fd29e3968c0e7a851aeb42d00078a39d62bc9a2d670b6da49d4781ac45b60a0",
+    "embedded_current_schema_parent_members": 40,
+    "original_0010_zip_sha256": "8fef6f19e8f455915b50103c1cdc06528cde1c780b740b32ba97e23869485008",
+    "file_id": "file_00000000b7b08212871a2a51c3ccbae7",
+    "library_file_id": "libfile_3b514f63137c81918f3cd800b0891ece",
+    "library_roundtrip_independently_verified": false
+  },
+  "counts": {
+    "original_candidate_rows": 2831,
+    "competitive_games": 2832,
+    "wins": 1560,
+    "losses": 1272,
+    "season_positions": 119,
+    "accounting_contradictions": 2,
+    "eligibility_exclusions": 2
+  },
+  "hashes": {
+    "identified_ledger": "a7c013b618f0a1a66c4d6979eed22885b4e67943e1edceecfb731cea31eb10b6",
+    "season_census": "4aea0ebe0cffdebb2b88e0be860c121f60acc59b5ba378bc4b4c69999be0ccde",
+    "blocking_residuals": "5d5f14f82ab73922406e6c81beada4b671d829e7aefd7b4cb4739526c6efac74",
+    "component_evidence": "5d5131221fd4a42e08e6fb3fa1d439f7034b7b5c9902ad7ac2bdcae6cb8ffad7",
+    "local_authority_json": "4295c350e5486cb46492a92b3fd0206f3ce56ae0857d842df514c129d0943843"
+  },
+  "registry_pr": {
+    "number": 824,
+    "url": "https://github.com/pollackelliott/college-basketball-history/pull/824",
+    "head_sha": "7c34209cef7598340b6da36028941b7fa48cb277",
+    "base_sha": "6340578331e45485a1bbbd0bb953788d533d4994",
+    "registry_blob": "7dd39966698b9ff7aaf6cf0a444360be928f3b57",
+    "merged": false
+  },
+  "verification": {
+    "permanent_candidate_audit": "NOT_RUN",
+    "permanent_independent_closeout": "NOT_RUN",
+    "normal_ci": "NOT_YET_AUTHENTICATED",
+    "notes": "Mechanical current-schema projection, census, result/score consistency and manifest hashes verified locally. No permanent audit claim. Candidate retains all 0010 members and byte-identical ZIP; preserves Arkansas competing result, administrative accounting and all prior approvals. Authority-only registry PR prepared on refreshed main after unrelated presentation merge, unchanged policy/tools."
+  },
+  "next": "Recover exact candidate and branch, check normal CI and perform permanent candidate eligibility audit against registry proposal before guarded merge coordinated with Control Center. Independent closeout only after exact protected-main registry binding; no Stage 2 or historical canonical mutation."
+}
