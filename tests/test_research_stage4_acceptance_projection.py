@@ -170,5 +170,55 @@ class Stage4AcceptanceProjectionTests(unittest.TestCase):
                     p, school_key="texas-state", games=rows), (set(), set()))
 
 
+
+    def test_boise_exact_parent_package_and_distinct_score_authority(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "candidate.zip"
+            p.write_bytes(b"exact fixture")
+            digest = hashlib.sha256(p.read_bytes()).hexdigest()
+            notes = "- Stage 3B checkpoint SHA-256: " + hardening._BOISE_REVIEWED_PARENT_SHA256
+            fields = ("game_date", "normalized_opponent_key", "played_result",
+                      "team_score", "opponent_score", "raw_text")
+            rows = [dict(zip(fields, values), source_game_id=gid,
+                         source_program_key="boise-state", normalization_status="RESEARCH_ACCEPTED")
+                    for gid, values in hardening._BOISE_REVIEWED_SCORE_ROWS.items()]
+            rows += [dict(source_game_id=f"other-{i}", source_program_key="boise-state",
+                          team_score="10", opponent_score="20") for i in range(251)]
+            def verify(*, school="boise-state", parent_notes=notes, population=rows):
+                return hardening.reviewed_boise_score_exceptions(
+                    p, school_key=school, games=population, notes=parent_notes)
+            with patch.object(hardening, "_BOISE_REVIEWED_PACKAGE_SHA256", digest):
+                self.assertEqual(verify(), ({"BOISE-EXP-S1-ORE-1949-004"},
+                                            {"BOISE-EXP-S1-ORE-1939-002"}))
+                self.assertEqual(verify(school="other"), (set(), set()))
+                for bad in ("", notes.replace("78b7", "0000"), notes + "\n" + notes):
+                    with self.assertRaises(hardening.WorkflowError):
+                        verify(parent_notes=bad)
+                for index, change in (
+                    (0, dict(team_score="47", opponent_score="37")),
+                    (0, dict(game_date="1940-02-20")),
+                    (0, dict(raw_text="different evidence")),
+                    (0, dict(played_result="L")),
+                    (1, dict(team_score="48")),
+                    (1, dict(normalized_opponent_key="other")),
+                    (1, dict(normalization_status="")),
+                    (2, dict(team_score="40")),
+                    (2, dict(opponent_score="35")),
+                    (2, dict(opponent_score="")),
+                    (2, dict(raw_text="different evidence")),
+                    (3, dict(team_score="")),
+                ):
+                    modified = [dict(row) for row in rows]
+                    modified[index].update(change)
+                    with self.subTest(index=index, change=change), self.assertRaises(hardening.WorkflowError):
+                        verify(population=modified)
+                with self.assertRaises(hardening.WorkflowError):
+                    verify(population=rows[:-1])
+                with self.assertRaises(hardening.WorkflowError):
+                    verify(population=rows[:-1] + [rows[0]])
+                p.write_bytes(b"changed package")
+                self.assertEqual(verify(), (set(), set()))
+
+
 if __name__ == "__main__":
     unittest.main()
