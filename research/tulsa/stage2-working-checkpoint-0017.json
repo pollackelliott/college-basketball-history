@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0017",
+  "stage": "STAGE_2",
+  "status": "INCOMPLETE_IDENTITY_RECONCILIATION",
+  "stage2_complete": false,
+  "stage3a0_authorized": false,
+  "parent_commit": "be2cb3310c0fbd769ee6730412805d07a78b6480",
+  "parent_checkpoint_sha256": "c08f900e319afb128cc8dd6b3a9a84a00507d96df5a37547abb38c59f88c8683",
+  "protected_main_sha": "f4fe5cb61243862eadbd8c761a538dd88dae4049",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "mapped_games": 2828,
+  "pending_games": 4,
+  "newly_mapped_games": 287,
+  "newly_mapped_labels": 75,
+  "pending_normalized_labels": 3,
+  "mapped_distinct_opponent_keys": 308,
+  "working_non_d1_keys": 78,
+  "working_non_d1_games": 473,
+  "stage1_fields_changed": 0,
+  "prior_mapped_rows_changed": 0,
+  "owner_authority_preserved": true,
+  "artifact": {
+    "filename": "tulsa-stage2-working-checkpoint-0017.zip",
+    "sha256": "4d74c5e031d6a1f344053d760e7ec63266de9a5aa49182b86db66098fe502625",
+    "bytes": 10745987,
+    "manifest_members": 6,
+    "all_member_hashes_verified": true,
+    "file_id": "file_0000000079a48212bdb461682453d45f",
+    "library_file_id": "libfile_60091cb79c78819195b6eabc1d992040",
+    "member_hashes": {
+      "ledger": "b95c546073de20c30ef6c5bb07c804517cffeee3f51785e621b52f686a94e66a",
+      "opponents": "de8ddbee40eca64a67239e98bf05327347db6c31a98c55d187121f3df0eb6ebd",
+      "residuals": "2b6352ad59e49c8a495aa304644a64f14a8d7ec7876fb5ed5e92eb73acf2c802",
+      "evidence": "8f3774e597798c91bdaa91a9b503728e8ae4e0ec2aabd0334c4ebbfa672d947b"
+    }
+  },
+  "findings": {
+    "central_state": "28 games Central Oklahoma, source series CENTRAL STATE (OKLA), 14–14; not Ohio Central State",
+    "phillips": "49 collegiate games Phillips University; 3 distinct Phillips 66 Oilers games",
+    "ozarks": "2 Arkansas University of the Ozarks games, distinct Missouri institution; corroborated by Arkansas institution's 1983–84 Hall of Fame article"
+  },
+  "remaining": [
+    {
+      "label": "Corpus Christi",
+      "games": 1,
+      "issue": "1971 private UCC vs modern TAMUCC institutional continuity"
+    },
+    {
+      "label": "Emporia College",
+      "games": 2,
+      "issue": "Tulsa series groups under Emporia State, but College of Emporia distinct; need direct corroboration"
+    },
+    {
+      "label": "MacMurray (Texas)",
+      "games": 1,
+      "issue": "Institutional MacMurray College vs McMurry (Texas) assertions"
+    }
+  ],
+  "limits": "Working identity mappings; provisional historical keys need final collision review and exact base validation. Existing key variants preserved as reconciliation questions. No stage1 or site-field changes, no shared registry writes. Indexed external PDF excerpts only, not full inspection.",
+  "next": "Bounded review of three residual labels and four games, full opponent mapping validation, systematic source notation verification and independent Stage 2 closeout. Stop before Stage 3."
+}
