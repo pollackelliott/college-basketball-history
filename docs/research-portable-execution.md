@@ -233,6 +233,19 @@ bytes from the bound protected-main commit.
 
 ### Direct authenticated Stage 4 runner
 
+Direct checkpoint-transport and Stage 4 requests retain the exact bound main,
+immutable Research base and runtime. Both transport/authoring and independent
+Stage 4 verification record compatible main observations at entry and exit.
+The same conservative first-parent compatibility guard as Stage 7 applies:
+unknown paths, controlling runtime/policy changes and target authority changes
+fail closed. Stage 4 also fails closed on any change to the frozen HOME venue
+exception registry. No current-main package substitution or historical
+reclassification is permitted. Legacy Stage 4 Git-bundle transport retains its
+existing strict main guard. Candidate requests use the exact scoped ref
+`research/checkpoint-transport-requests/stage4/candidate/<legacy-mode>/<school_key>/<runtime_sha>/<checkpoint_sha256-or-manifest_blob_sha>`;
+legacy candidate refs remain available for recovery only. Production modes
+cannot use candidate refs. Existing exact changed-path/parent guards remain.
+
 When local consumption of a genuine Git bundle is unavailable, the existing
 checkpoint-directory transport workflow also accepts a Stage 4 authoring request.
 Use the exact checkpoint-directory request fields plus the previously verified

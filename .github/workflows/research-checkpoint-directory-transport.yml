@@ -60,7 +60,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 1
+          fetch-depth: 0
           persist-credentials: true
       - uses: actions/setup-python@v5
         with:
@@ -70,7 +70,9 @@ jobs:
         shell: bash
         run: |
           python - <<'PY'
-          import json, os, pathlib, re, subprocess
+          import json, os, pathlib, re, subprocess, sys
+          sys.path.insert(0, str(pathlib.Path('tools').resolve()))
+          from research_stage4_runner import require_stage4_main, validate_stage4_ref
           def git(*args):
               return subprocess.check_output(['git', *args], text=True).strip()
           reqpath = '.github/research-checkpoint-transport-request.json'
@@ -94,12 +96,12 @@ jobs:
               x in ('', '.', '..') for x in req['checkpoint_path'].split('/')):
               raise SystemExit('invalid checkpoint path')
           main, runtime = req['protected_main_sha'], req['runtime_sha']
-          if git('ls-remote','origin','refs/heads/main').split()[0] != main:
-              raise SystemExit('protected main moved')
           for sha in (main, runtime, req['checkpoint_commit']):
-              subprocess.run(['git','fetch','--no-tags','--depth=1','origin',sha],check=True)
-          parent = git('cat-file','-p','HEAD').splitlines()[1]
-          if parent != 'parent ' + runtime:
+              subprocess.run(['git','fetch','--no-tags','origin',sha],check=True)
+          validate_stage4_ref(req, os.environ['GITHUB_REF_NAME'])
+          observed_start = require_stage4_main(pathlib.Path('.'), req)
+          pathlib.Path(os.environ['RUNNER_TEMP'],'main-observation-start.json').write_text(json.dumps({'bound_main':main,'observed_start':observed_start,'runtime_sha':runtime,'school_key':req['school_key']},sort_keys=True))
+          if git('show','-s','--format=%P','HEAD') != runtime:
               raise SystemExit('request must be one commit above bound runtime')
           if set(git('diff','--name-only',runtime,'HEAD').splitlines()) != {reqpath}:
               raise SystemExit('extraneous request changes')
@@ -110,14 +112,16 @@ jobs:
               if runtime != main:
                   raise SystemExit('production runtime mismatch')
           elif req['validation_mode'] == 'STAGE4_AUTHOR_CANDIDATE_VALIDATION':
-              if os.environ['GITHUB_REF_NAME'] != 'research/checkpoint-transport-requests/stage4-author-candidate-validation':
-                  raise SystemExit('author candidate outside reserved ref')
               candidate_paths = {'tools/research_stage4_runner.py',
                                  'tests/test_research_stage4_runner.py',
                                  '.github/workflows/research-checkpoint-directory-transport.yml',
                                  'docs/research-portable-execution.md',
                                  'tools/research_stage4.py',
                                  'tools/research_stage4_closeout.py'}
+              stage4_independence_paths = {'tools/research_stage4_runner.py',
+                                          'tests/test_research_stage4_runner.py',
+                                          '.github/workflows/research-checkpoint-directory-transport.yml',
+                                          'docs/research-portable-execution.md'}
               projection_repair_paths = {'tools/research_stage4.py',
                                          'tools/research_stage4_closeout.py',
                                          'tests/test_research_stage4_runner.py',
@@ -162,7 +166,7 @@ jobs:
                   if len(parents) != 1:
                       raise SystemExit('candidate successor requires one exact parent')
                   predecessor = parents[0]
-                  subprocess.run(['git','fetch','--no-tags','--depth=1','origin',predecessor],check=True)
+                  subprocess.run(['git','fetch','--no-tags','origin',predecessor],check=True)
                   predecessor_parents = [x[7:] for x in git('cat-file','-p',predecessor).splitlines()[1:]
                                          if x.startswith('parent ')]
                   if (predecessor_parents != [main]
@@ -171,19 +175,16 @@ jobs:
                       raise SystemExit('dependent candidate ancestry or exact repair paths differ')
               elif (parents != [main] or changed not in (
                   candidate_paths, projection_repair_paths, acceptance_compatibility_paths, original_zip_transport_paths,
-                  original_zip_current_root_paths, boise_score_compatibility_paths, source_locator_repair_paths)):
+                  original_zip_current_root_paths, boise_score_compatibility_paths, source_locator_repair_paths,
+                  stage4_independence_paths)):
                   raise SystemExit('author candidate changed paths or ancestry differ')
               allowed |= changed
           elif req['validation_mode'] == 'CANDIDATE_VALIDATION':
-              if os.environ['GITHUB_REF_NAME'] != 'research/checkpoint-transport-requests/candidate-validation':
-                  raise SystemExit('candidate outside reserved ref')
               if git('cat-file','-p',runtime).splitlines()[1] != 'parent ' + main:
                   raise SystemExit('candidate must directly descend from exact main')
               if set(git('diff','--name-only',main,runtime).splitlines()) != allowed:
                   raise SystemExit('candidate changed paths differ')
           elif req['validation_mode'] == 'PREFLIGHT_CANDIDATE_VALIDATION':
-              if os.environ['GITHUB_REF_NAME'] != 'research/checkpoint-transport-requests/preflight-candidate-validation':
-                  raise SystemExit('preflight candidate outside reserved ref')
               if git('cat-file','-p',runtime).splitlines()[1] != 'parent ' + main:
                   raise SystemExit('candidate must directly descend from exact main')
               candidate_paths = {'tools/research_stage4.py',
@@ -238,9 +239,11 @@ jobs:
               '--output-dir',str(out)],cwd=runtime)
           result_path=out/'stage4-authoring-preflight.json'
           result=json.loads(result_path.read_text()) if result_path.is_file() else {}
-          latest=subprocess.check_output(['git','ls-remote','origin','refs/heads/main'],text=True).split()[0]
-          if latest != req['protected_main_sha']:
-              raise SystemExit('protected main moved during validation')
+          sys.path.insert(0,str(pathlib.Path('tools').resolve()))
+          from research_stage4_runner import require_stage4_main
+          observation=json.loads((root/'main-observation-start.json').read_text())
+          observation.update(observed_end=require_stage4_main(pathlib.Path('.'),req),status='PASS')
+          (out/'main-compatibility-preflight.json').write_text(json.dumps(observation,sort_keys=True)+'\n')
           if completed.returncode or result.get('status') != 'PASS':
               raise SystemExit('permanent preflight did not pass')
           PY
@@ -261,15 +264,17 @@ jobs:
               '--output-dir',str(out)],check=True)
           # Fetch genuine history on the runner, never export a large Git bundle.
           main = req['protected_main_sha']
-          subprocess.run(['git','fetch','--unshallow','--no-tags','origin','main'],check=True)
+          subprocess.run(['git','fetch','--no-tags','origin','main'],check=True)
           runtime = root/'authoring-runtime'
           subprocess.run(['git','worktree','add','--detach',str(runtime),req['runtime_sha']],check=True)
           subprocess.run([sys.executable,'tools/research_stage4_runner.py','run',
               '--request',str(root/'transport-request.json'),'--output-dir',str(out),
               '--repo-root',str(runtime)],check=True)
-          latest=subprocess.check_output(['git','ls-remote','origin','refs/heads/main'],text=True).split()[0]
-          if latest != main:
-              raise SystemExit('protected main moved during authoring')
+          sys.path.insert(0,str(pathlib.Path('tools').resolve()))
+          from research_stage4_runner import require_stage4_main
+          observation=json.loads((root/'main-observation-start.json').read_text())
+          observation.update(observed_end=require_stage4_main(pathlib.Path('.'),req),status='PASS')
+          (out/'main-compatibility-author.json').write_text(json.dumps(observation,sort_keys=True)+'\n')
           PY
       - name: Preserve exact checkpoint transport and permanent execution evidence
         if: always()
@@ -287,8 +292,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 1
-          persist-credentials: false
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: true
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -299,9 +305,25 @@ jobs:
       - name: Independently verify exact parent, result ZIP, package and owner boundary
         shell: bash
         run: |
-          python tools/research_stage4_runner.py verify \
-            --request .github/research-checkpoint-transport-request.json \
-            --output-dir "$RUNNER_TEMP/checkpoint-result"
+          PYTHONPATH=tools python - <<'PY'
+          import json, os, pathlib, subprocess, sys
+          from research_stage4_runner import require_stage4_main, validate_stage4_ref
+          reqpath=pathlib.Path('.github/research-checkpoint-transport-request.json')
+          req=json.loads(reqpath.read_text())
+          out=pathlib.Path(os.environ['RUNNER_TEMP'])/'checkpoint-result'
+          validate_stage4_ref(req,os.environ['GITHUB_REF_NAME'])
+          assert subprocess.check_output(['git','show','-s','--format=%P','HEAD'],text=True).strip()==req['runtime_sha']
+          start=require_stage4_main(pathlib.Path('.'),req)
+          subprocess.run([sys.executable,'tools/research_stage4_runner.py','verify','--request',str(reqpath),'--output-dir',str(out)],check=True)
+          end=require_stage4_main(pathlib.Path('.'),req)
+          (out/'main-compatibility-independent.json').write_text(json.dumps({'bound_main':req['protected_main_sha'],'runtime_sha':req['runtime_sha'],'school_key':req['school_key'],'observed_start':start,'observed_end':end,'status':'PASS'},sort_keys=True)+'\n')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-stage4-verified-${{ github.sha }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/checkpoint-result
+          if-no-files-found: error
+          retention-days: 7
 
   stage7-freeze-author:
     if: github.event_name == 'push' && startsWith(github.ref_name, 'research/checkpoint-transport-requests/stage7/')
