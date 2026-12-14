@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0019",
+  "stage": "STAGE_3A0",
+  "status": "COMPLETE",
+  "stage3a0_complete": true,
+  "stage3a1_authorized": false,
+  "parent_commit": "45d9f185cb1f119d357c01a7aea13f3fde8283be",
+  "parent_checkpoint_sha256": "2d764a23dc65ecaa03ef45dc6d0a0028856e7fe132a756a8fa0899a9e175a99d",
+  "protected_main_sha": "f4fe5cb61243862eadbd8c761a538dd88dae4049",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "original_candidate_rows": 2831,
+  "partition": {
+    "regular_season": 2672,
+    "postseason": 160,
+    "unclassified": 0
+  },
+  "regular_season_site_census": {
+    "HOME": 3,
+    "OPPONENT_HOME": 1166,
+    "NEUTRAL": 0,
+    "UNKNOWN": 1503
+  },
+  "readiness": {
+    "ready": true,
+    "blocking_defects": {},
+    "date_blank_count": 9
+  },
+  "external_historical_research_used": false,
+  "owner_dispositions_preserved": true,
+  "verification": {
+    "portable_run": 49409007322,
+    "artifact_id": 16816847869,
+    "artifact_sha256": "07fb8983742d2087c35145b9a0fd33aa4d4a67ae58ac9b07f7eeb0674fd4307e",
+    "portable_bundle_verifier": "COMPLETE",
+    "permanent_tool_result": "COMPLETE",
+    "tool_manifest_members_verified": 13,
+    "checkpoint_members_verified": 15,
+    "source_ledger_sha256": "2fdfea7de7c74e395bcad5d418fd5f5f6f5d14415e658810801ca0ee003aa421",
+    "status_sha256": "5c422ba594f4db7858cc9ab81dece0af0b8e73c7fa999e6cc9a469ab2e7a8206",
+    "library_roundtrip_verified": false
+  },
+  "artifact": {
+    "filename": "tulsa-stage3a0-complete-0019.zip",
+    "sha256": "a0c373aa3fb4d3781b1ba71f703828727da61478e9bf8772887c9b322cb17be0",
+    "bytes": 11325726,
+    "manifest_members": 15,
+    "library_file_id": "libfile_4504e378e1e48191abb83c464e66b5c7",
+    "file_id": "file_0000000014dc8212806718ed95bfe6eb"
+  },
+  "next": "STOP at Stage 3A-0 boundary. Next owner authorization Stage 3A-1 H/A/N completion. Apply supported institutional source notation across full applicable population before independent research; preserve existing accepted evidence, investigate contradictions, no historical inference from geography."
+}
