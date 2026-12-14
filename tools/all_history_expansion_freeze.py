@@ -850,16 +850,30 @@ _LEGACY_LOCATOR_BINDING = (
 )
 
 
+# Boise checkpoint 0093: all 254 accepted citations projected from the exact
+# original parent; only the 62 genuinely unavailable literals are exempt.
+_BOISE_LOCATOR_BINDING = (
+    "boise-state", "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+    "a5229931e9a2a0c56f215fdef33317614edb164f4161e14638353bd1d1f98825",
+    "d257ace220d138c72dfbba7e231faea5537549847fda4fdd82dfd247ae45dd5b", 62,
+)
+_BOISE_LOCATOR_PARENT_SHA256 = "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0"
+_BOISE_LOCATOR_LEDGER_SHA256 = "8ec02f5e1db9ae5506434e2bc22d9142c110087fe18e2167899f3629d95891e1"
+
+
 def _authenticated_legacy_locator_ids(payload, baseline, school_key, rows):
     notes = payload["expansion-source-notes.md"].decode("utf-8")
     lines = notes.splitlines()
     positions = [i for i, line in enumerate(lines) if line == _LEGACY_LOCATOR_HEADING]
     if not positions:
         return set()
-    school, base, source_digest, evidence_digest, count = _LEGACY_LOCATOR_BINDING
+    boise = school_key == _BOISE_LOCATOR_BINDING[0]
+    school, base, source_digest, evidence_digest, count = (
+        _BOISE_LOCATOR_BINDING if boise else _LEGACY_LOCATOR_BINDING
+    )
     if (len(positions) != 1 or school_key != school or baseline["research_base_sha"] != base
             or sha256_bytes(payload["expansion-source-games.csv"]) != source_digest
-            or len(rows) != count):
+            or len(rows) != (254 if boise else count)):
         raise ExpansionFreezeError("unauthorized legacy source-locator population")
     i = positions[0]
     if lines[i+1:i+3] != ["", "```json"] or i+4 >= len(lines) or lines[i+4] != "```":
@@ -868,18 +882,30 @@ def _authenticated_legacy_locator_ids(payload, baseline, school_key, rows):
     if sha256_bytes(raw) != evidence_digest:
         raise ExpansionFreezeError("legacy source-locator evidence digest mismatch")
     evidence = json.loads(raw)
+    if boise and (
+        evidence.get("schema_version") != 1 or evidence.get("school_key") != school
+        or evidence.get("research_base_sha") != base
+        or evidence.get("parent_checkpoint_sha256") != _BOISE_LOCATOR_PARENT_SHA256
+        or evidence.get("parent_ledger_sha256") != _BOISE_LOCATOR_LEDGER_SHA256
+    ):
+        raise ExpansionFreezeError("legacy source-locator parent authority mismatch")
     records = evidence["rows"]
     if len(records) != count or len({r["source_game_id"] for r in records}) != count:
         raise ExpansionFreezeError("legacy source-locator evidence population mismatch")
     by_id = {r["source_game_id"]: r for r in records}
-    if set(by_id) != {r["source_game_id"] for r in rows}:
+    expected = {r["source_game_id"] for r in rows if not boise or not r["raw_text"].strip()}
+    if set(by_id) != expected:
         raise ExpansionFreezeError("legacy source-locator evidence ID mismatch")
     for row in rows:
+        if row["source_game_id"] not in by_id:
+            continue
         record = by_id[row["source_game_id"]]
         if (record["representation"] != "LEGACY_SOURCE_LOCATOR"
                 or not record["source"].strip() or not record["locator"].strip()
                 or record["locator"] != row["source_page"] or row["raw_text"].strip()
-                or record["source_row_sha256"] != canonical_row_sha256(row)):
+                or record["source_row_sha256"] != canonical_row_sha256(row)
+                or (boise and (record["source"] != record["locator"]
+                               or not re.fullmatch(r"[0-9a-f]{64}", record.get("parent_row_sha256", ""))))):
             raise ExpansionFreezeError("legacy source-locator row evidence mismatch")
     return set(by_id)
 
@@ -1733,12 +1759,21 @@ def build_manifest(
     if "uncertain_inception_coverage" in validated:
         manifest["uncertain_inception_coverage"] = validated["uncertain_inception_coverage"]
     if validated.get("legacy_locator_count"):
-        manifest["expansion"]["legacy_source_locator_evidence"] = {
-            "count": validated["legacy_locator_count"],
-            "evidence_sha256": _LEGACY_LOCATOR_BINDING[3],
-            "source_games_sha256": _LEGACY_LOCATOR_BINDING[2],
-            "ledger_git_blob": "dea45f07b20d9654ae0346e0ab5a294fc0d3ebd2",
-        }
+        if school_key == _BOISE_LOCATOR_BINDING[0]:
+            manifest["expansion"]["legacy_source_locator_evidence"] = {
+                "count": validated["legacy_locator_count"],
+                "evidence_sha256": _BOISE_LOCATOR_BINDING[3],
+                "source_games_sha256": _BOISE_LOCATOR_BINDING[2],
+                "parent_checkpoint_sha256": _BOISE_LOCATOR_PARENT_SHA256,
+                "parent_ledger_sha256": _BOISE_LOCATOR_LEDGER_SHA256,
+            }
+        else:
+            manifest["expansion"]["legacy_source_locator_evidence"] = {
+                "count": validated["legacy_locator_count"],
+                "evidence_sha256": _LEGACY_LOCATOR_BINDING[3],
+                "source_games_sha256": _LEGACY_LOCATOR_BINDING[2],
+                "ledger_git_blob": "dea45f07b20d9654ae0346e0ab5a294fc0d3ebd2",
+            }
     if validated.get("venue_relationship_contract") == VENUE_RELATIONSHIP_CONTRACT:
         manifest["venue_relationship_contract"] = VENUE_RELATIONSHIP_CONTRACT
     manifest["manifest_self_fingerprint_sha256"] = manifest_self_fingerprint(

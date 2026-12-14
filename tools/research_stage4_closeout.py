@@ -1855,6 +1855,67 @@ def manifest_for_members(
     }
 
 
+
+# Exact Boise State Stage 3B parent (checkpoint 0083), and source-locator audit
+# checkpoint 0093. The historical package predecessor remains immutable.
+BOISE_LOCATOR_PARENT_SHA256 = "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0"
+BOISE_LOCATOR_LEDGER_SHA256 = "8ec02f5e1db9ae5506434e2bc22d9142c110087fe18e2167899f3629d95891e1"
+BOISE_LOCATOR_PACKAGE_SHA256 = "5de1b107352fff956176030f333d299dd5e707391c1ad8194c9c109592512e92"
+BOISE_LOCATOR_SCAN_SHA256 = "8c72cfe6c81d86b29791e442d3b7a5b99b89e8c6a54bb3d51ea54d2981f9402f"
+BOISE_LOCATOR_RESEARCH_BASE = "1c3bb7f1d3231c604c413ed75a4afc17b0388089"
+
+
+def boise_source_locator_evidence(school_key, parent_sha, parent_rows, package_rows, *, verify=False):
+    """Mechanical source_citation projection for one exact authenticated parent.
+
+    In authoring mode only source_page may change. Independent closeout checks
+    every locator and literal against the original parent and recomputes the
+    missing-literal sidecar. No source excerpt is reconstructed.
+    """
+    if school_key != "boise-state" or parent_sha != BOISE_LOCATOR_PARENT_SHA256:
+        return ""
+    by_id = {project_game_id(row): row for row in parent_rows}
+    package_ids = [row.get("source_game_id", "") for row in package_rows]
+    if (len(parent_rows) != 254 or len(by_id) != 254 or "" in by_id
+            or len(package_ids) != 254 or set(package_ids) != set(by_id)
+            or any(row.get("source_program_key") != school_key for row in package_rows)):
+        raise ValueError("Boise source-locator population mismatch")
+
+    def canonical(value):
+        return (json.dumps(value, sort_keys=True, ensure_ascii=False,
+                           separators=(",", ":")) + "\n").encode("utf-8")
+
+    records = []
+    for row in package_rows:
+        accepted = by_id[row["source_game_id"]]
+        locator = accepted.get("source_citation", "")
+        literal = accepted.get("raw_source_row", "")
+        if (not locator.strip() or row.get("raw_text", "") != literal
+                or row.get("source_page", "") != (locator if verify else "")):
+            raise ValueError("Boise source-locator authority mismatch: " + row["source_game_id"])
+        if not verify:
+            row["source_page"] = locator
+        if not literal.strip():
+            records.append({
+                "source_game_id": row["source_game_id"],
+                "representation": "LEGACY_SOURCE_LOCATOR",
+                "source": locator,
+                "locator": locator,
+                "source_row_sha256": sha256_bytes(canonical(row)),
+                "parent_row_sha256": sha256_bytes(canonical(accepted)),
+            })
+    if len(records) != 62:
+        raise ValueError("Boise missing-literal population mismatch")
+    evidence = canonical({
+        "schema_version": 1, "school_key": school_key,
+        "research_base_sha": BOISE_LOCATOR_RESEARCH_BASE,
+        "parent_checkpoint_sha256": parent_sha,
+        "parent_ledger_sha256": BOISE_LOCATOR_LEDGER_SHA256,
+        "rows": records,
+    }).decode("utf-8")
+    return "\n\n## Authenticated legacy source-locator evidence\n\n```json\n" + evidence + "```\n"
+
+
 def closeout(
     school_key: str,
     package_dir: Path,
@@ -1971,6 +2032,14 @@ def closeout(
     _, package_rows = read_csv(
         package_dir / "source-games.csv"
     )
+    locator_evidence = boise_source_locator_evidence(
+        school_key, parent_sha, parent_rows, package_rows, verify=True,
+    )
+    if locator_evidence and (
+        not package_members["source-notes.md"].decode("utf-8").endswith(locator_evidence)
+        or package_sha != BOISE_LOCATOR_PACKAGE_SHA256
+    ):
+        raise ValueError("Boise source-locator successor package identity mismatch")
     _, venue_rows = read_csv(package_dir / "venues.csv")
     package_ids = [
         r.get("source_game_id", "").strip()
@@ -2151,6 +2220,8 @@ def closeout(
         encoding="utf-8",
     )
 
+    if locator_evidence and sha256_file(output_dir / "non-d1-owner-scan.csv") != BOISE_LOCATOR_SCAN_SHA256:
+        raise ValueError("Boise source-locator successor owner scan mismatch")
     counts = research_check["counts"]
     package_qa = {
         "status": "PASS",

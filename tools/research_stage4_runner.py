@@ -153,6 +153,15 @@ def output_identity(req, out):
                 expansion.get("research_base_sha") == req["research_base_sha"] and
                 expansion.get("supplemental_game_count") == status["source_games_rows"] and
                 expansion.get("publication_mutation") is False, "expansion proof mismatch")
+    # Exact compatibility successor; independently bind the original parent,
+    # full accepted package bytes and unchanged approved-scan population.
+    from research_stage4_closeout import (
+        BOISE_LOCATOR_PARENT_SHA256, BOISE_LOCATOR_PACKAGE_SHA256, BOISE_LOCATOR_SCAN_SHA256,
+    )
+    if req["school_key"] == "boise-state" and req["checkpoint_sha256"] == BOISE_LOCATOR_PARENT_SHA256:
+        require(ph == BOISE_LOCATOR_PACKAGE_SHA256 and
+                digest(members["non-d1-owner-scan.csv"]) == BOISE_LOCATOR_SCAN_SHA256,
+                "Boise source-locator successor or owner scan mismatch")
     return {"status": "PASS", "validation_mode": req["validation_mode"],
             "protected_main_sha": req["protected_main_sha"], "execution_runtime_sha": req["runtime_sha"],
             "authoring_runtime_sha": req["runtime_sha"], "research_base_sha": req["research_base_sha"],

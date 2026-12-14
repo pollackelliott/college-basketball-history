@@ -897,6 +897,9 @@ _GONZAGA_REVIEWED_HOME = ("GONZAGA-EXP-MSU-020", "1956-01-13", "Administration B
 # Evidence member SHA-256 426b84dc73ff89baff9d3be8994e0d2d512ab085bd4243b3fdbc4df9c0e60c53.
 # The deterministic six-file package binds both, all 1462 games and all other evidence.
 _TEXAS_STATE_REVIEWED_PACKAGE_SHA256 = "00373b8289d31c97c22bf8674fb53d44ee2c66f9196f308d50ecb3f1783f3e9d"
+# Stage 6 checkpoint 0055: 103 exact blank-date recoveries; original partial rows
+# unchanged. Evidence sidecar SHA-256 9fdbb6eab52626f7678776922c930dc4e28ab6a5806c0f181d865931308b0eac.
+_TEXAS_STATE_REVIEWED_DATE_SUCCESSOR_SHA256 = "663ed3f63654e4f10976b6319e2a5c6d13830e3e2c8430aaada786318811d9d7"
 _TEXAS_STATE_REVIEWED_PARTIAL_SCORES = {
     "TXST-EXP-S1-001461": ("L", "14", ""),
     "TXST-EXP-S1-001462": ("L", "6", ""),
@@ -913,7 +916,8 @@ def reviewed_stage4_acceptance_exceptions(package: Path, *, school_key: str,
     population and exact HOME exception, not independent per-row exemptions.
     """
     if (school_key == "texas-state" and package.is_file()
-            and sha256_file(package) == _TEXAS_STATE_REVIEWED_PACKAGE_SHA256):
+            and sha256_file(package) in (_TEXAS_STATE_REVIEWED_PACKAGE_SHA256,
+                                         _TEXAS_STATE_REVIEWED_DATE_SUCCESSOR_SHA256)):
         by_id = {row.get("source_game_id", ""): row for row in games}
         if (len(games) != 1462 or len(by_id) != 1462 or "" in by_id
                 or any(row.get("source_program_key") != school_key for row in games)):
@@ -952,6 +956,56 @@ def reviewed_stage4_acceptance_exceptions(package: Path, *, school_key: str,
             date, venue, "SOURCE_PROGRAM_HOME", "montana-state", "70", "66", "W", "RESEARCH_ACCEPTED"):
         raise WorkflowError("reviewed Gonzaga HOME exception authority mismatch")
     return set(partial), {_GONZAGA_REVIEWED_HOME}
+
+
+
+# Boise State checkpoint 0083, independently authenticated in checkpoint 0087.
+# The exact deterministic six-file package binds the original parent SHA,
+# accepted literal evidence, all 254 games and both distinct February games.
+_BOISE_REVIEWED_PARENT_SHA256 = "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0"
+_BOISE_REVIEWED_PACKAGE_SHA256 = "15a59fccfa22ed84af2797ed0cede718b6318800b9de6011afe4336105664bf5"
+_BOISE_REVIEWED_LOCATOR_SUCCESSOR_SHA256 = "5de1b107352fff956176030f333d299dd5e707391c1ad8194c9c109592512e92"
+_BOISE_REVIEWED_SCORE_ROWS = {
+    "BOISE-EXP-S1-ORE-1939-002": (
+        "1940-02-19", "college-of-idaho", "W", "", "",
+        "Boise made it two in a row over College of Idaho last night; last night score 47-37"),
+    "BOISE-EXP-S1-ORE-1939-003": (
+        "1940-02-20", "college-of-idaho", "W", "47", "37",
+        "Boise defeated College of Idaho 47-37 last night, second straight win"),
+    "BOISE-EXP-S1-ORE-1949-004": (
+        "1950-01-17", "eastern-oregon", "W", "", "34",
+        "Two Eastern Oregon defeats at Boise this week; Tuesday Mountaineers scored only 34 points"),
+}
+
+
+def reviewed_boise_score_exceptions(package: Path, *, school_key: str,
+                                    games: list[dict[str, str]], notes: str) -> tuple[set[str], set[str]]:
+    """Admit only the hash-bound partial and separately attributed score token."""
+    if (school_key != "boise-state" or not package.is_file()
+            or sha256_file(package) not in (_BOISE_REVIEWED_PACKAGE_SHA256,
+                                            _BOISE_REVIEWED_LOCATOR_SUCCESSOR_SHA256)):
+        return set(), set()
+    parent_line = "- Stage 3B checkpoint SHA-256: " + _BOISE_REVIEWED_PARENT_SHA256
+    if notes.splitlines().count(parent_line) != 1:
+        raise WorkflowError("reviewed Boise State parent identity mismatch")
+    by_id = {row.get("source_game_id", ""): row for row in games}
+    if (len(games) != 254 or len(by_id) != 254 or "" in by_id
+            or any(row.get("source_program_key") != school_key for row in games)):
+        raise WorkflowError("reviewed Boise State Stage 4 population mismatch")
+    partial = {gid for gid, row in by_id.items()
+               if bool(row.get("team_score", "").strip()) != bool(row.get("opponent_score", "").strip())}
+    if partial != {"BOISE-EXP-S1-ORE-1949-004"}:
+        raise WorkflowError("reviewed Boise State partial score population mismatch")
+    fields = ("game_date", "normalized_opponent_key", "played_result",
+              "team_score", "opponent_score", "raw_text")
+    for gid, expected in _BOISE_REVIEWED_SCORE_ROWS.items():
+        row = by_id.get(gid, {})
+        if (tuple(row.get(field, "") for field in fields) != expected
+                or row.get("normalization_status") != "RESEARCH_ACCEPTED"):
+            raise WorkflowError("reviewed Boise State score authority mismatch: " + gid)
+    # Feb 19's literal reports Feb 20's score, not a score for Feb 19.
+    # The independent exact-parent reconciliation and ordinary score checks remain.
+    return partial, {"BOISE-EXP-S1-ORE-1939-002"}
 
 
 def research_portfolio_report(
@@ -1017,6 +1071,11 @@ def research_portfolio_report(
         accepted_partial_scores, reviewed_home_exceptions = reviewed_stage4_acceptance_exceptions(
             package, school_key=school_key, games=games,
         )
+        boise_partial_scores, accepted_separately_attributed_scores = reviewed_boise_score_exceptions(
+            package, school_key=school_key, games=games,
+            notes=(root / "notes.md").read_text(encoding="utf-8"),
+        )
+        accepted_partial_scores |= boise_partial_scores
         accepted_home_exceptions = frozen_home_exception_keys(
             package,
             school_key=school_key,
@@ -1136,6 +1195,7 @@ def research_portfolio_report(
                 played_result = row.get("played_result", "").strip().upper()
                 if (
                     raw_score_tokens
+                    and label not in accepted_separately_attributed_scores
                     and not _raw_text_documents_unassignable_score(
                         raw_text,
                         played_result,
@@ -1267,6 +1327,7 @@ def research_portfolio_report(
                 "unknown_exact_dates": unknown_dates,
                 "unknown_played_scores": unknown_scores,
                 "reviewed_partial_score_rows": len(accepted_partial_scores),
+                "reviewed_separately_attributed_score_rows": len(accepted_separately_attributed_scores),
                 "ncaa_rows": ncaa_rows,
                 "site_types": dict(sorted(site_counts.items())),
                 "game_types": dict(sorted(type_counts.items())),

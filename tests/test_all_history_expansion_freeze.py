@@ -643,6 +643,51 @@ class ExpansionFreezeTests(unittest.TestCase):
                 with self.assertRaisesRegex(ExpansionFreezeError, "legacy source-locator"):
                     self._freeze()
 
+
+    def test_boise_locator_evidence_exact_subset_and_parent_binding(self):
+        rows = [dict(source_game_id=str(i), source_page=f"Accepted citation {i}",
+                     raw_text="" if i < 62 else f"Literal {i}") for i in range(254)]
+        school, base = "boise-state", freeze._BOISE_LOCATOR_BINDING[1]
+        source = canonical_json_bytes(rows)
+        evidence = dict(schema_version=1, school_key=school, research_base_sha=base,
+                        parent_checkpoint_sha256=freeze._BOISE_LOCATOR_PARENT_SHA256,
+                        parent_ledger_sha256=freeze._BOISE_LOCATOR_LEDGER_SHA256,
+                        rows=[dict(source_game_id=r["source_game_id"],
+                                   representation="LEGACY_SOURCE_LOCATOR",
+                                   source=r["source_page"], locator=r["source_page"],
+                                   source_row_sha256=canonical_row_sha256(r),
+                                   parent_row_sha256="a"*64) for r in rows[:62]])
+        def verify(evidence_value=evidence, source_value=source, bound_source=source, population=rows):
+            raw = canonical_json_bytes(evidence_value)
+            payload = {"expansion-source-games.csv": source_value,
+                       "expansion-source-notes.md": (freeze._LEGACY_LOCATOR_HEADING.encode()
+                           + b"\n\n```json\n" + raw + b"```\n")}
+            binding = (school, base, freeze.sha256_bytes(bound_source),
+                       freeze.sha256_bytes(raw), 62)
+            with patch.object(freeze, "_BOISE_LOCATOR_BINDING", binding):
+                return freeze._authenticated_legacy_locator_ids(
+                    payload, {"research_base_sha": base}, school, population)
+        self.assertEqual(verify(), {str(i) for i in range(62)})
+        for field in ("parent_checkpoint_sha256", "parent_ledger_sha256", "research_base_sha"):
+            altered = dict(evidence, **{field: "0"*64})
+            with self.assertRaisesRegex(ExpansionFreezeError, "parent authority"):
+                verify(altered)
+        for changes in (dict(locator="wrong"), dict(source="wrong"),
+                        dict(parent_row_sha256="invalid"), dict(source_row_sha256="0"*64),
+                        dict(source_game_id="63")):
+            changed = json.loads(json.dumps(evidence))
+            changed["rows"][0].update(changes)
+            with self.assertRaises(ExpansionFreezeError):
+                verify(changed)
+        with self.assertRaises(ExpansionFreezeError):
+            verify(dict(evidence, rows=evidence["rows"][:-1]))
+        with self.assertRaises(ExpansionFreezeError):
+            verify(source_value=source+b" ")
+        altered_rows = [dict(r) for r in rows]
+        altered_rows[62]["raw_text"] = ""
+        with self.assertRaises(ExpansionFreezeError):
+            verify(population=altered_rows)
+
     def test_02_identical_inputs_produce_identical_zip(self):
         second = self.root / "freeze-2.zip"
         one = self._freeze()

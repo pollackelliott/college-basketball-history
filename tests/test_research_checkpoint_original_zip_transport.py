@@ -1,4 +1,4 @@
-"""Regression coverage for exact descriptive-root Stage 3B ZIP transport."""
+"""Regression coverage for exact manifested-root Stage 3B ZIP transport."""
 import hashlib
 import io
 import json
@@ -30,14 +30,19 @@ def blob_id(raw):
     return hashlib.sha1(b'blob ' + str(len(raw)).encode() + b'\0' + raw).hexdigest()
 
 
-def original(status_changes=None, manifest_changes=None, *, extra=None, duplicate=False):
+def original(status_changes=None, manifest_changes=None, *, extra=None, duplicate=False, current_root=False, legacy_root=False):
     ledger = b'research_game_id,game_date\nEXAMPLE-1,1950-01-01\n'
+    ledger_name = ('stage3b-working-ledger.csv' if current_root else
+                   'stage3b-ledger.csv' if legacy_root else 'structured-stage3b-ledger.csv')
+    status_name = 'stage3b-status.json' if current_root or legacy_root else 'stage3b-status-0040.json'
+    manifest_name = 'checkpoint-manifest.json' if current_root else 'manifest.json'
+    prefix = 'legacy/' if legacy_root else ''
     status = {'stage': 'STAGE_3B', 'status': 'COMPLETE', 'stage3b_complete': True,
               'stage4_started': False, 'school_key': SCHOOL, 'research_base_sha': BASE,
               'workflow_kind': 'ALL_HISTORY_EXPANSION',
-              'authoritative_working_ledger': {'path': 'structured-stage3b-ledger.csv', 'sha256': sha256(ledger)}}
+              'authoritative_working_ledger': {'path': ledger_name, 'sha256': sha256(ledger)}}
     status.update(status_changes or {})
-    members = {'structured-stage3b-ledger.csv': ledger, 'stage3b-status-0040.json': encoded(status),
+    members = {ledger_name: ledger, status_name: encoded(status),
                'nested/accepted-evidence.bin': b'\x00\x80\xff\x01'}
     inner = {'school_key': SCHOOL, 'research_base_sha': BASE,
              'files': {name: {'size': len(data), 'sha256': sha256(data)} for name, data in members.items()}}
@@ -46,8 +51,8 @@ def original(status_changes=None, manifest_changes=None, *, extra=None, duplicat
     stream = io.BytesIO()
     # Deliberately noncanonical ordering, timestamps, compression and binary content.
     with zipfile.ZipFile(stream, 'w') as z:
-        for i, (name, data) in enumerate(list(members.items()) + [('manifest.json', inner_raw)]):
-            info = zipfile.ZipInfo(name, (2025, 3, 4, 5, 6, 8 + i * 2))
+        for i, (name, data) in enumerate(list(members.items()) + [(manifest_name, inner_raw)]):
+            info = zipfile.ZipInfo(prefix + name, (2025, 3, 4, 5, 6, 8 + i * 2))
             info.compress_type = zipfile.ZIP_DEFLATED if i % 2 else zipfile.ZIP_STORED
             z.writestr(info, data)
         if extra:
@@ -128,6 +133,26 @@ class OriginalZipTransportTests(unittest.TestCase):
         (out / 'checkpoint-transport.json').write_bytes(encoded(proof))
         with self.assertRaisesRegex(ValueError, 'transport proof mismatch'):
             input_identity(req, out)
+
+    def test_current_root_exact_git_roundtrip_and_independent_input_identity(self):
+        self.data, self.inner_digest = original(current_root=True)
+        self.manifest, self.parts = wrapper(self.data, self.inner_digest)
+        self.test_exact_git_roundtrip_and_independent_input_identity()
+
+    def test_current_root_retains_terminal_and_member_guards(self):
+        for changes, extra, error in (({'stage3b_complete': False}, None, 'not exact terminal'),
+                                       ({}, 'unlisted.bin', 'manifest population mismatch')):
+            with self.subTest(changes=changes, extra=extra):
+                data, digest = original(changes, current_root=True, extra=extra)
+                m, _ = wrapper(data, digest)
+                with self.assertRaisesRegex(ValueError, error):
+                    self.verify(data, m)
+
+    def test_legacy_directory_not_admitted_by_root_transport(self):
+        data, digest = original(legacy_root=True)
+        m, _ = wrapper(data, digest)
+        with self.assertRaisesRegex(ValueError, 'requires manifested root authority'):
+            self.verify(data, m)
 
     def test_missing_part_or_extra_git_member_rejected(self):
         parts = dict(self.parts)

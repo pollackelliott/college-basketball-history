@@ -383,11 +383,56 @@ def exact_gonzaga_freeze_successor(repo, base, head, paths):
     return True
 
 
+# Exact independently verified remote Stage 7 runner witness (run 49373574596).
+# Only the immediate CI-routing successor can use this applicability proof.
+# No control-ref dependency: the witnessed operation is Research-only and
+# never consumes an Implementation checkpoint or writes basketball data.
+REMOTE_FREEZE_BASE = "a2949c1b258b3a3fb3f59809c926265a90f90c30"
+REMOTE_FREEZE_WITNESS = "8f8e17098ba3fd7604da6b8e51d2850f44711c4c"
+REMOTE_FREEZE_PROOF_REF = "refs/heads/research/texas-state-stage7-proof-0071"
+REMOTE_FREEZE_PROOF = "df4f403aebcc3e959da1f51ac1e86a2955f8bedb"
+REMOTE_FREEZE_REQUEST_REF = "refs/heads/research/checkpoint-transport-requests/stage7/candidate-validation"
+REMOTE_FREEZE_REQUEST = "07d629968cbaa73ae25e1e9e476aea37ad9db847"
+REMOTE_FREEZE_BLOBS = {
+    "tools/research_stage7_runner.py": "855333e96a3b6f789016602db2f14aef8c931bfb",
+    "tests/test_research_stage7_runner.py": "3d185931bf1f887aefc6044185c7063bd37bd85e",
+    ".github/workflows/research-checkpoint-directory-transport.yml": "950701d138837ce280cd71629c75223ab3c47802",
+    "docs/research-portable-execution.md": "bdc82fbf3f95f2f93e700a62a914a22a8c5ac221",
+}
+REMOTE_FREEZE_ROUTING = frozenset({
+    "tools/ci_stage2_rehearsal_scope.py", "tests/test_ci_rehearsal_scope_and_binding.py",
+})
+
+
+def exact_remote_freeze_successor(repo, base, head, paths):
+    if (base != REMOTE_FREEZE_BASE or
+            set(paths) != REMOTE_FREEZE_BLOBS.keys() | REMOTE_FREEZE_ROUTING):
+        return False
+    for child, parent in ((head, REMOTE_FREEZE_WITNESS),
+                          (REMOTE_FREEZE_WITNESS, base)):
+        if git(repo, "rev-list", "--parents", "-n", "1", child).decode().split() != [child, parent]:
+            return False
+    for older, newer, expected in (
+            (base, REMOTE_FREEZE_WITNESS, REMOTE_FREEZE_BLOBS.keys()),
+            (REMOTE_FREEZE_WITNESS, head, REMOTE_FREEZE_ROUTING)):
+        raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+        if {p.decode("utf-8") for p in raw.split(b"\0") if p} != set(expected):
+            return False
+    if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
+               for path, blob in REMOTE_FREEZE_BLOBS.items()):
+        return False
+    for ref, sha in ((REMOTE_FREEZE_PROOF_REF, REMOTE_FREEZE_PROOF),
+                     (REMOTE_FREEZE_REQUEST_REF, REMOTE_FREEZE_REQUEST)):
+        if git(repo, "ls-remote", "origin", ref).decode().split() != [sha, ref]:
+            return False
+    return True
+
+
 def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=False,
                     expansion_verified=False, inherited_card_verified=False,
                     gonzaga_chronology_verified=False, fresno_reconciliation_verified=False,
                     gonzaga_acceptance_verified=False, gonzaga_freeze_verified=False,
-                    gonzaga_startup_verified=False):
+                    gonzaga_startup_verified=False, remote_freeze_verified=False):
     paths = frozenset(paths)
     applicable = bool(paths) and (paths <= RESEARCH_PATHS or
                                   (bootstrap and paths == BOOTSTRAP_PATHS) or
@@ -396,6 +441,8 @@ def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=Fals
                                    (INHERITED_CARD_REPAIR_PATHS, GONZAGA_INHERITED_CARD_PATHS)) or
                                   (gonzaga_chronology_verified and paths ==
                                    GONZAGA_CHRONOLOGY_BLOBS.keys() | GONZAGA_CHRONOLOGY_ROUTING) or
+                                  (remote_freeze_verified and paths ==
+                                   REMOTE_FREEZE_BLOBS.keys() | REMOTE_FREEZE_ROUTING) or
                                   (gonzaga_freeze_verified and paths ==
                                    GONZAGA_FREEZE_BLOBS.keys() | GONZAGA_FREEZE_ROUTING) or
                                   (gonzaga_acceptance_verified and paths ==
@@ -470,6 +517,7 @@ def exact_scope(repo, base, head, ref, event):
                            gonzaga_chronology_verified=exact_gonzaga_chronology_successor(
                                repo, base, head, paths,
                                os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")),
+                           remote_freeze_verified=exact_remote_freeze_successor(repo, base, head, paths),
                            gonzaga_freeze_verified=exact_gonzaga_freeze_successor(repo, base, head, paths),
                            gonzaga_acceptance_verified=exact_gonzaga_acceptance_successor(
                                repo, base, head, paths,

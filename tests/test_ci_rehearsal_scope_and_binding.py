@@ -138,6 +138,60 @@ class ScopeTests(unittest.TestCase):
         self.assertEqual(route_for_paths(paths | {"tools/onboarding_plan.py"}, "pull_request",
                                          gonzaga_freeze_verified=True), "REPLAY")
 
+    def test_exact_remote_freeze_witness_only(self):
+        from ci_stage2_rehearsal_scope import (
+            exact_remote_freeze_successor, REMOTE_FREEZE_BASE, REMOTE_FREEZE_WITNESS,
+            REMOTE_FREEZE_BLOBS, REMOTE_FREEZE_ROUTING, REMOTE_FREEZE_PROOF_REF,
+            REMOTE_FREEZE_PROOF, REMOTE_FREEZE_REQUEST_REF, REMOTE_FREEZE_REQUEST,
+        )
+        paths = REMOTE_FREEZE_BLOBS.keys() | REMOTE_FREEZE_ROUTING
+        head = "a" * 40
+        def read_git(repo, command, *args):
+            if command == "rev-list":
+                child = args[-1]
+                parent = REMOTE_FREEZE_WITNESS if child == head else REMOTE_FREEZE_BASE
+                return (child + " " + parent).encode()
+            if command == "diff":
+                selected = (REMOTE_FREEZE_BLOBS.keys() if args[-1] ==
+                            REMOTE_FREEZE_BASE + ".." + REMOTE_FREEZE_WITNESS else
+                            REMOTE_FREEZE_ROUTING)
+                return b"\0".join(p.encode() for p in sorted(selected)) + b"\0"
+            if command == "rev-parse":
+                return REMOTE_FREEZE_BLOBS[args[0].split(":", 1)[1]].encode()
+            if command == "ls-remote":
+                ref = args[-1]
+                sha = {REMOTE_FREEZE_PROOF_REF: REMOTE_FREEZE_PROOF,
+                       REMOTE_FREEZE_REQUEST_REF: REMOTE_FREEZE_REQUEST}[ref]
+                return (sha + " " + ref).encode()
+            raise AssertionError(command)
+        def check():
+            return exact_remote_freeze_successor(ROOT, REMOTE_FREEZE_BASE, head, paths)
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=read_git):
+            self.assertTrue(check())
+            self.assertFalse(exact_remote_freeze_successor(ROOT, "b"*40, head, paths))
+            for altered in (paths | {"tools/onboarding_plan.py"},
+                            paths - {next(iter(REMOTE_FREEZE_ROUTING))}):
+                self.assertFalse(exact_remote_freeze_successor(ROOT, REMOTE_FREEZE_BASE, head, altered))
+        for defect in ("parent", "witness_parent", "witness_paths", "routing_paths",
+                       "blob", "proof", "request"):
+            def altered_git(repo, command, *args):
+                if ((defect == "parent" and command == "rev-list" and args[-1] == head) or
+                    (defect == "witness_parent" and command == "rev-list" and args[-1] == REMOTE_FREEZE_WITNESS) or
+                    (defect == "witness_paths" and command == "diff" and args[-1].endswith(REMOTE_FREEZE_WITNESS)) or
+                    (defect == "routing_paths" and command == "diff" and args[-1].endswith(head)) or
+                    (defect == "blob" and command == "rev-parse") or
+                    (defect == "proof" and command == "ls-remote" and args[-1] == REMOTE_FREEZE_PROOF_REF) or
+                    (defect == "request" and command == "ls-remote" and args[-1] == REMOTE_FREEZE_REQUEST_REF)):
+                    return b"changed"
+                return read_git(repo, command, *args)
+            with self.subTest(defect=defect), patch("ci_stage2_rehearsal_scope.git", side_effect=altered_git):
+                self.assertFalse(check())
+        self.assertEqual(route_for_paths(paths, "pull_request"), "REPLAY")
+        self.assertEqual(route_for_paths(paths, "pull_request", remote_freeze_verified=True), "DISJOINT")
+        self.assertEqual(route_for_paths(paths, "workflow_dispatch", remote_freeze_verified=True), "REPLAY")
+        self.assertEqual(route_for_paths(paths | {"tools/onboarding_plan.py"}, "pull_request",
+                                         remote_freeze_verified=True), "REPLAY")
+
     def test_mixed_unknown_empty_and_explicit_dispatch_replay(self):
         for path in ("tools/onboarding_plan.py", "tools/remote_implementation_control.py",
                      "tools/research_stage5.py", "data/canonical/games.csv",
