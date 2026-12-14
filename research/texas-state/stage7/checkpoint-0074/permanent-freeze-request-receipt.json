@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0074",
+  "parent_receipt": "3676e31478dcbcd492cb2f6219a4fca4b4b92f5a",
+  "stage": "STAGE_7",
+  "status": "PERMANENT_MERGED_MAIN_FREEZE_REQUEST_SUBMITTED",
+  "protected_main_sha": "480c83d6edb5a116255355359b82dbef445ff66b",
+  "pr": 828,
+  "independent_merge_proof": "PASS",
+  "request": {
+    "commit": "f9e86b2d879224161945343d37dd42ffeb953aa8",
+    "tree": "89b0db51e1458d157d53879c7472ad817f74dbf4",
+    "branch": "research/checkpoint-transport-requests/stage7/texas-state-0073",
+    "mode": "STAGE7_FREEZE",
+    "exact_parent": "480c83d6edb5a116255355359b82dbef445ff66b",
+    "input_commit": "df9d2362b5b912c340d1cc2ac8c248378d2e5c58",
+    "input_sha256": "b969c981b3f5384608c994ea846f60deba37f9d766ad9472b9d6976d851b9b6e",
+    "runs": [
+      {
+        "id": 49378603412,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "expected_freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+  "expected_manifest_sha256": "d68ad8e2df7466f5ef9d36c735358a9ff3d72092212a015424767b71a2b717be",
+  "preservation": {
+    "games": 1462,
+    "recovered_dates": 103,
+    "historical_changes": 0,
+    "owner_scan_approval": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad"
+  },
+  "stage7_complete": false,
+  "freeze_emitted": false,
+  "implementation_authorized": false,
+  "next": "Recover exact permanent workflow; adopt completed writer and separate verifier, require identical Freeze and manifest digests to candidate, candidate_only=false, preserve exact artifact and independently read back terminal receipt. Stop RESEARCH_FROZEN."
+}
