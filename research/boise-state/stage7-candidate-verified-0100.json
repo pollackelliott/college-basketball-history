@@ -1,0 +1,49 @@
+{
+  "checkpoint": "0100",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_7",
+  "status": "FULL_FREEZE_CANDIDATE_INDEPENDENT_PASS_NORMAL_CI_PENDING",
+  "parent_checkpoint": "4165311ab50bec0d9838ff506eb022fd0c6dd4a1",
+  "protected_main_sha": "632435aa62c66640ce3da1040951bb9b1fb1e6ef",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "candidate": {
+    "pr": 832,
+    "head": "b45063a0084d492eb15ff987d6ec58f97e8085a2",
+    "request_commit": "a13876bb8cabf1f14292fe94dc328bf2884cf3dd",
+    "run_id": 49395538720,
+    "author_job": 152031419438,
+    "independent_job": 152032007525,
+    "author_artifact": 16812295204,
+    "verified_artifact": 16810686847,
+    "author": "PASS",
+    "independent": "PASS",
+    "candidate_only": true,
+    "freeze_zip_sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108",
+    "freeze_manifest_sha256": "c2ddfe296213870adf9591d86a0a6886daf5369b02316620b6c2075af92b0383",
+    "supplemental_games": 254,
+    "expansion_seasons": 38,
+    "chronology_contract": "PASS",
+    "baseline_terminal_season": "2025-2026"
+  },
+  "authority": {
+    "input_commit": "5eca85d639e45eaf85ce747e5d89c7b4a6a5f7e9",
+    "input_blob": "eb2a2e3339ac54567aa1ed21107bb449e2edc481",
+    "input_sha256": "c30f86ff452c74a555dfcf824fe3716f9210885d3f18b2564124fce9cefb3e90",
+    "stage6_checkpoint_sha256": "68f00ae376ce62782ec247a76e7b056e22a50aacc03d5a2147c5a383df7f3282",
+    "stage6_package_sha256": "5de1b107352fff956176030f333d299dd5e707391c1ad8194c9c109592512e92",
+    "owner_scan_approval": "bfb6fa5bcd3322dc4a7743e9f224f12c443e6353"
+  },
+  "normal_ci": {
+    "49395391450": "PASS",
+    "49395391674": "PASS",
+    "49395392838": "IN_PROGRESS",
+    "49395391665": "SKIPPED_EXPECTED"
+  },
+  "stage7_authorized": true,
+  "permanent_freeze_dispatched": false,
+  "expansion_research_frozen": false,
+  "historical_changes": 0,
+  "repository_basketball_mutations": 0,
+  "next": "Adopt completed exact-head known-good conformance CI. Coordinate protected-main merge per checkpoint 0099; reauthenticate main and head, guarded merge and independent parents/tree, then permanent Stage 7 and independent verification on identical input. Do not redispatch successful candidate."
+}
