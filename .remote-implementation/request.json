@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "north-texas-release-gate2-0001",
+  "request_id": "north-texas-release-production-0001",
   "school_key": "north-texas",
-  "operation": "RELEASE_GATE2_APPROVAL",
-  "previous_control_state_commit": "d07754891fe3ef56b8fe6ef947932d7bff5bc027",
-  "previous_control_state_sha256": "010b74b66fc01f34d2aee851b21c9772429b4efa96585bf869981a78d805b140",
-  "expected_protected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "59af6074aebdc868a6ccc4aae034e7e73b5e8ec8",
+  "previous_control_state_sha256": "b9e5638c9b784017c2bab29a87dce98679e92fe95df0c2479df958c356aca284",
+  "expected_protected_main_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
   "creation_provenance": {
-    "origin": "Exact independently verified Gate 2 Preview checkpoint 1025, PR #830.",
-    "authorization": "Owner explicitly replied 'Approved. Proceed' to the exact North Texas Preview at Owner Gate 2; complete final phase through independent Production proof."
+    "origin": "Fresh verified Gate 2 merge packet at checkpoint 1026; exact connector merge PR #830.",
+    "authorization": "Owner-approved final release continuation through independent Production proof; no new mutation."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": true,
+    "owner_gate_2": false,
     "release": false,
     "phase0": false,
     "recovery": false,
@@ -27,36 +27,21 @@
     "stage2_sealed_apply": false,
     "release_readiness": false,
     "release_preview_verify": false,
-    "release_gate2_approval": true,
-    "release_production_proof": false
+    "release_gate2_approval": false,
+    "release_production_proof": true
   },
   "target_branch": "data/north-texas-onboarding",
   "target_sha": "611e5e19d9fe66be2c82e5941ef24131dfaa01be",
-  "release_preview_checkpoint": {
-    "path": ".remote-implementation/checkpoints/north-texas/north-texas-release-preview-0001/checkpoint-manifest.json",
-    "sha256": "5d6fefec52de4cbd986fcc59535f424b52a47ff8af880397fedb7062ae0d8aa2"
+  "pr_number": 830,
+  "merge_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/north-texas/north-texas-release-gate2-0001/checkpoint-manifest.json",
+    "sha256": "223a0c89a680cd858b691af3413682f1289a178c7399f8e1e5f91012a5cbcea4"
   },
-  "release_preview_verification": {
-    "path": ".remote-implementation/verifications/north-texas/north-texas-release-preview-0001/release-preview-verification.json",
-    "sha256": "f53fc3355c0ad8a3a11a291110f480a445a24d070bfcadd215c505a36138e77d"
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/north-texas/north-texas-release-gate2-0001/gate2-approval-verification.json",
+    "sha256": "b6b07f35969f1fae3a00462c0c1bb47da7624e97be2120d1917a9ded4243931a"
   },
   "approved_plan_hash": "49ece851e6eb6a638569545c087bc40f0237cbe92c4eaed79b56d83fc85aceaa",
-  "release_manifest_sha256": "37e9b1bd357ea2298475547c041958f63ac7b7f343c8345372e31e279c406b71",
-  "pr_number": 830,
-  "preview_deployment_id": 8543363605,
-  "preview_url": "https://college-basketball-history-94teq62si-elliott-pollacks-projects.vercel.app",
-  "owner_gate_2_approval": {
-    "approved": true,
-    "approval_basis": "Owner explicitly replied 'Approved. Proceed' to the exact North Texas Preview for PR #830, head 611e5e19d9fe66be2c82e5941ef24131dfaa01be.",
-    "preview_checkpoint_sha256": "5d6fefec52de4cbd986fcc59535f424b52a47ff8af880397fedb7062ae0d8aa2",
-    "preview_verification_sha256": "f53fc3355c0ad8a3a11a291110f480a445a24d070bfcadd215c505a36138e77d",
-    "pr_number": 830,
-    "pr_head_sha": "611e5e19d9fe66be2c82e5941ef24131dfaa01be",
-    "preview_deployment_id": 8543363605,
-    "preview_url": "https://college-basketball-history-94teq62si-elliott-pollacks-projects.vercel.app"
-  },
-  "final_release_continuation": {
-    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
-    "production_request_id": "north-texas-release-production-0001"
-  }
+  "release_manifest_sha256": "37e9b1bd357ea2298475547c041958f63ac7b7f343c8345372e31e279c406b71"
 }
