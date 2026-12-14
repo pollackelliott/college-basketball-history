@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0053",
+  "parent_receipt": "77622f71ea7d394acee89bed415bf6d73df8d9fc",
+  "stage": "STAGE_5",
+  "status": "COMPLETE_OWNER_NON_D1_SANITY_SCAN_APPROVED",
+  "protected_main_sha": "6340578331e45485a1bbbd0bb953788d533d4994",
+  "stage4_checkpoint_sha256": "d427ffd3ca45be4010924dc677db7f298acd4ead32674215448ad49152b831d6",
+  "six_file_package_sha256": "00373b8289d31c97c22bf8674fb53d44ee2c66f9196f308d50ecb3f1783f3e9d",
+  "owner_approval": {
+    "verbatim": "Approved. Proceed",
+    "scope": "Complete Stage 5 NON_D1 owner sanity scan presented at checkpoint 0052; no flags; authorize Stage 6",
+    "csv_sha256": "362058e819e8f315796f5ac7fedf7092514b77a8dbded7a07703bfbccb097654",
+    "markdown_sha256": "e23a53efc8d61a64e59438c91903730b8f2e36d67566f46d4e5fcd35b43d5dfb",
+    "distinct_identities": 115,
+    "games": 813,
+    "local_exact_member_hash_verification": "PASS"
+  },
+  "owner_non_d1_scan_approved": true,
+  "stage6_authorized": true,
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "historical_changes": false,
+  "next": "Execute bounded pre-freeze self-challenge autonomously under current policy; no new owner gate within Stage 6 absent genuine historical judgment."
+}
