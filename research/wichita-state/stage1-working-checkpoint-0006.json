@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0006",
+  "status": "STAGE1_CANONICAL_RECONCILIATION_COMPLETE_PERMANENT_AUTHORITY_BINDING_PENDING",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "parent_commit": "1a4011a56f71758c3b9fcbdba26b7bbcd152053f",
+  "parent_zip_sha256": "36b753790a3954a2a2154fcd9a832aadc7781aea3674f4259152339fb76770b9",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "ebcf8946e54afcaee5a3be8b46377656d0876cdb",
+  "owner_authority_unchanged": true,
+  "scope": "1945-46+",
+  "candidate_rows": 3006,
+  "competitive_rows": 3005,
+  "record": {
+    "W": 1714,
+    "L": 1291
+  },
+  "canonical": {
+    "blob_sha": "dcab1253346289e1ed7a0cd24ddad4791bc8387d",
+    "artifact_id": 16797508067,
+    "workflow_run": 49368793491,
+    "canonical_rows": 871,
+    "unique_candidate_matches": 871,
+    "candidate_only": 2134,
+    "match_basis": {
+      "DATE_SCORE": 830,
+      "OPPONENT_SCORE": 21,
+      "OPPONENT_DATE": 20
+    },
+    "date_conflicts": 12,
+    "canonical_date_blank": 9,
+    "score_conflicts": 20,
+    "overtime_conflicts": 14,
+    "canonical_overtime_blank": 217,
+    "result_conflicts": 0,
+    "game_type_conflicts": 0,
+    "reconciliation_sha256": "1e75928c13865fe64146c975503cfd45cb34f741d5667d70586709d961f9e168",
+    "target_rows_sha256": "76645819e90e76306b8f80ec04a9fa8e6bef0949901de05fb30345581973d80c"
+  },
+  "working_ledger_sha256": "fe6ad03a28c88d5e2c4855630314ff0db05c093b4383862d1ff7b298d2805b97",
+  "taxonomy": {
+    "REGULAR_SEASON": 2839,
+    "POSTSEASON": 17,
+    "NIT": 27,
+    "CONFERENCE_TOURNAMENT": 87,
+    "NCAA_TOURNAMENT": 35
+  },
+  "playoff": "1964 MVC NCAA-bid tiebreaker remains distinct from 69 official MVC tournament games; no canonical counterpart; candidate CONFERENCE_TOURNAMENT pending permanent acceptance.",
+  "artifact": {
+    "filename": "wichita-state-stage1-checkpoint-0006.zip",
+    "sha256": "a9930c118d647aca4cd9ed9ddd965bc8c407d2927bc8dc4202a286c6f5e3b385",
+    "bytes": 4262269,
+    "manifested_members": 10,
+    "file_id": "file_000000008a00821296b001d4ca3ff7a4",
+    "library_file_id": "libfile_79c8ace8fdf88191a6b7c545851d7c23"
+  },
+  "verification": "Local manifest verification, exact canonical Git blob, all 871 unique counterpart matches, reviewed literal aliases, all 3,005 source rows/score results/census preserved. Not permanent acceptance or independent verification.",
+  "next": "Prepare exact COMPOSED_COVERAGE_V2 candidate and authority case, coordinate protected-main merge, execute permanent closeout and independent verification. Stop before Stage 2."
+}
