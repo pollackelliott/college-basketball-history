@@ -1,0 +1,34 @@
+{
+  "kind": "PROVISIONAL_IDENTITY_EVIDENCE_ADDENDUM",
+  "parent_workpaper": "30edb7f506f44eb43ec346091b708a9b05ea1665",
+  "decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+  "status": "NOT_GATE1_MAP",
+  "alabama": {
+    "id": "UNT-2000-01-008",
+    "proposed_action": "MATCH_CANONICAL:CBBG-0029246",
+    "recommendation": "Same game, December 16 2000, neutral Coors Classic, Mobile AL, 55–94 UNT loss. Preserve conflicting Dec 19/San Juan original reciprocal assertion; inspect dependent canonical location/venue fields.",
+    "evidence": [
+      {
+        "url": "https://rolltide.com/news/2008/12/6/Men_s_Basketball_Plays_Louisiana_in_Sunday_Matinee",
+        "locator": "Gottfried vs. the Sun Belt Conference",
+        "fact": "Alabama explicitly confirms 94–55 Coors Classic win in Mobile on Dec 16 2000."
+      },
+      {
+        "url": "https://rolltide.com/sports/mbball/opponent-history/north-texas/264",
+        "locator": "2000–01 series row",
+        "fact": "94–55 neutral Mobile, Dec 19."
+      }
+    ]
+  },
+  "baylor": {
+    "ids": [
+      "UNT-1926-27-002",
+      "UNT-1926-27-003"
+    ],
+    "status": "RESIDUAL_PAIRING_UNCERTAINTY",
+    "recommendation": "Two games supported by both institutions, all four score pairs conflict, dates unestablished. Do not invent dates or scores or assert unique pairing. Consider explicitly provisional sequence-based one-to-one recommendation for owner, retaining score conflicts.",
+    "evidence": "Existing frozen reciprocal rows BAYRAW-00319 and BAYRAW-00320; search-indexed older Baylor series history corroborates two Waco wins 32–18 and 28–20 without dates. Targeted Portal to Texas History newspaper searches returned no game-specific corroboration.",
+    "url": "https://baylorbears.com/documents/download/2015/4/30/_bay_m_baskbl__0910-ma-full.pdf#page=91"
+  },
+  "remaining": "24 provisional identities, two Baylor pairing uncertainties. Mature discrepancy and accomplishment dispositions, validate permanent map and rehearse before Gate 1."
+}
