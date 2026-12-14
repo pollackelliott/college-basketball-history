@@ -412,8 +412,11 @@ only under the permanent registered uncertainty contract), terminal Stage 6
 receipt commit/path/blob/checkpoint digest, Stage 5 owner scan receipt
 commit/path/blob, and prepared execution input commit/path/blob/SHA-256.
 The production mode is `STAGE7_FREEZE`; candidate-only validation uses
-`STAGE7_FREEZE_CANDIDATE_VALIDATION` on the reserved candidate-validation ref,
-with the exact direct-parent and four-path tooling guard.
+`STAGE7_FREEZE_CANDIDATE_VALIDATION` on the exact scoped ref
+`research/checkpoint-transport-requests/stage7/candidate/<school_key>/<runtime_sha>/<input_sha256>`.
+Retain the exact direct-parent and tooling-path guards. The legacy reserved
+candidate-validation ref remains accepted for recovery; new requests use the
+scoped ref. Candidate artifacts are never permanent acceptance.
 
 The input ZIP carries exact Stage 6 checkpoint manifest, status, accepted
 six-file package, and approved owner scan CSV, plus the explicitly prepared
@@ -429,7 +432,23 @@ adjudicated support rows. It invokes only the permanent
 `all_history_expansion_freeze.py` writer; a separate fresh full-history job
 re-fetches the exact request and authority, compares the entire frozen payload
 with the authenticated input, and calls the permanent independent verifier.
-Both jobs fail if protected main moves. No Git bundle export, protected-main
-mutation, new historical authority, Implementation authority or school-specific
-workflow is created. Candidate artifacts are rehearsal evidence only; permanent
-Research Freeze requires the merged-main mode and its separate verified receipt.
+Both jobs bind the exact authenticated protected-main runtime and immutable
+Research base. At entry and exit they independently permit only compatible
+forward advancement on protected main's first-parent history. Target-school
+package, selected reference rows and accounting authority must remain unchanged;
+only the explicitly classified baseline-only data and presentation paths may
+otherwise change. Unknown paths, runtime or controlling policy changes, target
+authority changes and non-first-parent ancestry fail closed. Each job records
+its observed main identities separately from the exact request and Freeze.
+No automatic rebasing, historical authority, mutation or Implementation
+permission is created. Current-main reconciliation at serialized integration
+remains mandatory. This rule applies to Stage 7 only; other stages retain their
+existing guards. No Git bundle export or school-specific workflow is created.
+Candidate artifacts remain rehearsal evidence only; permanent Research Freeze
+requires merged-main mode and its separate verified receipt.
+
+For context conservation, process source ledgers, Git inventories, ZIP manifests
+and comparisons programmatically. Preserve exact artifacts and return only
+counts, digests, material exceptions and compact recovery locators. Do not
+repeat verified extraction or ingest complete large inventories solely to
+reproduce an authenticated result.

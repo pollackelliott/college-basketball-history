@@ -28,6 +28,7 @@ from all_history_expansion_freeze import (
 REQUEST = ".github/research-stage7-freeze-request.json"
 PREFIX = "research/checkpoint-transport-requests/stage7/"
 CANDIDATE_REF = PREFIX + "candidate-validation"
+SCOPED_CANDIDATE_PREFIX = PREFIX + "candidate/"
 CANDIDATE_PATHS = {
     "tools/research_stage7_runner.py",
     "tests/test_research_stage7_runner.py",
@@ -91,6 +92,82 @@ def live_main(repo):
     return gittext(repo, "ls-remote", "origin", "refs/heads/main").split()[0]
 
 
+# Stage 7 reads inherited basketball data from the immutable Research base.
+# Only explicitly classified forward-main changes may coexist with this runtime.
+TARGET_REFERENCE_KEYS = {
+    "data/reference/programs.csv": "program_key",
+    "data/reference/program-accomplishments.csv": "program_key",
+    "data/reference/program-top-level-scope.csv": "school",
+    "data/reference/historical-season-accounting.csv": "program_key",
+}
+ACCOUNTING_REGISTRY = "data/reference/early-history-accounting-authorities.json"
+BASELINE_ONLY_REFERENCE_PATHS = {
+    "data/reference/conferences.csv",
+    "data/reference/venues.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/program-display-labels.csv",
+}
+
+
+def target_csv_projection(repo, commit, path, field, school):
+    reader = csv.DictReader(io.StringIO(git(repo, "show", commit + ":" + path).decode("utf-8-sig")))
+    require(reader.fieldnames and field in reader.fieldnames
+            and len(reader.fieldnames) == len(set(reader.fieldnames)),
+            "invalid reference schema: " + path)
+    rows = list(reader)
+    require(all(None not in row and all(v is not None for v in row.values()) for row in rows),
+            "invalid reference row: " + path)
+    return reader.fieldnames, [row for row in rows if row[field] == school]
+
+
+def target_registry_projection(repo, commit, school):
+    registry = json.loads(git(repo, "show", commit + ":" + ACCOUNTING_REGISTRY))
+    require(registry.get("schema_version") == 1
+            and registry.get("authority_type") == "OWNER_APPROVED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT"
+            and isinstance(registry.get("cases"), list),
+            "invalid accounting registry")
+    cases = [case for case in registry["cases"] if case.get("school_key") == school]
+    require(len(cases) <= 1, "duplicate target accounting authority")
+    return {**registry, "cases": cases}
+
+
+def require_compatible_main(repo, req):
+    """Keep the bound runtime; require compatible first-parent main ancestry."""
+    bound, school = req["protected_main_sha"], req["school_key"]
+    observed = live_main(repo)
+    require(SHA.fullmatch(observed), "invalid observed protected main")
+    if observed == bound:
+        return observed
+    git(repo, "fetch", "--no-tags", "origin", observed)
+    require(bound in gittext(repo, "rev-list", "--first-parent", observed).splitlines(),
+            "protected main moved outside bound first-parent history")
+    changed = git(repo, "diff", "--no-renames", "--name-only", "-z", bound, observed).decode().split("\0")
+    for path in filter(None, changed):
+        if path in TARGET_REFERENCE_KEYS:
+            field = TARGET_REFERENCE_KEYS[path]
+            require(target_csv_projection(repo, bound, path, field, school)
+                    == target_csv_projection(repo, observed, path, field, school),
+                    "target reference authority changed: " + path)
+        elif path == ACCOUNTING_REGISTRY:
+            require(target_registry_projection(repo, bound, school)
+                    == target_registry_projection(repo, observed, school),
+                    "target accounting authority changed")
+        elif path.startswith("schools/"):
+            require(path.split("/")[1] != school, "target school package changed")
+        elif (path.startswith(("site/", "data/canonical/", "data/evidence/", "data/reconciliation/"))
+              or path in BASELINE_ONLY_REFERENCE_PATHS
+              or path == "tests/test_program_display_labels.py"):
+            pass  # Not current inputs to the permanent Stage 7 writer.
+        else:
+            raise ValueError("protected main moved with unclassified/runtime/policy path: " + path)
+    return observed
+
+
+def candidate_ref(req):
+    return (SCOPED_CANDIDATE_PREFIX + req["school_key"] + "/"
+            + req["runtime_sha"] + "/" + req["input_sha256"])
+
+
 def validate_request(req):
     require(isinstance(req, dict) and set(req) == REQ_KEYS, "invalid request fields")
     for key in REQ_KEYS:
@@ -115,18 +192,19 @@ def authenticate_runtime(repo, req, ref):
     validate_request(req)
     require(ref.startswith(PREFIX), "outside Stage 7 request namespace")
     main, runtime = req["protected_main_sha"], req["runtime_sha"]
-    require(live_main(repo) == main, "protected main moved")
     require(gittext(repo, "rev-parse", "--is-shallow-repository") == "false",
             "fresh genuine full Git history required")
+    observed = require_compatible_main(repo, req)
     require(gittext(repo, "show", "-s", "--format=%P", "HEAD") == runtime,
             "request must have exactly the bound runtime parent")
     require(set(gittext(repo, "diff", "--name-only", runtime, "HEAD").splitlines()) == {REQUEST},
             "request commit contains extraneous changes")
     changed = set()
     if req["mode"] == "STAGE7_FREEZE":
-        require(runtime == main and ref != CANDIDATE_REF, "production runtime mismatch")
+        require(runtime == main and ref != CANDIDATE_REF
+                and not ref.startswith(SCOPED_CANDIDATE_PREFIX), "production runtime mismatch")
     else:
-        require(ref == CANDIDATE_REF, "candidate outside reserved ref")
+        require(ref in (CANDIDATE_REF, candidate_ref(req)), "candidate outside exact school/runtime/input ref")
         require(gittext(repo, "show", "-s", "--format=%P", runtime) == main,
                 "candidate must directly descend from exact main")
         changed = set(gittext(repo, "diff", "--name-only", main, runtime).splitlines())
@@ -141,6 +219,7 @@ def authenticate_runtime(repo, req, ref):
                 "runtime bytes differ: " + path)
     subprocess.run(["git", "-C", str(repo), "merge-base", "--is-ancestor",
                     req["research_base_sha"], main], check=True)
+    return observed
 
 
 def zip_members(raw):
@@ -359,11 +438,16 @@ def main():
     # fetched directly rather than packaging Git objects for a local import.
     for commit in {req["stage6_commit"], req["owner_scan_commit"], req["input_commit"]}:
         subprocess.run(["git", "-C", str(repo), "fetch", "--no-tags", "origin", commit], check=True)
-    authenticate_runtime(repo, req, os.environ["GITHUB_REF_NAME"])
+    observed_start = authenticate_runtime(repo, req, os.environ["GITHUB_REF_NAME"])
     payload, package_sha = load_inputs(repo, req)
     fn = author if args.operation == "author" else independent_verify
     result = fn(repo, req, payload, package_sha, args.output_dir.resolve())
-    require(live_main(repo) == req["protected_main_sha"], "protected main moved during Stage 7")
+    observed_end = require_compatible_main(repo, req)
+    compatibility = {"bound_main": req["protected_main_sha"], "observed_start": observed_start,
+                     "observed_end": observed_end, "runtime_sha": req["runtime_sha"],
+                     "school_key": req["school_key"], "status": "PASS"}
+    (args.output_dir / ("main-compatibility-" + args.operation + ".json")).write_text(
+        json.dumps(compatibility, indent=2, sort_keys=True) + "\n")
     print(json.dumps(result, sort_keys=True))
 
 

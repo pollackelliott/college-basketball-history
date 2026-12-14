@@ -317,6 +317,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      # Both jobs authenticate the exact bound runtime and scoped request;
+      # compatible forward-main observations are preserved by the Stage 7 runner.
       - name: Execute permanent expansion Freeze writer
         run: |
           python tools/research_stage7_runner.py author --output-dir "$RUNNER_TEMP/stage7-result"
