@@ -428,6 +428,51 @@ def exact_remote_freeze_successor(repo, base, head, paths):
     return True
 
 
+# One-use exact Stage 7 independence witness: run 49410684293 independently
+# reproduced the accepted Boise Freeze byte-for-byte (254 supplemental games).
+# Only the unchanged four-file repair plus this exact routing successor qualifies.
+STAGE7_INDEPENDENCE_BASE = "f4fe5cb61243862eadbd8c761a538dd88dae4049"
+STAGE7_INDEPENDENCE_WITNESS = "95f75e71799943f4db69dbca59fbe9d587286d84"
+STAGE7_INDEPENDENCE_PROOF_REF = "refs/heads/research/stage7-independence-proof-834"
+STAGE7_INDEPENDENCE_PROOF = "8eed5bdc2aa31f279d62dee8a02de98cd6027247"
+STAGE7_INDEPENDENCE_REQUEST_REF = (
+    "refs/heads/research/checkpoint-transport-requests/stage7/candidate/boise-state/"
+    "95f75e71799943f4db69dbca59fbe9d587286d84/"
+    "c30f86ff452c74a555dfcf824fe3716f9210885d3f18b2564124fce9cefb3e90"
+)
+STAGE7_INDEPENDENCE_REQUEST = "4be23410390e44a8e7745ff137ba6c087f55939f"
+STAGE7_INDEPENDENCE_BLOBS = {
+    "tools/research_stage7_runner.py": "40a8a7bfe1be7875b56450e5bdd6823ae2e99be4",
+    "tests/test_research_stage7_runner.py": "d0aa59bf76f00bb5dfbdd270a571240d3b01a61b",
+    ".github/workflows/research-checkpoint-directory-transport.yml": "3705493747368d98b0592b9bf3e6839ec9b3033e",
+    "docs/research-portable-execution.md": "4225770f102d37893010f6f4d1e579b6979c30a0",
+}
+
+
+def exact_stage7_independence_successor(repo, base, head, paths):
+    if (base != STAGE7_INDEPENDENCE_BASE or
+            set(paths) != STAGE7_INDEPENDENCE_BLOBS.keys() | REMOTE_FREEZE_ROUTING):
+        return False
+    for child, parent in ((head, STAGE7_INDEPENDENCE_WITNESS),
+                          (STAGE7_INDEPENDENCE_WITNESS, base)):
+        if git(repo, "rev-list", "--parents", "-n", "1", child).decode().split() != [child, parent]:
+            return False
+    for older, newer, expected in (
+            (base, STAGE7_INDEPENDENCE_WITNESS, STAGE7_INDEPENDENCE_BLOBS.keys()),
+            (STAGE7_INDEPENDENCE_WITNESS, head, REMOTE_FREEZE_ROUTING)):
+        raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+        if {p.decode("utf-8") for p in raw.split(b"\0") if p} != set(expected):
+            return False
+    if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
+               for path, blob in STAGE7_INDEPENDENCE_BLOBS.items()):
+        return False
+    for ref, sha in ((STAGE7_INDEPENDENCE_PROOF_REF, STAGE7_INDEPENDENCE_PROOF),
+                     (STAGE7_INDEPENDENCE_REQUEST_REF, STAGE7_INDEPENDENCE_REQUEST)):
+        if git(repo, "ls-remote", "origin", ref).decode().split() != [sha, ref]:
+            return False
+    return True
+
+
 def route_for_paths(paths, event, *, bootstrap=False, presentation_verified=False,
                     expansion_verified=False, inherited_card_verified=False,
                     gonzaga_chronology_verified=False, fresno_reconciliation_verified=False,
@@ -517,7 +562,8 @@ def exact_scope(repo, base, head, ref, event):
                            gonzaga_chronology_verified=exact_gonzaga_chronology_successor(
                                repo, base, head, paths,
                                os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")),
-                           remote_freeze_verified=exact_remote_freeze_successor(repo, base, head, paths),
+                           remote_freeze_verified=(exact_remote_freeze_successor(repo, base, head, paths)
+                                                   or exact_stage7_independence_successor(repo, base, head, paths)),
                            gonzaga_freeze_verified=exact_gonzaga_freeze_successor(repo, base, head, paths),
                            gonzaga_acceptance_verified=exact_gonzaga_acceptance_successor(
                                repo, base, head, paths,

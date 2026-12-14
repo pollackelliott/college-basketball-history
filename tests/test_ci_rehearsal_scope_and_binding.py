@@ -138,6 +138,54 @@ class ScopeTests(unittest.TestCase):
         self.assertEqual(route_for_paths(paths | {"tools/onboarding_plan.py"}, "pull_request",
                                          gonzaga_freeze_verified=True), "REPLAY")
 
+    def test_exact_stage7_independence_witness_only(self):
+        from ci_stage2_rehearsal_scope import (
+            exact_stage7_independence_successor, STAGE7_INDEPENDENCE_BASE,
+            STAGE7_INDEPENDENCE_WITNESS, STAGE7_INDEPENDENCE_BLOBS,
+            STAGE7_INDEPENDENCE_PROOF_REF, STAGE7_INDEPENDENCE_PROOF,
+            STAGE7_INDEPENDENCE_REQUEST_REF, STAGE7_INDEPENDENCE_REQUEST,
+            REMOTE_FREEZE_ROUTING,
+        )
+        paths = STAGE7_INDEPENDENCE_BLOBS.keys() | REMOTE_FREEZE_ROUTING
+        head = "a" * 40
+        def read_git(repo, command, *args):
+            if command == "rev-list":
+                child = args[-1]
+                parent = STAGE7_INDEPENDENCE_WITNESS if child == head else STAGE7_INDEPENDENCE_BASE
+                return (child + " " + parent).encode()
+            if command == "diff":
+                selected = (STAGE7_INDEPENDENCE_BLOBS.keys() if args[-1] ==
+                            STAGE7_INDEPENDENCE_BASE + ".." + STAGE7_INDEPENDENCE_WITNESS
+                            else REMOTE_FREEZE_ROUTING)
+                return b"\0".join(p.encode() for p in sorted(selected)) + b"\0"
+            if command == "rev-parse":
+                return STAGE7_INDEPENDENCE_BLOBS[args[0].split(":", 1)[1]].encode()
+            if command == "ls-remote":
+                ref = args[-1]
+                sha = {STAGE7_INDEPENDENCE_PROOF_REF: STAGE7_INDEPENDENCE_PROOF,
+                       STAGE7_INDEPENDENCE_REQUEST_REF: STAGE7_INDEPENDENCE_REQUEST}[ref]
+                return (sha + " " + ref).encode()
+            raise AssertionError(command)
+        def check():
+            return exact_stage7_independence_successor(ROOT, STAGE7_INDEPENDENCE_BASE, head, paths)
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=read_git):
+            self.assertTrue(check())
+            self.assertFalse(exact_stage7_independence_successor(ROOT, "b"*40, head, paths))
+            self.assertFalse(exact_stage7_independence_successor(
+                ROOT, STAGE7_INDEPENDENCE_BASE, head, paths | {"tools/onboarding_plan.py"}))
+        for defect in ("rev-list", "diff", "rev-parse", "ls-remote"):
+            def altered(repo, command, *args):
+                if command == defect:
+                    return b"changed"
+                return read_git(repo, command, *args)
+            with self.subTest(defect=defect), patch("ci_stage2_rehearsal_scope.git", side_effect=altered):
+                self.assertFalse(check())
+        self.assertEqual(route_for_paths(paths, "pull_request"), "REPLAY")
+        self.assertEqual(route_for_paths(paths, "pull_request", remote_freeze_verified=True), "DISJOINT")
+        self.assertEqual(route_for_paths(paths, "workflow_dispatch", remote_freeze_verified=True), "REPLAY")
+        self.assertEqual(route_for_paths(paths | {"tools/onboarding_plan.py"}, "pull_request",
+                                         remote_freeze_verified=True), "REPLAY")
+
     def test_exact_remote_freeze_witness_only(self):
         from ci_stage2_rehearsal_scope import (
             exact_remote_freeze_successor, REMOTE_FREEZE_BASE, REMOTE_FREEZE_WITNESS,
