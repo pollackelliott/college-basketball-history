@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0009",
+  "status": "OWNER_DISPOSITION_REQUIRED",
+  "stage1_complete": false,
+  "protected_main_sha": "dfb3ddfe6a0bed2aed24000ca965d53ac13beb75",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "parent": {
+    "commit": "90a21cee4bf47fde8ca73d30113f93a194daabe0",
+    "zip_sha256": "562b592d291e19a4efaf0a34248b3c85429aa000aa3c43579fc16f84148dd20f",
+    "library_file_id": "libfile_309cd09c37388191954f74feb299edb9",
+    "reciprocal_evidence_sha256": "92602b7114b5fbc5972cf56ca99d38f0dab7e356dae573866aeeec36f8c895ce"
+  },
+  "policy": "docs/stage1-game-universe-contract.md sections 3,4,7; game admission and on-court result contradictions require substantive disposition; no new authority inferred from Continue",
+  "unchanged": {
+    "original_candidate_rows": 2831,
+    "working_competitive_rows": 2830,
+    "prior_owner_dispositions": true,
+    "canonical_mutations": 0
+  },
+  "decision_packet": [
+    {
+      "season": "1917-18",
+      "ids": [
+        "CBBG-0061454",
+        "CBBG-0061455"
+      ],
+      "tulsa_record": "1-5 (six rows)",
+      "reciprocal": [
+        "OKLRAW-00121 at Henry Kendall W 51-20",
+        "OKLRAW-00122 Henry Kendall W 83-23"
+      ],
+      "recommendation": "Admit both distinct direct Oklahoma schedule games as Tulsa losses, exact dates unknown; retain original Tulsa six rows and institutional 1-5 claim as competing accounting assertion. Proposed identified 1-7. Require owner approval and permanent accounting predicates; not an aggregate-derived addition.",
+      "supplemental_source_locator": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/soonersports.com/documents/2013/7/24/2008_09_mbb_guide_section8.pdf?timestamp=20190619062019#page=23",
+      "verification_limitation": "Indexed excerpt corroborates existing literal reciprocal records; no new primary document capture claimed."
+    },
+    {
+      "season": "1929-30",
+      "ids": [
+        "CBBG-0210311"
+      ],
+      "tulsa_record": "2-6 (eight rows); Tulsa series 5-3 omits 1930",
+      "reciprocal": [
+        "WYO-S1-1929-30-P152C2Y6090 M11 vs. Tulsa W 44-21"
+      ],
+      "recommendation": "Do not admit this additional Tulsa varsity game absent established identity; retain exact reciprocal claim and existing canonical record without asserting the game never happened. Proposed identified 2-6. Owner disposition and exact permanent eligibility predicates required; if not eligible refer Control Center.",
+      "limitation": "Wyoming literal Tulsa does not distinguish institution from other Tulsa teams; AAU context is a hypothesis, not proven event or identity. Secondary schedule reproduces assertion but cannot establish independence.",
+      "supplemental_source_locator": "https://mcubed.net/ncaab/yearly/wy/1930.shtml"
+    },
+    {
+      "season": "1935-36",
+      "ids": [
+        "CBBG-0003311",
+        "TULSA-S1-1935-011"
+      ],
+      "tulsa_record": "6-14 (20 rows)",
+      "reciprocal": [
+        "ARKRAW-00283 01/25 Tulsa W 42 28"
+      ],
+      "tulsa_literal": "Jan. 25 at Arkansas 42-28 Fayetteville, Ark.",
+      "recommendation": "Retain Tulsa primary ledger W 42-28 as proposed source preference; preserve Arkansas's opposite result and original canonical L 28-42, no canonical mutation. Owner adjudication required; if permanent rules cannot represent accepted competing-result disposition, refer Control Center rather than bypass.",
+      "supplemental_source_locator": "https://www.hogstats.com/seriesresults.php?opponent=Tulsa",
+      "limitation": "Secondary compilations disagree internally; no independently decisive contemporary result found."
+    }
+  ],
+  "proposed_count_if_all_approved": 2832,
+  "existing_wrong_opponent": "CBBG-0102048 confirmed Houston-UCF, separate shared-reference correction authority",
+  "next": "Obtain one explicit consolidated substantive decision. Then serialize approved dispositions and exact permanent candidate/registry, independent verification or honest policy blocker. No Stage 2."
+}
