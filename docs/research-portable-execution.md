@@ -257,7 +257,7 @@ bundle modes remain unchanged.
 
 ### Original descriptive-root ZIP preservation
 
-When the accepted Stage 3B parent is a manifested descriptive-root ZIP whose
+When the accepted Stage 3B parent is a manifested current-root or descriptive-root ZIP whose
 original bytes cannot be reproduced by the canonical directory serializer,
 use the existing checkpoint-directory runner with an outer
 `checkpoint-manifest.json` declaring
@@ -275,7 +275,7 @@ manifest Git blob and original ZIP SHA-256.
 
 The materializer checks exact Git member population and hashes, contiguous
 part order, the original ZIP SHA-256 and size, and every original manifested
-member. It uses the permanent descriptive-root layout resolver and manifest
+member. It uses the permanent Stage 3B root layout resolver and manifest
 validator; only an exact terminal Stage 3B status is admissible for this
 transport. It writes the original ZIP bytes without recompression, and retains
 the outer manifest and transport proof. The independent Stage 4 verifier

@@ -130,6 +130,12 @@ jobs:
                                               'tests/test_research_checkpoint_original_zip_transport.py',
                                               '.github/workflows/research-checkpoint-directory-transport.yml',
                                               'docs/research-portable-execution.md'}
+              original_zip_current_root_paths = {'tools/research_checkpoint_directory_transport.py',
+                                                 'tests/test_research_checkpoint_original_zip_transport.py',
+                                                 '.github/workflows/research-checkpoint-directory-transport.yml',
+                                                 'docs/research-portable-execution.md'}
+              boise_score_compatibility_paths = original_zip_current_root_paths | {
+                  'tools/onboarding_hardening.py', 'tests/test_research_stage4_acceptance_projection.py'}
               acceptance_projection_paths = {'tools/research_stage4.py',
                                              'tools/research_stage4_closeout.py',
                                              'tools/onboarding_hardening.py',
@@ -151,7 +157,8 @@ jobs:
                       or set(git('diff','--name-only',predecessor,runtime).splitlines()) != acceptance_projection_paths):
                       raise SystemExit('dependent candidate ancestry or exact repair paths differ')
               elif (parents != [main] or changed not in (
-                  candidate_paths, projection_repair_paths, acceptance_compatibility_paths, original_zip_transport_paths)):
+                  candidate_paths, projection_repair_paths, acceptance_compatibility_paths, original_zip_transport_paths,
+                  original_zip_current_root_paths, boise_score_compatibility_paths)):
                   raise SystemExit('author candidate changed paths or ancestry differ')
               allowed |= changed
           elif req['validation_mode'] == 'CANDIDATE_VALIDATION':

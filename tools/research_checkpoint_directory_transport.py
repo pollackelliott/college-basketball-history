@@ -17,7 +17,7 @@ ORIGINAL_TRANSPORT_MANIFEST = "original-zip-transport-manifest.json"
 def original_zip_identity(data, manifest_bytes, *, commit, directory, manifest_blob):
     """Authenticate exact original ZIP bytes and all manifested members.
 
-    This narrow transport format preserves descriptive-root parent archives in
+    This narrow transport format preserves current-root and descriptive-root parent archives in
     their original byte order/compression. It does not create successor Research
     authority or replace the permanent Stage 4 acceptance checks.
     """
@@ -62,8 +62,8 @@ def original_zip_identity(data, manifest_bytes, *, commit, directory, manifest_b
         for name in names:
             safe_path(name)
         layout = resolve_stage3b_parent_layout(archive)
-        if layout["topology"] != "MANIFESTED_DESCRIPTIVE_ROOT":
-            raise ValueError("original ZIP transport requires manifested descriptive-root authority")
+        if layout["topology"] not in {"CURRENT_ROOT", "MANIFESTED_DESCRIPTIVE_ROOT"}:
+            raise ValueError("original ZIP transport requires manifested root authority")
         raw = archive.read(layout["manifest_path"])
         if sha256(raw) != manifest["original_manifest_sha256"]:
             raise ValueError("original checkpoint manifest hash mismatch")
