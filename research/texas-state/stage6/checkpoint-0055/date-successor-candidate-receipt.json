@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0055",
+  "parent_receipt": "b91c84df685166d9a1c90eb228322f8c8c5a41ea",
+  "stage": "STAGE_6",
+  "status": "DATE_SUCCESSOR_CANDIDATE_LOCALLY_VERIFIED_PENDING_PERMANENT_ACCEPTANCE_AND_REMAINING_AUDIT",
+  "protected_main_sha": "49393e3b430559200a5b06f44637a8e48390d1d4",
+  "intervening_main": {
+    "commits": 4,
+    "paths": [
+      "site/index.html",
+      "tests/test_terminal_source_accounting_presentation.py"
+    ],
+    "research_tool_overlap": 0
+  },
+  "owner_scan_approval_commit": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad",
+  "original_stage3b_sha256": "a7f3047b3c739b767d561dbe1e9d3f55bda286620c874486ed67900e68e306a7",
+  "stage4_checkpoint_sha256": "d427ffd3ca45be4010924dc677db7f298acd4ead32674215448ad49152b831d6",
+  "stage4_package_sha256": "00373b8289d31c97c22bf8674fb53d44ee2c66f9196f308d50ecb3f1783f3e9d",
+  "date_challenge": {
+    "working_blank_count": 542,
+    "carried_exact_recoveries": 101,
+    "carried_exact_claims": 134,
+    "additional_source_relative_calendar_date_recoveries": [
+      {
+        "game": "TXST-EXP-S1-000128",
+        "date": "1929-01-25",
+        "source": "https://texashistory.unt.edu/ark:/67531/metapth805522/m1/1/",
+        "basis": "Wednesday January 30 issue explicitly reports first completed Daniel Baker game on last Friday night, exact 47–30 score; anchored date, not schedule inference."
+      },
+      {
+        "game": "TXST-EXP-S1-000381",
+        "date": "1942-01-05",
+        "source": "https://texashistory.unt.edu/ark:/67531/metapth1635241/m1/2/",
+        "basis": "January 6 1942 San Marcos dateline explicitly reports last-night win over Abilene Christian, exact 45–44 score."
+      }
+    ],
+    "retained_conflict": "TXST-EXP-S1-000129, competing Daniel Baker 22–35 vs 22–37; no date or score change.",
+    "total_candidate_recoveries": 103,
+    "candidate_blank_count": 439,
+    "remaining_by_decade": {
+      "1910s": 3,
+      "1920s": 139,
+      "1930s": 152,
+      "1940s": 145
+    },
+    "local_checks": "PASS: original ZIP bytes, all 185 parent manifested members and all 16 terminal manifested members, full unique 1462-game tuple census, every original source object, exact all-carried-date comparison for same uniquely matched identity/score/season, valid calendar dates and no same-opponent date collisions. Serialized successor readback confirms exactly 103 blank-date and provenance-note changes, every other game field unchanged, both partial-score rows byte-equivalent at CSV-field level. Original Stage 4 package recreated byte-for-byte with permanent deterministic format. Existing authority remains immutable; this is not independent remote acceptance."
+  },
+  "candidate": {
+    "filename": "texas-state-stage6-date-successor-candidate.zip",
+    "sha256": "663ed3f63654e4f10976b6319e2a5c6d13830e3e2c8430aaada786318811d9d7",
+    "bytes": 913786,
+    "library_file_id": "libfile_ddbba4a07bb4819190866c70feb6d6f1",
+    "file_id": "file_000000007ffc821296f15469c68c3eb6",
+    "changed_members": {
+      "source-games.csv": "2035371208a05650aaae7a7b6ddd33f1ea2779e50488cf3ee14ff00cf9e9fc24",
+      "source-notes.md": "23e3bc8d1ca92a97d7b5080cb2f0a4ac236fd55a2601fa32e9afc5ee8dd1bb69",
+      "venues.csv": "7241a68f72ff2b134500f7893b67abe43bfb9031698a7f5cc1c4e960ffcc8b00"
+    },
+    "unchanged_members": [
+      "conferences.csv",
+      "notes.md",
+      "opponents.csv"
+    ],
+    "venue_summary_refresh": {
+      "key": "texas-state-original-gymnasium-1922",
+      "assignment_count": 11,
+      "first_assigned": "1924-02-11",
+      "last_assigned": "1929-12-10",
+      "relationship_and_identity_unchanged": true
+    },
+    "evidence": {
+      "filename": "texas-state-stage6-date-successor-evidence.json",
+      "sha256": "9fdbb6eab52626f7678776922c930dc4e28ab6a5806c0f181d865931308b0eac",
+      "bytes": 209316,
+      "library_file_id": "libfile_ae1c0e410500819188e1270c93ead25e",
+      "file_id": "file_00000000059c8212a99204b6597c81f9"
+    },
+    "permanent_research_acceptance": "NOT_RUN; exact prior package SHA pin requires existing fail-closed successor compatibility pattern, no bypass authorized"
+  },
+  "residual_review_recovered": {
+    "unknown_han": {
+      "count": 389,
+      "accounted": 389,
+      "decades": {
+        "1910s": 2,
+        "1920s": 127,
+        "1930s": 130,
+        "1940s": 124,
+        "1950s": 4,
+        "1960s": 1,
+        "1980s": 1
+      },
+      "largest_series": {
+        "southwestern-texas": 42,
+        "north-texas": 41,
+        "sam-houston": 35,
+        "st-edward-s": 27
+      },
+      "basis": "Prior full 0023 published project comparison, 0024 target series, 0025–0027 reciprocal families and bounded contemporary fallback; 383 ancient rows carry explicit systematic evidence exhaustion and 6 individually accounted exceptions. Further current-main reciprocal and class-level checks pending."
+    },
+    "home_missing_building": {
+      "count": 80,
+      "accounted": 80,
+      "decades": {
+        "1920s": 2,
+        "1930s": 34,
+        "1940s": 33,
+        "1950s": 11
+      },
+      "basis": "0030/0031 facility evidence identifies four accepted principal eras; 1932 inaugural building known but continuity into later Bobcat Gym unestablished; preserve approved chronology. Full exact-home chronology verification pending."
+    },
+    "neutral_missing_building": {
+      "count": 70,
+      "modern_rows": 0,
+      "accounted": 70
+    },
+    "modern_non_d1_games_since_2000": 0,
+    "ncaa_games": 0
+  },
+  "remaining": [
+    "Finish required class-level HOME/HAN/date/neutral/postseason and venue/identity checks including exact current-program display/alias matching and new reciprocal scope; do not duplicate previous systematic evidence passes without concrete new opportunity.",
+    "If consolidated successor remains exact, bind date successor through permanent existing hash-bound acceptance pattern with exact positive/negative regression and independent candidate proof, normal CI and guarded merge coordinated by Control Center. Do not bypass prior partial-score authority. Preserve original owner scan and historical data.",
+    "Complete permanent acceptance and independently verified Stage 6 terminal checkpoint, then stop before Stage 7."
+  ],
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "protected_main_mutations": false,
+  "accepted_historical_changes": false
+}
