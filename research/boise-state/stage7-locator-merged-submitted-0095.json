@@ -1,0 +1,55 @@
+{
+  "checkpoint": "0095",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_7",
+  "status": "SOURCE_LOCATOR_REPAIR_MERGED_PERMANENT_SUCCESSOR_SUBMITTED",
+  "parent_checkpoint": "7ac4402c7e56695bba81d970de46d35062f108b2",
+  "protected_main_sha": "632435aa62c66640ce3da1040951bb9b1fb1e6ef",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "repair": {
+    "pr": 831,
+    "base": "52700c6efb77a4e0769eb9513c3e1ea09efa11e2",
+    "head": "07aae266ca84159ac9f9792d670fed7e22f8dbeb",
+    "merge": "632435aa62c66640ce3da1040951bb9b1fb1e6ef",
+    "tree": "0bdd15e6b3707a1bda50a08f7c7b8d76bc1fc362",
+    "normal_ci": [
+      49388368449,
+      49388368390,
+      49388368487
+    ],
+    "candidate_run": 49388423611,
+    "independent_job": 152008291064,
+    "normal_ci_status": "PASS",
+    "candidate_status": "PASS",
+    "independent_status": "PASS",
+    "exact_merge_parents_tree": "PASS",
+    "candidate_checkpoint_sha256": "d103bf30ef706d23a5a85a5fac1221b30dac6c4f83950997d3f0a56f09cb7eb6",
+    "candidate_manifest_sha256": "5026d4ac8bb68aecf7347e283fbffc1ed8630ba58d54b00e5a64835df45ae92f"
+  },
+  "authority": {
+    "stage6_receipt": "b8b1d7d6acabadd64e5c907f9c463ba42aab94cc",
+    "original_stage6_sha256": "5b8ddd47034c03effcb7b3c8a3a4354b8e3af2055c49fb68d8cbce2decae94c3",
+    "original_package_sha256": "15a59fccfa22ed84af2797ed0cede718b6318800b9de6011afe4336105664bf5",
+    "original_parent_sha256": "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0",
+    "expected_successor_package_sha256": "5de1b107352fff956176030f333d299dd5e707391c1ad8194c9c109592512e92",
+    "owner_scan_approval": "bfb6fa5bcd3322dc4a7743e9f224f12c443e6353",
+    "owner_scan_sha256": "8c72cfe6c81d86b29791e442d3b7a5b99b89e8c6a54bb3d51ea54d2981f9402f",
+    "games": 254,
+    "restored_source_citations": 254,
+    "preserved_literals": 192,
+    "authenticated_missing_literals": 62
+  },
+  "permanent_request": {
+    "commit": "4141d9c16ed0320aab9e7ab53b8c28511619c952",
+    "branch": "research/checkpoint-transport-requests/boise-state-0094-locator-successor-632435a",
+    "validation_mode": "STAGE4_AUTHOR",
+    "status": "SUBMITTED_RUN_NOT_YET_VISIBLE"
+  },
+  "stage7_authorized": true,
+  "freeze_dispatched": false,
+  "expansion_research_frozen": false,
+  "historical_changes": 0,
+  "repository_basketball_mutations": 0,
+  "next": "Adopt successful permanent successor and independent verification if complete, authenticate exact expected package and unchanged owner scan, derive mechanical successor Stage 6 receipt preserving original audit and approval. Prepare Stage 7 payload and use permanent remote Freeze runner; no renewed Research or duplicate dispatch."
+}
