@@ -1,0 +1,53 @@
+{
+  "checkpoint": "0101",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_7",
+  "status": "ROLE_COMPATIBILITY_MERGED_PERMANENT_FREEZE_SUBMITTED",
+  "parent_checkpoint": "e7afc746271ae4c0cfec35c9f8dfc6edf3af9a18",
+  "protected_main_sha": "ebcf8946e54afcaee5a3be8b46377656d0876cdb",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "repair": {
+    "pr": 832,
+    "base": "632435aa62c66640ce3da1040951bb9b1fb1e6ef",
+    "head": "b45063a0084d492eb15ff987d6ec58f97e8085a2",
+    "merge": "ebcf8946e54afcaee5a3be8b46377656d0876cdb",
+    "tree": "4db28f968500b71a6f6246d54c31f6a99af08792",
+    "normal_ci": [
+      49395391450,
+      49395391674,
+      49395392838
+    ],
+    "normal_ci_status": "PASS",
+    "candidate_run": 49395538720,
+    "independent_job": 152032007525,
+    "candidate_status": "PASS",
+    "exact_merge_parents_tree": "PASS",
+    "candidate_freeze_sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108",
+    "candidate_manifest_sha256": "c2ddfe296213870adf9591d86a0a6886daf5369b02316620b6c2075af92b0383"
+  },
+  "authority": {
+    "input_commit": "5eca85d639e45eaf85ce747e5d89c7b4a6a5f7e9",
+    "input_blob": "eb2a2e3339ac54567aa1ed21107bb449e2edc481",
+    "input_sha256": "c30f86ff452c74a555dfcf824fe3716f9210885d3f18b2564124fce9cefb3e90",
+    "stage6_receipt": "6237e6f8a75a6c462ab90a036aa863eba8249370",
+    "stage6_checkpoint_sha256": "68f00ae376ce62782ec247a76e7b056e22a50aacc03d5a2147c5a383df7f3282",
+    "stage6_package_sha256": "5de1b107352fff956176030f333d299dd5e707391c1ad8194c9c109592512e92",
+    "owner_scan_approval": "bfb6fa5bcd3322dc4a7743e9f224f12c443e6353",
+    "games": 254,
+    "expansion_seasons": 38
+  },
+  "permanent_request": {
+    "commit": "4142ff5c49da52971cab8547b69e8ea149753431",
+    "branch": "research/checkpoint-transport-requests/stage7/boise-state-0100-ebcf894",
+    "mode": "STAGE7_FREEZE",
+    "status": "SUBMITTED_RUN_NOT_YET_VISIBLE",
+    "input_preservation": "Exact candidate request with only mode, protected-main and runtime SHA updated."
+  },
+  "stage7_authorized": true,
+  "permanent_freeze_dispatched": true,
+  "expansion_research_frozen": false,
+  "historical_changes": 0,
+  "repository_basketball_mutations": 0,
+  "next": "Recover permanent run and independent verification, authenticate final immutable Freeze bytes and manifest against exact input, preserve final artifact and durable Research closeout. Stop at Control Center Implementation release boundary. No duplicate dispatch or renewed Research."
+}
