@@ -1,0 +1,79 @@
+{
+  "checkpoint": "0097",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_7",
+  "status": "FREEZE_INPUT_PREFLIGHT_BLOCKED_INHERITED_RELATIONSHIP_ROLE_COMPATIBILITY",
+  "parent_checkpoint": "6237e6f8a75a6c462ab90a036aa863eba8249370",
+  "protected_main_sha": "632435aa62c66640ce3da1040951bb9b1fb1e6ef",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "authority": {
+    "stage6_successor_receipt": "6237e6f8a75a6c462ab90a036aa863eba8249370",
+    "stage6_checkpoint_sha256": "68f00ae376ce62782ec247a76e7b056e22a50aacc03d5a2147c5a383df7f3282",
+    "six_file_package_sha256": "5de1b107352fff956176030f333d299dd5e707391c1ad8194c9c109592512e92",
+    "owner_scan_approval": "bfb6fa5bcd3322dc4a7743e9f224f12c443e6353",
+    "games": 254,
+    "permanent_successor_run": 49391273512,
+    "original_parent_sha256": "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0"
+  },
+  "freeze_preparation": {
+    "inception": "1932-1933",
+    "supplemental_season_positions": 38,
+    "accepted_games": 254,
+    "quantified_aggregate_debt_seasons": 33,
+    "unquantified_coverage_seasons": 3,
+    "source_complete_seasons": 2,
+    "opponent_support_rows": 67,
+    "inherited_exact_label_key_matches": 17,
+    "new_label_key_pairs": 50,
+    "physical_support_rows": 7,
+    "inherited_school_local_venue_key_matches": 1,
+    "other_school_local_venue_keys": 6,
+    "exclusions": "Preserve owner-declined Northwest Nazarene candidate and previously approved St Joseph candidate nonadmission, without asserting games never occurred.",
+    "score_question": "Preserve Gonzaga reciprocal score contradiction, NO_EXPANSION_IMPACT, no canonical ruling."
+  },
+  "blocker": {
+    "classification": "Newly reachable inherited relationship representation incompatibility, not historical disagreement. Identified by static exact-code/data preflight while preparing supplemental support; no Stage 7 workflow dispatched or runtime failure claimed.",
+    "inherited_venue_blob": "603b1bac7535d9040014757c3745ea5a00b83638",
+    "inherited": {
+      "venue_key": "bronco-gym",
+      "venue_id": "VEN-000974",
+      "relationship_type": "source_program_home",
+      "start": "1970-12-01",
+      "end": "1982-02-27",
+      "precision": "EXACT"
+    },
+    "accepted_supplemental": {
+      "venue_key": "bronco-gym",
+      "venue_id": "VEN-000974",
+      "relationship_type": "PRIMARY_HOME",
+      "start": "1956-01-13",
+      "end": "1982-02-27",
+      "precision": "EXACT"
+    },
+    "chronology_accounting_sha256": "b4da04a0b35215109e0224d5b01ba0df782b504f892ca5c1115f6e6bbb2006ce",
+    "owner_model_sha256": "df4de354025e24c56f80171fd6aacb1519c359bb301e72c0aab550cfefaaa36a",
+    "owner_approval_sha256": "6ed82a4b81982789c7cd8aaa8245feaddd362771d007d9ffd9a880db682747fd",
+    "existing_inherited_other_principal": {
+      "venue_key": "extramile-arena",
+      "venue_id": "VEN-000061",
+      "relationship_type": "source_program_home",
+      "start": "1982-11-29",
+      "end": "2026-03-03",
+      "preservation": "Inherited chronology unchanged; owner card remains authoritative."
+    },
+    "runtime": {
+      "relationship_materializer_blob": "ff64b480e5dbc4e31f45e853dc6efebf642e0343",
+      "chronology_contract_blob": "8c3ea0fd9f9cda6ec241e84c340708280651c2f4",
+      "freeze_writer_blob": "419ede0bdd3d23047f6bdfcd0e964c6107665f06"
+    },
+    "constraint": "EXTEND_INHERITED rejects any relationship_type change. Unchanged legacy source_program_home does not match the exact PRIMARY_HOME principal identity required by accepted chronology accounting. NEW_SUPPLEMENTAL collides with the inherited key; adding another overlapping tenure would misrepresent a continuous home relationship. Do not bypass by copying/duplicating the physical venue or altering accepted notes.",
+    "next": "Bounded same-phase recovery/yield under AGENTS.md, after previously authorized citation repair completed. Consolidate remaining Stage 7 representation checks before further engineering. Prefer an exact evidence-bound inherited-role normalization compatibility path using immutable base row, accepted owner chronology and authenticated package; preserve all inherited evidence and ExtraMile chronology. Require positive/negative regression and exact candidate Freeze proof, no general role-change waiver or new historical authority. No new tooling mutation this checkpoint."
+  },
+  "stage6_complete": true,
+  "stage7_authorized": true,
+  "freeze_dispatched": false,
+  "expansion_research_frozen": false,
+  "historical_changes": 0,
+  "repository_basketball_mutations": 0
+}
