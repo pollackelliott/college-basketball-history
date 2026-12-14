@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0016",
+  "stage": "STAGE_2",
+  "status": "INCOMPLETE_IDENTITY_RECONCILIATION",
+  "stage2_complete": false,
+  "stage3a0_authorized": false,
+  "parent_commit": "2be964552c3683bdd952b41d58015f8afe157bd7",
+  "parent_checkpoint_sha256": "35bcbefd1ecc229621a98e8ad3be9d4edce384717b93704a201ddbf33d979f74",
+  "protected_main_sha": "6c54997a7aa8e519259e611b8c5c1ddefa6e13d3",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "mapped_games": 2541,
+  "pending_games": 291,
+  "newly_mapped_games": 424,
+  "newly_mapped_labels": 81,
+  "pending_normalized_labels": 78,
+  "mapped_distinct_opponent_keys": 241,
+  "working_non_d1_keys": 11,
+  "working_non_d1_games": 186,
+  "stage1_fields_changed": 0,
+  "prior_mapped_rows_changed": 0,
+  "owner_authority_preserved": true,
+  "artifacts": {
+    "working": {
+      "filename": "tulsa-stage2-working-checkpoint-0016.zip",
+      "sha256": "c08f900e319afb128cc8dd6b3a9a84a00507d96df5a37547abb38c59f88c8683",
+      "bytes": 10569617,
+      "manifest_members": 6,
+      "all_member_hashes_verified": true,
+      "file_id": "file_00000000369082128187e9ed9ecf13b4",
+      "library_file_id": "libfile_815caf1594f881919a3a8cf57cb08caa",
+      "member_hashes": {
+        "ledger": "1518d9c17dfa452ce6ee34e5cea2ad245af73a7cd7fffc363ed88523b651ea6a",
+        "opponents": "9b046f2e4b2bd49be2eee82252e53279eab505ef88f7c5d4a412b69281bbc5d8",
+        "residuals": "4b861f3e7fd2590be1c86692a84799dc7996c66614505225c351de3a01f70f61",
+        "evidence": "19fce316058d06a3f9dfd0790d4fb7aa36e47366b49cf26ca87b53cae560a7fc"
+      }
+    }
+  },
+  "material_identity_notes": {
+    "charlotte_typo": "Official Tulsa Jan 10 2024 recap confirms art Charlotte is Charlotte; literal unchanged",
+    "st_marys": "2009-10 unqualified St. Mary’s maps to St. Mary's (Texas), not Saint Mary's California; official indexed game recap 72–47 Nov 13 2009; full PDF not inspected",
+    "remaining": "MacMurray/McMurry competing institutional evidence, Phillips existing key split, Central State key disambiguation, other historical identities."
+  },
+  "limits": "Working mappings only, not independent final acceptance. No new site classifications or protected-main mutations; library upload succeeded, no independent roundtrip claimed.",
+  "next": "Resolve 78 remaining normalized labels using complete institutional source context and immutable existing identities; resolve key ambiguity without shared mutation, validate full package-ready opponent mapping and supported notation, then complete Stage 2."
+}
