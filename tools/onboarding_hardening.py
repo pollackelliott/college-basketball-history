@@ -964,6 +964,7 @@ def reviewed_stage4_acceptance_exceptions(package: Path, *, school_key: str,
 # accepted literal evidence, all 254 games and both distinct February games.
 _BOISE_REVIEWED_PARENT_SHA256 = "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0"
 _BOISE_REVIEWED_PACKAGE_SHA256 = "15a59fccfa22ed84af2797ed0cede718b6318800b9de6011afe4336105664bf5"
+_BOISE_REVIEWED_LOCATOR_SUCCESSOR_SHA256 = "5de1b107352fff956176030f333d299dd5e707391c1ad8194c9c109592512e92"
 _BOISE_REVIEWED_SCORE_ROWS = {
     "BOISE-EXP-S1-ORE-1939-002": (
         "1940-02-19", "college-of-idaho", "W", "", "",
@@ -981,7 +982,8 @@ def reviewed_boise_score_exceptions(package: Path, *, school_key: str,
                                     games: list[dict[str, str]], notes: str) -> tuple[set[str], set[str]]:
     """Admit only the hash-bound partial and separately attributed score token."""
     if (school_key != "boise-state" or not package.is_file()
-            or sha256_file(package) != _BOISE_REVIEWED_PACKAGE_SHA256):
+            or sha256_file(package) not in (_BOISE_REVIEWED_PACKAGE_SHA256,
+                                            _BOISE_REVIEWED_LOCATOR_SUCCESSOR_SHA256)):
         return set(), set()
     parent_line = "- Stage 3B checkpoint SHA-256: " + _BOISE_REVIEWED_PARENT_SHA256
     if notes.splitlines().count(parent_line) != 1:

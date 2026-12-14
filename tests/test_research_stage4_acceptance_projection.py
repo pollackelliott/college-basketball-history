@@ -9,6 +9,7 @@ import onboarding_hardening as hardening
 from research_stage4 import _legacy_score_projection, _known_result_partial_score_evidence
 from research_stage4_closeout import (
     accepted_legacy_source_score_alias, accepted_contested_neutral_locality,
+    boise_source_locator_evidence, BOISE_LOCATOR_PARENT_SHA256,
     _accepted_legacy_literal_enrichment_equivalent, project_administrative_status,
 )
 
@@ -218,6 +219,59 @@ class Stage4AcceptanceProjectionTests(unittest.TestCase):
                     verify(population=rows[:-1] + [rows[0]])
                 p.write_bytes(b"changed package")
                 self.assertEqual(verify(), (set(), set()))
+
+
+
+    def test_boise_source_locator_projection_is_exact_and_missing_literals_stay_blank(self):
+        parent = [dict(research_game_id=str(i), source_citation=f"Accepted source {i}",
+                       raw_source_row="" if i < 62 else f"Literal {i}") for i in range(254)]
+        original = [dict(source_game_id=str(i), source_program_key="boise-state",
+                         source_page="", raw_text=row["raw_source_row"],
+                         team_score="10", opponent_score="8")
+                    for i, row in enumerate(parent)]
+        rows = [dict(r) for r in original]
+        self.assertEqual(boise_source_locator_evidence("other", BOISE_LOCATOR_PARENT_SHA256, parent, rows), "")
+        self.assertEqual(boise_source_locator_evidence("boise-state", "0"*64, parent, rows), "")
+        self.assertEqual(rows, original)
+        evidence = boise_source_locator_evidence("boise-state", BOISE_LOCATOR_PARENT_SHA256, parent, rows)
+        self.assertEqual(evidence, boise_source_locator_evidence(
+            "boise-state", BOISE_LOCATOR_PARENT_SHA256, parent, rows, verify=True))
+        records = json.loads(evidence.split("```json\n")[1].split("\n```")[0])["rows"]
+        self.assertEqual(len(records), 62)
+        self.assertEqual({r["source_game_id"] for r in records}, {str(i) for i in range(62)})
+        for before, after, accepted in zip(original, rows, parent):
+            self.assertEqual(after, dict(before, source_page=accepted["source_citation"]))
+        for field, value in (("source_page", "wrong citation"), ("raw_text", "invented text"),
+                             ("source_game_id", "wrong id"), ("source_program_key", "other")):
+            altered = [dict(r) for r in rows]
+            altered[0][field] = value
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                boise_source_locator_evidence("boise-state", BOISE_LOCATOR_PARENT_SHA256, parent, altered, verify=True)
+        with self.assertRaises(ValueError):
+            boise_source_locator_evidence("boise-state", BOISE_LOCATOR_PARENT_SHA256, parent, rows[:-1], verify=True)
+
+    def test_boise_locator_successor_keeps_exact_score_authority(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            p = Path(tmp) / "candidate.zip"
+            p.write_bytes(b"fixture")
+            notes = "- Stage 3B checkpoint SHA-256: " + hardening._BOISE_REVIEWED_PARENT_SHA256
+            fields = ("game_date", "normalized_opponent_key", "played_result", "team_score", "opponent_score", "raw_text")
+            rows = [dict(zip(fields, values), source_game_id=gid,
+                         source_program_key="boise-state", normalization_status="RESEARCH_ACCEPTED")
+                    for gid, values in hardening._BOISE_REVIEWED_SCORE_ROWS.items()]
+            rows += [dict(source_game_id=f"other-{i}", source_program_key="boise-state",
+                          team_score="10", opponent_score="20") for i in range(251)]
+            for digest in (hardening._BOISE_REVIEWED_PACKAGE_SHA256,
+                           hardening._BOISE_REVIEWED_LOCATOR_SUCCESSOR_SHA256):
+                with patch.object(hardening, "sha256_file", return_value=digest):
+                    self.assertEqual(hardening.reviewed_boise_score_exceptions(
+                        p, school_key="boise-state", games=rows, notes=notes),
+                        ({"BOISE-EXP-S1-ORE-1949-004"}, {"BOISE-EXP-S1-ORE-1939-002"}))
+                    altered = [dict(r) for r in rows]
+                    altered[0]["team_score"] = "47"
+                    with self.assertRaises(hardening.WorkflowError):
+                        hardening.reviewed_boise_score_exceptions(
+                            p, school_key="boise-state", games=altered, notes=notes)
 
 
 if __name__ == "__main__":
