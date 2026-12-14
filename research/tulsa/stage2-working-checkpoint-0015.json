@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0015",
+  "stage": "STAGE_2",
+  "status": "INCOMPLETE_IDENTITY_RECONCILIATION",
+  "stage2_complete": false,
+  "stage3a0_authorized": false,
+  "owner_authorization": "Approved. Proceed",
+  "parent_commit": "04d798602506ed91b94196a2f6c1d04b578d9bac",
+  "parent_checkpoint_sha256": "5253eccc72fe64eee7811eababe93840f2d6ebd60b4ee26e4a60f047d9769813",
+  "protected_main_sha": "6c54997a7aa8e519259e611b8c5c1ddefa6e13d3",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "mapped_games": 2117,
+  "pending_games": 715,
+  "distinct_raw_labels": 984,
+  "distinct_normalized_labels": 377,
+  "mapped_normalized_labels": 218,
+  "pending_normalized_labels": 159,
+  "mapped_distinct_program_keys": 201,
+  "stage1_fields_changed": 0,
+  "stage1_site_type_counts": {
+    "UNKNOWN": 1643,
+    "AWAY": 1186,
+    "HOME": 3
+  },
+  "reference_blobs": {
+    "immutable_programs": "31ff5f3394d8cbb94efc1974d8a7c864572d5d2f",
+    "current_programs": "a5f475f7dfbd55c8ebc9d6d2f6ad4ac77a2da5d2",
+    "program_names": "e645609aacfb749ee201c41b9c3e5d364f6552cf"
+  },
+  "artifacts": {
+    "working": {
+      "filename": "tulsa-stage2-working-checkpoint-0015.zip",
+      "sha256": "35bcbefd1ecc229621a98e8ad3be9d4edce384717b93704a201ddbf33d979f74",
+      "bytes": 10396935,
+      "manifest_members": 6,
+      "file_id": "file_00000000b1d88212bd1256a959d9b993",
+      "library_file_id": "libfile_ce3bb3512c848191baf0353851f99a03",
+      "member_hashes": {
+        "ledger": "578a6850d4134dddd7682792dc67ba56062fc703319c22abb373255d318d7d46",
+        "opponents": "02d84e57e97c4fe4e674c3b79b3f7bd6074aac7edcc736bf5951a6e2e3323c29",
+        "residuals": "218e96a4ccf33b939cb12d28776b98a13db0d3433fb2c53be29a212629a6569b",
+        "program_projection": "506dda8e7c00294e07f2d39edbd9d5c11e52ad56263734a6a40c8f8b9f69e632",
+        "status": "9719ef6e3332e85e50dba7aeb80f92cc823c3771e283389f312c5df3e9c5d190"
+      }
+    }
+  },
+  "limits": "Working mappings only; reference projection reconstructed locally from connector-returned matching keys and display-name exceptions, pending final exact validation. No default NON_D1 assignments; existing site fields untouched; no protected-main changes. No claim of Stage 2 completion.",
+  "next": "Resolve remaining aliases and context-sensitive historical identities using immutable program references and bounded source evidence; verify full opponent/game ledgers and supported site notation before permanent Stage 2 closeout. No Stage 3 without owner authorization."
+}
