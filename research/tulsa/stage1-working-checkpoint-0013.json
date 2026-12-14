@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0013",
+  "status": "REGISTRY_PR_REFRESHED_EXACT_HEAD_CI_PENDING",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "parent_commit": "8e1e40b2b66457be812315ef93fc27bd926ec6c7",
+  "protected_main_sha": "ebcf8946e54afcaee5a3be8b46377656d0876cdb",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "candidate_sha256": "b56fd50a3bd9ad09eed5a8af43e06257092cff1d0f49e6144a0da81078413818",
+  "competitive_games": 2832,
+  "original_candidate_rows": 2831,
+  "owner_dispositions_preserved": true,
+  "prior_permanent_candidate_rehearsal": "PASS",
+  "merge_hold": "RELEASED_BY_CONTROL_CENTER",
+  "global_control": {
+    "sequence": 1027,
+    "lifecycle": "IDLE",
+    "transaction": "COMPLETE",
+    "recovery_required": false,
+    "active_request": null,
+    "last_school": "north-texas"
+  },
+  "registry_pr": {
+    "number": 824,
+    "url": "https://github.com/pollackelliott/college-basketball-history/pull/824",
+    "old_head": "7c34209cef7598340b6da36028941b7fa48cb277",
+    "head": "aa471d7e353bb9e39eb330fba00f208ef297998e",
+    "base": "ebcf8946e54afcaee5a3be8b46377656d0876cdb",
+    "expected_tree": "e6263add44bde73391fa8eb3343e740b0de8fe2b",
+    "refresh_parents": [
+      "7c34209cef7598340b6da36028941b7fa48cb277",
+      "ebcf8946e54afcaee5a3be8b46377656d0876cdb"
+    ],
+    "changed_paths": [
+      "data/reference/early-history-accounting-authorities.json"
+    ],
+    "registry_blob": "7dd39966698b9ff7aaf6cf0a444360be928f3b57",
+    "prior_registry_blob": "a4caa025e2fc42a5ad999fe7500cd70e4710e60c",
+    "other_cases_unchanged": true,
+    "merged": false
+  },
+  "policy_tool_hashes_unchanged": true,
+  "ci": "NOT_YET_VISIBLE",
+  "next": "Authenticate exact-head required CI and clean mergeability, reauthenticate main and control, guarded PR merge with expected head, independently verify exact parents/tree, then permanent audit/closeout/verify-closeout on authenticated merged authority. Stop before Stage 2."
+}
