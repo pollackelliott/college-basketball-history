@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "north-texas-stage1-inventory-0001",
+  "school_key": "north-texas",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "b5a8d6d25cfec35d309538f10b3c72f353fc0b64",
+  "previous_control_state_sha256": "ac6cd066c559754d9f973bbb9e2cf2a0521774d2c461df5a238ad5c0a2bef688",
+  "expected_protected_main_sha": "49393e3b430559200a5b06f44637a8e48390d1d4",
+  "creation_provenance": {
+    "origin": "Control Center authorized North Texas exclusive ordinary INCEPTION+ Implementation; authenticated GitHub connector; independently verified Research Freeze 0072 b40713e5e7c922b89b39cdd133e59c09af5c8c11",
+    "authorization": "Explicit Control Center startup authority; use phase-persistent guarded ordinary startup through first census; preserve all 2738 games, both Men's Gym relationships, accepted chronology and researched uncertainty; no owner gate approval."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429",
+    "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "f968005b367d7a85d785bff28eac56b5c469d9aa",
+      "path_prefix": "transport/north-texas/freeze-0072/part-",
+      "part_count": 21,
+      "sha256": "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null,
+  "phase_continuation": {
+    "kind": "ORDINARY_STAGE1_TO_CENSUS_V1",
+    "phase0_request_id": "north-texas-phase0-0001",
+    "census_request_id": "north-texas-stage2-census-0001",
+    "history_scope": {
+      "start_season": "1957-1958",
+      "basis": "TOP_LEVEL_INTERVALS",
+      "intervals": "1957-58+",
+      "notes": "Freeze 0072 confirms 1957-58+ accepted top-level classification and institutional inception 1913-14 through completed 2025-26, INCEPTION_THROUGH_PRESENT. Classification only, never clip the 2738-game institutional source universe. Current protected-main program-top-level-scope.csv confirms 1957-58+."
+    }
+  }
+}
