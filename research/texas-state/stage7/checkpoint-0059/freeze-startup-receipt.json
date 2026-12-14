@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0059",
+  "parent_receipt": "a7f5e956a8d97c2db9ee624a53102a4db551e319",
+  "stage": "STAGE_7",
+  "status": "STAGE7_AUTHORIZED_EXACT_BASELINE_GIT_TRANSPORT_REQUESTED",
+  "owner_authorization": "Proceed",
+  "protected_main_sha": "a13485ca55aeb041b63a33df35e34992cafe37a7",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "stage6": {
+    "sha256": "1a72e9765b9fc676398e1dabaf3d637eb137f0daaed032dfa7b1dff62bc0bc03",
+    "manifested_members_verified": 6,
+    "unique_supplemental_games": 1462,
+    "unknown_exact_dates": 439,
+    "accepted_package_sha256": "663ed3f63654e4f10976b6319e2a5c6d13830e3e2c8430aaada786318811d9d7",
+    "original_stage3b_sha256": "a7f3047b3c739b767d561dbe1e9d3f55bda286620c874486ed67900e68e306a7",
+    "owner_scan_approval": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad"
+  },
+  "freeze_contract": {
+    "policy_blob": "79f96aed29b49d68b47a9d8cf089034a85f31bc4",
+    "tool_blob": "bb3c59148af72809f14ca39a17171827895f7f30",
+    "verified_local_tool_blob": true,
+    "expected_schema": "v1 registered uncertain competitive inception and composed coverage; no invented inception or scope supersession",
+    "baseline_scope": "1984-85+",
+    "required_fresh_git_baseline": true
+  },
+  "transport": {
+    "request": "e2dcdef84648211820000ef23a6f74ad01ea3dde",
+    "branch": "research/stage4-git-requests/texas-state-stage7-0059",
+    "tree": "4145cf4f570a8725c659f83ba9b6315eb65be433",
+    "mode": "PROTECTED_MAIN",
+    "request_only_diff": true,
+    "runs": [
+      {
+        "id": 49216416991,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "prior_stage4_bundle_import_failure": "Checkpoint 0044 records tool-limit timeout and unavailable interactive session. Do not repeat identical full Stage 4 local consumer; Stage 7 requires genuine baseline Git objects and exact current runtime, use available bounded container execution or checkpoint explicit transport blocker."
+  },
+  "implementation": {
+    "control_sha": "6216f6cfe5142ef956be929c79ec7fbee9c3c496",
+    "north_texas_exclusive_authority_retained": true,
+    "protected_main_mutation": false
+  },
+  "freeze_emitted": false,
+  "implementation_authorized": false,
+  "next": "Recover the exact transport artifact and authenticate bundle/manifest, genuine base and exact runtime. Construct freeze delta from accepted Stage 6 package, original manifested uncertain-inception/season coverage and chronology, exact inherited support rows and owner-approved scoped scan; use permanent freeze writer and separate fresh verifier. Preserve evidence and stop at Implementation authorization boundary. If transport remains unavailable, checkpoint without repeating identical retries."
+}
