@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0049",
+  "stage": "STAGE_4",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "status": "REFRESHED_EXACT_TREE_CANDIDATE_DISPATCHED",
+  "parent_receipt": "0200bbe8f8dbd2026002ba8607dc1c579af8b730",
+  "protected_main_sha": "dfb3ddfe6a0bed2aed24000ca965d53ac13beb75",
+  "protected_main_tree": "71abc12f091549347f1e264125abf71b18af0c3b",
+  "coordination": {
+    "control_sha": "b5a8d6d25cfec35d309538f10b3c72f353fc0b64",
+    "sequence": 1008,
+    "lifecycle": "IDLE",
+    "gonzaga_production_proof": "PASS",
+    "fresh_runner_verification": "PASS",
+    "hold_lifted_by_control_center": true
+  },
+  "refresh": {
+    "old_main": "3b21c427e6574255dcb3c2e08fe5953a473f9226",
+    "intervening_commits": 20,
+    "repair_paths": 9,
+    "overlap": 0,
+    "repair_blobs_unchanged": true,
+    "pr": 817,
+    "prior_head": "fd91655135f170d05d92000f1a9c59dbace45580",
+    "head": "675f9a821ca332001c885efba0c45d7c08a04f48",
+    "ordered_parents": [
+      "fd91655135f170d05d92000f1a9c59dbace45580",
+      "dfb3ddfe6a0bed2aed24000ca965d53ac13beb75"
+    ],
+    "tree": "bb23bb55c69d1a82bcc37ac0d3a75735d9925da1",
+    "pr_update": "fast-forward CAS; no shared history rewrite",
+    "candidate_predecessor": "507d41f3e926348d8c5ebf04e42f039eb12b5b57",
+    "candidate_runtime": "1bc6dcf3c5964710414824f459c96246e8c860b4",
+    "candidate_tree": "bb23bb55c69d1a82bcc37ac0d3a75735d9925da1",
+    "candidate_equivalence": "Independent Git commit object reads confirm exact whole-tree equality to refreshed PR head; separate two-commit ancestry required by unchanged candidate workflow; no new tooling edits.",
+    "request": "3265f6e461e915b608afc431ac5024a2820181ac",
+    "request_tree": "aac938b1c4562c4e92ba7957c5b9b588882aaff3",
+    "request_prior": "bf6673deae7ac9ded960fed18549879708375d0c",
+    "request_ref": "research/checkpoint-transport-requests/stage4-author-candidate-validation",
+    "candidate_run_id": null,
+    "candidate_status": "DISPATCHED_RUN_NOT_YET_VISIBLE",
+    "normal_ci": [
+      {
+        "id": 49188153412,
+        "status": "skipped"
+      },
+      {
+        "id": 49188153448,
+        "status": "in_progress"
+      },
+      {
+        "id": 49188153533,
+        "status": "in_progress"
+      },
+      {
+        "id": 49188153458,
+        "status": "in_progress"
+      }
+    ]
+  },
+  "original_parent": {
+    "commit": "03c4d7bef1b6d062977c7a8aafcbe0f3bf276401",
+    "sha256": "a7f3047b3c739b767d561dbe1e9d3f55bda286620c874486ed67900e68e306a7",
+    "manifested_members": 185,
+    "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+    "original_bytes_reused": true
+  },
+  "expected_package_sha256": "00373b8289d31c97c22bf8674fb53d44ee2c66f9196f308d50ecb3f1783f3e9d",
+  "supplemental_games": 1462,
+  "historical_changes": false,
+  "protected_main_mutations": false,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "next": "Authenticate exact refreshed candidate execution and independent verification; require package hash and original parent, exact PR-head CI, full candidate/PR tree equality and current main/control unchanged. Guarded merge PR 817 with exact head, independently verify ordered parents and exact tree. Run permanent Stage 4 on merged main and independently verify; stop at Stage 5 authorization boundary."
+}
