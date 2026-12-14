@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0073",
+  "parent_receipt": "269e12e9dcdc2b9b1c49a1adfd798bd520fcf5ea",
+  "stage": "STAGE_7",
+  "status": "GUARDED_MERGE_INDEPENDENTLY_VERIFIED",
+  "protected_main_sha": "480c83d6edb5a116255355359b82dbef445ff66b",
+  "control_sha": "658baf5d8027a289d01e6a63a4aa9ebad6c3000a",
+  "pr": {
+    "number": 828,
+    "head": "532ffc115bc9224463252568bf6b5a3109e95c8b",
+    "base": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+    "merge": "480c83d6edb5a116255355359b82dbef445ff66b",
+    "tree": "3f53be5b54d9fcf78be65c76344b681371ef5822",
+    "ordered_parents": [
+      "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+      "532ffc115bc9224463252568bf6b5a3109e95c8b"
+    ],
+    "changed_paths": [
+      ".github/workflows/research-checkpoint-directory-transport.yml",
+      "docs/research-portable-execution.md",
+      "tests/test_ci_rehearsal_scope_and_binding.py",
+      "tests/test_research_stage7_runner.py",
+      "tools/ci_stage2_rehearsal_scope.py",
+      "tools/research_stage7_runner.py"
+    ],
+    "exact_head_ci_pass": [
+      49375732108,
+      49375732170,
+      49375731986,
+      49375732172
+    ],
+    "independent_merge_proof": "PASS"
+  },
+  "candidate": {
+    "proof": "df4f403aebcc3e959da1f51ac1e86a2955f8bedb",
+    "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+    "manifest_sha256": "d68ad8e2df7466f5ef9d36c735358a9ff3d72092212a015424767b71a2b717be",
+    "input_commit": "df9d2362b5b912c340d1cc2ac8c248378d2e5c58",
+    "input_sha256": "b969c981b3f5384608c994ea846f60deba37f9d766ad9472b9d6976d851b9b6e"
+  },
+  "preservation": {
+    "games": 1462,
+    "recovered_dates": 103,
+    "historical_changes": 0
+  },
+  "stage7_complete": false,
+  "freeze_emitted": false,
+  "implementation_authorized": false,
+  "next": "Submit permanent STAGE7_FREEZE on exact merged main, adopt independent verifier and require candidate digest equality; terminal receipt."
+}
