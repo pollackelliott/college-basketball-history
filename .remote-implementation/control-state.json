@@ -1055,18 +1055,19 @@
     "north-texas-venue-maintenance-0001",
     "north-texas-stage1-inventory-0002",
     "north-texas-phase0-0002",
-    "north-texas-stage2-census-0002"
+    "north-texas-stage2-census-0002",
+    "north-texas-stage2-opponent-display-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:49294810805:1",
+  "active_operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "north-texas-stage2-opponent-display-0001",
+  "active_request_sha256": "2352cc7395742c64e27f9309353df84784d0ebb09e5cd0c49438daf9b3529b13",
+  "active_school_key": "north-texas",
+  "active_target_branch": "data/north-texas-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2103,8 +2104,11 @@
     "target_branch": "data/north-texas-onboarding",
     "target_sha": "925416d7b6735252b67104158aaaca56e71a8284"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49294810805",
+  "lock_acquisition_request_commit": "b98f4fc0b41291acb3e755f63c2132de08c84e1f",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
