@@ -1,0 +1,42 @@
+{
+  "blockers": [],
+  "fingerprints": {
+    "data/canonical/games.csv": "d1a14143facc295f08e6faa1478df5f3199e429dad922224a3380c373882405e",
+    "data/evidence/game-assertions.csv": "36f75a73d7656ebb23f76767ab854f55eb97f3c90f55eedcb752594dad0d0e03",
+    "data/evidence/ncaa-tournament-sites.csv": "eb462cba0e44bc87bcedb6b95aa0aa690a917bf4010263db156b281763851135",
+    "data/reconciliation/venue-identity-maintenance/north-texas-fant-ewing.json": "184ec7041beabfea92bd49622135d181e273631bff29265656cbf164da3fbf97",
+    "data/reference/venue-names.csv": "e438c755aef08b7b1f47003aefa446c8cd7514213111965f81711b2142bb84c5",
+    "data/reference/venues.csv": "b2502440471b9bb3467a770d87267176df0b6268ef41992d58c649e915aa7cbb",
+    "schools/loyola-chicago/venues.csv": "d9219dd36369ccb23fdb5d8c789ec63821a6d46d4aa6c3e1ae32804efa4b0d3b"
+  },
+  "geography_corrections": [],
+  "git_head": "49393e3b430559200a5b06f44637a8e48390d1d4",
+  "merges": [
+    {
+      "absorbed_venue_id": "VEN-001037",
+      "absorbed_venue_key": "fant-ewing-coliseum",
+      "assertion_rows": 0,
+      "canonical_rows": 1,
+      "city": "Monroe",
+      "expected_canonical_rows": null,
+      "expected_school_rows": null,
+      "ncaa_evidence_rows": 0,
+      "provenance_markers": 1,
+      "resolution_basis": "Control Center approved same physical b1Bank Fant Coliseum / Fant-Ewing Coliseum, Monroe, Louisiana, at North Texas Stage 1 sequence 1009: \"Approved all three. Proceed\". Preserve both names, all historical game facts, source evidence, and existing geography; retain VEN-001013 and absorb VEN-001037.",
+      "school_files": [
+        {
+          "path": "schools/loyola-chicago/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 1,
+      "state": "LA",
+      "survivor_venue_id": "VEN-001013",
+      "survivor_venue_key": "b1bank-fant-coliseum",
+      "venue_name_rows": 1
+    }
+  ],
+  "plan_sha256": "d890015265c8102911a773bb901160279dbb7bf4b6bbb04c837d5bf8d990b987",
+  "schema_version": 1,
+  "spec": "data/reconciliation/venue-identity-maintenance/north-texas-fant-ewing.json"
+}
