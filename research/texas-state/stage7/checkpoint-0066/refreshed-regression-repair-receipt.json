@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0066",
+  "parent_receipt": "df0aac43778bbd907ca2e7ed2c7e0cc1cfebb298",
+  "stage": "STAGE_7",
+  "status": "TEST_PLACEMENT_REPAIRED_EXACT_MAIN_REFRESH_REHEARSAL_SUBMITTED",
+  "protected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+  "previous_main": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "intervening_main_paths": [
+    "tests/test_assertion_literal_whitespace.py",
+    "tools/onboard_school.py"
+  ],
+  "control_sha": "a48bab67a9912a602383af12cf385f0616e65ee5",
+  "failed_candidate": {
+    "request": "51d6fa23faeab9960bf6927b6753e4149ef5b2be",
+    "run": 49318602621,
+    "job": 151755306873,
+    "reason": "NameError: digest assertion incorrectly placed in new notes metadata test; writer not executed.",
+    "other_six_stage7_tests": "PASS"
+  },
+  "repair": {
+    "pr": 828,
+    "previous_head": "8c76d3f7fac9274f5b6b7f9e57329bf1d916dbf4",
+    "head": "f764c3e6060b9b30c20bc4700e203609239878e9",
+    "tree": "d85627490694dd234fdab097a569a536b3d61ee7",
+    "method": "Move original package digest assertion back into its original test; no removed assertions, no runtime changes relative to prior candidate. Refresh four candidate paths onto current exact main. Permanent Freeze validator unchanged.",
+    "ci": [
+      {
+        "id": 49322514840,
+        "name": "All-History expansion known-good conformance",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49322514825,
+        "name": "Stage 2 candidate runtime rehearsal",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49322514832,
+        "name": "Opponent identity tooling validation",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49322514535,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "candidate": {
+    "request": "323a9b5d3a5339ad2bb0837065a64c985785eae8",
+    "tree": "e7191bd9d9c0f68910e730ece09b3b7de9142666",
+    "input_commit": "df9d2362b5b912c340d1cc2ac8c248378d2e5c58",
+    "input_sha256": "b969c981b3f5384608c994ea846f60deba37f9d766ad9472b9d6976d851b9b6e",
+    "unchanged_input": true,
+    "runs": [
+      {
+        "id": 49322564886,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ]
+  },
+  "preservation": {
+    "games": 1462,
+    "recovered_dates": 103,
+    "unestablished_activity_positions": 13,
+    "owner_scan_approval": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad",
+    "historical_changes": 0
+  },
+  "remaining_ci_applicability": "Existing Stage 2 scope guard does not recognize new Research-only paths; resolve only after exact independent candidate proof. No waiver.",
+  "north_texas_exclusive_implementation_retained": true,
+  "protected_main_mutations": false,
+  "stage7_complete": false,
+  "freeze_emitted": false,
+  "candidate_ready": false,
+  "implementation_authorized": false,
+  "next": "Recover exact refreshed workflow and CI; adopt successful proof; resolve demonstrated CI applicability without waiver, hold merge; stop candidate-ready."
+}
