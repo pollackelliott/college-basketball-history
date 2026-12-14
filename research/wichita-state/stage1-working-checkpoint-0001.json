@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0001",
+  "status": "STAGE1_SOURCE_EXTRACTION_BASELINE_INCOMPLETE",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "primary_source": {
+    "filename": "2026-27_MBB_FactBook.pdf",
+    "sha256": "487d9c96cd697cb00f9a99c254eb8db10e12795790d49d0425c96c14cb3d3625",
+    "pages": 208,
+    "historical_results_cutoff": "2025-26",
+    "chronological_results_pages": [
+      181,
+      195
+    ]
+  },
+  "required_completed_season_cutoff": "2025-26",
+  "institutional_inception": "1905-06",
+  "existing_top_level_scope": "INCEPTION+",
+  "accepted_top_level_scope": "1945-46+",
+  "scope_authority": {
+    "owner_authorized_on": "2026-12-14",
+    "institutional_scope_sha256": "bcdf925fa42c7214c8eab989f8c2b730853f0bc909e3243743594f9bb7ee3882",
+    "exceptions": [
+      {
+        "season": "1944-45",
+        "research_id": "WICH-1944-45-020",
+        "date": "1945-03-13",
+        "opponent": "West Texas A&M",
+        "game_type": "POSTSEASON",
+        "top_level": false,
+        "tournament": "NAIB"
+      },
+      {
+        "season": "1945-46",
+        "research_id": "WICH-1945-46-023",
+        "date": "1946-03-11",
+        "opponent": "Culver-Stockton",
+        "game_type": "POSTSEASON",
+        "top_level": true,
+        "tournament": "NAIB"
+      }
+    ],
+    "note": "Carry superseding scope and transitional exception into Freeze and ordinary Implementation; no separate scope reapproval or protected-main Research scope mutation."
+  },
+  "candidate_rows": 3006,
+  "pre_top_level_candidate_rows": 631,
+  "top_level_candidate_rows": 2375,
+  "literal_wins": 1715,
+  "literal_losses": 1291,
+  "season_headings": 121,
+  "initial_residual_records": 23,
+  "coverage_exception": {
+    "season": "1933-34",
+    "source": "Fact book pp. 81, 183",
+    "separate_record": "20-13 vs AAU/industrial teams during NCA suspension",
+    "status": "eligibility and game-level coverage unresolved; no anonymous rows"
+  },
+  "checkpoint_artifact": {
+    "filename": "wichita-state-stage1-checkpoint-0001.zip",
+    "sha256": "0695b868b0ca6d5bddd3c92e972c0fd0a9c92b24eb6f5fdd0c3fab70f0c77ac4",
+    "bytes": 235430,
+    "manifested_members": 34,
+    "file_id": "file_00000000cf388212aac660b3c540d1fa",
+    "library_file_id": "libfile_2be997a35e5c81918bce125347d4e844"
+  },
+  "verification": "ZIP member hashes checked locally; not independently verified or accepted by permanent Stage 1 tool",
+  "next": "Finish applicable policy review; validate source-field extraction and taxonomy, research 1933-34 eligibility/coverage and result/score discrepancies, reconcile against immutable canonical baseline and invoke permanent Stage 1 closeout plus independent verification. No Stage 2 or protected-main mutation authorized."
+}
