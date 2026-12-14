@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0012",
+  "status": "PERMANENT_CANDIDATE_REHEARSAL_PASS_REGISTRY_MERGE_HELD",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "parent_commit": "dfcf6c0eaa2d443ff36dd6ac78483ce3708ae699",
+  "protected_main_sha": "49393e3b430559200a5b06f44637a8e48390d1d4",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "candidate_sha256": "b56fd50a3bd9ad09eed5a8af43e06257092cff1d0f49e6144a0da81078413818",
+  "candidate_manifest_members": 44,
+  "competitive_games": 2832,
+  "original_candidate_rows": 2831,
+  "owner_approvals_unchanged": true,
+  "runtime": {
+    "workflow_run": 49209723111,
+    "artifact_id": 16716446747,
+    "sha256": "464d9b36b4e7995751374fc9db55ade6a037e2cc1f52235932fb896316f2fadc",
+    "verified_file_count": 167,
+    "permanent_tool_git_blobs": [
+      "ac51e0c10a55374a209ca95169363e3b6f5c3119",
+      "c9ee7e37b491acfc8a90f6ac4464c5ae7085f636",
+      "32198a3b7d052d12fb304e68e75cd828446bee78"
+    ]
+  },
+  "rehearsal": {
+    "scope": "Actual unchanged permanent audit, closeout, separate verify-closeout using exact Tulsa projection of proposed PR registry; other accounting cases omitted for local rehearsal only, authenticated aggregate registry contains no Tulsa entry. Not final protected-main authority.",
+    "exact_pr_case_sha256": "4eb3ab168d695e92415b2bf301d440994f540dcb8889a55d665ed6a18de03f88",
+    "case_hash_equality": true,
+    "audit_status": "ELIGIBLE_FOR_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+    "audit_sha256": "7aa5e97ac859e639d8f504dbb0ef11e3977cc4f90d3002fc19c5071d3ae63aea",
+    "component_audit": "PASS",
+    "defects": [],
+    "rehearsal_successor_sha256": "60933fd2bbb059e22502078053d9ef96c1b9d57f3aa6220505256e96d7b96749",
+    "verify_status": "VERIFIED_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+    "verify_sha256": "2a3d5193b47132d0b2852a979af5314aaaadf3840bf9993731b4da66cfcb8b53",
+    "final_acceptance": false
+  },
+  "proof": {
+    "filename": "tulsa-stage1-candidate-proof-0012.zip",
+    "sha256": "8d9622462be967940e406c52850219a468c4af73ab17bbed3966b4336dc597b8",
+    "bytes": 10246482,
+    "file_id": "file_00000000b1fc821283498b446355a74c",
+    "library_file_id": "libfile_e1ff34c2c0e88191991a0ef09f2d4221"
+  },
+  "registry_pr": {
+    "number": 824,
+    "url": "https://github.com/pollackelliott/college-basketball-history/pull/824",
+    "head_sha": "7c34209cef7598340b6da36028941b7fa48cb277",
+    "prior_base": "6340578331e45485a1bbbd0bb953788d533d4994",
+    "reported_mergeable": false,
+    "one_successful_check_run": 49200424388,
+    "all_required_checks_not_certified": true,
+    "main_advance_disjoint_paths": [
+      "site/index.html",
+      "tests/test_terminal_source_accounting_presentation.py"
+    ],
+    "merged": false
+  },
+  "coordination": {
+    "global_sequence": 1009,
+    "transaction": "IDLE",
+    "last_school": "north-texas",
+    "last_stage1": "BLOCKED",
+    "no_active_request": true,
+    "serialized_north_texas_lane_authority_not_released_by_idle_state": true
+  },
+  "next": "Coordinate protected-main merge timing with Control Center while North Texas retains serialized Implementation. Refresh PR #824 non-destructively to authenticated main, require all exact-head checks, guarded merge and parent/tree proof. Rerun permanent audit/closeout/independent verification with authenticated merged registry; stop at Stage 2 authorization boundary. No renewed Research or new historical approval."
+}
