@@ -40,6 +40,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 from game_assertion_store import append_game_assertions, read_game_assertions
 from expansion_identity_dispositions import load_frozen_identity_bindings
+from partial_score_authority import source_score_authority
 from zero_delta_expansion_stage2 import (
     normalized_inherited_discrepancies,
     ZERO_DELTA_DISCREPANCY_AUDIT_MARKER,
@@ -1957,6 +1958,9 @@ def main() -> int:
             )
         semantic_plan_context = sealed_identity_plan or sealed_verification_plan
         all_sources = read_csv(source_path)
+        _, partial_score_errors = source_score_authority(repo_root, args.school_key, all_sources)
+        if partial_score_errors:
+            raise ValueError("; ".join(partial_score_errors))
         program_rows = read_csv(programs_path)
         venue_rows = read_csv(venue_path)
         conference_history = read_csv(conference_history_path)

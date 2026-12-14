@@ -946,7 +946,6 @@ jobs:
               authority_main,
               candidate_sha,
           )
-          validate_candidate_scope(changed_paths)
 
           authority = verify_phase0_authority(
               request,
@@ -963,6 +962,13 @@ jobs:
           baseline_status = json.loads(baseline_status_raw)
           baseline_blockers = set(baseline_status.get('blockers') or [])
           assert baseline_blockers
+          from partial_score_authority import exact_partial_score_candidate_scope
+          partial_score_route = exact_partial_score_candidate_scope(
+              changed_paths, request, manifest, baseline_blockers)
+          if partial_score_route:
+              validate_candidate_scope([p for p in changed_paths if p != 'site/index.html'])
+          else:
+              validate_candidate_scope(changed_paths)
           baseline_preflight = baseline_status.get('preflight') or {}
           baseline_warning_count = int(
               baseline_preflight.get('warning_count', 0) or 0
@@ -985,12 +991,44 @@ jobs:
               source_repo=candidate,
           )
           try:
+              if partial_score_route:
+                  from partial_score_authority import source_score_authority, canonical_score_errors
+                  from ingest_school import read_csv, build_new_canonical, build_assertion
+                  from build_site_data import perspective_game
+                  school = request['school_key']
+                  rows = read_csv(worktree / 'schools' / school / 'source-games.csv')
+                  accepted, errors = source_score_authority(worktree, school, rows)
+                  assert len(rows) == 2621 and len(accepted) == 9 and not errors, errors
+                  # Exact frozen input rows through actual ingestion projection,
+                  # linked assertions, canonical authority and both public perspectives.
+                  games, assertions = [], []
+                  for i, row in enumerate(accepted.values()):
+                      cid = 'CANDIDATE-PARTIAL-' + str(i)
+                      game = build_new_canonical(row, cid, {}, {})
+                      assertion = build_assertion(row, cid, 'CANDIDATE_REHEARSAL')
+                      games.append(game)
+                      assertions.append(assertion)
+                      names = {row['normalized_opponent_key']: row['normalized_opponent_name'],
+                               school: school}
+                      for team in (school, row['normalized_opponent_key']):
+                          public = perspective_game(game, team, names, {}, {})
+                          expected = [int(v) if v else None for v in
+                                      (row['team_score'], row['opponent_score'])]
+                          if team != school:
+                              expected.reverse()
+                          assert [public['team_score'], public['opponent_score']] == expected
+                          assert public['score_known'] is False
+                          assert public['result'] == (row['played_result'] if team == school else
+                                                     {'W':'L','L':'W'}[row['played_result']])
+                  assert not canonical_score_errors(worktree, games, assertions)
+                  print('EXACT_NINE_PARTIAL_SCORE_INGESTION_AND_PUBLIC_PROJECTION=PASS')
               result = run_stage2_census_tool(
                   worktree,
                   request['school_key'],
                   authority['freeze_bytes'],
                   Path('/tmp/stage2-candidate-runtime-rehearsal/candidate-census'),
                   tool_repo=candidate,
+                  phase0_preview_bytes=authority.get('phase0_preview_bytes'),
               )
           finally:
               subprocess.run(
@@ -1008,6 +1046,8 @@ jobs:
           status = result.get('status') or {}
           preflight = status.get('preflight') or {}
           candidate_blockers = set(status.get('blockers') or [])
+          if partial_score_route:
+              assert not baseline_blockers & candidate_blockers, candidate_blockers
           proof = result.get('tracked_mutation_proof') or {}
           assert proof.get('tracked_stage2_mutation') == 'NONE', proof
 
@@ -1335,6 +1375,7 @@ jobs:
                   scratch / 'candidate-census',
                   tool_repo=candidate,
                   historical_game_type_challenge_path=challenge_path,
+                  phase0_preview_bytes=authority.get('phase0_preview_bytes'),
               )
               candidate_universe = candidate_census_decision_universe(census)
               preflight = (census.get('status') or {}).get('preflight') or {}
@@ -1359,10 +1400,24 @@ jobs:
                   scratch / 'candidate-proposal',
                   tool_repo=candidate,
                   historical_game_type_challenge_path=challenge_path,
+                  phase0_preview_bytes=authority.get('phase0_preview_bytes'),
                   venue_reconciliation_bytes=authority.get(
                       'venue_reconciliation_bytes'
                   ),
               )
+              if result['stage2_status'] != 'OWNER_GATE_1_READY':
+                  # Retain the permanent coordinator's actual output before
+                  # the disposable worktree is removed. Failure is still fatal.
+                  out = Path('/tmp/stage2-candidate-runtime-rehearsal')
+                  out.mkdir(parents=True, exist_ok=True)
+                  log = scratch / 'candidate-proposal' / 'stage2-proposal-rehearsal.log'
+                  if log.is_file():
+                      raw = log.read_bytes()
+                      (out / log.name).write_bytes(raw)
+                      print(raw.decode('utf-8', errors='replace')[-24000:], flush=True)
+                  (out / 'failed-proposal-result.json').write_text(
+                      json.dumps(result, indent=2, sort_keys=True) + '\n'
+                  )
               assert result['stage2_status'] == 'OWNER_GATE_1_READY', result
               proposal_proof = result.get('tracked_mutation_proof') or {}
               assert (

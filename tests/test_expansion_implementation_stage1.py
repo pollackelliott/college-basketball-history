@@ -230,6 +230,47 @@ class Stage1FoundationTests(unittest.TestCase):
         overridden = reconcile_canonical("sample", [asserted, claim], [can])
         self.assertEqual(overridden["counts"]["PROVISIONAL_NEW_CANONICAL"], 0)
 
+    def test_complete_multi_candidate_cohort_distinct_provisional_game(self):
+        base = {"source_program_key": "sample", "normalized_opponent_key": "a",
+                "season_label": "1930-1931", "game_date": "", "played_result": "L",
+                "normalization_status": "RESEARCH_ACCEPTED"}
+        extra = dict(base, source_game_id="EXTRA", team_score="30", opponent_score="32",
+                     curated_site_type="SOURCE_PROGRAM_HOME", source_page="Series A W 32-30")
+        peer1 = dict(base, source_game_id="PEER1", team_score="30", opponent_score="43",
+                     curated_site_type="OPPONENT_HOME", source_page="Series H W 43-30")
+        peer2 = dict(base, source_game_id="PEER2", team_score="24", opponent_score="47",
+                     curated_site_type="UNKNOWN", source_page="Series W 47-24")
+        can1 = {"canonical_game_id": "CB-1", "season_label": base["season_label"],
+                "team_a_key": "a", "team_b_key": "sample", "team_a_score": "43",
+                "team_b_score": "30", "site_type": "TEAM_A_HOME", "game_date": "",
+                "designated_home_team_key": "a"}
+        can2 = dict(can1, canonical_game_id="CB-2", team_a_score="47", team_b_score="24",
+                    site_type="UNKNOWN", designated_home_team_key="")
+        source = [extra, peer1, peer2]
+        canonical = [can1, can2]
+        original = json.dumps([source, canonical], sort_keys=True)
+        result = reconcile_canonical("sample", source, canonical)
+        self.assertEqual(result["counts"], {"REUSE_CANONICAL": 2,
+                         "PROVISIONAL_NEW_CANONICAL": 1, "IDENTITY_REVIEW_BLOCKER": 0})
+        self.assertEqual(result["game_rows"][0]["match_method"],
+                         "DISTINCT_FROZEN_COHORT_FULL_SCORE_CLAIMS")
+        self.assertEqual(json.dumps([source, canonical], sort_keys=True), original)
+        for bad_sources, bad_candidates in (
+            ([dict(extra, curated_site_type="UNKNOWN"), peer1, peer2], canonical),
+            ([dict(extra, curated_site_type="OPPONENT_HOME"), peer1, peer2], canonical),
+            ([extra, dict(peer1, curated_site_type="UNKNOWN"), peer2], canonical),
+            ([dict(extra, source_page=peer1["source_page"]), peer1, peer2], canonical),
+            ([dict(extra, normalization_status="UNRESOLVED"), peer1, peer2], canonical),
+            ([extra, peer1, dict(peer2, opponent_score="49")], canonical),
+            ([extra, peer1, peer2], canonical + [dict(can2, canonical_game_id="CB-3")]),
+            ([extra, peer1, peer2], [dict(can1, site_type="UNKNOWN",
+                                         designated_home_team_key=""), can2]),
+        ):
+            with self.subTest(sources=bad_sources, candidates=bad_candidates):
+                bad = reconcile_canonical("sample", bad_sources, bad_candidates)
+                self.assertNotEqual(bad["game_rows"][0]["classification"],
+                                    "PROVISIONAL_NEW_CANONICAL")
+
     def test_frozen_reciprocal_source_assertion_resolves_unique_candidate(self):
         from unittest.mock import patch
 

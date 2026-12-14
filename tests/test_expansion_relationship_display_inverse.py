@@ -79,6 +79,50 @@ class DisplayInverseTests(unittest.TestCase):
             _csv_bytes(self.fields, self.current if rows is None else rows), self.digest,
             self.manifest if manifest is None else manifest)
 
+    def test_venue_only_phase0_and_package_preserving_main_merge(self):
+        from all_history_expansion_display_successor_guard import (
+            PACKAGE_NAMES, permits_authenticated_display_successor,
+        )
+        # Add unchanged fixture members at the inherited baseline, then
+        # reconstruct a real single-parent Phase 0 and two-parent main refresh.
+        self.git("checkout", "--detach", self.parent)
+        for name in PACKAGE_NAMES:
+            if name != "venues.csv":
+                self.write("schools/sample/" + name, b"unchanged fixture\n")
+        self.git("add", ".")
+        self.git("commit", "--amend", "-qm", "Inherited baseline with package")
+        parent = self.git("rev-parse", "HEAD")
+        self.manifest["integration_base_sha"] = parent
+        hashes = {name: sha((self.repo / "schools/sample" / name).read_bytes())
+                  for name in PACKAGE_NAMES}
+        hashes["venues.csv"] = self.digest
+        self.write("schools/sample/venues.csv", _csv_bytes(self.fields, self.current))
+        self.git("add", ".")
+        self.git("commit", "-qm", "Stage sample all-history expansion Phase 0")
+        phase0 = self.git("rev-parse", "HEAD")
+        def verify():
+            return permits_authenticated_display_successor(
+                self.repo, "sample", hashes, integration_freeze=self.manifest)
+        self.assertTrue(verify())
+        self.git("checkout", "--detach", parent)
+        self.write("tooling.txt", b"unrelated main change\n")
+        self.git("add", ".")
+        self.git("commit", "-qm", "Tooling refresh")
+        main = self.git("rev-parse", "HEAD")
+        self.git("checkout", "--detach", phase0)
+        self.git("merge", "--no-ff", "-m", "Refresh main", main)
+        self.assertTrue(verify())
+        self.write("schools/sample/source-games.csv", b"changed evidence\n")
+        self.assertFalse(verify())
+        self.git("checkout", "--", "schools/sample/source-games.csv")
+        rows = copy.deepcopy(self.current)
+        rows[-1]["relationship_end"] = "2001"
+        self.write("schools/sample/venues.csv", _csv_bytes(self.fields, rows))
+        self.assertFalse(verify())
+        self.git("add", ".")
+        self.git("commit", "-qm", "Unrelated venue mutation")
+        self.assertFalse(verify())
+
     def test_exact_reuse_inverse_preserves_each_tenure_and_original_whitespace(self):
         self.assertTrue(self.verify())
 

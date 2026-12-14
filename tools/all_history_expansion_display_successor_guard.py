@@ -592,7 +592,9 @@ def permits_authenticated_display_successor(
     permitted_changed = set(DISPLAY_COLUMNS) | {"venues.csv"}
     if not changed or not changed.issubset(permitted_changed):
         return reject("changed_file_scope_invalid")
-    if "opponents.csv" not in changed:
+    # A venue-only Phase 0 successor needs the same exact inverse proof,
+    # but does not require a fictitious opponent normalization commit.
+    if "opponents.csv" not in changed and changed != {"venues.csv"}:
         return reject("opponents_unchanged")
 
     dirty = _git(root, "status", "--porcelain", "--untracked-files=no", "--",
@@ -605,6 +607,27 @@ def permits_authenticated_display_successor(
         current_git = _blob(root, cursor, school, name)
         if current_git is None or current_git != current[name]:
             return reject("working_tree_not_equal_head")
+
+    if changed == {"venues.csv"}:
+        if integration_freeze is None:
+            return reject("phase0_venue_authority_missing")
+        # Traverse only package-preserving two-parent merges. The final
+        # single-parent Phase 0 identity, original parent registry, frozen
+        # relationship inputs and exact byte inverse are checked below.
+        for _ in range(12):
+            preserving_parent = _package_preserving_first_parent(root, cursor, school)
+            if preserving_parent is None:
+                break
+            cursor = preserving_parent
+        else:
+            return reject("phase0_lineage_depth_limit")
+        original = _package(root, cursor, school)
+        if original is None or original != current:
+            return reject("phase0_package_mismatch")
+        return _reconstruct_frozen_venues(
+            root, school, cursor, original["venues.csv"], freeze_hashes["venues.csv"],
+            integration_freeze, diagnostics=diagnostics,
+        )
 
     normalization_commit = ""
     normalization_parent = ""

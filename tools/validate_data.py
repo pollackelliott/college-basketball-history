@@ -21,6 +21,7 @@ from game_assertion_store import read_game_assertions
 from typing import Any
 
 import ingest_school
+from partial_score_authority import canonical_score_errors
 from administrative_status import ALLOWED_ADMINISTRATIVE_STATUSES
 
 from conference_reference import (
@@ -344,6 +345,7 @@ def main() -> int:
         print(f"FAIL: required reference input is invalid: {exc}")
         return 1
 
+    errors.extend(canonical_score_errors(repo_root, canonical_rows, assertion_rows))
     require_columns(canonical_path, canonical_columns, REQUIRED_CANONICAL_COLUMNS, errors)
     require_columns(assertions_path, assertion_columns, REQUIRED_ASSERTION_COLUMNS, errors)
     require_columns(discrepancies_path, discrepancy_columns, REQUIRED_DISCREPANCY_COLUMNS, errors)
@@ -488,12 +490,7 @@ def main() -> int:
         score_b = row.get("team_b_score", "").strip()
         result_winner = row.get("result_winner_team_key", "").strip()
 
-        if bool(score_a) != bool(score_b):
-            errors.append(
-                f"{game_id}: team_a_score and team_b_score must either both be known "
-                "or both be blank."
-            )
-
+        # The shared evidence-bound partial-score check above is fail-closed.
         if result_winner and result_winner not in {team_a, team_b}:
             errors.append(
                 f"{game_id}: result_winner_team_key must be blank or one of the two "
