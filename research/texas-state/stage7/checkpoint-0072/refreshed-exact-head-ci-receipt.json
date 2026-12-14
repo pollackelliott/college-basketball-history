@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0072",
+  "parent_receipt": "df4f403aebcc3e959da1f51ac1e86a2955f8bedb",
+  "stage": "STAGE_7",
+  "status": "MERGE_AUTHORIZED_REFRESHED_EXACT_HEAD_CI_SUBMITTED",
+  "protected_main_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "control_sha": "658baf5d8027a289d01e6a63a4aa9ebad6c3000a",
+  "pr": {
+    "number": 828,
+    "head": "532ffc115bc9224463252568bf6b5a3109e95c8b",
+    "tree": "3f53be5b54d9fcf78be65c76344b681371ef5822",
+    "parent": "8f8e17098ba3fd7604da6b8e51d2850f44711c4c",
+    "base": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+    "merged": false,
+    "ci": [
+      {
+        "id": 49375731986,
+        "name": "Opponent identity tooling validation",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49375732108,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49375732170,
+        "name": "Stage 2 candidate runtime rehearsal",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "changed_from_verified_witness": [
+      "tools/ci_stage2_rehearsal_scope.py",
+      "tests/test_ci_rehearsal_scope_and_binding.py"
+    ],
+    "routing_change": "Only exact-main, witness, proof and request constants and run comment refreshed; regression bytes unchanged."
+  },
+  "proof": {
+    "commit": "df4f403aebcc3e959da1f51ac1e86a2955f8bedb",
+    "request": "07d629968cbaa73ae25e1e9e476aea37ad9db847",
+    "run": 49373574596,
+    "artifact": 16800263107,
+    "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+    "manifest_sha256": "d68ad8e2df7466f5ef9d36c735358a9ff3d72092212a015424767b71a2b717be",
+    "prior_candidate_equality": "PASS",
+    "independent_verifier": "PASS"
+  },
+  "preservation": {
+    "games": 1462,
+    "recovered_dates": 103,
+    "historical_changes": 0
+  },
+  "merge_authorized": true,
+  "stage7_complete": false,
+  "freeze_emitted": false,
+  "implementation_authorized": false,
+  "next": "Adopt exact-head CI; guarded merge with current main and expected head, independent ordered parent/tree verification. Submit production STAGE7_FREEZE request on merged main with unchanged prepared input. Independent verify and terminal receipt; stop RESEARCH_FROZEN."
+}
