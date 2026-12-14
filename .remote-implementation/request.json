@@ -1,28 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "north-texas-venue-maintenance-0001",
+  "request_id": "north-texas-stage1-inventory-0002",
   "school_key": "north-texas",
-  "operation": "VENUE_IDENTITY_MAINTENANCE",
-  "previous_control_state_commit": "415e598cf202bdf5cabfab5f9f96c22b296edd69",
-  "previous_control_state_sha256": "5d835bb1a80654d1a42b1cdad40114c484f7c1198c563e730fe81a57bcd66340",
-  "expected_protected_main_sha": "49393e3b430559200a5b06f44637a8e48390d1d4",
-  "target_branch": "maintenance/north-texas-fant-ewing",
-  "venue_maintenance_spec": {
-    "path": ".remote-implementation/inputs/north-texas-venue-maintenance-0001/venue-maintenance-spec.json",
-    "sha256": "184ec7041beabfea92bd49622135d181e273631bff29265656cbf164da3fbf97"
-  },
-  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/north-texas-fant-ewing.json",
-  "expected_plan_sha256": "d890015265c8102911a773bb901160279dbb7bf4b6bbb04c837d5bf8d990b987",
-  "maintenance_authorization": {
-    "approved": true,
-    "authority_kind": "CONTROL_CENTER_EXPLICIT",
-    "spec_sha256": "184ec7041beabfea92bd49622135d181e273631bff29265656cbf164da3fbf97",
-    "authorization_basis": "Owner explicitly approved all three proposed Stage 1 resolutions and bounded venue maintenance: 'Approved all three. Proceed'. Retain VEN-001013, absorb VEN-001037, preserve both names, historical facts and source evidence. Permanent planner 49213158692 PASS; one canonical reference and marker, one school venue row, one name, zero assertions and NCAA evidence; no geography changes."
-  },
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "6216f6cfe5142ef956be929c79ec7fbee9c3c496",
+  "previous_control_state_sha256": "8d36862387ad5d147800f3170ad245df42c50111c9ded6a026f7e71b5eb21c54",
+  "expected_protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
   "creation_provenance": {
-    "origin": "North Texas Stage 1 checkpoint sequence 1009; exact-main permanent read-only planner run 49213158692.",
-    "authorization": "Explicit owner approval of consolidated shared-reference resolution and bounded venue maintenance. Independent exact-tree verification required. No Phase 0, Stage 2, owner gate, release, recovery or merge authority in this request."
+    "origin": "Stage 1 checkpoint 1009, owner approved all three resolutions, independently verified venue maintenance 1010 and merged PR #827; exact Production JSON proof at merge 70771c1dd39d398c042f6e14296855f1b1e1e48e.",
+    "authorization": "Existing ordinary INCEPTION+ startup authority; register only owner-approved LSC and GCC with all 11 original frozen membership rows byte-reconstructed and hash-verified; no new historical authority or owner gates."
   },
   "authority": {
     "owner_gate_1": false,
@@ -31,20 +18,34 @@
     "phase0": false,
     "recovery": false,
     "stage2_census": false,
-    "stage2_current_main_refresh": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_gate1_seal": false,
-    "stage2_sealed_apply": false,
-    "release_readiness": false,
-    "release_preview_verify": false,
-    "release_gate2_approval": false,
-    "release_production_proof": false,
-    "venue_identity_maintenance": true,
-    "phase0_scope_supersession": false,
-    "release_presentation_refresh": false
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429",
+    "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "f968005b367d7a85d785bff28eac56b5c469d9aa",
+      "path_prefix": "transport/north-texas/freeze-0072/part-",
+      "part_count": 21,
+      "sha256": "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": {
+    "path": ".remote-implementation/inputs/north-texas-stage1-inventory-0002/conference-reconciliation.json",
+    "sha256": "b2643e34e77ae1d086c4af1a408988c9849559e407c2004c742595cd0c46f533"
+  },
+  "phase_continuation": {
+    "kind": "ORDINARY_STAGE1_TO_CENSUS_V1",
+    "phase0_request_id": "north-texas-phase0-0002",
+    "census_request_id": "north-texas-stage2-census-0002",
+    "history_scope": {
+      "start_season": "1957-1958",
+      "basis": "TOP_LEVEL_INTERVALS",
+      "intervals": "1957-58+",
+      "notes": "Freeze 0072 confirms 1957-58+ accepted top-level classification and institutional inception 1913-14 through completed 2025-26, INCEPTION_THROUGH_PRESENT. Classification only, never clip the 2738-game institutional source universe. Current protected-main program-top-level-scope.csv confirms 1957-58+."
+    }
   }
 }
