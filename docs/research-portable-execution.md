@@ -255,6 +255,37 @@ results do not authorize Stage 5 or a Freeze. Preserve the verified terminal
 checkpoint durably before reporting completion. The existing preflight and Git
 bundle modes remain unchanged.
 
+### Original descriptive-root ZIP preservation
+
+When the accepted Stage 3B parent is a manifested descriptive-root ZIP whose
+original bytes cannot be reproduced by the canonical directory serializer,
+use the existing checkpoint-directory runner with an outer
+`checkpoint-manifest.json` declaring
+`transport_kind="ORIGINAL_STAGE3B_ZIP_PARTS_V1"`. The isolated Research
+transport directory contains only that manifest and contiguous binary
+`parts/000000.bin`, `parts/000001.bin`, ... blobs. Transfer the immutable
+original ZIP programmatically; never reconstruct historical evidence from chat
+or require owner-operated transport. The outer manifest binds exactly the
+school, immutable Research-base SHA, original checkpoint SHA-256 and size,
+original inner manifest SHA-256, and a filename-keyed part map with exact byte
+sizes and SHA-256 values. Commit this transport on a separate non-mergeable
+Research data ref with the original authority receipt as parent. The same
+existing author request binds the exact transport commit, directory, outer
+manifest Git blob and original ZIP SHA-256.
+
+The materializer checks exact Git member population and hashes, contiguous
+part order, the original ZIP SHA-256 and size, and every original manifested
+member. It uses the permanent descriptive-root layout resolver and manifest
+validator; only an exact terminal Stage 3B status is admissible for this
+transport. It writes the original ZIP bytes without recompression, and retains
+the outer manifest and transport proof. The independent Stage 4 verifier
+recomputes the outer Git blob identity, each part boundary and hash, the
+complete original member census and terminal parent authority from the
+preserved ZIP. It also retains the existing exact embedded-parent and
+permanent acceptance/owner-boundary checks. No successor historical authority,
+acceptance bypass, or repackaging is created. The ordinary canonical-directory
+transport remains unchanged.
+
 ## Research execution efficiency and bounded transport (owner-approved 2026-11-29)
 
 This section governs **execution selection and mechanical failure recovery**, not

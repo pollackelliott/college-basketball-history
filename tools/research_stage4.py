@@ -54,6 +54,8 @@ from research_stage4_closeout import (
     accepted_source_date_iso,
     accepted_dotted_source_date_iso,
     accepted_stage3a_han_debt,
+    accepted_legacy_source_score_alias,
+    accepted_contested_neutral_locality,
     validate_checkpoint_manifest,
     write_json,
 )
@@ -613,6 +615,9 @@ def _legacy_score_projection(
         # and never replace a populated structured score field.
         raw_pair = row.get("source_score_raw", "").strip()
         literal_line = row.get("source_line_raw", "").strip()
+        alias = accepted_legacy_source_score_alias(row)
+        if alias:
+            raw_pair, literal_line = alias
         if not team and not opponent and raw_pair:
             m = re.fullmatch(r"(\d{1,3})\s*-\s*(\d{1,3})(?:\s*\(ot\))?", raw_pair, re.I)
             exact_literal = bool(literal_line and len(re.findall(
@@ -633,8 +638,9 @@ def _legacy_score_projection(
             projected_opponent = min(a, b) if result == "W" else max(a, b) if result == "L" else b
             note = (
                 "Stage 4 accepted literal score-pair compatibility: "
-                f"source_score_raw={raw_pair!r}; source_line_raw={literal_line!r}; "
-                f"played_result={result}; unordered accepted score pair preserved."
+                + (f"source_score={raw_pair!r}; raw_text={literal_line!r}; " if alias
+                   else f"source_score_raw={raw_pair!r}; source_line_raw={literal_line!r}; ")
+                + f"played_result={result}; unordered accepted score pair preserved."
             )
             return str(projected_team), str(projected_opponent), note, []
         return team, opponent, "", []
@@ -952,6 +958,10 @@ def _projection(
             f"Accepted original source_score_raw={row['source_score_raw']!r}."
             if row.get("source_score_raw", "").strip() else ""
         )
+        if (not raw_score_note and bool(projected_team_score) != bool(projected_opponent_score)
+                and row.get("status") == "RESEARCH_ACCEPTED_EARLY_IDENTITY"
+                and row.get("source_score", "").strip()):
+            raw_score_note = f"Accepted original source_score={row['source_score']!r}."
         # A contested historical locality may preserve a certain state but no
         # accepted city. The package requires paired normalized city/state.
         # Keep the accepted state explicitly in notes; do not pick either city.
@@ -969,7 +979,18 @@ def _projection(
             "curated_state", "state", "venue_state",
         )
         contested_state = ""
-        if (not provisional_city and provisional_state and research_status == "RESEARCHED_PARTIAL"
+        accepted_neutral = accepted_contested_neutral_locality(row)
+        if (accepted_neutral and not provisional_city and not accepted_venue
+                and research_status == "RESEARCHED_UNRESOLVED"
+                and (provisional_state, research_basis) == accepted_neutral[:2]):
+            contested_state, accepted_basis, detail = accepted_neutral
+            location_note = (
+                "Accepted incomplete US locality: state=" + repr(contested_state)
+                + "; city remains contested; source evidence=" + accepted_basis
+                + "; accepted adjudication=" + detail
+                + "; normalized city/state pair left blank without resolving history."
+            )
+        elif (not provisional_city and provisional_state and research_status == "RESEARCHED_PARTIAL"
             and "city contested" in research_basis.casefold()
             and not accepted_venue):
             contested_state = provisional_state
@@ -1570,6 +1591,49 @@ def _notes(
     lines.extend(f"- {key or '[blank]'}: {count:,}" for key, count in sorted(sites.items()))
     return "\n".join(lines) + "\n"
 
+def _known_result_partial_score_evidence(
+    raw: bytes, *, school_key: str, research_base_sha: str, ledger: list[dict[str, str]],
+) -> dict[str, Any]:
+    """Carry the accepted Stage 1 evidence only if the entire partial population agrees."""
+    payload = json.loads(raw)
+    if (payload.get("schema_version") != 1 or payload.get("school_key") != school_key
+            or payload.get("research_base_sha") != research_base_sha
+            or not isinstance(payload.get("games"), list)):
+        raise ValueError("known-result partial-score evidence authority mismatch")
+    partial = {
+        project_game_id(row): row for row in ledger
+        if bool(row.get("team_score", "").strip()) != bool(row.get("opponent_score", "").strip())
+    }
+    seen = set()
+    for item in payload["games"]:
+        gid = item.get("research_game_id")
+        row = partial.get(gid)
+        if row is None or gid in seen:
+            raise ValueError("known-result partial-score population mismatch")
+        seen.add(gid)
+        known = row.get("team_score") or row.get("opponent_score")
+        if (not known.isdigit()
+                or item.get("result") not in {"W", "L", "T"}
+                or item.get("result") != row.get("played_result")
+                or item.get("season") != row.get("season_label")
+                or item.get("team_score") != row.get("team_score")
+                or item.get("opponent_score") != row.get("opponent_score")
+                or item.get("missing_field") != ("opponent_score" if row.get("team_score") else "team_score")
+                or item.get("evidence_kind") != "DIRECT_OUTCOME_STATEMENT"
+                or item.get("aggregate_result_allocation_used") is not False
+                or item.get("competitive_inclusion") is not True
+                or row.get("game_inclusion") != "INCLUDED"
+                or not item.get("source_citation") or item.get("source_citation") != row.get("source_citation")
+                or not item.get("literal_source_row") or item.get("literal_source_row") != row.get("raw_text")
+                or not item.get("direct_outcome_excerpt")
+                or item["direct_outcome_excerpt"] not in item["literal_source_row"]
+                or not item.get("outcome_adjudication")):
+            raise ValueError("known-result partial-score evidence disagrees with ledger: " + str(gid))
+    if seen != set(partial):
+        raise ValueError("known-result partial-score population mismatch")
+    return payload
+
+
 def _source_notes(
     school_key: str,
     ledger: list[dict[str, str]],
@@ -1662,6 +1726,22 @@ def _source_notes(
                 "```",
             ]
         )
+    partial_member = prefix + "known-result-partial-score-evidence.json"
+    if partial_member in archive.namelist():
+        # The original Stage 3B manifest was already verified by the author.
+        layout = resolve_stage3b_parent_layout(archive)
+        status = json.loads(archive.read(layout["status_path"]))
+        raw = archive.read(partial_member)
+        evidence = _known_result_partial_score_evidence(
+            raw, school_key=school_key, research_base_sha=status["research_base_sha"],
+            ledger=ledger,
+        )
+        lines.extend([
+            "", "## Known-result partial-score evidence", "",
+            "The following accepted Stage 1 evidence is carried from the manifested parent checkpoint without filling missing scores.",
+            "", "- Evidence member SHA-256: " + sha256_bytes(raw), "",
+            "```json", json.dumps(evidence, indent=2, sort_keys=True), "```",
+        ])
     lines.extend(["", "## Durable row-level source families", ""])
     lines.extend(f"- {key}: {count:,} game rows" for key, count in sorted(kinds.items()))
     if urls:

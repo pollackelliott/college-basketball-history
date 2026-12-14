@@ -13,7 +13,9 @@ import sys
 import zipfile
 from pathlib import Path
 
-from research_checkpoint_directory_transport import safe_path
+from research_checkpoint_directory_transport import (
+    ORIGINAL_TRANSPORT_MANIFEST, ORIGINAL_ZIP_KIND, original_zip_identity, safe_path,
+)
 
 COMPLETE = "COMPLETE_OWNER_NON_D1_SANITY_SCAN_READY"
 PACKAGE = {"source-games.csv", "opponents.csv", "venues.csv", "conferences.csv",
@@ -64,6 +66,16 @@ def input_identity(req, out):
     require(transport.get("status") == "PASS" and
             digest(parent.read_bytes()) == transport.get("checkpoint_zip_sha256") ==
             req["checkpoint_sha256"], "input hash mismatch")
+    if "transport_kind" in transport:
+        require(transport["transport_kind"] == ORIGINAL_ZIP_KIND, "unknown checkpoint transport kind")
+        proof, manifest = original_zip_identity(
+            parent.read_bytes(), (out / ORIGINAL_TRANSPORT_MANIFEST).read_bytes(),
+            commit=req["checkpoint_commit"], directory=req["checkpoint_path"],
+            manifest_blob=req["manifest_blob_sha"],
+        )
+        require(proof == transport, "original checkpoint transport proof mismatch")
+        return parent, manifest
+    require(not (out / ORIGINAL_TRANSPORT_MANIFEST).exists(), "unexpected original checkpoint transport manifest")
     members = zip_members(parent)
     raw = members.pop("checkpoint-manifest.json")
     manifest = json.loads(raw)
