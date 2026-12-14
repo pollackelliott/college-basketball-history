@@ -1,0 +1,50 @@
+{
+  "approved_plan_hash_preview": "f3c97347fa6e946222286d417c3ae285dffdda809b7607408a26a2fd4fed1fbd",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "53136a8b9d8e007bc3cca75cceb6f605fff1d88f27da2525fcf075b761c66f42",
+    "implementation-stage2-status.json": "03d0950bd50b1b29fc90ee367f1210a9589ebda52799c4a9159e49ea527358a0",
+    "last-rehearsal-site-gate.json": "7f4fd2679a0de88cab4338984a8aaeaf8abaedc10b7d9e0f5f0086e8e6c7b6ec",
+    "plan.json": "d7ad8d8e6672fe65bff93af208373631a619f97b16151ab33352d864d9947852",
+    "review.csv": "47e43adb5c284e10a7014dcaa0a8042bb234d35414ebfd9fe3855d07c207f8d8",
+    "review.md": "039b69a47cfc0c99772154c49edd2cf312f75a6e1970f237e2ad6015af9e54c2"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "53136a8b9d8e007bc3cca75cceb6f605fff1d88f27da2525fcf075b761c66f42",
+    "implementation-stage2-status.json": "744635b23ef1c6f695e587f91305ab02dcaa5678c7dbe5d406dca2ed27c4d3d7",
+    "last-rehearsal-site-gate.json": "7f4fd2679a0de88cab4338984a8aaeaf8abaedc10b7d9e0f5f0086e8e6c7b6ec",
+    "plan.json": "e3333505ec7acd748b91bb380fde6042f6be61e430c83abf9d399dccb9aaa1b8",
+    "review.csv": "47e43adb5c284e10a7014dcaa0a8042bb234d35414ebfd9fe3855d07c207f8d8",
+    "review.md": "b37f907f91fe8a19728df45b52299e7497583f2c259106f917bd2ad1b6983a97"
+  },
+  "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+    "runtime_decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "recommendation_map_sha256": "6110061979c01131dc0ad708f5d7936ff5426fd1cfc5f8aa6fa9fa5a893f7f59",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "north-texas-stage2-proposal-0001",
+  "runtime_decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/north-texas-onboarding",
+  "target_sha": "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+  "target_tree_sha": "0e676d658ef5fc06581a018161b5802bdc2fdac6",
+  "tracked_stage2_mutation": "NONE"
+}
