@@ -1,0 +1,790 @@
+{
+  "allowed_paths": [
+    "data/reference/conferences.csv",
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/north-texas/conferences.csv",
+    "schools/north-texas/notes.md",
+    "schools/north-texas/opponents.csv",
+    "schools/north-texas/source-games.csv",
+    "schools/north-texas/source-notes.md",
+    "schools/north-texas/venues.csv"
+  ],
+  "changed_file_sha256": {
+    "data/reference/conferences.csv": "96664ec3afd1fc0ae0cfe64b0c2455ff7754d673bfb32ae54efa16bb7c1dbd77",
+    "data/reference/programs.csv": "ed8c8b3a18b230f2a424af4d568971316909cdbeba58907781fa23db9991bc30",
+    "data/reference/venue-names.csv": "c83119fd6d44a385bfb72c5bfc1812bf72ec5684a700b0dc463a7483c0e81462",
+    "data/reference/venues.csv": "b7af433e7d871cf01560eefc65d31092da7bd31251e2bd6e76fe50d629dc07cd",
+    "schools/north-texas/conferences.csv": "4d8c6c8f02aac38f79d85afc7dc49e73c21fa869201becf14d0f0f1d5add56f5",
+    "schools/north-texas/notes.md": "54386d3a0e543d261494abdbd8bfd676fc4ba94b692acfc27d4ce9a9049409d1",
+    "schools/north-texas/opponents.csv": "94f30ed737c576c3ac808d6e4deef2298a66a153125d4dfed3cc3b916f68fd48",
+    "schools/north-texas/source-games.csv": "a7aa2a901fe309928f1135bd7b5d4e89809cd35af047ac4ca4ed0f8ab9d0d072",
+    "schools/north-texas/source-notes.md": "a0d7073810db3de71b6a9cba46be02ab6d265d5bcb33bda2aa8a2eff22896fe9",
+    "schools/north-texas/venues.csv": "c2bb2011615c460e0329f71aaee0bbeef0be7a3cb1c40c13e66ff5fc0f942497"
+  },
+  "changed_paths": [
+    "data/reference/conferences.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/north-texas/conferences.csv",
+    "schools/north-texas/notes.md",
+    "schools/north-texas/opponents.csv",
+    "schools/north-texas/source-games.csv",
+    "schools/north-texas/source-notes.md",
+    "schools/north-texas/venues.csv"
+  ],
+  "commit_message": "Add North Texas onboarding source package",
+  "conference_mapping": [
+    {
+      "conference_key": "lone-star",
+      "resolution": "NEW_GLOBAL_IDENTITY"
+    },
+    {
+      "conference_key": "gulf-coast",
+      "resolution": "NEW_GLOBAL_IDENTITY"
+    }
+  ],
+  "conference_reconciliation": {
+    "frozen_conferences_sha256": "4d8c6c8f02aac38f79d85afc7dc49e73c21fa869201becf14d0f0f1d5add56f5",
+    "owner_approval_basis": "Owner explicitly approved all three Stage 1 resolutions: Approved all three. Proceed. Register lone-star (LSC, current) and gulf-coast (GCC, historical); preserve all frozen membership rows unchanged.",
+    "registration_count": 2,
+    "registrations": [
+      {
+        "conference_key": "lone-star",
+        "conference_name": "Lone Star Conference",
+        "notes": "Owner-approved North Texas Stage 1 registration; does not assert a conference tournament existed.",
+        "status": "current",
+        "tournament_label": "LSC"
+      },
+      {
+        "conference_key": "gulf-coast",
+        "conference_name": "Gulf Coast Conference",
+        "notes": "Owner-approved North Texas Stage 1 registration; does not assert a conference tournament existed.",
+        "status": "historical",
+        "tournament_label": "GCC"
+      }
+    ],
+    "replacement_history": [
+      {
+        "basis": "UNT 2025-26 Men’s Basketball Media Almanac, printed p.80 yearly records, PDF p.82; https://exhibits.library.unt.edu/untfirst50years/athletics/",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "end_season": "1920-1921",
+        "membership_type": "independent",
+        "notes": "Early years preceding documented 1921 association membership; does not establish competitive activity in uncertain seasons.",
+        "ongoing": "NO",
+        "source_program_key": "north-texas",
+        "start_season": "1913-1914"
+      },
+      {
+        "basis": "UNT 2025-26 Men’s Basketball Media Almanac, printed p.80 yearly records, PDF p.82; https://exhibits.library.unt.edu/untfirst50years/athletics/; https://meangreensports.com/news/2011/8/16/No_25_25_Conference_Titles",
+        "conference_key": "texas-intercollegiate-athletic-association",
+        "conference_name": "Texas Intercollegiate Athletic Association",
+        "end_season": "1930-1931",
+        "membership_type": "member",
+        "notes": "2025-26 table incorrectly groups 1931-32 under TIAA; 1931 Lone Star formation and 1932 title establish transition.",
+        "ongoing": "NO",
+        "source_program_key": "north-texas",
+        "start_season": "1921-1922"
+      },
+      {
+        "basis": "https://lonestarconference.org/sports/2009/12/16/information_history_index.aspx; https://meangreensports.com/news/2011/8/16/No_25_25_Conference_Titles; UNT 2025-26 Men’s Basketball Media Almanac, printed p.80 yearly records, PDF p.82",
+        "conference_key": "lone-star",
+        "conference_name": "Lone Star Conference",
+        "end_season": "1948-1949",
+        "membership_type": "member",
+        "notes": "Provisional local conference key; registration deferred to Implementation. Wartime membership does not establish competitive activity.",
+        "ongoing": "NO",
+        "source_program_key": "north-texas",
+        "start_season": "1931-1932"
+      },
+      {
+        "basis": "UNT 2025-26 Men’s Basketball Media Almanac, printed p.80 yearly records, PDF p.82; https://lonestarconference.org/sports/2009/12/16/information_history_index.aspx",
+        "conference_key": "gulf-coast",
+        "conference_name": "Gulf Coast Conference",
+        "end_season": "1956-1957",
+        "membership_type": "member",
+        "notes": "Provisional local conference key; registration deferred to Implementation.",
+        "ongoing": "NO",
+        "source_program_key": "north-texas",
+        "start_season": "1949-1950"
+      },
+      {
+        "basis": "UNT 2025-26 Men’s Basketball Media Almanac, printed p.80 yearly records, PDF p.82",
+        "conference_key": "missouri-valley",
+        "conference_name": "Missouri Valley",
+        "end_season": "1974-1975",
+        "membership_type": "member",
+        "notes": "",
+        "ongoing": "NO",
+        "source_program_key": "north-texas",
+        "start_season": "1957-1958"
+      },
+      {
+        "basis": "UNT 2025-26 Men’s Basketball Media Almanac, printed p.80 yearly records, PDF p.82",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "end_season": "1981-1982",
+        "membership_type": "independent",
+        "notes": "",
+        "ongoing": "NO",
+        "source_program_key": "north-texas",
+        "start_season": "1975-1976"
+      },
+      {
+        "basis": "UNT 2025-26 Men’s Basketball Media Almanac, printed p.80 yearly records, PDF p.82; https://meangreensports.com/news/2008/2/20/warhawks_try_to_prevent_mean_green_sweep_tonight",
+        "conference_key": "southland",
+        "conference_name": "Southland",
+        "end_season": "1995-1996",
+        "membership_type": "member",
+        "notes": "",
+        "ongoing": "NO",
+        "source_program_key": "north-texas",
+        "start_season": "1982-1983"
+      },
+      {
+        "basis": "UNT 2025-26 Men’s Basketball Media Almanac, printed p.80 yearly records, PDF p.82",
+        "conference_key": "big-west",
+        "conference_name": "Big West",
+        "end_season": "1999-2000",
+        "membership_type": "member",
+        "notes": "",
+        "ongoing": "NO",
+        "source_program_key": "north-texas",
+        "start_season": "1996-1997"
+      },
+      {
+        "basis": "UNT 2025-26 Men’s Basketball Media Almanac, printed p.80 yearly records, PDF p.82",
+        "conference_key": "sun-belt",
+        "conference_name": "Sun Belt",
+        "end_season": "2012-2013",
+        "membership_type": "member",
+        "notes": "",
+        "ongoing": "NO",
+        "source_program_key": "north-texas",
+        "start_season": "2000-2001"
+      },
+      {
+        "basis": "UNT 2025-26 Men’s Basketball Media Almanac, printed p.80 yearly records, PDF p.82",
+        "conference_key": "cusa",
+        "conference_name": "CUSA",
+        "end_season": "2022-2023",
+        "membership_type": "member",
+        "notes": "",
+        "ongoing": "NO",
+        "source_program_key": "north-texas",
+        "start_season": "2013-2014"
+      },
+      {
+        "basis": "UNT 2025-26 Men’s Basketball Media Almanac, printed p.80 yearly records, PDF p.82",
+        "conference_key": "american",
+        "conference_name": "American",
+        "end_season": "",
+        "membership_type": "member",
+        "notes": "Ongoing institutional affiliation through required 2025-26 cutoff.",
+        "ongoing": "YES",
+        "source_program_key": "north-texas",
+        "start_season": "2023-2024"
+      }
+    ],
+    "replacement_row_count": 11,
+    "spec_path": "/tmp/remote-phase0-inputs-ha5ibkfj/conference-reconciliation.json",
+    "spec_sha256": "b2643e34e77ae1d086c4af1a408988c9849559e407c2004c742595cd0c46f533"
+  },
+  "expected_target_predecessor_sha": null,
+  "global_lock_commit": "77cec05537564d6ff7d4fede63f2ff6ad7c26fd0",
+  "history_scope": {
+    "history_scope_basis": "TOP_LEVEL_INTERVALS",
+    "history_scope_intervals": "1957-58+",
+    "history_scope_notes": "Freeze 0072 confirms 1957-58+ accepted top-level classification and institutional inception 1913-14 through completed 2025-26, INCEPTION_THROUGH_PRESENT. Classification only, never clip the 2738-game institutional source universe. Current protected-main program-top-level-scope.csv confirms 1957-58+.",
+    "history_scope_status": "OWNER_CONFIRMED",
+    "history_start_season": "1957-1958",
+    "top_level_scope_reference": {
+      "accepted_top_level_scope": "1957-58+",
+      "action": "CONFIRMED",
+      "changed": false,
+      "prior_top_level_scope": "1957-58+",
+      "school": "North Texas"
+    }
+  },
+  "integration_freeze_sha256": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "package_member_sha256": {
+    "conferences.csv": "4d8c6c8f02aac38f79d85afc7dc49e73c21fa869201becf14d0f0f1d5add56f5",
+    "notes.md": "54386d3a0e543d261494abdbd8bfd676fc4ba94b692acfc27d4ce9a9049409d1",
+    "opponents.csv": "94f30ed737c576c3ac808d6e4deef2298a66a153125d4dfed3cc3b916f68fd48",
+    "source-games.csv": "a7aa2a901fe309928f1135bd7b5d4e89809cd35af047ac4ca4ed0f8ab9d0d072",
+    "source-notes.md": "a0d7073810db3de71b6a9cba46be02ab6d265d5bcb33bda2aa8a2eff22896fe9",
+    "venues.csv": "c2bb2011615c460e0329f71aaee0bbeef0be7a3cb1c40c13e66ff5fc0f942497"
+  },
+  "prepared_commit_sha": "925416d7b6735252b67104158aaaca56e71a8284",
+  "prepared_parent_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "prepared_tree_sha": "4b7986516134bffd50da4cff5135fca9813b9d0f",
+  "program_alias_mapping": [],
+  "protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "repository_validation": "PASS",
+  "request_id": "north-texas-phase0-0002",
+  "request_sha256": "5d3d16095a4dd443f946729935b833d35c899259c5e3347063a7023984368faa",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "research_checkpoint_sha256": "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429",
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+  "sidecars": {
+    "conference-reconciliation.json": "b2643e34e77ae1d086c4af1a408988c9849559e407c2004c742595cd0c46f533",
+    "integration-freeze.json": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
+    "stage1-reconciliation.json": "b70a7e2effa9f60039e0ee6aeede7f33f46d663f81e5156a2177c0d8a680b4d7"
+  },
+  "target_branch": "data/north-texas-onboarding",
+  "venue_mapping": [
+    {
+      "canonical_name": "Men's Gym (Snake Pit)",
+      "final_venue_id": "VEN-001216",
+      "final_venue_key": "north-texas-mens-gym-1950",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "north-texas-mens-gym-1950"
+    },
+    {
+      "canonical_name": "Men's Gym (Snake Pit)",
+      "final_venue_id": "VEN-001216",
+      "final_venue_key": "north-texas-mens-gym-1950",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "north-texas-mens-gym-1950"
+    },
+    {
+      "canonical_name": "UNT Coliseum",
+      "final_venue_id": "VEN-000273",
+      "final_venue_key": "unt-coliseum",
+      "research_venue_id": "VEN-000273",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "unt-coliseum"
+    },
+    {
+      "canonical_name": "Dickies Arena",
+      "final_venue_id": "VEN-000057",
+      "final_venue_key": "dickies-arena",
+      "research_venue_id": "VEN-000057",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "dickies-arena"
+    },
+    {
+      "canonical_name": "Harriss Gymnasium",
+      "final_venue_id": "VEN-001217",
+      "final_venue_key": "north-texas-harriss-gymnasium",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "north-texas-harriss-gymnasium"
+    },
+    {
+      "canonical_name": "Oklahoma City Municipal Auditorium",
+      "final_venue_id": "VEN-000453",
+      "final_venue_key": "oklahoma-city-municipal-auditorium",
+      "research_venue_id": "VEN-000453",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "oklahoma-city-municipal-auditorium"
+    },
+    {
+      "canonical_name": "Neal S. Blaisdell Center",
+      "final_venue_id": "VEN-000149",
+      "final_venue_key": "neal-s-blaisdell-center",
+      "research_venue_id": "VEN-000149",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "neal-s-blaisdell-center"
+    },
+    {
+      "canonical_name": "Fertitta Center",
+      "final_venue_id": "VEN-000291",
+      "final_venue_key": "hofheinz-pavilion",
+      "research_venue_id": "VEN-000291",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hofheinz-pavilion"
+    },
+    {
+      "canonical_name": "UW-Milwaukee Panther Arena",
+      "final_venue_id": "VEN-000224",
+      "final_venue_key": "uw-milwaukee-panther-arena",
+      "research_venue_id": "VEN-000224",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "uw-milwaukee-panther-arena"
+    },
+    {
+      "canonical_name": "Dahlberg Arena",
+      "final_venue_id": "VEN-000559",
+      "final_venue_key": "dahlberg-arena",
+      "research_venue_id": "VEN-000559",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "dahlberg-arena"
+    },
+    {
+      "canonical_name": "Montego Bay Convention Center",
+      "final_venue_id": "VEN-000709",
+      "final_venue_key": "montego-bay-convention-center",
+      "research_venue_id": "VEN-000709",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "montego-bay-convention-center"
+    },
+    {
+      "canonical_name": "HP Field House",
+      "final_venue_id": "VEN-000084",
+      "final_venue_key": "hp-field-house",
+      "research_venue_id": "VEN-000084",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hp-field-house"
+    },
+    {
+      "canonical_name": "Baha Mar Convention Center",
+      "final_venue_id": "VEN-000267",
+      "final_venue_key": "baha-mar-convention-center",
+      "research_venue_id": "VEN-000267",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "baha-mar-convention-center"
+    },
+    {
+      "canonical_name": "Mortgage Matchup Center",
+      "final_venue_id": "VEN-000065",
+      "final_venue_key": "footprint-center",
+      "research_venue_id": "VEN-000065",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "footprint-center"
+    },
+    {
+      "canonical_name": "TD Arena",
+      "final_venue_id": "VEN-000280",
+      "final_venue_key": "td-arena",
+      "research_venue_id": "VEN-000280",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "td-arena"
+    },
+    {
+      "canonical_name": "Barclays Center",
+      "final_venue_id": "VEN-000020",
+      "final_venue_key": "barclays-center",
+      "research_venue_id": "VEN-000020",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "barclays-center"
+    },
+    {
+      "canonical_name": "Sears Centre",
+      "final_venue_id": "VEN-000443",
+      "final_venue_key": "now-arena",
+      "research_venue_id": "VEN-000443",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "now-arena"
+    },
+    {
+      "canonical_name": "Bramlage Coliseum",
+      "final_venue_id": "VEN-000027",
+      "final_venue_key": "bramlage-coliseum",
+      "research_venue_id": "VEN-000027",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bramlage-coliseum"
+    },
+    {
+      "canonical_name": "Chiles Center",
+      "final_venue_id": "VEN-000643",
+      "final_venue_key": "chiles-center",
+      "research_venue_id": "VEN-000643",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "chiles-center"
+    },
+    {
+      "canonical_name": "John Paul Jones Arena",
+      "final_venue_id": "VEN-000317",
+      "final_venue_key": "john-paul-jones-arena",
+      "research_venue_id": "VEN-000317",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "john-paul-jones-arena"
+    },
+    {
+      "canonical_name": "Assembly Hall",
+      "final_venue_id": "VEN-000186",
+      "final_venue_key": "simon-skjodt-assembly-hall",
+      "research_venue_id": "VEN-000186",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "simon-skjodt-assembly-hall"
+    },
+    {
+      "canonical_name": "Springfield Civic Center",
+      "final_venue_id": "VEN-000326",
+      "final_venue_key": "springfield-civic-center",
+      "research_venue_id": "VEN-000326",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "springfield-civic-center"
+    },
+    {
+      "canonical_name": "Stan Sheriff Center",
+      "final_venue_id": "VEN-000194",
+      "final_venue_key": "stan-sheriff-center",
+      "research_venue_id": "VEN-000194",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "stan-sheriff-center"
+    },
+    {
+      "canonical_name": "Show Me Center",
+      "final_venue_id": "VEN-001218",
+      "final_venue_key": "show-me-center",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "show-me-center"
+    },
+    {
+      "canonical_name": "Hilton Coliseum",
+      "final_venue_id": "VEN-000079",
+      "final_venue_key": "hilton-coliseum",
+      "research_venue_id": "VEN-000079",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hilton-coliseum"
+    },
+    {
+      "canonical_name": "Hammons Student Center",
+      "final_venue_id": "VEN-000562",
+      "final_venue_key": "hammons-student-center",
+      "research_venue_id": "VEN-000562",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hammons-student-center"
+    },
+    {
+      "canonical_name": "Winthrop Coliseum",
+      "final_venue_id": "VEN-000672",
+      "final_venue_key": "winthrop-coliseum",
+      "research_venue_id": "VEN-000672",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "winthrop-coliseum"
+    },
+    {
+      "canonical_name": "UTC Arena",
+      "final_venue_id": "VEN-000697",
+      "final_venue_key": "utc-arena",
+      "research_venue_id": "VEN-000697",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "utc-arena"
+    },
+    {
+      "canonical_name": "Pan American Center",
+      "final_venue_id": "VEN-000322",
+      "final_venue_key": "pan-american-center",
+      "research_venue_id": "VEN-000322",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "pan-american-center"
+    },
+    {
+      "canonical_name": "Gersten Pavilion",
+      "final_venue_id": "VEN-000379",
+      "final_venue_key": "gersten-pavilion",
+      "research_venue_id": "VEN-000379",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "gersten-pavilion"
+    },
+    {
+      "canonical_name": "Mitchell Center",
+      "final_venue_id": "VEN-000719",
+      "final_venue_key": "mitchell-center",
+      "research_venue_id": "VEN-000719",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mitchell-center"
+    },
+    {
+      "canonical_name": "Cadence Bank Arena",
+      "final_venue_id": "VEN-000244",
+      "final_venue_key": "cadence-bank-arena",
+      "research_venue_id": "VEN-000244",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "cadence-bank-arena"
+    },
+    {
+      "canonical_name": "Kaiser Permanente Arena",
+      "final_venue_id": "VEN-000397",
+      "final_venue_key": "kaiser-permanente-arena",
+      "research_venue_id": "VEN-000397",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "kaiser-permanente-arena"
+    },
+    {
+      "canonical_name": "Hearnes Center",
+      "final_venue_id": "VEN-000077",
+      "final_venue_key": "hearnes-center",
+      "research_venue_id": "VEN-000077",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hearnes-center"
+    },
+    {
+      "canonical_name": "Loos Fieldhouse",
+      "final_venue_id": "VEN-001219",
+      "final_venue_key": "loos-fieldhouse",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "loos-fieldhouse"
+    },
+    {
+      "canonical_name": "Market Square Arena",
+      "final_venue_id": "VEN-000125",
+      "final_venue_key": "market-square-arena",
+      "research_venue_id": "VEN-000125",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "market-square-arena"
+    },
+    {
+      "canonical_name": "Yuengling Center",
+      "final_venue_id": "VEN-000238",
+      "final_venue_key": "yuengling-center",
+      "research_venue_id": "VEN-000238",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "yuengling-center"
+    },
+    {
+      "canonical_name": "Bank OZK Arena",
+      "final_venue_id": "VEN-001220",
+      "final_venue_key": "bank-ozk-arena",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "bank-ozk-arena"
+    },
+    {
+      "canonical_name": "Beaumont Civic Center",
+      "final_venue_id": "VEN-001221",
+      "final_venue_key": "beaumont-civic-center",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "beaumont-civic-center"
+    },
+    {
+      "canonical_name": "Cajundome",
+      "final_venue_id": "VEN-001209",
+      "final_venue_key": "cajundome",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "cajundome"
+    },
+    {
+      "canonical_name": "Don Haskins Center",
+      "final_venue_id": "VEN-000325",
+      "final_venue_key": "don-haskins-center",
+      "research_venue_id": "VEN-000325",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "don-haskins-center"
+    },
+    {
+      "canonical_name": "E.A. Diddle Arena",
+      "final_venue_id": "VEN-000059",
+      "final_venue_key": "e-a-diddle-arena",
+      "research_venue_id": "VEN-000059",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "e-a-diddle-arena"
+    },
+    {
+      "canonical_name": "Hirsch Memorial Coliseum",
+      "final_venue_id": "VEN-000738",
+      "final_venue_key": "hirsch-memorial-coliseum",
+      "research_venue_id": "VEN-000738",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hirsch-memorial-coliseum"
+    },
+    {
+      "canonical_name": "Lakefront Arena",
+      "final_venue_id": "VEN-000367",
+      "final_venue_key": "lakefront-arena",
+      "research_venue_id": "VEN-000367",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lakefront-arena"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Murphy Center",
+      "final_venue_id": "VEN-000144",
+      "final_venue_key": "murphy-center",
+      "research_venue_id": "VEN-000144",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "murphy-center"
+    },
+    {
+      "canonical_name": "Ford Center at The Star",
+      "final_venue_id": "VEN-001201",
+      "final_venue_key": "provisional-ford-center-at-the-star-frisco",
+      "research_venue_id": "VEN-001201",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "provisional-ford-center-at-the-star-frisco"
+    },
+    {
+      "canonical_name": "UTSA Convocation Center",
+      "final_venue_id": "VEN-001011",
+      "final_venue_key": "utsa-convocation-center",
+      "research_venue_id": "VEN-001011",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "utsa-convocation-center"
+    },
+    {
+      "canonical_name": "Thomas Assembly Center",
+      "final_venue_id": "VEN-000867",
+      "final_venue_key": "thomas-assembly-center",
+      "research_venue_id": "VEN-000867",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "thomas-assembly-center"
+    },
+    {
+      "canonical_name": "Lake Charles Civic Center",
+      "final_venue_id": "VEN-001222",
+      "final_venue_key": "lake-charles-civic-center",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "lake-charles-civic-center"
+    },
+    {
+      "canonical_name": "Indian Field House",
+      "final_venue_id": "VEN-000586",
+      "final_venue_key": "indian-field-house-arkansas-state",
+      "research_venue_id": "VEN-000586",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "indian-field-house-arkansas-state"
+    },
+    {
+      "canonical_name": "Montagne Center",
+      "final_venue_id": "VEN-000581",
+      "final_venue_key": "montagne-center",
+      "research_venue_id": "VEN-000581",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "montagne-center"
+    },
+    {
+      "canonical_name": "William R. Johnson Coliseum",
+      "final_venue_id": "VEN-000941",
+      "final_venue_key": "william-r-johnson-coliseum",
+      "research_venue_id": "VEN-000941",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "william-r-johnson-coliseum"
+    },
+    {
+      "canonical_name": "b1Bank Fant Coliseum",
+      "final_venue_id": "VEN-001013",
+      "final_venue_key": "b1bank-fant-coliseum",
+      "research_venue_id": "VEN-001013",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "b1bank-fant-coliseum"
+    },
+    {
+      "canonical_name": "Municipal Auditorium",
+      "final_venue_id": "VEN-000143",
+      "final_venue_key": "municipal-auditorium-kc",
+      "research_venue_id": "VEN-000143",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "municipal-auditorium-kc"
+    },
+    {
+      "canonical_name": "Dal-Hi Gymnasium",
+      "final_venue_id": "VEN-001223",
+      "final_venue_key": "dal-hi-gymnasium-dallas",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "dal-hi-gymnasium-dallas"
+    },
+    {
+      "canonical_name": "Jon M. Huntsman Center",
+      "final_venue_id": "VEN-000097",
+      "final_venue_key": "jon-m-huntsman-center",
+      "research_venue_id": "VEN-000097",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "jon-m-huntsman-center"
+    },
+    {
+      "canonical_name": "Smoothie King Center",
+      "final_venue_id": "VEN-000188",
+      "final_venue_key": "smoothie-king-center",
+      "research_venue_id": "VEN-000188",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "smoothie-king-center"
+    },
+    {
+      "canonical_name": "Paycom Center",
+      "final_venue_id": "VEN-000162",
+      "final_venue_key": "paycom-center",
+      "research_venue_id": "VEN-000162",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "paycom-center"
+    },
+    {
+      "canonical_name": "Sanford Coyote Sports Center",
+      "final_venue_id": "VEN-001224",
+      "final_venue_key": "sanford-coyote-sports-center",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "sanford-coyote-sports-center"
+    },
+    {
+      "canonical_name": "War Memorial Gymnasium",
+      "final_venue_id": "VEN-000523",
+      "final_venue_key": "war-memorial-gymnasium-san-francisco",
+      "research_venue_id": "VEN-000523",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "war-memorial-gymnasium-san-francisco"
+    },
+    {
+      "canonical_name": "Lucas Oil Stadium",
+      "final_venue_id": "VEN-000120",
+      "final_venue_key": "lucas-oil-stadium",
+      "research_venue_id": "VEN-000120",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lucas-oil-stadium"
+    },
+    {
+      "canonical_name": "Gainbridge Fieldhouse",
+      "final_venue_id": "VEN-000070",
+      "final_venue_key": "gainbridge-fieldhouse",
+      "research_venue_id": "VEN-000070",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "gainbridge-fieldhouse"
+    },
+    {
+      "canonical_name": "Gallagher-Iba Arena",
+      "final_venue_id": "VEN-000072",
+      "final_venue_key": "gallagher-iba-arena",
+      "research_venue_id": "VEN-000072",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "gallagher-iba-arena"
+    },
+    {
+      "canonical_name": "Orleans Arena",
+      "final_venue_id": "VEN-000356",
+      "final_venue_key": "orleans-arena",
+      "research_venue_id": "VEN-000356",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "orleans-arena"
+    },
+    {
+      "canonical_name": "Pete Maravich Assembly Center",
+      "final_venue_id": "VEN-000163",
+      "final_venue_key": "pete-maravich-assembly-center",
+      "research_venue_id": "VEN-000163",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "pete-maravich-assembly-center"
+    },
+    {
+      "canonical_name": "Walsh Gymnasium",
+      "final_venue_id": "VEN-000868",
+      "final_venue_key": "walsh-gymnasium-seton-hall",
+      "research_venue_id": "VEN-000868",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "walsh-gymnasium-seton-hall"
+    },
+    {
+      "canonical_name": "Hinkle Fieldhouse",
+      "final_venue_id": "VEN-000080",
+      "final_venue_key": "hinkle-fieldhouse",
+      "research_venue_id": "VEN-000080",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hinkle-fieldhouse"
+    }
+  ],
+  "venue_reconciliation": null
+}
