@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0064",
+  "parent_receipt": "df9d2362b5b912c340d1cc2ac8c248378d2e5c58",
+  "stage": "STAGE_7",
+  "status": "CORRECTED_EXACT_CANDIDATE_REHEARSAL_SUBMITTED",
+  "protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "control_sha": "a48bab67a9912a602383af12cf385f0616e65ee5",
+  "pr": {
+    "number": 828,
+    "head": "6362a575030eb0e6801cb8e670c991196e7a4dc7",
+    "ci_pass": [
+      49312128916,
+      49312128982,
+      49312128913
+    ],
+    "stage2_ci_applicability_blocked": 49312129140
+  },
+  "first_candidate": {
+    "request": "1f6c3e7df7d91b4566cc56bcd9eb94bfbda46a3d",
+    "run": 49313411540,
+    "regression": "PASS",
+    "remote_runtime_and_input_authentication": "PASS: genuine full Git checkout, exact inputs and runtime authenticated; permanent writer reached season accounting after baseline, source, opponent and venue validations",
+    "writer": "FAIL: expansion-season-accounting.csv line 13 has invalid game count",
+    "independent_verification": "SKIPPED",
+    "historical_validation_failure": false,
+    "disposition": "Mechanical identified-count projection corrected in 0063; no change to validator, accepted games, accepted uncertainty or input other members."
+  },
+  "corrected_candidate": {
+    "request": "607ddbadcdad4c0a30e212a3ed8fb39235e322e7",
+    "branch": "research/checkpoint-transport-requests/stage7/candidate-validation",
+    "tree": "95890871e292139a0dcce3d5b8c8e31a61cad788",
+    "runtime_unchanged": true,
+    "input_commit": "df9d2362b5b912c340d1cc2ac8c248378d2e5c58",
+    "input_sha256": "b969c981b3f5384608c994ea846f60deba37f9d766ad9472b9d6976d851b9b6e",
+    "input_blob": "aca0d73765a6c59c851dcc13d185694e51580fba",
+    "runs": [
+      {
+        "id": 49316284848,
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "request_ref_update": "expected-head CAS on reserved isolated request ref; prior immutable request and failure retained"
+  },
+  "preservation": {
+    "games": 1462,
+    "recovered_dates": 103,
+    "unestablished_activity_positions": 13,
+    "dormant_positions": 1,
+    "active_positions": 66,
+    "historical_changes": 0
+  },
+  "next": "Adopt exact corrected candidate result. If writer and independent verifier pass, preserve artifact and exact witness; resolve only the demonstrated Stage 2 CI applicability issue with narrow exact evidence-bound Research-only route and positive/negative regression, preserve all other checks. No merge until Control Center coordination. No new Research or bundle transport.",
+  "stage7_complete": false,
+  "freeze_emitted": false,
+  "candidate_ready": false,
+  "protected_main_mutations": false,
+  "implementation_authorized": false
+}
