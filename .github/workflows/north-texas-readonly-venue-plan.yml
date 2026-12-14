@@ -1,0 +1,51 @@
+name: North Texas one-time read-only venue plan
+on:
+  push:
+    branches: [transport/north-texas-venue-plan-0001]
+    paths: [.github/workflows/north-texas-readonly-venue-plan.yml]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 49393e3b430559200a5b06f44637a8e48390d1d4
+          persist-credentials: false
+      - name: Authenticate and execute permanent read-only planner
+        shell: bash
+        run: |
+          set -euo pipefail
+          main=49393e3b430559200a5b06f44637a8e48390d1d4
+          test "$(git rev-parse HEAD)" = "$main"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$main"
+          test -z "$(git status --porcelain --untracked-files=all)"
+          spec=data/reconciliation/venue-identity-maintenance/north-texas-fant-ewing.json
+          test ! -e "$spec"
+          mkdir -p "$(dirname "$spec")" "$RUNNER_TEMP/north-texas-venue-plan"
+          printf '%s' 'ewogICJzY2hlbWFfdmVyc2lvbiI6IDEsCiAgIm1lcmdlcyI6IFsKICAgIHsKICAgICAgInN1cnZpdm9yX3ZlbnVlX2lkIjogIlZFTi0wMDEwMTMiLAogICAgICAiYWJzb3JiZWRfdmVudWVfaWQiOiAiVkVOLTAwMTAzNyIsCiAgICAgICJyZXNvbHV0aW9uX2Jhc2lzIjogIkNvbnRyb2wgQ2VudGVyIGFwcHJvdmVkIHNhbWUgcGh5c2ljYWwgYjFCYW5rIEZhbnQgQ29saXNldW0gLyBGYW50LUV3aW5nIENvbGlzZXVtLCBNb25yb2UsIExvdWlzaWFuYSwgYXQgTm9ydGggVGV4YXMgU3RhZ2UgMSBzZXF1ZW5jZSAxMDA5OiBcIkFwcHJvdmVkIGFsbCB0aHJlZS4gUHJvY2VlZFwiLiBQcmVzZXJ2ZSBib3RoIG5hbWVzLCBhbGwgaGlzdG9yaWNhbCBnYW1lIGZhY3RzLCBzb3VyY2UgZXZpZGVuY2UsIGFuZCBleGlzdGluZyBnZW9ncmFwaHk7IHJldGFpbiBWRU4tMDAxMDEzIGFuZCBhYnNvcmIgVkVOLTAwMTAzNy4iCiAgICB9CiAgXSwKICAiZ2VvZ3JhcGh5X2NvcnJlY3Rpb25zIjogW10KfQo=' | base64 -d > "$spec"
+          echo "184ec7041beabfea92bd49622135d181e273631bff29265656cbf164da3fbf97  $spec" | sha256sum -c -
+          cp "$spec" "$RUNNER_TEMP/north-texas-venue-plan/spec.json"
+          sha256sum tools/venue_identity_transaction.py | tee "$RUNNER_TEMP/north-texas-venue-plan/planner-tool-sha256.txt"
+          set +e
+          python3 tools/venue_identity_transaction.py plan "$spec" --output "$RUNNER_TEMP/north-texas-venue-plan/plan.json" 2>&1 | tee "$RUNNER_TEMP/north-texas-venue-plan/planner.log"
+          result=${PIPESTATUS[0]}
+          set -e
+          if test -f "$RUNNER_TEMP/north-texas-venue-plan/plan.json"; then
+            cat "$RUNNER_TEMP/north-texas-venue-plan/plan.json"
+            sha256sum "$RUNNER_TEMP/north-texas-venue-plan/plan.json"
+          fi
+          test "$(git rev-parse HEAD)" = "$main"
+          git diff --exit-code HEAD --
+          test "$(git status --porcelain --untracked-files=all)" = "?? $spec"
+          exit "$result"
+      - name: Preserve read-only plan evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: north-texas-fant-ewing-plan-49393e3b
+          path: ${{ runner.temp }}/north-texas-venue-plan/
+          if-no-files-found: error
+          retention-days: 14
