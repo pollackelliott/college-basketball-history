@@ -1,0 +1,25 @@
+{
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/reconciliation/venue-identity-maintenance/north-texas-fant-ewing.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/loyola-chicago/venues.csv",
+    "site/data/teams/loyola-chicago.json"
+  ],
+  "exact_replay_tree": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_VENUE_IDENTITY_MAINTENANCE_VERIFICATION",
+  "plan_sha256": "d890015265c8102911a773bb901160279dbb7bf4b6bbb04c837d5bf8d990b987",
+  "protected_main_sha": "49393e3b430559200a5b06f44637a8e48390d1d4",
+  "remote_venue_maintenance_equivalence": "PASS",
+  "repository_spec_sha256": "184ec7041beabfea92bd49622135d181e273631bff29265656cbf164da3fbf97",
+  "repository_validation": "PASS",
+  "request_id": "north-texas-venue-maintenance-0001",
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "site_data_freshness": "PASS",
+  "target_branch": "maintenance/north-texas-fant-ewing",
+  "target_predecessor_sha": null,
+  "target_sha": "705fa9c86c4d8f5a10e16ebe2204046bb7312123",
+  "target_tree_sha": "8895f45b0dfdf5cbd76204d0d3567a45687a15da"
+}
