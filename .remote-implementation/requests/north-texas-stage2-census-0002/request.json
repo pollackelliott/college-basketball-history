@@ -1,0 +1,44 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from north-texas-phase0-0002",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "expected_protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "integration_freeze_sha256": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/north-texas/north-texas-phase0-0002/successor-manifest.json",
+    "sha256": "ea9f64b5962c30a539c8b9afdb880946fac9953eeb5b799932dd1c7ff7ee2b35"
+  },
+  "previous_control_state_commit": "fe0e43b1edae867a5c72673d9ef5159a73ccb35e",
+  "previous_control_state_sha256": "93b8b605d3446ebcce0486e615162cbc2f467fcd05fafcf44bc1bfa316ac67d0",
+  "request_id": "north-texas-stage2-census-0002",
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+  "target_branch": "data/north-texas-onboarding",
+  "target_sha": "925416d7b6735252b67104158aaaca56e71a8284"
+}

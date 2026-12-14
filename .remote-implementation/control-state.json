@@ -1054,18 +1054,19 @@
     "north-texas-stage1-inventory-0001",
     "north-texas-venue-maintenance-0001",
     "north-texas-stage1-inventory-0002",
-    "north-texas-phase0-0002"
+    "north-texas-phase0-0002",
+    "north-texas-stage2-census-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "north-texas-stage2-census-0002",
+  "active_request_sha256": "84fe98c6ff1bfdb4aa115845be5b64c82c54f4a45421b50cf23de96be7bd5b6b",
+  "active_school_key": "north-texas",
+  "active_target_branch": "data/north-texas-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2101,8 +2102,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/north-texas/north-texas-phase0-0002/writeahead-manifest.json",
     "writeahead_manifest_sha256": "e5d3036f2ac85c7bc81326cf6f6a146bffd7de2b8148784ceb3f202e0fb2a076"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49220587605",
+  "lock_acquisition_request_commit": "3d1df7ba0ce74919c1787bccfb31780cbb46258d",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
