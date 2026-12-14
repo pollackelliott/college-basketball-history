@@ -1,0 +1,57 @@
+{
+  "checkpoint": "0089",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "status": "STAGE_4_COMPLETE_OWNER_NON_D1_SANITY_SCAN_READY",
+  "parent_checkpoint": "eb3cd43b5ea34bbbb15fff1d238a1f7b3e9fda6c",
+  "protected_main_sha": "52700c6efb77a4e0769eb9513c3e1ea09efa11e2",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "repair": {
+    "pr": 825,
+    "base": "480c83d6edb5a116255355359b82dbef445ff66b",
+    "head": "3639c8b98339542bc844b4c2131434d048115c57",
+    "merge": "52700c6efb77a4e0769eb9513c3e1ea09efa11e2",
+    "tree": "5574b448c08268bf96eafd1bd7e004c701c9efe5",
+    "candidate_run": 49380300637,
+    "normal_ci": [
+      49380258414,
+      49380258481,
+      49380258410
+    ],
+    "exact_parents_and_tree": "PASS"
+  },
+  "permanent": {
+    "request": "6504b3bbdee6f21012f669a09904f9940402c9af",
+    "run_id": 49383305336,
+    "independent_job": 151989387044,
+    "artifact_id": 16804248189,
+    "artifact_sha256": "4423559ec88bfd6b35e2dc5c36b866607cbc1f50e23e5de0736bbc460e162c38",
+    "validation_mode": "STAGE4_AUTHOR",
+    "regression": "PASS",
+    "authoring": "PASS",
+    "independent_verification": "PASS",
+    "repository_mutations": 0
+  },
+  "authority": {
+    "transport_commit": "a4d0d8027d1d7212f10b492a463abcec7dced89a",
+    "original_zip_sha256": "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0",
+    "six_file_package_sha256": "15a59fccfa22ed84af2797ed0cede718b6318800b9de6011afe4336105664bf5",
+    "games": 254,
+    "non_d1_owner_scan_distinct_identities": 42,
+    "non_d1_owner_scan_games": 180
+  },
+  "terminal_checkpoint": {
+    "sha256": "44607765c27c779d22baf512e50707037c12b16a46ba6d564b4659bce2760c90",
+    "manifest_sha256": "88631aefcd3735e2a57708a987e4784237809624335daf8a2881a6ed3fb673ae",
+    "bytes": 15394523,
+    "library_file_id": "libfile_1ec7f18b778481919d4387c3e508034b",
+    "file_id": "file_00000000a4bc8212af083003e39e3fc1",
+    "library_path": "/boise-state-stage4-checkpoint-0089.zip",
+    "verification": "Exact verified terminal ZIP extracted without alteration from successful permanent workflow artifact and SHA-256 independently matched before Library preservation."
+  },
+  "stage3b_complete": true,
+  "stage4_complete": true,
+  "stage5_started": false,
+  "stage5_authorized": false,
+  "next": "Stop at Stage 5 authorization boundary. On owner Proceed, use exact terminal checkpoint to present required NON_D1 owner sanity scan; no automatic Freeze or Implementation."
+}
