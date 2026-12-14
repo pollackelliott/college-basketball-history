@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0069",
+  "parent_receipt": "3040f0d6acbb235a5c7130ce92c2bcebdf9a98c5",
+  "stage": "STAGE_7",
+  "status": "INDEPENDENTLY_VERIFIED_CANDIDATE_READY_CONTROL_CENTER_MERGE_HOLD",
+  "protected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+  "control": {
+    "sha": "9c12bed628d9342a4f023be69647923215fddfd9",
+    "sequence": 1021,
+    "north_texas_exclusive_implementation_retained": true
+  },
+  "pr": {
+    "number": 828,
+    "head": "f1cb98517a5369461860ce298203193429f67bc2",
+    "tree": "1aa332617cb6ab5c8bc6c331468f5931529518a4",
+    "parent": "f764c3e6060b9b30c20bc4700e203609239878e9",
+    "base": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+    "mergeable": true,
+    "merged": false,
+    "ci_pass": [
+      49338980602,
+      49338980577,
+      49338980548,
+      49338980580
+    ],
+    "stage2_applicability": {
+      "job": 151828589137,
+      "exact_scope": "PASS",
+      "final_disjoint_recheck": "PASS",
+      "explicit_and_mixed_replay_preserved": true
+    }
+  },
+  "candidate": {
+    "proof_commit": "418c91aeaedcd2e1a89461ca3600734e13729f09",
+    "request": "323a9b5d3a5339ad2bb0837065a64c985785eae8",
+    "runtime": "f764c3e6060b9b30c20bc4700e203609239878e9",
+    "run": 49322564886,
+    "artifact": 16773892409,
+    "archive_sha256": "106beb392b57121579090fb2da3ab68b0a0f8d1e9076f9397ad86cdd2f77fb25",
+    "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+    "manifest_sha256": "d68ad8e2df7466f5ef9d36c735358a9ff3d72092212a015424767b71a2b717be",
+    "library_file_id": "libfile_f438745e1d2c819187bd56a238b74cf9",
+    "source_games_sha256": "2035371208a05650aaae7a7b6ddd33f1ea2779e50488cf3ee14ff00cf9e9fc24",
+    "author": "PASS",
+    "independent_verifier": "PASS",
+    "runtime_unchanged_by_routing_successor": true,
+    "candidate_only": true
+  },
+  "preservation": {
+    "games": 1462,
+    "recovered_dates": 103,
+    "unknown_dates": 439,
+    "historical_changes": 0,
+    "owner_scan_approval": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad"
+  },
+  "candidate_ready": true,
+  "protected_main_mutations": false,
+  "merge_authorized": false,
+  "stage7_complete": false,
+  "freeze_emitted": false,
+  "implementation_authorized": false,
+  "next": "STOP at candidate-ready boundary. Control Center must coordinate bounded merge window and authorize guarded merge. After separate authorization, authenticate exact current main and PR, preserve evidence, independently verify merge parents/tree; execute permanent Stage 7 writer and independent verifier under merged-main mode. No Implementation authorization."
+}
