@@ -1,5 +1,6 @@
 import io
 import json
+import subprocess
 import tempfile
 import unittest
 import zipfile
@@ -9,7 +10,8 @@ from unittest.mock import patch
 from research_stage7_runner import (
     bind_inputs, validate_request, sha, zip_members, independent_verify,
     REQ_KEYS, STATUS, CANDIDATE_REF, CANDIDATE_PATHS,
-    VENUE_ROLE_COMPATIBILITY_PATHS, authenticate_runtime,
+    VENUE_ROLE_COMPATIBILITY_PATHS, authenticate_runtime, candidate_ref,
+    require_compatible_main, ACCOUNTING_REGISTRY,
 )
 
 
@@ -165,6 +167,9 @@ class Stage7RunnerTests(unittest.TestCase):
                  patch("research_stage7_runner.git",return_value=b"exact"), \
                  patch("research_stage7_runner.subprocess.run"):
                 authenticate_runtime(repo,req,CANDIDATE_REF)
+                authenticate_runtime(repo,req,candidate_ref(req))
+                with self.assertRaises(ValueError):
+                    authenticate_runtime(repo,req,candidate_ref(req).replace('/sample/', '/other/'))
                 changed = VENUE_ROLE_COMPATIBILITY_PATHS
                 authenticate_runtime(repo,req,CANDIDATE_REF)
                 changed = VENUE_ROLE_COMPATIBILITY_PATHS | {"schools/boise-state/venues.csv"}
@@ -176,9 +181,71 @@ class Stage7RunnerTests(unittest.TestCase):
                 changed = CANDIDATE_PATHS
                 with self.assertRaises(ValueError):
                     authenticate_runtime(repo,req,CANDIDATE_REF+"-wrong")
-                with patch("research_stage7_runner.live_main",return_value="d"*40):
+                with patch("research_stage7_runner.require_compatible_main",side_effect=ValueError("incompatible main")):
                     with self.assertRaises(ValueError):
                         authenticate_runtime(repo,req,CANDIDATE_REF)
+
+    def test_stage7_main_compatibility_real_git_history(self):
+        req, *_ = fixture()
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            def g(*args):
+                return subprocess.check_output(["git", "-C", tmp, *args], stderr=subprocess.DEVNULL).decode().strip()
+            def write(path, value):
+                dest = repo / path
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                dest.write_text(value)
+            def commit(message):
+                g("add", ".")
+                g("commit", "-m", message)
+                return g("rev-parse", "HEAD")
+            g("init", "-b", "main")
+            g("config", "user.email", "test@example.invalid")
+            g("config", "user.name", "test")
+            g("remote", "add", "origin", tmp)
+            registry = {"schema_version": 1,
+                        "authority_type": "OWNER_APPROVED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT",
+                        "cases": [{"school_key": "sample", "owner_disposition": "original"}]}
+            write(ACCOUNTING_REGISTRY, json.dumps(registry))
+            write("data/reference/programs.csv", "program_key,name\nsample,Sample\nother,Other\n")
+            write("tools/research_stage7_runner.py", "runtime")
+            write("docs/research-portable-execution.md", "policy")
+            bound = commit("bound")
+            req["protected_main_sha"] = bound
+            def check(observed):
+                with patch("research_stage7_runner.live_main", return_value=observed):
+                    return require_compatible_main(repo, req)
+            self.assertEqual(check(bound), bound)
+            write("schools/other/source-games.csv", "new data")
+            write("data/canonical/games.csv", "new canonical")
+            write("data/reference/programs.csv", "program_key,name\nsample,Sample\nother,Updated\n")
+            write("site/data/programs.json", "{}")
+            registry["cases"].append({"school_key": "other", "owner_disposition": "new"})
+            write(ACCOUNTING_REGISTRY, json.dumps(registry))
+            compatible = commit("unrelated integration")
+            self.assertEqual(check(compatible), compatible)
+            for path, value, reason in (
+                ("schools/sample/source-games.csv", "bad", "target school package"),
+                ("data/reference/programs.csv", "program_key,name\nsample,Changed\nother,Updated\n", "target reference authority"),
+                (ACCOUNTING_REGISTRY, json.dumps({**registry, "cases": [{"school_key":"sample", "owner_disposition":"changed"}]}), "target accounting authority"),
+                ("tools/research_stage7_runner.py", "new runtime", "unclassified/runtime/policy"),
+                ("docs/research-portable-execution.md", "new policy", "unclassified/runtime/policy"),
+                ("data/reference/unknown-authority.csv", "new", "unclassified/runtime/policy"),
+            ):
+                g("reset", "--hard", compatible)
+                write(path, value)
+                moved = commit("incompatible")
+                with self.assertRaisesRegex(ValueError, reason):
+                    check(moved)
+            g("reset", "--hard", compatible)
+            g("checkout", "-b", "side", bound)
+            write("site/side.txt", "side")
+            side = commit("side")
+            g("checkout", "main")
+            g("merge", "--no-ff", "side", "-m", "merge side")
+            req["protected_main_sha"] = side
+            with self.assertRaisesRegex(ValueError, "first-parent"):
+                check(g("rev-parse", "HEAD"))
 
     def test_independent_rejects_substituted_payload_before_verifier(self):
         req, files, receipt, owner = fixture()
