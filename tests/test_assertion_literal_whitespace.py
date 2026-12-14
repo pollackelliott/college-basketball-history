@@ -1,0 +1,88 @@
+"""Regression for literal multiline evidence versus structural whitespace."""
+import csv
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+from onboard_school import whitespace_errors
+
+
+class AssertionLiteralWhitespaceTests(unittest.TestCase):
+    fields = ["source_program_key", "source_game_id", "notes", "raw_text", "match_method"]
+
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.repo = Path(self.temp.name)
+        self.source = self.repo / "schools/example/source-games.csv"
+        self.source.parent.mkdir(parents=True)
+        self.relative = "data/evidence/game-assertions-0002.csv"
+        self.assertions = self.repo / self.relative
+        self.assertions.parent.mkdir(parents=True)
+
+    def write(self, path, rows, ending="\n"):
+        with path.open("w", encoding="utf-8", newline="") as handle:
+            writer = csv.writer(handle, lineterminator=ending)
+            writer.writerow(self.fields)
+            writer.writerows(rows)
+
+    def row(self, literal, notes="", method="exact"):
+        return ["example", "G-1", notes, literal, method]
+
+    def test_exact_frozen_literal_preserved_for_legacy_and_shard(self):
+        literal = 'Baylor\t\n"quoted",  \nW 73-54'
+        row = self.row(literal)
+        self.write(self.source, [row])
+        for relative in (self.relative, "data/evidence/game-assertions.csv"):
+            for ending in ("\n", "\r\n"):
+                with self.subTest(relative=relative, ending=ending):
+                    path = self.repo / relative
+                    self.write(path, [row], ending)
+                    before = path.read_bytes()
+                    self.assertEqual(whitespace_errors(self.repo, [relative]), [])
+                    self.assertEqual(path.read_bytes(), before)
+
+    def test_unbacked_literal_fails(self):
+        self.write(self.source, [self.row("Baylor\nW 73-54")])
+        self.write(self.assertions, [self.row("Baylor\t\nW 73-54")])
+        self.assertEqual(whitespace_errors(self.repo, [self.relative]),
+                         [f"{self.relative}:2"])
+
+    def test_other_field_and_record_whitespace_still_fail(self):
+        row = self.row("Baylor\t\nW 73-54", "not literal \ncontinued", "exact ")
+        self.write(self.source, [row])
+        self.write(self.assertions, [row])
+        self.assertEqual(whitespace_errors(self.repo, [self.relative]),
+                         [f"{self.relative}:2", f"{self.relative}:4"])
+
+    def test_malformed_record_fails(self):
+        row = self.row("Baylor\t\nW 73-54")
+        self.write(self.source, [row])
+        self.write(self.assertions, [row])
+        self.assertions.write_bytes(
+            self.assertions.read_bytes().replace(b'54",exact', b'54" ,exact')
+        )
+        self.assertEqual(whitespace_errors(self.repo, [self.relative]),
+                         [f"{self.relative}:2"])
+
+    def test_duplicate_source_identity_fails(self):
+        row = self.row("Baylor\t\nW 73-54")
+        self.write(self.source, [row, row])
+        self.write(self.assertions, [row])
+        self.assertEqual(whitespace_errors(self.repo, [self.relative]),
+                         [f"{self.relative}:2"])
+
+    def test_unrelated_csv_and_text_remain_strict(self):
+        relative = "unrelated.csv"
+        row = self.row("Baylor\t\nW 73-54")
+        self.write(self.source, [row])
+        self.write(self.repo / relative, [row])
+        (self.repo / "notes.md").write_bytes(b"ordinary text \n")
+        self.assertEqual(whitespace_errors(self.repo, [relative, "notes.md"]),
+                         ["unrelated.csv:2", "notes.md:1"])
+
+
+if __name__ == "__main__":
+    unittest.main()
