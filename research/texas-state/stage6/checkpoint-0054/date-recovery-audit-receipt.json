@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0054",
+  "parent_receipt": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad",
+  "stage": "STAGE_6",
+  "status": "PRE_FREEZE_SELF_CHALLENGE_ACTIVE_DATE_RECOVERY_CANDIDATES_VERIFIED",
+  "protected_main_sha": "6340578331e45485a1bbbd0bb953788d533d4994",
+  "stage4_checkpoint_sha256": "d427ffd3ca45be4010924dc677db7f298acd4ead32674215448ad49152b831d6",
+  "package_sha256": "00373b8289d31c97c22bf8674fb53d44ee2c66f9196f308d50ecb3f1783f3e9d",
+  "stage5_owner_approval": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad",
+  "initial_census": {
+    "games": 1462,
+    "unknown_exact_dates": 542,
+    "unknown_han": 389,
+    "home_missing_building": 80,
+    "unresolved_opponents": 0,
+    "home_blockers": 0,
+    "ncaa_rows": 0,
+    "material_site_gaps": 546,
+    "unaccounted_material_site_gaps": 0
+  },
+  "date_challenge": {
+    "concrete_opportunity": "Previously collected systematic reciprocal/institutional claims were used only for site research. Exact score, identity, season and date evidence may support dates independently without reopening scores, H/A/N or other facts.",
+    "candidate_games": 101,
+    "carried_claims": 134,
+    "source_families": {
+      "stage3a1-project-evidence-0023.json": 66,
+      "stage3a1-reciprocal-evidence-0025.json": 49,
+      "stage3a1-reciprocal-evidence-0026.json": 19
+    },
+    "by_opponent": {
+      "east-texas-a-m": 34,
+      "texas": 26,
+      "st-mary-s-texas": 16,
+      "north-texas": 11,
+      "houston": 7,
+      "stephen-f-austin": 4,
+      "st-edward-s": 3
+    },
+    "secondary_local_checks": "PASS: candidate IDs unique within full 1462 population; source objects present verbatim in manifested parent evidence; known scores/result/identity/season match; all carried candidate lists checked for differing dates on proposed IDs, zero found. This is local candidate verification, not a permanent acceptance certificate.",
+    "rejected_claim_counts": {
+      "no exact date": 100,
+      "nonunique identity": 40,
+      "full population ambiguous or date conflict": 11
+    },
+    "historical_fields_applied": 0,
+    "artifact": {
+      "path": "/texas-state-stage6-date-candidate-audit.json",
+      "sha256": "bf6eec9ce7702056b84ccbe781f72260754ac0322eadb6ed05382776f6e254e0",
+      "bytes": 206283,
+      "library_file_id": "libfile_cef67c2f0acc8191bb2743c0c38b08bd",
+      "file_id": "file_00000000d280821289d24bae17b3326e"
+    }
+  },
+  "preliminary_identity_checks": {
+    "current_registry_blob": "7476fbfae9a269326e5040e479a4da78b4668a64",
+    "non_d1_keys": 115,
+    "non_d1_current_d1_key_conflicts": 0,
+    "d1_keys": 44,
+    "d1_missing_from_current_d1_registry": 0,
+    "remaining": "Full exact display/alias and published opponent evidence challenge still required."
+  },
+  "preliminary_venue_checks": {
+    "local_physical_rows": 8,
+    "research_base_registry_blob": "7af7fb7aa5fc52c5e36b961686a5660061e1e708",
+    "current_registry_blob": "6225911eaba4d998e3c3a8f5eb5d082a35992ae9",
+    "exact_existing_id_reuses": 4,
+    "research_local_candidates": 4,
+    "remaining": "Confirm local candidate physical identities and all chronology/residual accounting; not terminal self-challenge."
+  },
+  "remaining": [
+    "Complete bounded systematic date challenge, including other concrete high-yield carried evidence where applicable, and review against prior accepted uncertainty.",
+    "Complete HOME/HAN/neutral/postseason and opponent/venue identity challenge based on manifested evidence and current-main reciprocal changes, not a new broad research project.",
+    "Apply supported recoveries in a consolidated exact successor, regenerate derived venue summaries if affected, re-run permanent Research acceptance. The exact package-bound partial-score authority in onboarding_hardening.py must not be bypassed; use existing exact date-successor digest pattern only when successor is independently verified. Preserve original 0040 and Stage 4 ZIPs and owner-approved scan.",
+    "Durably complete and verify Stage 6, then stop before Stage 7."
+  ],
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "protected_main_mutations": false,
+  "historical_changes": false
+}
