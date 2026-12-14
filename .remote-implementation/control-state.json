@@ -1051,18 +1051,19 @@
     "gonzaga-expansion-release-preview-0003",
     "gonzaga-expansion-release-gate2-approval-0001",
     "gonzaga-expansion-release-production-proof-0001",
-    "north-texas-stage1-inventory-0001"
+    "north-texas-stage1-inventory-0001",
+    "north-texas-venue-maintenance-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "49393e3b430559200a5b06f44637a8e48390d1d4",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:49213877971:1",
+  "active_operation": "VENUE_IDENTITY_MAINTENANCE",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "north-texas-venue-maintenance-0001",
+  "active_request_sha256": "dbd6ffad73a4d88eee976a230897dcac7cdfaba6dd5b5937fcae07a7d4d1319b",
+  "active_school_key": "north-texas",
+  "active_target_branch": "maintenance/north-texas-fant-ewing",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2090,8 +2091,11 @@
     "stage1_reconciliation_sha256": "e09c8fecd91e5932e5acee7566d6b6395f1194388e6a5fb6429836746a881a83",
     "stage1_status": "BLOCKED"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49213877971",
+  "lock_acquisition_request_commit": "af0a17719b7a5113bae43fe30a30b625b43d6510",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "LOCKED"
 }

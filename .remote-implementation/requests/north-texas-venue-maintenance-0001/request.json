@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "north-texas-venue-maintenance-0001",
+  "school_key": "north-texas",
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "previous_control_state_commit": "415e598cf202bdf5cabfab5f9f96c22b296edd69",
+  "previous_control_state_sha256": "5d835bb1a80654d1a42b1cdad40114c484f7c1198c563e730fe81a57bcd66340",
+  "expected_protected_main_sha": "49393e3b430559200a5b06f44637a8e48390d1d4",
+  "target_branch": "maintenance/north-texas-fant-ewing",
+  "venue_maintenance_spec": {
+    "path": ".remote-implementation/inputs/north-texas-venue-maintenance-0001/venue-maintenance-spec.json",
+    "sha256": "184ec7041beabfea92bd49622135d181e273631bff29265656cbf164da3fbf97"
+  },
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/north-texas-fant-ewing.json",
+  "expected_plan_sha256": "d890015265c8102911a773bb901160279dbb7bf4b6bbb04c837d5bf8d990b987",
+  "maintenance_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "spec_sha256": "184ec7041beabfea92bd49622135d181e273631bff29265656cbf164da3fbf97",
+    "authorization_basis": "Owner explicitly approved all three proposed Stage 1 resolutions and bounded venue maintenance: 'Approved all three. Proceed'. Retain VEN-001013, absorb VEN-001037, preserve both names, historical facts and source evidence. Permanent planner 49213158692 PASS; one canonical reference and marker, one school venue row, one name, zero assertions and NCAA evidence; no geography changes."
+  },
+  "creation_provenance": {
+    "origin": "North Texas Stage 1 checkpoint sequence 1009; exact-main permanent read-only planner run 49213158692.",
+    "authorization": "Explicit owner approval of consolidated shared-reference resolution and bounded venue maintenance. Independent exact-tree verification required. No Phase 0, Stage 2, owner gate, release, recovery or merge authority in this request."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": true,
+    "phase0_scope_supersession": false,
+    "release_presentation_refresh": false
+  }
+}
