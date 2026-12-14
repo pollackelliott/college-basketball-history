@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "north-texas-release-production-0001",
+  "school_key": "north-texas",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "59af6074aebdc868a6ccc4aae034e7e73b5e8ec8",
+  "previous_control_state_sha256": "b9e5638c9b784017c2bab29a87dce98679e92fe95df0c2479df958c356aca284",
+  "expected_protected_main_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "creation_provenance": {
+    "origin": "Fresh verified Gate 2 merge packet at checkpoint 1026; exact connector merge PR #830.",
+    "authorization": "Owner-approved final release continuation through independent Production proof; no new mutation."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": true
+  },
+  "target_branch": "data/north-texas-onboarding",
+  "target_sha": "611e5e19d9fe66be2c82e5941ef24131dfaa01be",
+  "pr_number": 830,
+  "merge_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/north-texas/north-texas-release-gate2-0001/checkpoint-manifest.json",
+    "sha256": "223a0c89a680cd858b691af3413682f1289a178c7399f8e1e5f91012a5cbcea4"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/north-texas/north-texas-release-gate2-0001/gate2-approval-verification.json",
+    "sha256": "b6b07f35969f1fae3a00462c0c1bb47da7624e97be2120d1917a9ded4243931a"
+  },
+  "approved_plan_hash": "49ece851e6eb6a638569545c087bc40f0237cbe92c4eaed79b56d83fc85aceaa",
+  "release_manifest_sha256": "37e9b1bd357ea2298475547c041958f63ac7b7f343c8345372e31e279c406b71"
+}
