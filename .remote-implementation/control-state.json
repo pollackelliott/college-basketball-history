@@ -1053,18 +1053,19 @@
     "gonzaga-expansion-release-production-proof-0001",
     "north-texas-stage1-inventory-0001",
     "north-texas-venue-maintenance-0001",
-    "north-texas-stage1-inventory-0002"
+    "north-texas-stage1-inventory-0002",
+    "north-texas-phase0-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:49219994916:1",
+  "active_operation": "PHASE0",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "north-texas-phase0-0002",
+  "active_request_sha256": "5d3d16095a4dd443f946729935b833d35c899259c5e3347063a7023984368faa",
+  "active_school_key": "north-texas",
+  "active_target_branch": "data/north-texas-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2094,8 +2095,11 @@
     "stage1_reconciliation_sha256": "08eb104cd3d9f5d9ca85a17affa0d39644127cdbdcddc90b4817e10e01b741ac",
     "stage1_status": "PASS"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49219994916",
+  "lock_acquisition_request_commit": "4261a224ef4c6d155bf9da651aad3536aa484cdf",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "LOCKED"
 }
