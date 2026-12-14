@@ -1,0 +1,25 @@
+{
+  "authority_statement": "Durable remote Stage 1 checkpoint only. A new bounded PHASE0 request is required before tracked mutation.",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE1_CHECKPOINT",
+  "protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "request_id": "north-texas-stage1-inventory-0002",
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "research_checkpoint_sha256": "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429",
+  "research_member_sha256": {
+    "conferences.csv": "4d8c6c8f02aac38f79d85afc7dc49e73c21fa869201becf14d0f0f1d5add56f5",
+    "notes.md": "f4a2d866752e4fb8f3c85982b10b4eda42734436b486aa66995b7a6d7dc6decb",
+    "opponents.csv": "94f30ed737c576c3ac808d6e4deef2298a66a153125d4dfed3cc3b916f68fd48",
+    "source-games.csv": "a7aa2a901fe309928f1135bd7b5d4e89809cd35af047ac4ca4ed0f8ab9d0d072",
+    "source-notes.md": "a0d7073810db3de71b6a9cba46be02ab6d265d5bcb33bda2aa8a2eff22896fe9",
+    "venues.csv": "7c5e8ae54cb8c41451464f4d1b737eb4cfb4d7a80a23c2b772316c69092a8ad5"
+  },
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "sidecars": {
+    "conference-reconciliation.json": "b2643e34e77ae1d086c4af1a408988c9849559e407c2004c742595cd0c46f533",
+    "request.json": "cdc6ec3ebd5aaf5fa1969a5a3ede077c439f0b200476724d706c26cf4db403b0",
+    "stage1-reconciliation.json": "08eb104cd3d9f5d9ca85a17affa0d39644127cdbdcddc90b4817e10e01b741ac"
+  },
+  "stage1_blocker_count": 0,
+  "stage1_status": "PASS"
+}
