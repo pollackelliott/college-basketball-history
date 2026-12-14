@@ -1,0 +1,162 @@
+name: Independent website presentation proof (822 and 823)
+on:
+  push:
+    branches: [verification/website-presentation-822-823]
+permissions:
+  contents: read
+jobs:
+  prove:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Permanent card-only proof and actual-data regressions
+        run: |
+          python tools/card_presentation.py --base dfb3ddfe6a0bed2aed24000ca965d53ac13beb75 --head ad4597a333ae4a6c9c4376fd7dcd5406ff1c8b80 --school gonzaga
+          python - <<'PY'
+          import json, subprocess, sys
+          from pathlib import Path
+          sys.path.insert(0, 'tools')
+          from card_presentation import render_card_state, split_config
+          from home_arena_presentation import verify_rendered
+          root = Path.cwd()
+          base, head = 'dfb3ddfe6a0bed2aed24000ca965d53ac13beb75', 'ad4597a333ae4a6c9c4376fd7dcd5406ff1c8b80'
+          def raw(ref): return subprocess.check_output(['git','show',ref+':site/index.html'])
+          before, after = raw(base), raw(head)
+          entry = split_config(after)[2]['programs']['gonzaga']
+          old = render_card_state(root, base, 'gonzaga', before, entry)
+          new = render_card_state(root, head, 'gonzaga', after, entry)
+          expected = [
+            ('VEN-001215','Administration Building Gymnasium','1907–1954',1907,False,[]),
+            ('VEN-000640','Spokane Coliseum','1954–1965',1954,False,[]),
+            ('VEN-000982','Charlotte Y. Martin Centre','1965–2004',1965,False,['John F. Kennedy Memorial Pavilion']),
+            ('VEN-000983','McCarthey Athletic Center','2004–Present',2004,True,[])]
+          model = {'rows':[dict(venue_id=v,name=n,years=y,start_year=s,current=c,role='primary',former_names=f,alternate_names=[]) for v,n,y,s,c,f in expected],'note':''}
+          verify_rendered(model, new)
+          assert old['homeRows'] == new['homeRows'] and old['conference'] == new['conference']
+          assert old['unchanged'] and new['unchanged'] and old['games'] == new['games']
+          try: verify_rendered(model, old)
+          except ValueError: pass
+          else: raise AssertionError('Missing former name incorrectly accepted')
+          for key in ('northwestern','san-diego-state','fresno-state'):
+              assert render_card_state(root, base, key, before, {}) == render_card_state(root, head, key, after, {})
+          assert subprocess.check_output(['git','diff','--name-only',base,'3ba7193b5849d884aa028d9f83a8bdd77a677216']).decode().splitlines() == ['site/index.html','tests/test_terminal_source_accounting_presentation.py']
+          print('PERMANENT_CARD_AND_NEGATIVE_REGRESSIONS=PASS')
+          PY
+      - name: Install browser
+        run: |
+          python -m pip install playwright
+          python -m playwright install --with-deps chromium
+      - name: Independent live exact Preview browser proof
+        env:
+          PREVIEW_BYPASS: ${{ secrets.CBB_VERCEL_PREVIEW_AUTOMATION_BYPASS_SECRET }}
+        run: |
+          python - <<'PY'
+          import json, os, subprocess
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from playwright.sync_api import sync_playwright
+          A = 'https://college-basketball-history-rlpk12psg-elliott-pollacks-projects.vercel.app'
+          B = 'https://college-basketball-history-15lrk7024-elliott-pollacks-projects.vercel.app'
+          SHAS = {A:'ad4597a333ae4a6c9c4376fd7dcd5406ff1c8b80', B:'3ba7193b5849d884aa028d9f83a8bdd77a677216'}
+          secret = os.environ.get('PREVIEW_BYPASS','')
+          root=Path('site/data/teams')
+          counts={}
+          for f in sorted(root.glob('*.json')):
+              team=json.loads(f.read_text())
+              seasons=team.get('seasons',[])
+              count=sum(bool(s.get('historical_coverage'))+bool(s.get('terminal_source_accounting_uncertainty')) for s in seasons)
+              if seasons: counts[f.stem]=count
+          applicable=[k for k,v in counts.items() if v]
+          assert 'gonzaga' in applicable and 'fresno-state' in applicable
+          no_notes=next(k for k,v in counts.items() if not v)
+          out=[]
+          Path('presentation-proof').mkdir(exist_ok=True)
+          def attach(context, origin):
+              def route(r):
+                  url=urlsplit(r.request.url)
+                  if url.scheme=='https' and url.netloc==urlsplit(origin).netloc:
+                      headers=dict(r.request.headers)
+                      if secret: headers['x-vercel-protection-bypass']=secret
+                      r.continue_(headers=headers)
+                  else: r.continue_()
+              context.route('**/*',route)
+          def start(browser, origin, size, mobile):
+              c=browser.new_context(viewport=size,has_touch=mobile,is_mobile=mobile)
+              attach(c,origin)
+              p=c.new_page()
+              response=p.goto(origin+'/#team/gonzaga',wait_until='domcontentloaded',timeout=120000)
+              assert response and response.status==200
+              expected=subprocess.check_output(['git','show',SHAS[origin]+':site/index.html'])
+              assert response.body()==expected, 'Preview asset differs from exact Git asset'
+              p.locator('#teamPageTitle').wait_for(timeout=180000)
+              return c,p
+          def team(p,key):
+              p.evaluate('(key) => goTeam(key)',key)
+              p.locator('#teamPageTitle').wait_for(timeout=30000)
+              assert p.evaluate('location.hash')=='#team/'+key
+          with sync_playwright() as pw:
+              browser=pw.chromium.launch()
+              for mobile in (False,True):
+                  mode='mobile' if mobile else 'desktop'
+                  size={'width':390,'height':844} if mobile else {'width':1365,'height':900}
+                  c1,p1=start(browser,A,size,mobile)
+                  c2,p2=start(browser,B,size,mobile)
+                  arena=p1.locator('.conference-timeline-mobile' if mobile else '.conference-timeline-grid')
+                  card=p1.locator('.home-arena-panel')
+                  visible=card.locator('.conference-timeline-mobile' if mobile else '.conference-timeline-grid')
+                  assert visible.is_visible()
+                  rows=visible.locator('.conference-era-mobile' if mobile else '.conference-era')
+                  assert rows.count()==4
+                  expected=[('Administration Building Gymnasium','1907–1954'),('Spokane Coliseum','1954–1965'),('Charlotte Y. Martin Centre','1965–2004'),('McCarthey Athletic Center','2004–Present')]
+                  for i,(name,years) in enumerate(expected):
+                      actual=rows.nth(i).inner_text()
+                      assert name in actual and years in actual, (i,actual)
+                  alias=rows.nth(2).locator('.home-era-alias')
+                  assert alias.count()==1 and alias.inner_text()=='Formerly John F. Kennedy Memorial Pavilion' and alias.is_visible()
+                  assert rows.nth(3).evaluate("e => e.classList.contains('current')")
+                  card.screenshot(path='presentation-proof/gonzaga-'+mode+'.png')
+                  for key in applicable+[no_notes]:
+                      team(p1,key); team(p2,key)
+                      old=p1.locator('.historic-coverage-note')
+                      box=p2.locator('details.historic-recordkeeping-notes')
+                      if not counts[key]:
+                          assert box.count()==0 and old.count()==0
+                          continue
+                      assert old.count()==counts[key] and box.count()==1
+                      summary=box.locator('summary')
+                      notes=box.locator('.historic-coverage-note')
+                      assert summary.inner_text()=='Historical Recordkeeping Notes'
+                      assert not box.evaluate('e => e.open')
+                      assert not notes.first.is_visible()
+                      assert notes.evaluate_all('es=>es.map(e=>e.innerHTML)')==old.evaluate_all('es=>es.map(e=>e.innerHTML)')
+                      closed=summary.evaluate("e=>getComputedStyle(e,'::after').transform")
+                      if mobile: summary.tap()
+                      else: summary.click()
+                      assert box.evaluate('e=>e.open') and notes.first.is_visible()
+                      assert summary.evaluate("e=>getComputedStyle(e,'::after').transform")!=closed
+                      assert box.evaluate('e=>e.getBoundingClientRect().right<=innerWidth+1')
+                      if key=='gonzaga':
+                          box.screenshot(path='presentation-proof/notes-open-'+mode+'.png')
+                      if mobile: summary.tap()
+                      else: summary.click()
+                      assert not box.evaluate('e=>e.open') and not notes.first.is_visible()
+                      if key=='gonzaga':
+                          box.screenshot(path='presentation-proof/notes-closed-'+mode+'.png')
+                  out.append({'layout':mode,'gonzaga_arenas':4,'applicable_teams':len(applicable),'notes':sum(counts.values()),'negative_team':no_notes,'content_equivalence':'PASS','click_tap_and_chevron':'PASS','exact_deployed_assets':'PASS'})
+                  c1.close(); c2.close()
+              browser.close()
+          proof={'base':'dfb3ddfe6a0bed2aed24000ca965d53ac13beb75','heads':SHAS,'results':out}
+          Path('presentation-proof/result.json').write_text(json.dumps(proof,indent=2))
+          print(json.dumps(proof))
+          PY
+      - name: Preserve independent proof
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: website-presentation-independent-proof
+          path: presentation-proof/
+          if-no-files-found: warn
