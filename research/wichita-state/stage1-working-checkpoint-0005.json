@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0005",
+  "status": "STAGE1_POSTSEASON_TABLE_CROSSCHECK_PASS_CANONICAL_RECONCILIATION_PENDING",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "parent_commit": "f2639b0d0186f6a986f68a68364f0750c9b0e98a",
+  "parent_zip_sha256": "3470addc5f1b1c1d3f6cd159ba4f88e8faa9a777349ae647901f31100c66778c",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "owner_scope_authority_unchanged": true,
+  "owner_eligibility_authority_unchanged": true,
+  "accepted_top_level_scope": "1945-46+",
+  "candidate_rows_preserved": 3006,
+  "working_competitive_rows": 3005,
+  "working_record": {
+    "W": 1714,
+    "L": 1291
+  },
+  "working_ledger_sha256": "fe6ad03a28c88d5e2c4855630314ff0db05c093b4383862d1ff7b298d2805b97",
+  "working_taxonomy": {
+    "REGULAR_SEASON": 2839,
+    "POSTSEASON": 17,
+    "NIT": 27,
+    "CONFERENCE_TOURNAMENT": 87,
+    "NCAA_TOURNAMENT": 35
+  },
+  "institutional_event_table_score_result_multiset_checks": {
+    "NCAA": 35,
+    "NIT_and_CBI": 29,
+    "MVC_official_tournament": 69,
+    "American": 17
+  },
+  "corrections": [
+    {
+      "ids": [
+        "WICH-2010-11-036",
+        "WICH-2010-11-037",
+        "WICH-2018-19-037"
+      ],
+      "game_type": "NIT"
+    },
+    {
+      "id": "WICH-2003-04-032",
+      "date": "2004-03-17",
+      "result": "L 84-91 2OT",
+      "canonical_id": "CBBG-0131337"
+    },
+    {
+      "id": "WICH-2004-05-031",
+      "result": "W 84-81"
+    },
+    {
+      "id": "WICH-2022-23-032",
+      "result": "L 76-82"
+    }
+  ],
+  "playoff": "1964 MVC one-game NCAA-bid playoff distinct from institutional tournament aggregate; CONFERENCE_TOURNAMENT candidate retained pending canonical taxonomy reconciliation.",
+  "canonical_baseline": {
+    "blob_sha": "dcab1253346289e1ed7a0cd24ddad4791bc8387d",
+    "target_rows": 871,
+    "full_reconciliation_complete": false
+  },
+  "artifact": {
+    "filename": "wichita-state-stage1-checkpoint-0005.zip",
+    "sha256": "36b753790a3954a2a2154fcd9a832aadc7781aea3674f4259152339fb76770b9",
+    "bytes": 4010898,
+    "manifested_members": 47,
+    "file_id": "file_000000003ca88212ab812433bca9084d",
+    "library_file_id": "libfile_e834092c4eb48191920910080bdbc504"
+  },
+  "verification": "Local exact parent and manifest hash checks, unchanged original candidate and owner approval bytes, unique working IDs and complete-score/result consistency, institutional tournament score/result multiset equality. Not permanent acceptance or independent verification.",
+  "next": "Complete extraction validation and full exact canonical reconciliation. Build permanent-format candidate and exact COMPOSED_COVERAGE_V2 owner registry case, run permanent candidate audit, coordinate any required guarded protected-main authority-only merge, then independent Stage 1 closeout. No Stage 2 or renewed owner approval."
+}
