@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "north-texas-stage2-proposal-0002",
+  "school_key": "north-texas",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "82769b4282c9867a5ad225c8f3d0ca9611f032bd",
+  "previous_control_state_sha256": "c39a13e08af1934e394a5dc3784503f1a25d3967d412bfff02d98229339022a5",
+  "expected_protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "creation_provenance": {
+    "origin": "Independently verified blocked proposal north-texas-stage2-proposal-0001, sequence 1015; exact existing decision universe, seven canonical HOME locality supplements and one contemporary-evidence site correction.",
+    "authorization": "Existing serialized Stage 2 phase authority; owner Continue. Read-only proposal rehearsal only. No owner approval, source mutation, seal, apply, or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": true
+  },
+  "target_branch": "data/north-texas-onboarding",
+  "target_sha": "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+  "stage2_authority": {
+    "path": ".remote-implementation/successors/north-texas/north-texas-stage2-opponent-display-0001/successor-manifest.json",
+    "sha256": "094fbfd8e4b05a049d736a3579129730241a6011881aa8ae49ba1d9cfffacbc3"
+  },
+  "integration_freeze_sha256": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
+  "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+  "decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+  "recommendation_map": {
+    "path": ".remote-implementation/inputs/north-texas-stage2-proposal-0002/recommendation-map.json",
+    "sha256": "560f43f3d793fb8ffd7c8793605145df6e8dd8b64baa89caa7204ddfa5332cbc"
+  }
+}
