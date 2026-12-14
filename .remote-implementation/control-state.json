@@ -1065,18 +1065,19 @@
     "north-texas-stage2-gate1-fill-0001",
     "north-texas-stage2-preseal-0001",
     "north-texas-stage2-seal-0001",
-    "north-texas-stage2-apply-0001"
+    "north-texas-stage2-apply-0001",
+    "north-texas-release-readiness-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "north-texas-release-readiness-0001",
+  "active_request_sha256": "07f41dd6e3bdeaa0e90c7e66e826f67f8a2e56975f14476e75338027d7cc5ddd",
+  "active_school_key": "north-texas",
+  "active_target_branch": "data/north-texas-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2129,8 +2130,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/north-texas/north-texas-stage2-apply-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "146b3d4b82d3dd64fa1e7cbeba6d30a632b361a2ee31e35e1b10f5830e046566"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49354335359",
+  "lock_acquisition_request_commit": "59f16b19fb281ce1432015329a2c1ae75207e407",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
