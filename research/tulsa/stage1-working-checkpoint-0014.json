@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0014",
+  "stage": "STAGE_1",
+  "status": "COMPLETE",
+  "stage1_complete": true,
+  "stage2_authorized": false,
+  "parent_commit": "300f5e92bff4083eec50e6b1af52a63794032249",
+  "protected_main_sha": "6c54997a7aa8e519259e611b8c5c1ddefa6e13d3",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "candidate_sha256": "b56fd50a3bd9ad09eed5a8af43e06257092cff1d0f49e6144a0da81078413818",
+  "competitive_games": 2832,
+  "original_candidate_rows": 2831,
+  "wins": 1560,
+  "losses": 1272,
+  "blocking_residual_count": 0,
+  "owner_dispositions_preserved": true,
+  "registry_pr": {
+    "number": 824,
+    "head": "aa471d7e353bb9e39eb330fba00f208ef297998e",
+    "base": "ebcf8946e54afcaee5a3be8b46377656d0876cdb",
+    "merge": "6c54997a7aa8e519259e611b8c5c1ddefa6e13d3",
+    "tree": "e6263add44bde73391fa8eb3343e740b0de8fe2b",
+    "parents_verified": true,
+    "tree_verified": true,
+    "changed_paths": [
+      "data/reference/early-history-accounting-authorities.json"
+    ],
+    "ci_run": 49399687359,
+    "ci": "PASS",
+    "registry_blob": "7dd39966698b9ff7aaf6cf0a444360be928f3b57"
+  },
+  "permanent_verification": {
+    "audit_status": "ELIGIBLE_FOR_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+    "audit_sha256": "7aa5e97ac859e639d8f504dbb0ef11e3977cc4f90d3002fc19c5071d3ae63aea",
+    "verify_status": "VERIFIED_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+    "verify_sha256": "c91e04b50ac3841a28234d3f1aeb525de844ef985dae9dc06d8f89f1329c4959",
+    "defects": [],
+    "fresh_runtime_extraction": true,
+    "exact_tool_blobs_match_merged_main": true,
+    "registry_execution": "Full merged registries authenticated; exact complete Tulsa lookup projections hash-verified and used with unchanged permanent tools. Other schools' entries omitted locally, no full checkout claimed.",
+    "library_roundtrip_verified": false
+  },
+  "artifacts": {
+    "closeout": {
+      "filename": "tulsa-stage1-complete-0014.zip",
+      "sha256": "5253eccc72fe64eee7811eababe93840f2d6ebd60b4ee26e4a60f047d9769813",
+      "bytes": 10238130,
+      "manifest_members": 47,
+      "file_id": "file_00000000ca7482128344f13a26f0e77a",
+      "library_file_id": "libfile_2a77e76b6a308191ae6207d6a61d4fa9"
+    },
+    "verification": {
+      "filename": "tulsa-stage1-verification-0014.zip",
+      "sha256": "615d12d4042d09a91a984a218d9baaf454e19c1a79015912ed2c13f66360f420",
+      "bytes": 9015,
+      "file_id": "file_000000000d3c8212815a9ac3f23e2ea7",
+      "library_file_id": "libfile_415191b11c108191aa1e0c76de3c0890"
+    }
+  },
+  "next": "STOP. Stage 2 only after explicit owner authorization. No renewed historical approval."
+}
