@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0056",
+  "parent_receipt": "2946736ca245e70ef01f000ad4e7fc75c22c2830",
+  "stage": "STAGE_6",
+  "status": "RESIDUAL_CLASSES_CHALLENGED_EXACT_SUCCESSOR_CANDIDATE_ACCEPTANCE_PASS_PR_OPEN",
+  "protected_main_sha": "49393e3b430559200a5b06f44637a8e48390d1d4",
+  "original_stage3b_sha256": "a7f3047b3c739b767d561dbe1e9d3f55bda286620c874486ed67900e68e306a7",
+  "stage4_checkpoint_sha256": "d427ffd3ca45be4010924dc677db7f298acd4ead32674215448ad49152b831d6",
+  "original_package_sha256": "00373b8289d31c97c22bf8674fb53d44ee2c66f9196f308d50ecb3f1783f3e9d",
+  "stage5_approval_commit": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad",
+  "date_successor": {
+    "sha256": "663ed3f63654e4f10976b6319e2a5c6d13830e3e2c8430aaada786318811d9d7",
+    "recoveries": 103,
+    "remaining": 439,
+    "remaining_decades": {
+      "1910s": 3,
+      "1920s": 139,
+      "1930s": 152,
+      "1940s": 145
+    },
+    "evidence_sha256": "9fdbb6eab52626f7678776922c930dc4e28ab6a5806c0f181d865931308b0eac",
+    "all_other_game_fields_unchanged": true,
+    "both_partial_rows_unchanged": true,
+    "venue_summary_refresh_groups": 1
+  },
+  "self_challenge": {
+    "home": {
+      "exact_home_rows": 393,
+      "chronology_rows": 4,
+      "chronology_mismatches": 0,
+      "unresolved_buildings": 80,
+      "all_accounted": true,
+      "publication_blockers": 0,
+      "terminal_basis": "Carried 0030/0031 institutional archive, facility reports, yearbooks, contemporary and reciprocal evidence; four principal periods and explicit uncertainty before 1923 and 1930–1951. 1932 inauguration does not establish physical continuity into later Bobcat Gym. No new supported assignment. Owner preview remains unchanged."
+    },
+    "unknown_han": {
+      "count": 389,
+      "accounted": 389,
+      "largest_series": {
+        "southwestern-texas": 42,
+        "north-texas": 41,
+        "sam-houston": 35,
+        "st-edward-s": 27
+      },
+      "basis": "Previously exhaustive systematic comparison 0023 (122 published reciprocal files), 0024 919 explicit target site claims, 0025–0027 institutional and contemporary reciprocal families; early results missing, conflicting or unmarked sites. Six 1950+ rows individually accounted, no new concrete systematic opportunity."
+    },
+    "new_reciprocal_scope": {
+      "comparison_base": "6a16bc7dc19b6d9240f8deda4299c179bfb421e8",
+      "intervening_commits": 59,
+      "changed_published_source_packages": [
+        "fresno-state",
+        "gonzaga"
+      ],
+      "source_blobs": {
+        "fresno-state": "67339473c621869e378b16cd3830bb51e8499821",
+        "gonzaga": "58f2c065491fe21f80ff3e3e0005a02b00f7b869"
+      },
+      "applicable_new_pre1984_reciprocal_games": 0
+    },
+    "neutral": {
+      "regular_season_historical_building_missing": 58,
+      "location_accounted": 53,
+      "missing_location": 5,
+      "modern_unresolved": 0,
+      "terminal_basis": "0033/0034 accepted project comparison and targeted event/host/contemporary source families; five exact residuals retained; no inferred city."
+    },
+    "postseason": {
+      "games": 58,
+      "exact_venue_games": 36,
+      "unresolved_buildings": 22,
+      "exact_0040_residual_id_match": true,
+      "all_accounted": true,
+      "missing_location": 6,
+      "ncaa_games": 0,
+      "basis": "0037 national event, 0038 conference/district and 0039 final institutional/contemporary sources; no new supported opportunity."
+    },
+    "physical_venue": {
+      "local_rows": 8,
+      "definite_reuses": 4,
+      "new_physical_candidates": 4,
+      "ambiguous": 0,
+      "registry_blob": "6225911eaba4d998e3c3a8f5eb5d082a35992ae9",
+      "venue_names_blob": "6f86f223f27820beb5202c92305eb634b0db01e6",
+      "venue_summary_groups": 8,
+      "summary_mismatches": 0
+    },
+    "opponents": {
+      "distinct_keys": 159,
+      "non_d1_keys": 115,
+      "current_d1_keys": 44,
+      "current_registry_blob": "7476fbfae9a269326e5040e479a4da78b4668a64",
+      "current_d1_registry_classification_conflicts": 0,
+      "current_registry_exact_name_alias_matches_wrong_key": 0,
+      "non_d1_name_alias_key_labels_compared": 298,
+      "changed_published_current_d1_opponent_rows_compared": 865,
+      "changed_published_wrong_key_exact_matches": 0,
+      "modern_non_d1_games_since_2000": 0,
+      "prior_authority": "Stage 2 accepted exact identity tables and owner dispositions; retain nine approved source-defined identities; no blanket identity merging by similarity."
+    },
+    "date_terminal_basis": "Systematic carried reciprocal sources and two dated contemporary reports yield 103 exact recoveries. Surviving blank dates concentrated before 1950; no inference from order; retained Daniel Baker conflicting score not used."
+  },
+  "candidate_acceptance": {
+    "tool_artifact_run": 49209723111,
+    "artifact_id": 16716446747,
+    "artifact_sha256": "464d9b36b4e7995751374fc9db55ade6a037e2cc1f52235932fb896316f2fadc",
+    "verified_manifest_files": 167,
+    "main_unmodified_acceptance": "FAIL: 2 partial score errors because of prior exact ZIP pin, plus ordinary cutoff complaint handled by existing inherited expansion proof",
+    "candidate_tool_blob": "e4113f6e2d08d04b767d72fb2b4dd010647d29c9",
+    "candidate_runtime_method": "Verified exact current-main portable tools; applied only identical proposed tool blob. Permanent research_portfolio_report + unchanged expansion_stage4_coverage.reconcile_stage4_research_report against previously independently verified original inherited coverage proof and exact unchanged game ID population.",
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "competitive_games": 1462,
+    "unknown_dates": 439,
+    "partial_score_rows": 2,
+    "unaccounted_site_gaps": 0,
+    "report_sha256": "3b3dd7c33836161976701e339e4721b9d777f8299590b3179d1d14ffb2514268",
+    "report_library_file_id": "libfile_53dec1012c1081918597c428b8b7d0ad",
+    "report_file_id": "file_00000000220c82128fa503450c0f0724",
+    "candidate_not_merged": true
+  },
+  "pr": {
+    "number": 826,
+    "head": "a239ea5b095165e1d45404bfae071587a01cb6d3",
+    "tree": "ddabee083ef28072e7a1a1f3bafb1e909b552228",
+    "paths": [
+      "tools/onboarding_hardening.py",
+      "tests/test_research_stage4_acceptance_projection.py"
+    ],
+    "normal_ci": [
+      {
+        "id": 49212129979,
+        "name": "Stage 2 candidate runtime rehearsal",
+        "status": "completed",
+        "conclusion": "skipped"
+      },
+      {
+        "id": 49212129840,
+        "name": "All-History expansion known-good conformance",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49212129878,
+        "name": "Opponent identity tooling validation",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49212129870,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "completed",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "coordination": {
+    "control_sha": "b5a8d6d25cfec35d309538f10b3c72f353fc0b64",
+    "sequence": 1008,
+    "lifecycle": "IDLE",
+    "merge": "Not attempted; reauthenticate current main and coordinate Control Center merge window."
+  },
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "protected_main_mutations": false,
+  "next": "Recover normal exact-head CI, independently verify candidate tool blob/package/evidence and exact historical delta, coordinate guarded merge with Control Center, rerun permanent merged-main acceptance against the authenticated original expansion proof and exact successor, write verified COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS terminal artifact; stop before Stage 7."
+}
