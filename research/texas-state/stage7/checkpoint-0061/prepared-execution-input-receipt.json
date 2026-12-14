@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "stage": "STAGE_7",
+  "checkpoint": "0061",
+  "parent_receipt": "6a17b531bf515c6ec6feb1ef75a392309f177b19",
+  "status": "PREPARED_EXACT_STAGE7_EXECUTION_INPUT_CANDIDATE_ONLY",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "stage6_checkpoint_sha256": "1a72e9765b9fc676398e1dabaf3d637eb137f0daaed032dfa7b1dff62bc0bc03",
+  "accepted_six_file_sha256": "663ed3f63654e4f10976b6319e2a5c6d13830e3e2c8430aaada786318811d9d7",
+  "owner_scan_commit": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad",
+  "input": {
+    "sha256": "0364c1ca5e3f2bf1f5f6b3892d861d96e380a6ede9811eaa57a7100459794fef",
+    "blob": "bbcab6df0fe6fa1a8e72cfdbac839d0c46bb9975",
+    "bytes": 643747,
+    "seed_sha256": "e853150391e599e1d008ef59282e5d150c511228b1b1fb9d442c5744b1608b40",
+    "members": 11,
+    "prepared_support_hashes": {
+      "expansion-opponents.csv": "45a1b79fd9054e27edf9e83337b7b7393805dcda1ca5662a51ece742bc235614",
+      "expansion-venues.csv": "97028e41d3adb0a3d1a215d341a6a56379241dc31f3207e57c7841322d800f1e",
+      "expansion-non-d1-scan.csv": "4bd640d89314782017f070181934a7945aa9ba1ef3d92bca1642ed012eb69cb4"
+    }
+  },
+  "projection": {
+    "games": 1462,
+    "source_rows_copied_from_accepted_package": true,
+    "source_notes_and_notes_copied_from_accepted_package": true,
+    "opponents": 313,
+    "venues": 8,
+    "scan": 115,
+    "scan_games": 813,
+    "season_positions": 80,
+    "exclusions": 2,
+    "residuals": 1004,
+    "support_action_counts": {
+      "opponent_NEW_SUPPLEMENTAL": 284,
+      "opponent_EXTEND_INHERITED": 29,
+      "venue_NEW_SUPPLEMENTAL": 6,
+      "venue_EXTEND_INHERITED": 1,
+      "venue_ADD_INHERITED_RELATIONSHIP": 1
+    },
+    "inherited_opponent_and_venue_row_hashes": "Exact Research-base rows; no new historical adjudication.",
+    "kemper": "Separate accepted 1978–79 POSTSEASON_SITE relationship anchored to inherited physical venue; retain 1996–97 exact-game relationship, inherited UNKNOWN physical date precision.",
+    "strahan": "Additive accepted 1982–83 start and supplemental counts/evidence, preserve inherited interval end."
+  },
+  "freeze_emitted": false,
+  "implementation_authorized": false
+}
