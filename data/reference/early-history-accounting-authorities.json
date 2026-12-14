@@ -2067,6 +2067,160 @@
           "1918-1919"
         ]
       }
+    },
+    {
+      "accounting_contradiction_seasons": [
+        {
+          "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+          "blocker_ids": [
+            "TULSA-S1-B01"
+          ],
+          "competing_assertions": [
+            {
+              "authority": "target institutional season heading",
+              "literal_excerpt": "1916-17 Won 11, Lost 7",
+              "member_sha256": "e8e3224d60502afd9cb91b99e2dc2425666d438b5590c1275f657b1797c19287",
+              "record": {
+                "games": 18,
+                "losses": 7,
+                "wins": 11
+              },
+              "source_citation": "Tulsa 2026–27 Media Guide & Record Book, PDF p. 144",
+              "source_member": "stage1-working-census-0010.csv"
+            }
+          ],
+          "evidence_members": [
+            "stage1-working-census-0010.csv",
+            "stage1-working-ledger-0010.csv",
+            "stage1-bounded-research-0005.json"
+          ],
+          "identified_record": {
+            "games": 18,
+            "losses": 8,
+            "wins": 10
+          },
+          "inferred_game_rows_or_result_allocations": false,
+          "institutional_record": {
+            "games": 18,
+            "losses": 7,
+            "wins": 11
+          },
+          "limits": "Bounded previously manifested institutional and reciprocal evidence; archival access limitations preserved. Reopen only on concrete material new evidence.",
+          "mechanical_delta": {
+            "games": 0,
+            "losses": -1,
+            "wins": 1
+          },
+          "remaining_actionable_leads": [],
+          "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+          "season": "1916-17",
+          "source_note": "Retain all 18 detailed games and 10–8; printed 11–7 remains unresolved."
+        },
+        {
+          "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+          "blocker_ids": [
+            "TULSA-S1-B02"
+          ],
+          "competing_assertions": [
+            {
+              "authority": "target institutional season heading",
+              "literal_excerpt": "1917-18 Won 1, Lost 5",
+              "member_sha256": "e8e3224d60502afd9cb91b99e2dc2425666d438b5590c1275f657b1797c19287",
+              "record": {
+                "games": 6,
+                "losses": 5,
+                "wins": 1
+              },
+              "source_citation": "Tulsa 2026–27 Media Guide & Record Book, PDF p. 144",
+              "source_member": "stage1-working-census-0010.csv"
+            }
+          ],
+          "evidence_members": [
+            "stage1-working-census-0010.csv",
+            "stage1-working-ledger-0010.csv",
+            "stage1-owner-dispositions-0010.json"
+          ],
+          "identified_record": {
+            "games": 8,
+            "losses": 7,
+            "wins": 1
+          },
+          "inferred_game_rows_or_result_allocations": false,
+          "institutional_record": {
+            "games": 6,
+            "losses": 5,
+            "wins": 1
+          },
+          "limits": "Bounded previously manifested institutional and reciprocal evidence; archival access limitations preserved. Reopen only on concrete material new evidence.",
+          "mechanical_delta": {
+            "games": -2,
+            "losses": -2,
+            "wins": 0
+          },
+          "remaining_actionable_leads": [],
+          "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+          "season": "1917-18",
+          "source_note": "Two distinct Oklahoma reciprocal losses admitted; printed 1–5 remains competing accounting."
+        }
+      ],
+      "active_unquantified_seasons": [],
+      "aggregate_only_seasons": [],
+      "blocker_partition": {
+        "accounting": [
+          "TULSA-S1-B01",
+          "TULSA-S1-B02"
+        ],
+        "aggregate": [],
+        "eligibility_exclusion": [
+          "TULSA-S1-B03",
+          "TULSA-S1-B04"
+        ],
+        "unknown_result": [],
+        "unquantified": []
+      },
+      "blocking_residuals_sha256": "5d5f14f82ab73922406e6c81beada4b671d829e7aefd7b4cb4739526c6efac74",
+      "component_evidence_sha256": "5d5131221fd4a42e08e6fb3fa1d439f7034b7b5c9902ad7ac2bdcae6cb8ffad7",
+      "eligibility_exclusions": [
+        {
+          "authority": "target institutional detailed results",
+          "blocker_id": "TULSA-S1-B03",
+          "candidate_id": "TULSA-S1-1942-001",
+          "claims_game_never_played": false,
+          "competitive_eligibility_established": false,
+          "disposition": "OWNER_APPROVED_NONADMISSION_UNRESOLVED_VARSITY_ELIGIBILITY",
+          "historical_basis": "Administrative forfeit, competing January 9 and January 19 dates; competitive participation unestablished. Owner-approved nonadmission; no claim that game never occurred.",
+          "literal_excerpt": "Jan. 9 Washington (Mo.)* 0-2 (TU lost by forfeit)",
+          "member_sha256": "b1b9103292513e0a59c4b566a043ce3211cb961d5fac96f13d5cfe953ffad67e",
+          "remaining_actionable_leads": [],
+          "season": "1942-43",
+          "source_citation": "Tulsa 2026–27 Media Guide & Record Book PDF p.147",
+          "source_member": "stage1-candidate-ledger.csv"
+        },
+        {
+          "authority": "reciprocal institutional results",
+          "blocker_id": "TULSA-S1-B04",
+          "candidate_id": "CBBG-0210311",
+          "claims_game_never_played": false,
+          "competitive_eligibility_established": false,
+          "disposition": "OWNER_APPROVED_NONADMISSION_UNRESOLVED_VARSITY_ELIGIBILITY",
+          "historical_basis": "Tulsa varsity identity unestablished; competing literal Wyoming game assertion retained. Owner-approved nonadmission; no claim that game never occurred.",
+          "literal_excerpt": "M11 vs. Tulsa W 44-21",
+          "member_sha256": "92602b7114b5fbc5972cf56ca99d38f0dab7e356dae573866aeeec36f8c895ce",
+          "remaining_actionable_leads": [],
+          "season": "1929-30",
+          "source_citation": "Wyoming institutional results p.152; WYO-S1-1929-30-P152C2Y6090",
+          "source_member": "stage1-reciprocal-exception-evidence-0008.json"
+        }
+      ],
+      "identified_ledger_sha256": "a7c013b618f0a1a66c4d6979eed22885b4e67943e1edceecfb731cea31eb10b6",
+      "identified_rows": 2832,
+      "input_schema": "COMPOSED_COVERAGE_V2",
+      "owner_disposition": "https://github.com/pollackelliott/college-basketball-history/commit/360908aa2642d6a1ffa5e17867d2a796bc1a7012",
+      "parent_checkpoint_sha256": "b56fd50a3bd9ad09eed5a8af43e06257092cff1d0f49e6144a0da81078413818",
+      "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+      "schema_version": 1,
+      "school_key": "tulsa",
+      "season_census_sha256": "4aea0ebe0cffdebb2b88e0be860c121f60acc59b5ba378bc4b4c69999be0ccde"
     }
   ],
   "schema_version": 1
