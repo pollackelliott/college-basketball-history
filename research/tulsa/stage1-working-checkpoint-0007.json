@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "checkpoint": "0007",
+  "school_key": "tulsa",
+  "status": "STAGE_1_INCOMPLETE_CANONICAL_COMPARISON_REVIEW_REQUIRED",
+  "stage1_complete": false,
+  "parent_checkpoint": {
+    "commit": "94b725e24800a295c3cce8d360c4fbc7a273cf4b",
+    "zip_sha256": "d5b5ffb71ca752df2c0bcbf51f4f9b4fd1a90d13c93fd8209319a9a2e4d0d460"
+  },
+  "protected_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "artifact": {
+    "filename": "tulsa-stage1-checkpoint-0007.zip",
+    "sha256": "a61e3ae754f90b25a096acfdd956f0c0a0b5cd59fb622fd94bfef130be65aaf7",
+    "bytes": 594715,
+    "manifested_members": 23,
+    "all_member_hashes_verified": true,
+    "original_parent_zip_preserved": true,
+    "conversation_file_id": "file_0000000074dc8212a61babff6333cfd8",
+    "file_id": "file_0000000035888212a6ff12c6d4829df6",
+    "library_file_id": "libfile_29b1ead4fdc081919685ca1c3ad1937e"
+  },
+  "authority": {
+    "research_only": true,
+    "implementation_authorized": false,
+    "owner_stage1_authority_persists": true,
+    "owner_dispositions_recorded": true,
+    "permanent_registry_bound": false
+  },
+  "counts": {
+    "original_candidate_rows": 2831,
+    "working_competitive_rows": 2830,
+    "canonical_rows": 1091,
+    "candidate_pairs": 1078,
+    "unique_date_score": 996,
+    "secondary_candidate_pairs": 82,
+    "unpaired_canonical": 13,
+    "unpaired_source": 1752,
+    "score_differences": 41,
+    "date_differences": 37,
+    "outcome_differences": 1,
+    "taxonomy_differences_among_candidate_pairs": 0,
+    "prior_taxonomy_corrections_preserved": 133,
+    "nit_subtype_refinements": 26,
+    "game_types": {
+      "REGULAR_SEASON": 2670,
+      "POSTSEASON": 9,
+      "NIT": 26,
+      "NCAA_TOURNAMENT": 28,
+      "CONFERENCE_TOURNAMENT": 97
+    }
+  },
+  "canonical": {
+    "blob_sha": "ee2ea74d4a536ca64f67a912dd495867a426ac85",
+    "artifact_run_id": 49165588208,
+    "artifact_id": 16697468489,
+    "verified_portable_state": true,
+    "comparison_sha256": "b803f19d197b88de4f6b6a07fe864fb2ca5dab176d9f9733434ff0681cbcc0f8",
+    "exceptions_sha256": "831f4c7541bc957d82ff2083cd4c280d76498ee8781e809266dd70fcfbf90281",
+    "outcome_conflict": {
+      "canonical_game_id": "CBBG-0003311",
+      "research_game_id": "TULSA-S1-1935-011",
+      "date": "1936-01-25",
+      "opponent": "arkansas",
+      "canonical": "L 28-42",
+      "source": "W 42-28"
+    }
+  },
+  "working_ledger_sha256": "bf6fda949a338aff6dca046e46811607531cf1bf1a739d5aef2d57d8014ce4f0",
+  "limitations": "Candidate correspondence only; no final adjudication of identity or conflicts. Local mechanical verification not permanent independent closeout. Library upload succeeded; no independent roundtrip claimed.",
+  "next": "Review exact remaining canonical identities and outcome conflict using existing reciprocal evidence; preserve field differences, then exact composed authority binding and permanent audit/closeout/verify-closeout. No Stage 2."
+}
