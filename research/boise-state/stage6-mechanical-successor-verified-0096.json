@@ -1,0 +1,57 @@
+{
+  "checkpoint": "0096",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_6",
+  "status": "COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS",
+  "parent_checkpoint": "33717823a76652b53bc15edbae28487c45e992b5",
+  "mechanical_predecessor": "b8b1d7d6acabadd64e5c907f9c463ba42aab94cc",
+  "owner_scan_approval": "bfb6fa5bcd3322dc4a7743e9f224f12c443e6353",
+  "protected_main_sha": "632435aa62c66640ce3da1040951bb9b1fb1e6ef",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "permanent_acceptance": {
+    "status": "PASS",
+    "games": 254,
+    "errors": 0,
+    "warnings": 0,
+    "workflow": 49391273512,
+    "independent_job": 152018364594,
+    "stage4_checkpoint_sha256": "02758103ab693ba8330dc15b71c760e5dad8e2ebbcbf0047b15e586956a135f7",
+    "artifact_id": 16808414469,
+    "artifact_sha256": "7e3313f1a284efde9916c75b86bac06e202bc2fa06a01a0b7b53a85cd4784abd"
+  },
+  "independent_readback": {
+    "status": "PASS",
+    "mode": "Read original Stage 6, permanent successor, original embedded Stage 3B ledger and exact manifest; 254 source_page-only restorations; all other game fields byte-value identical, four other package members byte-identical; original source-notes exact prefix, 62 absent literals remain blank. Separate fresh terminal ZIP readback passed manifest, package, scan and game-ID census.",
+    "verified_sha256": "68f00ae376ce62782ec247a76e7b056e22a50aacc03d5a2147c5a383df7f3282"
+  },
+  "terminal_checkpoint": {
+    "sha256": "68f00ae376ce62782ec247a76e7b056e22a50aacc03d5a2147c5a383df7f3282",
+    "manifest_sha256": "c8b4c0cc389394d0dc22010dd4134b1c86be684eacf0cc78aebcca0956bc3167",
+    "accepted_six_file_sha256": "5de1b107352fff956176030f333d299dd5e707391c1ad8194c9c109592512e92",
+    "bytes": 15862358,
+    "members": 9,
+    "library_file_id": "libfile_f8ca333a63d8819196b5cf02249456a4",
+    "file_id": "file_0000000050bc82128043d51723ff7ded",
+    "library_path": "/boise-state-stage6-mechanical-successor-0096.zip",
+    "audit_sha256": "f16daf947f8120532e46cc8a4e7bdeacb5b423419d55b78471096040cce832e5"
+  },
+  "preserved_authority": {
+    "original_stage6_checkpoint_sha256": "5b8ddd47034c03effcb7b3c8a3a4354b8e3af2055c49fb68d8cbce2decae94c3",
+    "original_package_sha256": "15a59fccfa22ed84af2797ed0cede718b6318800b9de6011afe4336105664bf5",
+    "parent_stage3b_sha256": "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0",
+    "owner_scan_csv_sha256": "8c72cfe6c81d86b29791e442d3b7a5b99b89e8c6a54bb3d51ea54d2981f9402f",
+    "score_question_sha256": "0f83cf37b38f21cedb29057c7b97822a7595f7a0ceebab41fc6306439b236299",
+    "restored_citations": 254,
+    "unchanged_literals": 192,
+    "authenticated_original_missing_literals": 62
+  },
+  "stage6_complete": true,
+  "stage7_authorized": true,
+  "stage7_started": true,
+  "freeze_dispatched": false,
+  "expansion_research_frozen": false,
+  "historical_changes": 0,
+  "repository_mutations": 0,
+  "next": "Prepare permanent Stage 7 input from exact successor and immutable inherited baseline; preserve existing aggregate/early-season uncertainty, approved exclusions, score question and all 254 rows. No new historical work or owner relay."
+}
