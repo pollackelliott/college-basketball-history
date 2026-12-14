@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0020",
+  "stage": "STAGE_3A1",
+  "status": "INCOMPLETE_HAN_RECONCILIATION",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "owner_authorization": "Proceed",
+  "parent_commit": "7a91565d6f976658fa2ba21ae9673e94a8f74324",
+  "parent_checkpoint_sha256": "a0c373aa3fb4d3781b1ba71f703828727da61478e9bf8772887c9b322cb17be0",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "regular_season": 2672,
+  "postseason_preserved": 160,
+  "regular_season_site_census": {
+    "HOME": 1289,
+    "AWAY": 1171,
+    "NEUTRAL": 106,
+    "UNKNOWN": 106
+  },
+  "new_resolutions": 1397,
+  "unknown_remaining": 106,
+  "contradiction_review_rows": 9,
+  "prior_known_role_changes": 0,
+  "non_site_field_changes": 0,
+  "owner_dispositions_preserved": true,
+  "method_counts": {
+    "corroborated_unmarked_home_court_convention": 854,
+    "exact_project_evidence_home": 432,
+    "exact_project_evidence_away": 5,
+    "exact_project_evidence_neutral": 82,
+    "demonstrated_versus_neutral_convention": 24
+  },
+  "project_evidence": {
+    "run_id": 49419576905,
+    "artifact_id": 16825185103,
+    "artifact_sha256": "e540608e7e2d622e4718656f3de9b8e3bc5b259a228d188fa99322a4938e126b",
+    "verified_files": 126,
+    "published_reciprocal_files": 123
+  },
+  "artifact": {
+    "filename": "tulsa-stage3a1-working-checkpoint-0020.zip",
+    "sha256": "090eaef277057abb3ca35cd9eac7de4ff5093d30b74610d21821b51f253e0fd0",
+    "bytes": 11560227,
+    "manifest_members": 11,
+    "ledger_sha256": "90565a18a374e44c62345e85711b9da99680942fff5113117a3bc0f0df5f153c",
+    "status_sha256": "e397ab53bb0a981695185c7d1023de54d5bf45e3ef65f2c2bab836ff3a79cb0a",
+    "unknown_queue_sha256": "422592f0071c686f17817e01b7be32112a51157419715d27f02e259d02d33f72",
+    "contradiction_queue_sha256": "fa15c1321f9a57b29a75c6a8b3095d76826e71bd821df4112f159f20c51b9232",
+    "accepted_changes_sha256": "ba947be769cd37911a0dcfa85010abd600c9cf815a377116a016be1739234ea2",
+    "library_file_id": "libfile_fa2fc71e3e4881919ecc6636afc47e49",
+    "file_id": "file_0000000002488212856e45bfb4235c70"
+  },
+  "limits": "Mechanical systematic and exact-match role resolution using accepted project evidence and attached institutional guide. No geography-only inference. Related canonical and reciprocal evidence is not independent historical corroboration. No adjudication of conflicting rows, no venue-stage research, no alteration of previously established site types; independent final Stage 3A-1 verification remains outstanding.",
+  "next": "Resolve remaining site contradictions and unmarked tournament/city/shared-site groups with bounded source hierarchy. No Stage 3A-2 until Stage 3A-1 complete and explicitly authorized."
+}
