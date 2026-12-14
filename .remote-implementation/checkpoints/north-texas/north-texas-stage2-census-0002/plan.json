@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "workflow_version": 1,
+  "school_key": "north-texas",
+  "created_at": "2026-12-14T05:38:10.710330+00:00",
+  "input_fingerprint": {
+    "sha256": "1bdcbc88cfff434919ca40e6adfac53d0adc93c079ea5384286cffa898e4f61e",
+    "git_head": "925416d7b6735252b67104158aaaca56e71a8284",
+    "files": {
+      "schools/north-texas/source-games.csv": "a7aa2a901fe309928f1135bd7b5d4e89809cd35af047ac4ca4ed0f8ab9d0d072",
+      "schools/north-texas/opponents.csv": "94f30ed737c576c3ac808d6e4deef2298a66a153125d4dfed3cc3b916f68fd48",
+      "schools/north-texas/venues.csv": "c2bb2011615c460e0329f71aaee0bbeef0be7a3cb1c40c13e66ff5fc0f942497",
+      "schools/north-texas/conferences.csv": "4d8c6c8f02aac38f79d85afc7dc49e73c21fa869201becf14d0f0f1d5add56f5",
+      "schools/north-texas/notes.md": "54386d3a0e543d261494abdbd8bfd676fc4ba94b692acfc27d4ce9a9049409d1",
+      "schools/north-texas/source-notes.md": "a0d7073810db3de71b6a9cba46be02ab6d265d5bcb33bda2aa8a2eff22896fe9",
+      "data/canonical/games.csv": "0694cb78a8a9471776255522a186ad9c1659c0f4b8e7e14c205553425cbccfce",
+      "data/reconciliation/discrepancies.csv": "5d23d7433235f9384f9e32d589f45b59add65aad7509ff7262f557ccc30e3639",
+      "data/reference/programs.csv": "ed8c8b3a18b230f2a424af4d568971316909cdbeba58907781fa23db9991bc30",
+      "data/reference/program-names.csv": "61dab03e6dd3f7a8121583837bb90ab2b17d0514a8d73a6e44f106ae30d01367",
+      "data/reference/program-accomplishments.csv": "1f1072d525d1ead1985473eeff1390ff4164e7126abfd9ac0092a20f279c43d0",
+      "data/reference/conference-membership.csv": "beb2ab5514fa88a7b1a221ea49a66b7c465b36e727d5d98b29f13854e529d2ef",
+      "data/reference/conferences.csv": "96664ec3afd1fc0ae0cfe64b0c2455ff7754d673bfb32ae54efa16bb7c1dbd77",
+      "data/reference/venues.csv": "b7af433e7d871cf01560eefc65d31092da7bd31251e2bd6e76fe50d629dc07cd",
+      "data/reference/venue-names.csv": "c83119fd6d44a385bfb72c5bfc1812bf72ec5684a700b0dc463a7483c0e81462",
+      "tools/administrative_status.py": "0c33f2963c5b9bcfdd78345b45dfe45a414429a91402f675188420a5f62436a7",
+      "tools/build_site_data.py": "7f09104c43c549a07282bf775a523c1ca49e6ba6b948182af73d27349cc71f01",
+      "tools/conference_reference.py": "4b53595c9546f023ab87e26e96bd68f3d23093ebd588fb9f659f7c8c07630bbc",
+      "tools/game_assertion_store.py": "e2f21c89858ccd9b17441b996d4f8cfad1ed6f7d18e1fe18c30197b292f52a5a",
+      "tools/ingest_school.py": "70eec966101d360b959ff86d9423e5153067b0fa681e578e2efb0763a7d48cc6",
+      "tools/location_safety.py": "03a9a3a192d3f5e2207e1846e26e4f02ff84e0d5b11436dc78a08dc95bdf5c3c",
+      "tools/ncaa_safety.py": "fdec6a5b252dbf44ef6cd5e0ca1b2e46702bdb37a6437945b413ff925c9ed29f",
+      "tools/onboard_school.py": "8cdcbb5a0f4a6dd1feeb23e292a9e9a7c46dfa407735b0b2e23994e0198718d3",
+      "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+      "tools/program_history.py": "42a4fa32771888bda662b73b8fe14a8a63e1f72e02f370c108e51b29e5279802",
+      "tools/validate_data.py": "9c117b7980814261f270ac89b52d661b675cbe5b7f9bc4718f62eb9686ca3dbc",
+      "tools/verify_program_accomplishments.py": "9b2cd4ec6bafcd9f825fd6d6a1c42a52ecce0497c523f3fbdb48f157aab59dcb",
+      "tools/primary_home_history.py": "ca15c90110d5a50ec7c236faa3ec3e7bd6254e8375873165cbd1d7d70041a50b",
+      "tools/home_arena_annotation_overrides.py": "2c373b2b4bea8eefec1d8c2a13c45cb4d49cc8f5f6449980f5db84d323818171",
+      "tools/home_chronology_contract.py": "cd5db84155c21e3766cf063a50c7f03878c3ecd092812c19fb9dcf2e12d93dd7",
+      "tools/home_chronology_accounting.py": "4d5c98ba934bcff4c442cbe45a01dbf744045348bb5962e3a11a4dd1e5a46853",
+      "tools/home_chronology_applicability.py": "6607f7aee30814ce16983f1a70c2b265862ca0f590692c63bc81179d6c489197",
+      "tools/home_chronology_publication_authority.py": "750bd9573078a276cae9030dab37b65bb17069ca69f9f3850ebf8092d7c96355",
+      "tools/expansion_venue_phase0_contract.py": "872c842fd3d5e03dc3072c6b6c0226606d5b7b1951a20fa3388ff0f32f236ece",
+      "tools/all_history_expansion_display_successor_guard.py": "5129c5414421248f4eb6ab6e9b9f316f5c852308acbc0ab87ab9374284ca9b33",
+      "tools/integration_freeze_guard.py": "347efe7c488c962d432456175626faeae0212d27e57bcf84658113a5e295a44a",
+      "tools/site_completeness.py": "f87edc2a5d3018e2b34a7cdf14e1468e3351e894e8ab0c9fea84e4b030797b23",
+      "tools/plan_home_chronology_remediation.py": "7e4bbcbc8246b38550579e012f6c29b773ef934f5881ba1d6c533491c7552fbe",
+      "tools/apply_home_chronology_remediation.py": "279c506d3e56d8c7152e55b97473d650ae454f6e888a7da678d2b9a9fb29aa25",
+      "tools/venue_reference.py": "937b2cacca4132fe91b064c0111a9b3c416f52962ddce3e3522988fe5541ead0",
+      "data/evidence/game-assertions.csv": "36f75a73d7656ebb23f76767ab854f55eb97f3c90f55eedcb752594dad0d0e03",
+      "data/evidence/game-assertions-0002.csv": "9a74653c8045f1beec439d8d36bf2edd00db4b80d16222de19e12ebd58efb459",
+      ".onboarding/north-texas/integration-freeze.json": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302"
+    }
+  },
+  "package": {
+    "errors": [
+      "historical opponent display conflict: avila: ['Avila', 'Avila University']. Normalize the school opponent display to existing project authority before Gate 1.",
+      "historical opponent display conflict: jarvis-christian: ['Jarvis Christian', 'Jarvis Christian University']. Normalize the school opponent display to existing project authority before Gate 1.",
+      "historical opponent display conflict: york-nebraska: ['York (Neb.)', 'York (Nebraska)']. Normalize the school opponent display to existing project authority before Gate 1."
+    ],
+    "warnings": [],
+    "source_consistency_issues": [],
+    "counts": {
+      "source_games": 2738,
+      "correction_unchanged_published_rows": 0,
+      "opponents": 834,
+      "venues": 68,
+      "conference_intervals": 11,
+      "source_consistency_issues": 0
+    }
+  },
+  "blockers": [
+    "historical opponent display conflict: avila: ['Avila', 'Avila University']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: jarvis-christian: ['Jarvis Christian', 'Jarvis Christian University']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: york-nebraska: ['York (Neb.)', 'York (Nebraska)']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "warnings": [],
+  "summary": {},
+  "decisions": []
+}
