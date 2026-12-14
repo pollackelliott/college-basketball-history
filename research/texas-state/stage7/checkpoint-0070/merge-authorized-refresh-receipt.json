@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0070",
+  "parent_receipt": "961e0e78d1931c1301a81bb13ce6aceb9712c33c",
+  "stage": "STAGE_7",
+  "status": "MERGE_AUTHORIZED_EXACT_CURRENT_MAIN_WITNESS_REFRESH_SUBMITTED",
+  "authority": "Control Center release of PR #828 merge hold; complete permanent Stage 7 and independent verification; stop RESEARCH_FROZEN; no Implementation.",
+  "protected_main_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_tree": "364ba8243d54c9612cd07d9270857d401b8c9ec2",
+  "previous_main": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+  "intervening_commits": 5,
+  "intervening_scope": "North Texas historical and published data only; no candidate tooling/policy overlap. Current main differs, so prior exact-main witness route must refresh.",
+  "control": {
+    "sha": "658baf5d8027a289d01e6a63a4aa9ebad6c3000a",
+    "sequence": 1027,
+    "transaction": "COMPLETE",
+    "lifecycle": "IDLE",
+    "recovery_required": false,
+    "implementation_lane_released_by_owner": true
+  },
+  "pr": {
+    "number": 828,
+    "prior_head": "f1cb98517a5369461860ce298203193429f67bc2",
+    "merge_hold_released": true,
+    "merged": false
+  },
+  "refresh": {
+    "witness": "8f8e17098ba3fd7604da6b8e51d2850f44711c4c",
+    "tree": "96845ccc305be36d81f86fd6662539c005f92cc7",
+    "exact_direct_parent": true,
+    "verified_four_runner_blobs_unchanged": true,
+    "request": "07d629968cbaa73ae25e1e9e476aea37ad9db847",
+    "request_tree": "6a46c6be7828626d808e114336d9f3b6911d496e",
+    "request_branch": "research/checkpoint-transport-requests/stage7/candidate-validation",
+    "input_commit": "df9d2362b5b912c340d1cc2ac8c248378d2e5c58",
+    "input_sha256": "b969c981b3f5384608c994ea846f60deba37f9d766ad9472b9d6976d851b9b6e",
+    "runs": [
+      {
+        "id": 49373574596,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "prior_candidate_freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+    "prior_proof": "418c91aeaedcd2e1a89461ca3600734e13729f09"
+  },
+  "preservation": {
+    "games": 1462,
+    "recovered_dates": 103,
+    "unknown_dates": 439,
+    "owner_scan_approval": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad",
+    "historical_changes": 0,
+    "transport_repeated": false
+  },
+  "next": "Adopt exact refreshed author and independent verifier; confirm candidate Freeze digest equality. Create immutable refreshed proof ref; refresh only REMOTE_FREEZE_BASE/WITNESS/PROOF_REF/PROOF/REQUEST bindings in previously validated scope guard, retain exact routing tests, update PR isolated ref using expected-head CAS. Require exact-head normal CI; guard merge against current main and head, independently verify exact ordered parents and tree. Then submit production STAGE7_FREEZE request one commit above merged main with same accepted input; verify separate fresh job and exact Freeze equality, durable terminal receipt. Stop RESEARCH_FROZEN. No Implementation.",
+  "stage7_complete": false,
+  "freeze_emitted": false,
+  "implementation_authorized": false,
+  "protected_main_mutations": false
+}
