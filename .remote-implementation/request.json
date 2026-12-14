@@ -1,51 +1,66 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "north-texas-stage1-inventory-0002",
-  "school_key": "north-texas",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "6216f6cfe5142ef956be929c79ec7fbee9c3c496",
-  "previous_control_state_sha256": "8d36862387ad5d147800f3170ad245df42c50111c9ded6a026f7e71b5eb21c54",
-  "expected_protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
-  "creation_provenance": {
-    "origin": "Stage 1 checkpoint 1009, owner approved all three resolutions, independently verified venue maintenance 1010 and merged PR #827; exact Production JSON proof at merge 70771c1dd39d398c042f6e14296855f1b1e1e48e.",
-    "authorization": "Existing ordinary INCEPTION+ startup authority; register only owner-approved LSC and GCC with all 11 original frozen membership rows byte-reconstructed and hash-verified; no new historical authority or owner gates."
-  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
-    "phase0": false,
+    "phase0": true,
+    "phase0_scope_supersession": false,
     "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
     "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_proposal_rehearsal": false
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
   },
-  "research_checkpoint": {
-    "sha256": "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429",
-    "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
-    "transport": {
-      "kind": "git_base64_parts",
-      "commit_sha": "f968005b367d7a85d785bff28eac56b5c469d9aa",
-      "path_prefix": "transport/north-texas/freeze-0072/part-",
-      "part_count": 21,
-      "sha256": "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429"
-    }
-  },
-  "venue_reconciliation": null,
   "conference_reconciliation": {
     "path": ".remote-implementation/inputs/north-texas-stage1-inventory-0002/conference-reconciliation.json",
     "sha256": "b2643e34e77ae1d086c4af1a408988c9849559e407c2004c742595cd0c46f533"
   },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from north-texas-stage1-inventory-0002",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "expected_protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "history_scope": {
+    "basis": "TOP_LEVEL_INTERVALS",
+    "intervals": "1957-58+",
+    "notes": "Freeze 0072 confirms 1957-58+ accepted top-level classification and institutional inception 1913-14 through completed 2025-26, INCEPTION_THROUGH_PRESENT. Classification only, never clip the 2738-game institutional source universe. Current protected-main program-top-level-scope.csv confirms 1957-58+.",
+    "start_season": "1957-1958"
+  },
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "PHASE0",
   "phase_continuation": {
-    "kind": "ORDINARY_STAGE1_TO_CENSUS_V1",
-    "phase0_request_id": "north-texas-phase0-0002",
     "census_request_id": "north-texas-stage2-census-0002",
-    "history_scope": {
-      "start_season": "1957-1958",
-      "basis": "TOP_LEVEL_INTERVALS",
-      "intervals": "1957-58+",
-      "notes": "Freeze 0072 confirms 1957-58+ accepted top-level classification and institutional inception 1913-14 through completed 2025-26, INCEPTION_THROUGH_PRESENT. Classification only, never clip the 2738-game institutional source universe. Current protected-main program-top-level-scope.csv confirms 1957-58+."
+    "kind": "PHASE0_TO_STAGE2_CENSUS_V1"
+  },
+  "previous_control_state_commit": "3430f4f4384bd886d9aea25c19f7d7a00000fbe5",
+  "previous_control_state_sha256": "7f0beaa78c09003ff9cb4cceccaad358179c27a0f9da3265c7ad78035b2b2692",
+  "request_id": "north-texas-phase0-0002",
+  "research_checkpoint": {
+    "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+    "sha256": "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429",
+    "transport": {
+      "commit_sha": "f968005b367d7a85d785bff28eac56b5c469d9aa",
+      "kind": "git_base64_parts",
+      "part_count": 21,
+      "path_prefix": "transport/north-texas/freeze-0072/part-",
+      "sha256": "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429"
     }
-  }
+  },
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/north-texas/north-texas-stage1-inventory-0002/checkpoint-manifest.json",
+    "sha256": "997cce1d40682588c3ae64063457e2ffacc531f889f9ac53cc4ccf3288d42bd1"
+  },
+  "target_branch": "data/north-texas-onboarding"
 }
