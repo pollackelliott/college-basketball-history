@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0062",
+  "parent_receipt": "b22d4649f42d2aa488daf11ab13d67d345a3444b",
+  "stage": "STAGE_7",
+  "status": "GENERIC_REMOTE_FREEZE_CANDIDATE_SUBMITTED_CI_APPLICABILITY_BLOCKER",
+  "authority": "Control Center bounded generic remote Stage 7 extension; exact rehearsal, independent verification, normal CI; hold protected-main merge; stop candidate-ready.",
+  "protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "control_sha": "a48bab67a9912a602383af12cf385f0616e65ee5",
+  "stage6": {
+    "checkpoint_commit": "a7f5e956a8d97c2db9ee624a53102a4db551e319",
+    "checkpoint_sha256": "1a72e9765b9fc676398e1dabaf3d637eb137f0daaed032dfa7b1dff62bc0bc03",
+    "package_sha256": "663ed3f63654e4f10976b6319e2a5c6d13830e3e2c8430aaada786318811d9d7",
+    "games": 1462,
+    "recovered_dates": 103,
+    "owner_scan_approval": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad"
+  },
+  "input": {
+    "commit": "b22d4649f42d2aa488daf11ab13d67d345a3444b",
+    "path": "research/texas-state/stage7/checkpoint-0061/prepared-execution-input.zip",
+    "blob": "bbcab6df0fe6fa1a8e72cfdbac839d0c46bb9975",
+    "sha256": "0364c1ca5e3f2bf1f5f6b3892d861d96e380a6ede9811eaa57a7100459794fef",
+    "bytes": 643747,
+    "manifested_stage6_subset": "exact original manifest hash; accepted source package, status and owner scan bytes bound; full original Stage 6 ZIP retained",
+    "projection": {
+      "source_rows": 1462,
+      "opponent_support": 313,
+      "physical_venue_support": 8,
+      "season_positions": 80,
+      "eligibility_exclusions": 2,
+      "residual_rows": 1004,
+      "approved_non_d1": 115,
+      "approved_non_d1_games": 813,
+      "opponent_new": 284,
+      "opponent_extensions": 29,
+      "venue_new": 6,
+      "venue_extensions": 1,
+      "venue_added_inherited_relationship": 1
+    }
+  },
+  "pr": {
+    "number": 828,
+    "head": "6362a575030eb0e6801cb8e670c991196e7a4dc7",
+    "tree": "f506698f9de8162662e11e4c9eb3c406745b41d4",
+    "base": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+    "changed_paths": [
+      "tools/research_stage7_runner.py",
+      "tests/test_research_stage7_runner.py",
+      ".github/workflows/research-checkpoint-directory-transport.yml",
+      "docs/research-portable-execution.md"
+    ],
+    "permanent_freeze_tool_unchanged": true,
+    "ci": [
+      {
+        "run": 49312128916,
+        "result": "PASS",
+        "scope": "Focused Stage 7 positive/negative regression plus existing Stage 4 and Freeze regression"
+      },
+      {
+        "run": 49312128982,
+        "result": "PASS",
+        "scope": "Opponent identity tooling validation"
+      },
+      {
+        "run": 49312128913,
+        "result": "IN_PROGRESS",
+        "scope": "All-History known-good conformance"
+      },
+      {
+        "run": 49312129140,
+        "result": "FAIL",
+        "scope": "Existing live Stage 2 applicability guard routes new exact Research-only paths to REPLAY",
+        "job": 151732219482,
+        "reason": "latest operation has no authenticated candidate-runtime authority mode",
+        "disposition": "No CI waiver, no branch rename to evade check. Existing positive Research-path guard does not yet cover new Stage 7 runner and test. Recover exact candidate author/independent verifier first; then assess narrow evidence-bound applicability resolution within Control Center authority, preserve mandatory normal CI."
+      }
+    ]
+  },
+  "candidate": {
+    "request": "1f6c3e7df7d91b4566cc56bcd9eb94bfbda46a3d",
+    "tree": "cb41c60f77f2fc81cdf6ab84475e6544c58170e3",
+    "branch": "research/checkpoint-transport-requests/stage7/candidate-validation",
+    "run": 49313411540,
+    "status": "IN_PROGRESS",
+    "independent_verification": "PENDING",
+    "candidate_ready": false
+  },
+  "north_texas_exclusive_implementation_retained": true,
+  "protected_main_mutation": false,
+  "merge_authorized": false,
+  "stage7_complete": false,
+  "freeze_emitted": false,
+  "implementation_authorized": false,
+  "next": "Recover exact candidate run 49313411540 and normal conformance; adopt completed outputs, no redispatch. If permanent writer/independent verifier PASS, preserve exact artifact and resolve only the demonstrated Research-only CI applicability boundary, without waiver or unrelated engineering. No protected-main merge until Control Center coordination; stop at candidate-ready."
+}
