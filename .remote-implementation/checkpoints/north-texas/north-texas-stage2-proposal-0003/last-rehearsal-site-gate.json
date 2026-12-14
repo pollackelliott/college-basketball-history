@@ -1,0 +1,124 @@
+{
+  "counts": {
+    "home_missing_venue": 141,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "lower_level_postseason_researched_nonblocking": 3,
+    "neutral_missing_venue": 83,
+    "postseason_missing_venue": 4,
+    "public_gap_rows": 526,
+    "reciprocal_only_unresolved_home_venue": 1,
+    "reciprocal_unpropagated": 0,
+    "reconciled_unknown_site_unresolved_home_venue": 7,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 141,
+    "researched_unresolved_home_venue_rows": 141,
+    "strict_home_gap_rows": 0,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 2746,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0,
+    "unknown_site_type": 301
+  },
+  "errors": [],
+  "examples": {
+    "home_missing_venue": [
+      "CBBG-0058737",
+      "CBBG-0058749",
+      "CBBG-0058757",
+      "CBBG-0058784",
+      "CBBG-0058804",
+      "CBBG-0058805",
+      "CBBG-0097574",
+      "CBBG-0099426",
+      "CBBG-0102382",
+      "CBBG-0102392",
+      "CBBG-0102398",
+      "CBBG-0102412"
+    ],
+    "lower_level_postseason_researched_nonblocking": [
+      "CBBG-0229015",
+      "CBBG-0229054",
+      "CBBG-0229079"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0003350",
+      "CBBG-0009866",
+      "CBBG-0034451",
+      "CBBG-0062536",
+      "CBBG-0065980",
+      "CBBG-0066615",
+      "CBBG-0081561",
+      "CBBG-0097547",
+      "CBBG-0097675",
+      "CBBG-0097700",
+      "CBBG-0163258",
+      "CBBG-0173481"
+    ],
+    "postseason_missing_venue": [
+      "CBBG-0229015",
+      "CBBG-0229054",
+      "CBBG-0229079",
+      "CBBG-0229729"
+    ],
+    "reciprocal_only_unresolved_home_venue": [
+      "CBBG-0097574"
+    ],
+    "reconciled_unknown_site_unresolved_home_venue": [
+      "CBBG-0099426",
+      "CBBG-0102417",
+      "CBBG-0102458",
+      "CBBG-0102517",
+      "CBBG-0102666",
+      "CBBG-0225460",
+      "CBBG-0225524"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0058737",
+      "CBBG-0058749",
+      "CBBG-0058757",
+      "CBBG-0058784",
+      "CBBG-0058804",
+      "CBBG-0058805",
+      "CBBG-0097574",
+      "CBBG-0099426",
+      "CBBG-0102382",
+      "CBBG-0102392",
+      "CBBG-0102398",
+      "CBBG-0102412"
+    ],
+    "unknown_site_type": [
+      "CBBG-0228538",
+      "CBBG-0228539",
+      "CBBG-0228540",
+      "CBBG-0228541",
+      "CBBG-0228546",
+      "CBBG-0228547",
+      "CBBG-0228548",
+      "CBBG-0228549",
+      "CBBG-0228551",
+      "CBBG-0228552",
+      "CBBG-0228553",
+      "CBBG-0228554"
+    ]
+  },
+  "history_start_season": "1957-1958",
+  "school_key": "north-texas",
+  "source_site_counts": {
+    "home_missing_venue": 133,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 533,
+    "neutral_missing_venue": 84,
+    "postseason_missing_venue": 3,
+    "researched_gap_rows": 533,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 133,
+    "unaccounted_gap_rows": 0,
+    "unknown_site_type": 315
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 2738
+  },
+  "status": "PASS",
+  "warnings": []
+}
