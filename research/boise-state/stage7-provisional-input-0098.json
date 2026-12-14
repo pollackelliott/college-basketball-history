@@ -1,0 +1,68 @@
+{
+  "checkpoint": "0098",
+  "school_key": "boise-state",
+  "stage": "STAGE_7",
+  "status": "EXACT_PROVISIONAL_FREEZE_INPUT_PREPARED_ROLE_COMPATIBILITY_PENDING",
+  "parent_checkpoint": "8c0c4d2e4b15b223e9c501701d83a67c80880e70",
+  "protected_main_sha": "632435aa62c66640ce3da1040951bb9b1fb1e6ef",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "authority": {
+    "stage6_successor_receipt": "6237e6f8a75a6c462ab90a036aa863eba8249370",
+    "stage6_checkpoint_sha256": "68f00ae376ce62782ec247a76e7b056e22a50aacc03d5a2147c5a383df7f3282",
+    "six_file_package_sha256": "5de1b107352fff956176030f333d299dd5e707391c1ad8194c9c109592512e92",
+    "owner_scan_receipt": "bfb6fa5bcd3322dc4a7743e9f224f12c443e6353",
+    "owner_scan_sha256": "8c72cfe6c81d86b29791e442d3b7a5b99b89e8c6a54bb3d51ea54d2981f9402f"
+  },
+  "input": {
+    "path": "research/boise-state/stage7/provisional-input-0098.zip",
+    "blob": "eb2a2e3339ac54567aa1ed21107bb449e2edc481",
+    "sha256": "c30f86ff452c74a555dfcf824fe3716f9210885d3f18b2564124fce9cefb3e90",
+    "bytes": 67285,
+    "library_file_id": "libfile_eec99df01c1c8191b621e0f4376def43",
+    "source_transport": "Exact local binary Git blob identity matched connector create_blob; no bytes emitted to conversation.",
+    "members": 11,
+    "games": 254,
+    "seasons": 38,
+    "opponent_actions": {
+      "NEW_SUPPLEMENTAL": 50,
+      "EXTEND_INHERITED": 17
+    },
+    "venue_actions": {
+      "NEW_SUPPLEMENTAL": 6,
+      "EXTEND_INHERITED": 1
+    },
+    "non_d1_scan": {
+      "identities": 42,
+      "games": 180
+    },
+    "exclusions": 2,
+    "score_questions": 1,
+    "residuals": {
+      "aggregate": 33,
+      "unquantified": 3,
+      "site": 112,
+      "exact_date": 83,
+      "score_components": 12,
+      "legacy_literal": 62
+    }
+  },
+  "role_transition": {
+    "venue_key": "bronco-gym",
+    "physical_id": "VEN-000974",
+    "exact_inherited_row_sha256": "1e7b05cb1dd762a689566cf72c7fa51d33c4c931c7183410eb713cf1235f7430",
+    "exact_candidate_row_sha256": "60d5d0bec109a5fe16978d5c83971afa9118591cb9daf98cd2724a330e3de621",
+    "owner_model": "df4de354025e24c56f80171fd6aacb1519c359bb301e72c0aab550cfefaaa36a",
+    "original_role": "source_program_home",
+    "candidate_role": "PRIMARY_HOME",
+    "original_start": "1970-12-01",
+    "candidate_start": "1956-01-13",
+    "unchanged_end": "1982-02-27",
+    "combined_assignments": 194,
+    "summary_dates": "blank because supplemental assignments include 3 undated games; exact original predecessor retained",
+    "historical_change": false
+  },
+  "validation": "Local exact payload and parent integrity/accounting checks only. Permanent candidate not yet executed; role normalization requires narrow exact-hash compatibility guard.",
+  "stage7_authorized": true,
+  "expansion_research_frozen": false,
+  "repository_basketball_mutations": 0
+}
