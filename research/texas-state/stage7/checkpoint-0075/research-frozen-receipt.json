@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0075",
+  "parent_receipt": "91a2a5fd8914dc655d9c619a7756b99ebd0b2cb1",
+  "stage": "STAGE_7",
+  "status": "RESEARCH_FROZEN",
+  "scope": "ALL_HISTORY_EXPANSION",
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "protected_main_sha": "480c83d6edb5a116255355359b82dbef445ff66b",
+  "control_sha": "658baf5d8027a289d01e6a63a4aa9ebad6c3000a",
+  "merge": {
+    "pr": 828,
+    "commit": "480c83d6edb5a116255355359b82dbef445ff66b",
+    "proof": "3676e31478dcbcd492cb2f6219a4fca4b4b92f5a",
+    "independent_parent_tree": "PASS"
+  },
+  "permanent_execution": {
+    "mode": "STAGE7_FREEZE",
+    "candidate_only": false,
+    "request": "f9e86b2d879224161945343d37dd42ffeb953aa8",
+    "run": 49378603412,
+    "author_job": 151971116518,
+    "independent_job": 151971707556,
+    "author": "PASS",
+    "independent_verifier": "PASS",
+    "verification_status": "VERIFIED_EXPANSION_RESEARCH_FROZEN",
+    "input_commit": "df9d2362b5b912c340d1cc2ac8c248378d2e5c58",
+    "input_sha256": "b969c981b3f5384608c994ea846f60deba37f9d766ad9472b9d6976d851b9b6e"
+  },
+  "freeze": {
+    "filename": "texas-state-expansion-research-freeze.zip",
+    "sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+    "manifest_sha256": "d68ad8e2df7466f5ef9d36c735358a9ff3d72092212a015424767b71a2b717be",
+    "source_games_sha256": "2035371208a05650aaae7a7b6ddd33f1ea2779e50488cf3ee14ff00cf9e9fc24",
+    "candidate_freeze_equality": "PASS",
+    "candidate_manifest_equality": "PASS",
+    "downloaded_artifact_digest_readback": "PASS",
+    "downloaded_inner_freeze_digest_readback": "PASS",
+    "library_file_id": "libfile_11bda3b448b481918045c9ea216572fe",
+    "artifact": {
+      "id": 16802404202,
+      "sha256": "ee388cc2dd93f7dd6c16bdb0cf5e828550c76128d91662af1b074192874101f1",
+      "library_file_id": "libfile_f2ae21bbcba08191a72421533fd95367"
+    }
+  },
+  "preservation": {
+    "supplemental_games": 1462,
+    "recovered_dates": 103,
+    "unknown_dates": 439,
+    "season_positions": 80,
+    "unestablished_activity_positions": 13,
+    "registered_uncertain_competitive_inception": true,
+    "stage6_checkpoint_sha256": "1a72e9765b9fc676398e1dabaf3d637eb137f0daaed032dfa7b1dff62bc0bc03",
+    "accepted_six_file_sha256": "663ed3f63654e4f10976b6319e2a5c6d13830e3e2c8430aaada786318811d9d7",
+    "owner_scan_approval": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad",
+    "historical_changes": 0
+  },
+  "stage7_complete": true,
+  "freeze_emitted": true,
+  "implementation_authorized": false,
+  "next": "STOP RESEARCH_FROZEN. Control Center alone may grant exclusive serialized Implementation authority; no further Research or Implementation actions authorized."
+}
