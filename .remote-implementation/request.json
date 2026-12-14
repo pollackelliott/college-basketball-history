@@ -10,52 +10,39 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from north-texas-stage2-refresh-0001",
+    "authorization": "phase-persistent owner/Control Center authority inherited from north-texas-stage2-census-0003",
     "origin": "repository-owned Stage 2 phase continuation"
   },
+  "decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
   "expected_protected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
   "integration_freeze_sha256": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_CENSUS",
-  "phase0_successor": {
-    "path": ".remote-implementation/successors/north-texas/north-texas-phase0-0002/successor-manifest.json",
-    "sha256": "ea9f64b5962c30a539c8b9afdb880946fac9953eeb5b799932dd1c7ff7ee2b35"
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "521f2c11b1af72aef0e7df9559fa8ef07af52520",
+  "previous_control_state_sha256": "a06f8df586b54cd9aaa153b08b3c8952323f01f3890b54504a046d3364d71365",
+  "recommendation_map": {
+    "path": ".remote-implementation/checkpoints/north-texas/north-texas-stage2-proposal-0002/recommendation-map.json",
+    "sha256": "560f43f3d793fb8ffd7c8793605145df6e8dd8b64baa89caa7204ddfa5332cbc"
   },
-  "phase_continuation": {
-    "census_request_id": "north-texas-stage2-census-0003",
-    "expected_decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
-    "kind": "STAGE2_REFRESH_CENSUS_PROPOSAL_V1",
-    "proposal_request_id": "north-texas-stage2-proposal-0003",
-    "recommendation_map": {
-      "path": ".remote-implementation/checkpoints/north-texas/north-texas-stage2-proposal-0002/recommendation-map.json",
-      "sha256": "560f43f3d793fb8ffd7c8793605145df6e8dd8b64baa89caa7204ddfa5332cbc"
-    }
-  },
-  "previous_control_state_commit": "0f726ecce1261ca6116bdc5788bdd15cc4d17a93",
-  "previous_control_state_sha256": "893430e3c4d38e54f8183b5d560723227471f34c30cf817bd2436b67aa058a30",
-  "request_id": "north-texas-stage2-census-0003",
+  "request_id": "north-texas-stage2-proposal-0003",
   "schema_version": 1,
   "school_key": "north-texas",
   "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
-  "stage2_current_main_refresh_successor": {
-    "path": ".remote-implementation/successors/north-texas/north-texas-stage2-refresh-0001/successor-manifest.json",
-    "sha256": "d13c4217a01ea4e392f5f3b3b90d7e2fc3c3aa602eeb2f84f6f90f2c8f30fdd6"
-  },
-  "stage2_opponent_display_successor": {
-    "path": ".remote-implementation/successors/north-texas/north-texas-stage2-opponent-display-0001/successor-manifest.json",
-    "sha256": "094fbfd8e4b05a049d736a3579129730241a6011881aa8ae49ba1d9cfffacbc3"
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/north-texas/north-texas-stage2-census-0003/checkpoint-manifest.json",
+    "sha256": "ff68c4114beafc9edd16b602ecb0d934fe5a77d397947b0c89bef355bc0a687a"
   },
   "target_branch": "data/north-texas-onboarding",
   "target_sha": "0f590401ff0f83a13d1cfa89f9853d0628d9892e"
