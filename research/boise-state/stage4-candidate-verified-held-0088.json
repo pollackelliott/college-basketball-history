@@ -1,0 +1,49 @@
+{
+  "checkpoint": "0088",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "status": "STAGE4_CANDIDATE_INDEPENDENT_PASS_MERGE_HELD",
+  "parent_checkpoint": "2eb0cc3e8c94c250cd02cfeec28a0c389e0bb41f",
+  "protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "candidate": {
+    "pr": 825,
+    "head": "80bcf299c4636f7a6fa0be583b64f848c3a3c3c5",
+    "bound_main": "a13485ca55aeb041b63a33df35e34992cafe37a7",
+    "request": "af8fb8c6b8096e1b7f2ae83f8c4c630829b49ab4",
+    "run_id": 49216977270,
+    "artifact_id": 16718723409,
+    "artifact_bytes": 30046593,
+    "independent_job": 151410959730,
+    "regression": "PASS",
+    "normal_ci": [
+      49216950297,
+      49216950293,
+      49216950298
+    ],
+    "authoring": "PASS",
+    "independent_verification": "PASS",
+    "source_games_rows": 254,
+    "original_zip_sha256": "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0",
+    "six_file_package_sha256": "15a59fccfa22ed84af2797ed0cede718b6318800b9de6011afe4336105664bf5",
+    "stage4_checkpoint_sha256": "9871f67719fc13bee23ab7aa1aa544dff59904cb6832d7f42b75321b7a0ed378",
+    "stage4_manifest_sha256": "da06b66dbf64ac24aaf5243cf3a50eb88d505c9a10c702f368a518bfa0e74b83",
+    "non_d1_owner_scan_distinct_identities": 42,
+    "non_d1_owner_scan_games": 180,
+    "stage5_started": false,
+    "repository_mutations": 0
+  },
+  "coordination": {
+    "hold": "Explicit Control Center merge hold remains; North Texas retains Implementation authority.",
+    "main_advancement": {
+      "commits": 2,
+      "pr": 827,
+      "changed_paths": 6,
+      "overlap_with_repair_paths": 0
+    },
+    "pr_observed_mergeable": false
+  },
+  "stage3b_complete": true,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "next": "At Control Center merge window authenticate live main, refresh exact PR head, normal CI and exact candidate rehearsal, then guarded merge and independent exact-parent/tree verification; run protected-main Stage 4 and independently verify terminal checkpoint. Do not repeat original transport or treat candidate as permanent acceptance."
+}
