@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0018",
+  "stage": "STAGE_2",
+  "status": "COMPLETE",
+  "stage2_complete": true,
+  "stage3a0_authorized": false,
+  "parent_commit": "3c4fbc5996400ecb2c39698b51bd3d89e567040f",
+  "parent_checkpoint_sha256": "4d74c5e031d6a1f344053d760e7ec63266de9a5aa49182b86db66098fe502625",
+  "protected_main_sha": "f4fe5cb61243862eadbd8c761a538dd88dae4049",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "stage1_complete_sha256": "5253eccc72fe64eee7811eababe93840f2d6ebd60b4ee26e4a60f047d9769813",
+  "competitive_games": 2832,
+  "original_candidate_rows": 2831,
+  "mapped_games": 2832,
+  "unmapped_games": 0,
+  "distinct_opponent_keys": 309,
+  "current_d1_keys": 230,
+  "non_d1_keys": 79,
+  "non_d1_games": 476,
+  "literal_labels": 984,
+  "stage1_fields_changed": 0,
+  "game_types": {
+    "REGULAR_SEASON": 2672,
+    "POSTSEASON": 9,
+    "NIT": 26,
+    "NCAA_TOURNAMENT": 28,
+    "CONFERENCE_TOURNAMENT": 97
+  },
+  "site_types": {
+    "UNKNOWN": 1643,
+    "AWAY": 1186,
+    "HOME": 3
+  },
+  "owner_dispositions_preserved": true,
+  "artifact": {
+    "filename": "tulsa-stage2-complete-0018.zip",
+    "sha256": "2d764a23dc65ecaa03ef45dc6d0a0028856e7fe132a756a8fa0899a9e175a99d",
+    "bytes": 10925388,
+    "manifest_members": 9,
+    "ledger_sha256": "2fdfea7de7c74e395bcad5d418fd5f5f6f5d14415e658810801ca0ee003aa421",
+    "opponents_sha256": "8bfd0cdf699638e57a5bcdbf7db0d9703ae6ef82fec965893c9f78c46f1ec6ca",
+    "library_file_id": "libfile_51d04dd57e448191947283655fb3f44c",
+    "file_id": "file_000000009b888212b7ac948b047efb91"
+  },
+  "final_identity_dispositions": {
+    "corpus_christi": "TAMUCC; institutional athletic archive supports continuity through governance transition; no assertion of uninterrupted competitive seasons.",
+    "emporia": "Both games mapped Emporia State on exact Tulsa institutional series entries; competing literal Emporia College preserved, direct opponent corroboration absent; 1935 site contradiction deferred to Stage 3.",
+    "macmurray": "MacMurray College Illinois; Oklahoma City Times Dec 22 1969 upcoming schedule explicitly identifies Illinois; Tulsa 2021 retrospective confirms MacMurray College. Conflicting modern Texas labels preserved."
+  },
+  "verification": {
+    "independent_local_replay": "PASS",
+    "manifest": "9/9",
+    "stage1_rows": "2832/2832",
+    "opponent_label_counts": "984/984",
+    "inherited_authoring_sidecars": "2/2 byte-identical",
+    "result_counts": {
+      "W": 1560,
+      "L": 1272
+    },
+    "current_d1_keys_authenticated": 230,
+    "non_d1_current_d1_key_collisions": 0,
+    "defects": 0,
+    "library_roundtrip_verified": false
+  },
+  "limits": "Emporia series source preference not independently confirmed by reciprocal opponent. MacMurray contemporary source is pregame schedule, not result. Existing cross-school historical key variants retained for shared reconciliation, no registry mutations; no universal neutral inference from vs notation. Existing accepted site classifications unchanged, Stage 3 owns remaining and contradictory H/A/N. Independent local structural verification only, not Stage 3A-0 execution or final Freeze.",
+  "next": "STOP at Stage 3A-0 owner authorization. On approval use exact permanent checkpoint-only Stage 3A-0 entrypoint. No Implementation."
+}
