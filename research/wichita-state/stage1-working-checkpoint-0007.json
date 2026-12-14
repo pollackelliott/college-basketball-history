@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0007",
+  "status": "STAGE1_BLOCKED_SEASON_POPULATION_NONADMISSION_COMPATIBILITY",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "parent_commit": "73f35f3f04e87d7ee4598fe849c86974ee0e69fa",
+  "parent_zip_sha256": "a9930c118d647aca4cd9ed9ddd965bc8c407d2927bc8dc4202a286c6f5e3b385",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "ebcf8946e54afcaee5a3be8b46377656d0876cdb",
+  "owner_authority_unchanged": true,
+  "original_candidates": 3006,
+  "competitive_games": 3005,
+  "record": {
+    "W": 1714,
+    "L": 1291
+  },
+  "seasons": 121,
+  "normalized_ledger_sha256": "d9144dfdb3a2ae3b9a04b30cc909c1a8d980fef9b3097da80fc661bde43636d1",
+  "season_census_sha256": "a689f4b0730a9d48abaa9b9196b600cfeece670c63bee5592bce8decf6007751",
+  "normalized_parent_sha256": "b583d1cfaa21d39b2e93effc5a1dac97d74544383ac8f48022be88b44eca07d9",
+  "candidate_sha256": "d0efb64039a9817ae25d63584bd836951882782598b90965e043970913a709f5",
+  "audit_sha256": "ef866c6884b75e6b47c1105959d761343e2a6cddc91f6a817b3e37b73e870357",
+  "tool_artifact_id": 16812931140,
+  "tool_artifact_run": 49398218011,
+  "tool_bundle_verification": "COMPLETE; 168 files",
+  "audit_scope": "Unchanged permanent exact-main runtime, full candidate and local draft unregistered authority case. 1906-07 accounting entry and literal evidence predicates checked individually; no partial population acceptance.",
+  "audit_defects": [
+    "COMPOSED_COMPONENT_INVALID:COMPOSED_COMPONENT_BLOCKER_PARTITION_MISMATCH",
+    "OTHER_STAGE1_BLOCKERS",
+    "UNRELATED_STAGE1_BLOCKER"
+  ],
+  "material_blocker": "1933-34 approved separate AAU/industrial suspension-season nonadmission has no original individual candidate game ID. Existing v2 requires game-specific eligibility exclusion; active-varisty and counted-gap paths would misstate evidence. Preserve 20-13, narrative 14-10 and 5-3, older inclusion, unknown recognized varsity eligibility; no zero-play finding.",
+  "artifact": {
+    "filename": "wichita-state-stage1-checkpoint-0007.zip",
+    "sha256": "437bd43f98fb532740d1b3296d8c81438afa204f140b27a70921bf872ae62ecf",
+    "bytes": 18341657,
+    "manifested_members": 7,
+    "file_id": "file_00000000669c8212821cd8a6eebdef4c",
+    "library_file_id": "libfile_5f1ce46a162481918a1e751ddb6c4f65"
+  },
+  "next": "Control Center narrow generic season-population eligibility representation compatibility review. Preserve original owner approval, exact evidence and all game populations; no historical reapproval, no registry merge before full acceptance is representable."
+}
