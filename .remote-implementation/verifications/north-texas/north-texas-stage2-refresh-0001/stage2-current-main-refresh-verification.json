@@ -1,0 +1,40 @@
+{
+  "changed_file_sha256": {
+    "tests/test_assertion_literal_whitespace.py": "f9c3538ad51abb17276b8c39b9add13822d12825d08628f0ee335cfc7d9a74c2",
+    "tools/onboard_school.py": "723bb5fabbece92d7123477c5be9a551490f2aa694ecbd595adbd97e8d9d1847"
+  },
+  "changed_paths": [
+    "tests/test_assertion_literal_whitespace.py",
+    "tools/onboard_school.py"
+  ],
+  "deleted_paths": [],
+  "integration_freeze_sha256": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CURRENT_MAIN_REFRESH_VERIFICATION",
+  "merge_base_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "observed_live_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+  "package_member_sha256": {
+    "conferences.csv": "4d8c6c8f02aac38f79d85afc7dc49e73c21fa869201becf14d0f0f1d5add56f5",
+    "notes.md": "54386d3a0e543d261494abdbd8bfd676fc4ba94b692acfc27d4ce9a9049409d1",
+    "opponents.csv": "3d1909e44c87201a33d4da7a31601f644ae523195724d18b5676483b2a80f62a",
+    "source-games.csv": "ad88752108483d04d59ea51363c2dd10c9ec02032efae15b6ac2784106d83b0c",
+    "source-notes.md": "a0d7073810db3de71b6a9cba46be02ab6d265d5bcb33bda2aa8a2eff22896fe9",
+    "venues.csv": "c2bb2011615c460e0329f71aaee0bbeef0be7a3cb1c40c13e66ff5fc0f942497"
+  },
+  "prepared_parents": [
+    "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+    "8173707e08c85b303cb34b9dba6d0eca48ae9b33"
+  ],
+  "protected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+  "remote_stage2_current_main_refresh_equivalence": "PASS",
+  "repository_validation": "PASS",
+  "request_id": "north-texas-stage2-refresh-0001",
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+  "target_branch": "data/north-texas-onboarding",
+  "target_predecessor_sha": "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+  "target_sha": "0f590401ff0f83a13d1cfa89f9853d0628d9892e",
+  "target_tree_sha": "955c9e815d4b72d8d1969a90a5a1391a3774cc67",
+  "tracked_stage2_mutation": "EXACT_CURRENT_MAIN_REFRESH_SUCCESSOR"
+}
