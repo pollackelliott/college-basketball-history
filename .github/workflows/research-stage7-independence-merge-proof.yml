@@ -1,0 +1,55 @@
+name: Independent Stage 7 Research independence merge proof
+on:
+  push:
+    branches: [verification/research-stage7-independence-834]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Exact merge parents, candidate tree, scope and proof bindings
+        run: |
+          python - <<'PY'
+          import json, subprocess
+          from pathlib import Path
+          base,head,merge='f4fe5cb61243862eadbd8c761a538dd88dae4049','b36d78db690d6801bb57e951dcfea879b7666d9b','275c90bef52569f848e1dfa27eff2476a3815deb'
+          def git(*args): return subprocess.check_output(['git',*args])
+          assert git('show','-s','--format=%P',merge).decode().split()==[base,head]
+          assert git('rev-parse',merge+'^{tree}')==git('rev-parse',head+'^{tree}')
+          expected={
+              'tools/research_stage7_runner.py',
+              'tests/test_research_stage7_runner.py',
+              '.github/workflows/research-checkpoint-directory-transport.yml',
+              'docs/research-portable-execution.md',
+              'tools/ci_stage2_rehearsal_scope.py',
+              'tests/test_ci_rehearsal_scope_and_binding.py'}
+          assert set(git('diff','--name-only',base,merge).decode().splitlines())==expected
+          assert git('ls-remote','origin','refs/heads/main').decode().split()[0]==merge
+          receipt='8eed5bdc2aa31f279d62dee8a02de98cd6027247'
+          subprocess.run(['git','fetch','--no-tags','origin',receipt],check=True)
+          proof=json.loads(git('show',receipt+':research/boise-state/stage7-independence-candidate-proof.json'))
+          assert proof['runtime_sha']=='95f75e71799943f4db69dbca59fbe9d587286d84'
+          assert proof['request_sha']=='4be23410390e44a8e7745ff137ba6c087f55939f'
+          assert proof['candidate_only'] and proof['supplemental_source_game_count']==254
+          assert proof['zip_sha256']=='58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108'
+          for p in ('tools/research_stage7_runner.py','tests/test_research_stage7_runner.py','.github/workflows/research-checkpoint-directory-transport.yml','docs/research-portable-execution.md'):
+              assert git('rev-parse',proof['runtime_sha']+':'+p)==git('rev-parse',merge+':'+p)
+          result={'base':base,'head':head,'merge':merge,'tree':git('rev-parse',merge+'^{tree}').decode().strip(),'parents_and_tree':'PASS','tooling_only_paths':len(expected),'candidate_receipt':receipt,'boise_freeze_sha256':proof['zip_sha256'],'games':254,'historical_mutations':0}
+          Path('merge-proof.json').write_text(json.dumps(result,indent=2))
+          print(json.dumps(result))
+          PY
+      - name: Repeat merged-runtime Stage 7 regression
+        run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage7_runner.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stage7-independence-merge-proof-834
+          path: merge-proof.json
