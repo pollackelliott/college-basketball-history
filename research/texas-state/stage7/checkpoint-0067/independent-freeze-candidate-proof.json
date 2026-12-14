@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0067",
+  "parent_receipt": "7869ec40d6722f1957dd94deccdaa280b13f14e8",
+  "stage": "STAGE_7",
+  "status": "INDEPENDENT_CANDIDATE_FREEZE_PASS_STAGE2_CI_APPLICABILITY_PENDING",
+  "protected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+  "control_sha": "beaa446a8e4b97065fbcbbcca422a1e836bde915",
+  "candidate": {
+    "pr": 828,
+    "runtime_sha": "f764c3e6060b9b30c20bc4700e203609239878e9",
+    "runtime_tree": "d85627490694dd234fdab097a569a536b3d61ee7",
+    "blobs": {
+      "tools/research_stage7_runner.py": "855333e96a3b6f789016602db2f14aef8c931bfb",
+      "tests/test_research_stage7_runner.py": "3d185931bf1f887aefc6044185c7063bd37bd85e",
+      ".github/workflows/research-checkpoint-directory-transport.yml": "950701d138837ce280cd71629c75223ab3c47802",
+      "docs/research-portable-execution.md": "bdc82fbf3f95f2f93e700a62a914a22a8c5ac221"
+    },
+    "request": "323a9b5d3a5339ad2bb0837065a64c985785eae8",
+    "run": 49322564886,
+    "author_job": 151770472970,
+    "independent_job": 151771641832,
+    "author": "PASS",
+    "independent_verification": "PASS",
+    "artifact_id": 16773892409,
+    "archive_sha256": "106beb392b57121579090fb2da3ab68b0a0f8d1e9076f9397ad86cdd2f77fb25",
+    "library_file_id": "libfile_f438745e1d2c819187bd56a238b74cf9",
+    "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+    "manifest_sha256": "d68ad8e2df7466f5ef9d36c735358a9ff3d72092212a015424767b71a2b717be",
+    "payload_hashes_readback": "PASS",
+    "source_games_sha256": "2035371208a05650aaae7a7b6ddd33f1ea2779e50488cf3ee14ff00cf9e9fc24",
+    "supplemental_games": 1462,
+    "unique_ids": 1462,
+    "unknown_dates": 439,
+    "recovered_dates": 103,
+    "season_positions": 80,
+    "registered_unknown_inception": true,
+    "candidate_only": true
+  },
+  "input": {
+    "commit": "df9d2362b5b912c340d1cc2ac8c248378d2e5c58",
+    "sha256": "b969c981b3f5384608c994ea846f60deba37f9d766ad9472b9d6976d851b9b6e",
+    "stage6_checkpoint_sha256": "1a72e9765b9fc676398e1dabaf3d637eb137f0daaed032dfa7b1dff62bc0bc03",
+    "accepted_six_file_sha256": "663ed3f63654e4f10976b6319e2a5c6d13830e3e2c8430aaada786318811d9d7",
+    "owner_scan_approval": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad"
+  },
+  "ci": {
+    "pass": [
+      49322514535,
+      49322514832,
+      49322514840
+    ],
+    "stage2_rehearsal_failed": 49322514825,
+    "job": 151769420690,
+    "reason": "Unrelated live Stage 2 replay routed by existing scope guard; control advanced during execution (failed fixed-control check). Research-only candidate proof passed independently."
+  },
+  "next": "Narrow exact witnessed Research-only applicability successor using existing CI scope guard, exact parent/path/blob/proof ref bindings, preserve explicit and mixed Stage 2 replay, normal exact-head CI; no repeated Freeze authoring on unchanged runtime. No merge pending Control Center.",
+  "candidate_ready": false,
+  "stage7_complete": false,
+  "freeze_emitted": false,
+  "north_texas_exclusive_implementation_retained": true,
+  "protected_main_mutations": false,
+  "implementation_authorized": false
+}
