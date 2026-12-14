@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0057",
+  "parent_receipt": "22500772a335b2b3a9bc073930f402fe6b2774de",
+  "stage": "STAGE_6",
+  "status": "EXACT_HEAD_CI_AND_INDEPENDENT_SUCCESSOR_READBACK_PASS_COORDINATION_HOLD",
+  "protected_main_sha": "49393e3b430559200a5b06f44637a8e48390d1d4",
+  "pr": {
+    "number": 826,
+    "head": "a239ea5b095165e1d45404bfae071587a01cb6d3",
+    "base": "49393e3b430559200a5b06f44637a8e48390d1d4",
+    "tree": "ddabee083ef28072e7a1a1f3bafb1e909b552228",
+    "mergeable": true,
+    "merged": false,
+    "tool_blob": "e4113f6e2d08d04b767d72fb2b4dd010647d29c9",
+    "ci_pass": [
+      49212129878,
+      49212129870,
+      49212129840
+    ],
+    "ci_not_applicable": [
+      49212129979
+    ],
+    "regression_job": 151394042511,
+    "stage4_transport_and_independent_stage4_jobs": "skipped as inapplicable to this Stage 6 tooling-only PR; not represented as an executed remote candidate acceptance"
+  },
+  "independent_readback": {
+    "original_stage4_sha256": "d427ffd3ca45be4010924dc677db7f298acd4ead32674215448ad49152b831d6",
+    "original_stage3b_sha256": "a7f3047b3c739b767d561dbe1e9d3f55bda286620c874486ed67900e68e306a7",
+    "original_package_sha256": "00373b8289d31c97c22bf8674fb53d44ee2c66f9196f308d50ecb3f1783f3e9d",
+    "successor_package_sha256": "663ed3f63654e4f10976b6319e2a5c6d13830e3e2c8430aaada786318811d9d7",
+    "evidence_sha256": "9fdbb6eab52626f7678776922c930dc4e28ab6a5806c0f181d865931308b0eac",
+    "candidate_acceptance_report_sha256": "3b3dd7c33836161976701e339e4721b9d777f8299590b3179d1d14ffb2514268",
+    "candidate_acceptance_report_status": "PASS",
+    "supplemental_games": 1462,
+    "exact_date_changes": 103,
+    "remaining_unknown_dates": 439,
+    "other_game_fields": "unchanged except additive notes documenting the date evidence",
+    "partial_rows_unchanged": 2,
+    "unchanged_package_members": [
+      "conferences.csv",
+      "notes.md",
+      "opponents.csv"
+    ],
+    "source_notes": "original retained verbatim, additive evidence",
+    "venue_changes": {
+      "key": "texas-state-original-gymnasium-1922",
+      "first_assigned_game": "1924-02-11",
+      "last_assigned_game": "1929-12-10",
+      "other_fields_unchanged": true
+    },
+    "exact_parent_evidence_member_hashes_pass": 5,
+    "claims_present_as_literal_objects_in_parent": 136,
+    "missing_claims": 0,
+    "result": "PASS; independent exact-package historical delta and evidence readback; not a new permanent merged-runtime acceptance run"
+  },
+  "coordination": {
+    "control_sha": "415e598cf202bdf5cabfab5f9f96c22b296edd69",
+    "sequence": 1009,
+    "transaction_state": "IDLE",
+    "lifecycle": "IDLE",
+    "last_school": "north-texas",
+    "last_operation": "STAGE1_INVENTORY",
+    "last_request": "north-texas-stage1-inventory-0001",
+    "stage1_status": "BLOCKED",
+    "serialized_implementation_priority": "North Texas; idle transaction is not release of lane authority",
+    "merge_hold": "Await Control Center safe merge coordination; no automatic protected-main mutation during North Texas Implementation."
+  },
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "protected_main_mutations": false,
+  "next": "Obtain Control Center merge window around North Texas. Reauthenticate current main/control and exact PR head, reuse exact CI and successor readback if unchanged; if moved, refresh and rerun required checks. Guarded merge and independent exact-parent/tree verification, permanent merged-main acceptance, verified terminal COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS; stop before Stage 7. No renewed Research or repeated transport."
+}
