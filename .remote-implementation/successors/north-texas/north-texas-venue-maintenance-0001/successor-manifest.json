@@ -1,0 +1,86 @@
+{
+  "actual_published_target_sha": "705fa9c86c4d8f5a10e16ebe2204046bb7312123",
+  "apply_result": {
+    "assertion_rows_updated": 0,
+    "canonical_geography_rows_updated": 0,
+    "canonical_identity_rows_updated": 1,
+    "canonical_rows_updated": 1,
+    "ncaa_evidence_rows_updated": 0,
+    "plan_sha256": "d890015265c8102911a773bb901160279dbb7bf4b6bbb04c837d5bf8d990b987",
+    "provenance_markers_updated": 1,
+    "school_geography_rows_updated": 0,
+    "school_identity_rows_updated": 1,
+    "school_rows_updated": 1,
+    "site_files_refreshed": 1,
+    "venue_geography_corrections": 0,
+    "venue_name_rows_reassigned": 1,
+    "venues_retired": 1
+  },
+  "changed_file_sha256": {
+    "data/canonical/games.csv": "0694cb78a8a9471776255522a186ad9c1659c0f4b8e7e14c205553425cbccfce",
+    "data/reconciliation/venue-identity-maintenance/north-texas-fant-ewing.json": "184ec7041beabfea92bd49622135d181e273631bff29265656cbf164da3fbf97",
+    "data/reference/venue-names.csv": "72ec29cf679c07cf62084a04f85c6f8dd61ace74c8ef5f6b1ce77afae6e28724",
+    "data/reference/venues.csv": "b0dee8319d15897b990f5477a59f227b4e11f568db52aedc453d2dbfc07cce60",
+    "schools/loyola-chicago/venues.csv": "42625a7f568a8b6e1945df836e7d0558b75f64e24d782df63c82460fbce0a977",
+    "site/data/teams/loyola-chicago.json": "3c8027f1aa1ae997a9c45c2cb004264436d8dae355a241edff09642290a7191d"
+  },
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/reconciliation/venue-identity-maintenance/north-texas-fant-ewing.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/loyola-chicago/venues.csv",
+    "site/data/teams/loyola-chicago.json"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": null,
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "a9fe6881e577b9523a2db53cbc9e8dbe844d9d2c",
+  "kind": "REMOTE_IMPLEMENTATION_VENUE_IDENTITY_MAINTENANCE_SUCCESSOR",
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "plan_merges": [
+    {
+      "absorbed_venue_id": "VEN-001037",
+      "absorbed_venue_key": "fant-ewing-coliseum",
+      "assertion_rows": 0,
+      "canonical_rows": 1,
+      "city": "Monroe",
+      "expected_canonical_rows": null,
+      "expected_school_rows": null,
+      "ncaa_evidence_rows": 0,
+      "provenance_markers": 1,
+      "resolution_basis": "Control Center approved same physical b1Bank Fant Coliseum / Fant-Ewing Coliseum, Monroe, Louisiana, at North Texas Stage 1 sequence 1009: \"Approved all three. Proceed\". Preserve both names, all historical game facts, source evidence, and existing geography; retain VEN-001013 and absorb VEN-001037.",
+      "school_files": [
+        {
+          "path": "schools/loyola-chicago/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 1,
+      "state": "LA",
+      "survivor_venue_id": "VEN-001013",
+      "survivor_venue_key": "b1bank-fant-coliseum",
+      "venue_name_rows": 1
+    }
+  ],
+  "plan_sha256": "d890015265c8102911a773bb901160279dbb7bf4b6bbb04c837d5bf8d990b987",
+  "prepared_commit_sha": "705fa9c86c4d8f5a10e16ebe2204046bb7312123",
+  "prepared_parent_sha": "49393e3b430559200a5b06f44637a8e48390d1d4",
+  "prepared_tree_sha": "8895f45b0dfdf5cbd76204d0d3567a45687a15da",
+  "protected_main_sha": "49393e3b430559200a5b06f44637a8e48390d1d4",
+  "publication_cas": "CREATE_ONCE_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/north-texas-fant-ewing.json",
+  "repository_spec_sha256": "184ec7041beabfea92bd49622135d181e273631bff29265656cbf164da3fbf97",
+  "repository_validation": "PASS",
+  "request_id": "north-texas-venue-maintenance-0001",
+  "request_sha256": "dbd6ffad73a4d88eee976a230897dcac7cdfaba6dd5b5937fcae07a7d4d1319b",
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "site_data_freshness": "PASS",
+  "target_branch": "maintenance/north-texas-fant-ewing",
+  "writeahead_commit": "db8c735fc769ff1b37a082054f6b583736dbe316",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/north-texas/north-texas-venue-maintenance-0001/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "123597cc462845ebd6db6babf9701c03e77c659fb1a3b464c7628077886dcc96"
+}
