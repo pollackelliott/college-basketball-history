@@ -114,6 +114,39 @@ class TerminalSourceAccountingPresentationTests(unittest.TestCase):
                 self.assertNotIn("Identified source record:", result["markup"])
                 self.assertNotIn("Complete Game History", result["markup"])
 
+    def test_one_closed_recordkeeping_box_for_all_notice_types(self):
+        accounting = synthetic()
+        coverage = copy.deepcopy(accounting)
+        del coverage["seasons"][0]["terminal_source_accounting_uncertainty"]
+        coverage["seasons"][0]["historical_coverage"] = {
+            "official_record": {"wins": 5, "losses": 3},
+            "documented_record": {"games": 4},
+            "note": "Coverage <note> with full text.",
+            "source_label": "Institutional & archive",
+        }
+        both = copy.deepcopy(accounting)
+        both["seasons"].extend(copy.deepcopy(coverage["seasons"]))
+        both["seasons"][-1]["season_label"] = "1902-1903"
+        for data in (accounting, coverage, both):
+            with self.subTest(data=data):
+                result = render(self.html, data)
+                markup = result["markup"]
+                self.assertTrue(result["unchanged"])
+                self.assertEqual(markup.count('<details class="historic-recordkeeping-notes">'), 1)
+                self.assertEqual(markup.count("<summary>Historical Recordkeeping Notes</summary>"), 1)
+                box = markup.split('<details class="historic-recordkeeping-notes">', 1)[1].split("</details>", 1)[0]
+                self.assertEqual(box.count('class="historic-coverage-note"'), len(data["seasons"]))
+                if data is not coverage:
+                    self.assertIn("Institutional reported record: 5–3 (8 games)", box)
+                    self.assertIn("Uncertain &lt;source&gt;; no unknown game is inferred.", box)
+                if data is not accounting:
+                    self.assertIn("Coverage &lt;note&gt; with full text.", box)
+                    self.assertIn("Source: Institutional &amp; archive", box)
+        absent = copy.deepcopy(coverage)
+        del absent["seasons"][0]["historical_coverage"]
+        self.assertNotIn("historic-recordkeeping-notes", render(self.html, absent)["markup"])
+        self.assertIn(".historic-recordkeeping-notes[open] summary::after", self.html)
+
     def test_actual_sealed_data_and_exact_candidate_tree(self):
         if git("rev-parse", "--is-shallow-repository").strip() == b"true":
             self.skipTest("Exact immutable Fresno rehearsal requires full Git history")
