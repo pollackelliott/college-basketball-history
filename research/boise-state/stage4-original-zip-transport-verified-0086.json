@@ -1,0 +1,56 @@
+{
+  "checkpoint": "0086",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "status": "STAGE_4_ORIGINAL_ZIP_TRANSPORT_VERIFIED_HELD_SHARED_RUNTIME",
+  "parent_checkpoint": "70457ebfe790886997e96776b8bb0469905e14b0",
+  "protected_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "authority": "Control Center authorization: resume 0085, reuse original ZIP transport developed in Texas State PR 817; no competing PR, protected-main merge or acceptance bypass.",
+  "parent_artifact": {
+    "checkpoint": "0083",
+    "authority_commit": "e867d28fd38caa6c4f798d8935fbc30a638d8d40",
+    "sha256": "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0",
+    "bytes": 14955985,
+    "file_id": "file_0000000045a88212ae2d4be878fb6847",
+    "library_file_id": "libfile_42ad926bb0d8819183cda5dc79c527bd",
+    "original_manifest_sha256": "64ec9b004f27130bf80de8916212f2aab57f2040698f309aaa7bd93a093c60e4",
+    "manifested_members": 55,
+    "zip_members": 56,
+    "unique_games": 254
+  },
+  "transport": {
+    "kind": "ORIGINAL_STAGE3B_ZIP_PARTS_V1",
+    "branch": "research/boise-state-original-checkpoint-0083-transport",
+    "commit": "a4d0d8027d1d7212f10b492a463abcec7dced89a",
+    "tree": "9242e6a0101f29d19ebdbd5b17acd51420cf89ab",
+    "parent": "e867d28fd38caa6c4f798d8935fbc30a638d8d40",
+    "path": "research/boise-state/stage3b/original-checkpoint-0083",
+    "manifest_blob_sha": "b30988a906132f5ab5dc45f838f874e55487d5a5",
+    "transport_manifest_sha256": "39d53fb1381e9f6987da32d5be5d554f78a80d940e928f8973eb33fe51767dde",
+    "parts": 20,
+    "part_bytes": 786432,
+    "last_part_bytes": 13777,
+    "changed_paths": 21,
+    "branch_head_verified": true,
+    "verification": {
+      "status": "PASS",
+      "mode": "Fresh materialized original ZIP verified exact SHA-256, all 55 declared member sizes/hashes, terminal status/base and 254 unique IDs; split contiguous binary parts, exact reassembly equality; all 20 Git blob creation hashes match independently calculated local Git identities; independently fetched committed path content for each part in base64 and compared exact encoded bytes to original part data; all 20 matches plus manifest Git blob equality; exact parent comparison proves one commit ahead, zero behind, only 21 expected added transport paths. No source or checkpoint bytes modified."
+    }
+  },
+  "dependency": {
+    "pr": 817,
+    "url": "https://github.com/pollackelliott/college-basketball-history/pull/817",
+    "observed_state": "open",
+    "candidate_runtime_sha": "fd91655135f170d05d92000f1a9c59dbace45580",
+    "ahead": 2,
+    "behind": 14,
+    "reason": "Exact current-main candidate ancestry guard and shared reserved candidate ref. Do not alter Texas State PR or reserved ref; no rehearsal dispatched. Current protected main lacks ORIGINAL_STAGE3B_ZIP_PARTS_V1 support. Hold pending Control Center coordinated refresh/merge after Gonzaga.",
+    "candidate_rehearsal": "NOT_RUN",
+    "permanent_stage4": "NOT_RUN"
+  },
+  "stage3b_complete": true,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "next": "After PR 817 eligible and coordinated, authenticate current protected main and shared runtime, use existing exact request contract with checkpoint_commit/path/manifest_blob_sha/checkpoint_sha256 from this receipt. Prefer protected-main author mode after merge; candidate only when exact guarded ancestry and reserved-ref coordination permit. Require independent remote verification and terminal checkpoint preservation; stop at Stage 5. No further ZIP transport or local history materialization necessary."
+}
