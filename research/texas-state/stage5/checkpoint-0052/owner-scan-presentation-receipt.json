@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0052",
+  "parent_receipt": "1b166f715d65cf19c393dbed8cbde2dc69267046",
+  "stage": "STAGE_5",
+  "status": "OWNER_NON_D1_SANITY_SCAN_PRESENTED_AWAITING_DISPOSITION",
+  "protected_main_sha": "6340578331e45485a1bbbd0bb953788d533d4994",
+  "stage4_checkpoint_sha256": "d427ffd3ca45be4010924dc677db7f298acd4ead32674215448ad49152b831d6",
+  "six_file_package_sha256": "00373b8289d31c97c22bf8674fb53d44ee2c66f9196f308d50ecb3f1783f3e9d",
+  "scan": {
+    "csv_member": "non-d1-owner-scan.csv",
+    "csv_sha256": "362058e819e8f315796f5ac7fedf7092514b77a8dbded7a07703bfbccb097654",
+    "markdown_member": "non-d1-owner-scan.md",
+    "markdown_sha256": "e23a53efc8d61a64e59438c91903730b8f2e36d67566f46d4e5fcd35b43d5dfb",
+    "distinct_identities": 115,
+    "games": 813,
+    "supplemental_game_population": 1462,
+    "exact_population_and_counts_reconciled": "PASS",
+    "identity_class_conflicts": 0,
+    "source_defined_distinct_identities": 31,
+    "prior_owner_approved_source_defined_identities": 9,
+    "prior_approval_commit": "670b9c8687644fa1deb8fe2fb247f113836f67bd",
+    "review_scope": "Supplemental expansion only. Full exact scan presented with prior historical evidence preserved; no reopened baseline scan."
+  },
+  "owner_non_d1_scan_approved": false,
+  "owner_disposition": null,
+  "stage6_authorized": false,
+  "historical_changes": false,
+  "next": "STOP. Obtain actual owner disposition on presented exact complete scan. If flagged, resolve or explain those entries before Freeze. Do not assume approval from Stage 5 continuation."
+}
