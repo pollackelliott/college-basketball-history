@@ -1,0 +1,60 @@
+{
+  "checkpoint": "0087",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "status": "STAGE4_CANDIDATE_TRANSPORT_PASS_ACCEPTANCE_BLOCKED",
+  "parent_checkpoint": "4954dca84a7b1c7589a3d645d168c56553c9eb70",
+  "protected_main_sha": "a13485ca55aeb041b63a33df35e34992cafe37a7",
+  "candidate": {
+    "pr": 825,
+    "head": "2311ab0c2e1eb4a92840115b2497a5722d6ad2fa",
+    "bound_main": "49393e3b430559200a5b06f44637a8e48390d1d4",
+    "request": "50715b08cfce7bf32ac59ca362f2ef9efaa2f026",
+    "run_id": 49213647699,
+    "artifact_id": 16717961845,
+    "artifact_sha256": "96083572cab11a6803bd23948ea9926d150ff9eb1b76f557e72bdaa975545bce",
+    "original_zip_sha256": "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0",
+    "manifested_members": 55,
+    "zip_members": 56,
+    "transport": "PASS",
+    "regression": "PASS",
+    "parent_sanity": "PASS",
+    "expansion_coverage": "PASS",
+    "game_count": 254,
+    "regular_season": 219,
+    "postseason": 35,
+    "acceptance": "FAIL",
+    "independent_verification": "SKIPPED",
+    "package_sha256": "15a59fccfa22ed84af2797ed0cede718b6318800b9de6011afe4336105664bf5",
+    "source_games_sha256": "7b75784d16acb05503e6ff9421e665ca5dd09afe1a39ce3a8267e33d00d67c1a",
+    "research_check_sha256": "d69b1a62eab866a444c27e7b4fa424b174d930b9dcd3c1c4ba45ae4cbc32f784",
+    "parent_sanity_sha256": "c1393dcab524c7662f949a9d2f2c8aa3be936a1f783918ed6eac4c240f00e17e",
+    "expansion_coverage_sha256": "7d0b24fd962c26b289bf22b4e4be80de0e05a7eb72b487ed80d75121d6fe94c7",
+    "preflight_sha256": "5c1d638c6a1b4b2d7be115e1de73d8dac1e5f870a5ceb77585faeb39a1e4aa2b"
+  },
+  "errors": [
+    {
+      "id": "BOISE-EXP-S1-ORE-1939-002",
+      "date": "1940-02-19",
+      "result": "W",
+      "team_score": "",
+      "opponent_score": "",
+      "error": "structured scores blank but raw_text contains score-like evidence 47-37",
+      "authority": "Exact immutable parent uncertainty: first of two wins inferred as Feb 19 from Feb 20 result; first score unavailable. Separate accepted Feb 20 row BOISE-EXP-S1-ORE-1939-003 contains exact 47-37. Retain original literal, do not duplicate score."
+    },
+    {
+      "id": "BOISE-EXP-S1-ORE-1949-004",
+      "date": "1950-01-17",
+      "result": "W",
+      "team_score": "",
+      "opponent_score": "34",
+      "error": "only one score is populated",
+      "authority": "Exact immutable parent uncertainty: Boise won Jan17; Eastern Oregon 34 verified; Boise points unknown. Preserve partial."
+    }
+  ],
+  "classification": "Newly reachable acceptance-family defect, distinct from transport layout. #826 merged since candidate dispatch; current reviewed partial-score exceptions are exact school/package-bound for Texas State and Gonzaga, not Boise. No historical change or bypass authorized.",
+  "stage3b_complete": true,
+  "stage4_complete": false,
+  "stage5_authorized": false,
+  "next": "Coordinate narrow evidence-bound score acceptance compatibility with Control Center; refresh PR 825 on exact current main and consolidate only authorized repair, require exact candidate and independent verification before guarded merge; no repeated transport."
+}
