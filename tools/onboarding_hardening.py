@@ -892,6 +892,17 @@ _GONZAGA_REVIEWED_PARTIAL_SCORES = {
 _GONZAGA_REVIEWED_HOME = ("GONZAGA-EXP-MSU-020", "1956-01-13", "Administration Building Gymnasium")
 
 
+# Exact Texas State Stage 3B checkpoint 0040 and carried Stage 1 partial evidence.
+# Original parent SHA-256 a7f3047b3c739b767d561dbe1e9d3f55bda286620c874486ed67900e68e306a7.
+# Evidence member SHA-256 426b84dc73ff89baff9d3be8994e0d2d512ab085bd4243b3fdbc4df9c0e60c53.
+# The deterministic six-file package binds both, all 1462 games and all other evidence.
+_TEXAS_STATE_REVIEWED_PACKAGE_SHA256 = "00373b8289d31c97c22bf8674fb53d44ee2c66f9196f308d50ecb3f1783f3e9d"
+_TEXAS_STATE_REVIEWED_PARTIAL_SCORES = {
+    "TXST-EXP-S1-001461": ("L", "14", ""),
+    "TXST-EXP-S1-001462": ("L", "6", ""),
+}
+
+
 def reviewed_stage4_acceptance_exceptions(package: Path, *, school_key: str,
                                           games: list[dict[str, str]]) -> tuple[set[str], set[tuple[str, str, str]]]:
     """Exact accepted evidence only; nonmatching packages retain ordinary gates.
@@ -901,6 +912,22 @@ def reviewed_stage4_acceptance_exceptions(package: Path, *, school_key: str,
     principal tenures are inferred or edited. Require the complete known partial
     population and exact HOME exception, not independent per-row exemptions.
     """
+    if (school_key == "texas-state" and package.is_file()
+            and sha256_file(package) == _TEXAS_STATE_REVIEWED_PACKAGE_SHA256):
+        by_id = {row.get("source_game_id", ""): row for row in games}
+        if (len(games) != 1462 or len(by_id) != 1462 or "" in by_id
+                or any(row.get("source_program_key") != school_key for row in games)):
+            raise WorkflowError("reviewed Texas State Stage 4 population mismatch")
+        partial = {gid: (row.get("played_result", ""), row.get("team_score", ""), row.get("opponent_score", ""))
+                   for gid, row in by_id.items()
+                   if bool(row.get("team_score", "").strip()) != bool(row.get("opponent_score", "").strip())}
+        if (partial != _TEXAS_STATE_REVIEWED_PARTIAL_SCORES
+                or any(by_id[gid].get("normalization_status") != "RESEARCH_ACCEPTED"
+                       or not by_id[gid].get("source_page", "").strip()
+                       or not by_id[gid].get("notes", "").startswith("Accepted original source_score=")
+                       or not by_id[gid].get("raw_text", "").strip() for gid in partial)):
+            raise WorkflowError("reviewed Texas State partial score authority mismatch")
+        return set(partial), set()
     if (school_key != "gonzaga" or not package.is_file()
             or sha256_file(package) not in (_GONZAGA_REVIEWED_PACKAGE_SHA256,
                                             _GONZAGA_REVIEWED_DATE_SUCCESSOR_SHA256)):

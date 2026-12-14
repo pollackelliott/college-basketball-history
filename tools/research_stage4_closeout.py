@@ -658,6 +658,29 @@ def project_administrative_status(
 
     status = row.get("administrative_status", "").strip()
     note = row.get("administrative_note", "").strip()
+    # The explicit opponent-forfeit vocabulary records a later award, not the
+    # on-court result. Require the original literal and exact award/play note.
+    if status == "OPPONENT_FORFEIT":
+        score = row.get("source_score", "").strip()
+        team = row.get("team_score", "").strip()
+        opp = row.get("opponent_score", "").strip()
+        literal = row.get("raw_text", "").strip()
+        expected_note = (
+            f"Institutional {score.replace('-', '–')} W is later award; "
+            f"played result L {team}–{opp}."
+        )
+        if (row.get("source_result") == "W" and row.get("played_result") == "L"
+                and re.fullmatch(r"\d{1,3}-\d{1,3}", score)
+                and team.isdigit() and opp.isdigit() and int(team) < int(opp)
+                and int(score.split("-")[0]) > int(score.split("-")[1])
+                and literal == row.get("raw_source_row", "").strip()
+                and literal.endswith(" W " + score)
+                and note == expected_note):
+            provenance = _administrative_representation_note(
+                row, source_status=status, target_status="FORFEIT"
+            )
+            return "FORFEIT", f"{note} {provenance}"
+        return status, note
     target = {
         "FORFEIT_LOSS": "FORFEIT",
         "FORFEIT_WIN": "FORFEIT",
@@ -1305,6 +1328,79 @@ def _package_venue_matches_parent_key(
     return True
 
 
+def accepted_legacy_source_score_alias(row: dict[str, str]) -> tuple[str, str] | None:
+    """Only an unambiguous, source-team-first accepted literal alias."""
+    score = row.get("source_score", "").strip()
+    literal = row.get("raw_text", "").strip()
+    result = row.get("played_result", "").strip()
+    match = re.fullmatch(r"(\d{1,3})-(\d{1,3})", score)
+    if (not match or row.get("source_score_raw", "").strip()
+            or row.get("source_line_raw", "").strip()
+            or not row.get("research_game_id", "").strip()
+            or not row.get("source_citation", "").strip()
+            or row.get("game_inclusion") != "INCLUDED"
+            or row.get("game_universe_state") != "IDENTIFIED_COMPETITIVE_GAME"
+            or row.get("source_result") != result
+            or row.get("administrative_status", "").strip()
+            or not literal or literal != row.get("raw_source_row", "").strip()
+            or not literal.endswith(" " + result + " " + score)
+            or len(re.findall(r"(?<!\d)\d{1,3}\s*-\s*\d{1,3}(?!\d)", literal)) != 1):
+        return None
+    if any(row.get(field, "").strip() for field in (
+        "team_score", "opponent_score", "new_mexico_points", "air_force_points",
+        "wagner_points", "dayton_score", "score_for", "score_against",
+        "opponent_points", "source_points_for", "source_points_against",
+        "source_score_for", "source_score_against",
+    )):
+        return None
+    if not _score_result_consistent(int(match[1]), int(match[2]), result):
+        return None
+    return score, literal
+
+
+def accepted_contested_neutral_locality(row: dict[str, str]) -> tuple[str, str, str] | None:
+    """Read an exact terminal unresolved-neutral locality, never choose a city."""
+    terminal = "RESEARCHED_UNRESOLVED_NEUTRAL_LOCATION"
+    state = row.get("stage3a_final_venue_state", "").strip()
+    basis = row.get("stage3a_site_research_basis", "").strip()
+    detail = row.get("stage3a3_historical_notes", "").strip()
+    if (normalize_site(row.get("stage3a_final_site_type", "")) != "NEUTRAL"
+            or row.get("stage3a_final_disposition") != terminal
+            or row.get("stage3a3_historical_status") != terminal
+            or row.get("site_research_status") != terminal
+            or row.get("stage3a_site_research_status") != "RESEARCHED_UNRESOLVED"
+            or not re.fullmatch(r"[A-Z]{2}", state)
+            or row.get("stage3a3_venue_state") != state
+            or not basis or row.get("stage3a3_historical_evidence_basis") != basis
+            or row.get("stage3a_final_research_basis") != basis
+            or not detail or not re.search(r"\b(?:competing|conflicting)\b", detail, re.I)
+            or row.get("site_research_basis") != basis + "; " + detail):
+        return None
+    if any(row.get(field, "").strip() for field in (
+        "stage3b_venue_key", "stage3a_final_venue_key", "accepted_venue_key",
+        "stage3b_physical_venue_name", "stage3b_curated_venue_name",
+        "stage3a_final_physical_venue_name", "stage3a_final_venue_name",
+        "accepted_venue_name", "stage3a_curated_venue_name",
+        "stage3a2_physical_venue_name", "stage3a3_physical_venue_name",
+        "curated_venue_name", "venue_name", "stage3b_venue_city",
+        "stage3b_site_city", "stage3b_city", "curated_venue_city",
+        "stage3a_final_venue_city", "stage3a_final_city", "accepted_city",
+        "stage3a_site_city", "stage3a2_venue_city", "stage3a3_venue_city",
+        "curated_city", "city", "venue_city",
+    )):
+        return None
+    if any(row.get(field, "").strip() not in ("", state) for field in (
+        "stage3b_venue_state", "stage3b_site_state", "stage3b_state",
+        "curated_venue_state", "stage3a_final_state", "accepted_state",
+        "stage3a_site_state", "stage3a2_venue_state", "curated_state",
+        "state", "venue_state",
+    )):
+        return None
+    if row.get("stage3b_site_type", "").strip() not in ("", "NEUTRAL"):
+        return None
+    return state, basis, detail
+
+
 def _accepted_legacy_literal_enrichment_equivalent(
     parent: dict[str, str], package: dict[str, str], field: str,
 ) -> bool:
@@ -1334,6 +1430,9 @@ def _accepted_legacy_literal_enrichment_equivalent(
         return package.get("game_date", "") == date_value
     if field in {"team_score", "opponent_score"}:
         raw_score = parent.get("source_score_raw", "").strip()
+        alias = accepted_legacy_source_score_alias(parent)
+        if alias:
+            raw_score, raw_line = alias
         match = re.fullmatch(r"(\d{1,3})\s*-\s*(\d{1,3})(?:\s*\(ot\))?", raw_score, re.I)
         result = _first_parent_value(parent, "played_result", "on_court_result", "source_result", "result").upper()
         if (not match or not raw_line or result not in {"W", "L", "T"}
@@ -1364,6 +1463,19 @@ def _accepted_legacy_literal_enrichment_equivalent(
         research_status = _first_parent_value(parent, "stage3a_site_research_status", "site_research_status")
         basis = _first_parent_value(parent, "stage3a_site_research_basis", "site_research_basis")
         notes = package.get("notes", "")
+        neutral = accepted_contested_neutral_locality(parent)
+        if neutral:
+            state, accepted_basis, detail = neutral
+            return bool(
+                source_state == state and not source_city
+                and package.get("city", "") == "" and package.get("state", "") == ""
+                and package.get("curated_site_type") == "NEUTRAL"
+                and not package.get("curated_venue_name")
+                and package.get("site_research_status") == "RESEARCHED_UNRESOLVED"
+                and package.get("site_research_basis") == accepted_basis
+                and f"state={state!r}" in notes and accepted_basis in notes
+                and "accepted adjudication=" + detail in notes
+            )
         return bool(
             source_state and not source_city and research_status == "RESEARCHED_PARTIAL"
             and "city contested" in basis.casefold()
