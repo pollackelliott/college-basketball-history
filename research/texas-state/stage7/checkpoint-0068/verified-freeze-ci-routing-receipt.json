@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "checkpoint": "0068",
+  "parent_receipt": "418c91aeaedcd2e1a89461ca3600734e13729f09",
+  "stage": "STAGE_7",
+  "status": "VERIFIED_FREEZE_WITNESS_CI_ROUTING_SUCCESSOR_SUBMITTED",
+  "protected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+  "control_sha": "beaa446a8e4b97065fbcbbcca422a1e836bde915",
+  "verified_candidate": {
+    "proof_commit": "418c91aeaedcd2e1a89461ca3600734e13729f09",
+    "proof_ref": "research/texas-state-stage7-proof-0067",
+    "runtime": "f764c3e6060b9b30c20bc4700e203609239878e9",
+    "request": "323a9b5d3a5339ad2bb0837065a64c985785eae8",
+    "run": 49322564886,
+    "artifact": 16773892409,
+    "archive_sha256": "106beb392b57121579090fb2da3ab68b0a0f8d1e9076f9397ad86cdd2f77fb25",
+    "library_file_id": "libfile_f438745e1d2c819187bd56a238b74cf9",
+    "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+    "manifest_sha256": "d68ad8e2df7466f5ef9d36c735358a9ff3d72092212a015424767b71a2b717be",
+    "source_games_sha256": "2035371208a05650aaae7a7b6ddd33f1ea2779e50488cf3ee14ff00cf9e9fc24",
+    "author": "PASS",
+    "independent_verifier": "PASS",
+    "readback": "PASS",
+    "candidate_only": true
+  },
+  "pr": {
+    "number": 828,
+    "head": "f1cb98517a5369461860ce298203193429f67bc2",
+    "tree": "1aa332617cb6ab5c8bc6c331468f5931529518a4",
+    "parent": "f764c3e6060b9b30c20bc4700e203609239878e9",
+    "successor_paths": [
+      "tools/ci_stage2_rehearsal_scope.py",
+      "tests/test_ci_rehearsal_scope_and_binding.py"
+    ],
+    "ci": [
+      {
+        "id": 49338980548,
+        "name": "Opponent identity tooling validation",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49338980577,
+        "name": "Stage 2 candidate runtime rehearsal",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49338980580,
+        "name": "All-History expansion known-good conformance",
+        "status": "in_progress",
+        "conclusion": null
+      },
+      {
+        "id": 49338980602,
+        "name": "Research checkpoint directory transport and Stage 3B preflight",
+        "status": "in_progress",
+        "conclusion": null
+      }
+    ],
+    "route": "Exact one-use Research-only witness; both ordered parent edges, exact diff populations, four verified blobs and exact proof/request refs required. Unknown, mixed and explicit Stage 2 dispatch retain REPLAY. No dependency on moving North Texas control because this execution is Research-only. The existing live Stage 2 workflow's exact-main/head and dirty-checkout checks and final disjoint recheck remain unchanged. No candidate runtime or Freeze input changed; no rerun of successful author/verifier."
+  },
+  "preservation": {
+    "games": 1462,
+    "recovered_dates": 103,
+    "unknown_dates": 439,
+    "owner_scan_approval": "11089dd0cfe68ec203f9f336b2fcd089e6fd54ad",
+    "historical_changes": 0
+  },
+  "candidate_ready": false,
+  "stage7_complete": false,
+  "freeze_emitted": false,
+  "north_texas_exclusive_implementation_retained": true,
+  "protected_main_mutations": false,
+  "implementation_authorized": false,
+  "next": "Recover exact successor CI and positive/negative routing regressions; require all applicable normal checks PASS, exact proof remains bound. Stop at independently verified candidate-ready boundary for Control Center merge coordination. No protected-main merge, permanent Freeze or Implementation."
+}
