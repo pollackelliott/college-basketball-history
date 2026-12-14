@@ -1,0 +1,80 @@
+{
+  "checkpoint": "0092",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_6",
+  "status": "COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS",
+  "parent_checkpoint": "816b00e293ddb388b1d19e8f6e2db2b1ddd51c2d",
+  "owner_scan_approval": "bfb6fa5bcd3322dc4a7743e9f224f12c443e6353",
+  "protected_main_sha": "52700c6efb77a4e0769eb9513c3e1ea09efa11e2",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "permanent_acceptance": {
+    "status": "PASS",
+    "games": 254,
+    "errors": 0,
+    "warnings": 0,
+    "mode": "Adopt exact same-main independently verified permanent Stage 4 acceptance for byte-identical six-file package; no historical changes or regenerated package.",
+    "workflow": 49383305336,
+    "independent_job": 151989387044
+  },
+  "independent_readback": {
+    "status": "PASS",
+    "mode": "Separate fresh read of terminal ZIP, all seven manifested members exact hashes/bytes, exact embedded Stage 4 archive and six-file package, source-game census and IDs, original owner scan bytes and per-key game counts, site/date census, score question and owner boundary.",
+    "verified_sha256": "5b8ddd47034c03effcb7b3c8a3a4354b8e3af2055c49fb68d8cbce2decae94c3"
+  },
+  "terminal_checkpoint": {
+    "sha256": "5b8ddd47034c03effcb7b3c8a3a4354b8e3af2055c49fb68d8cbce2decae94c3",
+    "manifest_sha256": "3bab6620c97672cf4c9d856efd256de98814af11470beb4c0648b6b9aa3539ad",
+    "accepted_six_file_sha256": "15a59fccfa22ed84af2797ed0cede718b6318800b9de6011afe4336105664bf5",
+    "bytes": 15624363,
+    "members": 8,
+    "library_file_id": "libfile_8c4831f9dd748191a51c0ca61268efaf",
+    "file_id": "file_0000000057d482129341e9b432873eae",
+    "library_path": "/boise-state-stage6-checkpoint-0092.zip",
+    "audit_sha256": "f16daf947f8120532e46cc8a4e7bdeacb5b423419d55b78471096040cce832e5"
+  },
+  "residuals": {
+    "unknown_exact_dates": 83,
+    "recovered_dates": 0,
+    "unknown_HAN": 59,
+    "unresolved_home_venues": 46,
+    "unresolved_postseason_venues": 12,
+    "historical_regular_season_neutral_building_debt": 1,
+    "unaccounted_site_gaps": 0,
+    "home_publication_blockers": 0,
+    "ncaa_site_gaps": 0,
+    "unresolved_opponent_identities": 0,
+    "current_program_key_splits": 0,
+    "ambiguous_current_program_identity_matches": 0,
+    "ambiguous_physical_venue_identities": 0,
+    "venues": {
+      "local": 7,
+      "base_reuses": 2,
+      "base_new_candidates": 5,
+      "current_physical_reuses": 3,
+      "current_new_candidates": 4,
+      "duplicate_global_ids_same_known_facility": [
+        "VEN-001161",
+        "VEN-001168"
+      ],
+      "registry_reconciliation": "Serialized Implementation; no new duplicate facility."
+    }
+  },
+  "reciprocal_score_question": {
+    "id": "BOISE-1969-12-18-GONZAGA-SCORE",
+    "date": "1969-12-18",
+    "boise_source_game_id": "BOISE-EXP-S1-1969-006",
+    "gonzaga_source_game_id": "GONZAGA-1969-70-006",
+    "boise": "90-74",
+    "gonzaga_reversed": "92-72",
+    "disposition": "NO_EXPANSION_IMPACT",
+    "routing": "Existing Implementation reconciliation; both source assertions preserved; contemporary search did not decide score; no source or canonical changes."
+  },
+  "stage5_complete": true,
+  "stage6_complete": true,
+  "stage7_started": false,
+  "stage7_authorized": false,
+  "repository_mutations": 0,
+  "historical_changes": 0,
+  "next": "STOP at Stage 7 authorization boundary; after Proceed use permanent remote Stage 7 expansion Freeze runner, exact accepted Stage 6 and Stage 5 receipts and prepared supplemental payload. No Implementation authority."
+}
