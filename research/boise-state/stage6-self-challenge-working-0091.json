@@ -1,0 +1,145 @@
+{
+  "checkpoint": "0091",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_6",
+  "status": "SELF_CHALLENGE_IN_PROGRESS",
+  "parent_checkpoint": "bfb6fa5bcd3322dc4a7743e9f224f12c443e6353",
+  "owner_scan_approval": "bfb6fa5bcd3322dc4a7743e9f224f12c443e6353",
+  "protected_main_sha": "52700c6efb77a4e0769eb9513c3e1ea09efa11e2",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "authority": {
+    "stage4_receipt": "23d06302e1045e6f5903654dcd7a5fe65079f5ba",
+    "stage4_checkpoint_sha256": "44607765c27c779d22baf512e50707037c12b16a46ba6d564b4659bce2760c90",
+    "package_sha256": "15a59fccfa22ed84af2797ed0cede718b6318800b9de6011afe4336105664bf5",
+    "parent_sha256": "78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0",
+    "games": 254,
+    "stage5_approved": true
+  },
+  "audit": {
+    "site": {
+      "home": 79,
+      "opponent_home": 91,
+      "neutral": 25,
+      "unknown": 59,
+      "unknown_unaccounted": 0,
+      "unknown_decades": {
+        "1930": 4,
+        "1940": 28,
+        "1950": 14,
+        "1960": 13
+      },
+      "home_blank_venue": 46,
+      "home_blank_decades": {
+        "1930": 12,
+        "1940": 22,
+        "1950": 12
+      },
+      "home_exact": 33,
+      "home_chronology_conflicts": 0,
+      "home_publication_blockers": 0,
+      "regular_season_neutral_building_blank": 1,
+      "postseason_total": 35,
+      "postseason_venue_blank": 12,
+      "ncaa_rows": 0,
+      "material_gaps": 112,
+      "unaccounted": 0,
+      "prior_evidence": "Exact Stage3A1 evidence 62 supported classifications; 0070 institutional archive/facility/home source-family pass, 0072 approved home card, Stage3B 0079 residual dispositions and 0082 program. Webb Hangar practice evidence not competitive tenure. No renewed archaeology."
+    },
+    "dates": {
+      "original_blanks": 83,
+      "working_blanks": 83,
+      "recovered": 0,
+      "decades": {
+        "1930": 13,
+        "1940": 35,
+        "1950": 26,
+        "1960": 9
+      },
+      "largest_groups": {
+        "weber_state": 35,
+        "idaho_state": 15,
+        "northwest_nazarene": 11,
+        "college_of_idaho": 10,
+        "other": 12
+      },
+      "unknown_site_and_date": 33,
+      "challenge": [
+        {
+          "opponent": "Weber State",
+          "finding": "Official varsity year-by-year results start 1962-63, after all 35 undated meetings. Prior Acorn/Scribulus, Signpost, secondary reconstruction and prior owner provenance dispositions retained. No new date proof.",
+          "url": "https://weberstatesports.com/sports/mens-basketball/results"
+        },
+        {
+          "opponent": "Idaho State",
+          "finding": "Official 1926-2018 results table inspected: all 15 relevant early Boise JC rows have blank date, retained H/A notation where supported; no new date proof.",
+          "url": "https://isubengals.com/sports/2014/6/18/MBB_0618144002.aspx?id=214"
+        },
+        {
+          "opponent": "Northwest Nazarene",
+          "finding": "Official statistics archive starts 1952-53; most 11 blank dates predate it. One 1953-54 stats document link returns download interstitial and direct retrieval fails; prior Crusader issue 1953-12-15 accepted without actual date. No new inference.",
+          "url": "https://nnusports.com/sports/2018/7/6/nnu-mens-basketball-statistics.aspx"
+        },
+        {
+          "opponent": "College of Idaho",
+          "finding": "Official game records complete from 1958 with partial 1949-57 coverage; all 10 undated games 1933-43. Official series totals lack individual dates. Prior ambiguous reciprocal January/February matches retained; not dates.",
+          "url": "https://yoteathletics.com/sports/2012/8/31/MBB_0831125836.aspx"
+        }
+      ],
+      "remaining": "Complete bounded residual date/alias audit from already preserved evidence; no row-by-row archive search."
+    },
+    "opponents": {
+      "mapping_rows": 67,
+      "distinct": 55,
+      "d1": 13,
+      "non_d1": 42,
+      "registry_blob": "a5f475f7dfbd55c8ebc9d6d2f6ad4ac77a2da5d2",
+      "exact_key_check": "PASS: all 13 D1 keys correct, no NON_D1 key matches a current D1 key",
+      "reciprocal_available": [
+        "gonzaga"
+      ],
+      "remaining": "Complete normalized label/alias collision review."
+    },
+    "venues": {
+      "rows": 7,
+      "base_registry_blob": "880ed098a2da2bb18b720b8c16d80a65e0be28e2",
+      "current_registry_blob": "97e9c3c7341c332cd604c0dc006225b93ec9c9cb",
+      "definite_base_reuses": [
+        "bronco-gym",
+        "denver-auditorium"
+      ],
+      "potential_new_current": [
+        "hutchinson-sports-arena",
+        "riley-gym-linfield",
+        "ogden-high-school-gymnasium",
+        "olson-auditorium-plu"
+      ],
+      "same_physical_current_duplicate": [
+        "VEN-001161",
+        "VEN-001168"
+      ],
+      "finding": "Memorial Fieldhouse physical identity established by exact original program and institutional facility history; duplicate current IDs not two physical buildings. Serialized Implementation registry consolidation/rebase only. Do not allocate a new duplicate."
+    }
+  },
+  "new_reciprocal_conflict": {
+    "source_game_id": "BOISE-EXP-S1-1969-006",
+    "reciprocal_source_game_id": "GONZAGA-1969-70-006",
+    "date": "1969-12-18",
+    "opponent": "gonzaga",
+    "boise_score": "90-74",
+    "gonzaga_reversed_score": "92-72",
+    "gonzaga_source_blob": "58f2c065491fe21f80ff3e3e0005a02b00f7b869",
+    "boise_evidence": "Boise 2024 MBB Record Book p.33, exact frozen literal D18 Gonzaga H W 90-74 2,350",
+    "reciprocal_evidence": "Current main schools/gonzaga/source-games.csv, literal 12/18 Boise State L 72-92; both assertions preserved. Secondary series sources replicate disagreement; targeted contemporary web search did not establish independent score.",
+    "sources": [
+      "https://broncosports.com/documents/download/2018/5/4/_bosu_m_baskbl_2017_18_misc_non_event__1231231.pdf#page=36",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/gozags.com/documents/2023/3/13/NCAA_Postseason_Guide.pdf#page=149",
+      "https://www.mcubed.net/ncaab/series/boisest/gonzaga.shtml"
+    ],
+    "disposition": "OPEN_BOUNDED_RECIPROCAL_CONTRADICTION; no historical change. Retain both claims and investigate only concrete contemporary source opportunity; if unresolved route correction question under expansion/Implementation rules."
+  },
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "repository_mutations": 0,
+  "next": "Finish bounded Stage6 audit, classify score contradiction without changing published reciprocal authority, independently verify final audit and exact accepted package, then stop at Stage7 authorization boundary."
+}
