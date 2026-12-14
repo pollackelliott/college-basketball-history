@@ -1,23 +1,44 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "gonzaga-expansion-release-preview-0003",
+  "request_id": "gonzaga-expansion-release-gate2-approval-0001",
+  "operation": "RELEASE_GATE2_APPROVAL",
   "school_key": "gonzaga",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "9f0154a4656096de02d4a10e0192fdc321080822",
-  "previous_control_state_sha256": "c559ff5fc90571d93df6f80d32117cd780236363f87d4a22709457c92b91acf7",
   "expected_protected_main_sha": "a5557d48249bd46db995fbf18f16e7df12941df5",
   "target_branch": "data/gonzaga-onboarding",
   "target_sha": "108ee2d21fb1df1de46a7f2a7dcf5451cef9be9a",
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/gonzaga/gonzaga-expansion-release-preview-0003/checkpoint-manifest.json",
+    "sha256": "147c687a655857f1c5840fd30e9c6385cf97814dfb7e69d379f01652616e08b7"
+  },
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-release-preview-0003/release-preview-verification.json",
+    "sha256": "1fd579b5160a58d7322379efd04ad2c8bb0287b29f4081c8cda729e379ea8110"
+  },
+  "approved_plan_hash": "e714af05dfc7fecf183c69b76d9adfd7122e879e6d9d653abae69a07fa8aa1f5",
+  "release_manifest_sha256": "3f95b2e990b090c042451ecf3225b5ad448f397442077a42b294a7cb1362258f",
+  "pr_number": 820,
+  "preview_deployment_id": 8521259816,
+  "preview_url": "https://college-basketball-history-9jp4v3kkk-elliott-pollacks-projects.vercel.app",
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly responded 'Approved. Proceed' to the exact restored Gonzaga Preview at control sequence 1006, commit 35f4d3cad4257a9c5d3a0db5de7f0e8b1d68d63e. Approval solely covers this PR/head/deployment. Live desktop/mobile visual inspection limitation was disclosed before approval; this request does not assert that independent visual inspection occurred.",
+    "pr_number": 820,
+    "pr_head_sha": "108ee2d21fb1df1de46a7f2a7dcf5451cef9be9a",
+    "preview_deployment_id": 8521259816,
+    "preview_url": "https://college-basketball-history-9jp4v3kkk-elliott-pollacks-projects.vercel.app",
+    "preview_checkpoint_sha256": "147c687a655857f1c5840fd30e9c6385cf97814dfb7e69d379f01652616e08b7",
+    "preview_verification_sha256": "1fd579b5160a58d7322379efd04ad2c8bb0287b29f4081c8cda729e379ea8110"
+  },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": false,
+    "owner_gate_2": true,
     "phase0": false,
     "phase0_scope_supersession": false,
     "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": true,
+    "release_gate2_approval": true,
+    "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
     "stage2_census": false,
@@ -33,18 +54,13 @@
     "release_presentation_refresh": false
   },
   "creation_provenance": {
-    "origin": "Fresh dual release readiness sequence 1005, exact reused PR #820, packet body and restored head confirmed after controlled CI reopen.",
-    "authorization": "Existing release preparation authority; verify exact restored Preview and stop at Owner Gate 2. No approval, merge, Production or historical changes."
+    "origin": "Fresh verified sequence 1006 and explicit owner approval of exact restored Preview",
+    "authorization": "Read-only Gate 2 approval; no merge in this operation. Preserve original seal and accepted evidence; all remaining release safeguards including visual QA and independent Production proof remain applicable."
   },
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/gonzaga/gonzaga-expansion-release-readiness-0003/checkpoint-manifest.json",
-    "sha256": "ae8eb7696a7f2f494c30a78a15198630019921a00a5430d2878e55bae1ef7cce"
-  },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/gonzaga/gonzaga-expansion-release-readiness-0003/release-readiness-verification.json",
-    "sha256": "d67e2774cd9c4262a22b1fd8c074524648d045cdb770e04ba7bdd483f7e5b369"
-  },
-  "approved_plan_hash": "e714af05dfc7fecf183c69b76d9adfd7122e879e6d9d653abae69a07fa8aa1f5",
-  "release_manifest_sha256": "3f95b2e990b090c042451ecf3225b5ad448f397442077a42b294a7cb1362258f",
-  "pr_number": 820
+  "previous_control_state_commit": "35f4d3cad4257a9c5d3a0db5de7f0e8b1d68d63e",
+  "previous_control_state_sha256": "5c3f014c14b4264128562978f0b0f669ab838dfe3776448b1c3b2b4e3afe96cf",
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "gonzaga-expansion-release-production-proof-0001"
+  }
 }
