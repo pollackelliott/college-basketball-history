@@ -897,6 +897,9 @@ _GONZAGA_REVIEWED_HOME = ("GONZAGA-EXP-MSU-020", "1956-01-13", "Administration B
 # Evidence member SHA-256 426b84dc73ff89baff9d3be8994e0d2d512ab085bd4243b3fdbc4df9c0e60c53.
 # The deterministic six-file package binds both, all 1462 games and all other evidence.
 _TEXAS_STATE_REVIEWED_PACKAGE_SHA256 = "00373b8289d31c97c22bf8674fb53d44ee2c66f9196f308d50ecb3f1783f3e9d"
+# Stage 6 checkpoint 0055: 103 exact blank-date recoveries; original partial rows
+# unchanged. Evidence sidecar SHA-256 9fdbb6eab52626f7678776922c930dc4e28ab6a5806c0f181d865931308b0eac.
+_TEXAS_STATE_REVIEWED_DATE_SUCCESSOR_SHA256 = "663ed3f63654e4f10976b6319e2a5c6d13830e3e2c8430aaada786318811d9d7"
 _TEXAS_STATE_REVIEWED_PARTIAL_SCORES = {
     "TXST-EXP-S1-001461": ("L", "14", ""),
     "TXST-EXP-S1-001462": ("L", "6", ""),
@@ -913,7 +916,8 @@ def reviewed_stage4_acceptance_exceptions(package: Path, *, school_key: str,
     population and exact HOME exception, not independent per-row exemptions.
     """
     if (school_key == "texas-state" and package.is_file()
-            and sha256_file(package) == _TEXAS_STATE_REVIEWED_PACKAGE_SHA256):
+            and sha256_file(package) in (_TEXAS_STATE_REVIEWED_PACKAGE_SHA256,
+                                         _TEXAS_STATE_REVIEWED_DATE_SUCCESSOR_SHA256)):
         by_id = {row.get("source_game_id", ""): row for row in games}
         if (len(games) != 1462 or len(by_id) != 1462 or "" in by_id
                 or any(row.get("source_program_key") != school_key for row in games)):
