@@ -1,0 +1,55 @@
+{
+  "approved_plan_hash": "49ece851e6eb6a638569545c087bc40f0237cbe92c4eaed79b56d83fc85aceaa",
+  "approved_plan_sha256": "f4d74d7fe45ae70fbff948d2419385c3df6ccd2dd3ccffb623c0bf2d1c3e61d9",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": true,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from north-texas-stage2-seal-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_id_set_sha256": "ebec1c3f494bdca31c1eb46f1b82b07f1aba974947b461a1505c52dfb8853ec9",
+  "decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+  "expected_protected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+  "filled_review_sha256": "4e6de947c98d03582bee304958d3e9dd0d277c0ea371165b2ffcef42d10fea50",
+  "integration_freeze_sha256": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_SEALED_APPLY",
+  "owner_gate_1_approval_sha256": "991785404af3c879d79324db495437addb593fb4c026adc07cac1b7d3ab660df",
+  "previous_control_state_commit": "a7fa17db98fcd92b1d60bb5139427c4aef7274f0",
+  "previous_control_state_sha256": "f8d01a5628ca8a25cbe86c5fea29e29415e88165be8ac6a7463ede23e84421d4",
+  "recommendation_map_sha256": "560f43f3d793fb8ffd7c8793605145df6e8dd8b64baa89caa7204ddfa5332cbc",
+  "request_id": "north-texas-stage2-apply-0001",
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+  "stage2_gate1_seal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/north-texas/north-texas-stage2-seal-0001/checkpoint-manifest.json",
+    "sha256": "3b7f63f565c4c01e48f6ce9423a6a74b043dcff6083da9b0d3a2a70821bd8acb"
+  },
+  "stage2_gate1_seal_verification": {
+    "path": ".remote-implementation/verifications/north-texas/north-texas-stage2-seal-0001/stage2-gate1-seal-verification.json",
+    "sha256": "e0d0c523014ebb5bd5046bb5cd0ce8747c812a337511f2703767892942679d2f"
+  },
+  "target_branch": "data/north-texas-onboarding",
+  "target_sha": "0f590401ff0f83a13d1cfa89f9853d0628d9892e"
+}
