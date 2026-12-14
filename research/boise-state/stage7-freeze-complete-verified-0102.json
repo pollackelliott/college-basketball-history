@@ -1,0 +1,70 @@
+{
+  "checkpoint": "0102",
+  "school_key": "boise-state",
+  "workflow_kind": "ALL_HISTORY_EXPANSION",
+  "stage": "STAGE_7",
+  "status": "VERIFIED_EXPANSION_RESEARCH_FROZEN",
+  "parent_checkpoint": "1eff91317239a0203676b3117ec489cc4045a545",
+  "protected_main_sha": "ebcf8946e54afcaee5a3be8b46377656d0876cdb",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "permanent_execution": {
+    "request_commit": "4142ff5c49da52971cab8547b69e8ea149753431",
+    "run_id": 49398253279,
+    "author_job": 152041005499,
+    "independent_job": 152041839674,
+    "verified_artifact_id": 16812936653,
+    "verified_artifact_sha256": "e15b7d98c719380d6298500930a50277494331211072bac10593c1e930d9237c",
+    "author_status": "PASS",
+    "independent_status": "PASS",
+    "candidate_only": false,
+    "mode": "STAGE7_FREEZE"
+  },
+  "freeze": {
+    "filename": "boise-state-expansion-research-freeze.zip",
+    "sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108",
+    "manifest_sha256": "c2ddfe296213870adf9591d86a0a6886daf5369b02316620b6c2075af92b0383",
+    "bytes": 487087,
+    "library_file_id": "libfile_d7fb320f0388819185e479a269335d0d",
+    "file_id": "file_00000000b1c48212ace666fcea20c6da",
+    "library_path": "/boise-state-expansion-research-freeze.zip",
+    "payload_members_verified": 10,
+    "local_independent_readback": "PASS: ZIP and manifest hashes, all payload hashes, exact input support bytes and accepted source-games/source-notes bytes; 254 unique IDs; exact candidate equality."
+  },
+  "authority": {
+    "input_commit": "5eca85d639e45eaf85ce747e5d89c7b4a6a5f7e9",
+    "input_blob": "eb2a2e3339ac54567aa1ed21107bb449e2edc481",
+    "input_sha256": "c30f86ff452c74a555dfcf824fe3716f9210885d3f18b2564124fce9cefb3e90",
+    "stage6_receipt": "6237e6f8a75a6c462ab90a036aa863eba8249370",
+    "stage6_checkpoint_sha256": "68f00ae376ce62782ec247a76e7b056e22a50aacc03d5a2147c5a383df7f3282",
+    "stage6_package_sha256": "5de1b107352fff956176030f333d299dd5e707391c1ad8194c9c109592512e92",
+    "original_stage6_receipt": "b8b1d7d6acabadd64e5c907f9c463ba42aab94cc",
+    "owner_scan_approval": "bfb6fa5bcd3322dc4a7743e9f224f12c443e6353",
+    "owner_scan_sha256": "8c72cfe6c81d86b29791e442d3b7a5b99b89e8c6a54bb3d51ea54d2981f9402f"
+  },
+  "counts": {
+    "supplemental_games": 254,
+    "expansion_seasons": 38,
+    "baseline_terminal_season": "2025-2026",
+    "opponent_support": 67,
+    "venue_support": 7,
+    "non_d1_cleared": 42,
+    "researched_nonblocking_residuals": 305,
+    "blocking_residuals": 0,
+    "exclusions": 2,
+    "legacy_locator_evidence": 62,
+    "baseline_correction_questions": 1
+  },
+  "implementation_handoff": {
+    "score_question": "1969-12-18 Gonzaga reciprocal 90-74 vs 92-72 remains unresolved, NO_EXPANSION_IMPACT; preserve both claims for normal Implementation reconciliation.",
+    "scope": "Accepted expansion origin 1932-33; inherited 1970-71+ top-level scope preserved; no new scope decision.",
+    "venue": "Approved principal chronology and exact Bronco Gym inherited normalization carried forward; registry reconciliation remains serialized Implementation.",
+    "freeze_authority": "Immutable supplemental Freeze, not authorization to implement."
+  },
+  "stage7_complete": true,
+  "expansion_research_frozen": true,
+  "research_complete": true,
+  "implementation_authorized": false,
+  "historical_changes": 0,
+  "repository_basketball_mutations": 0,
+  "next": "STOP. Return exclusive Research closeout to Control Center; await explicit serialized Implementation release. No further Research or execution."
+}
