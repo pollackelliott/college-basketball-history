@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0004",
+  "status": "STAGE1_APPROVED_ELIGIBILITY_WORKING_LEDGER_NOT_CLOSEOUT",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "parent_commit": "6ade7c66ff3fec7ff1410d67e2e9d89bc7a7ee20",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "parent_zip_sha256": "37a4df2a25d84fd5dcf9a11112b5621db36661cee5a2445dd47da85dcdb83d3e",
+  "owner_approval": {
+    "literal": "Approved. Proceed",
+    "sha256": "77c28c1f653fe8647f5ed7dde8e6ea60bba989f63f659b1f880d6238970dca41",
+    "approved_cases": [
+      "WICH-1906-07-005 administrative forfeit competitive nonadmission; retain institutional 3-6 vs identified 2-6",
+      "1933-34 separate AAU/industrial population nonadmission; preserve 20-13 and conflicting institutional accounting; no assertion no basketball played"
+    ]
+  },
+  "candidate_rows_preserved": 3006,
+  "working_competitive_rows": 3005,
+  "working_record": {
+    "W": 1714,
+    "L": 1291
+  },
+  "working_ledger_sha256": "c1bb571be7e6f13c0a3083643ead49a9d32e1f7b2cc8fc614469d507bc3b9256",
+  "accepted_top_level_scope": "1945-46+",
+  "owner_scope_authority_unchanged": true,
+  "working_taxonomy": {
+    "REGULAR_SEASON": 2842,
+    "POSTSEASON": 17,
+    "NIT": 24,
+    "CONFERENCE_TOURNAMENT": 87,
+    "NCAA_TOURNAMENT": 35
+  },
+  "taxonomy_pending": "Confirm 1964 MVC tiebreaker and full table/enum cross-check; working taxonomy is provisional.",
+  "artifact": {
+    "filename": "wichita-state-stage1-checkpoint-0004.zip",
+    "sha256": "3470addc5f1b1c1d3f6cd159ba4f88e8faa9a777349ae647901f31100c66778c",
+    "bytes": 2003345,
+    "manifested_members": 44,
+    "file_id": "file_00000000fb5c821283e0403601b4cfba",
+    "library_file_id": "libfile_9c515e7e41808191a7679df0469e10db"
+  },
+  "verification": "Local parent/member SHA-256 and ZIP CRC checks; unique IDs and score-result consistency on working ledger. Not permanent acceptance or independent closeout.",
+  "next": "Complete taxonomy and extraction cross-check and canonical reconciliation; prepare exact COMPOSED_COVERAGE_V2 case and permanent candidate layout, coordinate any necessary authority-only protected-main registry merge with Control Center, then permanent closeout and independent verification. No renewed owner approval or Stage 2."
+}
