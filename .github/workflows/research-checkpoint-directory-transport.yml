@@ -10,6 +10,9 @@ on:
       - 'tests/test_research_checkpoint_directory_transport.py'
       - 'tests/test_research_checkpoint_original_zip_transport.py'
       - '.github/workflows/research-checkpoint-directory-transport.yml'
+      - 'tools/research_stage7_runner.py'
+      - 'tests/test_research_stage7_runner.py'
+      - 'docs/research-portable-execution.md'
       - 'tools/research_stage4.py'
       - 'tools/research_stage4_runner.py'
       - 'tests/test_research_stage4_runner.py'
@@ -41,9 +44,11 @@ jobs:
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_home_chronology_contract.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_gonzaga_stage4_acceptance_compatibility.py
       - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage4_acceptance_projection.py
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage7_runner.py
+      - run: PYTHONPATH=tools python -m unittest discover -s tests -p test_all_history_expansion_freeze.py
 
   transport-preflight:
-    if: github.event_name == 'push'
+    if: github.event_name == 'push' && !startsWith(github.ref_name, 'research/checkpoint-transport-requests/stage7/')
     needs: regression
     outputs:
       author: ${{ steps.identity.outputs.author }}
@@ -277,3 +282,56 @@ jobs:
           python tools/research_stage4_runner.py verify \
             --request .github/research-checkpoint-transport-request.json \
             --output-dir "$RUNNER_TEMP/checkpoint-result"
+
+  stage7-freeze-author:
+    if: github.event_name == 'push' && startsWith(github.ref_name, 'research/checkpoint-transport-requests/stage7/')
+    needs: regression
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Execute permanent expansion Freeze writer
+        run: |
+          python tools/research_stage7_runner.py author --output-dir "$RUNNER_TEMP/stage7-result"
+      - name: Preserve exact candidate or production Freeze and author receipt
+        uses: actions/upload-artifact@v4
+        with:
+          name: research-stage7-author-${{ github.sha }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/stage7-result
+          if-no-files-found: error
+          retention-days: 7
+
+  independent-stage7-verification:
+    if: github.event_name == 'push' && startsWith(github.ref_name, 'research/checkpoint-transport-requests/stage7/')
+    needs: stage7-freeze-author
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: research-stage7-author-${{ github.sha }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/stage7-result
+      - name: Independently reauthenticate inputs and verify permanent Freeze
+        run: |
+          python tools/research_stage7_runner.py verify --output-dir "$RUNNER_TEMP/stage7-result"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: research-stage7-verified-${{ github.sha }}-${{ github.run_id }}
+          path: ${{ runner.temp }}/stage7-result
+          if-no-files-found: error
+          retention-days: 7

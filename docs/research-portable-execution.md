@@ -398,3 +398,38 @@ zero unchecked repeated failure topology, fewer purely mechanical owner
 relays/chat successions, and zero acceptance regressions**. No pilot target
 waives a required substantive Research check or automatically triggers a
 second maintenance campaign.
+
+
+### Generic remote expansion Stage 7 execution
+
+If an independently accepted terminal Stage 6 expansion checkpoint cannot be
+consumed in a local genuine-Git runtime, use the existing
+`research-checkpoint-directory-transport.yml` runner under
+`research/checkpoint-transport-requests/stage7/**`. The request-only commit
+contains `.github/research-stage7-freeze-request.json` and exactly names
+protected main, runtime, immutable Research base, school, inception (empty
+only under the permanent registered uncertainty contract), terminal Stage 6
+receipt commit/path/blob/checkpoint digest, Stage 5 owner scan receipt
+commit/path/blob, and prepared execution input commit/path/blob/SHA-256.
+The production mode is `STAGE7_FREEZE`; candidate-only validation uses
+`STAGE7_FREEZE_CANDIDATE_VALIDATION` on the reserved candidate-validation ref,
+with the exact direct-parent and four-path tooling guard.
+
+The input ZIP carries exact Stage 6 checkpoint manifest, status, accepted
+six-file package, and approved owner scan CSV, plus the explicitly prepared
+supplemental support/accounting/residual/scan/question/exclusion CSVs (and
+v2 reference/scope files if applicable). The original full terminal checkpoint
+and all historical evidence remain preserved at the authenticated receipt.
+The runner copies source games and source notes byte-for-byte from the accepted
+package. General notes retain every original byte, with only deterministic
+request-bound Freeze metadata appended (immutable Research base, inherited
+baseline, and exact or registered-unknown inception). The permanent writer
+validates those authorities independently. The lane, not the runner, prepares
+adjudicated support rows. It invokes only the permanent
+`all_history_expansion_freeze.py` writer; a separate fresh full-history job
+re-fetches the exact request and authority, compares the entire frozen payload
+with the authenticated input, and calls the permanent independent verifier.
+Both jobs fail if protected main moves. No Git bundle export, protected-main
+mutation, new historical authority, Implementation authority or school-specific
+workflow is created. Candidate artifacts are rehearsal evidence only; permanent
+Research Freeze requires the merged-main mode and its separate verified receipt.
