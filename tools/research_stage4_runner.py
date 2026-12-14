@@ -17,6 +17,51 @@ from research_checkpoint_directory_transport import (
     ORIGINAL_TRANSPORT_MANIFEST, ORIGINAL_ZIP_KIND, original_zip_identity, safe_path,
 )
 
+from research_stage7_runner import require_compatible_main
+
+REQUEST_PREFIX = "research/checkpoint-transport-requests/"
+STAGE4_CANDIDATE_REFS = {
+    "STAGE4_AUTHOR_CANDIDATE_VALIDATION": "stage4-author-candidate-validation",
+    "CANDIDATE_VALIDATION": "candidate-validation",
+    "PREFLIGHT_CANDIDATE_VALIDATION": "preflight-candidate-validation",
+}
+SCOPED_PREFIX = REQUEST_PREFIX + "stage4/candidate/"
+
+
+def stage4_candidate_ref(req):
+    mode = req["validation_mode"]
+    require(mode in STAGE4_CANDIDATE_REFS, "not a Stage 4 candidate mode")
+    identity = req.get("checkpoint_sha256", req["manifest_blob_sha"])
+    return (SCOPED_PREFIX + STAGE4_CANDIDATE_REFS[mode] + "/"
+            + req["school_key"] + "/" + req["runtime_sha"] + "/" + identity)
+
+
+def validate_stage4_ref(req, ref):
+    require(ref.startswith(REQUEST_PREFIX), "outside checkpoint request namespace")
+    mode = req["validation_mode"]
+    if mode in STAGE4_CANDIDATE_REFS:
+        require(ref in (REQUEST_PREFIX + STAGE4_CANDIDATE_REFS[mode],
+                        stage4_candidate_ref(req)), "candidate outside exact scoped ref")
+    else:
+        require(mode in ("PROTECTED_MAIN", "STAGE4_AUTHOR")
+                and not ref.startswith(SCOPED_PREFIX)
+                and ref not in {REQUEST_PREFIX + name for name in STAGE4_CANDIDATE_REFS.values()},
+                "production request on candidate ref")
+
+
+def require_stage4_main(repo, req):
+    """Direct remote Stage 4 only: retain the exact bound main and runtime.
+
+    Its checkpoint authoring and expansion coverage read immutable inputs.
+    The additional current frozen-home-venue-exceptions.csv authority is not
+    on the Stage 7 compatibility allowlist, so any change to it fails closed.
+    Do not extend this to the legacy bundle transport or Integration.
+    """
+    require(git(repo, "rev-parse", "--is-shallow-repository") == "false",
+            "fresh genuine full Git history required")
+    return require_compatible_main(repo, req)
+
+
 COMPLETE = "COMPLETE_OWNER_NON_D1_SANITY_SCAN_READY"
 PACKAGE = {"source-games.csv", "opponents.csv", "venues.csv", "conferences.csv",
            "notes.md", "source-notes.md"}

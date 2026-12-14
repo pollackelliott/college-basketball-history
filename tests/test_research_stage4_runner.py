@@ -77,6 +77,46 @@ class RunnerTests(unittest.TestCase):
         (out/m.PROOF).write_bytes(raw(m.output_identity(req,out)))
         return req,close
 
+    def test_scoped_stage4_requests_are_mode_school_runtime_and_input_bound(self):
+        from research_stage4_runner import (
+            STAGE4_CANDIDATE_REFS, REQUEST_PREFIX, stage4_candidate_ref, validate_stage4_ref,
+        )
+        req = {"school_key": "sample", "runtime_sha": "a"*40,
+               "manifest_blob_sha": "b"*40, "checkpoint_sha256": "c"*64}
+        for mode, legacy in STAGE4_CANDIDATE_REFS.items():
+            req["validation_mode"] = mode
+            ref = stage4_candidate_ref(req)
+            validate_stage4_ref(req, ref)
+            validate_stage4_ref(req, REQUEST_PREFIX + legacy)
+            for wrong in (ref.replace("/sample/", "/other/"),
+                          ref.replace("a"*40, "d"*40), ref + "x"):
+                with self.assertRaises(ValueError):
+                    validate_stage4_ref(req, wrong)
+            for production in ("PROTECTED_MAIN", "STAGE4_AUTHOR"):
+                with self.assertRaises(ValueError):
+                    validate_stage4_ref({**req, "validation_mode": production}, ref)
+
+    def test_stage4_main_guard_keeps_current_frozen_home_registry_fail_closed(self):
+        from research_stage4_runner import require_stage4_main
+        from unittest.mock import patch
+        req = {"protected_main_sha": "a"*40, "school_key": "sample"}
+        with patch("research_stage4_runner.git", return_value="true"):
+            with self.assertRaisesRegex(ValueError, "full Git history"):
+                require_stage4_main(None, req)
+        with patch("research_stage4_runner.git", return_value="false"), \
+             patch("research_stage7_runner.live_main", return_value="b"*40), \
+             patch("research_stage7_runner.gittext", return_value="a"*40), \
+             patch("research_stage7_runner.git", side_effect=[
+                 b"", b"data/reference/frozen-home-venue-exceptions.csv\0"]):
+            with self.assertRaisesRegex(ValueError, "unclassified/runtime/policy"):
+                require_stage4_main(None, req)
+        with patch("research_stage4_runner.git", return_value="false"), \
+             patch("research_stage7_runner.live_main", return_value="b"*40), \
+             patch("research_stage7_runner.gittext", return_value="a"*40), \
+             patch("research_stage7_runner.git", side_effect=[
+                 b"", b"schools/other/source-games.csv\0site/data/programs.json\0"]):
+            self.assertEqual(require_stage4_main(None, req), "b"*40)
+
     def test_independent_artifact_verify(self):
         with tempfile.TemporaryDirectory() as d:
             out=Path(d); req,_=self.fixture(out)
