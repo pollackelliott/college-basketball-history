@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "2be5265efa69303f6df9aec94d1072a2119686b728aaee3b1e35ebb9411f7f3b",
+    "implementation-stage2-status.json": "a1cf6fb02272c5ba1a1fe08121c1e2c5b68fc89d45c62e09fddb89c2c1d00c6d",
+    "plan.json": "f94f1cce1b04c3857df4de9489018291634700dd2ab3d2d56e3fd91110769f37",
+    "review.csv": "47e43adb5c284e10a7014dcaa0a8042bb234d35414ebfd9fe3855d07c207f8d8",
+    "review.md": "42ffb69d3607763ec791348817a9f6911d5d3d3a9eedf9dfc63b592498f2c9d9"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "2be5265efa69303f6df9aec94d1072a2119686b728aaee3b1e35ebb9411f7f3b",
+    "implementation-stage2-status.json": "72639c1a6e968eb0219ad34bcce371c7b882e20c7cbc57b6523c59ba12efdb34",
+    "plan.json": "dc6bcaa879c361a317c60743d4a0d122b89051e7cfb702ae6038fa51b930d004",
+    "review.csv": "47e43adb5c284e10a7014dcaa0a8042bb234d35414ebfd9fe3855d07c207f8d8",
+    "review.md": "4711267ab5aed5988e882687a37b8f7014052c808c55f6a216d313a9bf2ec2cd"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "north-texas-stage2-census-0003",
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/north-texas-onboarding",
+  "target_sha": "0f590401ff0f83a13d1cfa89f9853d0628d9892e",
+  "target_tree_sha": "955c9e815d4b72d8d1969a90a5a1391a3774cc67",
+  "tracked_stage2_mutation": "NONE"
+}
