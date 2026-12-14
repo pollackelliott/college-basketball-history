@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0008",
+  "status": "STAGE_1_INCOMPLETE_MATERIAL_CANONICAL_CONTRADICTIONS",
+  "stage1_complete": false,
+  "parent_checkpoint": {
+    "commit": "b6d75de654e6f5b74f5b20af7a9fb2a254ebb9b9",
+    "zip_sha256": "a61e3ae754f90b25a096acfdd956f0c0a0b5cd59fb622fd94bfef130be65aaf7"
+  },
+  "protected_main_sha": "dfb3ddfe6a0bed2aed24000ca965d53ac13beb75",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "artifact": {
+    "filename": "tulsa-stage1-checkpoint-0008.zip",
+    "sha256": "562b592d291e19a4efaf0a34248b3c85429aa000aa3c43579fc16f84148dd20f",
+    "bytes": 1193812,
+    "manifested_members": 28,
+    "all_member_hashes_verified": true,
+    "original_parent_zip_preserved": true,
+    "conversation_file_id": "file_00000000fed0821294112385ad087a81",
+    "file_id": "file_0000000037f482128afc28fde6d9c67a",
+    "library_file_id": "libfile_309cd09c37388191954f74feb299edb9"
+  },
+  "authority": {
+    "research_only": true,
+    "implementation_authorized": false,
+    "owner_stage1_authority_persists": true,
+    "owner_dispositions_recorded": true,
+    "permanent_registry_bound": false
+  },
+  "counts": {
+    "original_candidate_rows": 2831,
+    "working_competitive_rows": 2830,
+    "canonical_rows": 1091,
+    "candidate_correspondences": 1087,
+    "additional_candidate_correspondences": 9,
+    "confirmed_wrong_opponent": 1,
+    "unresolved_admission_contradictions": 3,
+    "unresolved_outcome_contradictions": 1,
+    "historical_changes": 0
+  },
+  "canonical_exception_review_sha256": "02be589405a432984f65adb3713b72e9fd28e325b1c3499d2e442854a8635f59",
+  "reciprocal_evidence_sha256": "92602b7114b5fbc5972cf56ca99d38f0dab7e356dae573866aeeec36f8c895ce",
+  "exceptions": {
+    "wrong_opponent": {
+      "id": "CBBG-0102048",
+      "actual": "UCF W 79-78 OT vs Houston, 2015-01-06",
+      "source": "https://uhcougars.com/news/2015/1/6/houston_falls_to_ucf_in_ot_thriller_79_78",
+      "shared_correction_required": true
+    },
+    "admission": [
+      "CBBG-0061454",
+      "CBBG-0061455",
+      "CBBG-0210311"
+    ],
+    "outcome": "CBBG-0003311"
+  },
+  "limitations": "Nine additional candidate identity correspondences only, not final adjudication of field conflicts. No permanent independent closeout or registry binding. Library upload succeeded; no independent roundtrip claimed.",
+  "next": "Bounded adjudication of three admission and one outcome contradictions, then composed authority binding and independent permanent Stage 1 closeout. Shared canonical correction requires separate appropriate authority. No Stage 2."
+}
