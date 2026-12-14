@@ -1071,15 +1071,15 @@
   "active_lock_commit": "58766a34e3a4d82572942d77ec55bd68322d6c3a",
   "active_lock_owner": "github-actions:49346534789:1",
   "active_operation": "STAGE2_SEALED_APPLY",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "611e5e19d9fe66be2c82e5941ef24131dfaa01be",
+  "active_prepared_tree_sha": "364ba8243d54c9612cd07d9270857d401b8c9ec2",
   "active_request_id": "north-texas-stage2-apply-0001",
   "active_request_sha256": "0a95a908be6aa8566c3933a345c529b19550c35848631c858f62344d35c609cc",
   "active_school_key": "north-texas",
   "active_target_branch": "data/north-texas-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/north-texas/north-texas-stage2-apply-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "146b3d4b82d3dd64fa1e7cbeba6d30a632b361a2ee31e35e1b10f5830e046566",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2139,5 +2139,5 @@
   "lock_acquisition_request_commit": "bca61d02effe5f3a5fb27207fd4e7f02874286f0",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
