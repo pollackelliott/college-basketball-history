@@ -18,6 +18,7 @@ from __future__ import annotations
 import argparse
 import csv
 import hashlib
+import io
 import json
 import os
 import re
@@ -417,15 +418,117 @@ def correction_gate_kwargs_from_approved(
     )
 
 
+def _literal_assertion_whitespace(
+    repo: Path, path: Path, lines: list[bytes], flagged: set[int],
+) -> set[int]:
+    """Recognize only internal raw_text newlines copied exactly from source CSV.
+
+    Assertion CSV serialization may preserve tabs/spaces immediately before a
+    literal newline inside a quoted evidence field. A physical-line check
+    cannot distinguish that evidence from actual trailing record whitespace.
+    Keep the existing check everywhere else, including other assertion fields.
+    Source/package and seal authentication remain separate mandatory gates.
+    """
+    source_cache: dict[str, dict[str, str | None]] = {}
+    exempt: set[int] = set()
+
+    def source_literals(program: str) -> dict[str, str | None]:
+        if program not in source_cache:
+            literals: dict[str, str | None] = {}
+            if re.fullmatch(r"[a-z0-9][a-z0-9-]*", program):
+                source = repo / "schools" / program / "source-games.csv"
+                try:
+                    with source.open(encoding="utf-8-sig", newline="") as handle:
+                        reader = csv.DictReader(handle, strict=True)
+                        fields = reader.fieldnames or []
+                        required = {"source_program_key", "source_game_id", "raw_text"}
+                        if required <= set(fields) and len(fields) == len(set(fields)):
+                            for row in reader:
+                                if None in row or any(value is None for value in row.values()):
+                                    literals.clear()
+                                    break
+                                if row["source_program_key"] != program:
+                                    continue
+                                key = row["source_game_id"]
+                                literals[key] = (
+                                    None if key in literals else row["raw_text"]
+                                )
+                except (OSError, UnicodeError, csv.Error):
+                    literals.clear()
+            source_cache[program] = literals
+        return source_cache[program]
+
+    def serialized(values: list[str], ending: str) -> bytes:
+        stream = io.StringIO(newline="")
+        csv.writer(stream, lineterminator=ending).writerow(values)
+        return stream.getvalue().encode("utf-8")
+
+    try:
+        with path.open(encoding="utf-8-sig", newline="") as handle:
+            reader = csv.reader(handle, strict=True)
+            fields = next(reader, [])
+            required = {"source_program_key", "source_game_id", "raw_text"}
+            if not required <= set(fields) or len(fields) != len(set(fields)):
+                return set()
+            raw_index = fields.index("raw_text")
+            program_index = fields.index("source_program_key")
+            id_index = fields.index("source_game_id")
+            previous = reader.line_num
+            for row in reader:
+                first, last = previous + 1, reader.line_num
+                previous = last
+                candidates = flagged.intersection(range(first, last + 1))
+                if not candidates or len(row) != len(fields) or first == last:
+                    continue
+                literal = row[raw_index]
+                if source_literals(row[program_index]).get(row[id_index]) != literal:
+                    continue
+                # Require the complete record to match the permanent CSV
+                # writer, so malformed/noncanonical quoting cannot hide
+                # genuine trailing whitespace after a field or record.
+                record = b"".join(lines[first - 1:last])
+                ending = "\r\n" if record.endswith(b"\r\n") else "\n"
+                if record != serialized(row, ending):
+                    continue
+                suffix_len = len(ending)
+                prefix = (
+                    serialized(row[:raw_index], ending)[:-suffix_len] + b","
+                    if raw_index else b""
+                )
+                field = serialized([literal], ending)[:-suffix_len]
+                if not field.startswith(b'"'):
+                    continue
+                # Only physical lines ending inside the raw_text field
+                # qualify, never the last line of that field or the record.
+                field_start = first + max(0, len(prefix.splitlines()) - 1)
+                internal_lines = field.splitlines()[:-1]
+                exempt.update(
+                    field_start + offset
+                    for offset, line in enumerate(internal_lines)
+                    if line.endswith((b" ", b"\t"))
+                    and field_start + offset in candidates
+                )
+    except (OSError, UnicodeError, csv.Error):
+        return set()
+    return exempt
+
+
 def whitespace_errors(repo: Path, paths: list[str]) -> list[str]:
     errors: list[str] = []
     for relative in paths:
         path = repo / relative
         if not path.is_file() or path.suffix.lower() not in TEXT_SUFFIXES:
             continue
-        for line_number, line in enumerate(path.read_bytes().splitlines(), start=1):
-            if line.endswith((b" ", b"\t")):
-                errors.append(f"{relative}:{line_number}")
+        lines = path.read_bytes().splitlines(keepends=True)
+        flagged = {
+            number for number, line in enumerate(lines, start=1)
+            if line.rstrip(b"\r\n").endswith((b" ", b"\t"))
+        }
+        if flagged and re.fullmatch(
+            r"data/evidence/game-assertions(?:-[0-9]{4})?\.csv", relative
+        ):
+            flagged -= _literal_assertion_whitespace(repo, path, lines, flagged)
+        errors.extend(f"{relative}:{number}" for number in sorted(flagged))
     return errors
 
 
