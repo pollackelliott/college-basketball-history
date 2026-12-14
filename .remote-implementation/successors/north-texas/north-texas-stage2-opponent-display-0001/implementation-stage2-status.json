@@ -1,0 +1,44 @@
+{
+  "branch": "remote-stage2-census/north-texas-02465bb24d3a",
+  "capability_census": {
+    "path": ".onboarding/north-texas/implementation-stage2-capability-census.json",
+    "status": "CENSUS_CAPTURED",
+    "topology_group_count": 2
+  },
+  "head_sha": "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+  "integration_base_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "integration_semantic_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+  "next_action": "Review the durable capability census, complete the bounded deterministic/adversarial review and supported historical recommendations, then write one compact recommendation map and rerun this command with --map <path>. Do not merge the first generic tooling repair until the complete currently detected repair scope is classified.",
+  "origin_main_sha_at_integration_freeze": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 96,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 96,
+      "discrepancy": 36,
+      "identity": 26,
+      "publication": 1
+    },
+    "decision_count": 160,
+    "decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+    "discrepancies_to_add": 36,
+    "existing_game_matches": 621,
+    "identity_cardinality_constraints": 17,
+    "new_canonical_games": 2091,
+    "plan_path": ".onboarding/north-texas/plan.json",
+    "review_path": ".onboarding/north-texas/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "740e4957eac4c91e2df95fe5d58ede639453ccc6",
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "CAPABILITY_CENSUS_READY"
+}

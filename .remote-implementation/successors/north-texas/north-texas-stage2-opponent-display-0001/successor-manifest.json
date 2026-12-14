@@ -1,0 +1,297 @@
+{
+  "actual_published_target_sha": "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+  "changed_file_sha256": {
+    "schools/north-texas/opponents.csv": "3d1909e44c87201a33d4da7a31601f644ae523195724d18b5676483b2a80f62a",
+    "schools/north-texas/source-games.csv": "ad88752108483d04d59ea51363c2dd10c9ec02032efae15b6ac2784106d83b0c"
+  },
+  "changed_paths": [
+    "schools/north-texas/opponents.csv",
+    "schools/north-texas/source-games.csv"
+  ],
+  "expected_blocker_keys": [
+    "avila",
+    "jarvis-christian",
+    "york-nebraska"
+  ],
+  "expected_target_predecessor_sha": "925416d7b6735252b67104158aaaca56e71a8284",
+  "field_level_proof_sha256": "395a938e929a1752fe2e962fe0f07bd8169774a32562eeb202e1800b6320a38b",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "50a43069a82d51d5b749676c01f54c1b97b8099d",
+  "integration_freeze_sha256": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "normalization_report_sha256": "b7caa93e58a89c341778c0e38aea6595a3c0503ac15a60205592db7da87d1175",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "post_repair_stage2": {
+    "artifact_normalized_sha256": {
+      "implementation-stage2-capability-census.json": "2be5265efa69303f6df9aec94d1072a2119686b728aaee3b1e35ebb9411f7f3b",
+      "implementation-stage2-status.json": "2b62f305e8337fd758143fc727353f495e8eba52411f850ae03837157b47e1e1",
+      "plan.json": "d7ad8d8e6672fe65bff93af208373631a619f97b16151ab33352d864d9947852",
+      "review.csv": "47e43adb5c284e10a7014dcaa0a8042bb234d35414ebfd9fe3855d07c207f8d8",
+      "review.md": "039b69a47cfc0c99772154c49edd2cf312f75a6e1970f237e2ad6015af9e54c2"
+    },
+    "artifact_sha256": {
+      "implementation-stage2-capability-census.json": "2be5265efa69303f6df9aec94d1072a2119686b728aaee3b1e35ebb9411f7f3b",
+      "implementation-stage2-status.json": "ef6970beb4ddd1b6712cfe9c0410580071cf185af1d235ff7e453c63f973d7dc",
+      "plan.json": "895d2c5fbae01d5288a0075809b0f00b21de0b97d99e045d58ecb1a269ad1d13",
+      "review.csv": "47e43adb5c284e10a7014dcaa0a8042bb234d35414ebfd9fe3855d07c207f8d8",
+      "review.md": "8412b477f5ea510dad2af8dc947e69e917176cbf0b5b4e0cc23a5a81218a7447"
+    },
+    "blocker_count": 0,
+    "capability_census_status": "CENSUS_CAPTURED",
+    "capability_topology_groups": [
+      {
+        "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+        "count": 41,
+        "topology": "site_or_han_review_population"
+      },
+      {
+        "classification": "PERMANENT_MAP_VALIDATION",
+        "constraints": [
+          {
+            "canonical_game_id": "CBBG-0058805",
+            "fixed_confident_source_game_ids": [
+              "UNT-1918-19-003"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1918-19-002"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0059033",
+            "fixed_confident_source_game_ids": [
+              "UNT-1930-31-002"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1930-31-001"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0099425",
+            "fixed_confident_source_game_ids": [
+              "UNT-1945-46-003"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1945-46-004"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0100915",
+            "fixed_confident_source_game_ids": [
+              "UNT-1963-64-004"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1963-64-014"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0102450",
+            "fixed_confident_source_game_ids": [
+              "UNT-1922-23-001"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1922-23-002",
+              "UNT-1922-23-011"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0102459",
+            "fixed_confident_source_game_ids": [
+              "UNT-1922-23-012"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1922-23-002",
+              "UNT-1922-23-011"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0102541",
+            "fixed_confident_source_game_ids": [
+              "UNT-1930-31-005"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1930-31-003"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0102555",
+            "fixed_confident_source_game_ids": [
+              "UNT-1931-32-008"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1931-32-007"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0102586",
+            "fixed_confident_source_game_ids": [
+              "UNT-1934-35-004"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1934-35-003"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0102616",
+            "fixed_confident_source_game_ids": [
+              "UNT-1938-39-003"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1938-39-016"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0102638",
+            "fixed_confident_source_game_ids": [
+              "UNT-1939-40-019"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1939-40-005"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0102667",
+            "fixed_confident_source_game_ids": [
+              "UNT-1942-43-004"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1942-43-003"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0102668",
+            "fixed_confident_source_game_ids": [
+              "UNT-1942-43-005"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1942-43-003"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0102669",
+            "fixed_confident_source_game_ids": [
+              "UNT-1942-43-006"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1942-43-003"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0102746",
+            "fixed_confident_source_game_ids": [
+              "UNT-1948-49-006"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1948-49-005"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0145508",
+            "fixed_confident_source_game_ids": [
+              "UNT-1931-32-009"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1931-32-010"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0172577",
+            "fixed_confident_source_game_ids": [
+              "UNT-1997-98-022"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "UNT-1997-98-020"
+            ]
+          }
+        ],
+        "count": 17,
+        "topology": "target_canonical_identity_cardinality_constraints"
+      }
+    ],
+    "command_exit_code": 0,
+    "decision_count": 160,
+    "decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+    "stage2_status": "CAPABILITY_CENSUS_READY",
+    "tracked_mutation_proof": {
+      "after_head_sha": "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+      "after_status": "",
+      "after_tree_sha": "0e676d658ef5fc06581a018161b5802bdc2fdac6",
+      "before_head_sha": "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+      "before_status": "",
+      "before_tree_sha": "0e676d658ef5fc06581a018161b5802bdc2fdac6",
+      "tracked_stage2_mutation": "NONE"
+    },
+    "warning_count": 0
+  },
+  "prepared_commit_sha": "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+  "prepared_parent_sha": "925416d7b6735252b67104158aaaca56e71a8284",
+  "prepared_tree_sha": "0e676d658ef5fc06581a018161b5802bdc2fdac6",
+  "protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "repository_validation": "PASS",
+  "request_id": "north-texas-stage2-opponent-display-0001",
+  "request_sha256": "2352cc7395742c64e27f9309353df84784d0ebb09e5cd0c49438daf9b3529b13",
+  "schema_version": 1,
+  "school_key": "north-texas",
+  "semantic_drift_after": {
+    "baseline_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+    "integration_base_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+    "school_key": "north-texas",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+    "integration_base_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+    "school_key": "north-texas",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+  "source_game_normalized_name_row_count": 4,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/north-texas/north-texas-stage2-census-0002/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "e288613cd8d81902e290f43dd070e9bcbf9f4f51a5293e09d5a40257324d90f0",
+  "target_branch": "data/north-texas-onboarding",
+  "writeahead_commit": "70132a3bce6a0c8854f42b98339b98632f067e06",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/north-texas/north-texas-stage2-opponent-display-0001/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "46a7af1bb9100035f95e1e198de7bdbb102099424656e2013d87e8f1dec280d2"
+}
