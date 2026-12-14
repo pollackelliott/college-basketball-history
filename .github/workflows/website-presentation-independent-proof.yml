@@ -15,7 +15,7 @@ jobs:
           persist-credentials: false
       - name: Permanent card-only proof and actual-data regressions
         run: |
-          python tools/card_presentation.py --base dfb3ddfe6a0bed2aed24000ca965d53ac13beb75 --head ad4597a333ae4a6c9c4376fd7dcd5406ff1c8b80 --school gonzaga
+          python tools/card_presentation.py --base 2c84249e88ef8cf9764747d676524ced9e526ea7 --head d88f025121024a12c3296946aec3718cf8a3aa73 --school gonzaga
           python - <<'PY'
           import json, subprocess, sys
           from pathlib import Path
@@ -23,7 +23,7 @@ jobs:
           from card_presentation import render_card_state, split_config
           from home_arena_presentation import verify_rendered
           root = Path.cwd()
-          base, head = 'dfb3ddfe6a0bed2aed24000ca965d53ac13beb75', 'ad4597a333ae4a6c9c4376fd7dcd5406ff1c8b80'
+          base, head = '2c84249e88ef8cf9764747d676524ced9e526ea7', 'd88f025121024a12c3296946aec3718cf8a3aa73'
           def raw(ref): return subprocess.check_output(['git','show',ref+':site/index.html'])
           before, after = raw(base), raw(head)
           entry = split_config(after)[2]['programs']['gonzaga']
@@ -43,7 +43,7 @@ jobs:
           else: raise AssertionError('Missing former name incorrectly accepted')
           for key in ('northwestern','san-diego-state','fresno-state'):
               assert render_card_state(root, base, key, before, {}) == render_card_state(root, head, key, after, {})
-          assert subprocess.check_output(['git','diff','--name-only',base,'3ba7193b5849d884aa028d9f83a8bdd77a677216']).decode().splitlines() == ['site/index.html','tests/test_terminal_source_accounting_presentation.py']
+          assert subprocess.check_output(['git','diff','--name-only','dfb3ddfe6a0bed2aed24000ca965d53ac13beb75','3ba7193b5849d884aa028d9f83a8bdd77a677216']).decode().splitlines() == ['site/index.html','tests/test_terminal_source_accounting_presentation.py']
           print('PERMANENT_CARD_AND_NEGATIVE_REGRESSIONS=PASS')
           PY
       - name: Install browser
@@ -59,13 +59,15 @@ jobs:
           from pathlib import Path
           from urllib.parse import urlsplit
           from playwright.sync_api import sync_playwright
-          A = 'https://college-basketball-history-rlpk12psg-elliott-pollacks-projects.vercel.app'
+          A = 'https://college-basketball-history-gyuobv8zu-elliott-pollacks-projects.vercel.app'
           B = 'https://college-basketball-history-15lrk7024-elliott-pollacks-projects.vercel.app'
-          SHAS = {A:'ad4597a333ae4a6c9c4376fd7dcd5406ff1c8b80', B:'3ba7193b5849d884aa028d9f83a8bdd77a677216'}
+          SHAS = {A:'d88f025121024a12c3296946aec3718cf8a3aa73', B:'3ba7193b5849d884aa028d9f83a8bdd77a677216'}
           secret = os.environ.get('PREVIEW_BYPASS','')
           root=Path('site/data/teams')
           counts={}
+          enabled={p['program_key'] for p in json.loads(Path('site/data/programs.json').read_text())['programs'] if p['public_page_enabled']}
           for f in sorted(root.glob('*.json')):
+              if f.stem not in enabled: continue
               team=json.loads(f.read_text())
               seasons=team.get('seasons',[])
               count=sum(bool(s.get('historical_coverage'))+bool(s.get('terminal_source_accounting_uncertainty')) for s in seasons)
@@ -95,9 +97,11 @@ jobs:
               p.locator('#teamPageTitle').wait_for(timeout=180000)
               return c,p
           def team(p,key):
+              assert p.evaluate('(key) => ACTIVE.has(key)',key), 'Inactive school: '+key
               p.evaluate('(key) => goTeam(key)',key)
+              p.wait_for_function('(key) => location.hash === "#team/"+key', arg=key, timeout=30000)
               p.locator('#teamPageTitle').wait_for(timeout=30000)
-              assert p.evaluate('location.hash')=='#team/'+key
+              assert p.evaluate('location.hash')=='#team/'+key, key
           with sync_playwright() as pw:
               browser=pw.chromium.launch()
               for mobile in (False,True):
@@ -149,7 +153,7 @@ jobs:
                   out.append({'layout':mode,'gonzaga_arenas':4,'applicable_teams':len(applicable),'notes':sum(counts.values()),'negative_team':no_notes,'content_equivalence':'PASS','click_tap_and_chevron':'PASS','exact_deployed_assets':'PASS'})
                   c1.close(); c2.close()
               browser.close()
-          proof={'base':'dfb3ddfe6a0bed2aed24000ca965d53ac13beb75','heads':SHAS,'results':out}
+          proof={'base':'2c84249e88ef8cf9764747d676524ced9e526ea7','heads':SHAS,'results':out}
           Path('presentation-proof/result.json').write_text(json.dumps(proof,indent=2))
           print(json.dumps(proof))
           PY
