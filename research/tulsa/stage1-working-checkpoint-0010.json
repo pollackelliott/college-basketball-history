@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0010",
+  "status": "OWNER_DISPOSITIONS_APPLIED_PERMANENT_CLOSEOUT_PENDING",
+  "stage1_complete": false,
+  "parent_commit": "1e6cb56f86b18a53ee5500e91955af7f4b968c16",
+  "protected_main_sha": "2c84249e88ef8cf9764747d676524ced9e526ea7",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "owner_authority": {
+    "exact_reply": "Approve. Proceed",
+    "date": "2026-12-13",
+    "decision_packet_commit": "1e6cb56f86b18a53ee5500e91955af7f4b968c16",
+    "dispositions": [
+      "1917-18 admit both Oklahoma reciprocal losses (20-51,23-83), preserve institutional 1-5 vs identified 1-7",
+      "1929-30 nonadmit Wyoming candidate with unresolved Tulsa varsity identity; preserve claim, no nonoccurrence assertion",
+      "1935-36 retain Tulsa 42-28 win, preserve Arkansas contradictory outcome"
+    ],
+    "previous_dispositions_preserved": true
+  },
+  "artifact": {
+    "filename": "tulsa-stage1-checkpoint-0010.zip",
+    "sha256": "8fef6f19e8f455915b50103c1cdc06528cde1c780b740b32ba97e23869485008",
+    "bytes": 2495229,
+    "manifested_members": 34,
+    "verified_all_member_hashes": true,
+    "parent_bytes_preserved": true,
+    "file_id": "file_0000000007108212a4477a6f9148b994",
+    "library_file_id": "libfile_457dfe3801b88191a1fed67fb51d00ee"
+  },
+  "ledger_sha256": "f08e75c027e06fdec96f4f958b24e9c6ca9e5bfceadabf87d396f3d0ae920791",
+  "census_sha256": "e8e3224d60502afd9cb91b99e2dc2425666d438b5590c1275f657b1797c19287",
+  "owner_dispositions_sha256": "a962ba46b36eaaf55b06f1cf167a462fae3eb221c7be4afa2f06d0769d1481e6",
+  "counts": {
+    "original_candidate_rows": 2831,
+    "working_competitive_rows": 2832,
+    "wins": 1560,
+    "losses": 1272,
+    "additional_reciprocal_admissions": 2,
+    "canonical_mutations": 0
+  },
+  "remaining": "Current-schema COMPOSED_COVERAGE_V2 candidate, exact protected-main authority registry, permanent eligibility audit and independent closeout. Verify whether existing eligibility predicates support Wyoming identity exclusion and accepted Arkansas outcome without bypass. Preserve existing administrative explanations. Coordinate registry merge with Control Center; no Stage 2 or Implementation."
+}
