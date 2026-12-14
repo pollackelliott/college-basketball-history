@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "north-texas-stage2-refresh-0001",
+  "school_key": "north-texas",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "previous_control_state_commit": "a48bab67a9912a602383af12cf385f0616e65ee5",
+  "previous_control_state_sha256": "ae5d042906476be1cb20ac606431df7505258b86b1b5eb570894b7cbbbb920bf",
+  "expected_protected_main_sha": "8173707e08c85b303cb34b9dba6d0eca48ae9b33",
+  "creation_provenance": {
+    "origin": "Verified PR #829 merge, control sequence 1016 and exact blocked proposal 0002.",
+    "authorization": "Owner Continue under existing serialized Stage 2 phase. Disjoint tooling-only refresh and automatic census/proposal; no owner gates."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_current_main_refresh": true
+  },
+  "target_branch": "data/north-texas-onboarding",
+  "target_sha": "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/north-texas/north-texas-phase0-0002/successor-manifest.json",
+    "sha256": "ea9f64b5962c30a539c8b9afdb880946fac9953eeb5b799932dd1c7ff7ee2b35"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/north-texas/north-texas-stage2-opponent-display-0001/successor-manifest.json",
+    "sha256": "094fbfd8e4b05a049d736a3579129730241a6011881aa8ae49ba1d9cfffacbc3"
+  },
+  "integration_freeze_sha256": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
+  "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "Existing Stage 2 phase and verified generic tooling-only PR #829; main-only two paths and target-only ten paths have zero overlap; exact permanent refresh proof remains mandatory."
+  },
+  "phase_continuation": {
+    "kind": "STAGE2_REFRESH_CENSUS_PROPOSAL_V1",
+    "census_request_id": "north-texas-stage2-census-0003",
+    "proposal_request_id": "north-texas-stage2-proposal-0003",
+    "expected_decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+    "recommendation_map": {
+      "path": ".remote-implementation/checkpoints/north-texas/north-texas-stage2-proposal-0002/recommendation-map.json",
+      "sha256": "560f43f3d793fb8ffd7c8793605145df6e8dd8b64baa89caa7204ddfa5332cbc"
+    }
+  }
+}
