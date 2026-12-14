@@ -1,0 +1,556 @@
+{
+  "kind": "NORTH_TEXAS_STAGE2_RECOMMENDATION_WORKPAPER",
+  "status": "INCOMPLETE_NOT_GATE1_MAP",
+  "authority_statement": "Read-only analytical recovery aid; no owner authority, no accepted map, no control state or protected-main mutation. Final map must pass permanent parser, site challenge, independent rehearsal.",
+  "school_key": "north-texas",
+  "protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
+  "control_checkpoint": "4c394174f40ace8f79e6d79ed5982cfbac2d8bf6",
+  "target_sha": "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+  "decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+  "plan_sha256": "895d2c5fbae01d5288a0075809b0f00b21de0b97d99e045d58ecb1a269ad1d13",
+  "identity_review": [
+    {
+      "decision_id": "IDENTITY-UNT-1916-17-001",
+      "source_game_id": "UNT-1916-17-001",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0145413",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Identical 23–25 score, single same-season SMU game and corroborating SMU away/Denton home; retain Jan 17/19 conflict separately.",
+      "source": {
+        "page": "49",
+        "raw_text": "Jan. 17 -- SMU...............................................................L........23-25",
+        "curated_site_type": "SOURCE_PROGRAM_HOME",
+        "city": "Denton",
+        "state": "TX",
+        "site_research_basis": "Stage 3A-1 checkpoint 0033: DATE_CONFLICT_BOUNDED_SITE_ONLY_SERIES_CORROBORATION | Stage 3A-2 0049: supported Denton TX home geography default for already-established pre-1950 HOME rows; exact building unestablished after bounded institutional facility/archival and carried reciprocal evidence review. See evidence/stage3a2-early-home-convergence-0049.json. No H/A/N inference or new tenure."
+      },
+      "reciprocal_candidate_evidence": "CBBG-0145413 1916-1917 1917-01-19 23-25 sources=smu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0145413",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1916-17-004",
+      "source_game_id": "UNT-1916-17-004",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102417",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "TCU's undated 28–26 away win most plausibly corresponds to UNT's Feb 4 27–28 loss, not the separately dated Feb 9 14–21 away game. Residual score uncertainty.",
+      "source": {
+        "page": "49",
+        "raw_text": "Feb. 4 -- TCU...................................................................L........27-28",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "No same-season reciprocal score and result match; retain competing score/result and missing reciprocal records, no site inferred. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102417 1916-1917 [unknown] 26-28 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102417",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1916-17-005",
+      "source_game_id": "UNT-1916-17-005",
+      "proposed_action": "FORCE_NEW",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Distinct exact Feb 9 away loss 14–21 versus Feb 4 loss 27–28 and TCU's single 28–26 win at UNT; do not reuse the one reciprocal identity twice.",
+      "source": {
+        "page": "49",
+        "raw_text": "Feb. 9 -- @ TCU................................................................L........14-21",
+        "curated_site_type": "OPPONENT_HOME",
+        "city": "",
+        "state": "",
+        "site_research_basis": ""
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102417 1916-1917 [unknown] 26-28 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102417",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1918-19-002",
+      "source_game_id": "UNT-1918-19-002",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0058804",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Texas Jan 17 away win 52–24 corresponds to UNT home loss 19–52; Jan 18 already occupied by exact 25–18 UNT win.",
+      "source": {
+        "page": "49",
+        "raw_text": "Texas.............................................................................. L....... 19-52",
+        "curated_site_type": "SOURCE_PROGRAM_HOME",
+        "city": "Denton",
+        "state": "TX",
+        "site_research_basis": "Stage 3A-1 0043: Visually confirmed Texas series 1919 (A) W 52-24 and (A) L 18-25; exact reciprocal win UNT-1918-19-003 already HOME; unique remaining loss in season with same reciprocal site, accepted 19-52 retained.; evidence/reciprocal-texas-kingsville-enid-0043.json | Stage 3A-2 0049: supported Denton TX home geography default for already-established pre-1950 HOME rows; exact building unestablished after bounded institutional facility/archival and carried reciprocal evidence review. See evidence/stage3a2-early-home-convergence-0049.json. No H/A/N inference or new tenure."
+      },
+      "reciprocal_candidate_evidence": "CBBG-0058804 1918-1919 1919-01-17 24-52 sources=texas; CBBG-0058805 1918-1919 1919-01-18 25-18 sources=texas",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0058804",
+        "MATCH_CANONICAL:CBBG-0058805",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1918-19-004",
+      "source_game_id": "UNT-1918-19-004",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0099082",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Single same-season meeting, both institutions report UNT one-point win (20–19 versus 21–20); preserve score disagreement.",
+      "source": {
+        "page": "49",
+        "raw_text": "Baylor............................................................................. W...... 20-19",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "Prior project/target evidence exhausted; reciprocal institutional path lacks compatible exact site assertion; no specific decisive fallback identified. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0099082 1918-1919 [unknown] 20-21 sources=baylor",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0099082",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1922-23-002",
+      "source_game_id": "UNT-1922-23-002",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102451",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Four reciprocal meetings. Jan 11 and Feb 6 fixed by exact score/date; January pair precedes February pair in UNT ledger. Remaining 33–18 vs TCU's Jan 12 23–18, shared opponent score, distinct from Feb 5 37–14. Chronology supports identity, not score correction.",
+      "source": {
+        "page": "49",
+        "raw_text": "TCU..................................................................................W......33-18",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "No same-season reciprocal score and result match; retain competing score/result and missing reciprocal records, no site inferred. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102450 1922-1923 1923-01-11 26-10 sources=tcu; CBBG-0102451 1922-1923 1923-01-12 23-18 sources=tcu; CBBG-0102458 1922-1923 1923-02-05 37-14 sources=tcu; CBBG-0102459 1922-1923 1923-02-06 27-20 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102450",
+        "MATCH_CANONICAL:CBBG-0102451",
+        "MATCH_CANONICAL:CBBG-0102458",
+        "MATCH_CANONICAL:CBBG-0102459",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1922-23-011",
+      "source_game_id": "UNT-1922-23-011",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102458",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Remaining later meeting in four-game chronology, 34–14 vs Feb 5 37–14. Jan 11/Feb 6 fixed and Jan 12 earlier ledger entry; preserve score conflict.",
+      "source": {
+        "page": "49",
+        "raw_text": "TCU................................................................................ W.......34-14",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "No same-season reciprocal score and result match; retain competing score/result and missing reciprocal records, no site inferred. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102450 1922-1923 1923-01-11 26-10 sources=tcu; CBBG-0102451 1922-1923 1923-01-12 23-18 sources=tcu; CBBG-0102458 1922-1923 1923-02-05 37-14 sources=tcu; CBBG-0102459 1922-1923 1923-02-06 27-20 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102450",
+        "MATCH_CANONICAL:CBBG-0102451",
+        "MATCH_CANONICAL:CBBG-0102458",
+        "MATCH_CANONICAL:CBBG-0102459",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1926-27-002",
+      "source_game_id": "UNT-1926-27-002",
+      "proposed_action": null,
+      "review_status": "NEEDS_BOUNDED_EVIDENCE",
+      "basis": "Two undated Waco losses on each side; all four score pairs differ. Neither exact date nor score provides a unique bijection; investigate sequence/independent evidence before recommending pairing.",
+      "source": {
+        "page": "49",
+        "raw_text": "Baylor............................................................................. L....... 15-22",
+        "curated_site_type": "OPPONENT_HOME",
+        "city": "",
+        "state": "",
+        "site_research_basis": ""
+      },
+      "reciprocal_candidate_evidence": "CBBG-0099184 1926-1927 [unknown] 32-18 sources=baylor; CBBG-0099185 1926-1927 [unknown] 28-20 sources=baylor",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0099184",
+        "MATCH_CANONICAL:CBBG-0099185",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1926-27-003",
+      "source_game_id": "UNT-1926-27-003",
+      "proposed_action": null,
+      "review_status": "NEEDS_BOUNDED_EVIDENCE",
+      "basis": "Same unresolved two-by-two 1926–27 Baylor identity family; do not use row order alone as settled proof.",
+      "source": {
+        "page": "49",
+        "raw_text": "Baylor............................................................................. L..........8-29",
+        "curated_site_type": "OPPONENT_HOME",
+        "city": "",
+        "state": "",
+        "site_research_basis": ""
+      },
+      "reciprocal_candidate_evidence": "CBBG-0099184 1926-1927 [unknown] 32-18 sources=baylor; CBBG-0099185 1926-1927 [unknown] 28-20 sources=baylor",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0099184",
+        "MATCH_CANONICAL:CBBG-0099185",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1928-29-006",
+      "source_game_id": "UNT-1928-29-006",
+      "proposed_action": "FORCE_NEW",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "33–39 UNT home loss is a different score pair from TCU Jan 17 25–23 (2OT) win at UNT; other UNT 25–23 row carries that exact unordered pair. Preserve distinct candidate with genuine reciprocal gap.",
+      "source": {
+        "page": "49",
+        "raw_text": "TCU.................................................................................L.........33-39",
+        "curated_site_type": "SOURCE_PROGRAM_HOME",
+        "city": "Denton",
+        "state": "TX",
+        "site_research_basis": "Reciprocal institutional season ledger: TCU detailed season ledger: W 39-33 at North Texas, Denton; date not printed | https://gofrogs.com/documents/download/2018/7/16/19559__m_baskbl__TCU_MBB_TCUhistory.pdf#page=4 | Stage 3A-2 0049: supported Denton TX home geography default for already-established pre-1950 HOME rows; exact building unestablished after bounded institutional facility/archival and carried reciprocal evidence review. See evidence/stage3a2-early-home-convergence-0049.json. No H/A/N inference or new tenure."
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102517 1928-1929 1929-01-17 23-25 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102517",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1928-29-009",
+      "source_game_id": "UNT-1928-29-009",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102517",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Same unordered 25/23 score pair as TCU's sole Jan 17 25–23 2OT win at UNT; UNT reports 25–23 win. Recommend identity but explicitly preserve outcome and score orientation conflict for owner.",
+      "source": {
+        "page": "49",
+        "raw_text": "TCU.................................................................................W.......25-23",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "No same-season reciprocal score and result match; retain competing score/result and missing reciprocal records, no site inferred. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102517 1928-1929 1929-01-17 23-25 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102517",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1930-31-001",
+      "source_game_id": "UNT-1930-31-001",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0059032",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Texas Dec 5 home win 34–33 parallels UNT away loss 32–33; Dec 6 counterpart fixed exact 29–26.",
+      "source": {
+        "page": "50",
+        "raw_text": "Texas...............................................................................L........32-33",
+        "curated_site_type": "OPPONENT_HOME",
+        "city": "",
+        "state": "",
+        "site_research_basis": ""
+      },
+      "reciprocal_candidate_evidence": "CBBG-0059032 1930-1931 1930-12-05 33-34 sources=texas; CBBG-0059033 1930-1931 1930-12-06 29-26 sources=texas",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0059032",
+        "MATCH_CANONICAL:CBBG-0059033",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1930-31-003",
+      "source_game_id": "UNT-1930-31-003",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102536",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "TCU Dec 17 win 27–24 versus UNT loss 25–28; Jan 3 counterpart fixed exact 29–30. Remaining meeting in same season.",
+      "source": {
+        "page": "50",
+        "raw_text": "TCU.................................................................................L........25-28",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "No same-season reciprocal score and result match; retain competing score/result and missing reciprocal records, no site inferred. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102536 1930-1931 1930-12-17 24-27 sources=tcu; CBBG-0102541 1930-1931 1931-01-03 29-30 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102536",
+        "MATCH_CANONICAL:CBBG-0102541",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1931-32-007",
+      "source_game_id": "UNT-1931-32-007",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102550",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "TCU Dec 18 home win 40–12 vs UNT loss 12–30; Jan 2 19–34 already fixed exact. Remaining meeting; score conflict.",
+      "source": {
+        "page": "50",
+        "raw_text": "TCU.................................................................................L......... 12-30",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "No same-season reciprocal score and result match; retain competing score/result and missing reciprocal records, no site inferred. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102550 1931-1932 1931-12-18 12-40 sources=tcu; CBBG-0102555 1931-1932 1932-01-02 19-34 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102550",
+        "MATCH_CANONICAL:CBBG-0102555",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1931-32-010",
+      "source_game_id": "UNT-1931-32-010",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0145509",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "SMU 34–17 away win versus UNT home loss 17–36; other 32–31 away win fixed to UNT 31–32.",
+      "source": {
+        "page": "50",
+        "raw_text": "SMU................................................................................L......... 17-36",
+        "curated_site_type": "SOURCE_PROGRAM_HOME",
+        "city": "Denton",
+        "state": "TX",
+        "site_research_basis": "Stage 3A-1 0045: Exact other series game (UNT-1931-32-009 L31-32 HOME) already accepted; only remaining reciprocal 1931–32 loss has same UNT 17 score, differing SMU 34 vs 36. Explicit at applies to both rows. Preserve competing score and accepted date; screenshot failed, extracted explicit at notation sufficient. https://smumustangs.com/documents/download/2026/10/27/057-134_Results_26x-2026-27_Layout_1-Web.pdf#page=14; evidence/final-convergence-0045.json | Stage 3A-2 0049: supported Denton TX home geography default for already-established pre-1950 HOME rows; exact building unestablished after bounded institutional facility/archival and carried reciprocal evidence review. See evidence/stage3a2-early-home-convergence-0049.json. No H/A/N inference or new tenure."
+      },
+      "reciprocal_candidate_evidence": "CBBG-0145508 1931-1932 [unknown] 31-32 sources=smu; CBBG-0145509 1931-1932 [unknown] 17-34 sources=smu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0145508",
+        "MATCH_CANONICAL:CBBG-0145509",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1934-35-003",
+      "source_game_id": "UNT-1934-35-003",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102584",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "TCU Feb 1 home win 34–18 vs UNT 19–34; Feb 4 counterpart fixed 17–36.",
+      "source": {
+        "page": "50",
+        "raw_text": "TCU.............................................................................. \tL..........19-34",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "No same-season reciprocal score and result match; retain competing score/result and missing reciprocal records, no site inferred. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102584 1934-1935 1935-02-01 18-34 sources=tcu; CBBG-0102586 1934-1935 1935-02-04 17-36 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102584",
+        "MATCH_CANONICAL:CBBG-0102586",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1938-39-006",
+      "source_game_id": "UNT-1938-39-006",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0225460",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Single Rice reciprocal meeting, 45–38 UNT win vs UNT 43–38 win; same opponent score and outcome.",
+      "source": {
+        "page": "50",
+        "raw_text": "Rice................................................................................ W........43-38",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "Prior project/target evidence exhausted; reciprocal institutional path lacks compatible exact site assertion; no specific decisive fallback identified. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0225460 1938-1939 1938-12-19 45-38 sources=rice",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0225460",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1938-39-016",
+      "source_game_id": "UNT-1938-39-016",
+      "proposed_action": "FORCE_NEW",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "TCU Dec 9 loss 28–34 already fixed to UNT exact home win 34–28. UNT's separate 37–42 loss has no remaining reciprocal candidate; no duplicate match.",
+      "source": {
+        "page": "50",
+        "raw_text": "TCU................................................................................ L.........37-42",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "No same-season reciprocal score and result match; retain competing score/result and missing reciprocal records, no site inferred. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102616 1938-1939 1938-12-09 34-28 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102616",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1939-40-005",
+      "source_game_id": "UNT-1939-40-005",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102631",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "TCU Dec 18 home win 39–28 versus UNT loss 29–38; Jan 17 fixed exact 42–36 UNT win.",
+      "source": {
+        "page": "51",
+        "raw_text": "TCU................................................................................ L......... 29-38",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "No same-season reciprocal score and result match; retain competing score/result and missing reciprocal records, no site inferred. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102631 1939-1940 1939-12-18 28-39 sources=tcu; CBBG-0102638 1939-1940 1940-01-17 42-36 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102631",
+        "MATCH_CANONICAL:CBBG-0102638",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1942-43-003",
+      "source_game_id": "UNT-1942-43-003",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102666",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Four games in both institutions' close December sequence; other three scores fix Dec 6/9/10. Remaining UNT Dec 4 43–35 win vs TCU Dec 5 32–35 loss at UNT; preserve date and score conflicts.",
+      "source": {
+        "page": "51",
+        "raw_text": "Dec. 4 -- TCU.................................................................. W...... 43-35",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "No same-season reciprocal score and result match; retain competing score/result and missing reciprocal records, no site inferred. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102666 1942-1943 1942-12-05 35-32 sources=tcu; CBBG-0102667 1942-1943 1942-12-06 34-46 sources=tcu; CBBG-0102668 1942-1943 1942-12-09 40-49 sources=tcu; CBBG-0102669 1942-1943 1942-12-10 34-43 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102666",
+        "MATCH_CANONICAL:CBBG-0102667",
+        "MATCH_CANONICAL:CBBG-0102668",
+        "MATCH_CANONICAL:CBBG-0102669",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1945-46-004",
+      "source_game_id": "UNT-1945-46-004",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0099426",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Baylor 78–28 win at UNT vs UNT 28–76 loss; Waco 58–29 counterpart already fixed exact.",
+      "source": {
+        "page": "51",
+        "raw_text": "Baylor............................................................................. L.......28-76",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "Prior project/target evidence exhausted; reciprocal institutional path lacks compatible exact site assertion; no specific decisive fallback identified. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0099425 1945-1946 [unknown] 58-29 sources=baylor; CBBG-0099426 1945-1946 [unknown] 78-28 sources=baylor",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0099425",
+        "MATCH_CANONICAL:CBBG-0099426",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1947-48-011",
+      "source_game_id": "UNT-1947-48-011",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0097547",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Identical 59–46 UNT win and Fort Worth neutral locality in both sources, Dec 27 versus Dec 29 date conflict.",
+      "source": {
+        "page": "51",
+        "raw_text": "Dec. 27............ vs. Texas Tech (in Ft. Worth)...................W.......59-46",
+        "curated_site_type": "NEUTRAL",
+        "city": "Fort Worth",
+        "state": "TX",
+        "site_research_basis": "Accepted Stage 3A neutral location Fort Worth, TX; exact physical building not established and is historical enrichment debt under the location-first research standard."
+      },
+      "reciprocal_candidate_evidence": "CBBG-0097547 1947-1948 1947-12-29 59-46 sources=texas-tech",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0097547",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1948-49-005",
+      "source_game_id": "UNT-1948-49-005",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0102745",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "TCU Dec 4 home loss 52–63 vs UNT win 62–53; Dec 6 counterpart fixed exact 71–44.",
+      "source": {
+        "page": "51",
+        "raw_text": "TCU.................................................................................W.......62-53",
+        "curated_site_type": "UNKNOWN",
+        "city": "",
+        "state": "",
+        "site_research_basis": "No same-season reciprocal score and result match; retain competing score/result and missing reciprocal records, no site inferred. | Exact evidence record: stage3a1-researched-unresolved.json"
+      },
+      "reciprocal_candidate_evidence": "CBBG-0102745 1948-1949 1948-12-04 63-52 sources=tcu; CBBG-0102746 1948-1949 1948-12-06 71-44 sources=tcu",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0102745",
+        "MATCH_CANONICAL:CBBG-0102746",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1963-64-014",
+      "source_game_id": "UNT-1963-64-014",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0100924",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Exact reciprocal 66–65 UNT away win; Houston Jan 30 vs UNT Jan 20. Dec 11 candidate already occupied by other 56–58 loss.",
+      "source": {
+        "page": "53",
+        "raw_text": "Jan. 20 -- @ Houston_ .................................................... W........66-65",
+        "curated_site_type": "OPPONENT_HOME",
+        "city": "",
+        "state": "",
+        "site_research_basis": ""
+      },
+      "reciprocal_candidate_evidence": "CBBG-0100915 1963-1964 1963-12-11 58-56 sources=houston; CBBG-0100924 1963-1964 1964-01-30 65-66 sources=houston",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0100915",
+        "MATCH_CANONICAL:CBBG-0100924",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-1997-98-020",
+      "source_game_id": "UNT-1997-98-020",
+      "proposed_action": "MATCH_CANONICAL:CBBG-0172575",
+      "review_status": "PROVISIONAL_RECOMMENDATION",
+      "basis": "Exact reciprocal 79–83 UNT away loss; Boise Feb 5 vs UNT Feb 7. Feb 14 counterpart already fixed exact 71–66 win.",
+      "source": {
+        "page": "58",
+        "raw_text": "Feb. 7 -- @ Boise State +...........................................L.......79-83",
+        "curated_site_type": "OPPONENT_HOME",
+        "city": "",
+        "state": "",
+        "site_research_basis": ""
+      },
+      "reciprocal_candidate_evidence": "CBBG-0172575 1997-1998 1998-02-05 83-79 sources=boise-state; CBBG-0172577 1997-1998 1998-02-14 66-71 sources=boise-state",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0172575",
+        "MATCH_CANONICAL:CBBG-0172577",
+        "FORCE_NEW"
+      ]
+    },
+    {
+      "decision_id": "IDENTITY-UNT-2000-01-008",
+      "source_game_id": "UNT-2000-01-008",
+      "proposed_action": null,
+      "review_status": "NEEDS_BOUNDED_EVIDENCE",
+      "basis": "Exact 55–94 score suggests same game, but UNT Dec 16 Mobile versus Alabama Dec 19 San Juan are materially different event/locality claims. Confirm event context before final identity/site recommendation.",
+      "source": {
+        "page": "59",
+        "raw_text": "Dec. 16 -- vs. Alabama %........................................L........55-94",
+        "curated_site_type": "NEUTRAL",
+        "city": "Mobile",
+        "state": "AL",
+        "site_research_basis": ""
+      },
+      "reciprocal_candidate_evidence": "CBBG-0029246 2000-2001 2000-12-19 94-55 sources=alabama",
+      "allowed_actions": [
+        "MATCH_CANONICAL:CBBG-0029246",
+        "FORCE_NEW"
+      ]
+    }
+  ],
+  "remaining": "Finish 1926–27 Baylor pair and 2000 Alabama event; challenge all proposed identities and material conflicts; mature 36 definite + 96 conditional discrepancy dispositions, accomplishments and publication. Do not treat preliminary recommendation as accepted fact."
+}
