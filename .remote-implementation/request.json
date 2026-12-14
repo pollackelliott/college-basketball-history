@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "north-texas-stage2-opponent-display-0001",
+  "request_id": "north-texas-stage2-proposal-0001",
   "school_key": "north-texas",
-  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
-  "previous_control_state_commit": "252b762a56948c49a277e1dfbafd9741f7c0c0df",
-  "previous_control_state_sha256": "424935487299ca8249133c7a8e436bffaf63b3ddf1215b8d73328d4cf39eca9f",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "4c394174f40ace8f79e6d79ed5982cfbac2d8bf6",
+  "previous_control_state_sha256": "dfaf8c191858a5d81bf8eeb4f4d27cb508c671f2593d0c45fca006b3160065ae",
   "expected_protected_main_sha": "70771c1dd39d398c042f6e14296855f1b1e1e48e",
   "creation_provenance": {
-    "origin": "North Texas exclusive Implementation authority; owner Continue after independently verified Stage 2 census at sequence 1013.",
-    "authorization": "Ordinary bounded census-bound representation-only normalization of all three historical opponent display conflicts, using existing permanent authority. No historical identity change, owner gate, or release authority."
+    "origin": "North Texas Stage 2 checkpoint 1014 and exact recommendation workpaper e06bd149514513b50945b638d041c32468dd822c.",
+    "authorization": "Existing ordinary serialized Stage 2 authority, owner Continue. Read-only disposable recommendation rehearsal of all 160 decisions. No owner gate, sealing, tracked mutation or release authority."
   },
   "authority": {
     "owner_gate_1": false,
@@ -18,15 +18,20 @@
     "phase0": false,
     "recovery": false,
     "stage2_census": false,
-    "stage2_opponent_display_normalize": true,
-    "stage2_proposal_rehearsal": false
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": true
   },
   "target_branch": "data/north-texas-onboarding",
-  "target_sha": "925416d7b6735252b67104158aaaca56e71a8284",
-  "stage2_census_checkpoint": {
-    "path": ".remote-implementation/checkpoints/north-texas/north-texas-stage2-census-0002/checkpoint-manifest.json",
-    "sha256": "e288613cd8d81902e290f43dd070e9bcbf9f4f51a5293e09d5a40257324d90f0"
+  "target_sha": "02465bb24d3adc267c38877c2787ee3cf4ad5728",
+  "stage2_authority": {
+    "path": ".remote-implementation/successors/north-texas/north-texas-stage2-opponent-display-0001/successor-manifest.json",
+    "sha256": "094fbfd8e4b05a049d736a3579129730241a6011881aa8ae49ba1d9cfffacbc3"
   },
   "integration_freeze_sha256": "22d38b4efe67b438fef78f96d6864d0a02c386b7bd5b1a87482698545e33f302",
-  "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b"
+  "semantic_snapshot_sha256": "c95272affffc3f6a9325a3cb5228ab870de4ff35eeb9b248a2869c6c1eaa1b9b",
+  "decision_universe_sha256": "97eb8d31e3250f19a13806ef3fcd1682b1ef7900611505f462d1abb5c09dcf2d",
+  "recommendation_map": {
+    "path": ".remote-implementation/inputs/north-texas-stage2-proposal-0001/recommendation-map.json",
+    "sha256": "6110061979c01131dc0ad708f5d7936ff5426fd1cfc5f8aa6fa9fa5a893f7f59"
+  }
 }
