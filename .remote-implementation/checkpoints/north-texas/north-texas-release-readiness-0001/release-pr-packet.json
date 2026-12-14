@@ -1,0 +1,18 @@
+{
+  "approved_plan_hash": "49ece851e6eb6a638569545c087bc40f0237cbe92c4eaed79b56d83fc85aceaa",
+  "authority_statement": "Exact connector-owned PR creation packet after fresh release readiness. The school Implementation lane may create or reuse only this exact head/base/body PR (using new_pr_title when creating a new PR), then queue the bound Preview verification request. This packet grants no Owner Gate 2, merge, Production, or tracked mutation authority.",
+  "base_branch": "main",
+  "body_checkpoint_path": ".remote-implementation/checkpoints/north-texas/north-texas-release-readiness-0001/pr-body.md",
+  "body_sha256": "588e26cf258fbc2f78d1b3096340d5ee302339f56fc3d2d30a87af975b3e5183",
+  "head_branch": "data/north-texas-onboarding",
+  "head_sha": "611e5e19d9fe66be2c82e5941ef24131dfaa01be",
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_PR_PACKET",
+  "new_pr_title": "Ingest and publish North Texas history",
+  "owner_gate_2": false,
+  "pr_created_by_runner": false,
+  "preview_request_id": "north-texas-release-preview-0001",
+  "readiness_request_id": "north-texas-release-readiness-0001",
+  "release_manifest_sha256": "37e9b1bd357ea2298475547c041958f63ac7b7f343c8345372e31e279c406b71",
+  "schema_version": 1,
+  "school_key": "north-texas"
+}
