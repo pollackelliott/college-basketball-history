@@ -44,7 +44,9 @@ from program_history import (
     publication_conference_timeline,
     uncertain_publication_authority,
 )
-from research_uncertain_inception_coverage import verify_published_coverage
+from research_uncertain_inception_coverage import (
+    verify_published_coverage, require_uncertain_publication_game_counts,
+)
 from primary_home_history import build_lifecycle_payload as build_primary_home_history
 from venue_reference import (
     canonical_venue_geography_errors,
@@ -1334,7 +1336,8 @@ def main() -> int:
         ]
         uncertain_authority = uncertain_publication_authority(program, repo_root=repo_root)
         uncertain_coverage = (verify_published_coverage(
-            repo_root, program_key, required=True, assertion_rows=assertion_rows)
+            repo_root, program_key, required=True, assertion_rows=assertion_rows,
+            require_asserted=True)
                               if uncertain_authority is not None else None)
         scoped_canonical = publication_history_games(
             all_program_games,
@@ -1374,9 +1377,8 @@ def main() -> int:
             opponents[game["opponent_key"]].append(game)
 
         if uncertain_coverage is not None:
-            for position in uncertain_coverage["season_positions"]:
-                if len(seasons.get(position["season_label"], [])) != position["identified_game_count"]:
-                    raise ValueError("UNCERTAIN_INCEPTION_PUBLICATION_GAME_COUNT_MISMATCH:" + position["season_label"])
+            require_uncertain_publication_game_counts(
+                program_key, uncertain_coverage["season_positions"], seasons, assertion_rows)
         coverage_source_path = repo_root / "schools" / program_key / "source-games.csv"
         coverage = validated_historical_coverage(
             historical_coverage_rows, program_key, seasons, authority_cases,

@@ -393,6 +393,35 @@ class UncertainInceptionCoverageTests(unittest.TestCase):
                     assertion_rows=[{"source_program_key": self.school, "source_game_id": "G1"}]))
                 self.assertFalse(pending(root, self.school, program, {**document, "games": ["wrong"]},
                                          proof, assertion_rows=[]))
+            # Exact post-write/pre-build topology: all admitted supplemental
+            # assertions and the reciprocal binding are present, but public JSON
+            # is still byte-identical to the predecessor. Strict default rejects.
+            admitted_assertion = {"source_program_key": self.school, "source_game_id": "G1",
+                                  "canonical_game_id": "C1", "season_label": one["season_label"]}
+            reciprocal = {"source_program_key": "other", "source_game_id": "R1",
+                          "canonical_game_id": "C1", "assertion_id": "A1",
+                          "season_label": one["season_label"], "normalized_opponent_key": self.school}
+            full = [admitted_assertion, reciprocal]
+            with patch("subprocess.run", return_value=CompletedProcess([], 0, stdout=jb(document))):
+                self.assertFalse(pending(root, self.school, program, document, proof, assertion_rows=full))
+                self.assertTrue(pending(root, self.school, program, document, proof,
+                                        assertion_rows=full, post_ingestion=True))
+                for bad in ([], [admitted_assertion], [reciprocal], full + [admitted_assertion],
+                            full + [{**admitted_assertion, "source_game_id": "G2"}],
+                            full + [{**admitted_assertion, "source_game_id": "extra"}],
+                            [dict(admitted_assertion, canonical_game_id="wrong"), reciprocal],
+                            [admitted_assertion, dict(reciprocal, assertion_id="wrong")],
+                            [dict(admitted_assertion, season_label="1900-1901"), reciprocal]):
+                    self.assertFalse(pending(root, self.school, program, document, proof,
+                                             assertion_rows=bad, post_ingestion=True))
+                self.assertFalse(pending(root, self.school, {**program, "history_coverage_status": "wrong"},
+                                         document, proof, assertion_rows=full, post_ingestion=True))
+                self.assertFalse(pending(root, self.school, program, {**document, "games": ["wrong"]},
+                                         proof, assertion_rows=full, post_ingestion=True))
+                public_path.write_bytes(jb({**document, "games": ["wrong"]}))
+                self.assertFalse(pending(root, self.school, program, document, proof,
+                                         assertion_rows=full, post_ingestion=True))
+                public_path.write_bytes(jb(document))
             # A frozen full-ledger hash plus receipt reconstructs exact original
             # evidence after only the permanent historical display sync.
             import subprocess
@@ -452,6 +481,89 @@ class UncertainInceptionCoverageTests(unittest.TestCase):
             source_path.write_bytes(csvb([normalized[0], dict(normalized[1], raw_text="changed")]))
             with self.assertRaises(ValueError):
                 verify(assertions)
+
+    def test_uncertain_publication_count_census_is_strict_and_complete(self):
+        from build_site_data import require_uncertain_publication_game_counts
+        positions = [{"season_label": "1919-1920", "identified_game_count": 1},
+                     {"season_label": "1920-1921", "identified_game_count": 1}]
+        game = {"canonical_game_id": "C1", "opponent_key": "other", "result": "L"}
+        extra = {"canonical_game_id": "C2", "opponent_key": "other", "result": "L"}
+        rows = [{"source_program_key": self.school, "source_game_id": "G1",
+                 "canonical_game_id": "C1", "season_label": "1919-1920"},
+                {"source_program_key": "other", "source_game_id": "R2",
+                 "assertion_id": "A2", "canonical_game_id": "C2", "season_label": "1919-1920"},
+                {"source_program_key": self.school, "source_game_id": "G3",
+                 "canonical_game_id": "C3", "season_label": "1920-1921"}]
+        exact = {"1919-1920": [game], "1920-1921": [{"canonical_game_id": "C3"}]}
+        require_uncertain_publication_game_counts(self.school, positions, exact, rows)
+        with self.assertRaisesRegex(ValueError, "UNCERTAIN_INCEPTION_PUBLICATION_GAME_COUNT_MISMATCH:1919-1920") as caught:
+            require_uncertain_publication_game_counts(
+                self.school, positions, {"1919-1920": [game, extra]}, rows)
+        report = json.loads(str(caught.exception).splitlines()[1])
+        self.assertEqual(len(report), 2)
+        self.assertEqual((report[0]["expected"], report[0]["actual"]), (1, 2))
+        self.assertEqual(report[0]["unmatched_publication_games"][0]["assertions"],
+                         [["other", "R2", "A2", "1919-1920"]])
+        self.assertEqual(report[1]["target_ids_absent_from_publication"], ["C3"])
+
+
+    def test_exact_owner_approved_reciprocal_publication_union(self):
+        school = "texas-state"
+        case = coverage.RECIPROCAL_PUBLICATION_AUTHORITY[school]
+        counts = {"1919-1920": 1, "1921-1922": 14, "1928-1929": 17, "1930-1931": 17}
+        proof = {k: case[k] for k in ("coverage_payload_sha256", "identity_disposition_receipt_sha256")}
+        proof.update(identified_game_count=sum(counts.values()), deferred_evidence_claim_count=4,
+                     season_positions=[{"season_label": s, "activity_disposition": coverage.ACTIVE,
+                                        "identified_game_count": n, "competitive_game_count": None}
+                                       for s, n in counts.items()])
+        rows, seasons = [], {s: [] for s in counts}
+        for season, n in counts.items():
+            for i in range(n):
+                gid = f"target-{season}-{i}"
+                rows.append({"source_program_key": school, "source_game_id": gid,
+                             "canonical_game_id": gid, "season_label": season})
+                seasons[season].append({"canonical_game_id": gid})
+        for season, gid, opponent, date, score, other_score, result, source, assertion in case["games"]:
+            rows.append({"source_program_key": opponent, "source_game_id": source,
+                         "assertion_id": assertion, "canonical_game_id": gid,
+                         "season_label": season, "normalized_opponent_key": school})
+            seasons[season].append({"canonical_game_id": gid, "opponent_key": opponent,
+                                    "game_date": date, "team_score": score,
+                                    "opponent_score": other_score, "result": result})
+        projected = coverage.bind_reciprocal_publication_accounting(school, proof, rows)
+        self.assertEqual((projected["identified_game_count"], projected["canonical_publication_game_count"],
+                          projected["reciprocal_only_game_count"]), (49, 60, 11))
+        self.assertEqual(projected["deferred_evidence_claim_count"], 4)
+        self.assertEqual([p["canonical_publication_game_count"] for p in projected["season_positions"]],
+                         [6, 17, 19, 18])
+        check = coverage.require_uncertain_publication_game_counts
+        check(school, projected["season_positions"], seasons, rows)
+        for modified in (rows[:-1], rows + [rows[-1]], rows[:-1] + [dict(rows[-1], assertion_id="wrong")],
+                         rows + [dict(rows[-1], source_program_key=school, source_game_id="deferred")]):
+            with self.assertRaises(ValueError):
+                coverage.bind_reciprocal_publication_accounting(school, proof, modified)
+        for key in ("coverage_payload_sha256", "identity_disposition_receipt_sha256"):
+            with self.assertRaises(ValueError):
+                coverage.bind_reciprocal_publication_accounting(school, {**proof, key: "wrong"}, rows)
+        for change in (
+            lambda x: x["1919-1920"].pop(),
+            lambda x: x["1919-1920"].append({"canonical_game_id": "unauthorized"}),
+            lambda x: x["1919-1920"][-1].update(canonical_game_id="unauthorized"),
+            lambda x: x["1919-1920"][-1].update(team_score=99),
+            lambda x: x["1919-1920"].__setitem__(0, x["1919-1920"][-1]),
+        ):
+            bad = copy.deepcopy(seasons)
+            change(bad)
+            with self.assertRaises(ValueError):
+                check(school, projected["season_positions"], bad, rows)
+        with self.assertRaises(ValueError):
+            check(school, projected["season_positions"], seasons, rows[1:])
+        tampered = copy.deepcopy(projected["season_positions"])
+        tampered[0]["canonical_publication_game_count"] += 1
+        with self.assertRaises(ValueError):
+            check(school, tampered, seasons, rows)
+        self.assertEqual(coverage.bind_reciprocal_publication_accounting("unregistered", proof, rows), proof)
+
 
 if __name__ == "__main__":
     unittest.main()
