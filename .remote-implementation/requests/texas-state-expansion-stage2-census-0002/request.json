@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "texas-state-expansion-stage2-census-0002",
+  "school_key": "texas-state",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "d239ca871e850d1e3e4a5c12ab5d01f4dcdce353",
+  "previous_control_state_sha256": "a2c18cdf5826b71a0160ef7108cbb1510a146cd60cefded6f97834a949d39056",
+  "expected_protected_main_sha": "68c936f9104d2a42888c1998b4a601097adb3e94",
+  "creation_provenance": {
+    "origin": "Texas State serialized Implementation lane",
+    "authorization": "Control Center authorized four-blocker bounded recovery and current-main refresh; exact independently verified refresh successor. Read-only current-main census for candidate-runtime rehearsal; no owner gate approval."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": true,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "stage2_current_main_refresh": false,
+    "venue_identity_maintenance": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "phase0_scope_supersession": false
+  },
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "0b9b594bc672430f772f41ef15d93fd267a399d4",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/texas-state/texas-state-expansion-phase0-0003/successor-manifest.json",
+    "sha256": "379d98987cc8314a8d3107effb461a2735f9b0163da3b162ac45005e4e619bb3"
+  },
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/texas-state/texas-state-expansion-stage2-current-main-refresh-0001/successor-manifest.json",
+    "sha256": "f26452a895ffe7f7156a2d3acd39d95b6025895983c90011e61afec70ab70816"
+  }
+}
