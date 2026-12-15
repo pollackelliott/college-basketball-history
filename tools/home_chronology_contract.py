@@ -201,6 +201,60 @@ _GONZAGA_CAVE = (
 )
 
 
+# Exact owner-approved interim chronology, Tulsa checkpoints 0027/0028.
+# Approval commit 8415faa534b7ed402021490a373d80c736d552ef binds the model,
+# preview, relationship ledger and original evidence. These fingerprints bind
+# the physical description, locality, source basis and site rule; they exclude
+# derived counts and the subsequently registered global venue ID.
+_TULSA_INTERIM_AUTHORITY = (
+    (("tulsa-harwell-gym", "PRIMARY_HOME", "1921-01-14", "1934-03-02", "EXACT"),
+     "d0c1d95d6a5a2f5f95189ab06e648d184a021fdeba47e344e676738d1ffd6076"),
+    (("tulsa-central-high-historic-gym", "SHARED_INTERIM_HOME", "1930-1931", "1937-1938", "SEASON"),
+     "ab3070d0b700a5dc7362c796adf7cce7e2ad248eb4f9722cce554a53c313cf94"),
+    (("tulsa-coliseum", "SHARED_INTERIM_HOME", "1931-1932", "1932-1933", "SEASON"),
+     "947905c6d6e19ed5be1b3fca2307c0fcb2b935d00bb2fef7feea6911a23a96ac"),
+    (("tulsa-coliseum", "SHARED_INTERIM_HOME", "1934-1935", "1934-1935", "SEASON"),
+     "947905c6d6e19ed5be1b3fca2307c0fcb2b935d00bb2fef7feea6911a23a96ac"),
+    (("tulsa-coliseum", "SHARED_INTERIM_HOME", "1937-1938", "1937-1938", "SEASON"),
+     "947905c6d6e19ed5be1b3fca2307c0fcb2b935d00bb2fef7feea6911a23a96ac"),
+    (("tulsa-cascia-hall-gym", "SHARED_INTERIM_HOME", "1936-1937", "1937-1938", "SEASON"),
+     "513ec1b24bbc585fe8ff612d9873caed3524a1ae2962b6c7d375e25a7ddc6723"),
+    (("tulsa-newblock-fieldhouse", "SHARED_INTERIM_HOME", "1938-1939", "1940-1941", "SEASON"),
+     "c8878bef1fdd184dcf222ee8c8f3c59b4fcdb926d722366ce7349e7f5247b276"),
+    (("tulsa-webster-high-gym", "SHARED_INTERIM_HOME", "1938-1939", "1938-1939", "SEASON"),
+     "3f4d700c963b4ba8d391a6f08aede0e69aaeeea0e360971db88f4fd86bece3b2"),
+    (("tulsa-rogers-high-gym", "INTERIM_HOME", "1940-1941", "1946-1947", "SEASON"),
+     "c8fccb1901fbe036ab44917a5ed5ce72fe289bb501cc4eda40d034727251cb30"),
+)
+_TULSA_INTERIM_OVERLAPS = frozenset({
+    (0, 1), (0, 2), (1, 2), (1, 3), (1, 4), (1, 5),
+    (4, 5), (6, 7), (6, 8),
+})
+_INTERIM_ROLES = {"INTERIM_HOME": "interim", "SHARED_INTERIM_HOME": "shared_interim"}
+
+
+def _approved_interim_index(program_key, row):
+    if program_key != "tulsa" or _field(row, "source_program_key") != program_key:
+        return None
+    identity = relationship_identity(row)[1:]
+    evidence = [_field(row, field) for field in
+                ("canonical_name", "city", "state", "source_basis", "site_rule")]
+    digest = hashlib.sha256(json.dumps(evidence, ensure_ascii=False,
+                            separators=(",", ":")).encode("utf-8")).hexdigest()
+    for index, (expected_identity, expected_digest) in enumerate(_TULSA_INTERIM_AUTHORITY):
+        if identity == expected_identity and digest == expected_digest:
+            return index
+    return None
+
+
+def _accepted_interim_overlap(program_key, a, b):
+    # Only the nine approved shared-interim overlaps. A role label alone,
+    # another school, changed evidence, or two primary homes cannot authorize one.
+    first, second = (_approved_interim_index(program_key, row) for row in (a, b))
+    return (first is not None and second is not None
+            and tuple(sorted((first, second))) in _TULSA_INTERIM_OVERLAPS)
+
+
 def _strict_legacy_role(program_key, row):
     if (program_key == "gonzaga"
             and _field(row, "venue_id") == "VEN-000640"
@@ -233,6 +287,9 @@ def project_primary_rows(program_key, rows, *, strict=False, require_registered=
             role = _strict_legacy_role(program_key, row)
         if strict and _field(row, "relationship_type").upper() == "TEMPORARY_PRIMARY_HOME":
             role = "temporary"
+        if strict and _field(row, "relationship_type").upper() in _INTERIM_ROLES:
+            if _approved_interim_index(program_key, row) is not None:
+                role = _INTERIM_ROLES[_field(row, "relationship_type").upper()]
         if role is None:
             continue
         if _field(row, "source_program_key") != program_key:
@@ -251,8 +308,8 @@ def project_primary_rows(program_key, rows, *, strict=False, require_registered=
             projected["display_years"] = ("Dates not established" if first == last == "UNKNOWN"
                                           else f"{first_label}–{last_label}")
             projected["display_start_year"] = start[0].year if start else 0
-            if role == "temporary":
-                projected["annotation_role"] = "temporary"
+            if role in {"temporary", "interim", "shared_interim"}:
+                projected["annotation_role"] = role
         result.append(projected)
     return result
 
@@ -392,7 +449,7 @@ def principal_chronology_report(program_key, rows, *, expected_relationships,
             if not start or not end:
                 unknown.append(identity)
             if projection[0]["display_role"] != "concurrent":
-                intervals.append((identity, start, end))
+                intervals.append((identity, start, end, row))
         except (ValueError, TypeError) as exc:
             errors.append(f"{_field(row, 'venue_key')}: {exc}")
     if len(actual) != len(set(actual)):
@@ -401,8 +458,8 @@ def principal_chronology_report(program_key, rows, *, expected_relationships,
     extra = sorted(set(actual) - set(expected))
     if missing or extra:
         errors.append("declared principal relationship population differs from projection")
-    for i, (a, a_start, a_end) in enumerate(intervals):
-        for b, b_start, b_end in intervals[i + 1:]:
+    for i, (a, a_start, a_end, a_row) in enumerate(intervals):
+        for b, b_start, b_end, b_row in intervals[i + 1:]:
             if (a_end and b_start and a_end[1] < b_start[0]) or (b_end and a_start and b_end[1] < a_start[0]):
                 continue
             if not all((a_start, a_end, b_start, b_end)):
@@ -414,7 +471,9 @@ def principal_chronology_report(program_key, rows, *, expected_relationships,
             handoff = (a[1] != b[1] and
                        ((a[4] == b[3] and re.fullmatch(r"\d{4}", a[4]) and a[3] < a[4] < b[4]) or
                         (b[4] == a[3] and re.fullmatch(r"\d{4}", b[4]) and b[3] < b[4] < a[4])))
-            if not handoff and not _accepted_mixed_precision_handoff(program_key, a, b):
+            if (not handoff
+                    and not _accepted_mixed_precision_handoff(program_key, a, b)
+                    and not _accepted_interim_overlap(program_key, a_row, b_row)):
                 errors.append(f"unsupported principal tenure overlap: {a!r} / {b!r}")
     return {"status": "BLOCKED" if errors else "MECHANICALLY_READY",
             "errors": errors, "principal_relationship_count": len(actual),
