@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE1",
+  "checkpoint_sequence": 4,
+  "stage1_complete": false,
+  "status": "CANDIDATE_RECONCILIATION_IN_PROGRESS",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "parent_checkpoint_commit": "931717e50a29388aa2368f7073015b63f9230618",
+  "parent_checkpoint_sha256": "c75cf6d5e9f5b10a3773f6d73a029fe653d722fbb15ccfd4589496f9a4cdf4ce",
+  "artifact": {
+    "filename": "tulane-stage1-checkpoint-0004.zip",
+    "conversation_file_id": "file_00000000a5788212ab50d816018ab4de",
+    "sha256": "be990aa6807fc5a53867662ce121e182f9a41e2c0094b091380b316ecd95fced",
+    "bytes": 165186,
+    "manifest_sha256": "c42991b514d6aaf3395aaac2aed664ec6327f91baeff400509b692ccae43f983",
+    "ledger_sha256": "82cc42d0071fab820609818491f35ae039347972e08ed6d3c00d0483c5c4c26d",
+    "transport": "Conversation artifact; GitHub receipt only",
+    "local_verification": "PASS: exact parent, complete member hashes, ZIP integrity, 2730 unique preserved IDs, precisely 18 score-field-only corrections; no missing score values."
+  },
+  "candidate_rows": 2730,
+  "candidate_wins": 1328,
+  "candidate_losses": 1402,
+  "score_order_resolved": 205,
+  "score_order_remaining": 0,
+  "same_date_groups_remaining": 0,
+  "source_accounting_remaining": [
+    "1914-15",
+    "1946-47"
+  ],
+  "nonblocking_date_conflicts": [
+    "tulane-r0647",
+    "tulane-r0648"
+  ],
+  "next_bounded_operation": "Inspect relevant 1915/1947 archival evidence; no claim of exhaustion yet. Reconcile two date conflicts and verify game-type classification before permanent Stage 1 closeout.",
+  "limitations": [
+    "No permanent acceptance or independent closeout.",
+    "1946-47 32 detailed games retained; no exclusion supported.",
+    "Actual ZIP not transported to GitHub. No protected-main mutation."
+  ]
+}
