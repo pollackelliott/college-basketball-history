@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0025",
+  "stage": "STAGE_3A1",
+  "status": "COMPLETE",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": false,
+  "parent_commit": "0b3b19233f59f5b602860bb168244ca2fbacc278",
+  "parent_checkpoint_sha256": "01884cae8a56c6147975d682168f2bafec16fbd47b92d7da353ee12fd4086068",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "regular_season": 2672,
+  "postseason_preserved": 160,
+  "regular_season_site_census": {
+    "HOME": 1307,
+    "AWAY": 1180,
+    "NEUTRAL": 179,
+    "UNKNOWN": 6
+  },
+  "neutral_era_census": {
+    "modern": 73,
+    "historical": 106
+  },
+  "new_resolutions": 1,
+  "researched_unresolved": 6,
+  "open_unknown_research_rows": 0,
+  "contradiction_review_rows": 0,
+  "non_site_field_changes": 0,
+  "owner_dispositions_preserved": true,
+  "artifact": {
+    "filename": "tulsa-stage3a1-complete-0025.zip",
+    "sha256": "43686841d0487efdd858e721814add57667738e36fde9ed41f00662e2a9b182f",
+    "bytes": 12706348,
+    "manifest_members": 18,
+    "ledger_sha256": "658f835233681d1588b4cb3b834b988cfec8bc5fbf6f8ddbb3b11fdd201bb650",
+    "status_sha256": "cca1151383f88d96f64bd7a189ffbe33a227979aff8cbd7c1b0f82670c0648ee",
+    "source_file_id": "file_0000000039f48212ada837ee18674183",
+    "library_file_id": "libfile_913053d198b88191932b04783e69240e",
+    "file_id": "file_000000007ad4821294dff34720d3e37f"
+  },
+  "verification": {
+    "status": "PASS",
+    "report_filename": "tulsa-stage3a1-independent-verification-0025.json",
+    "report_sha256": "c13041152a419613554a8b20d8a7c9a83846781f07c4ba8ef25b36c2859e39ba",
+    "manifest_members_verified_across_chain": 88,
+    "predecessor_zip_byte_matches": 7,
+    "stage2_ledger_exact_match": true,
+    "site_changes": 1499,
+    "new_resolutions": 1497,
+    "known_role_corrections": 2,
+    "non_site_field_changes": 0,
+    "postseason_unchanged": 160,
+    "authoring_members_byte_identical": 3,
+    "defects": []
+  },
+  "limits": "Six historical games terminalized as RESEARCHED_UNRESOLVED under bounded evidence hierarchy, not forced into role categories. 1980 Tulane role selected HOME from explicit reciprocal institutional A and Georgia same-event role anchor; competing shared-court/event implication preserved; prior Tulane PDF screenshot unavailable. No historical source independently corroborated by structural replay alone. Library upload succeeded, roundtrip not claimed. No venue research or changes.",
+  "next": "STOP at required Stage 3A-1 boundary. Obtain explicit Stage 3A-2 authorization; carry exact HOME queue, terminal unknowns, all prior authority and contradictions."
+}
