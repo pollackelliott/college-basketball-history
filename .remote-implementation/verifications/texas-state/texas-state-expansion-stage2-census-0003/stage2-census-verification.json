@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "1cbd80905bba7a99c83e81d1bd5685a7a78cf4453542a5794893b7037a1272d1",
+    "implementation-stage2-status.json": "f599edd90edbe1de3ea7f2383d451c58b6f658e3598f8c14a685f67c51ef6eda",
+    "plan.json": "16bb9f2216eabd6e6f3a81feb1d3db8b5f9ba9efbafdf75ab1db12cacaa41a53",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "e022f3951057cd7c8a00416616d616fcdb7cb57fb51cefa0547200dee33c6098"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "1cbd80905bba7a99c83e81d1bd5685a7a78cf4453542a5794893b7037a1272d1",
+    "implementation-stage2-status.json": "373358604be94e3f4de60fb2007b9b926ce07a893f7ac5de1265a15d6e6b532e",
+    "plan.json": "7eda772d1425ca357801a4a907efa49fe274548fbe77cc2f3c3cfe056ceb7466",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "614ae80f3229a1a57020280215ef5c399c049cc5b5e79f04e01df8e4bdf2747f"
+  },
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "texas-state-expansion-stage2-census-0003",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "45980e22274486682006963222bd22d30bc8a394",
+  "target_tree_sha": "3ae8c2077a3ab1804a3c5dbffede1ed10dced4f3",
+  "tracked_stage2_mutation": "NONE"
+}
