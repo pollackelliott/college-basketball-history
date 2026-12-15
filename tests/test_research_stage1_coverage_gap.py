@@ -167,6 +167,60 @@ class Stage1SourceAcknowledgedGapTests(unittest.TestCase):
         self.assertIsNone(mod._count_missing("1 win, 2 losses vs. known teams"))
         self.assertIsNone(mod._count_missing("1 win, 2 losses, unknown opponents"))
 
+    def test_counted_unavailable_game_information_preserves_literal(self):
+        literal = "Information for remaining three games not available."
+        self.assertEqual(mod._count_missing(literal), 3)
+        self.assertEqual(
+            mod._count_missing("Information for the remaining 2 games is not available."),
+            2,
+        )
+        for not_a_gap in (
+            "Information for remaining games not available.",
+            "Information for remaining three scheduled games not available.",
+            "Information for remaining three games not available until tomorrow.",
+            "Three games scheduled; information not available.",
+            "Season record 2-3; information not available.",
+        ):
+            with self.subTest(note=not_a_gap):
+                self.assertIsNone(mod._count_missing(not_a_gap))
+
+        def mutation(doc):
+            evidence = json.loads(doc["missing-game-evidence.json"])
+            evidence["seasons"][0]["primary_source_state"]["explicit_note"] = (
+                "Information for remaining one game not available."
+            )
+            doc["missing-game-evidence.json"] = json.dumps(evidence).encode()
+            blockers = json.loads(doc["blocking-residuals.json"])
+            blockers[0]["source_note"]["text"] = (
+                "Information for remaining one game not available."
+            )
+            doc["blocking-residuals.json"] = json.dumps(blockers).encode()
+
+        result = self.audit(mutation)
+        self.assertEqual(result["status"], "ELIGIBLE_FOR_SOURCE_ACKNOWLEDGED_COVERAGE_GAP")
+        self.assertEqual(result["defects"], [])
+        self.assertEqual(result["unidentified_games_not_added"], 3)
+        self.assertFalse(result["stage1_complete"])
+
+    def test_unavailable_information_does_not_waive_research_exhaustion(self):
+        def mutation(doc):
+            evidence = json.loads(doc["missing-game-evidence.json"])
+            evidence["seasons"][0]["primary_source_state"]["explicit_note"] = (
+                "Information for remaining one game not available."
+            )
+            evidence["policy_result"] = "STILL_RESEARCHING"
+            doc["missing-game-evidence.json"] = json.dumps(evidence).encode()
+            blockers = json.loads(doc["blocking-residuals.json"])
+            blockers[0]["source_note"]["text"] = (
+                "Information for remaining one game not available."
+            )
+            doc["blocking-residuals.json"] = json.dumps(blockers).encode()
+
+        result = self.audit(mutation)
+        self.assertEqual(result["status"], "FAIL")
+        self.assertIn("RESEARCH_NOT_EXHAUSTED", result["defects"])
+        self.assertFalse(result["stage1_complete"])
+
     @staticmethod
     def excluded_source_rows():
         return [
