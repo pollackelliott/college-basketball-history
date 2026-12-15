@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0017",
+  "status": "STAGE2_COMPLETE_INDEPENDENTLY_VERIFIED",
+  "parent_commit": "ef470b89a4a4770e805b5614af9edef44c8dec37",
+  "parent_checkpoint_sha256": "28bf8d140f4e4e31339d712f791b2e83b868d164f92126a4a81ea728199a96cd",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage1_complete": true,
+  "stage2_authorized": true,
+  "stage2_complete": true,
+  "stage3a0_authorized": false,
+  "original_candidates": 3006,
+  "competitive_games": 3005,
+  "source_labels": 400,
+  "mapping_rows": 401,
+  "identity_keys": 348,
+  "d1_identity_keys": 252,
+  "non_d1_identity_keys": 96,
+  "d1_games": 2236,
+  "non_d1_games": 769,
+  "site_counts": {
+    "HOME": 1443,
+    "AWAY": 1209,
+    "NEUTRAL": 284,
+    "UNKNOWN": 69
+  },
+  "site_conflicts": 16,
+  "immutable_base_registry_blob": "a5f475f7dfbd55c8ebc9d6d2f6ad4ac77a2da5d2",
+  "d1_registry_projection_sha256": "39f27151d30994ce804eb82aa452e0263d0e9eb8e4438da381d11c87791130c2",
+  "tool_artifact_id": 16901533036,
+  "tool_artifact_run": 49585343452,
+  "tool_git_projection_sha256": "f953e8a2a224989881c3edfc9bd88711fa24d62e4af0c5147908cd726228aba2",
+  "tool_files_authenticated": 168,
+  "verification_candidate_sha256": "ab1b02b4fe99d77bed493cfc10ebb67c5ea9b59f99bf26495035cdb0204b9efc",
+  "final_verification_sha256": "e85d0c6286fc1f193ab78ebc7db43a3f5f72fd8ec7783a038e9fed7f99715854",
+  "verification": "PASS; separate process exact parent and population preservation; unchanged permanent ledger readiness, opponent table schema, mapping and projection validators; exact authoring capsule carry. Zero defects. No dedicated Stage 2 closeout CLI in authenticated tool inventory. Stage 3A-0 census/queue not executed.",
+  "material_carry_forward": [
+    "69 UNKNOWN site classifications, including 16 explicit source/canonical conflicts; retain all evidence for Stage 3.",
+    "1910 Phillips predecessor and 1973 modern Oklahoma Christian identities separately mapped under same source label.",
+    "FAL target mapping supported; global alternative key equivalence not adjudicated.",
+    "Original candidate source text, accepted Stage 1 ledger and historical authority byte-identical."
+  ],
+  "artifact": {
+    "filename": "wichita-state-stage2-complete.zip",
+    "sha256": "24d9cc45099cb83a797e61da79f68bb7bd545b1886f3d3a6e6576557b10b03ea",
+    "bytes": 60318469,
+    "manifested_members": 33,
+    "file_id": "file_000000002a7c82129bd9f1a4ae586b7e",
+    "library_file_id": "libfile_efc49f58a3dc8191aecd421dd7318191"
+  },
+  "verification_artifact": {
+    "filename": "wichita-state-stage2-independent-verification.zip",
+    "sha256": "9539677e30aa66de38d4b9e3b2cbd38859a7ef6c7ebc76570e5593ca0ddb63b7",
+    "bytes": 11012,
+    "file_id": "file_000000009df882129ce13d9e87538c68",
+    "library_file_id": "libfile_a83f6dd0d20881918842018b9a110408"
+  },
+  "next": "STOP AT STAGE 3A-0 AUTHORIZATION BOUNDARY. No protected-main mutation."
+}
