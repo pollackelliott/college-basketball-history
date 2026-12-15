@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0024",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "fc05fd4574d745b56fdf5e35b4557afd3063c550",
+  "parent_checkpoint_sha256": "5a52ce1840bf531ab11412b007e438834f15d41356f6baa35b352c2e24fe08ef",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1162,
+  "building_supported_locality_review": 0,
+  "historical_building_review": 298,
+  "hosting_conflicts": 1,
+  "new_building_assignments": 70,
+  "new_locality_resolutions": 16,
+  "assignment_modes": {
+    "exact_series": 19,
+    "systematic_forum_1951_55": 48,
+    "reciprocal_host_corroboration": 3,
+    "conflict_evidence_only": 1,
+    "locality_corroboration": 16
+  },
+  "venue_counts": {
+    "charles-koch-arena": 1018,
+    "britt-brown-arena": 16,
+    "intrust-bank-arena": 11,
+    "henrion-gymnasium": 12,
+    "wichita-forum": 71,
+    "fairmount-hall-basement": 1,
+    "fairmount-gymnasium": 32,
+    "wichita-north-high-school-gymnasium": 1,
+    "unassigned": 299
+  },
+  "ledger_sha256": "8611cd968747555242c796db87654bea3ce2aed1b1d7beea2848a73ba85aa138",
+  "material_findings": [
+    "19 exact date/opponent/result matches in Houston and Oklahoma State series, including 1934-12-18 North HS occasional home; 48 additional 1951–55 Forum assignments under supported normal-home default. No unsupported extension into earlier overlap.",
+    "16 Britt Brown Arena Park City locality supported by university facility history. Shared registry Wichita retained as conflict; exact municipal incorporation boundary not established.",
+    "Both institutional series corroborate three Iowa games in Wichita, supporting Roundhouse normal-home default; conflicting canonical and reciprocal assertions preserved. Saint Louis 1969 host contradiction remains.",
+    "Forum archival subject notes and 1953–54 institutional brochure did not provide additional early assignments; do not repeat."
+  ],
+  "verification": "Working structural PASS: exact parent bytes and 16 manifest entries verified, all 3005 unique game IDs and every pre-Stage3A2 ledger field unchanged; 87 exact working-row deltas, no H/A/N changes. PDF series table screenshots inspected. Not independent Stage 3A-2 completion.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0024.zip",
+    "sha256": "4d789e75fbbeec466f0745e21cd1069018b01f80f91c8d7bc4dc3ec95336b8ee",
+    "bytes": 63523157,
+    "manifested_members": 16,
+    "file_id": "file_000000003e2c8212ac38ae01c7952a96",
+    "library_file_id": "libfile_6cbeffc54b7c8191bad72ef2f5274d7c"
+  },
+  "next": "Bounded early 1906–1951 overlap/default research; one Saint Louis hosting contradiction; converge unresolved buildings with supported locality under controlling policy; prepare evidence-bound card and independent verification. No protected-main mutation or Stage 3A-3."
+}
