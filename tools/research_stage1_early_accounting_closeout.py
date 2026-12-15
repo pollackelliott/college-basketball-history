@@ -276,6 +276,11 @@ def audit_composed_components(members, parent_sha, school, base, residuals, regi
             "unknown_result": sorted(k for k,v in by_blocker.items() if v["class"] == "IDENTIFIED_GAME_RESULT_UNRESOLVED"),
             "eligibility_exclusion": sorted(k for k,v in by_blocker.items() if v["class"] == EXCLUSION_BLOCKER),
         }
+        season_key = "season_population_nonadmissions"
+        season_class = "UNRESOLVED_SEASON_POPULATION_ELIGIBILITY_EXCLUSION"
+        season_ids = sorted(k for k,v in by_blocker.items() if v["class"] == season_class)
+        if season_ids or season_key in authority or season_key in evidence:
+            partition["season_population_nonadmission"] = season_ids
         coverage = None
         coverage_member = "uncertain-inception-coverage.json"
         coverage_original = "uncertain-inception-original.zip"
@@ -399,9 +404,53 @@ def audit_composed_components(members, parent_sha, school, base, residuals, regi
         if ({x["season"] for x in contradictions} & (set(active) | {
             by_blocker[bid]["season"] for bid in partition["aggregate"] + partition["unquantified"]})):
             raise ValueError("COMPOSED_ACCOUNTING_SEASON_OVERLAP")
+        populations = []
+        if "season_population_nonadmission" in partition:
+            entries = evidence.get(season_key)
+            if not isinstance(entries, list) or not entries or entries != authority.get(season_key):
+                raise ValueError("COMPOSED_SEASON_POPULATION_AUTHORITY_MISMATCH")
+            seen_seasons, seen_population_ids = set(), set()
+            for entry in entries:
+                season, bid = entry["season"], entry["blocker_id"]
+                c = by_season[season]
+                originals = members["candidate-source-rows.csv"]
+                original_rows = csv_rows(originals)
+                approval = members[entry["owner_approval_member"]]
+                if (bid not in season_ids or bid in seen_population_ids or season in seen_seasons
+                    or by_blocker[bid].get("season") != season or by_blocker[bid].get("research_game_id")
+                    or entry.get("owner_disposition") != authority["owner_disposition"]
+                    or digest(approval) != entry.get("owner_approval_sha256")
+                    or digest(originals) != entry.get("original_candidates_sha256")
+                    or not original_rows or any(not r.get("season") or not r.get("research_id") for r in original_rows)
+                    or any(r["season"] == season for r in original_rows)
+                    or any(r["season_label"] == season for r in ledger)
+                    or entry.get("original_candidate_game_ids") != []
+                    or type(entry.get("identified_competitive_rows")) is not int or entry["identified_competitive_rows"] != 0
+                    or entry.get("recognized_varsity_eligibility_established") is not False
+                    or entry.get("competitive_game_count_established") is not False
+                    or entry.get("claims_no_basketball_played") is not False
+                    or entry.get("claims_zero_varsity_activity") is not False
+                    or entry.get("remaining_actionable_leads") != []
+                    or not str(entry.get("historical_basis", "")).strip()
+                    or any(c.get(k) != "0" for k in ("accepted_or_identified_rows", "known_played_wins", "known_played_losses", "known_played_ties"))
+                    or any(c.get(k) != "" for k in ("source_aggregate_wins", "source_aggregate_losses", "source_aggregate_games"))
+                    or season in {v.get("season") for k,v in by_blocker.items() if k != bid}):
+                    raise ValueError("COMPOSED_SEASON_POPULATION_BINDING_MISMATCH")
+                assertions = entry.get("source_assertions")
+                if not isinstance(assertions, list) or len({a["source_member"] for a in assertions}) < 2:
+                    raise ValueError("COMPOSED_SEASON_POPULATION_EVIDENCE_INSUFFICIENT")
+                for assertion in assertions:
+                    _literal_member(members, assertion)
+                seen_seasons.add(season)
+                seen_population_ids.add(bid)
+                populations.append(entry)
+            if seen_population_ids != set(season_ids):
+                raise ValueError("COMPOSED_SEASON_POPULATION_PARTITION_MISMATCH")
         report = {"status": "PASS", "authority_sha256": digest(json_bytes(authority)),
                 "partition": partition, "accounting_contradictions": contradictions,
                 "active_unquantified_seasons": active, "eligibility_exclusions": exclusions}
+        if populations:
+            report[season_key] = populations
         if coverage is not None:
             report["uncertain_inception_coverage"] = coverage
         return report
