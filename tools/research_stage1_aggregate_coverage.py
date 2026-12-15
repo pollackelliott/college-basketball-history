@@ -787,6 +787,7 @@ def _composition_report(parent, parent_sha, members, residuals, school, research
                 expected_candidate_sha256=parent_sha, _aggregate_blocker_ids=aggregate_ids,
                 _accounting_blocker_ids=accounting_ids, _exclusion_blocker_ids=exclusion_ids,
                 _active_seasons=active_seasons,
+                _season_population_ids=frozenset(component["partition"].get("season_population_nonadmission", [])) if component else frozenset(),
                 _unestablished_activity_ids=frozenset(component["partition"].get("unestablished_activity", [])) if component else frozenset(),
                 _uncertain_inception=component.get("uncertain_inception_coverage") if component else None)
         if v2:
@@ -1171,6 +1172,11 @@ def expected_successor(
                 "accounting_contradictions": contradictions,
                 "composed_component_audit_sha256": uncertainty_audit["component_audit_sha256"],
                 "eligibility_exclusions": components["eligibility_exclusions"]})
+            if "season_population_nonadmissions" in components:
+                payload = json.loads(result[AUTHORING_MEMBER])
+                payload["season_population_nonadmissions"] = components["season_population_nonadmissions"]
+                result[AUTHORING_MEMBER] = json_bytes(payload)
+                terminal_metadata["season_population_nonadmissions"] = components["season_population_nonadmissions"]
             result[CLOSEOUT_MEMBER] = result[AUTHORING_MEMBER]
             status["next_owner_boundary"] = "Stage 1 terminal composed coverage accepted; stop for ordinary Stage 2 owner authorization."
             status["accounting_contradiction_count"] = len(contradictions)
@@ -1312,6 +1318,8 @@ def verify_closeout(parent: Path, successor: Path, audit_path: Path, *,
         result["accounting_contradictions"] = components["accounting_contradictions"]
         result["eligibility_exclusions"] = components["eligibility_exclusions"]
         result["blocker_partition"] = components["partition"]
+        if "season_population_nonadmissions" in components:
+            result["season_population_nonadmissions"] = components["season_population_nonadmissions"]
         if "uncertain_inception_coverage" in components:
             result["uncertain_inception_coverage"] = components["uncertain_inception_coverage"]
     if len(result["season_coverages"]) == 1:
