@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0022",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "9f39b61097c8a78a1e2f6761525a657d69b753ee",
+  "parent_checkpoint_sha256": "2a087068885cf51d193bb8b4b295c4ca752817ecf9ca44eecb9a01640a297d1b",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1034,
+  "building_supported_locality_review": 16,
+  "historical_building_review": 407,
+  "hosting_conflicts": 4,
+  "venue_counts": {
+    "charles-koch-arena": 1015,
+    "britt-brown-arena": 16,
+    "intrust-bank-arena": 11,
+    "henrion-gymnasium": 6,
+    "wichita-forum": 1,
+    "fairmount-hall-basement": 1,
+    "unassigned": 411
+  },
+  "state_artifact_id": 16902263012,
+  "state_artifact_run": 49585343579,
+  "state_artifact_files_verified": 126,
+  "exact_canonical_matches": 362,
+  "exact_reciprocal_matches": 362,
+  "material_findings": [
+    "Institutional history establishes Fairmount Hall basement, early Barn, Henrion Gym and Forum overlap. Archive construction chronology supports a single early gym construction/dedication sequence; exact tenure endpoints and early game defaults remain under review.",
+    "Roundhouse 1955–2002 and 2003–Present; 2002–03 full-season temporary home Kansas Coliseum/Britt Brown Arena, exact 16-game count. County July 2003 record identifies facility outside Wichita city limits, conflicting with existing registry Wichita locality; no shared reference change.",
+    "11 established HOME games at INTRUST; separate 2022 and 2023 downtown games already classified NEUTRAL, new institutional evidence retained without changing H/A/N. No principal tenure at INTRUST proposed.",
+    "Four exact reciprocal/canonical hosting conflicts isolated; no default venue assignment."
+  ],
+  "verification": "Working structural verification PASS: exact predecessor hash, all 15 manifested members, ZIP CRC, 3005 unique IDs, all original ledger fields and carried authoring/other stage queue bytes preserved, no H/A/N changes. Full early chronology and final independent closeout outstanding. Media guide screenshot unavailable; archive and county screenshots inspected.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0022.zip",
+    "sha256": "1fd9c119341eac3866903d44eaa2cf400d0480c271e4d5e4aea213f15abdedbf",
+    "bytes": 62603244,
+    "manifested_members": 15,
+    "file_id": "file_00000000643c8212a648d05a596cf951",
+    "library_file_id": "libfile_945f0868e5508191991c04d84fa41957"
+  },
+  "next": "Continue bounded early chronology/default and exception research; resolve Britt Brown locality, hosting conflicts, and exact historical building residuals; construct permanent card preview and owner review; no Stage 3A-3 or main mutation."
+}
