@@ -1,0 +1,69 @@
+{
+  "ambiguous": [],
+  "ambiguous_key_count": 0,
+  "change_key_count": 2,
+  "change_row_count": 3,
+  "changes": [
+    {
+      "authority_names": [
+        "Gustavus Adolphus College"
+      ],
+      "authority_signature": "gustavusadolphuscollege",
+      "canonical_opponent_key": "gustavus-adolphus",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Gustavus Adolphus"
+      ],
+      "target_row_count": 2,
+      "to_name": "Gustavus Adolphus College"
+    },
+    {
+      "authority_names": [
+        "Lakeland (Wis.)"
+      ],
+      "authority_signature": "lakelandwis",
+      "canonical_opponent_key": "lakeland-wisconsin",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Lakeland (WI)"
+      ],
+      "target_row_count": 1,
+      "to_name": "Lakeland (Wis.)"
+    }
+  ],
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "source_game_display_change_keys": 2,
+  "source_game_display_change_rows": 4,
+  "source_game_display_changes": [
+    {
+      "from_name": "Gustavus Adolphus",
+      "normalized_opponent_key": "gustavus-adolphus",
+      "source_game_id": "TXST-EXP-S1-000812",
+      "to_name": "Gustavus Adolphus College"
+    },
+    {
+      "from_name": "Gustavus Adolphus",
+      "normalized_opponent_key": "gustavus-adolphus",
+      "source_game_id": "TXST-EXP-S1-000926",
+      "to_name": "Gustavus Adolphus College"
+    },
+    {
+      "from_name": "Lakeland (WI)",
+      "normalized_opponent_key": "lakeland-wisconsin",
+      "source_game_id": "TXST-EXP-S1-001159",
+      "to_name": "Lakeland (Wis.)"
+    },
+    {
+      "from_name": "Lakeland (WI)",
+      "normalized_opponent_key": "lakeland-wisconsin",
+      "source_game_id": "TXST-EXP-S1-001237",
+      "to_name": "Lakeland (Wis.)"
+    }
+  ],
+  "status": "PASS"
+}

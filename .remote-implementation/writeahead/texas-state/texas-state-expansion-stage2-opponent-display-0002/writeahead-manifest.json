@@ -1,0 +1,67 @@
+{
+  "allowed_paths": [
+    "schools/texas-state/opponents.csv",
+    "schools/texas-state/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/texas-state/opponents.csv": "0e5d917f4c12a39947470e32cb3faf45b562aa9d8c123618a5f3d186f6c0455c",
+    "schools/texas-state/source-games.csv": "2f28374d71abaa100d2f6cc32dcdb1db8b078657f0e2f8a0694432604faa0b29"
+  },
+  "changed_paths": [
+    "schools/texas-state/opponents.csv",
+    "schools/texas-state/source-games.csv"
+  ],
+  "commit_message": "Normalize texas-state historical opponent display representation",
+  "expected_blocker_keys": [
+    "gustavus-adolphus",
+    "lakeland-wisconsin"
+  ],
+  "expected_target_predecessor_sha": "341bb2f5fb88dcea335e3ad4e7c897d960c8a5b9",
+  "field_level_proof_sha256": "470ca154f14c5424e258de033b8e8d1a22a345b60368787b18165795f1e77934",
+  "global_lock_commit": "5b0be43965428af7373f77ce900ba9dca5735305",
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "8f23f985382af0fc3ae7b7af2fbcaae86073ec6f4c7e77d55fb98b12a623bdb2",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "72b712a9658d6207447e6e5929318143805560df",
+  "prepared_parent_sha": "341bb2f5fb88dcea335e3ad4e7c897d960c8a5b9",
+  "prepared_tree_sha": "2d690d46b4d057d55af7763ce13c8654554fe56b",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "repository_validation": "PASS",
+  "request_id": "texas-state-expansion-stage2-opponent-display-0002",
+  "request_sha256": "bb39738b17701044c3ba96ecfdf9ab41ca2286aa1079f63b2808cccca3bf657b",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_drift_after": {
+    "baseline_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+    "integration_base_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+    "school_key": "texas-state",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+    "integration_base_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+    "school_key": "texas-state",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "53dadc981500b8c73e14025ffc722a9801955129056b076a72845d0653a23414",
+    "field-level-proof.json": "470ca154f14c5424e258de033b8e8d1a22a345b60368787b18165795f1e77934",
+    "integration-freeze.json": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+    "normalization-report.json": "8f23f985382af0fc3ae7b7af2fbcaae86073ec6f4c7e77d55fb98b12a623bdb2",
+    "semantic-drift-proof.json": "208178a16e2b0066ddaa0e66a43352c8f532c3bcddb9bbe291e5266258ab8307"
+  },
+  "source_game_normalized_name_row_count": 4,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-stage2-census-0004/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "53dadc981500b8c73e14025ffc722a9801955129056b076a72845d0653a23414",
+  "sync_current_d1": false,
+  "target_branch": "data/texas-state-onboarding"
+}
