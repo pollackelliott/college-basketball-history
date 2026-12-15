@@ -378,7 +378,13 @@ def _alias_sha(value):
 
 
 def _local_alias_identity(local):
-    return {key: local.get(key, "") for key in _CROSS_CITY_LOCAL_FIELDS}
+    identity = {key: local.get(key, "") for key in _CROSS_CITY_LOCAL_FIELDS}
+    # Registration anchors normalize semicolon separators while the final
+    # relationship row preserves literal frozen spelling and spacing.
+    # Bind the exact ordered alias labels, not separator whitespace.
+    identity["aliases"] = [part.strip() for part in identity["aliases"].split(";")
+                           if part.strip()]
+    return identity
 
 
 def cross_city_alias_registration_note(local, physical, validated):

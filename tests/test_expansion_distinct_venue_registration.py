@@ -234,17 +234,41 @@ class DistinctKeyedPhysicalVenueTests(unittest.TestCase):
         }
 
     def test_cross_city_exact_authority_preserves_distinct_identities_and_local_alias(self):
+        # Exercise the exact representation difference in expansion Phase 0:
+        # the virtual registration anchor strips separator whitespace, while
+        # the final institutional relationship retains the immutable text.
+        self.local["aliases"] = "Former Gymnasium; Academic Hall"
+        self.support["candidate_row_json"] = json.dumps(
+            self.local, sort_keys=True, separators=(",", ":"))
+        self.venue_raw = csv_bytes([self.local])
+        with zipfile.ZipFile(self.package, "w") as archive:
+            archive.writestr("venues.csv", self.venue_raw)
+            archive.writestr("source-games.csv", self.source_raw)
+            archive.writestr("expansion-venues.csv", csv_bytes([self.support]))
+        self.mapping.update(source_support_row=self.support,
+                            source_support_row_sha256=sha(self.support),
+                            expected_local_row_sha256=sha(self.local))
+        self.doc.update(expected_research_zip_sha256=hashlib.sha256(
+                            self.package.read_bytes()).hexdigest(),
+                        expected_venues_sha256=hashlib.sha256(self.venue_raw).hexdigest())
         self.cross_city()
         mapping, _ = self.load()
         self.assertEqual(venue_guard_census(
             [self.local], [self.incumbent], self.aliases, mapping
         )["blocker_count"], 0)
-        school, registry, names, _ = rebase_venues(
-            "example", [dict(self.local)], [dict(self.incumbent)],
-            [dict(x) for x in self.aliases], venue_reconciliation=mapping,
-            source_games=self.sources,
+        from expansion_venue_phase0_contract import registration_anchor_rows
+        from expansion_venue_phase0_rebase import rebase_relationships
+        partition = {"physical_anchor_indexes": [0], "inherited_relationship_count": 0,
+                     "appended_relationships": [{"index": 0, "venue_key": self.local["venue_key"],
+                                                  "action": "NEW_SUPPLEMENTAL"}]}
+        anchors = registration_anchor_rows([self.local], partition)
+        self.assertEqual(anchors[0]["aliases"], "Former Gymnasium;Academic Hall")
+        school, registry, names, _ = rebase_relationships(
+            "example", [self.local], partition, anchors, [dict(self.incumbent)],
+            [dict(x) for x in self.aliases], existing_school_venues=[],
+            venue_reconciliation=mapping, source_games=self.sources,
         )
-        self.assertEqual(school[0]["aliases"], self.local["aliases"])
+        self.assertEqual(school[0]["aliases"], "Former Gymnasium; Academic Hall")
         self.assertNotEqual(school[0]["venue_id"], self.incumbent["venue_id"])
         self.assertEqual(registry[0], self.incumbent)
         self.assertEqual(names[:len(self.aliases)], self.aliases)
@@ -262,6 +286,8 @@ class DistinctKeyedPhysicalVenueTests(unittest.TestCase):
         def check(local=school[0], registry_ids=ids, name_ids=by_name):
             return school_venue_reference_errors(venue_path, [local], registry_ids, name_ids)
         self.assertEqual(check(), [])
+        self.assertEqual(check(dict(school[0], aliases="Former Gymnasium;Academic Hall")), [])
+        self.assertTrue(check(dict(school[0], aliases="Changed Gymnasium;Academic Hall")))
         self.assertNotIn(school[0]["venue_id"], by_name["academichall"])
         for field, value in (("city", "Other City"), ("site_rule", ""), ("source_basis", "changed"),
                              ("aliases", "Academic Hall;Unregistered Other Alias")):
