@@ -1,0 +1,55 @@
+{
+  "approved_plan_hash": "89da4e28dbe80855c361fb1b1402b8cf98b2ff1a294ed9c230f2851c8d8f665e",
+  "approved_plan_sha256": "9ef5448f2bac878b2655d511b8ee26e3d3299c713c1168d23f1a085d59f19800",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": true,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from texas-state-expansion-stage2-seal-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_id_set_sha256": "7ee0161324492d54602ba115c8d09e1b6f9d8fb422c67a6b62245e2cb1a1bfc8",
+  "decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+  "expected_protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "filled_review_sha256": "b179dc17657d53f86b88b9f216182bb457aae07e8a4dd3e1bf0af73fd39108e4",
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_SEALED_APPLY",
+  "owner_gate_1_approval_sha256": "8e4271ae854974757a11b2e75591a1f0f34d9718b3df5a4890d6fbedc17aaaa4",
+  "previous_control_state_commit": "6fd70b9c4a6be744d77b00e474d2f7a8d417c7cf",
+  "previous_control_state_sha256": "b4aa78e2dcd01460a8d75775a527fd96a53d61fdb173a3d8619bc8e2b902996c",
+  "recommendation_map_sha256": "e30ee8d714d31eec3814967f6ae88c687220c87fcdbc0d172b0fd0a7970ceca7",
+  "request_id": "texas-state-expansion-stage2-apply-0001",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "stage2_gate1_seal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-stage2-seal-0001/checkpoint-manifest.json",
+    "sha256": "3c1f642c0cc142a37c12ac6e51f7fed37c98910fb8fd55b3b69d6cf6ddcbc409"
+  },
+  "stage2_gate1_seal_verification": {
+    "path": ".remote-implementation/verifications/texas-state/texas-state-expansion-stage2-seal-0001/stage2-gate1-seal-verification.json",
+    "sha256": "631ddc743733816aa8f475cbb350653bff7e81e19e9dec6dd3ffce119d3d67d6"
+  },
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "bb57230d4079e78c34cf4db48c832a255919ae2c"
+}
