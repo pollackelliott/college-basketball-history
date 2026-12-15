@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0029",
+  "stage": "STAGE_3A2",
+  "status": "CANDIDATE_REHEARSAL_PASS_PR_CI_AND_MERGE_HOLD",
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "parent_commit": "8415faa534b7ed402021490a373d80c736d552ef",
+  "parent_checkpoint_sha256": "451740ef79f7301f12d4a09b54a36c482c779a0a93303daf501b2c08dc8a6ad4",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "card_approved": true,
+  "approved_model_sha256": "092030ab3cd8a5fd8ec8abd4be5c44380dcc03730fa56df1d1cff7906ea05d2b",
+  "approved_preview_sha256": "72cd9f04f9f437fb0b99fac7110ee652ea5222daa48318a3b4c4d8759060cf9d",
+  "competitive_games": 2832,
+  "home_games": 1307,
+  "home_buildings_assigned": 1305,
+  "researched_unresolved_buildings": 2,
+  "unresolved_home_locations": 0,
+  "card_entries": 12,
+  "tenure_relationships": 14,
+  "pr": {
+    "number": 838,
+    "head": "e2779ee0440dff4a167126bc62672153605b07ae",
+    "base": "d16b737d8485407892f35b75a54824592b440eee",
+    "branch": "tooling/tulsa-interim-chronology",
+    "hold": true,
+    "changed_paths": [
+      "tools/home_chronology_contract.py",
+      "tests/test_home_chronology_contract.py"
+    ],
+    "tool_blob": "b74a249ebebd33c132ab59f8859eb762ce88cb3a",
+    "test_blob": "9736078410050cfa863a24147057c5de1dd41284",
+    "workflows": {
+      "49453432702": "success",
+      "49453432708": "in_progress",
+      "49453432710": "in_progress",
+      "49453432704": "in_progress"
+    }
+  },
+  "artifact": {
+    "filename": "tulsa-stage3a2-candidate-rehearsal-0029.zip",
+    "sha256": "62d4adef7f58cbbc3dc3cbb69013bf9e971bd1b57bb1564f16144b796ab8ec81",
+    "bytes": 13493626,
+    "manifest_members": 16,
+    "source_file_id": "file_00000000d1f08212a63471f81e65d138",
+    "library_file_id": "libfile_50cd26b130d48191a353ce004c5a2f04",
+    "file_id": "file_00000000b69c8212a3b19cad33ba32f6",
+    "status_sha256": "c4d92c0c86b771013b661d54c9a58d66cf036a9b61b56282dc256b477c80eabd",
+    "coordination_sha256": "5364fbdfa3e415d0f7f1478ed065b611866f07e134c77b380adc8b4bd7ea1622"
+  },
+  "verification": {
+    "status": "PASS_CANDIDATE_REHEARSAL",
+    "report_sha256": "b1b932189819380af10233c154fcc9f8a9154c9c053e0635c50ae06232056d03",
+    "runtime_members_verified": 168,
+    "exact_candidate_tool_blob_verified": true,
+    "roles": {
+      "primary": 6,
+      "shared_interim": 7,
+      "interim": 1
+    },
+    "approved_overlap_pairs": 9,
+    "negative_cases_passed": 21,
+    "game_relationship_selection_pass": 1305,
+    "exact_card_reproduction": true,
+    "defects": []
+  },
+  "limits": "Exact owner-bound role/overlap authority limited to Tulsa; legacy projection and primary overlap safeguards unchanged. Research projection equality, not deployed HTML proof. Local candidate rehearsal used exact Git blob on authenticated portable runtime; normal CI and guarded merge pending. Library upload succeeded; no roundtrip proof claimed.",
+  "next": "Await normal exact-head CI and coordinated merge window; Texas State retains priority. Authenticate current main and exact PR head, guarded merge, independently verify merge parents/tree and permanent Stage 3A-2 closeout. Stop before Stage 3A-3."
+}
