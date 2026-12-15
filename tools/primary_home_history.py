@@ -13,7 +13,10 @@ import json
 import re
 import subprocess
 from pathlib import Path
-from home_arena_annotation_overrides import build_annotation_overrides, build_annotation_note
+from home_arena_annotation_overrides import (
+    build_annotation_overrides, build_annotation_note,
+    ANNOTATION_EXPANSION_SUCCESSOR_GUARDS,
+)
 from home_chronology_accounting import KIND as CHRONOLOGY_CONTRACT, accounting_report
 
 
@@ -189,6 +192,42 @@ def verify_accounted_team_projection(payload, program_key, expected_rows):
     return {"status": "PASS", "principal_relationship_count": len(expected_rows)}
 
 
+def _approved_current_tenure_display(key, ledger, matches, patch):
+    """Apply the exact display-only successor of the accepted Strahan tenure.
+
+    Owner direction 897bae5c4afa6335c159936abc529671f3f7b224 explicitly
+    requires 1982–Present. The independently authenticated relationship
+    remains 1982-83 through the frozen 2025-26 cutoff. Do not generalize
+    this exception to other schools, tenures, or multi-interval selections.
+    """
+    if (key != "texas-state" or patch != {
+            "venue_id": "VEN-001008",
+            "name": "Strahan Arena at the University Events Center",
+            "role": "primary", "display_years": "1982–Present",
+            "start_year": 1982, "former_names": ["Strahan Coliseum"],
+        } or len(matches) != 1):
+        return None
+    expected = ANNOTATION_EXPANSION_SUCCESSOR_GUARDS[(key, patch["venue_id"])]
+    candidates = [
+        row for row in ledger
+        if row.get("source_program_key") == key
+        and row.get("venue_id") == patch["venue_id"]
+        and all(value in (row.get(field[:-9]) or "") if field.endswith("_contains")
+                else (row.get(field) or "") == value
+                for field, value in expected.items())
+    ]
+    row = matches[0]
+    if (len(candidates) != 1
+            or row.get("display_contract") != CHRONOLOGY_CONTRACT
+            or row.get("display_role") != "primary"
+            or row.get("display_years") != "1982–2026"
+            or row.get("display_start_year") != 1982
+            or any(row.get(field) != (candidates[0].get(field) or "").strip()
+                   for field in PUBLIC_FIELDS)):
+        return None
+    return row
+
+
 def reconcile_accounted_presentation(key, ledger, projected, patches, note, naming_periods):
     """Carry exact compatible display decisions; never turn them into tenure evidence."""
     def blocked():
@@ -232,7 +271,12 @@ def reconcile_accounted_presentation(key, ledger, projected, patches, note, nami
         spans = patch.get("display_years")
         selected = matches if spans is None else [row for row in matches if row["display_years"] in spans.split("; ")]
         if spans is not None and sorted(row["display_years"] for row in selected) != sorted(spans.split("; ")):
-            blocked()
+            current = _approved_current_tenure_display(key, ledger, matches, patch)
+            if current is None:
+                blocked()
+            # Display only: the relationship and date precision remain exact.
+            current["display_years"] = spans
+            selected = [current]
         if any(patch["role"] != row["display_role"] for row in selected):
             blocked()
         # Do not coalesce returning intervals. Only carry compatible approved

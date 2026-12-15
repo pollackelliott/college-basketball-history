@@ -153,13 +153,34 @@ ANNOTATION_ALTERNATE_NAMES = {
 }
 
 
+# Exact accepted expansion successor of the inherited Strahan display guard.
+# The Research principal-accounting block binds this same physical relationship
+# to 1982-83 through 2025-26 (owner approval 8719b18eeece8e240ca55b365050bdc1c0d1a88d).
+# This is display compatibility only: the sealed chronology independently
+# authenticates the relationship, and the old display years/name are unchanged.
+ANNOTATION_EXPANSION_SUCCESSOR_GUARDS = {
+    ("texas-state", "VEN-001008"): {
+        "venue_key": "strahan-arena-at-the-university-events-center",
+        "canonical_name": "Strahan Arena at the University Events Center",
+        "aliases": "Strahan Coliseum",
+        "known_opened": "1982",
+        "relationship_type": "PRIMARY_HOME",
+        "relationship_start": "1982-1983",
+        "relationship_end": "2025-2026",
+        "relationship_date_precision": "SEASON_ERA",
+        "first_assigned_game": "1982-11-30",
+        "site_rule_contains": "historical label Strahan Coliseum",
+    },
+}
+
+
 def build_annotation_overrides(program_key, rows):
     result = []
     for venue_id, name, years, former, start, role, group, guard in ANNOTATION_HOME_OVERRIDES.get(program_key, []):
-        def matches(row):
+        def matches(row, evidence=guard):
             if row.get("venue_id") != venue_id or row.get("source_program_key") != program_key:
                 return False
-            for field, expected in guard.items():
+            for field, expected in evidence.items():
                 if field.endswith("_contains"):
                     if expected not in (row.get(field[:-9]) or ""):
                         return False
@@ -167,6 +188,12 @@ def build_annotation_overrides(program_key, rows):
                     return False
             return True
         candidates = [row for row in rows if matches(row)]
+        if not candidates:
+            successor_guard = ANNOTATION_EXPANSION_SUCCESSOR_GUARDS.get((program_key, venue_id))
+            if successor_guard is not None:
+                candidates = [row for row in rows if matches(row, successor_guard)]
+                if len(candidates) != 1:
+                    candidates = []
         if not candidates:
             raise ValueError(f"{program_key}: annotation display evidence changed for {venue_id}")
         row = candidates[0]

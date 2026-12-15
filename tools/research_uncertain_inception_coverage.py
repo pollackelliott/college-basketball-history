@@ -489,7 +489,7 @@ def _receipt_display_reconstruction(root, school, initial, source_raw, receipt, 
 
 
 def reconcile_identity_disposition_coverage(repo, school, notes, source_raw, sources,
-                                            cutoff, *, assertion_rows=None):
+                                            cutoff, *, assertion_rows=None, require_asserted=False):
     """Reconstruct the exact original evidence population, not competitive games.
 
     Before publication the independently verified Integration Freeze binds
@@ -585,9 +585,18 @@ def reconcile_identity_disposition_coverage(repo, school, notes, source_raw, sou
             index[key].append(assertion)
     if any(index[(school, sid)] for sid in deferred):
         raise ValueError("UNCERTAIN_INCEPTION_DEFERRED_CLAIM_ASSERTED")
-    if not manifest:
+    if not manifest or require_asserted:
         # Published notes alone cannot authorize a new assertion. Every
         # admitted supplemental row must already have its own assertion.
+        if require_asserted:
+            # The post-write transaction must contain exactly the admitted
+            # supplemental assertion population, not merely a subset.
+            actual = Counter((a.get("source_game_id"), a.get("season_label"))
+                             for a in assertion_rows
+                             if a.get("source_program_key") == school
+                             and str(a.get("season_label", "")) <= cutoff)
+            if actual != Counter(active_pairs):
+                raise ValueError("UNCERTAIN_INCEPTION_POST_INGESTION_ASSERTION_POPULATION_MISMATCH")
         asserted = []
         for sid, season in active_pairs:
             hits = index[(school, sid)]
@@ -612,11 +621,13 @@ def reconcile_identity_disposition_coverage(repo, school, notes, source_raw, sou
 
 
 def pending_coverage_projection_matches(repo, school, program, document, proof, *,
-                                        assertion_rows=None):
-    """Permit only the exact predecessor JSON before supplemental ingestion.
+                                        assertion_rows=None, post_ingestion=False):
+    """Permit only the exact predecessor JSON at an explicit transaction boundary.
 
-    The caller has verified the receipt and exact Integration Freeze package.
-    This does not relax generated-data equality after ingestion.
+    Normal validation requires equality after supplemental ingestion. Only the
+    sealed ingestion subprocess can request the post-write/pre-build boundary;
+    that boundary also proves every admitted assertion and reciprocal binding.
+    Final gates never request it.
     """
     from pathlib import Path
     import subprocess
@@ -642,8 +653,17 @@ def pending_coverage_projection_matches(repo, school, program, document, proof, 
     if assertion_rows is None:
         from game_assertion_store import read_game_assertions
         _, assertion_rows = read_game_assertions(root)
-    if any(a.get("source_program_key") == school and a.get("source_game_id") in supplemental
-           for a in assertion_rows):
+    if post_ingestion:
+        source_raw = (root / "schools" / school / "source-games.csv").read_bytes()
+        sources = list(csv.DictReader(io.StringIO(source_raw.decode("utf-8-sig"), newline="")))
+        try:
+            reconcile_identity_disposition_coverage(
+                root, school, notes, source_raw, sources, cutoff,
+                assertion_rows=assertion_rows, require_asserted=True)
+        except ValueError:
+            return False
+    elif any(a.get("source_program_key") == school and a.get("source_game_id") in supplemental
+             for a in assertion_rows):
         return False
     base = manifest.get("protected_main_sha", "")
     if not re.fullmatch(r"[0-9a-f]{40}", base):
@@ -657,8 +677,178 @@ def pending_coverage_projection_matches(repo, school, program, document, proof, 
             and json.loads(cp.stdout) == document)
 
 
+# Owner-approved reciprocal-only publication accounting, Texas State Stage 2
+# checkpoint 1039. Exact candidate diagnostic: run 49623984575, artifact
+# 16919876631, ZIP SHA-256 e7e3f37a89d646c385916288877124ae0069973ab1559d0a5806709cbbcbd4b6.
+# This registry adds no institutional claim or canonical admission. The receipt
+# remains immutable, including all four deferred claims and five candidate IDs.
+# Tuple: season, canonical ID, opponent, date, target score, opponent score,
+# target result, reciprocal source ID, reciprocal assertion ID.
+RECIPROCAL_PUBLICATION_AUTHORITY = {
+    "texas-state": {
+        "coverage_payload_sha256": "eccb9206e0d17571cfbba47b758ccdace9219160ba76bfe517ad772c5d89842c",
+        "identity_disposition_receipt_sha256": "75f9579aaa40c9056252a48ead8f08a6c5aafc7118f077c2245766568877757f",
+        "games": (
+            ("1919-1920", "CBBG-0058821", "texas", "1920-01-10", 11, 31, "L", "TEXRAW-00154", "ASRT-TEXAS-TEXRAW-00154"),
+            ("1919-1920", "CBBG-0099104", "baylor", None, 28, 49, "L", "BAYRAW-00185", "ASRT-BAYLOR-BAYRAW-00185"),
+            ("1919-1920", "CBBG-0225408", "rice", "1920-01-02", 6, 33, "L", "rice-1919-20-001", "ASRT-RICE-rice-1919-20-001"),
+            ("1919-1920", "CBBG-0225410", "rice", "1920-02-05", 6, 36, "L", "rice-1919-20-007", "ASRT-RICE-rice-1919-20-007"),
+            ("1919-1920", "CBBG-0225411", "rice", "1920-02-06", 13, 30, "L", "rice-1919-20-008", "ASRT-RICE-rice-1919-20-008"),
+            ("1921-1922", "CBBG-0228584", "north-texas", "1922-01-20", 8, 48, "L", "UNT-1921-22-004", "ASRT-NORTH-TEXAS-UNT-1921-22-004"),
+            ("1921-1922", "CBBG-0228591", "north-texas", None, 12, 50, "L", "UNT-1921-22-011", "ASRT-NORTH-TEXAS-UNT-1921-22-011"),
+            ("1921-1922", "CBBG-0228592", "north-texas", None, 16, 46, "L", "UNT-1921-22-012", "ASRT-NORTH-TEXAS-UNT-1921-22-012"),
+            ("1928-1929", "CBBG-0228694", "north-texas", None, 21, 29, "L", "UNT-1928-29-013", "ASRT-NORTH-TEXAS-UNT-1928-29-013"),
+            ("1928-1929", "CBBG-0228695", "north-texas", None, 18, 25, "L", "UNT-1928-29-014", "ASRT-NORTH-TEXAS-UNT-1928-29-014"),
+            ("1930-1931", "CBBG-0228734", "north-texas", None, 31, 16, "W", "UNT-1930-31-021", "ASRT-NORTH-TEXAS-UNT-1930-31-021"),
+        ),
+    },
+}
+
+
+def bind_reciprocal_publication_accounting(school, proof, assertion_rows):
+    """Keep institutional coverage immutable; bind the exact canonical extension."""
+    case = RECIPROCAL_PUBLICATION_AUTHORITY.get(school)
+    if case is None:
+        return proof
+    from expansion_identity_dispositions import canonical_bytes, digest
+    for key in ("coverage_payload_sha256", "identity_disposition_receipt_sha256"):
+        if proof.get(key) != case[key]:
+            raise ValueError("UNCERTAIN_INCEPTION_RECIPROCAL_AUTHORITY_MISMATCH:" + key)
+    by_season = defaultdict(list)
+    by_game = defaultdict(list)
+    by_source = defaultdict(list)
+    ids = {row[1] for row in case["games"]}
+    sources = {(row[2], row[7]) for row in case["games"]}
+    if len(ids) != len(case["games"]) or len(sources) != len(ids):
+        raise ValueError("UNCERTAIN_INCEPTION_DUPLICATE_RECIPROCAL_AUTHORITY")
+    for row in assertion_rows:
+        if row.get("canonical_game_id") in ids:
+            by_game[row["canonical_game_id"]].append(row)
+        key = (row.get("source_program_key"), row.get("source_game_id"))
+        if key in sources:
+            by_source[key].append(row)
+    for season, gid, opponent, _, _, _, _, source_id, assertion_id in case["games"]:
+        links = by_source[(opponent, source_id)]
+        if (len(links) != 1 or by_game[gid] != links
+                or links[0].get("canonical_game_id") != gid
+                or links[0].get("assertion_id") != assertion_id
+                or links[0].get("season_label") != season
+                or links[0].get("normalized_opponent_key") != school):
+            raise ValueError("UNCERTAIN_INCEPTION_RECIPROCAL_BINDING_MISMATCH:" + gid)
+        by_season[season].append(gid)
+    positions = proof["season_positions"]
+    active = {p["season_label"] for p in positions if p["activity_disposition"] == ACTIVE}
+    if not set(by_season) <= active:
+        raise ValueError("UNCERTAIN_INCEPTION_RECIPROCAL_NONACTIVE_SEASON")
+    return {
+        **proof,
+        "reciprocal_publication_authority_sha256": digest(canonical_bytes(case)),
+        "reciprocal_only_game_count": len(ids),
+        "canonical_publication_game_count": proof["identified_game_count"] + len(ids),
+        "season_positions": [
+            {**p, "reciprocal_only_game_count": len(by_season[p["season_label"]]),
+             "reciprocal_only_canonical_game_ids": sorted(by_season[p["season_label"]]),
+             "canonical_publication_game_count": p["identified_game_count"] + len(by_season[p["season_label"]])}
+            for p in positions
+        ],
+    }
+
+
+def require_uncertain_publication_game_counts(program_key, positions, seasons, assertion_rows):
+    """Prove exact publication population; report every unauthorized mismatch.
+
+    The registered extension is an exact union of target-asserted identities
+    and the owner-approved reciprocal-only identities, never a count tolerance.
+    Other registered coverage retains the existing strict count equality.
+    """
+    mismatches = []
+    case = RECIPROCAL_PUBLICATION_AUTHORITY.get(program_key)
+    registered = case is not None and any("canonical_publication_game_count" in p for p in positions)
+    target_by_season = defaultdict(list)
+    if registered:
+        for row in assertion_rows:
+            if row.get("source_program_key") == program_key:
+                target_by_season[row.get("season_label")].append(row)
+        approved = {row[1]: row for row in case["games"]}
+        by_season = defaultdict(set)
+        for row in case["games"]:
+            by_season[row[0]].add(row[1])
+    for position in positions:
+        season = position["season_label"]
+        games = seasons.get(season, [])
+        expected = position["identified_game_count"]
+        ids = {g["canonical_game_id"] for g in games}
+        valid = len(games) == expected
+        if registered:
+            extra_ids = by_season[season]
+            target = target_by_season[season]
+            target_ids = {row.get("canonical_game_id") for row in target}
+            source_ids = {row.get("source_game_id") for row in target}
+            count = expected + len(extra_ids)
+            valid = (
+                position.get("canonical_publication_game_count") == count
+                and position.get("reciprocal_only_canonical_game_ids") == sorted(extra_ids)
+                and position.get("reciprocal_only_game_count") == len(extra_ids)
+                and len(target) == len(target_ids) == len(source_ids) == expected
+                and all(target_ids) and all(source_ids)
+                and not target_ids & extra_ids
+                and len(games) == len(ids) == count
+                and ids == target_ids | extra_ids
+                and all(
+                    (g.get("opponent_key"), g.get("game_date"), g.get("team_score"),
+                     g.get("opponent_score"), g.get("result")) == approved[g["canonical_game_id"]][2:7]
+                    for g in games if g["canonical_game_id"] in extra_ids
+                )
+            )
+            expected = count
+        if valid:
+            continue
+        mismatches.append((season, expected, games, ids))
+    if not mismatches:
+        return
+    affected_ids = set().union(*(ids for _, _, _, ids in mismatches))
+    linked = defaultdict(list)
+    target_by_season = defaultdict(list)
+    mismatch_seasons = {season for season, _, _, _ in mismatches}
+    for row in assertion_rows:
+        if row.get("canonical_game_id") in affected_ids:
+            linked[row["canonical_game_id"]].append(row)
+        if (row.get("source_program_key") == program_key
+                and row.get("season_label") in mismatch_seasons):
+            target_by_season[row["season_label"]].append(row)
+    census = []
+    for season, expected, games, ids in mismatches:
+        target = target_by_season[season]
+        target_ids = {row.get("canonical_game_id") for row in target}
+        extras = []
+        for game in games:
+            gid = game["canonical_game_id"]
+            if gid in target_ids:
+                continue
+            extras.append({
+                "canonical_game_id": gid,
+                "opponent_key": game.get("opponent_key"),
+                "game_date": game.get("game_date"),
+                "team_score": game.get("team_score"),
+                "opponent_score": game.get("opponent_score"),
+                "result": game.get("result"),
+                "assertions": sorted(
+                    [[row.get("source_program_key", ""), row.get("source_game_id", ""),
+                      row.get("assertion_id", ""), row.get("season_label", "")]
+                     for row in linked[gid]]),
+            })
+        census.append({
+            "season_label": season, "expected": expected, "actual": len(games),
+            "target_assertion_count": len(target), "target_canonical_count": len(target_ids),
+            "target_ids_absent_from_publication": sorted(target_ids - ids),
+            "unmatched_publication_games": sorted(extras, key=lambda g: g["canonical_game_id"]),
+        })
+    raise ValueError("UNCERTAIN_INCEPTION_PUBLICATION_GAME_COUNT_MISMATCH:"
+                     + mismatches[0][0] + "\n" + json.dumps(census, sort_keys=True))
+
+
 def verify_published_coverage(repo, school: str, *, required: bool = False,
-                              assertion_rows=None) -> dict | None:
+                              assertion_rows=None, require_asserted=False) -> dict | None:
     """Rebind original coverage evidence, then project only admitted claims."""
     from pathlib import Path
     from expansion_identity_dispositions import canonical_bytes, digest
@@ -674,9 +864,16 @@ def verify_published_coverage(repo, school: str, *, required: bool = False,
     a = case["uncertain_inception_coverage"]
     source_raw = (package / "source-games.csv").read_bytes()
     sources = list(csv.DictReader(io.StringIO(source_raw.decode("utf-8-sig"), newline="")))
+    # Only the exact registered reciprocal-publication extension requires the
+    # assertion store unconditionally. Preserve the ordinary no-receipt path,
+    # including synthetic and Research-phase repositories without assertions.
+    if assertion_rows is None and school in RECIPROCAL_PUBLICATION_AUTHORITY:
+        from game_assertion_store import read_game_assertions
+        _, assertion_rows = read_game_assertions(repo)
     original_pairs, admitted_pairs, receipt = reconcile_identity_disposition_coverage(
         repo, school, notes_raw, source_raw, sources, a["supplemental_cutoff"],
-        assertion_rows=assertion_rows)
+        assertion_rows=assertion_rows,
+        require_asserted=require_asserted and school in RECIPROCAL_PUBLICATION_AUTHORITY)
     proof = validate_registered_coverage(raw, case=case, school=school,
         base=case["research_base_sha"], identified_games=original_pairs)
     validate_composed_notes(notes, case=case, coverage=raw)
@@ -690,7 +887,7 @@ def verify_published_coverage(repo, school: str, *, required: bool = False,
                  "identified_game_count": len(admitted_pairs),
                  "deferred_evidence_claim_count": receipt["counts"]["deferred_claims"],
                  "identity_disposition_receipt_sha256": digest(canonical_bytes(receipt))}
-    return {**proof, "season_positions": [
+    projection = {**proof, "season_positions": [
         {"season_label": r["season_label"], "activity_disposition": r["activity_disposition"],
          "competitive_game_count": r["competitive_game_count"],
          "identified_game_count": admitted_counts[r["season_label"]],
@@ -698,3 +895,4 @@ def verify_published_coverage(repo, school: str, *, required: bool = False,
              "deferred_evidence_claim_count": len(r["observed_identified_game_ids"]) - admitted_counts[r["season_label"]]}
             if receipt is not None else {})}
         for r in p["season_positions"]]}
+    return bind_reciprocal_publication_accounting(school, projection, assertion_rows)
