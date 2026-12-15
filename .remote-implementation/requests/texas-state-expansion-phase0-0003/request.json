@@ -1,0 +1,100 @@
+{
+  "authority": {
+    "expansion_phase0": true,
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_presentation_refresh": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "Existing owner-approved ten dispositions and explicit Control Center authorization for permanent distinct venue and uncertain-inception compatibility; PR #836 merged and independently verified at 23be42b53d7a50237214d20bc98bd71107e7f27c. Preserve immutable Freeze and all admitted/deferred authority. Neither owner gate approved. Generic repository-owned expansion startup coordinator completed deterministic Stage 1 / Integration Freeze preparation; the child request authorizes only guarded EXPANSION_PHASE0.",
+    "origin": "Texas State serialized Implementation lane"
+  },
+  "expansion_research_checkpoint": {
+    "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+    "sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+    "transport": {
+      "commit_sha": "3d8019f3cf66ae22c65f711555dbb5848316d27a",
+      "kind": "git_base64_parts",
+      "part_count": 12,
+      "path_prefix": ".remote-implementation/inputs/texas-state-expansion-startup-0001/research-freeze.zip.b64.part",
+      "sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525"
+    }
+  },
+  "expected_protected_main_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "EXPANSION_PHASE0",
+  "owner_correction": {
+    "approval_checkpoint_commit": "698e33a11959788700d05b84c7aea626be68eb0b",
+    "approval_checkpoint_git_blob": "3125943cbe1b4870acd2b1f3ceca11e58b4870ff",
+    "approval_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+    "approved_identity_source_ids": [
+      "TXST-EXP-S1-000039",
+      "TXST-EXP-S1-000040",
+      "TXST-EXP-S1-000048",
+      "TXST-EXP-S1-000155",
+      "TXST-EXP-S1-000178",
+      "TXST-EXP-S1-000357"
+    ],
+    "approved_source_game_ids": [
+      "TXST-EXP-S1-000021",
+      "TXST-EXP-S1-000039",
+      "TXST-EXP-S1-000040",
+      "TXST-EXP-S1-000048",
+      "TXST-EXP-S1-000130",
+      "TXST-EXP-S1-000131",
+      "TXST-EXP-S1-000155",
+      "TXST-EXP-S1-000178",
+      "TXST-EXP-S1-000357",
+      "TXST-EXP-S1-000358"
+    ],
+    "authority_kind": "CONTROL_CENTER_OWNER_APPROVED_EXPANSION_IDENTITY_DISPOSITIONS_V1",
+    "deferred_source_ids": [
+      "TXST-EXP-S1-000021",
+      "TXST-EXP-S1-000130",
+      "TXST-EXP-S1-000131",
+      "TXST-EXP-S1-000358"
+    ],
+    "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+    "owner_checkpoint_sha256": "307af26c94b0af075fcf7f053a0c3f5dd68b668e24863bd80811d240caa3a1bd",
+    "path": ".remote-implementation/owner-reviews/texas-state/preintegration-0001/authorized-dispositions.json",
+    "school_key": "texas-state",
+    "sha256": "307af26c94b0af075fcf7f053a0c3f5dd68b668e24863bd80811d240caa3a1bd"
+  },
+  "previous_control_state_commit": "0ba4dcbb302dbc5dc1f479f6ef22425b07b94e31",
+  "previous_control_state_sha256": "b49390bc22d18ed38a2f26e6514d5fc35e7654b135ccb0923db59eff9a416853",
+  "request_id": "texas-state-expansion-phase0-0003",
+  "research_freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "stage1_control_authority_sha": "9678d11b35e64cd1f6cc07364a899bed8129fb5d",
+  "stage1_independent_proof": {
+    "path": ".remote-implementation/startups/texas-state/texas-state-expansion-startup-0003/stage1-independent-proof.json",
+    "sha256": "044986e6ebe8b7a02283ac5ceb8b1eea3cb85d39b3374bfccd92d49a12578499"
+  },
+  "stage1_independent_proof_sha256": "044986e6ebe8b7a02283ac5ceb8b1eea3cb85d39b3374bfccd92d49a12578499",
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "c57f1fb38941a59320760f2807c7ca5f2ff76ab6",
+  "venue_reconciliation": {
+    "path": ".remote-implementation/startups/texas-state/texas-state-expansion-startup-0003/venue-reconciliation.json",
+    "sha256": "b4b75c1304d5413bb4357a6474b4a1b2c0617f15f31368971983f800dbd226a9"
+  }
+}

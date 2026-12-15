@@ -1069,18 +1069,19 @@
     "north-texas-release-readiness-0001",
     "north-texas-release-preview-0001",
     "north-texas-release-gate2-0001",
-    "north-texas-release-production-0001"
+    "north-texas-release-production-0001",
+    "texas-state-expansion-phase0-0003"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:49455865289:1",
+  "active_operation": "EXPANSION_PHASE0",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "texas-state-expansion-phase0-0003",
+  "active_request_sha256": "7b6b4cd955bd998a2b5d856c5b741798d226d273aa8cda405f3d3d1c42784d68",
+  "active_school_key": "texas-state",
+  "active_target_branch": "data/texas-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2133,8 +2134,11 @@
     "request_id": "north-texas-release-production-0001",
     "school_key": "north-texas"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49455865289",
+  "lock_acquisition_request_commit": "1ad40487e955d1e11435ee9daa6e08c0f7536770",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
