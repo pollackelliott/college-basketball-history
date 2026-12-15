@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "texas-state-expansion-stage2-opponent-display-0002",
+  "school_key": "texas-state",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "8ab4fe3e81ec883d61212e77b7b68db274dea4ac",
+  "previous_control_state_sha256": "871df4d0db82e9d7b6506a80143c182d5db8288444d77554dcc50618a2cc2a1b",
+  "expected_protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "creation_provenance": {
+    "origin": "Texas State serialized Implementation succession",
+    "authorization": "Existing Control Center four-blocker recovery and exact PR 841 candidate rehearsal; fresh-verified census 0004 establishes only gustavus-adolphus and lakeland-wisconsin historical display conflicts. Exact census-bound four authorized name-field changes only; no historical changes or owner gate approval."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": true,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "stage2_current_main_refresh": false,
+    "venue_identity_maintenance": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "phase0_scope_supersession": false
+  },
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "341bb2f5fb88dcea335e3ad4e7c897d960c8a5b9",
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-stage2-census-0004/checkpoint-manifest.json",
+    "sha256": "53dadc981500b8c73e14025ffc722a9801955129056b076a72845d0653a23414"
+  },
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340"
+}
