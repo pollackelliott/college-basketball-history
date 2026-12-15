@@ -43,6 +43,27 @@ class AnnotationCloseoutTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             build_annotation_overrides("northwestern", rows)
 
+    def test_texas_state_expanded_strahan_guard_preserves_display(self):
+        rows = self.rows("texas-state")
+        before = build_annotation_overrides("texas-state", rows)
+        successor = next(row for row in rows if row["venue_id"] == "VEN-001008").copy()
+        successor.update(relationship_start="1982-1983", first_assigned_game="1982-11-30")
+        self.assertEqual(build_annotation_overrides("texas-state", [successor]), before)
+        self.assertEqual(before[0]["display_years"], "1982–Present")
+        self.assertEqual(before[0]["former_names"], ["Strahan Coliseum"])
+        for field, value in (
+            ("source_program_key", "other"), ("venue_id", "VEN-999999"),
+            ("venue_key", "other-gym"), ("canonical_name", "Wrong arena"),
+            ("aliases", "Wrong former name"), ("known_opened", "1981"),
+            ("relationship_type", "ALTERNATE_HOME"), ("relationship_start", "1981-1982"),
+            ("relationship_end", "2024-2025"), ("relationship_date_precision", "YEAR"),
+            ("first_assigned_game", "1982-11-29"), ("site_rule", "unrelated evidence"),
+        ):
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                build_annotation_overrides("texas-state", [dict(successor, **{field: value})])
+        with self.assertRaises(ValueError):
+            build_annotation_overrides("texas-state", [successor, successor.copy()])
+
     def test_unannotated_school_is_unchanged(self):
         self.assertEqual(build_annotation_overrides("alabama", self.rows("alabama")), [])
 

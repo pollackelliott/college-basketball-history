@@ -864,7 +864,10 @@ def verify_published_coverage(repo, school: str, *, required: bool = False,
     a = case["uncertain_inception_coverage"]
     source_raw = (package / "source-games.csv").read_bytes()
     sources = list(csv.DictReader(io.StringIO(source_raw.decode("utf-8-sig"), newline="")))
-    if assertion_rows is None:
+    # Only the exact registered reciprocal-publication extension requires the
+    # assertion store unconditionally. Preserve the ordinary no-receipt path,
+    # including synthetic and Research-phase repositories without assertions.
+    if assertion_rows is None and school in RECIPROCAL_PUBLICATION_AUTHORITY:
         from game_assertion_store import read_game_assertions
         _, assertion_rows = read_game_assertions(repo)
     original_pairs, admitted_pairs, receipt = reconcile_identity_disposition_coverage(

@@ -296,6 +296,8 @@ def generated_publication_scope_errors(
             # A generated document cannot self-authorize an alternative union,
             # even if its counts match. Final validation rebinds exact assertions.
             try:
+                if assertion_rows is None:
+                    _, assertion_rows = read_game_assertions(root)
                 verify_published_coverage(root, program_key, required=True,
                                           assertion_rows=assertion_rows, require_asserted=True)
                 seasons = defaultdict(list)
