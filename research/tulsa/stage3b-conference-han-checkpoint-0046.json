@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0046",
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS_CONFERENCE_HAN_TRANCHE",
+  "stage3a_complete": true,
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "parent_commit": "2233a5cc7762c8e7084f5f01035905a6fc3eaac3",
+  "parent_checkpoint_sha256": "161c193feb031066e2f7e20cbedef1a85a0263abcf9ebc106959c0f08ae3bd39",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "postseason_games": 160,
+  "conference_exact_venues": 96,
+  "conference_han_census": {
+    "AWAY": 12,
+    "HOME": 18,
+    "NEUTRAL": 54,
+    "UNKNOWN": 13
+  },
+  "conference_han_new_resolved": 17,
+  "conference_1977_locality_confirmed": "Amarillo, TX",
+  "conference_1977_exact_building_unconfirmed": true,
+  "postseason_site_remaining": 64,
+  "artifact": {
+    "filename": "tulsa-stage3b-conference-han-0046.zip",
+    "sha256": "69dabd4369abe37d00aee0dc881b4dfe3d57ab36aea5a75322863a4285b44498",
+    "bytes": 16071851,
+    "manifest_members": 69,
+    "ledger_sha256": "2db2fce5b50d4377e9f11cbed539a72f6dd09359f493ca18042b561a18b3e04f",
+    "status_sha256": "f0367ca38f286c954a834e7a1e7935251841a670c8277e7bc7bf3b5f73fa9b6c",
+    "han_queue_sha256": "529d4f50a5db166e3fc60d3bc55cf9bb7f36b4e68a755e2722ea0a242a94ac6b",
+    "evidence_sha256": "ee0509b5d7992f40cf3337c07280381b7939c5dbcbfcdd548ec2e1b49586e07c",
+    "conflict_sha256": "9ac90ecbc4c314992b48af17deb0cbd4a75f7b7a70c2f780f29b7fb2ee80c8ed",
+    "source_file_id": "file_00000000e3cc8212bffefd2beedbc9c1",
+    "library_file_id": "libfile_b369b6f5a05c81919a30e3263579443c",
+    "file_id": "file_00000000bcf48212834c2e52a9f5b2c2"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "b8a710b6c3999fda1b90eab53a27fb98732d8516ca147189961e4d915c7f4294",
+    "changed_rows": 17,
+    "unchanged_rows": 2815,
+    "unchanged_regular_season_rows": 2672,
+    "authoring_members_byte_preserved": 5,
+    "parent_manifest_verified": true,
+    "defects": []
+  },
+  "limits": "UAB 2009 score and Wichita State 2026 classification conflicts resolved from exact institutional evidence. Missouri State screenshot inaccessible; extracted institutional table inspected. Six pending conflict entries preserved, including Illinois State 1982 locality, Indiana State 1983 score and other source-reliability issues. No original score/date changes; no protected-main mutation. Library upload without roundtrip; permanent preflight outstanding.",
+  "next": "Continue exact remaining 13 conference H/A/N rows; adjudicate outstanding conflicts, then NCAA/NIT/other postseason. Existing authority persists."
+}
