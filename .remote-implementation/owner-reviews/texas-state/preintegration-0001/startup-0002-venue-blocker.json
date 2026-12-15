@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "status": "IDENTITY_DISPOSITIONS_PASS_PHASE0_VENUE_GUARD_BLOCKED",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "control_sha": "efd030a75cd1e1e0d8647a6af38c25212761ab0d",
+  "owner_authority_commit": "698e33a11959788700d05b84c7aea626be68eb0b",
+  "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+  "startup_id": "texas-state-expansion-startup-0002",
+  "phase0_request_id": "texas-state-expansion-phase0-0002",
+  "run_id": 49430796003,
+  "artifact_id": 16828452070,
+  "artifact_sha256": "8a66ef89ebb8fb748c74a0e6bf624b1a4e7f3a1d58aabc1d964173969b9a7f5d",
+  "independent_stage1": "INDEPENDENTLY_REPRODUCED_READ_ONLY_STAGE1",
+  "implementation_acceptance": "PASS",
+  "identity_counts": {
+    "REUSE_CANONICAL": 130,
+    "PROVISIONAL_NEW_CANONICAL": 1328,
+    "IDENTITY_REVIEW_BLOCKER": 0,
+    "DEFERRED_IDENTITY_CLAIM": 4
+  },
+  "population": {
+    "original_supplemental": 1462,
+    "admitted_supplemental": 1458,
+    "inherited": 1249,
+    "combined_admitted": 2707,
+    "historical_field_changes": 0
+  },
+  "blocker": {
+    "stop": "VENUE_IDENTITY_RECONCILIATION_REQUIRED:texas-state-strahan-gymnasium-1956",
+    "local": {
+      "key": "texas-state-strahan-gymnasium-1956",
+      "name": "Strahan Gymnasium",
+      "city": "San Marcos",
+      "state": "TX",
+      "opened": "1956",
+      "relationship_end": "1981-1982",
+      "frozen_support_id": "VEN-001",
+      "alias": "Men's Gym"
+    },
+    "registered": {
+      "key": "north-texas-mens-gym-1950",
+      "id": "VEN-001216",
+      "name": "Men's Gym (Snake Pit)",
+      "city": "Denton",
+      "state": "TX",
+      "opened": "1950-12-01",
+      "alias": "Men's Gym",
+      "alias_type": "HISTORICAL_OR_ALIAS"
+    },
+    "classification": "Existing guard deliberately blocks same-jurisdiction historical alias despite separate independently documented physical facilities. Existing explicit keyed-distinct action requires same locality and disjoint physical closing/opening chronology; not applicable without changing its contract.",
+    "recommended_scope": "Narrow hash-bound explicit disjoint physical-identity authorization for separately documented different-city facilities sharing a secondary historical alias. Retain existing ambiguous same-campus/locality safeguards; do not alter frozen rows, inherited registry identities or source semantics. Require exact candidate rehearsal and normal guarded merge."
+  },
+  "phase0_child_queued": false,
+  "tracked_basketball_mutation": false,
+  "owner_gate_1_approval": false,
+  "owner_gate_2_approval": false
+}
