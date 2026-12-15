@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0019",
+  "status": "STAGE3A1_WORKING_NOT_COMPLETE",
+  "parent_commit": "289ab2b5abd7d0aa687e0cef1c7d6e5fa825ef91",
+  "parent_checkpoint_sha256": "f3e1586786c75ab46f4fb0ce677ccd095ce45c37677a2adad6afa82d60fcd0e9",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3a0_complete": true,
+  "stage3a1_authorized": true,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "competitive_games": 3005,
+  "initial_queue": 39,
+  "resolved": 20,
+  "remaining": 19,
+  "resolved_site_counts": {
+    "HOME": 15,
+    "AWAY": 4,
+    "NEUTRAL": 1
+  },
+  "regular_season_site_census": {
+    "HOME": 1458,
+    "AWAY": 1196,
+    "NEUTRAL": 166,
+    "UNKNOWN": 19
+  },
+  "ledger_sha256": "e7f034531bfdb00b6f28cd38582671ff9acd107f35cb88e7fba9935bd0bea8af",
+  "material_findings": [
+    "Nine INTRUST Bank Arena home games confirmed by institutional downtown series and schedule; 2019 retrospective date typo for 2018 Southern Miss preserved.",
+    "Direct institutional schedule corroboration resolves five home/canonical contradictions, St Bonaventure away, San Jose State neutral, Drake and Tulsa away, UTRGV home, Wyoming away at Casper. Canonical evidence preserved.",
+    "Five remaining rows have conflicting target-school schedule evidence; preserve attempts and use next opponent institutional path, not repeated target lookup."
+  ],
+  "verification": "Exact predecessor bytes, all nine manifested members and CRC, unique 3005 IDs, exactly 20 site_type-only changes on authorized regular-season queue, all prior authoring bytes preserved. Working checkpoint, not permanent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a1-checkpoint-0019.zip",
+    "sha256": "26c0397e88d8e898951696cdb2f4808ad309e4c839e4d200b0314fc227af1f71",
+    "bytes": 61151514,
+    "manifested_members": 9,
+    "file_id": "file_00000000cf0082129365b0c0ad82775e",
+    "library_file_id": "libfile_ceabda17cdcc8191bfdcb58f7b751181"
+  },
+  "next": "Process exact 19-row residual queue under class-first bounded source hierarchy; do not repeat attempted target paths. Preserve unresolved where exhausted; permanent Stage 3A-1 completion and independent verification; stop at Stage 3A-2 authorization."
+}
