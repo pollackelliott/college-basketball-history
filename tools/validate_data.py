@@ -241,7 +241,7 @@ def resolved_assertion_venue_key(
 def generated_publication_scope_errors(
     program: dict[str, str],
     document: dict[str, Any],
-    *, repo_root=None, assertion_rows=None,
+    *, repo_root=None, assertion_rows=None, post_ingestion_school=None,
 ) -> list[str]:
     """Validate generated team JSON against publication and top-level authority.
 
@@ -287,7 +287,8 @@ def generated_publication_scope_errors(
                                           assertion_rows=assertion_rows)
         if (document.get("institutional_coverage_uncertainty") != proof
                 and not pending_coverage_projection_matches(
-                    root, program_key, program, document, proof, assertion_rows=assertion_rows)):
+                    root, program_key, program, document, proof, assertion_rows=assertion_rows,
+                    post_ingestion=post_ingestion_school == program_key)):
             errors.append(f"{program_key}: generated uncertain inception coverage differs from exact authority.")
         nonactive = set(proof["unestablished_activity_seasons"]) | set(proof["established_dormant_seasons"])
         if any(s.get("season_label") in nonactive for s in document.get("seasons", [])):
@@ -307,15 +308,23 @@ def generated_publication_scope_errors(
 
 
 def main() -> int:
-    if len(sys.argv) > 2:
-        print("Usage: python tools/validate_data.py [repository_root]")
-        return 2
-
-    repo_root = (
-        Path(sys.argv[1]).resolve()
-        if len(sys.argv) == 2
-        else Path(__file__).resolve().parents[1]
-    )
+    import argparse
+    parser = argparse.ArgumentParser()
+    parser.add_argument("repository_root", nargs="?", type=Path,
+                        default=Path(__file__).resolve().parents[1])
+    parser.add_argument("--post-ingestion-school", help=argparse.SUPPRESS)
+    parser.add_argument("--post-ingestion-plan", type=Path, help=argparse.SUPPRESS)
+    args = parser.parse_args()
+    if bool(args.post_ingestion_school) != bool(args.post_ingestion_plan):
+        parser.error("post-ingestion validation requires both target and sealed plan")
+    if args.post_ingestion_school:
+        if not re.fullmatch(r"[a-z0-9][a-z0-9-]*", args.post_ingestion_school):
+            parser.error("invalid post-ingestion target")
+        try:
+            ingest_school.load_sealed_plan_context(args.post_ingestion_plan, args.post_ingestion_school)
+        except ValueError as exc:
+            parser.error(str(exc))
+    repo_root = args.repository_root.resolve()
 
     canonical_path = repo_root / "data" / "canonical" / "games.csv"
     assertions_path = repo_root / "data" / "evidence" / "game-assertions.csv"
@@ -804,7 +813,8 @@ def main() -> int:
             errors.append(f"{team_json_path}: cannot validate generated scope: {exc}")
             continue
         errors.extend(generated_publication_scope_errors(
-            program, document, repo_root=repo_root, assertion_rows=assertion_rows))
+            program, document, repo_root=repo_root, assertion_rows=assertion_rows,
+            post_ingestion_school=args.post_ingestion_school))
 
     membership_keys = [
         f"{r.get('program_key', '')}::{r.get('season_label', '')}"

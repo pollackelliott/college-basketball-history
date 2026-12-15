@@ -2443,7 +2443,14 @@ def main() -> int:
         else repo_root / "tools" / "validate_data.py"
     )
     if validator.exists():
-        result = subprocess.run([sys.executable, str(validator), str(repo_root)])
+        validation_command = [sys.executable, str(validator), str(repo_root)]
+        # A sealed apply validates the freshly written historical layers before
+        # the permanent coordinator regenerates the public projection. The
+        # validator independently restricts this to exact receipt-bound evidence.
+        if sealed_identity_plan is not None:
+            validation_command.extend(["--post-ingestion-school", args.school_key,
+                                       "--post-ingestion-plan", str(args.identity_decisions.resolve())])
+        result = subprocess.run(validation_command)
         if result.returncode != 0:
             print()
             print("FAIL: files were written, but post-write validation failed.")

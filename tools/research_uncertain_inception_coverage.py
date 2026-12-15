@@ -489,7 +489,7 @@ def _receipt_display_reconstruction(root, school, initial, source_raw, receipt, 
 
 
 def reconcile_identity_disposition_coverage(repo, school, notes, source_raw, sources,
-                                            cutoff, *, assertion_rows=None):
+                                            cutoff, *, assertion_rows=None, require_asserted=False):
     """Reconstruct the exact original evidence population, not competitive games.
 
     Before publication the independently verified Integration Freeze binds
@@ -585,9 +585,18 @@ def reconcile_identity_disposition_coverage(repo, school, notes, source_raw, sou
             index[key].append(assertion)
     if any(index[(school, sid)] for sid in deferred):
         raise ValueError("UNCERTAIN_INCEPTION_DEFERRED_CLAIM_ASSERTED")
-    if not manifest:
+    if not manifest or require_asserted:
         # Published notes alone cannot authorize a new assertion. Every
         # admitted supplemental row must already have its own assertion.
+        if require_asserted:
+            # The post-write transaction must contain exactly the admitted
+            # supplemental assertion population, not merely a subset.
+            actual = Counter((a.get("source_game_id"), a.get("season_label"))
+                             for a in assertion_rows
+                             if a.get("source_program_key") == school
+                             and str(a.get("season_label", "")) <= cutoff)
+            if actual != Counter(active_pairs):
+                raise ValueError("UNCERTAIN_INCEPTION_POST_INGESTION_ASSERTION_POPULATION_MISMATCH")
         asserted = []
         for sid, season in active_pairs:
             hits = index[(school, sid)]
@@ -612,11 +621,13 @@ def reconcile_identity_disposition_coverage(repo, school, notes, source_raw, sou
 
 
 def pending_coverage_projection_matches(repo, school, program, document, proof, *,
-                                        assertion_rows=None):
-    """Permit only the exact predecessor JSON before supplemental ingestion.
+                                        assertion_rows=None, post_ingestion=False):
+    """Permit only the exact predecessor JSON at an explicit transaction boundary.
 
-    The caller has verified the receipt and exact Integration Freeze package.
-    This does not relax generated-data equality after ingestion.
+    Normal validation requires equality after supplemental ingestion. Only the
+    sealed ingestion subprocess can request the post-write/pre-build boundary;
+    that boundary also proves every admitted assertion and reciprocal binding.
+    Final gates never request it.
     """
     from pathlib import Path
     import subprocess
@@ -642,8 +653,17 @@ def pending_coverage_projection_matches(repo, school, program, document, proof, 
     if assertion_rows is None:
         from game_assertion_store import read_game_assertions
         _, assertion_rows = read_game_assertions(root)
-    if any(a.get("source_program_key") == school and a.get("source_game_id") in supplemental
-           for a in assertion_rows):
+    if post_ingestion:
+        source_raw = (root / "schools" / school / "source-games.csv").read_bytes()
+        sources = list(csv.DictReader(io.StringIO(source_raw.decode("utf-8-sig"), newline="")))
+        try:
+            reconcile_identity_disposition_coverage(
+                root, school, notes, source_raw, sources, cutoff,
+                assertion_rows=assertion_rows, require_asserted=True)
+        except ValueError:
+            return False
+    elif any(a.get("source_program_key") == school and a.get("source_game_id") in supplemental
+             for a in assertion_rows):
         return False
     base = manifest.get("protected_main_sha", "")
     if not re.fullmatch(r"[0-9a-f]{40}", base):

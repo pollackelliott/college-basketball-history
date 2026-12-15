@@ -393,6 +393,35 @@ class UncertainInceptionCoverageTests(unittest.TestCase):
                     assertion_rows=[{"source_program_key": self.school, "source_game_id": "G1"}]))
                 self.assertFalse(pending(root, self.school, program, {**document, "games": ["wrong"]},
                                          proof, assertion_rows=[]))
+            # Exact post-write/pre-build topology: all admitted supplemental
+            # assertions and the reciprocal binding are present, but public JSON
+            # is still byte-identical to the predecessor. Strict default rejects.
+            admitted_assertion = {"source_program_key": self.school, "source_game_id": "G1",
+                                  "canonical_game_id": "C1", "season_label": one["season_label"]}
+            reciprocal = {"source_program_key": "other", "source_game_id": "R1",
+                          "canonical_game_id": "C1", "assertion_id": "A1",
+                          "season_label": one["season_label"], "normalized_opponent_key": self.school}
+            full = [admitted_assertion, reciprocal]
+            with patch("subprocess.run", return_value=CompletedProcess([], 0, stdout=jb(document))):
+                self.assertFalse(pending(root, self.school, program, document, proof, assertion_rows=full))
+                self.assertTrue(pending(root, self.school, program, document, proof,
+                                        assertion_rows=full, post_ingestion=True))
+                for bad in ([], [admitted_assertion], [reciprocal], full + [admitted_assertion],
+                            full + [{**admitted_assertion, "source_game_id": "G2"}],
+                            full + [{**admitted_assertion, "source_game_id": "extra"}],
+                            [dict(admitted_assertion, canonical_game_id="wrong"), reciprocal],
+                            [admitted_assertion, dict(reciprocal, assertion_id="wrong")],
+                            [dict(admitted_assertion, season_label="1900-1901"), reciprocal]):
+                    self.assertFalse(pending(root, self.school, program, document, proof,
+                                             assertion_rows=bad, post_ingestion=True))
+                self.assertFalse(pending(root, self.school, {**program, "history_coverage_status": "wrong"},
+                                         document, proof, assertion_rows=full, post_ingestion=True))
+                self.assertFalse(pending(root, self.school, program, {**document, "games": ["wrong"]},
+                                         proof, assertion_rows=full, post_ingestion=True))
+                public_path.write_bytes(jb({**document, "games": ["wrong"]}))
+                self.assertFalse(pending(root, self.school, program, document, proof,
+                                         assertion_rows=full, post_ingestion=True))
+                public_path.write_bytes(jb(document))
             # A frozen full-ledger hash plus receipt reconstructs exact original
             # evidence after only the permanent historical display sync.
             import subprocess
