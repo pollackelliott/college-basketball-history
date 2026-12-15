@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0011",
+  "status": "TOOLING_MERGED_VERIFIED_AUTHORITY_PR_SUBMITTED",
+  "parent_commit": "7e738062c79bf5fdce7221cb7d14017e5eb8d24d",
+  "artifact_checkpoint": "0008",
+  "artifact_sha256": "3dd82d0f9381f128990bfa27c0b32cbe5ea84b9cf6e8c777540e6626ac2fe894",
+  "tooling_pr": 837,
+  "tooling_head": "e901c78b696002834a2b2ae37ace528163460a22",
+  "tooling_merge": "be3f176ffc26b7c22b0e38344fee5d022d09e373",
+  "tooling_merge_parents": [
+    "23be42b53d7a50237214d20bc98bd71107e7f27c",
+    "e901c78b696002834a2b2ae37ace528163460a22"
+  ],
+  "tooling_merge_tree": "397fcdfe6d2e27c80868877ff5a94a43d95bb95b",
+  "tooling_merge_verification": "PASS",
+  "protected_main_sha": "be3f176ffc26b7c22b0e38344fee5d022d09e373",
+  "control_sequence": 1029,
+  "control_commit": "f11bec9315b8cb054a694b7845258059ebc7aae3",
+  "authority_pr": 839,
+  "authority_head": "b1e772a6815237d003d15fea98730951b009776b",
+  "authority_registry_blob": "e3724786fa541d5d944b0992f73383b29b94f378",
+  "authority_case": "One additive Wichita State case; six prior cases unchanged",
+  "candidate_sha256": "484bfe8f38aba97814a49d41432406885a57a9bb319d55f5224d755ac1ba32b0",
+  "original_candidates": 3006,
+  "competitive_games": 3005,
+  "owner_authority_unchanged": true,
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "ci": [
+    {
+      "id": 49460995949,
+      "name": "Opponent identity tooling validation",
+      "status": "in_progress",
+      "conclusion": null,
+      "url": "https://github.com/pollackelliott/college-basketball-history/actions/runs/49460995949"
+    }
+  ],
+  "next": "Confirm exact-head applicable CI; reauthenticate reserved safe merge window, guarded merge authority PR #839, independently verify exact parents/tree and unchanged other authority. Run permanent Stage 1 closeout and independent verification using merged registry. Stop at Stage 2 authorization."
+}
