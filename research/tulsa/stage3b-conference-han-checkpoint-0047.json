@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0047",
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS_CONFERENCE_HAN_TRANCHE",
+  "stage3a_complete": true,
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "parent_commit": "da63063c51a08ceb77a7b5fba83cdd7418552447",
+  "parent_checkpoint_sha256": "69dabd4369abe37d00aee0dc881b4dfe3d57ab36aea5a75322863a4285b44498",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "postseason_games": 160,
+  "conference_exact_venues": 96,
+  "conference_han_census": {
+    "AWAY": 12,
+    "HOME": 23,
+    "NEUTRAL": 60,
+    "UNKNOWN": 2
+  },
+  "conference_han_new_resolved": 11,
+  "conference_1977_locality_confirmed": "Amarillo, TX",
+  "conference_1977_exact_building_unconfirmed": true,
+  "postseason_site_remaining": 64,
+  "artifact": {
+    "filename": "tulsa-stage3b-conference-han-0047.zip",
+    "sha256": "3101a75554a5b3e4763f112b41a7cd4954b783bcd16692be0b7b8d331d77d2a8",
+    "bytes": 16082140,
+    "manifest_members": 74,
+    "ledger_sha256": "1d9ede99de932424ef124d9dc15cb2f3affa9f512d2d28a782281cb8efc8717c",
+    "status_sha256": "31a071142e6596b658650eeb000d25c4588af5e545c491ab8536f3ad8f3208f1",
+    "han_queue_sha256": "e0576e014465132ff21ebefd2271625448d7d8282cde72ae34e5edf385337cac",
+    "evidence_sha256": "cef3c51a1a0b3ad1e7159ffec91e43622fcae731a7b3b4d113a8d595d5b3c77e",
+    "conflict_sha256": "406213ae4eb695b5bdffc92aa414bbab27a1585f81b8b630ca13723479f3d7b5",
+    "source_file_id": "file_0000000052908212b4f554042e0fae39",
+    "library_file_id": "libfile_46fba5e14cc481918d2088119d82e29b",
+    "file_id": "file_00000000118c8212bcaee094ba7d2028"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "947f2de2c4f01bbd7352e69bfe2024b4ff1b633cbe3aecd1a5809169032f8765",
+    "changed_rows": 11,
+    "unchanged_rows": 2821,
+    "unchanged_regular_season_rows": 2672,
+    "authoring_members_byte_preserved": 5,
+    "parent_manifest_verified": true,
+    "defects": []
+  },
+  "limits": "Contemporary Tulsa archived season-sheet screenshots support H/A/N classifications. Illinois State historical championship box score extracted; screenshot inaccessible. March 4 1990 SIU date corroborated but original March 5 remains pending authorized correction; Indiana State 1983 reciprocal score conflict retained with original 108–84 corroborated by Tulsa contemporary sheet. No date/score mutations. 1983-84 and 1997-98 Tulsa PDF retrieval unavailable; exact two remaining rows preserved. Library upload without roundtrip; permanent preflight outstanding. No protected-main mutation.",
+  "next": "Complete remaining two conference H/A/N rows; preserve score/date conflicts and 1977 exact-building uncertainty, then NCAA/NIT/other postseason. Existing authority persists."
+}
