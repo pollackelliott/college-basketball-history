@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0009",
+  "status": "EXACT_HEAD_CI_PASS_CONTROL_CENTER_MERGE_HOLD",
+  "parent_commit": "d8ec479294bef181f4268dff2476b0f75b1369fa",
+  "artifact_checkpoint": "0008",
+  "artifact_sha256": "3dd82d0f9381f128990bfa27c0b32cbe5ea84b9cf6e8c777540e6626ac2fe894",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "tooling_pr": 837,
+  "tooling_head": "e906dc0002b288e3353fa27a7549496d28c3d970",
+  "mergeable_state": "clean",
+  "ci": {
+    "49436047449": "success",
+    "49436047425": "success",
+    "49436047484": "success",
+    "49436047452": "success",
+    "49436047453": "skipped"
+  },
+  "original_candidates": 3006,
+  "competitive_games": 3005,
+  "owner_authority_unchanged": true,
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "merge_hold": "Control Center must coordinate safe protected-main window with Texas State exclusive Implementation.",
+  "next": "After coordination releases hold, reauthenticate main and exact PR head/checks, guarded merge and independent parent/tree proof, then exact school authority serialization and permanent Stage 1 closeout."
+}
