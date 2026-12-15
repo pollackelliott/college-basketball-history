@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "kind": "TEXAS_STATE_PREINTEGRATION_OWNER_REVIEW_RECEIPT",
+  "status": "OWNER_APPROVED_PENDING_EXPLICIT_CONTROL_CENTER_AUTHORIZATION_AND_ASSERTION_AUTHENTICATION",
+  "school_key": "texas-state",
+  "owner_statement": "Approved. Proceed",
+  "approval_scope": "All ten recommendations in the exact presented pre-Integration review; identity-only assignments and evidence-only deferrals; no historical field changes",
+  "review_sha256": "9b30a4daf0a3a388cff340e39b045d9b9da9f03e6c5c449d404bfc9afde02118",
+  "review_git_blob": "d8546275e5b3775e57c269af0caef888ca6fa51d",
+  "observed_protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "observed_control_sha": "bd02da9bd93c7752fb84cd80cfca0a85362fc6ee",
+  "research_freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+  "research_checkpoint": "d0d9a76e747256d00ddca794a03da2f5ba88f82b",
+  "failed_startup_run": 49422422678,
+  "diagnostics_sha256": "67ca553756d4f900bea55325fe123ed6185a952b1913e9223ff005c49aae728e",
+  "counts": {
+    "original_supplemental_claims": 1462,
+    "proposed_admitted_supplemental_claims": 1458,
+    "proposed_deferred_claims": 4,
+    "proposed_identity_only": 6,
+    "inherited": 1249,
+    "proposed_combined_admitted_source_games": 2707
+  },
+  "approved_assignments": [
+    {
+      "source_game_id": "TXST-EXP-S1-000039",
+      "canonical_game_id": "CBBG-0228595",
+      "disposition": "IDENTITY_ONLY_ADMINISTRATIVE"
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000040",
+      "canonical_game_id": "CBBG-0228596",
+      "disposition": "IDENTITY_ONLY_ADMINISTRATIVE"
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000048",
+      "canonical_game_id": "CBBG-0228604",
+      "disposition": "IDENTITY_ONLY"
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000155",
+      "canonical_game_id": "CBBG-0228712",
+      "disposition": "IDENTITY_ONLY"
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000178",
+      "canonical_game_id": "CBBG-0059057",
+      "disposition": "IDENTITY_ONLY"
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000357",
+      "canonical_game_id": "CBBG-0059245",
+      "disposition": "IDENTITY_ONLY"
+    }
+  ],
+  "approved_deferrals": [
+    "TXST-EXP-S1-000021",
+    "TXST-EXP-S1-000130",
+    "TXST-EXP-S1-000131",
+    "TXST-EXP-S1-000358"
+  ],
+  "control_center_exception_authorized": false,
+  "reciprocal_assertions_authenticated": false,
+  "owner_gate_1_approval": false,
+  "owner_gate_2_approval": false,
+  "executable": false
+}
