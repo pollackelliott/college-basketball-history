@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0051",
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS_OTHER_POSTSEASON_COMPLETE",
+  "stage3a_complete": true,
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "parent_commit": "a2441926cb39420bd6ca56b8cc55a572ba14f22c",
+  "parent_checkpoint_sha256": "dedf166b2d37c1fbdb5b0d169c42a00b80244699bc053d3b45bfde9cc09c0e30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "postseason_games": 160,
+  "conference_exact_venues": 96,
+  "conference_han_complete": true,
+  "ncaa_exact_venues": 28,
+  "ncaa_han_pending_conflict": 1,
+  "nit_exact_venues": 26,
+  "nit_han_census": {
+    "HOME": 11,
+    "AWAY": 6,
+    "NEUTRAL": 9
+  },
+  "other_postseason_exact_venues": 9,
+  "other_postseason_han_census": {
+    "HOME": 5,
+    "AWAY": 2,
+    "NEUTRAL": 2
+  },
+  "postseason_exact_venues": 159,
+  "postseason_site_remaining": 1,
+  "artifact": {
+    "filename": "tulsa-stage3b-other-postseason-0051.zip",
+    "sha256": "f01d21d739ae656630e3d2ddf6db046d734d7815b794a1dd0d3bbf204e7984c6",
+    "bytes": 16130755,
+    "manifest_members": 95,
+    "ledger_sha256": "3ad2c82639b96f16ea0b4d2ec387417dbd19a68e9e100ecf365f515d099eed09",
+    "status_sha256": "5777d7833cc1f06fe456298d57d3dadd7fbe5e25e236abb2f8ecc6c0c088ad2e",
+    "queue_sha256": "1e782d11af09b8d669747e829295f1d00251eaf7fb5bdbfc51d367978244427f",
+    "evidence_sha256": "7c5c793874b47a58839a6d8a89584b30e8b5302753f1fbb8a2aeaddd0d293450",
+    "conflict_sha256": "0aacadf433ccb74d945c29b2dc6d25fc27653e4c562625a7ebcb46cd05d4a4a1",
+    "source_file_id": "file_00000000eae882129499f902504cca44",
+    "library_file_id": "libfile_183e35df8c1c819189e972c500a95cef",
+    "file_id": "file_000000003e588212a34cf4592721d5c6"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "0f5791cfda12dec38f29b7a6cbab7a8431bb794d98e000c157786ddff6c1f30c",
+    "changed_rows": 10,
+    "unchanged_rows": 2822,
+    "unchanged_regular_season_rows": 2672,
+    "authoring_members_byte_preserved": 5,
+    "parent_manifest_verified": true,
+    "defects": []
+  },
+  "limits": "1921 Oregon newspaper and official Spalding guide PDF screenshots inaccessible; extracted text inspected. Wright State official box score screenshot inspected. Pan American retrospective Norman/neutral contradicted by contemporary evidence and preserved. No date/score changes or protected-main mutation. Library upload without roundtrip. Permanent preflight outstanding.",
+  "next": "Consolidate outstanding historical conflicts including 1987 Oklahoma NCAA H/A/N and 1977 exact-building residual; complete Stage 4 authoring integration and permanent preflight under applicable authority."
+}
