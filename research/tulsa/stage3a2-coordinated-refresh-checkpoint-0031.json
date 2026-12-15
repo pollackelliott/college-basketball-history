@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0031",
+  "stage": "STAGE_3A2",
+  "status": "COORDINATION_RELEASED_REFRESHED_CI_PENDING",
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "parent_commit": "d5d12f5b9029635faa830b1b6aa2e23dc93d787e",
+  "protected_main_sha": "d5afefb96b150297b1be99c1a92017e26960e25e",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "card_approved": true,
+  "approved_model_sha256": "092030ab3cd8a5fd8ec8abd4be5c44380dcc03730fa56df1d1cff7906ea05d2b",
+  "approved_preview_sha256": "72cd9f04f9f437fb0b99fac7110ee652ea5222daa48318a3b4c4d8759060cf9d",
+  "competitive_games": 2832,
+  "home_buildings_assigned": 1305,
+  "researched_unresolved_buildings": 2,
+  "tenure_relationships": 14,
+  "card_entries": 12,
+  "unchanged_research_artifact": {
+    "checkpoint": "0030",
+    "filename": "tulsa-stage3a2-refreshed-candidate-0030.zip",
+    "sha256": "f6f5f16ef029894ad907f7ba2fe854e95a3923f7da910cc9439dc191b9f94693",
+    "library_file_id": "libfile_ed671a1cbadc819199f020f023eecf4b"
+  },
+  "coordination": {
+    "conditional_release_satisfied": true,
+    "wichita_pr837_merge": "be3f176ffc26b7c22b0e38344fee5d022d09e373",
+    "wichita_pr839_merge": "d5afefb96b150297b1be99c1a92017e26960e25e",
+    "wichita_stage1_closeout_commit": "0e418ee2b07af84147e43b4bd2294889eba16965",
+    "texas_state_control_sha": "f11bec9315b8cb054a694b7845258059ebc7aae3",
+    "lifecycle_state": "IDLE",
+    "transaction_state": "COMPLETE",
+    "recovery_required": false,
+    "pending_continuation": null,
+    "require_reauthentication_before_merge": true
+  },
+  "pr": {
+    "number": 838,
+    "head": "1297a82bcdbb2aae584c9f26f24f93b65f0c1fe8",
+    "prior_head": "7706a2e4ee56a7b4a950e44bde65c0a18af4ba93",
+    "base": "d5afefb96b150297b1be99c1a92017e26960e25e",
+    "mergeable": true,
+    "merged": false,
+    "changed_paths": [
+      "tools/home_chronology_contract.py",
+      "tests/test_home_chronology_contract.py",
+      "tools/ci_stage2_rehearsal_scope.py",
+      "tests/test_ci_rehearsal_scope_and_binding.py"
+    ],
+    "tool_blob": "b74a249ebebd33c132ab59f8859eb762ce88cb3a",
+    "test_blob": "9736078410050cfa863a24147057c5de1dd41284",
+    "routing_blob": "26d7aae6a2a9c8ffbd287d3c057d8d9fb3d0860e",
+    "routing_test_blob": "0497c6d8ea49bc4bc5ec35af65bb525720492ecd",
+    "prior_ci": "four PASS",
+    "new_ci": "not visible at bounded observation"
+  },
+  "limits": "Only exact protected-base binding changed in the routing helper. The other three candidate blobs and approved historical evidence are unchanged; six intervening main paths are disjoint from the four candidate paths. Prior candidate proof preserved, no claim of fresh exact-head CI or permanent closeout. No new ZIP necessary for this coordination-only checkpoint.",
+  "next": "Authenticate all new exact-head CI checks and safe control state, guarded merge, independent exact parents/tree and permanent chronology/Stage 3A-2 verification. Stop before Stage 3A-3. No new owner approval."
+}
