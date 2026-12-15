@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0016",
+  "status": "STAGE2_ALL_ROWS_WORKING_IDENTITIES_FINAL_VALIDATION_PENDING",
+  "parent_commit": "4a43210e22624f3dd99368040bf62421fb3b8e27",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage1_complete": true,
+  "stage2_authorized": true,
+  "stage2_complete": false,
+  "stage3a0_authorized": false,
+  "parent_checkpoint_sha256": "4a47951b793df5d01f64163856155ee4e0e963d979a79c3ce198d82d48227a99",
+  "competitive_games": 3005,
+  "original_candidates": 3006,
+  "opponent_labels": 400,
+  "working_identity_keys": 348,
+  "newly_addressed_rows": 10,
+  "unresolved_rows": 0,
+  "working_key_rows": 3005,
+  "material_findings": [
+    "1910 Oklahoma Christian identity established as Phillips University predecessor by contemporaneous reciprocal AAU guide 18–34 loss to Fairmount; modern 1973 opponent remains separate. Location conflict preserved.",
+    "Tonkawa technology school identified as Northern Oklahoma College predecessor; Wichita series expands Belvedere Union and New England National Bank of Kansas City; Kansas Historical Society identifies Ke-Nash-A; FAL Mexico City existing key supported by contemporary and base sources; Wentworth Military Academy distinct from Wentworth Institute."
+  ],
+  "verification": "Exact predecessor bytes, 23 manifested members and ZIP CRC verified; all 3005 original ledger rows and carried authority preserved. PDF screenshots unavailable; extracted institutional and contemporary AAU tables inspected. Working identities only, not final Stage 2 acceptance.",
+  "artifact": {
+    "filename": "wichita-state-stage2-checkpoint-0016.zip",
+    "sha256": "28bf8d140f4e4e31339d712f791b2e83b868d164f92126a4a81ea728199a96cd",
+    "bytes": 49979604,
+    "manifested_members": 23,
+    "file_id": "file_0000000075c08212a0293dbff9568c90",
+    "library_file_id": "libfile_dab1ed5333688191ae1061dac1f4fa09"
+  },
+  "next": "Validate complete working crosswalk against immutable-base D1/display authority, supported source notation, authoring capsule and independent Stage 2 closeout; retain temporal split and FAL crosswalk uncertainty. No new site research or main mutation."
+}
