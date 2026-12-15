@@ -215,5 +215,104 @@ class GonzagaAcceptedLegacyChronologyTests(unittest.TestCase):
         self.assertEqual(report["status"], "BLOCKED")
 
 
+class ApprovedTulsaInterimChronologyTests(unittest.TestCase):
+    def setUp(self):
+        common = ("Tulsa 2026-27 media guide named home courts and exact season populations; "
+                  "https://tulsahurricane.com/news/2021/3/15/tulsa-hurricane-on-this-date")
+        osustats = ("; https://okstate.com/documents/download/2015/5/18/"
+                    "http_www_okstate_com_photos_schools_okst_sports_m_baskbl_auto_pdf__gnotes_Tulsa_12-08-10.pdf#page=5")
+        # The approved 0028 relationship identity and source evidence are literal,
+        # independent fixtures, not values derived from the validator allowlist.
+        specs = [
+            ("tulsa-harwell-gym", "Harwell Gymnasium", "PRIMARY_HOME", "1921-01-14", "1934-03-02", common),
+            ("tulsa-central-high-historic-gym", "Central High School Gymnasium", "SHARED_INTERIM_HOME", "1930-31", "1937-38", common + osustats),
+            ("tulsa-coliseum", "Tulsa Coliseum", "SHARED_INTERIM_HOME", "1931-32", "1932-33", common),
+            ("tulsa-coliseum", "Tulsa Coliseum", "SHARED_INTERIM_HOME", "1934-35", "1934-35", common),
+            ("tulsa-coliseum", "Tulsa Coliseum", "SHARED_INTERIM_HOME", "1937-38", "1937-38", common),
+            ("tulsa-cascia-hall-gym", "Cascia Hall Gymnasium", "SHARED_INTERIM_HOME", "1936-37", "1937-38", common),
+            ("tulsa-newblock-fieldhouse", "Newblock Fieldhouse", "SHARED_INTERIM_HOME", "1938-39", "1940-41",
+             common + osustats + "; https://texashistory.unt.edu/ark:/67531/metapth168201/m1/4/"),
+            ("tulsa-webster-high-gym", "Webster High School Gymnasium", "SHARED_INTERIM_HOME", "1938-39", "1938-39", common),
+            ("tulsa-rogers-high-gym", "Will Rogers High School Gymnasium", "INTERIM_HOME", "1940-41", "1946-47", common),
+        ]
+        self.rows = [row(start, end, source_program_key="tulsa", venue_key=key,
+                         venue_id="", canonical_name=name, city="Tulsa", state="OK",
+                         relationship_type=role, source_basis=evidence,
+                         relationship_date_precision="EXACT" if i == 0 else "SEASON",
+                         site_rule="SOURCE_PROGRAM_HOME")
+                     for i, (key, name, role, start, end, evidence) in enumerate(specs)]
+        self.expected = [relationship_identity(r) for r in self.rows]
+
+    def report(self, rows=None, expected=None, school="tulsa", registered=False):
+        return principal_chronology_report(
+            school, self.rows if rows is None else rows,
+            expected_relationships=self.expected if expected is None else expected,
+            require_registered=registered)
+
+    def test_exact_interim_overlap_population_and_distinct_roles(self):
+        result = self.report()
+        self.assertEqual(result["status"], "MECHANICALLY_READY", result["errors"])
+        self.assertEqual(result["principal_relationship_count"], 9)
+        roles = [r["display_role"] for r in result["projection"]]
+        self.assertEqual(roles.count("primary"), 1)
+        self.assertEqual(roles.count("shared_interim"), 7)
+        self.assertEqual(roles.count("interim"), 1)
+        self.assertEqual(result["unresolved_overlap_pairs"], [])
+        self.assertEqual([r["display_years"] for r in result["projection"][2:5]],
+                         ["1931–1933", "1934–1935", "1937–1938"])
+        self.assertEqual(len(project_primary_rows("tulsa", self.rows, require_registered=False)), 1)
+        for r in result["projection"]:
+            if r["display_role"] != "primary":
+                self.assertEqual(r["annotation_role"], r["display_role"])
+
+    def test_registered_rebase_preserves_roles_and_evidence(self):
+        keys = {k: "VEN-%06d" % (i + 1)
+                for i, k in enumerate(sorted({r["venue_key"] for r in self.rows}))}
+        registered = [dict(r, venue_id=keys[r["venue_key"]],
+                           games_currently_assigned="12") for r in self.rows]
+        self.assertEqual(self.report(registered, registered=True)["status"], "MECHANICALLY_READY")
+        self.assertEqual(self.report(registered[:-1], registered=True)["status"], "BLOCKED")
+
+    def test_changed_interim_authority_is_not_accepted(self):
+        for field, value in [
+            ("source_basis", "unreviewed evidence"), ("canonical_name", "another building"),
+            ("city", "another city"), ("state", "TX"), ("site_rule", "NEUTRAL"),
+            ("relationship_start", "1929-30"), ("relationship_end", "1938-39"),
+            ("relationship_type", "INTERIM_HOME"), ("venue_key", "unapproved-key"),
+        ]:
+            with self.subTest(field=field):
+                changed = [dict(r) for r in self.rows]
+                changed[1][field] = value
+                self.assertEqual(self.report(changed)["status"], "BLOCKED")
+                # Even a newly self-declared population cannot grant approval.
+                self.assertEqual(self.report(changed, [relationship_identity(r) for r in changed])["status"], "BLOCKED")
+
+    def test_changed_primary_evidence_does_not_authorize_overlap(self):
+        changed = [dict(r) for r in self.rows]
+        changed[0]["source_basis"] = "changed primary evidence"
+        report = self.report(changed)
+        self.assertEqual(report["status"], "BLOCKED")
+        self.assertTrue(any("unsupported principal tenure overlap" in e for e in report["errors"]))
+
+    def test_unapproved_primary_overlap_still_fails(self):
+        extra = dict(self.rows[0], venue_key="other-arena", canonical_name="Other arena",
+                     relationship_start="1931", relationship_end="1933",
+                     relationship_date_precision="YEAR")
+        changed = self.rows + [extra]
+        self.assertEqual(self.report(changed, [relationship_identity(r) for r in changed])["status"], "BLOCKED")
+
+    def test_cannot_generalize_to_another_school_or_same_facility_overlap(self):
+        other = [dict(r, source_program_key="other") for r in self.rows]
+        self.assertEqual(self.report(other, [relationship_identity(r) for r in other], school="other")["status"], "BLOCKED")
+        changed = self.rows + [dict(self.rows[2], relationship_end="1933-34")]
+        self.assertEqual(self.report(changed, [relationship_identity(r) for r in changed])["status"], "BLOCKED")
+
+    def test_duplicate_and_per_game_promotion_rejected(self):
+        changed = self.rows + [dict(self.rows[2])]
+        self.assertEqual(self.report(changed)["status"], "BLOCKED")
+        occasional = dict(self.rows[2], relationship_type="PER_GAME_ACCEPTED_HOME_ASSIGNMENT")
+        self.assertEqual(project_primary_rows("tulsa", [occasional], strict=True, require_registered=False), [])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -483,6 +483,20 @@ all evidence, and replay both component and ordinary validators during
 independent verification. Supported partial scores still require independent
 outcome evidence; accepted preference or ambiguous score alone is insufficient.
 
+A distinct `UNRESOLVED_SEASON_POPULATION_ELIGIBILITY_EXCLUSION` blocker may
+close only through the optional COMPOSED_COVERAGE_V2
+`season_population_nonadmissions` evidence and registry array and exact
+`season_population_nonadmission` blocker partition. Bind the exact season,
+original candidate census hash, owner-disposition URL and manifested owner
+approval hash, and at least two manifested literal source assertions. The
+population must have no individually identified original candidate or admitted
+competitive game in that season, no established recognized varsity eligibility
+or competitive game count, no remaining actionable leads, and no assertion of
+zero varsity activity or no basketball played. Do not infer a varsity aggregate
+from competing source assertions. Preserve all original evidence and the
+validated population in the closeout and independent replay. Existing
+individual-game exclusions and legacy compositions retain their safeguards.
+
 For Boise State only, the exact owner-approved Mountain West 2024–25 and
 2025–26 annual records, supported by Boise Athletics' reported 441–346 junior-
 college aggregate, qualify as institutional-accounting equivalent authority
