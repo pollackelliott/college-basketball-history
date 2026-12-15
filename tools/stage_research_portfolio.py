@@ -2141,7 +2141,8 @@ def rebase_venues(
                     "new venue identity requires venue_key and canonical_name: "
                     f"{local}"
                 )
-            if (explicit_action == "REGISTER_DISTINCT_KEYED_IDENTITY"
+            if (explicit is not None
+                    and explicit_action == "REGISTER_DISTINCT_KEYED_IDENTITY"
                     and explicit.get("cross_city_alias_separation")):
                 from venue_reference import cross_city_alias_registration_note
                 chosen["notes"] = cross_city_alias_registration_note(local, chosen, explicit)
