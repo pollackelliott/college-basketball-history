@@ -584,6 +584,7 @@ def _audit_candidate(
     _aggregate_blocker_ids: frozenset[str] | None = None,
     _accounting_blocker_ids: frozenset[str] = frozenset(),
     _exclusion_blocker_ids: frozenset[str] = frozenset(),
+    _season_population_ids: frozenset[str] = frozenset(),
     _active_seasons: dict[str, Any] | None = None,
     _unestablished_activity_ids: frozenset[str] = frozenset(),
     _uncertain_inception: dict[str, Any] | None = None,
@@ -782,7 +783,7 @@ def _audit_candidate(
     if not isinstance(class_a, list) or not isinstance(class_b, list):
         defects.append("INVALID_CLASS_COLLECTION")
         class_a, class_b = [], []
-    if not class_a and not class_b and not (_accounting_blocker_ids or _exclusion_blocker_ids):
+    if not class_a and not class_b and not (_accounting_blocker_ids or _exclusion_blocker_ids or _season_population_ids):
         defects.append("NO_EARLY_HISTORY_UNCERTAINTY_DECLARED")
 
     census_by_season = {
@@ -987,6 +988,10 @@ def _audit_candidate(
                     or gid or season not in _uncertain_inception["unestablished_activity_seasons"]):
                     defects.append("COMPOSITION_UNESTABLISHED_ACTIVITY_MISMATCH")
                 continue
+            if bid in _season_population_ids:
+                if blocker.get("class") != "UNRESOLVED_SEASON_POPULATION_ELIGIBILITY_EXCLUSION" or gid:
+                    defects.append("COMPOSITION_SEASON_POPULATION_BLOCKER_MISMATCH")
+                continue
             if bid in _exclusion_blocker_ids:
                 if blocker.get("class") != "UNRESOLVED_COMPETITIVE_ELIGIBILITY_EXCLUSION":
                     defects.append("COMPOSITION_EXCLUSION_BLOCKER_CLASS_MISMATCH")
@@ -1005,7 +1010,7 @@ def _audit_candidate(
         elif season not in class_a_seasons and gid not in class_b_ids:
             defects.append(f"UNRELATED_STAGE1_BLOCKER:{index}")
     if composed and (seen_a != class_a_seasons or seen_b != class_b_ids
-                     or not (_aggregate_blocker_ids | _accounting_blocker_ids | _exclusion_blocker_ids | _unestablished_activity_ids) <= seen_ids
+                     or not (_aggregate_blocker_ids | _accounting_blocker_ids | _exclusion_blocker_ids | _season_population_ids | _unestablished_activity_ids) <= seen_ids
                      or not set(_active_seasons or {}) <= class_a_seasons):
         defects.append("COMPOSITION_UNCERTAINTY_BLOCKER_POPULATION_MISMATCH")
     if len(blockers) != int(
