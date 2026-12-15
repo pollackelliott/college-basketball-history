@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0041",
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS_CONFERENCE_SHARED_REFERENCE_PASS_COMPLETE",
+  "stage3a_complete": true,
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "parent_commit": "f14d18a205f25d62c39e6a0beece2167aa9258bb",
+  "parent_checkpoint_sha256": "a0f7a82738dfc97afb70517215f78498c56359ffebcdafe8b9f2494ecefb88f6",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "postseason_games": 160,
+  "conference_tournament_games": 97,
+  "conference_exact_shared_reference_venues": 80,
+  "conference_venue_remaining": 17,
+  "postseason_site_remaining": 80,
+  "conference_matched_site_classification_preserved": {
+    "UNKNOWN": 75,
+    "AWAY": 5
+  },
+  "reference": {
+    "snapshot_blob": "efa131053d3a5e34e67169a1048fda7f403e297e",
+    "workbook_sha256": "156a88311c2d76159dd22edd22c13a2b6cb422ec626745d6f9e183200fed80e0"
+  },
+  "artifact": {
+    "filename": "tulsa-stage3b-conference-shared-reference-0041.zip",
+    "sha256": "6637b1ca3870543957824bb2709b8a8cdd76cc1ec5f2a7bfc317bd810be1b11d",
+    "bytes": 16033813,
+    "manifest_members": 45,
+    "ledger_sha256": "58e87c76e99da8af9e443f0324a000e134ba71c2fa1966d6f2418a163b33d647",
+    "status_sha256": "ee51942e6f650df111c0588d795aa276d0214bac43cae5fabc9656ec45470f93",
+    "queue_sha256": "70ef92a679805b5c4ea530cb7613aeae9191460223a93356ecc41961e0a09b9a",
+    "evidence_sha256": "ca86201b4f505ab7035726a446aa92226fe7115832e4b18d5bb8882b8051f002",
+    "source_file_id": "file_00000000e3a4821289c6a5f15e76edd9",
+    "library_file_id": "libfile_a764819986fc8191a8fd65160a57b880",
+    "file_id": "file_000000004b3c82128a20d7a73c6e9906"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "722f1a14735b49bbc7b6fe73f15265bddc4a7af4cee31e1885500c76a0cbf6a0",
+    "all_parent_manifest_members_hash_verified": true,
+    "all_original_fields_preserved": true,
+    "changed_postseason_rows": 80,
+    "unchanged_regular_season_rows": 2672,
+    "authoring_members_byte_preserved": 5,
+    "defects": []
+  },
+  "limits": "Venue evidence only, not H/A/N disposition. Shared-reference 1977 conflict and early campus-site exceptions retained, no historical override. Venue authoring integration remains outstanding. Structural verification and ZIP readback, Library upload without roundtrip; no permanent Stage 4 preflight or protected-main mutation.",
+  "next": "Resolve 17 conference venue residuals and independent H/A/N, then NCAA, NIT and other postseason evidence, authoring and permanent preflight. Existing Stage 3B authority persists."
+}
