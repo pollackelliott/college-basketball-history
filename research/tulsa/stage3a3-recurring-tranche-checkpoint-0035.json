@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0035",
+  "stage": "STAGE_3A3",
+  "status": "IN_PROGRESS_TIER2_RECURRING_TRANCHE_1_COMPLETE",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "parent_commit": "8890a0bba98bc43c538b4e64cce9d11dce707c7f",
+  "protected_main_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "regular_season_neutral": 179,
+  "tier1_complete_preserved": 57,
+  "tier2": {
+    "exact_buildings_resolved": 22,
+    "complete_event_editions": 10,
+    "partial_event_editions": 1,
+    "remaining_modern": 22,
+    "remaining_historical": 78
+  },
+  "artifact": {
+    "filename": "tulsa-stage3a3-recurring-tranche-0035.zip",
+    "sha256": "725f0f10b9de8f3846dbf22a53a106b7915887cc9a5c541d4a65f26deff24c57",
+    "bytes": 14369628,
+    "manifest_members": 22,
+    "ledger_sha256": "be6e56ec3b12c3b42b9fdba86d811b8861dfddf00ba3948ccbb59ba70d05394b",
+    "status_sha256": "339dec2be0ba105e98bfa1397ce72c96207a594e0dbc3be4b43d12434f5295ff",
+    "queue_sha256": "6351f7c6eb1cd04621db0aeb15c7b5ebe02087720bce6046c8a6bb4a1b791654",
+    "evidence_sha256": "6f868dba04346183c167579455a0a7c690c8d419208cd23bf9b0334fc829b479",
+    "unfinished_leads_sha256": "256e5dc328226dbf700564dbad78328c5f52f03d6a29aa0197c2b96e764d7323",
+    "source_file_id": "file_000000005ba8820c91c0b46befd327db",
+    "library_file_id": "libfile_f4339626f65481919beb4e27a6969d34",
+    "file_id": "file_00000000c980820c8f69eb1f510416d9"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "27ac62eb18868a6e8961ee8f1d3f097cd35f8cc12cd7e5fe11e7d5f0171b338c",
+    "unchanged_rows": 2810,
+    "unchanged_non_neutral_rows": 2653,
+    "authoring_members_preserved": 5,
+    "defects": []
+  },
+  "limits": "Research write-through verified against exact parent. Not independent historical corroboration. Physical registry normalization remains deferred; Hawaii Kahuku/Laie conflict and unfinished 1999/2002/2008 leads serialized. No renewed HOME research, no owner decision or protected-main mutation.",
+  "next": "Continue Tier 2 from exact residual and unfinished leads; no repeat completed evidence. Stop before Tier 3 modern one-offs."
+}
