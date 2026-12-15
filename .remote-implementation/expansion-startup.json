@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_EXPANSION_STARTUP",
-  "startup_id": "texas-state-expansion-startup-0001",
-  "phase0_request_id": "texas-state-expansion-phase0-0001",
+  "startup_id": "texas-state-expansion-startup-0002",
+  "phase0_request_id": "texas-state-expansion-phase0-0002",
   "school_key": "texas-state",
   "expected_protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
   "target_branch": "data/texas-state-onboarding",
@@ -13,7 +13,7 @@
     "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
     "transport": {
       "kind": "git_base64_parts",
-      "commit_sha": "24d79d2118542ab80d6728ec08180e7bf28a3d44",
+      "commit_sha": "89a0a1b2d78d48481c8fe3c02a7bd7ee2e939b49",
       "path_prefix": ".remote-implementation/inputs/texas-state-expansion-startup-0001/research-freeze.zip.b64.part",
       "part_count": 12,
       "sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525"
@@ -21,6 +21,43 @@
   },
   "creation_provenance": {
     "origin": "Texas State serialized Implementation lane",
-    "authorization": "Control Center authorization: acquire exclusive serialized Implementation; recover independently verified Research Freeze 0075 and execute permanent All-History expansion; owner Proceed and Continue. Checkpoint d0d9a76e747256d00ddca794a03da2f5ba88f82b."
+    "authorization": "Explicit Control Center authorization to execute exact ten approved dispositions, checkpoint 6fc9c44b51aaffb61eacb7aac0bd379ce5cc4c21; authenticated packet 698e33a11959788700d05b84c7aea626be68eb0b; no historical field changes or implied owner gates."
+  },
+  "owner_correction": {
+    "authority_kind": "CONTROL_CENTER_OWNER_APPROVED_EXPANSION_IDENTITY_DISPOSITIONS_V1",
+    "school_key": "texas-state",
+    "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+    "sha256": "307af26c94b0af075fcf7f053a0c3f5dd68b668e24863bd80811d240caa3a1bd",
+    "owner_checkpoint_sha256": "307af26c94b0af075fcf7f053a0c3f5dd68b668e24863bd80811d240caa3a1bd",
+    "approval_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+    "approval_checkpoint_commit": "698e33a11959788700d05b84c7aea626be68eb0b",
+    "approval_checkpoint_git_blob": "3125943cbe1b4870acd2b1f3ceca11e58b4870ff",
+    "path": ".remote-implementation/owner-reviews/texas-state/preintegration-0001/authorized-dispositions.json",
+    "approved_identity_source_ids": [
+      "TXST-EXP-S1-000039",
+      "TXST-EXP-S1-000040",
+      "TXST-EXP-S1-000048",
+      "TXST-EXP-S1-000155",
+      "TXST-EXP-S1-000178",
+      "TXST-EXP-S1-000357"
+    ],
+    "deferred_source_ids": [
+      "TXST-EXP-S1-000021",
+      "TXST-EXP-S1-000130",
+      "TXST-EXP-S1-000131",
+      "TXST-EXP-S1-000358"
+    ],
+    "approved_source_game_ids": [
+      "TXST-EXP-S1-000021",
+      "TXST-EXP-S1-000039",
+      "TXST-EXP-S1-000040",
+      "TXST-EXP-S1-000048",
+      "TXST-EXP-S1-000130",
+      "TXST-EXP-S1-000131",
+      "TXST-EXP-S1-000155",
+      "TXST-EXP-S1-000178",
+      "TXST-EXP-S1-000357",
+      "TXST-EXP-S1-000358"
+    ]
   }
 }
