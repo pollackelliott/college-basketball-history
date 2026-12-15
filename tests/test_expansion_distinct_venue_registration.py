@@ -217,6 +217,67 @@ class DistinctKeyedPhysicalVenueTests(unittest.TestCase):
         self.assertEqual(m, preview)
         self.assertEqual(meta["mappings"], replay["mappings"])
 
+    def cross_city(self):
+        self.incumbent["city"] = "Other City"
+        self.incumbent["opened"] = "1925"
+        self.mapping["expected_conflicting_global_opened"] = "1925"
+        self.mapping["expected_conflicting_global_row_sha256"] = sha(self.incumbent)
+        checkpoint = "a" * 40
+        self.mapping["resolution_basis"] += " " + checkpoint
+        self.mapping["cross_city_alias_separation"] = {
+            "authority_checkpoint": checkpoint,
+            "expected_registered_name": self.incumbent["display_name"],
+            "expected_registered_city": self.incumbent["city"],
+            "expected_registered_state": self.incumbent["state"],
+            "local_evidence_basis": self.local["source_basis"],
+            "registered_evidence_basis": self.incumbent["source_basis"],
+        }
+
+    def test_cross_city_exact_authority_preserves_distinct_identities_and_local_alias(self):
+        self.cross_city()
+        mapping, _ = self.load()
+        self.assertEqual(venue_guard_census(
+            [self.local], [self.incumbent], self.aliases, mapping
+        )["blocker_count"], 0)
+        school, registry, names, _ = rebase_venues(
+            "example", [dict(self.local)], [dict(self.incumbent)],
+            [dict(x) for x in self.aliases], venue_reconciliation=mapping,
+            source_games=self.sources,
+        )
+        self.assertEqual(school[0]["aliases"], self.local["aliases"])
+        self.assertNotEqual(school[0]["venue_id"], self.incumbent["venue_id"])
+        self.assertEqual(registry[0], self.incumbent)
+        self.assertEqual(names[:len(self.aliases)], self.aliases)
+
+    def test_cross_city_geography_alone_and_stale_authority_fail(self):
+        self.cross_city()
+        original = copy.deepcopy(self.mapping)
+        del self.mapping["cross_city_alias_separation"]
+        with self.assertRaises(WorkflowError):
+            self.load()
+        for field, value in (
+            ("authority_checkpoint", "b" * 40),
+            ("expected_registered_city", "Wrong City"),
+            ("expected_registered_name", "Wrong Hall"),
+            ("registered_evidence_basis", ""),
+            ("local_evidence_basis", self.incumbent["source_basis"]),
+        ):
+            self.mapping.clear()
+            self.mapping.update(copy.deepcopy(original))
+            self.mapping["cross_city_alias_separation"][field] = value
+            with self.subTest(field=field), self.assertRaises(WorkflowError):
+                self.load()
+
+    def test_cross_city_does_not_authorize_additional_ambiguous_alias(self):
+        self.cross_city()
+        mapping, _ = self.load()
+        third = dict(self.incumbent, venue_id="VEN-000600",
+                     venue_key="third-building", city="Third City")
+        alias = dict(self.aliases[1], venue_id=third["venue_id"])
+        result = venue_guard_census([self.local], [self.incumbent, third],
+                                    self.aliases + [alias], mapping)
+        self.assertGreater(result["blocker_count"], 0)
+
     def test_without_explicit_authority_remains_blocked(self):
         result = venue_reconciliation_inventory(
             [self.local], [self.incumbent], self.aliases

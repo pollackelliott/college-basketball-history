@@ -130,7 +130,7 @@ def main():
     id_lists = re.findall(r"(?m)^EXPANSION_CANDIDATE_EXPECTED_IDS=([A-Za-z0-9_-]+(?:,[A-Za-z0-9_-]+)*)\s*$", body)
     require(len(controls) == len(id_lists) == 1, "EXACT_CANDIDATE_BINDINGS_REQUIRED")
     control = controls[0]
-    expected_ids = id_lists[0].split(",")
+    expected_ids = [] if id_lists[0] == "NONE" else id_lists[0].split(",")
     require(len(expected_ids) == len(set(expected_ids)), "DUPLICATE_EXPECTED_IDS")
     residual_specs = re.findall(r"(?m)^EXPANSION_CANDIDATE_EXPECTED_RESIDUAL_IDS=([A-Za-z0-9_-]+(?:,[A-Za-z0-9_-]+)*)\s*$", body)
     require(len(residual_specs) <= 1, "DUPLICATE_RESIDUAL_SPEC")
@@ -172,8 +172,35 @@ def main():
             "STARTUP_TRANSPORT_NOT_IMMEDIATE_PREDECESSOR")
     state = json.loads(git("show", control + ":.remote-implementation/control-state.json").stdout)
     require_startup_idle_control(state)
-    require(not intent.get("owner_correction") and not intent.get("venue_reconciliation"),
-            "SIDECAR_STARTUP_NOT_SUPPORTED_BY_THIS_NARROW_REHEARSAL")
+    # Replay an existing accepted identity-disposition sidecar byte-for-byte,
+    # rather than inventing a replacement approval. A separately reachable
+    # hash-bound venue authority may be supplied for the candidate-only proof.
+    if intent.get("owner_correction") is not None:
+        require(disposition_ref is None, "DUPLICATE_DISPOSITION_AUTHORITY")
+        disposition_ref = intent["owner_correction"]
+        validate_disposition_reference(disposition_ref, school=meta["school_key"],
+                                       freeze_sha=meta["research_freeze_sha256"])
+        disposition_raw = git("show", meta["transport_commit"] + ":" + disposition_ref["path"],
+                              text=False).stdout
+        require(hashlib.sha256(disposition_raw).hexdigest() == disposition_ref["sha256"],
+                "EXISTING_DISPOSITION_HASH_MISMATCH")
+        disposition_packet = json.loads(disposition_raw)
+    require(not intent.get("venue_reconciliation"),
+            "DUPLICATE_OR_UNSUPPORTED_VENUE_AUTHORITY")
+    venue_commit = body_value(body, "EXPANSION_CANDIDATE_VENUE_COMMIT", "[0-9a-f]{40}")
+    venue_raw = None
+    if venue_commit is not None:
+        venue_path = body_value(body, "EXPANSION_CANDIDATE_VENUE_PATH", "[A-Za-z0-9_./-]+", required=True)
+        venue_blob = body_value(body, "EXPANSION_CANDIDATE_VENUE_BLOB", "[0-9a-f]{40}", required=True)
+        venue_digest = body_value(body, "EXPANSION_CANDIDATE_VENUE_SHA256", "[0-9a-f]{64}", required=True)
+        require(venue_path.startswith(".remote-implementation/") and ".." not in venue_path,
+                "VENUE_APPROVAL_PATH_INVALID")
+        git("fetch", "--no-tags", "origin", venue_commit)
+        require(git("rev-parse", venue_commit + ":" + venue_path).stdout.strip() == venue_blob,
+                "VENUE_APPROVAL_BLOB_MISMATCH")
+        venue_raw = git("show", venue_commit + ":" + venue_path, text=False).stdout
+        require(hashlib.sha256(venue_raw).hexdigest() == venue_digest,
+                "VENUE_APPROVAL_HASH_MISMATCH")
     git("update-ref", "refs/remotes/origin/remote-control", control)
     require(git("merge-base", "--is-ancestor", meta["target_sha"], main_sha,
                 check=False).returncode == 0, "TARGET_PREDECESSOR_NOT_IN_MAIN")
@@ -194,6 +221,10 @@ def main():
             ref_path.write_bytes(canonical_json_bytes(disposition_ref))
             sidecar_kwargs = dict(owner_correction_path=owner_path, owner_correction_reference=disposition_ref)
             stage1_sidecar_kwargs = dict(owner_correction_path=owner_path, owner_correction_reference_path=ref_path)
+        if venue_raw is not None:
+            candidate_venue = scratch / "venue-reconciliation.json"
+            candidate_venue.write_bytes(venue_raw)
+            sidecar_kwargs["venue_reconciliation_path"] = candidate_venue
         _run_stage1(**kw, output=a, **stage1_sidecar_kwargs)
         report = _run_stage1(**kw, output=b, **stage1_sidecar_kwargs)
         _require_deterministic_stage1(a, b)
