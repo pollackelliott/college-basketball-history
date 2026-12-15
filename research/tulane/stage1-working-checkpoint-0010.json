@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE1",
+  "checkpoint_sequence": 10,
+  "stage1_complete": false,
+  "status": "BOUNDED_CONVERGENCE_CANDIDATE_ELIGIBLE_PERMANENT_MERGE_HOLD",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "observed_protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "parent_checkpoint_commit": "c0e489b5e51acecad655235a2511bf79ff2f1218",
+  "artifact": {
+    "filename": "tulane-stage1-checkpoint-0010.zip",
+    "sha256": "2b3886871e667e3f9413134cfcd03813ca347068330aee57323a6358f35e9bbb",
+    "bytes": 558012,
+    "manifest_sha256": "d6c652f8a210c74cdbf5a469ec59e6785fc7696abdbb37ecbc7a011f870fa674",
+    "manifest_members": 12,
+    "ledger_sha256": "1d26718bd56235587877d0d54645fb1f680784b5c05bc231aef8ce1e692bea1b",
+    "census_sha256": "dcc6022dc015b5e265ce71cba7d6cf33395f0fd58c8e652fd68a91ed5f239279",
+    "parent_zip_sha256": "42a03ba227c22cd4ac578cea866bbe760a35d50312880f32d8f8e2ee284071c8",
+    "library_file_id": "libfile_266a873f8c8c8191b09493fbe89c2305",
+    "library_backing_file_id": "file_0000000097388212af9ad404fe2b3928",
+    "library_path": "/tulane-stage1-checkpoint-0010.zip",
+    "verification": "Exact independently materialized Library bytes equal original; manifest and nested parent verified; ledger and census byte-identical to 0007; repeat exact candidate audit on recovered copy yielded identical report."
+  },
+  "authority": {
+    "owner_approval": "Owner approves bounded historical convergence for the three source-acknowledged unidentified 1914–15 games under the existing Stage 1 counted-gap contract.",
+    "contract_git_blob": "3fa74e9ee23e07206c2dc4c197299a7d3c0c174f",
+    "bounded_research": "Accessible institutional, contemporary yearbook and obvious reciprocal paths converged without new identities; specific February 1915 newspaper lead remains uninspected; no claim of full archive inspection or historical absence; no repeated inaccessible searches.",
+    "archive_inspection_certified": false
+  },
+  "identified_games": 2729,
+  "unidentified_games_not_added": 3,
+  "rows_added": 0,
+  "rows_removed": 0,
+  "rows_modified": 0,
+  "candidate_audit": {
+    "pr": 843,
+    "head_sha": "a999deb2e6c5ac7e78ce8d8476d3a96e61d4928a",
+    "tool_git_blob": "a6f7211a9735ed0f0c1cddc3c90c40557ba2f822",
+    "runtime_bytes": 16083,
+    "runtime_verification": "Exact Git blob SHA-1 recomputed before executing unchanged candidate auditor",
+    "exit_code": 0,
+    "report_status": "ELIGIBLE_FOR_SOURCE_ACKNOWLEDGED_COVERAGE_GAP",
+    "defects": [],
+    "report_path": "research/tulane/stage1-candidate-audit-0010.json",
+    "report_commit": "9ce8b53cf45c13c3ad7d03f900c56eb7dee3a8f7",
+    "report_git_blob": "eb8f5287d412be0df0eb138d20dd47b26653b871",
+    "report_sha256": "0f674a1fe698a6b459a7d5f00e3f0764da10d6324401fedcb149baf49b00b278",
+    "permanent_audit": false
+  },
+  "remaining_dependencies": [
+    "Control Center release of PR #843 merge hold after Texas State Implementation; refresh candidate against authenticated current main, required CI and guarded merge, independent exact merge verification.",
+    "Run installed permanent auditor against exact 0010 checkpoint; serialize separately hashed closeout successor preserving original parent, ledger/census and terminal debt; independent Stage 1 closeout verification before Stage 2.",
+    "Full binary GitHub transport unavailable through current connector; verified persistent Library copy remains recoverable."
+  ],
+  "next_bounded_operation": "Retain merge hold; resume only at authorized protected-main coordination boundary. No renewed research or repeated candidate rehearsal unless exact runtime changes."
+}
