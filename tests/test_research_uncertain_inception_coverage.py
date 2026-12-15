@@ -507,5 +507,63 @@ class UncertainInceptionCoverageTests(unittest.TestCase):
         self.assertEqual(report[1]["target_ids_absent_from_publication"], ["C3"])
 
 
+    def test_exact_owner_approved_reciprocal_publication_union(self):
+        school = "texas-state"
+        case = coverage.RECIPROCAL_PUBLICATION_AUTHORITY[school]
+        counts = {"1919-1920": 1, "1921-1922": 14, "1928-1929": 17, "1930-1931": 17}
+        proof = {k: case[k] for k in ("coverage_payload_sha256", "identity_disposition_receipt_sha256")}
+        proof.update(identified_game_count=sum(counts.values()), deferred_evidence_claim_count=4,
+                     season_positions=[{"season_label": s, "activity_disposition": coverage.ACTIVE,
+                                        "identified_game_count": n, "competitive_game_count": None}
+                                       for s, n in counts.items()])
+        rows, seasons = [], {s: [] for s in counts}
+        for season, n in counts.items():
+            for i in range(n):
+                gid = f"target-{season}-{i}"
+                rows.append({"source_program_key": school, "source_game_id": gid,
+                             "canonical_game_id": gid, "season_label": season})
+                seasons[season].append({"canonical_game_id": gid})
+        for season, gid, opponent, date, score, other_score, result, source, assertion in case["games"]:
+            rows.append({"source_program_key": opponent, "source_game_id": source,
+                         "assertion_id": assertion, "canonical_game_id": gid,
+                         "season_label": season, "normalized_opponent_key": school})
+            seasons[season].append({"canonical_game_id": gid, "opponent_key": opponent,
+                                    "game_date": date, "team_score": score,
+                                    "opponent_score": other_score, "result": result})
+        projected = coverage.bind_reciprocal_publication_accounting(school, proof, rows)
+        self.assertEqual((projected["identified_game_count"], projected["canonical_publication_game_count"],
+                          projected["reciprocal_only_game_count"]), (49, 60, 11))
+        self.assertEqual(projected["deferred_evidence_claim_count"], 4)
+        self.assertEqual([p["canonical_publication_game_count"] for p in projected["season_positions"]],
+                         [6, 17, 19, 18])
+        check = coverage.require_uncertain_publication_game_counts
+        check(school, projected["season_positions"], seasons, rows)
+        for modified in (rows[:-1], rows + [rows[-1]], rows[:-1] + [dict(rows[-1], assertion_id="wrong")],
+                         rows + [dict(rows[-1], source_program_key=school, source_game_id="deferred")]):
+            with self.assertRaises(ValueError):
+                coverage.bind_reciprocal_publication_accounting(school, proof, modified)
+        for key in ("coverage_payload_sha256", "identity_disposition_receipt_sha256"):
+            with self.assertRaises(ValueError):
+                coverage.bind_reciprocal_publication_accounting(school, {**proof, key: "wrong"}, rows)
+        for change in (
+            lambda x: x["1919-1920"].pop(),
+            lambda x: x["1919-1920"].append({"canonical_game_id": "unauthorized"}),
+            lambda x: x["1919-1920"][-1].update(canonical_game_id="unauthorized"),
+            lambda x: x["1919-1920"][-1].update(team_score=99),
+            lambda x: x["1919-1920"].__setitem__(0, x["1919-1920"][-1]),
+        ):
+            bad = copy.deepcopy(seasons)
+            change(bad)
+            with self.assertRaises(ValueError):
+                check(school, projected["season_positions"], bad, rows)
+        with self.assertRaises(ValueError):
+            check(school, projected["season_positions"], seasons, rows[1:])
+        tampered = copy.deepcopy(projected["season_positions"])
+        tampered[0]["canonical_publication_game_count"] += 1
+        with self.assertRaises(ValueError):
+            check(school, tampered, seasons, rows)
+        self.assertEqual(coverage.bind_reciprocal_publication_accounting("unregistered", proof, rows), proof)
+
+
 if __name__ == "__main__":
     unittest.main()

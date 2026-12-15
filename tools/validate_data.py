@@ -281,6 +281,7 @@ def generated_publication_scope_errors(
         from pathlib import Path
         from research_uncertain_inception_coverage import (
             verify_published_coverage, pending_coverage_projection_matches,
+            require_uncertain_publication_game_counts,
         )
         root = repo_root or Path(__file__).resolve().parents[1]
         proof = verify_published_coverage(root, program_key, required=True,
@@ -290,6 +291,20 @@ def generated_publication_scope_errors(
                     root, program_key, program, document, proof, assertion_rows=assertion_rows,
                     post_ingestion=post_ingestion_school == program_key)):
             errors.append(f"{program_key}: generated uncertain inception coverage differs from exact authority.")
+        if (document.get("institutional_coverage_uncertainty") == proof
+                and "reciprocal_publication_authority_sha256" in proof):
+            # A generated document cannot self-authorize an alternative union,
+            # even if its counts match. Final validation rebinds exact assertions.
+            try:
+                verify_published_coverage(root, program_key, required=True,
+                                          assertion_rows=assertion_rows, require_asserted=True)
+                seasons = defaultdict(list)
+                for game in document.get("games", []):
+                    seasons[game["season_label"]].append(game)
+                require_uncertain_publication_game_counts(
+                    program_key, proof["season_positions"], seasons, assertion_rows)
+            except ValueError as exc:
+                errors.append(str(exc))
         nonactive = set(proof["unestablished_activity_seasons"]) | set(proof["established_dormant_seasons"])
         if any(s.get("season_label") in nonactive for s in document.get("seasons", [])):
             errors.append(f"{program_key}: nonactive or unestablished position represented as a season record.")
