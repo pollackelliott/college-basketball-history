@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0032",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "0b4ace5bed67b381311795f63ddc8c40fb160133",
+  "parent_checkpoint_sha256": "b5da21b5612e7b865d353d6f5cd004bd2831f173a10e87a60a34777b099eac96",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 142,
+  "historical_building_review": 139,
+  "new_building_assignments": 3,
+  "assignment_modes": {
+    "explicit_reciprocal_venue": 2,
+    "contemporary_venue_reservation": 1
+  },
+  "ledger_sha256": "13d7f08e1a2daee0dd9a78fc078e98c91166c8b4ec8f7d4ce9803e1adc6e8244",
+  "material_findings": [
+    "Northwestern Oklahoma State institutional results, PDF page 198, explicitly identify Henrion for January 4 and 5 1929; exact reversed scores 33–36 and 27–43. Screenshot inspected.",
+    "Phog Allen papers RG 66/13/3 box 4 folder 51 contain Wichita athletic director's Forum reservation and agreed February 3 1941 date correspondence. Both institutional series confirm played date and score. Prior non-authoritative Henrion lead contradicted; working assignment based on documented reservation rather than a postgame arena report. Original PDF inaccessible, institutional OCR inspected.",
+    "Four 1941–42 nonconference correspondence transcripts checked for Forum; no explicit arena evidence identified for February 2 1942. 1946 Northwestern Oklahoma State reciprocal row confirms city and score only. Both remain active, no broader overlap default."
+  ],
+  "verification": "Working structural PASS: exact predecessor hash, 24 manifest entries and CRC verified; all 3005 IDs unique; exactly three authorized HOME-only venue-field changes, all other fields unchanged; original predecessor ZIP embedded verbatim; new ZIP CRC and 25 member hashes/lengths verified, ledger reread and exact HOME status census checked. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0032.zip",
+    "sha256": "b8c69fe4a28b05f4c6612e9e8108143b6a364c0f0f4841e0e5317ae8adbb7fca",
+    "bytes": 67402249,
+    "manifested_members": 25,
+    "file_id": "file_0000000030bc82129cbdb24a7af067f3",
+    "library_file_id": "libfile_d75ad6aab4888191beb3c20782f99156"
+  },
+  "next": "Converge remaining 139 games with bounded coherent source families; preserve 1942 Kansas lead and 1946 NWOSU city-only evidence. Avoid repeat archive discovery; no new principal tenure inferred. Card review and independent closeout remain. No protected-main mutation or Stage 3A-3."
+}
