@@ -47,6 +47,16 @@ def _count_missing(note: str) -> int | None:
                               re.IGNORECASE)
     patterns = (
         re.compile(rf"{items}\s+(?:(?:is|are)\s+)?missing\b", re.IGNORECASE),
+        # A source can state the exact number of remaining games for which
+        # information is unavailable without using the word "missing".
+        # Keep the literal clause narrow: no aggregate, scheduled-game count,
+        # or unquantified archival statement may establish a missing game.
+        re.compile(
+            rf"(?:^|[.!?]\s+|\()\s*information\s+for\s+(?:the\s+)?remaining\s+"
+            rf"(?P<items>{count_token}\s+games?)\s+(?:is\s+)?not\s+available"
+            r"(?=\s*(?:[.!?)]|$))",
+            re.IGNORECASE,
+        ),
         re.compile(
             rf"{items}\s+(?:vs\.?|versus|against)\s+"
             r"(?:unknown|unidentified|unnamed)\s+(?:teams?|opponents?)\b",
