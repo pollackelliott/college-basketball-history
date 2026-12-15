@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0037",
+  "stage": "STAGE_3A3",
+  "status": "IN_PROGRESS_TIER2_COMPLETE",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "parent_commit": "be7f2d72fb9dd102d5c229d0113d9b7b4d823e1b",
+  "parent_checkpoint_sha256": "72c3d39f0a87a849bcd7153babeae10e42c7bd8f41c2973bfff592afc56a2d02",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "regular_season_neutral": 179,
+  "tier1_complete_preserved": 57,
+  "tier2": {
+    "status": "COMPLETE",
+    "exact_buildings_resolved": 37,
+    "terminal_modern_building_debt": 5,
+    "remaining_recurring": 0
+  },
+  "neutral_downstream_complete": 94,
+  "neutral_dispositioned": 99,
+  "remaining_modern": 2,
+  "remaining_historical": 78,
+  "artifact": {
+    "filename": "tulsa-stage3a3-tier2-complete-0037.zip",
+    "sha256": "d1bd421babfd9e9649c90b2948a0c933341ca036749f3a178a981ad983c5b9c1",
+    "bytes": 14854711,
+    "manifest_members": 27,
+    "ledger_sha256": "fb37bd3e62a46fd495131d757c0e5d78710b85f736a1ebe47bc45849d24ed042",
+    "status_sha256": "dccfde41463f7a5b52a5a4f83534230739b320b43ad723eb1e1e591e52f33646",
+    "queue_sha256": "3098b5fec7d704b103771722eda1362b86999d947caf848909441edaae04448a",
+    "terminal_debt_sha256": "796e58cb72e0480645118929e4cd6bedca56ef83287099e8183257e69b6416e4",
+    "source_file_id": "file_00000000c23882129a424c93fe8f1c47",
+    "library_file_id": "libfile_9d929016abec8191b839ab4fe91675df",
+    "file_id": "file_00000000ac688212b4ed2a2d3b94b7ed"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "4eab1e6a64bfc26033a2dbab64a42d7605896f6f7857e3855cce89bb06510e31",
+    "parent_manifest_members": 25,
+    "changed_rows": 5,
+    "unchanged_rows": 2827,
+    "unchanged_non_neutral_rows": 2653,
+    "authoring_members_preserved": 5,
+    "defects": []
+  },
+  "limits": "Five terminal researched partials retain supported locality and unaccepted candidate building. Exact secondary schedules support candidates but direct authoritative building confirmation unavailable. Newspaper access restriction and inaccessible official box score documented. No new building assignment, registry normalization, HOME/card change or protected-main mutation. Structural verification only; Library upload succeeded, no roundtrip claimed.",
+  "next": "Tier 3: two modern isolated neutral games (TULSA-S1-2001-007 and TULSA-S1-2025-011), then checkpoint before historical location-enrichment tier. Existing authority persists."
+}
