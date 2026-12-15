@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0044",
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS_CONFERENCE_HAN_TRANCHE",
+  "stage3a_complete": true,
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "parent_commit": "ade3920f9ba9982c5329dcc7be2453f437e84806",
+  "parent_checkpoint_sha256": "883c4a4c5ccf18363f904e5aeb3f1df118d7b759d676c2ec35b4bb42e44c0907",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "postseason_games": 160,
+  "conference_exact_venues": 96,
+  "conference_han_census": {
+    "AWAY": 12,
+    "HOME": 12,
+    "NEUTRAL": 22,
+    "UNKNOWN": 51
+  },
+  "conference_han_new_resolved": 23,
+  "conference_1977_locality_confirmed": "Amarillo, TX",
+  "conference_1977_exact_building_unconfirmed": true,
+  "postseason_site_remaining": 64,
+  "artifact": {
+    "filename": "tulsa-stage3b-conference-han-0044.zip",
+    "sha256": "093908aec72e7e271401b362aa79c4836e2ace5b6f06f1f88be4504eb0aefbca",
+    "bytes": 16053686,
+    "manifest_members": 59,
+    "ledger_sha256": "4fcff020284dfc22fcf4a0e24f2e1f7ff36a84438c80c0c01258c1e0d92eba78",
+    "status_sha256": "fdf67a5542605183e9a4edc6ad9ef37ba01e318454987e2ca2cf031234978c74",
+    "han_queue_sha256": "0591e0ca0eb05753406671688f0f70818dcff1100e2323e53bb4743c230cf41f",
+    "evidence_sha256": "0e1426f7da26078149157a1c789c21edb8b55e0e5664e9acdac0a4a2cf83a9f4",
+    "source_file_id": "file_0000000070888212ab9374adbc759bef",
+    "library_file_id": "libfile_78406c2a26908191987184936cbaffc2",
+    "file_id": "file_00000000c854821292346e9224fa8bcf"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "9094591d8799e7a7c5d8e57d2c5265b4bcf5c12bd0b06c1f8fda8600936df02d",
+    "changed_rows": 23,
+    "unchanged_rows": 2809,
+    "unchanged_regular_season_rows": 2672,
+    "authoring_members_byte_preserved": 5,
+    "defects": []
+  },
+  "limits": "21 exact accepted published reciprocals plus two exact institutional site classifications. 2015 Houston game conflicting target opponent-history HOME and reciprocal NEUTRAL; remains unknown. Incorrect institution schedule retrievals rejected. Library upload without roundtrip; permanent preflight outstanding. No protected-main mutation.",
+  "next": "Continue exact 51-row conference H/A/N queue; adjudicate Houston conflict; then NCAA/NIT/other postseason. Existing authorization persists."
+}
