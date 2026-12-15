@@ -1,55 +1,59 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "texas-state-expansion-stage2-gate1-fill-0001",
-  "school_key": "texas-state",
-  "operation": "STAGE2_GATE1_FILL",
-  "previous_control_state_commit": "5140fa761261d946d6242983388e7105cf2dcbe8",
-  "previous_control_state_sha256": "4c125507fd320c90dd866f7a4280acb1a045c4519c6de0ad828a522bdf509b9f",
-  "expected_protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
-  "creation_provenance": {
-    "origin": "Verified Texas State Owner Gate 1 proposal 0003, control sequence 1042, consolidated 82-decision review.",
-    "authorization": "Owner explicitly replied Approved. Proceed to exact consolidated Gate 1 recommendation map. Authorizes fill through independently verified sealed apply, subject to all ordinary pre-seal and site safeguards; no Gate 2 or release authority."
-  },
+  "approved_plan_hash_preview": "e7be00d26a9a9db898101a3e4b9555ae0bc9b5775af36c953b8f1caf016019ab",
   "authority": {
-    "owner_gate_1": true,
+    "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
     "phase0": false,
+    "phase0_scope_supersession": false,
     "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
     "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": true,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": true
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
   },
-  "target_branch": "data/texas-state-onboarding",
-  "target_sha": "bb57230d4079e78c34cf4db48c832a255919ae2c",
-  "stage2_proposal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-stage2-proposal-0003/checkpoint-manifest.json",
-    "sha256": "de3130e149ff508a0c79d9b4e914c382015e991efba2601c3ec8bc48cf756e9b"
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from texas-state-expansion-stage2-gate1-fill-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
   },
-  "stage2_proposal_verification": {
-    "path": ".remote-implementation/verifications/texas-state/texas-state-expansion-stage2-proposal-0003/stage2-proposal-rehearsal-verification.json",
-    "sha256": "c6834886ee659e1183038de515f3482d2c232d2146e9f4c89144268149e8a1ba"
-  },
-  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
-  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "decision_id_set_sha256": "7ee0161324492d54602ba115c8d09e1b6f9d8fb422c67a6b62245e2cb1a1bfc8",
   "decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
-  "recommendation_map_sha256": "e30ee8d714d31eec3814967f6ae88c687220c87fcdbc0d172b0fd0a7970ceca7",
-  "approved_plan_hash_preview": "e7be00d26a9a9db898101a3e4b9555ae0bc9b5775af36c953b8f1caf016019ab",
-  "owner_gate_1_approval": {
-    "approved": true,
-    "approval_basis": "Owner replied 'Approved. Proceed' to the exact consolidated 82-decision Gate 1 review at control sequence 1042, including the disclosed 2718 canonical vs 2707 admitted games, four HOME gaps and one unaccounted site gap remaining subject to safeguards.",
-    "proposal_checkpoint_sha256": "de3130e149ff508a0c79d9b4e914c382015e991efba2601c3ec8bc48cf756e9b",
-    "decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
-    "recommendation_map_sha256": "e30ee8d714d31eec3814967f6ae88c687220c87fcdbc0d172b0fd0a7970ceca7",
-    "approved_plan_hash_preview": "e7be00d26a9a9db898101a3e4b9555ae0bc9b5775af36c953b8f1caf016019ab"
-  },
+  "expected_protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "filled_review_sha256": "b179dc17657d53f86b88b9f216182bb457aae07e8a4dd3e1bf0af73fd39108e4",
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PRESEAL_REHEARSAL",
   "phase_continuation": {
+    "apply_request_id": "texas-state-expansion-stage2-apply-0001",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "texas-state-expansion-stage2-preseal-0001",
-    "seal_request_id": "texas-state-expansion-stage2-seal-0001",
-    "apply_request_id": "texas-state-expansion-stage2-apply-0001"
-  }
+    "seal_request_id": "texas-state-expansion-stage2-seal-0001"
+  },
+  "previous_control_state_commit": "fcec336af220c386b40b849630b3fc8fa9837851",
+  "previous_control_state_sha256": "3a1e53e141cec8f89bf52a9e14f2131be87da34f67a1161bd79d8d05100552e3",
+  "recommendation_map_sha256": "e30ee8d714d31eec3814967f6ae88c687220c87fcdbc0d172b0fd0a7970ceca7",
+  "request_id": "texas-state-expansion-stage2-preseal-0001",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "stage2_gate1_fill_checkpoint": {
+    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-stage2-gate1-fill-0001/checkpoint-manifest.json",
+    "sha256": "9b92216cf976eb3babe49296289bdd7956632c04ca267c30a719c80f302a2d29"
+  },
+  "stage2_gate1_fill_verification": {
+    "path": ".remote-implementation/verifications/texas-state/texas-state-expansion-stage2-gate1-fill-0001/stage2-gate1-fill-verification.json",
+    "sha256": "ccec1b4f548051dea4e4af9954d4a2d1c4e0bc96f11c2bb540324a5cd6b3ed85"
+  },
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "bb57230d4079e78c34cf4db48c832a255919ae2c"
 }
