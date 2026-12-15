@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "status": "CONSOLIDATED_COMPATIBILITY_CANDIDATE_SUBMITTED_UNMERGED",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "control_sha": "efd030a75cd1e1e0d8647a6af38c25212761ab0d",
+  "previous_checkpoint": "092a1d1ae2c702654de41e3566c800230661c0da",
+  "owner_identity_authority": "698e33a11959788700d05b84c7aea626be68eb0b",
+  "venue_authority": "1fd186f91758f2c74ecabe69b38ef4b52abf33fb",
+  "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+  "original_supplemental_claims": 1462,
+  "admitted_supplemental_games": 1458,
+  "deferred_evidence_claims": 4,
+  "combined_admitted_source_games": 2707,
+  "pr": 836,
+  "candidate_head": "5a24c2c96be8f72af356828f1f74e971f7a571d8",
+  "previous_candidate_head": "437ce36ec4c1b3f1621dcaf6a3ac9d35cab4ea90",
+  "ci_runs_observed": [
+    {
+      "id": 49444003559,
+      "name": "Stage 2 candidate runtime rehearsal",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49444003568,
+      "name": "Opponent identity tooling validation",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49444003597,
+      "name": "All-History expansion Stage 1 foundation",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49444003548,
+      "name": "All-History expansion known-good conformance",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "control_center_authorization": "Narrow permanent uncertain-inception coverage compatibility, exact receipt; preserve original coverage and activity, exact partition; correct pre-Integration CI routing; consolidated PR #836, exclusive protected-main merge priority.",
+  "scope": "Reconcile original supplemental ID/season evidence by exact receipt reconstruction, validate active/deferred partition and absence of deferred assertions, retain pending predecessor generated projection only with exact Integration Freeze before supplemental ingestion; positive/negative coverage and exact-bound CI scope regression. Preserve existing venue fix.",
+  "pending": [
+    "Complete exact candidate rehearsal and all required exact-head CI",
+    "Verify applicable workflow routing and nonregression",
+    "Reauthenticate protected main and guarded merge independently",
+    "Resubmit startup with fresh IDs and exact venue/disposition sidecars"
+  ],
+  "owner_gate_1_approval": false,
+  "owner_gate_2_approval": false,
+  "protected_main_mutation": false
+}
