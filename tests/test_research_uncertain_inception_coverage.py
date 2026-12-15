@@ -442,6 +442,16 @@ class UncertainInceptionCoverageTests(unittest.TestCase):
             self.assertEqual(verify(assertions), proof)
             with self.assertRaises(ValueError):
                 verify([assertions[0], {**assertions[1], "assertion_id": "wrong"}])
+            # The published receipt must still rebind its original evidence
+            # after display normalization, without creating assertion authority.
+            opponent_path.write_text("canonical_opponent_key,canonical_opponent_name\nother,Preferred Name\n")
+            source_path.write_bytes(csvb(normalized))
+            self.assertEqual(verify(assertions), proof)
+            with self.assertRaises(ValueError):
+                verify()
+            source_path.write_bytes(csvb([normalized[0], dict(normalized[1], raw_text="changed")]))
+            with self.assertRaises(ValueError):
+                verify(assertions)
 
 if __name__ == "__main__":
     unittest.main()
