@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0020",
+  "status": "STAGE3A1_WORKING_NOT_COMPLETE",
+  "parent_commit": "be1e2f1129fd03ae6300562855d7d89333af4079",
+  "parent_checkpoint_sha256": "26c0397e88d8e898951696cdb2f4808ad309e4c839e4d200b0314fc227af1f71",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3a0_complete": true,
+  "stage3a1_authorized": true,
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "competitive_games": 3005,
+  "initial_queue": 39,
+  "resolved": 30,
+  "remaining": 9,
+  "resolved_site_counts": {
+    "HOME": 18,
+    "AWAY": 6,
+    "NEUTRAL": 6
+  },
+  "regular_season_site_census": {
+    "HOME": 1461,
+    "AWAY": 1198,
+    "NEUTRAL": 171,
+    "UNKNOWN": 9
+  },
+  "ledger_sha256": "ec82ed366736ff3d9abad2b89e5f915db3ebc741c273a590d8f6f588cda2d211",
+  "material_findings": [
+    "Ten additional classifications supported by target institutional schedules, reciprocal series and exact event evidence. Detroit 1954 away; Kansas 1985 and 2023, Indiana 1989 and both 1969 Classic games neutral; Michigan State 2005 away on contemporaneous explicit host designation, retaining conflicting retrospective classifications.",
+    "Nine remaining historical rows: conflicting target schedule labels/location, no decisive reciprocal evidence located. Bounded institutional/archival discovery recorded; no claim of complete archival exhaustion.",
+    "Detroit PDF screenshot inspected; Wichita 2023 fact book screenshot inaccessible, extracted table inspected."
+  ],
+  "verification": "PASS working artifact: exact parent, 3005 unique game IDs, exactly ten regular-season site_type-only changes, all nine manifested members and ZIP CRC, carried authoring bytes unchanged. Not Stage 3A-1 independent completion.",
+  "artifact": {
+    "filename": "wichita-state-stage3a1-checkpoint-0020.zip",
+    "sha256": "6f018854d8e862ace2dd824159ea7438421ce953cc2e8527cb631359f43b2f18",
+    "bytes": 61402672,
+    "manifested_members": 9,
+    "file_id": "file_0000000027b8821289dd2a3fdae2bb0a",
+    "library_file_id": "libfile_efdbd205a1748191acd45d568f4fde72"
+  },
+  "next": "Only remaining specific bounded archival/reciprocal paths for exact nine historical conflicts, no repeated target or broad discovery. Terminalize proportionately exhausted rows without inference; complete Stage 3A-1 and independent verification; stop at Stage 3A-2 authorization."
+}
