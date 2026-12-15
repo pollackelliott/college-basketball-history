@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "status": "EXACT_CANDIDATE_PASS_CONFORMANCE_GATE",
+  "previous_checkpoint": "d94fa93b89618b096ef5d83c3816af53d3d791b2",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "control_sha": "efd030a75cd1e1e0d8647a6af38c25212761ab0d",
+  "pr": 836,
+  "candidate_head": "59b440a3d22ed3984ce27235b4b57bd094f2bd29",
+  "candidate_tree": "9bdff46e6e75df81e04604e3f1db339681df4b95",
+  "candidate_run": 49452376048,
+  "artifact_id": 16838761073,
+  "artifact_sha256": "23b8eade27cefc4f7bd84b2ff84543804746788f6734ae332dc03d1934c002af",
+  "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+  "candidate_result": {
+    "status": "PASS",
+    "stage1_independent_reproduction": "PASS",
+    "integration_freeze": "INTEGRATION_FROZEN",
+    "phase0_preview": "DISPOSABLE_ONLY_NOT_PUBLISHED",
+    "repository_validation": "PASS",
+    "identity_bindings": 6,
+    "deferred": 4,
+    "combined_admitted": 2707,
+    "identity_blockers": 0,
+    "venue_blockers": 0,
+    "canonical_reuses": 130,
+    "provisional_new": 1328
+  },
+  "ci_runs": [
+    {
+      "id": 49452376219,
+      "name": "All-History expansion known-good conformance",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49452376002,
+      "name": "Opponent identity tooling validation",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 49452376048,
+      "name": "All-History expansion Stage 1 foundation",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 49452375993,
+      "name": "Stage 2 candidate runtime rehearsal",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "merge_hold": true,
+  "owner_gate_1_approval": false,
+  "owner_gate_2_approval": false,
+  "protected_main_mutation": false
+}
