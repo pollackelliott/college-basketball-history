@@ -1,0 +1,65 @@
+{
+  "changed_file_sha256": {
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml": "dd0d110e900bc9492ca4afd0ab373852b7b077ff4be6d1f64d8a849a3202aa8a",
+    "tests/test_partial_score_authority.py": "28a44045ae4c00c788b82bed2c3ad27e739f08d96e923406a494c35f71e6fbc1",
+    "tools/partial_score_authority.py": "02e09a5823e0b7db4977a51af56a4582c64c0059ae504ee4523d6fda8407925c"
+  },
+  "changed_paths": [
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "tests/test_partial_score_authority.py",
+    "tools/partial_score_authority.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "0b9b594bc672430f772f41ef15d93fd267a399d4",
+  "global_lock_commit": "9df31dc9fa0a5264536a4bee00174a0b440e2c0c",
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "main_changed_paths": [
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "tests/test_partial_score_authority.py",
+    "tools/partial_score_authority.py"
+  ],
+  "merge_base_sha": "68c936f9104d2a42888c1998b4a601097adb3e94",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "package_member_sha256": {
+    "conferences.csv": "3b85a3a25c04d137c34f14e62011a29f552ba74f37f0c0ca727234bc472b2fdc",
+    "notes.md": "293b0a576313e1006e0064008d831e45fcaf8c23bd976758d0f1db6cb3ae4b23",
+    "opponents.csv": "819989612e9127555bc35f82d6ab709984d68ebbaac8fc942cfbbc097a03ac72",
+    "source-games.csv": "6f8f00ec5428e50e8cdda04aeeee3dcfa7dcd8f34af24dca0038017f342c8d5b",
+    "source-notes.md": "4ce07174d428b66353f823c786746e2fe975a333e85791c2dd04f48a49061244",
+    "venues.csv": "3e941fdf4e0c4ad7f87de68f6ebcfd1de525af842599c0ce1a5ea8a76c035a26"
+  },
+  "predecessor_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "prepared_commit_sha": "45980e22274486682006963222bd22d30bc8a394",
+  "prepared_main_parent_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
+  "prepared_parent_sha": "0b9b594bc672430f772f41ef15d93fd267a399d4",
+  "prepared_parents": [
+    "0b9b594bc672430f772f41ef15d93fd267a399d4",
+    "58d616e49b1acf565c83829f3e5faef4f629f072"
+  ],
+  "prepared_tree_sha": "3ae8c2077a3ab1804a3c5dbffede1ed10dced4f3",
+  "protected_main_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
+  "refresh_proof_sha256": "ed02358cc65f475d107466962c170d8c3c0dfec8feadb63ab9321f43869e717b",
+  "repository_validation": "PASS",
+  "request_id": "texas-state-expansion-stage2-current-main-refresh-0002",
+  "request_sha256": "b0052dac68f76a5dbed465dd6a35c93f48e8b5c9f546bab4c3855483eea41950",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "sidecars": {
+    "integration-freeze.json": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+    "refresh-proof.json": "ed02358cc65f475d107466962c170d8c3c0dfec8feadb63ab9321f43869e717b"
+  },
+  "target_branch": "data/texas-state-onboarding",
+  "target_changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/texas-state/notes.md",
+    "schools/texas-state/opponents.csv",
+    "schools/texas-state/source-games.csv",
+    "schools/texas-state/source-notes.md",
+    "schools/texas-state/venues.csv"
+  ]
+}
