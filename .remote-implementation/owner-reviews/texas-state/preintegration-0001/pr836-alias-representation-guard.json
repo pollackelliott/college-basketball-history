@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "previous_checkpoint": "30a9e02841860fd9334d0b0a57f7048648175581",
+  "status": "ALIAS_SEPARATOR_REPRESENTATION_CORRECTED_CI_PENDING",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "control_sha": "efd030a75cd1e1e0d8647a6af38c25212761ab0d",
+  "pr": 836,
+  "previous_head": "daceb8a2654e5e796d3fb236fa937c4acfc87f90",
+  "candidate_head": "59b440a3d22ed3984ce27235b4b57bd094f2bd29",
+  "failed_runs": [
+    49450742329,
+    49450742060
+  ],
+  "diagnostic_artifact": 16838365948,
+  "diagnostic_artifact_sha256": "ff01fa509313b50f677082d34336500701b43e59ff9019af3ace69a9e4545524",
+  "remaining_error": "schools/texas-state/venues.csv: line 41: name/alias Men's Gym is not registered to VEN-001225",
+  "exact_reproduced_difference": {
+    "frozen_aliases": "Men’s Gymnasium; Men's Gym",
+    "registration_anchor_aliases": "Men’s Gymnasium;Men's Gym",
+    "changed_fields": [
+      "aliases"
+    ]
+  },
+  "repair": "Hash ordered exact stripped alias labels rather than separator whitespace; preserve literal final relationship row and full original authority. Positive regression now exercises actual registration_anchor_rows and rebase_relationships, with negative changed-label rejection.",
+  "counts": {
+    "original_supplemental": 1462,
+    "admitted_supplemental": 1458,
+    "deferred": 4,
+    "combined_admitted": 2707
+  },
+  "ci_runs": [
+    {
+      "id": 49452376219,
+      "name": "All-History expansion known-good conformance",
+      "status": "pending",
+      "conclusion": null
+    },
+    {
+      "id": 49452376048,
+      "name": "All-History expansion Stage 1 foundation",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49452376002,
+      "name": "Opponent identity tooling validation",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49452375993,
+      "name": "Stage 2 candidate runtime rehearsal",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "merge_hold": true,
+  "owner_gate_1_approval": false,
+  "owner_gate_2_approval": false,
+  "protected_main_mutation": false
+}
