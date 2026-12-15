@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE1",
+  "checkpoint_sequence": 8,
+  "stage1_complete": false,
+  "status": "EXACT_CANDIDATE_AUDIT_FAIL_CLOSED_RESEARCH_EXHAUSTION_ONLY",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "parent_checkpoint_commit": "e08ad4c15b4cf2fd114f78023798bb16f546cfc1",
+  "unchanged_checkpoint_artifact": {
+    "filename": "tulane-stage1-checkpoint-0007.zip",
+    "sha256": "42a03ba227c22cd4ac578cea866bbe760a35d50312880f32d8f8e2ee284071c8",
+    "ledger_sha256": "1d26718bd56235587877d0d54645fb1f680784b5c05bc231aef8ce1e692bea1b"
+  },
+  "candidate": {
+    "pr": 843,
+    "head_sha": "a999deb2e6c5ac7e78ce8d8476d3a96e61d4928a",
+    "tool_git_blob": "a6f7211a9735ed0f0c1cddc3c90c40557ba2f822",
+    "tool_bytes": 16083,
+    "local_materialization": "Exact Git blob SHA-1 independently recomputed before execution; no changes to candidate runtime or input.",
+    "exit_code": 2,
+    "report": {
+      "checkpoint_sha256": "42a03ba227c22cd4ac578cea866bbe760a35d50312880f32d8f8e2ee284071c8",
+      "defects": [
+        "NOT_EXPLICITLY_UNRESOLVED:1914-15",
+        "RESEARCH_NOT_EXHAUSTED"
+      ],
+      "identified_competitive_games": 2729,
+      "next_action": "Create one separately hashed Stage 1 closeout successor retaining this exact parent and unchanged identified-game ledger. Preserve all season-level coverage gaps; stop before Stage 2.",
+      "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+      "schema_version": 1,
+      "school": "tulane",
+      "source_coverage_gaps": [
+        {
+          "identified_game_rows": 2,
+          "identified_recovered_from_gap": 0,
+          "institutional_missing_count": 3,
+          "remaining_unidentified_count": 3,
+          "residual_class": "SOURCE_EXPLICIT_GAME_MISSING",
+          "season": "1914-15",
+          "source_heading": "1914-15 (2-3)",
+          "source_note": "Information for remaining three games not available."
+        }
+      ],
+      "stage1_complete": false,
+      "status": "FAIL",
+      "unidentified_games_not_added": 3
+    },
+    "ci": [
+      {
+        "run_id": 49624041795,
+        "conclusion": "success"
+      },
+      {
+        "run_id": 49624041803,
+        "conclusion": "success"
+      },
+      {
+        "run_id": 49624041776,
+        "conclusion": "skipped",
+        "reason": "Stage 2 workflow not applicable"
+      }
+    ],
+    "merge_hold": "Control Center coordination retained"
+  },
+  "additional_access_attempts": [
+    {
+      "source": "https://libguides.tulane.edu/news_newspapers/tulane_student_newspapers",
+      "finding": "Catalog confirms Tulane Weekly 1905-1919; linked digital archive inaccessible via retrieval; February issues not inspected."
+    },
+    {
+      "source": "https://libguides.tulane.edu/la_info/historical_newspapers",
+      "finding": "Catalog confirms historical newspaper holdings and LSU digitization project; project access failed. No issue evidence inspected."
+    }
+  ],
+  "next_bounded_operation": "Coordinate protected-main repair merge with Control Center; preserve exact 1914-15 access limitation. Resolve bounded research-exhaustion disposition on actual evidence before any positive audit/closeout; do not rerun inaccessible endpoints or re-extract games. Permanent audit after merge and separate independent closeout remain required.",
+  "limitations": [
+    "Exact candidate audit correctly refuses eligibility on unchanged evidence; not a historical acceptance or Stage 1 completion.",
+    "No protected-main mutation or full ZIP repository transport."
+  ]
+}
