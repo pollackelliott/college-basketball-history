@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "texas-state-expansion-stage2-opponent-display-0002",
+  "request_id": "texas-state-expansion-stage2-proposal-0001",
   "school_key": "texas-state",
-  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
-  "previous_control_state_commit": "8ab4fe3e81ec883d61212e77b7b68db274dea4ac",
-  "previous_control_state_sha256": "871df4d0db82e9d7b6506a80143c182d5db8288444d77554dcc50618a2cc2a1b",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "d294fb8a7b217523665ef40c704def545325579b",
+  "previous_control_state_sha256": "ea54dc10fd7803461e315b81097aaca4b43f2d6b7da55619bcdb4032d53d12fc",
   "expected_protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
   "creation_provenance": {
     "origin": "Texas State serialized Implementation succession",
-    "authorization": "Existing Control Center four-blocker recovery and exact PR 841 candidate rehearsal; fresh-verified census 0004 establishes only gustavus-adolphus and lakeland-wisconsin historical display conflicts. Exact census-bound four authorized name-field changes only; no historical changes or owner gate approval."
+    "authorization": "Existing Stage 2 authority; fresh-verified normalization 1037 and exact 82-row proposal. No Gate 1 approval."
   },
   "authority": {
     "owner_gate_1": false,
@@ -18,8 +18,8 @@
     "phase0": false,
     "recovery": false,
     "stage2_census": false,
-    "stage2_opponent_display_normalize": true,
-    "stage2_proposal_rehearsal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": true,
     "stage2_reconciliation_diagnostic": false,
     "stage2_gate1_fill": false,
     "stage2_preseal_rehearsal": false,
@@ -34,11 +34,16 @@
     "phase0_scope_supersession": false
   },
   "target_branch": "data/texas-state-onboarding",
-  "target_sha": "341bb2f5fb88dcea335e3ad4e7c897d960c8a5b9",
-  "stage2_census_checkpoint": {
-    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-stage2-census-0004/checkpoint-manifest.json",
-    "sha256": "53dadc981500b8c73e14025ffc722a9801955129056b076a72845d0653a23414"
+  "target_sha": "72b712a9658d6207447e6e5929318143805560df",
+  "stage2_authority": {
+    "path": ".remote-implementation/successors/texas-state/texas-state-expansion-stage2-opponent-display-0002/successor-manifest.json",
+    "sha256": "924583dbe7189e75cb80b059617cf13e3c2f9f5b039b73978661684fa80f50d4"
   },
   "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
-  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340"
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/texas-state/texas-state-expansion-stage2-proposal-0001/recommendation-map.json",
+    "sha256": "e30ee8d714d31eec3814967f6ae88c687220c87fcdbc0d172b0fd0a7970ceca7"
+  }
 }
