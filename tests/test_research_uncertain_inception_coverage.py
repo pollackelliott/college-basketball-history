@@ -482,5 +482,30 @@ class UncertainInceptionCoverageTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 verify(assertions)
 
+    def test_uncertain_publication_count_census_is_strict_and_complete(self):
+        from build_site_data import require_uncertain_publication_game_counts
+        positions = [{"season_label": "1919-1920", "identified_game_count": 1},
+                     {"season_label": "1920-1921", "identified_game_count": 1}]
+        game = {"canonical_game_id": "C1", "opponent_key": "other", "result": "L"}
+        extra = {"canonical_game_id": "C2", "opponent_key": "other", "result": "L"}
+        rows = [{"source_program_key": self.school, "source_game_id": "G1",
+                 "canonical_game_id": "C1", "season_label": "1919-1920"},
+                {"source_program_key": "other", "source_game_id": "R2",
+                 "assertion_id": "A2", "canonical_game_id": "C2", "season_label": "1919-1920"},
+                {"source_program_key": self.school, "source_game_id": "G3",
+                 "canonical_game_id": "C3", "season_label": "1920-1921"}]
+        exact = {"1919-1920": [game], "1920-1921": [{"canonical_game_id": "C3"}]}
+        require_uncertain_publication_game_counts(self.school, positions, exact, rows)
+        with self.assertRaisesRegex(ValueError, "UNCERTAIN_INCEPTION_PUBLICATION_GAME_COUNT_MISMATCH:1919-1920") as caught:
+            require_uncertain_publication_game_counts(
+                self.school, positions, {"1919-1920": [game, extra]}, rows)
+        report = json.loads(str(caught.exception).splitlines()[1])
+        self.assertEqual(len(report), 2)
+        self.assertEqual((report[0]["expected"], report[0]["actual"]), (1, 2))
+        self.assertEqual(report[0]["unmatched_publication_games"][0]["assertions"],
+                         [["other", "R2", "A2", "1919-1920"]])
+        self.assertEqual(report[1]["target_ids_absent_from_publication"], ["C3"])
+
+
 if __name__ == "__main__":
     unittest.main()

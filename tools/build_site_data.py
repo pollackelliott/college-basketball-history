@@ -202,6 +202,65 @@ def record_from_games(games: list[dict[str, Any]]) -> dict[str, int]:
 
 
 
+def require_uncertain_publication_game_counts(program_key, positions, seasons, assertion_rows):
+    """Fail closed with the complete count-mismatch census, not just its first season.
+
+    This is diagnostic only: no publication membership or coverage authority is
+    altered. Distinguish target-linked identities from reciprocal-only candidates
+    so a later disposition never treats an unexplained numerical delta as games.
+    """
+    mismatches = []
+    for position in positions:
+        season = position["season_label"]
+        games = seasons.get(season, [])
+        expected = position["identified_game_count"]
+        if len(games) == expected:
+            continue
+        ids = {g["canonical_game_id"] for g in games}
+        mismatches.append((season, expected, games, ids))
+    if not mismatches:
+        return
+    affected_ids = set().union(*(ids for _, _, _, ids in mismatches))
+    linked = defaultdict(list)
+    target_by_season = defaultdict(list)
+    mismatch_seasons = {season for season, _, _, _ in mismatches}
+    for row in assertion_rows:
+        if row.get("canonical_game_id") in affected_ids:
+            linked[row["canonical_game_id"]].append(row)
+        if (row.get("source_program_key") == program_key
+                and row.get("season_label") in mismatch_seasons):
+            target_by_season[row["season_label"]].append(row)
+    census = []
+    for season, expected, games, ids in mismatches:
+        target = target_by_season[season]
+        target_ids = {row.get("canonical_game_id") for row in target}
+        extras = []
+        for game in games:
+            gid = game["canonical_game_id"]
+            if gid in target_ids:
+                continue
+            extras.append({
+                "canonical_game_id": gid,
+                "opponent_key": game.get("opponent_key"),
+                "game_date": game.get("game_date"),
+                "team_score": game.get("team_score"),
+                "opponent_score": game.get("opponent_score"),
+                "result": game.get("result"),
+                "assertions": sorted(
+                    [[row.get("source_program_key", ""), row.get("source_game_id", ""),
+                      row.get("assertion_id", ""), row.get("season_label", "")]
+                     for row in linked[gid]]),
+            })
+        census.append({
+            "season_label": season, "expected": expected, "actual": len(games),
+            "target_assertion_count": len(target), "target_canonical_count": len(target_ids),
+            "target_ids_absent_from_publication": sorted(target_ids - ids),
+            "unmatched_publication_games": sorted(extras, key=lambda g: g["canonical_game_id"]),
+        })
+    raise ValueError("UNCERTAIN_INCEPTION_PUBLICATION_GAME_COUNT_MISMATCH:"
+                     + mismatches[0][0] + "\\n" + json.dumps(census, sort_keys=True))
+
+
 def proven_reciprocal_coverage_extension(
     program_key, season, named, unidentified, games, source_rows, assertion_rows,
 ):
@@ -1374,9 +1433,8 @@ def main() -> int:
             opponents[game["opponent_key"]].append(game)
 
         if uncertain_coverage is not None:
-            for position in uncertain_coverage["season_positions"]:
-                if len(seasons.get(position["season_label"], [])) != position["identified_game_count"]:
-                    raise ValueError("UNCERTAIN_INCEPTION_PUBLICATION_GAME_COUNT_MISMATCH:" + position["season_label"])
+            require_uncertain_publication_game_counts(
+                program_key, uncertain_coverage["season_positions"], seasons, assertion_rows)
         coverage_source_path = repo_root / "schools" / program_key / "source-games.csv"
         coverage = validated_historical_coverage(
             historical_coverage_rows, program_key, seasons, authority_cases,
