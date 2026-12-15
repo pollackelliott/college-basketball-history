@@ -1,0 +1,1336 @@
+{
+  "schema_version": 1,
+  "kind": "CONTROL_CENTER_OWNER_APPROVED_EXPANSION_IDENTITY_DISPOSITIONS_V1",
+  "status": "OWNER_APPROVED_NOT_EXECUTABLE_UNTIL_PERMANENT_VALIDATION",
+  "school_key": "texas-state",
+  "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+  "observed_protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "research_checkpoint": "d0d9a76e747256d00ddca794a03da2f5ba88f82b",
+  "original_owner_approval_checkpoint": "6fc9c44b51aaffb61eacb7aac0bd379ce5cc4c21",
+  "original_owner_review_sha256": "9b30a4daf0a3a388cff340e39b045d9b9da9f03e6c5c449d404bfc9afde02118",
+  "original_owner_review_git_blob": "d8546275e5b3775e57c269af0caef888ca6fa51d",
+  "diagnostics_sha256": "67ca553756d4f900bea55325fe123ed6185a952b1913e9223ff005c49aae728e",
+  "authorization": "OWNER APPROVED: Approved. Proceed. All ten exact recommendations in the preserved review. CONTROL CENTER AUTHORIZED: exact ten approved dispositions under CONTROL_CENTER_OWNER_APPROVED_EXPANSION_IDENTITY_DISPOSITIONS_V1; authenticate six reciprocal bindings including distinct assertions for identical-score cohort; preserve four complete deferred claims and original Freeze, with no historical field changes. Neither Owner Gate 1 nor Gate 2 is approved.",
+  "owner_gate_1_approval": false,
+  "owner_gate_2_approval": false,
+  "source_population": {
+    "frozen": 1462,
+    "inherited": 1249
+  },
+  "counts": {
+    "approved_identity_only": 6,
+    "deferred_claims": 4,
+    "original_supplemental_claims": 1462,
+    "inherited_source_games": 1249,
+    "admitted_supplemental_claims": 1458,
+    "admitted_combined_source_games": 2707
+  },
+  "rows": [
+    {
+      "source_game_id": "TXST-EXP-S1-000021",
+      "opponent": "north-texas",
+      "season": "1921-1922",
+      "disposition": "DEFER_CANONICAL_ADMISSION_AND_PUBLICATION_COUNT",
+      "category": "UNRESOLVED_EVIDENCE_CLAIM",
+      "approved_canonical_game_id": null,
+      "frozen": {
+        "date": "",
+        "team_score": "8",
+        "opponent_score": "44",
+        "result": "L",
+        "site": "UNKNOWN",
+        "raw_text": "North Texas L 8-44",
+        "source_page": "39"
+      },
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 4,
+        "source_game_id": "TXST-EXP-S1-000021"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0228584",
+          "reciprocal_source_game_id": "UNT-1921-22-004",
+          "date": "1922-01-20",
+          "texas_state_score": 8,
+          "opponent_score": 48,
+          "texas_state_site": "HOME"
+        },
+        {
+          "canonical_game_id": "CBBG-0228591",
+          "reciprocal_source_game_id": "UNT-1921-22-011",
+          "date": null,
+          "texas_state_score": 12,
+          "opponent_score": 50,
+          "texas_state_site": "UNKNOWN"
+        },
+        {
+          "canonical_game_id": "CBBG-0228592",
+          "reciprocal_source_game_id": "UNT-1921-22-012",
+          "date": null,
+          "texas_state_score": 16,
+          "opponent_score": 46,
+          "texas_state_site": "UNKNOWN"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0228585",
+          "source_game_id": "TXST-EXP-S1-000022",
+          "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE"
+        }
+      ],
+      "historical_field_changes": [],
+      "rationale": "8–48 is plausible (adjacent 16–30 peer matches), but three unassigned candidates remain; no unique supported link.",
+      "original_owner_review_row": {
+        "source_game_id": "TXST-EXP-S1-000021",
+        "opponent": "north-texas",
+        "season": "1921-1922",
+        "frozen_source_row": {
+          "source_game_id": "TXST-EXP-S1-000021",
+          "source_program_key": "texas-state",
+          "source_era": "",
+          "season_label": "1921-1922",
+          "game_date": "",
+          "source_opponent_label": "North Texas",
+          "normalized_opponent_key": "north-texas",
+          "normalized_opponent_name": "North Texas",
+          "team_score": "8",
+          "opponent_score": "44",
+          "played_result": "L",
+          "overtime_periods": "",
+          "source_site_candidate": "",
+          "curated_site_type": "UNKNOWN",
+          "source_venue_name": "",
+          "curated_venue_name": "",
+          "city": "",
+          "state": "",
+          "country": "",
+          "event_or_tournament": "",
+          "source_round": "",
+          "curated_game_type": "REGULAR_SEASON",
+          "curated_postseason_round": "",
+          "source_page": "39",
+          "raw_text": "North Texas L 8-44",
+          "normalization_status": "RESEARCH_ACCEPTED",
+          "administrative_status": "",
+          "administrative_note": "",
+          "notes": "",
+          "site_research_status": "RESEARCHED_UNRESOLVED",
+          "site_research_basis": "Population-level ancient H/A/N convergence under docs/stage3a-regular-season-site-research.md §4.2: full 0023 published project comparison, 0024 target series/notation, 0025–0027 15 priority reciprocal families and bounded contemporary fallback; 2002–03 target year-by-year early results also lack site markings. No positive matching site claim for this row; no geography inference or claim of exhaustive archives."
+        },
+        "verified_stage1_row": {
+          "candidate_canonical_game_id": "",
+          "canonical_game_id": "",
+          "classification": "IDENTITY_REVIEW_BLOCKER",
+          "field_disagreements": [],
+          "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+          "same_pair_season_candidate_count": 4,
+          "source_game_id": "TXST-EXP-S1-000021"
+        },
+        "pair_candidates": [
+          {
+            "canonical_game_id": "CBBG-0228584",
+            "reciprocal_source_game_id": "UNT-1921-22-004",
+            "date": "1922-01-20",
+            "texas_state_score": 8,
+            "opponent_score": 48,
+            "texas_state_site": "HOME",
+            "anchored_peers": []
+          },
+          {
+            "canonical_game_id": "CBBG-0228585",
+            "reciprocal_source_game_id": "UNT-1921-22-005",
+            "date": "1922-01-20",
+            "texas_state_score": 16,
+            "opponent_score": 30,
+            "texas_state_site": "HOME",
+            "anchored_peers": [
+              {
+                "candidate_canonical_game_id": "",
+                "canonical_game_id": "CBBG-0228585",
+                "classification": "REUSE_CANONICAL",
+                "field_disagreements": [],
+                "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE",
+                "same_pair_season_candidate_count": 4,
+                "source_game_id": "TXST-EXP-S1-000022"
+              }
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0228591",
+            "reciprocal_source_game_id": "UNT-1921-22-011",
+            "date": null,
+            "texas_state_score": 12,
+            "opponent_score": 50,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": []
+          },
+          {
+            "canonical_game_id": "CBBG-0228592",
+            "reciprocal_source_game_id": "UNT-1921-22-012",
+            "date": null,
+            "texas_state_score": 16,
+            "opponent_score": 46,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": []
+          }
+        ],
+        "recommended_disposition": "DEFER",
+        "recommended_canonical_game_id": null,
+        "rationale": "8–48 is plausible (adjacent 16–30 peer matches), but three unassigned candidates remain; no unique supported link.",
+        "historical_field_changes": []
+      }
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000039",
+      "opponent": "north-texas",
+      "season": "1922-1923",
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "category": "AUTHENTICATED_EXISTING_ASSERTION_BINDING",
+      "approved_canonical_game_id": "CBBG-0228595",
+      "frozen": {
+        "date": "",
+        "team_score": "18",
+        "opponent_score": "24",
+        "result": "L",
+        "site": "UNKNOWN",
+        "raw_text": "North Texas L 18-24",
+        "source_page": "39"
+      },
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_PAIR_SEASON_SCORE_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "TXST-EXP-S1-000039"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0228595",
+          "reciprocal_source_game_id": "UNT-1922-23-005",
+          "date": null,
+          "texas_state_score": 18,
+          "opponent_score": 24,
+          "texas_state_site": "UNKNOWN",
+          "assertion_id": "ASRT-NORTH-TEXAS-UNT-1922-23-005"
+        }
+      ],
+      "anchored_peers": [],
+      "historical_field_changes": [],
+      "rationale": "Two identical games on both ledgers; explicit administrative one-to-one allocation, not a claim of date or order; require exact distinct reciprocal assertions.",
+      "original_owner_review_row": {
+        "source_game_id": "TXST-EXP-S1-000039",
+        "opponent": "north-texas",
+        "season": "1922-1923",
+        "frozen_source_row": {
+          "source_game_id": "TXST-EXP-S1-000039",
+          "source_program_key": "texas-state",
+          "source_era": "",
+          "season_label": "1922-1923",
+          "game_date": "",
+          "source_opponent_label": "North Texas",
+          "normalized_opponent_key": "north-texas",
+          "normalized_opponent_name": "North Texas",
+          "team_score": "18",
+          "opponent_score": "24",
+          "played_result": "L",
+          "overtime_periods": "",
+          "source_site_candidate": "",
+          "curated_site_type": "UNKNOWN",
+          "source_venue_name": "",
+          "curated_venue_name": "",
+          "city": "",
+          "state": "",
+          "country": "",
+          "event_or_tournament": "",
+          "source_round": "",
+          "curated_game_type": "REGULAR_SEASON",
+          "curated_postseason_round": "",
+          "source_page": "39",
+          "raw_text": "North Texas L 18-24",
+          "normalization_status": "RESEARCH_ACCEPTED",
+          "administrative_status": "",
+          "administrative_note": "",
+          "notes": "",
+          "site_research_status": "RESEARCHED_UNRESOLVED",
+          "site_research_basis": "Population-level ancient H/A/N convergence under docs/stage3a-regular-season-site-research.md §4.2: full 0023 published project comparison, 0024 target series/notation, 0025–0027 15 priority reciprocal families and bounded contemporary fallback; 2002–03 target year-by-year early results also lack site markings. No positive matching site claim for this row; no geography inference or claim of exhaustive archives."
+        },
+        "verified_stage1_row": {
+          "candidate_canonical_game_id": "",
+          "canonical_game_id": "",
+          "classification": "IDENTITY_REVIEW_BLOCKER",
+          "field_disagreements": [],
+          "match_method": "MULTIPLE_PAIR_SEASON_SCORE_CANDIDATES",
+          "same_pair_season_candidate_count": 2,
+          "source_game_id": "TXST-EXP-S1-000039"
+        },
+        "pair_candidates": [
+          {
+            "canonical_game_id": "CBBG-0228595",
+            "reciprocal_source_game_id": "UNT-1922-23-005",
+            "date": null,
+            "texas_state_score": 18,
+            "opponent_score": 24,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": []
+          },
+          {
+            "canonical_game_id": "CBBG-0228596",
+            "reciprocal_source_game_id": "UNT-1922-23-006",
+            "date": null,
+            "texas_state_score": 18,
+            "opponent_score": 24,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": []
+          }
+        ],
+        "recommended_disposition": "IDENTITY_ONLY_ADMINISTRATIVE",
+        "recommended_canonical_game_id": "CBBG-0228595",
+        "rationale": "Two identical games on both ledgers; explicit administrative one-to-one allocation, not a claim of date or order; require exact distinct reciprocal assertions.",
+        "historical_field_changes": []
+      }
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000040",
+      "opponent": "north-texas",
+      "season": "1922-1923",
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "category": "AUTHENTICATED_EXISTING_ASSERTION_BINDING",
+      "approved_canonical_game_id": "CBBG-0228596",
+      "frozen": {
+        "date": "",
+        "team_score": "18",
+        "opponent_score": "24",
+        "result": "L",
+        "site": "UNKNOWN",
+        "raw_text": "North Texas L 18-24",
+        "source_page": "39"
+      },
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_PAIR_SEASON_SCORE_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "TXST-EXP-S1-000040"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0228596",
+          "reciprocal_source_game_id": "UNT-1922-23-006",
+          "date": null,
+          "texas_state_score": 18,
+          "opponent_score": 24,
+          "texas_state_site": "UNKNOWN",
+          "assertion_id": "ASRT-NORTH-TEXAS-UNT-1922-23-006"
+        }
+      ],
+      "anchored_peers": [],
+      "historical_field_changes": [],
+      "rationale": "Two identical games on both ledgers; explicit administrative one-to-one allocation, not a claim of date or order; require exact distinct reciprocal assertions.",
+      "original_owner_review_row": {
+        "source_game_id": "TXST-EXP-S1-000040",
+        "opponent": "north-texas",
+        "season": "1922-1923",
+        "frozen_source_row": {
+          "source_game_id": "TXST-EXP-S1-000040",
+          "source_program_key": "texas-state",
+          "source_era": "",
+          "season_label": "1922-1923",
+          "game_date": "",
+          "source_opponent_label": "North Texas",
+          "normalized_opponent_key": "north-texas",
+          "normalized_opponent_name": "North Texas",
+          "team_score": "18",
+          "opponent_score": "24",
+          "played_result": "L",
+          "overtime_periods": "",
+          "source_site_candidate": "",
+          "curated_site_type": "UNKNOWN",
+          "source_venue_name": "",
+          "curated_venue_name": "",
+          "city": "",
+          "state": "",
+          "country": "",
+          "event_or_tournament": "",
+          "source_round": "",
+          "curated_game_type": "REGULAR_SEASON",
+          "curated_postseason_round": "",
+          "source_page": "39",
+          "raw_text": "North Texas L 18-24",
+          "normalization_status": "RESEARCH_ACCEPTED",
+          "administrative_status": "",
+          "administrative_note": "",
+          "notes": "",
+          "site_research_status": "RESEARCHED_UNRESOLVED",
+          "site_research_basis": "Population-level ancient H/A/N convergence under docs/stage3a-regular-season-site-research.md §4.2: full 0023 published project comparison, 0024 target series/notation, 0025–0027 15 priority reciprocal families and bounded contemporary fallback; 2002–03 target year-by-year early results also lack site markings. No positive matching site claim for this row; no geography inference or claim of exhaustive archives."
+        },
+        "verified_stage1_row": {
+          "candidate_canonical_game_id": "",
+          "canonical_game_id": "",
+          "classification": "IDENTITY_REVIEW_BLOCKER",
+          "field_disagreements": [],
+          "match_method": "MULTIPLE_PAIR_SEASON_SCORE_CANDIDATES",
+          "same_pair_season_candidate_count": 2,
+          "source_game_id": "TXST-EXP-S1-000040"
+        },
+        "pair_candidates": [
+          {
+            "canonical_game_id": "CBBG-0228595",
+            "reciprocal_source_game_id": "UNT-1922-23-005",
+            "date": null,
+            "texas_state_score": 18,
+            "opponent_score": 24,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": []
+          },
+          {
+            "canonical_game_id": "CBBG-0228596",
+            "reciprocal_source_game_id": "UNT-1922-23-006",
+            "date": null,
+            "texas_state_score": 18,
+            "opponent_score": 24,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": []
+          }
+        ],
+        "recommended_disposition": "IDENTITY_ONLY_ADMINISTRATIVE",
+        "recommended_canonical_game_id": "CBBG-0228596",
+        "rationale": "Two identical games on both ledgers; explicit administrative one-to-one allocation, not a claim of date or order; require exact distinct reciprocal assertions.",
+        "historical_field_changes": []
+      }
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000048",
+      "opponent": "north-texas",
+      "season": "1923-1924",
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "category": "EXACT_REMAINING_RECIPROCAL_IDENTITY",
+      "approved_canonical_game_id": "CBBG-0228604",
+      "frozen": {
+        "date": "",
+        "team_score": "21",
+        "opponent_score": "12",
+        "result": "W",
+        "site": "UNKNOWN",
+        "raw_text": "North Texas W 21-12",
+        "source_page": "39"
+      },
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 4,
+        "source_game_id": "TXST-EXP-S1-000048"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0228604",
+          "reciprocal_source_game_id": "UNT-1923-24-002",
+          "date": null,
+          "texas_state_score": 26,
+          "opponent_score": 21,
+          "texas_state_site": "HOME",
+          "assertion_id": "ASRT-NORTH-TEXAS-UNT-1923-24-002"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0228603",
+          "source_game_id": "TXST-EXP-S1-000047",
+          "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE"
+        },
+        {
+          "canonical_game_id": "CBBG-0228613",
+          "source_game_id": "TXST-EXP-S1-000056",
+          "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE"
+        },
+        {
+          "canonical_game_id": "CBBG-0228614",
+          "source_game_id": "TXST-EXP-S1-000057",
+          "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE"
+        }
+      ],
+      "historical_field_changes": [],
+      "rationale": "Three other reciprocal games already anchored; unique remaining win.",
+      "original_owner_review_row": {
+        "source_game_id": "TXST-EXP-S1-000048",
+        "opponent": "north-texas",
+        "season": "1923-1924",
+        "frozen_source_row": {
+          "source_game_id": "TXST-EXP-S1-000048",
+          "source_program_key": "texas-state",
+          "source_era": "",
+          "season_label": "1923-1924",
+          "game_date": "",
+          "source_opponent_label": "North Texas",
+          "normalized_opponent_key": "north-texas",
+          "normalized_opponent_name": "North Texas",
+          "team_score": "21",
+          "opponent_score": "12",
+          "played_result": "W",
+          "overtime_periods": "",
+          "source_site_candidate": "",
+          "curated_site_type": "UNKNOWN",
+          "source_venue_name": "",
+          "curated_venue_name": "",
+          "city": "",
+          "state": "",
+          "country": "",
+          "event_or_tournament": "",
+          "source_round": "",
+          "curated_game_type": "REGULAR_SEASON",
+          "curated_postseason_round": "",
+          "source_page": "39",
+          "raw_text": "North Texas W 21-12",
+          "normalization_status": "RESEARCH_ACCEPTED",
+          "administrative_status": "",
+          "administrative_note": "",
+          "notes": "",
+          "site_research_status": "RESEARCHED_UNRESOLVED",
+          "site_research_basis": "Population-level ancient H/A/N convergence under docs/stage3a-regular-season-site-research.md §4.2: full 0023 published project comparison, 0024 target series/notation, 0025–0027 15 priority reciprocal families and bounded contemporary fallback; 2002–03 target year-by-year early results also lack site markings. No positive matching site claim for this row; no geography inference or claim of exhaustive archives."
+        },
+        "verified_stage1_row": {
+          "candidate_canonical_game_id": "",
+          "canonical_game_id": "",
+          "classification": "IDENTITY_REVIEW_BLOCKER",
+          "field_disagreements": [],
+          "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+          "same_pair_season_candidate_count": 4,
+          "source_game_id": "TXST-EXP-S1-000048"
+        },
+        "pair_candidates": [
+          {
+            "canonical_game_id": "CBBG-0228603",
+            "reciprocal_source_game_id": "UNT-1923-24-001",
+            "date": null,
+            "texas_state_score": 23,
+            "opponent_score": 27,
+            "texas_state_site": "HOME",
+            "anchored_peers": [
+              {
+                "candidate_canonical_game_id": "",
+                "canonical_game_id": "CBBG-0228603",
+                "classification": "REUSE_CANONICAL",
+                "field_disagreements": [],
+                "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE",
+                "same_pair_season_candidate_count": 4,
+                "source_game_id": "TXST-EXP-S1-000047"
+              }
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0228604",
+            "reciprocal_source_game_id": "UNT-1923-24-002",
+            "date": null,
+            "texas_state_score": 26,
+            "opponent_score": 21,
+            "texas_state_site": "HOME",
+            "anchored_peers": []
+          },
+          {
+            "canonical_game_id": "CBBG-0228613",
+            "reciprocal_source_game_id": "UNT-1923-24-011",
+            "date": null,
+            "texas_state_score": 20,
+            "opponent_score": 25,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": [
+              {
+                "candidate_canonical_game_id": "",
+                "canonical_game_id": "CBBG-0228613",
+                "classification": "REUSE_CANONICAL",
+                "field_disagreements": [],
+                "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE",
+                "same_pair_season_candidate_count": 4,
+                "source_game_id": "TXST-EXP-S1-000056"
+              }
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0228614",
+            "reciprocal_source_game_id": "UNT-1923-24-012",
+            "date": null,
+            "texas_state_score": 15,
+            "opponent_score": 21,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": [
+              {
+                "candidate_canonical_game_id": "",
+                "canonical_game_id": "CBBG-0228614",
+                "classification": "REUSE_CANONICAL",
+                "field_disagreements": [],
+                "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE",
+                "same_pair_season_candidate_count": 4,
+                "source_game_id": "TXST-EXP-S1-000057"
+              }
+            ]
+          }
+        ],
+        "recommended_disposition": "IDENTITY_ONLY",
+        "recommended_canonical_game_id": "CBBG-0228604",
+        "rationale": "Three other reciprocal games already anchored; unique remaining win.",
+        "historical_field_changes": []
+      }
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000130",
+      "opponent": "north-texas",
+      "season": "1928-1929",
+      "disposition": "DEFER_CANONICAL_ADMISSION_AND_PUBLICATION_COUNT",
+      "category": "UNRESOLVED_EVIDENCE_CLAIM",
+      "approved_canonical_game_id": null,
+      "frozen": {
+        "date": "",
+        "team_score": "23",
+        "opponent_score": "28",
+        "result": "L",
+        "site": "UNKNOWN",
+        "raw_text": "North Texas L 23-28",
+        "source_page": "39"
+      },
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "TXST-EXP-S1-000130"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0228694",
+          "reciprocal_source_game_id": "UNT-1928-29-013",
+          "date": null,
+          "texas_state_score": 21,
+          "opponent_score": 29,
+          "texas_state_site": "UNKNOWN"
+        },
+        {
+          "canonical_game_id": "CBBG-0228695",
+          "reciprocal_source_game_id": "UNT-1928-29-014",
+          "date": null,
+          "texas_state_score": 18,
+          "opponent_score": 25,
+          "texas_state_site": "UNKNOWN"
+        }
+      ],
+      "anchored_peers": [],
+      "historical_field_changes": [],
+      "rationale": "Both institutional pair counts equal, but neither score agrees and individual allocation is unestablished.",
+      "original_owner_review_row": {
+        "source_game_id": "TXST-EXP-S1-000130",
+        "opponent": "north-texas",
+        "season": "1928-1929",
+        "frozen_source_row": {
+          "source_game_id": "TXST-EXP-S1-000130",
+          "source_program_key": "texas-state",
+          "source_era": "",
+          "season_label": "1928-1929",
+          "game_date": "",
+          "source_opponent_label": "North Texas",
+          "normalized_opponent_key": "north-texas",
+          "normalized_opponent_name": "North Texas",
+          "team_score": "23",
+          "opponent_score": "28",
+          "played_result": "L",
+          "overtime_periods": "",
+          "source_site_candidate": "",
+          "curated_site_type": "UNKNOWN",
+          "source_venue_name": "",
+          "curated_venue_name": "",
+          "city": "",
+          "state": "",
+          "country": "",
+          "event_or_tournament": "",
+          "source_round": "",
+          "curated_game_type": "REGULAR_SEASON",
+          "curated_postseason_round": "",
+          "source_page": "39",
+          "raw_text": "North Texas L 23-28",
+          "normalization_status": "RESEARCH_ACCEPTED",
+          "administrative_status": "",
+          "administrative_note": "",
+          "notes": "",
+          "site_research_status": "RESEARCHED_UNRESOLVED",
+          "site_research_basis": "Population-level ancient H/A/N convergence under docs/stage3a-regular-season-site-research.md §4.2: full 0023 published project comparison, 0024 target series/notation, 0025–0027 15 priority reciprocal families and bounded contemporary fallback; 2002–03 target year-by-year early results also lack site markings. No positive matching site claim for this row; no geography inference or claim of exhaustive archives."
+        },
+        "verified_stage1_row": {
+          "candidate_canonical_game_id": "",
+          "canonical_game_id": "",
+          "classification": "IDENTITY_REVIEW_BLOCKER",
+          "field_disagreements": [],
+          "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+          "same_pair_season_candidate_count": 2,
+          "source_game_id": "TXST-EXP-S1-000130"
+        },
+        "pair_candidates": [
+          {
+            "canonical_game_id": "CBBG-0228694",
+            "reciprocal_source_game_id": "UNT-1928-29-013",
+            "date": null,
+            "texas_state_score": 21,
+            "opponent_score": 29,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": []
+          },
+          {
+            "canonical_game_id": "CBBG-0228695",
+            "reciprocal_source_game_id": "UNT-1928-29-014",
+            "date": null,
+            "texas_state_score": 18,
+            "opponent_score": 25,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": []
+          }
+        ],
+        "recommended_disposition": "DEFER",
+        "recommended_canonical_game_id": null,
+        "rationale": "Both institutional pair counts equal, but neither score agrees and individual allocation is unestablished.",
+        "historical_field_changes": []
+      }
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000131",
+      "opponent": "north-texas",
+      "season": "1928-1929",
+      "disposition": "DEFER_CANONICAL_ADMISSION_AND_PUBLICATION_COUNT",
+      "category": "UNRESOLVED_EVIDENCE_CLAIM",
+      "approved_canonical_game_id": null,
+      "frozen": {
+        "date": "",
+        "team_score": "21",
+        "opponent_score": "26",
+        "result": "L",
+        "site": "UNKNOWN",
+        "raw_text": "North Texas L 21-26",
+        "source_page": "39"
+      },
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "TXST-EXP-S1-000131"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0228694",
+          "reciprocal_source_game_id": "UNT-1928-29-013",
+          "date": null,
+          "texas_state_score": 21,
+          "opponent_score": 29,
+          "texas_state_site": "UNKNOWN"
+        },
+        {
+          "canonical_game_id": "CBBG-0228695",
+          "reciprocal_source_game_id": "UNT-1928-29-014",
+          "date": null,
+          "texas_state_score": 18,
+          "opponent_score": 25,
+          "texas_state_site": "UNKNOWN"
+        }
+      ],
+      "anchored_peers": [],
+      "historical_field_changes": [],
+      "rationale": "Both institutional pair counts equal, but neither score agrees and individual allocation is unestablished.",
+      "original_owner_review_row": {
+        "source_game_id": "TXST-EXP-S1-000131",
+        "opponent": "north-texas",
+        "season": "1928-1929",
+        "frozen_source_row": {
+          "source_game_id": "TXST-EXP-S1-000131",
+          "source_program_key": "texas-state",
+          "source_era": "",
+          "season_label": "1928-1929",
+          "game_date": "",
+          "source_opponent_label": "North Texas",
+          "normalized_opponent_key": "north-texas",
+          "normalized_opponent_name": "North Texas",
+          "team_score": "21",
+          "opponent_score": "26",
+          "played_result": "L",
+          "overtime_periods": "",
+          "source_site_candidate": "",
+          "curated_site_type": "UNKNOWN",
+          "source_venue_name": "",
+          "curated_venue_name": "",
+          "city": "",
+          "state": "",
+          "country": "",
+          "event_or_tournament": "",
+          "source_round": "",
+          "curated_game_type": "REGULAR_SEASON",
+          "curated_postseason_round": "",
+          "source_page": "39",
+          "raw_text": "North Texas L 21-26",
+          "normalization_status": "RESEARCH_ACCEPTED",
+          "administrative_status": "",
+          "administrative_note": "",
+          "notes": "",
+          "site_research_status": "RESEARCHED_UNRESOLVED",
+          "site_research_basis": "Population-level ancient H/A/N convergence under docs/stage3a-regular-season-site-research.md §4.2: full 0023 published project comparison, 0024 target series/notation, 0025–0027 15 priority reciprocal families and bounded contemporary fallback; 2002–03 target year-by-year early results also lack site markings. No positive matching site claim for this row; no geography inference or claim of exhaustive archives."
+        },
+        "verified_stage1_row": {
+          "candidate_canonical_game_id": "",
+          "canonical_game_id": "",
+          "classification": "IDENTITY_REVIEW_BLOCKER",
+          "field_disagreements": [],
+          "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+          "same_pair_season_candidate_count": 2,
+          "source_game_id": "TXST-EXP-S1-000131"
+        },
+        "pair_candidates": [
+          {
+            "canonical_game_id": "CBBG-0228694",
+            "reciprocal_source_game_id": "UNT-1928-29-013",
+            "date": null,
+            "texas_state_score": 21,
+            "opponent_score": 29,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": []
+          },
+          {
+            "canonical_game_id": "CBBG-0228695",
+            "reciprocal_source_game_id": "UNT-1928-29-014",
+            "date": null,
+            "texas_state_score": 18,
+            "opponent_score": 25,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": []
+          }
+        ],
+        "recommended_disposition": "DEFER",
+        "recommended_canonical_game_id": null,
+        "rationale": "Both institutional pair counts equal, but neither score agrees and individual allocation is unestablished.",
+        "historical_field_changes": []
+      }
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000155",
+      "opponent": "north-texas",
+      "season": "1929-1930",
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "category": "EXACT_REMAINING_RECIPROCAL_IDENTITY",
+      "approved_canonical_game_id": "CBBG-0228712",
+      "frozen": {
+        "date": "",
+        "team_score": "15",
+        "opponent_score": "17",
+        "result": "L",
+        "site": "UNKNOWN",
+        "raw_text": "North Texas L 15-17",
+        "source_page": "39"
+      },
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "TXST-EXP-S1-000155"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0228712",
+          "reciprocal_source_game_id": "UNT-1929-30-008",
+          "date": null,
+          "texas_state_score": 17,
+          "opponent_score": 19,
+          "texas_state_site": "UNKNOWN",
+          "assertion_id": "ASRT-NORTH-TEXAS-UNT-1929-30-008"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0228713",
+          "source_game_id": "TXST-EXP-S1-000154",
+          "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE"
+        }
+      ],
+      "historical_field_changes": [],
+      "rationale": "14–24 peer uniquely anchored; single remaining reciprocal loss.",
+      "original_owner_review_row": {
+        "source_game_id": "TXST-EXP-S1-000155",
+        "opponent": "north-texas",
+        "season": "1929-1930",
+        "frozen_source_row": {
+          "source_game_id": "TXST-EXP-S1-000155",
+          "source_program_key": "texas-state",
+          "source_era": "",
+          "season_label": "1929-1930",
+          "game_date": "",
+          "source_opponent_label": "North Texas",
+          "normalized_opponent_key": "north-texas",
+          "normalized_opponent_name": "North Texas",
+          "team_score": "15",
+          "opponent_score": "17",
+          "played_result": "L",
+          "overtime_periods": "",
+          "source_site_candidate": "",
+          "curated_site_type": "UNKNOWN",
+          "source_venue_name": "",
+          "curated_venue_name": "",
+          "city": "",
+          "state": "",
+          "country": "",
+          "event_or_tournament": "",
+          "source_round": "",
+          "curated_game_type": "REGULAR_SEASON",
+          "curated_postseason_round": "",
+          "source_page": "39",
+          "raw_text": "North Texas L 15-17",
+          "normalization_status": "RESEARCH_ACCEPTED",
+          "administrative_status": "",
+          "administrative_note": "",
+          "notes": "",
+          "site_research_status": "RESEARCHED_UNRESOLVED",
+          "site_research_basis": "Population-level ancient H/A/N convergence under docs/stage3a-regular-season-site-research.md §4.2: full 0023 published project comparison, 0024 target series/notation, 0025–0027 15 priority reciprocal families and bounded contemporary fallback; 2002–03 target year-by-year early results also lack site markings. No positive matching site claim for this row; no geography inference or claim of exhaustive archives."
+        },
+        "verified_stage1_row": {
+          "candidate_canonical_game_id": "",
+          "canonical_game_id": "",
+          "classification": "IDENTITY_REVIEW_BLOCKER",
+          "field_disagreements": [],
+          "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+          "same_pair_season_candidate_count": 2,
+          "source_game_id": "TXST-EXP-S1-000155"
+        },
+        "pair_candidates": [
+          {
+            "canonical_game_id": "CBBG-0228712",
+            "reciprocal_source_game_id": "UNT-1929-30-008",
+            "date": null,
+            "texas_state_score": 17,
+            "opponent_score": 19,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": []
+          },
+          {
+            "canonical_game_id": "CBBG-0228713",
+            "reciprocal_source_game_id": "UNT-1929-30-009",
+            "date": null,
+            "texas_state_score": 14,
+            "opponent_score": 24,
+            "texas_state_site": "UNKNOWN",
+            "anchored_peers": [
+              {
+                "candidate_canonical_game_id": "",
+                "canonical_game_id": "CBBG-0228713",
+                "classification": "REUSE_CANONICAL",
+                "field_disagreements": [],
+                "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE",
+                "same_pair_season_candidate_count": 2,
+                "source_game_id": "TXST-EXP-S1-000154"
+              }
+            ]
+          }
+        ],
+        "recommended_disposition": "IDENTITY_ONLY",
+        "recommended_canonical_game_id": "CBBG-0228712",
+        "rationale": "14–24 peer uniquely anchored; single remaining reciprocal loss.",
+        "historical_field_changes": []
+      }
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000178",
+      "opponent": "texas",
+      "season": "1931-1932",
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "category": "EXACT_REMAINING_RECIPROCAL_IDENTITY",
+      "approved_canonical_game_id": "CBBG-0059057",
+      "frozen": {
+        "date": "",
+        "team_score": "14",
+        "opponent_score": "26",
+        "result": "L",
+        "site": "SOURCE_PROGRAM_HOME",
+        "raw_text": "Texas L 14-26",
+        "source_page": "40"
+      },
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "TXST-EXP-S1-000178"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0059057",
+          "reciprocal_source_game_id": "TEXRAW-00406",
+          "date": "1931-12-18",
+          "texas_state_score": 13,
+          "opponent_score": 25,
+          "texas_state_site": "AWAY",
+          "assertion_id": "ASRT-TEXAS-TEXRAW-00406"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0059054",
+          "source_game_id": "TXST-EXP-S1-000193",
+          "match_method": "UNIQUE_PAIR_SEASON_DATE"
+        }
+      ],
+      "historical_field_changes": [],
+      "rationale": "24–23 peer anchored by date; single remaining reciprocal loss, with frozen site contradiction retained for Gate 1.",
+      "original_owner_review_row": {
+        "source_game_id": "TXST-EXP-S1-000178",
+        "opponent": "texas",
+        "season": "1931-1932",
+        "frozen_source_row": {
+          "source_game_id": "TXST-EXP-S1-000178",
+          "source_program_key": "texas-state",
+          "source_era": "",
+          "season_label": "1931-1932",
+          "game_date": "",
+          "source_opponent_label": "Texas",
+          "normalized_opponent_key": "texas",
+          "normalized_opponent_name": "Texas",
+          "team_score": "14",
+          "opponent_score": "26",
+          "played_result": "L",
+          "overtime_periods": "",
+          "source_site_candidate": "",
+          "curated_site_type": "SOURCE_PROGRAM_HOME",
+          "source_venue_name": "",
+          "curated_venue_name": "",
+          "city": "San Marcos",
+          "state": "TX",
+          "country": "",
+          "event_or_tournament": "",
+          "source_round": "",
+          "curated_game_type": "REGULAR_SEASON",
+          "curated_postseason_round": "",
+          "source_page": "40",
+          "raw_text": "Texas L 14-26",
+          "normalization_status": "RESEARCH_ACCEPTED",
+          "administrative_status": "",
+          "administrative_note": "",
+          "notes": "",
+          "site_research_status": "RESEARCHED_UNRESOLVED_HOME_VENUE",
+          "site_research_basis": "Bounded campus/facility chronology and yearbook review: earlier court/transition or 1932–1951 physical identity/playing tenure unestablished. San Marcos campus home geography supported; no alternate locality evidence; no inferred building.; C01; C02; C03; C04; C05; C06; C18; C20; C21; C22; C23"
+        },
+        "verified_stage1_row": {
+          "candidate_canonical_game_id": "",
+          "canonical_game_id": "",
+          "classification": "IDENTITY_REVIEW_BLOCKER",
+          "field_disagreements": [],
+          "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+          "same_pair_season_candidate_count": 2,
+          "source_game_id": "TXST-EXP-S1-000178"
+        },
+        "pair_candidates": [
+          {
+            "canonical_game_id": "CBBG-0059054",
+            "reciprocal_source_game_id": "TEXRAW-00403",
+            "date": "1931-12-09",
+            "texas_state_score": 24,
+            "opponent_score": 23,
+            "texas_state_site": "HOME",
+            "anchored_peers": [
+              {
+                "candidate_canonical_game_id": "",
+                "canonical_game_id": "CBBG-0059054",
+                "classification": "REUSE_CANONICAL",
+                "field_disagreements": [],
+                "match_method": "UNIQUE_PAIR_SEASON_DATE",
+                "same_pair_season_candidate_count": 2,
+                "source_game_id": "TXST-EXP-S1-000193"
+              }
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0059057",
+            "reciprocal_source_game_id": "TEXRAW-00406",
+            "date": "1931-12-18",
+            "texas_state_score": 13,
+            "opponent_score": 25,
+            "texas_state_site": "AWAY",
+            "anchored_peers": []
+          }
+        ],
+        "recommended_disposition": "IDENTITY_ONLY",
+        "recommended_canonical_game_id": "CBBG-0059057",
+        "rationale": "24–23 peer anchored by date; single remaining reciprocal loss, with frozen site contradiction retained for Gate 1.",
+        "historical_field_changes": []
+      }
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000357",
+      "opponent": "texas",
+      "season": "1940-1941",
+      "disposition": "APPROVED_IDENTITY_ONLY",
+      "category": "EXACT_REMAINING_RECIPROCAL_IDENTITY",
+      "approved_canonical_game_id": "CBBG-0059245",
+      "frozen": {
+        "date": "",
+        "team_score": "30",
+        "opponent_score": "40",
+        "result": "L",
+        "site": "OPPONENT_HOME",
+        "raw_text": "Texas L 30-40",
+        "source_page": "41"
+      },
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "TXST-EXP-S1-000357"
+      },
+      "reciprocal_candidates": [
+        {
+          "canonical_game_id": "CBBG-0059245",
+          "reciprocal_source_game_id": "TEXRAW-00617",
+          "date": "1940-12-20",
+          "texas_state_score": 39,
+          "opponent_score": 49,
+          "texas_state_site": "AWAY",
+          "assertion_id": "ASRT-TEXAS-TEXRAW-00617"
+        }
+      ],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0059242",
+          "source_game_id": "TXST-EXP-S1-000355",
+          "match_method": "UNIQUE_PAIR_SEASON_DATE"
+        }
+      ],
+      "historical_field_changes": [],
+      "rationale": "36–52 peer anchored by date; single remaining reciprocal loss, with score contradiction retained.",
+      "original_owner_review_row": {
+        "source_game_id": "TXST-EXP-S1-000357",
+        "opponent": "texas",
+        "season": "1940-1941",
+        "frozen_source_row": {
+          "source_game_id": "TXST-EXP-S1-000357",
+          "source_program_key": "texas-state",
+          "source_era": "",
+          "season_label": "1940-1941",
+          "game_date": "",
+          "source_opponent_label": "Texas",
+          "normalized_opponent_key": "texas",
+          "normalized_opponent_name": "Texas",
+          "team_score": "30",
+          "opponent_score": "40",
+          "played_result": "L",
+          "overtime_periods": "",
+          "source_site_candidate": "",
+          "curated_site_type": "OPPONENT_HOME",
+          "source_venue_name": "",
+          "curated_venue_name": "",
+          "city": "",
+          "state": "",
+          "country": "",
+          "event_or_tournament": "",
+          "source_round": "",
+          "curated_game_type": "REGULAR_SEASON",
+          "curated_postseason_round": "",
+          "source_page": "41",
+          "raw_text": "Texas L 30-40",
+          "normalization_status": "RESEARCH_ACCEPTED",
+          "administrative_status": "",
+          "administrative_note": "",
+          "notes": "",
+          "site_research_status": "",
+          "site_research_basis": ""
+        },
+        "verified_stage1_row": {
+          "candidate_canonical_game_id": "",
+          "canonical_game_id": "",
+          "classification": "IDENTITY_REVIEW_BLOCKER",
+          "field_disagreements": [],
+          "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+          "same_pair_season_candidate_count": 2,
+          "source_game_id": "TXST-EXP-S1-000357"
+        },
+        "pair_candidates": [
+          {
+            "canonical_game_id": "CBBG-0059242",
+            "reciprocal_source_game_id": "TEXRAW-00614",
+            "date": "1940-12-14",
+            "texas_state_score": 36,
+            "opponent_score": 52,
+            "texas_state_site": "AWAY",
+            "anchored_peers": [
+              {
+                "candidate_canonical_game_id": "",
+                "canonical_game_id": "CBBG-0059242",
+                "classification": "REUSE_CANONICAL",
+                "field_disagreements": [],
+                "match_method": "UNIQUE_PAIR_SEASON_DATE",
+                "same_pair_season_candidate_count": 2,
+                "source_game_id": "TXST-EXP-S1-000355"
+              }
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0059245",
+            "reciprocal_source_game_id": "TEXRAW-00617",
+            "date": "1940-12-20",
+            "texas_state_score": 39,
+            "opponent_score": 49,
+            "texas_state_site": "AWAY",
+            "anchored_peers": []
+          }
+        ],
+        "recommended_disposition": "IDENTITY_ONLY",
+        "recommended_canonical_game_id": "CBBG-0059245",
+        "rationale": "36–52 peer anchored by date; single remaining reciprocal loss, with score contradiction retained.",
+        "historical_field_changes": []
+      }
+    },
+    {
+      "source_game_id": "TXST-EXP-S1-000358",
+      "opponent": "north-texas",
+      "season": "1940-1941",
+      "disposition": "DEFER_CANONICAL_ADMISSION_AND_PUBLICATION_COUNT",
+      "category": "UNRESOLVED_EVIDENCE_CLAIM",
+      "approved_canonical_game_id": null,
+      "frozen": {
+        "date": "",
+        "team_score": "46",
+        "opponent_score": "38",
+        "result": "W",
+        "site": "UNKNOWN",
+        "raw_text": "North Texas W 46-38",
+        "source_page": "41"
+      },
+      "verified_stage1_row": {
+        "candidate_canonical_game_id": "",
+        "canonical_game_id": "",
+        "classification": "IDENTITY_REVIEW_BLOCKER",
+        "field_disagreements": [],
+        "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+        "same_pair_season_candidate_count": 2,
+        "source_game_id": "TXST-EXP-S1-000358"
+      },
+      "reciprocal_candidates": [],
+      "anchored_peers": [
+        {
+          "canonical_game_id": "CBBG-0228885",
+          "source_game_id": "TXST-EXP-S1-000366",
+          "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE"
+        },
+        {
+          "canonical_game_id": "CBBG-0228892",
+          "source_game_id": "TXST-EXP-S1-000374",
+          "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE"
+        }
+      ],
+      "historical_field_changes": [],
+      "rationale": "Both existing reciprocal games already anchored; additional claim not established as a distinct game, not proven duplicate or nonexistent.",
+      "original_owner_review_row": {
+        "source_game_id": "TXST-EXP-S1-000358",
+        "opponent": "north-texas",
+        "season": "1940-1941",
+        "frozen_source_row": {
+          "source_game_id": "TXST-EXP-S1-000358",
+          "source_program_key": "texas-state",
+          "source_era": "",
+          "season_label": "1940-1941",
+          "game_date": "",
+          "source_opponent_label": "North Texas",
+          "normalized_opponent_key": "north-texas",
+          "normalized_opponent_name": "North Texas",
+          "team_score": "46",
+          "opponent_score": "38",
+          "played_result": "W",
+          "overtime_periods": "",
+          "source_site_candidate": "",
+          "curated_site_type": "UNKNOWN",
+          "source_venue_name": "",
+          "curated_venue_name": "",
+          "city": "",
+          "state": "",
+          "country": "",
+          "event_or_tournament": "",
+          "source_round": "",
+          "curated_game_type": "REGULAR_SEASON",
+          "curated_postseason_round": "",
+          "source_page": "41",
+          "raw_text": "North Texas W 46-38",
+          "normalization_status": "RESEARCH_ACCEPTED",
+          "administrative_status": "",
+          "administrative_note": "",
+          "notes": "",
+          "site_research_status": "RESEARCHED_UNRESOLVED",
+          "site_research_basis": "Population-level ancient H/A/N convergence under docs/stage3a-regular-season-site-research.md §4.2: full 0023 published project comparison, 0024 target series/notation, 0025–0027 15 priority reciprocal families and bounded contemporary fallback; 2002–03 target year-by-year early results also lack site markings. No positive matching site claim for this row; no geography inference or claim of exhaustive archives."
+        },
+        "verified_stage1_row": {
+          "candidate_canonical_game_id": "",
+          "canonical_game_id": "",
+          "classification": "IDENTITY_REVIEW_BLOCKER",
+          "field_disagreements": [],
+          "match_method": "MULTIPLE_SAME_SEASON_CANDIDATES",
+          "same_pair_season_candidate_count": 2,
+          "source_game_id": "TXST-EXP-S1-000358"
+        },
+        "pair_candidates": [
+          {
+            "canonical_game_id": "CBBG-0228885",
+            "reciprocal_source_game_id": "UNT-1940-41-010",
+            "date": null,
+            "texas_state_score": 51,
+            "opponent_score": 35,
+            "texas_state_site": "HOME",
+            "anchored_peers": [
+              {
+                "candidate_canonical_game_id": "",
+                "canonical_game_id": "CBBG-0228885",
+                "classification": "REUSE_CANONICAL",
+                "field_disagreements": [],
+                "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE",
+                "same_pair_season_candidate_count": 2,
+                "source_game_id": "TXST-EXP-S1-000366"
+              }
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0228892",
+            "reciprocal_source_game_id": "UNT-1940-41-018",
+            "date": null,
+            "texas_state_score": 42,
+            "opponent_score": 53,
+            "texas_state_site": "AWAY",
+            "anchored_peers": [
+              {
+                "candidate_canonical_game_id": "",
+                "canonical_game_id": "CBBG-0228892",
+                "classification": "REUSE_CANONICAL",
+                "field_disagreements": [],
+                "match_method": "UNIQUE_PAIR_SEASON_SCORE_DATE_INCOMPLETE",
+                "same_pair_season_candidate_count": 2,
+                "source_game_id": "TXST-EXP-S1-000374"
+              }
+            ]
+          }
+        ],
+        "recommended_disposition": "DEFER",
+        "recommended_canonical_game_id": null,
+        "rationale": "Both existing reciprocal games already anchored; additional claim not established as a distinct game, not proven duplicate or nonexistent.",
+        "historical_field_changes": []
+      }
+    }
+  ]
+}
