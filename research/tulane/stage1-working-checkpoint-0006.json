@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE1",
+  "checkpoint_sequence": 6,
+  "stage1_complete": false,
+  "status": "COUNTED_GAP_AUDIT_PENDING",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "parent_checkpoint_commit": "710210965c630ae15bb053fbfa92e51d3d43b519",
+  "parent_checkpoint_sha256": "693e2fec86cef11859705bb393f3187a2bee2e199f72cd7bb93d924f55187544",
+  "artifact": {
+    "filename": "tulane-stage1-checkpoint-0006.zip",
+    "conversation_file_id": "file_000000007c7482128751f4da0b4b4592",
+    "sha256": "d78ec134ba062f936e135b3a758e96175da59c6022deda51d59244ba350a38eb",
+    "bytes": 168190,
+    "manifest_sha256": "f37e326ffe832088e9752c108cf31c95b7374bc3e82defc8a0a1d80dcdfb8f95",
+    "ledger_sha256": "825d2a2dac0c138e11473ece9a9a1d1b5156f857143001876333d70ad2f45eda",
+    "transport": "Conversation artifact; GitHub receipt only",
+    "local_verification": "PASS: parent SHA, all 18 manifested member hashes, ZIP integrity, exact single duplicate exclusion, 2729 unchanged remaining game rows, census reconciles."
+  },
+  "candidate_rows": 2729,
+  "candidate_wins": 1327,
+  "candidate_losses": 1402,
+  "source_reported_games": 2732,
+  "excluded_duplicate": {
+    "id": "tulane-r0635",
+    "source_date": "1947-01-18",
+    "retained_id": "tulane-r0605",
+    "date": "1946-01-18",
+    "evidence": "Tulane supplied record book p117; https://hailstate.com/sports/mens-basketball/schedule/1945-46 ; https://hailstate.com/sports/mens-basketball/schedule/1946-47 ; Mississippi State 2021-22 guide p141. Original full row retained."
+  },
+  "remaining_blocker": {
+    "season": "1914-15",
+    "reported": "2-3",
+    "identified": "0-2",
+    "explicit_unidentified_game_count": 3,
+    "archive_access": "Student newspaper archive unavailable; Times-Picayune subscription required; not a claim of historical exhaustion."
+  },
+  "nonblocking_score_conflicts": [
+    {
+      "id": "tulane-r0081",
+      "primary": "19-39",
+      "reciprocal": "19-37",
+      "corroboration": "LSU 2004-05 media guide p180 visually confirms 39-19; preserve 2017 conflict."
+    },
+    {
+      "id": "tulane-r0605",
+      "primary": "67-50",
+      "reciprocal": "66-50"
+    }
+  ],
+  "next_bounded_operation": "Authenticate exact permanent Stage 1 source-acknowledged coverage-gap audit input and execution route; verify game-type classification; materialize required evidence without fabricating exhaustion. Keep 1914-15 blocking until permanent acceptance.",
+  "limitations": [
+    "Permanent Stage 1 acceptance and full ZIP repository transport outstanding.",
+    "No protected-main mutation."
+  ]
+}
