@@ -557,7 +557,9 @@ PREINTEGRATION_VENUE_COVERAGE_PATHS = frozenset([
     "tools/rehearse_expansion_candidate_runtime.py",
     "tools/remote_implementation_expansion_phase0.py",
     "tools/research_uncertain_inception_coverage.py",
-    "tools/validate_data.py"
+    "tools/validate_data.py",
+    "tools/stage_research_portfolio.py",
+    "tools/venue_reference.py"
 ])
 
 

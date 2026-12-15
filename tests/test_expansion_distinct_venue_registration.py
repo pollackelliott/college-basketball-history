@@ -248,6 +248,42 @@ class DistinctKeyedPhysicalVenueTests(unittest.TestCase):
         self.assertNotEqual(school[0]["venue_id"], self.incumbent["venue_id"])
         self.assertEqual(registry[0], self.incumbent)
         self.assertEqual(names[:len(self.aliases)], self.aliases)
+        from venue_reference import school_venue_reference_errors, CROSS_CITY_ALIAS_MARKER
+        self.assertIn(CROSS_CITY_ALIAS_MARKER, registry[-1]["notes"])
+        venue_path = self.root / "schools" / "example" / "venues.csv"
+        venue_path.parent.mkdir(parents=True)
+        name_path = self.root / "data" / "reference" / "venue-names.csv"
+        name_path.parent.mkdir(parents=True)
+        name_path.write_bytes(csv_bytes(names))
+        ids = {row["venue_id"]: row for row in registry}
+        by_name = {}
+        for row in names:
+            by_name.setdefault(row["normalized_name"], set()).add(row["venue_id"])
+        def check(local=school[0], registry_ids=ids, name_ids=by_name):
+            return school_venue_reference_errors(venue_path, [local], registry_ids, name_ids)
+        self.assertEqual(check(), [])
+        self.assertNotIn(school[0]["venue_id"], by_name["academichall"])
+        for field, value in (("city", "Other City"), ("site_rule", ""), ("source_basis", "changed"),
+                             ("aliases", "Academic Hall;Unregistered Other Alias")):
+            self.assertTrue(check(dict(school[0], **{field: value})))
+        for target, field, value in (
+            (school[0]["venue_id"], "notes", "Unbound registry note"),
+            (self.incumbent["venue_id"], "city", "Changed City"),
+            (self.incumbent["venue_id"], "source_basis", "Changed source"),
+        ):
+            changed = copy.deepcopy(ids)
+            changed[target][field] = value
+            self.assertTrue(check(registry_ids=changed))
+        changed_names = copy.deepcopy(names)
+        changed_names[1]["source_basis"] = "Changed alias evidence"
+        name_path.write_bytes(csv_bytes(changed_names))
+        self.assertTrue(check())
+        name_path.write_bytes(csv_bytes(names))
+        third = dict(self.incumbent, venue_id="VEN-000600", venue_key="third", city="Third City")
+        labels = copy.deepcopy(by_name)
+        labels["academichall"].add(third["venue_id"])
+        self.assertTrue(check(registry_ids={**ids, third["venue_id"]: third}, name_ids=labels))
+
 
     def test_cross_city_geography_alone_and_stale_authority_fail(self):
         self.cross_city()
