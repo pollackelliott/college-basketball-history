@@ -1,0 +1,49 @@
+{
+  "schema_version": 3,
+  "school_key": "texas-state",
+  "owner_approval_basis": "Control Center authorization — exact checkpoint https://github.com/pollackelliott/college-basketball-history/commit/1534bf4725172da58045ff584b56bdf00492e745",
+  "expected_research_zip_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+  "expected_venues_sha256": "75981eead5756b53a50156b9ed9742ce12407cf9607dc3021dd9ea1d11cf1cb3",
+  "mappings": [
+    {
+      "action": "REGISTER_DISTINCT_KEYED_IDENTITY",
+      "local_venue_key": "texas-state-strahan-gymnasium-1956",
+      "expected_local_name": "Strahan Gymnasium",
+      "expected_local_city": "San Marcos",
+      "expected_local_state": "TX",
+      "resolution_basis": "Explicit Control Center authorization to preserve Strahan Gymnasium and North Texas Men’s Gym (Snake Pit) as distinct physical facilities; checkpoint 1534bf4725172da58045ff584b56bdf00492e745",
+      "new_global_venue_key": "texas-state-strahan-gymnasium-1956",
+      "source_support_id": "VEN-001",
+      "source_support_row": {
+        "support_id": "VEN-001",
+        "support_action": "NEW_SUPPLEMENTAL",
+        "venue_key": "texas-state-strahan-gymnasium-1956",
+        "baseline_row_sha256": "",
+        "changed_fields": "",
+        "candidate_row_json": "{\"source_program_key\":\"texas-state\",\"venue_key\":\"texas-state-strahan-gymnasium-1956\",\"venue_id\":\"\",\"canonical_name\":\"Strahan Gymnasium\",\"aliases\":\"Men’s Gymnasium; Men's Gym\",\"city\":\"San Marcos\",\"state\":\"TX\",\"venue_type\":\"arena_or_gymnasium\",\"known_opened\":\"1956\",\"known_closed\":\"\",\"venue_date_precision\":\"YEAR\",\"games_currently_assigned\":\"298\",\"first_assigned_game\":\"1956-12-04\",\"last_assigned_game\":\"1982-02-11\",\"relationship_type\":\"PRIMARY_HOME\",\"relationship_start\":\"1956-1957\",\"relationship_end\":\"1981-1982\",\"relationship_date_precision\":\"SEASON_ERA\",\"site_rule\":\"Accepted HOME only; explicit alternate evidence overrides systematic chronology.\",\"source_basis\":\"https://ulrepo2.ul.txstate.edu/sites/default/files/2022-03/presidents_reports_1973-05_1.pdf#page=121 [1973 President’s report, printed p.118, screenshot inspected]; https://archivesspace.library.txstate.edu/objects?field%5B%5D=keyword&filter_fields%5B%5D=repository&filter_fields%5B%5D=subjects&filter_values%5B%5D=%2Frepositories%2F2&filter_values%5B%5D=College+campuses&from_year%5B%5D=&limit=digital_object%2Carchival_object&op%5B%5D=OR&page=4&q%5B%5D=%2A&sort=title_sort+asc&to_year%5B%5D= [New Gym, circa 1956–1960s, Academic 26278]; https://digital.finearts.txstate.edu/College-of-Fine-Arts-and-Communication-2023-Report/32/ [College Report 2023, history timeline 1956 and 1982]; https://dc.library.txstate.edu/sites/default/files/2022-03/presidents_report_1969-08_1.pdf#page=60 [1969 Regents report printed p.49, screenshot inspected]; https://texashistory.unt.edu/ark:/67531/metapth1575494/m1/6/ [Brownwood Bulletin Feb. 19, 1974 p.6]; https://ulrepo2.ul.txstate.edu/sites/default/files/2022-03/presidents_reports_1980-05_1.pdf#page=6 [1980 Regents report printed p.3]; https://ulrepo2.ul.txstate.edu/sites/default/files/2022-03/presidents_reports_1980-05_1.pdf#page=6 [C24 bounded event check]\",\"notes\":\"Research-local physical key; no registry mutation. 1955–56 old court confirmed; 1980 Classic normal-arena default after bounded exception check.\"}",
+        "evidence_basis": "Exact accepted Stage 6 physical and relationship evidence; https://ulrepo2.ul.txstate.edu/sites/default/files/2022-03/presidents_reports_1973-05_1.pdf#page=121 [1973 President’s report, printed p.118, screenshot inspected]; https://archivesspace.library.txstate.edu/objects?field%5B%5D=keyword&filter_fields%5B%5D=repository&filter_fields%5B%5D=subjects&filter_values%5B%5D=%2Frepositories%2F2&filter_values%5B%5D=College+campuses&from_year%5B%5D=&limit=digital_object%2Carchival_object&op%5B%5D=OR&page=4&q%5B%5D=%2A&sort=title_sort+asc&to_year%5B%5D= [New Gym, circa 1956–1960s, Academic 26278]; https://digital.finearts.txstate.edu/College-of-Fine-Arts-and-Communication-2023-Report/32/ [College Report 2023, history timeline 1956 and 1982]; https://dc.library.txstate.edu/sites/default/files/2022-03/presidents_report_1969-08_1.pdf#page=60 [1969 Regents report printed p.49, screenshot inspected]; https://texashistory.unt.edu/ark:/67531/metapth1575494/m1/6/ [Brownwood Bulletin Feb. 19, 1974 p.6]; https://ulrepo2.ul.txstate.edu/sites/default/files/2022-03/presidents_reports_1980-05_1.pdf#page=6 [1980 Regents report printed p.3]; https://ulrepo2.ul.txstate.edu/sites/default/files/2022-03/presidents_reports_1980-05_1.pdf#page=6 [C24 bounded event check]"
+      },
+      "source_support_row_sha256": "ff52244f52894f9a67e045e49f7d3c53d099891e135ce2697730f0b0bdf79a70",
+      "expected_local_row_sha256": "d843594a7bf613eb600c89bde5093a4e2ee93084bd929c488cc1eedb521986db",
+      "expected_source_games_sha256": "6f8f00ec5428e50e8cdda04aeeee3dcfa7dcd8f34af24dca0038017f342c8d5b",
+      "conflicting_global_venue_id": "VEN-001216",
+      "conflicting_global_venue_key": "north-texas-mens-gym-1950",
+      "expected_conflicting_global_row_sha256": "58ae538a078a6ff42d0f94b5427e4dd05479e940f5e2944092036c347d6fb6bd",
+      "expected_conflicting_global_name_rows_sha256": "ba6b01321255a1b82edd5510cb2dce3ef8a0e58d2583cd3b14cb7c39ed6547d5",
+      "expected_conflicting_global_opened": "1950-12-01",
+      "expected_conflicting_global_closed": "",
+      "physical_separation_basis": "Texas State institutional Regents/President reports and archival New Gym documentation establish the 1956 San Marcos facility. Independently UNT Athletics and Special Collections identify the Denton 1950 Snake Pit facility. Distinct physical building identities, not mailing-locality variants; shared secondary alias only.",
+      "excluded_global_alias_names": [
+        "Men's Gym"
+      ],
+      "cross_city_alias_separation": {
+        "authority_checkpoint": "1534bf4725172da58045ff584b56bdf00492e745",
+        "expected_registered_name": "Men's Gym (Snake Pit)",
+        "expected_registered_city": "Denton",
+        "expected_registered_state": "TX",
+        "local_evidence_basis": "https://ulrepo2.ul.txstate.edu/sites/default/files/2022-03/presidents_reports_1973-05_1.pdf#page=121 [1973 President’s report, printed p.118, screenshot inspected]; https://archivesspace.library.txstate.edu/objects?field%5B%5D=keyword&filter_fields%5B%5D=repository&filter_fields%5B%5D=subjects&filter_values%5B%5D=%2Frepositories%2F2&filter_values%5B%5D=College+campuses&from_year%5B%5D=&limit=digital_object%2Carchival_object&op%5B%5D=OR&page=4&q%5B%5D=%2A&sort=title_sort+asc&to_year%5B%5D= [New Gym, circa 1956–1960s, Academic 26278]; https://digital.finearts.txstate.edu/College-of-Fine-Arts-and-Communication-2023-Report/32/ [College Report 2023, history timeline 1956 and 1982]; https://dc.library.txstate.edu/sites/default/files/2022-03/presidents_report_1969-08_1.pdf#page=60 [1969 Regents report printed p.49, screenshot inspected]; https://texashistory.unt.edu/ark:/67531/metapth1575494/m1/6/ [Brownwood Bulletin Feb. 19, 1974 p.6]; https://ulrepo2.ul.txstate.edu/sites/default/files/2022-03/presidents_reports_1980-05_1.pdf#page=6 [1980 Regents report printed p.3]; https://ulrepo2.ul.txstate.edu/sites/default/files/2022-03/presidents_reports_1980-05_1.pdf#page=6 [C24 bounded event check]",
+        "registered_evidence_basis": "Official UNT Athletics facility history; UNT Special Collections opening date; almanac first-game footnote."
+      }
+    }
+  ]
+}
