@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0018",
+  "status": "STAGE3A0_COMPLETE_INDEPENDENTLY_VERIFIED",
+  "parent_commit": "d68a429f6cebd1452a3605471518561bada0e7f2",
+  "parent_checkpoint_sha256": "24d9cc45099cb83a797e61da79f68bb7bd545b1886f3d3a6e6576557b10b03ea",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage2_complete": true,
+  "stage3a0_authorized": true,
+  "stage3a0_complete": true,
+  "stage3a1_authorized": false,
+  "competitive_games": 3005,
+  "partition": {
+    "regular_season": 2839,
+    "postseason": 166,
+    "unclassified": 0
+  },
+  "regular_season_site_census": {
+    "HOME": 1443,
+    "OPPONENT_HOME": 1192,
+    "NEUTRAL": 165,
+    "UNKNOWN": 39
+  },
+  "neutral_era_census": {
+    "historical": 100,
+    "modern": 65
+  },
+  "tool_artifact_id": 16902392974,
+  "tool_artifact_run": 49585343356,
+  "tool_files_verified": 3,
+  "readiness_defects": 0,
+  "verification": "PASS: permanent portable snapshot verified, all three Git blob hashes matched exact main; separate permanent coordinator replay, identical ledger, queues and carried authoring bytes; path-only status/summary variation, both manifests hash verified. Initial portable verification rejected locally generated Python bytecode; removed only untracked bytecode and reran with bytecode disabled. No tool changes. 13 permanent manifest entries verified.",
+  "artifact": {
+    "filename": "wichita-state-stage3a0-complete.zip",
+    "sha256": "f3e1586786c75ab46f4fb0ce677ccd095ce45c37677a2adad6afa82d60fcd0e9",
+    "bytes": 60905906,
+    "members": 17,
+    "file_id": "file_000000005d0c82129f22ebfe94b5dc01",
+    "library_file_id": "libfile_f34ecb7591b88191a5df7cb75b6e5693"
+  },
+  "next": "STOP at Stage 3A-1 authorization. No protected-main mutation."
+}
