@@ -1,0 +1,48 @@
+{
+  "approved_plan_hash_preview": "00e6f2733842e4776142f7b6f0e1a2e12e3388ba98797de8531d329c3b73507d",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "c6163380eb18464fc9a7c1fa4dfcd6d4d7400c9b9cd7d006817d1dd4a2d05629",
+    "implementation-stage2-status.json": "79577e595197598031a46fe89158c5ab4c485580535352c82d1ad6a949eb6aa7",
+    "plan.json": "d4e152b1717edb1dd8d64d058cd5cb51a28959e654de36830c80c01ec8d50021",
+    "review.csv": "8721c2979ee0fb4ed733a6678428f25c203d8a38df656b2c013c6c62de2e9166",
+    "review.md": "9494b9316799d77984cf7e2b2cf2d37b6b35ac2871bfea056462f33022eb90d5"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "c6163380eb18464fc9a7c1fa4dfcd6d4d7400c9b9cd7d006817d1dd4a2d05629",
+    "implementation-stage2-status.json": "d0a8ca07320be363c4fc94793ffb864ece96c7b5ea2ada0081f4328a56bbb0c4",
+    "plan.json": "64a1aa9a81bd827679cb9037e915c82feca10d3514cd98332de817d5abab54a3",
+    "review.csv": "8721c2979ee0fb4ed733a6678428f25c203d8a38df656b2c013c6c62de2e9166",
+    "review.md": "ac2281a18f155a504ddf76662fd457d62284479b87d21a7a8a4453d0e50ff0df"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+    "runtime_decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "recommendation_map_sha256": "e30ee8d714d31eec3814967f6ae88c687220c87fcdbc0d172b0fd0a7970ceca7",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "texas-state-expansion-stage2-proposal-0002",
+  "runtime_decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "72b712a9658d6207447e6e5929318143805560df",
+  "target_tree_sha": "2d690d46b4d057d55af7763ce13c8654554fe56b",
+  "tracked_stage2_mutation": "NONE"
+}
