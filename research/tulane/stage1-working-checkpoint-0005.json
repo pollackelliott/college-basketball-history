@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE1",
+  "checkpoint_sequence": 5,
+  "stage1_complete": false,
+  "status": "CANDIDATE_RECONCILIATION_IN_PROGRESS",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "parent_checkpoint_commit": "5aff37a75e521226ac80b2b2c53ff49e449ed96d",
+  "parent_checkpoint_sha256": "be990aa6807fc5a53867662ce121e182f9a41e2c0094b091380b316ecd95fced",
+  "artifact": {
+    "filename": "tulane-stage1-checkpoint-0005.zip",
+    "conversation_file_id": "file_000000006eb482129f2ae90d9cf0fbb4",
+    "sha256": "693e2fec86cef11859705bb393f3187a2bee2e199f72cd7bb93d924f55187544",
+    "bytes": 165554,
+    "manifest_sha256": "afd093984bc40f7056afd4d90d14d6999e2c5ad1e3525a82cb6c3fb0d5c3461b",
+    "ledger_sha256": "ca50d970959c3f81e2d3fa9e411d45a984fb4b3ba41a674d62a4dd123d6b3a59",
+    "transport": "Conversation artifact; GitHub receipt only",
+    "local_verification": "PASS: exact parent SHA, all 17 manifest members, ZIP integrity, exact two curated date-field corrections; all 2730 IDs, literal evidence, scores and outcomes preserved."
+  },
+  "candidate_rows": 2730,
+  "candidate_wins": 1328,
+  "candidate_losses": 1402,
+  "source_accounting_remaining": [
+    "1914-15",
+    "1946-47"
+  ],
+  "date_corrections": [
+    [
+      "tulane-r0647",
+      "1947-02-27",
+      "1947-02-28"
+    ],
+    [
+      "tulane-r0648",
+      "1947-02-28",
+      "1947-03-01"
+    ]
+  ],
+  "nonblocking_score_conflict": {
+    "id": "tulane-r0081",
+    "date": "1915-02-20",
+    "tulane": "19-39 L",
+    "lsu": "19-37 L"
+  },
+  "material_evidence": {
+    "yearbook_1915": "https://www.e-yearbook.com/yearbooks/Tulane_University_Jambalaya_Yearbook/1915/Page_1.html",
+    "finding": "Contemporary account confirms disrupted season and many unplayed scheduled games; no additional played game identities.",
+    "sec": "https://a.espncdn.com/sec/basketball/ncb/2021/MBB%20Record%20Book.pdf#page=73",
+    "ut": "https://utsports.com/sports/mens-basketball/opponent-history/tulane-university/323",
+    "lsu": "https://lsu_ftp.sidearmsports.com/custompages/assets/docs/mb/pdf/17guide.pdf#page=129"
+  },
+  "next_bounded_operation": "Targeted 1915 February and 1947 season-ending archival access if available; no repeated extraction. Preserve source-count uncertainty and distinguish access failures from exhausted historical research. Reconcile new reciprocal score conflict and verify game-type classification before permanent closeout.",
+  "limitations": [
+    "Historical season accounting not resolved; archive access unsuccessful and not historical exhaustion.",
+    "SEC and LSU PDF screenshots unavailable; extracted tables inspected; Tulane source screenshots verified.",
+    "No permanent acceptance or full ZIP GitHub transport. No protected-main mutation."
+  ]
+}
