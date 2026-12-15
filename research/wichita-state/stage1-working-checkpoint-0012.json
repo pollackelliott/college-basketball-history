@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0012",
+  "status": "STAGE1_COMPLETE_INDEPENDENTLY_VERIFIED",
+  "parent_commit": "419c48ea44bbc8b7de72ff58fc6f7daef3c77581",
+  "artifact_checkpoint": "0008",
+  "artifact_sha256": "3dd82d0f9381f128990bfa27c0b32cbe5ea84b9cf6e8c777540e6626ac2fe894",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "d5afefb96b150297b1be99c1a92017e26960e25e",
+  "tooling_pr": 837,
+  "tooling_merge": "be3f176ffc26b7c22b0e38344fee5d022d09e373",
+  "authority_pr": 839,
+  "authority_head": "b1e772a6815237d003d15fea98730951b009776b",
+  "authority_merge": "d5afefb96b150297b1be99c1a92017e26960e25e",
+  "authority_merge_parents": [
+    "be3f176ffc26b7c22b0e38344fee5d022d09e373",
+    "b1e772a6815237d003d15fea98730951b009776b"
+  ],
+  "authority_merge_tree": "c63445291eb7e05454248c5aa947dfed17f32cab",
+  "authority_merge_verification": "PASS",
+  "authority_registry_blob": "e3724786fa541d5d944b0992f73383b29b94f378",
+  "case_canonical_sha256": "d48d7ed149ffdfd64ced88492e37b6f72a43bc9fa60f7313ef98bc9a5a38e354",
+  "prior_cases_unchanged": 6,
+  "tool_artifact_id": 16840824317,
+  "tool_artifact_run": 49460854117,
+  "tool_files_verified": 168,
+  "tool_runtime": "Authenticated be3f176f runtime, all files unchanged at d5afefb9; exact merged-main school-scoped registry projections. Separate permanent CLI verify-closeout replay.",
+  "candidate_sha256": "484bfe8f38aba97814a49d41432406885a57a9bb319d55f5224d755ac1ba32b0",
+  "audit_sha256": "3cd38547e798913638b78c0b2ea84a2d1d17352b13815bd9b7ddee180b9b223b",
+  "verify_sha256": "642578026745b16ea1f696e6a6b209858ea59df3e7d7ca220b799545783d29f8",
+  "audit_status": "ELIGIBLE_FOR_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+  "verify_status": "VERIFIED_EARLY_AGGREGATE_COVERAGE_CLOSEOUT",
+  "original_candidates": 3006,
+  "competitive_games": 3005,
+  "blocking_residuals": 0,
+  "record": {
+    "W": 1714,
+    "L": 1291
+  },
+  "owner_authority_unchanged": true,
+  "stage1_complete": true,
+  "stage2_authorized": false,
+  "control_commit": "f11bec9315b8cb054a694b7845258059ebc7aae3",
+  "control_sequence": 1029,
+  "merge_window": "Both required merges completed; release reserved window to Control Center / Texas State. No further protected-main mutation required for this stage.",
+  "artifact": {
+    "filename": "wichita-state-stage1-complete.zip",
+    "sha256": "df8760a8a168149c2bf9714b2c23fa82a7730343837b7a51af702c7ad22053c2",
+    "bytes": 9391198,
+    "file_id": "file_00000000c798821294a9e3983e974aff",
+    "library_file_id": "libfile_dcee1850a6a88191b2c542f4f43294f3"
+  },
+  "verification_artifact": {
+    "filename": "wichita-state-stage1-independent-verification.zip",
+    "sha256": "d7da683085b67ce62d40d2768fab32033416674a508d4dd0dde546cfe4b616e5",
+    "bytes": 13419,
+    "file_id": "file_0000000052748212bc4a57da0ff6216a",
+    "library_file_id": "libfile_460f516d785c8191bcf36e883add91c9"
+  },
+  "next": "STOP at Stage 2 authorization boundary. No Stage 2 execution without owner authorization."
+}
