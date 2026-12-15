@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "status": "PERMANENT_REPAIR_MERGED_INDEPENDENTLY_VERIFIED_STARTUP_SUBMITTED",
+  "previous_checkpoint": "3edd3970710fed9e9a557573b116b036a6775f96",
+  "pr": 836,
+  "old_protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "candidate_head": "59b440a3d22ed3984ce27235b4b57bd094f2bd29",
+  "protected_main_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+  "exact_merge_parents": "PASS",
+  "exact_merge_tree": "9bdff46e6e75df81e04604e3f1db339681df4b95",
+  "ci_runs_passed": [
+    49452376219,
+    49452376002,
+    49452376048,
+    49452375993
+  ],
+  "transport_commit": "3d8019f3cf66ae22c65f711555dbb5848316d27a",
+  "startup_request_commit": "9678d11b35e64cd1f6cc07364a899bed8129fb5d",
+  "startup_id": "texas-state-expansion-startup-0003",
+  "phase0_request_id": "texas-state-expansion-phase0-0003",
+  "startup_runs": [
+    {
+      "id": 49455331400,
+      "name": "Remote Implementation control plane",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+  "counts": {
+    "original_supplemental": 1462,
+    "admitted_supplemental": 1458,
+    "deferred": 4,
+    "combined_admitted": 2707
+  },
+  "owner_gate_1_approval": false,
+  "owner_gate_2_approval": false,
+  "school_phase0_mutation": "PENDING_GUARDED_STARTUP"
+}
