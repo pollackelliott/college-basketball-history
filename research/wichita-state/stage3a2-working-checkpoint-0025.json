@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0025",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "2b37b73df1742f82234ac61ef499eb418ec9e854",
+  "parent_checkpoint_sha256": "4d789e75fbbeec466f0745e21cd1069018b01f80f91c8d7bc4dc3ec95336b8ee",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1176,
+  "historical_building_review": 281,
+  "venue_conflicts": 4,
+  "new_building_assignments": 18,
+  "prior_assignments_held": 4,
+  "assignment_modes": {
+    "campus_literal_chronology": 10,
+    "exact_series": 6,
+    "exact_yearbook": 1,
+    "isolate_new_venue_conflict": 4,
+    "exact_host_conflict_resolution": 1
+  },
+  "venue_counts": {
+    "fairmount-hall-basement": 1,
+    "fairmount-gymnasium": 35,
+    "henrion-gymnasium": 25,
+    "wichita-forum": 68,
+    "wichita-north-high-school-gymnasium": 1,
+    "charles-koch-arena": 1019,
+    "britt-brown-arena": 16,
+    "intrust-bank-arena": 11,
+    "unassigned": 285
+  },
+  "ledger_sha256": "7031d675dfc9503cabcd0df3bcb479217536e0ff54edabac2dde883cc2183b28",
+  "material_findings": [
+    "Ten Friends campus-designated games assigned via supported campus gym chronology; not exact arena labels. 1906 building remains held.",
+    "Southwestern 1948 yearbook explicitly identifies Forum for 65–37 game. Six early Saint Louis series dates explicitly identify Memorial Gymnasium; table's later chronology anomaly retained.",
+    "Three 1952–54 SLU games claim Memorial contrary to Forum default; February 1955 Fieldhouse claim predates documented opening. Four previous default assignments held for exact corroboration.",
+    "1969 Saint Louis exact Henry Levitt Arena identification supports existing HOME; canonical and opponent hosting contradictions preserved.",
+    "1909 and 1947 institutional yearbook download links inaccessible; no unsupported broader chronology inferred."
+  ],
+  "verification": "Working structural PASS: exact parent and all 16 manifest entries verified, CRC PASS, 3005 unique IDs, 22 exact authorized HOME-only stage3a2 field deltas, every pre-stage3a2 ledger field unchanged. SLU series screenshot inspected; Southwestern yearbook and 2021 factbook screenshot unavailable, extracted text inspected. Not independent Stage 3A-2 completion.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0025.zip",
+    "sha256": "efb22802e7ed8c97a1bcd3a679d8caa233c2022e77f69d302a64eb93041036c2",
+    "bytes": 63985550,
+    "manifested_members": 16,
+    "file_id": "file_00000000e5a082129b6463d2a49f1149",
+    "library_file_id": "libfile_947d7b9e3a0c81918e9e4e78af223741"
+  },
+  "next": "Converge early facility overlap and four specific late arena contradictions with remaining bounded authoritative evidence. Preserve genuinely unresolved buildings, prepare evidence-bound card and independent verification. No main mutation or Stage 3A-3."
+}
