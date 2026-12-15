@@ -962,9 +962,17 @@ jobs:
           baseline_status = json.loads(baseline_status_raw)
           baseline_blockers = set(baseline_status.get('blockers') or [])
           assert baseline_blockers
-          from partial_score_authority import exact_partial_score_candidate_scope
-          partial_score_route = exact_partial_score_candidate_scope(
+          from partial_score_authority import (
+              exact_partial_score_candidate_scope, exact_direct_partial_score_candidate_scope,
+              DIRECT_PARTIAL_DISPLAY_BLOCKERS,
+          )
+          legacy_partial_score_route = exact_partial_score_candidate_scope(
               changed_paths, request, manifest, baseline_blockers)
+          direct_partial_score_route = exact_direct_partial_score_candidate_scope(
+              changed_paths, request, manifest, baseline_blockers)
+          partial_score_route = legacy_partial_score_route or direct_partial_score_route
+          if request['school_key'] == 'texas-state' and 'tools/partial_score_authority.py' in changed_paths:
+              assert direct_partial_score_route, 'EXACT_DIRECT_PARTIAL_SCORE_CANDIDATE_SCOPE_MISMATCH'
           if partial_score_route:
               validate_candidate_scope([p for p in changed_paths if p != 'site/index.html'])
           else:
@@ -998,7 +1006,8 @@ jobs:
                   school = request['school_key']
                   rows = read_csv(worktree / 'schools' / school / 'source-games.csv')
                   accepted, errors = source_score_authority(worktree, school, rows)
-                  assert len(rows) == 2621 and len(accepted) == 9 and not errors, errors
+                  expected_counts = (2707, 2) if direct_partial_score_route else (2621, 9)
+                  assert (len(rows), len(accepted)) == expected_counts and not errors, errors
                   # Exact frozen input rows through actual ingestion projection,
                   # linked assertions, canonical authority and both public perspectives.
                   games, assertions = [], []
@@ -1021,7 +1030,10 @@ jobs:
                           assert public['result'] == (row['played_result'] if team == school else
                                                      {'W':'L','L':'W'}[row['played_result']])
                   assert not canonical_score_errors(worktree, games, assertions)
-                  print('EXACT_NINE_PARTIAL_SCORE_INGESTION_AND_PUBLIC_PROJECTION=PASS')
+                  if direct_partial_score_route:
+                      print('EXACT_TWO_DIRECT_PARTIAL_SCORE_INGESTION_AND_PUBLIC_PROJECTION=PASS')
+                  else:
+                      print('EXACT_NINE_PARTIAL_SCORE_INGESTION_AND_PUBLIC_PROJECTION=PASS')
               result = run_stage2_census_tool(
                   worktree,
                   request['school_key'],
@@ -1046,8 +1058,13 @@ jobs:
           status = result.get('status') or {}
           preflight = status.get('preflight') or {}
           candidate_blockers = set(status.get('blockers') or [])
-          if partial_score_route:
+          if legacy_partial_score_route:
               assert not baseline_blockers & candidate_blockers, candidate_blockers
+          if direct_partial_score_route:
+              assert candidate_blockers == DIRECT_PARTIAL_DISPLAY_BLOCKERS, candidate_blockers
+              assert int(preflight.get('warning_count', 0) or 0) == 0
+              assert int(preflight.get('decision_count', 0) or 0) == 0
+              print('EXACT_TWO_EXISTING_DISPLAY_BLOCKERS_REMAIN_FOR_GUARDED_NORMALIZATION=PASS')
           proof = result.get('tracked_mutation_proof') or {}
           assert proof.get('tracked_stage2_mutation') == 'NONE', proof
 
