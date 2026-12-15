@@ -5,6 +5,10 @@ on:
     paths:
       - 'tools/expansion_implementation_stage1.py'
       - 'tools/expansion_identity_dispositions.py'
+      - 'tools/research_uncertain_inception_coverage.py'
+      - 'tools/validate_data.py'
+      - 'tools/build_site_data.py'
+      - 'tests/test_research_uncertain_inception_coverage.py'
       - 'tools/expansion_preintegration_owner_corrections.py'
       - 'tests/test_expansion_identity_dispositions.py'
       - 'tests/test_expansion_implementation_stage1.py'
@@ -63,6 +67,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_expansion_inherited_canonical_authority.py' -v
           python -m unittest discover -s tests -p 'test_expansion_stage1_identity_tiebreak.py' -v
           python -m unittest discover -s tests -p 'test_expansion_identity_dispositions.py' -v
+          python -m unittest discover -s tests -p 'test_research_uncertain_inception_coverage.py' -v
       - name: Exact bound expansion candidate replay (read-only)
         if: github.event_name == 'pull_request' && contains(github.event.pull_request.body, 'EXPANSION_CANDIDATE_CONTROL_SHA=')
         env:

@@ -540,6 +540,79 @@ def require(condition, message):
         raise SystemExit("FAIL: " + message)
 
 
+# This exact pre-Integration venue/coverage repair family has its own
+# required exact-Freeze candidate replay. Stage 2 has no proposal to
+# rehearse before guarded Phase 0. Mixed paths and unbound authority
+# retain the ordinary Stage 2 route.
+PREINTEGRATION_VENUE_COVERAGE_PATHS = frozenset([
+    ".github/workflows/all-history-expansion-stage1-validation.yml",
+    "tests/test_all_history_expansion_venue_guard.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+    "tests/test_expansion_distinct_venue_registration.py",
+    "tests/test_research_uncertain_inception_coverage.py",
+    "tools/all_history_expansion_venue_guard.py",
+    "tools/build_site_data.py",
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tools/expansion_distinct_venue_registration.py",
+    "tools/rehearse_expansion_candidate_runtime.py",
+    "tools/remote_implementation_expansion_phase0.py",
+    "tools/research_uncertain_inception_coverage.py",
+    "tools/validate_data.py",
+    "tools/stage_research_portfolio.py",
+    "tools/venue_reference.py"
+])
+
+
+def exact_preintegration_venue_coverage_scope(repo, base, paths, body):
+    if set(paths) != PREINTEGRATION_VENUE_COVERAGE_PATHS:
+        return False
+    bindings = {}
+    for key, pattern in (
+        ("CONTROL_SHA", "[0-9a-f]{40}"), ("MAIN_SHA", "[0-9a-f]{40}"),
+        ("EXPECTED_IDS", "NONE"), ("VENUE_COMMIT", "[0-9a-f]{40}"),
+        ("VENUE_PATH", "[A-Za-z0-9_./-]+"), ("VENUE_BLOB", "[0-9a-f]{40}"),
+        ("VENUE_SHA256", "[0-9a-f]{64}"),
+    ):
+        matches = re.findall(r"(?m)^EXPANSION_CANDIDATE_" + key + r"=(" + pattern + r")\s*$", body)
+        if len(matches) != 1:
+            return False
+        bindings[key] = matches[0]
+    if (bindings["MAIN_SHA"] != base
+            or not bindings["VENUE_PATH"].startswith(".remote-implementation/")
+            or ".." in bindings["VENUE_PATH"]):
+        return False
+    control = bindings["CONTROL_SHA"]
+    ref = "refs/heads/control/remote-implementation"
+    if git(repo, "ls-remote", "origin", ref).decode().split() != [control, ref]:
+        return False
+    try:
+        import json
+        import hashlib
+        git(repo, "fetch", "--no-tags", "origin", control)
+        state = json.loads(git(repo, "show", control + ":.remote-implementation/control-state.json"))
+        intent = json.loads(git(repo, "show", control + ":.remote-implementation/expansion-startup.json"))
+        venue = bindings["VENUE_COMMIT"]
+        path = bindings["VENUE_PATH"]
+        git(repo, "fetch", "--no-tags", "origin", venue)
+        if git(repo, "rev-parse", venue + ":" + path).decode().strip() != bindings["VENUE_BLOB"]:
+            return False
+        raw = git(repo, "show", venue + ":" + path)
+        if hashlib.sha256(raw).hexdigest() != bindings["VENUE_SHA256"]:
+            return False
+        sidecar = json.loads(raw)
+    except (subprocess.CalledProcessError, ValueError):
+        return False
+    return (state.get("lifecycle_state") == "IDLE"
+            and state.get("transaction_state") == "COMPLETE"
+            and state.get("recovery_required") is False
+            and intent.get("expected_protected_main_sha") == base
+            and (intent.get("owner_correction") or {}).get("authority_kind")
+                == "CONTROL_CENTER_OWNER_APPROVED_EXPANSION_IDENTITY_DISPOSITIONS_V1"
+            and sidecar.get("school_key") == intent.get("school_key")
+            and sidecar.get("expected_research_zip_sha256") == intent.get("research_freeze_sha256")
+            and not intent.get("venue_reconciliation"))
+
+
 def exact_scope(repo, base, head, ref, event):
     require(event == "pull_request", "scope is PR-only")
     require(all(re.fullmatch(r"[0-9a-f]{40}", x) for x in (base, head)),
@@ -577,6 +650,9 @@ def exact_scope(repo, base, head, ref, event):
                            expansion_verified=exact_expansion_successor(
                                repo, base, head, paths,
                                os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")))
+    if exact_preintegration_venue_coverage_scope(
+            repo, base, paths, os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")):
+        route = "DISJOINT"
     if route == "DISJOINT":
         require(subprocess.run(["git", "-C", str(repo), "merge-base",
                                "--is-ancestor", base, head]).returncode == 0,

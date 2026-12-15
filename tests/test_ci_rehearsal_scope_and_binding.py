@@ -15,6 +15,52 @@ from ci_stage2_rehearsal_scope import (RESEARCH_PATHS, BOOTSTRAP_PATHS, PRESENTA
 
 
 class ScopeTests(unittest.TestCase):
+
+    def test_exact_preintegration_venue_coverage_route(self):
+        import hashlib
+        import json
+        from ci_stage2_rehearsal_scope import (
+            exact_preintegration_venue_coverage_scope, PREINTEGRATION_VENUE_COVERAGE_PATHS,
+        )
+        base, control, venue, blob = ("a"*40, "b"*40, "c"*40, "d"*40)
+        path = ".remote-implementation/authority/venue.json"
+        freeze = "e"*64
+        raw = json.dumps({"school_key": "school", "expected_research_zip_sha256": freeze}).encode()
+        state = {"lifecycle_state": "IDLE", "transaction_state": "COMPLETE", "recovery_required": False}
+        intent = {"expected_protected_main_sha": base, "school_key": "school",
+                  "research_freeze_sha256": freeze,
+                  "owner_correction": {"authority_kind": "CONTROL_CENTER_OWNER_APPROVED_EXPANSION_IDENTITY_DISPOSITIONS_V1"}}
+        body = "".join("EXPANSION_CANDIDATE_"+k+"="+v+"\n" for k,v in (
+            ("CONTROL_SHA",control),("MAIN_SHA",base),("EXPECTED_IDS","NONE"),
+            ("VENUE_COMMIT",venue),("VENUE_PATH",path),("VENUE_BLOB",blob),
+            ("VENUE_SHA256",hashlib.sha256(raw).hexdigest())))
+        def fake_git(repo, command, *args):
+            if command == "ls-remote":
+                return (control+" "+args[-1]).encode()
+            if command == "fetch":
+                return b""
+            if command == "rev-parse":
+                return blob.encode()
+            if command == "show":
+                if args[-1].endswith("control-state.json"):
+                    return json.dumps(state).encode()
+                if args[-1].endswith("expansion-startup.json"):
+                    return json.dumps(intent).encode()
+                return raw
+            raise AssertionError(command)
+        paths = PREINTEGRATION_VENUE_COVERAGE_PATHS
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=fake_git):
+            self.assertTrue(exact_preintegration_venue_coverage_scope(ROOT,base,paths,body))
+            for altered in (paths | {"tools/ingest_school.py"}, paths - {"tools/validate_data.py"}):
+                self.assertFalse(exact_preintegration_venue_coverage_scope(ROOT,base,altered,body))
+            for altered in ("", body+body, body.replace(base,"f"*40), body.replace(blob,"f"*40)):
+                self.assertFalse(exact_preintegration_venue_coverage_scope(ROOT,base,paths,altered))
+            state["lifecycle_state"] = "STAGE2"
+            self.assertFalse(exact_preintegration_venue_coverage_scope(ROOT,base,paths,body))
+            state["lifecycle_state"] = "IDLE"
+            intent["owner_correction"] = {}
+            self.assertFalse(exact_preintegration_venue_coverage_scope(ROOT,base,paths,body))
+
     def test_exact_research_transport_scope(self):
         self.assertEqual(route_for_paths(RESEARCH_PATHS, "pull_request"), "DISJOINT")
         self.assertEqual(route_for_paths(BOOTSTRAP_PATHS, "pull_request", bootstrap=True), "DISJOINT")

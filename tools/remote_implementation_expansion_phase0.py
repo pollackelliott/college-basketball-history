@@ -450,6 +450,16 @@ def _install_preview_candidate(
         destination.parent.mkdir(parents=True, exist_ok=True)
         destination.write_bytes(source.read_bytes())
 
+    # Install the already authenticated external authority only in the
+    # ignored validation directory. No additional tracked path is allowed.
+    manifest = authority.get("manifest", {})
+    receipt = manifest.get("owner_preintegration_correction") or {}
+    if (manifest.get("uncertain_inception_coverage") is not None
+            and receipt.get("kind") == "EXPANSION_IDENTITY_DISPOSITION_RECEIPT_V1"):
+        path = worktree / ".onboarding" / school / "integration-freeze.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(authority["manifest_bytes"])
+
     allowed = sorted(
         exact_paths(school, authority["intent"]["projected_global_sha256"])
     )
