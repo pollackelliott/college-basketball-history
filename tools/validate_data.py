@@ -241,7 +241,7 @@ def resolved_assertion_venue_key(
 def generated_publication_scope_errors(
     program: dict[str, str],
     document: dict[str, Any],
-    *, repo_root=None,
+    *, repo_root=None, assertion_rows=None,
 ) -> list[str]:
     """Validate generated team JSON against publication and top-level authority.
 
@@ -279,9 +279,15 @@ def generated_publication_scope_errors(
     authority = uncertain_publication_authority(program, repo_root=repo_root)
     if authority is not None:
         from pathlib import Path
-        from research_uncertain_inception_coverage import verify_published_coverage
-        proof = verify_published_coverage(repo_root or Path(__file__).resolve().parents[1], program_key, required=True)
-        if document.get("institutional_coverage_uncertainty") != proof:
+        from research_uncertain_inception_coverage import (
+            verify_published_coverage, pending_coverage_projection_matches,
+        )
+        root = repo_root or Path(__file__).resolve().parents[1]
+        proof = verify_published_coverage(root, program_key, required=True,
+                                          assertion_rows=assertion_rows)
+        if (document.get("institutional_coverage_uncertainty") != proof
+                and not pending_coverage_projection_matches(
+                    root, program_key, program, document, proof, assertion_rows=assertion_rows)):
             errors.append(f"{program_key}: generated uncertain inception coverage differs from exact authority.")
         nonactive = set(proof["unestablished_activity_seasons"]) | set(proof["established_dormant_seasons"])
         if any(s.get("season_label") in nonactive for s in document.get("seasons", [])):
@@ -797,7 +803,8 @@ def main() -> int:
         except (OSError, json.JSONDecodeError) as exc:
             errors.append(f"{team_json_path}: cannot validate generated scope: {exc}")
             continue
-        errors.extend(generated_publication_scope_errors(program, document, repo_root=repo_root))
+        errors.extend(generated_publication_scope_errors(
+            program, document, repo_root=repo_root, assertion_rows=assertion_rows))
 
     membership_keys = [
         f"{r.get('program_key', '')}::{r.get('season_label', '')}"

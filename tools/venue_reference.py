@@ -6,6 +6,8 @@ from __future__ import annotations
 import calendar
 import csv
 import datetime as dt
+import hashlib
+import json
 import re
 import unicodedata
 from collections import Counter, defaultdict
@@ -348,6 +350,151 @@ def _verified_distinct_historical_local_alias(
         and end[1] < newer_opened
     )
 
+# A distinct cross-city registration retains the local historical alias, but
+# does not create an ambiguous global name-only mapping. Carry the exact
+# validated registration authority in the *new* registry row so future
+# repository validation can replay the separation without an ignored file.
+CROSS_CITY_ALIAS_MARKER = " CROSS_CITY_SECONDARY_ALIAS_V1: "
+_CROSS_CITY_LOCAL_FIELDS = (
+    "source_program_key", "venue_key", "canonical_name", "aliases", "city", "state",
+    "venue_type", "known_opened", "known_closed", "venue_date_precision",
+    "relationship_type", "relationship_start", "relationship_end",
+    "relationship_date_precision", "site_rule", "source_basis",
+)
+_CROSS_CITY_HASH_FIELDS = (
+    "source_support_row_sha256", "expected_local_row_sha256",
+    "expected_source_games_sha256", "expected_conflicting_global_row_sha256",
+    "expected_conflicting_global_name_rows_sha256",
+)
+
+
+def _alias_canonical(value):
+    return json.dumps(value, sort_keys=True, ensure_ascii=False,
+                      separators=(",", ":")).encode("utf-8")
+
+
+def _alias_sha(value):
+    return hashlib.sha256(_alias_canonical(value)).hexdigest()
+
+
+def _local_alias_identity(local):
+    identity = {key: local.get(key, "") for key in _CROSS_CITY_LOCAL_FIELDS}
+    # Registration anchors normalize semicolon separators while the final
+    # relationship row preserves literal frozen spelling and spacing.
+    # Bind the exact ordered alias labels, not separator whitespace.
+    identity["aliases"] = [part.strip() for part in identity["aliases"].split(";")
+                           if part.strip()]
+    return identity
+
+
+def cross_city_alias_registration_note(local, physical, validated):
+    """Serialize only a validated, exact distinct-key registration result."""
+    cross = validated.get("cross_city_alias_separation")
+    if not cross or validated.get("action") != "REGISTER_DISTINCT_KEYED_IDENTITY":
+        raise ValueError("cross-city alias registration requires validated authority")
+    if (validated.get("new_global_venue_key") != physical["venue_key"]
+            or local["venue_key"] != physical["venue_key"]
+            or any(not re.fullmatch(r"[0-9a-f]{64}", str(validated.get(k, "")))
+                   for k in _CROSS_CITY_HASH_FIELDS)):
+        raise ValueError("cross-city alias registration authority drift")
+    record = {
+        "schema_version": 1,
+        "school_key": local["source_program_key"],
+        "venue_id": physical["venue_id"], "venue_key": physical["venue_key"],
+        "local_identity_sha256": _alias_sha(_local_alias_identity(local)),
+        "physical_row_sha256": _alias_sha(physical),
+        "authority": validated,
+    }
+    return physical["notes"] + CROSS_CITY_ALIAS_MARKER + _alias_canonical(record).decode("utf-8")
+
+
+def _verified_cross_city_local_alias(venue_path, local, physical, alias,
+                                    venues_by_id, name_ids):
+    """Recheck the exact admitted physical identities and historical alias.
+
+    A city mismatch by itself is never an exemption. The marker is emitted
+    only by the existing hash-bound reconciliation registration path. The
+    original registry row and alias census, retained local evidence, new
+    registered identity, and all additional alias candidates must still agree.
+    """
+    try:
+        prefix, marker = physical.get("notes", "").split(CROSS_CITY_ALIAS_MARKER)
+        record = json.loads(marker)
+        if (_alias_canonical(record).decode("utf-8") != marker
+                or set(record) != {"schema_version", "school_key", "venue_id", "venue_key",
+                                   "local_identity_sha256", "physical_row_sha256", "authority"}
+                or record["schema_version"] != 1):
+            return False
+        authority = record["authority"]
+        cross = authority["cross_city_alias_separation"]
+        incumbent_id = authority["conflicting_global_venue_id"]
+        incumbent = venues_by_id[incumbent_id]
+        vid = local["venue_id"]
+        key = local["venue_key"]
+        label = normalized_venue_name(alias)
+        canonical = normalized_venue_name(local["canonical_name"])
+        def locality(row):
+            return (row.get("city", "").strip().casefold(),
+                    row.get("state", "").strip().upper())
+        if (authority["action"] != "REGISTER_DISTINCT_KEYED_IDENTITY"
+                or not re.fullmatch(r"[0-9a-f]{40}", cross["authority_checkpoint"])
+                or cross["authority_checkpoint"] not in authority["resolution_basis"]
+                or any(not re.fullmatch(r"[0-9a-f]{64}", authority[k])
+                       for k in _CROSS_CITY_HASH_FIELDS)
+                or not authority["source_support_id"] or not authority["physical_separation_basis"]
+                or record["school_key"] != local["source_program_key"]
+                or venue_path.parent.name != record["school_key"]
+                or record["venue_id"] != vid or record["venue_key"] != key
+                or physical["venue_id"] != vid or physical["venue_key"] != key
+                or authority["local_venue_key"] != key or authority["new_global_venue_key"] != key
+                or record["local_identity_sha256"] != _alias_sha(_local_alias_identity(local))
+                or record["physical_row_sha256"] != _alias_sha({**physical, "notes": prefix})
+                or incumbent_id == vid or incumbent["venue_key"] != authority["conflicting_global_venue_key"]
+                or _alias_sha(incumbent) != authority["expected_conflicting_global_row_sha256"]
+                or not all(locality(local)) or not all(locality(incumbent))
+                or locality(local) != locality(physical)
+                or locality(local)[0] == locality(incumbent)[0]
+                or locality(local)[1] != locality(incumbent)[1]
+                or cross["expected_registered_name"] != incumbent["display_name"]
+                or cross["expected_registered_city"] != incumbent["city"]
+                or cross["expected_registered_state"] != incumbent["state"]
+                or not local["source_basis"].strip() or not local["site_rule"].strip()
+                or cross["local_evidence_basis"] != local["source_basis"]
+                or physical["source_basis"] != local["source_basis"]
+                or cross["registered_evidence_basis"] != incumbent["source_basis"]
+                or cross["local_evidence_basis"] == cross["registered_evidence_basis"]
+                or not canonical or canonical == label or vid not in name_ids.get(canonical, set())
+                or normalized_venue_name(physical["display_name"]) != canonical
+                or normalized_venue_name(incumbent["display_name"]) == label
+                or label not in authority["excluded_global_alias_names"]
+                or label not in {normalized_venue_name(x) for x in local["aliases"].split(";")}
+                or incumbent_id not in name_ids.get(label, set())):
+            return False
+        _, registry_names = read_csv(venue_path.parents[2] / "data/reference/venue-names.csv")
+        incumbent_names = sorted(
+            (r for r in registry_names if r["venue_id"] == incumbent_id),
+            key=_alias_canonical,
+        )
+        if (_alias_sha(incumbent_names) != authority["expected_conflicting_global_name_rows_sha256"]
+                or label not in {normalized_venue_name(r["venue_name"]) for r in incumbent_names
+                                 if r["name_type"] == "HISTORICAL_OR_ALIAS" and r["source_basis"].strip()}):
+            return False
+        for other_id in name_ids.get(label, set()) - {incumbent_id, vid}:
+            other = venues_by_id.get(other_id)
+            if other is None or not all(locality(other)):
+                return False
+            # Retain the same independent-disjointness boundaries used by
+            # the Phase 0 guard. Another same-state historical alias is
+            # unresolved unless separately authorized.
+            if locality(other)[1] == locality(local)[1] and (
+                    locality(other)[0] == locality(local)[0]
+                    or normalized_venue_name(other["display_name"]) != label):
+                return False
+        return True
+    except (KeyError, TypeError, ValueError, OSError, IndexError, AttributeError):
+        return False
+
+
 def school_venue_reference_errors(
     venue_path: Path,
     rows: list[dict[str, str]],
@@ -385,8 +532,13 @@ def school_venue_reference_errors(
             if not name:
                 continue
             if venue_id not in name_ids.get(normalized_venue_name(name), set()):
-                if name_index > 0 and _verified_distinct_historical_local_alias(
-                    row, physical, name, venues_by_id, name_ids
+                if name_index > 0 and (
+                    _verified_distinct_historical_local_alias(
+                        row, physical, name, venues_by_id, name_ids
+                    ) or (CROSS_CITY_ALIAS_MARKER in physical.get("notes", "")
+                          and _verified_cross_city_local_alias(
+                              venue_path, row, physical, name, venues_by_id, name_ids
+                          ))
                 ):
                     continue
                 errors.append(

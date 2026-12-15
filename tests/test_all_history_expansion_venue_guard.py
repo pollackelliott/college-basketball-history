@@ -248,6 +248,18 @@ class ExpansionVenueGuardTest(unittest.TestCase):
         renamed = dict(local[0], aliases="Campus Gym")
         self.assertGreater(census([renamed], registered, global_alias)["blocker_count"], 0)
 
+    def test_cross_city_historical_alias_still_blocks_without_bound_authority(self):
+        local = {"venue_key": "historic-local-gym", "venue_id": "",
+                 "canonical_name": "Old Town Gym", "aliases": "Campus Gym",
+                 "city": "Baltimore", "state": "MD",
+                 "source_basis": "Institutional local history",
+                 "site_rule": "Accepted HOME games only"}
+        aliases = self.aliases + [{
+            "venue_id": "VEN-000934", "venue_name": "Campus Gym",
+            "normalized_name": "campusgym", "name_type": "HISTORICAL_OR_ALIAS",
+        }]
+        self.assertEqual(census([local], self.registered, aliases)["blocker_count"], 1)
+
     def test_duplicate_new_key_blocks(self):
         venue=dict(self.umbc,venue_key="new-town-gym",canonical_name="Unique Town Gym")
         outcome=census([venue,dict(venue,city="Other")],self.registered,self.aliases)

@@ -151,8 +151,35 @@ def census(
                 })
                 continue
             unresolved = set()
-            for label in all_local_names - excluded:
-                unresolved.update(alias_by_name.get(label, set()))
+            cross = explicit.get("cross_city_alias_separation")
+            if cross is None:
+                for label in all_local_names - excluded:
+                    unresolved.update(alias_by_name.get(label, set()))
+            else:
+                # The upstream hash-bound reconciliation validated the one
+                # incumbent. All other candidates retain the ordinary guard.
+                for vid in sorted({v for label in all_local_names
+                                   for v in alias_by_name.get(label, set())}):
+                    matched = sorted(label for label in all_local_names
+                                     if vid in alias_by_name.get(label, set()))
+                    registered = by_id.get(vid, [])
+                    if vid == incumbent_id:
+                        if (len(registered) != 1 or set(matched) != excluded
+                                or cross.get("expected_registered_name") != registered[0].get("display_name")
+                                or cross.get("expected_registered_city") != registered[0].get("city")
+                                or cross.get("expected_registered_state") != registered[0].get("state")
+                                or _locality(local)[0] == _locality(registered[0])[0]
+                                or _locality(local)[1] != _locality(registered[0])[1]):
+                            unresolved.add(vid)
+                    elif len(registered) != 1 or not _independently_disjoint_alias_match(
+                        local, registered[0], matched
+                    ):
+                        unresolved.add(vid)
+                if not excluded or not excluded <= {
+                    label for label in all_local_names
+                    if incumbent_id in alias_by_name.get(label, set())
+                }:
+                    unresolved.add(incumbent_id)
             if unresolved:
                 conflicts.append({
                     "class": "VENUE_EXPLICIT_DISTINCT_UNRESOLVED_NAME_COLLISION",

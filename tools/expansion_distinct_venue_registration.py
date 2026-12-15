@@ -81,8 +81,13 @@ def validate_distinct_keyed_registration(
     school_key: str,
 ) -> dict[str, Any]:
     """Validate one exact separation; return only canonical replay-safe fields."""
-    if set(raw) != _FIELDS:
+    # Preserve the original schema-v3 chronological separation contract.
+    # The optional explicit cross-city proof is a separate fail-closed mode.
+    cross = raw.get("cross_city_alias_separation")
+    if set(raw) not in (_FIELDS, _FIELDS | {"cross_city_alias_separation"}):
         _fail("FIELD_SET_INVALID")
+    if "cross_city_alias_separation" in raw and not isinstance(cross, dict):
+        _fail("CROSS_CITY_AUTHORITY_INVALID")
     for field in _FIELDS - {"source_support_row", "excluded_global_alias_names"}:
         if not isinstance(raw[field], str) or not raw[field].strip():
             # An absent global closing date is a supported explicit empty value.
@@ -173,13 +178,36 @@ def validate_distinct_keyed_registration(
         _fail("GLOBAL_PHYSICAL_CHRONOLOGY_OR_IDENTITY_STALE")
     if any(row.get("venue_key") == key for row in global_rows):
         _fail("KEY_ALREADY_REGISTERED")
-    if (
-        incumbent.get("city", "").strip().casefold()
-        != local.get("city", "").strip().casefold()
-        or incumbent.get("state", "").strip().upper()
-        != local.get("state", "").strip().upper()
-    ):
-        _fail("CONFLICTING_ID_NOT_SAME_LOCALITY")
+    local_city = local.get("city", "").strip().casefold()
+    incumbent_city = incumbent.get("city", "").strip().casefold()
+    local_state = local.get("state", "").strip().upper()
+    incumbent_state = incumbent.get("state", "").strip().upper()
+    if cross is None:
+        if (incumbent_city, incumbent_state) != (local_city, local_state):
+            _fail("CONFLICTING_ID_NOT_SAME_LOCALITY")
+    else:
+        if set(cross) != {
+            "authority_checkpoint", "expected_registered_name",
+            "expected_registered_city", "expected_registered_state",
+            "local_evidence_basis", "registered_evidence_basis",
+        } or any(not isinstance(v, str) or not v.strip() for v in cross.values()):
+            _fail("CROSS_CITY_AUTHORITY_INVALID")
+        if (not re.fullmatch(r"[0-9a-f]{40}", cross["authority_checkpoint"])
+                or cross["authority_checkpoint"] not in raw["resolution_basis"]):
+            _fail("CROSS_CITY_AUTHORITY_CHECKPOINT_MISSING")
+        if (not all((local_city, incumbent_city, local_state, incumbent_state))
+                or local_city == incumbent_city or local_state != incumbent_state
+                or cross["expected_registered_name"] != incumbent.get("display_name")
+                or cross["expected_registered_city"] != incumbent.get("city")
+                or cross["expected_registered_state"] != incumbent.get("state")
+                or not norm(incumbent.get("display_name", ""))
+                or norm(local["canonical_name"]) == norm(incumbent["display_name"])):
+            _fail("CROSS_CITY_EXACT_DISTINCT_IDENTITY_REQUIRED")
+        if (cross["local_evidence_basis"] != local.get("source_basis")
+                or cross["registered_evidence_basis"] != incumbent.get("source_basis")
+                or cross["local_evidence_basis"].strip() == cross["registered_evidence_basis"].strip()
+                or not support.get("evidence_basis", "").strip()):
+            _fail("CROSS_CITY_INDEPENDENT_EVIDENCE_MISSING")
     if global_name_rows is None:
         _fail("GLOBAL_ALIASES_UNAUTHENTICATED")
     incumbent_alias_rows = [
@@ -191,7 +219,7 @@ def validate_distinct_keyed_registration(
         _fail("GLOBAL_ALIAS_HASH_STALE")
     closed_year = year(local.get("known_closed", ""))
     incumbent_opened_year = year(incumbent.get("opened", ""))
-    if (
+    if cross is None and (
         closed_year is None or incumbent_opened_year is None
         or closed_year >= incumbent_opened_year
     ):
@@ -205,20 +233,20 @@ def validate_distinct_keyed_registration(
         or int(match_start.group(2)) != int(match_start.group(1)) + 1
         or int(match_end.group(2)) != int(match_end.group(1)) + 1
         or int(match_start.group(1)) > int(match_end.group(1))
-        or int(match_end.group(2)) > closed_year
+        or (closed_year is not None and int(match_end.group(2)) > closed_year)
     ):
         _fail("FROZEN_RELATIONSHIP_CHRONOLOGY_UNPROVEN")
     local_opened = local.get("known_opened", "").strip()
     if local_opened and (
         year(local_opened) is None
         or year(local_opened) > int(match_start.group(1))
-        or year(local_opened) > closed_year
+        or (closed_year is not None and year(local_opened) > closed_year)
     ):
         _fail("FROZEN_OPENING_CHRONOLOGY_INVALID")
     incumbent_closed = incumbent.get("closed", "").strip()
     if incumbent_closed and (
         year(incumbent_closed) is None
-        or year(incumbent_closed) < incumbent_opened_year
+        or (incumbent_opened_year is not None and year(incumbent_closed) < incumbent_opened_year)
     ):
         _fail("INCUMBENT_PHYSICAL_CHRONOLOGY_INVALID")
 
@@ -263,6 +291,24 @@ def validate_distinct_keyed_registration(
         if overlap:
             conflicting_ids.add(vid)
             collision_names.update(overlap)
+    if cross is not None:
+        # Cross-city exception is limited to an exact secondary-to-secondary
+        # collision. Include the explicitly authenticated incumbent, but never
+        # hide additional same-locality collisions.
+        shared = {norm(x) for x in labels} & norm_by_id[incumbent["venue_id"]]
+        historical = {
+            norm(row.get("venue_name") or row.get("normalized_name", ""))
+            for row in incumbent_alias_rows
+            if row.get("name_type") == "HISTORICAL_OR_ALIAS"
+            and row.get("source_basis", "").strip()
+        }
+        if (not shared or shared != {norm(x) for x in excluded}
+                or not shared <= historical
+                or norm(incumbent["display_name"]) in shared
+                or norm(local["canonical_name"]) in shared):
+            _fail("CROSS_CITY_SECONDARY_HISTORICAL_ALIAS_REQUIRED")
+        collision_names.update(shared)
+        conflicting_ids.add(incumbent["venue_id"])
     if conflicting_ids != {incumbent["venue_id"]}:
         _fail("UNRESOLVED_ADDITIONAL_PHYSICAL_MATCHES")
     if norm(local["canonical_name"]) in collision_names:
@@ -287,6 +333,7 @@ def validate_distinct_keyed_registration(
             "later_opened": incumbent["opened"],
             "relationship_end": relationship_end,
         },
+        **({"cross_city_alias_separation": dict(cross)} if cross is not None else {}),
         "physical_separation_basis": raw["physical_separation_basis"],
         "resolution_basis": raw["resolution_basis"],
     }

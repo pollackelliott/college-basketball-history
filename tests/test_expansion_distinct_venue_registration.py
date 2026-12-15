@@ -217,6 +217,129 @@ class DistinctKeyedPhysicalVenueTests(unittest.TestCase):
         self.assertEqual(m, preview)
         self.assertEqual(meta["mappings"], replay["mappings"])
 
+    def cross_city(self):
+        self.incumbent["city"] = "Other City"
+        self.incumbent["opened"] = "1925"
+        self.mapping["expected_conflicting_global_opened"] = "1925"
+        self.mapping["expected_conflicting_global_row_sha256"] = sha(self.incumbent)
+        checkpoint = "a" * 40
+        self.mapping["resolution_basis"] += " " + checkpoint
+        self.mapping["cross_city_alias_separation"] = {
+            "authority_checkpoint": checkpoint,
+            "expected_registered_name": self.incumbent["display_name"],
+            "expected_registered_city": self.incumbent["city"],
+            "expected_registered_state": self.incumbent["state"],
+            "local_evidence_basis": self.local["source_basis"],
+            "registered_evidence_basis": self.incumbent["source_basis"],
+        }
+
+    def test_cross_city_exact_authority_preserves_distinct_identities_and_local_alias(self):
+        # Exercise the exact representation difference in expansion Phase 0:
+        # the virtual registration anchor strips separator whitespace, while
+        # the final institutional relationship retains the immutable text.
+        self.local["aliases"] = "Former Gymnasium; Academic Hall"
+        self.support["candidate_row_json"] = json.dumps(
+            self.local, sort_keys=True, separators=(",", ":"))
+        self.venue_raw = csv_bytes([self.local])
+        with zipfile.ZipFile(self.package, "w") as archive:
+            archive.writestr("venues.csv", self.venue_raw)
+            archive.writestr("source-games.csv", self.source_raw)
+            archive.writestr("expansion-venues.csv", csv_bytes([self.support]))
+        self.mapping.update(source_support_row=self.support,
+                            source_support_row_sha256=sha(self.support),
+                            expected_local_row_sha256=sha(self.local))
+        self.doc.update(expected_research_zip_sha256=hashlib.sha256(
+                            self.package.read_bytes()).hexdigest(),
+                        expected_venues_sha256=hashlib.sha256(self.venue_raw).hexdigest())
+        self.cross_city()
+        mapping, _ = self.load()
+        self.assertEqual(venue_guard_census(
+            [self.local], [self.incumbent], self.aliases, mapping
+        )["blocker_count"], 0)
+        from expansion_venue_phase0_contract import registration_anchor_rows
+        from expansion_venue_phase0_rebase import rebase_relationships
+        partition = {"physical_anchor_indexes": [0], "inherited_relationship_count": 0,
+                     "appended_relationships": [{"index": 0, "venue_key": self.local["venue_key"],
+                                                  "action": "NEW_SUPPLEMENTAL"}]}
+        anchors = registration_anchor_rows([self.local], partition)
+        self.assertEqual(anchors[0]["aliases"], "Former Gymnasium;Academic Hall")
+        school, registry, names, _ = rebase_relationships(
+            "example", [self.local], partition, anchors, [dict(self.incumbent)],
+            [dict(x) for x in self.aliases], existing_school_venues=[],
+            venue_reconciliation=mapping, source_games=self.sources,
+        )
+        self.assertEqual(school[0]["aliases"], "Former Gymnasium; Academic Hall")
+        self.assertNotEqual(school[0]["venue_id"], self.incumbent["venue_id"])
+        self.assertEqual(registry[0], self.incumbent)
+        self.assertEqual(names[:len(self.aliases)], self.aliases)
+        from venue_reference import school_venue_reference_errors, CROSS_CITY_ALIAS_MARKER
+        self.assertIn(CROSS_CITY_ALIAS_MARKER, registry[-1]["notes"])
+        venue_path = self.root / "schools" / "example" / "venues.csv"
+        venue_path.parent.mkdir(parents=True)
+        name_path = self.root / "data" / "reference" / "venue-names.csv"
+        name_path.parent.mkdir(parents=True)
+        name_path.write_bytes(csv_bytes(names))
+        ids = {row["venue_id"]: row for row in registry}
+        by_name = {}
+        for row in names:
+            by_name.setdefault(row["normalized_name"], set()).add(row["venue_id"])
+        def check(local=school[0], registry_ids=ids, name_ids=by_name):
+            return school_venue_reference_errors(venue_path, [local], registry_ids, name_ids)
+        self.assertEqual(check(), [])
+        self.assertEqual(check(dict(school[0], aliases="Former Gymnasium;Academic Hall")), [])
+        self.assertTrue(check(dict(school[0], aliases="Changed Gymnasium;Academic Hall")))
+        self.assertNotIn(school[0]["venue_id"], by_name["academichall"])
+        for field, value in (("city", "Other City"), ("site_rule", ""), ("source_basis", "changed"),
+                             ("aliases", "Academic Hall;Unregistered Other Alias")):
+            self.assertTrue(check(dict(school[0], **{field: value})))
+        for target, field, value in (
+            (school[0]["venue_id"], "notes", "Unbound registry note"),
+            (self.incumbent["venue_id"], "city", "Changed City"),
+            (self.incumbent["venue_id"], "source_basis", "Changed source"),
+        ):
+            changed = copy.deepcopy(ids)
+            changed[target][field] = value
+            self.assertTrue(check(registry_ids=changed))
+        changed_names = copy.deepcopy(names)
+        changed_names[1]["source_basis"] = "Changed alias evidence"
+        name_path.write_bytes(csv_bytes(changed_names))
+        self.assertTrue(check())
+        name_path.write_bytes(csv_bytes(names))
+        third = dict(self.incumbent, venue_id="VEN-000600", venue_key="third", city="Third City")
+        labels = copy.deepcopy(by_name)
+        labels["academichall"].add(third["venue_id"])
+        self.assertTrue(check(registry_ids={**ids, third["venue_id"]: third}, name_ids=labels))
+
+
+    def test_cross_city_geography_alone_and_stale_authority_fail(self):
+        self.cross_city()
+        original = copy.deepcopy(self.mapping)
+        del self.mapping["cross_city_alias_separation"]
+        with self.assertRaises(WorkflowError):
+            self.load()
+        for field, value in (
+            ("authority_checkpoint", "b" * 40),
+            ("expected_registered_city", "Wrong City"),
+            ("expected_registered_name", "Wrong Hall"),
+            ("registered_evidence_basis", ""),
+            ("local_evidence_basis", self.incumbent["source_basis"]),
+        ):
+            self.mapping.clear()
+            self.mapping.update(copy.deepcopy(original))
+            self.mapping["cross_city_alias_separation"][field] = value
+            with self.subTest(field=field), self.assertRaises(WorkflowError):
+                self.load()
+
+    def test_cross_city_does_not_authorize_additional_ambiguous_alias(self):
+        self.cross_city()
+        mapping, _ = self.load()
+        third = dict(self.incumbent, venue_id="VEN-000600",
+                     venue_key="third-building", city="Third City")
+        alias = dict(self.aliases[1], venue_id=third["venue_id"])
+        result = venue_guard_census([self.local], [self.incumbent, third],
+                                    self.aliases + [alias], mapping)
+        self.assertGreater(result["blocker_count"], 0)
+
     def test_without_explicit_authority_remains_blocked(self):
         result = venue_reconciliation_inventory(
             [self.local], [self.incumbent], self.aliases
