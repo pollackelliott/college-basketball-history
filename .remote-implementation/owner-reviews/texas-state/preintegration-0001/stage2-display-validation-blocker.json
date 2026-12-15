@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "status": "DISPLAY_DRY_RUN_PASSED_VALIDATOR_REJECTED_AUTHORIZED_DISPLAY_ONLY_DELTA_RECOVERY_SUBMITTED",
+  "previous_checkpoint": "e2d83b58bc43c9652c15056ea851bdae6f6e6aa6",
+  "protected_main_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
+  "failed_control_sha": "9f0d3fe48f8a9ee5caf8871761eec2ba89ef4176",
+  "control_sequence": 1033,
+  "unchanged_target_sha": "45980e22274486682006963222bd22d30bc8a394",
+  "census_control_sha": "7a03b3fe2210bbd7ebb7b566518ca259d9e4f39a",
+  "census_manifest_sha256": "6ded25b38e5b662b386360446bcd9d94d43981c4d4beb71dedef58f4b0b09121",
+  "failed_request": "2fe9c943d1a8bee286eb9c2d173d67f71c236342",
+  "failed_run": 49551188539,
+  "diagnostic_artifact": 16885691755,
+  "diagnostic_sha256": "0e91f70649b584cf46e2036d5308a256c1b0e12ae1381e962992f682c646b05b",
+  "failure": "UNCERTAIN_INCEPTION_DISPOSITION_FREEZE_MISMATCH",
+  "normalization_dry_run": "PASS",
+  "display_changes": {
+    "opponent_rows": 3,
+    "source_rows": 4,
+    "keys": [
+      "gustavus-adolphus",
+      "lakeland-wisconsin"
+    ]
+  },
+  "repair_scope": "Dependent validator compatibility only: authenticate exact immutable receipt and source population while permitting independently proven representation-only display normalization; no weakened identity, score, evidence, deferral, coverage, or semantic checks. Preserve PR 840. Require exact candidate replay and negative tests before merge.",
+  "recovery_request": "b616f0d5380de7919e26343de72c44f3cf7d876d",
+  "recovery_runs": [
+    {
+      "id": 49552537157,
+      "name": "Remote Implementation control plane",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "admitted_games": 2707,
+  "deferred_claims": 4,
+  "owner_gate_1_approved": false,
+  "owner_gate_2_approved": false
+}
