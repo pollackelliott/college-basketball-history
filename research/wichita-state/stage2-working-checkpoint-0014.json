@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0014",
+  "status": "STAGE2_WORKING_IDENTITY_REVIEW_NOT_COMPLETE",
+  "parent_commit": "2bee39fad5cee32854a4229382707271b9f88a80",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
+  "stage1_complete": true,
+  "stage2_authorized": true,
+  "stage2_complete": false,
+  "stage3a0_authorized": false,
+  "parent_checkpoint_sha256": "9ef805e0dc8fafcf8bab64692d1b811e616d45181145747fefd26bc1ff965c28",
+  "competitive_games": 3005,
+  "original_candidates": 3006,
+  "opponent_labels": 400,
+  "row_status_counts": {
+    "DIRECT_CANONICAL": 871,
+    "UNIQUE_BASE_ALIAS_WORKING": 1707,
+    "CONTEXT_SUPPORTED_WORKING": 127,
+    "PARTIAL_CANONICAL_LABEL_REVIEW": 1,
+    "REVIEW_REQUIRED": 299
+  },
+  "label_status_counts": {
+    "DIRECT_CANONICAL": 126,
+    "DIRECT_PARTIAL_REVIEW": 1,
+    "UNIQUE_BASE_ALIAS_WORKING": 192,
+    "CONTEXT_SUPPORTED_WORKING": 18,
+    "REVIEW_REQUIRED": 63
+  },
+  "site_status_counts": {
+    "EXPLICIT_SOURCE_AT": 1209,
+    "SOURCE_AT_CANONICAL_CONFLICT": 6,
+    "UNRESOLVED_NO_EXPLICIT_AT": 1790
+  },
+  "verification": "Exact predecessor bytes and all original ledger fields preserved; all 19 manifested members and ZIP CRC verified. Working resolutions only, not permanent Stage 2 acceptance.",
+  "artifact": {
+    "filename": "wichita-state-stage2-checkpoint-0014.zip",
+    "sha256": "785cf3dbefca176ea4503aec736f4b92e533ff8d13abc9d002499475d25a8a1c",
+    "bytes": 19930945,
+    "manifested_members": 19,
+    "file_id": "file_000000004e4081f8b6784c99dd4961e9",
+    "library_file_id": "libfile_20b44ed9238081918abdc40252966274"
+  },
+  "next": "Resolve 63 residual labels and one partial canonical row; validate working alias selections and immutable-base D1 classifications; complete supported source notation pass and permanent Stage 2 closeout/independent verification. No new site research, Stage 3A-0 or protected-main mutation."
+}
