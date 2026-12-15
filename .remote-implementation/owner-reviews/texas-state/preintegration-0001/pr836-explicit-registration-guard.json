@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "previous_checkpoint": "fd3a1d889d5f3037459eaafa10ca1b57c843f764",
+  "status": "EXPLICIT_AUTHORITY_GUARD_CORRECTED_CI_PENDING",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "control_sha": "efd030a75cd1e1e0d8647a6af38c25212761ab0d",
+  "pr": 836,
+  "previous_head": "92e8f661f24f2d9ff1c55e42f694fa210fbebc89",
+  "candidate_head": "daceb8a2654e5e796d3fb236fa937c4acfc87f90",
+  "failed_runs": [
+    49449859182,
+    49449859211
+  ],
+  "cause": "Previous patch evaluated explicit_action on ordinary registration without checking explicit is not None. Candidate AttributeError and twelve full-suite UnboundLocalError cases.",
+  "repair": "One-condition guard, explicit is not None, before evaluating explicit_action. Existing ordinary and authorized registration regression coverage retained.",
+  "counts": {
+    "original_supplemental": 1462,
+    "admitted_supplemental": 1458,
+    "deferred": 4,
+    "combined_admitted": 2707
+  },
+  "ci_runs": [
+    {
+      "id": 49450742313,
+      "name": "All-History expansion known-good conformance",
+      "status": "pending",
+      "conclusion": null
+    },
+    {
+      "id": 49450742060,
+      "name": "Opponent identity tooling validation",
+      "status": "queued",
+      "conclusion": null
+    }
+  ],
+  "merge_hold": true,
+  "owner_gate_1_approval": false,
+  "owner_gate_2_approval": false,
+  "protected_main_mutation": false
+}
