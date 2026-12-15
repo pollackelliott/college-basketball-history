@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0027",
+  "stage": "STAGE_3A2",
+  "status": "OWNER_CARD_REVIEW_READY",
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "card_approved": false,
+  "parent_commit": "fbe6db8fce600d9a2646b033f3b846577a42dd0c",
+  "parent_checkpoint_sha256": "3301cab2a3fb50e6b5dba5c1ac905a6526bc7aa0a38fae62be2930f093c778c9",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "home_games": 1307,
+  "home_buildings_assigned": 1305,
+  "researched_unresolved_home_buildings": 2,
+  "unresolved_home_locations": 0,
+  "open_building_research": 0,
+  "physical_groups": 14,
+  "proposed_card_entries": 12,
+  "proposed_relationships": 43,
+  "occasional_game_assignments": 29,
+  "stage3a1_fields_changed": 0,
+  "owner_dispositions_preserved": true,
+  "artifact": {
+    "filename": "tulsa-stage3a2-owner-review-0027.zip",
+    "sha256": "f767c6b127225e2ea62c126dfbc6410cf41bc2bdb946242b2b2a662dfd8eea0a",
+    "bytes": 13091291,
+    "manifest_members": 12,
+    "ledger_sha256": "da2962e0c5ef7b7888dfd7e2a2f52a0416ade36845d84b4a2e93faf5e62ad9da",
+    "model_sha256": "092030ab3cd8a5fd8ec8abd4be5c44380dcc03730fa56df1d1cff7906ea05d2b",
+    "preview_sha256": "72cd9f04f9f437fb0b99fac7110ee652ea5222daa48318a3b4c4d8759060cf9d",
+    "proposed_venue_table_sha256": "c119800b3dc2e0649ad74a28a6a955a6b54280a44835808f5812f308167c73d7",
+    "relationships_sha256": "7226a794beb23297f8d9413bbf281948dfb4309c337e9eb9c0a92187014ea1bd",
+    "status_sha256": "ce8129ba9c56b791855f6bef92e99bf60001cd2dfd75beffcd80dcfcbc4e7de9",
+    "dispositions_sha256": "1c7153aca09f004f4ac6b8bf4de380798a0691c2a2f9d9a150f33459a05e1d27",
+    "source_file_id": "file_00000000f3188212a62bb7324acfbeb3",
+    "library_file_id": "libfile_2e7b55fe46bc8191b529f3d3d28628f5",
+    "file_id": "file_0000000037588212bc6bbba430b2ffbc"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_OWNER_REVIEW_READINESS",
+    "report_sha256": "144b0286e6567401b4b205d503f83fa7f473127509ba269fd67eb7fe4d2b9ece",
+    "manifest_members_across_three_checkpoints": 39,
+    "exact_stage3a1_rows": 2832,
+    "exact_relationship_membership": 1305,
+    "preview_helper_git_blob": "7f35ce984962209c45c134bb305eb8b844b67969",
+    "defects": []
+  },
+  "historical_findings": {
+    "central": "1933 Central Gym exact series-count reconciliation with OSU 2010 game notes p5, screenshot inspected.",
+    "newblock": "1940 OSU game reconciled to unique Newblock site result; physical name normalization supported by contemporary 1941 fieldhouse report.",
+    "kendall": "1917-18 Oklahoma game systematic supported default; exact game date/building not directly documented.",
+    "unresolved": [
+      "1907-08 Oklahoma A&M Tulsa city only; OSU Kendall record fully accounted by later five games.",
+      "1916 Jan 29 YMCA competing Tulsa guide venue assertions retained; HOME role unchanged."
+    ]
+  },
+  "limits": "Early interim/shared interim stints are proposed historical interpretations of concentrated seasonal use, not exclusive tenancy. Exact permanent shared-interim relationship projection compatibility remains unverified; current strict primary chronology disallows overlapping primary rows. Proposed venue table intentionally not placed in accepted authoring capsule; do not falsely classify shared interim as PRIMARY_HOME or bypass permanent validation. No owner approval, deployment, main mutation or Stage 3A-3. Library upload successful, no roundtrip proof claimed.",
+  "next": "STOP for explicit owner approval of exact 12-entry card and proposed tenure distinctions. On approval serialize owner authority, validate compatible permanent relationship representation without historical changes; escalate a demonstrated capability gap if necessary, complete Stage 3A-2 verification before advancing. Preserve two unresolved building rows and all prior evidence."
+}
