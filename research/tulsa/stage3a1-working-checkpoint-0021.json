@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0021",
+  "stage": "STAGE_3A1",
+  "status": "INCOMPLETE_HAN_RECONCILIATION",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "parent_commit": "c6309d4305b226396283e4dcaca363e894334bff",
+  "parent_checkpoint_sha256": "090eaef277057abb3ca35cd9eac7de4ff5093d30b74610d21821b51f253e0fd0",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "regular_season": 2672,
+  "postseason_preserved": 160,
+  "regular_season_site_census": {
+    "HOME": 1302,
+    "AWAY": 1173,
+    "NEUTRAL": 149,
+    "UNKNOWN": 48
+  },
+  "new_resolutions": 58,
+  "unknown_remaining": 48,
+  "contradiction_review_rows": 8,
+  "prior_known_role_changes": 0,
+  "non_site_field_changes": 0,
+  "owner_dispositions_preserved": true,
+  "method_counts": {
+    "systematic_tournament_neutral": 43,
+    "systematic_first_tulsa_classic_home": 8,
+    "exact_institutional_home": 5,
+    "exact_institutional_away": 2
+  },
+  "contradictions": {
+    "resolved": [
+      "TULSA-S1-2015-011",
+      "TULSA-S1-2022-029"
+    ],
+    "newly_identified": "TULSA-S1-1958-007",
+    "new_conflict_note": "Duquesne's accepted HOME role conflicts with event-index All-College Tournament; retained pending direct role evidence."
+  },
+  "artifact": {
+    "filename": "tulsa-stage3a1-working-checkpoint-0021.zip",
+    "sha256": "fad0c5193852f37aa7f1a4e60436aca1d95134c1ddf2cc2bcaa4112d8e16fed6",
+    "bytes": 11744135,
+    "manifest_members": 11,
+    "ledger_sha256": "8aaf53cdc4200e7d45d42e61281d66c1923a9dfb44ae457fc6278c60eefc8e5e",
+    "status_sha256": "0ce877925ffa85fac36889bec14061b3d6c843cd664371e3253b8dcf68be17a6",
+    "accepted_changes_sha256": "888136d35fb4b00f31021fb241ff5043daa05e3991819f5abf8ec7c14a8ea8a4",
+    "unknown_queue_sha256": "fcedc4d8bb9ed61c71e75a1b386c92c54520353033f36a17ce980ed3636c23e9",
+    "contradiction_queue_sha256": "d29d49c2a594379c1702db3e6a30b32d052e195fba7cf33b4b8e0967b5f31f27",
+    "library_file_id": "libfile_27cb67ad9ec881918bb86a8c09ffe534",
+    "file_id": "file_0000000031788212878384cacc84b613"
+  },
+  "limits": "Systematic event classification based on attached guide and accepted role anchors; shared sites and event-score discrepancies not overwritten. Indexed institutional evidence used for eight bounded individual adjudications. Two web page retrievals returned unrelated teams and were not used. No new venue assignments. Independent final verification remains outstanding.",
+  "next": "Resolve remaining historical and shared-site groups and exact contradictions under Stage 3A-1 bounded source hierarchy; terminalize proportionately exhausted uncertainty, verify and stop before Stage 3A-2."
+}
