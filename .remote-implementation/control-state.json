@@ -1074,18 +1074,19 @@
     "texas-state-expansion-stage2-census-0001",
     "texas-state-expansion-stage2-current-main-refresh-0001",
     "texas-state-expansion-stage2-census-0002",
-    "texas-state-expansion-stage2-current-main-refresh-0002"
+    "texas-state-expansion-stage2-current-main-refresh-0002",
+    "texas-state-expansion-stage2-census-0003"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "texas-state-expansion-stage2-census-0003",
+  "active_request_sha256": "5c9e5de926f6abb504706ce471d9930e8d621188179c9ddd1819efdcbb41578d",
+  "active_school_key": "texas-state",
+  "active_target_branch": "data/texas-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2141,8 +2142,11 @@
     "target_predecessor_sha": "0b9b594bc672430f772f41ef15d93fd267a399d4",
     "target_sha": "45980e22274486682006963222bd22d30bc8a394"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49549841306",
+  "lock_acquisition_request_commit": "04efc86118e9b91bd8b7bd81f5b10e9dcfe3f069",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
