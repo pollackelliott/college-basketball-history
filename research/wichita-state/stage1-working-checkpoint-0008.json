@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0008",
+  "status": "CANDIDATE_RUNTIME_REHEARSAL_PASS_CI_AND_MERGE_HOLD",
+  "stage1_complete": false,
+  "stage2_authorized": false,
+  "parent_commit": "17e67f7dfb0ca20a99aa5455952962f2a5d69bd8",
+  "parent_zip_sha256": "437bd43f98fb532740d1b3296d8c81438afa204f140b27a70921bf872ae62ecf",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "original_candidates": 3006,
+  "competitive_games": 3005,
+  "owner_authority_unchanged": true,
+  "tooling_pr": 837,
+  "tooling_head": "e906dc0002b288e3353fa27a7549496d28c3d970",
+  "candidate_sha256": "484bfe8f38aba97814a49d41432406885a57a9bb319d55f5224d755ac1ba32b0",
+  "audit_sha256": "3cd38547e798913638b78c0b2ea84a2d1d17352b13815bd9b7ddee180b9b223b",
+  "rehearsal_successor_sha256": "7b4bba485c08a645d04a87f2f1f3f3bd34e5d74dc537332a12ea969187f14c42",
+  "verify_sha256": "f874b9face5f2cef56fd6cbbbea9221c680db4a3bc350a0f463880792fd219d8",
+  "regression": {
+    "positive": 1,
+    "negative": 17,
+    "status": "PASS_LOCAL_EXACT_CANDIDATE_COMPONENT_MUTATIONS"
+  },
+  "runtime": "Three modified validator blobs byte-identical to tooling branch. Local projected authority not registered on main. Permanent audit, candidate closeout and verify-closeout replay passed.",
+  "ci": {
+    "status": "RUNNING",
+    "stage1_run": 49436047449,
+    "tooling_run": 49436047484,
+    "fresno_run": 49436047425,
+    "expansion_run": 49436047452
+  },
+  "artifact": {
+    "filename": "wichita-state-stage1-checkpoint-0008.zip",
+    "sha256": "3dd82d0f9381f128990bfa27c0b32cbe5ea84b9cf6e8c777540e6626ac2fe894",
+    "bytes": 37134530,
+    "file_id": "file_00000000bb408212962799d9d6d5ac62",
+    "library_file_id": "libfile_9b411bf21e348191b6120d44e026d78a"
+  },
+  "next": "Wait for exact-head CI; Control Center coordinate protected-main safe merge window with Texas State. Then guarded merge and independent parent/tree proof, separately serialize exact school authority, rerun permanent Stage 1 closeout and independent verification. No renewed research or historical owner gate."
+}
