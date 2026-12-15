@@ -59,6 +59,29 @@ SCORE_BINDINGS = {
         "1937-1938", "1938-01-07", "whitman", "27", "", "L", "e71711c8b126b8a1b54ee73d2b1acfc18c77a245dadef41ff37f7eae3e627da7",
     ),
 }
+# Direct-outcome evidence independently accepted in Texas State Research Freeze
+# 0075 (d0d9a76e747256d00ddca794a03da2f5ba88f82b). This is a separate exact
+# evidence representation, not a relaxation of legacy locator requirements.
+DIRECT_EVIDENCE_HEADING = "## Known-result partial-score evidence"
+DIRECT_EVIDENCE_BINDINGS = {
+    "texas-state": ("426b84dc73ff89baff9d3be8994e0d2d512ab085bd4243b3fdbc4df9c0e60c53",
+                    "439193f4434d276d553b60fdd0c55c9b4da32a4e", 2),
+}
+DIRECT_SCORE_BINDINGS = {
+    ("texas-state", "TXST-EXP-S1-001461"): (
+        "1917-1918", "", "southwestern-texas", "14", "", "L",
+        "Houston Post, 1918-01-23, p.2",
+        "The Southwestern basket ball team defeated Southwest Texas normal of San Marcos by a score of 3-1 to 14.",
+        "Southwestern",
+    ),
+    ("texas-state", "TXST-EXP-S1-001462"): (
+        "1919-1920", "", "sam-houston", "6", "", "L",
+        "Sam Houston 2025 record book, printed p.30",
+        "SOUTHWEST TEXAS W 29-6",
+        "SOUTHWEST TEXAS (reciprocal opponent: Sam Houston)",
+    ),
+}
+
 PROJECTION_FIELDS = ("season_label", "game_date", "normalized_opponent_key",
                      "team_score", "opponent_score", "played_result")
 AUTHORITY_FIELDS = ("source_program_key", "source_game_id", *PROJECTION_FIELDS,
@@ -95,7 +118,68 @@ def ledger_rows(repo, school):
     return index
 
 
+DIRECT_SOURCE_FIELDS = (*PROJECTION_FIELDS, "source_page", "raw_text", "source_opponent_label")
+
+
+def direct_evidence_rows(repo, school):
+    digest, research_base, count = DIRECT_EVIDENCE_BINDINGS[school]
+    lines = (Path(repo) / "schools" / school / "source-notes.md").read_text(
+        encoding="utf-8").splitlines()
+    headings = [i for i, line in enumerate(lines) if line == DIRECT_EVIDENCE_HEADING]
+    if len(headings) != 1:
+        raise ValueError("direct partial-score evidence heading missing or duplicated")
+    start = headings[0] + 1
+    end = next((i for i in range(start, len(lines)) if lines[i].startswith("## ")), len(lines))
+    section = lines[start:end]
+    if section.count("- Evidence member SHA-256: " + digest) != 1 or section.count("```json") != 1:
+        raise ValueError("direct partial-score evidence provenance missing or duplicated")
+    opening = section.index("```json")
+    closing = section.index("```", opening + 1)
+    raw = ("\n".join(section[opening+1:closing]) + "\n").encode("utf-8")
+    if hashlib.sha256(raw).hexdigest() != digest:
+        raise ValueError("direct partial-score evidence member digest mismatch")
+    evidence = json.loads(raw)
+    if (evidence.get("schema_version") != 1 or evidence.get("school_key") != school
+            or evidence.get("research_base_sha") != research_base):
+        raise ValueError("direct partial-score provenance mismatch")
+    rows = evidence["games"]
+    index = {row["research_game_id"]: row for row in rows}
+    expected = {sid for owner, sid in DIRECT_SCORE_BINDINGS if owner == school}
+    if len(rows) != count or len(index) != count or set(index) != expected:
+        raise ValueError("direct partial-score evidence population mismatch")
+    return index
+
+
+def accepted_direct_source(row, school, index):
+    key = (school, row.get("source_game_id"))
+    binding = DIRECT_SCORE_BINDINGS.get(key)
+    record = index.get(key[1], {})
+    return (
+        binding is not None and row.get("source_program_key") == school
+        and tuple(row.get(k) for k in DIRECT_SOURCE_FIELDS) == binding
+        and partial(row)
+        and re.fullmatch(r"[0-9]+", row.get("team_score") or row.get("opponent_score") or "") is not None
+        and row.get("played_result") in {"W", "L"}
+        and row.get("normalization_status") == "RESEARCH_ACCEPTED"
+        and row.get("administrative_status", "") == ""
+        and record.get("evidence_kind") == "DIRECT_OUTCOME_STATEMENT"
+        and record.get("competitive_inclusion") is True
+        and record.get("aggregate_result_allocation_used") is False
+        and record.get("season") == row.get("season_label")
+        and record.get("result") == row.get("played_result")
+        and record.get("team_score") == row.get("team_score")
+        and record.get("opponent_score") == row.get("opponent_score")
+        and record.get("missing_field") == ("team_score" if not row.get("team_score") else "opponent_score")
+        and record.get("literal_source_row") == row.get("raw_text")
+        and bool(record.get("source_citation", "").strip())
+        and bool(record.get("direct_outcome_excerpt", "").strip())
+        and bool(record.get("outcome_adjudication", "").strip())
+    )
+
+
 def accepted_source(row, school, index):
+    if (school, row.get("source_game_id")) in DIRECT_SCORE_BINDINGS:
+        return accepted_direct_source(row, school, index)
     key = (school, row.get("source_game_id"))
     binding = SCORE_BINDINGS.get(key)
     if binding is None or row.get("source_program_key") != school:
@@ -125,11 +209,19 @@ def source_score_authority(repo, school, rows):
     Other complete/both-blank rows retain their existing validation rules.
     """
     relevant = [row for row in rows if partial(row) or
-                (school, row.get("source_game_id")) in SCORE_BINDINGS]
-    if not relevant:
-        return {}, []
+                (school, row.get("source_game_id")) in SCORE_BINDINGS or
+                (school, row.get("source_game_id")) in DIRECT_SCORE_BINDINGS]
     try:
-        index = ledger_rows(repo, school) if school in LEDGER_BINDINGS else {}
+        direct_notes = Path(repo) / "schools" / school / "source-notes.md"
+        direct_present = (school in DIRECT_EVIDENCE_BINDINGS and
+                          (bool(relevant) or (direct_notes.is_file() and
+                           DIRECT_EVIDENCE_HEADING in direct_notes.read_text(encoding="utf-8").splitlines())))
+        if not relevant and not direct_present:
+            return {}, []
+        if direct_present:
+            index = direct_evidence_rows(repo, school)
+        else:
+            index = ledger_rows(repo, school) if school in LEDGER_BINDINGS else {}
     except (OSError, ValueError, KeyError, TypeError) as exc:
         return {}, [f"{school}: invalid partial-score authority: {exc}"]
     accepted, errors = {}, []
@@ -141,6 +233,9 @@ def source_score_authority(repo, school, rows):
         else:
             accepted[sid] = row
         seen.add(sid)
+    if direct_present:
+        missing = set(index) - seen
+        errors.extend(f"{sid}: missing registered direct partial-score source" for sid in sorted(missing))
     return accepted, errors
 
 
@@ -175,7 +270,7 @@ def canonical_score_errors(repo, games, assertions):
         by_game[assertion.get("canonical_game_id")].append(assertion)
     canonical = {g.get("canonical_game_id"): g for g in games}
     approved, errors = {}, []
-    for school in sorted(LEDGER_BINDINGS):
+    for school in sorted(set(LEDGER_BINDINGS) | set(DIRECT_EVIDENCE_BINDINGS)):
         path = Path(repo) / "schools" / school / "source-games.csv"
         if not path.is_file():
             continue
@@ -185,7 +280,7 @@ def canonical_score_errors(repo, games, assertions):
         errors.extend(issues)
         approved.update({(school, sid): row for sid, row in accepted.items()})
     supported = defaultdict(list)
-    for pair in SCORE_BINDINGS:
+    for pair in set(SCORE_BINDINGS) | set(DIRECT_SCORE_BINDINGS):
         linked = by_source.get(pair, [])
         if not linked:
             continue  # Phase 0 is not canonical admission.
@@ -237,4 +332,32 @@ def exact_partial_score_candidate_scope(paths, request, manifest, blockers):
         and manifest.get("stage2_status") == "BLOCKED"
         and manifest.get("capability_census_status") == "PREFLIGHT_BLOCKED"
         and len(expected) == 9 and set(blockers) == expected
+    )
+
+# Exact refreshed Texas State mixed census. The score-only tooling correction
+# must remove both score blockers and retain the two display blockers for the
+# existing guarded normalization operation; no other tracked paths are admitted.
+DIRECT_PARTIAL_CANDIDATE_PATHS = frozenset({
+    "tools/partial_score_authority.py",
+    "tests/test_partial_score_authority.py",
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+})
+DIRECT_PARTIAL_DISPLAY_BLOCKERS = frozenset({
+    "historical opponent display conflict: gustavus-adolphus: ['Gustavus Adolphus', 'Gustavus Adolphus College']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: lakeland-wisconsin: ['Lakeland (WI)', 'Lakeland (Wis.)']. Normalize the school opponent display to existing project authority before Gate 1.",
+})
+
+
+def exact_direct_partial_score_candidate_scope(paths, request, manifest, blockers):
+    expected = {f"{sid}: only one score is populated or registered partial-score authority changed"
+                for school, sid in DIRECT_SCORE_BINDINGS if school == "texas-state"}
+    return (
+        set(paths) == DIRECT_PARTIAL_CANDIDATE_PATHS
+        and request.get("school_key") == "texas-state"
+        and request.get("request_id") == "texas-state-expansion-stage2-census-0002"
+        and request.get("target_sha") == "0b9b594bc672430f772f41ef15d93fd267a399d4"
+        and request.get("expected_protected_main_sha") == "68c936f9104d2a42888c1998b4a601097adb3e94"
+        and manifest.get("stage2_status") == "BLOCKED"
+        and manifest.get("capability_census_status") == "PREFLIGHT_BLOCKED"
+        and len(expected) == 2 and set(blockers) == expected | DIRECT_PARTIAL_DISPLAY_BLOCKERS
     )
