@@ -372,6 +372,122 @@ def validate_composed_notes(notes: str, *, case: Mapping, coverage: bytes) -> No
         raise ValueError("UNCERTAIN_INCEPTION_ACTIVE_UNQUANTIFIED_COVERAGE_DRIFT")
 
 
+def _receipt_display_reconstruction(root, school, initial, source_raw, receipt, notes, manifest):
+    """Rebind the original receipt population through the exact display-only delta.
+
+    A reachable historical source ledger is evidence only after its original
+    receipt hashes (and, before publication, both frozen member hashes) match.
+    No current row may supply its own original value or historical authority.
+    """
+    import subprocess
+    from expansion_identity_dispositions import digest, validate_receipt_population
+    from normalize_historical_opponent_displays import (
+        authority_names_by_key, project_program_keys,
+    )
+    from build_site_data import normalized_name_signature, preferred_display_name
+
+    def parse(raw):
+        reader = csv.DictReader(io.StringIO(raw.decode("utf-8-sig"), newline=""))
+        return list(reader.fieldnames or []), list(reader)
+
+    def show(commit, path):
+        cp = subprocess.run(["git", "-C", str(root), "show", commit + ":" + path],
+                            capture_output=True, check=False)
+        return cp.stdout if cp.returncode == 0 else None
+
+    source_path = "schools/" + school + "/source-games.csv"
+    opponent_path = "schools/" + school + "/opponents.csv"
+    members = manifest.get("package_member_sha256", {})
+    if manifest and any(not re.fullmatch(r"[0-9a-f]{64}", str(members.get(p, "")))
+                        for p in ("source-games.csv", "opponents.csv")):
+        raise ValueError("UNCERTAIN_INCEPTION_DISPLAY_FREEZE_HASH_MISSING")
+    history = subprocess.run(
+        ["git", "-C", str(root), "log", "--full-history", "--format=%H", "HEAD", "--", source_path],
+        capture_output=True, check=False, text=True)
+    if history.returncode != 0:
+        raise ValueError("UNCERTAIN_INCEPTION_DISPLAY_ORIGINAL_UNAVAILABLE")
+    original = None
+    for commit in history.stdout.splitlines():
+        if not re.fullmatch(r"[0-9a-f]{40}", commit):
+            raise ValueError("UNCERTAIN_INCEPTION_DISPLAY_HISTORY_INVALID")
+        old_raw = show(commit, source_path)
+        if old_raw is None or (manifest and digest(old_raw) != members["source-games.csv"]):
+            continue
+        fields, rows = parse(old_raw)
+        try:
+            bindings = validate_receipt_population(receipt, school, rows, notes, exact=True)
+        except ValueError:
+            continue
+        old_opponents = show(commit, opponent_path)
+        if old_opponents is None or (manifest and digest(old_opponents) != members["opponents.csv"]):
+            continue
+        original = (old_raw, fields, rows, old_opponents, bindings)
+        break
+    if original is None:
+        raise ValueError("UNCERTAIN_INCEPTION_DISPLAY_ORIGINAL_UNAVAILABLE")
+    old_raw, fields, rows, old_opponents, bindings = original
+    current_fields, _ = parse(source_raw)
+    if (fields != current_fields or "normalized_opponent_name" not in fields
+            or len(rows) != len(initial)):
+        raise ValueError("UNCERTAIN_INCEPTION_DISPLAY_POPULATION_DRIFT")
+
+    # Published coverage already permits subsequent inherited/top-level history.
+    # Before publication the entire frozen ledger is protected, including inherited rows.
+    start = 0 if manifest else receipt["counts"]["inherited_source_games"]
+    changed_keys = set()
+    for old, current in zip(rows[start:], initial[start:]):
+        if old == current:
+            continue
+        if ({k: v for k, v in old.items() if k != "normalized_opponent_name"}
+                != {k: v for k, v in current.items() if k != "normalized_opponent_name"}):
+            raise ValueError("UNCERTAIN_INCEPTION_DISPLAY_NON_NAME_DRIFT")
+        changed_keys.add(old["normalized_opponent_key"])
+    if not changed_keys:
+        raise ValueError("UNCERTAIN_INCEPTION_DISPLAY_NO_EXACT_DELTA")
+
+    def names(raw):
+        result = defaultdict(set)
+        for row in parse(raw)[1]:
+            key = row.get("canonical_opponent_key", "").strip()
+            name = row.get("canonical_opponent_name", "").strip()
+            if key and name:
+                result[key].add(name)
+        return result
+
+    old_names = names(old_opponents)
+    current_names = names((root / opponent_path).read_bytes())
+    programs = project_program_keys(root)
+    authority = authority_names_by_key(root, school, program_keys=programs)
+    targets = {}
+    for key in changed_keys:
+        external = authority.get(key, set())
+        signatures = {normalized_name_signature(n) for n in external if normalized_name_signature(n)}
+        if key in programs or len(signatures) != 1 or len(current_names[key]) != 1 or not old_names[key]:
+            raise ValueError("UNCERTAIN_INCEPTION_DISPLAY_AUTHORITY_DRIFT:" + key)
+        target = next(iter(current_names[key]))
+        signature = next(iter(signatures))
+        if (target != preferred_display_name(external)
+                or normalized_name_signature(target) != signature
+                or not any(normalized_name_signature(n) != signature for n in old_names[key])):
+            raise ValueError("UNCERTAIN_INCEPTION_DISPLAY_NOT_NORMALIZER_DELTA:" + key)
+        targets[key] = target
+    expected = [dict(row, normalized_opponent_name=targets[row["normalized_opponent_key"]])
+                if row["normalized_opponent_key"] in targets else row for row in rows[start:]]
+    if expected != initial[start:]:
+        raise ValueError("UNCERTAIN_INCEPTION_DISPLAY_INCOMPLETE_OR_UNRELATED_DELTA")
+    if manifest:
+        # Match the permanent normalizer's exact serialization as well as all rows.
+        stream = io.StringIO(newline="")
+        writer = csv.DictWriter(stream, fieldnames=fields,
+                                lineterminator="\r\n" if b"\r\n" in old_raw else "\n")
+        writer.writeheader()
+        writer.writerows(expected)
+        encoding = "utf-8-sig" if old_raw.startswith(b"\xef\xbb\xbf") else "utf-8"
+        if stream.getvalue().encode(encoding) != source_raw:
+            raise ValueError("UNCERTAIN_INCEPTION_DISPLAY_SERIALIZATION_DRIFT")
+    return bindings
+
+
 def reconcile_identity_disposition_coverage(repo, school, notes, source_raw, sources,
                                             cutoff, *, assertion_rows=None):
     """Reconstruct the exact original evidence population, not competitive games.
@@ -419,8 +535,7 @@ def reconcile_identity_disposition_coverage(repo, school, notes, source_raw, sou
                 or manifest.get("research_freeze_zip_sha256") != receipt["freeze_sha256"]
                 or frozen != receipt
                 or manifest.get("owner_preintegration_correction_sha256") != receipt["artifact_sha256"]
-                or manifest.get("package_member_sha256", {}).get("source-notes.md") != digest(notes)
-                or manifest.get("package_member_sha256", {}).get("source-games.csv") != digest(source_raw)):
+                or manifest.get("package_member_sha256", {}).get("source-notes.md") != digest(notes)):
             raise ValueError("UNCERTAIN_INCEPTION_DISPOSITION_FREEZE_MISMATCH")
         initial = sources
     else:
@@ -428,7 +543,17 @@ def reconcile_identity_disposition_coverage(repo, school, notes, source_raw, sou
         if len(inherited) < counts["inherited_source_games"]:
             raise ValueError("UNCERTAIN_INCEPTION_INHERITED_POPULATION_MISSING")
         initial = inherited[:counts["inherited_source_games"]] + active
-    admitted, deferred = validate_receipt_population(receipt, school, initial, notes, exact=True)
+    if manifest and manifest.get("package_member_sha256", {}).get("source-games.csv") != digest(source_raw):
+        admitted, deferred = _receipt_display_reconstruction(
+            root, school, initial, source_raw, receipt, notes, manifest)
+    else:
+        try:
+            admitted, deferred = validate_receipt_population(receipt, school, initial, notes, exact=True)
+        except ValueError:
+            if manifest:
+                raise
+            admitted, deferred = _receipt_display_reconstruction(
+                root, school, initial, source_raw, receipt, notes, manifest)
     if (len(active) != counts["admitted_supplemental_claims"]
             or not set(admitted) <= {sid for sid, _ in active_pairs}):
         raise ValueError("UNCERTAIN_INCEPTION_ADMITTED_COVERAGE_MISMATCH")

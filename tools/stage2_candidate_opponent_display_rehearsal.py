@@ -93,12 +93,12 @@ def main() -> int:
             and recovery.get("mutation_classification") == "NOT_ATTEMPTED"
             and recovery.get("request_id") in state.get("consumed_request_ids", []),
             "RECOVERY_CLASSIFICATION_NOT_VERIFIED")
-    school = failed_id.split("-expansion-stage2-opponent-display-normalize-")[0]
-    require(bool(re.fullmatch(r"[a-z0-9][a-z0-9-]+", school)),
-            "RECOVERED_SCHOOL_ID_INVALID")
     original_path = (control / ".remote-implementation/requests" /
                      failed_id / "request.json")
     original = json_file(original_path)
+    school = str(original.get("school_key") or "")
+    require(bool(re.fullmatch(r"[a-z0-9][a-z0-9-]+", school)),
+            "RECOVERED_SCHOOL_ID_INVALID")
     require(original.get("operation") == "STAGE2_OPPONENT_DISPLAY_NORMALIZE"
             and original.get("request_id") == failed_id
             and original.get("school_key") == school
@@ -153,6 +153,8 @@ def main() -> int:
         dry = run_normalizer_dry_run(
             worktree, school, authority["freeze_bytes"], blockers,
             diag, tool_repo=candidate,
+            sync_current_d1=authority["sync_current_d1"],
+            phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         )
         require(
             sorted(item["canonical_opponent_key"]
@@ -168,6 +170,8 @@ def main() -> int:
         result = apply_and_prepare_repair(
             worktree, school, original["target_sha"], authority["freeze_bytes"],
             dry, blockers, diag, tool_repo=candidate,
+            sync_current_d1=authority["sync_current_d1"],
+            phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         )
         proof = result["field_level_proof"]
         require(proof["source_game_non_name_field_changes"] == 0
@@ -175,9 +179,16 @@ def main() -> int:
                 and proof["opponent_changed_keys"] == blockers
                 and not set(proof["source_game_changed_keys"]) - set(blockers),
                 "CANDIDATE_FIELD_PROOF_FAILED")
+        validation = subprocess.run(
+            [sys.executable, str(candidate / "tools/validate_data.py"), str(worktree)],
+            cwd=worktree, capture_output=True, text=True, check=False,
+        )
+        (diag / "candidate-repository-validation.log").write_text(
+            validation.stdout + validation.stderr, encoding="utf-8")
+        require(validation.returncode == 0, "CANDIDATE_REPOSITORY_VALIDATION_FAILED")
         regenerated = post_repair_stage2_result(
             worktree, school, authority["freeze_bytes"], diag,
-            tool_repo=candidate,
+            tool_repo=candidate, phase0_preview_bytes=authority.get("phase0_preview_bytes"),
         )
         stage2 = stage2_result_summary(regenerated)
         summary = {
@@ -194,6 +205,7 @@ def main() -> int:
                 for x in dry["report"].get("source_game_display_changes", [])
             }),
             "field_level_proof": proof,
+            "repository_validation": "PASS",
             "post_repair_stage2": stage2,
             "tracked_publication": "NONE",
         }
