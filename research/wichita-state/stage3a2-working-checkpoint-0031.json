@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0031",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "cf71c95ab9ac37bc3244bf8c96aa7b4956728cd9",
+  "parent_checkpoint_sha256": "603c9e9978b5a18055128ccb38b5c152db6e7b0052a8cf308cf07b88151a3bfe",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1177,
+  "researched_unresolved_home_venue": 142,
+  "historical_building_review": 142,
+  "new_terminal_researched_unresolved": 8,
+  "assignment_modes": {
+    "bradley_exact_reciprocal_terminal": 3,
+    "creighton_exact_reciprocal_terminal": 5
+  },
+  "ledger_sha256": "580230bbe5486d06a60ada68eb6b09a4873a6cd8cae087e7402fabbb1f7deb85",
+  "material_findings": [
+    "Both institutions' official Bradley and Creighton series corroborate eight exact HOME games in Wichita with no building specified; prior project evidence contains no agreeing building. Bounded arena-report discovery found no decisive accessible report; actual archive issues not inspected.",
+    "Two Creighton 2023–24 fact-book contradictions (1948 locality and 1951 date) preserved; current target and reciprocal series agree with original rows. Screenshot unavailable, extracted table inspected.",
+    "Two Kansas games have a non-authoritative Henrion venue lead; no acceptance without authoritative corroboration. Exact reciprocal locality and scores retained."
+  ],
+  "verification": "Working structural PASS: exact predecessor SHA, all 22 predecessor manifest entries and CRC verified; 3005 unique IDs; eight authorized HOME-only status/provenance deltas; all non-stage3a2 fields unchanged. Prior authoring, chronology, evidence, deltas and other-stage queues byte-identical. All 24 new manifest entries and ZIP CRC verified. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0031.zip",
+    "sha256": "b5da21b5612e7b865d353d6f5cd004bd2831f173a10e87a60a34777b099eac96",
+    "bytes": 66918569,
+    "manifested_members": 24,
+    "file_id": "file_00000000d2a0821299b3bc174fb9ee22",
+    "library_file_id": "libfile_c9298d417cb08191a224343d61014912"
+  },
+  "next": "Converge remaining 142 historical home cases, including Kansas exact building lead; preserve 142 researched unknowns and 1177 supported buildings. Card review and independent closeout remain. No Stage 3A-3 or main mutation."
+}
