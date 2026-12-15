@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0036",
+  "stage": "STAGE_3A3",
+  "status": "IN_PROGRESS_TIER2_RECURRING_TRANCHE_2_COMPLETE",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "parent_commit": "b565032db8d4b810aa3b21aed5e7cf49347eff7f",
+  "parent_checkpoint_sha256": "725f0f10b9de8f3846dbf22a53a106b7915887cc9a5c541d4a65f26deff24c57",
+  "protected_main_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "regular_season_neutral": 179,
+  "tier1_complete_preserved": 57,
+  "tier2": {
+    "exact_buildings_resolved_this_tranche": 15,
+    "cumulative_exact_buildings": 37,
+    "remaining_recurring": 5,
+    "remaining_isolated": 2,
+    "remaining_modern": 7,
+    "remaining_historical": 78
+  },
+  "neutral_downstream_complete": 94,
+  "artifact": {
+    "filename": "tulsa-stage3a3-recurring-tranche-0036.zip",
+    "sha256": "72c3d39f0a87a849bcd7153babeae10e42c7bd8f41c2973bfff592afc56a2d02",
+    "bytes": 14611284,
+    "manifest_members": 25,
+    "ledger_sha256": "2283c49268effb66de501f7d2cb0ba4a730d2c3fed322472c4328c6da920edf3",
+    "status_sha256": "d99baa9f360efdd16f0362f033c3922f6abcc17618d414dd7facfff0ef0275ec",
+    "queue_sha256": "b69b987afb53ee2bb511d48153e6a68698d596686f3d36900d4ae40bc258f03d",
+    "evidence_sha256": "0fe1b15a66c29e9a73134cb2b3fe59ef4a887fa027d8d2d2942db7b5e83d3027",
+    "unfinished_leads_sha256": "367672a475c9ad7b34f65005e6a1951e0b06a34056eab89c4c7cb067f32fddca",
+    "source_file_id": "file_00000000c85c8212b9fdc194beb2aab2",
+    "library_file_id": "libfile_30b86af521808191b300b75cb3b3e29f",
+    "file_id": "file_00000000c54c8212a23d5ca168403b18"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "4b4fcbf305429d81094c9ca8019d88a4ac4eb49b80ff4f49ea7023c87f6d58de",
+    "unchanged_rows": 2812,
+    "unchanged_non_neutral_rows": 2653,
+    "authoring_members_preserved": 5,
+    "defects": []
+  },
+  "limits": "No unsupported physical assignments for five recurring residuals. PDF screenshots unavailable for four sources; extracted institutional text inspected; Vermont screenshot verified. Structural verification, not independent new historical corroboration. Library upload succeeded, no roundtrip claimed. Registry normalization deferred; no HOME/card or protected-main mutation.",
+  "next": "Bounded final disposition of five recurring building residuals without repeating exhausted source paths; preserve researched unresolved debt if supported exact evidence unavailable. Stop before modern isolated-game tier."
+}
