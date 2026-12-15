@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0023",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "4f90593a3e1d8c83f789e7eccb67854cc3104af0",
+  "parent_checkpoint_sha256": "1fd9c119341eac3866903d44eaa2cf400d0480c271e4d5e4aea213f15abdedbf",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1076,
+  "building_supported_locality_review": 16,
+  "historical_building_review": 365,
+  "hosting_conflicts": 4,
+  "new_assignments": 42,
+  "assignment_modes": {
+    "systematic_barn": 32,
+    "exact_series": 9,
+    "opening": 1
+  },
+  "venue_counts": {
+    "charles-koch-arena": 1015,
+    "britt-brown-arena": 16,
+    "intrust-bank-arena": 11,
+    "henrion-gymnasium": 12,
+    "wichita-forum": 5,
+    "fairmount-hall-basement": 1,
+    "fairmount-gymnasium": 32,
+    "unassigned": 369
+  },
+  "ledger_sha256": "aebb8b45f6170256281f9b0220e295d64e215ecc6016295cb4dee64cf23212ec",
+  "material_findings": [
+    "Systematic campus gym default applied 1909-02-12 through pre-1915 home population with no conflicting project evidence; no extension across Forum overlap.",
+    "Nine exact date/opponent/result arena matches in institutional Kansas State and Tulsa series tables; Henrion and Forum usage documented, principal transition pending.",
+    "Contemporary newspaper archive schedules January 22 1921 formal opening matching American Legion ledger date. Retrospective dates January 14/15 conflict; all original dates preserved."
+  ],
+  "verification": "Working structural PASS: exact parent ZIP hash and manifest verified, 3005 unique IDs, exactly 42 authorized home venue-field-only changes; no H/A/N changes, all other-stage queues and authoring member bytes identical. All 16 new manifested members and CRC verified. Series, newspaper archive and 1979 guide screenshots inspected; 2017 historical fact book screenshot inaccessible, extracted text inspected. Not independent Stage 3A-2 completion.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0023.zip",
+    "sha256": "5a52ce1840bf531ab11412b007e438834f15d41356f6baa35b352c2e24fe08ef",
+    "bytes": 63061815,
+    "manifested_members": 16,
+    "file_id": "file_00000000ea0c8212bffb1c0341364993",
+    "library_file_id": "libfile_18a92f80f15c8191ad90bc614b3720df"
+  },
+  "next": "Continue bounded early home overlap and transition research; resolve 16 Britt Brown locality rows and four host contradictions. Do not extend defaults across unsupported overlap. Prepare card model after chronology converges. No main mutation or Stage 3A-3."
+}
