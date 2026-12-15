@@ -1,0 +1,62 @@
+{
+  "changed_file_sha256": {
+    "tests/test_research_uncertain_inception_coverage.py": "0373bd551063b9cf6559164fc98252dfea9ebda8d3d496fb480ad7f84d293a47",
+    "tools/research_uncertain_inception_coverage.py": "422c2bebfb76a18c8bdc779485890efa4a2a86956785465a2bfb2e2291fcf154",
+    "tools/stage2_candidate_opponent_display_rehearsal.py": "77e5ea04c034dc4b0aac9af32aac56247a766f477e5e47e14d91de5827432c36"
+  },
+  "changed_paths": [
+    "tests/test_research_uncertain_inception_coverage.py",
+    "tools/research_uncertain_inception_coverage.py",
+    "tools/stage2_candidate_opponent_display_rehearsal.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "45980e22274486682006963222bd22d30bc8a394",
+  "main_changed_paths": [
+    "tests/test_research_uncertain_inception_coverage.py",
+    "tools/research_uncertain_inception_coverage.py",
+    "tools/stage2_candidate_opponent_display_rehearsal.py"
+  ],
+  "merge_base_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
+  "overlap_paths": [],
+  "package_member_sha256": {
+    "conferences.csv": "3b85a3a25c04d137c34f14e62011a29f552ba74f37f0c0ca727234bc472b2fdc",
+    "notes.md": "293b0a576313e1006e0064008d831e45fcaf8c23bd976758d0f1db6cb3ae4b23",
+    "opponents.csv": "819989612e9127555bc35f82d6ab709984d68ebbaac8fc942cfbbc097a03ac72",
+    "source-games.csv": "6f8f00ec5428e50e8cdda04aeeee3dcfa7dcd8f34af24dca0038017f342c8d5b",
+    "source-notes.md": "4ce07174d428b66353f823c786746e2fe975a333e85791c2dd04f48a49061244",
+    "venues.csv": "3e941fdf4e0c4ad7f87de68f6ebcfd1de525af842599c0ce1a5ea8a76c035a26"
+  },
+  "prepared_commit_sha": "341bb2f5fb88dcea335e3ad4e7c897d960c8a5b9",
+  "prepared_parents": [
+    "45980e22274486682006963222bd22d30bc8a394",
+    "c9fa336f08482c0d00c2b9457627c2135a3b7e6f"
+  ],
+  "prepared_tree_sha": "6191b4e17dd3c70b3017fa3c0b00380259fea98f",
+  "preserved_target_file_sha256": {
+    "data/reference/programs.csv": "dc5e8001c2f2019f4785bd3a076a5632b1159e20146d2b3a3602a00307de3e4d",
+    "data/reference/venue-names.csv": "c123b30d1b09d0273bfe11bfbd524497f8a897f3bc78c718da0080c165923bdd",
+    "data/reference/venues.csv": "910e289237fb019c8f9995dbb9cd5abfa5318f7ab6db73a15953ecd3f2aa8cc5",
+    "schools/texas-state/notes.md": "293b0a576313e1006e0064008d831e45fcaf8c23bd976758d0f1db6cb3ae4b23",
+    "schools/texas-state/opponents.csv": "819989612e9127555bc35f82d6ab709984d68ebbaac8fc942cfbbc097a03ac72",
+    "schools/texas-state/source-games.csv": "6f8f00ec5428e50e8cdda04aeeee3dcfa7dcd8f34af24dca0038017f342c8d5b",
+    "schools/texas-state/source-notes.md": "4ce07174d428b66353f823c786746e2fe975a333e85791c2dd04f48a49061244",
+    "schools/texas-state/venues.csv": "3e941fdf4e0c4ad7f87de68f6ebcfd1de525af842599c0ce1a5ea8a76c035a26"
+  },
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "repository_validation": "PASS",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "target_branch": "data/texas-state-onboarding",
+  "target_changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/texas-state/notes.md",
+    "schools/texas-state/opponents.csv",
+    "schools/texas-state/source-games.csv",
+    "schools/texas-state/source-notes.md",
+    "schools/texas-state/venues.csv"
+  ]
+}
