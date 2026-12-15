@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0026",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "b2dd7451a99ad48a65116bae31606025b3073e0d",
+  "parent_checkpoint_sha256": "efb22802e7ed8c97a1bcd3a679d8caa233c2022e77f69d302a64eb93041036c2",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1176,
+  "researched_unresolved_home_venue": 21,
+  "historical_building_review": 264,
+  "new_terminal_researched_unresolved": 21,
+  "terminal_modes": {
+    "early_homogeneous_terminal": 17,
+    "late_conflict_terminal": 4
+  },
+  "ledger_sha256": "1b1a56e0fd6a5515d567223de5c97653dd90b7185a6ffe31d8c09b76c2b4f208",
+  "material_findings": [
+    "17 early pre-dedication HOME rows retain Wichita KS and blank building following systematic institutional/facility/archival and available project/reciprocal evidence review; first game exact basement assignment retained, no unsupported extrapolation.",
+    "Four Saint Louis 1952–55 venue conflicts retain Wichita KS and blank building; opponent series confirms locality but no building. New 1955 reciprocal score discrepancy noted only; no accepted score changes.",
+    "New contemporary Oklahoma City Times February 2 1954 corroborates already assigned Forum game versus Oklahoma A&M. Class of 1931 recollection supports active Henrion campus facility, not exact principal transition or blanket game assignment.",
+    "University newspaper archive discovery did not surface decisive exact issues; physical microfilm not inspected. Earlier 1985 guide screenshot unavailable; extracted table reviewed. Preserve unresolved distinctions and all evidence."
+  ],
+  "verification": "Working structural PASS: exact parent bytes and 16 predecessor manifested members verified, ZIP CRC PASS; 3005 unique IDs; exactly 21 authorized HOME-only status/provenance changes, no building/locality or original ledger alterations. All 17 new manifested members verified. Not independent Stage 3A-2 completion.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0026.zip",
+    "sha256": "f9af0fe1afdfe2f8546cf984425e8c4b9b2afef5bee1b44b02a79069130d060e",
+    "bytes": 64450247,
+    "manifested_members": 17,
+    "file_id": "file_000000000ea482129a40fd0682406dcb",
+    "library_file_id": "libfile_1ca60ffb44808191984ec0d9afb54bd5"
+  },
+  "next": "Converge remaining 264 early campus/Forum overlap games under bounded systematic source-family standard; preserve 21 terminal rows and all assigned venues; construct evidence-bound card and independent closeout. No protected-main mutation or Stage 3A-3."
+}
