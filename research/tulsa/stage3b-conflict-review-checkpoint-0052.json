@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0052",
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS_CONSOLIDATED_HISTORICAL_REVIEW",
+  "stage3a_complete": true,
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "parent_commit": "d0d6bafa038f7c870d4040fc8fce5c24ea2c8868",
+  "parent_checkpoint_sha256": "f01d21d739ae656630e3d2ddf6db046d734d7815b794a1dd0d3bbf204e7984c6",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "postseason_games": 160,
+  "postseason_exact_venues": 159,
+  "historical_corrections_pending": 5,
+  "venue_residuals": 1,
+  "artifact": {
+    "filename": "tulsa-stage3b-conflict-review-0052.zip",
+    "sha256": "7bf92c83eb55b646dce1dafb544eb73bf019c2dd07b6305d27b90a9882eb14ce",
+    "bytes": 16142456,
+    "manifest_members": 98,
+    "ledger_sha256": "3ad2c82639b96f16ea0b4d2ec387417dbd19a68e9e100ecf365f515d099eed09",
+    "review_sha256": "fb69ca9d4646e1268ba6842152a827632b260ec2fcea652acf6711fae3b3b90a",
+    "qa_sha256": "e47a915857d7b852da94ab298539748277eae0ae4eaa8911502060e0f08ad732",
+    "status_sha256": "2031ececc010d85fd300f666737e5b2f2029a0367f80e03da3ddf7459102d3b4",
+    "source_file_id": "file_00000000dd0882128f4df205d66050da",
+    "library_file_id": "libfile_755732179a048191a466cbd6494da24f",
+    "file_id": "file_0000000027548212b0eed30b162e7529"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_PRESERVATION",
+    "parent_manifest_verified": true,
+    "changed_rows": 0,
+    "unchanged_rows": 2832,
+    "authoring_members_byte_preserved": 5,
+    "defects": []
+  },
+  "limits": "No proposed corrections applied. Contemporary AP text supports 1977 opponent-hosted preliminary game, not exact building. PDF screenshot and archived season-sheet downloads unavailable; no claim to have inspected inaccessible material or exhausted undigitized archives. Library upload without roundtrip. Authoring integration and permanent preflight outstanding; no protected-main mutation.",
+  "next": "Obtain explicit historical dispositions; resolve or properly document remaining 1977 exact-building uncertainty; perform authoring integration and permanent preflight within stage authority."
+}
