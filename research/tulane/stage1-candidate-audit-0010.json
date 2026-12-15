@@ -1,0 +1,24 @@
+{
+  "checkpoint_sha256": "2b3886871e667e3f9413134cfcd03813ca347068330aee57323a6358f35e9bbb",
+  "defects": [],
+  "identified_competitive_games": 2729,
+  "next_action": "Create one separately hashed Stage 1 closeout successor retaining this exact parent and unchanged identified-game ledger. Preserve all season-level coverage gaps; stop before Stage 2.",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "schema_version": 1,
+  "school": "tulane",
+  "source_coverage_gaps": [
+    {
+      "identified_game_rows": 2,
+      "identified_recovered_from_gap": 0,
+      "institutional_missing_count": 3,
+      "remaining_unidentified_count": 3,
+      "residual_class": "SOURCE_EXPLICIT_GAME_MISSING",
+      "season": "1914-15",
+      "source_heading": "1914-15 (2-3)",
+      "source_note": "Information for remaining three games not available."
+    }
+  ],
+  "stage1_complete": false,
+  "status": "ELIGIBLE_FOR_SOURCE_ACKNOWLEDGED_COVERAGE_GAP",
+  "unidentified_games_not_added": 3
+}
