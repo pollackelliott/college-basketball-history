@@ -1080,18 +1080,19 @@
     "texas-state-expansion-stage2-opponent-display-0001",
     "texas-state-expansion-stage2-current-main-refresh-0003",
     "texas-state-expansion-stage2-census-0004",
-    "texas-state-expansion-stage2-opponent-display-0002"
+    "texas-state-expansion-stage2-opponent-display-0002",
+    "texas-state-expansion-stage2-census-0005"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "texas-state-expansion-stage2-census-0005",
+  "active_request_sha256": "89a0e88237f92804c7b92f61e012cb258e29f92ad75b678a425317739b2abf60",
+  "active_school_key": "texas-state",
+  "active_target_branch": "data/texas-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2159,8 +2160,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/texas-state/texas-state-expansion-stage2-opponent-display-0002/writeahead-manifest.json",
     "writeahead_manifest_sha256": "341a4079c0c2e79f9ea353058f7259b5b0768a881198637f2da4a045d230fbd9"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49604553552",
+  "lock_acquisition_request_commit": "93c3751a75fe75e9ba35af1ba3c4b9a5faff32e4",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }

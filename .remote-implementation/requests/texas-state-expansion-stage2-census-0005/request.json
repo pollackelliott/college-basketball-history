@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "texas-state-expansion-stage2-census-0005",
+  "school_key": "texas-state",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "7050856a39d894103b413f46c278c7bca9a12b34",
+  "previous_control_state_sha256": "ea54dc10fd7803461e315b81097aaca4b43f2d6b7da55619bcdb4032d53d12fc",
+  "expected_protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "creation_provenance": {
+    "origin": "Texas State serialized Implementation succession",
+    "authorization": "Existing Stage 2 authority. Failed unaccepted direct-successor proposal lacked Phase 0 chronology sidecar. Use permanent refresh-then-display census path to authenticate original Phase 0 preview, exact verified normalization and unchanged decision universe; preserve original recommendation map for subsequent rehearsal."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": true,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "stage2_current_main_refresh": false,
+    "venue_identity_maintenance": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "phase0_scope_supersession": false
+  },
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "72b712a9658d6207447e6e5929318143805560df",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/texas-state/texas-state-expansion-phase0-0003/successor-manifest.json",
+    "sha256": "379d98987cc8314a8d3107effb461a2735f9b0163da3b162ac45005e4e619bb3"
+  },
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/texas-state/texas-state-expansion-stage2-current-main-refresh-0003/successor-manifest.json",
+    "sha256": "1efeb43c61e25b78b311a3557ce71af0b1ac44043a7df79f5855e2293d19e1a5"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/texas-state/texas-state-expansion-stage2-opponent-display-0002/successor-manifest.json",
+    "sha256": "924583dbe7189e75cb80b059617cf13e3c2f9f5b039b73978661684fa80f50d4"
+  }
+}
