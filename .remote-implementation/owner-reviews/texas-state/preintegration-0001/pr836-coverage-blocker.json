@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "status": "VENUE_GUARD_CLEARED_DOWNSTREAM_UNCERTAIN_INCEPTION_COVERAGE_BLOCKED",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "control_sha": "efd030a75cd1e1e0d8647a6af38c25212761ab0d",
+  "pr": 836,
+  "candidate_head": "437ce36ec4c1b3f1621dcaf6a3ac9d35cab4ea90",
+  "authority_checkpoint": "1fd186f91758f2c74ecabe69b38ef4b52abf33fb",
+  "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+  "candidate_run": 49435955958,
+  "artifact_id": 16831411294,
+  "artifact_sha256": "692d796ee5fc2b72f540d9a6524dda0ba85f7e6b3d82528d186cd1c467767fb0",
+  "stage1_independent_proof_sha256": "4e8d5a36cd2708a59cc5e1b5a8d0103bc7c9c7322605f93a8e8a66306db23f3e",
+  "identity_receipt_sha256": "809ff51de0fc131bcd2e55a88dbf57e2a1c2f19db0f6286c2e7c9b2858e9304b",
+  "counts": {
+    "original_supplemental": 1462,
+    "admitted_supplemental": 1458,
+    "inherited": 1249,
+    "combined_admitted": 2707,
+    "reuse": 130,
+    "new": 1328,
+    "deferred": 4,
+    "identity_blockers": 0
+  },
+  "deferred_source_ids": [
+    "TXST-EXP-S1-000021",
+    "TXST-EXP-S1-000130",
+    "TXST-EXP-S1-000131",
+    "TXST-EXP-S1-000358"
+  ],
+  "candidate_execution": {
+    "stage1": "PASS",
+    "integration_freeze_and_disposable_preview": "RETURNED_BEFORE_DOWNSTREAM_VALIDATION_FAILURE",
+    "repository_validation": "FAIL",
+    "stop": "CARRIED_UNCERTAIN_INCEPTION_GAME_OR_ACTIVITY_POPULATION_MISMATCH"
+  },
+  "ci": {
+    "known_good": {
+      "run": 49435956048,
+      "result": "PASS"
+    },
+    "stage2": {
+      "run": 49435956077,
+      "result": "FAIL",
+      "cause": "Branch prefix falls outside existing expansion-venue applicability exclusion; Stage 2 authority not yet available."
+    },
+    "opponent_identity": {
+      "run": 49435956073,
+      "result": "FAIL",
+      "cause": "Same downstream candidate validation failure."
+    }
+  },
+  "recommended_scope": "Explicitly authorize hash-bound coverage reconciliation with the exact validated disposition receipt and original full source-evidence partition; distinguish admitted game population from recoverable deferred claims, preserve original uncertainty and activity classifications, reject missing/duplicate/mismatched receipt rows, and never count deferred evidence as published competitive games. Correct existing Stage 2 CI applicability routing without bypassing applicable expansion rehearsal.",
+  "merge_hold": true,
+  "protected_main_mutation": false,
+  "owner_gate_1_approval": false,
+  "owner_gate_2_approval": false
+}
