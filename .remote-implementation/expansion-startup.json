@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_EXPANSION_STARTUP",
-  "startup_id": "texas-state-expansion-startup-0002",
-  "phase0_request_id": "texas-state-expansion-phase0-0002",
+  "startup_id": "texas-state-expansion-startup-0003",
+  "phase0_request_id": "texas-state-expansion-phase0-0003",
   "school_key": "texas-state",
-  "expected_protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "expected_protected_main_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
   "target_branch": "data/texas-state-onboarding",
   "target_sha": "c57f1fb38941a59320760f2807c7ca5f2ff76ab6",
   "research_freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
@@ -13,7 +13,7 @@
     "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
     "transport": {
       "kind": "git_base64_parts",
-      "commit_sha": "89a0a1b2d78d48481c8fe3c02a7bd7ee2e939b49",
+      "commit_sha": "3d8019f3cf66ae22c65f711555dbb5848316d27a",
       "path_prefix": ".remote-implementation/inputs/texas-state-expansion-startup-0001/research-freeze.zip.b64.part",
       "part_count": 12,
       "sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525"
@@ -21,7 +21,7 @@
   },
   "creation_provenance": {
     "origin": "Texas State serialized Implementation lane",
-    "authorization": "Explicit Control Center authorization to execute exact ten approved dispositions, checkpoint 6fc9c44b51aaffb61eacb7aac0bd379ce5cc4c21; authenticated packet 698e33a11959788700d05b84c7aea626be68eb0b; no historical field changes or implied owner gates."
+    "authorization": "Existing owner-approved ten dispositions and explicit Control Center authorization for permanent distinct venue and uncertain-inception compatibility; PR #836 merged and independently verified at 23be42b53d7a50237214d20bc98bd71107e7f27c. Preserve immutable Freeze and all admitted/deferred authority. Neither owner gate approved."
   },
   "owner_correction": {
     "authority_kind": "CONTROL_CENTER_OWNER_APPROVED_EXPANSION_IDENTITY_DISPOSITIONS_V1",
@@ -59,5 +59,9 @@
       "TXST-EXP-S1-000357",
       "TXST-EXP-S1-000358"
     ]
+  },
+  "venue_reconciliation": {
+    "path": ".remote-implementation/owner-reviews/texas-state/preintegration-0001/distinct-venue-authority.json",
+    "sha256": "b4b75c1304d5413bb4357a6474b4a1b2c0617f15f31368971983f800dbd226a9"
   }
 }
