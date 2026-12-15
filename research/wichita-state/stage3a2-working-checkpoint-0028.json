@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0028",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "b9d536545bae1f664917b54a1e24ab5d3053f093",
+  "parent_checkpoint_sha256": "40eb9dcab99614ec0e588ce52fea5994ab5273ce4e5bd29c3318ddaa984e5900",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1177,
+  "researched_unresolved_home_venue": 105,
+  "historical_building_review": 179,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 39,
+  "assignment_modes": {
+    "southwestern_exact_series_terminal": 23,
+    "emporia_exact_series_terminal": 16
+  },
+  "series_discrepancy_holds": 11,
+  "ledger_sha256": "a6e508dd305418d9b9cd65bc007fb30cd9da3a0caccd34be736ead5c9d2f9709",
+  "material_findings": [
+    "Exact date/score Wichita entries from 2023–24 institutional Southwestern and Emporia series corroborate 39 accepted HOME localities but not buildings. Prior project evidence and bounded systematic source paths provide no agreeing building; retain blanks. Eleven discordant/unmatched entries remain active, with no changes to dates, scores or hosting.",
+    "Institutional Henrion 35-season hub description supports sustained facility role but not exclusive occupancy across Forum overlap. No new principal transition asserted.",
+    "Opponent archival access limited: Southwestern 1921, 1939 and 1947 yearbook retrieval failed; Emporia archive discovery did not provide decisive digitized reports. Physical archives not inspected. Fact-book screenshot failed; extracted tables inspected."
+  ],
+  "verification": "Working structural PASS: exact predecessor bytes and 17 predecessor manifest entries verified; all 3005 unique IDs and every non-Stage3A2 field unchanged; exactly 39 authorized HOME-only status/provenance deltas. Prior authoring, project evidence and other-stage queue bytes unchanged; all 18 new manifest entries and ZIP CRC verified. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0028.zip",
+    "sha256": "5e996dda148dc655f076ac85ce06f5933a896c38a364f7247b8457ff8f9329f7",
+    "bytes": 65489677,
+    "manifested_members": 18,
+    "file_id": "file_00000000d3f482129cd8780c444e8139",
+    "library_file_id": "libfile_1560ab4801488191ba5a5e6a913d1303"
+  },
+  "next": "Converge remaining 179 games using bounded source families, including 11 held series conflicts; retain 105 researched unknowns and 1177 supported buildings. Card review and independent closeout remain. No Stage 3A-3 or main mutation."
+}
