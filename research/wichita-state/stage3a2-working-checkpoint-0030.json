@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0030",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "aa7a944fdfdadb94ba8ae3756ca9d1401b5e3730",
+  "parent_checkpoint_sha256": "ea3da5e6bda7a7e0ecf193b9915af7b2abcf55ff25f9b27703b993adacb7e97b",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1177,
+  "researched_unresolved_home_venue": 134,
+  "historical_building_review": 150,
+  "new_terminal_researched_unresolved": 12,
+  "corrected_building_assignments": 1,
+  "new_series_discrepancy_holds": 4,
+  "ledger_sha256": "0a42583c1916f733436a93c11e759350efb045a2f500d91478246ee3da7d1775",
+  "material_findings": [
+    "Pittsburg State 2014–15 guide confirms 12 exact reciprocal Wichita date/score matches with no physical building. Four remaining date/score discrepancies or missing dates isolated; February 11 1927 Collegio download inaccessible, issue not inspected.",
+    "2026 Wichita State Oklahoma State series and 2023–24 institutional historical narrative explicitly identify 1955-02-22 41–39 victory at Henrion Gymnasium, correcting prior Forum assignment; prior source and exact before/after preserved. No exclusive tenure inferred."
+  ],
+  "verification": "Working structural PASS: exact predecessor SHA and 20 manifest entries verified; all 3005 IDs unique; precisely 13 HOME-only stage3a2 deltas; every non-stage3a2 field unchanged. All carried authoring, other-stage queues, project evidence and prior assignment/discrepancy deltas byte-identical. New ZIP CRC and 22 manifested members verified. Pittsburg and 2026 OSU screenshots inspected; 2023–24 fact-book screenshot unavailable, extracted narrative inspected. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0030.zip",
+    "sha256": "603c9e9978b5a18055128ccb38b5c152db6e7b0052a8cf308cf07b88151a3bfe",
+    "bytes": 66436684,
+    "manifested_members": 22,
+    "file_id": "file_000000002d4c82128633b5ee389ba1e4",
+    "library_file_id": "libfile_a6bddef23d0081918e170e62d3a8717f"
+  },
+  "next": "Converge remaining 150 historical cases under bounded coherent source families, preserving 134 researched unknowns and 1177 supported buildings including corrected Henrion row. Card review and independent closeout remain. No Stage 3A-3 or protected-main mutation."
+}
