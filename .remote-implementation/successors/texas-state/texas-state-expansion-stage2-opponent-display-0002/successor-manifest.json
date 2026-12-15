@@ -1,0 +1,261 @@
+{
+  "actual_published_target_sha": "72b712a9658d6207447e6e5929318143805560df",
+  "changed_file_sha256": {
+    "schools/texas-state/opponents.csv": "0e5d917f4c12a39947470e32cb3faf45b562aa9d8c123618a5f3d186f6c0455c",
+    "schools/texas-state/source-games.csv": "2f28374d71abaa100d2f6cc32dcdb1db8b078657f0e2f8a0694432604faa0b29"
+  },
+  "changed_paths": [
+    "schools/texas-state/opponents.csv",
+    "schools/texas-state/source-games.csv"
+  ],
+  "expected_blocker_keys": [
+    "gustavus-adolphus",
+    "lakeland-wisconsin"
+  ],
+  "expected_target_predecessor_sha": "341bb2f5fb88dcea335e3ad4e7c897d960c8a5b9",
+  "field_level_proof_sha256": "470ca154f14c5424e258de033b8e8d1a22a345b60368787b18165795f1e77934",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "5b0be43965428af7373f77ce900ba9dca5735305",
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "normalization_report_sha256": "8f23f985382af0fc3ae7b7af2fbcaae86073ec6f4c7e77d55fb98b12a623bdb2",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "post_repair_stage2": {
+    "artifact_normalized_sha256": {
+      "implementation-stage2-capability-census.json": "c6163380eb18464fc9a7c1fa4dfcd6d4d7400c9b9cd7d006817d1dd4a2d05629",
+      "implementation-stage2-status.json": "6d5347c7dffaeaa848fb16565c58902583bc8c78cdff48fd1b8abc3a62dc5782",
+      "plan.json": "d4e152b1717edb1dd8d64d058cd5cb51a28959e654de36830c80c01ec8d50021",
+      "review.csv": "8721c2979ee0fb4ed733a6678428f25c203d8a38df656b2c013c6c62de2e9166",
+      "review.md": "9494b9316799d77984cf7e2b2cf2d37b6b35ac2871bfea056462f33022eb90d5"
+    },
+    "artifact_sha256": {
+      "implementation-stage2-capability-census.json": "c6163380eb18464fc9a7c1fa4dfcd6d4d7400c9b9cd7d006817d1dd4a2d05629",
+      "implementation-stage2-status.json": "ccb2d462fc7b5c003fc920cb18f7c4197ddbd1ed8d3f8cb6a169dbaf029707d1",
+      "plan.json": "55a532684357606fb63d4a09bba39b900d38b8f50dac4bf66412546c16124ab5",
+      "review.csv": "8721c2979ee0fb4ed733a6678428f25c203d8a38df656b2c013c6c62de2e9166",
+      "review.md": "4aac8325038847095343a78fc35b81aa1c3ac7fe1ddcd24ac2bc2d05ff7e60c2"
+    },
+    "blocker_count": 0,
+    "capability_census_status": "CENSUS_CAPTURED",
+    "capability_topology_groups": [
+      {
+        "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+        "count": 24,
+        "topology": "site_or_han_review_population"
+      },
+      {
+        "classification": "PERMANENT_MAP_VALIDATION",
+        "constraints": [
+          {
+            "canonical_game_id": "CBBG-0058837",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000001"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000002"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0059015",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000143"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000142"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0059095",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000212"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000213"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0059220",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000332"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000334"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0209675",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000460"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000469"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0228623",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000065"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000066"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0228647",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000084"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000085"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0228681",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000115"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000114"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0228754",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000199"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000203"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0228770",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000220"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000224"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0228898",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000390"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000389"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0228936",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000444"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000442"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0229009",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000552"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000565"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0229010",
+            "fixed_confident_source_game_ids": [
+              "TXST-EXP-S1-000553"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "TXST-EXP-S1-000565"
+            ]
+          }
+        ],
+        "count": 14,
+        "topology": "target_canonical_identity_cardinality_constraints"
+      }
+    ],
+    "command_exit_code": 0,
+    "decision_count": 82,
+    "decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+    "stage2_status": "CAPABILITY_CENSUS_READY",
+    "tracked_mutation_proof": {
+      "after_head_sha": "72b712a9658d6207447e6e5929318143805560df",
+      "after_status": "",
+      "after_tree_sha": "2d690d46b4d057d55af7763ce13c8654554fe56b",
+      "before_head_sha": "72b712a9658d6207447e6e5929318143805560df",
+      "before_status": "",
+      "before_tree_sha": "2d690d46b4d057d55af7763ce13c8654554fe56b",
+      "tracked_stage2_mutation": "NONE"
+    },
+    "warning_count": 0
+  },
+  "prepared_commit_sha": "72b712a9658d6207447e6e5929318143805560df",
+  "prepared_parent_sha": "341bb2f5fb88dcea335e3ad4e7c897d960c8a5b9",
+  "prepared_tree_sha": "2d690d46b4d057d55af7763ce13c8654554fe56b",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "repository_validation": "PASS",
+  "request_id": "texas-state-expansion-stage2-opponent-display-0002",
+  "request_sha256": "bb39738b17701044c3ba96ecfdf9ab41ca2286aa1079f63b2808cccca3bf657b",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_drift_after": {
+    "baseline_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+    "integration_base_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+    "school_key": "texas-state",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+    "integration_base_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+    "school_key": "texas-state",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "source_game_normalized_name_row_count": 4,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-stage2-census-0004/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "53dadc981500b8c73e14025ffc722a9801955129056b076a72845d0653a23414",
+  "target_branch": "data/texas-state-onboarding",
+  "writeahead_commit": "e55f038633ee1e32020c76f1e8dbca5ee1301f02",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/texas-state/texas-state-expansion-stage2-opponent-display-0002/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "341a4079c0c2e79f9ea353058f7259b5b0768a881198637f2da4a045d230fbd9"
+}
