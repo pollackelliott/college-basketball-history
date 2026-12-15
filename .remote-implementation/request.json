@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "texas-state-expansion-stage2-census-0002",
+  "request_id": "texas-state-expansion-stage2-current-main-refresh-0002",
   "school_key": "texas-state",
-  "operation": "STAGE2_CENSUS",
-  "previous_control_state_commit": "d239ca871e850d1e3e4a5c12ab5d01f4dcdce353",
-  "previous_control_state_sha256": "a2c18cdf5826b71a0160ef7108cbb1510a146cd60cefded6f97834a949d39056",
-  "expected_protected_main_sha": "68c936f9104d2a42888c1998b4a601097adb3e94",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "previous_control_state_commit": "8b6dc1d7a3aa1e4073a8cc7aafe1bd43f9738a5d",
+  "previous_control_state_sha256": "c786278e84e12186b83ff6651df777fa48818bb1897706326729bf0baf139ba3",
+  "expected_protected_main_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
   "creation_provenance": {
     "origin": "Texas State serialized Implementation lane",
-    "authorization": "Control Center authorized four-blocker bounded recovery and current-main refresh; exact independently verified refresh successor. Read-only current-main census for candidate-runtime rehearsal; no owner gate approval."
+    "authorization": "Existing Control Center four-blocker recovery authority; exact PR 840 tooling-only merge independently verified. Disjoint refresh only, preserve immutable Freeze and owner authority."
   },
   "authority": {
     "owner_gate_1": false,
@@ -17,7 +17,7 @@
     "release": false,
     "phase0": false,
     "recovery": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_opponent_display_normalize": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
@@ -25,7 +25,7 @@
     "stage2_preseal_rehearsal": false,
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "stage2_current_main_refresh": false,
+    "stage2_current_main_refresh": true,
     "venue_identity_maintenance": false,
     "release_readiness": false,
     "release_preview_verify": false,
@@ -44,5 +44,10 @@
   "stage2_current_main_refresh_successor": {
     "path": ".remote-implementation/successors/texas-state/texas-state-expansion-stage2-current-main-refresh-0001/successor-manifest.json",
     "sha256": "f26452a895ffe7f7156a2d3acd39d95b6025895983c90011e61afec70ab70816"
+  },
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "AGENTS.md delegated Stage 2 disjoint refresh after exact-head PR 840; three tooling paths and eight target-only paths disjoint, subject to permanent runner proof."
   }
 }
