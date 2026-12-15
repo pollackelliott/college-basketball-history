@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0045",
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS_CONFERENCE_HAN_TRANCHE",
+  "stage3a_complete": true,
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "parent_commit": "db7859acfcf51e1dd9f42999c5212562550a33d6",
+  "parent_checkpoint_sha256": "093908aec72e7e271401b362aa79c4836e2ace5b6f06f1f88be4504eb0aefbca",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "postseason_games": 160,
+  "conference_exact_venues": 96,
+  "conference_han_census": {
+    "AWAY": 12,
+    "HOME": 14,
+    "NEUTRAL": 41,
+    "UNKNOWN": 30
+  },
+  "conference_han_new_resolved": 21,
+  "conference_1977_locality_confirmed": "Amarillo, TX",
+  "conference_1977_exact_building_unconfirmed": true,
+  "postseason_site_remaining": 64,
+  "artifact": {
+    "filename": "tulsa-stage3b-conference-han-0045.zip",
+    "sha256": "161c193feb031066e2f7e20cbedef1a85a0263abcf9ebc106959c0f08ae3bd39",
+    "bytes": 16062038,
+    "manifest_members": 64,
+    "ledger_sha256": "363599966999c4031865d2b3b0f869beac5bc5acbad46d8022d2caff9e56acb5",
+    "status_sha256": "e37581aa667f9a48d71ad4f57ab34d9e5c77d98fec7f20a198323e0888af3b79",
+    "han_queue_sha256": "848c2004f081c140b7545f1efe9d66bc0d4880f89105e73609ad457390775034",
+    "evidence_sha256": "ceddaf7e5915b19ca8a5f584f124a33c68cf4f6e3b65c8e1d22a3aafee40c452",
+    "conflict_sha256": "72a04d2bdda9c38a3809f3f39817aeee969a7ad335369a9a7060858f052ca9f1",
+    "source_file_id": "file_00000000990c82129b8f7eba84ca6faa",
+    "library_file_id": "libfile_631223e8d7f8819183ba97fa83e84892",
+    "file_id": "file_0000000047b482128ebaaad697d84b94"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "82a8e0590bced4ce364a43c57e309174d92650453a37c3f2a97135e4b9fdaea8",
+    "changed_rows": 21,
+    "unchanged_rows": 2811,
+    "unchanged_regular_season_rows": 2672,
+    "authoring_members_byte_preserved": 5,
+    "parent_manifest_verified": true,
+    "defects": []
+  },
+  "limits": "Three pending conflicts: 1990 SIU date, 2009 UAB score, 2026 Wichita State H/A/N. Houston 2015 resolved by contemporaneous Tulsa notation and explicit reciprocal classification. UConn 2015 institutional neutral classification retained despite host home court context. PDF screenshot inspected. Wrong institution schedule responses rejected. Library upload without roundtrip; permanent preflight outstanding. No protected-main mutation.",
+  "next": "Continue exact remaining 30 conference H/A/N rows and adjudicate preserved conflicts, then NCAA/NIT/other postseason. Existing authority persists."
+}
