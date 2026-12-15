@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "c6163380eb18464fc9a7c1fa4dfcd6d4d7400c9b9cd7d006817d1dd4a2d05629",
+    "implementation-stage2-status.json": "e24f8aae08558f5af8224b9213bac595d396243a013a0e2967b44faaa4deae40",
+    "plan.json": "a2484d624a945aec3426d51293bb72330f4e5c87141a9bea4c612f4a0547161f",
+    "review.csv": "8721c2979ee0fb4ed733a6678428f25c203d8a38df656b2c013c6c62de2e9166",
+    "review.md": "b5ae24fa8b61dedc277bcc05ecc88fa59361d52f1d3cce5f9070a19148f8db96"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "c6163380eb18464fc9a7c1fa4dfcd6d4d7400c9b9cd7d006817d1dd4a2d05629",
+    "implementation-stage2-status.json": "45421ba6c5390098cb7f5a362dfac64160333a10c8a08e72f45c96e7f7ae752f",
+    "plan.json": "d425edd9ee839cacfe679d74172959486b78509bafef596a0222c85ee33b4f63",
+    "review.csv": "8721c2979ee0fb4ed733a6678428f25c203d8a38df656b2c013c6c62de2e9166",
+    "review.md": "6f2da27667b90caa7fc6f42218e99c69d7892e313a42cce029bf5bb8175b6d2a"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "texas-state-expansion-stage2-census-0006",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "bb57230d4079e78c34cf4db48c832a255919ae2c",
+  "target_tree_sha": "4d8b30364d58d4d47990db61621a6c49d80b7d14",
+  "tracked_stage2_mutation": "NONE"
+}
