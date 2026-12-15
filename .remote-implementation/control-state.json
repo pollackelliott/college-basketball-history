@@ -1089,15 +1089,15 @@
   "active_lock_commit": "d5729b21ee9d0126f058903b0aad3691eaadabfb",
   "active_lock_owner": "github-actions:49649020342:1",
   "active_operation": "STAGE2_CURRENT_MAIN_REFRESH",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "bb57230d4079e78c34cf4db48c832a255919ae2c",
+  "active_prepared_tree_sha": "4d8b30364d58d4d47990db61621a6c49d80b7d14",
   "active_request_id": "texas-state-expansion-stage2-current-main-refresh-0004",
   "active_request_sha256": "9e4be21a9deae8b8cf327ccfc6433f979cec574fba22885d846afb3b5d35fd9b",
   "active_school_key": "texas-state",
   "active_target_branch": "data/texas-state-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/texas-state/texas-state-expansion-stage2-current-main-refresh-0004/writeahead-manifest.json",
+  "active_writeahead_sha256": "5a5f0535c51a6b2ef9d37f9859c7490dc5d30bc57d5401ccbf59b1d43ae62ff9",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2173,5 +2173,5 @@
   "lock_acquisition_request_commit": "acb4cd72256be94a60166eb524da7d437b52877c",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
