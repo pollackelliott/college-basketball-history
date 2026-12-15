@@ -1,0 +1,47 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "c6163380eb18464fc9a7c1fa4dfcd6d4d7400c9b9cd7d006817d1dd4a2d05629",
+    "implementation-stage2-status.json": "6d5347c7dffaeaa848fb16565c58902583bc8c78cdff48fd1b8abc3a62dc5782",
+    "plan.json": "d4e152b1717edb1dd8d64d058cd5cb51a28959e654de36830c80c01ec8d50021",
+    "review.csv": "8721c2979ee0fb4ed733a6678428f25c203d8a38df656b2c013c6c62de2e9166",
+    "review.md": "9494b9316799d77984cf7e2b2cf2d37b6b35ac2871bfea056462f33022eb90d5"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "c6163380eb18464fc9a7c1fa4dfcd6d4d7400c9b9cd7d006817d1dd4a2d05629",
+    "implementation-stage2-status.json": "ccb2d462fc7b5c003fc920cb18f7c4197ddbd1ed8d3f8cb6a169dbaf029707d1",
+    "plan.json": "2dfacdfd3339d92bfcdba64ae86b25ef9a13b93c95a33558482864ffd55709a1",
+    "review.csv": "8721c2979ee0fb4ed733a6678428f25c203d8a38df656b2c013c6c62de2e9166",
+    "review.md": "fcd65906dc27053d80b1f013f9acea2c9144ad5a607074ed746fd9ad2279cfc9"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "changed_paths": [
+    "schools/texas-state/opponents.csv",
+    "schools/texas-state/source-games.csv"
+  ],
+  "decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+  "expected_blocker_keys": [
+    "gustavus-adolphus",
+    "lakeland-wisconsin"
+  ],
+  "field_level_proof_sha256": "470ca154f14c5424e258de033b8e8d1a22a345b60368787b18165795f1e77934",
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_VERIFICATION",
+  "normalization_report_sha256": "8f23f985382af0fc3ae7b7af2fbcaae86073ec6f4c7e77d55fb98b12a623bdb2",
+  "normalized_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "remote_stage2_opponent_display_equivalence": "PASS",
+  "request_id": "texas-state-expansion-stage2-opponent-display-0002",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/texas-state-onboarding",
+  "target_predecessor_sha": "341bb2f5fb88dcea335e3ad4e7c897d960c8a5b9",
+  "target_sha": "72b712a9658d6207447e6e5929318143805560df",
+  "target_tree_sha": "2d690d46b4d057d55af7763ce13c8654554fe56b",
+  "tracked_stage2_mutation": "NONE"
+}
