@@ -1,0 +1,49 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from texas-state-expansion-stage2-census-0006",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+  "expected_protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "dbd6bbe2fd61d61b634b7fde5a8d3bf58b83c750",
+  "previous_control_state_sha256": "6f511b1d40c32ccaa25ed172943ae3ace2de9df7e5045869427573553d130fb6",
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/texas-state/texas-state-expansion-stage2-proposal-0001/recommendation-map.json",
+    "sha256": "e30ee8d714d31eec3814967f6ae88c687220c87fcdbc0d172b0fd0a7970ceca7"
+  },
+  "request_id": "texas-state-expansion-stage2-proposal-0003",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-stage2-census-0006/checkpoint-manifest.json",
+    "sha256": "e9f25cf9c3d5a96ed9648bbb142a4fb898f06ecdc3bbb6d0eef62381ac068c66"
+  },
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "bb57230d4079e78c34cf4db48c832a255919ae2c"
+}

@@ -1,0 +1,192 @@
+{
+  "counts": {
+    "home_missing_both": 4,
+    "home_missing_location": 4,
+    "home_missing_venue": 98,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "lower_level_postseason_researched_nonblocking": 21,
+    "neutral_missing_location": 7,
+    "neutral_missing_venue": 88,
+    "postseason_missing_location": 6,
+    "postseason_missing_venue": 23,
+    "public_gap_rows": 578,
+    "reciprocal_only_unknown_site_provenance": 5,
+    "reciprocal_research_accounted_gap": 5,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 94,
+    "researched_unresolved_home_venue_rows": 94,
+    "strict_home_gap": 4,
+    "strict_home_gap_rows": 4,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 2718,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap": 1,
+    "unaccounted_public_gap_rows": 1,
+    "unknown_site_type": 385
+  },
+  "errors": [
+    "4 in-scope target HOME canonical game(s) are missing venue and/or complete location without a valid researched-unresolved HOME venue exception or exact protected-main owner-authorized HOME locality exception. Ordinary research statuses remain nonwaivable.",
+    "1 canonical public site-gap game(s) are not backed by explicit research-accounting metadata or field-specific reconciliation provenance."
+  ],
+  "examples": {
+    "home_missing_both": [
+      "CBBG-0224316",
+      "CBBG-0228584",
+      "CBBG-0228585",
+      "CBBG-0228897"
+    ],
+    "home_missing_location": [
+      "CBBG-0224316",
+      "CBBG-0228584",
+      "CBBG-0228585",
+      "CBBG-0228897"
+    ],
+    "home_missing_venue": [
+      "CBBG-0059054",
+      "CBBG-0059074",
+      "CBBG-0059095",
+      "CBBG-0059118",
+      "CBBG-0059137",
+      "CBBG-0059157",
+      "CBBG-0059179",
+      "CBBG-0059199",
+      "CBBG-0059220",
+      "CBBG-0059261",
+      "CBBG-0059282",
+      "CBBG-0100146"
+    ],
+    "lower_level_postseason_researched_nonblocking": [
+      "CBBG-0231113",
+      "CBBG-0231186",
+      "CBBG-0231234",
+      "CBBG-0231284",
+      "CBBG-0231350",
+      "CBBG-0231381",
+      "CBBG-0231709",
+      "CBBG-0231814",
+      "CBBG-0231815",
+      "CBBG-0231816",
+      "CBBG-0231817",
+      "CBBG-0231818"
+    ],
+    "neutral_missing_location": [
+      "CBBG-0231360",
+      "CBBG-0231361",
+      "CBBG-0231554",
+      "CBBG-0231555",
+      "CBBG-0231817",
+      "CBBG-0231818",
+      "CBBG-0231905"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0053410",
+      "CBBG-0174125",
+      "CBBG-0180837",
+      "CBBG-0181555",
+      "CBBG-0181606",
+      "CBBG-0181626",
+      "CBBG-0181628",
+      "CBBG-0181656",
+      "CBBG-0181657",
+      "CBBG-0181687",
+      "CBBG-0181688",
+      "CBBG-0181709"
+    ],
+    "postseason_missing_location": [
+      "CBBG-0231113",
+      "CBBG-0231284",
+      "CBBG-0231709",
+      "CBBG-0231817",
+      "CBBG-0231818",
+      "CBBG-0231929"
+    ],
+    "postseason_missing_venue": [
+      "CBBG-0181709",
+      "CBBG-0229015",
+      "CBBG-0231113",
+      "CBBG-0231186",
+      "CBBG-0231234",
+      "CBBG-0231284",
+      "CBBG-0231350",
+      "CBBG-0231381",
+      "CBBG-0231709",
+      "CBBG-0231814",
+      "CBBG-0231815",
+      "CBBG-0231816"
+    ],
+    "reciprocal_only_unknown_site_provenance": [
+      "CBBG-0228591",
+      "CBBG-0228592",
+      "CBBG-0228694",
+      "CBBG-0228695",
+      "CBBG-0228734"
+    ],
+    "reciprocal_research_accounted_gap": [
+      "CBBG-0228591",
+      "CBBG-0228592",
+      "CBBG-0228694",
+      "CBBG-0228695",
+      "CBBG-0228734"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0059054",
+      "CBBG-0059074",
+      "CBBG-0059095",
+      "CBBG-0059118",
+      "CBBG-0059137",
+      "CBBG-0059157",
+      "CBBG-0059179",
+      "CBBG-0059199",
+      "CBBG-0059220",
+      "CBBG-0059261",
+      "CBBG-0059282",
+      "CBBG-0100146"
+    ],
+    "strict_home_gap": [
+      "CBBG-0224316",
+      "CBBG-0228584",
+      "CBBG-0228585",
+      "CBBG-0228897"
+    ],
+    "unaccounted_public_gap": [
+      "CBBG-0228584"
+    ],
+    "unknown_site_type": [
+      "CBBG-0228591",
+      "CBBG-0228592",
+      "CBBG-0228595",
+      "CBBG-0228596",
+      "CBBG-0228623",
+      "CBBG-0228624",
+      "CBBG-0228647",
+      "CBBG-0228648",
+      "CBBG-0228680",
+      "CBBG-0228681",
+      "CBBG-0228694",
+      "CBBG-0228695"
+    ]
+  },
+  "history_start_season": "1984-1985",
+  "school_key": "texas-state",
+  "source_site_counts": {
+    "home_missing_venue": 96,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 576,
+    "neutral_missing_location": 7,
+    "neutral_missing_venue": 88,
+    "postseason_missing_location": 6,
+    "postseason_missing_venue": 23,
+    "researched_gap_rows": 576,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 96,
+    "unaccounted_gap_rows": 0,
+    "unknown_site_type": 385
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 2707
+  },
+  "status": "FAIL",
+  "warnings": []
+}

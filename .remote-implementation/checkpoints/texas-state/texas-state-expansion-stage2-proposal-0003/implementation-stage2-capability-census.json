@@ -1,0 +1,397 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 48,
+      "discrepancy": 21,
+      "identity": 13
+    },
+    "decision_count": 82,
+    "decision_fields": {
+      "game_date": 4,
+      "game_identity": 13,
+      "game_type": 2,
+      "result_winner_team_key": 7,
+      "score": 32,
+      "site_type": 24
+    },
+    "site_or_han_review_decision_ids": [
+      "CONDITIONAL-DISCREPANCY-TXST-EXP-S1-000002-CBBG-0058837-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TXST-EXP-S1-000142-CBBG-0059015-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TXST-EXP-S1-000213-CBBG-0059095-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TXST-EXP-S1-000224-CBBG-0228770-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TXST-EXP-S1-000334-CBBG-0059220-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TXST-EXP-S1-000389-CBBG-0228897-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TXST-EXP-S1-000389-CBBG-0228898-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TXST-EXP-S1-000469-CBBG-0209675-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TXST-EXP-S1-000469-CBBG-0209682-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TXST-EXP-S1-000565-CBBG-0229009-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TXST-EXP-S1-000565-CBBG-0229010-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000022-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000048-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000056-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000057-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000099-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000100-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000178-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000220-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000264-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000492-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000540-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000694-SITE_TYPE",
+      "DISCREPANCY-TXST-EXP-S1-000727-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_both": 4,
+      "home_missing_location": 4,
+      "home_missing_venue": 98,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "lower_level_postseason_researched_nonblocking": 21,
+      "neutral_missing_location": 7,
+      "neutral_missing_venue": 88,
+      "postseason_missing_location": 6,
+      "postseason_missing_venue": 23,
+      "public_gap_rows": 578,
+      "reciprocal_only_unknown_site_provenance": 5,
+      "reciprocal_research_accounted_gap": 5,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 94,
+      "researched_unresolved_home_venue_rows": 94,
+      "strict_home_gap": 4,
+      "strict_home_gap_rows": 4,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2718,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap": 1,
+      "unaccounted_public_gap_rows": 1,
+      "unknown_site_type": 385
+    },
+    "examples": {
+      "home_missing_both": [
+        "CBBG-0224316",
+        "CBBG-0228584",
+        "CBBG-0228585",
+        "CBBG-0228897"
+      ],
+      "home_missing_location": [
+        "CBBG-0224316",
+        "CBBG-0228584",
+        "CBBG-0228585",
+        "CBBG-0228897"
+      ],
+      "home_missing_venue": [
+        "CBBG-0059054",
+        "CBBG-0059074",
+        "CBBG-0059095",
+        "CBBG-0059118",
+        "CBBG-0059137",
+        "CBBG-0059157",
+        "CBBG-0059179",
+        "CBBG-0059199",
+        "CBBG-0059220",
+        "CBBG-0059261",
+        "CBBG-0059282",
+        "CBBG-0100146"
+      ],
+      "lower_level_postseason_researched_nonblocking": [
+        "CBBG-0231113",
+        "CBBG-0231186",
+        "CBBG-0231234",
+        "CBBG-0231284",
+        "CBBG-0231350",
+        "CBBG-0231381",
+        "CBBG-0231709",
+        "CBBG-0231814",
+        "CBBG-0231815",
+        "CBBG-0231816",
+        "CBBG-0231817",
+        "CBBG-0231818"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0231360",
+        "CBBG-0231361",
+        "CBBG-0231554",
+        "CBBG-0231555",
+        "CBBG-0231817",
+        "CBBG-0231818",
+        "CBBG-0231905"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0053410",
+        "CBBG-0174125",
+        "CBBG-0180837",
+        "CBBG-0181555",
+        "CBBG-0181606",
+        "CBBG-0181626",
+        "CBBG-0181628",
+        "CBBG-0181656",
+        "CBBG-0181657",
+        "CBBG-0181687",
+        "CBBG-0181688",
+        "CBBG-0181709"
+      ],
+      "postseason_missing_location": [
+        "CBBG-0231113",
+        "CBBG-0231284",
+        "CBBG-0231709",
+        "CBBG-0231817",
+        "CBBG-0231818",
+        "CBBG-0231929"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0181709",
+        "CBBG-0229015",
+        "CBBG-0231113",
+        "CBBG-0231186",
+        "CBBG-0231234",
+        "CBBG-0231284",
+        "CBBG-0231350",
+        "CBBG-0231381",
+        "CBBG-0231709",
+        "CBBG-0231814",
+        "CBBG-0231815",
+        "CBBG-0231816"
+      ],
+      "reciprocal_only_unknown_site_provenance": [
+        "CBBG-0228591",
+        "CBBG-0228592",
+        "CBBG-0228694",
+        "CBBG-0228695",
+        "CBBG-0228734"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0228591",
+        "CBBG-0228592",
+        "CBBG-0228694",
+        "CBBG-0228695",
+        "CBBG-0228734"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0059054",
+        "CBBG-0059074",
+        "CBBG-0059095",
+        "CBBG-0059118",
+        "CBBG-0059137",
+        "CBBG-0059157",
+        "CBBG-0059179",
+        "CBBG-0059199",
+        "CBBG-0059220",
+        "CBBG-0059261",
+        "CBBG-0059282",
+        "CBBG-0100146"
+      ],
+      "strict_home_gap": [
+        "CBBG-0224316",
+        "CBBG-0228584",
+        "CBBG-0228585",
+        "CBBG-0228897"
+      ],
+      "unaccounted_public_gap": [
+        "CBBG-0228584"
+      ],
+      "unknown_site_type": [
+        "CBBG-0228591",
+        "CBBG-0228592",
+        "CBBG-0228595",
+        "CBBG-0228596",
+        "CBBG-0228623",
+        "CBBG-0228624",
+        "CBBG-0228647",
+        "CBBG-0228648",
+        "CBBG-0228680",
+        "CBBG-0228681",
+        "CBBG-0228694",
+        "CBBG-0228695"
+      ]
+    },
+    "status": "FAIL"
+  },
+  "status": "PASS",
+  "topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 24,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0058837",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000001"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000002"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0059015",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000143"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000142"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0059095",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000212"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000213"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0059220",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000332"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000334"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0209675",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000460"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000469"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0228623",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000065"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000066"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0228647",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000084"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000085"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0228681",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000115"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000114"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0228754",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000199"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000203"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0228770",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000220"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000224"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0228898",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000390"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000389"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0228936",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000444"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000442"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0229009",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000552"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000565"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0229010",
+          "fixed_confident_source_game_ids": [
+            "TXST-EXP-S1-000553"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TXST-EXP-S1-000565"
+          ]
+        }
+      ],
+      "count": 14,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    },
+    {
+      "classification": "UNCLASSIFIED_CAPABILITY_OR_HISTORY",
+      "count": 4,
+      "examples": [],
+      "topology": "strict_home_gap_rows"
+    },
+    {
+      "classification": "UNCLASSIFIED_CAPABILITY_OR_HISTORY",
+      "count": 1,
+      "examples": [],
+      "topology": "unaccounted_public_gap_rows"
+    }
+  ]
+}

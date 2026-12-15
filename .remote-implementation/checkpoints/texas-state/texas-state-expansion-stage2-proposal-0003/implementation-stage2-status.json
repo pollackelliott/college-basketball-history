@@ -1,0 +1,262 @@
+{
+  "branch": "remote-stage2-census/texas-state-bb57230d4079",
+  "capability_census": {
+    "path": ".onboarding/texas-state/implementation-stage2-capability-census.json",
+    "status": "PASS",
+    "topology_group_count": 4
+  },
+  "head_sha": "bb57230d4079e78c34cf4db48c832a255919ae2c",
+  "integration_base_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+  "integration_semantic_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "next_action": "Present the single consolidated Owner Gate 1 reconciliation packet. Do not fill, seal, or apply the real owner review until explicit approval.",
+  "origin_main_sha_at_integration_freeze": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 48,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 48,
+      "discrepancy": 21,
+      "identity": 13
+    },
+    "decision_count": 82,
+    "decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+    "discrepancies_to_add": 21,
+    "existing_game_matches": 1367,
+    "identity_cardinality_constraints": 14,
+    "new_canonical_games": 1327,
+    "plan_path": ".onboarding/texas-state/plan.json",
+    "review_path": ".onboarding/texas-state/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "FORCE_NEW": 1,
+      "KEEP_CANONICAL": 6,
+      "LEAVE_UNRESOLVED": 22,
+      "MATCH_CANONICAL:CBBG-0059014": 1,
+      "MATCH_CANONICAL:CBBG-0059096": 1,
+      "MATCH_CANONICAL:CBBG-0059223": 1,
+      "MATCH_CANONICAL:CBBG-0209682": 1,
+      "MATCH_CANONICAL:CBBG-0228624": 1,
+      "MATCH_CANONICAL:CBBG-0228648": 1,
+      "MATCH_CANONICAL:CBBG-0228680": 1,
+      "MATCH_CANONICAL:CBBG-0228757": 1,
+      "MATCH_CANONICAL:CBBG-0228775": 1,
+      "MATCH_CANONICAL:CBBG-0228897": 1,
+      "MATCH_CANONICAL:CBBG-0228934": 1,
+      "MATCH_CANONICAL:CBBG-0229015": 1,
+      "NOT_APPLICABLE": 34,
+      "USE_SOURCE": 7
+    },
+    "approved_plan_hash_preview": "e7be00d26a9a9db898101a3e4b9555ae0bc9b5775af36c953b8f1caf016019ab",
+    "changed_path_count": 14
+  },
+  "recommendation_map": {
+    "action_counts": {
+      "FORCE_NEW": 1,
+      "KEEP_CANONICAL": 6,
+      "LEAVE_UNRESOLVED": 22,
+      "MATCH_CANONICAL:CBBG-0059014": 1,
+      "MATCH_CANONICAL:CBBG-0059096": 1,
+      "MATCH_CANONICAL:CBBG-0059223": 1,
+      "MATCH_CANONICAL:CBBG-0209682": 1,
+      "MATCH_CANONICAL:CBBG-0228624": 1,
+      "MATCH_CANONICAL:CBBG-0228648": 1,
+      "MATCH_CANONICAL:CBBG-0228680": 1,
+      "MATCH_CANONICAL:CBBG-0228757": 1,
+      "MATCH_CANONICAL:CBBG-0228775": 1,
+      "MATCH_CANONICAL:CBBG-0228897": 1,
+      "MATCH_CANONICAL:CBBG-0228934": 1,
+      "MATCH_CANONICAL:CBBG-0229015": 1,
+      "NOT_APPLICABLE": 34,
+      "USE_SOURCE": 7
+    },
+    "approved_plan_hash_preview": "e7be00d26a9a9db898101a3e4b9555ae0bc9b5775af36c953b8f1caf016019ab",
+    "decision_count": 82,
+    "path": "/tmp/remote-stage2-proposal-map-jhsmp53j/recommendation-map.json",
+    "sha256": "e30ee8d714d31eec3814967f6ae88c687220c87fcdbc0d172b0fd0a7970ceca7"
+  },
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_both": 4,
+      "home_missing_location": 4,
+      "home_missing_venue": 98,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "lower_level_postseason_researched_nonblocking": 21,
+      "neutral_missing_location": 7,
+      "neutral_missing_venue": 88,
+      "postseason_missing_location": 6,
+      "postseason_missing_venue": 23,
+      "public_gap_rows": 578,
+      "reciprocal_only_unknown_site_provenance": 5,
+      "reciprocal_research_accounted_gap": 5,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 94,
+      "researched_unresolved_home_venue_rows": 94,
+      "strict_home_gap": 4,
+      "strict_home_gap_rows": 4,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2718,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap": 1,
+      "unaccounted_public_gap_rows": 1,
+      "unknown_site_type": 385
+    },
+    "errors": [
+      "4 in-scope target HOME canonical game(s) are missing venue and/or complete location without a valid researched-unresolved HOME venue exception or exact protected-main owner-authorized HOME locality exception. Ordinary research statuses remain nonwaivable.",
+      "1 canonical public site-gap game(s) are not backed by explicit research-accounting metadata or field-specific reconciliation provenance."
+    ],
+    "examples": {
+      "home_missing_both": [
+        "CBBG-0224316",
+        "CBBG-0228584",
+        "CBBG-0228585",
+        "CBBG-0228897"
+      ],
+      "home_missing_location": [
+        "CBBG-0224316",
+        "CBBG-0228584",
+        "CBBG-0228585",
+        "CBBG-0228897"
+      ],
+      "home_missing_venue": [
+        "CBBG-0059054",
+        "CBBG-0059074",
+        "CBBG-0059095",
+        "CBBG-0059118",
+        "CBBG-0059137",
+        "CBBG-0059157",
+        "CBBG-0059179",
+        "CBBG-0059199",
+        "CBBG-0059220",
+        "CBBG-0059261",
+        "CBBG-0059282",
+        "CBBG-0100146"
+      ],
+      "lower_level_postseason_researched_nonblocking": [
+        "CBBG-0231113",
+        "CBBG-0231186",
+        "CBBG-0231234",
+        "CBBG-0231284",
+        "CBBG-0231350",
+        "CBBG-0231381",
+        "CBBG-0231709",
+        "CBBG-0231814",
+        "CBBG-0231815",
+        "CBBG-0231816",
+        "CBBG-0231817",
+        "CBBG-0231818"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0231360",
+        "CBBG-0231361",
+        "CBBG-0231554",
+        "CBBG-0231555",
+        "CBBG-0231817",
+        "CBBG-0231818",
+        "CBBG-0231905"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0053410",
+        "CBBG-0174125",
+        "CBBG-0180837",
+        "CBBG-0181555",
+        "CBBG-0181606",
+        "CBBG-0181626",
+        "CBBG-0181628",
+        "CBBG-0181656",
+        "CBBG-0181657",
+        "CBBG-0181687",
+        "CBBG-0181688",
+        "CBBG-0181709"
+      ],
+      "postseason_missing_location": [
+        "CBBG-0231113",
+        "CBBG-0231284",
+        "CBBG-0231709",
+        "CBBG-0231817",
+        "CBBG-0231818",
+        "CBBG-0231929"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0181709",
+        "CBBG-0229015",
+        "CBBG-0231113",
+        "CBBG-0231186",
+        "CBBG-0231234",
+        "CBBG-0231284",
+        "CBBG-0231350",
+        "CBBG-0231381",
+        "CBBG-0231709",
+        "CBBG-0231814",
+        "CBBG-0231815",
+        "CBBG-0231816"
+      ],
+      "reciprocal_only_unknown_site_provenance": [
+        "CBBG-0228591",
+        "CBBG-0228592",
+        "CBBG-0228694",
+        "CBBG-0228695",
+        "CBBG-0228734"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0228591",
+        "CBBG-0228592",
+        "CBBG-0228694",
+        "CBBG-0228695",
+        "CBBG-0228734"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0059054",
+        "CBBG-0059074",
+        "CBBG-0059095",
+        "CBBG-0059118",
+        "CBBG-0059137",
+        "CBBG-0059157",
+        "CBBG-0059179",
+        "CBBG-0059199",
+        "CBBG-0059220",
+        "CBBG-0059261",
+        "CBBG-0059282",
+        "CBBG-0100146"
+      ],
+      "strict_home_gap": [
+        "CBBG-0224316",
+        "CBBG-0228584",
+        "CBBG-0228585",
+        "CBBG-0228897"
+      ],
+      "unaccounted_public_gap": [
+        "CBBG-0228584"
+      ],
+      "unknown_site_type": [
+        "CBBG-0228591",
+        "CBBG-0228592",
+        "CBBG-0228595",
+        "CBBG-0228596",
+        "CBBG-0228623",
+        "CBBG-0228624",
+        "CBBG-0228647",
+        "CBBG-0228648",
+        "CBBG-0228680",
+        "CBBG-0228681",
+        "CBBG-0228694",
+        "CBBG-0228695"
+      ]
+    },
+    "path": ".onboarding/texas-state/last-rehearsal-site-gate.json",
+    "status": "FAIL"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "OWNER_GATE_1_READY"
+}
