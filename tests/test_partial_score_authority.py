@@ -113,6 +113,88 @@ class PartialScoreAuthorityTest(unittest.TestCase):
             self.assertEqual(auth.source_score_authority(self.repo,self.school,[row]), ({},[]))
 
 
+
+class DirectPartialScoreAuthorityTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.repo = Path(self.tmp.name)
+        self.school = "texas-state"
+        self.path = self.repo / "schools" / self.school
+        self.path.mkdir(parents=True)
+        self.raw = "{\n  \"games\": [\n    {\n      \"aggregate_result_allocation_used\": false,\n      \"competitive_inclusion\": true,\n      \"direct_outcome_excerpt\": \"Southwestern basket ball team defeated Southwest Texas normal\",\n      \"evidence_kind\": \"DIRECT_OUTCOME_STATEMENT\",\n      \"literal_source_row\": \"The Southwestern basket ball team defeated Southwest Texas normal of San Marcos by a score of 3-1 to 14.\",\n      \"missing_field\": \"opponent_score\",\n      \"opponent_score\": \"\",\n      \"outcome_adjudication\": \"Explicit contemporary report states Southwestern defeated the target. Preserve 14; winning score OCR unresolved.\",\n      \"research_game_id\": \"TXST-EXP-S1-001461\",\n      \"result\": \"L\",\n      \"season\": \"1917-1918\",\n      \"source_citation\": \"https://texashistory.unt.edu/ark:/67531/metapth609231/m1/2/\",\n      \"team_score\": \"14\"\n    },\n    {\n      \"aggregate_result_allocation_used\": false,\n      \"competitive_inclusion\": true,\n      \"direct_outcome_excerpt\": \"SOUTHWEST TEXAS W 29-6\",\n      \"evidence_kind\": \"DIRECT_OUTCOME_STATEMENT\",\n      \"literal_source_row\": \"SOUTHWEST TEXAS W 29-6\",\n      \"missing_field\": \"opponent_score\",\n      \"opponent_score\": \"\",\n      \"outcome_adjudication\": \"Reciprocal Sam Houston annual-results row uses Sam Houston result orientation; W is a loss for Texas State. Series separately asserts 19-6; preserve 6 and unknown winning score.\",\n      \"research_game_id\": \"TXST-EXP-S1-001462\",\n      \"result\": \"L\",\n      \"season\": \"1919-1920\",\n      \"source_citation\": \"https://gobearkats.com/documents/download/2025/8/12/records_menbb_2025.pdf#page=30\",\n      \"team_score\": \"6\"\n    }\n  ],\n  \"research_base_sha\": \"439193f4434d276d553b60fdd0c55c9b4da32a4e\",\n  \"schema_version\": 1,\n  \"school_key\": \"texas-state\"\n}\n"
+        self.notes = (auth.DIRECT_EVIDENCE_HEADING + "\n\n"
+                      "- Evidence member SHA-256: 426b84dc73ff89baff9d3be8994e0d2d512ab085bd4243b3fdbc4df9c0e60c53\n\n"
+                      "```json\n" + self.raw + "```\n")
+        (self.path / "source-notes.md").write_text(self.notes, encoding="utf-8")
+        self.rows = [
+            dict(zip(auth.DIRECT_SOURCE_FIELDS, binding),
+                 source_program_key=school, source_game_id=sid,
+                 normalized_opponent_name="Opponent", normalization_status="RESEARCH_ACCEPTED",
+                 administrative_status="", curated_site_type="UNKNOWN")
+            for (school, sid), binding in auth.DIRECT_SCORE_BINDINGS.items()
+        ]
+        with (self.path / "source-games.csv").open("w", newline="", encoding="utf-8") as handle:
+            writer = csv.DictWriter(handle, fieldnames=list(self.rows[0]))
+            writer.writeheader()
+            writer.writerows(self.rows)
+
+    def test_exact_direct_outcome_projection(self):
+        accepted, errors = auth.source_score_authority(self.repo, self.school, self.rows)
+        self.assertEqual(errors, [])
+        self.assertEqual(set(accepted), {r["source_game_id"] for r in self.rows})
+        games, assertions = [], []
+        for i, row in enumerate(self.rows):
+            cid = "C-" + str(i)
+            game = build_new_canonical(row, cid, {}, {})
+            games.append(game)
+            assertions.append(build_assertion(row, cid, "NO_SAME_SEASON_TEAM_PAIR"))
+            self.assertFalse(scores_match(row, game))
+            public = perspective_game(game, self.school,
+                                      {self.school: self.school, row["normalized_opponent_key"]: "Opponent"},
+                                      {}, {})
+            self.assertEqual((public["team_score"], public["opponent_score"], public["result"]),
+                             (int(row["team_score"]), None, "L"))
+            self.assertFalse(public["score_known"])
+        self.assertEqual(auth.canonical_score_errors(self.repo, games, assertions), [])
+        self.assertTrue(auth.canonical_score_errors(self.repo, games, assertions + [assertions[0]]))
+        altered = [dict(games[0], result_winner_team_key=self.school), games[1]]
+        self.assertTrue(auth.canonical_score_errors(self.repo, altered, assertions))
+
+    def test_direct_evidence_fail_closed(self):
+        for field, value in (("team_score", "15"), ("team_score", ""), ("opponent_score", "29"),
+                             ("played_result", "W"), ("game_date", "1918-01-23"),
+                             ("normalized_opponent_key", "other"), ("source_page", "changed"),
+                             ("raw_text", "changed"), ("source_opponent_label", "changed"),
+                             ("source_game_id", "unknown"), ("normalization_status", "UNRESOLVED")):
+            with self.subTest(field=field, value=value):
+                self.assertTrue(auth.source_score_authority(
+                    self.repo, self.school, [dict(self.rows[0], **{field: value}), self.rows[1]])[1])
+        self.assertTrue(auth.source_score_authority(self.repo, self.school, self.rows[:1])[1])
+        self.assertTrue(auth.source_score_authority(self.repo, self.school, [])[1])
+        self.assertTrue(auth.source_score_authority(self.repo, self.school, self.rows + self.rows[:1])[1])
+        for notes in (self.notes.replace("DIRECT_OUTCOME_STATEMENT", "INFERRED"),
+                      self.notes + self.notes, self.notes.replace("Evidence member SHA-256", "Unbound digest"),
+                      self.notes.replace("Preserve 14", "Preserve 15")):
+            (self.path / "source-notes.md").write_text(notes, encoding="utf-8")
+            self.assertTrue(auth.source_score_authority(self.repo, self.school, self.rows)[1])
+
+    def test_exact_mixed_candidate_scope(self):
+        req = {"school_key": self.school, "request_id": "texas-state-expansion-stage2-census-0002",
+               "target_sha": "0b9b594bc672430f772f41ef15d93fd267a399d4",
+               "expected_protected_main_sha": "68c936f9104d2a42888c1998b4a601097adb3e94"}
+        manifest = {"stage2_status": "BLOCKED", "capability_census_status": "PREFLIGHT_BLOCKED"}
+        blockers = {f"{r['source_game_id']}: only one score is populated or registered partial-score authority changed"
+                    for r in self.rows} | auth.DIRECT_PARTIAL_DISPLAY_BLOCKERS
+        paths = auth.DIRECT_PARTIAL_CANDIDATE_PATHS
+        self.assertTrue(auth.exact_direct_partial_score_candidate_scope(paths, req, manifest, blockers))
+        for p, q, m, bl in ((paths | {"data/reference/programs.csv"}, req, manifest, blockers),
+                            (paths, dict(req, target_sha="0"*40), manifest, blockers),
+                            (paths, req, dict(manifest, stage2_status="CAPABILITY_CENSUS_READY"), blockers),
+                            (paths, req, manifest, blockers | {"new blocker"}),
+                            (paths, req, manifest, blockers - auth.DIRECT_PARTIAL_DISPLAY_BLOCKERS)):
+            self.assertFalse(auth.exact_direct_partial_score_candidate_scope(p, q, m, bl))
+
 class BrowserPartialScoreTest(unittest.TestCase):
     def test_actual_render_and_margin_exclusion(self):
         if not shutil.which("node"):
