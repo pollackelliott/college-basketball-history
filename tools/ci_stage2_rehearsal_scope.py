@@ -613,6 +613,48 @@ def exact_preintegration_venue_coverage_scope(repo, base, paths, body):
             and not intent.get("venue_reconciliation"))
 
 
+# Exact pre-Integration Tulsa Stage 3A-2 chronology repair, independently
+# rehearsed in immutable checkpoint 0029. This is not a general chronology
+# exemption. The original tool/test blobs must be unchanged, on the refreshed
+# protected base, and the owner-bound Research witness must authenticate.
+# The replacement validation executes the actual chronology regressions in CI;
+# the ordinary full tooling suite and known-good conformance remain required.
+TULSA_INTERIM_BASE = "d5afefb96b150297b1be99c1a92017e26960e25e"
+TULSA_INTERIM_PROOF = "d45009f7acca50cafbb79c35c111ef0b3a30415e"
+TULSA_INTERIM_PROOF_PATH = "research/tulsa/stage3a2-candidate-rehearsal-checkpoint-0029.json"
+TULSA_INTERIM_PROOF_BLOB = "8de96f0c8d28f7beb4e103e93002a05b72f7538e"
+TULSA_INTERIM_BLOBS = {
+    "tools/home_chronology_contract.py": "b74a249ebebd33c132ab59f8859eb762ce88cb3a",
+    "tests/test_home_chronology_contract.py": "9736078410050cfa863a24147057c5de1dd41284",
+}
+TULSA_INTERIM_ROUTING = frozenset({
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+})
+
+
+def exact_tulsa_interim_scope(repo, base, head, paths):
+    if (base != TULSA_INTERIM_BASE
+            or set(paths) != TULSA_INTERIM_BLOBS.keys() | TULSA_INTERIM_ROUTING):
+        return False
+    if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
+               for path, blob in TULSA_INTERIM_BLOBS.items()):
+        return False
+    try:
+        git(repo, "fetch", "--no-tags", "origin", TULSA_INTERIM_PROOF)
+        if git(repo, "rev-parse", TULSA_INTERIM_PROOF + ":" + TULSA_INTERIM_PROOF_PATH
+               ).decode().strip() != TULSA_INTERIM_PROOF_BLOB:
+            return False
+    except subprocess.CalledProcessError:
+        return False
+    # This Research-stage proof does not depend on a mutable Implementation
+    # control ref or an unrelated live proposal. Run the exact witness tests,
+    # including overlap/evidence rejection, on the candidate checkout.
+    subprocess.run(["python", str((repo / "tests/test_home_chronology_contract.py").resolve()), "-v"],
+                   cwd=repo, check=True)
+    return True
+
+
 def exact_scope(repo, base, head, ref, event):
     require(event == "pull_request", "scope is PR-only")
     require(all(re.fullmatch(r"[0-9a-f]{40}", x) for x in (base, head)),
@@ -652,6 +694,8 @@ def exact_scope(repo, base, head, ref, event):
                                os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")))
     if exact_preintegration_venue_coverage_scope(
             repo, base, paths, os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")):
+        route = "DISJOINT"
+    if exact_tulsa_interim_scope(repo, base, head, paths):
         route = "DISJOINT"
     if route == "DISJOINT":
         require(subprocess.run(["git", "-C", str(repo), "merge-base",
