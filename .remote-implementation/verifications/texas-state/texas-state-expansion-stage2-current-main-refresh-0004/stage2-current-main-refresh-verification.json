@@ -1,0 +1,52 @@
+{
+  "changed_file_sha256": {
+    "tests/test_home_arena_annotation_closeout.py": "b9ce8ace5078dcff6830529308464fffc8e5dfb2bef671896cac3994d466f417",
+    "tests/test_research_uncertain_inception_coverage.py": "d60b0af81463eca21725662dd23f291679d85adc7efdae9d71436e2c9c84bcf8",
+    "tools/build_site_data.py": "55ec6d7c09211935130430ccaf1f33954f48aa804e5f51ede033c2c068f3be76",
+    "tools/home_arena_annotation_overrides.py": "3a7a1b3f4d360fc796f7f6c84be9f251eb20f1c883fa084f37c6ec0bab9de40c",
+    "tools/ingest_school.py": "e12231fac72c50cbe55bfbe9e5ab9782dc167b45642dbb54e098c8ef55cde475",
+    "tools/primary_home_history.py": "c7c94b5b9aade56e12c4653e642611e54e4fc015e13a8eaff7caf70343cf8245",
+    "tools/research_uncertain_inception_coverage.py": "1f121833f59faf44e4026b5b828b375124b5b79aefb22d73d3fceb4cf2c1a46a",
+    "tools/validate_data.py": "02a911cb16335565112bd7fa1300adc61bcf8444d7162b77ce7a91e4a445bb5a"
+  },
+  "changed_paths": [
+    "tests/test_home_arena_annotation_closeout.py",
+    "tests/test_research_uncertain_inception_coverage.py",
+    "tools/build_site_data.py",
+    "tools/home_arena_annotation_overrides.py",
+    "tools/ingest_school.py",
+    "tools/primary_home_history.py",
+    "tools/research_uncertain_inception_coverage.py",
+    "tools/validate_data.py"
+  ],
+  "deleted_paths": [],
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CURRENT_MAIN_REFRESH_VERIFICATION",
+  "merge_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "observed_live_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "package_member_sha256": {
+    "conferences.csv": "3b85a3a25c04d137c34f14e62011a29f552ba74f37f0c0ca727234bc472b2fdc",
+    "notes.md": "293b0a576313e1006e0064008d831e45fcaf8c23bd976758d0f1db6cb3ae4b23",
+    "opponents.csv": "0e5d917f4c12a39947470e32cb3faf45b562aa9d8c123618a5f3d186f6c0455c",
+    "source-games.csv": "2f28374d71abaa100d2f6cc32dcdb1db8b078657f0e2f8a0694432604faa0b29",
+    "source-notes.md": "4ce07174d428b66353f823c786746e2fe975a333e85791c2dd04f48a49061244",
+    "venues.csv": "3e941fdf4e0c4ad7f87de68f6ebcfd1de525af842599c0ce1a5ea8a76c035a26"
+  },
+  "prepared_parents": [
+    "72b712a9658d6207447e6e5929318143805560df",
+    "3d1feb3c79cf5e8f00ce702ff02744e0066452c2"
+  ],
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "remote_stage2_current_main_refresh_equivalence": "PASS",
+  "repository_validation": "PASS",
+  "request_id": "texas-state-expansion-stage2-current-main-refresh-0004",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "target_branch": "data/texas-state-onboarding",
+  "target_predecessor_sha": "72b712a9658d6207447e6e5929318143805560df",
+  "target_sha": "bb57230d4079e78c34cf4db48c832a255919ae2c",
+  "target_tree_sha": "4d8b30364d58d4d47990db61621a6c49d80b7d14",
+  "tracked_stage2_mutation": "EXACT_CURRENT_MAIN_REFRESH_SUCCESSOR"
+}
