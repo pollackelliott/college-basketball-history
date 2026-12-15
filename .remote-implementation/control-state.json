@@ -40,7 +40,8 @@
     "grand-canyon-stage2-sealed-apply-0001",
     "san-jose-state-raleigh-venue-maintenance-0001",
     "new-mexico-release-preview-0001",
-    "new-mexico-release-preview-0002"
+    "new-mexico-release-preview-0002",
+    "texas-state-expansion-stage2-opponent-display-0001"
   ],
   "accepted_request_ids": [
     "liu-stage1-0001",
@@ -1078,16 +1079,16 @@
     "texas-state-expansion-stage2-census-0003",
     "texas-state-expansion-stage2-opponent-display-0001"
   ],
-  "active_expected_main_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
-  "active_lock_commit": "51983779e98e073f2d6ab22c671b15d44a7db29f",
-  "active_lock_owner": "github-actions:49551188539:1",
-  "active_operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "active_expected_main_sha": null,
+  "active_lock_commit": null,
+  "active_lock_owner": null,
+  "active_operation": null,
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": "texas-state-expansion-stage2-opponent-display-0001",
-  "active_request_sha256": "97637e49b167df796d29e6bb23d1fffbdf29a6e8ef777c300e20aaba9f44a267",
-  "active_school_key": "texas-state",
-  "active_target_branch": "data/texas-state-onboarding",
+  "active_request_id": null,
+  "active_request_sha256": null,
+  "active_school_key": null,
+  "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2125,30 +2126,29 @@
     "texas-state-expansion-stage2-current-main-refresh-0001",
     "texas-state-expansion-stage2-census-0002",
     "texas-state-expansion-stage2-current-main-refresh-0002",
-    "texas-state-expansion-stage2-census-0003"
+    "texas-state-expansion-stage2-census-0003",
+    "texas-state-expansion-stage2-opponent-display-recover-0001"
   ],
-  "current_sequence": 1033,
+  "current_sequence": 1034,
   "kind": "REMOTE_IMPLEMENTATION_GLOBAL_CONTROL",
   "last_operation": {
-    "capability_census_sha256": "1cbd80905bba7a99c83e81d1bd5685a7a78cf4453542a5794893b7037a1272d1",
-    "checkpoint_manifest_path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-stage2-census-0003/checkpoint-manifest.json",
-    "checkpoint_manifest_sha256": "6ded25b38e5b662b386360446bcd9d94d43981c4d4beb71dedef58f4b0b09121",
-    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-    "fresh_runner_verification": "PASS",
-    "operation": "STAGE2_CENSUS",
-    "protected_main_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
-    "remote_stage2_census_equivalence": "PASS",
-    "request_id": "texas-state-expansion-stage2-census-0003",
-    "school_key": "texas-state",
-    "stage2_status": "BLOCKED",
-    "target_branch": "data/texas-state-onboarding",
-    "target_sha": "45980e22274486682006963222bd22d30bc8a394"
+    "disposition": "ABANDONED_NOT_ATTEMPTED",
+    "operation": "RECOVER",
+    "recovered_request_id": "texas-state-expansion-stage2-opponent-display-0001",
+    "recovery_manifest": {
+      "actual_target_sha": "45980e22274486682006963222bd22d30bc8a394",
+      "kind": "REMOTE_IMPLEMENTATION_RECOVERY",
+      "lock_commit": "51983779e98e073f2d6ab22c671b15d44a7db29f",
+      "mutation_classification": "NOT_ATTEMPTED",
+      "protected_main_sha": "58d616e49b1acf565c83829f3e5faef4f629f072",
+      "recovered_request_id": "texas-state-expansion-stage2-opponent-display-0001",
+      "request_id": "texas-state-expansion-stage2-opponent-display-recover-0001",
+      "schema_version": 1,
+      "target_branch": "data/texas-state-onboarding"
+    }
   },
-  "lifecycle_state": "ACTIVE",
-  "lock_acquired_run_attempt": "1",
-  "lock_acquired_run_id": "49551188539",
-  "lock_acquisition_request_commit": "2fe9c943d1a8bee286eb9c2d173d67f71c236342",
-  "recovery_required": true,
+  "lifecycle_state": "IDLE",
+  "recovery_required": false,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "ABANDONED_NOT_ATTEMPTED"
 }
