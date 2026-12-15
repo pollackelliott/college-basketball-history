@@ -61,6 +61,52 @@ class ScopeTests(unittest.TestCase):
             intent["owner_correction"] = {}
             self.assertFalse(exact_preintegration_venue_coverage_scope(ROOT,base,paths,body))
 
+    def test_exact_tulsa_interim_scope_requires_witness_and_runs_regressions(self):
+        from ci_stage2_rehearsal_scope import (
+            exact_tulsa_interim_scope, TULSA_INTERIM_BASE, TULSA_INTERIM_BLOBS,
+            TULSA_INTERIM_ROUTING, TULSA_INTERIM_PROOF, TULSA_INTERIM_PROOF_PATH,
+            TULSA_INTERIM_PROOF_BLOB,
+        )
+        head = "a" * 40
+        paths = TULSA_INTERIM_BLOBS.keys() | TULSA_INTERIM_ROUTING
+        proof_spec = TULSA_INTERIM_PROOF + ":" + TULSA_INTERIM_PROOF_PATH
+        blobs = {head + ":" + path: blob for path, blob in TULSA_INTERIM_BLOBS.items()}
+        blobs[proof_spec] = TULSA_INTERIM_PROOF_BLOB
+
+        def fake_git(repo, command, *args):
+            if command == "fetch":
+                self.assertEqual(args, ("--no-tags", "origin", TULSA_INTERIM_PROOF))
+                return b""
+            if command == "rev-parse":
+                return blobs[args[0]].encode()
+            raise AssertionError(command)
+
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=fake_git), \
+                patch("ci_stage2_rehearsal_scope.subprocess.run") as replay:
+            self.assertTrue(exact_tulsa_interim_scope(ROOT, TULSA_INTERIM_BASE, head, paths))
+            replay.assert_called_once_with(
+                ["python", str((ROOT / "tests/test_home_chronology_contract.py").resolve()), "-v"],
+                cwd=ROOT, check=True)
+            replay.reset_mock()
+            for altered in (paths | {"tools/validate_data.py"},
+                            paths - {"tests/test_home_chronology_contract.py"},
+                            set(TULSA_INTERIM_ROUTING), set()):
+                self.assertFalse(exact_tulsa_interim_scope(ROOT, TULSA_INTERIM_BASE, head, altered))
+            self.assertFalse(exact_tulsa_interim_scope(ROOT, "b"*40, head, paths))
+            for spec, correct in list(blobs.items()):
+                blobs[spec] = "f"*40
+                self.assertFalse(exact_tulsa_interim_scope(ROOT, TULSA_INTERIM_BASE, head, paths))
+                blobs[spec] = correct
+            replay.assert_not_called()
+            replay.side_effect = subprocess.CalledProcessError(1, "regression")
+            with self.assertRaises(subprocess.CalledProcessError):
+                exact_tulsa_interim_scope(ROOT, TULSA_INTERIM_BASE, head, paths)
+        with patch("ci_stage2_rehearsal_scope.git",
+                   side_effect=subprocess.CalledProcessError(1, "git")):
+            with self.assertRaises(subprocess.CalledProcessError):
+                exact_tulsa_interim_scope(ROOT, TULSA_INTERIM_BASE, head, paths)
+        self.assertEqual(route_for_paths(paths, "workflow_dispatch"), "REPLAY")
+
     def test_exact_research_transport_scope(self):
         self.assertEqual(route_for_paths(RESEARCH_PATHS, "pull_request"), "DISJOINT")
         self.assertEqual(route_for_paths(BOOTSTRAP_PATHS, "pull_request", bootstrap=True), "DISJOINT")
