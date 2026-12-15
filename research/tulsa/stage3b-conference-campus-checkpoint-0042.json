@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0042",
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS_CONFERENCE_CAMPUS_TRANCHE_COMPLETE",
+  "stage3a_complete": true,
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "parent_commit": "2e7192adf01ca8b38f5ae28d12f28c5f838a703a",
+  "parent_checkpoint_sha256": "6637b1ca3870543957824bb2709b8a8cdd76cc1ec5f2a7bfc317bd810be1b11d",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "postseason_games": 160,
+  "conference_tournament_games": 97,
+  "conference_exact_venues": 96,
+  "conference_venue_remaining": 1,
+  "postseason_site_remaining": 64,
+  "conference_campus_venues_added": 16,
+  "independent_han_added": 4,
+  "remaining_conflict": {
+    "research_game_id": "TULSA-S1-1976-027",
+    "date": "1977-02-28",
+    "opponent": "West Texas State",
+    "disposition": "PENDING_TARGETED_ADJUDICATION",
+    "evidence": "Tulsa institutional exact-game Amarillo conflicts with shared reference row 1389 Wichita and secondary exact-game schedule. No building assigned."
+  },
+  "artifact": {
+    "filename": "tulsa-stage3b-conference-campus-0042.zip",
+    "sha256": "758a1d87a3a249bea4f615d88fea0e4e87ef6f18a7b4e878d3987f06fee55752",
+    "bytes": 16040131,
+    "manifest_members": 49,
+    "ledger_sha256": "b1b64979a160b23d479c6ca3b8e98a0f343c634132156f8509bace1d58905476",
+    "status_sha256": "0b9deff79bebf618d7ee564ac362758f213e8db5e1d228acda6d76333983a808",
+    "queue_sha256": "850dd03508f5821458ee3d2fdb52e9f43876f711f03b7372b0adc915d8caf3f5",
+    "evidence_sha256": "1e82e2c06f3197caf8b9c78a64f2a6744e80d5b4d3d94d1939de01febe251d53",
+    "source_file_id": "file_00000000c9f482129f2ff2f9c1e39033",
+    "library_file_id": "libfile_5c329833b1288191bbecb255a727d8bd",
+    "file_id": "file_00000000415082129e21d608e23b99fa"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "6ed483b89b356075bb883e06d672a5dc46df9187c6a394eb912bed54aad90684",
+    "changed_postseason_rows": 16,
+    "unchanged_regular_season_rows": 2672,
+    "unchanged_other_postseason_rows": 144,
+    "authoring_members_byte_preserved": 5,
+    "defects": []
+  },
+  "limits": "Tulsa older guide screenshot unavailable; extracted institutional table inspected. League press kit screenshot inspected. No H/A/N inference from shared venue. Venue authoring integration and permanent preflight remain outstanding. Structural readback only, Library upload without roundtrip. No protected-main mutation.",
+  "next": "Bounded adjudication of 1977 conflict and independent conference H/A/N, then NCAA/NIT/other postseason, authoring and permanent preflight. Stage 3B authorization persists."
+}
