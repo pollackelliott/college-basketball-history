@@ -1,0 +1,42 @@
+{
+  "branch": "remote-stage2-census/texas-state-bb57230d4079",
+  "capability_census": {
+    "path": ".onboarding/texas-state/implementation-stage2-capability-census.json",
+    "status": "CENSUS_CAPTURED",
+    "topology_group_count": 2
+  },
+  "head_sha": "bb57230d4079e78c34cf4db48c832a255919ae2c",
+  "integration_base_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+  "integration_semantic_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "next_action": "Review the durable capability census, complete the bounded deterministic/adversarial review and supported historical recommendations, then write one compact recommendation map and rerun this command with --map <path>. Do not merge the first generic tooling repair until the complete currently detected repair scope is classified.",
+  "origin_main_sha_at_integration_freeze": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 48,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "conditional_discrepancy": 48,
+      "discrepancy": 21,
+      "identity": 13
+    },
+    "decision_count": 82,
+    "decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+    "discrepancies_to_add": 21,
+    "existing_game_matches": 1367,
+    "identity_cardinality_constraints": 14,
+    "new_canonical_games": 1327,
+    "plan_path": ".onboarding/texas-state/plan.json",
+    "review_path": ".onboarding/texas-state/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "CAPABILITY_CENSUS_READY"
+}
