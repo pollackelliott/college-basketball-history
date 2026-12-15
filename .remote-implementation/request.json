@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "texas-state-expansion-stage2-proposal-0002",
+  "request_id": "texas-state-expansion-stage2-current-main-refresh-0004",
   "school_key": "texas-state",
-  "operation": "STAGE2_PROPOSAL_REHEARSAL",
-  "previous_control_state_commit": "e2f7c8ec1e05bd13ef870e208fecd87e50e3739b",
-  "previous_control_state_sha256": "c1bc82c65b9abd108a858aa34ac8ced394a378d450198ddad628fa5b317bbd7e",
-  "expected_protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "previous_control_state_commit": "08146981289accf4765639f77ab9c4b98044e8b6",
+  "previous_control_state_sha256": "36cab48ff1ed8357616492f32eb499c6f6de31fb53734c9d77618d8c584f70ce",
+  "expected_protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
   "creation_provenance": {
-    "origin": "Texas State serialized Implementation succession",
-    "authorization": "Existing Stage 2 authority; fresh-verified census 1038 restores original Phase 0 chronology binding. Exact unchanged 82-decision recommendation map from unaccepted proposal 0001; no Owner Gate 1 approval."
+    "origin": "Texas State serialized Implementation lane",
+    "authorization": "Owner-authorized PR 842 merged with exact independent parents/tree and all four exact-head CI PASS, candidate RESOLVED_TO_GATE1; delegated disjoint refresh with exact-map permanent continuation. No new historical or gate authority."
   },
   "authority": {
     "owner_gate_1": false,
@@ -19,13 +19,13 @@
     "recovery": false,
     "stage2_census": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_proposal_rehearsal": true,
+    "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_gate1_fill": false,
     "stage2_preseal_rehearsal": false,
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "stage2_current_main_refresh": false,
+    "stage2_current_main_refresh": true,
     "venue_identity_maintenance": false,
     "release_readiness": false,
     "release_preview_verify": false,
@@ -35,15 +35,33 @@
   },
   "target_branch": "data/texas-state-onboarding",
   "target_sha": "72b712a9658d6207447e6e5929318143805560df",
-  "stage2_authority": {
-    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-stage2-census-0005/checkpoint-manifest.json",
-    "sha256": "cc09fede36bf26044c7fc2bfce13582c0bd3e4e64b85197f3cf8a6556da29481"
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/texas-state/texas-state-expansion-phase0-0003/successor-manifest.json",
+    "sha256": "379d98987cc8314a8d3107effb461a2735f9b0163da3b162ac45005e4e619bb3"
   },
   "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
   "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
-  "decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
-  "recommendation_map": {
-    "path": ".remote-implementation/payloads/texas-state/texas-state-expansion-stage2-proposal-0001/recommendation-map.json",
-    "sha256": "e30ee8d714d31eec3814967f6ae88c687220c87fcdbc0d172b0fd0a7970ceca7"
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/texas-state/texas-state-expansion-stage2-current-main-refresh-0003/successor-manifest.json",
+    "sha256": "1efeb43c61e25b78b311a3557ce71af0b1ac44043a7df79f5855e2293d19e1a5"
+  },
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "AGENTS.md and remote runner §7B. PR 842 eight tooling/test paths disjoint from eight target-only paths; no school data changed; require permanent proof."
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/texas-state/texas-state-expansion-stage2-opponent-display-0002/successor-manifest.json",
+    "sha256": "924583dbe7189e75cb80b059617cf13e3c2f9f5b039b73978661684fa80f50d4"
+  },
+  "phase_continuation": {
+    "kind": "STAGE2_REFRESH_CENSUS_PROPOSAL_V1",
+    "census_request_id": "texas-state-expansion-stage2-census-0006",
+    "proposal_request_id": "texas-state-expansion-stage2-proposal-0003",
+    "expected_decision_universe_sha256": "7f2690bdca11a36fcc20e8c4d237f3db7347502e3bd6a998a7e7be89e9f7eac6",
+    "recommendation_map": {
+      "path": ".remote-implementation/payloads/texas-state/texas-state-expansion-stage2-proposal-0001/recommendation-map.json",
+      "sha256": "e30ee8d714d31eec3814967f6ae88c687220c87fcdbc0d172b0fd0a7970ceca7"
+    }
   }
 }
