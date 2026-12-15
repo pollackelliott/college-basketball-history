@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "status": "CONSOLIDATED_VENUE_VALIDATOR_COMPATIBILITY_SUCCESSOR_SUBMITTED",
+  "previous_checkpoint": "e631f44a6a2b2e7f5892c12546fab4ab72effafb",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "control_sha": "efd030a75cd1e1e0d8647a6af38c25212761ab0d",
+  "pr": 836,
+  "candidate_head": "92e8f661f24f2d9ff1c55e42f694fa210fbebc89",
+  "previous_candidate_head": "5a24c2c96be8f72af356828f1f74e971f7a571d8",
+  "prior_candidate_run": 49444003597,
+  "prior_artifact_id": 16835127957,
+  "prior_artifact_sha256": "66203c56a5556d6099bd3c717c3af3a8d00bccbccb191e7462e0bba6d8eeca3a",
+  "prior_validation": {
+    "coverage_reconciliation": "PASSED_PREVIOUS_FAILURE",
+    "stage2_routing": "PASS",
+    "known_good": "PASS",
+    "remaining_errors": 1,
+    "exact_error": "schools/texas-state/venues.csv: line 41: name/alias \"Men's Gym\" is not registered to VEN-001225"
+  },
+  "repair_scope": "Same-family downstream validation of intentional local-only secondary alias. Retain a hash-bound registration receipt in the newly allocated physical registry row notes at authorized Phase 0, not in this tooling PR. Recheck local identity and evidence, exact incumbent row and aliases, explicit authority and additional collision safeguards. No existing registry or data changes in PR.",
+  "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+  "counts": {
+    "original_supplemental": 1462,
+    "admitted_supplemental": 1458,
+    "deferred": 4,
+    "combined_admitted": 2707
+  },
+  "authority_checkpoint": "1fd186f91758f2c74ecabe69b38ef4b52abf33fb",
+  "identity_authority_checkpoint": "698e33a11959788700d05b84c7aea626be68eb0b",
+  "ci_runs_observed": [
+    {
+      "id": 49449859202,
+      "name": "All-History expansion known-good conformance",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49449859193,
+      "name": "Stage 2 candidate runtime rehearsal",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49449859211,
+      "name": "Opponent identity tooling validation",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49449859182,
+      "name": "All-History expansion Stage 1 foundation",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "merge_hold": true,
+  "owner_gate_1_approval": false,
+  "owner_gate_2_approval": false,
+  "protected_main_mutation": false
+}
