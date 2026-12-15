@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0033",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "7a134077fead127ae97408ac8dc867b5dc691a3d",
+  "parent_checkpoint_sha256": "b8c69fe4a28b05f4c6612e9e8108143b6a364c0f0f4841e0e5317ae8adbb7fca",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 150,
+  "historical_building_review": 131,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 8,
+  "assignment_modes": {
+    "nwosu_bounded_terminal": 7,
+    "kansas_1942_bounded_terminal": 1
+  },
+  "ledger_sha256": "b0e3b3991747a23f3a6f5ed2dfd7a7f48a37102bf8fe45b2c203dbe59d717981",
+  "material_findings": [
+    "Northwestern Oklahoma State reciprocal record confirms January 1946 Wichita score but no building. Two early score conflicts, three games in blank season pages, and one incomplete season entry retained. Relevant PDF screenshots inspected.",
+    "February 2 1942 Kansas institutional records and prior correspondence support Wichita but no specific arena. Earlier non-authoritative Henrion lead unconfirmed. Prior 1941 Forum reservation not transferred.",
+    "Targeted Oklahoma newspaper discovery did not yield decisive accessible reports. Actual archival issues not inspected. Phillips Haymaker digitized newspaper collection identified as next bounded source family."
+  ],
+  "verification": "Working structural PASS: exact predecessor hash, 25 predecessor manifested members and CRC verified; all 3005 unique game IDs and non-stage3a2 fields unchanged; exactly eight HOME-only status/provenance deltas; prior evidence and authoring members preserved byte-for-byte. New ZIP CRC and all 26 manifested members verified, exact predecessor embedded. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0033.zip",
+    "sha256": "2ffd17611b55f5b6e1f4a1e69cd99e47f14f6ad8771cb0648d5c5b5a3bbed77e",
+    "bytes": 67889178,
+    "manifested_members": 26,
+    "file_id": "file_00000000110c821296ec57dbf0600795",
+    "library_file_id": "libfile_a82e4934f2a88191b5b179ed5f774ba3"
+  },
+  "next": "Converge remaining 131 historical cases, including bounded Phillips Haymaker exact issue research where accessible. Preserve 150 researched unknowns and 1180 supported buildings. Card review and independent closeout remain. No Stage 3A-3 or main mutation."
+}
