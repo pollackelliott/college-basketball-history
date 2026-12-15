@@ -1082,18 +1082,19 @@
     "texas-state-expansion-stage2-census-0004",
     "texas-state-expansion-stage2-opponent-display-0002",
     "texas-state-expansion-stage2-census-0005",
-    "texas-state-expansion-stage2-proposal-0002"
+    "texas-state-expansion-stage2-proposal-0002",
+    "texas-state-expansion-stage2-current-main-refresh-0004"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:49649020342:1",
+  "active_operation": "STAGE2_CURRENT_MAIN_REFRESH",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "texas-state-expansion-stage2-current-main-refresh-0004",
+  "active_request_sha256": "9e4be21a9deae8b8cf327ccfc6433f979cec574fba22885d846afb3b5d35fd9b",
+  "active_school_key": "texas-state",
+  "active_target_branch": "data/texas-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2166,8 +2167,11 @@
     "target_branch": "data/texas-state-onboarding",
     "target_sha": "72b712a9658d6207447e6e5929318143805560df"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49649020342",
+  "lock_acquisition_request_commit": "acb4cd72256be94a60166eb524da7d437b52877c",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
