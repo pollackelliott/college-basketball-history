@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0039",
+  "stage": "STAGE_3A3",
+  "status": "COMPLETE",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": true,
+  "parent_commit": "f9505a732e21f341859d751786d0b293f1fa6da2",
+  "parent_checkpoint_sha256": "d73f8e6eb0b0bf71e3b1807830c3a0981522ab8a8f0ee056abb2b9ff28d4b6a7",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "regular_season_neutral": 179,
+  "tier1_complete_preserved": 57,
+  "tier2": {
+    "status": "COMPLETE",
+    "exact_buildings_resolved": 37,
+    "terminal_modern_building_debt": 5
+  },
+  "tier3": {
+    "status": "COMPLETE",
+    "exact_buildings_resolved": 2,
+    "remaining": 0
+  },
+  "tier4": {
+    "status": "COMPLETE",
+    "location_enriched": 78,
+    "locality_groups": 18,
+    "exact_buildings_added": 0,
+    "independent_row_adjudications": 0,
+    "source": "Accepted Tulsa 2026-27 Media Guide & Record Book exact results lines already preserved in authenticated ledger, after completed Tier 1 project evidence reuse.",
+    "source_sha256": "0526cc730888053a6708be7f6f8f9cd263f0a17585d9dbf31f42feab2158edbc",
+    "remaining": 0
+  },
+  "neutral_downstream_complete": 174,
+  "neutral_dispositioned": 179,
+  "neutral_locality_complete": 179,
+  "neutral_exact_buildings": 73,
+  "terminal_historical_building_debt": 101,
+  "terminal_modern_building_debt": 5,
+  "remaining_modern": 0,
+  "remaining_historical": 0,
+  "artifact": {
+    "filename": "tulsa-stage3a3-tier4-complete-0039.zip",
+    "sha256": "c76aa670fa1cd16079970d14ad1cf45df90b5f7a4287eada64eb9b1fa43b815e",
+    "bytes": 15343324,
+    "manifest_members": 31,
+    "ledger_sha256": "528085d6635c718120911a9fce04e045ffcbaa6e542812043584148cf029d5dd",
+    "status_sha256": "f809e3ae75895803d339db83061599f45085b9eac61ea3c189d12f3e6767f3c9",
+    "queue_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "evidence_sha256": "5fffb7813d58e1c84374ea4fafc586ed4f6a0871f3f52bc26a63fb31417535ed",
+    "source_file_id": "file_00000000b860821288f386046a350fae",
+    "library_file_id": "libfile_d8e5c525556481919a0ffada7517ffeb",
+    "file_id": "file_00000000d2548212b6be3bdb9e33b8ee"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "5411267ba2729eeca68c3a79e371afca2699185f54641b07697fe25f9f09adf0",
+    "changed_rows": 78,
+    "unchanged_rows": 2754,
+    "unchanged_non_neutral_rows": 2653,
+    "authoring_members_preserved": 5,
+    "defects": []
+  },
+  "limits": "Three Tulsa YMCA labels retained literally with supported Tulsa locality, no asserted physical-building identity. Historical exact-building blanks intentionally retained under location-first policy. Structural ZIP readback only; Library roundtrip not performed. No registry or protected-main mutation.",
+  "next": "Stage 3A-4 mechanical closeout, separate bounded assignment. No renewed neutral research."
+}
