@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "texas-state-expansion-stage2-census-0001",
+  "request_id": "texas-state-expansion-stage2-current-main-refresh-0001",
   "school_key": "texas-state",
-  "operation": "STAGE2_CENSUS",
-  "previous_control_state_commit": "7d7c69e440e18fefb91172cb40c57f4e4b4d4ba3",
-  "previous_control_state_sha256": "a773879cc461f2199936d838fafea678a200d4590bd653790ce9a8c04831531e",
-  "expected_protected_main_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "previous_control_state_commit": "f11bec9315b8cb054a694b7845258059ebc7aae3",
+  "previous_control_state_sha256": "a360da99d66d5c010d3e5c41ee5e6c3a324331de80fbb6d3a99b9129fce4798d",
+  "expected_protected_main_sha": "68c936f9104d2a42888c1998b4a601097adb3e94",
   "creation_provenance": {
     "origin": "Texas State serialized Implementation lane",
-    "authorization": "Existing Control Center authorization through Owner Gate 1 readiness; exact fresh-verified expansion Phase 0 predecessor. Read-only census only; no owner approval."
+    "authorization": "Explicit Control Center release of coordination hold and authorization to refresh and resolve the exact four independently verified preflight blockers. Refresh only; no new historical authority or owner gate."
   },
   "authority": {
     "owner_gate_1": false,
@@ -17,7 +17,7 @@
     "release": false,
     "phase0": false,
     "recovery": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_opponent_display_normalize": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
@@ -25,7 +25,7 @@
     "stage2_preseal_rehearsal": false,
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "stage2_current_main_refresh": false,
+    "stage2_current_main_refresh": true,
     "venue_identity_maintenance": false,
     "release_readiness": false,
     "release_preview_verify": false,
@@ -40,5 +40,10 @@
     "sha256": "379d98987cc8314a8d3107effb461a2735f9b0163da3b162ac45005e4e619bb3"
   },
   "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
-  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340"
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "authorization_basis": "Control Center released coordination hold; authenticated main/target path populations disjoint (10 main-only, 8 target-only), subject to permanent runner proof."
+  }
 }
