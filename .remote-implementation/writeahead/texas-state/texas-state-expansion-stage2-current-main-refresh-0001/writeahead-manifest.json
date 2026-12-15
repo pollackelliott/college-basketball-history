@@ -1,0 +1,86 @@
+{
+  "changed_file_sha256": {
+    "data/reference/early-history-accounting-authorities.json": "6b0727786f727b1df2a6a15a9b840dccab72065b27bc29704759245598098114",
+    "docs/stage1-game-universe-contract.md": "0e9615539d115ca5e56a91e8de4958bb4b0c7fd0c38a5e1ce6175a16af9d3507",
+    "tests/test_ci_rehearsal_scope_and_binding.py": "6acb5239ca8f564fb3481c6bed92495112750ead8f22e0bd2f147fdf617a3604",
+    "tests/test_home_chronology_contract.py": "ee468c372408d4eae4360f30d6f61b2a7df8b702b97245464199baea2a33cf0a",
+    "tests/test_research_stage1_season_population_nonadmission.py": "fa0827622e64eb085023abe9d5a5bcbf8363a2679b3cce5a9db8513ca2a959e8",
+    "tools/ci_stage2_rehearsal_scope.py": "ce70e385b97f9f96616b774c247329ed428f0f3d504b8ae2d2ce449373215068",
+    "tools/home_chronology_contract.py": "ba0e508c9d00ccb2af350f9e456ac6be02c08ea66545771529ff709a4d770de5",
+    "tools/research_stage1_aggregate_coverage.py": "7667386b39c9b1c45f4ddfb89bd280fe1eb9b26086f3a2fb9c22c037763b3613",
+    "tools/research_stage1_early_accounting_closeout.py": "50a4fc4d1734f099b505e0a83e7f989aab7ec4d55b7ae2d8dbf340eb4f1ae37c",
+    "tools/research_stage1_early_history_uncertainty.py": "f65bfc84efb4c527ba5871c609493f0f0779bd9badd92d3d8ed05799417c466a"
+  },
+  "changed_paths": [
+    "data/reference/early-history-accounting-authorities.json",
+    "docs/stage1-game-universe-contract.md",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+    "tests/test_home_chronology_contract.py",
+    "tests/test_research_stage1_season_population_nonadmission.py",
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tools/home_chronology_contract.py",
+    "tools/research_stage1_aggregate_coverage.py",
+    "tools/research_stage1_early_accounting_closeout.py",
+    "tools/research_stage1_early_history_uncertainty.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "33aafb5f73b867a36ecd36e89b809e0d021f6f51",
+  "global_lock_commit": "333c0853e8c8a4c94f0f58c2680c8b90cf2dda7e",
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "main_changed_paths": [
+    "data/reference/early-history-accounting-authorities.json",
+    "docs/stage1-game-universe-contract.md",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+    "tests/test_home_chronology_contract.py",
+    "tests/test_research_stage1_season_population_nonadmission.py",
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tools/home_chronology_contract.py",
+    "tools/research_stage1_aggregate_coverage.py",
+    "tools/research_stage1_early_accounting_closeout.py",
+    "tools/research_stage1_early_history_uncertainty.py"
+  ],
+  "merge_base_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "package_member_sha256": {
+    "conferences.csv": "3b85a3a25c04d137c34f14e62011a29f552ba74f37f0c0ca727234bc472b2fdc",
+    "notes.md": "293b0a576313e1006e0064008d831e45fcaf8c23bd976758d0f1db6cb3ae4b23",
+    "opponents.csv": "819989612e9127555bc35f82d6ab709984d68ebbaac8fc942cfbbc097a03ac72",
+    "source-games.csv": "6f8f00ec5428e50e8cdda04aeeee3dcfa7dcd8f34af24dca0038017f342c8d5b",
+    "source-notes.md": "4ce07174d428b66353f823c786746e2fe975a333e85791c2dd04f48a49061244",
+    "venues.csv": "3e941fdf4e0c4ad7f87de68f6ebcfd1de525af842599c0ce1a5ea8a76c035a26"
+  },
+  "predecessor_authority_kind": "PHASE0_SUCCESSOR",
+  "prepared_commit_sha": "0b9b594bc672430f772f41ef15d93fd267a399d4",
+  "prepared_main_parent_sha": "68c936f9104d2a42888c1998b4a601097adb3e94",
+  "prepared_parent_sha": "33aafb5f73b867a36ecd36e89b809e0d021f6f51",
+  "prepared_parents": [
+    "33aafb5f73b867a36ecd36e89b809e0d021f6f51",
+    "68c936f9104d2a42888c1998b4a601097adb3e94"
+  ],
+  "prepared_tree_sha": "fd2c01e46bb1005df789d2d7849767919e18a7e3",
+  "protected_main_sha": "68c936f9104d2a42888c1998b4a601097adb3e94",
+  "refresh_proof_sha256": "76a5cd1000db6be1638c0da66c2559eeb3f95955ff3cee2c9668d31741298ea6",
+  "repository_validation": "PASS",
+  "request_id": "texas-state-expansion-stage2-current-main-refresh-0001",
+  "request_sha256": "0f95aa8b5818befbe172d7c5f8885457d062d53999441909ec358a2ddbcec3b7",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "sidecars": {
+    "integration-freeze.json": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+    "refresh-proof.json": "76a5cd1000db6be1638c0da66c2559eeb3f95955ff3cee2c9668d31741298ea6"
+  },
+  "target_branch": "data/texas-state-onboarding",
+  "target_changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/texas-state/notes.md",
+    "schools/texas-state/opponents.csv",
+    "schools/texas-state/source-games.csv",
+    "schools/texas-state/source-notes.md",
+    "schools/texas-state/venues.csv"
+  ]
+}
