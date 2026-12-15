@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0027",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "721efd6da3ac3816b49ceaf6f70fdc307a0b5a2e",
+  "parent_checkpoint_sha256": "f9af0fe1afdfe2f8546cf984425e8c4b9b2afef5bee1b44b02a79069130d060e",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1177,
+  "researched_unresolved_home_venue": 66,
+  "historical_building_review": 218,
+  "new_building_assignments": 1,
+  "new_terminal_researched_unresolved": 45,
+  "assignment_modes": {
+    "explicit_institutional_footnote": 1,
+    "early_overlap_systematic_terminal": 29,
+    "fhsu_series_terminal": 16
+  },
+  "ledger_sha256": "a3d8e44b34e0a7463e45a6e312f8c943c946c7ba4b68c44b8c6309bed968ed5f",
+  "material_findings": [
+    "Exact 1921-01-14 Washburn game identified as Memorial/Henrion by institutional results # footnote and 2025 retrospective. Conflicting completion and dedication chronology retained without original date changes.",
+    "29 ancient overlap rows and 16 FHSU series rows terminal under bounded systematic review with Wichita KS and no physical building. No known agreeing project venue evidence. FHSU 14 exact date/score matches and two conflicting date/score rows retained unchanged.",
+    "Additional Emporia and Pittsburg source attempts recorded but those classes not terminalized wholesale. Digital yearbook access limited; no physical archive inspection. Wichita and FHSU PDF screenshots unavailable, extracted tables inspected; Tihen subject notes screenshot inspected."
+  ],
+  "verification": "Working structural PASS: exact predecessor bytes/hash and 17 predecessor manifest entries verified; all 3005 unique IDs and every non-Stage3A2 field unchanged; 46 authorized HOME-only row deltas; prior authoring, project evidence and other-stage queue bytes unchanged. New ZIP CRC and all 17 manifest entries verified. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0027.zip",
+    "sha256": "40eb9dcab99614ec0e588ce52fea5994ab5273ce4e5bd29c3318ddaa984e5900",
+    "bytes": 64919893,
+    "manifested_members": 17,
+    "file_id": "file_000000006d448212bd645b4dc1830e61",
+    "library_file_id": "libfile_316097c912188191b512cb8a827cf323"
+  },
+  "next": "Converge remaining 218 games using bounded source families and existing evidence; no repeated source paths without reason. Preserve 66 researched unknowns and 1177 supported buildings. Card review and independent closeout remain. No Stage 3A-3 or main mutation."
+}
