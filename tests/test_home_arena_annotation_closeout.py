@@ -64,6 +64,41 @@ class AnnotationCloseoutTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             build_annotation_overrides("texas-state", [successor, successor.copy()])
 
+    def test_exact_strahan_current_tenure_display_reconciles_frozen_cutoff(self):
+        from copy import deepcopy
+        from home_chronology_contract import project_primary_rows
+        from home_chronology_accounting import KIND
+        from primary_home_history import reconcile_accounted_presentation
+        school = "texas-state"
+        successor = next(row for row in self.rows(school) if row["venue_id"] == "VEN-001008").copy()
+        successor.update(relationship_start="1982-1983", first_assigned_game="1982-11-30")
+        ledger = [successor]
+        patches = build_annotation_overrides(school, ledger)
+        projected = [dict(row, display_contract=KIND)
+                     for row in project_primary_rows(school, ledger, strict=True)]
+        self.assertEqual(projected[0]["display_years"], "1982–2026")
+        result = reconcile_accounted_presentation(school, ledger, deepcopy(projected), patches, "", {})
+        self.assertEqual(result[0]["display_years"], "1982–Present")
+        self.assertEqual(result[0]["former_names"], ["Strahan Coliseum"])
+        self.assertEqual(result[0]["relationship_end"], "2025-2026")
+        self.assertEqual(result[0]["relationship_start"], "1982-1983")
+        for field, value in (("relationship_end", "2026-2027"),
+                             ("display_start_year", 1981), ("display_years", "1981–2026"),
+                             ("display_contract", "untrusted"), ("canonical_name", "wrong")):
+            altered = [dict(projected[0], **{field: value})]
+            with self.subTest(field=field), self.assertRaises(ValueError):
+                reconcile_accounted_presentation(school, ledger, altered, patches, "", {})
+        for altered in ([], projected + deepcopy(projected)):
+            with self.assertRaises(ValueError):
+                reconcile_accounted_presentation(school, ledger, deepcopy(altered), patches, "", {})
+        for field, value in (("display_years", "1981–Present"), ("start_year", 1981),
+                             ("former_names", ["wrong"])):
+            with self.assertRaises(ValueError):
+                reconcile_accounted_presentation(school, ledger, deepcopy(projected),
+                                                  [dict(patches[0], **{field: value})], "", {})
+        with self.assertRaises(ValueError):
+            reconcile_accounted_presentation("other", ledger, deepcopy(projected), patches, "", {})
+
     def test_unannotated_school_is_unchanged(self):
         self.assertEqual(build_annotation_overrides("alabama", self.rows("alabama")), [])
 
