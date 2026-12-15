@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0022",
+  "stage": "STAGE_3A1",
+  "status": "INCOMPLETE_HAN_RECONCILIATION",
+  "stage3a1_complete": false,
+  "stage3a2_authorized": false,
+  "parent_commit": "5a66341ef1623c460c756489e851feb511ed5c50",
+  "parent_checkpoint_sha256": "fad0c5193852f37aa7f1a4e60436aca1d95134c1ddf2cc2bcaa4112d8e16fed6",
+  "protected_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "regular_season": 2672,
+  "postseason_preserved": 160,
+  "regular_season_site_census": {
+    "HOME": 1302,
+    "AWAY": 1172,
+    "NEUTRAL": 164,
+    "UNKNOWN": 34
+  },
+  "new_resolutions": 14,
+  "unknown_remaining": 34,
+  "contradiction_review_rows": 6,
+  "prior_known_role_changes": 2,
+  "non_site_field_changes": 0,
+  "owner_dispositions_preserved": true,
+  "contradictions_resolved": [
+    "TULSA-S1-1958-007",
+    "TULSA-S1-1946-019"
+  ],
+  "artifact": {
+    "filename": "tulsa-stage3a1-working-checkpoint-0022.zip",
+    "sha256": "fb778b59e86a5dd0a0beb9871c7afbb852cc26e0eda55e95835a33e15d5952d0",
+    "bytes": 11925225,
+    "manifest_members": 11,
+    "ledger_sha256": "511632d53241916426060e9dadc301e27ec4d31bbf667f37a64911ec28fe46c2",
+    "status_sha256": "c36b388bd5e889c974e1b319de2fe1aa2d9289e585cff091d442f385353770b9",
+    "accepted_changes_sha256": "a4c4f0eb5177aee5956fbdce75c7db5d1917531c12a4a8615a6545483ed8c74b",
+    "unknown_queue_sha256": "e7312a24a1d35e0ea99180e2ea970fdd4a8a5aa580913d6ab9e79d4949cacb5d",
+    "contradiction_queue_sha256": "fba18b42dc3a5f03495046bb36026e1065d7741ada2ecdc8f18cc883cce2f0b8",
+    "source_attempts_sha256": "4931fa3ed1535abf31f83de53ed6d2c0ec9233110a5098608eb00796e844b1f2",
+    "source_file_id": "file_00000000d21c8212991013673857ca10",
+    "library_upload": "FAILED_RETRIEVAL_INDEXING",
+    "local_manifest_and_exact_predecessor_verified": true
+  },
+  "limits": "Exact unique season/score reciprocal establishes 1907 HOME without assigning a date. Named event group and direct institutional/contemporary evidence used for remaining accepted changes; conflicting score/date claims preserved. Two specific known site-role corrections supported by explicit event evidence. No venue assignments. Five open source-attempt findings preserved; no repeated retrieval needed absent new evidence. Library retrieval indexing failed; exact exported ZIP remains conversation artifact. Independent final verification remains outstanding.",
+  "next": "Continue 34 unknown and six contradiction records under bounded source hierarchy; preserve proportionately exhausted uncertainty; verify and stop before Stage 3A-2."
+}
