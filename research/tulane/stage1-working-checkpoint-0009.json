@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE1",
+  "checkpoint_sequence": 9,
+  "stage1_complete": false,
+  "status": "BOUNDED_ACCESSIBLE_RESEARCH_CONVERGED_ARCHIVE_ACCESS_AND_MERGE_HELD",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "observed_protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "parent_checkpoint_commit": "fa86b1a06523a1345c0cf3d5a93bafa90d6f46ec",
+  "artifact": {
+    "filename": "tulane-stage1-checkpoint-0007.zip",
+    "sha256": "42a03ba227c22cd4ac578cea866bbe760a35d50312880f32d8f8e2ee284071c8",
+    "bytes": 278134,
+    "ledger_sha256": "1d26718bd56235587877d0d54645fb1f680784b5c05bc231aef8ce1e692bea1b",
+    "library_file_id": "libfile_6975b89a9dac8191977db80d8032b299",
+    "library_backing_file_id": "file_0000000088248212afb50a659daaeb28",
+    "library_path": "/tulane-stage1-checkpoint-0007.zip",
+    "verification": "Library copy independently materialized, byte-identical to original, exact SHA-256 and all 10 manifest members verified; original nested parent retained.",
+    "repository_transport": "GitHub receipt only. Direct runtime GitHub DNS unavailable; authenticated GitHub connector accepts inline content only, not file references. Exact persistent Library copy is a recovery fallback, not repository blob authority."
+  },
+  "identified_game_rows": 2729,
+  "unique_ids": 2729,
+  "identified_wins": 1327,
+  "identified_losses": 1402,
+  "game_type_counts": {
+    "REGULAR_SEASON": 2601,
+    "CONFERENCE_TOURNAMENT": 76,
+    "POSTSEASON": 33,
+    "NIT": 13,
+    "NCAA_TOURNAMENT": 6
+  },
+  "blank_game_types": 0,
+  "missing_postseason_event_names": 0,
+  "unidentified_games_not_added": 3,
+  "historical_assessment": {
+    "season": "1914-15",
+    "source_pdf_page": 27,
+    "printed_page": 99,
+    "source_heading": "1914-15 (2-3)",
+    "explicit_note": "Information for remaining three games not available.",
+    "identified": "0-2",
+    "disposition": "ACCESSIBLE_SYSTEMATIC_PATHS_CONVERGED_SPECIFIC_ARCHIVAL_LEAD_UNINSPECTED",
+    "new_systematic_evidence": [
+      {
+        "source": "https://hailstate.com/sports/mens-basketball/schedule/1914-15",
+        "authority": "reciprocal institutional",
+        "finding": "Complete 14-game schedule (8-6) includes no Tulane."
+      },
+      {
+        "source": "https://rolltide.com/sports/mbball/schedule/1914-15",
+        "authority": "reciprocal institutional",
+        "finding": "Complete 11-game schedule (7-4) includes no Tulane."
+      },
+      {
+        "source": "https://ragincajuns.com/documents/download/2025/4/8/MBB_RECORD_BOOK.pdf",
+        "authority": "reciprocal institutional",
+        "finding": "Tulane series list begins with January 30-31 1914, next listed meeting January 2 1923; no 1914-15 game. Extracted table inspected; PDF screenshot retrieval unavailable."
+      }
+    ],
+    "prior_evidence": "Preserve checkpoint 0007 and 0008: primary record, contemporary Jambalaya, LSU reciprocal records, Auburn date-typo disconfirmation, previously documented archive access failures.",
+    "remaining_specific_lead": "1915 Jambalaya directs reader to February newspapers; relevant Tulane Weekly and Times-Picayune issue contents not inspected. No repeat access attempts made. No basis to assert archives were exhausted or that the three games did not occur.",
+    "research_exhaustion_certified": false,
+    "rows_added": 0,
+    "rows_removed": 0,
+    "rows_modified": 0
+  },
+  "repair": {
+    "pr": 843,
+    "head_sha": "a999deb2e6c5ac7e78ce8d8476d3a96e61d4928a",
+    "state": "open",
+    "merged": false,
+    "merge_hold": "Explicit Control Center hold until Texas State Implementation completes",
+    "ci": "Previously passed both applicable exact-head workflows; fresh validation required after coordinated refresh.",
+    "candidate_audit": "Prior exact negative rehearsal remains controlling; no new positive audit or acceptance."
+  },
+  "remaining_dependencies": [
+    "Specific February 1915 archive evidence access or a defensible bounded-exhaustion determination under the controlling contract; no waiver assumed.",
+    "Control Center release of PR #843 merge hold, current-main refresh, required validation and guarded merge.",
+    "Permanent positive counted-gap audit and independent Stage 1 closeout.",
+    "Full GitHub binary transport not available through current connector; exact persistent Library recovery copy verified."
+  ],
+  "next_bounded_operation": "Do not repeat failed archive searches or candidate extraction. Retain hold and preserve immutable artifact. Resume at the outstanding archival/authority and coordinated protected-main boundaries only."
+}
