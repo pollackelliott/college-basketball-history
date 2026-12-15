@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0040",
+  "stage": "STAGE_3A4",
+  "status": "COMPLETE",
+  "stage3a_complete": true,
+  "stage3a4_complete": true,
+  "stage3b_authorized": false,
+  "parent_commit": "ff3912b8507e11683cbb800cfb1ad9812ffadbed",
+  "parent_checkpoint_sha256": "c76aa670fa1cd16079970d14ad1cf45df90b5f7a4287eada64eb9b1fa43b815e",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "regular_season": 2672,
+  "postseason_deferred": 160,
+  "postseason_census": {
+    "CONFERENCE_TOURNAMENT": 97,
+    "NCAA_TOURNAMENT": 28,
+    "NIT": 26,
+    "POSTSEASON": 9
+  },
+  "regular_season_site_census": {
+    "HOME": 1307,
+    "AWAY": 1180,
+    "NEUTRAL": 179,
+    "UNKNOWN": 6
+  },
+  "home_exact_buildings": 1305,
+  "home_researched_unresolved": 2,
+  "home_locality_gaps": 0,
+  "neutral_exact_buildings": 73,
+  "neutral_locality_complete": 179,
+  "terminal_historical_building_debt": 101,
+  "terminal_modern_building_debt": 5,
+  "neutral_remaining": 0,
+  "opponent_home_accounted": 1180,
+  "opponent_home_literal_source_tokens": 1179,
+  "neutral_authoring_identity_groups": 34,
+  "neutral_authoring_base_reuse_groups": 32,
+  "neutral_provisional_shared_rebase_candidates": [
+    "Compaq Center, Houston, TX",
+    "The Reef at FSCJ, Jacksonville, FL"
+  ],
+  "artifact": {
+    "filename": "tulsa-stage3a4-complete-0040.zip",
+    "sha256": "a0f7a82738dfc97afb70517215f78498c56359ffebcdafe8b9f2494ecefb88f6",
+    "bytes": 15830668,
+    "manifest_members": 40,
+    "ledger_sha256": "faa319424c7290e9c6401419b99e4fbc02fdf475796494c63dc2186de5872e97",
+    "status_sha256": "fee91e4918898ac5ab8c96502f7dbab315ab25f4ea7b20d1d4d4a4978a776adf",
+    "venues_sha256": "a4677b5c60a0ea06ea400d6bfa91461f089a483eef2a80c2a73d989057de76be",
+    "partition_sha256": "5cd25a93cca08a88fa3cf0feedeb87b2122b37e4ccf598ff389e7a45f801e4c5",
+    "opponent_home_sidecar_sha256": "07378c9daed41f5ddf78757baf306aa4daf89ef4ce6d4b67397a99050c5e0786",
+    "source_file_id": "file_00000000f448821294e344007d14ce29",
+    "library_file_id": "libfile_d574026b167c8191b8ec8779de28d8ce",
+    "file_id": "file_00000000ae4482129c378b9cc31283d8"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_STAGE3A4_QA",
+    "report_sha256": "4359c0b688dc2d9810eab3ac673bae7eb62d0a50693dfbf3f442ad05e1cc4818",
+    "stage1_id_population_exact": true,
+    "stage1_non_site_fields_preserved": true,
+    "stage3a1_site_types_preserved": true,
+    "original_fields_preserved_all_rows": true,
+    "postseason_original_fields_unchanged": 160,
+    "home_authoring_rows_preserved": 43,
+    "inherited_authoring_members_preserved": 4,
+    "defects": []
+  },
+  "limits": "Structural mechanical QA and ZIP readback; no full permanent Stage 4 preflight or Library roundtrip performed. Two exact neutral-site labels are research-local identities pending shared-reference alias reconciliation; no distinct global building or new numeric ID asserted. Six previously researched H/A/N unknowns and all accepted venue debt preserved. No historical changes, shared-reference mutation, or protected-main mutation.",
+  "next": "STOP at Stage 3B owner authorization boundary. Upon authorization, research the exact 160 postseason game population under applicable postseason-specific policies; preserve all accepted regular-season history."
+}
