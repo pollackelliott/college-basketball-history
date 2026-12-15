@@ -269,6 +269,7 @@ class UncertainInceptionCoverageTests(unittest.TestCase):
         def row(sid, season):
             return {"source_game_id": sid, "source_program_key": self.school,
                     "season_label": season, "normalized_opponent_key": "other",
+                    "normalized_opponent_name": "Old Name",
                     **{f: "" for f in FROZEN_FIELDS.values()}}
         one, two = (row(sid, "1901-1902") for sid in ("G1", "G2"))
         inherited = row("I1", "1903-1904")
@@ -392,6 +393,42 @@ class UncertainInceptionCoverageTests(unittest.TestCase):
                     assertion_rows=[{"source_program_key": self.school, "source_game_id": "G1"}]))
                 self.assertFalse(pending(root, self.school, program, {**document, "games": ["wrong"]},
                                          proof, assertion_rows=[]))
+            # A frozen full-ledger hash plus receipt reconstructs exact original
+            # evidence after only the permanent historical display sync.
+            import subprocess
+            def git(*args):
+                subprocess.run(["git", "-C", str(root), *args], check=True, capture_output=True)
+            git("init")
+            opponent_path = package / "opponents.csv"
+            old_opponents = b"canonical_opponent_key,canonical_opponent_name\nother,Old Name\n"
+            opponent_path.write_bytes(old_opponents)
+            manifest["package_member_sha256"]["opponents.csv"] = digest(old_opponents)
+            manifest_path.write_bytes(jb(manifest))
+            git("add", str(source_path), str(opponent_path))
+            git("-c", "user.name=Test", "-c", "user.email=test@example.com", "commit", "-m", "Frozen evidence")
+            program_path = root / "data/reference/programs.csv"
+            program_path.write_text("program_key\n")
+            external = root / "schools" / "authority-school" / "opponents.csv"
+            external.parent.mkdir(parents=True)
+            external.write_text("canonical_opponent_key,canonical_opponent_name\nother,Preferred Name\n")
+            opponent_path.write_text("canonical_opponent_key,canonical_opponent_name\nother,Preferred Name\n")
+            normalized = [dict(r, normalized_opponent_name="Preferred Name") for r in (inherited, one)]
+            source_path.write_bytes(csvb(normalized))
+            self.assertEqual(verify(), proof)
+            for changed in (
+                [normalized[0], dict(normalized[1], raw_text="changed evidence")],
+                [dict(normalized[0], normalized_opponent_name="Old Name"), normalized[1]],
+                [normalized[0], dict(normalized[1], normalized_opponent_name="Unapproved Name")],
+                [normalized[0], dict(normalized[1], normalized_opponent_key="unrelated")],
+                [normalized[1], normalized[0]],
+            ):
+                source_path.write_bytes(csvb(changed))
+                with self.assertRaises(ValueError):
+                    verify()
+            source_path.write_bytes(csvb(normalized))
+            self.assertEqual(verify(), proof)
+            source_path.write_bytes(source_raw)
+            opponent_path.write_bytes(old_opponents)
             # Durable publication requires the actual existing target and
             # reciprocal assertions, not a receipt alone.
             manifest_path.unlink()
@@ -405,6 +442,16 @@ class UncertainInceptionCoverageTests(unittest.TestCase):
             self.assertEqual(verify(assertions), proof)
             with self.assertRaises(ValueError):
                 verify([assertions[0], {**assertions[1], "assertion_id": "wrong"}])
+            # The published receipt must still rebind its original evidence
+            # after display normalization, without creating assertion authority.
+            opponent_path.write_text("canonical_opponent_key,canonical_opponent_name\nother,Preferred Name\n")
+            source_path.write_bytes(csvb(normalized))
+            self.assertEqual(verify(assertions), proof)
+            with self.assertRaises(ValueError):
+                verify()
+            source_path.write_bytes(csvb([normalized[0], dict(normalized[1], raw_text="changed")]))
+            with self.assertRaises(ValueError):
+                verify(assertions)
 
 if __name__ == "__main__":
     unittest.main()
