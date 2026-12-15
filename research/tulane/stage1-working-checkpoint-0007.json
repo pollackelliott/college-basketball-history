@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE1",
+  "checkpoint_sequence": 7,
+  "stage1_complete": false,
+  "status": "AUDIT_INPUT_PROJECTED_RESEARCH_AND_CANDIDATE_VALIDATION_PENDING",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "parent_checkpoint_commit": "f900bbc12d0c0ece9db13b60f5615b3a4ea15fd2",
+  "parent_checkpoint_sha256": "d78ec134ba062f936e135b3a758e96175da59c6022deda51d59244ba350a38eb",
+  "artifact": {
+    "filename": "tulane-stage1-checkpoint-0007.zip",
+    "conversation_file_id": "file_00000000a374821285c626f588e284f5",
+    "sha256": "42a03ba227c22cd4ac578cea866bbe760a35d50312880f32d8f8e2ee284071c8",
+    "bytes": 278134,
+    "manifest_sha256": "e1c9504b7bbe7cf9285bddec3997d7c9cbc8c9e69fba2e800febb8187e947157",
+    "ledger_sha256": "1d26718bd56235587877d0d54645fb1f680784b5c05bc231aef8ce1e692bea1b",
+    "original_ledger_sha256": "825d2a2dac0c138e11473ece9a9a1d1b5156f857143001876333d70ad2f45eda",
+    "transport": "Conversation artifact; GitHub receipt only",
+    "local_verification": "PASS: exact embedded original parent ZIP, all 10 manifested members, original ledger field values unchanged across 2729 unique rows, census matches, three additive auditor field aliases only. Permanent auditor NOT RUN."
+  },
+  "candidate_rows": 2729,
+  "candidate_wins": 1327,
+  "candidate_losses": 1402,
+  "source_reported_games": 2732,
+  "remaining_blocker": {
+    "season": "1914-15",
+    "reported": "2-3",
+    "identified": "0-2",
+    "explicit_note": "Information for remaining three games not available.",
+    "explicit_unidentified_game_count": 3,
+    "archive_access": "Alternate current Tulane digital collection URL inaccessible; no February issues inspected. No claim of historical exhaustion. Auburn older location table's 1/5/1915 Tulane result strongly supported as 1925 date typo by official 1914-15 and 1924-25 schedules; no new game admitted."
+  },
+  "candidate_repair": {
+    "pr": 843,
+    "url": "https://github.com/pollackelliott/college-basketball-history/pull/843",
+    "head_sha": "a999deb2e6c5ac7e78ce8d8476d3a96e61d4928a",
+    "scope": "Narrow literal counted unavailable-game-information parser and positive/negative tests, two tooling/test files only. No historical/exhaustion waiver.",
+    "merge_hold": "Control Center coordination with Texas State exclusive Implementation",
+    "validation": "Pending CI and exact candidate audit; no merge or audit eligibility."
+  },
+  "next_bounded_operation": "Observe exact-head CI, retain merge hold, resolve remaining bounded research-exhaustion disposition, execute exact candidate audit with no historical row changes. No repeated extraction.",
+  "limitations": [
+    "Historical archive access remains limited; research_state intentionally incomplete.",
+    "Full ZIP GitHub transport pending; permanent audit not executed. No protected-main mutation."
+  ]
+}
