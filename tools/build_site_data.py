@@ -1333,7 +1333,8 @@ def main() -> int:
             if program_key in {row["team_a_key"], row["team_b_key"]}
         ]
         uncertain_authority = uncertain_publication_authority(program, repo_root=repo_root)
-        uncertain_coverage = (verify_published_coverage(repo_root, program_key, required=True)
+        uncertain_coverage = (verify_published_coverage(
+            repo_root, program_key, required=True, assertion_rows=assertion_rows)
                               if uncertain_authority is not None else None)
         scoped_canonical = publication_history_games(
             all_program_games,

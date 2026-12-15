@@ -372,11 +372,174 @@ def validate_composed_notes(notes: str, *, case: Mapping, coverage: bytes) -> No
         raise ValueError("UNCERTAIN_INCEPTION_ACTIVE_UNQUANTIFIED_COVERAGE_DRIFT")
 
 
-def verify_published_coverage(repo, school: str, *, required: bool = False) -> dict | None:
-    """Independently rebind carried notes and all supplemental source identities."""
+def reconcile_identity_disposition_coverage(repo, school, notes, source_raw, sources,
+                                            cutoff, *, assertion_rows=None):
+    """Reconstruct the exact original evidence population, not competitive games.
+
+    Before publication the independently verified Integration Freeze binds
+    the receipt and exact package. After publication the durable notes
+    receipt and existing assertions are retained authority, not a new
+    admission mechanism. Later top-level additions cannot change the
+    original admitted supplemental population.
+    """
     from pathlib import Path
+    from expansion_identity_dispositions import (
+        RECEIPT_KIND, BLOCKED, DEFER, FROZEN_FIELDS, digest, notes_receipt,
+        validate_receipt_population, unique_index,
+    )
+    root = Path(repo)
+    receipt = notes_receipt(notes)
+    manifest_path = root / ".onboarding" / school / "integration-freeze.json"
+    manifest = json.loads(manifest_path.read_bytes()) if manifest_path.is_file() else {}
+    frozen = manifest.get("owner_preintegration_correction")
+    active = [r for r in sources if r["season_label"] <= cutoff]
+    active_pairs = [(r["source_game_id"], r["season_label"]) for r in active]
+    if receipt is None:
+        if isinstance(frozen, dict) and frozen.get("kind") == RECEIPT_KIND:
+            raise ValueError("UNCERTAIN_INCEPTION_MISSING_DISPOSITION_RECEIPT")
+        return active_pairs, active_pairs, None
+    if (receipt.get("schema_version") != 1 or receipt.get("kind") != RECEIPT_KIND
+            or receipt.get("original_source_population_sha256") != receipt.get("effective_source_population_sha256")
+            or any(not re.fullmatch(r"[0-9a-f]{64}", str(receipt.get(k, "")))
+                   for k in ("artifact_sha256", "freeze_sha256", "original_source_population_sha256",
+                             "admitted_source_population_sha256"))
+            or any(not re.fullmatch(r"[0-9a-f]{40}", str(receipt.get(k, "")))
+                   for k in ("approval_main_sha", "approval_checkpoint_commit", "approval_checkpoint_git_blob"))):
+        raise ValueError("UNCERTAIN_INCEPTION_INVALID_DISPOSITION_AUTHORITY")
+    counts = receipt["counts"]
+    if (any(type(n) is not int or n < 0 for n in counts.values())
+            or not counts["admitted_supplemental_claims"]):
+        raise ValueError("UNCERTAIN_INCEPTION_INVALID_DISPOSITION_COUNTS")
+    unique_index(sources, "source_game_id")
+    if manifest:
+        if (manifest.get("kind") != "ALL_HISTORY_EXPANSION_INTEGRATION_FREEZE"
+                or manifest.get("status") != "INTEGRATION_FROZEN"
+                or manifest.get("school_key") != school
+                or manifest.get("release_authority") is not False
+                or manifest.get("research_freeze_zip_sha256") != receipt["freeze_sha256"]
+                or frozen != receipt
+                or manifest.get("owner_preintegration_correction_sha256") != receipt["artifact_sha256"]
+                or manifest.get("package_member_sha256", {}).get("source-notes.md") != digest(notes)
+                or manifest.get("package_member_sha256", {}).get("source-games.csv") != digest(source_raw)):
+            raise ValueError("UNCERTAIN_INCEPTION_DISPOSITION_FREEZE_MISMATCH")
+        initial = sources
+    else:
+        inherited = [r for r in sources if r["season_label"] > cutoff]
+        if len(inherited) < counts["inherited_source_games"]:
+            raise ValueError("UNCERTAIN_INCEPTION_INHERITED_POPULATION_MISSING")
+        initial = inherited[:counts["inherited_source_games"]] + active
+    admitted, deferred = validate_receipt_population(receipt, school, initial, notes, exact=True)
+    if (len(active) != counts["admitted_supplemental_claims"]
+            or not set(admitted) <= {sid for sid, _ in active_pairs}):
+        raise ValueError("UNCERTAIN_INCEPTION_ADMITTED_COVERAGE_MISMATCH")
+    original_pairs = list(active_pairs)
+    for sid, claim in deferred.items():
+        row = claim["immutable_frozen_source_row"]
+        evidence = claim["approved_evidence"]
+        original_census = claim["original_identity_census_row"]
+        if (row["season_label"] > cutoff or evidence.get("source_game_id") != sid
+                or evidence.get("season") != row["season_label"]
+                or evidence.get("opponent") != row.get("normalized_opponent_key")
+                or evidence.get("disposition") != DEFER
+                or evidence.get("approved_canonical_game_id") is not None
+                or evidence.get("historical_field_changes") != []
+                or evidence.get("frozen") != {k: row.get(f, "") for k, f in FROZEN_FIELDS.items()}
+                or evidence.get("verified_stage1_row") != original_census
+                or original_census.get("source_game_id") != sid
+                or original_census.get("classification") != BLOCKED):
+            raise ValueError("UNCERTAIN_INCEPTION_UNAUTHORIZED_DEFERRED_CLAIM:" + sid)
+        original_pairs.append((sid, row["season_label"]))
+    if assertion_rows is None:
+        from game_assertion_store import read_game_assertions
+        _, assertion_rows = read_game_assertions(root)
+    reciprocal_keys = {(b["opponent_key"], b["reciprocal_source_game_id"]) for b in admitted.values()}
+    index = defaultdict(list)
+    for assertion in assertion_rows:
+        key = (assertion.get("source_program_key"), assertion.get("source_game_id"))
+        if key[0] == school or key in reciprocal_keys:
+            index[key].append(assertion)
+    if any(index[(school, sid)] for sid in deferred):
+        raise ValueError("UNCERTAIN_INCEPTION_DEFERRED_CLAIM_ASSERTED")
+    if not manifest:
+        # Published notes alone cannot authorize a new assertion. Every
+        # admitted supplemental row must already have its own assertion.
+        asserted = []
+        for sid, season in active_pairs:
+            hits = index[(school, sid)]
+            if (len(hits) != 1 or hits[0].get("season_label") != season
+                    or not hits[0].get("canonical_game_id")):
+                raise ValueError("UNCERTAIN_INCEPTION_UNAUTHENTICATED_PUBLISHED_ADMISSION:" + sid)
+            asserted.append(hits[0]["canonical_game_id"])
+        if len(set(asserted)) != len(asserted):
+            raise ValueError("UNCERTAIN_INCEPTION_DUPLICATE_PUBLISHED_CANONICAL")
+        for sid, binding in admitted.items():
+            hits = index[(binding["opponent_key"], binding["reciprocal_source_game_id"])]
+            if (index[(school, sid)][0]["canonical_game_id"] != binding["canonical_game_id"]
+                    or len(hits) != 1
+                    or hits[0].get("canonical_game_id") != binding["canonical_game_id"]
+                    or hits[0].get("assertion_id") != binding["reciprocal_assertion_id"]
+                    or hits[0].get("season_label") != binding["season_label"]
+                    or hits[0].get("normalized_opponent_key") != school):
+                raise ValueError("UNCERTAIN_INCEPTION_PUBLISHED_RECIPROCAL_BINDING_DRIFT:" + sid)
+    if len(original_pairs) != counts["original_supplemental_claims"]:
+        raise ValueError("UNCERTAIN_INCEPTION_ORIGINAL_CLAIM_COUNT_MISMATCH")
+    return original_pairs, active_pairs, receipt
+
+
+def pending_coverage_projection_matches(repo, school, program, document, proof, *,
+                                        assertion_rows=None):
+    """Permit only the exact predecessor JSON before supplemental ingestion.
+
+    The caller has verified the receipt and exact Integration Freeze package.
+    This does not relax generated-data equality after ingestion.
+    """
+    from pathlib import Path
+    import subprocess
+    from expansion_identity_dispositions import canonical_bytes, digest, notes_receipt
+    root = Path(repo)
+    manifest_path = root / ".onboarding" / school / "integration-freeze.json"
+    if not manifest_path.is_file() or not proof.get("identity_disposition_receipt_sha256"):
+        return False
+    manifest = json.loads(manifest_path.read_bytes())
+    notes = (root / "schools" / school / "source-notes.md").read_bytes()
+    receipt = notes_receipt(notes)
+    if (receipt is None or digest(canonical_bytes(receipt)) != proof["identity_disposition_receipt_sha256"]
+            or manifest.get("owner_preintegration_correction") != receipt
+            or manifest.get("frozen_program_projection") != program
+            or manifest.get("scope_mutation_authorized") is not False
+            or "institutional_coverage_uncertainty" in document
+            or document.get("program", {}).get("history_coverage_status") != "LEGACY_TOP_LEVEL_ONLY"):
+        return False
+    cutoff = proof["supplemental_cutoff"]
+    with (root / "schools" / school / "source-games.csv").open(encoding="utf-8-sig", newline="") as f:
+        supplemental = {r["source_game_id"] for r in csv.DictReader(f)
+                        if r["season_label"] <= cutoff}
+    if assertion_rows is None:
+        from game_assertion_store import read_game_assertions
+        _, assertion_rows = read_game_assertions(root)
+    if any(a.get("source_program_key") == school and a.get("source_game_id") in supplemental
+           for a in assertion_rows):
+        return False
+    base = manifest.get("protected_main_sha", "")
+    if not re.fullmatch(r"[0-9a-f]{40}", base):
+        return False
+    relative = "site/data/teams/" + school + ".json"
+    cp = subprocess.run(["git", "-C", str(root), "show", base + ":" + relative],
+                        capture_output=True, check=False)
+    if cp.returncode != 0:
+        return False
+    return ((root / relative).read_bytes() == cp.stdout
+            and json.loads(cp.stdout) == document)
+
+
+def verify_published_coverage(repo, school: str, *, required: bool = False,
+                              assertion_rows=None) -> dict | None:
+    """Rebind original coverage evidence, then project only admitted claims."""
+    from pathlib import Path
+    from expansion_identity_dispositions import canonical_bytes, digest
     package = Path(repo) / "schools" / school
-    notes = (package / "source-notes.md").read_text(encoding="utf-8")
+    notes_raw = (package / "source-notes.md").read_bytes()
+    notes = notes_raw.decode("utf-8")
     raw = extract_coverage_block(notes)
     case = registered_coverage_case(repo, school)
     if raw is None and not required:
@@ -384,15 +547,29 @@ def verify_published_coverage(repo, school: str, *, required: bool = False) -> d
     if raw is None or case is None:
         raise ValueError("UNCERTAIN_INCEPTION_PUBLICATION_AUTHORITY_MISSING")
     a = case["uncertain_inception_coverage"]
-    with (package / "source-games.csv").open(encoding="utf-8-sig", newline="") as f:
-        pairs = [(r["source_game_id"], r["season_label"]) for r in csv.DictReader(f)
-                 if r["season_label"] <= a["supplemental_cutoff"]]
+    source_raw = (package / "source-games.csv").read_bytes()
+    sources = list(csv.DictReader(io.StringIO(source_raw.decode("utf-8-sig"), newline="")))
+    original_pairs, admitted_pairs, receipt = reconcile_identity_disposition_coverage(
+        repo, school, notes_raw, source_raw, sources, a["supplemental_cutoff"],
+        assertion_rows=assertion_rows)
     proof = validate_registered_coverage(raw, case=case, school=school,
-        base=case["research_base_sha"], identified_games=pairs)
+        base=case["research_base_sha"], identified_games=original_pairs)
     validate_composed_notes(notes, case=case, coverage=raw)
     p = json.loads(raw)
+    admitted_counts = Counter(s for _, s in admitted_pairs)
+    if receipt is not None:
+        if proof["identified_game_count"] != receipt["counts"]["original_supplemental_claims"]:
+            raise ValueError("UNCERTAIN_INCEPTION_REGISTERED_CLAIM_COUNT_MISMATCH")
+        proof = {**proof,
+                 "original_identified_game_count": proof["identified_game_count"],
+                 "identified_game_count": len(admitted_pairs),
+                 "deferred_evidence_claim_count": receipt["counts"]["deferred_claims"],
+                 "identity_disposition_receipt_sha256": digest(canonical_bytes(receipt))}
     return {**proof, "season_positions": [
         {"season_label": r["season_label"], "activity_disposition": r["activity_disposition"],
          "competitive_game_count": r["competitive_game_count"],
-         "identified_game_count": len(r["observed_identified_game_ids"])}
+         "identified_game_count": admitted_counts[r["season_label"]],
+         **({"original_identified_game_count": len(r["observed_identified_game_ids"]),
+             "deferred_evidence_claim_count": len(r["observed_identified_game_ids"]) - admitted_counts[r["season_label"]]}
+            if receipt is not None else {})}
         for r in p["season_positions"]]}

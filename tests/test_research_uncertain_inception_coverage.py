@@ -246,5 +246,165 @@ class UncertainInceptionCoverageTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 metadata_projection(baseline,report,repo_root=root)
 
+
+    def test_exact_coverage_receipt_separates_admitted_games_from_evidence(self):
+        from expansion_identity_dispositions import (
+            RECEIPT_KIND, BLOCKED, DEFER, FROZEN_FIELDS, append_receipt,
+            canonical_bytes, digest as row_digest,
+        )
+        from unittest.mock import patch
+        # Retain the original registered activity proof for two claims, but
+        # admit only one. The other row survives completely in the receipt.
+        payload = copy.deepcopy(self.payload)
+        payload["season_positions"][1]["observed_identified_game_ids"] = ["G1", "G2"]
+        raw = jb(payload)
+        authority = {**self.authority, "coverage_payload_sha256": digest(raw)}
+        case = {"school_key": self.school, "research_base_sha": self.base,
+                "identified_rows": 2, "input_schema": "COMPOSED_COVERAGE_V2",
+                "owner_disposition": authority["owner_disposition"],
+                "parent_checkpoint_sha256": "b"*64,
+                "uncertain_inception_coverage": authority,
+                "accounting_contradiction_seasons": [], "active_unquantified_seasons": [],
+                "eligibility_exclusions": []}
+        def row(sid, season):
+            return {"source_game_id": sid, "source_program_key": self.school,
+                    "season_label": season, "normalized_opponent_key": "other",
+                    **{f: "" for f in FROZEN_FIELDS.values()}}
+        one, two = (row(sid, "1901-1902") for sid in ("G1", "G2"))
+        inherited = row("I1", "1903-1904")
+        census = {"source_game_id": "G2", "classification": BLOCKED}
+        evidence = {"source_game_id": "G2", "season": two["season_label"],
+                    "opponent": "other", "disposition": DEFER,
+                    "approved_canonical_game_id": None, "historical_field_changes": [],
+                    "frozen": {k: two[f] for k, f in FROZEN_FIELDS.items()},
+                    "verified_stage1_row": census}
+        original_hash = row_digest(canonical_bytes([one, two]))
+        receipt = {"schema_version": 1, "kind": RECEIPT_KIND, "school_key": self.school,
+                   "owner_approved": True, "owner_gate_1_approval": False,
+                   "owner_gate_2_approval": False, "tracked_mutation": "NONE",
+                   "freeze_sha256": "a"*64, "artifact_sha256": "b"*64,
+                   "approval_main_sha": "c"*40, "approval_checkpoint_commit": "d"*40,
+                   "approval_checkpoint_git_blob": "e"*40,
+                   "counts": {"approved_identity_only": 1, "deferred_claims": 1,
+                              "original_supplemental_claims": 2,
+                              "admitted_supplemental_claims": 1,
+                              "inherited_source_games": 1,
+                              "admitted_combined_source_games": 2},
+                   "original_source_population_sha256": original_hash,
+                   "effective_source_population_sha256": original_hash,
+                   "admitted_source_population_sha256": row_digest(canonical_bytes([one])),
+                   "identity_assignments": [{"source_game_id": "G1", "canonical_game_id": "C1",
+                        "source_row_sha256": row_digest(canonical_bytes(one)),
+                        "opponent_key": "other", "season_label": one["season_label"],
+                        "reciprocal_source_game_id": "R1", "reciprocal_assertion_id": "A1"}],
+                   "deferred_claims": [{"source_game_id": "G2", "frozen_source_ordinal": 1,
+                        "immutable_frozen_source_row": two, "source_row_sha256": row_digest(canonical_bytes(two)),
+                        "canonical_admission": False, "publication_count": False,
+                        "approved_evidence": evidence, "original_identity_census_row": census}]}
+        with tempfile.TemporaryDirectory() as d:
+            root = Path(d)
+            registry = root / coverage.AUTHORITY_PATH
+            registry.parent.mkdir(parents=True)
+            registry.write_bytes(jb({"schema_version": 1, "authority_type": "OWNER_APPROVED_EARLY_HISTORY_ACCOUNTING_CLOSEOUT", "cases": [case]}))
+            package = root / "schools" / self.school
+            package.mkdir(parents=True)
+            early = {"uncertain_inception_coverage": coverage.registered_coverage_summary(case),
+                     "school_key": self.school, "research_base_sha": self.base,
+                     "parent_checkpoint_sha256": "c"*64, "eligibility_exclusions": [],
+                     "class_a": [], "class_b": [], "composed_component_audit_sha256": "d"*64}
+            companion = {"coverage": [], "accounting_contradictions": [], "eligibility_exclusions": [],
+                         "composed_component_audit_sha256": "d"*64}
+            fence = chr(96)*3
+            notes = ("## Early-history uncertainty\n\n"+fence+"json\n"+jb(early).decode()+fence+"\n\n"
+                     +"## Research-exhausted institutional aggregate coverage gap\n\n"
+                     +fence+"json\n"+jb(companion).decode()+fence+"\n"
+                     +coverage.coverage_block(raw)).encode()
+            source_raw = csvb([inherited, one])
+            source_path = package / "source-games.csv"
+            notes_path = package / "source-notes.md"
+            manifest_path = root / ".onboarding" / self.school / "integration-freeze.json"
+            manifest_path.parent.mkdir(parents=True)
+            def install(rec=receipt, rows=source_raw):
+                current = append_receipt(notes, rec)
+                notes_path.write_bytes(current)
+                source_path.write_bytes(rows)
+                manifest = {"kind": "ALL_HISTORY_EXPANSION_INTEGRATION_FREEZE",
+                            "status": "INTEGRATION_FROZEN", "release_authority": False,
+                            "school_key": self.school, "research_freeze_zip_sha256": rec["freeze_sha256"],
+                            "owner_preintegration_correction": rec,
+                            "owner_preintegration_correction_sha256": rec["artifact_sha256"],
+                            "package_member_sha256": {"source-notes.md": digest(current),
+                                                      "source-games.csv": digest(rows)}}
+                manifest_path.write_bytes(jb(manifest))
+                return manifest
+            def verify(assertions=()):
+                return coverage.verify_published_coverage(root, self.school, required=True,
+                                                          assertion_rows=list(assertions))
+            manifest = install()
+            proof = verify()
+            self.assertEqual((proof["original_identified_game_count"], proof["identified_game_count"],
+                              proof["deferred_evidence_claim_count"]), (2, 1, 1))
+            self.assertEqual(proof["season_positions"][1]["activity_disposition"], coverage.ACTIVE)
+            self.assertEqual(proof["season_positions"][1]["identified_game_count"], 1)
+            self.assertIsNone(proof["competitive_varsity_inception_season"])
+            self.assertEqual(proof["activity_counts"], coverage.registered_coverage_summary(case)["activity_counts"])
+            self.assertEqual(proof["coverage_payload_sha256"], digest(raw))
+            # Reject drift even if a proposed replacement receipt's internal
+            # counts are consistent; its exact freeze/package binding matters.
+            notes_path.write_bytes(notes)
+            with self.assertRaises(ValueError):
+                verify()
+            for change in (
+                lambda r: r["deferred_claims"].append(copy.deepcopy(r["deferred_claims"][0])),
+                lambda r: r["deferred_claims"][0].update(publication_count=True),
+                lambda r: r["deferred_claims"][0]["approved_evidence"].update(disposition="UNAPPROVED"),
+                lambda r: r["deferred_claims"][0]["approved_evidence"].update(source_game_id="wrong"),
+                lambda r: r["deferred_claims"][0].update(frozen_source_ordinal=0),
+                lambda r: r["deferred_claims"][0]["immutable_frozen_source_row"].update(raw_text="changed"),
+                lambda r: r["counts"].update(admitted_supplemental_claims=2),
+            ):
+                bad = copy.deepcopy(receipt)
+                change(bad)
+                install(bad)
+                with self.subTest(change=change), self.assertRaises(ValueError):
+                    verify()
+            install(rows=csvb([inherited, one, two]))
+            with self.assertRaises(ValueError):
+                verify()
+            manifest = install()
+            with self.assertRaises(ValueError):
+                verify([{"source_program_key": self.school, "source_game_id": "G2"}])
+            # Pending Phase 0 accepts only the exact untouched predecessor
+            # generated document. No claim is published by that acceptance.
+            program = {"program_key": self.school, "history_coverage_status": "COMPLETE_INSTITUTIONAL"}
+            document = {"program": {"history_coverage_status": "LEGACY_TOP_LEVEL_ONLY"}, "games": []}
+            manifest.update(frozen_program_projection=program, scope_mutation_authorized=False,
+                            protected_main_sha="a"*40)
+            manifest_path.write_bytes(jb(manifest))
+            public_path = root / "site" / "data" / "teams" / (self.school + ".json")
+            public_path.parent.mkdir(parents=True)
+            public_path.write_bytes(jb(document))
+            from subprocess import CompletedProcess
+            with patch("subprocess.run", return_value=CompletedProcess([], 0, stdout=jb(document))):
+                pending = coverage.pending_coverage_projection_matches
+                self.assertTrue(pending(root, self.school, program, document, proof, assertion_rows=[]))
+                self.assertFalse(pending(root, self.school, program, document, proof,
+                    assertion_rows=[{"source_program_key": self.school, "source_game_id": "G1"}]))
+                self.assertFalse(pending(root, self.school, program, {**document, "games": ["wrong"]},
+                                         proof, assertion_rows=[]))
+            # Durable publication requires the actual existing target and
+            # reciprocal assertions, not a receipt alone.
+            manifest_path.unlink()
+            with self.assertRaises(ValueError):
+                verify()
+            assertions = [{"source_program_key": self.school, "source_game_id": "G1",
+                           "canonical_game_id": "C1", "season_label": one["season_label"]},
+                          {"source_program_key": "other", "source_game_id": "R1",
+                           "canonical_game_id": "C1", "assertion_id": "A1",
+                           "season_label": one["season_label"], "normalized_opponent_key": self.school}]
+            self.assertEqual(verify(assertions), proof)
+            with self.assertRaises(ValueError):
+                verify([assertions[0], {**assertions[1], "assertion_id": "wrong"}])
+
 if __name__ == "__main__":
     unittest.main()
