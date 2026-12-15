@@ -1070,18 +1070,19 @@
     "north-texas-release-preview-0001",
     "north-texas-release-gate2-0001",
     "north-texas-release-production-0001",
-    "texas-state-expansion-phase0-0003"
+    "texas-state-expansion-phase0-0003",
+    "texas-state-expansion-stage2-census-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "texas-state-expansion-stage2-census-0001",
+  "active_request_sha256": "57352af8b424ab855f98e238adddafe8600630897a3019fdb3e53b38066d3028",
+  "active_school_key": "texas-state",
+  "active_target_branch": "data/texas-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2949,8 +2950,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/texas-state/texas-state-expansion-phase0-0003/writeahead-manifest.json",
     "writeahead_manifest_sha256": "07001ffea881c4e48db6f972306e40ae9d16c7324af0ee9ebab5659f53912fc0"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49457766868",
+  "lock_acquisition_request_commit": "7ec9d6c9774eebbcc253b20d801c3b0f47409eb4",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
