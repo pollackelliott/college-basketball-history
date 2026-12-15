@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0021",
+  "status": "STAGE3A1_COMPLETE_INDEPENDENTLY_VERIFIED",
+  "parent_commit": "8e757f4ccb81e1e3b0bf892e685b465053719eb4",
+  "parent_checkpoint_sha256": "6f018854d8e862ace2dd824159ea7438421ce953cc2e8527cb631359f43b2f18",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3a0_complete": true,
+  "stage3a1_authorized": true,
+  "stage3a1_complete": true,
+  "stage3a2_authorized": false,
+  "competitive_games": 3005,
+  "initial_queue": 39,
+  "resolved": 30,
+  "researched_unresolved": 9,
+  "remaining_unadjudicated": 0,
+  "regular_season_site_census": {
+    "HOME": 1461,
+    "AWAY": 1198,
+    "NEUTRAL": 171,
+    "UNKNOWN": 9
+  },
+  "neutral_era_census": {
+    "historical": 105,
+    "modern": 66
+  },
+  "postseason": 166,
+  "ledger_sha256": "ec82ed366736ff3d9abad2b89e5f915db3ebc741c273a590d8f6f588cda2d211",
+  "material_limitations": [
+    "Nine conflicting historical hosting designations remain UNKNOWN with terminal researched-unresolved dispositions and prior evidence preserved. College of Emporia alumni history and Kansas Historical Society finding aid inspected; physical archival materials not inspected. No inference from geography or claim of exhaustive archival access.",
+    "No dedicated permanent Stage 3A-1 closeout CLI found. Separate-process verification used exact-main permanent readiness function and independently implemented row, evidence, carry, manifest and queue checks; not independent historical re-research."
+  ],
+  "verification": "PASS, zero defects; exact Stage 3A-0 and Stage 3A-1 predecessor continuity; only 30 authorized site_type changes across entire ledger, 39 original queue rows fully dispositioned, all three carried authoring members unchanged.",
+  "tool_artifact_id": 16902392974,
+  "artifact": {
+    "filename": "wichita-state-stage3a1-complete.zip",
+    "sha256": "2a087068885cf51d193bb8b4b295c4ca752817ecf9ca44eecb9a01640a297d1b",
+    "bytes": 62147652,
+    "manifested_members": 16,
+    "file_id": "file_00000000185482128cd9daf4e20b004a",
+    "library_file_id": "libfile_86a438f293848191ad8c682aea2e0b67"
+  },
+  "verification_artifact": {
+    "filename": "wichita-state-stage3a1-independent-verification.zip",
+    "sha256": "f3df94016261789da377771f8d1d54a850eb211b3c58c9362788eb01f661e0d4",
+    "bytes": 2968,
+    "file_id": "file_00000000ac2882129c9765bcdd7db6d2",
+    "library_file_id": "libfile_296bf68c43308191ae97a2afb36dcfdc"
+  },
+  "next": "STOP at Stage 3A-2 authorization. No protected-main mutation."
+}
