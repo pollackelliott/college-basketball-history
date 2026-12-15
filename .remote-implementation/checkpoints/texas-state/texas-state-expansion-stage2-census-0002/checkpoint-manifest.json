@@ -1,0 +1,95 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "6812f97eb784e4b800c2c445408267b936f1d40184b8bc8532c6a1b3314dc524",
+    "implementation-stage2-status.json": "83d8b7f5bd617c521c587aaa3d50489efa9643e875850814ad049b57662db810",
+    "plan.json": "2a87618e869301756a43f1d1ac42a847f8785e59fe489c297011b0444af008ab",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "18531eeb94bb11c1d970f3fb360bc1e0f7cb7e7ebd633f0ca67a2ce0cf525a97"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "6812f97eb784e4b800c2c445408267b936f1d40184b8bc8532c6a1b3314dc524",
+    "implementation-stage2-status.json": "d022bd06163f3d910cb619049b4fb12f47ec4ad415c2598204a6e20e8c60b106",
+    "plan.json": "b323276cffd5d5420466b6aa297074f09d8f2c625877798f11ebf2dac9f1bbb5",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "c7afb1739d3e0368b1b677afd9186f4300da4f49a9b7c55612cb7500c69c819b"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "6812f97eb784e4b800c2c445408267b936f1d40184b8bc8532c6a1b3314dc524",
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "capability_preflight": {
+    "blocker_count": 4,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_fields": {},
+    "site_or_han_review_decision_ids": [],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 4,
+      "topology": "preflight_blockers"
+    }
+  ],
+  "command_exit_code": 1,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "c5e994c22c37b999ba965d6bc97bb32bbe4bb63e0082cbadd1883b9b70c9e3f1",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "texas-state"
+  ],
+  "phase0_protected_main_sha": "68c936f9104d2a42888c1998b4a601097adb3e94",
+  "phase0_successor_path": ".remote-implementation/successors/texas-state/texas-state-expansion-phase0-0003/successor-manifest.json",
+  "phase0_successor_sha256": "379d98987cc8314a8d3107effb461a2735f9b0163da3b162ac45005e4e619bb3",
+  "preflight": {
+    "blocker_count": 4,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/texas-state/plan.json",
+    "review_path": ".onboarding/texas-state/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "68c936f9104d2a42888c1998b4a601097adb3e94",
+  "request_id": "texas-state-expansion-stage2-census-0002",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_snapshot_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "stage2_current_main_refresh_successor_path": ".remote-implementation/successors/texas-state/texas-state-expansion-stage2-current-main-refresh-0001/successor-manifest.json",
+  "stage2_current_main_refresh_successor_sha256": "f26452a895ffe7f7156a2d3acd39d95b6025895983c90011e61afec70ab70816",
+  "stage2_current_main_refresh_verification_path": ".remote-implementation/verifications/texas-state/texas-state-expansion-stage2-current-main-refresh-0001/stage2-current-main-refresh-verification.json",
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "BLOCKED",
+  "target_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "0b9b594bc672430f772f41ef15d93fd267a399d4",
+  "target_tree_sha": "fd2c01e46bb1005df789d2d7849767919e18a7e3",
+  "tracked_mutation_proof": {
+    "after_head_sha": "0b9b594bc672430f772f41ef15d93fd267a399d4",
+    "after_status": "",
+    "after_tree_sha": "fd2c01e46bb1005df789d2d7849767919e18a7e3",
+    "before_head_sha": "0b9b594bc672430f772f41ef15d93fd267a399d4",
+    "before_status": "",
+    "before_tree_sha": "fd2c01e46bb1005df789d2d7849767919e18a7e3",
+    "tracked_stage2_mutation": "NONE"
+  }
+}

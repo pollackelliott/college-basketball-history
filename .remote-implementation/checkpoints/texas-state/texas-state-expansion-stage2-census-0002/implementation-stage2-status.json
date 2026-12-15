@@ -1,0 +1,44 @@
+{
+  "blockers": [
+    "TXST-EXP-S1-001461: only one score is populated or registered partial-score authority changed",
+    "TXST-EXP-S1-001462: only one score is populated or registered partial-score authority changed",
+    "historical opponent display conflict: gustavus-adolphus: ['Gustavus Adolphus', 'Gustavus Adolphus College']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: lakeland-wisconsin: ['Lakeland (WI)', 'Lakeland (Wis.)']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "branch": "remote-stage2-census/texas-state-0b9b594bc672",
+  "capability_census": {
+    "path": ".onboarding/texas-state/implementation-stage2-capability-census.json",
+    "status": "PREFLIGHT_BLOCKED",
+    "topology_group_count": 1
+  },
+  "head_sha": "0b9b594bc672430f772f41ef15d93fd267a399d4",
+  "integration_base_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+  "integration_semantic_sha256": "3b35d2689ab500cf2e5cc0ffcb710d56161de6036e1942d55ebc2601a72bf340",
+  "next_action": "Classify the complete durable capability census before the first generic tooling repair. Resolve the authoritative preflight blockers as one coherent repair scope where they share a topology, then rerun this same Stage-2 command.",
+  "origin_main_sha_at_integration_freeze": "23be42b53d7a50237214d20bc98bd71107e7f27c",
+  "preflight": {
+    "blocker_count": 4,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/texas-state/plan.json",
+    "review_path": ".onboarding/texas-state/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "BLOCKED"
+}
