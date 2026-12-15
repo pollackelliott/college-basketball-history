@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "status": "CURRENT_MAIN_REFRESH_AND_CENSUS_VERIFIED_DIRECT_SCORE_PR_SUBMITTED",
+  "previous_checkpoint": "b6edec51813514c96a20e8b9d2b4a8a51a810d8f",
+  "protected_main_sha": "68c936f9104d2a42888c1998b4a601097adb3e94",
+  "control_sha": "8b6dc1d7a3aa1e4073a8cc7aafe1bd43f9738a5d",
+  "control_sequence": 1031,
+  "target_sha": "0b9b594bc672430f772f41ef15d93fd267a399d4",
+  "census_manifest_sha256": "a6c89995bdd5b24aeee201dd685381fc813f30a65dd1d7e09402678d4b065e8d",
+  "score_evidence_sha256": "426b84dc73ff89baff9d3be8994e0d2d512ab085bd4243b3fdbc4df9c0e60c53",
+  "scope": {
+    "partial_score_source_ids": [
+      "TXST-EXP-S1-001461",
+      "TXST-EXP-S1-001462"
+    ],
+    "remaining_display_keys": [
+      "gustavus-adolphus",
+      "lakeland-wisconsin"
+    ],
+    "historical_change": false,
+    "admitted_games": 2707,
+    "deferred_claims": 4
+  },
+  "pr": 840,
+  "candidate_head": "6b3526115a8db7e6fd5fa9a5b5ef91b74345f49b",
+  "candidate_tree": "0dec0932b5099d3a401ce1404af4f58713fb7ca2",
+  "runs": [
+    {
+      "id": 49545469542,
+      "name": "All-History expansion known-good conformance",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49545469569,
+      "name": "Opponent identity tooling validation",
+      "status": "in_progress",
+      "conclusion": null
+    },
+    {
+      "id": 49545469553,
+      "name": "Stage 2 candidate runtime rehearsal",
+      "status": "in_progress",
+      "conclusion": null
+    }
+  ],
+  "merge_hold_until_exact_ci_and_candidate_proof": true,
+  "owner_gate_1_approved": false,
+  "owner_gate_2_approved": false
+}
