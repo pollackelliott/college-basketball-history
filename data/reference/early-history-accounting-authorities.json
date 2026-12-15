@@ -2221,6 +2221,184 @@
       "schema_version": 1,
       "school_key": "tulsa",
       "season_census_sha256": "4aea0ebe0cffdebb2b88e0be860c121f60acc59b5ba378bc4b4c69999be0ccde"
+    },
+    {
+      "accounting_contradiction_seasons": [
+        {
+          "accounting_schema": "COMPOSED_ACCOUNTING_V1",
+          "blocker_ids": [
+            "WICH-0007-B01"
+          ],
+          "competing_assertions": [
+            {
+              "authority": "target institutional chronological results",
+              "literal_excerpt": "/// 1906-07\nFinal Record: 3-6",
+              "member_sha256": "368c5b483122c4d736d9f793b39c64502e70d8431976bd7d2861a6c4546bba44",
+              "record": {
+                "games": 9,
+                "losses": 6,
+                "wins": 3
+              },
+              "source_citation": "2026-27 Wichita State MBB Fact Book, p.181",
+              "source_member": "evidence/factbook-page-181.txt"
+            },
+            {
+              "authority": "target institutional annual results",
+              "literal_excerpt": "1906-07\nWillis Bates\n3-6",
+              "member_sha256": "38c04651a02a83f4898a4656fd2a00acb993906a2b9ee8c41e256abca978a85f",
+              "record": {
+                "games": 9,
+                "losses": 6,
+                "wins": 3
+              },
+              "source_citation": "2026-27 Wichita State MBB Fact Book, p.81",
+              "source_member": "evidence/factbook-page-081.txt"
+            },
+            {
+              "accounting_conflict": "Administrative W forfeit counts in institutional 3-6; participation not established, owner-approved competitive nonadmission. Identified record 2-6; difference is not a missing game.",
+              "asserted_result": "W",
+              "assertion_id": "WICH-1906-07-FORFEIT",
+              "assertion_kind": "INDIVIDUAL_GAME",
+              "authority": "target institutional individual administrative-result assertion",
+              "blocker_id": "WICH-0007-B01",
+              "literal_excerpt": "Feb 05 - - Lewis Academy Wichita W forfeit",
+              "member_sha256": "1ff4b8419905f5a3e145d1646be50c8f7eb548ca1fea9f7132105486fb156fbf",
+              "opponent_literal": "Lewis Academy",
+              "reconciliation_status": "UNRESOLVED_COMPETING_ASSERTION",
+              "season": "1906-07",
+              "source_citation": "2026-27 Wichita State MBB Fact Book, p.181",
+              "source_member": "candidate-source-rows.csv"
+            }
+          ],
+          "evidence_members": [
+            "evidence/factbook-page-181.txt",
+            "evidence/factbook-page-081.txt",
+            "candidate-source-rows.csv",
+            "evidence/remaining-initial-residuals.json",
+            "owner-eligibility-approval.json"
+          ],
+          "identified_record": {
+            "games": 8,
+            "losses": 6,
+            "wins": 2
+          },
+          "inferred_game_rows_or_result_allocations": false,
+          "institutional_record": {
+            "games": 9,
+            "losses": 6,
+            "wins": 3
+          },
+          "limits": "Current institutional results and yearly table, 1983-84 guide preserved transcription; participation not established. Owner accepted nonadmission; no further broad research authorized.",
+          "mechanical_delta": {
+            "games": 1,
+            "losses": 0,
+            "wins": 1
+          },
+          "remaining_actionable_leads": [],
+          "research_disposition": "BOUNDED_SYSTEMATIC_RESEARCH_EXHAUSTED",
+          "season": "1906-07",
+          "source_note": "Institutional 3-6 includes administrative forfeit; competitive ledger 2-6. No new game or outcome allocation."
+        }
+      ],
+      "active_unquantified_seasons": [],
+      "aggregate_only_seasons": [],
+      "blocker_partition": {
+        "accounting": [
+          "WICH-0007-B01"
+        ],
+        "aggregate": [],
+        "eligibility_exclusion": [
+          "WICH-0007-B02"
+        ],
+        "season_population_nonadmission": [
+          "WICH-0007-B03"
+        ],
+        "unknown_result": [],
+        "unquantified": []
+      },
+      "blocking_residuals_sha256": "2770f7175fa5930d496dfd8ac1d91f0c8a998c5567cd9319e3e39e33e18cba77",
+      "component_evidence_sha256": "056489545f92d60cb09cd6e420f80aa78a1b405210ffa1d330dd34ffcb5f8339",
+      "eligibility_exclusions": [
+        {
+          "authority": "target institutional chronological results",
+          "blocker_id": "WICH-0007-B02",
+          "candidate_id": "WICH-1906-07-005",
+          "claims_game_never_played": false,
+          "competitive_eligibility_established": false,
+          "disposition": "OWNER_APPROVED_NONADMISSION_UNRESOLVED_VARSITY_ELIGIBILITY",
+          "historical_basis": "Administrative forfeit preserved, participation unestablished; owner explicitly approved nonadmission.",
+          "literal_excerpt": "Feb 05 - - Lewis Academy Wichita W forfeit",
+          "member_sha256": "1ff4b8419905f5a3e145d1646be50c8f7eb548ca1fea9f7132105486fb156fbf",
+          "remaining_actionable_leads": [],
+          "season": "1906-07",
+          "source_citation": "2026-27 Wichita State MBB Fact Book, p.181",
+          "source_member": "candidate-source-rows.csv"
+        }
+      ],
+      "identified_ledger_sha256": "d9144dfdb3a2ae3b9a04b30cc909c1a8d980fef9b3097da80fc661bde43636d1",
+      "identified_rows": 3005,
+      "input_schema": "COMPOSED_COVERAGE_V2",
+      "owner_disposition": "https://github.com/pollackelliott/college-basketball-history/blob/f2639b0d0186f6a986f68a68364f0750c9b0e98a/research/wichita-state/stage1-working-checkpoint-0004.json",
+      "parent_checkpoint_sha256": "484bfe8f38aba97814a49d41432406885a57a9bb319d55f5224d755ac1ba32b0",
+      "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+      "schema_version": 1,
+      "school_key": "wichita-state",
+      "season_census_sha256": "a689f4b0730a9d48abaa9b9196b600cfeece670c63bee5592bce8decf6007751",
+      "season_population_nonadmissions": [
+        {
+          "blocker_id": "WICH-0007-B03",
+          "claims_no_basketball_played": false,
+          "claims_zero_varsity_activity": false,
+          "competitive_game_count_established": false,
+          "historical_basis": "Owner-approved nonadmission of separate AAU/industrial suspension population; preserve all competing assertions and older inclusion; no fabricated individual candidate or varsity total.",
+          "identified_competitive_rows": 0,
+          "original_candidate_game_ids": [],
+          "original_candidates_sha256": "1ff4b8419905f5a3e145d1646be50c8f7eb548ca1fea9f7132105486fb156fbf",
+          "owner_approval_member": "owner-eligibility-approval.json",
+          "owner_approval_sha256": "77c28c1f653fe8647f5ed7dde8e6ea60bba989f63f659b1f880d6238970dca41",
+          "owner_disposition": "https://github.com/pollackelliott/college-basketball-history/blob/f2639b0d0186f6a986f68a68364f0750c9b0e98a/research/wichita-state/stage1-working-checkpoint-0004.json",
+          "recognized_varsity_eligibility_established": false,
+          "remaining_actionable_leads": [],
+          "season": "1933-34",
+          "source_assertions": [
+            {
+              "authority": "target institutional results",
+              "literal_excerpt": "NCA Suspension; 20-13 record vs. AAU & industrial league teams",
+              "member_sha256": "4e6bf16c63600b03194820f43908ccce4d3928dd679843f652eb9775ee565362",
+              "source_citation": "2026-27 Wichita State MBB Fact Book, p.183",
+              "source_member": "evidence/factbook-page-183.txt"
+            },
+            {
+              "authority": "target institutional annual record",
+              "literal_excerpt": "Team suspended by North Central Association; 20-13 vs. AAU/Industrial Teams",
+              "member_sha256": "38c04651a02a83f4898a4656fd2a00acb993906a2b9ee8c41e256abca978a85f",
+              "source_citation": "2026-27 Wichita State MBB Fact Book, p.81",
+              "source_member": "evidence/factbook-page-081.txt"
+            },
+            {
+              "authority": "target institutional history narrative",
+              "literal_excerpt": "in 1934, Shocker basketball still compiled a 14-10 record.",
+              "member_sha256": "c075762a73c44856c5ba0584555f71492471e0b61d20dea31c7523d0b9c71fb4",
+              "source_citation": "2026-27 Wichita State MBB Fact Book, p.68",
+              "source_member": "evidence/factbook-page-068.txt"
+            },
+            {
+              "authority": "target institutional history narrative",
+              "literal_excerpt": "by the student body, and the Shockers compiled a 5-3 record.",
+              "member_sha256": "c075762a73c44856c5ba0584555f71492471e0b61d20dea31c7523d0b9c71fb4",
+              "source_citation": "2026-27 Wichita State MBB Fact Book, p.68",
+              "source_member": "evidence/factbook-page-068.txt"
+            },
+            {
+              "authority": "preserved research evidence",
+              "literal_excerpt": "1981–82 guide p.49 includes 20–13 in year-by-year totals",
+              "member_sha256": "8591c79337d57690e529159a6878e3d181df08a82061cf2bbfd9c5be1b9c7f53",
+              "source_citation": "1981–82 and 1985–86 Wichita State media guides; preserved residual",
+              "source_member": "evidence/remaining-initial-residuals.json"
+            }
+          ]
+        }
+      ]
     }
   ],
   "schema_version": 1
