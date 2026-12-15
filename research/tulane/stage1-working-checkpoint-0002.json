@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE1",
+  "checkpoint_sequence": 2,
+  "stage1_complete": false,
+  "status": "CANDIDATE_BASELINE_SERIALIZED_LOCAL_ARTIFACT",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "parent_checkpoint_commit": "deff91b2e660f3ee8dabe8500e7a1fa4278ceb96",
+  "original_source_sha256": "1fb763d68a41e9fdd52f1cb8b31f2559b5606e433c1c5e57768d3a71405d80db",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "artifact": {
+    "filename": "tulane-stage1-checkpoint-0002.zip",
+    "conversation_file_id": "file_000000007da08212bb8fd8776c57862f",
+    "sha256": "c69be3b6dc82dbdf053587e744d3ef0978740c9b36a54d41e126da7d9f1da538",
+    "bytes": 145212,
+    "manifest_sha256": "0bd9bcf6fb2dcd338d9292fdffcfa329c9f2106d31b3950cf2728790ced6b9e3",
+    "ledger_sha256": "21c94adb3f2e36cb7b88739c1cfe5e6e82a933126375384ee093a82767a0ba77",
+    "transport": "Conversation artifact; exact ZIP bytes not yet stored in GitHub. Connector does not accept local artifact file references for Git blobs; local git network unavailable.",
+    "manifest_member_hash_check": "PASS_LOCAL_ONLY"
+  },
+  "source_heading_games": 2732,
+  "candidate_rows": 2729,
+  "candidate_printed_wins": 1328,
+  "candidate_printed_losses": 1401,
+  "accepted_games": null,
+  "source_accounting_residuals": [
+    {
+      "season": "1914-15",
+      "heading": "2-3",
+      "rows": "0-2",
+      "source_note": "Information for remaining three games not available."
+    },
+    {
+      "season": "1946-47",
+      "heading": "22-9",
+      "rows": "23-9"
+    },
+    {
+      "season": "2009-10",
+      "heading": "8-22",
+      "rows": "8-21"
+    }
+  ],
+  "same_date_review": [
+    {
+      "season": "1918-19",
+      "date": "1919-02-28"
+    },
+    {
+      "season": "1937-38",
+      "date": "1938-03-03"
+    },
+    {
+      "season": "1948-49",
+      "date": "1949-03-05"
+    }
+  ],
+  "raw_score_order_residuals": 205,
+  "provisional_game_type_counts": {
+    "REGULAR_SEASON": 2601,
+    "POSTSEASON": 33,
+    "CONFERENCE_TOURNAMENT": 76,
+    "NIT": 13,
+    "NCAA_TOURNAMENT": 6
+  },
+  "next_bounded_operation": "Authenticate exact original checkpoint ZIP, resolve source-accounting and same-date populations against institutional evidence, verify score orientation and provisional postseason markers, preserve accepted corrections before permanent Stage 1 closeout. Do not repeat extraction if ZIP available.",
+  "limitations": [
+    "No game-level admission or permanent independent closeout yet.",
+    "GitHub receipt only, not remote full-artifact storage or a permanent validator PASS.",
+    "No protected-main mutation or Implementation dispatch."
+  ]
+}
