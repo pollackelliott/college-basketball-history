@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0029",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "23a1d1ab9f3864d489029976b2d5d72b6dd05e81",
+  "parent_checkpoint_sha256": "5e996dda148dc655f076ac85ce06f5933a896c38a364f7247b8457ff8f9329f7",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1177,
+  "researched_unresolved_home_venue": 122,
+  "historical_building_review": 162,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 17,
+  "assignment_modes": {
+    "washburn_exact_reciprocal_terminal": 10,
+    "drake_exact_reciprocal_terminal": 7
+  },
+  "new_series_discrepancy_holds": 7,
+  "ledger_sha256": "d1071e797f4bed448f0a9414fe8199feb3b73b55c68ffe5bdb4416c1e45bf140",
+  "material_findings": [
+    "Washburn and Drake official reciprocal historical series corroborate 17 exact date/reversed-score Wichita HOME entries but supply no physical building. All 17 have no agreeing project venue evidence and retain supported Wichita KS locality. Seven nonmatching Washburn entries remain active; no original facts changed.",
+    "Bounded targeted newspaper/archive discovery supplied no decisive building evidence; actual archival issues not inspected. No blanket campus or Forum default inferred."
+  ],
+  "verification": "Working structural PASS: exact predecessor hash, 18 predecessor manifest entries and CRC verified, 3005 unique IDs; exactly 17 authorized HOME-only status/provenance deltas, every non-Stage3A2 field unchanged, all existing authoring, project evidence and other-stage queues retained byte-for-byte. New ZIP CRC and all 20 manifested members verified. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0029.zip",
+    "sha256": "ea3da5e6bda7a7e0ecf193b9915af7b2abcf55ff25f9b27703b993adacb7e97b",
+    "bytes": 65957701,
+    "manifested_members": 20,
+    "file_id": "file_00000000bad48212a81eae113414fdfa",
+    "library_file_id": "libfile_eb8d4143e27c8191987f293c46fb5759"
+  },
+  "next": "Converge remaining 162 historical games under bounded coherent source families; preserve 122 researched unknowns, 1177 supported buildings and held discrepancies. Card review and independent closeout remain. No Stage 3A-3 or main mutation."
+}
