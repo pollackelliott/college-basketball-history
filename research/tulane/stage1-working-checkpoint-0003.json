@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE1",
+  "checkpoint_sequence": 3,
+  "stage1_complete": false,
+  "status": "CANDIDATE_RECONCILIATION_IN_PROGRESS",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "parent_checkpoint_commit": "b0e57607e146ce50d232cb2a32859bb5e7bf8173",
+  "parent_checkpoint_sha256": "c69be3b6dc82dbdf053587e744d3ef0978740c9b36a54d41e126da7d9f1da538",
+  "artifact": {
+    "filename": "tulane-stage1-checkpoint-0003.zip",
+    "conversation_file_id": "file_00000000e1c0821282948a35ccb333a6",
+    "sha256": "c75cf6d5e9f5b10a3773f6d73a029fe653d722fbb15ccfd4589496f9a4cdf4ce",
+    "bytes": 158741,
+    "manifest_sha256": "fe0210a09f7f0924e0c7e11f5a912432ca914d472ec8dc8fa3f04024971767b0",
+    "ledger_sha256": "0c84fb3c1c862cc26a2ef95b55f8221959d59b9d67df69373bb4aa5eedc17d0d",
+    "transport": "Conversation artifact; GitHub receipt only",
+    "local_verification": "PASS: parent SHA-256, manifest population/hashes, ZIP integrity, prior IDs and all prior nonscore fields unchanged, 2730 unique IDs."
+  },
+  "candidate_rows": 2730,
+  "candidate_wins": 1328,
+  "candidate_losses": 1402,
+  "accepted_games": null,
+  "score_order_resolved": 187,
+  "score_order_remaining": 18,
+  "source_accounting_remaining": [
+    "1914-15",
+    "1946-47"
+  ],
+  "same_date_groups_remaining": 3,
+  "added_game": {
+    "id": "tulane-r2730",
+    "date": "2010-01-27",
+    "opponent": "UTEP",
+    "result": "L",
+    "team_score": 71,
+    "opponent_score": 84,
+    "source": "Record book PDF page 49 column 2; https://tulanegreenwave.com/news/2010/1/27/Green_Wave_s_Strong_Second_Half_Not_Enough_in_84_71_Loss_at_UTEP"
+  },
+  "next_bounded_operation": "Resolve held source-accounting seasons and same-date groups; finish 18 remaining score conflicts and verify game-type mapping before independent Stage 1 closeout. No repeat extraction.",
+  "limitations": [
+    "No permanent acceptance yet; no global data mutation.",
+    "1946-47 detailed 23-9 versus institutional 22-9 retained; no specific exclusion supported.",
+    "Actual ZIP not transported to GitHub."
+  ]
+}
