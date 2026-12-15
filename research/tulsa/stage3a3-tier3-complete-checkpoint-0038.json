@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0038",
+  "stage": "STAGE_3A3",
+  "status": "IN_PROGRESS_TIER3_COMPLETE",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "parent_commit": "dda2f60e13aeecb84f3919c47f291a2466812541",
+  "parent_checkpoint_sha256": "d1bd421babfd9e9649c90b2948a0c933341ca036749f3a178a981ad983c5b9c1",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "regular_season_neutral": 179,
+  "tier1_complete_preserved": 57,
+  "tier2": {
+    "status": "COMPLETE",
+    "exact_buildings_resolved": 37,
+    "terminal_modern_building_debt": 5
+  },
+  "tier3": {
+    "status": "COMPLETE",
+    "exact_buildings_resolved": 2,
+    "remaining": 0,
+    "findings": [
+      {
+        "research_game_id": "TULSA-S1-2001-007",
+        "venue": "Compaq Center",
+        "city": "Houston",
+        "state": "TX",
+        "source": "https://12thman.com/news/2003/12/26/aggies-renew-old-rivalry-against-cougars"
+      },
+      {
+        "research_game_id": "TULSA-S1-2025-011",
+        "venue": "Comerica Center",
+        "city": "Frisco",
+        "state": "TX",
+        "source": "https://tulsahurricane.com/sports/mens-basketball/stats/2025/new-mexico-st-/boxscore/16068",
+        "corroboration": "https://nmstatesports.com/news/2025/12/13/mens-basketball-slow-start-hurts-nm-state-as-they-fall-to-tulsa.aspx"
+      }
+    ]
+  },
+  "neutral_downstream_complete": 96,
+  "neutral_dispositioned": 101,
+  "remaining_modern": 0,
+  "remaining_historical": 78,
+  "artifact": {
+    "filename": "tulsa-stage3a3-tier3-complete-0038.zip",
+    "sha256": "d73f8e6eb0b0bf71e3b1807830c3a0981522ab8a8f0ee056abb2b9ff28d4b6a7",
+    "bytes": 15099474,
+    "manifest_members": 29,
+    "ledger_sha256": "0149813a870a09bdb49b4c1def3bae3341360040e5ff48510e66abb005c939b1",
+    "status_sha256": "28db183fc667fee539ea07b329c519d7d22010d593d51401756e3d90f5923b39",
+    "queue_sha256": "e00f006dbbc7c3670b6d1b0a70aa8dac478da154dc5497fc2a4bd6abd74b70fa",
+    "evidence_sha256": "1e0582ae66c30013ae4e2af05e1b9056c02dcc5026e103e33472c63dc8de4d2e",
+    "source_file_id": "file_00000000dc308212bba517615a33f44b",
+    "library_file_id": "libfile_978c5486df6c8191a35c36fdee12f9b6",
+    "file_id": "file_0000000017b48212b6f4417396ce18f4"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "22c3f4ccd891ba2d2c856d80c95387c0598a151f9596ffe677a1dff5f051a823",
+    "changed_rows": 2,
+    "unchanged_rows": 2830,
+    "unchanged_non_neutral_rows": 2653,
+    "authoring_members_preserved": 5,
+    "defects": []
+  },
+  "limits": "Structural verification only, Library upload succeeded without roundtrip. No registry or protected-main mutation; five prior modern partials unchanged. Venue source-era labels preserved pending downstream normal identity handling.",
+  "next": "Tier 4: historical regular-season neutral location enrichment, 78 rows, bounded systematic source pass and maximum 25 independent row adjudications per turn. Existing Stage 3A-3 authority persists."
+}
