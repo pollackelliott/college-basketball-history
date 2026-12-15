@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0043",
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS_CONFERENCE_HAN_TRANCHE",
+  "stage3a_complete": true,
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "parent_commit": "b4f1c52734268ff3579e6ba42eec5d37057703c2",
+  "parent_checkpoint_sha256": "758a1d87a3a249bea4f615d88fea0e4e87ef6f18a7b4e878d3987f06fee55752",
+  "protected_main_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "competitive_games": 2832,
+  "postseason_games": 160,
+  "conference_exact_venues": 96,
+  "conference_han_census": {
+    "AWAY": 11,
+    "HOME": 5,
+    "NEUTRAL": 7,
+    "UNKNOWN": 74
+  },
+  "conference_han_new_resolved": 8,
+  "conference_1977_locality_confirmed": "Amarillo, TX",
+  "conference_1977_exact_building_unconfirmed": true,
+  "postseason_site_remaining": 64,
+  "artifact": {
+    "filename": "tulsa-stage3b-conference-han-0043.zip",
+    "sha256": "883c4a4c5ccf18363f904e5aeb3f1df118d7b759d676c2ec35b4bb42e44c0907",
+    "bytes": 16046357,
+    "manifest_members": 54,
+    "ledger_sha256": "d63bd37eb0e5c452ea821d2288f191564397d576e351b7f61650a8e59d6e432b",
+    "status_sha256": "6d85a9791a486e315a5e5a62a9b99c876927c20c632d1fc65a9fb077934b373c",
+    "queue_sha256": "b8bcb31f16f6168daf26e7c9e66d44b75ce9161d7a36aaf0b1ca6f4d1037fbef",
+    "han_queue_sha256": "f4ad59dc099bb9223a485aec0a9b9c2e457d761ee7a3decc6d36338b34650a9f",
+    "evidence_sha256": "ed1515e3de3d9af4c7516d6cdfb6bd94951de855dffea9cf2a841b354fe904ca",
+    "source_file_id": "file_000000001adc8212b9cb9e686b2d004d",
+    "library_file_id": "libfile_71ee561bb9ec819196f2bfba353a598a",
+    "file_id": "file_00000000926c82128dd4b81548b73b9e"
+  },
+  "verification": {
+    "status": "PASS_STRUCTURAL_WRITE_THROUGH",
+    "report_sha256": "35edb2d11bcfc6c704d7717923d9f8d48c1f37bd2076767e2f580920a7084c33",
+    "changed_rows": 9,
+    "unchanged_rows": 2823,
+    "unchanged_regular_season_rows": 2672,
+    "authoring_members_byte_preserved": 5,
+    "defects": []
+  },
+  "limits": "PDF screenshot requests inaccessible for WTAMU and MVC; extracted tables inspected. Some direct schedule URL responses returned wrong institutions and were rejected; exact Tulsa search results used only when matched. 1977 locality independently corroborated; exact building not assigned. Library upload without roundtrip; no protected-main mutation. Permanent Stage 4 preflight outstanding.",
+  "next": "Continue exact conference H/A/N queue and postseason venue families; preserve exact 1977 building uncertainty and shared-reference scope exception."
+}
