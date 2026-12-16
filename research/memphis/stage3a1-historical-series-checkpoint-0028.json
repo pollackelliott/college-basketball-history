@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 28,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "a6067612055de89be007bb9ac1fafd6f0d0cf135",
+  "parent_checkpoint_commit": "e4a9ed536c5266472bee906faeda19d4362941f1",
+  "parent_checkpoint_sha256": "ddf3713c9cdd495d43505b04cc97f5eaeed421e64e9cbb7f8441634b9ef23ba5",
+  "artifact": {
+    "filename": "memphis-stage3a1-historical-series-0028.zip",
+    "size": 15696055,
+    "sha256": "c63b772432368c8bd559706945a3f616fe0317da3df72e695b79039cc15cf56c",
+    "manifest_sha256": "ab711e05adcc50cd53fbc7d1ac3737d4c6b05bc4b1c371c7fbf59d69727a2760",
+    "manifested_members": 19,
+    "ledger_sha256": "da2fa14e6c0d1443304f7db3439a574796f04c5b345df65c6ba6fe4dcaf03202",
+    "unknown_queue_sha256": "61fcaa8d900c840f033a1f4447ff7c598e4625f1762ef2d8d8ffdb9ac4dcc13f",
+    "evidence_sha256": "736158c3ffdfa558c1f94edf14a6b3b32a8f72fc3e7a0ad4c4771d7efdc49317"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1238,
+      "OPPONENT_HOME": 982,
+      "NEUTRAL": 134,
+      "UNKNOWN": 177
+    },
+    "resolved_this_checkpoint": 17,
+    "remaining_series_conflicts": 3,
+    "new_reciprocal_conflicts": 4
+  },
+  "limitations": "Eight exact Delta State reciprocal rows; nine exact ordinary non-event Memphis schedule rows using institutional notation context. Four Delta State date/score discrepancies held; Rhodes and Union historical indexes lacked exact site rows, not terminalized. No established site or non-site changes. Local archive readback verified.",
+  "next_operation": "Continue remaining coherent classes and bounded conflict adjudication."
+}
