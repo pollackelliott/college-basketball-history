@@ -1,0 +1,19 @@
+{
+  "approved_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "authority_statement": "Exact connector-owned merge packet after fresh Owner Gate 2 approval. The school Implementation lane may merge only this PR at this exact head with a two-parent merge commit while protected main remains at approved_main_sha, then submit only the bound Production-proof request. No other merge or release authority is granted.",
+  "base_branch": "main",
+  "gate2_request_id": "boise-state-expansion-release-gate2-0001",
+  "kind": "REMOTE_IMPLEMENTATION_GATE2_MERGE_PACKET",
+  "merge_method": "merge",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "1027d220093d1601fb7ebb38a83bf44dc45840e0",
+  "pr_number": 851,
+  "preview_deployment_id": 8608915612,
+  "preview_url": "https://college-basketball-history-3uepx4e0m-elliott-pollacks-projects.vercel.app",
+  "production_proof": false,
+  "production_request_id": "boise-state-expansion-release-production-0001",
+  "schema_version": 1,
+  "school_key": "boise-state",
+  "target_branch": "data/boise-state-onboarding"
+}
