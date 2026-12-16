@@ -1,0 +1,39 @@
+{
+  "checkpoint": "0058",
+  "status": "COMPLETE",
+  "parent_commit": "78c3ddc47784eedad6c5e37c2b42077beb23a164",
+  "protected_main": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "research_base": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "artifact": {
+    "filename": "tulsa-stage3b-complete-0058.zip",
+    "sha256": "4383020e93a85e0d0001008ed85e8cae0246dd4f184c6347b900f0e58bebeb27",
+    "size": 34568392,
+    "manifested_members": 126
+  },
+  "ledger_sha256": "b60e49142b84bf4a0d9b7dd553772a76fe960b89df0119d92a760cd2264b80b9",
+  "qa_sha256": "69a0f5935ae725876f2e84dd68386871c91f7055ec81d187249a0ac24f931026",
+  "games": 2832,
+  "postseason_exact_venues": 160,
+  "venue_assignments": 1538,
+  "venue_rows": 137,
+  "venue_groups": 94,
+  "prior_corrections_preserved": 5,
+  "preflight": {
+    "status": "PASS",
+    "defects": 0,
+    "runtime_artifact": 16928044867
+  },
+  "independent_verification": {
+    "status": "PASS",
+    "method": "Separate fresh extraction of authenticated exact-main runtime; permanent preflight, independent manifest and ledger comparison, authoring continuity and venue consistency checks. No Stage 4 author command.",
+    "report_sha256": "e07e9b16723afacf2666d1b06774ecd9d199d4a00a861017fcdc3294139ae40a",
+    "preflight_sha256": "3ca59e1e4712e2fa0459b1b368eea3a153ab1dd12cb594912fab25fd1971dce0",
+    "summary_refresh_changed_rows": 0
+  },
+  "representation_only_changes": "160 accepted postseason physical venue keys serialized; nine exact neutral game relationships authored in place of incomplete neutral summary, without changing approved home relationships; stale summaries refreshed.",
+  "historical_research_complete": true,
+  "stage3b_complete": true,
+  "stage4_started": false,
+  "protected_main_mutation": false,
+  "next": "STOP at Stage 4 owner authorization."
+}
