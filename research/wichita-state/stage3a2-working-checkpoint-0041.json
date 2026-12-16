@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0041",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "4ff689572f4ddf32ee934c35b69af817f8df342d",
+  "parent_checkpoint_sha256": "0db6ea9db88a8e9c303021e6bd70ddc2678bd12d8db27ee1e490c0d3b773c583",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 202,
+  "historical_building_review": 79,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 6,
+  "assignment_modes": {
+    "pittsburg_bounded_terminal": 3,
+    "sterling_bounded_terminal": 3
+  },
+  "ledger_sha256": "14b792f6ea2fca4873caa299e1847719ec60c98d2844b91062b7f1f360e70b96",
+  "material_findings": [
+    "Three Sterling and three Pittsburg exact target institutional dates/scores/Wichita agree with older guide pp101–104 screenshots; no building. Feb 4 1936 also reciprocal. Sterling July 2009 archive notice p1 screenshot confirms yearbook holdings and 1922–29 student-newspaper gap as of that date. Exact holdings uninspected. Three Pittsburg athletics yearbook direct downloads inaccessible; no archive exhaustion claim.",
+    "Feb 3 1936 Pittsburg reciprocal score conflict and three Southwestern older-guide score conflicts held, exact IDs in artifact. Southwestern 1921, 1925, 1939 yearbooks listed but uninspected. All earlier holds unchanged."
+  ],
+  "verification": "Working structural PASS: predecessor ZIP SHA, CRC, 44 manifested hashes/lengths; 3005 unique IDs, all non-stage3a2 fields unchanged; exactly six HOME-only status/provenance deltas; successor 47 member hashes/lengths, CRC, exact embedded parent and ledger reread verified. Initial local assertion used semantic site label rather than actual HOME token; corrected to existing schema before any write. Not independent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0041.zip",
+    "sha256": "14202f061414aa682ac9ea8abe0e62f9b0690aef75d27a67af0b33def062c0d2",
+    "bytes": 72038489,
+    "manifested_members": 47,
+    "file_id": "file_0000000037748212837c789116f8fdd7",
+    "library_file_id": "libfile_3b18cea4cccc8191829c9acf148ac638"
+  },
+  "next": "Converge 79 active cases; preserve all earlier and four new holds. Southwestern specific yearbook leads active. No repeated inaccessible downloads. Card and independent closeout outstanding."
+}
