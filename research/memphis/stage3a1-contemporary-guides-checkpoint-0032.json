@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 32,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "b5daea48d308ebd8970054a31ff4e4bca310464f",
+  "parent_checkpoint_sha256": "54509dc545c53c88116ef230b1b4c2e47bb9edabfa558d38bd2aae5dc9e0d713",
+  "artifact": {
+    "filename": "memphis-stage3a1-contemporary-guides-0032.zip",
+    "size": 17900082,
+    "sha256": "8939617be05993c75dda719b7f6405e818dfebaae6521f612ea277343affe5ec",
+    "manifest_sha256": "f7be972e9af46609bb9a627bbefb9fdbc7d4a282372ecae7242b77c1d9276805",
+    "manifested_members": 27,
+    "ledger_sha256": "5275460aa4c4e2034b11b620594f2a001208429155eb6c2271dcc44f2310c8a8",
+    "unknown_queue_sha256": "45598ff2c35157fe3cd1deb1a82f054698e80e09a3dca294a485a56f9db6b2e6",
+    "evidence_sha256": "86288dd44011b0bd27d9ece86779f20af422e0bcba875e5f161c9435b58ac39d"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1289,
+      "OPPONENT_HOME": 986,
+      "NEUTRAL": 137,
+      "UNKNOWN": 119
+    },
+    "resolved_this_checkpoint": 9
+  },
+  "limitations": "Five explicit retrospective H codes, two campus schedule matches with retrospective scores, one exact Loyola target-side series corroborated by contemporary schedule and result, one Centenary home schedule match. Loyola reciprocal date conflict remains isolated. All-College Oklahoma City and NYU Madison Square Garden site types held; Arkansas Tech Senior Bowl case held. All prior evidence and non-site fields unchanged. Local archive validation passed; permanent closeout and independent proof pending.",
+  "next_operation": "Converge remaining bounded historical classes, modern tournament/series exceptions and isolated conflicts; permanent Stage 3A-1 closeout then independent proof."
+}
