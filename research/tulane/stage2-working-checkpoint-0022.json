@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 22,
+  "stage": "STAGE2",
+  "stage2_complete": false,
+  "status": "MATERIAL_STAGE1_UNIVERSE_CONTRADICTION_OWNER_DISPOSITION_REQUIRED",
+  "parent_checkpoint_commit": "0b82d95e7a5a2cdffe33c09e7a2395fbeb4c277d",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "agents_blob": "4e701ed59ea0acfd9469a1f5d3bdd7162502c67b",
+  "controlling_stage1_contract_blob": "3fa74e9ee23e07206c2dc4c197299a7d3c0c174f",
+  "convergence_policy_blob": "91e4e72b4125728100ce721da4fef993f149a4b2",
+  "unchanged_checkpoint_artifact": {
+    "filename": "tulane-stage2-checkpoint-0021.zip",
+    "sha256": "0275d283a867d3eda932b3b39fd4b5ba6fa803446f2421b04e322b19605f614e",
+    "manifest_sha256": "182142ca4a4a8c14741f9d4af0b59da94d423288d3a77ead346ea443dc8f7558",
+    "ledger_sha256": "499424b3a9f670e596400b7de90fd95501f8978da76afb9de0fa46e55a569c96",
+    "library_file_id": "libfile_8ad83e31f1248191a81631e28161a3b3",
+    "verification": "Recomputed original ZIP, all 20 manifested members, exact independently materialized Library copy equality, 2729 unique IDs; unchanged 1327 W/1402 L."
+  },
+  "game_population": {
+    "identified": 2729,
+    "wins": 1327,
+    "losses": 1402,
+    "unidentified_source_acknowledged": 3,
+    "mapped_candidate_games": 2715,
+    "unmapped_games": 14,
+    "unmapped_groups": 9
+  },
+  "material_discrepancy": {
+    "id": "TULANE-1920-02-17-SAMFORD-RECIPROCAL-ONLY",
+    "candidate": {
+      "season": "1919-20",
+      "game_date": "1920-02-17",
+      "opponent_literal": "Tulane (Samford source); Howard College institutional identity",
+      "candidate_opponent_key": "samford",
+      "team_score": 19,
+      "opponent_score": 13,
+      "result": "W",
+      "reciprocal_site_token": "H-BAC",
+      "admission_status": "NOT_ADMITTED_OWNER_DISPOSITION_REQUIRED"
+    },
+    "sources": [
+      {
+        "institution": "Samford",
+        "title": "2023-24 Men's Basketball Fact Book",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/samford.sidearmsports.com/documents/2023/11/4/2023-24_MBB_Fact_Book--Full.pdf",
+        "location": "Historical Results, 1919-20 Chester Dillon (3-10); all-time series printed p47",
+        "literal_row": "2/17 | Tulane | H-BAC | L | 13 | 19",
+        "inspection": "Extracted PDF text inspected; page screenshot attempts unavailable."
+      },
+      {
+        "institution": "Samford",
+        "title": "2017-18 MBB Fact Book",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/samford.sidearmsports.com/documents/2017/12/15/2017_18_MBB_Fact_Book.pdf#page=49",
+        "literal_row": "2/17 | Tulane | H-BAC | L | 13 | 19",
+        "inspection": "Indexed extracted text; same institutional record tradition, not independent contemporary corroboration."
+      },
+      {
+        "institution": "Samford",
+        "title": "2025 Tulane game notes",
+        "url": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/samford.sidearmsports.com/documents/2025/11/2/1_Tulane.pdf#page=4",
+        "assertion": "First meeting 19-13 L (1919-20); previously inspected screenshot."
+      },
+      {
+        "institution": "Tulane",
+        "title": "2026 record book",
+        "pdf_sha256": "1fb763d68a41e9fdd52f1cb8b31f2559b5606e433c1c5e57768d3a71405d80db",
+        "location": "PDF p27 printed p99",
+        "assertion": "1919-20 (5-9); 14 extracted rows, 5 W and 9 L; no 2/17 Howard game."
+      }
+    ],
+    "adjacent_accepted_rows": [
+      {
+        "id": "tulane-r0141",
+        "date": "1920-02-16",
+        "opponent": "at Meridian",
+        "score": "29-24"
+      },
+      {
+        "id": "tulane-r0142",
+        "date": "1920-02-18",
+        "opponent": "YMHA",
+        "score": "17-21"
+      }
+    ],
+    "archival_retrieval": [
+      {
+        "url": "https://www.loc.gov/resource/sn85038485/1920-02-18/ed-1/?st=text",
+        "status": "UNINSPECTED_ACCESS_FAILURE"
+      },
+      {
+        "url": "https://www.loc.gov/resource/sn85038485/1920-02-19/ed-1/?st=text",
+        "status": "UNINSPECTED_ACCESS_FAILURE"
+      }
+    ],
+    "proposed_effect_if_admitted": {
+      "identified_games": 2730,
+      "wins": 1328,
+      "losses": 1402,
+      "season_record": "6-9",
+      "unidentified_1914_15_games": 3
+    },
+    "recommendation": "Authorize narrowly bounded Stage 1 supersession for reciprocal-only 1920-02-17 Howard College game, retain Tulane institutional 5-9 as separate literal source accounting; confirm inclusion eligibility, exact evidence, preserve immutable predecessor, rederive season and cumulative counts, independent Stage 1 closeout before resuming Stage 2. If owner declines admission, require explicit supported alternative disposition under Stage 1 policy, not silent exclusion."
+  },
+  "residual_identity_note": "Nine remaining groups/14 games reviewed; no new sufficiently specific identity evidence in targeted public searches. No additional mapping assigned. Westminster and Kentucky State remain ambiguous; named military labels not forced to an exact base.",
+  "mutation": "Receipt only; no historical fields, artifact bytes, or protected-main changes. Retain exact parent ZIP rather than duplicate its unchanged payload.",
+  "next_owner_action": "CONTROL_CENTER_OR_OWNER_EXPLICIT_BOUNDED_STAGE1_DISPOSITION"
+}
