@@ -1,0 +1,108 @@
+{
+  "apply_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "apply_request_id": "boise-state-expansion-stage2-apply-0001",
+  "approved_plan_hash": "2bea16b2e43b16bd4196b5c6401473c89874866d2c6d8102ebd2a29f63641272",
+  "changed_path_count": 11,
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_READINESS",
+  "owner_gate_2": false,
+  "permanent_release_gates": "PASS",
+  "pr_created": false,
+  "presentation_dual_boundary": {
+    "approved_plan_hash": "2bea16b2e43b16bd4196b5c6401473c89874866d2c6d8102ebd2a29f63641272",
+    "direct_card_renderer_proof": {
+      "after_sha256": {
+        "conference": "bd8e091c98665c6c6475493f1a8ae8f310089af501ce3f6e4170e375511f51ca",
+        "home": "6692df5fe68819ca9112bbbe84cc0fb60fdfbaf70b506e09bf412e3408bb4cc0"
+      },
+      "before_sha256": {
+        "conference": "bd8e091c98665c6c6475493f1a8ae8f310089af501ce3f6e4170e375511f51ca",
+        "home": "2f17e6c3af9f46245d9efb1241403d9b5d69383fa1f38ac8035a1fa87cc37e86"
+      },
+      "changed_cards": [
+        "home"
+      ],
+      "data_mutation": "NONE",
+      "final_home_rows": [
+        [
+          "VEN-000974",
+          "Bronco Gym",
+          "1956–1982",
+          1956,
+          false
+        ],
+        [
+          "VEN-000061",
+          "ExtraMile Arena",
+          "1982–Present",
+          1982,
+          true
+        ]
+      ],
+      "games": 1924,
+      "inherited_projection": {
+        "baseline_games": 1670,
+        "baseline_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+        "inherited_rows": 2,
+        "sealed_games": 1924,
+        "supplemental_rows": 1
+      },
+      "school_key": "boise-state",
+      "status": "PASS"
+    },
+    "full_rehearsal_changed_paths": [
+      "data/canonical/games.csv",
+      "data/evidence/game-assertions-0002.csv",
+      "data/reconciliation/discrepancies.csv",
+      "data/reconciliation/onboarding-decisions/boise-state-2bea16b2e43b.json",
+      "data/reference/historical-season-coverage.csv",
+      "site/data/manifest.json",
+      "site/data/primary-home-history.json",
+      "site/data/programs.json",
+      "site/data/teams/boise-state.json",
+      "site/data/teams/gonzaga.json",
+      "site/index.html"
+    ],
+    "kind": "REMOTE_IMPLEMENTATION_PRESENTATION_DUAL_RELEASE_BOUNDARY_V1",
+    "original_apply_base_sha": "977adb996652614269498a8b3f650d720417a159",
+    "original_apply_path_hash_equivalence": "PASS",
+    "original_manifest_modified": false,
+    "original_release_changed_path_count": 10,
+    "original_release_changed_paths": [
+      "data/canonical/games.csv",
+      "data/evidence/game-assertions-0002.csv",
+      "data/reconciliation/discrepancies.csv",
+      "data/reconciliation/onboarding-decisions/boise-state-2bea16b2e43b.json",
+      "data/reference/historical-season-coverage.csv",
+      "site/data/manifest.json",
+      "site/data/primary-home-history.json",
+      "site/data/programs.json",
+      "site/data/teams/boise-state.json",
+      "site/data/teams/gonzaga.json"
+    ],
+    "original_sealed_sha": "2dc731cfc9f9e75ef78cca6dc35dfb6d9ffd6bae",
+    "original_sealed_tree_sha": "54be86792b77b5c89622973c4581420f3c75a0c3",
+    "owner_gate_2_approved": false,
+    "presentation_accepted_site_blob_sha": "6e74bf19678820f4b51e317dd007798ce1b9c63b",
+    "presentation_changed_paths": [
+      "site/index.html"
+    ],
+    "presentation_site_sha256": "6862ce8ad674beb321ac0b7e29d75773c549d71bc67d6bd2e0b44e3941da993c",
+    "presentation_source_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+    "presentation_successor_sha": "1027d220093d1601fb7ebb38a83bf44dc45840e0",
+    "presentation_successor_tree_sha": "8b9b91eafd0818e2be9e0a098b5aecc08c1e0e91",
+    "presentation_tree_equivalence": "PASS",
+    "school_key": "boise-state",
+    "tracked_basketball_mutation_after_seal": "NONE"
+  },
+  "preview_verified": false,
+  "protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "release_manifest_sha256": "5ab79d89bc5741b0be1c6077703b5bd0d8ee0bf62c690048e78aca6f0eb53d5e",
+  "school_key": "boise-state",
+  "status": "RELEASE_READINESS_PASS",
+  "successor_sha256": "07d9195febaebfe9515a575f7e04fad57b00b4ab139085d30fb679cc9cee2586",
+  "target_branch": "data/boise-state-onboarding",
+  "target_sha": "1027d220093d1601fb7ebb38a83bf44dc45840e0",
+  "tracked_mutation": "NONE",
+  "verification_sha256": "cb5ecda20627776c8699c60c05deafc960c457136dcadc7085862e6053e23875",
+  "writeahead_sha256": "419631c39dbfe80479642a6dc5090229389927b0ed2b5d8d7bb2c07087caae36"
+}
