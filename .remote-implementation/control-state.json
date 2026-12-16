@@ -1089,18 +1089,19 @@
     "texas-state-expansion-stage2-gate1-fill-0001",
     "texas-state-expansion-stage2-preseal-0001",
     "texas-state-expansion-stage2-seal-0001",
-    "texas-state-expansion-stage2-apply-0001"
+    "texas-state-expansion-stage2-apply-0001",
+    "texas-state-expansion-release-readiness-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "texas-state-expansion-release-readiness-0001",
+  "active_request_sha256": "1de0db2dcc3b92566aa676163dadbc77f44e8a7a9d14ec6f31c7d6bea2dc58bf",
+  "active_school_key": "texas-state",
+  "active_target_branch": "data/texas-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2176,8 +2177,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/texas-state/texas-state-expansion-stage2-apply-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "285a2be5389d875a7bfd076deebcf8b78a9605ac0120a205040200aff60c3d70"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49679616865",
+  "lock_acquisition_request_commit": "673077e56774144933766eb3dbfcaa9a78e9a033",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
