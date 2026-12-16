@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 10,
+  "stage": "STAGE_2",
+  "status": "PARTIAL_IDENTITY_RECONCILIATION",
+  "stage2_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "63ed405fe20fe2e2c1499b6251ec44bd68017f02",
+  "parent_checkpoint_sha256": "2ddbbf7239840b7d7372553eef1a87137c49402d0f4e47fbb559fe0dc5cb1186",
+  "artifact": {
+    "filename": "memphis-stage2-identity-reconciliation-0010.zip",
+    "sha256": "75d3dd2d2633ce881e45f7e5042476111243e0d75099165ad4b4a3661a56c111",
+    "size": 9651458,
+    "manifest_sha256": "a170a87480a7a5a582a64079f574296c6d6518c1a8fd736f43b4920711aa4587",
+    "ledger_sha256": "1702963865d39225280d6448f21ff1a82206f94fc1fd5a502d7ef76bb08a1dbb",
+    "map_sha256": "e2347640506ee262e62dbe089bab0fcfb74fc6e03974e26b59f7fbcb31698987",
+    "queue_sha256": "96d5f9e6672113ba37c357a6c7762ad63669b2fca6385ce3407d9934fd9a6de2",
+    "manifested_members": 58,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "games": 2774,
+    "resolved_games": 2125,
+    "remaining_games": 649,
+    "literal_labels": 854,
+    "resolved_literal_labels": 580,
+    "resolved_lexical_groups": 252,
+    "remaining_lexical_groups": 187,
+    "accepted_current_d1_keys": 235,
+    "published_alias_groups": 22,
+    "usf_series_games": 44,
+    "site_counts": {
+      "UNKNOWN": 1642,
+      "AWAY": 983,
+      "HOME": 138,
+      "NEUTRAL": 11
+    }
+  },
+  "limitations": "Registry display projection transcribed from authenticated immutable-base connector output, not complete registry bytes. Historical ambiguity and conflicting NON_D1 project keys remain in exact queue. No new site assignment or Stage 2 completion.",
+  "next_operation": "Resolve remaining current-program candidates and historical aliases, then bounded historical/non-D1 families; prepare final capsule and verify Stage 2. No Stage 3A-0 authorization."
+}
