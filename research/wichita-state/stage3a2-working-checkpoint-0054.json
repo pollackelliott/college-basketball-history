@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0054",
+  "status": "STAGE3A2_HISTORICAL_ACCOUNTING_COMPLETE_CLOSEOUT_PENDING",
+  "parent_commit": "1c3e1eb0510b463590650554c191302ee5109c48",
+  "parent_checkpoint_sha256": "1f13de68717d86f9cd98f4df0116e4853f43e7fdf19fa957504266aa7ec12055",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 281,
+  "historical_building_review": 0,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 2,
+  "assignment_modes": {
+    "uco_bounded_terminal": 2
+  },
+  "ledger_sha256": "79bc9637a48527d51b173ab44ec3b564b452437e8973d828882510529e6cfb9e",
+  "material_findings": [
+    "Two UCO games WICH-1928-29-001 and WICH-1945-46-020 bounded unresolved physical venue. Accepted HOME, Wichita KS, dates and scores independently corroborated across target institutional records previously inspected; no building supported. Distinct OHS catalog confirms 1929 yearbook holding, no actual volume inspected. Indexed alternate newspaper discovery yielded no exact game report. Prior temporary outage preserved; service restoration unverified, exact 1929/1946 Bronze Book and Vista pages uninspected. No archive exhaustion claim.",
+    "No game facts changed; all 1461 regular-season HOME rows now have supported city/state and either building or researched-unresolved status. Approved five-entry model and permanent preview byte-identical; visible documented-home labels await exact confirmation at existing substage boundary.",
+    "Permanent independent closeout and authoring chronology write-through outstanding; guessed Stage 3A-2 tool path returned 404, no claim of permanent closeout."
+  ],
+  "card_preview": {
+    "model_sha256": "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967",
+    "preview_sha256": "40bb81b3a500ec21871ab67bd36bab7c4f209a1278b5e9f80a73b6ee169e5b06",
+    "status": "UNCHANGED_PERMANENT_PREVIEW_0053"
+  },
+  "verification": "Working structural PASS: exact predecessor ZIP SHA, CRC and 81 manifested hashes/lengths; 3005 unique IDs; exact two HOME status/basis/evidence-ref deltas only; all 1461 HOME rows with locality, 1180 buildings and 281 unresolved; successor 84 manifested hashes/lengths, CRC, embedded predecessor byte equality, card bytes and ledger round-trip verified. Not independent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0054.zip",
+    "sha256": "221b4fabef9811199bd0eb57f0068162d5a1f7032e01dc7fe0a87ccc60775e5d",
+    "bytes": 79253013,
+    "manifested_members": 84,
+    "file_id": "file_00000000ff7c8212b16458bc65b8cf30",
+    "library_file_id": "libfile_aa7c7ca92f448191bd17b928547046a1"
+  },
+  "next": "Complete authoring chronology write-through and independent Stage 3A-2 closeout, confirm exact visible card at existing boundary, then stop for Stage 3A-3 authorization. No repeated archive searches."
+}
