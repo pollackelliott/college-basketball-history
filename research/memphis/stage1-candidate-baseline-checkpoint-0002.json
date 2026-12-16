@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 2,
+  "stage": "STAGE_1",
+  "status": "STAGE1_CANDIDATE_BASELINE_SERIALIZED",
+  "stage1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "parent_checkpoint_commit": "9f6bbc7afa9b2cc5e9d25e75511067b957c3c3ab",
+  "parent_checkpoint_sha256": "2797fc8a7c2fc9c997e353389ca3915fa942baa1bca69bc5a2121f39ffc9563b",
+  "accepted_top_level_scope": "1954-55+",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "artifact": {
+    "filename": "memphis-stage1-candidate-baseline-0002.zip",
+    "sha256": "cbdd8f513f0b0365022efe20a9a3713448ea3c4300cb29cfb962ae85f25844c0",
+    "size": 9109988,
+    "manifest_sha256": "3481b96603720b746fecc634d39c6694c79bcc2c41cfa66b4441d240074839d6",
+    "ledger_sha256": "fd2c499a0bc87b147fead7c3e19e0c5115bc3f8486cfd0c7f258e9ef0a1dfc81",
+    "census_sha256": "ca26cdf77553cd1beb39be35a080906d008a695abcc9cd0ece3539d6f46873ee",
+    "residuals_sha256": "7fee9a3893258b1ab1673a343e2c0a231a50b18410eacf165ce5dd31f047518a",
+    "transport": "Conversation downloadable ZIP; hash-bound receipt on GitHub"
+  },
+  "candidate_counts": {
+    "table_rows": 2773,
+    "pre_top_level": 580,
+    "top_level": 2193,
+    "source_note_pending": 1,
+    "unplayed_excluded": 1,
+    "wins": 1771,
+    "losses": 1001,
+    "ties": 1,
+    "season_headings": 106,
+    "active_seasons": 105,
+    "season_record_reconciliation": 15
+  },
+  "historical_status": "Candidate extraction only; source headings and game-type assignments remain provisional. No accepted correction or inferred exclusion. Source note NATTC and conflicting historical counts require review.",
+  "next_operation": "Reconcile season-accounting discrepancy families; exact result contradiction and source-note inclusion; verify postseason classifications. Stage 2 not authorized.",
+  "implementation_priority": "Boise State; no protected-main mutation authorized"
+}
