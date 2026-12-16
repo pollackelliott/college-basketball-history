@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0056",
+  "status": "STAGE3A2_COMPATIBILITY_REPAIR_PR_OPEN_MERGE_HELD",
+  "parent_commit": "513f0c341d242076025afb6145e196b9bc023055",
+  "protected_main_at_candidate": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 281,
+  "historical_building_review": 0,
+  "ledger_sha256": "79bc9637a48527d51b173ab44ec3b564b452437e8973d828882510529e6cfb9e",
+  "card_model_sha256": "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967",
+  "card_preview_sha256": "40bb81b3a500ec21871ab67bd36bab7c4f209a1278b5e9f80a73b6ee169e5b06",
+  "unchanged_artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0055.zip",
+    "sha256": "f5dfabb8819ff44f279009f2d095674a19e0da94c2f4499d10eb7167e21af6ae",
+    "manifested_members": 86,
+    "library_file_id": "libfile_20b585cc6d4881919db7f5a506b53235"
+  },
+  "repair": {
+    "pr": 848,
+    "url": "https://github.com/pollackelliott/college-basketball-history/pull/848",
+    "head": "04da657b678cf469cb77355fd589a99bcee49f1f",
+    "paths": [
+      "tools/home_chronology_contract.py",
+      "site/index.html",
+      "tests/test_home_chronology_contract.py"
+    ],
+    "scope": "Exact evidence-bound documented-home rows; strict-only, nonexclusive; primary-primary overlap rules unchanged. Candidate tests contain 0055-derived six-relationship population, model and preview SHA checks, negative scope/evidence/overlap tests and candidate desktop/mobile renderer with disposable IDs. No package, shared reference, generated data or main mutations.",
+    "ci": "First bounded PR-event observation returned no workflow runs yet; CI and candidate runtime execution NOT certified.",
+    "merge_hold": "Boise State verified safe boundary and explicit coordination release required; no merge authorized until release, exact-current-head CI and candidate rehearsal PASS."
+  },
+  "verification": "Reauthenticated 0055 ZIP exact digest, CRC and all 86 member hashes/lengths; source-register citations and model/preview hashes independently extracted. Candidate diff exactly three paths. No successor historical ZIP created; all historical authority remains exact 0055.",
+  "next": "Observe PR #848 required CI and candidate test results at bounded next action if needed; retain coordination hold. After release refresh, guarded merge, independent verification and permanent authoring closeout."
+}
