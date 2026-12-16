@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 21,
+  "stage": "STAGE_3A0",
+  "status": "COMPLETE",
+  "stage3a0_complete": true,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "aaf1e9dc0f72d8246a43801b0bf032ed197c8d6c",
+  "parent_checkpoint_sha256": "ab72f78d31e8686632d1f3a33667e6d8629561ae295b217815892f74a8802f83",
+  "artifact": {
+    "filename": "memphis-stage3a0-complete-0021.zip",
+    "size": 12176129,
+    "sha256": "0f70fbebb1ba9980094d9a456b2813d21923acc2bb281b0a2c0fcf57f916df1f",
+    "manifest_sha256": "f8d17be8131bbf19d37ea24cb35ea0f3ab38aaf3bf97b95e7217e5dc3b83fbed",
+    "permanent_manifest_sha256": "ea58710ea60543e4ceba40791f204ca68f27397fe2098231904db3196d5c5e76",
+    "verification_sha256": "d37f71daf2a5a32fa74350386b9e16c031aaef9f548b2222a0c2329250929088",
+    "manifested_members": 16,
+    "ledger_sha256": "d5b16b2883c574436891d7d8350cc4532b2860a8a3c6b6e72f998512f4c18def",
+    "opponent_capsule_sha256": "e80055a1bb2e76adbaf7006c196f3bbc2173a4e24bd8a054296d83944eb15623",
+    "unknown_queue_sha256": "26016ae466295a51a53112890216e6b509862b9f7e0d5d333ffd2464353a0648"
+  },
+  "execution": {
+    "permanent_tool": "tools/research_stage3a0.py",
+    "tool_git_blob": "17afe677c8a107935afb72f86b0eb0023f2ad76b",
+    "dependency_git_blob": "031da60fb09cda92e668e09b8a14f1a9ab2026d3",
+    "workflow_run_id": 49819904733,
+    "artifact_id": 17010621599,
+    "tool_artifact_sha256": "abdd412ddf2870c744e3aac900317ce41c5e6465e80ac1cdd5eb5fb9640b0d61",
+    "portable_verification": "PASS",
+    "fresh_directory_replay": "ALL_EMITTED_BYTES_IDENTICAL"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "unclassified": 0,
+    "regular_season_han": {
+      "HOME": 136,
+      "OPPONENT_HOME": 970,
+      "NEUTRAL": 6,
+      "UNKNOWN": 1419
+    },
+    "modern_neutral": 6,
+    "historical_neutral": 0,
+    "date_blank": 1
+  },
+  "limitations": "Direct network transport unavailable; exact protected-main portable artifact verified and used. No external historical research or project evidence join performed. Existing blank date retained. Stage 3A-1 not yet authorized.",
+  "next_operation": "STOP_AT_STAGE_3A0_BOUNDARY; owner authorizes Stage 3A-1 H/A/N completion."
+}
