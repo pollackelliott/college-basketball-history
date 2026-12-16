@@ -1,0 +1,95 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "57ab81a216cff26eb9f53a62f017ea85a043a49e5ea114f34027cfabd83d9e08",
+    "implementation-stage2-status.json": "c1e119a53e5e32ab14647b175ab3ef3b7f9b8342c8ec2b6fdb0bcd348a70eb4a",
+    "plan.json": "b8c8ed7b4cf00ad14728aadfdb7842f3f0cbd447236c4c64110654e2a17e43d6",
+    "review.csv": "0f938e9b0840d81f7eb31f1ec560ec3bd1db30451b08420e9dac12b3f5205fcc",
+    "review.md": "31e0cb2f0b1a1304bafa322c5c6487aeca7c635deb39a19c79204e5544fbf457"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "57ab81a216cff26eb9f53a62f017ea85a043a49e5ea114f34027cfabd83d9e08",
+    "implementation-stage2-status.json": "9abf756a55fc855ab41b7930de989c860a98d0355ba216d08bc484e2bb1774be",
+    "plan.json": "e55b23f85bac27cf8c9099aa5538ac164dee92c6f23e3a267954c5e3bfff619f",
+    "review.csv": "0f938e9b0840d81f7eb31f1ec560ec3bd1db30451b08420e9dac12b3f5205fcc",
+    "review.md": "896261f302b276e5a3ba87102fb9205c9d32873016fe10293ca3a0d4faf12920"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "57ab81a216cff26eb9f53a62f017ea85a043a49e5ea114f34027cfabd83d9e08",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "discrepancy": 1
+    },
+    "decision_count": 1,
+    "decision_fields": {
+      "score": 1
+    },
+    "site_or_han_review_decision_ids": [],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [],
+  "command_exit_code": 0,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "6c5b1b24f139dc3e535e1dcaf51c95a3f55a4c38239f46e3a22881b981aeca1b",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "c2404767d6ba68f62a55b5139fccaf19c92746ebfda9b46814a84a1f3a984d47",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "boise-state"
+  ],
+  "phase0_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "phase0_successor_path": ".remote-implementation/successors/boise-state/boise-state-expansion-phase0-0004/successor-manifest.json",
+  "phase0_successor_sha256": "54e779103b02654960e079974c9a6803d9743d91568281246047a5df3ec5d86e",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "discrepancy": 1
+    },
+    "decision_count": 1,
+    "decision_universe_sha256": "6c5b1b24f139dc3e535e1dcaf51c95a3f55a4c38239f46e3a22881b981aeca1b",
+    "discrepancies_to_add": 1,
+    "existing_game_matches": 1671,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 253,
+    "plan_path": ".onboarding/boise-state/plan.json",
+    "review_path": ".onboarding/boise-state/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "request_id": "boise-state-expansion-stage2-census-0002",
+  "schema_version": 1,
+  "school_key": "boise-state",
+  "semantic_snapshot_sha256": "5134ef2c1b7f8372e87651e63fe1bc8a0acca66206ecd0f21c4722db8aa310ba",
+  "stage2_current_main_refresh_successor_path": ".remote-implementation/successors/boise-state/boise-state-expansion-stage2-current-main-refresh-0001/successor-manifest.json",
+  "stage2_current_main_refresh_successor_sha256": "ad923e4a612b379965a01749521f5fc90ab6cb6966396844a999626fe4b7a906",
+  "stage2_current_main_refresh_verification_path": ".remote-implementation/verifications/boise-state/boise-state-expansion-stage2-current-main-refresh-0001/stage2-current-main-refresh-verification.json",
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "target_branch": "data/boise-state-onboarding",
+  "target_sha": "977adb996652614269498a8b3f650d720417a159",
+  "target_tree_sha": "0b04db3295eaeb5a91bb4f14a675caa6ac338421",
+  "tracked_mutation_proof": {
+    "after_head_sha": "977adb996652614269498a8b3f650d720417a159",
+    "after_status": "",
+    "after_tree_sha": "0b04db3295eaeb5a91bb4f14a675caa6ac338421",
+    "before_head_sha": "977adb996652614269498a8b3f650d720417a159",
+    "before_status": "",
+    "before_tree_sha": "0b04db3295eaeb5a91bb4f14a675caa6ac338421",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
