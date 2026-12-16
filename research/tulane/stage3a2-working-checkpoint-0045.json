@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 45,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "84e1381ae6fbdd785939a14e7852f484a406831f",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1374,
+    "home_venue_assigned": 1067,
+    "active_home_remaining": 307,
+    "new_venue_assignments": 297,
+    "venue_counts": {
+      "devlin_fieldhouse": 1017,
+      "caesars_superdome": 28,
+      "smoothie_king_center": 22
+    },
+    "residual_cohorts": {
+      "before_1933_arena_opening": 200,
+      "concurrent_arena_1975_82": 63,
+      "other_historical": 44
+    },
+    "non_site_discrepancies_total": 15
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0045.zip",
+    "sha256": "9ddca500139f3ada98ffd4630544a3c8ff783ea826b117dea46c4ee63315fbc3",
+    "bytes": 65152596,
+    "manifest_sha256": "71ec6b19220ebc8394abb4f88344bd1c320723e64c75a6b07eead514ae6c7063",
+    "ledger_sha256": "e965d887639dde0802d2de13dda864ce47f8568e252f16b3510c47c28177a5bf",
+    "manifest_members": 77,
+    "library_file_id": "libfile_57120fadf89c8191b916eb91102948ac",
+    "library_backing_file_id": "file_0000000011b48212b16b7c867777b077"
+  },
+  "verification": "PASS independently materialized Library bytes exact SHA256, 77 manifested hashes and CRCs; 69 unchanged predecessor members byte-identical and archived parent manifest/status exact; 297 venue-only regular-season HOME deltas from blank to Devlin Fieldhouse; all 2730 stable IDs and other fields unchanged; exact 1374 home and 307 active queues verified.",
+  "limitations": [
+    "297 post-2007 campus assignments based on institutional chronology default with marked event exceptions corroborated by contemporary official sources; not individual box-score verification of all games. Explicit alternate arena and non-HOME rows unchanged. 2012 restoration same physical facility.",
+    "UAB 2025 date difference corroborates existing deferred discrepancy tulane-r2693; no duplicate discrepancy or date correction. Working principal chronology envelope still requires exact interrupted-tenure closeout.",
+    "200 pre-opening HOME games, 63 concurrent-era 1975–82 HOME games and 44 other historical HOME games remain. Katrina relationship conflict still pending. No protected-main mutation or Stage 3A-3 execution."
+  ],
+  "next_bounded_operation": "Continue Stage 3A-2 under existing authority; early gymnasium and concurrent-arena partition, other historical exceptions, exact relationship authoring and independent Home Arena History card verification."
+}
