@@ -1,59 +1,44 @@
 {
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "boise-state-expansion-stage2-census-0001",
+  "school_key": "boise-state",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "6867c2a224c82ab570158974f1be684ccbb3a005",
+  "previous_control_state_sha256": "790e7ce0c4950920ff5fb7a007a0a97d2a4404174f7e4a00a71f43d67d7d58ec",
+  "expected_protected_main_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "creation_provenance": {
+    "origin": "Boise State serialized All-History expansion Implementation, independent Phase 0 verification sequence 1054.",
+    "authorization": "Owner Continue after fresh verified Phase 0; existing Control Center authorization to resume permanent Implementation under exclusive authority. Read-only Stage 2 census only. Preserve immutable Freeze and all 1924 source games. No owner approval, proposal, release or tracked Stage 2 mutation."
+  },
   "authority": {
-    "expansion_phase0": true,
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": false,
-    "phase0_scope_supersession": false,
-    "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_presentation_refresh": false,
-    "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
-    "stage2_census": false,
-    "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": true,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
+    "stage2_current_main_refresh": false,
+    "venue_identity_maintenance": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "phase0_scope_supersession": false
   },
-  "creation_provenance": {
-    "authorization": "Existing Control Center authorization directs complete refreshed Stage 1 inventory, Integration Freeze and resumed Implementation under exclusive authority. PR #847 merged at 36f787cb1546a75c48ce6978c57ca9867983cfb7 with exact verified parents/tree. Exact immutable candidate-runtime rehearsal 49802422738 passed all 16 guard regressions and reproduced Phase 0 preview preserving 1924 source games, four new venue registrations and six mappings. All 14 original transport blobs remain identical at immediate predecessor. Permanent startup reruns current-main acceptance and all required preparation before guarded Phase 0. Preserve immutable checkpoint 0102, all 254 supplemental and 1670 inherited source games, historical authority and uncertainty. Neither owner gate approved. Generic repository-owned expansion startup coordinator completed deterministic Stage 1 / Integration Freeze preparation; the child request authorizes only guarded EXPANSION_PHASE0.",
-    "origin": "Boise State serialized expansion Implementation; independently verified venue maintenance sequence 1053, PR #846 and generic compatibility repair PR #847."
-  },
-  "expansion_research_checkpoint": {
-    "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
-    "sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108",
-    "transport": {
-      "commit_sha": "3f112d36569cfd1f9def4a7ad790f6fc3b312ca0",
-      "kind": "git_base64_parts",
-      "part_count": 14,
-      "path_prefix": ".remote-implementation/inputs/boise-state-expansion-startup-0001/research-freeze.zip.b64.part",
-      "sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108"
-    }
-  },
-  "expected_protected_main_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
-  "integration_freeze_sha256": "c2404767d6ba68f62a55b5139fccaf19c92746ebfda9b46814a84a1f3a984d47",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "EXPANSION_PHASE0",
-  "previous_control_state_commit": "0461dfef4e0726a9b71564f55a94d1117b2de8a2",
-  "previous_control_state_sha256": "3141c7428d2d3e312341a42d7cb2c7cfd13deed9a967d3acf74bc8bad0e6565b",
-  "request_id": "boise-state-expansion-phase0-0004",
-  "research_freeze_sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108",
-  "schema_version": 1,
-  "school_key": "boise-state",
-  "stage1_control_authority_sha": "97cef09f370aea3387fafb152554a761c1ac5abc",
-  "stage1_independent_proof": {
-    "path": ".remote-implementation/startups/boise-state/boise-state-expansion-startup-0004/stage1-independent-proof.json",
-    "sha256": "349148546c0ed70683ff943fc80305e5d806d60995a9db04ccc9051165b4de11"
-  },
-  "stage1_independent_proof_sha256": "349148546c0ed70683ff943fc80305e5d806d60995a9db04ccc9051165b4de11",
   "target_branch": "data/boise-state-onboarding",
-  "target_sha": "02c0195f86203dd52678c5ef8ddfaddf4106eabc"
+  "target_sha": "4ddb59d72427e10423794a887ce1cdd11f039432",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/boise-state/boise-state-expansion-phase0-0004/successor-manifest.json",
+    "sha256": "54e779103b02654960e079974c9a6803d9743d91568281246047a5df3ec5d86e"
+  },
+  "integration_freeze_sha256": "c2404767d6ba68f62a55b5139fccaf19c92746ebfda9b46814a84a1f3a984d47",
+  "semantic_snapshot_sha256": "5134ef2c1b7f8372e87651e63fe1bc8a0acca66206ecd0f21c4722db8aa310ba"
 }
