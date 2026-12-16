@@ -1,0 +1,46 @@
+{
+  "checkpoint": "0062",
+  "stage": "STAGE_6",
+  "status": "ROUND_CLASS_REPAIRED_CANDIDATE",
+  "parent_commit": "278d380d17cc1b528d5b5e17090d6bf413324f30",
+  "protected_main": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "research_base": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "artifact": {
+    "filename": "tulsa-stage6-round-audit-checkpoint-0062.zip",
+    "sha256": "7c00295d61f3b9ba4b93f74e5e7290bdefa95de2def3881e0572b506352fe32f",
+    "size": 35069659,
+    "manifested_members": 4
+  },
+  "candidate_sha256": "7edd9ba383a29b51df211968e968499eaa8d210d36ce2b44457f482b967b7129",
+  "round_audit_sha256": "36500bda24226629f0fb772b2f7a0c57508be460d0ebda0df509f5e9acd406f5",
+  "acceptance_report_sha256": "9bddc2ea6f246f928d43f84ee3e39c31df9efc22ac306b7830f4d3edff60e060",
+  "rounds": {
+    "R64": 12,
+    "R32": 9,
+    "Sweet Sixteen": 4,
+    "Elite Eight": 1,
+    "Play-in": 1,
+    "regional_third_place_literal_only": 1
+  },
+  "games": 2832,
+  "rows_changed": 28,
+  "rows_unchanged": 2804,
+  "changed_fields": [
+    "curated_postseason_round",
+    "source_round"
+  ],
+  "owner_scan_preserved": true,
+  "acceptance": {
+    "status": "PASS",
+    "runtime_main": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+    "runtime_artifact": 16928044867,
+    "current_main_final_replay_pending": true
+  },
+  "limitations": [
+    "NCAA historical bracket PDF unavailable; institutional extracted tables inspected, screenshots unavailable; complete round-labelled secondary series cross-checked against institution and accepted reciprocal records.",
+    "SMU 1955 reciprocal overtime indication is a separate field-specific question, not changed.",
+    "No new controlled round vocabulary."
+  ],
+  "remaining": "Challenge residual classes and physical venue identity; bounded SMU overtime follow-up; exact current-main acceptance and independent final verification before freeze. No protected-main mutation.",
+  "research_frozen": false
+}
