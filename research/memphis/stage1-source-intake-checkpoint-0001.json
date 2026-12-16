@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 1,
+  "stage": "STAGE_1",
+  "status": "SOURCE_INTAKE_COMPLETE_GAME_UNIVERSE_NOT_YET_EXTRACTED",
+  "stage1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "previous_top_level_scope": "1955-56+",
+  "accepted_top_level_scope": "1954-55+",
+  "owner_authority": "Owner explicitly approves Division I-equivalent scope of 1954–55 onward, superseding the existing 1955–56+ registry entry. Preserve this authority through Research Freeze and subsequent guarded Implementation. No redundant scope approval required.",
+  "authority_date": "2026-12-15",
+  "program_inception_season": "1920-21",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "source": {
+    "filename": "2026-27_MBB_RECORD_BOOK.pdf",
+    "sha256": "689671e96240e1f4533889d44102d8356461161f4faa26d7a8ea7e31a0173630",
+    "pdf_pages": 125,
+    "printed_summary_page": 132,
+    "printed_results_pages": "134-148"
+  },
+  "artifact": {
+    "filename": "memphis-stage1-source-intake-0001.zip",
+    "sha256": "2797fc8a7c2fc9c997e353389ca3915fa942baa1bca69bc5a2121f39ffc9563b",
+    "size": 8959478,
+    "manifest_sha256": "244a4ef845eded2ed7bd84cc7d9e9abb94d9ba1cbd4affe288fd514bc77a3d90",
+    "institutional_scope_sha256": "1471c60cee7b4442c799dd588d8312ee00e936e5f1e6f0b02cd47f6524df6763",
+    "source_summary_sha256": "172aed4aadc18522e9dc4459dddf0de7255990bc3d54c65988db02a53284ed58",
+    "transport": "Conversation downloadable checkpoint; receipt only on GitHub"
+  },
+  "summary": {
+    "seasons": 106,
+    "active": 105,
+    "dormant": [
+      "1943-44"
+    ],
+    "pre_top_level_active": 33,
+    "top_level_active": 72
+  },
+  "unadjudicated_flags": [
+    "2007-08 vacated; source notes 38-2 on court",
+    "2019-20 one vacated victory; source notes 21-10 before vacatur",
+    "2024-25 summary 26-9 versus detailed heading 29-6",
+    "Early non-collegiate opponent inclusion requires row-level review"
+  ],
+  "next_operation": "Extract full candidate ledger, structured game types, season census, exclusions and residual queues; preserve source literals; no Stage 2 until Stage 1 closeout.",
+  "implementation_priority": "Boise State; no Memphis Implementation or protected-main merge authorized"
+}
