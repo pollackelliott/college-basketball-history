@@ -1096,18 +1096,19 @@
     "texas-state-expansion-release-readiness-0002",
     "texas-state-expansion-release-preview-0002",
     "texas-state-expansion-release-gate2-approval-0001",
-    "texas-state-expansion-release-production-proof-0001"
+    "texas-state-expansion-release-production-proof-0001",
+    "boise-state-venue-maintenance-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:49716851630:1",
+  "active_operation": "VENUE_IDENTITY_MAINTENANCE",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "boise-state-venue-maintenance-0001",
+  "active_request_sha256": "f7a7d22cbed6024416d0be043fd359a9103196b1c2de17b5645bc08b22fe4bff",
+  "active_school_key": "boise-state",
+  "active_target_branch": "maintenance/boise-state-puget-sound-fieldhouse",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2185,8 +2186,11 @@
     "request_id": "texas-state-expansion-release-production-proof-0001",
     "school_key": "texas-state"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49716851630",
+  "lock_acquisition_request_commit": "92d46468eef87f4e3a315b067e252d3a7492d402",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
