@@ -1,0 +1,39 @@
+name: Research independence fresh cross-school rehearsal
+on:
+  push:
+    branches: [tooling/research-independence]
+    paths:
+      - .github/workflows/research-independence-fresh-rehearsal.yml
+      - tools/research_independence_fresh_rehearsal.py
+permissions:
+  contents: read
+jobs:
+  fresh-author-and-concurrent-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch exact historical authority
+        run: |
+          set -euo pipefail
+          for sha in 8173707e08c85b303cb34b9dba6d0eca48ae9b33 be16960c916c19df5bbd5550c6fc684cddaac6b6 f764c3e6060b9b30c20bc4700e203609239878e9 323a9b5d3a5339ad2bb0837065a64c985785eae8 418c91aeaedcd2e1a89461ca3600734e13729f09 a7f5e956a8d97c2db9ee624a53102a4db551e319 11089dd0cfe68ec203f9f336b2fcd089e6fd54ad df9d2362b5b912c340d1cc2ac8c248378d2e5c58 439193f4434d276d553b60fdd0c55c9b4da32a4e fdb8fd6b25487c0cc5da47965b7129f4db543565 0f590401ff0f83a13d1cfa89f9853d0628d9892e 521f2c11b1af72aef0e7df9559fa8ef07af52520; do
+            git fetch --no-tags origin "$sha"
+          done
+          git config --local --unset-all http.https://github.com/.extraheader || true
+      - name: Fresh candidate authoring and independent original-core verification during actual other-school census
+        run: python tools/research_independence_fresh_rehearsal.py "$GITHUB_WORKSPACE" "$RUNNER_TEMP/fresh-isolation"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-independence-fresh-rehearsal-${{ github.sha }}
+          path: |
+            ${{ runner.temp }}/fresh-isolation/*.log
+            ${{ runner.temp }}/fresh-isolation/fresh-rehearsal-receipt.json
+            ${{ runner.temp }}/fresh-isolation/fresh-research-output/
