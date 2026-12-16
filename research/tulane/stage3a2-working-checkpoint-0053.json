@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 53,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "ab5726281c974b4f1207af2c5ea9c1b3a54f4be9",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1374,
+    "home_venue_assigned": 1172,
+    "terminal_researched_unresolved_home_venue": 196,
+    "active_home_remaining": 6,
+    "new_venue_assignments": 15,
+    "venue_counts": {
+      "devlin_fieldhouse": 1102,
+      "caesars_superdome": 38,
+      "smoothie_king_center": 22,
+      "tulane_original_gymnasium": 4,
+      "municipal_auditorium_new_orleans": 6
+    },
+    "non_site_discrepancies_total": 21
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0053.zip",
+    "sha256": "3c266eec230b523d5779155148acc3272f7306f89985fc2b8f56157187e2d9d7",
+    "bytes": 65262679,
+    "manifest_sha256": "745e643ecab829ac39e80c049881faeb6588c02ab292cc25fce23f7e0d30f524",
+    "ledger_sha256": "15ab7c444280520681d0041eba2b2fc59f673e817661d76be0a9a02289df2033",
+    "manifest_members": 105,
+    "library_file_id": "libfile_c58da7f3af7081918cf26560ea4ceec3",
+    "library_backing_file_id": "file_000000004fe082129de51b24da0edf6c"
+  },
+  "verification": "PASS independently materialized Library exact digest, CRCs, all 105 manifested member hashes and sizes, exact parent archived status/manifest, 96 unchanged predecessor members, 15 venue-only row deltas, all 2730 unique IDs and other historical fields unchanged, exact 1374 HOME/196 terminal/6 active queues reconciled.",
+  "limitations": [
+    "Visually inspected Tulane 2023–24 historical series pages establish six Municipal Auditorium and nine Superdome Sugar Bowl venue assignments, under existing accepted HOME designations. Tournament organizer evidence and Florida explicit neutral designation preserved for consolidated site-role review; physical venue does not establish host role. Existing VEN-000411 and VEN-000034 authenticated at immutable research base and current main. No principal tenure inferred.",
+    "Four additional deferred non-site discrepancy candidates: Michigan State 1982 versus 1983 index year, Virginia Tech 1959 score, Holy Cross and Bradley alternate scores. Michigan State opponent guide and Tulane season schedule corroborate accepted 1982 date; Bradley underlying PDF unavailable, index lead only. No accepted date/score change.",
+    "Six unresolved cases: 1959 Virginia Tech conflicting score/venue/site, 1975 Southern-NO/Xavier/Dillard City Series, 1989 Tennessee Tech Jonesboro conflict, 1992 Wagner Preseason NIT. Xavier official reciprocal explicitly neutral; Dillard official target confirms home but not building. Tennessee Tech opponent exact-date tournament in Jonesboro conflicts with target HOME. NCAA Preseason NIT campus-site index lead underlying PDF unavailable. No unsupported assignments or classification changes.",
+    "Final chronology/card and host-role adjudication outstanding. No main mutation or Stage 3A-3."
+  ],
+  "next_bounded_operation": "Consolidate six remaining exceptions and host-role dispositions with exact chronology/card review; complete Stage 3A-2 and independent proof under existing authority."
+}
