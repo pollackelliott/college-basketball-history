@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 48,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "c99ea94802eea1009bba4fc4b6d216de497435d0",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1374,
+    "home_venue_assigned": 1095,
+    "terminal_researched_unresolved_home_venue": 20,
+    "active_home_remaining": 259,
+    "new_venue_assignments": 0,
+    "new_terminal_home_venue_dispositions": 20,
+    "venue_counts": {
+      "devlin_fieldhouse": 1040,
+      "caesars_superdome": 29,
+      "smoothie_king_center": 22,
+      "tulane_original_gymnasium": 4
+    },
+    "residual_cohorts": {
+      "before_1933_arena_opening": 176,
+      "concurrent_arena_1975_82": 44,
+      "other_historical": 39
+    },
+    "non_site_discrepancies_total": 16
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0048.zip",
+    "sha256": "47e1de4df1786e530ce9ee291e7c9f9b3cad577a024eea7f6a3e0703bde2a060",
+    "bytes": 65184229,
+    "manifest_sha256": "d63060be1225a23fc1a2d333419bde3f5193a00269523b4ed528070d0579f281",
+    "ledger_sha256": "1bde06e73bdd415b5345bc587a2a734b27b43ffb82fb4b7b33c587b285884aed",
+    "manifest_members": 88,
+    "library_file_id": "libfile_cda8857be6988191a9850baec2acf9c7",
+    "library_backing_file_id": "file_00000000e38c8212b269a2451e822312"
+  },
+  "verification": "PASS independently materialized Library ZIP exact digest, CRCs, 88 manifested members, 80 unchanged predecessor members; archived parent status and manifest byte-identical; exactly 20 geography/status/basis-only deltas to pre-1912 independently established regular-season HOME rows; all 2730 unique game IDs and all other ledger fields preserved. Exact HOME, terminal and active queues reconciled.",
+  "limitations": [
+    "20 pre-1912 HOME cases terminal RESEARCHED_UNRESOLVED_HOME_VENUE with New Orleans LA established by institutional historical home geography and contemporary city league evidence; exact Texas 1911 official schedule gives locality but no building; LSU/Texas published reciprocal rows lack building. Tulane institutional alumni history identifies 1912 first gym, corroborating prior original-gym evidence. Neither 1912 nor 1933 building assigned to pre-1912 games.",
+    "Previously documented archival viewer limits remain; no claim uninspected records contain no evidence. No broader original-gym playing tenure inferred. 176 later pre-opening, 44 concurrent-era and 39 other historical games remain active.",
+    "No changes to venue authoring, H/A/N, historical fields, protected main or Stage 3A-3."
+  ],
+  "next_bounded_operation": "Continue Stage 3A-2 remaining 176 early games and 83 other historical cases under existing authority; complete principal/temporary relationship model and verified card preview before owner approval."
+}
