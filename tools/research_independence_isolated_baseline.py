@@ -108,8 +108,8 @@ def main(source, work, archive):
     env = local_env()
     require(not work.exists(), "isolated work directory already exists")
     work.mkdir()
-    origin, runtime, control, research, fresh = (
-        work / p for p in ("origin.git", "runtime", "control", "research", "fresh"))
+    origin, runtime, control, research, fresh, fresh_runtime = (
+        work / p for p in ("origin.git", "runtime", "control", "research", "fresh", "fresh-runtime"))
     command(["git", "init", "--bare", "--initial-branch=main", str(origin)], env=env)
     refs = {MAIN: "refs/heads/main", REQUEST: CONTROL, TARGET: SCHOOL,
             VERIFIED: "refs/heads/proof/original-implementation",
@@ -176,8 +176,10 @@ def main(source, work, archive):
     require(state["last_operation"]["fresh_runner_verification"] == "PENDING",
             "expected pending fresh verification")
     clone(origin, fresh, finalized, env)
+    # Match the production fresh-verification job: separate control AND runtime clones.
+    clone(origin, fresh_runtime, MAIN, env)
     with (work / "fresh.log").open("wb") as log:
-        verify = subprocess.run([sys.executable, str(runtime / "tools/remote_implementation_verify.py")],
+        verify = subprocess.run([sys.executable, str(fresh_runtime / "tools/remote_implementation_verify.py")],
                                 cwd=fresh, env=env, stdout=log, stderr=subprocess.STDOUT,
                                 timeout=900)
     require(verify.returncode == 0, "fresh permanent verifier failed")
