@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0040",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "fdc84207ca1febdacd9e0860502ee1bba4eb95c2",
+  "parent_checkpoint_sha256": "2061c8d5d75c5568f19cf330387b931d4f45c9effdb75d4479b10fbeedea29fc",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 196,
+  "historical_building_review": 85,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 10,
+  "assignment_modes": {
+    "college_of_emporia_bounded_terminal": 8,
+    "emporia_state_late_bounded_terminal": 2
+  },
+  "ledger_sha256": "81360704aa0f595fe567234180c08b0e885dcf8d4d376a44fd3d188fa0e52de7",
+  "material_findings": [
+    "Eight College of Emporia exact named institutional schedule dates/scores/Wichita; no building. Seven also corroborated by the generic NCAA series page, not identity authority. Specific Lyon County Historical Society sports-history archival file E-14/1 identified in Poulton thesis bibliography, not inspected.",
+    "Two 1948 Emporia State dates/scores/Wichita confirmed by target series and 1985 guide; 1953 guide confirms season scores. No building. Relevant yearbook sports pages and newspaper issues uninspected; digital newspaper landing page returned zero readable lines. Six older Emporia State cases held with exact date/locality contradictions recorded. No physical archive exhaustion asserted.",
+    "1985 and 2023 screenshots unavailable; extracted tables inspected. 1953 guide and thesis bibliography screenshots inspected. All earlier holds preserved."
+  ],
+  "verification": "Working structural PASS: exact parent ZIP digest, CRC and 41 manifested hashes/lengths verified; 3005 unique IDs, all non-stage3a2 fields unchanged, ten HOME-only status/provenance changes; successor 44 manifested hashes/lengths and CRC verified, embedded predecessor byte-identical. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0040.zip",
+    "sha256": "0db6ea9db88a8e9c303021e6bd70ddc2678bd12d8db27ee1e490c0d3b773c583",
+    "bytes": 71522164,
+    "manifested_members": 44,
+    "file_id": "file_00000000fbac8212aef57e15470f6cc0",
+    "library_file_id": "libfile_931f6ea7be54819184cc13827ffe7c1a"
+  },
+  "next": "Converge 85 remaining cases, preserving all earlier holds and six Emporia State discrepancies. Avoid repeated failed retrieval. Home Arena History card and independent closeout outstanding."
+}
