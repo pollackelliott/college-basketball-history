@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "texas-state-expansion-release-readiness-0002",
+  "request_id": "texas-state-expansion-release-preview-0002",
   "school_key": "texas-state",
-  "operation": "RELEASE_READINESS",
-  "previous_control_state_commit": "05f4e64690bc94e451f05f90bdb4316d5af75ea9",
-  "previous_control_state_sha256": "537d29f046f4f7b1ed2c5344abfecfe1f60b3d94d1254cbcc0f97efb65acd4b6",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "ec03279ae5215ee6144f5786b7019142f54bd1e0",
+  "previous_control_state_sha256": "b70365ec185b9271b50696bb97c9890a9d2321dc947e153d0102f0bb8a44bf2e",
   "expected_protected_main_sha": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
   "creation_provenance": {
-    "origin": "Control 1048: recovered failed read-only Preview; PR 845 independently verified exact tooling merge a05c7774.",
-    "authorization": "Existing release-preparation authority; fresh current-main readiness and new single-use packet-bound Preview request. Preserve original seal and PR 844 head, no Gate 2, merge or Production."
+    "origin": "Control 1049 independently verified refreshed readiness; existing PR 844 reopened with exact unchanged sealed head and packet body.",
+    "authorization": "Existing release preparation phase after verified compatibility repair. Verify refreshed exact-head CI and Preview only; no Gate 2, merge or Production."
   },
   "authority": {
     "owner_gate_1": false,
@@ -25,23 +25,20 @@
     "stage2_preseal_rehearsal": false,
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": true,
-    "release_preview_verify": false
+    "release_readiness": false,
+    "release_preview_verify": true
   },
   "target_branch": "data/texas-state-onboarding",
   "target_sha": "0e9b15bae374c269e728a3dbae5bd3d9485fb49b",
-  "stage2_apply_successor": {
-    "path": ".remote-implementation/successors/texas-state/texas-state-expansion-stage2-apply-0001/successor-manifest.json",
-    "sha256": "14e2543350a7927c5d0e92d0f38441584d9753900119dabc9ebf2aa2874dfaaa"
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-release-readiness-0002/checkpoint-manifest.json",
+    "sha256": "fe94491c3c738f38383a3b948dcaa35c410b2f62f26d91d50c60350c728f91fa"
   },
-  "stage2_apply_verification": {
-    "path": ".remote-implementation/verifications/texas-state/texas-state-expansion-stage2-apply-0001/stage2-sealed-apply-verification.json",
-    "sha256": "3c568f22149bf1f9eadcb7c7ab2500208db01cf6350041c4e4cef2455a67099f"
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/texas-state/texas-state-expansion-release-readiness-0002/release-readiness-verification.json",
+    "sha256": "6cdf972349bebb0bf8d170de8e0aa93bdbac31e9171123c94a367413ff8b147a"
   },
   "approved_plan_hash": "89da4e28dbe80855c361fb1b1402b8cf98b2ff1a294ed9c230f2851c8d8f665e",
   "release_manifest_sha256": "db3cd5b8aad919e945d84673a462ee2d5c57d2599d0cdd351a035c6a4adc10a7",
-  "release_phase_continuation": {
-    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
-    "preview_request_id": "texas-state-expansion-release-preview-0002"
-  }
+  "pr_number": 844
 }
