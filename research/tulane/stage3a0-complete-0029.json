@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 29,
+  "stage": "STAGE3A0",
+  "status": "COMPLETE",
+  "stage1_complete": true,
+  "stage2_complete": true,
+  "stage3a0_complete": true,
+  "parent_checkpoint_commit": "31ba828561273264dc8289fa4abc770099f1d64b",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_zip_sha256": "320e011b314e6cbd826aff1d8a9d5470f370b46d3901ea0743c5a7c8399e5c3f",
+  "parent_library_file_id": "libfile_0a5917a3c1d081919382207d56051d32",
+  "execution": {
+    "command": "python tools/research_stage3a0.py tulane /mnt/data/tulane-stage2-complete-0028.zip --main-sha 83686ce2a37e47f800e6ee8985afa9387ddc2493",
+    "tool_git_blob": "17afe677c8a107935afb72f86b0eb0023f2ad76b",
+    "dependency_git_blob": "031da60fb09cda92e668e09b8a14f1a9ab2026d3",
+    "transport": "AUTHENTICATED_EXACT_SHA_ARTIFACT",
+    "workflow_run_id": 49819904733,
+    "artifact_id": 17010621599,
+    "artifact_sha256": "abdd412ddf2870c744e3aac900317ce41c5e6465e80ac1cdd5eb5fb9640b0d61",
+    "portable_verify": "COMPLETE; zero defects; three files",
+    "status": "COMPLETE",
+    "readiness_defects": {},
+    "external_historical_research_used": false,
+    "repository_state_required": false
+  },
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason": 128,
+    "unclassified": 0,
+    "regular_season_sites": {
+      "HOME": 1184,
+      "OPPONENT_HOME": 1058,
+      "NEUTRAL": 134,
+      "UNKNOWN": 226
+    },
+    "neutral_era_census": {
+      "historical": 69,
+      "modern": 65
+    }
+  },
+  "artifact": {
+    "filename": "tulane-stage3a0-complete-0029.zip",
+    "sha256": "e28c7e2f8d830a813afbfbf462ddc9968695a08c018f94b124ea7fb3e923f774",
+    "bytes": 64641697,
+    "manifest_sha256": "82348366347d6c323b7ee9250cbe7ceba7d4ca53b41b9c5c88da7b9c45bf4ab2",
+    "manifest_members": 22,
+    "status_sha256": "2dd99ab27fa71908fae0b3bda0a6d78d819501e8dbec31a84bb3efc4f3fe2ee7",
+    "library_file_id": "libfile_13e548254d248191a2574fab2a677bac",
+    "library_backing_file_id": "file_0000000058088212a41fb31e3e80eae4"
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Separate exact-tool process replay all 14 outputs byte-identical; original Stage2 SHA and 29 manifested members verified; direct Stage4 capsule and coverage authority preserved byte-for-byte; recovered Library ZIP cmp and 22 member hashes verified."
+  },
+  "limitations": [
+    "No project-evidence join or historical research performed. 226 regular-season unknown H/A/N classifications are the next queue; six remaining unknown postseason classifications stay in Stage 3B partition. Original Stage2 ZIP independently preserved in Library rather than duplicating its bytes; exact carried proof and authoring capsule included. No protected-main mutations."
+  ],
+  "next_action": "STOP_AT_STAGE_3A0_BOUNDARY",
+  "next_owner_action": "AUTHORIZE_STAGE3A1"
+}
