@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 28,
+  "stage": "STAGE2",
+  "status": "COMPLETE",
+  "stage1_complete": true,
+  "stage2_complete": true,
+  "parent_checkpoint_commit": "e0a9230508521932e4f88d857fed37965d7e4e93",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "owner_authorization": {
+    "literal": "I have no new evidence. Approve. Proceed",
+    "scope": "Two distinct conservative historical source-series identities, no inferred institution or campus",
+    "dispositions": [
+      {
+        "research_game_id": "tulane-r0161",
+        "date": "1921-02-26",
+        "literal": "Kentucky State",
+        "key": "kentucky-state-tulane-1921-series"
+      },
+      {
+        "research_game_id": "tulane-r1438",
+        "date": "1979-12-08",
+        "literal": "Westminster",
+        "key": "westminster-tulane-1979-series"
+      }
+    ]
+  },
+  "accounting": {
+    "identified_games": 2730,
+    "wins": 1328,
+    "losses": 1402,
+    "unidentified_games_not_added": 3,
+    "mapped_games": 2730,
+    "unassigned_games": 0,
+    "distinct_opponent_keys": 333,
+    "current_d1_keys": 233,
+    "non_d1_keys": 100,
+    "current_d1_games": 2386,
+    "non_d1_games": 344,
+    "literal_key_pairs": 942,
+    "source_series_specificity_limited": 9,
+    "site_counts": {
+      "HOME": 1187,
+      "AWAY": 1079,
+      "NEUTRAL": 232,
+      "UNKNOWN": 232
+    }
+  },
+  "artifact": {
+    "filename": "tulane-stage2-complete-0028.zip",
+    "sha256": "320e011b314e6cbd826aff1d8a9d5470f370b46d3901ea0743c5a7c8399e5c3f",
+    "bytes": 64736630,
+    "manifest_sha256": "243b6ab4000d8b3fd9c01b7b46b475ee0f74c6fba8b0948f0d61c075c6da2afa",
+    "manifest_members": 29,
+    "ledger_member": "structured-stage2-ledger.csv",
+    "ledger_sha256": "6a5b00bea850c5268695d22901dd894dce688e399f91d1f358e5940907a82922",
+    "authoring_member": "stage4-authoring/opponents.csv",
+    "opponents_sha256": "a0292ad86c16cd4f144b5de2035128d48bc43c62a6db7cd52fc0373e4d07e05f",
+    "library_file_id": "libfile_0a5917a3c1d081919382207d56051d32",
+    "library_backing_file_id": "file_000000004940821299a7402d632a22a4"
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Separate process reread of independently materialized Library ZIP. Exact SHA, 29 member hashes and byte lengths, unchanged Stage 1 game IDs and historical fields, exact literal/key pair and season/count equality, nonblank key and game_type, consistent name/class per key, both owner approvals, corrected Mississippi State and Samford keys, five site contradictions UNKNOWN, unchanged two established Stage 1 site values, exact authenticated permanent counted-gap audit replay.",
+    "stage1_audit_status": "ELIGIBLE_FOR_SOURCE_ACKNOWLEDGED_COVERAGE_GAP",
+    "stage1_audit_tool_blob": "a6f7211a9735ed0f0c1cddc3c90c40557ba2f822"
+  },
+  "limitations": [
+    "Accepted historical source-series keys preserve uncertainty of exact organization/campus/installation for nine series; no assertion of unsupported identity or global registration. 232 UNKNOWN H/A/N remain for Stage3A1. Non-D1 owner sanity scan is required later before Freeze; not yet performed.",
+    "No Stage3A0 execution or Stage4 preflight claimed. No shared-reference or protected-main mutations. Verified Library binary recovery; GitHub branch receipt only."
+  ],
+  "next_owner_action": "AUTHORIZE_STAGE3A0"
+}
