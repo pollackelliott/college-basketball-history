@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0044",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "adbd90458577f58d980eb658ff2a6fe6f6983eec",
+  "parent_checkpoint_sha256": "d6b199c8713310e68a8a697c5731f32c686e9dacb4d31f6204a16b0484c18000",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "32ae38855201d27c9449f7d3d5241dd99084ccc7",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 211,
+  "historical_building_review": 70,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 3,
+  "assignment_modes": {
+    "usc_bounded_terminal": 1,
+    "depaul_bounded_terminal": 1,
+    "marshall_bounded_terminal": 1
+  },
+  "ledger_sha256": "44d4b7f9cf32c6a598d384e25d1b7a26564699680112d60239e8ba42bbe5a2e4",
+  "material_findings": [
+    "USC, DePaul and Marshall reciprocal institutional results corroborate dates and scores without identifying buildings. USC and Marshall screenshots inspected, DePaul screenshot inaccessible and extracted table inspected. USC archive link and Marshall exact 1941 athletics yearbook download inaccessible; DePaul collection requires JavaScript. Exact archival pages remain uninspected.",
+    "Baylor 1947 accepted December 13 Wichita versus reciprocal December 12 at Wichita and 2018 Baylor notes December 12 Waco; active hold. Colorado 1926–27 reciprocal schedule omits Wichita; active hold. All prior holds and original game fields preserved.",
+    "Current main advanced by eight commits, Texas State release; no controlling policy changes. Frozen project evidence preserved."
+  ],
+  "verification": "Working structural PASS: predecessor exact SHA, 53 manifest hashes/lengths and CRC; 3005 unique IDs; non-stage3a2 fields identical; exactly three HOME-only status/provenance deltas; successor 56 manifest hashes/lengths, CRC, exact embedded predecessor and ledger reread verified. Not independent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0044.zip",
+    "sha256": "74ad0bef8ee866343e66c8976503e58aee52182eb66b9b5a47c4de5b3179528b",
+    "bytes": 73607314,
+    "manifested_members": 56,
+    "file_id": "file_00000000f6c88212aecde652dace969c",
+    "library_file_id": "libfile_0be73c8fa0e08191ad93b87d9d2ca86f"
+  },
+  "next": "Converge 70 active historical cases; preserve earlier and new Baylor/Colorado holds and uninspected archive leads; no repeat failed retrieval. Card and independent closeout outstanding."
+}
