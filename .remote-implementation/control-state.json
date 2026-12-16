@@ -1104,15 +1104,15 @@
   "active_lock_commit": "2146696c867554dd01e5d4334c96702215693098",
   "active_lock_owner": "github-actions:49806116121:1",
   "active_operation": "EXPANSION_PHASE0",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "4ddb59d72427e10423794a887ce1cdd11f039432",
+  "active_prepared_tree_sha": "b9890c092159d452eba809c81a7f9b65ba331811",
   "active_request_id": "boise-state-expansion-phase0-0004",
   "active_request_sha256": "9f6aeccd4a3e7f109c3238fea252de1ad3ed31331aa32a53de902e4a1b7a3bad",
   "active_school_key": "boise-state",
   "active_target_branch": "data/boise-state-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/boise-state/boise-state-expansion-phase0-0004/writeahead-manifest.json",
+  "active_writeahead_sha256": "bd70223f54628ea2d670dfcb9e328eeab1c0ae0bdb8d7ac635c16b935e6984c9",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2195,5 +2195,5 @@
   "lock_acquisition_request_commit": "3d44798ae79247f9ceea254d70935ff0977bd872",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "INPUTS_VERIFIED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
