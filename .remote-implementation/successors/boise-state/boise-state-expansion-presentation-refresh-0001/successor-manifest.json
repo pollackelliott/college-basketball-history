@@ -1,0 +1,126 @@
+{
+  "accepted_asset_blob_sha": "6e74bf19678820f4b51e317dd007798ce1b9c63b",
+  "actual_published_target_sha": "1027d220093d1601fb7ebb38a83bf44dc45840e0",
+  "approved_plan_hash": "2bea16b2e43b16bd4196b5c6401473c89874866d2c6d8102ebd2a29f63641272",
+  "changed_file_sha256": {
+    "site/index.html": "6862ce8ad674beb321ac0b7e29d75773c549d71bc67d6bd2e0b44e3941da993c"
+  },
+  "changed_paths": [
+    "site/index.html"
+  ],
+  "deleted_paths": [],
+  "direct_card": {
+    "entry": {
+      "home": {
+        "expected": [
+          [
+            "VEN-000974",
+            "Bronco Gym",
+            "1956–1982",
+            1956,
+            false
+          ],
+          [
+            "VEN-000974",
+            "Bronco Gym",
+            "1970–1982",
+            1970,
+            false
+          ],
+          [
+            "VEN-000061",
+            "ExtraMile Arena",
+            "1982–Present",
+            1982,
+            true
+          ]
+        ],
+        "inherited_projection": {
+          "baseline_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+          "rows": [
+            [
+              "VEN-000974",
+              "Bronco Gym",
+              "1970–1982",
+              1970,
+              false
+            ],
+            [
+              "VEN-000061",
+              "ExtraMile Arena",
+              "1982–Present",
+              1982,
+              true
+            ]
+          ],
+          "supplemental_rows": [
+            [
+              "VEN-000974",
+              "Bronco Gym",
+              "1956–1982",
+              1956,
+              false
+            ]
+          ]
+        },
+        "patches": [
+          {
+            "display_years": "1956–1982",
+            "role": "primary",
+            "start_year": 1956,
+            "venue_id": "VEN-000974"
+          },
+          {
+            "display_years": "1982–Present",
+            "former_names": [
+              "BSU Pavilion",
+              "Taco Bell Arena"
+            ],
+            "role": "primary",
+            "start_year": 1982,
+            "venue_id": "VEN-000061"
+          }
+        ],
+        "source": "rendered"
+      }
+    },
+    "owner_instruction": "Preserve Bronco Gym 1956–1982. Restore ExtraMile Arena 1982–Present, formerly BSU Pavilion and Taco Bell Arena.",
+    "pr_number": 851,
+    "preview_deployment_id": 8606265628,
+    "preview_request_id": "boise-state-expansion-release-preview-0001"
+  },
+  "expected_target_predecessor_sha": "2dc731cfc9f9e75ef78cca6dc35dfb6d9ffd6bae",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "0a2010f69e02faae50d77265f5784c594aeebc79",
+  "kind": "REMOTE_IMPLEMENTATION_PRESENTATION_REFRESH_SUCCESSOR",
+  "operation": "RELEASE_PRESENTATION_REFRESH",
+  "owner_gate_2_approved": false,
+  "prepared_commit_sha": "1027d220093d1601fb7ebb38a83bf44dc45840e0",
+  "prepared_parent_sha": "2dc731cfc9f9e75ef78cca6dc35dfb6d9ffd6bae",
+  "prepared_tree_sha": "8b9b91eafd0818e2be9e0a098b5aecc08c1e0e91",
+  "protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "release_manifest_sha256": "5ab79d89bc5741b0be1c6077703b5bd0d8ee0bf62c690048e78aca6f0eb53d5e",
+  "repair_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "repository_validation": "PASS",
+  "request_id": "boise-state-expansion-presentation-refresh-0001",
+  "request_sha256": "9d25d9499d19ec2ecce6962bee029f9ff37d64f541a6d409f26e1f5d02d2adad",
+  "schema_version": 1,
+  "school_key": "boise-state",
+  "sealed_tree_sha": "54be86792b77b5c89622973c4581420f3c75a0c3",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/boise-state/boise-state-expansion-stage2-apply-0001/successor-manifest.json",
+    "sha256": "07d9195febaebfe9515a575f7e04fad57b00b4ab139085d30fb679cc9cee2586"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/boise-state/boise-state-expansion-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "cb5ecda20627776c8699c60c05deafc960c457136dcadc7085862e6053e23875"
+  },
+  "target_branch": "data/boise-state-onboarding",
+  "tracked_basketball_mutation": "NONE",
+  "writeahead_commit": "6e51055a3278095f743425aa83286242ba86df8c",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/boise-state/boise-state-expansion-presentation-refresh-0001/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "4e3ff8166584f8d7ca694251eed0deb9258505442707ab9682246ccd6c4c6d52"
+}
