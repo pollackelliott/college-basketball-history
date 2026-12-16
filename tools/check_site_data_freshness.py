@@ -48,7 +48,31 @@ def copy_repository(source: Path, destination: Path) -> None:
             if name in {".git", ".onboarding", "__pycache__"} or name.endswith(".pyc")
         }
 
-    shutil.copytree(source, destination, ignore=ignore)
+    # The builder may authenticate original evidence through reachable Git
+    # history. A local shared clone retains ancestry without copying source
+    # config, credentials, hooks or worktree pointers. Its independent metadata
+    # uses read-only object alternates for the lifetime of this rebuild.
+    source = source.resolve()
+    git = subprocess.run(
+        ["git", "-C", str(source), "rev-parse", "--show-toplevel"],
+        text=True, capture_output=True, check=False,
+    )
+    if git.returncode == 0 and Path(git.stdout.strip()).resolve() == source:
+        head = subprocess.check_output(
+            ["git", "-C", str(source), "rev-parse", "HEAD"], text=True
+        ).strip()
+        subprocess.run(
+            ["git", "clone", "--shared", "--no-checkout", "--no-tags",
+             "--single-branch", "--", str(source), str(destination)],
+            check=True, capture_output=True,
+        )
+        cloned_head = subprocess.check_output(
+            ["git", "-C", str(destination), "rev-parse", "HEAD"], text=True
+        ).strip()
+        if cloned_head != head:
+            raise FreshnessError("source HEAD changed during disposable history copy")
+    # Preserve actual inputs, including dirty files and deletions.
+    shutil.copytree(source, destination, ignore=ignore, dirs_exist_ok=True)
 
 
 def freshness_report(repo: Path) -> dict[str, object]:
