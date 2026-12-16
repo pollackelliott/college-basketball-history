@@ -1,0 +1,47 @@
+{
+  "checkpoint": "0059",
+  "stage": "STAGE_4",
+  "status": "COMPLETE_OWNER_NON_D1_SANITY_SCAN_READY",
+  "parent_commit": "b8fb0130e231a08fcfafbdae0030650f1396abd4",
+  "protected_main": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "research_base": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "stage3b_parent_sha256": "4383020e93a85e0d0001008ed85e8cae0246dd4f184c6347b900f0e58bebeb27",
+  "artifact": {
+    "filename": "tulsa-stage4-complete-0059.zip",
+    "sha256": "5a32a2d581b3210ccf9943c7a6e1ffd7d95bfcd2f25497060fc83625987f76ce",
+    "size": 37642562,
+    "manifested_members": 15
+  },
+  "six_file_package": {
+    "filename": "tulsa-stage4-six-file-package-0059.zip",
+    "sha256": "5d01540f660d216bcfd6c599d7b4128f7c9ac4a31dfd5eb2850d99c354fa5932"
+  },
+  "owner_scan": {
+    "filename": "tulsa-stage4-non-d1-scan-0059.csv",
+    "sha256": "02589702ddf41dbc54fb86e1c4c1c89af18d6d4c03a44cc8e92ea1a341915269",
+    "distinct_identities": 79,
+    "games": 476,
+    "approved": false
+  },
+  "games": 2832,
+  "postseason_exact_venues": 160,
+  "venue_rows": 137,
+  "conference_rows": 7,
+  "opponent_rows": 984,
+  "package_qa": "PASS",
+  "research_acceptance": "PASS",
+  "semantic_mismatches": 0,
+  "researched_site_gap_rows": 1293,
+  "unknown_han_rows": 6,
+  "unaccounted_site_gaps": 0,
+  "home_chronology_conflicts": 0,
+  "independent_verification": {
+    "status": "PASS",
+    "report_sha256": "12eabb05a36aaf4221389c194e25f600833b26fed225378a69d4da2db0a54c9c",
+    "runtime_artifact": 16928044867,
+    "method": "Fresh exact-main runtime replay; identical six-file package and scan bytes; every manifest member verified; sole nonsemantic difference local diagnostic package path and resulting manifest hash."
+  },
+  "stage5_started": false,
+  "protected_main_mutation": false,
+  "next": "STOP at Stage 5 authorization; present complete NON_D1 owner scan only after new owner continuation."
+}
