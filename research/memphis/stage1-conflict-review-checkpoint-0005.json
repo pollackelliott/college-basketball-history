@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 5,
+  "stage": "STAGE_1",
+  "status": "STAGE1_ONE_IDENTITY_CONFLICT_OWNER_REVIEW",
+  "stage1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "parent_checkpoint_commit": "c2454f9de48c9eda8ed6c0bb79014e35f88d9261",
+  "parent_checkpoint_sha256": "4c7dea9a57257800db607a50e4da4e488ce2ebb9af143426a3b1cf064d7e6de3",
+  "accepted_top_level_scope": "1954-55+",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "artifact": {
+    "filename": "memphis-stage1-conflict-review-0005.zip",
+    "sha256": "44670fc69cdafa09b3685b2793b75aca0be38277d11c5be3ac4d0d62a1fc4bd6",
+    "size": 9158540,
+    "manifest_sha256": "517ce73521d98b1100f8def458500f5d4b24b7a9d5778a4784b36d346d4b51de",
+    "ledger_sha256": "c21a3378c60bb3fd420547d6dc88d375986da790c12cdd34ed10d4fdee27a475",
+    "census_sha256": "4a85981f35abf1b1d50e45f1a30c6eae8ebdf131994facb9202c4918a778a0ac",
+    "residuals_sha256": "9142c5c622aeb2a5d45e78b13ff4bc7a9c5f5ec83ae0af664f99babf27aff20c",
+    "manifested_members": 28,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "identified_games": 2774,
+    "pre_top_level": 581,
+    "top_level": 2193,
+    "season_count_dispositions": 15,
+    "tournament_conflicts_remaining": 0,
+    "opponent_identity_conflicts_remaining": 1,
+    "pre_top_level_postseason_taxonomy_repairs": 17
+  },
+  "historical_disposition": {
+    "resolved_1931": "Exactly two tournament games retained; 1995-96 guide visually verified, 2016 tournament notes extracted table verified",
+    "pending_1943": "MEMPHIS-1942-43-012: current Rhodes W 46-28 vs older Second Army W 34-23; both visually inspected; contemporary archive inaccessible, no contemporary issue inspected. Recommend retain current row and preserve competing assertion; explicit owner disposition pending."
+  },
+  "next_operation": "Owner disposition of 1943 conflict, remaining administrative and game-type accounting, permanent Stage 1 closeout and independent verification. No Stage 2 authority."
+}
