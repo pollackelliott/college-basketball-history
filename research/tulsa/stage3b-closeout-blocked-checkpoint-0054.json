@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "checkpoint": "0054",
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS_CLOSEOUT_BLOCKED",
+  "parent_commit": "7a169d2e663bb0bdb2e5ee7217d3289032c41aa8",
+  "parent_checkpoint_sha256": "4c502c23ba0db87401253ccfb366a805210277253373e391452d9b92da5a3af4",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "stage4_started": false,
+  "competitive_games": 2832,
+  "approved_corrections": 5,
+  "changed_fields": 8,
+  "unchanged_games": 2827,
+  "ncaa_exact_venues": 28,
+  "postseason_games": 160,
+  "postseason_exact_venues": 159,
+  "authoring_candidate_base_matches": 156,
+  "authoring_candidate_distinct_base_ids": 52,
+  "authoring_candidate_exceptions": {
+    "building_blank": 1,
+    "split_name": 2,
+    "locality_mismatch": 1
+  },
+  "artifact": {
+    "filename": "tulsa-stage3b-closeout-blocked-0054.zip",
+    "sha256": "7f3d4082757023804f4ea8ca897c6ff641ba0487d2a6a0cf2379de04e3847dc5",
+    "bytes": 32750286,
+    "manifest_members": 107,
+    "ledger_sha256": "3669197887268c597d35ac9f75e323fd18f5671da7ab836c670890bb152c0a8d",
+    "audit_sha256": "a2ec1ca960bfe718034c31868f6003f29635b970cef05ec23ad3dd80b7ffb0ee",
+    "candidate_projection_sha256": "5e40a167e1b040fee9024ef6c3505089d2b40aa3fa77e3a5eea09f358fe84fa7",
+    "status_sha256": "ea5c9035514eca8f5faf25ec9d94053b152c7cbc755f79c701e1fc69ac6a85e4",
+    "source_file_id": "file_000000003e548212bc4da9718ca2c199",
+    "library_file_id": "libfile_939434405e7881919490440674aa4bd1",
+    "file_id": "file_0000000024308212960456b03f2f4183",
+    "library_upload": "SUCCESS",
+    "library_roundtrip": "UNVERIFIED_FILE_VISIBILITY"
+  },
+  "permanent_runtime": {
+    "workflow_run_id": 49643846241,
+    "artifact_id": 16928044867,
+    "verified_files": 168,
+    "defects": 0,
+    "preflight_exit_code": 1,
+    "preflight_status": "NONTERMINAL_PARENT_NOT_ADMISSIBLE"
+  },
+  "blockers": [
+    "TULSA-S1-1976-027 has owner-approved unconfirmed building, no exhausted-archive certification or explicit campus-road exclusion authority. Current permanent special case recognizes NEC-specific disposition only.",
+    "Venue authoring integration outstanding; candidate-only mapping of 156/160 postseason rows, no historical or authoring-member mutation.",
+    "Conference chronology authoring member absent; source-marker census is not accepted membership chronology."
+  ],
+  "preservation": "All five inherited authoring members, entire approved ledger, literal evidence, 108–84 Indiana State score, and Amarillo TX AWAY with blank building retained byte-identically. No main mutation.",
+  "next": "Resolve exact postseason residual policy disposition, complete authoring integration and permanent preflight; stop before Stage 4 authorization."
+}
