@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0062",
+  "status": "STAGE3A3_TIER2_IN_PROGRESS",
+  "parent_commit": "dcd81c2b5e4b0a5b88fca7421afdbb0743c9f753",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 281,
+  "card_model_sha256": "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967",
+  "card_preview_sha256": "40bb81b3a500ec21871ab67bd36bab7c4f209a1278b5e9f80a73b6ee169e5b06",
+  "parent_zip_sha256": "f65e9bd7cc906fe3ea6edda49a97e4ec84c9366a9750f60bb9696db838748043",
+  "authoritative_ledger": "stage3a3-tier2-working-ledger-0062.csv",
+  "authoritative_ledger_sha256": "969206629a43f1e1eb0246022d80ceae80ca0a6e510073d5c40cb2ff5b90e9ff",
+  "tier2": {
+    "status": "IN_PROGRESS",
+    "status_sha256": "d2b7f7031d349cd4a6f2cb985f113d451db8f56b54883167f362c72d949c2133",
+    "source_register_sha256": "d1bef6378ae723905d2558508f7c729ed5470f736cd5ed88d9310e2d0bf38935",
+    "delta_sha256": "887653beda8d3869e831559cd7d843f5b76a4c81f2bfda3a82414e4041afb50a",
+    "new_exact": 9,
+    "new_active_source_conflicts": 2,
+    "exact_complete": 66,
+    "historical_locality_complete": 20,
+    "total_complete": 86,
+    "remaining_modern": 12,
+    "remaining_historical": 73,
+    "modern_queue_sha256": "c414f885fb5b189015392cf6704faab6b6dc6c456a7470f98b51fc4cf3260ac0",
+    "historical_queue_sha256": "de1e68fa276afee9b08ce3a568a36756dc56a56db259a10451457a347c4d2cca",
+    "completed_families": [
+      "2009 CBE Classic",
+      "2022 Hall of Fame Classic",
+      "2010 Maui Invitational",
+      "2012 Cancun Challenge",
+      "2014 Diamond Head Classic",
+      "2023 Myrtle Beach Invitational"
+    ],
+    "partial_families": [
+      "2016 and 2025 Battle 4 Atlantis: three completed, two locality holds"
+    ],
+    "exceptions": "2016 LSU Baton Rouge and 2025 Colorado State Nassau accepted Tier 1 locality evidence retained pending consolidated review; exact institutional schedule places both at Imperial Arena, Paradise Island, Bahamas. Foreign country serialized in separate optional field; Bahamas administrative area not independently established by cited sources."
+  },
+  "verification": "Exact parent digest and 110 manifest members verified; 11 neutral-only row enrichments, nine complete and two active conflicts; all prior unrelated fields/rows preserved. New optional curated_venue_country column populated for four supported international games only; historical queue bytes unchanged. All 115 successor members, CRC, parent bytes, ledger round-trip and exact residual populations verified. HOME authoring and card authority unchanged; no registry mutation.",
+  "artifact": {
+    "filename": "wichita-state-stage3a3-tier2-checkpoint-0062.zip",
+    "sha256": "00eb49546f2ea204a53c3b6f929186292fd5a40cde10f2dd2a50abad4e6d26cc",
+    "bytes": 87116304,
+    "manifested_members": 115,
+    "file_id": "file_000000007a4c8212ba15d30bebb68e29",
+    "library_file_id": "libfile_801a4c6698648191a51be68e9c701d5d"
+  },
+  "next": "Continue remaining Tier 2 recurring events and consolidated conflicts; preserve previous Fairbanks/Puerto Rico/Paradise Jam holds; defer true one-offs to Tier 3. No historical research yet."
+}
