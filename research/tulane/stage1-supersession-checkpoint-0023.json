@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 23,
+  "stage": "STAGE1_SUPERSESSION",
+  "status": "OWNER_APPROVED_ONE_GAME_DELTA_LOCAL_VERIFICATION_PASS_PERMANENT_CLOSEOUT_PENDING",
+  "stage1_complete": false,
+  "stage2_complete": false,
+  "parent_checkpoint_commit": "1292164b54ceee8b1181c80115b2ea44d14e947a",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "owner_authorization": {
+    "literal": "Approved. Proceed",
+    "scope": "Admit exactly the 1920-02-17 Howard College game following owner-supplied Birmingham Post-Herald 1920-02-18 p6 screenshot corroboration; retain original institutional accounting and unchanged 1914-15 counted gap."
+  },
+  "game": {
+    "research_game_id": "tulane-r2731",
+    "season": "1919-20",
+    "date": "1920-02-17",
+    "opponent_key": "samford",
+    "opponent_literal": "Howard College",
+    "team_score": 19,
+    "opponent_score": 13,
+    "result": "W",
+    "game_type": "REGULAR_SEASON",
+    "site_type": "AWAY",
+    "site_basis": "Samford H-BAC reciprocal designation; newspaper does not independently attest venue",
+    "top_level_scope_member": false
+  },
+  "accounting": {
+    "original_identified": 2729,
+    "accepted_candidate_identified": 2730,
+    "wins": 1328,
+    "losses": 1402,
+    "tulane_source_reported_games": 2732,
+    "source_1919_20": "5-9",
+    "accepted_1919_20": "6-9",
+    "unidentified_1914_15": 3,
+    "stage2_provisional_mapped": 2716,
+    "stage2_unmapped": 14
+  },
+  "artifact": {
+    "filename": "tulane-stage1-supersession-candidate-0023.zip",
+    "sha256": "be6b1e827e67ca22d3bbe2a440da10d416930b7380cf99623b2052a4f7cfdcc9",
+    "bytes": 31270056,
+    "manifest_sha256": "0b731cb9d7743b8b4bd430d8e6813147761b79fd0050021e106c523b582f6c9a",
+    "ledger_sha256": "e7366638ff6f0ebb27c0c51792a21e38fb4c37282655ae1e640af86890dcec23",
+    "stage2_overlay_sha256": "bf7d39d6b7e7340a0969b3431485801d8e5d372d71caa1ede3557f8fd4e795b9",
+    "manifest_members": 23,
+    "library_file_id": "libfile_8d2a2cec30fc8191814b404dcb0a931b",
+    "library_backing_file_id": "file_0000000021b482129a6d00a6d5aad194",
+    "evidence_sha256": {
+      "evidence/IMG_6190.jpeg": "54ffbe49673393a7db6efd0a42711d5026978fd1f5e2708730a798b74887c4a8",
+      "evidence/IMG_6191.jpeg": "741d190f5e777333376c7a69e39aec24cc78ec273c4d5ecedffbcca30be818b9"
+    }
+  },
+  "local_verification": {
+    "status": "PASS_LOCAL_INDEPENDENT_EXACT_DELTA",
+    "recovered_library_bytes_identical": true,
+    "retained_stage1_rows": 2729,
+    "retained_stage2_rows": 2729,
+    "season_delta_count": 1,
+    "coverage_proof_unchanged": true,
+    "newspaper_bytes_identical": true,
+    "manifest_members": 23
+  },
+  "limitations": [
+    "Original counted-gap proof authenticates original Stage 1 complete checkpoint only. Permanent supersession closeout and proof carry-forward compatibility remain to be established; local verification is not permanent independent closeout certification.",
+    "New stable ID r2731 chosen because r2730 is already assigned to existing UTEP row. No prior IDs changed. Original owner screenshot crops preserved; full article not inspected. No shared reference or protected-main mutations."
+  ],
+  "next_bounded_operation": "Authenticate current permanent Stage1 closeout and coverage-proof carry-forward requirements; complete and independently verify the exact supersession under existing owner authority, then resume Stage2 using preserved overlay. No new owner historical decision needed unless a genuinely unsupported representation requires policy authorization."
+}
