@@ -1,0 +1,50 @@
+{
+  "checkpoint": "0056",
+  "status": "STAGE3B_DURABILITY_PREFLIGHT_BLOCKED",
+  "parent_commit": "c9e1df17f9b44792c1937842fd0a076193601215",
+  "prior_ledger_parent": "c38e583a6e11b5153e7169d76fc57e8c1a363a6b",
+  "protected_main": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "research_base": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "artifact": {
+    "filename": "tulsa-stage3b-amarillo-integrated-0056.zip",
+    "sha256": "369cd7fda11e636a4bdc3ddf612cc6a4dc427861ff37dce45261264eea86db97",
+    "size": 34525373,
+    "manifested_members": 115
+  },
+  "ledger_sha256": "86a19434237e000c1374a1c63e8208c40022a51d105466f801bbab2fbd78184d",
+  "qa_sha256": "e7bd60d15f6bb7ed0ed2b99394eb9e851a333669a5d972629d3a23b19e879962",
+  "projection_sha256": "ad57c14fd45362dd5446845439d767af88f6a242128de526ab4e82508e7510d1",
+  "historical_research_complete": true,
+  "games": 2832,
+  "postseason_exact_venues_and_locations": 160,
+  "changed_game": "TULSA-S1-1976-027",
+  "changed_fields": [
+    "stage3b_physical_venue_name",
+    "stage3b_postseason_site_status",
+    "stage3b_postseason_site_basis"
+  ],
+  "other_rows_unchanged": 2831,
+  "prior_corrections_preserved": 5,
+  "indiana_state_score": "108-84",
+  "authoring_members_unchanged": 5,
+  "preflight": {
+    "runtime_artifact": 16928044867,
+    "exit_code": 2,
+    "status": "STAGE4_AUTHORING_INPUT_INCOMPLETE",
+    "report_sha256": "e00582979d3b3d2d1df42c473e8bd516a0a72ea5ac9df7a0b6470dbacd0ba7df",
+    "parent_topology": "MANIFESTED_DESCRIPTIVE_ROOT",
+    "missing_authoring_files": [
+      "conferences.csv"
+    ],
+    "defects": {
+      "RESEARCH_COVERAGE_DECLARATION_MISSING": 2,
+      "AUTHORIZED_REPLACEMENT_NEW_CLAIM_MISMATCH": 1,
+      "AMBIGUOUS_INHERITED_AUTHORING_AUTHORITY": 1
+    },
+    "remaining_venue_integration": true
+  },
+  "stage3b_complete": false,
+  "stage4_started": false,
+  "independent_closeout_verification": false,
+  "next": "Recover exact coverage declaration and inherited venue replacement authority; finish conference chronology and venue authoring including source Dayton versus registry Fairborn Nutter Center distinction; rerun permanent preflight and independent verification without historical re-research or protected-main mutation."
+}
