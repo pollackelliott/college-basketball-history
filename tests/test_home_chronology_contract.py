@@ -314,5 +314,184 @@ class ApprovedTulsaInterimChronologyTests(unittest.TestCase):
         self.assertEqual(project_primary_rows("tulsa", [occasional], strict=True, require_registered=False), [])
 
 
+
+class ApprovedWichitaDocumentedHomeTests(unittest.TestCase):
+    """Exact 0055-derived chronology, not a newly inferred tenure population.
+
+    Checkpoint ZIP SHA-256:
+    f5dfabb8819ff44f279009f2d095674a19e0da94c2f4499d10eb7167e21af6ae
+    Approved model and exact permanent preview are independently hash-bound
+    below. Registration IDs in the renderer test are disposable test IDs.
+    """
+    def setUp(self):
+        self.school = "wichita-state"
+        self.base = "a2949c1b258b3a3fb3f59809c926265a90f90c30"
+        approval = "Wichita State checkpoint 0052 (66d0d6670decebbfe4ac6272dfdcade12ae82ef2): "
+        barn = (
+            "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2017/10/19/2017_18_MBB_FACT_BOOK.pdf#page=90; "
+            "https://specialcollections.wichita.edu/collections/local_history/tihen/pdf/People%26Places/Gymnasium_Fairmount_College.PDF; "
+            "https://the-shocker.wichita.edu/story.php?eid=26&id=813")
+        henrion = (
+            "https://the-shocker.wichita.edu/story.php?eid=60&id=1630; "
+            "https://goshockers.com/news/2023/1/12/mens-basketball-mbb-preview-tulsa-jan-14.aspx; "
+            "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2023/11/1/2023-24_MBB_FactBook.pdf#page=64")
+        forum = (
+            "https://www.kansas.com/sports/college/wichita-state/article315968241.html; "
+            "https://goshockers.com/news/2021/2/24/rh-athletics-played-role-in-universitys-mission-on-race.aspx?path=athletics; "
+            "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2018/4/10/MBB_Guide_1979_80.pdf#page=7")
+        koch = (
+            "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility; "
+            "https://goshockers.com/news/2026/2/10/mens-basketball-rh-wsu-climbs-into-american-conference-race-with-hot-streak")
+        britt = (
+            "https://www.sedgwickcounty.org/media/24308/reg07-16.pdf#page=24; "
+            "https://www.wichita.edu/industry_and_defense/NIAR/Laboratories/astec/index.php; "
+            "https://goshockers.com/news/2026/2/10/mens-basketball-rh-wsu-climbs-into-american-conference-race-with-hot-streak")
+        specs = [
+            ("fairmount-gymnasium", "Fairmount Gymnasium (The Barn)", "DOCUMENTED_HOME", "1909", "1920", "YEAR", barn, "Wichita", 35),
+            ("henrion-gymnasium", "Henrion Gymnasium", "DOCUMENTED_HOME", "1921", "1955", "YEAR", henrion, "Wichita", 29),
+            ("wichita-forum", "The Forum", "PRIMARY_HOME", "1951-1952", "1954-1955", "SEASON", forum, "Wichita", 52),
+            ("charles-koch-arena", "Charles Koch Arena", "PRIMARY_HOME", "1955-1956", "2001-2002", "SEASON", koch, "Wichita", 665),
+            ("britt-brown-arena", "Britt Brown Arena (Kansas Coliseum)", "TEMPORARY_PRIMARY_HOME", "2002-2003", "2002-2003", "SEASON", britt, "Park City", 16),
+            ("charles-koch-arena", "Charles Koch Arena", "PRIMARY_HOME", "2003-2004", "PRESENT", "SEASON", koch, "Wichita", 354),
+        ]
+        self.rows = [row(start, end, source_program_key=self.school,
+                         venue_key=key, venue_id="", canonical_name=name,
+                         city=city, state="KS", relationship_type=role,
+                         relationship_date_precision=precision, source_basis=approval + evidence,
+                         site_rule="SOURCE_PROGRAM_HOME", games_currently_assigned=str(count))
+                     for key, name, role, start, end, precision, evidence, city, count in specs]
+        self.expected = [relationship_identity(r) for r in self.rows]
+        model_specs = [
+            ("fairmount-gymnasium", "Fairmount Gymnasium (The Barn)", "1909–1920", 1909, False, "documented", []),
+            ("henrion-gymnasium", "Henrion Gymnasium", "1921–1955", 1921, False, "documented", ["Memorial Gymnasium"]),
+            ("wichita-forum", "The Forum", "1951–1955", 1951, False, "primary", []),
+            ("charles-koch-arena", "Charles Koch Arena", "1955–2002; 2003–Present", 1955, True, "primary", ["WU Fieldhouse", "WSU Fieldhouse", "Henry Levitt Arena"]),
+            ("britt-brown-arena", "Britt Brown Arena (Kansas Coliseum)", "2002–2003", 2002, False, "temporary", []),
+        ]
+        self.model = {"note": "", "rows": [
+            dict(venue_id=key, name=name, years=years, start_year=start,
+                 current=current, role=role, former_names=former, alternate_names=[])
+            for key, name, years, start, current, role, former in model_specs]}
+        # Independent source-derived counts: 16 pre-1951 Forum exact games and
+        # 13 occasional HOME games are outside the six principal/documented stints.
+        self.assertEqual(sum(int(r["games_currently_assigned"]) for r in self.rows) + 16 + 13, 1180)
+
+    def report(self, rows=None, expected=None, school=None, registered=False):
+        return principal_chronology_report(
+            school or self.school, self.rows if rows is None else rows,
+            expected_relationships=self.expected if expected is None else expected,
+            require_registered=registered)
+
+    def test_exact_checkpoint_projection_and_approved_preview(self):
+        import hashlib
+        import json
+        from home_arena_presentation import preview_text
+        self.assertEqual(hashlib.sha256((json.dumps(self.model, ensure_ascii=False,
+                            indent=2, sort_keys=True) + "\n").encode()).hexdigest(),
+                         "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967")
+        self.assertEqual(hashlib.sha256(preview_text(self.model).encode()).hexdigest(),
+                         "40bb81b3a500ec21871ab67bd36bab7c4f209a1278b5e9f80a73b6ee169e5b06")
+        before = [dict(r) for r in self.rows]
+        report = self.report()
+        self.assertEqual(report["status"], "MECHANICALLY_READY", report)
+        self.assertEqual(report["principal_relationship_count"], 6)
+        self.assertEqual([r["display_role"] for r in report["projection"]],
+                         ["documented", "documented", "primary", "primary", "temporary", "primary"])
+        self.assertEqual([r["display_years"] for r in report["projection"]],
+                         ["1909–1920", "1921–1955", "1951–1955", "1955–2002", "2002–2003", "2003–Present"])
+        self.assertEqual([r["annotation_role"] for r in report["projection"][:2]],
+                         ["documented", "documented"])
+        self.assertEqual(report["unresolved_overlap_pairs"], [])
+        self.assertEqual(self.rows, before)
+        self.assertEqual(project_primary_rows(self.school, self.rows[:2],
+                                              require_registered=False), [])
+
+    def test_exact_approved_rows_require_evidence_and_identity(self):
+        for index in (0, 1):
+            for field, value in (
+                ("source_basis", "unapproved source"), ("site_rule", "NEUTRAL"),
+                ("canonical_name", "Other building"), ("city", "Other city"),
+                ("state", "MO"), ("venue_key", "other-key"),
+                ("relationship_start", "1908"), ("relationship_end", "1956"),
+                ("relationship_date_precision", "SEASON"), ("source_program_key", "other"),
+            ):
+                with self.subTest(index=index, field=field):
+                    changed = [dict(r) for r in self.rows]
+                    changed[index][field] = value
+                    self.assertEqual(self.report(changed)["status"], "BLOCKED")
+                    self.assertEqual(self.report(changed, [relationship_identity(r) for r in changed])["status"], "BLOCKED")
+        other = [dict(self.rows[0], source_program_key="other")]
+        self.assertEqual(self.report(other, [relationship_identity(r) for r in other], school="other")["status"], "BLOCKED")
+        self.assertEqual(self.report(self.rows + [dict(self.rows[0])])["status"], "BLOCKED")
+        self.assertEqual(self.report(self.rows[1:])["status"], "BLOCKED")
+
+    def test_primary_overlap_not_waived(self):
+        # Changing the approved Henrion role to exclusive primary must block
+        # the real overlap with the Forum; declaring a different population
+        # cannot authorize it.
+        changed = [dict(r) for r in self.rows]
+        changed[1]["relationship_type"] = "PRIMARY_HOME"
+        self.assertEqual(self.report(changed, [relationship_identity(r) for r in changed])["status"], "BLOCKED")
+        extra = dict(self.rows[2], venue_key="unauthorized-primary", canonical_name="Other arena",
+                     relationship_start="1952-1953", relationship_end="1953-1954")
+        changed = self.rows + [extra]
+        self.assertEqual(self.report(changed, [relationship_identity(r) for r in changed])["status"], "BLOCKED")
+        occasional = dict(self.rows[0], relationship_type="PER_GAME_ACCEPTED_HOME_ASSIGNMENT")
+        self.assertEqual(project_primary_rows(self.school, [occasional], strict=True,
+                                              require_registered=False), [])
+
+    def test_exact_card_candidate_runtime_desktop_mobile(self):
+        import json
+        import subprocess
+        from card_presentation import _function
+        from home_arena_presentation import verify_rendered
+        # Rebase only fixture physical IDs; this is not actual registry or
+        # deployment proof. Use the real candidate HTML renderer functions.
+        ids = {r["venue_id"]: "VEN-%06d" % (i+1) for i, r in enumerate(self.model["rows"])}
+        rows = [dict(r, venue_id=ids[r["venue_key"]]) for r in self.rows]
+        report = self.report(rows, registered=True)
+        self.assertEqual(report["status"], "MECHANICALLY_READY", report)
+        model = {"note": "", "rows": [dict(r, venue_id=ids[r["venue_id"]]) for r in self.model["rows"]]}
+        model_by_id = {r["venue_id"]: r for r in model["rows"]}
+        feed = [dict(r, display_contract="PRINCIPAL_HOME_CHRONOLOGY_ACCOUNTING_V1",
+                     former_names=model_by_id[r["venue_id"]]["former_names"])
+                for r in report["projection"]]
+        fields = ["venue_id", "canonical_name", "relationship_start", "relationship_end",
+                  "display_role", "display_years", "display_start_year", "annotation_role", "display_contract"]
+        koch = model["rows"][3]
+        config = {"source": "accounted", "expected": [[r.get(k, "") for k in fields] for r in feed],
+                  "patches": [dict(venue_id=koch["venue_id"], display_years=koch["years"],
+                                   start_year=koch["start_year"], role=koch["role"],
+                                   former_names=koch["former_names"])]}
+        html = (Path(__file__).resolve().parents[1] / "site/index.html").read_text(encoding="utf-8")
+        functions = "\n".join(_function(html, name) for name in [
+            "esc", "historySeasonStart", "aggregateVenueLabel", "inferredHomeArenaEras",
+            "homeRelationshipYear", "baseHomeArenaEras", "cardPresentationHomeRow",
+            "guardedHomeArenaDisplayPatches", "applyHomeArenaDisplayPatches",
+            "homeArenaEras", "homeArenaHistoryMarkup"])
+        script = r"""
+const input=JSON.parse(require("fs").readFileSync(0,"utf8"));
+const key="wichita-state";
+const DB={referenceSeason:"2025-2026",primaryHomeHistory:{[key]:input.feed},
+ annotationHomeHistory:{},annotationHomeNotes:{},venueNamePeriods:{},
+ seasons:{[key]:[]},teams:{[key]:{primary:"#000000"}},games:{}};
+function cardPresentationConfig(){return {programs:{[key]:{home:input.config}}};}
+""" + functions + r"""
+const original=JSON.stringify(DB);
+const base=baseHomeArenaEras(key);
+const guarded=guardedHomeArenaDisplayPatches(key,base);
+if(JSON.stringify(guarded)!==JSON.stringify(input.config.patches)) throw Error("guarded grouping rejected");
+const eras=homeArenaEras(key);
+process.stdout.write(JSON.stringify({home:homeArenaHistoryMarkup(key),
+ homeRows:eras.map((e,i)=>cardPresentationHomeRow(e,i,eras)),
+ unchanged:original===JSON.stringify(DB)}));
+"""
+        result = subprocess.run(["node", "-e", script], input=json.dumps({"feed": feed, "config": config}),
+                                text=True, capture_output=True, check=True, timeout=30)
+        rendered = json.loads(result.stdout)
+        verify_rendered(model, rendered)
+        self.assertNotIn("Roundhouse", rendered["home"])
+
+
 if __name__ == "__main__":
     unittest.main()
