@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 35,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "8ce5041c302519788b871ef8f614f160aacbf70b",
+  "parent_checkpoint_sha256": "2c824c1feb8e618cf4da53404a323960b7c16693e19c6cae1e841c682ed69db0",
+  "artifact": {
+    "filename": "memphis-stage3a1-residual-accounting-0035.zip",
+    "size": 19630053,
+    "sha256": "e5e8a85746586d4cd5e5089cc5bbdfd3999090fac24ca798d148242af0d96bd7",
+    "manifest_sha256": "89d30bcf30c85648b2cd2b40706e02e0fb2b718a1c12b48b1afd2078736af307",
+    "manifested_members": 32,
+    "ledger_sha256": "d13fc9a8d10cb24650c73a224ffa52badb41d100b8b1b4f25590582592669c75",
+    "unknown_queue_sha256": "ed82455a0af8f964d5abe8f7838abc7fefe3bc80814954e3d9e56f73761c7084",
+    "evidence_sha256": "44863aea8f00de3da823f0c29fdc3feedb832175ed204be9d2f097cac679f436"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1348,
+      "OPPONENT_HOME": 988,
+      "NEUTRAL": 138,
+      "UNKNOWN": 57
+    },
+    "resolved_this_checkpoint": 0,
+    "remaining_unknown_pre_top_level": 57,
+    "residual_classes": {
+      "inaugural_archive_retrieval_limitation": 24,
+      "wartime_archive_retrieval_limitation": 8,
+      "specific_reciprocal_or_source_hold": 6,
+      "other_historical_residual": 19
+    }
+  },
+  "limitations": "University direct PDF access failed for 1921 and 1943 yearbooks. Indexed 1992-93 guide image transport failed; no unsupported classification. Entire ledger, queues and previous evidence byte-identical; fresh local archive readback passed. No permanent stage completion or independent closeout proof claimed.",
+  "next_operation": "Proceed with unexhausted historical residual classes without replaying failed archive transports; preserve inaccessible archive limitations and assess proportionate convergence under current policy."
+}
