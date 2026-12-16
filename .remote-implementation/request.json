@@ -1,45 +1,50 @@
 {
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "boise-state-venue-maintenance-0001",
+  "school_key": "boise-state",
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "previous_control_state_commit": "0ee086725a898a1c0af90a60aced2f79832a5e08",
+  "previous_control_state_sha256": "46e8e3831e50b92936b64d8778f5a0acbabd82bbfd7450acca485e4a18fef05b",
+  "expected_protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "target_branch": "maintenance/boise-state-puget-sound-fieldhouse",
+  "venue_maintenance_spec": {
+    "path": ".remote-implementation/inputs/boise-state-venue-maintenance-0001/venue-maintenance-spec.json",
+    "sha256": "5b3efd660c248d913a784aca9a23c711fc677da03c5db4bed362bd2a31bb867a"
+  },
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/boise-state-puget-sound-fieldhouse.json",
+  "expected_plan_sha256": "b2ac4fd43af22c0d34ee9671ede9183d5ec0091376796a7ca0f1d129d6971c48",
+  "maintenance_authorization": {
+    "approved": true,
+    "authority_kind": "CONTROL_CENTER_EXPLICIT",
+    "spec_sha256": "5b3efd660c248d913a784aca9a23c711fc677da03c5db4bed362bd2a31bb867a",
+    "authorization_basis": "Control Center explicitly authorized VEN-001161 survivor and VEN-001168 absorption, preserving historical aliases, game identities, literal evidence and relationships. Exact-main permanent read-only census and planner run 49716063159 PASS, sole venue blocker confirmed, zero plan blockers; two canonical rows and markers, one Nevada school venue row, one name, zero assertions and NCAA evidence, no geography changes."
+  },
+  "creation_provenance": {
+    "origin": "Boise State permanent read-only Stage 1 venue census and exact maintenance plan run 49716063159; global control sequence 1052.",
+    "authorization": "Explicit Control Center bounded duplicate consolidation. Require declared-intent validation, deterministic site regeneration and independent exact-tree replay. No Phase 0, Stage 2, owner gate, release, recovery or merge authority in this request."
+  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
+    "release": false,
     "phase0": false,
     "recovery": false,
-    "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": true,
-    "release_readiness": false,
     "stage2_census": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
+    "stage2_current_main_refresh": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false
-  },
-  "creation_provenance": {
-    "authorization": "Owner-approved final release continuation RELEASE_GATE2_TO_PRODUCTION_V1; bound read-only Production proof only.",
-    "origin": "Exact independently verified Gate 2 merge packet at control sequence 1051; GitHub PR 844 merged at 32ae38855201d27c9449f7d3d5241dd99084ccc7 with exact ordered parents."
-  },
-  "expected_protected_main_sha": "32ae38855201d27c9449f7d3d5241dd99084ccc7",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "merge_sha": "32ae38855201d27c9449f7d3d5241dd99084ccc7",
-  "operation": "RELEASE_PRODUCTION_PROOF",
-  "owner_gate_2_checkpoint": {
-    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-release-gate2-approval-0001/checkpoint-manifest.json",
-    "sha256": "86aada6c6354f267eadeeae5ba1dfb7dda39b049510dbcd6338a31bedd1dd24d"
-  },
-  "owner_gate_2_verification": {
-    "path": ".remote-implementation/verifications/texas-state/texas-state-expansion-release-gate2-approval-0001/gate2-approval-verification.json",
-    "sha256": "a18f7e4ef6a8459f58d304f3aa50b1d84bf3de6629ab5350da84d1079a62a8ad"
-  },
-  "pr_number": 844,
-  "previous_control_state_commit": "940f9932a4f4c184b5387863354c71370fbf020d",
-  "previous_control_state_sha256": "a8b21579c61ab91c5b9605768eaa57a810c268a964b9452417e0e124987439d5",
-  "request_id": "texas-state-expansion-release-production-proof-0001",
-  "schema_version": 1,
-  "school_key": "texas-state",
-  "target_branch": "data/texas-state-onboarding",
-  "target_sha": "0e9b15bae374c269e728a3dbae5bd3d9485fb49b"
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "venue_identity_maintenance": true,
+    "phase0_scope_supersession": false,
+    "release_presentation_refresh": false
+  }
 }
