@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE2",
+  "checkpoint_sequence": 18,
+  "stage2_complete": false,
+  "stage1_complete": true,
+  "status": "HISTORICAL_ALIAS_AND_EXPLICIT_IDENTITY_TRANCHE_SERIALIZED",
+  "parent_checkpoint_commit": "2053ce6ff6758016ab77c6293303df7320eba54e",
+  "observed_protected_main_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "identified_games": 2729,
+  "unidentified_games_not_added": 3,
+  "candidate_games": 2670,
+  "candidate_groups": 354,
+  "remaining_groups": 29,
+  "remaining_games": 59,
+  "distinct_candidate_keys": 307,
+  "new_supported_groups": 24,
+  "new_mapped_games": 61,
+  "site_candidates": {
+    "AWAY": 1059,
+    "HOME": 77,
+    "NEUTRAL": 3,
+    "UNKNOWN": 1590
+  },
+  "artifact": {
+    "filename": "tulane-stage2-checkpoint-0018.zip",
+    "sha256": "fb35df0f604cf55d57810a604b41f025b4fc7c9783957df76ba70ee99c69ce1c",
+    "bytes": 23928008,
+    "manifest_sha256": "260e697992ba96e31c9d1ca069bb653bf3c816244148092df3103a5fae71a26a",
+    "ledger_sha256": "8d045cb95509ec08af364809a4087259cd8d956d57687b85109ec964898c211f",
+    "manifest_members": 17,
+    "library_file_id": "libfile_797bc82bee008191882c4ea102a27a07",
+    "library_backing_file_id": "file_0000000002f08212a1fee49bb2285b58",
+    "verification": "PASS exact parent and all manifest member hashes; unchanged fields outside candidate key/state; 2729 unique IDs; independently recovered Library copy byte-identical."
+  },
+  "material_findings": [
+    "Rhode Island State, Louisiana Normal, Southwestern Tennessee supported by institutional lineage evidence; Southern-New Orleans three-game series distinct from Southern Baton Rouge.",
+    "Pacific institutional reciprocal account confirms opponent, tournament and 91-81 score but gives Dec 28 1968 rather than accepted Dec 30. Date untouched; flag for subsequent review.",
+    "MacMurray target detailed schedule includes two games while opponent index reports one; both identified rows preserved."
+  ],
+  "limitations": [
+    "24 candidate groups mapped, not final accepted authority; source-local labels do not establish undocumented institutional genealogy. Howard 1948, Kentucky State 1921 and other remaining ambiguous groups require review.",
+    "Current main advance is Boise State venue guard tooling only; no registry or controlling policy changes. No shared mutations. Direct binary transport remains unavailable; verified Library fallback."
+  ],
+  "next_bounded_operation": "Resolve remaining 29 groups/59 games in bounded tranches, validate full provisional mapping and complete Stage 2 accounting. No Stage 3 without authorization."
+}
