@@ -1097,18 +1097,19 @@
     "texas-state-expansion-release-preview-0002",
     "texas-state-expansion-release-gate2-approval-0001",
     "texas-state-expansion-release-production-proof-0001",
-    "boise-state-venue-maintenance-0001"
+    "boise-state-venue-maintenance-0001",
+    "boise-state-expansion-phase0-0004"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:49806116121:1",
+  "active_operation": "EXPANSION_PHASE0",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "boise-state-expansion-phase0-0004",
+  "active_request_sha256": "9f6aeccd4a3e7f109c3238fea252de1ad3ed31331aa32a53de902e4a1b7a3bad",
+  "active_school_key": "boise-state",
+  "active_target_branch": "data/boise-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2188,8 +2189,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/boise-state/boise-state-venue-maintenance-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "e5ea7097e8fe884b2056c5ac146964a9c0ec9b3c882dc4f6b493acfa4293a66b"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49806116121",
+  "lock_acquisition_request_commit": "3d44798ae79247f9ceea254d70935ff0977bd872",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
