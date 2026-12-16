@@ -1,0 +1,115 @@
+name: Boise State one-time read-only Stage 1 venue census and consolidation plan
+on:
+  push:
+    branches: [transport/boise-state-venue-plan-0001]
+    paths: [.github/workflows/boise-state-readonly-venue-plan.yml]
+permissions:
+  contents: read
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Authenticate exact authority and execute permanent read-only Stage 1
+        shell: bash
+        run: |
+          set -euo pipefail
+          main=3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda
+          control=0ee086725a898a1c0af90a60aced2f79832a5e08
+          test "$(git rev-parse HEAD)" = "$main"
+          git fetch --no-tags origin +refs/heads/main:refs/remotes/origin/main +refs/heads/control/remote-implementation:refs/remotes/origin/control/remote-implementation
+          test "$(git rev-parse origin/main)" = "$main"
+          test "$(git rev-parse origin/control/remote-implementation)" = "$control"
+          test -z "$(git status --porcelain --untracked-files=all)"
+          mkdir -p "$RUNNER_TEMP/boise-venue-plan"
+          python - <<'PY'
+          import base64, hashlib, json, os, subprocess
+          from pathlib import Path
+          control = "0ee086725a898a1c0af90a60aced2f79832a5e08"
+          state = json.loads(subprocess.check_output(["git","show",control+":.remote-implementation/control-state.json"]))
+          assert state["current_sequence"] == 1052 and state["lifecycle_state"] == "IDLE" and state["transaction_state"] == "COMPLETE" and not state["recovery_required"]
+          transport = "10c32d54b14ade225033b5869bcee00f2f3150a4"
+          prefix = ".remote-implementation/inputs/boise-state-expansion-startup-0001/research-freeze.zip.b64.part"
+          parts = sorted(p for p in subprocess.check_output(["git","ls-tree","-r","--name-only",transport],text=True).splitlines() if p.startswith(prefix))
+          assert len(parts)==14
+          payload=base64.b64decode(b"".join(subprocess.check_output(["git","show",transport+":"+p]) for p in parts),validate=True)
+          assert hashlib.sha256(payload).hexdigest()=="58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108"
+          Path(os.environ["RUNNER_TEMP"],"boise-freeze.zip").write_bytes(payload)
+          PY
+          python tools/expansion_implementation_stage1.py boise-state "$RUNNER_TEMP/boise-freeze.zip" --expected-sha256 58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108 --research-base 1c3bb7f1d3231c604c413ed75a4afc17b0388089 --main-sha "$main" --repo . --output "$RUNNER_TEMP/boise-stage1"
+          cp "$RUNNER_TEMP/boise-stage1/expansion-stage1-reconciliation.json" "$RUNNER_TEMP/boise-venue-plan/stage1-reconciliation.json"
+          python - <<'PY'
+          import csv, hashlib, json, os, sys
+          from pathlib import Path
+          sys.path.insert(0,"tools")
+          from all_history_expansion_integration import supplemental_venue_census
+          from expansion_venue_phase0_contract import partition_relationships,registration_anchor_rows
+          root=Path(os.environ["RUNNER_TEMP"])
+          candidate=root/"boise-stage1"
+          report=json.loads((candidate/"expansion-stage1-reconciliation.json").read_bytes())
+          def rows(p):
+              with p.open(encoding="utf-8-sig",newline="") as f: return list(csv.DictReader(f))
+          assert report["protected_main_sha"]=="3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda" and report["expansion_freeze_sha256"]=="58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108"
+          assert report["census"]["combined_source_game_count"]==1924
+          assert report["candidate_member_sha256"]["venues.csv"]=="e383a19aac99ceef879a586bc2ad556b13f9cde267c47d988f7ee3efc590589a"
+          assert report["canonical_identity_census"]["counts"]["IDENTITY_REVIEW_BLOCKER"]==0
+          venues=rows(candidate/"venues.csv")
+          inherited=rows(Path("schools/boise-state/venues.csv"))
+          c=report["census"]
+          partition=partition_relationships(inherited,venues,c["venue_support_provenance"],c["venue_support_actions"])
+          assert partition==c["venue_relationship_partition"]
+          census=supplemental_venue_census(Path.cwd(),"boise-state",registration_anchor_rows(venues,partition),rows(Path("data/reference/venues.csv")),rows(Path("data/reference/venue-names.csv")),{})
+          (root/"boise-venue-plan/full-venue-census.json").write_text(json.dumps(census,indent=2,sort_keys=True)+"\n")
+          print(json.dumps({"venue_count":census["venue_count"],"classification_counts":census["classification_counts"],"blockers":census["blockers"]},indent=2))
+          PY
+      - name: Execute exact permanent read-only venue maintenance planner
+        shell: bash
+        run: |
+          set -euo pipefail
+          spec=data/reconciliation/venue-identity-maintenance/boise-state-puget-sound-fieldhouse.json
+          test ! -e "$spec"
+          mkdir -p "$(dirname "$spec")"
+          cat > "$spec" <<'JSON'
+          {
+            "schema_version": 1,
+            "merges": [
+              {
+                "survivor_venue_id": "VEN-001161",
+                "absorbed_venue_id": "VEN-001168",
+                "resolution_basis": "Control Center explicitly authorizes retain VEN-001161 and absorb VEN-001168, preserving aliases, game identities, literal evidence and venue relationships. Immutable Boise State Freeze checkpoint 0102 (bbfc1ce99adef2bc1e6e9c629cea7fe166e0cddd), support BOISE-VEN-007: owner-provided 1970 West Regional program identifies UPS Fieldhouse; official University of Puget Sound facility history establishes Memorial Fieldhouse physical identity. UC Davis and Nevada current registered rows both identify the Tacoma, WA campus fieldhouse. No geography change."
+              }
+            ],
+            "geography_corrections": []
+          }
+          JSON
+          cp "$spec" "$RUNNER_TEMP/boise-venue-plan/spec.json"
+          sha256sum "$spec" tools/venue_identity_transaction.py
+          set +e
+          python tools/venue_identity_transaction.py plan "$spec" --output "$RUNNER_TEMP/boise-venue-plan/plan.json" 2>&1 | tee "$RUNNER_TEMP/boise-venue-plan/planner.log"
+          result=${PIPESTATUS[0]}
+          set -e
+          if test -f "$RUNNER_TEMP/boise-venue-plan/plan.json"; then
+            cat "$RUNNER_TEMP/boise-venue-plan/plan.json"
+            sha256sum "$RUNNER_TEMP/boise-venue-plan/plan.json"
+          fi
+          test "$(git rev-parse HEAD)" = "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda"
+          git diff --exit-code HEAD --
+          test "$(git status --porcelain --untracked-files=all)" = "?? $spec"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda"
+          test "$(git ls-remote origin refs/heads/control/remote-implementation | cut -f1)" = "0ee086725a898a1c0af90a60aced2f79832a5e08"
+          exit "$result"
+      - name: Preserve read-only evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: boise-stage1-venue-plan-3d858cd3
+          path: ${{ runner.temp }}/boise-venue-plan/
+          if-no-files-found: error
+          retention-days: 14
