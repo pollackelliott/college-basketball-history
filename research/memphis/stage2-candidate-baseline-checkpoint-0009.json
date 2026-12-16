@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 9,
+  "stage": "STAGE_2",
+  "status": "CANDIDATE_IDENTITY_BASELINE",
+  "stage2_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "dcc91a911fd4f96b663a0b396403d10d1d2b3cf6",
+  "parent_checkpoint_sha256": "86708a1ce2392fd64e14390059cb6f19079df74c57c83af51f6eac7e5b2804c4",
+  "artifact": {
+    "filename": "memphis-stage2-candidate-baseline-0009.zip",
+    "sha256": "2ddbbf7239840b7d7372553eef1a87137c49402d0f4e47fbb559fe0dc5cb1186",
+    "size": 9473858,
+    "manifest_sha256": "2a935929d5752fa1483b2024543a075ebd15289d52214b193bd53ace88011710",
+    "ledger_sha256": "531defd97ba34dbd13ae80a8f72375d195aa832ee405445475ceff6439646415",
+    "queue_sha256": "bdeb4a83f9ee37c71ccb170cfdc2ac84e4c1fdc1b0cde0de1cb1122b5c174168",
+    "mapping_sha256": "3ed3b7a44fa19b12f490126cbd20e3c41fcfc23e3f444dbbc900894599ec2277",
+    "manifested_members": 50,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "games": 2774,
+    "literal_labels": 854,
+    "lexical_candidates": 439,
+    "candidate_current_d1_labels": 576,
+    "candidate_current_d1_games": 2117,
+    "candidate_current_d1_lexical_groups": 247,
+    "unmatched_lexical_groups": 192,
+    "site_counts": {
+      "UNKNOWN": 1642,
+      "AWAY": 983,
+      "HOME": 138,
+      "NEUTRAL": 11
+    },
+    "exact_site_census_seasons": 14
+  },
+  "limitations": "Candidate identity map only; current-D1 key projection transcribed from authenticated immutable-base registry; no accepted mapping, no full registry materialization, no Stage 4 opponent capsule yet. Site classifications supported by literal at prefixes or exact season notation/outcome reconciliation, subject to subsequent review; no new site research.",
+  "next_operation": "Resolve exact registry display names and obvious historical aliases against accepted project mappings, then bounded historical identity families; produce accepted opponent capsule and independent Stage 2 closeout. Stage 3A-0 not authorized."
+}
