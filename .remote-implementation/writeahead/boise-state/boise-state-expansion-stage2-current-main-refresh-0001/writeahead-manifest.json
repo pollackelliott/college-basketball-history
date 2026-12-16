@@ -1,0 +1,65 @@
+{
+  "changed_file_sha256": {
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml": "b7d7a83592f9de762b680e0093912b2b6d06d64a01689aa7779f49027164bcd3",
+    "tests/test_partial_score_authority.py": "26edb890c3cc48c680f01c04c26d062ea20a93c3c9bc24acfa695c83dbd830d5",
+    "tools/partial_score_authority.py": "2b6bdc486531afd4279e36ec1cf97033d2c776ee1105a3eab7a14f01b9cfb0ee"
+  },
+  "changed_paths": [
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "tests/test_partial_score_authority.py",
+    "tools/partial_score_authority.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "4ddb59d72427e10423794a887ce1cdd11f039432",
+  "global_lock_commit": "f73ac35ba5065a032480c91b1da99d24853aee0a",
+  "integration_freeze_sha256": "c2404767d6ba68f62a55b5139fccaf19c92746ebfda9b46814a84a1f3a984d47",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "main_changed_paths": [
+    ".github/workflows/stage2-candidate-runtime-rehearsal.yml",
+    "tests/test_partial_score_authority.py",
+    "tools/partial_score_authority.py"
+  ],
+  "merge_base_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "package_member_sha256": {
+    "conferences.csv": "7260551e24aa445bd872215c0119a5e2063dd7b771b7f0d5b930e2c04b660664",
+    "notes.md": "87c7f7774d6d912dee974fc3d56ba4e972358342a12fc0fbd303776821e17c78",
+    "opponents.csv": "b838cc26a18dec13a8a81babae23e07d7efcd9a5c758c3ba8a09b2ececeeb11e",
+    "source-games.csv": "458d5eeda903d999c8177d9e5ba3e25de5ababd26f5d7e0bbcda3d82583bd89b",
+    "source-notes.md": "c499bf1830c7cf4deb9c60966ca30d78fdaa807b559fa6f1ea66a48821f5126a",
+    "venues.csv": "bb269fae33d52e807ab28f76c7269183ba34a74c19f140e3dc285f600e3251f9"
+  },
+  "predecessor_authority_kind": "PHASE0_SUCCESSOR",
+  "prepared_commit_sha": "977adb996652614269498a8b3f650d720417a159",
+  "prepared_main_parent_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "prepared_parent_sha": "4ddb59d72427e10423794a887ce1cdd11f039432",
+  "prepared_parents": [
+    "4ddb59d72427e10423794a887ce1cdd11f039432",
+    "83686ce2a37e47f800e6ee8985afa9387ddc2493"
+  ],
+  "prepared_tree_sha": "0b04db3295eaeb5a91bb4f14a675caa6ac338421",
+  "protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "refresh_proof_sha256": "b39e4e056e3cfc55459cafa5710b205d852571b6c401b251df2564c91d63ff21",
+  "repository_validation": "PASS",
+  "request_id": "boise-state-expansion-stage2-current-main-refresh-0001",
+  "request_sha256": "966fcb6a8b0102162a050fc5054383670dc32944d57fc27e6c1af9bcb43384d1",
+  "schema_version": 1,
+  "school_key": "boise-state",
+  "semantic_snapshot_sha256": "5134ef2c1b7f8372e87651e63fe1bc8a0acca66206ecd0f21c4722db8aa310ba",
+  "sidecars": {
+    "integration-freeze.json": "c2404767d6ba68f62a55b5139fccaf19c92746ebfda9b46814a84a1f3a984d47",
+    "refresh-proof.json": "b39e4e056e3cfc55459cafa5710b205d852571b6c401b251df2564c91d63ff21"
+  },
+  "target_branch": "data/boise-state-onboarding",
+  "target_changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/boise-state/notes.md",
+    "schools/boise-state/opponents.csv",
+    "schools/boise-state/source-games.csv",
+    "schools/boise-state/source-notes.md",
+    "schools/boise-state/venues.csv"
+  ]
+}
