@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "9bfb385062fd17647dd12cce994e83a071a1259108bea49bd630d05b5795b1d8",
+    "implementation-stage2-status.json": "59d6f094accb93c1dc299f6521085d1594985c45519523dce443c24ce8421137",
+    "plan.json": "a626bad2422dc472dfd0e16de6fcf0a62fb5f23972543a123365bd6bb9fc6a2e",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "8157f6ff2e20cfba05f670733202caad1a7a1634c5436614325d7b5e9173d271"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "9bfb385062fd17647dd12cce994e83a071a1259108bea49bd630d05b5795b1d8",
+    "implementation-stage2-status.json": "fbccc7fbace5ddccf286c0b1b22c1ee05b74c3e436e1e5e236182dce81e61aca",
+    "plan.json": "bed9bb42554dd647b68fdd9f16ba6b335fcba49e43101700a1c2294d0eae17d0",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "100a8fef5ddf94c59852474020b996c26337e20b98ef3465603cb4e0016323f4"
+  },
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "c2404767d6ba68f62a55b5139fccaf19c92746ebfda9b46814a84a1f3a984d47",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "boise-state-expansion-stage2-census-0001",
+  "schema_version": 1,
+  "school_key": "boise-state",
+  "semantic_snapshot_sha256": "5134ef2c1b7f8372e87651e63fe1bc8a0acca66206ecd0f21c4722db8aa310ba",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/boise-state-onboarding",
+  "target_sha": "4ddb59d72427e10423794a887ce1cdd11f039432",
+  "target_tree_sha": "b9890c092159d452eba809c81a7f9b65ba331811",
+  "tracked_stage2_mutation": "NONE"
+}
