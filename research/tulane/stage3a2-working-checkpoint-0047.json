@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 47,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "e2228f47af9f59d8ec4031341c94b306d90f1859",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1374,
+    "home_venue_assigned": 1095,
+    "active_home_remaining": 279,
+    "new_venue_assignments": 4,
+    "venue_counts": {
+      "devlin_fieldhouse": 1040,
+      "caesars_superdome": 29,
+      "smoothie_king_center": 22,
+      "tulane_original_gymnasium": 4
+    },
+    "residual_cohorts": {
+      "before_1933_arena_opening": 196,
+      "concurrent_arena_1975_82": 44,
+      "other_historical": 39
+    },
+    "non_site_discrepancies_total": 16
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0047.zip",
+    "sha256": "d1b4f29de37658df0dd43f1398295203f9b71b83d19510ca17a739e64f1e42d4",
+    "bytes": 65170522,
+    "manifest_sha256": "b7eae720dd5a0b4a873a5976de6aab7816783d100b7f7ea2994b42ac0ee3d360",
+    "ledger_sha256": "97dad5e9451b982d2e3d6ef31f44885b32f9d36747d7e25c4f992e66c988dd2e",
+    "manifest_members": 84,
+    "library_file_id": "libfile_93ffd13302f48191931c1b8c889f45cd",
+    "library_backing_file_id": "file_0000000043808212be8102e35b8d71eb"
+  },
+  "verification": "PASS independent Library rematerialization exact ZIP digest, CRCs, all 84 member hashes, 2730 unique IDs, 1374 HOME and 279 active queue; local independent parent/child comparison verified 75 unchanged predecessor members and exactly four venue-only row changes.",
+  "limitations": [
+    "Original gymnasium built 1912 confirmed by visually inspected Tulane NROTC newsletter, university archive and institutional history. 1928 Jambalaya varsity basketball account explicitly locates both Clemson and LSU home-series games there; yearbook screenshot transport failed but extracted text available. LSU second game alternate opponent score 41 versus accepted 39 deferred, no score change.",
+    "No assignment before 1912 or broad tenure inferred. Original gym provisional key pending physical identity rebase; ambiguous existing VEN-000215 Tulane Gym seed not assigned. VEN-000695 retained for later facility. Final principal chronology remains pending.",
+    "No protected-main mutation or Stage 3A-3 work."
+  ],
+  "next_bounded_operation": "Continue Stage 3A-2 early gym chronology and historical exceptions under existing authority; finish concurrent arena partition, exact relationship model, card and verification."
+}
