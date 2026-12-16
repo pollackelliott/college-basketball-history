@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 17,
+  "stage": "STAGE_2",
+  "status": "PARTIAL_IDENTITY_RECONCILIATION_OWNER_INCLUSION_REVIEW",
+  "stage2_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "0637490cdb6e8db4db2717490fac8f9c5d911f49",
+  "parent_checkpoint_sha256": "8444f168e1c69c88d70e3ad759d0740034ec14166ccfc50db245985fdebca5eb",
+  "artifact": {
+    "filename": "memphis-stage2-inclusion-review-0017.zip",
+    "size": 11095233,
+    "sha256": "0cff0d4d60c2802446a49094253e559a769b608dcf38e29f8c2abca6be374d7f",
+    "manifest_sha256": "46c9ff3f04ee5c9e1e071eef784874a9cabb6b5c634386b268c05030f1dff046",
+    "ledger_sha256": "c3eee8977c014254f20689a4e2bc9b359d5f971ab61c3b8b9107c2e05ca4f8ec",
+    "map_sha256": "5d59899fcbd54c24d5508b1d3f4209de13854b83d2944e58feba596a3254aeee",
+    "queue_sha256": "adaf46fbfc32dcb76a289ba2be9bd0b5a449c5c5f3c9860dc8cd7a2cba61dc10",
+    "evidence_sha256": "af3950ae8b8f697165e94b1f187361141622108893aba84435640249b4cdcd69",
+    "celtics_review_sha256": "d686e5a65031ac3066612bf77c0fca7ea5f11a2931b02d90cf79d0dc7f344c6f",
+    "manifested_members": 106,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "games": 2774,
+    "resolved_games": 2754,
+    "remaining_games": 20,
+    "literal_labels": 854,
+    "resolved_literal_labels": 838,
+    "resolved_lexical_groups": 423,
+    "remaining_lexical_groups": 16,
+    "accepted_current_d1_keys": 254,
+    "accepted_non_d1_keys": 113,
+    "newly_resolved_groups": 13,
+    "newly_resolved_games": 29,
+    "site_counts": {
+      "UNKNOWN": 1642,
+      "AWAY": 983,
+      "HOME": 138,
+      "NEUTRAL": 11
+    }
+  },
+  "material_review": {
+    "game_id": "MEMPHIS-1940-41-014",
+    "date": "1941-02-18",
+    "status": "OWNER_DISPOSITION_REQUIRED",
+    "recommended": "Exclude exact noncompetitive exhibition on documented staged play; preserve source row, both scores and institutional 9–8 vs competitive-only 9–7. If retained recommend curated 43–48 score, literal 41–48 preserved. No historical change pending owner approval.",
+    "sources": [
+      "https://digitalcommons.memphis.edu/speccoll-ua-ad-series2/7/",
+      "https://gotigersgo.com/news/1999/10/18/Tiger_Basketball_History",
+      "https://gotigersgo.com/sports/2016/5/6/mens-basketball-archives"
+    ]
+  },
+  "limitations": "13-group tranche; nine source-literal qualified local team identities, no precise sponsor or institutional claims. Rhodes/Toronto/Baltimore guide pages visually inspected. Original Celtics clipping and 1921 yearbook inaccessible. No formal contemporary exhibition designation verified. Union lead preserved. No historical or site changes.",
+  "next_operation": "Owner disposition of exact Celtics inclusion question; remaining 16 opponent groups; final capsule and independent Stage 2 verification. No Stage 3A-0 authority."
+}
