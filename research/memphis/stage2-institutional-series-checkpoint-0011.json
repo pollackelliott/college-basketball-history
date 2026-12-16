@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 11,
+  "stage": "STAGE_2",
+  "status": "PARTIAL_IDENTITY_RECONCILIATION",
+  "stage2_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "a7b56f3ab449fe0b658286b340b2f7a400f966a0",
+  "parent_checkpoint_sha256": "75d3dd2d2633ce881e45f7e5042476111243e0d75099165ad4b4a3661a56c111",
+  "artifact": {
+    "filename": "memphis-stage2-institutional-series-0011.zip",
+    "sha256": "56b7f26db5e1b8a7969267482ca6e72f8941ffc6183531216844a1f6ec328a33",
+    "size": 9831788,
+    "manifest_sha256": "0746f1cc67a6331bddf7859a146f69a211a9ac9629746a1291ca2fb9c58afb63",
+    "ledger_sha256": "9fc1214aa4aa5ccc6b7a99158b3a8a25fe64a259007384c5b79f12f8c0e3e45f",
+    "map_sha256": "126c01c7da6ecf38e3c4b81c920be409937d04fd76af3c252de71477f479c9bc",
+    "queue_sha256": "1d916f6bbd9bca8989014c0cf5033240c9bc0a84325c61f9c4750af0ac4acf2c",
+    "evidence_sha256": "c48837d0e2fb8aee7895171817ec38879e3da29aede17e26225d285158eb207a",
+    "manifested_members": 64,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "games": 2774,
+    "resolved_games": 2281,
+    "remaining_games": 493,
+    "literal_labels": 854,
+    "resolved_literal_labels": 636,
+    "resolved_lexical_groups": 285,
+    "remaining_lexical_groups": 154,
+    "accepted_current_d1_keys": 250,
+    "newly_resolved_groups": 33,
+    "newly_resolved_games": 156,
+    "site_counts": {
+      "UNKNOWN": 1642,
+      "AWAY": 983,
+      "HOME": 138,
+      "NEUTRAL": 11
+    }
+  },
+  "limitations": "Exact institutional season-score-result joins; Arkansas A&M thirteen reversed scores corroborated by Arkansas State institutional guide, extracted table inspected but web screenshot unavailable. No game or site changes; unmatched groups retained. No final capsule yet.",
+  "next_operation": "Remaining current-program ambiguous candidates and historical/non-D1 identity families; bounded review and Stage 2 closeout. Stage 3A-0 not authorized."
+}
