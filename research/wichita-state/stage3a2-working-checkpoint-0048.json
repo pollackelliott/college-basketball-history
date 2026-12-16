@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0048",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "3e3de3dc21a2887e77aaf6a0160e0af0cf9a6677",
+  "parent_checkpoint_sha256": "2a38e297fdf2ab7aa89f694b4fd607f0a10158f742fcd4a9c9e2d5bc156ca357",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 227,
+  "historical_building_review": 54,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 3,
+  "assignment_modes": {
+    "mexico_city_ymca_bounded_terminal": 3
+  },
+  "ledger_sha256": "f12db2f94752f4ca07b76e923d3094473ca664d191a7226a4b92294cad60d2d6",
+  "material_findings": [
+    "Three Mexico City YMCA games exact date, score, Wichita locality corroborated by original 1983–84 guide printed pp102–104 screenshots. No building supported, no matching project evidence; Mexico YMCA archive Y.USA.9-2-56 identified, finding-aid domain blocked, holdings uninspected. No physical archive exhaustion claim.",
+    "Four active leads retained: two UCO games with exact series corroboration, ArcaSearch temporary service interruption dated December 14 2026; Morningside 1940 Sioux volume identified but uninspected; Colorado College exact series and archive/statistics/digital yearbook leads uninspected. All earlier holds preserved.",
+    "Corrected stale derived residual/unresolved indexes (61/220 versus authoritative 57/224 before new dispositions) by regenerating from ledger; no historical changes other than three status/basis/evidence-ref deltas."
+  ],
+  "verification": "Working structural PASS: exact predecessor SHA, CRC and 62 member hashes/lengths; 3005 unique IDs; all non-stage3a2 fields unchanged; exactly three HOME status/basis/evidence-ref deltas; successor 64 manifest hashes/lengths, CRC, exact embedded predecessor and ledger round-trip verified. Derived lists now exactly match ledger. Not independent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0048.zip",
+    "sha256": "248bc17eb4f2040820fcbee59bfba817811596372f865d75678a86f51b636b65",
+    "bytes": 75774385,
+    "manifested_members": 64,
+    "file_id": "file_0000000068e482128111d4b507e4fcdd",
+    "library_file_id": "libfile_615a10cab94881918cd87ef36876aae2"
+  },
+  "next": "Converge 54 active cases. Preserve all earlier holds and four new archival leads; avoid repeated inaccessible retrieval. UCO temporary outage is not historical exhaustion. Card and independent closeout outstanding."
+}
