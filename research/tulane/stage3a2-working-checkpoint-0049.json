@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 49,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "374adc386508a2d6eadcfeb4474b1ccf88b05f7e",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1374,
+    "home_venue_assigned": 1098,
+    "terminal_researched_unresolved_home_venue": 20,
+    "active_home_remaining": 256,
+    "new_venue_assignments": 3,
+    "venue_counts": {
+      "devlin_fieldhouse": 1043,
+      "caesars_superdome": 29,
+      "smoothie_king_center": 22,
+      "tulane_original_gymnasium": 4
+    },
+    "residual_cohorts": {
+      "before_1933_arena_opening": 176,
+      "concurrent_arena_1975_82": 44,
+      "other_historical": 36
+    },
+    "non_site_discrepancies_total": 17
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0049.zip",
+    "sha256": "eabe9940a89dc27ad3c2517501f1075c6f9c37d07845e5ef545feecdb151912c",
+    "bytes": 65192467,
+    "manifest_sha256": "dccb1290079a727f85719e42952e4a122a34972103c7c86b72fff52326600e9a",
+    "ledger_sha256": "c04eef6e63d90e7aa264f051b0546c2132582b77ad9ec7235e1e249d639715e8",
+    "manifest_members": 92,
+    "library_file_id": "libfile_8ac50e466d488191a1808112b9c4ca48",
+    "library_backing_file_id": "file_00000000cc3482129f22959651cf3448"
+  },
+  "verification": "PASS independent Library rematerialization exact SHA256, CRCs, all 92 manifested hashes and sizes, 2730 unique IDs and exact active queue; parent/child comparison confirmed exactly three venue-only changes and 83 unchanged predecessor members.",
+  "limitations": [
+    "Original gym identity corroborated but no full playing tenure established; no extrapolation across 176 early rows. Existing yearbook screenshot access limitation persists.",
+    "Three exact campus assignments: St Joseph's Maine 1982 from prior unique score/site evidence with recorded date variant, Hofstra 1992 and Bethune-Cookman 1994 from exact institutional schedules and corroborating Hofstra game notes. One Hofstra online date variant separately deferred; no accepted date changed.",
+    "Incomplete archived schedules and wrong-school cached text response rejected. No protected-main mutation or Stage 3A-3 work."
+  ],
+  "next_bounded_operation": "Continue Stage 3A-2 historical cohorts and exact chronology/card under existing authority; do not repeat failed archive routes without new evidence."
+}
