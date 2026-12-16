@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 19,
+  "stage": "STAGE_2",
+  "status": "STAGE2_CLOSEOUT_CANDIDATE",
+  "stage2_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "b83c664864cdea7629e8e136870581e0182cc184",
+  "parent_checkpoint_sha256": "857d154cb0165af30c467d53325f9b08570363e9d4e8076b79ec84e221c7cbe5",
+  "artifact": {
+    "filename": "memphis-stage2-closeout-candidate-0019.zip",
+    "size": 11733351,
+    "sha256": "170004f48a1339c3ff8facb49f0a955ae33419412cf8e0500fb1946b08e7759b",
+    "manifest_sha256": "cabf6ba55944ae5fd29aa25f5a20ba3b9a5ed8f2ab09d2b73a3b76b6a92ab52b",
+    "ledger_sha256": "d5b16b2883c574436891d7d8350cc4532b2860a8a3c6b6e72f998512f4c18def",
+    "map_sha256": "e80055a1bb2e76adbaf7006c196f3bbc2173a4e24bd8a054296d83944eb15623",
+    "evidence_sha256": "404bfcf36d6d96c61573fc578d13077bf997a58189ea730f8c489183ca460eab",
+    "manifested_members": 124,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "games": 2773,
+    "resolved_games": 2773,
+    "remaining_games": 0,
+    "literal_labels": 853,
+    "authoring_rows": 854,
+    "accepted_current_d1_keys": 254,
+    "accepted_non_d1_keys": 118,
+    "pre_top_level": 580,
+    "top_level": 2193
+  },
+  "limitations": "All five final mappings serialized, qualified Cumberland JC and Mississippi College YMCA retained without unsupported institutional continuity; exact-match secondary YMCA sources. Original Union lead and Celtics clipping remain uninspected. Local deterministic validation passes; independent closeout not yet certified.",
+  "next_operation": "Independent Stage 2 closeout verification; stop at Stage 3A-0 authorization."
+}
