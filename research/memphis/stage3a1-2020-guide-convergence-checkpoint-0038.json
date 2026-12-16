@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 38,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "7b7e7c6c57dd27569f577da47d95a91cec38cc2e",
+  "parent_checkpoint_sha256": "07fd715ecbc7910496116c0b7f1570c0cc582c92832e0bb01504b2c242eecca5",
+  "artifact": {
+    "filename": "memphis-stage3a1-2020-guide-convergence-0038.zip",
+    "size": 21397021,
+    "sha256": "b152c579ac71a0e1214c32b1ed3be91036720e45e1e05a3629e6c6077c299c48",
+    "manifest_sha256": "97abccc1258b80ccee59258a182ecbff17f530e7c015bb1b59c69bfdc7ae88b4",
+    "manifested_members": 35,
+    "ledger_sha256": "214469d4183814e13a8009bba97aa0eca97be01000181ad1191a8bcecb7db471",
+    "unknown_queue_sha256": "55d8768b1aacd920e2dceb3748f9e50aaf071eab2f0a430935566f05c16d02d1",
+    "evidence_sha256": "8bc7d981a93d55dacbe39f7a3e1c586504dfbe2f0e65fc65389a1c7bd0aa5d21"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1372,
+      "OPPONENT_HOME": 988,
+      "NEUTRAL": 138,
+      "UNKNOWN": 33
+    },
+    "resolved_this_checkpoint": 3,
+    "remaining_unknown_pre_top_level": 33,
+    "residual_classes": {
+      "inaugural_archive_retrieval_limitation": 24,
+      "other_historical_residual": 6,
+      "specific_reciprocal_or_source_hold": 2,
+      "wartime_archive_retrieval_limitation": 1
+    }
+  },
+  "limitations": "2020–21 printed institutional guide PDF pages 83–85 visually inspected; three additional ordinary HOME games established. 1939 Arkansas State Osceola site note and neutral tally conflict with opponent series 39–32 hW (extracted text inspected; screenshot failed). Wartime opponent/score/population discrepancies preserved. Inaugural and wartime yearbook scans still uninspected. All 35 manifest members and exact row/queue preservation locally verified. No permanent closeout or independent completion proof claimed.",
+  "next_operation": "Assess terminal historical convergence eligibility and exact permanent closeout requirements without repeating exhausted source paths; retain archive retrieval limitations and specific reciprocal conflicts."
+}
