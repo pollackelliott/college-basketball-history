@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0047",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "14a66d2b5fcfa04a165392e60f5c5619dc8c8cdd",
+  "parent_checkpoint_sha256": "a3056208fbbc9b0355d0d055398e486c6707698627c358eb50b601f4ebff1baf",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 224,
+  "historical_building_review": 57,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 4,
+  "assignment_modes": {
+    "trinity_bounded_terminal": 1,
+    "centenary_bounded_terminal": 1,
+    "west_texas_bounded_terminal": 1,
+    "obu_bounded_terminal": 1
+  },
+  "ledger_sha256": "7ec95fcebad2f250a16591bc1cc8013142c04da780e58d7d0d14c4ce0cc0385f",
+  "material_findings": [
+    "Four late historical HOME games (Trinity Texas, Centenary Louisiana, West Texas A&M, Oklahoma Baptist) corroborated by older Wichita institutional season tables; West Texas reciprocal series and Centenary target series also agree. No physical buildings supported; archive paths limited by login, inaccessible repository, collection response or physical-only holdings. Exact archival pages uninspected.",
+    "Culver-Stockton accepted Dec 2 1947 vs older guide Dec 6; hold. Washington Missouri accepted Feb 28 1947 58–43; reciprocal extracted score matches, but apparent 1947–48 heading conflicts with reciprocal series endpoint; possible extraction column disorder, not a proven historical contradiction. Exact page inaccessible, retain active. All earlier holds preserved.",
+    "Three PDF screenshot attempts failed; extracted tables inspected. No physical archive exhaustion asserted."
+  ],
+  "verification": "Working structural PASS: predecessor exact SHA, CRC and 60 manifested hashes/lengths verified; 3005 unique IDs; exactly four HOME-only status/basis/evidence-ref deltas, all other fields and rows unchanged; 62 successor manifest hashes/lengths, CRC, embedded predecessor byte equality and ledger round-trip verified. Not independent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0047.zip",
+    "sha256": "2a38e297fdf2ab7aa89f694b4fd607f0a10158f742fcd4a9c9e2d5bc156ca357",
+    "bytes": 75237923,
+    "manifested_members": 62,
+    "file_id": "file_00000000da948212a64ad8315e1cf631",
+    "library_file_id": "libfile_7f292185fbb481918372eac6ae923d2a"
+  },
+  "next": "Converge 57 active cases. Preserve earlier holds, Culver-Stockton date conflict and Washington reciprocal extraction uncertainty. Card and independent closeout outstanding."
+}
