@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 29,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "a6067612055de89be007bb9ac1fafd6f0d0cf135",
+  "parent_checkpoint_commit": "d016fe1347fe5572edf57926dcea68f86b357db5",
+  "parent_checkpoint_sha256": "c63b772432368c8bd559706945a3f616fe0317da3df72e695b79039cc15cf56c",
+  "artifact": {
+    "filename": "memphis-stage3a1-loyola-modern-0029.zip",
+    "size": 16238497,
+    "sha256": "7c41de4053f3a271de2bd8445d596b072e1d16c32d0ee67779f3287465f9153a",
+    "manifest_sha256": "bd0de3e145780e32cd7d082d7bea1750e56ae514afe3d27f2a70654f3f49dedf",
+    "manifested_members": 21,
+    "ledger_sha256": "2e33645cdb0e5b47cdc1462e37337cef95910f2eb2ab7029dbb4ab0f63507882",
+    "unknown_queue_sha256": "a6cf12e1f91bfa1f4848718063515b0420df7b5542b0aa308b57d8631c242b2f",
+    "evidence_sha256": "e90d5bad050579e8dabe80fb9772480ab425d668e7ec766b190041475562e3a6"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1250,
+      "OPPONENT_HOME": 986,
+      "NEUTRAL": 136,
+      "UNKNOWN": 159
+    },
+    "resolved_this_checkpoint": 18
+  },
+  "limitations": "Eight exact Loyola reciprocal rows; ten Memphis institutional rows. Two Loyola date conflicts and one Cleveland State score conflict held; 1999 Chaminade municipality conflict deferred. Wrong-school schedule responses rejected. No established site or non-site changes; local archive readback verified.",
+  "next_operation": "Continue coherent historical residual classes and bounded discrepancy adjudication under existing Stage 3A-1 authority."
+}
