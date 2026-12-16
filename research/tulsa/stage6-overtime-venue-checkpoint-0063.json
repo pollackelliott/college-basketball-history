@@ -1,0 +1,56 @@
+{
+  "checkpoint": "0063",
+  "stage": "STAGE_6",
+  "status": "OVERTIME_AND_VENUE_REUSE_CANDIDATE_PASS",
+  "parent_commit": "75277394e2452bad4914c1fce141681fa80d7224",
+  "protected_main": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "research_base": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "artifact": {
+    "filename": "tulsa-stage6-overtime-venue-checkpoint-0063.zip",
+    "sha256": "768c6b1bc5c9111bf73b9fd6892954d5ce1b68517fa4e7b54242c0a0ed0b1b78",
+    "size": 35241175,
+    "manifested_members": 4
+  },
+  "candidate_sha256": "a95468a1c1f93552060ec9d1516e8504292915d11d6b5f786dbed6f6b4257f77",
+  "audit_sha256": "783c810d7a580c8e7e3cdc1a78be929b3465235274af4e6012c9754f24d0d687",
+  "acceptance_report_sha256": "d5cbda633225a6e319a0300f029186e9eb6338833ba5c4aa6ccd18e8479616f9",
+  "games": 2832,
+  "game_change": {
+    "id": "TULSA-S1-1954-028",
+    "field": "overtime_periods",
+    "old": "",
+    "new": "1",
+    "basis": "SMU official exact-game box score shows 64-64 regulation and 4-3 overtime; accepted reciprocal SMU-S1-000757 records 1 OT.",
+    "source": "https://smumustangs.com/documents/download/2026/10/27/057-134_Results_26x-2026-27_Layout_1-Web.pdf#page=70",
+    "limitation": "PDF screenshot unavailable; extracted period table inspected."
+  },
+  "other_games_unchanged": 2831,
+  "venue_reuses": [
+    {
+      "from": "tulsa-research-compaq-center-houston",
+      "to": "the-summit",
+      "id": "VEN-000210",
+      "basis": "Immutable base venue-names explicit alias and matching Houston locality."
+    },
+    {
+      "from": "tulsa-research-the-reef-at-fscj-jacksonville",
+      "to": "fscj-south-campus-gymnasium",
+      "id": "VEN-001078",
+      "basis": "FSCJ official September 17 2024 naming announcement explicitly identifies The Reef as South Campus Gymnasium.",
+      "source": "https://www.fscj.edu/news-events/news/news-results/2024/09/17/fscj-introduces-mascot-costume-and-launches-naming-nominations"
+    }
+  ],
+  "distinct_venue_keys": 95,
+  "numeric_bound": 83,
+  "unbound": 12,
+  "owner_scan_preserved": true,
+  "acceptance": {
+    "status": "PASS",
+    "runtime_main": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+    "runtime_artifact": 16928044867,
+    "current_main_final_replay_pending": true
+  },
+  "remaining": "Complete immutable-base physical identity audit (Nutter Center definite reuse with source Dayton vs registry Fairborn preserved, 11 other provisional candidates); residual challenge including five modern neutral buildings and early date/HAN/HOME populations; exact current-main acceptance and independent freeze verification.",
+  "research_frozen": false,
+  "protected_main_mutation": false
+}
