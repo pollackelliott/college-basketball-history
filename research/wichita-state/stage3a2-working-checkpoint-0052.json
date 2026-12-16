@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0052",
+  "status": "STAGE3A2_OWNER_DISPOSITIONS_APPLIED_NOT_COMPLETE",
+  "parent_commit": "dad001dd6d6e945cb13fce483d3c150d0727b6ca",
+  "parent_checkpoint_sha256": "38bfba1d430abf1b524b7c9b9680d58d457eec71dca9ce8789dcc31b1dbf6017",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 271,
+  "historical_building_review": 10,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 37,
+  "assignment_modes": {
+    "direct_site_conflict_owner_approved": 9,
+    "other_source_discrepancy_or_coverage_owner_approved": 25,
+    "corroborated_benedictine_owner_approved": 3
+  },
+  "ledger_sha256": "ed0810a032bd8c700e58cb9effc98203d42b12d61ee89ee33e091d99fdc15b5b",
+  "owner_approval": {
+    "exact_words": "The card looks great but please eliminate the parenthetical roundhouse part entirely. All else is approved",
+    "approval_sha256": "aa4e9fa7d4db352b5ea5cb1131e47ff33f0595f1c53982a30fd00d99a2d09ebb",
+    "review_sha256": "f6cfd50a88d36da5bcf9fd9236ab1b3e48541d9be3271b5fefb7eba3a24554c3",
+    "chronology_proposal_sha256": "db3277610cbe467b35522e0347d8be7d1685c7b3bd66d83251602f251748abc8",
+    "card_model_sha256": "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967",
+    "card_display_change": "Charles Koch Arena (Roundhouse) -> Charles Koch Arena; underlying nickname evidence retained; all other approved chronology/name/range choices preserved."
+  },
+  "material_findings": [
+    "Exact 37 owner-approved cases written through as researched-unresolved buildings, retaining accepted HOME/Wichita, dates, scores, results, prior evidence and archival limitations. No new building assignment or archive exhaustion claim.",
+    "Eight Phillips and two Central Oklahoma outage cases remain active and unchanged. Permanent deterministic card preview and independent Stage 3A-2 closeout outstanding; no redundant historical approval."
+  ],
+  "verification": "Working structural PASS: exact parent SHA, CRC and 73 manifested hashes/lengths; 3005 unique IDs, exactly 37 HOME status/basis/evidence-ref deltas; regenerated derived lists; 77 successor manifest hashes/lengths, CRC, exact embedded predecessor and ledger round-trip verified. Not independent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0052.zip",
+    "sha256": "027b25818d20fa080b48b81a05b5a1c76af822941d0dfa43a9b09e78f6852d44",
+    "bytes": 78101744,
+    "manifested_members": 77,
+    "file_id": "file_0000000068448212b36d10ebf9189f06",
+    "library_file_id": "libfile_53790ee6c02c8191ba52faeaa80df649"
+  },
+  "next": "Converge eight Phillips and two UCO active holds only through distinct actionable paths; preserve uninspected holdings. Complete permanent deterministic card preview and independent closeout."
+}
