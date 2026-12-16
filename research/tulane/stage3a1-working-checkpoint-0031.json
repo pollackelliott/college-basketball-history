@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 31,
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "parent_checkpoint_commit": "2c79912f0ef5caa47a05814683f861f5d9306708",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1208,
+      "OPPONENT_HOME": 1064,
+      "NEUTRAL": 144,
+      "UNKNOWN": 186
+    },
+    "new_resolutions": 15,
+    "cumulative_stage3a1_resolutions": 40,
+    "active_residual": 186,
+    "new_non_site_discrepancies": 4
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0031.zip",
+    "sha256": "99c87b3daddcc6863ee2b8aeb1b8f4cceb0fb3420ea928c7894c72fba706c699",
+    "bytes": 64759433,
+    "manifest_sha256": "1ac4e22bd26593586d3220c19852e8fce7d6e5ee80975641dc209fa175083684",
+    "ledger_sha256": "a0e8e69e4872c4bce276b7c71dce5776d3d864a23ecdf033e5b8083df1a2a5a0",
+    "manifest_members": 25,
+    "library_file_id": "libfile_9c3a20e1a71881918b5788ce53194eda",
+    "library_backing_file_id": "file_00000000df008212b4de1b099aa477be"
+  },
+  "verification": "PASS exact parent recovered, byte-identical independently materialized Library copy, all manifest members, exactly 15 site-only changes, all 2730 IDs and non-site fields and Stage1/Stage4 authority unchanged.",
+  "limitations": [
+    "One missing 1977-02-05 UNO series row remains active; no H/A/N inference from Superdome.",
+    "Four non-site discrepancies retained in historical-field-discrepancies-0031.json: 1977 UNO one-day date difference, UAB 2000/2024 scores, UAB 2025 one-day date difference. Same-game site evidence sufficient; do not change frozen Stage1 fields in site pass; adjudicate separately before Freeze.",
+    "Interrupted prior execution had actually completed checkpoint 0030; adopted authoritative 0030 after authentication. A redundant local reconstruction of part of 0030 was produced before branch-head recovery and is not authoritative; no competing receipt written.",
+    "No protected-main mutation; no Stage3A1 closeout or venue research claimed."
+  ],
+  "next_bounded_operation": "Continue bounded coherent opponent institutional families, prioritizing complete source reuse and actual residuals. Preserve historical field discrepancy queue for exact adjudication before Freeze; stop at Stage3A1 boundary."
+}
