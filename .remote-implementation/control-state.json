@@ -1105,18 +1105,19 @@
     "boise-state-expansion-stage2-proposal-0001",
     "boise-state-expansion-stage2-gate1-fill-0001",
     "boise-state-expansion-stage2-preseal-0001",
-    "boise-state-expansion-stage2-seal-0001"
+    "boise-state-expansion-stage2-seal-0001",
+    "boise-state-expansion-stage2-apply-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:49843882588:1",
+  "active_operation": "STAGE2_SEALED_APPLY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "boise-state-expansion-stage2-apply-0001",
+  "active_request_sha256": "25a9e739c843ec5e4c87cafacceac3383fecfe327a3f7f447b5914d375260772",
+  "active_school_key": "boise-state",
+  "active_target_branch": "data/boise-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2212,8 +2213,11 @@
     "target_branch": "data/boise-state-onboarding",
     "target_sha": "977adb996652614269498a8b3f650d720417a159"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49843882588",
+  "lock_acquisition_request_commit": "7bb99402e84b3ac8e18b56f1d446132964981734",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "LOCKED"
 }
