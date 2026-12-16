@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0045",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "711c375639c4bf2d0f2f329d93421c31ae7500ae",
+  "parent_checkpoint_sha256": "74ad0bef8ee866343e66c8976503e58aee52182eb66b9b5a47c4de5b3179528b",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 215,
+  "historical_building_review": 66,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 4,
+  "assignment_modes": {
+    "wartime_bounded_terminal": 4
+  },
+  "ledger_sha256": "842064488ebd8e77ce7830821e432b43cb47017b7293c14e955a2fb04d947d54",
+  "material_findings": [
+    "Four wartime games (Great Bend AAF, Wentworth Academy, Herington AAF, Hutchinson NAS): exact target 1985–86 and 2021–22 institutional schedule date/score/Wichita corroboration without building. Wentworth 1945 yearbook zero-based pages 57 and 67 visually inspected, independently confirms Feb 19 65–31, no building. Prairie Flier indexed military sports reports concern other games, screenshot unavailable. Hutchinson Habit newsletter holding located in University of Illinois Archives record series 26/20/94 box 1; finding-aid image inspected, newsletter contents not inspected.",
+    "Exact 1945 and 1946 Parnassus handles inaccessible; guide screenshots unavailable, extracted tables inspected. No claim of archive exhaustion. All earlier holds unchanged.",
+    "Current main advanced four commits confined to Stage 1 coverage-gap tool and tests; applicable policy unchanged."
+  ],
+  "verification": "Working structural PASS: exact predecessor SHA, CRC and all 56 manifested hashes/lengths; 3005 unique IDs; all non-stage3a2 fields unchanged; exactly four HOME-only status/basis/evidence-ref deltas; 58 successor manifest hashes/lengths, CRC, byte-identical embedded predecessor and ledger reread verified. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0045.zip",
+    "sha256": "00188204bdf5003a23d59942b3b399ae8227302fcc22540d419376022ceefb99",
+    "bytes": 74136073,
+    "manifested_members": 58,
+    "file_id": "file_00000000ee708212a30ff7dac2691d1c",
+    "library_file_id": "libfile_1df57dc779188191b0dd9380978fc1a0"
+  },
+  "next": "Converge 66 remaining cases. Preserve all existing discrepancy holds and uninspected archive leads. Avoid repeated failed retrieval. Card and independent closeout outstanding."
+}
