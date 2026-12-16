@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 23,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "a940ca0d6577d6d36456c6b4308a5ec99223d712",
+  "parent_checkpoint_sha256": "39f13ce7a68409d2a65e19d6b36c30269001b6e83a77a9282c5330f55bc6f7a6",
+  "artifact": {
+    "filename": "memphis-stage3a1-institutional-sites-0023.zip",
+    "size": 13090774,
+    "sha256": "7809443d8ed72e94657fce0c39654bf72509b4aef96f798ecc43649870f7f95d",
+    "manifest_sha256": "1b24b631b17922d0a0927e613fa5b2064a3a86e7796a6e3b15d991d7aedb74a7",
+    "manifested_members": 13,
+    "ledger_sha256": "7b8c864bc1cac54d19b820775eaadac04e133d569352e62e8236e96effd1a827",
+    "unknown_queue_sha256": "6413adc7c853e5e04b0f4fce0a6a7b3c8718043d528fa970c6400167d1b0a50a",
+    "evidence_sha256": "125d425748049c6d4ea7db70c65464ec04edda04e122c8adcba63569f6b566c7"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 190,
+      "OPPONENT_HOME": 971,
+      "NEUTRAL": 14,
+      "UNKNOWN": 1356
+    },
+    "resolved_this_checkpoint": 41
+  },
+  "sources": [
+    "https://gotigersgo.com/sports/mens-basketball/schedule/2018-19",
+    "https://gotigersgo.com/sports/mens-basketball/schedule/2019-20"
+  ],
+  "limitations": "Complete 2018–19 and 2019–20 regular-season residuals, explicit venue/event and exact date/opponent/score matches. Existing away markers retained; no postseason or other historical field changes. Canceled championship game not admitted. No venue assignments.",
+  "next_operation": "Continue systematic 2020–21 and subsequent institutional schedules under existing Stage 3A-1 authority."
+}
