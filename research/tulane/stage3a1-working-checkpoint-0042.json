@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 42,
+  "stage": "STAGE3A1",
+  "status": "COMPLETE",
+  "stage3a1_complete": true,
+  "parent_checkpoint_commit": "be071bdb5a3b8404849f69339c5209d600157baf",
+  "observed_protected_main_sha": "a6067612055de89be007bb9ac1fafd6f0d0cf135",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1374,
+      "OPPONENT_HOME": 1064,
+      "NEUTRAL": 154,
+      "UNKNOWN": 10
+    },
+    "new_resolutions": 42,
+    "cumulative_stage3a1_resolutions": 216,
+    "active_residual": 0,
+    "terminal_researched_unresolved": 10,
+    "previous_terminal_unknowns_superseded": 29,
+    "new_non_site_discrepancies": 0,
+    "non_site_discrepancies_total": 15,
+    "downstream": {
+      "stage3a2_home": 1374,
+      "stage3a3_neutral": 154,
+      "historical_neutral": 82,
+      "modern_neutral": 72,
+      "stage3b_postseason": 128
+    }
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0042.zip",
+    "sha256": "c2f6a165a5902af87fc8ef00ce1596fb564e332fe6c8667eccd979ebd08b308e",
+    "bytes": 64855939,
+    "manifest_sha256": "8d12c094d1c7c993fec407dff9f193b53b6da4ba55e989b528ee50964282881d",
+    "ledger_sha256": "c3c92717de23ba1e8121528d23daf6c62466b6b09cc035eec9145a02c8d4935c",
+    "manifest_members": 64,
+    "library_file_id": "libfile_1ec119283f34819184670bde8ebec6a0",
+    "library_backing_file_id": "file_00000000f8188212ab1a2ae4012b6df3"
+  },
+  "verification": "PASS independent byte-identical Library materialization; 64 manifest members and ZIP CRCs verified; exact 48 site-only row changes (42 classifications, six terminal dispositions); all 2730 unique stable IDs, non-site fields, Stage1/Stage4, previous evidence, conflict dispositions and postseason handoff unchanged. Exact downstream queues reconciled; zero active residual. Stage3A1 contract closeout serialized and independently checked.",
+  "limitations": [
+    "41 HOME resolved through systematic notation across 13 verified historical seasons, corroborated by visually verified 2010–11 guide pp46–47 HOME versus A/N summary; both editions may share historical source lineage. No arithmetic-only row selection. 1977-02-05 UNO neutral explicit N1 in 2010–11 guide p61.",
+    "Ten historical UNKNOWN terminal cases: six 1919–21 and four 1967–71 tournament cases. 1919–20 totals mismatch; 1920–21 potential Kentucky State tournament exception; Winona contradictory at notation preserved. No venue inferred. Kentucky State lead remains unadjudicated; no game type or identity change.",
+    "Archive issues remain uninspected where access unavailable; no claim of exhaustive archival inspection. Three unidentified 1914–15 games and 15 prior discrepancies preserved.",
+    "No main mutation or Stage3A2 research."
+  ],
+  "next_bounded_operation": "STOP — owner authorization required for Stage 3A-2 HOME venue research."
+}
