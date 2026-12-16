@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0051",
+  "status": "STAGE3A2_OWNER_REVIEW_PREPARED_NOT_APPROVED",
+  "parent_commit": "ae3412e72d316f7169463ce9291b47c6f4d82885",
+  "parent_checkpoint_sha256": "b1193a578b1244fbcbe48221e7ce7e252a2b77c559b4af3697408205b71f04e1",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 234,
+  "historical_building_review": 47,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 0,
+  "ledger_sha256": "3362498ae46a9ad8e537d5deac533f180e4afea3803c10db37f8a9f4fe974563",
+  "owner_review": {
+    "sha256": "f6cfd50a88d36da5bcf9fd9236ab1b3e48541d9be3271b5fefb7eba3a24554c3",
+    "direct_site_conflicts": 9,
+    "other_source_discrepancies_or_coverage": 25,
+    "corroborated_benedictine": 3,
+    "phillips_preserved": 8,
+    "uco_outage": 2,
+    "recommendation": "Retain accepted source date/score/result and HOME/Wichita for 34 discrepant rows with all contrary evidence; explicit owner disposition requested for historical choices, especially nine site conflicts. Three corroborated Benedictine games eligible for bounded convergence subject to preserved uninspected yearbooks. Preserve eight Phillips and two UCO active holds."
+  },
+  "card_chronology_proposal": {
+    "sha256": "db3277610cbe467b35522e0347d8be7d1685c7b3bd66d83251602f251748abc8",
+    "status": "PROPOSED_NOT_APPROVED_NOT_FINAL_RENDERED_CARD",
+    "entries": 5,
+    "material_choices": "Documented Barn 1909–1920 and Henrion 1921–1955, Forum normal home 1951–1955 without inventing earlier continuous tenure; Roundhouse interrupted by temporary 2002–03 Britt Brown Arena. Fairmount Hall basement first game and occasional homes excluded from principal tenure card. Exact role, aliases, locality and permanent deterministic preview still require resolution."
+  },
+  "verification": "Working structural PASS: exact parent ZIP SHA, CRC and all 70 manifest members verified; 3005 unique IDs; ledger bytes identical; exact 47 active IDs partitioned into five classes; successor 73 manifested hashes/lengths, CRC and exact embedded predecessor verified. No historical changes. Not independent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0051.zip",
+    "sha256": "38bfba1d430abf1b524b7c9b9680d58d457eec71dca9ce8789dcc31b1dbf6017",
+    "bytes": 77549397,
+    "manifested_members": 73,
+    "file_id": "file_00000000f73082129fc445a869cc6184",
+    "library_file_id": "libfile_61442cfcf2e48191ac2762c065c9d345"
+  },
+  "next": "Obtain consolidated historical disposition and chronology decisions; preserve remaining archive holds. Exact permanent card model/preview and independent closeout outstanding."
+}
