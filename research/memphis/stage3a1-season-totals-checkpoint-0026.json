@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 26,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "a6067612055de89be007bb9ac1fafd6f0d0cf135",
+  "parent_checkpoint_commit": "79eb7d32893aa5a1b6b8ccce2a03d5d151fd8f21",
+  "parent_checkpoint_sha256": "12c47cca181e988ac6ed3d3072a86b832b6578d0e8f9bbe3a64a2c131aec67da",
+  "artifact": {
+    "filename": "memphis-stage3a1-season-totals-0026.zip",
+    "size": 14634480,
+    "sha256": "6ff9c0e06250166d778caa04e2d2cb54ad9e228d4cc98162f7a83c1a4140ae25",
+    "manifest_sha256": "580f2ea0c506d67a358ed6f09a620484b04665af19379544d6832e2d0de53e61",
+    "manifested_members": 17,
+    "ledger_sha256": "29102b37b36b4b5b4d73fd1d8cada536543d3239c4f7f55c0639f1e4f7b92630",
+    "unknown_queue_sha256": "9d9bb439a995fa55eb6a0554184bd3117cd0b5e6340d5a904786ba8086f06b75",
+    "evidence_sha256": "78a1d92912c1a76ff07204ea377d717fe954dda79ab887b4eed195a03aa6a375",
+    "season_totals_audit_sha256": "e5d0f62e0c9118c60e45aa72a716838cc63d5a6b5f9921466dc3139d1cedc8ab"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1213,
+      "OPPONENT_HOME": 983,
+      "NEUTRAL": 133,
+      "UNKNOWN": 202
+    },
+    "resolved_this_checkpoint": 61,
+    "modern_neutral": 71,
+    "historical_neutral": 62,
+    "aggregate_candidates_held": 3,
+    "season_accounting_exceptions": 21,
+    "series_conflicts_preserved": 8
+  },
+  "limitations": "59 outcome-constrained whole-season resolutions; one exact New Orleans series alias, one Seattle tournament match. Three 1956–57 aggregate candidates held because of accounting/source challenges, including New Mexico score discrepancy. 21 seasons with incompatible population or known site outcome totals excluded from aggregate inference. No previously accepted site, postseason or other historical field changed. Local archive readback passed, not remote CI.",
+  "next_operation": "Bounded contradiction adjudication; remaining guide notation/event and accepted reciprocal evidence classes under existing authority."
+}
