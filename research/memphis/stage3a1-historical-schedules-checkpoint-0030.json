@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 30,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "738ddbac7695b6d3490b850295daf1be3bc15de3",
+  "parent_checkpoint_sha256": "7c41de4053f3a271de2bd8445d596b072e1d16c32d0ee67779f3287465f9153a",
+  "artifact": {
+    "filename": "memphis-stage3a1-historical-schedules-0030.zip",
+    "size": 16786298,
+    "sha256": "554cd54846d4f34101e547a3968b4c07b3843787ea33d812c746d23d7c36ab9a",
+    "manifest_sha256": "0cf00058e72cf34a2a118410468cd9e052a45c85b1832c91c1ec799da71961d6",
+    "manifested_members": 23,
+    "ledger_sha256": "1b8219c7d47e00624cc36429a8e29971905d71be518d220877146d141e0fa75a",
+    "unknown_queue_sha256": "ea00d1b5ba86af516c55df75089461108ac4847edd0fec22a1ad5eb592865c23",
+    "evidence_sha256": "07bbec04bd8a9c6fee21ef57c620bb2e310edc6c2fb267964cefa070b85c39fb"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1268,
+      "OPPONENT_HOME": 986,
+      "NEUTRAL": 136,
+      "UNKNOWN": 141
+    },
+    "resolved_this_checkpoint": 18
+  },
+  "limitations": "17 exact ordinary schedule matches and one explicit Centenary series HOME. Missouri-Rolla 1973 score conflict isolated; two Mid-South Classic and two unmarked Baltimore rows held. Prior discrepancies preserved. Local manifest and row-preservation validation passed; no independent stage completion proof yet.",
+  "next_operation": "Resume remaining bounded historical source families and convergence, then permanent Stage 3A-1 closeout."
+}
