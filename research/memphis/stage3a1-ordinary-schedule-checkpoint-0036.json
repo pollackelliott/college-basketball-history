@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 36,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "375312fda19380f05e4d90d99ae270d8c5a47052",
+  "parent_checkpoint_sha256": "e5e8a85746586d4cd5e5089cc5bbdfd3999090fac24ca798d148242af0d96bd7",
+  "artifact": {
+    "filename": "memphis-stage3a1-ordinary-schedule-0036.zip",
+    "size": 20214202,
+    "sha256": "aabc317fc8cfee71e42b446e2facf06f5b5d9d9ed9222fc6b778e6f596ec0d7a",
+    "manifest_sha256": "16662c37125684975f6c4eb04f8c3479a8ed082cc415e093203d986fb286be67",
+    "manifested_members": 33,
+    "ledger_sha256": "7accae331113d57b288825619404058a2cffabf8a2d2854e5495441366677f1d",
+    "unknown_queue_sha256": "8b7491ee79ed6fa1517b4969cf2cfd2b466c6e345144dfe029075c0957bae97e",
+    "evidence_sha256": "92c256a75ca196fea9280822e6457996b79a9dac3ac51b3471595d6c10515f70"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1357,
+      "OPPONENT_HOME": 988,
+      "NEUTRAL": 138,
+      "UNKNOWN": 48
+    },
+    "resolved_this_checkpoint": 9,
+    "remaining_unknown_pre_top_level": 48,
+    "residual_classes": {
+      "inaugural_archive_retrieval_limitation": 24,
+      "wartime_archive_retrieval_limitation": 8,
+      "specific_reciprocal_or_source_hold": 4,
+      "other_historical_residual": 12
+    }
+  },
+  "limitations": "Visually inspected 2003-04 printed schedule pp.172–174; five paired NATTC ordinary HOME games, two ordinary 1946-47 home games, two 1953-54 HOME games supported by previously inspected series codes despite score discrepancies. Two date discrepancies retained. No historical non-site changes, prior evidence preserved byte-for-byte, exact 33-member archive independently read back locally. 48 unknowns remain; inaccessible archives not falsely exhausted. Permanent stage completion proof pending.",
+  "next_operation": "Bound remaining historical source opportunities and assess proportionate residual convergence; permanent Stage 3A-1 closeout and independent verification."
+}
