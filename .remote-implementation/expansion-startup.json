@@ -1,67 +1,26 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_EXPANSION_STARTUP",
-  "startup_id": "texas-state-expansion-startup-0003",
-  "phase0_request_id": "texas-state-expansion-phase0-0003",
-  "school_key": "texas-state",
-  "expected_protected_main_sha": "23be42b53d7a50237214d20bc98bd71107e7f27c",
-  "target_branch": "data/texas-state-onboarding",
-  "target_sha": "c57f1fb38941a59320760f2807c7ca5f2ff76ab6",
-  "research_freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
+  "startup_id": "boise-state-expansion-startup-0001",
+  "phase0_request_id": "boise-state-expansion-phase0-0001",
+  "school_key": "boise-state",
+  "expected_protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "target_branch": "data/boise-state-onboarding",
+  "target_sha": "02c0195f86203dd52678c5ef8ddfaddf4106eabc",
+  "research_freeze_sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108",
   "expansion_research_checkpoint": {
-    "sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
-    "research_base_sha": "439193f4434d276d553b60fdd0c55c9b4da32a4e",
+    "sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108",
+    "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
     "transport": {
       "kind": "git_base64_parts",
-      "commit_sha": "3d8019f3cf66ae22c65f711555dbb5848316d27a",
-      "path_prefix": ".remote-implementation/inputs/texas-state-expansion-startup-0001/research-freeze.zip.b64.part",
-      "part_count": 12,
-      "sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525"
+      "commit_sha": "10c32d54b14ade225033b5869bcee00f2f3150a4",
+      "path_prefix": ".remote-implementation/inputs/boise-state-expansion-startup-0001/research-freeze.zip.b64.part",
+      "part_count": 14,
+      "sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108"
     }
   },
   "creation_provenance": {
-    "origin": "Texas State serialized Implementation lane",
-    "authorization": "Existing owner-approved ten dispositions and explicit Control Center authorization for permanent distinct venue and uncertain-inception compatibility; PR #836 merged and independently verified at 23be42b53d7a50237214d20bc98bd71107e7f27c. Preserve immutable Freeze and all admitted/deferred authority. Neither owner gate approved."
-  },
-  "owner_correction": {
-    "authority_kind": "CONTROL_CENTER_OWNER_APPROVED_EXPANSION_IDENTITY_DISPOSITIONS_V1",
-    "school_key": "texas-state",
-    "freeze_sha256": "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525",
-    "sha256": "307af26c94b0af075fcf7f053a0c3f5dd68b668e24863bd80811d240caa3a1bd",
-    "owner_checkpoint_sha256": "307af26c94b0af075fcf7f053a0c3f5dd68b668e24863bd80811d240caa3a1bd",
-    "approval_main_sha": "d16b737d8485407892f35b75a54824592b440eee",
-    "approval_checkpoint_commit": "698e33a11959788700d05b84c7aea626be68eb0b",
-    "approval_checkpoint_git_blob": "3125943cbe1b4870acd2b1f3ceca11e58b4870ff",
-    "path": ".remote-implementation/owner-reviews/texas-state/preintegration-0001/authorized-dispositions.json",
-    "approved_identity_source_ids": [
-      "TXST-EXP-S1-000039",
-      "TXST-EXP-S1-000040",
-      "TXST-EXP-S1-000048",
-      "TXST-EXP-S1-000155",
-      "TXST-EXP-S1-000178",
-      "TXST-EXP-S1-000357"
-    ],
-    "deferred_source_ids": [
-      "TXST-EXP-S1-000021",
-      "TXST-EXP-S1-000130",
-      "TXST-EXP-S1-000131",
-      "TXST-EXP-S1-000358"
-    ],
-    "approved_source_game_ids": [
-      "TXST-EXP-S1-000021",
-      "TXST-EXP-S1-000039",
-      "TXST-EXP-S1-000040",
-      "TXST-EXP-S1-000048",
-      "TXST-EXP-S1-000130",
-      "TXST-EXP-S1-000131",
-      "TXST-EXP-S1-000155",
-      "TXST-EXP-S1-000178",
-      "TXST-EXP-S1-000357",
-      "TXST-EXP-S1-000358"
-    ]
-  },
-  "venue_reconciliation": {
-    "path": ".remote-implementation/owner-reviews/texas-state/preintegration-0001/distinct-venue-authority.json",
-    "sha256": "b4b75c1304d5413bb4357a6474b4a1b2c0617f15f31368971983f800dbd226a9"
+    "origin": "Boise State serialized Implementation lane",
+    "authorization": "Control Center explicitly released coordination hold after Tulane PR #843 independently verified merge. Permanent current-main expansion Implementation acceptance must PASS before exclusive mutation authority; preserve immutable checkpoint 0102, all 254 supplemental games, 1670 inherited source games and accepted scope/uncertainty. Neither owner gate approved."
   }
 }
