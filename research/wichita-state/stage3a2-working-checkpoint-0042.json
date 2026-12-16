@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0042",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "b03c05fefcd7802ff74a543c9e547792c2bf1c1b",
+  "parent_checkpoint_sha256": "14202f061414aa682ac9ea8abe0e62f9b0690aef75d27a67af0b33def062c0d2",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 206,
+  "historical_building_review": 75,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 4,
+  "assignment_modes": {
+    "central_missouri_bounded_terminal": 3,
+    "northwest_missouri_bounded_terminal": 1
+  },
+  "ledger_sha256": "42318984d016cca7a55c9eb5f1728279308fbaf963b7cbdd66f0d9685b91baec",
+  "material_findings": [
+    "Three Central Missouri and one Northwest Missouri games corroborated by target and reciprocal institutional results, no physical building. Rhetor repository inaccessible; Tower index requires JavaScript; exact archival pages uninspected. PDF screenshot failures recorded; extracted institutional tables inspected.",
+    "Seven Washburn holds: six source conflicts and one missing reciprocal row. Central Missouri 1949 reciprocal score conflict held. Missouri State 1942 exact target and reciprocal result; Ozarko 1943 page-level lead active, exact relevant preceding page uninspected. All earlier holds preserved."
+  ],
+  "verification": "Working structural PASS: 47 predecessor manifest hashes/lengths, CRC and ZIP SHA; 3005 unique IDs; all non-stage3a2 fields unchanged; exactly four HOME-only status/provenance deltas; 50 successor manifest hashes/lengths, CRC, embedded parent byte-equivalence and ledger reread verified. Not independent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0042.zip",
+    "sha256": "c5e5926ff6cdd751cfbe8af42ababa9400c2bd08db2b06f3a85519d23bdfc6a1",
+    "bytes": 72558279,
+    "manifested_members": 50,
+    "file_id": "file_00000000f41882128114c82a17788fab",
+    "library_file_id": "libfile_bcc085996d048191bd32f848cb863831"
+  },
+  "next": "Converge 75 active cases preserving nine newly documented holds and all earlier holds. Missouri State Ozarko page lead active. No repeat failed archive requests; card and independent closeout outstanding."
+}
