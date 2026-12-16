@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0060",
+  "status": "STAGE3A3_TIER2_IN_PROGRESS",
+  "parent_commit": "a50da8c5a7573fafc544f57803ac3222c399565f",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 281,
+  "card_model_sha256": "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967",
+  "card_preview_sha256": "40bb81b3a500ec21871ab67bd36bab7c4f209a1278b5e9f80a73b6ee169e5b06",
+  "parent_zip_sha256": "45ea6dae22241facc5ddfac76d25c359c3ead72c8631f35b8145073d25db500c",
+  "authoritative_ledger": "stage3a3-tier2-working-ledger-0060.csv",
+  "authoritative_ledger_sha256": "e11c59010ba4b622f4fc3020101588edbdcfc75c886005f44672dd605abd0d7e",
+  "tier2": {
+    "status": "IN_PROGRESS",
+    "status_sha256": "65592c3f6dd66dd25eb73899f070e1e38c082dd9664559dec52bff95fba872f8",
+    "source_register_sha256": "855ade4e00f21db6583f8efdb6335453b68874d13cc9bdda1c9b88f6ea9fefa8",
+    "delta_sha256": "876ee192141f32bf697c5eb1b9a152a78989f19ae8c15bc7ba84380a9839565b",
+    "new_exact": 10,
+    "new_active_locality_partials": 2,
+    "exact_complete": 48,
+    "historical_locality_complete": 20,
+    "total_complete": 68,
+    "remaining_modern": 30,
+    "remaining_historical": 73,
+    "modern_queue_sha256": "67f4253d56dd99e5b6fcae411ddbd0c71c9e9d9c933f87fe6a7a3e9249368a04",
+    "historical_queue_sha256": "de1e68fa276afee9b08ce3a568a36756dc56a56db259a10451457a347c4d2cca",
+    "completed_families": [
+      "2005 South Padre Island Invitational (2)",
+      "2008 Old Spice Classic (2)",
+      "2015 AdvoCare Invitational (3)",
+      "2024 ESPN Events Invitational (2)"
+    ],
+    "partially_completed_family": "2001 Top of the World Classic: Mississippi exact Carlson Center; Delaware and Radford active supported Fairbanks AK. Two exact-edition archival PDF leads inaccessible, not inspected. Preserve literal venue/locality variations and defer physical key reconciliation."
+  },
+  "verification": "Exact parent digest, CRC, all 100 manifested members verified; exactly 12 modern regular-season NEUTRAL rows enriched, ten complete and two active partials. All unrelated fields and rows, all HOME authoring and owner/card bytes and raw Tier 1 outputs preserved. Fresh successor archive CRC, all 105 member hashes, parent byte equality, ledger round-trip, exact residual populations checked. No new registered venue identities; mechanical neutral authoring remains outstanding.",
+  "artifact": {
+    "filename": "wichita-state-stage3a3-tier2-checkpoint-0060.zip",
+    "sha256": "77a0fc4b8cc93393bef5b546500bd30d04f17910a97220e7eda72a8c6caea281",
+    "bytes": 83491249,
+    "manifested_members": 105,
+    "file_id": "file_000000003f5882128aed545c4afde38f",
+    "library_file_id": "libfile_e0342b5825e48191b7f9873f936d028b"
+  },
+  "next": "Continue Tier 2 modern recurring event families; no repeated Tier 1, inaccessible PDF retries, or transition to modern one-offs/historical research."
+}
