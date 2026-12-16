@@ -1,0 +1,49 @@
+name: Research independence isolated real-runner baseline
+on:
+  push:
+    branches: [tooling/research-independence]
+    paths:
+      - .github/workflows/research-independence-isolated-baseline.yml
+      - tools/research_independence_isolated_baseline.py
+permissions:
+  contents: read
+  actions: read
+jobs:
+  historical-concurrency-baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Retrieve immutable historical Git objects
+        run: |
+          set -euo pipefail
+          for sha in 83686ce2a37e47f800e6ee8985afa9387ddc2493 13585b64260973d1fadce6624f08147faee54bf6 977adb996652614269498a8b3f650d720417a159 94353a015eb49ca049bc7ce08ba143ac27c30f66 f4fe5cb61243862eadbd8c761a538dd88dae4049 4be23410390e44a8e7745ff137ba6c087f55939f 8eed5bdc2aa31f279d62dee8a02de98cd6027247 6237e6f8a75a6c462ab90a036aa863eba8249370 bfb6fa5bcd3322dc4a7743e9f224f12c443e6353 5eca85d639e45eaf85ce747e5d89c7b4a6a5f7e9 1c3bb7f1d3231c604c413ed75a4afc17b0388089; do
+            git fetch --no-tags origin "$sha"
+          done
+          git config --local --unset-all http.https://github.com/.extraheader || true
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49410684293
+          name: research-stage7-author-4be23410390e44a8e7745ff137ba6c087f55939f-49410684293
+          path: ${{ runner.temp }}/research-archive
+      - name: Run unchanged historical Implementation and overlapping trusted Research replay
+        shell: bash
+        run: |
+          set -euo pipefail
+          python tools/research_independence_isolated_baseline.py "$GITHUB_WORKSPACE" "$RUNNER_TEMP/isolation" "$RUNNER_TEMP/research-archive"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-independence-isolated-baseline-${{ github.sha }}
+          path: |
+            ${{ runner.temp }}/isolation/*.log
+            ${{ runner.temp }}/isolation/baseline-receipt.json
+            ${{ runner.temp }}/research-archive/independent-verification.json
