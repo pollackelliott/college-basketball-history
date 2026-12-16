@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0061",
+  "status": "STAGE3A3_TIER2_IN_PROGRESS",
+  "parent_commit": "cba45c01c1a1a0812c509efa02d4aeabed64285f",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 281,
+  "card_model_sha256": "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967",
+  "card_preview_sha256": "40bb81b3a500ec21871ab67bd36bab7c4f209a1278b5e9f80a73b6ee169e5b06",
+  "parent_zip_sha256": "77a0fc4b8cc93393bef5b546500bd30d04f17910a97220e7eda72a8c6caea281",
+  "authoritative_ledger": "stage3a3-tier2-working-ledger-0061.csv",
+  "authoritative_ledger_sha256": "c5e494b060d71fabea2500936d4f1e4757c15fb97aabe707af8932f99327226c",
+  "tier2": {
+    "status": "IN_PROGRESS",
+    "status_sha256": "8c51d1c498a7a71c2e3438efbf2cb1a7da79a01204f76e4bbf084fd1c1cc62cd",
+    "source_register_sha256": "a1d4da4713f344c973a2e6edee0962454985114bc5defa5447ffdf53182d045c",
+    "delta_sha256": "c6016c7803ed02110d7b53fdfd354fa7515bcce86245cc530cd644d92c270eed",
+    "new_exact": 9,
+    "new_active_source_conflicts": 3,
+    "exact_complete": 57,
+    "historical_locality_complete": 20,
+    "total_complete": 77,
+    "remaining_modern": 21,
+    "remaining_historical": 73,
+    "modern_queue_sha256": "bfefc10db8e5528d77bd45b4a0f1e233078c7cfcd0c8ddf7f8fcb7de9c3a85cc",
+    "historical_queue_sha256": "de1e68fa276afee9b08ce3a568a36756dc56a56db259a10451457a347c4d2cca",
+    "completed_families": [
+      "2007 Paradise Jam (3)",
+      "2011 Puerto Rico Tip-Off (2)",
+      "2018 Charleston Classic (2)"
+    ],
+    "partial_families": [
+      "1997 Puerto Rico Shootout (2 resolved, Alabama held)",
+      "2003 Paradise Jam (2 held)"
+    ],
+    "exceptions": "1997 Alabama accepted San Juan/Nov29 versus candidate Bayamon/Eugenio Guerra Center and review Nov28; preserve prior partial. 1997 Illinois/Hofstra exact extracted institutional review text corroborated by schedule; PDF screenshots unavailable, not visually inspected. 2003 Hampton and Boston College source box dates one day later than accepted dates, St. Thomas supported but exact building not established. 2011 contemporary boxes and organizer support Coliseo de Puerto Rico; preserve retrospective Roberto Clemente Coliseum contradictory assertion without treating as alias."
+  },
+  "verification": "Exact parent digest and 105 manifest members verified; 12 NEUTRAL-only row enrichments, 9 complete and 3 active conflicts; all other fields and rows unchanged. All 110 successor members, CRC, embedded predecessor, ledger round-trip and exact residual IDs verified. Historical queue and HOME authoring/card bytes unchanged. No registered venue mutations.",
+  "artifact": {
+    "filename": "wichita-state-stage3a3-tier2-checkpoint-0061.zip",
+    "sha256": "f65e9bd7cc906fe3ea6edda49a97e4ec84c9366a9750f60bb9696db838748043",
+    "bytes": 85166605,
+    "manifested_members": 110,
+    "file_id": "file_00000000f9d88212aba75db1edde0275",
+    "library_file_id": "libfile_bc5e586dc998819184f20ed64964d0be"
+  },
+  "next": "Continue remaining Tier 2 recurring event families. Preserve Fairbanks, 1997 Alabama and 2003 Paradise Jam holds; consolidate conflicts before closeout. No repeated failed PDF paths or premature historical tier."
+}
