@@ -118,6 +118,8 @@ def main():
     p.add_argument("--profile", required=True)
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--artifact", type=Path)
+    p.add_argument("--authority-commit")
+    p.add_argument("--publication-packet", type=Path)
     args = p.parse_args()
     repo = args.repo.resolve()
     req, _ = request_identity(repo, args.request_sha, args.candidate_tree, args.profile)
@@ -134,6 +136,17 @@ def main():
         proof = independent_certificate(repo, args.request_sha, args.candidate_tree,
                                         args.profile, args.artifact.resolve())
     args.output.write_text(json.dumps(proof, indent=2, sort_keys=True) + "\n")
+    if args.authority_commit or args.publication_packet:
+        import os
+        from research_repair_freeze_packet import prepare_packet, canonical
+        require(args.operation == "verify" and args.authority_commit and args.publication_packet,
+                "publication packet requires fresh verification and exact authority")
+        exact_commit(repo, args.authority_commit)
+        packet = prepare_packet(repo, req, proof, args.authority_commit,
+                                args.artifact / "expansion-research-freeze.zip",
+                                os.environ["GITHUB_RUN_ID"], os.environ["GITHUB_RUN_ATTEMPT"])
+        args.publication_packet.write_bytes(canonical(packet))
+        (args.publication_packet.parent / "freeze-receipt.json").write_bytes(canonical(packet["receipt"]))
     print(json.dumps(proof, sort_keys=True))
 
 
