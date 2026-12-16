@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "boise-state-expansion-release-preview-0002",
+  "request_id": "boise-state-expansion-release-gate2-0001",
   "school_key": "boise-state",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "ba1525a0dc0395e88b337c32800fb564abd6f93d",
-  "previous_control_state_sha256": "3009eca824d7c2d639fcc4adda00772ac466b01de8adc78caa2fe68f0ff6590c",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "previous_control_state_commit": "12066abd198ce6eca8498c0e2ffd22b64fb3fe35",
+  "previous_control_state_sha256": "3739d5af258694e1f864270ec5bc437948919104ef4998d88d50aec55d171fb8",
   "expected_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
   "creation_provenance": {
-    "origin": "Fresh verified renewed release readiness sequence 1066; existing exact PR #851 head/base/body authenticated.",
-    "authorization": "Existing owner and Control Center authorized renewed Preview verification after arena restoration; no Gate 2 or merge."
+    "origin": "Independently verified corrected Preview at sequence 1067, PR #851.",
+    "authorization": "Owner explicitly replied Approved. Proceed to renewed exact Preview Gate 2; final release phase authorized within exact bindings."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": false,
+    "owner_gate_2": true,
     "release": false,
     "phase0": false,
     "recovery": false,
@@ -26,20 +26,37 @@
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
     "release_readiness": false,
-    "release_preview_verify": true,
-    "release_presentation_refresh": false
+    "release_preview_verify": false,
+    "release_presentation_refresh": false,
+    "release_gate2_approval": true
   },
   "target_branch": "data/boise-state-onboarding",
   "target_sha": "1027d220093d1601fb7ebb38a83bf44dc45840e0",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/boise-state/boise-state-expansion-release-readiness-0002/checkpoint-manifest.json",
-    "sha256": "285ca440d20920bd8b03751f857a778948c2eebea4309e6a62fce141dc6e64fd"
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/boise-state/boise-state-expansion-release-preview-0002/checkpoint-manifest.json",
+    "sha256": "2f310c0238271e04339b1c8cdc3c9abbde68f62fe0da971e6208ff71a18535da"
   },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/boise-state/boise-state-expansion-release-readiness-0002/release-readiness-verification.json",
-    "sha256": "ef1dbf18e9c6a95f079c2082dd4f25dc0e93f9f28cc6d5e52352fb389cb5e0dd"
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/boise-state/boise-state-expansion-release-preview-0002/release-preview-verification.json",
+    "sha256": "86ac6670d402d07d257b591cae273243f7fbc759c13c4cd0a5964568f7ba4952"
   },
   "approved_plan_hash": "2bea16b2e43b16bd4196b5c6401473c89874866d2c6d8102ebd2a29f63641272",
   "release_manifest_sha256": "5ab79d89bc5741b0be1c6077703b5bd0d8ee0bf62c690048e78aca6f0eb53d5e",
-  "pr_number": 851
+  "pr_number": 851,
+  "preview_deployment_id": 8608915612,
+  "preview_url": "https://college-basketball-history-3uepx4e0m-elliott-pollacks-projects.vercel.app",
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicit response: Approved. Proceed",
+    "pr_number": 851,
+    "pr_head_sha": "1027d220093d1601fb7ebb38a83bf44dc45840e0",
+    "preview_deployment_id": 8608915612,
+    "preview_url": "https://college-basketball-history-3uepx4e0m-elliott-pollacks-projects.vercel.app",
+    "preview_checkpoint_sha256": "2f310c0238271e04339b1c8cdc3c9abbde68f62fe0da971e6208ff71a18535da",
+    "preview_verification_sha256": "86ac6670d402d07d257b591cae273243f7fbc759c13c4cd0a5964568f7ba4952"
+  },
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "boise-state-expansion-release-production-0001"
+  }
 }
