@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 38,
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "parent_checkpoint_commit": "3a8ff9127660ada70e03b11df97fef101c2f96ff",
+  "observed_protected_main_sha": "a6067612055de89be007bb9ac1fafd6f0d0cf135",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1260,
+      "OPPONENT_HOME": 1064,
+      "NEUTRAL": 153,
+      "UNKNOWN": 125
+    },
+    "new_resolutions": 1,
+    "cumulative_stage3a1_resolutions": 101,
+    "active_residual": 108,
+    "terminal_researched_unresolved": 17,
+    "new_non_site_discrepancies": 0,
+    "non_site_discrepancies_total": 15
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0038.zip",
+    "sha256": "986f52c1c0fcdd7556639c74bb7bdf8a0e0972014be6f25f04e093f078b8c8e6",
+    "bytes": 64829104,
+    "manifest_sha256": "e2d05b7d98fe2eaf569666698aef9f65cd592e12dcadbd41b467a32787db616f",
+    "ledger_sha256": "274a45a9453fb746272d12229fb77813895e7b8d7823b3335c8e90f505284bb5",
+    "manifest_members": 51,
+    "library_file_id": "libfile_293aaadb74948191a149d8c548c0f35d",
+    "library_backing_file_id": "file_00000000b8988212ad9ac97ec36b9575"
+  },
+  "verification": "PASS: authenticated exact predecessor and 47 members; 18 site-research-only row deltas, exactly one new H/A/N classification and 17 explicit terminal unknown dispositions; all 2730 IDs, prior accepted classifications, historical fields, Stage1/Stage4 and postseason evidence unchanged. Independently materialized Library ZIP exact digest and 51 manifested member hashes, counts and queues verified.",
+  "limitations": [
+    "Dillard 1974-01-23 NEUTRAL accepted from visually verified 2026 guide explicit N and attached Loyola Field House annotation, corroborated by 2022 guide. Raw conflicting at notation preserved; no inference from geography.",
+    "Spring Hill 17 games 1919–1960 terminal RESEARCHED_UNRESOLVED under population-level convergence: institutional guide has only aggregate series totals, modern schedule records omit era, primary source and prior project pass provide no site. Archive issue contents not inspected; access limitations are not a negative historical finding. Spring Hill 1967 tournament remains separately active.",
+    "New Castle tournament contradiction remains active; no new definitive host evidence. Main advanced through Boise State PR #851; AGENTS unchanged. No main or venue mutation."
+  ],
+  "next_bounded_operation": "Continue remaining 108 active historical residuals; preserve 17 terminal UNKNOWN, all accepted resolutions and 15 discrepancy candidates; stop at Stage 3A-1 boundary."
+}
