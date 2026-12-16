@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 37,
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "parent_checkpoint_commit": "d7f9be1c76b0dd0e8845c1343d8a8ab19a4bfda8",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1260,
+      "OPPONENT_HOME": 1064,
+      "NEUTRAL": 152,
+      "UNKNOWN": 126
+    },
+    "new_resolutions": 1,
+    "cumulative_stage3a1_resolutions": 100,
+    "active_residual": 126,
+    "new_non_site_discrepancies": 1,
+    "non_site_discrepancies_total": 15
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0037.zip",
+    "sha256": "3badd898d3fb899e736ce64caf79bb7f38bba5861406ea916363f2d58aa948a0",
+    "bytes": 64747374,
+    "manifest_sha256": "bdfb8d66a5d786fd5c0960c54bf56a8e6c23dcbf5d29765219d266243ebcee70",
+    "ledger_sha256": "902b832be2beae83eccdf3f8114715ba6caa958674bdbda8d750ad70ddf13cf3",
+    "manifest_members": 47,
+    "library_file_id": "libfile_c22378e51a348191a0b718234ea9ad38",
+    "library_backing_file_id": "file_0000000051f48212b21f03eae8c9b08b"
+  },
+  "verification": "PASS parent ZIP and 43 members; independent Library materialization exact digest and all 47 members; one site-only row delta and all 2730 IDs, Stage1/Stage4/postseason and other unchanged evidence preserved.",
+  "limitations": [
+    "Owner re-uploaded exact primary guide SHA256 1fb763d68a41e9fdd52f1cb8b31f2559b5606e433c1c5e57768d3a71405d80db. Supplementary tables checked against 127 residuals. St Joseph's Maine 1982-12-31 resolved HOME by exact reciprocal A and 45-98; target margin table explicit Fogelman but 1983 year variant, opponent aggregate Jan 2 1983 also retained; no date change.",
+    "PDF p27 and p38 expressly acknowledge three unidentified 1914-15 games; no new identities. Archive lead still uninspected.",
+    "Opponent PDF screenshot transport failed; exact text retrieved. Ambiguous vs notation and Dillard contradiction not forced. No terminalization or venue research."
+  ],
+  "next_bounded_operation": "Continue remaining coherent institutional families and proportional convergence from 126 residuals; stop at Stage3A1 boundary."
+}
