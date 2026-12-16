@@ -172525,7 +172525,7 @@ CBBG-0172586,1998-1999,1998-11-27,EXACT,boise-state,idaho-state,70,44,boise-stat
 CBBG-0172587,1998-1999,1998-12-01,EXACT,boise-state,weber-state,61,69,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
 CBBG-0172588,1998-1999,1998-12-12,EXACT,boise-state,grambling,68,56,boise-state,,NEUTRAL,,simon-skjodt-assembly-hall,VEN-000186,Bloomington,IN,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOI-S1-199899-008;venue_key=simon-skjodt-assembly-hall;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
 CBBG-0172589,1998-1999,1998-12-22,EXACT,boise-state,idaho-state,61,60,boise-state,,TEAM_B_HOME,idaho-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
-CBBG-0172590,1998-1999,1999-01-03,EXACT,boise-state,gonzaga,58,68,gonzaga,,TEAM_A_HOME,boise-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0172590,1998-1999,1999-01-03,EXACT,boise-state,gonzaga,58,68,gonzaga,,TEAM_A_HOME,boise-state,extramile-arena,VEN-000061,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESOLVED_TARGET_HOME_CHRONOLOGY_BACKFILL target=boise-state source_game_id=BOI-S1-199899-010 venue_key=extramile-arena; canonical HOME preserved by resolved target-source site discrepancy; venue/location supplied by documented target-school HOME chronology]
 CBBG-0172591,1998-1999,1999-01-07,EXACT,boise-state,cal-poly,87,75,boise-state,,TEAM_B_HOME,cal-poly,,,,,REGULAR_SEASON,,,,PROVISIONAL,
 CBBG-0172592,1998-1999,1999-01-09,EXACT,boise-state,uc-santa-barbara,77,64,boise-state,,TEAM_B_HOME,uc-santa-barbara,,,,,REGULAR_SEASON,,,,PROVISIONAL,
 CBBG-0172593,1998-1999,1999-01-15,EXACT,boise-state,uc-irvine,73,61,boise-state,,TEAM_A_HOME,boise-state,extramile-arena,VEN-000061,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOI-S1-199899-013;venue_key=extramile-arena;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
@@ -173576,7 +173576,7 @@ CBBG-0173637,1968-1969,1969-03-08,EXACT,gonzaga,idaho,69,82,idaho,,TEAM_B_HOME,i
 CBBG-0173638,1969-1970,1969-12-06,EXACT,gonzaga,puget-sound,49,68,puget-sound,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
 CBBG-0173639,1969-1970,1969-12-11,EXACT,gonzaga,minnesota-state-mankato,69,52,gonzaga,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
 CBBG-0173640,1969-1970,1969-12-16,EXACT,gonzaga,seattle-u,68,73,seattle-u,,TEAM_B_HOME,seattle-u,,,,,REGULAR_SEASON,,,,PROVISIONAL,
-CBBG-0173641,1969-1970,1969-12-18,EXACT,boise-state,gonzaga,92,72,boise-state,,TEAM_A_HOME,boise-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0173641,1969-1970,1969-12-18,EXACT,boise-state,gonzaga,92,72,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-006;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
 CBBG-0173642,1969-1970,1970-01-02,EXACT,gonzaga,portland,84,95,portland,,TEAM_B_HOME,portland,,,,,REGULAR_SEASON,,,,PROVISIONAL,
 CBBG-0173643,1969-1970,1970-01-09,EXACT,gonzaga,weber-state,72,120,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
 CBBG-0173644,1969-1970,1970-01-10,EXACT,gonzaga,idaho-state,81,85,idaho-state,,TEAM_B_HOME,idaho-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
@@ -231895,3 +231895,256 @@ CBBG-0231956,1983-1984,1984-02-27,EXACT,stephen-f-austin,texas-state,70,59,steph
 CBBG-0231957,1915-1916,,SEASON,san-marcos-baptist,texas-state,,,san-marcos-baptist,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
 CBBG-0231958,1917-1918,,SEASON,southwestern-texas,texas-state,,14,southwestern-texas,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
 CBBG-0231959,1919-1920,,SEASON,sam-houston,texas-state,,6,sam-houston,,TEAM_A_HOME,sam-houston,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231960,1968-1969,1968-11-30,EXACT,boise-state,idaho-state,63,67,idaho-state,,TEAM_B_HOME,idaho-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231961,1968-1969,1968-12-06,EXACT,boise-state,eastern-oregon,87,63,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-002;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231962,1968-1969,1968-12-07,EXACT,boise-state,college-of-idaho,72,56,boise-state,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231963,1968-1969,1968-12-09,EXACT,boise-state,hardin-simmons,85,96,hardin-simmons,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-004;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231964,1968-1969,1968-12-12,EXACT,boise-state,whitworth,72,76,whitworth,,TEAM_B_HOME,whitworth,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231965,1968-1969,1968-12-13,EXACT,boise-state,carroll-college-montana,82,75,boise-state,,TEAM_B_HOME,carroll-college-montana,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231966,1968-1969,1968-12-20,EXACT,boise-state,portland-state,85,82,boise-state,,TEAM_B_HOME,portland-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231967,1968-1969,1969-01-03,EXACT,boise-state,westminster-utah,88,89,westminster-utah,,TEAM_B_HOME,westminster-utah,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231968,1968-1969,1969-01-04,EXACT,boise-state,weber-state,63,90,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231969,1968-1969,1969-01-06,EXACT,boise-state,montana-western,79,66,boise-state,,TEAM_B_HOME,montana-western,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231970,1968-1969,1969-01-07,EXACT,boise-state,montana-western,70,76,montana-western,,TEAM_B_HOME,montana-western,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231971,1968-1969,1969-01-11,EXACT,boise-state,idaho-state,93,75,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-012;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231972,1968-1969,1969-01-14,EXACT,boise-state,eastern-oregon,75,57,boise-state,,TEAM_B_HOME,eastern-oregon,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231973,1968-1969,1969-01-21,EXACT,boise-state,northwest-nazarene,93,68,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-014;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231974,1968-1969,1969-01-23,EXACT,boise-state,college-of-idaho,92,67,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-015;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231975,1968-1969,1969-01-24,EXACT,boise-state,portland-state,92,75,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-016;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231976,1968-1969,1969-01-27,EXACT,boise-state,warner-pacific,85,55,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-017;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231977,1968-1969,1969-01-31,EXACT,boise-state,eastern-washington,87,78,boise-state,,TEAM_B_HOME,eastern-washington,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231978,1968-1969,1969-02-04,EXACT,boise-state,northwest-nazarene,85,67,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-019;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231979,1968-1969,1969-02-07,EXACT,boise-state,northwest-nazarene,102,79,boise-state,,TEAM_B_HOME,northwest-nazarene,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231980,1968-1969,1969-02-08,EXACT,boise-state,college-of-idaho,79,73,boise-state,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231981,1968-1969,1969-02-10,EXACT,boise-state,westminster-utah,78,65,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-022;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231982,1968-1969,1969-02-14,EXACT,boise-state,hiram-scott-college,94,75,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-023;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231983,1968-1969,1969-02-15,EXACT,boise-state,hiram-scott-college,86,76,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-024;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231984,1968-1969,1969-03-01,EXACT,boise-state,southern-oregon,101,70,boise-state,,NEUTRAL,,,,,,POSTSEASON,,,,PROVISIONAL,
+CBBG-0231985,1968-1969,1969-03-03,EXACT,boise-state,linfield,81,90,linfield,,TEAM_B_HOME,linfield,riley-gym-linfield,VEN-001230,McMinnville,OR,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-026;venue_key=riley-gym-linfield;site_type=TEAM_B_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231986,1968-1969,1969-03-04,EXACT,boise-state,linfield,80,83,linfield,,TEAM_B_HOME,linfield,riley-gym-linfield,VEN-001230,McMinnville,OR,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1968-027;venue_key=riley-gym-linfield;site_type=TEAM_B_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231987,1969-1970,1969-12-01,EXACT,boise-state,idaho-state,89,119,idaho-state,,TEAM_B_HOME,idaho-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231988,1969-1970,1969-12-05,EXACT,boise-state,pacific-oregon,94,67,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-002;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231989,1969-1970,1969-12-06,EXACT,boise-state,pacific-oregon,99,52,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-003;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231990,1969-1970,1969-12-12,EXACT,boise-state,montana-state-billings,71,80,montana-state-billings,,TEAM_B_HOME,montana-state-billings,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231991,1969-1970,1969-12-13,EXACT,boise-state,montana-state,69,58,boise-state,,TEAM_B_HOME,montana-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231992,1969-1970,1969-12-20,EXACT,boise-state,chico-state,60,49,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-007;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231993,1969-1970,1969-12-30,EXACT,boise-state,eastern-oregon,87,78,boise-state,,TEAM_B_HOME,eastern-oregon,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231994,1969-1970,1970-01-02,EXACT,boise-state,whitworth,97,78,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-009;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231995,1969-1970,1970-01-03,EXACT,boise-state,weber-state,75,78,weber-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-010;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231996,1969-1970,1970-01-06,EXACT,boise-state,eastern-oregon,79,51,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-011;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231997,1969-1970,1970-01-07,EXACT,boise-state,montana-state-billings,100,85,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-012;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0231998,1969-1970,1970-01-10,EXACT,boise-state,montana,89,77,boise-state,,TEAM_B_HOME,montana,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0231999,1969-1970,1970-01-16,EXACT,boise-state,college-of-idaho,93,51,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-014;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232000,1969-1970,1970-01-23,EXACT,boise-state,university-of-providence-montana,80,74,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-015;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232001,1969-1970,1970-01-24,EXACT,boise-state,northwest-nazarene,85,67,boise-state,,TEAM_B_HOME,northwest-nazarene,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232002,1969-1970,1970-01-29,EXACT,boise-state,idaho-state,98,88,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-017;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232003,1969-1970,1970-01-31,EXACT,boise-state,weber-state,81,92,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232004,1969-1970,1970-02-05,EXACT,boise-state,carroll-college-montana,107,72,boise-state,,TEAM_B_HOME,carroll-college-montana,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232005,1969-1970,1970-02-06,EXACT,boise-state,carroll-college-montana,96,86,boise-state,,TEAM_B_HOME,carroll-college-montana,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232006,1969-1970,1970-02-07,EXACT,boise-state,northwest-nazarene,70,62,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-021;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232007,1969-1970,1970-02-10,EXACT,boise-state,college-of-idaho,106,78,boise-state,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232008,1969-1970,1970-02-13,EXACT,boise-state,hiram-scott-college,87,67,boise-state,,TEAM_B_HOME,hiram-scott-college,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232009,1969-1970,1970-02-14,EXACT,boise-state,hiram-scott-college,79,80,hiram-scott-college,,TEAM_B_HOME,hiram-scott-college,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232010,1969-1970,1970-02-21,EXACT,boise-state,hardin-simmons,82,100,hardin-simmons,,TEAM_B_HOME,hardin-simmons,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232011,1969-1970,1970-02-23,EXACT,boise-state,new-mexico-state,79,105,new-mexico-state,,TEAM_B_HOME,new-mexico-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232012,1969-1970,1970-03-05,EXACT,boise-state,uc-riverside,71,83,uc-riverside,,NEUTRAL,,olson-auditorium-plu,VEN-001232,Parkland,WA,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-027;venue_key=olson-auditorium-plu;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232013,1969-1970,1970-03-07,EXACT,boise-state,sacramento-state,63,61,boise-state,,NEUTRAL,,memorial-fieldhouse-puget-sound,VEN-001161,Tacoma,WA,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1969-028;venue_key=memorial-fieldhouse-puget-sound;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232014,1934-1935,,SEASON,boise-state,idaho-state,19,63,idaho-state,,TEAM_B_HOME,idaho-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232015,1934-1935,,SEASON,boise-state,idaho-state,36,53,idaho-state,,TEAM_B_HOME,idaho-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232016,1934-1935,,SEASON,boise-state,idaho-state,30,57,idaho-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-RECIP-1934-003]
+CBBG-0232017,1934-1935,,SEASON,boise-state,idaho-state,36,45,idaho-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-RECIP-1934-004]
+CBBG-0232018,1939-1940,,SEASON,boise-state,idaho-state,26,56,idaho-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-RECIP-1939-001]
+CBBG-0232019,1939-1940,,SEASON,boise-state,idaho-state,28,44,idaho-state,,TEAM_B_HOME,idaho-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232020,1939-1940,1940-03-18,EXACT,boise-state,denver,38,77,denver,,NEUTRAL,,denver-auditorium,VEN-000479,Denver,CO,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-RECIP-1939-003;venue_key=denver-auditorium;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232021,1966-1967,1967-03-14,EXACT,boise-state,dodge-city-community-college,91,77,boise-state,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1966-001;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232022,1966-1967,1967-03-16,EXACT,boise-state,moberly-area-community-college,50,70,moberly-area-community-college,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1966-002;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232023,1966-1967,1967-03-17,EXACT,boise-state,northwest-college-wyoming,71,84,northwest-college-wyoming,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1966-003;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232024,1967-1968,1968-03-05,EXACT,boise-state,college-of-southern-idaho,78,61,boise-state,,UNKNOWN,,,,Boise,ID,POSTSEASON,,,,PROVISIONAL,
+CBBG-0232025,1967-1968,1968-03-19,EXACT,boise-state,miami-dade-college,55,62,miami-dade-college,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1967-005;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232026,1967-1968,1968-03-21,EXACT,boise-state,missouri-baptist,66,64,boise-state,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1967-006;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232027,1967-1968,1968-03-22,EXACT,boise-state,iowa-central-community-college,68,85,iowa-central-community-college,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1967-007;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232028,1952-1953,,SEASON,boise-state,snow-college,59,48,boise-state,,TEAM_B_HOME,snow-college,,,Ephraim,UT,POSTSEASON,,,,PROVISIONAL,
+CBBG-0232029,1952-1953,,SEASON,boise-state,eastern-arizona-college,68,69,eastern-arizona-college,,NEUTRAL,,,,Ephraim,UT,POSTSEASON,,,,PROVISIONAL,
+CBBG-0232030,1954-1955,,SEASON,boise-state,southern-utah,65,59,boise-state,,UNKNOWN,,,,,,POSTSEASON,,,,PROVISIONAL,
+CBBG-0232031,1954-1955,,SEASON,boise-state,weber-state,77,74,boise-state,,UNKNOWN,,,,,,POSTSEASON,,,,PROVISIONAL,
+CBBG-0232032,1954-1955,1955-03-16,EXACT,boise-state,coffeyville-community-college,70,78,coffeyville-community-college,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1954-003;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232033,1954-1955,1955-03-17,EXACT,boise-state,howard-college,70,63,boise-state,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1954-004;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232034,1954-1955,1955-03-18,EXACT,boise-state,csu-pueblo,70,61,boise-state,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1954-005;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232035,1954-1955,1955-03-19,EXACT,boise-state,tyler-junior-college,60,54,boise-state,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1954-006;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232036,1955-1956,1956-01-06,EXACT,boise-state,snow-college,72,58,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232037,1955-1956,1956-01-07,EXACT,boise-state,utah-state-eastern,79,50,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232038,1955-1956,1956-03-20,EXACT,arkansas-state-beebe,boise-state,57,70,boise-state,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1955-003;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232039,1955-1956,1956-03-21,EXACT,boise-state,moberly-area-community-college,51,52,moberly-area-community-college,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1955-004;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232040,1955-1956,1956-03-22,EXACT,boise-state,graceland,58,61,graceland,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1955-005;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232041,1956-1957,,SEASON,boise-state,byu-idaho,54,53,boise-state,,UNKNOWN,,,,,,POSTSEASON,,,,PROVISIONAL,
+CBBG-0232042,1956-1957,1957-03-19,EXACT,boise-state,cowley-college,68,63,boise-state,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1956-002;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232043,1956-1957,1957-03-20,EXACT,boise-state,csu-pueblo,54,72,csu-pueblo,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1956-003;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232044,1956-1957,1957-03-21,EXACT,boise-state,north-greenville,94,78,boise-state,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1956-004;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232045,1956-1957,1957-03-23,EXACT,boise-state,brewton-parker,81,74,boise-state,,NEUTRAL,,hutchinson-sports-arena,VEN-001229,Hutchinson,KS,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-1956-005;venue_key=hutchinson-sports-arena;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232046,1960-1961,1960-12-09,EXACT,boise-state,idaho-freshmen,51,57,idaho-freshmen,,TEAM_B_HOME,idaho-freshmen,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232047,1960-1961,1960-12-10,EXACT,boise-state,idaho-freshmen,64,58,boise-state,,TEAM_B_HOME,idaho-freshmen,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232048,1937-1938,1938-02-11,EXACT,boise-state,northwest-nazarene,,,northwest-nazarene,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232049,1944-1945,,SEASON,boise-state,northwest-nazarene,29,33,northwest-nazarene,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232050,1944-1945,,SEASON,boise-state,northwest-nazarene,45,29,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232051,1944-1945,,SEASON,boise-state,northwest-nazarene,28,32,northwest-nazarene,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232052,1944-1945,,SEASON,boise-state,northwest-nazarene,27,26,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232053,1944-1945,,SEASON,boise-state,northwest-nazarene,53,40,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232054,1944-1945,,SEASON,boise-state,northwest-nazarene,28,37,northwest-nazarene,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232055,1953-1954,,SEASON,boise-state,northwest-nazarene,51,69,northwest-nazarene,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232056,1955-1956,1956-01-27,EXACT,boise-state,northwest-nazarene,42,37,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232057,1955-1956,1956-01-30,EXACT,boise-state,northwest-nazarene,55,81,northwest-nazarene,,TEAM_B_HOME,northwest-nazarene,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232058,1939-1940,1940-02-10,EXACT,boise-state,eastern-oregon,,,eastern-oregon,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232059,1939-1940,1940-02-19,EXACT,boise-state,college-of-idaho,,,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232060,1939-1940,1940-02-20,EXACT,boise-state,college-of-idaho,47,37,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-ORE-1939-003]
+CBBG-0232061,1939-1940,1940-02-22,EXACT,boise-state,eastern-oregon,49,40,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232062,1942-1943,1943-01-06,EXACT,boise-state,eastern-oregon,45,50,eastern-oregon,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-ORE-1942-001]
+CBBG-0232063,1942-1943,1943-02-26,EXACT,boise-state,eastern-oregon,36,63,eastern-oregon,,TEAM_B_HOME,eastern-oregon,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232064,1942-1943,1943-02-27,EXACT,boise-state,eastern-oregon,42,53,eastern-oregon,,TEAM_B_HOME,eastern-oregon,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232065,1945-1946,1946-01-24,EXACT,boise-state,eastern-oregon,,,eastern-oregon,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-ORE-1945-001]
+CBBG-0232066,1945-1946,1946-01-25,EXACT,boise-state,eastern-oregon,52,48,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-ORE-1945-002]
+CBBG-0232067,1945-1946,1946-02-11,EXACT,boise-state,eastern-oregon,46,40,boise-state,,TEAM_B_HOME,eastern-oregon,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232068,1945-1946,,SEASON,boise-state,eastern-oregon,,,eastern-oregon,,TEAM_B_HOME,eastern-oregon,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232069,1947-1948,1948-01-02,EXACT,boise-state,eastern-oregon,58,49,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232070,1947-1948,1948-01-03,EXACT,boise-state,eastern-oregon,55,56,eastern-oregon,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232071,1947-1948,1948-01-30,EXACT,boise-state,eastern-oregon,57,67,eastern-oregon,,TEAM_B_HOME,eastern-oregon,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232072,1947-1948,1948-01-31,EXACT,boise-state,eastern-oregon,51,53,eastern-oregon,,TEAM_B_HOME,eastern-oregon,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232073,1948-1949,1949-03-11,EXACT,boise-state,eastern-oregon,73,76,eastern-oregon,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232074,1948-1949,1949-03-12,EXACT,boise-state,eastern-oregon,57,33,boise-state,,TEAM_B_HOME,eastern-oregon,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232075,1949-1950,1949-12-09,EXACT,boise-state,eastern-oregon,48,45,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232076,1949-1950,1949-12-10,EXACT,boise-state,eastern-oregon,38,45,eastern-oregon,,TEAM_B_HOME,eastern-oregon,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232077,1949-1950,1950-01-16,EXACT,boise-state,eastern-oregon,62,54,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-ORE-1949-003]
+CBBG-0232078,1949-1950,1950-01-17,EXACT,boise-state,eastern-oregon,,34,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-ORE-1949-004]
+CBBG-0232079,1949-1950,1949-12-22,EXACT,boise-state,college-of-idaho,44,56,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232080,1949-1950,1950-02-08,EXACT,boise-state,southern-idaho-college-of-education,56,46,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232081,1950-1951,1951-01-16,EXACT,boise-state,college-of-idaho,59,67,college-of-idaho,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232082,1951-1952,1951-12-12,EXACT,boise-state,college-of-idaho,69,50,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232083,1952-1953,1952-12-16,EXACT,boise-state,northwest-nazarene,74,71,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232084,1955-1956,1956-03-13,EXACT,boise-state,oregon-tech,70,56,boise-state,,NEUTRAL,,,,Cedar City,UT,POSTSEASON,,,,PROVISIONAL,
+CBBG-0232085,1956-1957,1956-12-14,EXACT,boise-state,idaho-freshmen,53,64,idaho-freshmen,,NEUTRAL,,,,Lewiston,ID,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232086,1956-1957,1956-12-21,EXACT,boise-state,college-of-idaho,51,43,boise-state,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232087,1940-1941,,SEASON,boise-state,eastern-oregon,52,50,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232088,1941-1942,1941-12-22,EXACT,boise-state,willamette-university,49,21,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-HON-0008-002]
+CBBG-0232089,1941-1942,,SEASON,boise-state,lewis-clark-state,57,36,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232090,1942-1943,,SEASON,boise-state,college-of-idaho,,,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232091,1942-1943,,SEASON,boise-state,college-of-idaho,39,57,college-of-idaho,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232092,1961-1962,,SEASON,boise-state,weber-state,83,68,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232093,1940-1941,,SEASON,boise-state,idaho,21,35,idaho,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232094,1956-1957,1957-02-08,EXACT,boise-state,northwest-nazarene,65,56,boise-state,,TEAM_B_HOME,northwest-nazarene,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232095,1956-1957,1957-02-09,EXACT,boise-state,northwest-nazarene,62,50,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-NNC-1956-002;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232096,1941-1942,,SEASON,boise-state,idaho-state,36,44,idaho-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-ISU-1941-001]
+CBBG-0232097,1941-1942,,SEASON,boise-state,idaho-state,53,37,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-ISU-1941-002]
+CBBG-0232098,1942-1943,,SEASON,boise-state,idaho-state,44,48,idaho-state,,TEAM_B_HOME,idaho-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232099,1944-1945,,SEASON,boise-state,idaho-state,35,49,idaho-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-ISU-1944-001]
+CBBG-0232100,1945-1946,,SEASON,boise-state,idaho-state,17,55,idaho-state,,TEAM_B_HOME,idaho-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232101,1945-1946,,SEASON,boise-state,idaho-state,32,51,idaho-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-ISU-1945-002]
+CBBG-0232102,1945-1946,,SEASON,boise-state,idaho-state,23,50,idaho-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-ISU-1945-003]
+CBBG-0232103,1946-1947,,SEASON,boise-state,idaho-state,46,41,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232104,1946-1947,,SEASON,boise-state,idaho-state,94,39,boise-state,,TEAM_B_HOME,idaho-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232105,1949-1950,1949-12-20,EXACT,boise-state,college-of-idaho,54,51,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1949-001]
+CBBG-0232106,1950-1951,1951-01-28,EXACT,boise-state,college-of-idaho,50,69,college-of-idaho,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1950-001]
+CBBG-0232107,1951-1952,1951-12-07,EXACT,boise-state,college-of-idaho,48,45,boise-state,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232108,1952-1953,1952-12-19,EXACT,boise-state,college-of-idaho,77,61,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1952-001]
+CBBG-0232109,1952-1953,1952-12-20,EXACT,boise-state,college-of-idaho,62,64,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232110,1956-1957,1956-12-22,EXACT,boise-state,college-of-idaho,81,54,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232111,1957-1958,1957-12-11,EXACT,boise-state,college-of-idaho,64,48,boise-state,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232112,1957-1958,1957-12-19,EXACT,boise-state,college-of-idaho,63,51,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-COI-1957-002;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232113,1948-1949,,SEASON,boise-state,weber-state,54,62,weber-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232114,1948-1949,,SEASON,boise-state,weber-state,74,59,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232115,1948-1949,,SEASON,boise-state,weber-state,63,65,weber-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232116,1948-1949,,SEASON,boise-state,weber-state,54,50,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232117,1949-1950,,SEASON,boise-state,weber-state,59,61,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232118,1949-1950,,SEASON,boise-state,weber-state,51,58,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232119,1949-1950,,SEASON,boise-state,weber-state,56,55,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-WEBER-1949-003]
+CBBG-0232120,1949-1950,,SEASON,boise-state,weber-state,57,59,weber-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-WEBER-1949-004]
+CBBG-0232121,1949-1950,,SEASON,boise-state,weber-state,55,69,weber-state,,UNKNOWN,,,,,,POSTSEASON,,,,PROVISIONAL,
+CBBG-0232122,1950-1951,,SEASON,boise-state,weber-state,47,85,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232123,1950-1951,,SEASON,boise-state,weber-state,46,73,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232124,1950-1951,,SEASON,boise-state,weber-state,73,66,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-WEBER-1950-003]
+CBBG-0232125,1950-1951,,SEASON,boise-state,weber-state,51,81,weber-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-WEBER-1950-004]
+CBBG-0232126,1952-1953,,SEASON,boise-state,weber-state,53,61,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232127,1952-1953,,SEASON,boise-state,weber-state,61,67,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232128,1952-1953,,SEASON,boise-state,weber-state,83,75,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-WEBER-1952-003]
+CBBG-0232129,1952-1953,,SEASON,boise-state,weber-state,91,70,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-WEBER-1952-004]
+CBBG-0232130,1954-1955,,SEASON,boise-state,weber-state,78,56,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-WEBER-1954-001]
+CBBG-0232131,1954-1955,,SEASON,boise-state,weber-state,78,81,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232132,1955-1956,,SEASON,boise-state,weber-state,77,48,boise-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232133,1955-1956,,SEASON,boise-state,weber-state,69,75,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232134,1957-1958,1958-01-10,EXACT,boise-state,weber-state,65,61,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-WEBER-1957-001;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232135,1957-1958,,SEASON,boise-state,weber-state,62,80,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232136,1958-1959,1959-01-12,EXACT,boise-state,weber-state,58,56,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-WEBER-1958-001;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232137,1958-1959,,SEASON,boise-state,weber-state,52,83,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232138,1959-1960,,SEASON,boise-state,weber-state,54,89,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232139,1959-1960,,SEASON,boise-state,weber-state,43,56,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232140,1959-1960,,SEASON,boise-state,weber-state,72,63,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-WEBER-1959-003;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232141,1959-1960,,SEASON,boise-state,weber-state,63,65,weber-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-WEBER-1959-004;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232142,1960-1961,,SEASON,boise-state,weber-state,49,54,weber-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-WEBER-1960-001;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232143,1960-1961,,SEASON,boise-state,weber-state,56,70,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232144,1961-1962,,SEASON,boise-state,weber-state,61,63,weber-state,,TEAM_B_HOME,weber-state,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232145,1961-1962,,SEASON,boise-state,weber-state,73,70,boise-state,,UNKNOWN,,,,,,POSTSEASON,,,,PROVISIONAL,
+CBBG-0232146,1961-1962,,SEASON,boise-state,weber-state,64,66,weber-state,,UNKNOWN,,,,,,POSTSEASON,,,,PROVISIONAL,
+CBBG-0232147,1961-1962,,SEASON,boise-state,weber-state,55,65,weber-state,,UNKNOWN,,,,,,POSTSEASON,,,,PROVISIONAL,
+CBBG-0232148,1950-1951,,SEASON,boise-state,southern-utah,51,49,boise-state,,NEUTRAL,,ogden-high-school-gymnasium,VEN-001231,Ogden,UT,POSTSEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-WEBER-SCRAP-1950-001;venue_key=ogden-high-school-gymnasium;site_type=NEUTRAL;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232149,1941-1942,,SEASON,boise-state,college-of-idaho,26,33,college-of-idaho,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232150,1944-1945,1945-01-06,EXACT,boise-state,college-of-idaho,50,37,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232151,1956-1957,1956-12-08,EXACT,boise-state,northwest-nazarene,69,72,northwest-nazarene,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-NNC-1956-003;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232152,1959-1960,1959-12-11,EXACT,boise-state,northwest-nazarene,54,66,northwest-nazarene,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232153,1950-1951,1950-12-11,EXACT,boise-state,northwest-nazarene,,,northwest-nazarene,,TEAM_B_HOME,northwest-nazarene,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232154,1950-1951,1950-12-12,EXACT,boise-state,northwest-nazarene,,,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-NNC-1950-002]
+CBBG-0232155,1950-1951,1951-02-19,EXACT,boise-state,northwest-nazarene,53,68,northwest-nazarene,,TEAM_B_HOME,northwest-nazarene,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232156,1950-1951,1951-02-20,EXACT,boise-state,northwest-nazarene,55,56,northwest-nazarene,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-NNC-1950-004]
+CBBG-0232157,1951-1952,1952-01-14,EXACT,boise-state,northwest-nazarene,62,58,boise-state,,TEAM_B_HOME,northwest-nazarene,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232158,1951-1952,,SEASON,boise-state,northwest-nazarene,52,61,northwest-nazarene,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232159,1951-1952,1952-02-18,EXACT,boise-state,northwest-nazarene,60,70,northwest-nazarene,,TEAM_B_HOME,northwest-nazarene,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232160,1953-1954,1953-12-30,EXACT,boise-state,northwest-nazarene,79,83,northwest-nazarene,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-NNC-1953-002]
+CBBG-0232161,1961-1962,1961-12-08,EXACT,boise-state,idaho-freshmen,58,57,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232162,1961-1962,1961-12-09,EXACT,boise-state,idaho-freshmen,,,idaho-freshmen,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232163,1962-1963,1962-11-30,EXACT,boise-state,idaho-freshmen,56,57,idaho-freshmen,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232164,1962-1963,1962-12-01,EXACT,boise-state,idaho-freshmen,59,43,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232165,1955-1956,1955-12-09,EXACT,boise-state,idaho-freshmen,50,66,idaho-freshmen,,TEAM_B_HOME,idaho-freshmen,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232166,1955-1956,1955-12-10,EXACT,boise-state,idaho-freshmen,53,71,idaho-freshmen,,TEAM_B_HOME,idaho-freshmen,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232167,1955-1956,1955-12-12,EXACT,boise-state,idaho-freshmen,47,55,idaho-freshmen,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-IDF-1955-003]
+CBBG-0232168,1955-1956,1955-12-13,EXACT,boise-state,idaho-freshmen,60,50,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-IDF-1955-004]
+CBBG-0232169,1957-1958,1957-12-13,EXACT,boise-state,idaho-freshmen,77,51,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232170,1963-1964,1963-12-06,EXACT,boise-state,idaho-freshmen,53,75,idaho-freshmen,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232171,1963-1964,1963-12-07,EXACT,boise-state,idaho-freshmen,69,76,idaho-freshmen,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232172,1966-1967,1966-12-09,EXACT,boise-state,idaho-freshmen,83,53,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-IDF-1966-001;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232173,1966-1967,1966-12-10,EXACT,boise-state,idaho-freshmen,79,66,boise-state,,TEAM_A_HOME,boise-state,bronco-gym,VEN-000974,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,"[VENUE_REGISTRY_FALLBACK source=boise-state/BOISE-EXP-S1-IDF-1966-002;venue_key=bronco-gym;site_type=TEAM_A_HOME;fields=site_city,site_state,venue_id,venue_key]"
+CBBG-0232174,1966-1967,,SEASON,boise-state,columbia-basin-college,,,columbia-basin-college,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232175,1966-1967,,SEASON,boise-state,columbia-basin-college,,,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232176,1946-1947,1946-12-18,EXACT,boise-state,idaho,35,60,idaho,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-UIVAR-1946-001]
+CBBG-0232177,1948-1949,,SEASON,boise-state,idaho,35,51,idaho,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232178,1949-1950,,SEASON,boise-state,northwest-nazarene,60,51,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232179,1949-1950,,SEASON,boise-state,northwest-nazarene,52,46,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232180,1949-1950,,SEASON,boise-state,northwest-nazarene,59,58,boise-state,,UNKNOWN,,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232181,1944-1945,1945-01-15,EXACT,boise-state,college-of-idaho,42,31,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1944-002]
+CBBG-0232182,1944-1945,1945-01-22,EXACT,boise-state,college-of-idaho,37,24,boise-state,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232183,1945-1946,1946-01-08,EXACT,boise-state,college-of-idaho,32,15,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1945-001]
+CBBG-0232184,1945-1946,1946-01-15,EXACT,boise-state,college-of-idaho,37,39,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232185,1945-1946,1946-02-05,EXACT,boise-state,college-of-idaho,66,37,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1945-003]
+CBBG-0232186,1945-1946,1946-02-12,EXACT,boise-state,college-of-idaho,32,38,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232187,1946-1947,1947-01-14,EXACT,boise-state,college-of-idaho,39,44,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232188,1946-1947,1947-02-11,EXACT,boise-state,college-of-idaho,48,47,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1946-002]
+CBBG-0232189,1947-1948,1947-12-22,EXACT,boise-state,college-of-idaho,42,55,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232190,1947-1948,1948-01-06,EXACT,boise-state,college-of-idaho,53,56,college-of-idaho,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1947-002]
+CBBG-0232191,1948-1949,1948-12-04,EXACT,boise-state,college-of-idaho,39,45,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232192,1948-1949,1949-02-01,EXACT,boise-state,college-of-idaho,62,68,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232193,1941-1942,1941-12-17,EXACT,boise-state,college-of-idaho,32,52,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232194,1941-1942,1942-01-06,EXACT,boise-state,college-of-idaho,34,46,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232195,1941-1942,1942-01-17,EXACT,boise-state,college-of-idaho,38,47,college-of-idaho,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1941-004]
+CBBG-0232196,1942-1943,1942-12-03,EXACT,boise-state,college-of-idaho,26,41,college-of-idaho,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1942-001]
+CBBG-0232197,1942-1943,1942-12-08,EXACT,boise-state,college-of-idaho,41,47,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232198,1933-1934,,SEASON,boise-state,college-of-idaho,42,33,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1933-001]
+CBBG-0232199,1933-1934,,SEASON,boise-state,college-of-idaho,21,42,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232200,1933-1934,,SEASON,boise-state,college-of-idaho,28,22,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1933-003]
+CBBG-0232201,1933-1934,,SEASON,boise-state,college-of-idaho,28,37,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232202,1933-1934,,SEASON,boise-state,college-of-idaho,35,27,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1933-005]
+CBBG-0232203,1933-1934,,SEASON,boise-state,college-of-idaho,38,33,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1933-006]
+CBBG-0232204,1934-1935,,SEASON,boise-state,college-of-idaho,28,44,college-of-idaho,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1934-001]
+CBBG-0232205,1936-1937,1937-01-05,EXACT,boise-state,college-of-idaho,30,37,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232206,1938-1939,1938-12-06,EXACT,boise-state,college-of-idaho,10,30,college-of-idaho,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1938-001]
+CBBG-0232207,1938-1939,1939-01-07,EXACT,boise-state,college-of-idaho,23,39,college-of-idaho,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1938-002]
+CBBG-0232208,1938-1939,1939-01-24,EXACT,boise-state,college-of-idaho,22,28,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232209,1938-1939,1939-02-14,EXACT,boise-state,college-of-idaho,24,36,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232210,1939-1940,1940-01-09,EXACT,boise-state,college-of-idaho,38,30,boise-state,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232211,1939-1940,1940-02-23,EXACT,boise-state,college-of-idaho,27,35,college-of-idaho,,TEAM_B_HOME,college-of-idaho,,,,,REGULAR_SEASON,,,,PROVISIONAL,
+CBBG-0232212,1939-1940,1940-02-24,EXACT,boise-state,college-of-idaho,37,36,boise-state,,TEAM_A_HOME,boise-state,,,Boise,ID,REGULAR_SEASON,,,,PROVISIONAL,[RESEARCHED_UNRESOLVED_HOME_VENUE source=boise-state/BOISE-EXP-S1-COI-1939-003]
