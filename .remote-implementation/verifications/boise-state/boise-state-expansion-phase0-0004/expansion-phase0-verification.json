@@ -1,0 +1,32 @@
+{
+  "changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/boise-state/notes.md",
+    "schools/boise-state/opponents.csv",
+    "schools/boise-state/source-games.csv",
+    "schools/boise-state/source-notes.md",
+    "schools/boise-state/venues.csv"
+  ],
+  "expected_target_predecessor_sha": "02c0195f86203dd52678c5ef8ddfaddf4106eabc",
+  "independent_exact_tree_equivalence": "PASS",
+  "integration_freeze_sha256": "c2404767d6ba68f62a55b5139fccaf19c92746ebfda9b46814a84a1f3a984d47",
+  "kind": "REMOTE_IMPLEMENTATION_EXPANSION_PHASE0_VERIFICATION",
+  "observed_live_main_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "owner_preintegration_correction_receipt": null,
+  "owner_preintegration_correction_sha256": "",
+  "prepared_tree_sha": "b9890c092159d452eba809c81a7f9b65ba331811",
+  "protected_main_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "repository_validation": "PASS",
+  "request_id": "boise-state-expansion-phase0-0004",
+  "schema_version": 1,
+  "school_key": "boise-state",
+  "semantic_snapshot_sha256": "5134ef2c1b7f8372e87651e63fe1bc8a0acca66206ecd0f21c4722db8aa310ba",
+  "stage1_control_authority_sha": "97cef09f370aea3387fafb152554a761c1ac5abc",
+  "status": "PASS",
+  "target_branch": "data/boise-state-onboarding",
+  "target_sha": "4ddb59d72427e10423794a887ce1cdd11f039432",
+  "venue_reconciliation_sha256": ""
+}
