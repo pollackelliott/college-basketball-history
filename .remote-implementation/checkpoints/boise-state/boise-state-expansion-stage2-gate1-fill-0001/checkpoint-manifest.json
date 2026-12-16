@@ -1,0 +1,63 @@
+{
+  "action_counts": {
+    "LEAVE_UNRESOLVED": 1
+  },
+  "approved_plan_hash_preview": "b475dc0eff217ef9c4c6c6dd670d07329ffb8bf140d65cd81bf4e6d9ff567107",
+  "authority_statement": "Owner Gate 1 fill checkpoint only. The exact explicit owner approval is hash-bound to the exact OWNER_GATE_1_READY proposal, decision universe, recommendation map, and approved-plan preview. The permanent fill-review command populated only ignored review state; no tracked basketball mutation, pre-seal rehearsal, cryptographic seal, apply, Preview, merge, or release authority is included.",
+  "command_exit_code": 0,
+  "decision_count": 1,
+  "decision_id_set_sha256": "debb50eef7a832ff5b72a5c7aed040f8822ddecbfa1d45a4c79fb1a7ca3e9320",
+  "decision_universe_sha256": "6c5b1b24f139dc3e535e1dcaf51c95a3f55a4c38239f46e3a22881b981aeca1b",
+  "filled_review_checkpoint_path": ".remote-implementation/checkpoints/boise-state/boise-state-expansion-stage2-gate1-fill-0001/filled-review.csv",
+  "filled_review_sha256": "54434cfaa5b71bc767421489c84b08136544b4d142ca2e0e7fde39d10405b14d",
+  "gate1_fill_status": "FILLED",
+  "integration_freeze_sha256": "c2404767d6ba68f62a55b5139fccaf19c92746ebfda9b46814a84a1f3a984d47",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_GATE1_FILL_CHECKPOINT",
+  "owner_gate_1_approval": {
+    "approval_basis": "Owner explicitly replied 'Approved. Proceed' to the exact independently verified Gate 1 packet at sequence 1058, approving the sole LEAVE_UNRESOLVED recommendation for December 18, 1969 Gonzaga: retain canonical 92-72 and source 90-74, preserve both claims and under-review status. All 1924 games preserved. No Gate 2 authority.",
+    "approved": true,
+    "approved_plan_hash_preview": "b475dc0eff217ef9c4c6c6dd670d07329ffb8bf140d65cd81bf4e6d9ff567107",
+    "decision_universe_sha256": "6c5b1b24f139dc3e535e1dcaf51c95a3f55a4c38239f46e3a22881b981aeca1b",
+    "proposal_checkpoint_sha256": "8530a0cc75e8e8156936d684e681bb53a4e735c3a00d1b46fe86f2ef88958e0e",
+    "recommendation_map_sha256": "9fee2f222b3e327a22bf32a85cce8b76b5809e60779b02521a80f3e340d7e17b"
+  },
+  "owner_gate_1_approval_sha256": "d89020c0950597b36e2214048c07d085c9ec171bfeff2f95c38a05bef42b603e",
+  "permanent_command": [
+    "python",
+    "tools/onboarding_hardening.py",
+    "fill-review",
+    "boise-state",
+    "--map",
+    "<MAP>"
+  ],
+  "plan_checkpoint_path": ".remote-implementation/checkpoints/boise-state/boise-state-expansion-stage2-gate1-fill-0001/plan.json",
+  "plan_sha256": "4ae8c6ff3bfde2d7685aaa9b10b1e2e3767d0aa78a071ef345b02802412aa01d",
+  "protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/boise-state/boise-state-expansion-stage2-gate1-fill-0001/recommendation-map.json",
+  "recommendation_map_sha256": "9fee2f222b3e327a22bf32a85cce8b76b5809e60779b02521a80f3e340d7e17b",
+  "request_id": "boise-state-expansion-stage2-gate1-fill-0001",
+  "request_sha256": "37af25081b58bda0bda9849ac088eaba48f84b40cf8132c7f2ba9fba2ba47064",
+  "runtime_commit_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "runtime_tool_sha256": "a886fc47412f719fd2ac5fb99ed91691891a36b4210316426888dc940436289d",
+  "schema_version": 1,
+  "school_key": "boise-state",
+  "semantic_snapshot_sha256": "5134ef2c1b7f8372e87651e63fe1bc8a0acca66206ecd0f21c4722db8aa310ba",
+  "source_proposal_request_id": "boise-state-expansion-stage2-proposal-0001",
+  "source_review_sha256": "0f938e9b0840d81f7eb31f1ec560ec3bd1db30451b08420e9dac12b3f5205fcc",
+  "stage2_proposal_checkpoint_path": ".remote-implementation/checkpoints/boise-state/boise-state-expansion-stage2-proposal-0001/checkpoint-manifest.json",
+  "stage2_proposal_checkpoint_sha256": "8530a0cc75e8e8156936d684e681bb53a4e735c3a00d1b46fe86f2ef88958e0e",
+  "stage2_proposal_verification_path": ".remote-implementation/verifications/boise-state/boise-state-expansion-stage2-proposal-0001/stage2-proposal-rehearsal-verification.json",
+  "stage2_proposal_verification_sha256": "963c871cc64dbcc74c4690517fee4a8e26d5414f83ad87e57828710634e29e22",
+  "target_branch": "data/boise-state-onboarding",
+  "target_sha": "977adb996652614269498a8b3f650d720417a159",
+  "target_tree_sha": "0b04db3295eaeb5a91bb4f14a675caa6ac338421",
+  "tracked_mutation_proof": {
+    "after_head_sha": "977adb996652614269498a8b3f650d720417a159",
+    "after_status": "",
+    "after_tree_sha": "0b04db3295eaeb5a91bb4f14a675caa6ac338421",
+    "before_head_sha": "977adb996652614269498a8b3f650d720417a159",
+    "before_status": "",
+    "before_tree_sha": "0b04db3295eaeb5a91bb4f14a675caa6ac338421",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
