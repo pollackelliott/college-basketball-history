@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 44,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "5439cdf4752b294b7a097ca8d677695c240cedaf",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1374,
+    "home_venue_assigned": 770,
+    "active_home_remaining": 604,
+    "new_venue_assignments": 325,
+    "venue_counts": {
+      "devlin_fieldhouse": 720,
+      "caesars_superdome": 28,
+      "smoothie_king_center": 22
+    },
+    "non_site_discrepancies_total": 15
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0044.zip",
+    "sha256": "ce4291248d47863bd950118dd704232c146dc2e8d4bb87a4d675d2444616db9e",
+    "bytes": 65165373,
+    "manifest_sha256": "64b6c94831c5930b5572324fc385b20d043098bd00f8ad422e2b1851c5b118f4",
+    "ledger_sha256": "d4e14483ab4c13da25827c880d6a545c6112dc5828b0a8354ecc97b278868ff3",
+    "manifest_members": 74,
+    "library_file_id": "libfile_24a092a552c0819198c522bf203617ec",
+    "library_backing_file_id": "file_000000005d688212b5374c93910b489f"
+  },
+  "verification": "PASS independent Library rematerialization exact ZIP SHA256, CRCs and 74 manifested member hashes; 66 unchanged predecessor members byte-identical; exact 325 venue-only changes to previously blank regular-season HOME rows; all 2730 stable IDs and historical fields/site classifications unchanged; HOME and residual queues and venue summary counts reconcile to ledger.",
+  "limitations": [
+    "Explicit Superdome 28 and downtown New Orleans Arena/Smoothie King Center 22 assignments preserve literal historical venue name evidence and existing physical IDs. 275 additional Devlin assignments include pre-Dome 1974–75 ordinary HOME, post-remodel ordinary HOME, downtown-era unmarked/explicit campus games, ten post-Katrina return games and 2006–07 ordinary HOME.",
+    "1975–82 unmarked games held until concurrent venue partition is corroborated. Historical holiday/numbered-event exceptions and pre-1933 gym remain active. Post-2007 ordinary cohort remains to be processed.",
+    "Fall 2005 four Reed Arena designated-home games conflict with or differ from accepted competition H/A/N designations. Exact rows preserved, with no unilateral change to site type. Temporary relationship evidence captured; requires bounded treatment in card/site accounting.",
+    "Working venue authoring table contains provisional relationship envelopes and explicit alternate per-game assignments; not final principal-tenure or card authority. Preserve interruptions and finalize exact relationships before Stage 3A-2 closeout.",
+    "No main mutation or Stage 3A-3 execution."
+  ],
+  "next_bounded_operation": "Continue Stage 3A-2 under existing authority; resolve modern campus cohort and remaining exact alternate/concurrent/early venue cases; finalize authoring and independently verified card preview."
+}
