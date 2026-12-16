@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 31,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "f3a78ae65b5f5b15926e6ab4827697eb7c584a2e",
+  "parent_checkpoint_sha256": "554cd54846d4f34101e547a3968b4c07b3843787ea33d812c746d23d7c36ab9a",
+  "artifact": {
+    "filename": "memphis-stage3a1-contemporary-guides-0031.zip",
+    "size": 17340745,
+    "sha256": "54509dc545c53c88116ef230b1b4c2e47bb9edabfa558d38bd2aae5dc9e0d713",
+    "manifest_sha256": "8b7d7feb37af8fb8f72ad377b6e8b3a9349ac865ddfe8e993a7ef47b6f7d83b9",
+    "manifested_members": 25,
+    "ledger_sha256": "38b033a38d498f5f214b179fe6aa1ea52b60428268a0756a48438e285304934e",
+    "unknown_queue_sha256": "f527514c2a1f306d533498bcebc4ac376f970852560410131175c9d141581362",
+    "evidence_sha256": "7d8334df1bb4145f9e098acd205a2f4fa31487895e6d280590357371d1103970"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1280,
+      "OPPONENT_HOME": 986,
+      "NEUTRAL": 137,
+      "UNKNOWN": 128
+    },
+    "resolved_this_checkpoint": 13
+  },
+  "limitations": "Contemporary printed guides visually inspected. Twelve HOME, one NEUTRAL supported. Earlier discrepancies and accepted sites preserved. 1992-93 and 1959-60 PDF transport failures not historical exhaustion. 1961-62 and 1962-63 guides have accessible images; remaining site schedules not yet located. Local preservation and manifest verification passed; permanent stage closeout and independent proof pending.",
+  "next_operation": "Resume coherent contemporary guide families then bounded historical convergence; stop at Stage 3A-2 authorization only after permanent Stage 3A-1 closeout and independent proof."
+}
