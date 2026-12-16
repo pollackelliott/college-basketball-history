@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE2",
+  "checkpoint_sequence": 19,
+  "stage2_complete": false,
+  "stage1_complete": true,
+  "status": "CLUB_CONTINUITY_AND_LITERAL_IDENTITY_TRANCHE_SERIALIZED",
+  "parent_checkpoint_commit": "9d34505ccffdb0d11e876233bd6f36267ddf765d",
+  "observed_protected_main_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "identified_games": 2729,
+  "unidentified_games_not_added": 3,
+  "candidate_games": 2711,
+  "candidate_groups": 371,
+  "partial_candidate_groups": 1,
+  "remaining_groups": 12,
+  "remaining_games": 18,
+  "distinct_candidate_keys": 322,
+  "new_mapped_games": 41,
+  "reviewed_residual_groups": 18,
+  "corrected_prior_candidate_groups": 1,
+  "site_candidates": {
+    "AWAY": 1059,
+    "HOME": 77,
+    "NEUTRAL": 3,
+    "UNKNOWN": 1590
+  },
+  "artifact": {
+    "filename": "tulane-stage2-checkpoint-0019.zip",
+    "sha256": "02ee42e16aecec5c90afd3b544cae888a0a9896f025652715b8d54c058a7b6b2",
+    "bytes": 25770117,
+    "manifest_sha256": "0ac08475537abe3bb417240d1918623962448ecb833c8522fa79e8b51102e19a",
+    "ledger_sha256": "2b73121799910fde2613abb2fc1e01830e1e149070af195f8e579cd1bafc2d31",
+    "manifest_members": 18,
+    "library_file_id": "libfile_8a7b4aa82f108191a9217f3914a0e4b3",
+    "library_backing_file_id": "file_000000003f388212b0859db179c5c76a",
+    "verification": "PASS exact parent and all member hashes; 2729 unique IDs; only provisional identity fields modified; independent Library recovery cmp byte-identical."
+  },
+  "material_findings": [
+    "Contemporary 1908 AAU guide explicitly lists YMGC and early New Orleans Athletic Club as separate opponents. Club institutional history and UNO collection establish YMGC to later NOAC continuity. Corrected one earlier provisional key; no shared registry mutation.",
+    "Howard 1999 established by exact reciprocal record; 1948 Howard remains unresolved rather than falsely merged into current-D1 Howard or Samford. Kentucky State 1921 remains unresolved; UK official results contradict forced University of Kentucky interpretation.",
+    "Pensacola NAS and Naval Airmen kept separate pending evidence; 1978 Roosevelt University supported by Memphis State media guide screenshot."
+  ],
+  "limitations": [
+    "AAU web screenshot inaccessible; extracted league table inspected. Literal-only club/service candidates do not establish deeper institutional genealogy. Final Stage 2 acceptance pending; earlier provisional mappings require validation.",
+    "No site or historical fields modified. Full repository binary transport unavailable; independently verified Library fallback."
+  ],
+  "next_bounded_operation": "Review remaining 12 groups/18 games including generic labels and ambiguous college identities, then full candidate validation and source notation reconciliation. Stop before Stage 3 authorization."
+}
