@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0049",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "bf314a7697c46220aef074785b59a57fdaeb73e6",
+  "parent_checkpoint_sha256": "248bc17eb4f2040820fcbee59bfba817811596372f865d75678a86f51b636b65",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 229,
+  "historical_building_review": 52,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 2,
+  "assignment_modes": {
+    "kwu_bounded_terminal": 1,
+    "laac_bounded_terminal": 1
+  },
+  "ledger_sha256": "950f2afea46374d3128f79f2de5630bc6680f5d0e441ef327bec595cab2e3619",
+  "material_findings": [
+    "Kansas Wesleyan 1921 and L.A. Athletic Club 1922: exact target schedules and 1983–84 guide page 101 image confirm dates, scores and Wichita; no building. Forum annotation refers to later games, not March 15. Opponent archive paths closed or no indexed exact report; holdings uninspected. 2017–18 series screenshot unavailable; text inspected. No archive exhaustion claimed.",
+    "Chilocco 1924: exact target schedule and 1983–84 guide agree; February 1924 institutional journal extracted text contains no relevant game, image inaccessible. March issue uninspected, retain active.",
+    "Consolidated 52 active cases into 30 other source-discrepancy/coverage holds, 8 Phillips, 7 Benedictine family, 5 specific archive leads, 2 UCO outage. Inventory is routing aid only; all prior dispositions preserved. Two inventory rows lack direct hold-file pointers, Washington MO and Culver-Stockton; both documented in repository checkpoint 0047 (3e3de3dc21a2887e77aaf6a0160e0af0cf9a6677)."
+  ],
+  "verification": "Working structural PASS: predecessor exact SHA, CRC and 64 manifested hashes/lengths; 3005 unique IDs; exactly two HOME status/basis/evidence-ref deltas; all other fields unchanged; derived lists regenerated; successor 67 manifested hashes/lengths, CRC, exact embedded predecessor and ledger round-trip verified. Not independent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0049.zip",
+    "sha256": "b6f5542662bf3893546990c728a144a1f01128675ec0e0499722e316e8799b6b",
+    "bytes": 76316968,
+    "manifested_members": 67,
+    "file_id": "file_000000002d2882129a01e7458ba2d94c",
+    "library_file_id": "libfile_6fbea741b63c8191821bd1834872cbfd"
+  },
+  "next": "Converge remaining 52 by consolidated evidence class, without repetitive archive requests. Distinguish material owner decisions from technical access limits. Card and independent closeout outstanding."
+}
