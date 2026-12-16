@@ -1103,15 +1103,15 @@
   "active_lock_commit": "22e4ea5da889869b59f8b726c04c1dab74eaaa5d",
   "active_lock_owner": "github-actions:49716851630:1",
   "active_operation": "VENUE_IDENTITY_MAINTENANCE",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "e313d00024af47f327e8eb39dbeb38360e2667e5",
+  "active_prepared_tree_sha": "69a9ddcf70285b10e0cda3662a1945858225004c",
   "active_request_id": "boise-state-venue-maintenance-0001",
   "active_request_sha256": "f7a7d22cbed6024416d0be043fd359a9103196b1c2de17b5645bc08b22fe4bff",
   "active_school_key": "boise-state",
   "active_target_branch": "maintenance/boise-state-puget-sound-fieldhouse",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/boise-state/boise-state-venue-maintenance-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "e5ea7097e8fe884b2056c5ac146964a9c0ec9b3c882dc4f6b493acfa4293a66b",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2192,5 +2192,5 @@
   "lock_acquisition_request_commit": "92d46468eef87f4e3a315b067e252d3a7492d402",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }

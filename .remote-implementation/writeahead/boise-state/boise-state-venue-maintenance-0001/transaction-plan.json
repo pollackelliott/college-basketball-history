@@ -1,0 +1,42 @@
+{
+  "blockers": [],
+  "fingerprints": {
+    "data/canonical/games.csv": "b51f74e08730d05101fa3ac09737639874a1081346e86aeaa164092202894797",
+    "data/evidence/game-assertions.csv": "36f75a73d7656ebb23f76767ab854f55eb97f3c90f55eedcb752594dad0d0e03",
+    "data/evidence/ncaa-tournament-sites.csv": "eb462cba0e44bc87bcedb6b95aa0aa690a917bf4010263db156b281763851135",
+    "data/reconciliation/venue-identity-maintenance/boise-state-puget-sound-fieldhouse.json": "5b3efd660c248d913a784aca9a23c711fc677da03c5db4bed362bd2a31bb867a",
+    "data/reference/venue-names.csv": "c123b30d1b09d0273bfe11bfbd524497f8a897f3bc78c718da0080c165923bdd",
+    "data/reference/venues.csv": "910e289237fb019c8f9995dbb9cd5abfa5318f7ab6db73a15953ecd3f2aa8cc5",
+    "schools/nevada/venues.csv": "4aafc663d1b525102c6dbf14cfae3c2e6c1f867f9ed79d6cd24a6c8b5f834da3"
+  },
+  "geography_corrections": [],
+  "git_head": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "merges": [
+    {
+      "absorbed_venue_id": "VEN-001168",
+      "absorbed_venue_key": "u-p-s-fieldhouse",
+      "assertion_rows": 0,
+      "canonical_rows": 2,
+      "city": "Tacoma",
+      "expected_canonical_rows": null,
+      "expected_school_rows": null,
+      "ncaa_evidence_rows": 0,
+      "provenance_markers": 2,
+      "resolution_basis": "Control Center explicitly authorizes retain VEN-001161 and absorb VEN-001168, preserving aliases, game identities, literal evidence and venue relationships. Immutable Boise State Freeze checkpoint 0102 (bbfc1ce99adef2bc1e6e9c629cea7fe166e0cddd), support BOISE-VEN-007: owner-provided 1970 West Regional program identifies UPS Fieldhouse; official University of Puget Sound facility history establishes Memorial Fieldhouse physical identity. UC Davis and Nevada current registered rows both identify the Tacoma, WA campus fieldhouse. No geography change.",
+      "school_files": [
+        {
+          "path": "schools/nevada/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 1,
+      "state": "WA",
+      "survivor_venue_id": "VEN-001161",
+      "survivor_venue_key": "memorial-fieldhouse-puget-sound",
+      "venue_name_rows": 1
+    }
+  ],
+  "plan_sha256": "b2ac4fd43af22c0d34ee9671ede9183d5ec0091376796a7ca0f1d129d6971c48",
+  "schema_version": 1,
+  "spec": "data/reconciliation/venue-identity-maintenance/boise-state-puget-sound-fieldhouse.json"
+}

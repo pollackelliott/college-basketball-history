@@ -1,0 +1,94 @@
+{
+  "allowed_paths": [
+    "data/canonical/games.csv",
+    "data/evidence/game-assertions.csv",
+    "data/evidence/ncaa-tournament-sites.csv",
+    "data/reconciliation/venue-identity-maintenance/boise-state-puget-sound-fieldhouse.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/nevada/venues.csv"
+  ],
+  "apply_result": {
+    "assertion_rows_updated": 0,
+    "canonical_geography_rows_updated": 0,
+    "canonical_identity_rows_updated": 2,
+    "canonical_rows_updated": 2,
+    "ncaa_evidence_rows_updated": 0,
+    "plan_sha256": "b2ac4fd43af22c0d34ee9671ede9183d5ec0091376796a7ca0f1d129d6971c48",
+    "provenance_markers_updated": 2,
+    "school_geography_rows_updated": 0,
+    "school_identity_rows_updated": 1,
+    "school_rows_updated": 1,
+    "site_files_refreshed": 1,
+    "venue_geography_corrections": 0,
+    "venue_name_rows_reassigned": 1,
+    "venues_retired": 1
+  },
+  "changed_file_sha256": {
+    "data/canonical/games.csv": "5c480b8947faadbaaf00e064827eb52534bf692e10becf5af02d0470e878c1eb",
+    "data/reconciliation/venue-identity-maintenance/boise-state-puget-sound-fieldhouse.json": "5b3efd660c248d913a784aca9a23c711fc677da03c5db4bed362bd2a31bb867a",
+    "data/reference/venue-names.csv": "8f9c525dd885282bc579e05fc6729586ef9c4c690ffef1b4d3ea0e7db97d2262",
+    "data/reference/venues.csv": "b33690cbdcff68c519657ab076c1cb49a6adf54f0d000a92ca02385fc9cdf9ed",
+    "schools/nevada/venues.csv": "5b38bb58c21be68c5896468c2205874d754aea0bf9d7548e04965d3683d791ff",
+    "site/data/teams/nevada.json": "75b91c8c9e17b440d876c5f1e36ff98e192dc30631897f36d33559b315dc5f0a"
+  },
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/reconciliation/venue-identity-maintenance/boise-state-puget-sound-fieldhouse.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/nevada/venues.csv",
+    "site/data/teams/nevada.json"
+  ],
+  "commit_message": "Reconcile shared venue references for boise-state",
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": null,
+  "global_lock_commit": "22e4ea5da889869b59f8b726c04c1dab74eaaa5d",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "operation": "VENUE_IDENTITY_MAINTENANCE",
+  "plan_merges": [
+    {
+      "absorbed_venue_id": "VEN-001168",
+      "absorbed_venue_key": "u-p-s-fieldhouse",
+      "assertion_rows": 0,
+      "canonical_rows": 2,
+      "city": "Tacoma",
+      "expected_canonical_rows": null,
+      "expected_school_rows": null,
+      "ncaa_evidence_rows": 0,
+      "provenance_markers": 2,
+      "resolution_basis": "Control Center explicitly authorizes retain VEN-001161 and absorb VEN-001168, preserving aliases, game identities, literal evidence and venue relationships. Immutable Boise State Freeze checkpoint 0102 (bbfc1ce99adef2bc1e6e9c629cea7fe166e0cddd), support BOISE-VEN-007: owner-provided 1970 West Regional program identifies UPS Fieldhouse; official University of Puget Sound facility history establishes Memorial Fieldhouse physical identity. UC Davis and Nevada current registered rows both identify the Tacoma, WA campus fieldhouse. No geography change.",
+      "school_files": [
+        {
+          "path": "schools/nevada/venues.csv",
+          "row_count": 1
+        }
+      ],
+      "school_rows": 1,
+      "state": "WA",
+      "survivor_venue_id": "VEN-001161",
+      "survivor_venue_key": "memorial-fieldhouse-puget-sound",
+      "venue_name_rows": 1
+    }
+  ],
+  "plan_sha256": "b2ac4fd43af22c0d34ee9671ede9183d5ec0091376796a7ca0f1d129d6971c48",
+  "prepared_commit_sha": "e313d00024af47f327e8eb39dbeb38360e2667e5",
+  "prepared_parent_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "prepared_tree_sha": "69a9ddcf70285b10e0cda3662a1945858225004c",
+  "protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "repository_spec_path": "data/reconciliation/venue-identity-maintenance/boise-state-puget-sound-fieldhouse.json",
+  "repository_spec_sha256": "5b3efd660c248d913a784aca9a23c711fc677da03c5db4bed362bd2a31bb867a",
+  "repository_validation": "PASS",
+  "request_id": "boise-state-venue-maintenance-0001",
+  "request_sha256": "f7a7d22cbed6024416d0be043fd359a9103196b1c2de17b5645bc08b22fe4bff",
+  "schema_version": 1,
+  "school_key": "boise-state",
+  "sidecars": {
+    "apply-result.json": "1692ffffdc5a5bf8e0d994bfa782de119b182cad38bccbd5a2499172366176ff",
+    "transaction-plan.json": "6d8ecf7297a0174c5cffcfefb3887571f98b25a5bedb9d13a52441c5e964092f",
+    "venue-maintenance-spec.json": "5b3efd660c248d913a784aca9a23c711fc677da03c5db4bed362bd2a31bb867a"
+  },
+  "site_data_freshness": "PASS",
+  "target_branch": "maintenance/boise-state-puget-sound-fieldhouse"
+}
