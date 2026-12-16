@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0036",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "2084fd913bbf1fff73a399d449bc6c5172a0ef1f",
+  "parent_checkpoint_sha256": "be7a0cd0174b25d1a85c747510e9ce5e3c2c65b5803054f1503ff0b81342433c",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 162,
+  "historical_building_review": 119,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 8,
+  "assignment_modes": {
+    "ocu_exact_target_bounded_terminal": 6,
+    "detroit_reciprocal_bounded_terminal": 2
+  },
+  "ledger_sha256": "e5f4077ac7f60958e15f5e5c49872281471d5c068f0ce0ebc83828d21664b6b2",
+  "material_findings": [
+    "Six Oklahoma City exact date/score/city rows: no building in target 2017–18 fact book. OCU guide landing pages expose no usable tables; yearbook collection item listings inaccessible; 1950 physical yearbook and campus newspapers remain uninspected. One January 1947 date conflict held.",
+    "Two Detroit exact reciprocal results and HOME/away evidence, both institutional PDF screenshots inspected; no building. Noninstitutional Henrion snippets lack inspected provenance; no assignment.",
+    "Two Tulsa rows remain active due reciprocal guide date/score discordance; all eight earlier Phillips holds unchanged. No physical archive exhaustion asserted."
+  ],
+  "verification": "Working structural PASS: 30 predecessor manifest hashes/lengths verified, exact parent ZIP and ledger SHA authenticated; 3005 unique IDs, all non-stage3a2 fields unchanged, exactly eight HOME status/provenance deltas, no building assignments; 32 successor manifest hashes/lengths and CRC verified. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0036.zip",
+    "sha256": "2bd27f412cf8b99346e7d69355a914cc983be98579e225bad4c8a1be29ff28cd",
+    "bytes": 69460969,
+    "manifested_members": 32,
+    "file_id": "file_00000000df648212abe38049eaa3ae9c",
+    "library_file_id": "libfile_54e90ff258e48191a2645e551f0fe98e"
+  },
+  "next": "Converge 119 active historical cases in bounded evidence classes; preserve eight Phillips and three OCU/Tulsa holds. No repeated inaccessible requests. Home Arena History preview and independent closeout outstanding."
+}
