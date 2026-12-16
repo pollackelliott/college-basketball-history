@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0038",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "1fbe068fc078c93d24f8f84090c9379969e29829",
+  "parent_checkpoint_sha256": "f9cc1e26e1f54770774631c4b36373b2a32b92b24b111cb4ee289dd9fd8bea0a",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 179,
+  "historical_building_review": 102,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 12,
+  "assignment_modes": {
+    "mcpherson_bounded_terminal": 7,
+    "bethel_bounded_terminal": 5
+  },
+  "ledger_sha256": "206e9efc4a2b280daee5d2462ab6d2cff935dd03557fc4243afddf5a9350ec16",
+  "material_findings": [
+    "Seven McPherson and five Bethel exact current institutional date/score/Wichita games bounded researched-unresolved after distinct archival follow-up. Candidate direct McPherson yearbook URLs inaccessible, unconfirmed pattern; March 4 1938 Spectator concerns a distinct Wichita Gridleys exhibition; Bethel 1963 athletics retrospective identifies no Wichita venue and cites uninspected Buhr 1962 thesis. Screenshot limitations explicitly recorded. No claim of physical archive exhaustion.",
+    "Three active discrepancies: McPherson Jan 21 vs Jan 31 1923, Bethel Jan 14 vs Feb 14 1925, Bethel Feb 1 1926 score 42–22 vs 43–22. Older guide printed pp101–102 screenshots inspected. All prior active holds including Phillips preserved; no source game changes."
+  ],
+  "verification": "Working structural PASS: exact parent ZIP, 35 manifested hashes/lengths and CRC verified; 3005 unique IDs, all non-stage3a2 fields unchanged, exactly 12 HOME-only status/provenance deltas; successor 38 manifested hashes/lengths and CRC verified, embedded parent byte-identical. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0038.zip",
+    "sha256": "bf446127815b297de05538789b8038760d6dac629c44b42d2d14e6a795859d9d",
+    "bytes": 70500694,
+    "manifested_members": 38,
+    "file_id": "file_0000000038fc8212ada3ab2e491cb854",
+    "library_file_id": "libfile_4b2dfa8e88788191bec09ad88e735575"
+  },
+  "next": "Converge 102 active historical cases; preserve all earlier holds and three new discrepancies. Avoid repeated inaccessible archives. Home Arena History card and independent closeout outstanding."
+}
