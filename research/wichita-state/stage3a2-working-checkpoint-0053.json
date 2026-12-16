@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0053",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "66d0d6670decebbfe4ac6272dfdcade12ae82ef2",
+  "parent_checkpoint_sha256": "027b25818d20fa080b48b81a05b5a1c76af822941d0dfa43a9b09e78f6852d44",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 279,
+  "historical_building_review": 2,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 8,
+  "ledger_sha256": "77bf373a8b7bccb817494c80aed6cbeb0e0601e945c481ce03c5383f274303cd",
+  "material_findings": [
+    "Original 1983–84 Wichita guide printed pp101–103 and 105 visually confirms all ten accepted dates, scores, HOME/Wichita. No building identification. Phillips January 10 1924 Slate issue catalog authenticated, four exact pages inaccessible; separate OHS yearbook catalog inspected, actual holdings uninspected. Earlier Phillips newspaper/yearbook limits and possible 1930 extracted-table date discrepancy preserved. Eight Phillips cases bounded unresolved without changing game facts or claiming archive exhaustion.",
+    "Two UCO temporary archive outage cases unchanged. No repeated failed archive retrieval.",
+    "Permanent exact Git blob 7f35ce984962209c45c134bb305eb8b844b67969 for home_arena_presentation.py authenticated and executed locally in preview mode. Model unchanged from 0052, no Roundhouse display nickname. Exact tool adds Documented home games labels for Fairmount and Henrion and slash-separated former names; disclose visible differences for final confirmation. Not actual public rendering proof."
+  ],
+  "card_preview": {
+    "model_sha256": "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967",
+    "preview_sha256": "40bb81b3a500ec21871ab67bd36bab7c4f209a1278b5e9f80a73b6ee169e5b06",
+    "tool_git_blob_sha": "7f35ce984962209c45c134bb305eb8b844b67969",
+    "status": "PREVIEW_GENERATED_PERMANENT_TOOL_PASS"
+  },
+  "verification": "Working structural PASS: exact parent SHA, 77 manifest hashes/lengths and CRC; 3005 unique IDs; exactly eight HOME-only status/basis/evidence-ref deltas, all other fields unchanged; successor 81 manifested hashes/lengths, CRC, exact embedded predecessor and ledger round-trip verified. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0053.zip",
+    "sha256": "1f13de68717d86f9cd98f4df0116e4853f43e7fdf19fa957504266aa7ec12055",
+    "bytes": 78676287,
+    "manifested_members": 81,
+    "file_id": "file_00000000f6088212825b92c43ed43dcf",
+    "library_file_id": "libfile_f326e177f63c8191917530568ccef6b6"
+  },
+  "next": "Resolve two UCO archive-outage holds through distinct access or bounded disposition without false archive exhaustion. Final exact card confirmation and independent closeout outstanding."
+}
