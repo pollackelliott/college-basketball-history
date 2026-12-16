@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 34,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "3c876fdd00f34c4867bd3086c5f31275f2e55649",
+  "parent_checkpoint_sha256": "bf1600139e0676bd0f86113acbe2d871f733d9d91b655b87c16e7f3cf95dd2ab",
+  "artifact": {
+    "filename": "memphis-stage3a1-tournament-convergence-0034.zip",
+    "size": 19049597,
+    "sha256": "2c824c1feb8e618cf4da53404a323960b7c16693e19c6cae1e841c682ed69db0",
+    "manifest_sha256": "801db59a93c7290a73e54de30ea126a67cd179d23428b6f0e1a479247eca77ce",
+    "manifested_members": 31,
+    "ledger_sha256": "d13fc9a8d10cb24650c73a224ffa52badb41d100b8b1b4f25590582592669c75",
+    "unknown_queue_sha256": "ed82455a0af8f964d5abe8f7838abc7fefe3bc80814954e3d9e56f73761c7084",
+    "evidence_sha256": "e6c8a7e46867e40cc86827ea29680d169607053f5f1a9ab53039e157c8d09884"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1348,
+      "OPPONENT_HOME": 988,
+      "NEUTRAL": 138,
+      "UNKNOWN": 57
+    },
+    "resolved_this_checkpoint": 2,
+    "remaining_unknown_pre_top_level": 57
+  },
+  "limitations": "1973 Missouri-Rolla HOME and 1955 Arkansas Tech NEUTRAL supported by contemporary institutional records. Score/round discrepancies preserved. All 57 remaining unknowns pre-top-level. 1921 yearbook catalogued but scans and text inaccessible, not claimed inspected. Centenary still held. Local archive and row preservation verified; permanent closeout and independent proof pending.",
+  "next_operation": "Converge pre-top-level residual population under source-fanout policy; retain truthful unresolved archive limitations; permanent closeout and independent verification."
+}
