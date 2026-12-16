@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "boise-state-expansion-stage2-current-main-refresh-0001",
+  "school_key": "boise-state",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "previous_control_state_commit": "d81442bca14053172f041ccae30b7df6feb8af66",
+  "previous_control_state_sha256": "0d17587734796dddeb83cf4c0f8b3cdb3a2d9f98af1aeca8cfcf003216c0795f",
+  "expected_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "creation_provenance": {
+    "origin": "Boise State serialized All-History expansion Implementation; independently verified Stage 2 census 1055 and merged PR #850.",
+    "authorization": "Owner Continue under existing Control Center Stage 2 authority. Exact PR #850 partial-score repair and candidate runtime replay independently verified. Disjoint current-main refresh only; no historical changes, no new owner gate."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "stage2_current_main_refresh": true,
+    "venue_identity_maintenance": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "phase0_scope_supersession": false
+  },
+  "target_branch": "data/boise-state-onboarding",
+  "target_sha": "4ddb59d72427e10423794a887ce1cdd11f039432",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/boise-state/boise-state-expansion-phase0-0004/successor-manifest.json",
+    "sha256": "54e779103b02654960e079974c9a6803d9743d91568281246047a5df3ec5d86e"
+  },
+  "integration_freeze_sha256": "c2404767d6ba68f62a55b5139fccaf19c92746ebfda9b46814a84a1f3a984d47",
+  "semantic_snapshot_sha256": "5134ef2c1b7f8372e87651e63fe1bc8a0acca66206ecd0f21c4722db8aa310ba",
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "AGENTS.md and remote runner section 7B: three main-only tooling/test/workflow paths disjoint from eight Phase 0 target-only paths; exact protected main and target authenticated. Require permanent disjoint proof and independent refresh verification."
+  }
+}
