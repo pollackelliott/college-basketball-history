@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE2",
+  "checkpoint_sequence": 21,
+  "stage2_complete": false,
+  "stage1_complete": true,
+  "status": "HOWARD_SAMFORD_AND_SPRINGFIELD_IDENTITY_RECONCILIATION",
+  "parent_checkpoint_commit": "5399acf0eb2c037926af2064e9060074abc72f5b",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "identified_games": 2729,
+  "unidentified_games_not_added": 3,
+  "candidate_games": 2715,
+  "candidate_groups": 374,
+  "partial_candidate_groups": 0,
+  "remaining_groups": 9,
+  "remaining_games": 14,
+  "distinct_candidate_keys": 324,
+  "new_mapped_games": 2,
+  "site_candidates": {
+    "AWAY": 1059,
+    "HOME": 77,
+    "NEUTRAL": 3,
+    "UNKNOWN": 1590
+  },
+  "artifact": {
+    "filename": "tulane-stage2-checkpoint-0021.zip",
+    "sha256": "0275d283a867d3eda932b3b39fd4b5ba6fa803446f2421b04e322b19605f614e",
+    "bytes": 29460789,
+    "manifest_sha256": "182142ca4a4a8c14741f9d4af0b59da94d423288d3a77ead346ea443dc8f7558",
+    "ledger_sha256": "499424b3a9f670e596400b7de90fd95501f8978da76afb9de0fa46e55a569c96",
+    "manifest_members": 20,
+    "library_file_id": "libfile_8ad83e31f1248191a81631e28161a3b3",
+    "library_backing_file_id": "file_00000000c4d08212b862e1c7d2aa842c",
+    "verification": "PASS exact parent and all manifest members; 2729 unique IDs; only two provisional identity fields changed on two rows; independent Library recovery cmp byte-identical."
+  },
+  "material_findings": [
+    "1948 Howard is Howard College (Samford); official Samford game notes p4 screenshot inspected, exact 87–32 date/score. 1999 Howard remains Howard University. Springfield College official one-loss Tulane series and same-season Tennessee published mapping support provisional Springfield College key; reciprocal date/score not directly confirmed.",
+    "Westminster PA 1979-80 schedule excludes Tulane and Utah's official almanac ends athletics in 1979; screenshots inspected. Missouri plausible but not established. No forced match.",
+    "New specific potential coverage discrepancy: Samford 2025 game notes first meeting 1919-20 19–13 loss not in accepted Tulane ledger; no exact date. Other series date/score inconsistencies preserved. No Stage 1 change or game admission."
+  ],
+  "limitations": [
+    "Final acceptance pending. Nine residual groups/14 games remain. Direct repository binary transport unavailable, exact verified Library fallback.",
+    "No historical fields, site fields or protected-main mutations."
+  ],
+  "next_bounded_operation": "Assess specific Samford first-meeting discrepancy against accepted Stage 1 census and primary sources; resolve or disposition remaining 9 groups, complete candidate validation and source notation accounting. No Stage 3 without authorization."
+}
