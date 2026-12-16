@@ -1,0 +1,83 @@
+name: Boise State exact candidate-runtime Phase 0 rehearsal
+on:
+  push:
+    branches: [transport/boise-state-exact-key-guard-rehearsal-0001]
+    paths: [.github/workflows/boise-state-exact-key-guard-rehearsal.yml]
+permissions:
+  contents: read
+jobs:
+  rehearse:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: c8325623d9f28ea29139417588c420571bc3b0af
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Authenticate exact candidate and reproduce permanent read-only preview
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "c8325623d9f28ea29139417588c420571bc3b0af"
+          git fetch --no-tags origin +refs/heads/main:refs/remotes/origin/main +refs/heads/control/remote-implementation:refs/remotes/origin/remote-control
+          test "$(git rev-parse origin/main)" = "ac351dce3e3dbd58fbd166cc8e05cbae025572ff"
+          test "$(git rev-parse origin/remote-control)" = "3f112d36569cfd1f9def4a7ad790f6fc3b312ca0"
+          test -z "$(git status --porcelain --untracked-files=all)"
+          mkdir -p "$RUNNER_TEMP/boise-guard-rehearsal"
+          python -m unittest discover -s tests -p test_all_history_expansion_venue_guard.py -v
+          python - <<'PY'
+          import base64, hashlib, json, os, subprocess, sys
+          from pathlib import Path
+          sys.path.insert(0,"tools")
+          from expansion_implementation_stage1 import stage1
+          from remote_implementation_expansion_startup import build_stage1_proof, _require_deterministic_stage1, require_stage1_control_authority
+          from remote_implementation_control import canonical_json_bytes
+          from all_history_expansion_integration import freeze_authority
+          from all_history_expansion_phase0_preview import preview_phase0
+          root=Path(os.environ["RUNNER_TEMP"])
+          diag=root/"boise-guard-rehearsal"
+          repo=Path.cwd()
+          main="ac351dce3e3dbd58fbd166cc8e05cbae025572ff"
+          control="3f112d36569cfd1f9def4a7ad790f6fc3b312ca0"
+          base="1c3bb7f1d3231c604c413ed75a4afc17b0388089"
+          digest="58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108"
+          prefix=".remote-implementation/inputs/boise-state-expansion-startup-0001/research-freeze.zip.b64.part"
+          parts=sorted(p for p in subprocess.check_output(["git","ls-tree","-r","--name-only",control],text=True).splitlines() if p.startswith(prefix))
+          assert len(parts)==14
+          raw=base64.b64decode(b"".join(subprocess.check_output(["git","show",control+":"+p]) for p in parts),validate=True)
+          assert hashlib.sha256(raw).hexdigest()==digest
+          package=root/"boise-freeze.zip"
+          package.write_bytes(raw)
+          a,b=root/"stage1-a",root/"stage1-b"
+          stage1(repo,"boise-state",package,digest,base,main,a)
+          report=stage1(repo,"boise-state",package,digest,base,main,b)
+          _require_deterministic_stage1(a,b)
+          require_stage1_control_authority(report,control)
+          assert report["census"]["combined_source_game_count"]==1924
+          proof=build_stage1_proof(report,b,protected_main_sha=main,research_base_sha=base,freeze_zip_sha256=digest,stage1_control_authority_sha=control)
+          proof_path=diag/"stage1-independent-proof.json"
+          proof_path.write_bytes(canonical_json_bytes(proof))
+          (diag/"stage1-reconciliation.json").write_bytes((b/"expansion-stage1-reconciliation.json").read_bytes())
+          integration=root/"integration-freeze"
+          freeze_authority(repo,"boise-state",package,digest,base,main,proof_path,hashlib.sha256(proof_path.read_bytes()).hexdigest(),integration)
+          (diag/"integration-freeze.json").write_bytes((integration/"expansion-integration-freeze.json").read_bytes())
+          result=preview_phase0(repo,integration,root/"phase0-preview")
+          assert result["source_game_count"]==1924
+          (diag/"phase0-preview.json").write_bytes((root/"phase0-preview"/"phase0-preview.json").read_bytes())
+          print(json.dumps({k:result[k] for k in ("status","global_venue_registration_count","source_game_count","rebased_venue_mapping_count","residual_blocker")},sort_keys=True))
+          PY
+          test "$(git rev-parse HEAD)" = "c8325623d9f28ea29139417588c420571bc3b0af"
+          test -z "$(git status --porcelain --untracked-files=all)"
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "ac351dce3e3dbd58fbd166cc8e05cbae025572ff"
+          test "$(git ls-remote origin refs/heads/control/remote-implementation | cut -f1)" = "3f112d36569cfd1f9def4a7ad790f6fc3b312ca0"
+      - name: Preserve exact candidate-runtime evidence
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: boise-exact-key-guard-candidate-c8325623
+          path: ${{ runner.temp }}/boise-guard-rehearsal/
+          if-no-files-found: warn
+          retention-days: 14
