@@ -1092,18 +1092,19 @@
     "texas-state-expansion-stage2-seal-0001",
     "texas-state-expansion-stage2-apply-0001",
     "texas-state-expansion-release-readiness-0001",
-    "texas-state-expansion-release-preview-0001"
+    "texas-state-expansion-release-preview-0001",
+    "texas-state-expansion-release-readiness-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "texas-state-expansion-release-readiness-0002",
+  "active_request_sha256": "b23dd335ea2f260c091d44b9bacf1386d17324d3119832bf080f8a5f3a170062",
+  "active_school_key": "texas-state",
+  "active_target_branch": "data/texas-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2176,8 +2177,11 @@
       "target_branch": null
     }
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49697419879",
+  "lock_acquisition_request_commit": "19db7d7771ba8eb0fb9bb6569cc1932713a615dc",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "ABANDONED_NOT_ATTEMPTED"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
