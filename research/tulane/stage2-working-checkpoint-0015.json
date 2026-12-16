@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE2",
+  "checkpoint_sequence": 15,
+  "stage2_complete": false,
+  "stage1_complete": true,
+  "status": "EVIDENCE_SUPPORTED_IDENTITY_TRANCHE_SERIALIZED",
+  "parent_checkpoint_commit": "f83116b2db3f0e44ae34ef98b2d8da01610d2fd5",
+  "observed_protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "identified_games": 2729,
+  "unidentified_games_not_added": 3,
+  "candidate_games": 2442,
+  "candidate_groups": 280,
+  "remaining_groups": 103,
+  "remaining_games": 287,
+  "distinct_candidate_keys": 243,
+  "new_supported_groups": 22,
+  "new_mapped_games": 87,
+  "site_candidates": {
+    "AWAY": 1058,
+    "HOME": 53,
+    "NEUTRAL": 2,
+    "UNKNOWN": 1616
+  },
+  "exact_index_site_rows": 63,
+  "site_conflicts": 0,
+  "artifact": {
+    "filename": "tulane-stage2-checkpoint-0015.zip",
+    "sha256": "0ec47cb091b9120f9265ab3133d2d934451a5717bf7240d626f1638d34fb31a9",
+    "bytes": 18433184,
+    "manifest_sha256": "0649a75e18a5fad4a5ee71f43d9340d354ffba8a0ccc84d56bbfe9ec21e72175",
+    "ledger_sha256": "0b8c8defd85a530dc3df90ce683646c6f0befba15abf23578cb1c8054400b81b",
+    "manifest_members": 17,
+    "library_file_id": "libfile_291b5ab4e364819199780c20e1a0d1",
+    "library_backing_file_id": "file_00000000fb188212a013d1f8fa315797",
+    "verification": "PASS exact parent and manifest, unique IDs, unchanged original fields, all 17 members, exact Library byte roundtrip."
+  },
+  "material_findings": [
+    "Tulane opponent index confirms 25 Louisiana College/Christian rows and ten Loyola New Orleans rows by exact date/result/score. Rice and Houston precedents use louisiana-christian; Texas State uses alternate louisiana-college, retained as current-main rebase reconciliation note only.",
+    "22 groups supported by target source and existing published identity or institutional evidence. Final Stage 2 acceptance pending."
+  ],
+  "limitations": [
+    "Earlier provisional alias candidates remain subject to validation; no shared registry changes.",
+    "Full repository binary transport unavailable; persistent Library copy verified. Embedded duplicate ancestry increases ZIP size; future checkpoints should use hash-bound parent references where controlling contract permits."
+  ],
+  "next_bounded_operation": "Continue historical and non-D1 identities and verify prior provisional alias candidates; perform systematic opponent-index H/A/N pass on exact matched rows when appropriate. No Stage 3 or shared registry mutation."
+}
