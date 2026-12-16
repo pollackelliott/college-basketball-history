@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 25,
+  "stage": "STAGE1",
+  "status": "COMPLETE",
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "parent_checkpoint_commit": "2818bb4650b09ca592934a663968e7112e498a39",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "owner_authorization_checkpoint": "2818bb4650b09ca592934a663968e7112e498a39",
+  "accounting": {
+    "identified_games": 2730,
+    "wins": 1328,
+    "losses": 1402,
+    "unidentified_games_not_added": 3,
+    "original_rows_unchanged": 2729,
+    "reciprocal_only_additions": 1,
+    "accepted_1919_20": "6-9",
+    "literal_institutional_1919_20": "5-9",
+    "source_reported_games": 2732
+  },
+  "audit": {
+    "checkpoint_sequence": 24,
+    "tool": "tools/research_stage1_coverage_gap.py",
+    "tool_git_blob": "a6f7211a9735ed0f0c1cddc3c90c40557ba2f822",
+    "status": "ELIGIBLE_FOR_SOURCE_ACKNOWLEDGED_COVERAGE_GAP",
+    "defects": [],
+    "parent_filename": "tulane-stage1-audit-parent-0024.zip",
+    "parent_sha256": "484dad8709b62f70e87284cf84d40e625cbac555260082462a344c035529fa0a",
+    "report_sha256": "6b54a0a306800010889ab114b05bbad413c5034ec68292ab0f98c48f677046f1"
+  },
+  "closeout": {
+    "filename": "tulane-stage1-complete-0025.zip",
+    "sha256": "377dd0af923b381f784c6235eed2ad2606b89cc8a9c4284f5af179ec1ddc3abc",
+    "bytes": 32377438,
+    "manifest_sha256": "7e1c90dacf350455e4c804d1e013e7e6dcab76536a8b217ac2eb2cbcfb4c9dc8",
+    "manifest_members": 17,
+    "ledger_sha256": "e7366638ff6f0ebb27c0c51792a21e38fb4c37282655ae1e640af86890dcec23",
+    "status_sha256": "bb9c85b5b584054173fab43da771599b57aa44eb011d9658d28f444b2c8f3e3f"
+  },
+  "authority_bundle": {
+    "filename": "tulane-stage1-coverage-authority-0025.zip",
+    "sha256": "71104fbe23858ac7bd754669ce9a4b732d38003affd47c1faf8e4f5f482ec611",
+    "bytes": 64218128,
+    "library_file_id": "libfile_381c77f44be881919a42e4cbb3959a4c",
+    "library_backing_file_id": "file_00000000658082129454390c0a982c4d",
+    "coverage_sha256": "c6441b5737f9f7cf81422dc2baf8ee04871891d50470160637cff1f4cc8ce8c9",
+    "proof_sha256": "6d902649e96175888ca83c08857ee14a8e1ea62a4f9819006dc28a3b6454371d",
+    "independent_verification_sha256": "b04cab96844df9aa0311d6d98922aec8eb4a262422808ff9e4f3665bc5c6d41c"
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Independent reread, exact unchanged protected-main auditor replay byte-identical, full successor manifest, ledger/census byte equality to audit parent, preserved original checkpoint chain and newspaper bytes, independently materialized Library bundle cmp identical."
+  },
+  "stage2_recovery": {
+    "provisional_mapped": 2716,
+    "unmapped": 14,
+    "unmapped_groups": 9,
+    "overlay_member": "parent/stage1-audit-parent-0024.zip -> parent/stage1-supersession-candidate-0023.zip -> carry-forward-stage2/stage2-candidate-ledger.csv",
+    "overlay_sha256": "bf7d39d6b7e7340a0969b3431485801d8e5d372d71caa1ede3557f8fd4e795b9",
+    "authority_members": "Use exact new bundle direct stage1-coverage-authority/* and stage4-authoring/* members in subsequent checkpoints. Prior coverage evidence remains unchanged except fresh population-bound audit metadata."
+  },
+  "limitations": [
+    "No full Stage 4 preflight claimed; Stage 4 occurs later. No protected-main mutations. Original 1914-15 February archival issues uninspected. Binary repository transport unavailable; verified Library fallback. The 64MB bundle includes exact nested parent chain required for recovery; avoid redundantly duplicating ancestors in successors."
+  ],
+  "next_bounded_operation": "Resume already-authorized Stage 2 from preserved overlay; carry forward newly authenticated Stage 1 proof and exact 2730 population. Resolve/disposition remaining 9 groups/14 rows, final candidate validation, source notation and authoring closeout. No Stage 3 without authorization."
+}
