@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 24,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "96084ef8d5705d11662dc1854bfea0ff0692bebb",
+  "parent_checkpoint_sha256": "7809443d8ed72e94657fce0c39654bf72509b4aef96f798ecc43649870f7f95d",
+  "artifact": {
+    "filename": "memphis-stage3a1-institutional-sites-0024.zip",
+    "size": 13551860,
+    "sha256": "8efa72c0925a4a71f7cf58cf28360a634891c3069443667c0631c43513df71e9",
+    "manifest_sha256": "ed97093eeb110164a0b4057474e5cb1f346c60c337ec3e1f5c3eb9ada305c0be",
+    "manifested_members": 14,
+    "ledger_sha256": "6bb173f9b435de5c312e35055fae95bc7ad20e02968d6dc94be9db3ba9bc5aab",
+    "unknown_queue_sha256": "e47d2b3cca962f5856de8843c205d29af525b5dc33f2fe6024b36c3bafd673e0",
+    "evidence_sha256": "61edf9b962477e9c7f79cb528d8f5c52854e1ec05663aad003bf495de036e4df",
+    "conflicts_sha256": "7ba3cab6ad070668aa21035c1a384b0565424a4c742161d9da5a3a595d2d2fcc"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 230,
+      "OPPONENT_HOME": 973,
+      "NEUTRAL": 23,
+      "UNKNOWN": 1305
+    },
+    "resolved_this_checkpoint": 51
+  },
+  "sources": [
+    "https://gotigersgo.com/sports/mens-basketball/schedule/2020-21",
+    "https://gotigersgo.com/sports/mens-basketball/schedule/2021-22",
+    "https://gotigersgo.com/sports/mens-basketball/schedule/2022-23"
+  ],
+  "limitations": "2020–22 complete; 2022–23 one unknown plus one established-site contradiction. Auburn 2022-12-10 AWAY versus neutral event, North Alabama 2022-11-27 versus Nov 30. Neither overwritten. No postseason or other historical changes. Resupplied primary PDF matches original SHA-256 689671e96240e1f4533889d44102d8356461161f4faa26d7a8ea7e31a0173630.",
+  "next_operation": "Bounded adjudication of 2022–23 exceptions, then systematic 2023–24 onward."
+}
