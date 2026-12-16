@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 43,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "79416fd6639328209ec81d1a75c8d412a4fdfced",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1374,
+    "home_venue_assigned": 445,
+    "active_home_remaining": 929,
+    "held_pretransition_exceptions": 14,
+    "non_site_discrepancies_total": 15
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0043.zip",
+    "sha256": "67e643adeeffed3f7420f38dc6769705806de7b4993113c90152fd3707673972",
+    "bytes": 65161012,
+    "manifest_sha256": "4eb30699de94ff903023f865c85e43fd62cb234467d1ee909aaafe5603754136",
+    "ledger_sha256": "e806fd5378c8a7869e2fcd6bd78a322670211e17179318b334c516188f9790e2",
+    "manifest_members": 71,
+    "library_file_id": "libfile_aeb52ce9d83c819198cc1d74d40a196a",
+    "library_backing_file_id": "file_000000001b5482128536553c2e0d85b2"
+  },
+  "verification": "PASS independent Library re-materialization exact digest, CRCs, all 71 manifested members, all 65 predecessor members byte-identical, 2730 unique IDs and all original ledger fields unchanged; 445 HOME venue assignments and exact 929 residual queue verified.",
+  "limitations": [
+    "Institutional facility chronology supports 445 independently established HOME games from first game 1933-12-15 through 1973-74. Reuse VEN-000695 authenticated in immutable research base and current main. 14 holiday/event indicators withheld; entire 1974-75 transition season separately held. No physical site inferred from H/A/N alone.",
+    "The venue authoring table is explicitly a working subset, not a final tenure or card. Its 1974 endpoint denotes the tranche boundary, not departure. Full principal-home tenure, interruption and naming history still require completion.",
+    "Distinct pre-1933 old gymnasium confirmed by university archive but exact playing tenure not yet established. Later Superdome, other alternative facilities and Katrina relocation require separate evidence cohorts. No protected-main mutation."
+  ],
+  "next_bounded_operation": "Continue Stage 3A-2 systematic chronology and exceptions under existing authority; complete home venue/location accounting and exact card preview before owner approval."
+}
