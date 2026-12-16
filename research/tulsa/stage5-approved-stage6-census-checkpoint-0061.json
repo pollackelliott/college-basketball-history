@@ -1,0 +1,41 @@
+{
+  "checkpoint": "0061",
+  "stage5_status": "COMPLETE",
+  "stage6_status": "IN_PROGRESS_INITIAL_RESIDUAL_CENSUS",
+  "parent_commit": "cf3f6312714b9be5e988e41b1d157aad1dc93332",
+  "protected_main": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "research_base": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "owner_approval": {
+    "literal": "Approved. Proceed",
+    "distinct_identities": 79,
+    "games": 476,
+    "scan_sha256": "02589702ddf41dbc54fb86e1c4c1c89af18d6d4c03a44cc8e92ea1a341915269",
+    "package_sha256": "5d01540f660d216bcfd6c599d7b4128f7c9ac4a31dfd5eb2850d99c354fa5932"
+  },
+  "artifact": {
+    "filename": "tulsa-stage5-approved-stage6-census-0061.zip",
+    "sha256": "81f97ff1908733f9035c1c5b3fbdf3bcf5f7fcf4eb3506ab5f81896d711daffc",
+    "size": 34898044,
+    "manifested_members": 4,
+    "receipt_sha256": "743675ccf7db78138fb3a22be4acfbb4a0cb2d350227570d248405b225fdad9e",
+    "census_sha256": "a46d01a76ab5f858f7825eff7061699ae7a160b11827d5d2e01415c6e04050d4"
+  },
+  "games": 2832,
+  "postseason_games": 160,
+  "census": {
+    "home_building_blank": 2,
+    "unknown_han": 6,
+    "exact_date_blank": 9,
+    "historical_neutral_building_blank": 101,
+    "modern_neutral_building_blank": 5,
+    "ncaa_round_blank": 28,
+    "neutral_missing_locality": 0,
+    "distinct_venue_keys": 95,
+    "distinct_keys_with_numeric_id": 81
+  },
+  "next": "Bounded NCAA bracket round repair, preserve 1955 regional third-place literal without inventing controlled round; complete residual challenge and venue identity audit. No new approval required for same-phase work.",
+  "stage6_complete": false,
+  "research_frozen": false,
+  "package_changed": false,
+  "protected_main_mutation": false
+}
