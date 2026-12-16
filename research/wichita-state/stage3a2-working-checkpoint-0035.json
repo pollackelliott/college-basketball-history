@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0035",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "fec435ca103654019ed0340b2e7ff844ee638195",
+  "parent_checkpoint_sha256": "dd9cf6c5e60ecccea79c4b71176200e7e45a1d259b2c77e364e03bae56ed7cf0",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 154,
+  "historical_building_review": 127,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 2,
+  "assignment_modes": {
+    "phillips_late_yearbook_bounded_terminal": 2
+  },
+  "ledger_sha256": "8011fa5c9df9770a6161c2999303fce9df08ff7793097cc8ad6d1d4cc7681eea",
+  "material_findings": [
+    "Phillips 1950 and 1951 institutional yearbook extracts support season-results evidence consistent with the two accepted home games but identify no physical arena. OCR score columns separated, exact images and dates not verified. Both games outside digitized Haymaker coverage. No agreeing project building; retain Wichita KS and researched-unresolved building.",
+    "Earlier eight Phillips cases remain active. Collection index returned zero readable lines, narrow discovery did not recover applicable earlier volume links. Previously named newspaper issues remain uninspected. No repeated failed page requests or false archive exhaustion."
+  ],
+  "verification": "Working structural PASS: exact predecessor SHA, 28 predecessor manifest members and CRC verified; 3005 unique IDs and every non-stage3a2 field unchanged; exactly two HOME-only status/provenance changes; carried evidence and authoring preserved. New ZIP CRC, exact embedded predecessor, ledger reread and all 30 manifested hashes/lengths verified. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0035.zip",
+    "sha256": "be7a0cd0174b25d1a85c747510e9ce5e3c2c65b5803054f1503ff0b81342433c",
+    "bytes": 68963544,
+    "manifested_members": 30,
+    "file_id": "file_00000000c55482128daf40386589baed",
+    "library_file_id": "libfile_dcadc2373f9c8191a23939e368d88c96"
+  },
+  "next": "Converge 127 remaining historical games using bounded coherent evidence classes; retain eight earlier Phillips holds and uninspected leads. Avoid repeating failed issue retrievals. Card approval and independent closeout outstanding. No protected-main mutation or Stage 3A-3."
+}
