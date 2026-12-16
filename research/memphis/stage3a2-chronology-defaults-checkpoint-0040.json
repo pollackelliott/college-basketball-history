@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 40,
+  "stage": "STAGE_3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "card_approved": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "2952cd7bc183f0910ab907dfd34cf1cfeca9b3d0",
+  "parent_checkpoint_sha256": "7fd129259f57063edd7c6832d3fb2008908d0602860c6b41a36c20cba301905d",
+  "artifact": {
+    "filename": "memphis-stage3a2-chronology-defaults-0040.zip",
+    "size": 22837704,
+    "sha256": "7cfaf923aadb619e43fe390e8b0e31bcaefc2862c78139e523155caf7ff2ade8",
+    "manifest_sha256": "320a46d81a32d2797bce30ebed22e52fa36c7395c22e2e2686ca84a18f1d5d99",
+    "manifested_members": 40,
+    "ledger_sha256": "47fda5fa17715dae9afe145cae10b0e524bb4d5ebe788361afacbd08c9c2a336",
+    "remaining_queue_sha256": "ed01cbafa56409dc739bf7d16b2731e60af610c2d9471c8cf744be2a8e0c3ed8",
+    "evidence_sha256": "01fad6af66a87019a4e67b0c2d8b26c549165b640743bebff7236b4f8bdbf9aa"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season_home": 1373,
+    "assigned": 1000,
+    "remaining": 373,
+    "venues": {
+      "Memorial Fieldhouse": 12,
+      "Mid-South Coliseum": 414,
+      "The Pyramid": 203,
+      "FedExForum": 371
+    }
+  },
+  "limitations": "Institutional principal chronology and 1964+ default assignments written through; aggregate arena counts differ from regular-season ledger and exception audit remains open. Twelve explicit campus assignments. Pre-1964 multi-site defaults not applied. Early YMCA branch identity and individual tenures unestablished. All original ledger fields preserved; venue keys local and provisional. Exact archive manifest validated. No card approval or Stage 3A-2 completion claimed.",
+  "next_operation": "Complete systematic pre-1964 facility and exception accounting, modern aggregate discrepancy review, home geography and structured card preview."
+}
