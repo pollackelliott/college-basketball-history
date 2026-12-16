@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 35,
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "parent_checkpoint_commit": "fd60315a52dc29b91d65c4e44cbc5c5bbe6e2fdd",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1259,
+      "OPPONENT_HOME": 1064,
+      "NEUTRAL": 150,
+      "UNKNOWN": 129
+    },
+    "new_resolutions": 5,
+    "cumulative_stage3a1_resolutions": 97,
+    "active_residual": 129,
+    "new_non_site_discrepancies": 0,
+    "non_site_discrepancies_total": 14
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0035.zip",
+    "sha256": "87ba069b94c51b8353f58b6267dbc6e6f4aeb93c85f24f688d9a2a8efaba83ca",
+    "bytes": 64731822,
+    "manifest_sha256": "b2398788ee78905d814e1e10f4e20b4b20c6f62627cd8e1a3a6ef135bf7d8f5e",
+    "ledger_sha256": "b9658862bf5b8f8491024bc7a2d2458e54caab526a8d03ca0a7068418dfb76cb",
+    "manifest_members": 40,
+    "library_file_id": "libfile_e386fa016e8c8191b4d1aef984cf30d6",
+    "library_backing_file_id": "file_00000000f2588212ac6734cc3fdaea63"
+  },
+  "verification": "PASS exact parent and 37 members, byte-identical independently materialized Library ZIP and 40 manifested member hashes, 2730 unique stable IDs and exactly five site-only changes; Stage1/Stage4/postseason and prior discrepancies/conflicts byte-identical.",
+  "limitations": [
+    "Cornell, Kent State, Fort Hays State HOME; Idaho State and Miami OH NEUTRAL. Miami online series Home contradicted by explicit historical N and visually verified tournament notation; recorded disposition.",
+    "Fort Hays and Tulsa PDF screenshots unavailable; exact extracted institutional tables available. Possible 1979-80 contemporary season-table archive lead not authenticated; Westminster and Southwestern remain active. Several other institutional discovery paths did not yield exact site evidence; no premature terminalization.",
+    "No new accepted non-site discrepancy, no protected-main or venue mutation."
+  ],
+  "next_bounded_operation": "Continue remaining coherent historical institutional families and convergence from 129 active residuals; preserve exact evidence and outstanding conflicts; stop at Stage3A1 boundary."
+}
