@@ -26,6 +26,7 @@ jobs:
           mkdir -p "${RUNNER_TEMP}/research-independence"
           python -m unittest discover -s tests -p 'test_research_repair_scope.py' -v 2>&1 | tee "${RUNNER_TEMP}/research-independence/scope.log"
           python -m unittest discover -s tests -p 'test_research_freeze_acceptance_replay.py' -v 2>&1 | tee "${RUNNER_TEMP}/research-independence/archive.log"
+          PYTHONPATH=tools python -m unittest discover -s tests -p 'test_research_repair_certification.py' -v 2>&1 | tee "${RUNNER_TEMP}/research-independence/certification.log"
           PYTHONPATH=tools python -m unittest discover -s tests -p 'test_research_stage7_runner.py' -v 2>&1 | tee "${RUNNER_TEMP}/research-independence/existing-stage7.log"
           git diff --exit-code
           python - <<'PY'
