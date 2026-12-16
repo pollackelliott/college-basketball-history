@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 7,
+  "stage": "STAGE_1",
+  "status": "STAGE1_ORDINARY_CLOSEOUT_CANDIDATE",
+  "stage1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "b93709ee47c8af3ed447cc088f75730bf1575584",
+  "parent_checkpoint_sha256": "a0a29b37ce84a3e3a67848fdaefba99da147898fb2c58254d396ca15c2c6b482",
+  "accepted_top_level_scope": "1954-55+",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "artifact": {
+    "filename": "memphis-stage1-closeout-candidate-0007.zip",
+    "sha256": "83032039bc1880e81f06bce920a73747edc236f5a59ec70fb84a6f8236ced1e6",
+    "size": 9299265,
+    "manifest_sha256": "99bfe5dcc3aa2166b10ac0527d7c3391a10b2826ad80df85815d4b83077ba6b3",
+    "structured_ledger_sha256": "aa1f2fec8de15a8bb08149958bff71fcecb90bd092da6293a2b6c75263380294",
+    "census_sha256": "c5caff39d1f1b80658f179a6fee35fcff94528178e6cc7cbf743fd4e0e34f5b7",
+    "audit_sha256": "3a480fffd1319082cfc9a6646fdfe3fc86e4a2beb13a9d2a230f7fd7f45e410d",
+    "manifested_members": 40,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "identified_games": 2774,
+    "pre_top_level": 581,
+    "top_level": 2193,
+    "season_positions": 106,
+    "dormant_seasons": 1,
+    "duplicate_signatures": 0,
+    "score_result_contradictions": 0,
+    "blocking_residuals": 0,
+    "game_types": {
+      "REGULAR_SEASON": 2532,
+      "POSTSEASON": 26,
+      "NCAA_TOURNAMENT": 64,
+      "NIT": 42,
+      "CONFERENCE_TOURNAMENT": 110
+    }
+  },
+  "limitations": "Ordinary mechanical contract checks passed locally. No applicable dedicated ordinary closeout tool identified; exception auditors do not apply. Independent fresh replay pending. Administrative disagreement over 2019-20 second vacatur retained nonblocking; final Board ruling unavailable.",
+  "next_operation": "Independent fresh replay of exact candidate and terminal checkpoint under ordinary Stage 1 contract; stop at Stage 2 authorization."
+}
