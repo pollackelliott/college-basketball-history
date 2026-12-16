@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE1",
+  "checkpoint_sequence": 11,
+  "stage1_complete": false,
+  "status": "REFRESHED_PR_REQUIRED_CI_RUNNING",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "parent_checkpoint_commit": "8bf917ab8c09cb0d0ab2a437301ba6019a3158db",
+  "observed_protected_main_sha": "32ae38855201d27c9449f7d3d5241dd99084ccc7",
+  "owner_authority": "Control Center released PR #843 merge hold after Texas State independently verified COMPLETE; refresh, validate, guarded merge, independent verification and permanent Stage 1 closeout authorized; stop at Stage 2 authorization.",
+  "identified_games": 2729,
+  "unidentified_games_not_added": 3,
+  "checkpoint_artifact": {
+    "filename": "tulane-stage1-checkpoint-0010.zip",
+    "sha256": "2b3886871e667e3f9413134cfcd03813ca347068330aee57323a6358f35e9bbb",
+    "library_file_id": "libfile_266a873f8c8c8191b09493fbe89c2305",
+    "ledger_sha256": "1d26718bd56235587877d0d54645fb1f680784b5c05bc231aef8ce1e692bea1b",
+    "census_sha256": "dcc6022dc015b5e265ce71cba7d6cf33395f0fd58c8e652fd68a91ed5f239279"
+  },
+  "repair": {
+    "pr": 843,
+    "prior_head": "a999deb2e6c5ac7e78ce8d8476d3a96e61d4928a",
+    "head": "fe2997da37bea11fd19ccb56d7f0d1a9811a0605",
+    "tree": "d124f2235496f5f992fbf78377d7866ab16f2780",
+    "base": "32ae38855201d27c9449f7d3d5241dd99084ccc7",
+    "base_tree": "9828a502b602b4a1137fae5a117c6eee7a9b3067",
+    "changed_paths": [
+      "tools/research_stage1_coverage_gap.py",
+      "tests/test_research_stage1_coverage_gap.py"
+    ],
+    "tool_blob": "a6f7211a9735ed0f0c1cddc3c90c40557ba2f822",
+    "test_blob": "237eaf536727fc85475b635ee542e04838780437",
+    "refresh": "Disjoint 37 intervening changed paths; exact current-main tree plus two previously rehearsed blobs; fast-forward expected-head CAS to two-parent refresh commit, independently read back; zero conflicts. Prior eligible exact-tool rehearsal remains applicable.",
+    "merge_hold": "RELEASED_BY_CONTROL_CENTER",
+    "mergeable": true,
+    "merged": false,
+    "workflows": [
+      {
+        "id": 49709651026,
+        "name": "All-History expansion known-good conformance",
+        "status": "in_progress"
+      },
+      {
+        "id": 49709651024,
+        "name": "Opponent identity tooling validation",
+        "status": "in_progress"
+      },
+      {
+        "id": 49709651023,
+        "name": "Stage 2 candidate runtime rehearsal",
+        "status": "completed",
+        "conclusion": "skipped",
+        "reason": "not applicable"
+      }
+    ]
+  },
+  "next_bounded_operation": "Adopt fresh exact-head CI if passed; reauthenticate current main and head immediately before guarded expected-head merge, independently verify exact merge parents/tree, run installed permanent auditor against exact 0010 ZIP, create separately hashed terminal closeout successor and independently verify; stop before Stage 2.",
+  "limitations": [
+    "Permanent audit/closeout pending; no protected-main mutation yet.",
+    "Direct binary repository transport unavailable; verified persistent Library fallback remains authoritative recovery copy bound by receipt. No changes to archival disposition."
+  ]
+}
