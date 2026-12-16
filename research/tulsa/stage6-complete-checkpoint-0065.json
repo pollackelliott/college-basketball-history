@@ -1,0 +1,63 @@
+{
+  "checkpoint": "0065",
+  "school_key": "tulsa",
+  "stage": "STAGE_6",
+  "status": "COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS",
+  "stage6_complete": true,
+  "parent_commit": "6d47ce420bdcb8c42149fdc94c8588d9bcb778ff",
+  "protected_main": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "research_base": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "terminal_checkpoint": {
+    "filename": "tulsa-stage6-complete-0065.zip",
+    "sha256": "b81e005829e884ef272d738cec14a4e6de75d9250f9f097cd70c2176c0fda633",
+    "size": 35609665,
+    "manifest_sha256": "103b4b00d1b0422fdb378351dcfb501ca2ce5a16c6ad4d9db90234d3b70a53e5",
+    "manifest_members": 9,
+    "accepted_six_file_sha256": "7e2206e34f81491788ee529b11638ab20feb76945ddf637a41a5bc538dbad8ca"
+  },
+  "owner_scan_approval": "278d380d17cc1b528d5b5e17090d6bf413324f30",
+  "owner_scan_sha256": "02589702ddf41dbc54fb86e1c4c1c89af18d6d4c03a44cc8e92ea1a341915269",
+  "permanent_acceptance": {
+    "status": "PASS",
+    "games": 2832,
+    "errors": 0,
+    "warnings": 0,
+    "report_sha256": "6b55d212a3566a92218ff627c0db3ee1e8b704cebd8eabdf39c1c237f0d93bbe",
+    "runtime_artifact": 16953331214
+  },
+  "independent_readback": {
+    "status": "PASS",
+    "report_sha256": "21822c5eee9a3cae30993e53f0269c66783db67ead683a9d6200c18d6dacacb2",
+    "method": "Fresh verified exact-main runtime and byte-identical permanent acceptance output; terminal manifest and six-file package readback."
+  },
+  "audit_sha256": "b8cbbb63ec984065e712d00e48a03a1cf18abc55711c4fc28c402fb935240e81",
+  "residuals": {
+    "home_buildings": 2,
+    "unknown_han": 6,
+    "exact_dates": 8,
+    "historical_neutral_buildings": 101,
+    "modern_neutral_buildings": 5,
+    "unaccounted_site_gaps": 0,
+    "postseason_building_gaps": 0
+  },
+  "physical_identity": {
+    "keys": 97,
+    "definite_reuses": 86,
+    "new_candidates": 11,
+    "ambiguous": 0,
+    "assignments": 1541
+  },
+  "opponents": {
+    "current_d1_keys": 230,
+    "approved_non_d1_keys": 79,
+    "modern_non_d1_keys_reviewed": 12,
+    "known_current_program_splits": 0
+  },
+  "home_approved_model_preserved": true,
+  "stage3a4_exact_id_set_preserved": true,
+  "limitations": "Accepted prior class-level research and current reciprocal evidence reviewed; inaccessible archives not claimed inspected. Five modern neutral building candidates remain unaccepted. Nutter Center source locality preserved pending serialized rebase.",
+  "protected_main_mutation": false,
+  "research_frozen": false,
+  "stage7_started": false,
+  "next": "STOP at Stage 7 authorization boundary."
+}
