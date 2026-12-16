@@ -530,5 +530,65 @@ class FresnoReconciliationRouteTests(unittest.TestCase):
                                         gonzaga_startup_verified=True), "REPLAY")
 
 
+    def test_exact_wichita_documented_scope_requires_checkpoint_and_runs_rehearsal(self):
+        import ci_stage2_rehearsal_scope as guard
+        base = guard.WICHITA_DOCUMENTED_BASE
+        head = "a" * 40
+        paths = guard.WICHITA_DOCUMENTED_BLOBS.keys() | guard.WICHITA_DOCUMENTED_ROUTING
+
+        def read_git(repo, command, *args):
+            if command == "fetch":
+                self.assertEqual(args, ("--no-tags", "origin", guard.WICHITA_DOCUMENTED_PROOF))
+                return b""
+            if command == "rev-parse":
+                ref, path = args[-1].split(":", 1)
+                if ref == guard.WICHITA_DOCUMENTED_PROOF:
+                    self.assertEqual(path, guard.WICHITA_DOCUMENTED_PROOF_PATH)
+                    return guard.WICHITA_DOCUMENTED_PROOF_BLOB.encode()
+                self.assertEqual(ref, head)
+                return guard.WICHITA_DOCUMENTED_BLOBS[path].encode()
+            raise AssertionError(command)
+
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=read_git), \
+                patch("ci_stage2_rehearsal_scope.subprocess.run") as run:
+            self.assertTrue(guard.exact_wichita_documented_scope(ROOT, base, head, paths))
+            run.assert_called_once_with(
+                ["python", str((ROOT / "tests/test_home_chronology_contract.py").resolve()), "-v"],
+                cwd=ROOT, check=True)
+            run.reset_mock()
+            for wrong_base, changed in (
+                ("b" * 40, paths),
+                (base, paths | {"data/canonical/games.csv"}),
+                (base, paths - {"site/index.html"}),
+                (base, paths - {"tests/test_home_chronology_contract.py"}),
+            ):
+                self.assertFalse(guard.exact_wichita_documented_scope(ROOT, wrong_base, head, changed))
+            run.assert_not_called()
+        for wrong in list(guard.WICHITA_DOCUMENTED_BLOBS) + [guard.WICHITA_DOCUMENTED_PROOF_PATH]:
+            def drift(repo, command, *args):
+                if command == "rev-parse" and args[-1].endswith(":" + wrong):
+                    return b"wrong"
+                return read_git(repo, command, *args)
+            with patch("ci_stage2_rehearsal_scope.git", side_effect=drift), \
+                    patch("ci_stage2_rehearsal_scope.subprocess.run") as run:
+                self.assertFalse(guard.exact_wichita_documented_scope(ROOT, base, head, paths))
+                run.assert_not_called()
+        def unavailable(repo, command, *args):
+            if command == "fetch":
+                raise subprocess.CalledProcessError(1, "git fetch")
+            return read_git(repo, command, *args)
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=unavailable), \
+                patch("ci_stage2_rehearsal_scope.subprocess.run") as run:
+            self.assertFalse(guard.exact_wichita_documented_scope(ROOT, base, head, paths))
+            run.assert_not_called()
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=read_git), \
+                patch("ci_stage2_rehearsal_scope.subprocess.run",
+                      side_effect=subprocess.CalledProcessError(1, "candidate tests")):
+            with self.assertRaises(subprocess.CalledProcessError):
+                guard.exact_wichita_documented_scope(ROOT, base, head, paths)
+        self.assertEqual(route_for_paths(paths, "pull_request"), "REPLAY")
+        self.assertEqual(route_for_paths(paths, "workflow_dispatch"), "REPLAY")
+
+
 if __name__ == "__main__":
     unittest.main()
