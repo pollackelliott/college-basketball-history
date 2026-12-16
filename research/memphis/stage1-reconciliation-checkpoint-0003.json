@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 3,
+  "stage": "STAGE_1",
+  "status": "STAGE1_BOUNDED_RECONCILIATION",
+  "stage1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "parent_checkpoint_commit": "5d67748133c241d3fad2348526448b673354c10b",
+  "parent_checkpoint_sha256": "cbdd8f513f0b0365022efe20a9a3713448ea3c4300cb29cfb962ae85f25844c0",
+  "accepted_top_level_scope": "1954-55+",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "artifact": {
+    "filename": "memphis-stage1-reconciliation-0003.zip",
+    "sha256": "279fbf3da960c0ac7ee3f55056580eb6fc839bfa9619225b476512c34d08d20a",
+    "size": 9127330,
+    "manifest_sha256": "7bb43c27377829da66c5da37d1a571cee37bb97a34774cba21778a68cbf293e5",
+    "ledger_sha256": "2052c4d282e224a3e7109ed131fb14bfa9545af5b0810224c874d939080889f4",
+    "residuals_sha256": "6595e367fcab4ab2c5b7112261b5e5c36bca941b8f77146871ea6ec5cfb34fc6",
+    "census_sha256": "69795d0fdb8707a6fe0374572067f37eaaa890651e64d6bb572deacb0be718a1",
+    "manifested_members": 19,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "identified_games": 2774,
+    "pre_top_level": 581,
+    "top_level": 2193,
+    "wins": 1771,
+    "losses": 1002,
+    "ties": 1,
+    "season_discrepancies_resolved": 7,
+    "season_discrepancies_remaining": 8,
+    "accepted_corrections": 2,
+    "source_note_admissions": 1
+  },
+  "material_changes": [
+    "1946-01-26 NATTC W 31-21 explicit source note admitted; original 2773 IDs and literal source fields preserved",
+    "1967-02-11 Dayton L 56-81",
+    "2020-01-25 SMU L 70-74",
+    "2019-11-05 SCSU vacated win identified without changing on-court result",
+    "2023-24 three reported vacated wins flagged pending primary detail; 2007-08 exact administrative representation deferred"
+  ],
+  "limitations": "PDF screenshots for Dayton and IARP unavailable; extracted text inspected. NCAA 2025 full case detail inaccessible. No inferred exclusion. Game types provisional.",
+  "next_operation": "Eight early season census discrepancies and competitive inclusion convention; verify game types and outstanding residuals. Stage 2 not authorized."
+}
