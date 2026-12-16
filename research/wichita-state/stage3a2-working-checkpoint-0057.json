@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0057",
+  "status": "STAGE3A2_COMPATIBILITY_REFRESHED_CI_PENDING",
+  "parent_commit": "8a131166e0518bd14a41c6f44f411c0bb11067c5",
+  "protected_main_sha": "a6067612055de89be007bb9ac1fafd6f0d0cf135",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 281,
+  "historical_building_review": 0,
+  "ledger_sha256": "79bc9637a48527d51b173ab44ec3b564b452437e8973d828882510529e6cfb9e",
+  "card_model_sha256": "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967",
+  "card_preview_sha256": "40bb81b3a500ec21871ab67bd36bab7c4f209a1278b5e9f80a73b6ee169e5b06",
+  "unchanged_artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0055.zip",
+    "sha256": "f5dfabb8819ff44f279009f2d095674a19e0da94c2f4499d10eb7167e21af6ae",
+    "manifested_members": 86,
+    "library_file_id": "libfile_20b585cc6d4881919db7f5a506b53235"
+  },
+  "authorization": "Control Center released PR #848 coordination hold after Boise State independently verified COMPLETE sequence 1069. Control state independently observed IDLE/COMPLETE/no recovery, last operation RELEASE_PRODUCTION_PROOF at f8abc5a61e49c9e0953d7058e0c0d5b93c2dc8fc.",
+  "failure": {
+    "run": 49807929388,
+    "job": 153456965677,
+    "step": "Resolve exact PR-head and durable blocked-proposal authority",
+    "classification": "Inapplicable live Implementation authority resolution, not historical or chronology defect. Other three prior-head workflows passed."
+  },
+  "repair": {
+    "pr": 848,
+    "old_head": "04da657b678cf469cb77355fd589a99bcee49f1f",
+    "head": "94d4b6b5f2b4c8b5ede82a5e2f6345efa41b0e53",
+    "base": "a6067612055de89be007bb9ac1fafd6f0d0cf135",
+    "route": "Exact current base, five-path population, three immutable repair blobs, immutable 0055 proof blob; actual checkpoint-derived tests required to pass before DISJOINT, otherwise retain REPLAY or fail. No blanket bypass.",
+    "paths": [
+      "site/index.html",
+      "tests/test_ci_rehearsal_scope_and_binding.py",
+      "tests/test_home_chronology_contract.py",
+      "tools/ci_stage2_rehearsal_scope.py",
+      "tools/home_chronology_contract.py"
+    ],
+    "refresh": "Current main Boise State renderer retained, exact two-line documented annotation addition reapplied; contract and original candidate test blobs unchanged. Leased PR ref update succeeded.",
+    "ci": "First bounded observation returned no runs; refreshed CI and exact candidate rehearsal pending.",
+    "merge_hold": "Coordination hold released; merge remains conditional on all required exact-head CI, exact candidate rehearsal, and current-main safety."
+  },
+  "verification": "0055 archive SHA and all 86 manifest members freshly checked; both source-evidence hashes recomputed from archive; no new historical ZIP or change of accepted chronology. Candidate diff exact five paths; prior candidate full suite passed but refreshed CI not yet certified.",
+  "next": "Observe exact PR #848 refreshed checks; after PASS refresh/authenticate main and head, guarded merge and independently verify. Then permanent authoring integration/closeout, stop at Stage 3A-3 authorization."
+}
