@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "boise-state-expansion-release-preview-0001",
+  "school_key": "boise-state",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "9be7427e0750fca4b0252552101e6d823209e418",
+  "previous_control_state_sha256": "39294299bcbd700c167f3632bf784d325d45a267feb947c6e77651b740d77958",
+  "expected_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "creation_provenance": {
+    "origin": "Independently verified Boise State release readiness, sequence 1063, exact connector-created PR #851.",
+    "authorization": "Existing owner-authorized release preparation; exact read-only Preview verification only, no Gate 2 approval or merge."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": true
+  },
+  "target_branch": "data/boise-state-onboarding",
+  "target_sha": "2dc731cfc9f9e75ef78cca6dc35dfb6d9ffd6bae",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/boise-state/boise-state-expansion-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "e4cfeb6616fc2dd983176558a533c63b26ce4febc398bbcf33f274f13ee4d98b"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/boise-state/boise-state-expansion-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "09f8e2362e1f2bf537cce1135035b6429bba1fb7548ced317342dee30b0e0dd6"
+  },
+  "approved_plan_hash": "2bea16b2e43b16bd4196b5c6401473c89874866d2c6d8102ebd2a29f63641272",
+  "release_manifest_sha256": "5ab79d89bc5741b0be1c6077703b5bd0d8ee0bf62c690048e78aca6f0eb53d5e",
+  "pr_number": 851
+}
