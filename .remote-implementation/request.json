@@ -1,13 +1,13 @@
 {
-  "approved_plan_hash": "89da4e28dbe80855c361fb1b1402b8cf98b2ff1a294ed9c230f2851c8d8f665e",
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": true,
+    "owner_gate_2": false,
     "phase0": false,
     "recovery": false,
     "release": false,
-    "release_gate2_approval": true,
+    "release_gate2_approval": false,
     "release_preview_verify": false,
+    "release_production_proof": true,
     "release_readiness": false,
     "stage2_census": false,
     "stage2_gate1_fill": false,
@@ -19,41 +19,25 @@
     "stage2_sealed_apply": false
   },
   "creation_provenance": {
-    "authorization": "Owner explicitly responded Approved. Proceed to the exact PR 844 Preview review; final release phase only.",
-    "origin": "Fresh verified exact Preview at control sequence 1050, commit 76917580fb237c75ebd8616502a92e0186895fb7"
+    "authorization": "Owner-approved final release continuation RELEASE_GATE2_TO_PRODUCTION_V1; bound read-only Production proof only.",
+    "origin": "Exact independently verified Gate 2 merge packet at control sequence 1051; GitHub PR 844 merged at 32ae38855201d27c9449f7d3d5241dd99084ccc7 with exact ordered parents."
   },
-  "expected_protected_main_sha": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
-  "final_release_continuation": {
-    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
-    "production_request_id": "texas-state-expansion-release-production-proof-0001"
-  },
+  "expected_protected_main_sha": "32ae38855201d27c9449f7d3d5241dd99084ccc7",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "RELEASE_GATE2_APPROVAL",
-  "owner_gate_2_approval": {
-    "approval_basis": "Explicit owner approval: Approved. Proceed, in response to the exact verified PR #844 Preview and Owner Gate 2 review.",
-    "approved": true,
-    "pr_head_sha": "0e9b15bae374c269e728a3dbae5bd3d9485fb49b",
-    "pr_number": 844,
-    "preview_checkpoint_sha256": "24c518298571f01d71dbbbec10901ae2b56f6523ef13bf37276e7ba21c04116d",
-    "preview_deployment_id": 8584524947,
-    "preview_url": "https://college-basketball-history-bwy092bb5-elliott-pollacks-projects.vercel.app",
-    "preview_verification_sha256": "6ca8b89072a639012dc5b9532622fdd7924189e0b20af2bdfb7730ae3fc30e0b"
+  "merge_sha": "32ae38855201d27c9449f7d3d5241dd99084ccc7",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-release-gate2-approval-0001/checkpoint-manifest.json",
+    "sha256": "86aada6c6354f267eadeeae5ba1dfb7dda39b049510dbcd6338a31bedd1dd24d"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/texas-state/texas-state-expansion-release-gate2-approval-0001/gate2-approval-verification.json",
+    "sha256": "a18f7e4ef6a8459f58d304f3aa50b1d84bf3de6629ab5350da84d1079a62a8ad"
   },
   "pr_number": 844,
-  "preview_deployment_id": 8584524947,
-  "preview_url": "https://college-basketball-history-bwy092bb5-elliott-pollacks-projects.vercel.app",
-  "previous_control_state_commit": "76917580fb237c75ebd8616502a92e0186895fb7",
-  "previous_control_state_sha256": "fde4031b3f80cd36e93adecfe43e61e8258772513f36a1db3b372c09c2c5d95c",
-  "release_manifest_sha256": "db3cd5b8aad919e945d84673a462ee2d5c57d2599d0cdd351a035c6a4adc10a7",
-  "release_preview_checkpoint": {
-    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-release-preview-0002/checkpoint-manifest.json",
-    "sha256": "24c518298571f01d71dbbbec10901ae2b56f6523ef13bf37276e7ba21c04116d"
-  },
-  "release_preview_verification": {
-    "path": ".remote-implementation/verifications/texas-state/texas-state-expansion-release-preview-0002/release-preview-verification.json",
-    "sha256": "6ca8b89072a639012dc5b9532622fdd7924189e0b20af2bdfb7730ae3fc30e0b"
-  },
-  "request_id": "texas-state-expansion-release-gate2-approval-0001",
+  "previous_control_state_commit": "940f9932a4f4c184b5387863354c71370fbf020d",
+  "previous_control_state_sha256": "a8b21579c61ab91c5b9605768eaa57a810c268a964b9452417e0e124987439d5",
+  "request_id": "texas-state-expansion-release-production-proof-0001",
   "schema_version": 1,
   "school_key": "texas-state",
   "target_branch": "data/texas-state-onboarding",
