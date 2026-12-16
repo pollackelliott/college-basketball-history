@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0046",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "3df6004c9c5826df29732b19b26fbc4fe6fb3264",
+  "parent_checkpoint_sha256": "00188204bdf5003a23d59942b3b399ae8227302fcc22540d419376022ceefb99",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 220,
+  "historical_building_review": 61,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 5,
+  "assignment_modes": {
+    "stjohns_bounded_terminal": 5
+  },
+  "ledger_sha256": "655e5a849484136e92fac1ac00d08f97d7d08a02bbe13aebf6777b82c2555e5b",
+  "material_findings": [
+    "Five St. John's (Kansas) exact accepted dates, scores, HOME and Wichita locality corroborated by Wichita institutional series and 1983–84 guide printed pp101–102 (screenshots inspected). No building identified; overlapping facilities prevent default.",
+    "Cowley County St. John's yearbook holdings and Winfield newspaper collection identified; exact volumes and issues not inspected. Library-linked portal returned zero readable lines; distinct older search portal rendered form/loading only; indexed discovery no exact report. No physical archive exhaustion claimed. All prior holds unchanged."
+  ],
+  "verification": "Working structural PASS: exact parent SHA, CRC and 58 manifest hashes/lengths; 3005 unique IDs, all non-stage3a2 fields unchanged; exactly five HOME status/basis/evidence-ref deltas; successor 60 manifest hashes/lengths, CRC, byte-identical embedded parent and ledger round-trip verified. Not independent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0046.zip",
+    "sha256": "a3056208fbbc9b0355d0d055398e486c6707698627c358eb50b601f4ebff1baf",
+    "bytes": 74667552,
+    "manifested_members": 60,
+    "file_id": "file_00000000d540821297355196e0004982",
+    "library_file_id": "libfile_712ded5df5e88191a5dfd04781e75b70"
+  },
+  "next": "Converge 61 active cases, preserving all previous discrepancies and uninspected archival leads. Card and independent closeout outstanding."
+}
