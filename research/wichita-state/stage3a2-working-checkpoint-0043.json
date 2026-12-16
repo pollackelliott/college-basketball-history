@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0043",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "a06fb324cbd09f482591d6fb018769b33c4be193",
+  "parent_checkpoint_sha256": "c5e5926ff6cdd751cfbe8af42ababa9400c2bd08db2b06f3a85519d23bdfc6a1",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 208,
+  "historical_building_review": 73,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 2,
+  "assignment_modes": {
+    "utah_state_bounded_terminal": 1,
+    "new_mexico_state_bounded_terminal": 1
+  },
+  "ledger_sha256": "99a738da5437780e2f35a58086b7fcedfdfc43e9c0b473a97ecb16b5d6415d5f",
+  "material_findings": [
+    "Utah State and New Mexico State exact target and reciprocal dates/scores; no institutional building identification. Secondary Henrion labels not accepted without identified supporting evidence. Utah 1951 Buzzer download inaccessible; NMSU yearbook collection inaccessible; Round Up issues uninspected. Four PDF screenshot failures recorded; extracted tables inspected. No archive exhaustion claim.",
+    "TCU 1949 retained as active because specific digital yearbook lead remains uninspected; CSU 1938 older reciprocal series Home conflicts with current Away Wichita; both preserved. Missouri State Ozarko page lead and all earlier holds unchanged."
+  ],
+  "verification": "Working structural PASS: exact parent ZIP digest, CRC and 50 member hashes/lengths; 3005 unique IDs; every non-stage3a2 field unchanged; two HOME status/provenance changes only; successor 53 manifest hashes/lengths, CRC, exact embedded predecessor and ledger reread verified. Not independent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0043.zip",
+    "sha256": "d6b199c8713310e68a8a697c5731f32c686e9dacb4d31f6204a16b0484c18000",
+    "bytes": 73081067,
+    "manifested_members": 53,
+    "file_id": "file_0000000056808212a0b44fa230e9d8b8",
+    "library_file_id": "libfile_764534ff265c8191be1c4d9429614dc1"
+  },
+  "next": "Converge 73 active cases; preserve TCU, CSU and Missouri State leads and all prior holds; avoid repeated inaccessible retrieval. Card and independent closeout outstanding."
+}
