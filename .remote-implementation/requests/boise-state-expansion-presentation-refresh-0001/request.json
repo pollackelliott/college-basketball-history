@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "boise-state-expansion-presentation-refresh-0001",
+  "school_key": "boise-state",
+  "operation": "RELEASE_PRESENTATION_REFRESH",
+  "previous_control_state_commit": "755907cd63193ff12eea69bccc19839999715dec",
+  "previous_control_state_sha256": "9250adefed869ce105b0a2afedc12745acdbef72148d2fde0826094ccbd075de",
+  "expected_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "creation_provenance": {
+    "origin": "Control Center authorization, verified sequence 1064, original unapproved PR #851 Preview.",
+    "authorization": "Owner and Control Center explicitly authorize inherited arena projection restoration only; preserve all 1924 games, original seal, and generated JSON; require renewed Preview before Gate 2."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_presentation_refresh": true
+  },
+  "target_branch": "data/boise-state-onboarding",
+  "target_sha": "2dc731cfc9f9e75ef78cca6dc35dfb6d9ffd6bae",
+  "sealed_tree_sha": "54be86792b77b5c89622973c4581420f3c75a0c3",
+  "repair_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "accepted_asset_blob_sha": "6e74bf19678820f4b51e317dd007798ce1b9c63b",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/boise-state/boise-state-expansion-stage2-apply-0001/successor-manifest.json",
+    "sha256": "07d9195febaebfe9515a575f7e04fad57b00b4ab139085d30fb679cc9cee2586"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/boise-state/boise-state-expansion-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "cb5ecda20627776c8699c60c05deafc960c457136dcadc7085862e6053e23875"
+  },
+  "approved_plan_hash": "2bea16b2e43b16bd4196b5c6401473c89874866d2c6d8102ebd2a29f63641272",
+  "release_manifest_sha256": "5ab79d89bc5741b0be1c6077703b5bd0d8ee0bf62c690048e78aca6f0eb53d5e",
+  "direct_card": {
+    "owner_instruction": "Preserve Bronco Gym 1956–1982. Restore ExtraMile Arena 1982–Present, formerly BSU Pavilion and Taco Bell Arena.",
+    "preview_request_id": "boise-state-expansion-release-preview-0001",
+    "pr_number": 851,
+    "preview_deployment_id": 8606265628,
+    "entry": {
+      "home": {
+        "source": "rendered",
+        "expected": [
+          [
+            "VEN-000974",
+            "Bronco Gym",
+            "1956–1982",
+            1956,
+            false
+          ],
+          [
+            "VEN-000974",
+            "Bronco Gym",
+            "1970–1982",
+            1970,
+            false
+          ],
+          [
+            "VEN-000061",
+            "ExtraMile Arena",
+            "1982–Present",
+            1982,
+            true
+          ]
+        ],
+        "inherited_projection": {
+          "baseline_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+          "rows": [
+            [
+              "VEN-000974",
+              "Bronco Gym",
+              "1970–1982",
+              1970,
+              false
+            ],
+            [
+              "VEN-000061",
+              "ExtraMile Arena",
+              "1982–Present",
+              1982,
+              true
+            ]
+          ],
+          "supplemental_rows": [
+            [
+              "VEN-000974",
+              "Bronco Gym",
+              "1956–1982",
+              1956,
+              false
+            ]
+          ]
+        },
+        "patches": [
+          {
+            "venue_id": "VEN-000974",
+            "display_years": "1956–1982",
+            "start_year": 1956,
+            "role": "primary"
+          },
+          {
+            "venue_id": "VEN-000061",
+            "display_years": "1982–Present",
+            "start_year": 1982,
+            "role": "primary",
+            "former_names": [
+              "BSU Pavilion",
+              "Taco Bell Arena"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}
