@@ -2,10 +2,13 @@
 import csv
 import json
 import unittest
+import sys
 from pathlib import Path
 
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+from program_history import history_coverage_errors, publication_history_start  # noqa: E402
 SITE = (ROOT / "site" / "index.html").read_text(encoding="utf-8")
 PROGRAMS = json.loads(
     (ROOT / "site" / "data" / "programs.json").read_text(encoding="utf-8")
@@ -151,11 +154,9 @@ class AllHistoryHeaderSemanticsTests(unittest.TestCase):
                 reference["history_coverage_status"],
                 program["program_key"],
             )
-            expected_start = (
-                reference["program_inception_season"]
-                if reference["history_coverage_status"] == "COMPLETE_INSTITUTIONAL"
-                else reference["history_start_season"]
-            )
+            self.assertEqual(history_coverage_errors(reference, True, repo_root=ROOT), [],
+                             program["program_key"])
+            expected_start = publication_history_start(reference, repo_root=ROOT)
             self.assertEqual(
                 program["published_history_start_season"],
                 expected_start,

@@ -2028,6 +2028,24 @@ jobs:
             --control control --candidate-sha "$PR_HEAD" --control-commit "$CONTROL_COMMIT" \
             --expected-main "$PR_BASE_SHA" --approval-reference "$reference" --diag /tmp/stage2-candidate-runtime-rehearsal/unpublished-seal-preparation
 
+      - name: Rehearse frozen release CI against exact sealed target
+        if: >-
+          github.event_name == 'pull_request' &&
+          contains(github.event.pull_request.body, 'FROZEN_RELEASE_CI_CANDIDATE=')
+        shell: bash
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+          AUTHORITY_MODE: ${{ steps.authority.outputs.mode }}
+          SELECTED_CONTROL: ${{ steps.authority.outputs.control_commit }}
+          SELECTED_CANDIDATE: ${{ steps.authority.outputs.candidate_sha }}
+          PR_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          test "$AUTHORITY_MODE" = RECOVERED_IDLE
+          python candidate/tests/rehearse_frozen_release_ci_candidate.py \
+            --control control --candidate candidate --control-sha "$SELECTED_CONTROL" \
+            --candidate-sha "$SELECTED_CANDIDATE" --base "$PR_BASE_SHA"
+
       - name: Require control and actual PR head remained fixed
         if: >-
           steps.scope.outputs.route != 'DISJOINT' &&

@@ -293,9 +293,12 @@ class AllHistoryExpansionResearchTests(unittest.TestCase):
                 for row in published),
         )
         self.assertEqual(len(eligible) + len(complete), len(published))
-        self.assertTrue(
-            all(row["program_inception_season"] for row in complete)
-        )
+        from program_history import history_coverage_errors, publication_history_start
+        for row in complete:
+            self.assertEqual(history_coverage_errors(row, True, repo_root=ROOT), [],
+                             row["program_key"])
+            self.assertTrue(publication_history_start(row, repo_root=ROOT),
+                            row["program_key"])
         self.assertTrue(
             all(
                 row["history_coverage_status"] == "LEGACY_TOP_LEVEL_ONLY"

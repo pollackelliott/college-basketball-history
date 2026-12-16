@@ -18,6 +18,7 @@ from program_history import (  # noqa: E402
     publication_conference_timeline,
     publication_history_games,
     publication_history_start,
+    uncertain_publication_authority,
     season_is_published_history,
     season_is_top_level,
     top_level_canonical_games,
@@ -185,11 +186,19 @@ class AllHistoryUniverseSemanticTests(unittest.TestCase):
             elif status == "COMPLETE_INSTITUTIONAL":
                 # This may be either an accepted expansion of the historical
                 # legacy cohort or a newly published ordinary school.
-                self.assertTrue(row["program_inception_season"])
-                self.assertLessEqual(
-                    row["program_inception_season"],
-                    row["history_start_season"],
-                )
+                self.assertEqual(history_coverage_errors(row, True, repo_root=ROOT), [],
+                                 row["program_key"])
+                if row["program_inception_season"]:
+                    self.assertLessEqual(row["program_inception_season"],
+                                         row["history_start_season"])
+                else:
+                    proof = uncertain_publication_authority(row, repo_root=ROOT)
+                    self.assertIsNotNone(proof, row["program_key"])
+                    self.assertIsNone(proof["competitive_varsity_inception_season"])
+                    self.assertEqual(publication_history_start(row, repo_root=ROOT),
+                                     proof["earliest_identified_competitive_season"])
+                    self.assertLessEqual(proof["earliest_identified_competitive_season"],
+                                         row["history_start_season"])
             else:
                 self.assertEqual(status, "LEGACY_TOP_LEVEL_ONLY")
                 self.assertEqual(row["program_inception_season"], "")
