@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0063",
+  "status": "STAGE3A3_TIER2_CONFLICT_REVIEW_REQUIRED",
+  "parent_commit": "9a7d579b9f0a0f23ee2264edbc7347a19d078e78",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 281,
+  "card_model_sha256": "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967",
+  "card_preview_sha256": "40bb81b3a500ec21871ab67bd36bab7c4f209a1278b5e9f80a73b6ee169e5b06",
+  "parent_zip_sha256": "00eb49546f2ea204a53c3b6f929186292fd5a40cde10f2dd2a50abad4e6d26cc",
+  "authoritative_ledger": "stage3a3-tier2-working-ledger-0063.csv",
+  "authoritative_ledger_sha256": "4b9a7c96d6ed6c8452fc567d1e0e89fb8d1a71dae7cb253afbc09165adc5412f",
+  "tier2": {
+    "status": "RECURRING_EVIDENCE_PASS_COMPLETE_CONFLICT_REVIEW_REQUIRED",
+    "status_sha256": "b8806a0e719e28f2b859a41dcfc41cc823764f84d8bbe0f6ae15be2101b35cfb",
+    "source_register_sha256": "c500edaa62ff681812c7d2314ae92f9732f62546b3bb42925c63bc3bb51121f3",
+    "delta_sha256": "39f0369bef6a5e1cfd21ddc1bd079c479b425af32fe1972f20b50cdfe7529ecf",
+    "new_exact": 4,
+    "exact_complete": 70,
+    "historical_locality_complete": 20,
+    "total_complete": 90,
+    "remaining_modern": 8,
+    "remaining_historical": 73,
+    "modern_queue_sha256": "32886a43f3f3c7385856cf89b541b93d93bfacc23fdaf914f91b8c83beec62d0",
+    "historical_queue_sha256": "de1e68fa276afee9b08ce3a568a36756dc56a56db259a10451457a347c4d2cca",
+    "completed_families": [
+      "1998 United Airlines Tipoff Classic",
+      "2001 Top of the World Classic",
+      "2006 Las Vegas Classic"
+    ],
+    "review": {
+      "member": "stage3a3-recurring-conflict-review-0063.json",
+      "sha256": "e347d4cebafe1e46ec3c15cdb12b9c4956114368b322ba678284cc64c880a430",
+      "cases": 5,
+      "recommended": "Accept Bayamon/Eugenio Guerra Center for Alabama 1997, retain Nov29; accept Paradise Island/Imperial Arena for LSU 2016 and Colorado State 2025; retain accepted Hampton and Boston College dates/locality and explicit exact-building uncertainty absent stronger evidence. No proposals applied.",
+      "tier3_oneoffs": [
+        "WICH-2010-11-010",
+        "WICH-2014-15-002",
+        "WICH-2023-24-010"
+      ]
+    }
+  },
+  "verification": "Exact 0062 digest, CRC and all 115 member hashes/lengths checked; four modern neutral-only rows enriched. Hawaii host arena-record and Butler tournament record pages visually inspected, Fairbanks accepted via explicit edition-level evidence plus exact contemporaneous bracket corroboration, not individual WSU box scores. Previous failed PDF leads retained. All 3005 IDs, non-site fields, unrelated rows and inherited authoring/card bytes unchanged; historical queue exact bytes; fresh 121-member successor archive CRC, hash/length, ledger round-trip and embedded parent verified. No protected-main mutation.",
+  "artifact": {
+    "filename": "wichita-state-stage3a3-tier2-checkpoint-0063.zip",
+    "sha256": "f5a051755362f5d400876ded59398af88135d09c5fcb0522fd7502e51b2ca8bc",
+    "bytes": 89908279,
+    "manifested_members": 121,
+    "file_id": "file_00000000031482128920d38ee54b7003",
+    "library_file_id": "libfile_71c8ea7dbaf481918bf37f93006c5d25"
+  },
+  "next": "Owner review of five material recurring conflicts; no repeat stage approval. After disposition, Tier 3 three modern one-offs, then separate historical tier."
+}
