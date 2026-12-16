@@ -1,0 +1,95 @@
+name: Research independence archived expansion replay
+on:
+  push:
+    branches: [tooling/research-independence]
+    paths:
+      - .github/workflows/research-independence-archived-expansion.yml
+permissions:
+  contents: read
+  actions: read
+jobs:
+  replay-trusted-base:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: f4fe5cb61243862eadbd8c761a538dd88dae4049
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Fetch authenticated historical inputs, without checking out candidate code
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = f4fe5cb61243862eadbd8c761a538dd88dae4049
+          for ref in 4be23410390e44a8e7745ff137ba6c087f55939f 6237e6f8a75a6c462ab90a036aa863eba8249370 bfb6fa5bcd3322dc4a7743e9f224f12c443e6353 5eca85d639e45eaf85ce747e5d89c7b4a6a5f7e9 1c3bb7f1d3231c604c413ed75a4afc17b0388089 8eed5bdc2aa31f279d62dee8a02de98cd6027247; do
+            git fetch --no-tags origin "$ref"
+          done
+          git config --local --unset-all http.https://github.com/.extraheader || true
+          git diff --exit-code
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: 49410684293
+          name: research-stage7-author-4be23410390e44a8e7745ff137ba6c087f55939f-49410684293
+          path: ${{ runner.temp }}/archive
+      - name: Replay permanent historical verifier against exact candidate output and input bytes
+        shell: bash
+        run: |
+          set -euo pipefail
+          PYTHONPATH=tools python - <<'PY'
+          import hashlib, json, os, subprocess
+          from pathlib import Path
+          from research_stage7_runner import load_inputs, independent_verify, validate_request
+          base = "f4fe5cb61243862eadbd8c761a538dd88dae4049"
+          request = "4be23410390e44a8e7745ff137ba6c087f55939f"
+          receipt = "8eed5bdc2aa31f279d62dee8a02de98cd6027247"
+          candidate = "95f75e71799943f4db69dbca59fbe9d587286d84"
+          freeze_sha = "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108"
+          root = Path.cwd()
+          out = Path(os.environ["RUNNER_TEMP"]) / "archive"
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+          def require(ok, reason):
+              if not ok:
+                  raise ValueError(reason)
+          require(git("rev-parse", "HEAD").decode().strip() == base, "wrong trusted base")
+          require(git("rev-parse", "HEAD:tools/research_stage7_runner.py").decode().strip() ==
+                  "cbd626f2846fbb9e640429b164e0c748fd08b6ab", "wrong verifier blob")
+          req = json.loads(git("show", request + ":.github/research-stage7-freeze-request.json"))
+          validate_request(req)
+          require(req["mode"] == "STAGE7_FREEZE_CANDIDATE_VALIDATION" and
+                  req["protected_main_sha"] == base and req["runtime_sha"] == candidate,
+                  "wrong archived request")
+          prior = json.loads(git("show", receipt + ":research/boise-state/stage7-independence-candidate-proof.json"))
+          require(prior["candidate_only"] is True and prior["request_sha"] == request and
+                  prior["runtime_sha"] == candidate and prior["zip_sha256"] == freeze_sha and
+                  prior["input_sha256"] == req["input_sha256"], "wrong archived proof")
+          artifact = out / "expansion-research-freeze.zip"
+          require(hashlib.sha256(artifact.read_bytes()).hexdigest() == freeze_sha, "candidate ZIP differs")
+          payload, package_sha = load_inputs(root, req)
+          result = independent_verify(root, req, payload, package_sha, out)
+          require(result["candidate_only"] is True and
+                  result["freeze"]["status"] == "VERIFIED_EXPANSION_RESEARCH_FROZEN" and
+                  result["freeze"]["zip_sha256"] == freeze_sha and
+                  result["freeze"]["manifest_sha256"] == prior["manifest_sha256"] and
+                  result["freeze"]["supplemental_source_game_count"] == 254,
+                  "archived permanent acceptance differs")
+          require(not git("status", "--porcelain", "--untracked-files=no").strip(), "tracked tree mutated")
+          summary = {"kind": "ARCHIVED_EXPANSION_TRUSTED_BASE_REPLAY_ONLY", "status": "PASS",
+                     "verifier": base, "candidate": candidate, "request": request,
+                     "archive_run": 49410684293, "archive_sha256": freeze_sha,
+                     "supplemental_games": 254, "candidate_only": True,
+                     "runtime_admitted": False, "research_frozen": False,
+                     "concurrency_certified": False}
+          (out / "trusted-base-replay.json").write_text(json.dumps(summary, indent=2, sort_keys=True)+"\n")
+          print(json.dumps(summary, sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: archived-expansion-trusted-replay-${{ github.sha }}
+          path: ${{ runner.temp }}/archive/
