@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 40,
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "parent_checkpoint_commit": "8ea3c63cc77363810159ffc5a9c3b77c38bde4dc",
+  "observed_protected_main_sha": "a6067612055de89be007bb9ac1fafd6f0d0cf135",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1294,
+      "OPPONENT_HOME": 1064,
+      "NEUTRAL": 153,
+      "UNKNOWN": 91
+    },
+    "new_resolutions": 34,
+    "cumulative_stage3a1_resolutions": 135,
+    "active_residual": 52,
+    "terminal_researched_unresolved": 39,
+    "previous_terminal_unknowns_superseded": 3,
+    "new_non_site_discrepancies": 0,
+    "non_site_discrepancies_total": 15
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0040.zip",
+    "sha256": "9b6a93d03316cfa7fcf91a9b24f947643e53fa4be23a26a1289902118ed0982b",
+    "bytes": 64782348,
+    "manifest_sha256": "8bc3c257e1f25d34f4caffd294840ba15351859a790ba7196fb315df94277f96",
+    "ledger_sha256": "4addfc6bc016afb0da32ce93a2d98dae05e83982bc6e7fc05e5c9d38a6b93d8a",
+    "manifest_members": 57,
+    "library_file_id": "libfile_61adfa9ecf548191beeb2e16de9bc7be",
+    "library_backing_file_id": "file_0000000080788212a4d8af4b8fd1254b"
+  },
+  "verification": "PASS exact parent and 54 manifest members; independent materialized Library successor digest exact, all 57 member hashes and CRCs verified. Exactly 34 site-only row changes, all 2730 stable IDs and all other historical fields, Stage1/Stage4, postseason, prior evidence, discrepancies and conflict artifacts unchanged. Exact residual, terminal and home queues independently compared to ledger.",
+  "limitations": [
+    "Systematic notation pass confined to entire 232 regular-season rows on visually verified exact Tulane 2026 guide PDF page 29 (printed p101): 84 established unmarked HOME, zero established unmarked nonhome, 95 marked OPPONENT_HOME and 13 marked NEUTRAL; six marked HOME exceptions preserved. All 34 unmarked unknowns resolved as HOME under controlling section 1.1, with 31 active and three previously terminal Spring Hill unknowns superseded. No physical venue inferred; no row-by-row cap applies.",
+    "Wartime newspaper full articles remain uninspected. No reliance on scraped schedules or index synopses as site proof. Adjacent pages not yet validated for this convention. All other terminal uncertainty remains intact.",
+    "No protected-main mutation or Stage3A2 historical research."
+  ],
+  "next_bounded_operation": "Continue 52 active historical cases, applying supported independently verified notation across remaining applicable table populations; converge survivors under source-fanout contract; stop at Stage 3A-1 boundary."
+}
