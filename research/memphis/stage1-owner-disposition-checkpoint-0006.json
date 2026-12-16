@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 6,
+  "stage": "STAGE_1",
+  "status": "STAGE1_OWNER_DISPOSITION_SERIALIZED_ADMINISTRATIVE_REVIEW",
+  "stage1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "02189dc038ffb3e9665761de84877f24b7b33f95",
+  "parent_checkpoint_sha256": "44670fc69cdafa09b3685b2793b75aca0be38277d11c5be3ac4d0d62a1fc4bd6",
+  "accepted_top_level_scope": "1954-55+",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "artifact": {
+    "filename": "memphis-stage1-owner-disposition-0006.zip",
+    "sha256": "a0a29b37ce84a3e3a67848fdaefba99da147898fb2c58254d396ca15c2c6b482",
+    "size": 9164420,
+    "manifest_sha256": "5ee64d97edda846c63bfa75286714e7f26a21e40eb5a287b7177b227f8f7c653",
+    "ledger_sha256": "6bc68e1e99869a82359bf8f61ce0122431f1e281a37102061e5798f24b70e100",
+    "approval_sha256": "d3cf79b2ff1236aef7710d4816a8dee9fb77eb8819f87ae3589d9319718e8f54",
+    "residuals_sha256": "630d8abc6977c63533321131102d27340efef443b0d7ff25157cac5e222a9163",
+    "manifested_members": 32,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "owner_disposition": {
+    "message": "Approved. Proceed",
+    "date": "2026-12-16",
+    "game_id": "MEMPHIS-1942-43-012",
+    "accepted": "Rhodes College W 46-28",
+    "competing": "Second Army W 34-23",
+    "additional_game_admitted": false,
+    "archive_uninspected": true
+  },
+  "counts": {
+    "identified_games": 2774,
+    "pre_top_level": 581,
+    "top_level": 2193,
+    "opponent_identity_conflicts_remaining": 0,
+    "vacated_wins": 51,
+    "vacated_losses": 6,
+    "administrative_field_changes": 57
+  },
+  "limitations": "NCAA table visually inspected printed page 78. It conflicts with Memphis record book on one versus two vacated wins in 21-10 season; no second exact game inferred. 2023-24 aggregate confirmed, named games reported; full case detail uninspected. 2024-25 summary discrepancy remains preserved. No played results changed.",
+  "next_operation": "Review remaining administrative conflict, game-type validation, permanent eligibility and closeout plus independent verification. Stage 2 not authorized."
+}
