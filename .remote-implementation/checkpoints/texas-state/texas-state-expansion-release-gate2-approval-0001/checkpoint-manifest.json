@@ -1,0 +1,30 @@
+{
+  "approval_proof_sha256": "6eb28a1b382545ec7ab6893aa1c59896277f7e3398f1b7923973cb37b58d8ea1",
+  "approved_plan_hash": "89da4e28dbe80855c361fb1b1402b8cf98b2ff1a294ed9c230f2851c8d8f665e",
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "texas-state-expansion-release-production-proof-0001"
+  },
+  "gate2_merge_packet_path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-release-gate2-approval-0001/gate2-merge-packet.json",
+  "gate2_merge_packet_sha256": "9a02bc1fd9256c8e002ab26149af6aec17176505e2fe6379e8fb307db78d057a",
+  "kind": "REMOTE_IMPLEMENTATION_OWNER_GATE_2_APPROVED_CHECKPOINT",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "0e9b15bae374c269e728a3dbae5bd3d9485fb49b",
+  "pr_number": 844,
+  "preview_checkpoint_sha256": "24c518298571f01d71dbbbec10901ae2b56f6523ef13bf37276e7ba21c04116d",
+  "preview_deployment_id": 8584524947,
+  "preview_url": "https://college-basketball-history-bwy092bb5-elliott-pollacks-projects.vercel.app",
+  "preview_verification_sha256": "6ca8b89072a639012dc5b9532622fdd7924189e0b20af2bdfb7730ae3fc30e0b",
+  "production_proof": false,
+  "production_request_id": "texas-state-expansion-release-production-proof-0001",
+  "protected_main_sha": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "release_manifest_sha256": "db3cd5b8aad919e945d84673a462ee2d5c57d2599d0cdd351a035c6a4adc10a7",
+  "request_id": "texas-state-expansion-release-gate2-approval-0001",
+  "request_sha256": "30260d64bba21b74f4e0eee51d13207909efee42feec90b53d2a4980579a4ca3",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "status": "OWNER_GATE_2_APPROVED",
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "0e9b15bae374c269e728a3dbae5bd3d9485fb49b"
+}

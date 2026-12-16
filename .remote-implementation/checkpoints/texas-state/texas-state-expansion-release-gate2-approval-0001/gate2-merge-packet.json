@@ -1,0 +1,19 @@
+{
+  "approved_main_sha": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "authority_statement": "Exact connector-owned merge packet after fresh Owner Gate 2 approval. The school Implementation lane may merge only this PR at this exact head with a two-parent merge commit while protected main remains at approved_main_sha, then submit only the bound Production-proof request. No other merge or release authority is granted.",
+  "base_branch": "main",
+  "gate2_request_id": "texas-state-expansion-release-gate2-approval-0001",
+  "kind": "REMOTE_IMPLEMENTATION_GATE2_MERGE_PACKET",
+  "merge_method": "merge",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "0e9b15bae374c269e728a3dbae5bd3d9485fb49b",
+  "pr_number": 844,
+  "preview_deployment_id": 8584524947,
+  "preview_url": "https://college-basketball-history-bwy092bb5-elliott-pollacks-projects.vercel.app",
+  "production_proof": false,
+  "production_request_id": "texas-state-expansion-release-production-proof-0001",
+  "schema_version": 1,
+  "school_key": "texas-state",
+  "target_branch": "data/texas-state-onboarding"
+}
