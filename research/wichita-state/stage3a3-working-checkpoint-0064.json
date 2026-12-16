@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0064",
+  "status": "STAGE3A3_TIER2_COMPLETE",
+  "parent_commit": "805172ab65cd4b624243c2cd06ec64b91c7a9ef8",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 281,
+  "card_model_sha256": "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967",
+  "card_preview_sha256": "40bb81b3a500ec21871ab67bd36bab7c4f209a1278b5e9f80a73b6ee169e5b06",
+  "parent_zip_sha256": "f5a051755362f5d400876ded59398af88135d09c5fcb0522fd7502e51b2ca8bc",
+  "authoritative_ledger": "stage3a3-tier2-working-ledger-0064.csv",
+  "authoritative_ledger_sha256": "54abc5073a65ef6c29b64ba691cf8294332fc4558ed0d0a068eeb17b724868e5",
+  "tier2": {
+    "status": "COMPLETE",
+    "status_sha256": "2541eaf87825af81416dfc0ac6a12670e7da2af6aa03a2813e41fdeb9cb03ca4",
+    "delta_sha256": "8c2e6e6b1d46494f6cf90c5abcc94a307e4f63abcf825d8c17107b51fa9f13a4",
+    "new_exact": 5,
+    "exact_complete": 75,
+    "historical_locality_complete": 20,
+    "total_complete": 95,
+    "remaining_modern": 3,
+    "remaining_historical": 73,
+    "modern_queue_sha256": "55472ffce53e483c39627eb354eabf598810b437b186e930cf4f0fe69dbe552a",
+    "historical_queue_sha256": "de1e68fa276afee9b08ce3a568a36756dc56a56db259a10451457a347c4d2cca",
+    "owner_authority": {
+      "member": "stage3a3-recurring-owner-dispositions-0064.json",
+      "sha256": "2d69438449ee7e6f7e65cee8082a195611c35c3c147002e3c61bbe54bcdc6eaf",
+      "review_sha256": "e347d4cebafe1e46ec3c15cdb12b9c4956114368b322ba678284cc64c880a430",
+      "resolved": 5,
+      "same_physical_name_confirmations": 2,
+      "unchanged_confirmation": 1,
+      "dispositions": [
+        "Alabama 1997: Eugene Guerra Sports Complex, Bayamon PR, retain November 29; harmonize same physical venue name for Illinois and Hofstra, preserve Eugenio Guerra Center source variant.",
+        "Hampton and Boston College 2003: UVI Sports and Fitness Center, St. Thomas VI, same as unchanged La Salle; preserve accepted dates and conflicting source assertions. Owner-supplied exact building, no independent exact-game source inspection claimed.",
+        "LSU 2016 and Colorado State 2025: Imperial Arena, Paradise Island, Bahamas, approved prior recommendations; preserve reciprocal locality conflicts, unsupported administrative area blank."
+      ]
+    },
+    "recurring_conflicts_pending_owner": 0,
+    "tier3_oneoffs": [
+      "WICH-2010-11-010",
+      "WICH-2014-15-002",
+      "WICH-2023-24-010"
+    ]
+  },
+  "verification": "Exact 0063 ZIP digest, CRC, 121 member hashes/lengths, authoritative ledger and review hash authenticated. Seven neutral-only rows changed: five owner dispositions and two owner-confirmed name harmonizations; La Salle unchanged. All 3005 IDs and all non-site fields preserved; historical queue, inherited HOME authoring and card authority exact bytes. All 126 successor manifest members, CRC, parent bytes, ledger round-trip and exact residual populations verified. No protected-main mutation.",
+  "artifact": {
+    "filename": "wichita-state-stage3a3-tier2-checkpoint-0064.zip",
+    "sha256": "f6eccc593389b61bd0e0a17e093b38e561a794cd8eb277eac00d225f285fff4f",
+    "bytes": 93048214,
+    "manifested_members": 126,
+    "file_id": "file_0000000027ec82128c2fa3e489c1deb9",
+    "library_file_id": "libfile_2c5b03fda7ec81918c02412aeaa306b7"
+  },
+  "next": "Stage 3A-3 Tier 3 three modern one-offs under existing authority; then separate historical location-enrichment tier. No repeated recurring research."
+}
