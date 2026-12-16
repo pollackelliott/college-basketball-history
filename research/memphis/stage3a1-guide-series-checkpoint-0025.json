@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 25,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "a6067612055de89be007bb9ac1fafd6f0d0cf135",
+  "parent_checkpoint_commit": "eb86adfd20b028e3d600fdcb4c6809a0aeacbcad",
+  "parent_checkpoint_sha256": "8efa72c0925a4a71f7cf58cf28360a634891c3069443667c0631c43513df71e9",
+  "artifact": {
+    "filename": "memphis-stage3a1-guide-series-0025.zip",
+    "size": 14109791,
+    "sha256": "12c47cca181e988ac6ed3d3072a86b832b6578d0e8f9bbe3a64a2c131aec67da",
+    "manifest_sha256": "c5204a62911eb1292f68215758fd78a6552c1b20a4208f91921d867fafa5ed89",
+    "manifested_members": 16,
+    "ledger_sha256": "9ad19b3d348d93933e8bb57c1375baca97b32c3a1b06bd40a6f11358e8aa6c18",
+    "unknown_queue_sha256": "ef64db06e8ad5d8eb1f5859bbb6a110b6fec6f431afdb8208049ea12849b8445",
+    "evidence_sha256": "c1dda10d7d561c84753ab79bfaf766459f4590222fab531f885d5ca8bccc91e4",
+    "conflicts_sha256": "698f79af3df398590b87522565b3cd3114fb1def6aa444ce3cbf917de0c94dde"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1156,
+      "OPPONENT_HOME": 983,
+      "NEUTRAL": 129,
+      "UNKNOWN": 263
+    },
+    "resolved_this_checkpoint": 1042,
+    "modern_neutral": 70,
+    "historical_neutral": 59,
+    "series_conflicts": 8
+  },
+  "source": {
+    "pdf_sha256": "689671e96240e1f4533889d44102d8356461161f4faa26d7a8ea7e31a0173630",
+    "printed_pages": "149–160",
+    "method": "Explicit h/a/n series symbols, unique season, opponent, outcome and score match; column-specific source extraction and exact row provenance; no inferred home default."
+  },
+  "limitations": "Eight contradictions against accepted sites, including existing Auburn discrepancy, preserved without overwrite. Season totals reconciliation and remaining notation pass still outstanding. No postseason/non-site changes. Local ZIP readback and member verification passed, not remote CI.",
+  "next_operation": "Systematic residual notation and season H/A/N reconciliation, bounded contradiction adjudication, then residual reciprocal research."
+}
