@@ -13,7 +13,7 @@ import re
 import subprocess
 from pathlib import Path
 
-from research_repair_scope import scope_receipt, exact_commit, git, git_text
+from research_repair_scope import scope_receipt, exact_commit, git, git_text, blob
 
 REQUEST = ".github/research-stage7-freeze-request.json"
 PROFILE = "EXPANSION_VENUE_RELATIONSHIPS_V1"
@@ -36,6 +36,7 @@ def request_identity(repo, request_sha, candidate_tree, profile):
     from research_stage7_runner import validate_request
     require(profile == PROFILE, "unrecognized trusted repair profile")
     exact_commit(repo, request_sha)
+    blob(repo, request_sha, REQUEST)
     raw = git(repo, "show", request_sha + ":" + REQUEST)
     req = json.loads(raw)
     validate_request(req)
@@ -128,7 +129,15 @@ def main():
         require(re.fullmatch("[0-9a-f]{40}", commit), "invalid authority commit")
         subprocess.run(["git", "-C", str(repo), "fetch", "--no-tags",
                         "origin", commit], check=True)
+    if args.authority_commit:
+        from research_repair_freeze_packet import read_authority, require_lane_head
+        require(re.fullmatch("[0-9a-f]{40}", args.authority_commit), "invalid authority commit")
+        subprocess.run(["git", "-C", str(repo), "fetch", "--no-tags", "origin", args.authority_commit], check=True)
+        req, scope = request_identity(repo, args.request_sha, args.candidate_tree, args.profile)
+        read_authority(repo, req, scope, args.authority_commit)
+        require_lane_head(repo, req["school_key"], args.authority_commit)
     if args.operation == "preflight":
+        require(args.publication_packet is None, "preflight cannot prepare publication")
         _, proof, _, _ = authenticate(repo, args.request_sha, args.candidate_tree,
                                       args.profile)
     else:
@@ -136,7 +145,7 @@ def main():
         proof = independent_certificate(repo, args.request_sha, args.candidate_tree,
                                         args.profile, args.artifact.resolve())
     args.output.write_text(json.dumps(proof, indent=2, sort_keys=True) + "\n")
-    if args.authority_commit or args.publication_packet:
+    if args.publication_packet or (args.authority_commit and args.operation == "verify"):
         import os
         from research_repair_freeze_packet import prepare_packet, canonical
         require(args.operation == "verify" and args.authority_commit and args.publication_packet,

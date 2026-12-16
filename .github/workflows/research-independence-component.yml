@@ -28,6 +28,7 @@ jobs:
           python -m unittest discover -s tests -p 'test_research_freeze_acceptance_replay.py' -v 2>&1 | tee "${RUNNER_TEMP}/research-independence/archive.log"
           PYTHONPATH=tools python -m unittest discover -s tests -p 'test_research_repair_certification.py' -v 2>&1 | tee "${RUNNER_TEMP}/research-independence/certification.log"
           PYTHONPATH=tools python -m unittest discover -s tests -p 'test_research_repair_freeze_packet.py' -v 2>&1 | tee "${RUNNER_TEMP}/research-independence/publication.log"
+          PYTHONPATH=tools python -m unittest discover -s tests -p 'test_research_repair_freeze_recovery.py' -v 2>&1 | tee "${RUNNER_TEMP}/research-independence/recovery.log"
           PYTHONPATH=tools python -m unittest discover -s tests -p 'test_research_stage7_runner.py' -v 2>&1 | tee "${RUNNER_TEMP}/research-independence/existing-stage7.log"
           git diff --exit-code
           python - <<'PY'
@@ -38,6 +39,11 @@ jobs:
           files = ("tools/research_repair_scope.py", "tests/test_research_repair_scope.py",
                    "tools/research_freeze_acceptance_replay.py",
                    "tests/test_research_freeze_acceptance_replay.py",
+                   "tools/research_repair_certification.py", "tests/test_research_repair_certification.py",
+                   "tools/research_repair_freeze_packet.py", "tests/test_research_repair_freeze_packet.py",
+                   "tools/research_repair_freeze_recovery.py", "tests/test_research_repair_freeze_recovery.py",
+                   ".github/workflows/research-repair-certification.yml",
+                   ".github/workflows/research-repair-freeze-recovery.yml",
                    "tools/research_stage7_runner.py", "tests/test_research_stage7_runner.py")
           result = {"kind": "ENGINEERING_COMPONENT_REGRESSION_ONLY", "status": "PASS",
                     "head": git("rev-parse", "HEAD"), "tree": git("rev-parse", "HEAD^{tree}"),
