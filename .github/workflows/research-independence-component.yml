@@ -1,0 +1,54 @@
+name: Research independence engineering component verification
+on:
+  push:
+    branches: [tooling/research-independence]
+permissions:
+  contents: read
+jobs:
+  component-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Authenticate exact engineering tree and run component regressions
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git diff --exit-code
+          mkdir -p "${RUNNER_TEMP}/research-independence"
+          python -m unittest discover -s tests -p 'test_research_repair_scope.py' -v 2>&1 | tee "${RUNNER_TEMP}/research-independence/scope.log"
+          python -m unittest discover -s tests -p 'test_research_freeze_acceptance_replay.py' -v 2>&1 | tee "${RUNNER_TEMP}/research-independence/archive.log"
+          python -m unittest discover -s tests -p 'test_research_stage7_runner.py' -v 2>&1 | tee "${RUNNER_TEMP}/research-independence/existing-stage7.log"
+          git diff --exit-code
+          python - <<'PY'
+          import hashlib, json, os, pathlib, subprocess
+          out = pathlib.Path(os.environ["RUNNER_TEMP"]) / "research-independence"
+          def git(*args):
+              return subprocess.check_output(["git", *args], text=True).strip()
+          files = ("tools/research_repair_scope.py", "tests/test_research_repair_scope.py",
+                   "tools/research_freeze_acceptance_replay.py",
+                   "tests/test_research_freeze_acceptance_replay.py",
+                   "tools/research_stage7_runner.py", "tests/test_research_stage7_runner.py")
+          result = {"kind": "ENGINEERING_COMPONENT_REGRESSION_ONLY", "status": "PASS",
+                    "head": git("rev-parse", "HEAD"), "tree": git("rev-parse", "HEAD^{tree}"),
+                    "source_blobs": {p: git("rev-parse", "HEAD:" + p) for p in files},
+                    "logs": {p.name: hashlib.sha256(p.read_bytes()).hexdigest()
+                             for p in sorted(out.glob("*.log"))},
+                    "runtime_admitted": False, "research_frozen": False,
+                    "concurrency_certified": False}
+          (out / "component-receipt.json").write_text(json.dumps(result, indent=2, sort_keys=True)+"\n")
+          print(json.dumps(result, sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: research-independence-component-${{ github.sha }}
+          path: ${{ runner.temp }}/research-independence/
