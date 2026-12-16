@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 32,
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "parent_checkpoint_commit": "dab199428dc818d17bd9fe7ef6896c978457bdd5",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1220,
+      "OPPONENT_HOME": 1064,
+      "NEUTRAL": 147,
+      "UNKNOWN": 171
+    },
+    "new_resolutions": 15,
+    "cumulative_stage3a1_resolutions": 55,
+    "active_residual": 171,
+    "new_non_site_discrepancies": 7,
+    "non_site_discrepancies_total": 11
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0032.zip",
+    "sha256": "d1d0a55053f740d0110197a6fdcfbf0352e1ad823bc0e91a1084d58c832e3fd6",
+    "bytes": 64699665,
+    "manifest_sha256": "c8b4c459a0ca4c3c157968e207afc61bc2e584fce0ec396156701229c8ee2030",
+    "ledger_sha256": "c5a23b844c9f8a9df1e4ddc52fa6a959988b60dcb05b162fd33f2193501c20fc",
+    "manifest_members": 29,
+    "library_file_id": "libfile_d842a4737f648191b42728f49febb8cd",
+    "library_backing_file_id": "file_00000000add48212b6afb4e12944ce2e"
+  },
+  "verification": "PASS: parent ZIP/manifest/25 members authenticated, successor manifest/29 members verified, 15 rows changed in site fields only, all IDs and Stage1/Stage4/postseason bytes preserved, independently materialized Library ZIP digest exact.",
+  "limitations": [
+    "Stage 3A-1 remains in progress. No terminal unresolved assignments made.",
+    "Four predecessor non-site discrepancies preserved; seven additional discrepancy candidates recorded (two on resolved site rows; five remain pending). No date or score changed.",
+    "Wrong-school cached institutional schedule results rejected; only exact matching institutional evidence used except Marshall one-day date disagreement with same-season unique score. Dillard conflict remains pending.",
+    "No main mutation or venue research."
+  ],
+  "next_bounded_operation": "Continue bounded coherent opponent institutional families from 171 active residuals; preserve separate discrepancy candidates; stop at Stage3A1 boundary."
+}
