@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 33,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "05c915a614152aad07790d17441e4e2cb41fc740",
+  "parent_checkpoint_sha256": "8939617be05993c75dda719b7f6405e818dfebaae6521f612ea277343affe5ec",
+  "artifact": {
+    "filename": "memphis-stage3a1-older-series-0033.zip",
+    "size": 18471814,
+    "sha256": "bf1600139e0676bd0f86113acbe2d871f733d9d91b655b87c16e7f3cf95dd2ab",
+    "manifest_sha256": "c3d101d6f15427535c53d2f193b9f148cf92dde4f21cb44cdb5859073f321c5c",
+    "manifested_members": 29,
+    "ledger_sha256": "18e7bbb6d494e7ea00d43f9e30151b8f62951ddafd22f84239ce7f4b78987c5a",
+    "unknown_queue_sha256": "2e6b298ce2b43889458b90ddda7ad6b82eff0ee27c6a60844f3ced55fcd6bcda",
+    "evidence_sha256": "42837303b148b80d14d6c8b553e9bd1fdd9684e3500341e294f025ee15ec88b4"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1347,
+      "OPPONENT_HOME": 988,
+      "NEUTRAL": 137,
+      "UNKNOWN": 59
+    },
+    "resolved_this_checkpoint": 60
+  },
+  "limitations": "57 systematic explicit series-code matches from visually inspected 2003-04 institutional series pages, plus three bounded institutional corroborations (NYU, Wichita State, Cleveland State). New score/date/event heading conflicts isolated; Arkansas Tech 1954-55 and Centenary 1953-54 held. All accepted sites and non-site fields preserved. Local manifest validation passed; permanent closeout and independent proof pending.",
+  "next_operation": "Converge remaining historical/non-D1 residual and isolated discrepancies under bounded source hierarchy; permanent Stage 3A-1 closeout and independent verification."
+}
