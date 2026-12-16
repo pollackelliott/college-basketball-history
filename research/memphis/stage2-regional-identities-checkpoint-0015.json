@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 15,
+  "stage": "STAGE_2",
+  "status": "PARTIAL_IDENTITY_RECONCILIATION",
+  "stage2_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "8c5e70aef4e367837562bf06932e2efb950de698",
+  "parent_checkpoint_sha256": "0c9ce5e3c79acbb308ccb03fce6feb8ccabd6165d84f8476a7656be5e20f0ccb",
+  "artifact": {
+    "filename": "memphis-stage2-regional-identities-0015.zip",
+    "size": 10754896,
+    "sha256": "cde20b4c60bc5bdfce86f51aa59a5b72f5bc712313c26a46793365f40831d738",
+    "manifest_sha256": "234aaaf8be0720df16b86bc1a6e8e69f4ddcd65c141c50d421810ae9cf811a86",
+    "ledger_sha256": "168c3a4373a7528e4ae3721c40ae429f46b92b56b729ffb9ed34b916023dc867",
+    "map_sha256": "e365e27a9835071647591656b45f268d87f7109fa1bdfa0614fe628b2b2efae1",
+    "queue_sha256": "ae04d7e653016b34f2ccb8c9eff282bc0109abbc96e0b404dc06d796bd7eb2ad",
+    "evidence_sha256": "8bfb0e46494159b543afadcb4a22e56b92abaf1e3f92c065881b622cd7d9fb5e",
+    "conflict_sha256": "2a74a8e6f33bb529ffb167bb665f86eaaab73430e87cd81776e9972391f167fb",
+    "manifested_members": 92,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "games": 2774,
+    "resolved_games": 2680,
+    "remaining_games": 94,
+    "literal_labels": 854,
+    "resolved_literal_labels": 791,
+    "resolved_lexical_groups": 385,
+    "remaining_lexical_groups": 54,
+    "accepted_current_d1_keys": 254,
+    "accepted_non_d1_keys": 81,
+    "newly_resolved_groups": 25,
+    "newly_resolved_games": 56,
+    "site_counts": {
+      "UNKNOWN": 1642,
+      "AWAY": 983,
+      "HOME": 138,
+      "NEUTRAL": 11
+    }
+  },
+  "limitations": "25-group bounded tranche. Named historical noncollegiate teams retained as local identities without unsupported genealogy. Bemis legacy key conflict carried forward; St. Francis Brooklyn supported by 2016 Memphis exact date/score/location, screenshot of exact page unavailable and no reciprocal record claimed. Union lead unverified. No previous game or site changes.",
+  "next_operation": "Complete remaining 54 historical groups; preserve source lead; final capsule and independent Stage 2 verification. Stage 3A-0 not authorized."
+}
