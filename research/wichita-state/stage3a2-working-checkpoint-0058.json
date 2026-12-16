@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0058",
+  "status": "STAGE3A2_COMPLETE_INDEPENDENT_VERIFICATION_PASS",
+  "parent_commit": "641fa7598d28de0dc1ac3581e81905f3bb8f9cdf",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "stage3a1_complete": true,
+  "stage3a2_complete": true,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 281,
+  "historical_building_review": 0,
+  "original_accepted_ledger_sha256": "79bc9637a48527d51b173ab44ec3b564b452437e8973d828882510529e6cfb9e",
+  "authoritative_ledger": "stage3a2-complete-ledger-0058.csv",
+  "authoritative_ledger_sha256": "87ea102d196e98d04f784d9440290af0015b879f7033cdadd8a6fefc37d5a87e",
+  "card_model_sha256": "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967",
+  "card_preview_sha256": "40bb81b3a500ec21871ab67bd36bab7c4f209a1278b5e9f80a73b6ee169e5b06",
+  "compatibility": {
+    "pr": 848,
+    "validated_head": "94d4b6b5f2b4c8b5ede82a5e2f6345efa41b0e53",
+    "merge_commit": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+    "candidate_rehearsal_run": 49901835202,
+    "required_ci_runs": [
+      49901835219,
+      49901835202,
+      49901835254,
+      49901835222
+    ],
+    "exact_candidate_tree_readback": "PASS"
+  },
+  "authoring": {
+    "venue_rows": 10,
+    "physical_keys": 8,
+    "approved_tenure_relationships": 6,
+    "approved_card_entries": 5,
+    "venues_sha256": "457168086eda2d17823eeec1f962759ec4b8b3441082943abb49facd61240bf1",
+    "accounting_sha256": "bee7e3184fc3fad8fd71ba32c0967c51a27f092d20ebc5f4ad8dccbf792df8b3",
+    "closeout_report_sha256": "b90e8ebc5e556224e260e92e45d8a91733b11e6350ff8b03f2d567a80199f744",
+    "mechanical_projection": "Original 0055 ledger bytes remain present; seven permanent-consumer columns added only to successor ledger, all original fields preserved. Earlier Forum and occasional sites are exact-game-only relationships. Existing registered IDs and Britt Brown locality conflict retained."
+  },
+  "verification": {
+    "status": "PASS",
+    "tool_artifact_id": 17050551076,
+    "tool_artifact_run": 49906875662,
+    "tool_artifact_sha256": "37ee7451cb2ceb4079924823e2b88d45014a90414e66d30ea30dae7f5a4f3407",
+    "permanent_component_checks": [
+      "checkpoint manifest validation",
+      "home chronology accounting",
+      "HOME projection",
+      "assignment summary refresh and consistency",
+      "authoring capsule continuity",
+      "approved deterministic preview"
+    ],
+    "independent_report_sha256": "265a28dd63e28951a37d4ecc85192f1cccd7f2e4388650c06d02a26f85e28aa5",
+    "independent_result": {
+      "all_parent_fields_preserved": true,
+      "approved_card_entries": 5,
+      "checkpoint": "0058",
+      "chronology_relationships": 6,
+      "competitive_games": 3005,
+      "independent_readback": true,
+      "manifested_members": 90,
+      "permanent_capsule_continuity_defects": 0,
+      "permanent_home_projection_defects": 0,
+      "permanent_venue_summary_errors": 0,
+      "physical_facilities": 8,
+      "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+      "regular_home_games": 1461,
+      "researched_unresolved_home_venue": 281,
+      "stage3a3_authorized": false,
+      "status": "PASS",
+      "supported_buildings": 1180,
+      "venue_rows": 10,
+      "zip_sha256": "28197f4f938d6728dc38217b544050a9f67a4c98a1209848b2b3c1a88d669d8d"
+    },
+    "boundary": "Separate fresh-process exact archive readback using permanent component tools from authenticated merged main. No standalone Stage 3A-2 CLI claimed, no Stage 3B preflight, actual deployed Preview or Production proof claimed."
+  },
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0058.zip",
+    "sha256": "28197f4f938d6728dc38217b544050a9f67a4c98a1209848b2b3c1a88d669d8d",
+    "bytes": 80957470,
+    "manifested_members": 90,
+    "file_id": "file_000000006e588212b2a9a4d53a28aa35",
+    "library_file_id": "libfile_ec11186aad748191b9894e4cbcf94053"
+  },
+  "next": {
+    "required_owner_action": "AUTHORIZE_STAGE3A3",
+    "neutral_regular_season_games": 171,
+    "modern": 66,
+    "historical": 105,
+    "first_operation": "Permanent Stage 3A-3 Tier 1 exact project-evidence reuse; no external research before Tier 1",
+    "authorization": false
+  }
+}
