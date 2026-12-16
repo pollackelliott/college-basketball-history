@@ -89,6 +89,54 @@ AUTHORITY_FIELDS = ("source_program_key", "source_game_id", *PROJECTION_FIELDS,
                     "administrative_status")
 
 
+# Exact reviewed Stage 4 package authority carried by verified Boise Freeze 0102
+# bbfc1ce99adef2bc1e6e9c629cea7fe166e0cddd, ZIP sha256
+# 58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108.
+# The frozen supplemental notes member and literal score projection are
+# authenticated independently; no new score or outcome is inferred.
+REVIEWED_PACKAGE_MARKER = "## Accepted supplemental All-History expansion"
+REVIEWED_PACKAGE_NOTES = {
+    "boise-state": (1024, "1ffad5606376e8fc5ec0d0b08ae90a95c43517a45cd899d83d1ba3d4d5f2ae80"),
+}
+REVIEWED_PACKAGE_SCORES = {
+    ("boise-state", "BOISE-EXP-S1-ORE-1949-004"): (
+        "1949-1950", "1950-01-17", "eastern-oregon", "", "34", "W",
+        "La Grande Evening Observer, Jan. 20, 1950 p.8",
+        "Two Eastern Oregon defeats at Boise this week; Tuesday Mountaineers scored only 34 points",
+        "Eastern Oregon College",
+    ),
+}
+
+
+def reviewed_package_notes_present(repo, school):
+    path = Path(repo) / "schools" / school / "notes.md"
+    return path.is_file() and REVIEWED_PACKAGE_MARKER in path.read_text(encoding="utf-8").splitlines()
+
+
+def verify_reviewed_package_notes(repo, school):
+    size, digest = REVIEWED_PACKAGE_NOTES[school]
+    raw = (Path(repo) / "schools" / school / "notes.md").read_bytes()
+    marker = ("\n" + REVIEWED_PACKAGE_MARKER + "\n\n").encode()
+    if raw.count(marker) != 1:
+        raise ValueError("reviewed partial-score package marker missing or duplicated")
+    member = raw.split(marker, 1)[1][:size]
+    if hashlib.sha256(member).hexdigest() != digest:
+        raise ValueError("reviewed partial-score package notes digest mismatch")
+
+
+def accepted_reviewed_package_source(row, school):
+    binding = REVIEWED_PACKAGE_SCORES.get((school, row.get("source_game_id")))
+    return (
+        binding is not None and row.get("source_program_key") == school
+        and tuple(row.get(k) for k in DIRECT_SOURCE_FIELDS) == binding
+        and partial(row)
+        and re.fullmatch(r"[0-9]+", row.get("team_score") or row.get("opponent_score") or "") is not None
+        and row.get("played_result") in {"W", "L"}
+        and row.get("normalization_status") == "RESEARCH_ACCEPTED"
+        and row.get("administrative_status", "") == ""
+    )
+
+
 def partial(row, fields=("team_score", "opponent_score")):
     return bool(row.get(fields[0], "").strip()) != bool(row.get(fields[1], "").strip())
 
@@ -178,6 +226,8 @@ def accepted_direct_source(row, school, index):
 
 
 def accepted_source(row, school, index):
+    if (school, row.get("source_game_id")) in REVIEWED_PACKAGE_SCORES:
+        return accepted_reviewed_package_source(row, school)
     if (school, row.get("source_game_id")) in DIRECT_SCORE_BINDINGS:
         return accepted_direct_source(row, school, index)
     key = (school, row.get("source_game_id"))
@@ -210,13 +260,18 @@ def source_score_authority(repo, school, rows):
     """
     relevant = [row for row in rows if partial(row) or
                 (school, row.get("source_game_id")) in SCORE_BINDINGS or
-                (school, row.get("source_game_id")) in DIRECT_SCORE_BINDINGS]
+                (school, row.get("source_game_id")) in DIRECT_SCORE_BINDINGS or
+                (school, row.get("source_game_id")) in REVIEWED_PACKAGE_SCORES]
     try:
+        reviewed_present = (school in REVIEWED_PACKAGE_NOTES and
+                            (bool(relevant) or reviewed_package_notes_present(repo, school)))
+        if reviewed_present:
+            verify_reviewed_package_notes(repo, school)
         direct_notes = Path(repo) / "schools" / school / "source-notes.md"
         direct_present = (school in DIRECT_EVIDENCE_BINDINGS and
                           (bool(relevant) or (direct_notes.is_file() and
                            DIRECT_EVIDENCE_HEADING in direct_notes.read_text(encoding="utf-8").splitlines())))
-        if not relevant and not direct_present:
+        if not relevant and not direct_present and not reviewed_present:
             return {}, []
         if direct_present:
             index = direct_evidence_rows(repo, school)
@@ -236,6 +291,9 @@ def source_score_authority(repo, school, rows):
     if direct_present:
         missing = set(index) - seen
         errors.extend(f"{sid}: missing registered direct partial-score source" for sid in sorted(missing))
+    if reviewed_present:
+        missing = {sid for owner, sid in REVIEWED_PACKAGE_SCORES if owner == school} - seen
+        errors.extend(f"{sid}: missing registered reviewed partial-score source" for sid in sorted(missing))
     return accepted, errors
 
 
@@ -270,7 +328,7 @@ def canonical_score_errors(repo, games, assertions):
         by_game[assertion.get("canonical_game_id")].append(assertion)
     canonical = {g.get("canonical_game_id"): g for g in games}
     approved, errors = {}, []
-    for school in sorted(set(LEDGER_BINDINGS) | set(DIRECT_EVIDENCE_BINDINGS)):
+    for school in sorted(set(LEDGER_BINDINGS) | set(DIRECT_EVIDENCE_BINDINGS) | set(REVIEWED_PACKAGE_NOTES)):
         path = Path(repo) / "schools" / school / "source-games.csv"
         if not path.is_file():
             continue
@@ -280,7 +338,7 @@ def canonical_score_errors(repo, games, assertions):
         errors.extend(issues)
         approved.update({(school, sid): row for sid, row in accepted.items()})
     supported = defaultdict(list)
-    for pair in set(SCORE_BINDINGS) | set(DIRECT_SCORE_BINDINGS):
+    for pair in set(SCORE_BINDINGS) | set(DIRECT_SCORE_BINDINGS) | set(REVIEWED_PACKAGE_SCORES):
         linked = by_source.get(pair, [])
         if not linked:
             continue  # Phase 0 is not canonical admission.
@@ -360,4 +418,17 @@ def exact_direct_partial_score_candidate_scope(paths, request, manifest, blocker
         and manifest.get("stage2_status") == "BLOCKED"
         and manifest.get("capability_census_status") == "PREFLIGHT_BLOCKED"
         and len(expected) == 2 and set(blockers) == expected | DIRECT_PARTIAL_DISPLAY_BLOCKERS
+    )
+
+
+def exact_reviewed_package_partial_score_candidate_scope(paths, request, manifest, blockers):
+    return (
+        set(paths) == DIRECT_PARTIAL_CANDIDATE_PATHS
+        and request.get("school_key") == "boise-state"
+        and request.get("request_id") == "boise-state-expansion-stage2-census-0001"
+        and request.get("target_sha") == "4ddb59d72427e10423794a887ce1cdd11f039432"
+        and request.get("expected_protected_main_sha") == "36f787cb1546a75c48ce6978c57ca9867983cfb7"
+        and manifest.get("stage2_status") == "BLOCKED"
+        and manifest.get("capability_census_status") == "PREFLIGHT_BLOCKED"
+        and set(blockers) == {"BOISE-EXP-S1-ORE-1949-004: only one score is populated or registered partial-score authority changed"}
     )

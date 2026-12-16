@@ -195,6 +195,87 @@ class DirectPartialScoreAuthorityTest(unittest.TestCase):
                             (paths, req, manifest, blockers - auth.DIRECT_PARTIAL_DISPLAY_BLOCKERS)):
             self.assertFalse(auth.exact_direct_partial_score_candidate_scope(p, q, m, bl))
 
+class ReviewedPackagePartialScoreTest(unittest.TestCase):
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(self.tmp.cleanup)
+        self.repo = Path(self.tmp.name)
+        self.school = "boise-state"
+        self.path = self.repo / "schools" / self.school
+        self.path.mkdir(parents=True)
+        member = "# boise-state research package notes\n\n## Stage 4 deterministic authoring\n\n- Stage 3B checkpoint SHA-256: 78b7bd60c3f7f9632f4bd24751745ca09150a88dfe28f34845257bdb73ab75d0\n- Research base SHA: 1c3bb7f1d3231c604c413ed75a4afc17b0388089\n- Stage 3B status: COMPLETE\n- Competitive games: 254\n- Primary-source historical results cutoff: 1969-1970\n- Required completed-season cutoff: 2025-2026\n- Coverage cutoffs are explicit Research declarations; media-guide titles and filenames are not coverage inference rules.\n- Package authoring was mechanical from durable Stage 3B state; no historical research or reinterpretation was performed by Stage 4.\n\n## Final game census\n\n- POSTSEASON: 35\n- REGULAR_SEASON: 219\n\n## Final H/A/N census\n\n- NEUTRAL: 25\n- OPPONENT_HOME: 91\n- SOURCE_PROGRAM_HOME: 79\n- UNKNOWN: 59\n\n\n## Expansion Freeze authority\n\nresearch_base_sha: 1c3bb7f1d3231c604c413ed75a4afc17b0388089\nCompetitive varsity inception: 1932-1933\nThe baseline is inherited; this Freeze certifies only the accepted supplemental Research.\n"
+        self.notes = "# Inherited notes\n\n" + auth.REVIEWED_PACKAGE_MARKER + "\n\n" + member
+        self.notes_path = self.path / "notes.md"
+        self.notes_path.write_text(self.notes, encoding="utf-8")
+        # A fixture's actual bytes are bound; exact live digest is additionally
+        # checked against the unchanged Phase 0 package in the candidate replay.
+        binding = {self.school: (len(member.encode()), hashlib.sha256(member.encode()).hexdigest())}
+        p = patch.object(auth, "REVIEWED_PACKAGE_NOTES", binding)
+        p.start()
+        self.addCleanup(p.stop)
+        self.row = dict(zip(auth.DIRECT_SOURCE_FIELDS, auth.REVIEWED_PACKAGE_SCORES[
+            (self.school, "BOISE-EXP-S1-ORE-1949-004")]),
+            source_program_key=self.school, source_game_id="BOISE-EXP-S1-ORE-1949-004",
+            normalized_opponent_name="Eastern Oregon", normalization_status="RESEARCH_ACCEPTED",
+            administrative_status="", curated_site_type="UNKNOWN")
+        with (self.path / "source-games.csv").open("w", newline="", encoding="utf-8") as f:
+            writer = csv.DictWriter(f, fieldnames=list(self.row))
+            writer.writeheader()
+            writer.writerow(self.row)
+
+    def test_exact_reviewed_package_and_public_projection(self):
+        self.assertEqual(auth.source_score_authority(self.repo, self.school, [self.row]),
+                         ({self.row["source_game_id"]: self.row}, []))
+        game = build_new_canonical(self.row, "C-1", {}, {})
+        assertion = build_assertion(self.row, "C-1", "NO_SAME_SEASON_TEAM_PAIR")
+        self.assertEqual(auth.canonical_score_errors(self.repo, [game], [assertion]), [])
+        self.assertFalse(scores_match(self.row, game))
+        for team, scores, result in ((self.school, (None, 34), "W"),
+                                     ("eastern-oregon", (34, None), "L")):
+            public = perspective_game(game, team, {self.school: "Boise State",
+                                                   "eastern-oregon": "Eastern Oregon"}, {}, {})
+            self.assertEqual((public["team_score"], public["opponent_score"]), scores)
+            self.assertFalse(public["score_known"])
+            self.assertEqual(public["result"], result)
+        for altered, linked in ((dict(game, team_a_score="35"), [assertion]),
+                                (dict(game, team_b_score=""), [assertion]),
+                                (dict(game, result_winner_team_key="eastern-oregon"), [assertion]),
+                                (game, []), (game, [assertion, assertion]),
+                                (game, [dict(assertion, raw_text="changed")])):
+            self.assertTrue(auth.canonical_score_errors(self.repo, [altered], linked))
+
+    def test_reviewed_package_fail_closed(self):
+        for field, value in (("team_score", "35"), ("opponent_score", "33"),
+                             ("opponent_score", ""), ("played_result", "L"),
+                             ("game_date", "1950-01-18"), ("season_label", "1950-1951"),
+                             ("normalized_opponent_key", "other"), ("source_opponent_label", "other"),
+                             ("raw_text", "changed"), ("source_page", "changed"),
+                             ("source_game_id", "other"), ("source_program_key", "other"),
+                             ("normalization_status", "UNRESOLVED"), ("administrative_status", "EXCLUDED")):
+            with self.subTest(field=field, value=value):
+                self.assertTrue(auth.source_score_authority(
+                    self.repo, self.school, [dict(self.row, **{field: value})])[1])
+        self.assertTrue(auth.source_score_authority(self.repo, self.school, [])[1])
+        self.assertTrue(auth.source_score_authority(self.repo, self.school, [self.row, self.row])[1])
+        for notes in (self.notes.replace("Competitive games: 254", "Competitive games: 255"),
+                      self.notes + self.notes, "# Inherited notes only\n"):
+            self.notes_path.write_text(notes, encoding="utf-8")
+            self.assertTrue(auth.source_score_authority(self.repo, self.school, [self.row])[1])
+        self.assertEqual(auth.source_score_authority(self.repo, self.school, []), ({}, []))
+
+    def test_exact_reviewed_candidate_scope(self):
+        request = {"school_key": self.school, "request_id": "boise-state-expansion-stage2-census-0001",
+                   "target_sha": "4ddb59d72427e10423794a887ce1cdd11f039432", "expected_protected_main_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7"}
+        manifest = {"stage2_status": "BLOCKED", "capability_census_status": "PREFLIGHT_BLOCKED"}
+        blockers = {self.row["source_game_id"] + ": only one score is populated or registered partial-score authority changed"}
+        paths = auth.DIRECT_PARTIAL_CANDIDATE_PATHS
+        check = auth.exact_reviewed_package_partial_score_candidate_scope
+        self.assertTrue(check(paths, request, manifest, blockers))
+        self.assertFalse(check(paths | {"data/reference/programs.csv"}, request, manifest, blockers))
+        self.assertFalse(check(paths, dict(request, target_sha="0"*40), manifest, blockers))
+        self.assertFalse(check(paths, request, manifest, blockers | {"other blocker"}))
+
+
 class BrowserPartialScoreTest(unittest.TestCase):
     def test_actual_render_and_margin_exclusion(self):
         if not shutil.which("node"):
