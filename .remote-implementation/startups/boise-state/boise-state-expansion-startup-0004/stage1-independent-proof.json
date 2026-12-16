@@ -1,0 +1,45 @@
+{
+  "blockers": [
+    {
+      "class": "DOWNSTREAM_EXPANSION_INTEGRATION_FREEZE_AND_GUARDED_PHASE0_MISSING"
+    }
+  ],
+  "candidate_sha256": {
+    "conferences.csv": "7260551e24aa445bd872215c0119a5e2063dd7b771b7f0d5b930e2c04b660664",
+    "expansion-stage1-reconciliation.json": "f20461b386802d0b1cd6e3f4ad5f2c715f5c0b5783c8aa4408a975ddc7325718",
+    "notes.md": "87c7f7774d6d912dee974fc3d56ba4e972358342a12fc0fbd303776821e17c78",
+    "opponents.csv": "b838cc26a18dec13a8a81babae23e07d7efcd9a5c758c3ba8a09b2ececeeb11e",
+    "source-games.csv": "458d5eeda903d999c8177d9e5ba3e25de5ababd26f5d7e0bbcda3d82583bd89b",
+    "source-notes.md": "c499bf1830c7cf4deb9c60966ca30d78fdaa807b559fa6f1ea66a48821f5126a",
+    "venues.csv": "e383a19aac99ceef879a586bc2ad556b13f9cde267c47d988f7ee3efc590589a"
+  },
+  "control_authority_sha": "97cef09f370aea3387fafb152554a761c1ac5abc",
+  "freeze_zip_sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108",
+  "global_venue_counts": {
+    "GLOBAL_VENUE_IDENTITY_REVIEW_BLOCKER": 0,
+    "NEW_GLOBAL_VENUE_REGISTRATION_REQUIRED": 4,
+    "REUSE_REGISTERED_GLOBAL_VENUE": 3
+  },
+  "identity_counts": {
+    "IDENTITY_REVIEW_BLOCKER": 0,
+    "PROVISIONAL_NEW_CANONICAL": 253,
+    "REUSE_CANONICAL": 1
+  },
+  "integration_freeze_authorized": false,
+  "owner_preintegration_correction": null,
+  "protected_main_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "status": "INDEPENDENTLY_REPRODUCED_READ_ONLY_STAGE1",
+  "support_opponents": {
+    "EXTEND_INHERITED": 17,
+    "NEW_SUPPLEMENTAL": 50,
+    "REUSE_INHERITED": 0
+  },
+  "support_venues": {
+    "ADD_INHERITED_RELATIONSHIP": 0,
+    "ADD_SUPPLEMENTAL_RELATIONSHIP": 0,
+    "EXTEND_INHERITED": 1,
+    "NEW_SUPPLEMENTAL": 6,
+    "REUSE_INHERITED": 0
+  }
+}

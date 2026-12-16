@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_EXPANSION_STARTUP",
+  "startup_id": "boise-state-expansion-startup-0004",
+  "phase0_request_id": "boise-state-expansion-phase0-0004",
+  "school_key": "boise-state",
+  "expected_protected_main_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "target_branch": "data/boise-state-onboarding",
+  "target_sha": "02c0195f86203dd52678c5ef8ddfaddf4106eabc",
+  "research_freeze_sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108",
+  "expansion_research_checkpoint": {
+    "sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108",
+    "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "3f112d36569cfd1f9def4a7ad790f6fc3b312ca0",
+      "path_prefix": ".remote-implementation/inputs/boise-state-expansion-startup-0001/research-freeze.zip.b64.part",
+      "part_count": 14,
+      "sha256": "58c55042fa7fe9c891fa4c0326aa36e18c3d22b49d3940bd536aa962c29e3108"
+    }
+  },
+  "creation_provenance": {
+    "origin": "Boise State serialized expansion Implementation; independently verified venue maintenance sequence 1053, PR #846 and generic compatibility repair PR #847.",
+    "authorization": "Existing Control Center authorization directs complete refreshed Stage 1 inventory, Integration Freeze and resumed Implementation under exclusive authority. PR #847 merged at 36f787cb1546a75c48ce6978c57ca9867983cfb7 with exact verified parents/tree. Exact immutable candidate-runtime rehearsal 49802422738 passed all 16 guard regressions and reproduced Phase 0 preview preserving 1924 source games, four new venue registrations and six mappings. All 14 original transport blobs remain identical at immediate predecessor. Permanent startup reruns current-main acceptance and all required preparation before guarded Phase 0. Preserve immutable checkpoint 0102, all 254 supplemental and 1670 inherited source games, historical authority and uncertainty. Neither owner gate approved."
+  }
+}
