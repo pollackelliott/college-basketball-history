@@ -1,0 +1,183 @@
+{
+  "branch": "remote-stage2-census/boise-state-977adb996652",
+  "capability_census": {
+    "path": ".onboarding/boise-state/implementation-stage2-capability-census.json",
+    "status": "PASS",
+    "topology_group_count": 0
+  },
+  "head_sha": "977adb996652614269498a8b3f650d720417a159",
+  "integration_base_sha": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "integration_semantic_sha256": "5134ef2c1b7f8372e87651e63fe1bc8a0acca66206ecd0f21c4722db8aa310ba",
+  "next_action": "Present the single consolidated Owner Gate 1 reconciliation packet. Do not fill, seal, or apply the real owner review until explicit approval.",
+  "origin_main_sha_at_integration_freeze": "36f787cb1546a75c48ce6978c57ca9867983cfb7",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "discrepancy": 1
+    },
+    "decision_count": 1,
+    "decision_universe_sha256": "6c5b1b24f139dc3e535e1dcaf51c95a3f55a4c38239f46e3a22881b981aeca1b",
+    "discrepancies_to_add": 1,
+    "existing_game_matches": 1671,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 253,
+    "plan_path": ".onboarding/boise-state/plan.json",
+    "review_path": ".onboarding/boise-state/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "LEAVE_UNRESOLVED": 1
+    },
+    "approved_plan_hash_preview": "b475dc0eff217ef9c4c6c6dd670d07329ffb8bf140d65cd81bf4e6d9ff567107",
+    "changed_path_count": 10
+  },
+  "recommendation_map": {
+    "action_counts": {
+      "LEAVE_UNRESOLVED": 1
+    },
+    "approved_plan_hash_preview": "b475dc0eff217ef9c4c6c6dd670d07329ffb8bf140d65cd81bf4e6d9ff567107",
+    "decision_count": 1,
+    "path": "/tmp/remote-stage2-proposal-map-dob2m3kn/recommendation-map.json",
+    "sha256": "9fee2f222b3e327a22bf32a85cce8b76b5809e60779b02521a80f3e340d7e17b"
+  },
+  "research_base_sha": "1c3bb7f1d3231c604c413ed75a4afc17b0388089",
+  "schema_version": 1,
+  "school_key": "boise-state",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 46,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "lower_level_postseason_researched_nonblocking": 12,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 11,
+      "postseason_missing_location": 8,
+      "postseason_missing_venue": 12,
+      "public_gap_rows": 118,
+      "reciprocal_research_accounted_gap": 1,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 46,
+      "researched_unresolved_home_venue_rows": 46,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 1924,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 60
+    },
+    "errors": [],
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0232016",
+        "CBBG-0232017",
+        "CBBG-0232018",
+        "CBBG-0232060",
+        "CBBG-0232062",
+        "CBBG-0232065",
+        "CBBG-0232066",
+        "CBBG-0232077",
+        "CBBG-0232078",
+        "CBBG-0232088",
+        "CBBG-0232096",
+        "CBBG-0232097"
+      ],
+      "lower_level_postseason_researched_nonblocking": [
+        "CBBG-0231984",
+        "CBBG-0232024",
+        "CBBG-0232028",
+        "CBBG-0232029",
+        "CBBG-0232030",
+        "CBBG-0232031",
+        "CBBG-0232041",
+        "CBBG-0232084",
+        "CBBG-0232121",
+        "CBBG-0232145",
+        "CBBG-0232146",
+        "CBBG-0232147"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0231984"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0077324",
+        "CBBG-0103105",
+        "CBBG-0172187",
+        "CBBG-0172188",
+        "CBBG-0172457",
+        "CBBG-0172508",
+        "CBBG-0172509",
+        "CBBG-0231984",
+        "CBBG-0232029",
+        "CBBG-0232084",
+        "CBBG-0232085"
+      ],
+      "postseason_missing_location": [
+        "CBBG-0231984",
+        "CBBG-0232030",
+        "CBBG-0232031",
+        "CBBG-0232041",
+        "CBBG-0232121",
+        "CBBG-0232145",
+        "CBBG-0232146",
+        "CBBG-0232147"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0231984",
+        "CBBG-0232024",
+        "CBBG-0232028",
+        "CBBG-0232029",
+        "CBBG-0232030",
+        "CBBG-0232031",
+        "CBBG-0232041",
+        "CBBG-0232084",
+        "CBBG-0232121",
+        "CBBG-0232145",
+        "CBBG-0232146",
+        "CBBG-0232147"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0171900"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0232016",
+        "CBBG-0232017",
+        "CBBG-0232018",
+        "CBBG-0232060",
+        "CBBG-0232062",
+        "CBBG-0232065",
+        "CBBG-0232066",
+        "CBBG-0232077",
+        "CBBG-0232078",
+        "CBBG-0232088",
+        "CBBG-0232096",
+        "CBBG-0232097"
+      ],
+      "unknown_site_type": [
+        "CBBG-0171900",
+        "CBBG-0232024",
+        "CBBG-0232030",
+        "CBBG-0232031",
+        "CBBG-0232036",
+        "CBBG-0232037",
+        "CBBG-0232041",
+        "CBBG-0232048",
+        "CBBG-0232049",
+        "CBBG-0232050",
+        "CBBG-0232051",
+        "CBBG-0232052"
+      ]
+    },
+    "path": ".onboarding/boise-state/last-rehearsal-site-gate.json",
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "OWNER_GATE_1_READY"
+}

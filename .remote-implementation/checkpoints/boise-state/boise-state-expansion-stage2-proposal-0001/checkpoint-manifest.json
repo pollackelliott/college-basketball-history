@@ -1,0 +1,264 @@
+{
+  "action_counts": {
+    "LEAVE_UNRESOLVED": 1
+  },
+  "approved_plan_hash_preview": "b475dc0eff217ef9c4c6c6dd670d07329ffb8bf140d65cd81bf4e6d9ff567107",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "66fcdcc722e1594cf4255b81998e7cff9b6875e482792469a120d8866d1572af",
+    "implementation-stage2-status.json": "a4c6a0ad43498bde6533441142c6ee7c872426adf4182893ac16163e4c50d619",
+    "last-rehearsal-site-gate.json": "f773cbfae958a90778ae607a4377d8cbc7296f78768a87a0f7b3869f2bf9a68f",
+    "plan.json": "b8c8ed7b4cf00ad14728aadfdb7842f3f0cbd447236c4c64110654e2a17e43d6",
+    "review.csv": "0f938e9b0840d81f7eb31f1ec560ec3bd1db30451b08420e9dac12b3f5205fcc",
+    "review.md": "31e0cb2f0b1a1304bafa322c5c6487aeca7c635deb39a19c79204e5544fbf457"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "66fcdcc722e1594cf4255b81998e7cff9b6875e482792469a120d8866d1572af",
+    "implementation-stage2-status.json": "36c680fe2a7261c40dd9337e7568e8f4747db4f70badbb80711428e69dbc1d7d",
+    "last-rehearsal-site-gate.json": "f773cbfae958a90778ae607a4377d8cbc7296f78768a87a0f7b3869f2bf9a68f",
+    "plan.json": "4ae8c6ff3bfde2d7685aaa9b10b1e2e3767d0aa78a071ef345b02802412aa01d",
+    "review.csv": "0f938e9b0840d81f7eb31f1ec560ec3bd1db30451b08420e9dac12b3f5205fcc",
+    "review.md": "9a0f63a40ab3ae2c4aef0540efdc2059c13e7dc13c6fbf3ba0be257302930ffd"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "PASS",
+  "capability_topology_groups": [],
+  "changed_path_count": 10,
+  "command_exit_code": 0,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "6c5b1b24f139dc3e535e1dcaf51c95a3f55a4c38239f46e3a22881b981aeca1b",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "6c5b1b24f139dc3e535e1dcaf51c95a3f55a4c38239f46e3a22881b981aeca1b",
+    "runtime_decision_universe_sha256": "6c5b1b24f139dc3e535e1dcaf51c95a3f55a4c38239f46e3a22881b981aeca1b",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "6c5b1b24f139dc3e535e1dcaf51c95a3f55a4c38239f46e3a22881b981aeca1b",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "c2404767d6ba68f62a55b5139fccaf19c92746ebfda9b46814a84a1f3a984d47",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "boise-state",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "discrepancy": 1
+    },
+    "decision_count": 1,
+    "decision_universe_sha256": "6c5b1b24f139dc3e535e1dcaf51c95a3f55a4c38239f46e3a22881b981aeca1b",
+    "discrepancies_to_add": 1,
+    "existing_game_matches": 1671,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 253,
+    "plan_path": ".onboarding/boise-state/plan.json",
+    "review_path": ".onboarding/boise-state/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "LEAVE_UNRESOLVED": 1
+    },
+    "approved_plan_hash_preview": "b475dc0eff217ef9c4c6c6dd670d07329ffb8bf140d65cd81bf4e6d9ff567107",
+    "changed_path_count": 10
+  },
+  "protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "recommendation_map": {
+    "action_counts": {
+      "LEAVE_UNRESOLVED": 1
+    },
+    "approved_plan_hash_preview": "b475dc0eff217ef9c4c6c6dd670d07329ffb8bf140d65cd81bf4e6d9ff567107",
+    "decision_count": 1,
+    "path": "/tmp/remote-stage2-proposal-map-dob2m3kn/recommendation-map.json",
+    "sha256": "9fee2f222b3e327a22bf32a85cce8b76b5809e60779b02521a80f3e340d7e17b"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/boise-state/boise-state-expansion-stage2-proposal-0001/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/payloads/boise-state/boise-state-expansion-stage2-proposal-0001/recommendation-map.json",
+  "recommendation_map_sha256": "9fee2f222b3e327a22bf32a85cce8b76b5809e60779b02521a80f3e340d7e17b",
+  "request_id": "boise-state-expansion-stage2-proposal-0001",
+  "request_sha256": "5426f31e8e1575265b8fbfb47f05d19ec0e7ce2ebfe435f46a0e15000d38167f",
+  "runtime_commit_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "runtime_decision_universe_sha256": "6c5b1b24f139dc3e535e1dcaf51c95a3f55a4c38239f46e3a22881b981aeca1b",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "723bb5fabbece92d7123477c5be9a551490f2aa694ecbd595adbd97e8d9d1847",
+    "tools/onboarding_hardening.py": "a886fc47412f719fd2ac5fb99ed91691891a36b4210316426888dc940436289d",
+    "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "boise-state",
+  "semantic_snapshot_sha256": "5134ef2c1b7f8372e87651e63fe1bc8a0acca66206ecd0f21c4722db8aa310ba",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 46,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "lower_level_postseason_researched_nonblocking": 12,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 11,
+      "postseason_missing_location": 8,
+      "postseason_missing_venue": 12,
+      "public_gap_rows": 118,
+      "reciprocal_research_accounted_gap": 1,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 46,
+      "researched_unresolved_home_venue_rows": 46,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 1924,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 60
+    },
+    "errors": [],
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0232016",
+        "CBBG-0232017",
+        "CBBG-0232018",
+        "CBBG-0232060",
+        "CBBG-0232062",
+        "CBBG-0232065",
+        "CBBG-0232066",
+        "CBBG-0232077",
+        "CBBG-0232078",
+        "CBBG-0232088",
+        "CBBG-0232096",
+        "CBBG-0232097"
+      ],
+      "lower_level_postseason_researched_nonblocking": [
+        "CBBG-0231984",
+        "CBBG-0232024",
+        "CBBG-0232028",
+        "CBBG-0232029",
+        "CBBG-0232030",
+        "CBBG-0232031",
+        "CBBG-0232041",
+        "CBBG-0232084",
+        "CBBG-0232121",
+        "CBBG-0232145",
+        "CBBG-0232146",
+        "CBBG-0232147"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0231984"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0077324",
+        "CBBG-0103105",
+        "CBBG-0172187",
+        "CBBG-0172188",
+        "CBBG-0172457",
+        "CBBG-0172508",
+        "CBBG-0172509",
+        "CBBG-0231984",
+        "CBBG-0232029",
+        "CBBG-0232084",
+        "CBBG-0232085"
+      ],
+      "postseason_missing_location": [
+        "CBBG-0231984",
+        "CBBG-0232030",
+        "CBBG-0232031",
+        "CBBG-0232041",
+        "CBBG-0232121",
+        "CBBG-0232145",
+        "CBBG-0232146",
+        "CBBG-0232147"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0231984",
+        "CBBG-0232024",
+        "CBBG-0232028",
+        "CBBG-0232029",
+        "CBBG-0232030",
+        "CBBG-0232031",
+        "CBBG-0232041",
+        "CBBG-0232084",
+        "CBBG-0232121",
+        "CBBG-0232145",
+        "CBBG-0232146",
+        "CBBG-0232147"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0171900"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0232016",
+        "CBBG-0232017",
+        "CBBG-0232018",
+        "CBBG-0232060",
+        "CBBG-0232062",
+        "CBBG-0232065",
+        "CBBG-0232066",
+        "CBBG-0232077",
+        "CBBG-0232078",
+        "CBBG-0232088",
+        "CBBG-0232096",
+        "CBBG-0232097"
+      ],
+      "unknown_site_type": [
+        "CBBG-0171900",
+        "CBBG-0232024",
+        "CBBG-0232030",
+        "CBBG-0232031",
+        "CBBG-0232036",
+        "CBBG-0232037",
+        "CBBG-0232041",
+        "CBBG-0232048",
+        "CBBG-0232049",
+        "CBBG-0232050",
+        "CBBG-0232051",
+        "CBBG-0232052"
+      ]
+    },
+    "history_start_season": "1970-1971",
+    "school_key": "boise-state",
+    "source_site_counts": {
+      "home_missing_venue": 46,
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 119,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 11,
+      "opponent_home_source_site_location_missing": 2,
+      "opponent_home_source_venue_unpreserved": 2,
+      "postseason_missing_location": 8,
+      "postseason_missing_venue": 12,
+      "researched_gap_rows": 119,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 46,
+      "unaccounted_gap_rows": 0,
+      "unknown_site_type": 59
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 1924
+    },
+    "status": "PASS",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/boise-state/boise-state-expansion-stage2-census-0002/checkpoint-manifest.json",
+  "stage2_authority_sha256": "76a8e9cb72735af000bcca2667cff33549087eb7ef783497b5b9430a246ce731",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/boise-state-onboarding",
+  "target_sha": "977adb996652614269498a8b3f650d720417a159",
+  "target_tree_sha": "0b04db3295eaeb5a91bb4f14a675caa6ac338421",
+  "tracked_mutation_proof": {
+    "after_head_sha": "977adb996652614269498a8b3f650d720417a159",
+    "after_status": "",
+    "after_tree_sha": "0b04db3295eaeb5a91bb4f14a675caa6ac338421",
+    "before_head_sha": "977adb996652614269498a8b3f650d720417a159",
+    "before_status": "",
+    "before_tree_sha": "0b04db3295eaeb5a91bb4f14a675caa6ac338421",
+    "tracked_stage2_mutation": "NONE"
+  }
+}

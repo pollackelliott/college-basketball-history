@@ -1,0 +1,149 @@
+{
+  "counts": {
+    "home_missing_venue": 46,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "lower_level_postseason_researched_nonblocking": 12,
+    "neutral_missing_location": 1,
+    "neutral_missing_venue": 11,
+    "postseason_missing_location": 8,
+    "postseason_missing_venue": 12,
+    "public_gap_rows": 118,
+    "reciprocal_research_accounted_gap": 1,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 46,
+    "researched_unresolved_home_venue_rows": 46,
+    "strict_home_gap_rows": 0,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 1924,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0,
+    "unknown_site_type": 60
+  },
+  "errors": [],
+  "examples": {
+    "home_missing_venue": [
+      "CBBG-0232016",
+      "CBBG-0232017",
+      "CBBG-0232018",
+      "CBBG-0232060",
+      "CBBG-0232062",
+      "CBBG-0232065",
+      "CBBG-0232066",
+      "CBBG-0232077",
+      "CBBG-0232078",
+      "CBBG-0232088",
+      "CBBG-0232096",
+      "CBBG-0232097"
+    ],
+    "lower_level_postseason_researched_nonblocking": [
+      "CBBG-0231984",
+      "CBBG-0232024",
+      "CBBG-0232028",
+      "CBBG-0232029",
+      "CBBG-0232030",
+      "CBBG-0232031",
+      "CBBG-0232041",
+      "CBBG-0232084",
+      "CBBG-0232121",
+      "CBBG-0232145",
+      "CBBG-0232146",
+      "CBBG-0232147"
+    ],
+    "neutral_missing_location": [
+      "CBBG-0231984"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0077324",
+      "CBBG-0103105",
+      "CBBG-0172187",
+      "CBBG-0172188",
+      "CBBG-0172457",
+      "CBBG-0172508",
+      "CBBG-0172509",
+      "CBBG-0231984",
+      "CBBG-0232029",
+      "CBBG-0232084",
+      "CBBG-0232085"
+    ],
+    "postseason_missing_location": [
+      "CBBG-0231984",
+      "CBBG-0232030",
+      "CBBG-0232031",
+      "CBBG-0232041",
+      "CBBG-0232121",
+      "CBBG-0232145",
+      "CBBG-0232146",
+      "CBBG-0232147"
+    ],
+    "postseason_missing_venue": [
+      "CBBG-0231984",
+      "CBBG-0232024",
+      "CBBG-0232028",
+      "CBBG-0232029",
+      "CBBG-0232030",
+      "CBBG-0232031",
+      "CBBG-0232041",
+      "CBBG-0232084",
+      "CBBG-0232121",
+      "CBBG-0232145",
+      "CBBG-0232146",
+      "CBBG-0232147"
+    ],
+    "reciprocal_research_accounted_gap": [
+      "CBBG-0171900"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0232016",
+      "CBBG-0232017",
+      "CBBG-0232018",
+      "CBBG-0232060",
+      "CBBG-0232062",
+      "CBBG-0232065",
+      "CBBG-0232066",
+      "CBBG-0232077",
+      "CBBG-0232078",
+      "CBBG-0232088",
+      "CBBG-0232096",
+      "CBBG-0232097"
+    ],
+    "unknown_site_type": [
+      "CBBG-0171900",
+      "CBBG-0232024",
+      "CBBG-0232030",
+      "CBBG-0232031",
+      "CBBG-0232036",
+      "CBBG-0232037",
+      "CBBG-0232041",
+      "CBBG-0232048",
+      "CBBG-0232049",
+      "CBBG-0232050",
+      "CBBG-0232051",
+      "CBBG-0232052"
+    ]
+  },
+  "history_start_season": "1970-1971",
+  "school_key": "boise-state",
+  "source_site_counts": {
+    "home_missing_venue": 46,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 119,
+    "neutral_missing_location": 1,
+    "neutral_missing_venue": 11,
+    "opponent_home_source_site_location_missing": 2,
+    "opponent_home_source_venue_unpreserved": 2,
+    "postseason_missing_location": 8,
+    "postseason_missing_venue": 12,
+    "researched_gap_rows": 119,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 46,
+    "unaccounted_gap_rows": 0,
+    "unknown_site_type": 59
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 1924
+  },
+  "status": "PASS",
+  "warnings": []
+}
