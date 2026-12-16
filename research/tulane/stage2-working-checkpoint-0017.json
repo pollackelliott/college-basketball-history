@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE2",
+  "checkpoint_sequence": 17,
+  "stage2_complete": false,
+  "stage1_complete": true,
+  "status": "MILITARY_AND_CLUB_IDENTITY_TRANCHE_SERIALIZED",
+  "parent_checkpoint_commit": "7796a829af8c64f737bb460c88407450cca43e51",
+  "observed_protected_main_sha": "ac351dce3e3dbd58fbd166cc8e05cbae025572ff",
+  "identified_games": 2729,
+  "unidentified_games_not_added": 3,
+  "candidate_games": 2609,
+  "candidate_groups": 330,
+  "remaining_groups": 53,
+  "remaining_games": 120,
+  "distinct_candidate_keys": 291,
+  "new_supported_groups": 25,
+  "new_mapped_games": 69,
+  "site_candidates": {
+    "AWAY": 1059,
+    "HOME": 77,
+    "NEUTRAL": 3,
+    "UNKNOWN": 1590
+  },
+  "artifact": {
+    "filename": "tulane-stage2-checkpoint-0017.zip",
+    "sha256": "c4be6317840a10204e31db9a8ce6ad760c88f368c59564249026a4080983d495",
+    "bytes": 22091192,
+    "manifest_sha256": "656879df5e7f7958b8ceeeec539b26e95085a6cb04230de1a7d08daa94289fc4",
+    "ledger_sha256": "6beafe18bc3995bd13e443540aa33f110524c33a310bb2d47eb02b6981781d65",
+    "manifest_members": 16,
+    "library_file_id": "libfile_a4300a9508f88191a1976a090b0dcac6",
+    "library_backing_file_id": "file_00000000028482129544eb53df6b49a4",
+    "verification": "PASS exact parent and all member hashes; unchanged fields outside candidate key/state; 2729 unique IDs; Library independently materialized and cmp byte-identical."
+  },
+  "material_findings": [
+    "25 named military/club groups, 69 games provisionally mapped from target literal evidence and applicable published precedents. Possible Algiers Navy/Naval Station, Gulfport Field/Army Air Base, and Houma Navy/Air Base equivalences remain unproven; retain distinctions. Do not merge N.O.A.C later-era group without review.",
+    "Main advanced through six venue-maintenance-related paths only; no opponent registry or policy changes."
+  ],
+  "limitations": [
+    "Candidate mappings not final acceptance. No unit/location inference, cross-era forced merging, or shared registry mutation. Direct repository binary transport unavailable; verified Library fallback.",
+    "No site changes. Prior Dillard contradiction remains queued."
+  ],
+  "next_bounded_operation": "Resolve remaining 53 identity groups in bounded tranches, validate earlier candidates including possible equivalences, complete Stage 2 accounting and independent closeout. No Stage 3 without authorization."
+}
