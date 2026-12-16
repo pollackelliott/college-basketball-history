@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 52,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "60ddde2a9387f2943542c83b17edf17c038e6781",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1374,
+    "home_venue_assigned": 1157,
+    "terminal_researched_unresolved_home_venue": 196,
+    "active_home_remaining": 21,
+    "new_venue_assignments": 37,
+    "venue_counts": {
+      "devlin_fieldhouse": 1102,
+      "caesars_superdome": 29,
+      "smoothie_king_center": 22,
+      "tulane_original_gymnasium": 4
+    },
+    "non_site_discrepancies_total": 17
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0052.zip",
+    "sha256": "631416f7cdf52b74ca50549fedad88e1c2f3d6062600e75433b86e4eb5726d25",
+    "bytes": 65249283,
+    "manifest_sha256": "b41ff7ed1fbcb0bdba4d1b48061a9b2c6fc7a8a37e3f5f096c46d9eeea820b30",
+    "ledger_sha256": "5adfb3af62ae9627fc99e980d01b0ccecd525eb96b5ca7a2ef2d236c29ffc99c",
+    "manifest_members": 101,
+    "library_file_id": "libfile_f8edc9f2ec8c8191a2135d3835304de2",
+    "library_backing_file_id": "file_00000000de48821289127fdca788ec86"
+  },
+  "verification": "PASS independently materialized Library ZIP exact digest, CRCs, all 101 manifest hashes and sizes, 2730 unique IDs and exact HOME/terminal/active queues. Parent/child comparison verified exactly 37 venue-only changes and 93 unchanged predecessor members.",
+  "limitations": [
+    "Visually inspected 2014–15 institutional guide printed p65 complete 76-row HOME cohort 1975–76 through 1980–81: 26 established Dome rows explicitly marked, ten campus rows unmarked, 37 ordinary unmarked rows assigned to campus under corroborated institutional default, three numbered Sugar Bowl rows excluded. Editions may share historical source lineage; no arithmetic-only allocation or individual box-score proof. Previous Memphis advance-schedule discrepancy remains preserved.",
+    "Visually inspected February 1976 Xavier Herald documents City Series move to neutral courts; three pre-Dome 1975 City Series HOME cases retained for host-role adjudication, exact venue not established by that article. Virginia official box score confirms Jan 27 1977 date (erroneous extraction Jan 23 rejected), no building supplied. Virginia Tech 1959 Sugar Bowl arena conflicts with Tulane's Loyola Field House description; retained. Wagner 1992 online schedule incomplete; no assignment.",
+    "21 active event/host-role exceptions; final exact relationship model and owner card approval outstanding. No main mutation or Stage 3A-3."
+  ],
+  "next_bounded_operation": "Resolve remaining 21 event/host-role exceptions; consolidate supported exact chronology and owner-facing card and material historical decisions. Existing Stage 3A-2 authority persists."
+}
