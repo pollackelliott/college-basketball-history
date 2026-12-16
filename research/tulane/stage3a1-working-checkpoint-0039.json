@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 39,
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "parent_checkpoint_commit": "d38031531c48defb9e9432e9dbf8fd4d47704adb",
+  "observed_protected_main_sha": "a6067612055de89be007bb9ac1fafd6f0d0cf135",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1260,
+      "OPPONENT_HOME": 1064,
+      "NEUTRAL": 153,
+      "UNKNOWN": 125
+    },
+    "new_resolutions": 0,
+    "cumulative_stage3a1_resolutions": 101,
+    "active_residual": 83,
+    "terminal_researched_unresolved": 42,
+    "new_non_site_discrepancies": 0,
+    "non_site_discrepancies_total": 15
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0039.zip",
+    "sha256": "6abd3d7e7c9889c25e3a07fdd53d83b27c4ed44374066e3b4145bbf68c8249eb",
+    "bytes": 64765734,
+    "manifest_sha256": "bd3b72327ac42458993f470e4661ded215610c6f5e79ba5682659b0656df8044",
+    "ledger_sha256": "6364869d0f78e0b85996624a180cb84198899807dea9ba8f6d97a21557452a01",
+    "manifest_members": 54,
+    "library_file_id": "libfile_1a8e1e8176d48191921d51f9a0e27be3",
+    "library_backing_file_id": "file_00000000f3fc821286b6a6e7ee756418"
+  },
+  "verification": "PASS exact parent and 51 manifest members; exactly 25 site-research-status/basis-only deltas, zero H/A/N changes; all 2730 IDs and unchanged evidence preserved. Independently materialized Library ZIP exact digest and all 54 manifested member hashes, counts and queues verified.",
+  "limitations": [
+    "25 early New Orleans club games 1906–1932 terminal RESEARCHED_UNRESOLVED under population-level convergence; contemporary AAU guide provides league structure and standings but no individual game sites. PDF screenshot transport failed; extracted text available. Newspaper/yearbook issue contents not inspected due to previously documented viewer limits.",
+    "Two specific wartime newspaper schedule notices located; full articles subscription gated. Index summaries alone not accepted as actual game site proof. Camp Plauche December 8, 1945 remains active.",
+    "No new H/A/N or historical-field changes; no protected-main mutation."
+  ],
+  "next_bounded_operation": "Continue 83 active historical cases; assess specific wartime schedule leads and remaining collegiate/tournament source families, then close Stage 3A-1 under permanent contract."
+}
