@@ -1,0 +1,25 @@
+{
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "data/reconciliation/venue-identity-maintenance/boise-state-puget-sound-fieldhouse.json",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/nevada/venues.csv",
+    "site/data/teams/nevada.json"
+  ],
+  "exact_replay_tree": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_VENUE_IDENTITY_MAINTENANCE_VERIFICATION",
+  "plan_sha256": "b2ac4fd43af22c0d34ee9671ede9183d5ec0091376796a7ca0f1d129d6971c48",
+  "protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "remote_venue_maintenance_equivalence": "PASS",
+  "repository_spec_sha256": "5b3efd660c248d913a784aca9a23c711fc677da03c5db4bed362bd2a31bb867a",
+  "repository_validation": "PASS",
+  "request_id": "boise-state-venue-maintenance-0001",
+  "schema_version": 1,
+  "school_key": "boise-state",
+  "site_data_freshness": "PASS",
+  "target_branch": "maintenance/boise-state-puget-sound-fieldhouse",
+  "target_predecessor_sha": null,
+  "target_sha": "e313d00024af47f327e8eb39dbeb38360e2667e5",
+  "target_tree_sha": "69a9ddcf70285b10e0cda3662a1945858225004c"
+}
