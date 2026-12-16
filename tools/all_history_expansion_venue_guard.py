@@ -258,7 +258,21 @@ def census(
                 continue
             matching_labels=sorted(n for n in labels
                                    if vid in alias_by_name.get(n,set()))
-            if not same_key_id and _independently_disjoint_alias_match(
+            # A newly supported venue can already have an exact current key
+            # and locality after shared-reference consolidation, without a
+            # frozen numeric ID. Independently documented, geographically
+            # disjoint cross-jurisdiction homonyms do not compete with that
+            # exact physical identity. Keep same-jurisdiction, missing-evidence,
+            # mismatched-name and conflicting-ID cases fail-closed.
+            documented_exact_key_reuse = (
+                bool(same_key_id)
+                and not local.get("venue_id", "").strip()
+                and _locality(expected_key_rows[0]) == _locality(local)
+                and normalize_name(expected_key_rows[0].get("display_name", ""))
+                == normalize_name(local.get("canonical_name", ""))
+                and _locality(local)[1] != _locality(row)[1]
+            )
+            if (not same_key_id or documented_exact_key_reuse) and _independently_disjoint_alias_match(
                 local, row, matching_labels
             ):
                 # A remote generic name is not physical identity evidence.
