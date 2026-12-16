@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 20,
+  "stage": "STAGE_2",
+  "status": "COMPLETE",
+  "stage2_complete": true,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "83d1e440a210cfac01e6dd9339a5be31ced99b27",
+  "parent_checkpoint_sha256": "170004f48a1339c3ff8facb49f0a955ae33419412cf8e0500fb1946b08e7759b",
+  "artifact": {
+    "filename": "memphis-stage2-complete-0020.zip",
+    "size": 11745203,
+    "sha256": "ab72f78d31e8686632d1f3a33667e6d8629561ae295b217815892f74a8802f83",
+    "manifest_sha256": "886033c478dfcbd12809898e232f32bfe70130774381dd5f7a2d961d5e763523",
+    "ledger_sha256": "d5b16b2883c574436891d7d8350cc4532b2860a8a3c6b6e72f998512f4c18def",
+    "map_sha256": "e80055a1bb2e76adbaf7006c196f3bbc2173a4e24bd8a054296d83944eb15623",
+    "verification_sha256": "aca428f7c69ebfce7d161efc3e006d87a908c4582b8b571163c24700ae731710",
+    "manifested_members": 128,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "games": 2773,
+    "resolved_games": 2773,
+    "remaining_games": 0,
+    "literal_labels": 853,
+    "authoring_rows": 854,
+    "accepted_current_d1_keys": 254,
+    "accepted_non_d1_keys": 118,
+    "pre_top_level": 580,
+    "top_level": 2193,
+    "site_counts": {
+      "UNKNOWN": 1641,
+      "AWAY": 983,
+      "HOME": 138,
+      "NEUTRAL": 11
+    }
+  },
+  "verification": {
+    "result": "PASS_INDEPENDENT_LOCAL_READ_ONLY_REPLAY",
+    "stage1_retained_field_differences": 0,
+    "excluded_ids": [
+      "MEMPHIS-1940-41-014"
+    ],
+    "prior_accepted_mapping_changes": 0,
+    "all_game_to_authoring_counts_and_season_ranges_equal": true,
+    "scope_member_preserved": true
+  },
+  "limitations": "Independent local read-only replay, not remote CI or renewed historical source audit. Qualified identities and uninspected Union/Celtics sources preserved.",
+  "next_operation": "Await owner authorization for Stage 3A-0, then invoke permanent command first."
+}
