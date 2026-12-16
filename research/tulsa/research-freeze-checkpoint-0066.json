@@ -1,0 +1,74 @@
+{
+  "checkpoint": "0066",
+  "school_key": "tulsa",
+  "stage": "STAGE_7",
+  "status": "RESEARCH_FROZEN",
+  "research_frozen": true,
+  "owner_authorization": "Approved. Proceed",
+  "parent_commit": "e96be076f857765e7cac7b2d4a7c00befadaa3d7",
+  "protected_main": "32ae38855201d27c9449f7d3d5241dd99084ccc7",
+  "research_base": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "stage6_checkpoint_sha256": "b81e005829e884ef272d738cec14a4e6de75d9250f9f097cd70c2176c0fda633",
+  "artifact": {
+    "filename": "tulsa-RESEARCH_FROZEN.zip",
+    "sha256": "7e2206e34f81491788ee529b11638ab20feb76945ddf637a41a5bc538dbad8ca",
+    "size": 160819,
+    "members": {
+      "conferences.csv": "9ad58afcf3bcd4f308be1f62518f700ef564306d752033157179b1a773cbe985",
+      "notes.md": "33e9697793220065a7d99ec0266cc375aaa8b335735039df4b4858f26c8ee913",
+      "opponents.csv": "713b54196b0d002f90d60f0b08f2fdd21c7b6a44fa28faa04647a3d308f1dedb",
+      "source-games.csv": "b48c5782cbc3db8a9a24ee94ed106c1e364578552568460f1842e026f044c807",
+      "source-notes.md": "c86bb8db12b95d80e74e14b691c2ecc33dfa84a53bef4d46cc3a58f1f151b43b",
+      "venues.csv": "7d1457a829efedd9efe75746477f83a311d1cf39b81171738c80c4b3ade26681"
+    }
+  },
+  "status_card_sha256": "f175bc47d1112de37e05ccc0d111733e451e78a467eee5315a1e4eae80d3643b",
+  "games": 2832,
+  "postseason_games": 160,
+  "scope": "INCEPTION+",
+  "inception": "1907-1908",
+  "cutoff": "2025-2026",
+  "acceptance": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "report_sha256": "6b55d212a3566a92218ff627c0db3ee1e8b704cebd8eabdf39c1c237f0d93bbe",
+    "runtime_artifact": 16956544467,
+    "runtime_sha256": "9f6fec5d6c94c36dd9bb7b4c2be1b15e72c60b842723e81e83948b7c2569973d",
+    "manifest_members": 168,
+    "independent_replay": "PASS_BYTE_IDENTICAL"
+  },
+  "self_challenge": "PASS",
+  "owner_scan": {
+    "commit": "278d380d17cc1b528d5b5e17090d6bf413324f30",
+    "approved": true,
+    "identities": 79,
+    "games": 476,
+    "sha256": "02589702ddf41dbc54fb86e1c4c1c89af18d6d4c03a44cc8e92ea1a341915269"
+  },
+  "home_arena_approval": {
+    "commit": "698bd2ab8e8ddac80c5e705b783ce01c4c7e6e53",
+    "model_sha256": "092030ab3cd8a5fd8ec8abd4be5c44380dcc03730fa56df1d1cff7906ea05d2b",
+    "preview_sha256": "72cd9f04f9f437fb0b99fac7110ee652ea5222daa48318a3b4c4d8759060cf9d"
+  },
+  "residuals": {
+    "home_buildings": 2,
+    "unknown_han": 6,
+    "exact_dates": 8,
+    "historical_neutral_buildings": 101,
+    "modern_neutral_buildings": 5,
+    "unaccounted_site_gaps": 0,
+    "postseason_building_gaps": 0
+  },
+  "physical_identity": {
+    "keys": 97,
+    "definite_reuses": 86,
+    "new_candidates": 11,
+    "ambiguous": 0
+  },
+  "current_main_rebase_required_before_tracked_phase0": true,
+  "implementation_started": false,
+  "protected_main_mutation": false,
+  "artifact_transport": "Exact Stage 6 six-file package bytes preserved; freeze ZIP and status card delivered as conversation attachments. Git receipt binds hashes; no claim ZIP bytes stored in Git.",
+  "limitations": "Preserves all documented source-accounting uncertainty and unresolved historical fields; Nutter Center locality representation deferred. No new archive research or historical mutation."
+}
