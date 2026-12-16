@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE1",
+  "checkpoint_sequence": 12,
+  "stage1_complete": true,
+  "status": "COMPLETE",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "parent_checkpoint_commit": "c9b43a48300fe277a2e92b0e61e99454b07d4167",
+  "observed_protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "repair": {
+    "pr": 843,
+    "head": "fe2997da37bea11fd19ccb56d7f0d1a9811a0605",
+    "merge_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+    "parents": [
+      "32ae38855201d27c9449f7d3d5241dd99084ccc7",
+      "fe2997da37bea11fd19ccb56d7f0d1a9811a0605"
+    ],
+    "tree": "d124f2235496f5f992fbf78377d7866ab16f2780",
+    "tool_blob": "a6f7211a9735ed0f0c1cddc3c90c40557ba2f822",
+    "independent_merge_verification": "PASS exact parents/tree/two-file diff",
+    "required_ci": [
+      {
+        "id": 49709651024,
+        "conclusion": "success"
+      },
+      {
+        "id": 49709651026,
+        "conclusion": "success"
+      }
+    ]
+  },
+  "accepted_games": 2729,
+  "identified_games": 2729,
+  "identified_wins": 1327,
+  "identified_losses": 1402,
+  "source_reported_games": 2732,
+  "terminal_coverage_gap_class": "SOURCE_ACKNOWLEDGED_UNIDENTIFIED_GAME_GAP",
+  "terminal_coverage_gap_seasons": 1,
+  "unidentified_games_not_added": 3,
+  "game_rows_added_for_missing_games": 0,
+  "anonymous_canonical_game_ids": 0,
+  "blocking_residuals": 0,
+  "nonblocking_score_conflicts": 2,
+  "archive_inspection_certified": false,
+  "archival_disposition": "Owner-approved bounded accessible research convergence; February 1915 Tulane Weekly / Times-Picayune lead explicitly uninspected. No assertion of archival exhaustion or invented identities/outcomes.",
+  "audited_parent_zip_sha256": "2b3886871e667e3f9413134cfcd03813ca347068330aee57323a6358f35e9bbb",
+  "complete_checkpoint_zip_sha256": "f871b7242fd969d502e1f8bf5a1af54eff93f1c958b6322f28af0461ad8e3e54",
+  "audit_report_sha256": "0f674a1fe698a6b459a7d5f00e3f0764da10d6324401fedcb149baf49b00b278",
+  "audit_status": "ELIGIBLE_FOR_SOURCE_ACKNOWLEDGED_COVERAGE_GAP",
+  "permanent_audit": {
+    "exit_code": 0,
+    "defects": [],
+    "runtime_verified_against_merged_git_blob": true,
+    "report_identical_to_candidate": true
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Separate read-only process; exact parent/manifest/member checks, unchanged ledger/census, sole terminal blocker transition, fresh replay of unchanged permanent auditor on embedded audited parent; downstream authority hashes verified. No separate counted-gap-specific repository closeout executable is present.",
+    "report_sha256": "b255e13825572b57ba40fed7dd4a616d103fce630bbe66b2f9b60c301209d7ff",
+    "manifest_members": 16,
+    "historical_rows_changed": 0,
+    "initial_verifier_census_expectation_corrected": "121 census rows include 116 played seasons and five documented dormant seasons; no archive changes."
+  },
+  "artifact": {
+    "filename": "tulane-stage1-complete-0012.zip",
+    "bytes": 1118113,
+    "sha256": "f871b7242fd969d502e1f8bf5a1af54eff93f1c958b6322f28af0461ad8e3e54",
+    "manifest_sha256": "a9f917457cb365bfd6f725a8cbf0f6a443e60747176cd001868fb300c1be9920",
+    "ledger_sha256": "1d26718bd56235587877d0d54645fb1f680784b5c05bc231aef8ce1e692bea1b",
+    "census_sha256": "dcc6022dc015b5e265ce71cba7d6cf33395f0fd58c8e652fd68a91ed5f239279",
+    "library_file_id": "libfile_e7aa21ed7b988191976e154c5e9cc25a",
+    "library_backing_file_id": "file_000000001a3c8212adc7fe54db26af98",
+    "library_roundtrip": "PASS byte-for-byte"
+  },
+  "downstream_authority": {
+    "filename": "tulane-stage1-coverage-authority-0012.zip",
+    "bytes": 1677338,
+    "sha256": "360ae1a717bdd17b0280b4d9a69f02205434a3aed95a810cb9e29d62f31cc2cf",
+    "library_file_id": "libfile_53a870d4a1048191a9640d8156760df7",
+    "library_backing_file_id": "file_0000000070288212ba53d83773b7cd00",
+    "library_roundtrip": "PASS byte-for-byte",
+    "closeout_status_sha256": "3d10006f20b8b1d5ee24397bc247fc27b69446fece2f25574966705ff588cdfb",
+    "coverage_sha256": "42fc91da5461954eb0f8470ee09118937d3f08db44a16a118b16f228e04d575a",
+    "coverage_proof_sha256": "5500796b0a5ca329171ff74ccfb294e8bc8f0b81ead36558ec03df26c9e06044",
+    "instruction": "Carry exact manifested members under the provided stage1-coverage-authority and stage4-authoring paths; preserve original parent and complete ZIP bytes."
+  },
+  "limitations": [
+    "Binary repository transport unavailable; exact verified persistent Library copies and hash-bound GitHub receipt.",
+    "Independent closeout verification is separate read-only replay and preservation check, not a distinct permanent repository closeout executable.",
+    "Two nonblocking score conflicts and uninspected archival lead preserved."
+  ],
+  "next_bounded_operation": "STOP AT STAGE 2 AUTHORIZATION. Recover both exact ZIPs and verify hashes; no Stage 2 until explicit owner Proceed."
+}
