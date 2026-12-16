@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 8,
+  "stage": "STAGE_1",
+  "status": "COMPLETE",
+  "stage1_complete": true,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "0dbcb7359b715166e33e0d123ade80bd80339111",
+  "parent_checkpoint_sha256": "83032039bc1880e81f06bce920a73747edc236f5a59ec70fb84a6f8236ced1e6",
+  "accepted_top_level_scope": "1954-55+",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "artifact": {
+    "filename": "memphis-stage1-complete-0008.zip",
+    "sha256": "86708a1ce2392fd64e14390059cb6f19079df74c57c83af51f6eac7e5b2804c4",
+    "size": 9304662,
+    "manifest_sha256": "fcfd8f17c4a3bdb1bdeeb424bf2cf6ed2f0a256a571a312157bd9f0e36b12704",
+    "verification_sha256": "2a389f2f54668785898655d60556cbaadefdadff6357b95352305dce374ef5d5",
+    "status_sha256": "2f7b03a7a73c2b4fcaed0a4aa392dccfcd320b2b8fc7ec400f9f6b70cd24431c",
+    "structured_ledger_sha256": "aa1f2fec8de15a8bb08149958bff71fcecb90bd092da6293a2b6c75263380294",
+    "manifested_members": 43,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "identified_games": 2774,
+    "pre_top_level": 581,
+    "top_level": 2193,
+    "season_positions": 106,
+    "active_seasons": 105,
+    "dormant_seasons": 1,
+    "blocking_residuals": 0,
+    "played_results": {
+      "W": 1771,
+      "L": 1002,
+      "T": 1
+    }
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Fresh local ordinary Stage 1 archive replay; separately reopened exact candidate and parent, manifest/member validation, exact ledger projection and independently grouped season census. Final sealed successor verified against candidate. Not remote CI or special-exception auditor."
+  },
+  "limitations": "2019-20 competing administrative counts retained; final Board ruling not retrieved. No inferred second vacatur. Historical date/score debts explicitly nonblocking. No dedicated ordinary Stage 1 executable identified in controlling contract; exception paths not invoked.",
+  "next_operation": "STOP — Stage 2 owner authorization required."
+}
