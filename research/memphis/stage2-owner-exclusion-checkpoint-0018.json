@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 18,
+  "stage": "STAGE_2",
+  "status": "PARTIAL_IDENTITY_RECONCILIATION_OWNER_EXCLUSION_APPLIED",
+  "stage2_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "1de93d83c87ebb98fbf7d99665bc5d3f025e0952",
+  "parent_checkpoint_sha256": "0cff0d4d60c2802446a49094253e559a769b608dcf38e29f8c2abca6be374d7f",
+  "artifact": {
+    "filename": "memphis-stage2-owner-exclusion-0018.zip",
+    "size": 11338992,
+    "sha256": "857d154cb0165af30c467d53325f9b08570363e9d4e8076b79ec84e221c7cbe5",
+    "manifest_sha256": "4fc51e160529147637ea59e63190d354d57267492e7f0054541f62ae759ded2f",
+    "ledger_sha256": "7d6da0c69d4a0f16e06eac206d45da99588baf269d07be55b376c47112c1d702",
+    "approval_sha256": "4a2949169a7caa32825430c263a2ed65f176f171dd45ade1d3e8cfd7a4cce961",
+    "queue_sha256": "6320d055de1847e953f02bc6218bd602e5d6193409c66e7d75435ffc5676d501",
+    "manifested_members": 115,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "games": 2773,
+    "resolved_games": 2768,
+    "remaining_games": 5,
+    "remaining_lexical_groups": 5,
+    "pre_top_level": 580,
+    "top_level": 2193,
+    "newly_resolved_games": 15
+  },
+  "owner_disposition": {
+    "message": "Approved. Proceed",
+    "game_id": "MEMPHIS-1940-41-014",
+    "disposition": "EXCLUDE_NONCOMPETITIVE_EXHIBITION",
+    "institutional_record": "9-8",
+    "competitive_record": "9-7"
+  },
+  "limitations": "Original source and both scores preserved; original clipping uninspected. Five residual labels and Union lead remain. No other historical or site changes.",
+  "next_operation": "Resolve five remaining labels and verify Stage 2 capsule and closeout."
+}
