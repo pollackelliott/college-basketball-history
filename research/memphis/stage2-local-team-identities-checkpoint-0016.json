@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 16,
+  "stage": "STAGE_2",
+  "status": "PARTIAL_IDENTITY_RECONCILIATION",
+  "stage2_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "943abd1a4f27ed0c7861531d76b7ab4ab65a135c",
+  "parent_checkpoint_sha256": "cde20b4c60bc5bdfce86f51aa59a5b72f5bc712313c26a46793365f40831d738",
+  "artifact": {
+    "filename": "memphis-stage2-local-team-identities-0016.zip",
+    "size": 10947481,
+    "sha256": "8444f168e1c69c88d70e3ad759d0740034ec14166ccfc50db245985fdebca5eb",
+    "manifest_sha256": "66a3d134ff610aa5904e95bdc340c6ff78f524a7a7a62076aee99a412db95afa",
+    "ledger_sha256": "a3d2a92e4f77321295079df035e89665ca046e76cbb94a94ace09f6e17b3689d",
+    "map_sha256": "cbc5d69272815bb6c6bebc09f5981533743eb7e19633e6dbdbed6f764b95bee8",
+    "queue_sha256": "e2e73a3651c3ffca46fa66e1194fe0e6e449f0c07a3b27eeefd7ebecfde848b9",
+    "evidence_sha256": "3afd94b45a404c29b1da857ee5209fee448a0f332ac8374f754a297d88e1b111",
+    "celtics_lead_sha256": "980e6510082412db2ff35c736b0e56ff5fd95ffc1b1c25066d9d937629e9f2b5",
+    "manifested_members": 99,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "games": 2774,
+    "resolved_games": 2725,
+    "remaining_games": 49,
+    "literal_labels": 854,
+    "resolved_literal_labels": 822,
+    "resolved_lexical_groups": 410,
+    "remaining_lexical_groups": 29,
+    "accepted_current_d1_keys": 254,
+    "accepted_non_d1_keys": 102,
+    "newly_resolved_groups": 25,
+    "newly_resolved_games": 45,
+    "site_counts": {
+      "UNKNOWN": 1642,
+      "AWAY": 983,
+      "HOME": 138,
+      "NEUTRAL": 11
+    }
+  },
+  "material_lead": {
+    "game_id": "MEMPHIS-1940-41-014",
+    "date": "1941-02-18",
+    "source": "https://digitalcommons.memphis.edu/speccoll-ua-ad-series2/7/",
+    "status": "MATERIAL_INCLUSION_REVIEW_REQUIRED",
+    "finding": "Archive finding aid describes comical play, a Celtics player joining Memphis and referee scoring; reports 48–43 rather than ledger 48–41. Original program/clipping inaccessible through browser. Opponent identity established; exact score and competitive inclusion must receive bounded review before Stage 2 closeout. No change to historical game or result."
+  },
+  "limitations": "Named team research-local identities preserve literal scope; exact unit/sponsor continuity not asserted. Shared key candidates preserved. UT institutional 2017 notes extracted; screenshot unavailable. Union lead preserved. No game or site changes.",
+  "next_operation": "Bounded Celtics inclusion review; finish remaining 29 identity groups; final capsule and independent Stage 2 verification. No Stage 3A-0 authority."
+}
