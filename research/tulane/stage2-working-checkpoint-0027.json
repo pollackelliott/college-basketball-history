@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 27,
+  "stage": "STAGE2",
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "status": "SOURCE_LOCAL_PROVISIONAL_SERIES_AND_PAIR_REVIEW_SERIALIZED",
+  "parent_checkpoint_commit": "0f317d90851df369d8beaf7acda75eeb647dc069",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "identified_games": 2730,
+  "unidentified_games_not_added": 3,
+  "candidate_games": 2728,
+  "unassigned_games": 2,
+  "unassigned_groups": 2,
+  "distinct_candidate_keys": 331,
+  "new_provisional_series_games": 8,
+  "source_local_series_exact_organization_unconfirmed": 5,
+  "site_candidates": {
+    "HOME": 1187,
+    "AWAY": 1079,
+    "NEUTRAL": 232,
+    "UNKNOWN": 232
+  },
+  "site_conflicts_deferred": 5,
+  "pair_review_rows": 942,
+  "artifact": {
+    "filename": "tulane-stage2-checkpoint-0027.zip",
+    "sha256": "8161f756116170c389661ca255d71b8eb4c5292637aab11352466a1b58923aee",
+    "bytes": 64492485,
+    "manifest_sha256": "cd6abef2b217d33d4caaeff2f43c190e400e4ae63465b050d602905955372492",
+    "ledger_sha256": "56a45fa1ccb427d5903ea95234bb67fcb02b7989e43fd2864f237311ef119728",
+    "manifest_members": 17,
+    "library_file_id": "libfile_38db721bc6cc8191920519e223db44c9",
+    "library_backing_file_id": "file_000000000de08212a112380d2164d1b6",
+    "verification": "PASS exact predecessor, all member hashes and sizes, all historical fields and Stage1 proof members unchanged, independently materialized Library copy cmp byte-identical."
+  },
+  "material_findings": [
+    "Five early geographic literal series (Mobile, Jefferson, St. Charles, Meridian, Bay St. Louis) match Tulane printed p110 series W/L counts and exact dated rows. Eight games receive research-local provisional series handles only; organization and equivalence uncertainty remains. No shared registration or canonical certainty.",
+    "Kentucky State 1921-02-26 and Westminster 1979-12-08 remain unassigned after prior bounded research and exact date/score search. No unsupported campus selection.",
+    "Five site contradictions moved to provisional UNKNOWN with both original assertions retained, for Stage 3A-1.",
+    "942 distinct literal/key pairs serialized for authoring review. Howard and *at Mississippi deliberately split by game key; Stage4 exact pair contract supports this, not ambiguous label-only join. Immutable base and current main registry key populations agree (365 keys); 799 candidate pairs use a registry key, 141 use nonregistry candidates, 2 unassigned."
+  ],
+  "limitations": [
+    "Series handles do not establish final opponent identity or final non-D1 classification. Full historical candidate acceptance, final display names, package-ready opponents.csv and independent Stage2 closeout outstanding. Pair census is not a final authoring table.",
+    "No protected-main mutations. No new game or score decisions. Exact binary recovery via verified Library fallback."
+  ],
+  "next_bounded_operation": "Apply proportional stopping to exact source-local series candidates and remaining two identities; resolve genuine material choices only if necessary. Finalize exact pair-based authoring authority, classification and independent closeout; stop before Stage3."
+}
