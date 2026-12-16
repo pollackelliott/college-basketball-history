@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 12,
+  "stage": "STAGE_2",
+  "status": "PARTIAL_IDENTITY_RECONCILIATION",
+  "stage2_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "5f0794a9f6aedcb1040d2194aca191f91f29e2a0",
+  "parent_checkpoint_sha256": "56b7f26db5e1b8a7969267482ca6e72f8941ffc6183531216844a1f6ec328a33",
+  "artifact": {
+    "filename": "memphis-stage2-published-identity-reuse-0012.zip",
+    "sha256": "6396e4ce158c91deebaa276a6a1772e72af789cbc1569590c9c124b8e4d1e994",
+    "size": 10192028,
+    "manifest_sha256": "a444cec18a7ae7eb1cd05381adb721d881828b1d733a1736d013c69847b788db",
+    "ledger_sha256": "09cfbaf7ea02497c6ea150df6e47b3e0e59d3c1d47e80844beb5187a430f5bce",
+    "map_sha256": "4d4d53a1a45cb58f2db863e0b42c405d2fa12dbf2bcee34bc3f6d5086b36c9c3",
+    "queue_sha256": "39b8b9be62fe2667bdc4f0e10286e39a1cdb786fc05d6bb63172b7bd798e3c43",
+    "evidence_sha256": "7e1cf761e243e6998874d4c9b6cee105a1b6deaea84b35bc8742b12c28a82d18",
+    "manifested_members": 71,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "games": 2774,
+    "resolved_games": 2415,
+    "remaining_games": 359,
+    "literal_labels": 854,
+    "resolved_literal_labels": 679,
+    "resolved_lexical_groups": 310,
+    "remaining_lexical_groups": 129,
+    "accepted_current_d1_keys": 250,
+    "accepted_non_d1_keys": 21,
+    "newly_resolved_groups": 25,
+    "newly_resolved_games": 134,
+    "site_counts": {
+      "UNKNOWN": 1642,
+      "AWAY": 983,
+      "HOME": 138,
+      "NEUTRAL": 11
+    }
+  },
+  "limitations": "Published mapping evidence recorded as exact retrieved field projections rather than whole CSV files. Bounded 25-group tranche; ambiguous early Christian Brothers rows, competing legacy keys and other groups remain queued. No game or site changes.",
+  "next_operation": "Resolve remaining current-program candidates and historical/non-D1 identity families; prepare final capsule and verify Stage 2. No Stage 3A-0 authorization."
+}
