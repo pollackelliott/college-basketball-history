@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 41,
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "parent_checkpoint_commit": "5642c2dc13ed5ed57546bdb8abeeec4609cf387e",
+  "observed_protected_main_sha": "a6067612055de89be007bb9ac1fafd6f0d0cf135",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1333,
+      "OPPONENT_HOME": 1064,
+      "NEUTRAL": 153,
+      "UNKNOWN": 52
+    },
+    "new_resolutions": 39,
+    "cumulative_stage3a1_resolutions": 174,
+    "active_residual": 19,
+    "terminal_researched_unresolved": 33,
+    "previous_terminal_unknowns_superseded": 6,
+    "new_non_site_discrepancies": 0,
+    "non_site_discrepancies_total": 15
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0041.zip",
+    "sha256": "a9aa8c8498c74cb6286940379a3846571ed59a28cbfc6b54d77006aaf3beef10",
+    "bytes": 64841000,
+    "manifest_sha256": "89ed03e941cde2897680600dc4e64b7e6da45c710b63e62d42ebadfc7f02bfa6",
+    "ledger_sha256": "1fe5672b21021759672f7e82735079db8aff7578478378ecf36ee3484afbdac0",
+    "manifest_members": 60,
+    "library_file_id": "libfile_5e87e1401438819192c8210cb740f9f3",
+    "library_backing_file_id": "file_0000000052f8821298c02c46110c2ccb"
+  },
+  "verification": "PASS independently materialized Library ZIP exact digest, 60 manifest members and CRCs verified; exact 39 site-only changes from UNKNOWN to HOME, all 2730 unique stable IDs and unchanged historical fields and unrelated evidence bytes preserved; active and terminal queues independently compared to ledger.",
+  "limitations": [
+    "Exact attached guide PDF pp28,30–33 visually inspected. Complete applicable page populations establish convention with zero established unmarked nonhome rows after excluding counterexample seasons 1936-37, 1954-55, 1972-73. Southwestern (Tenn.) parenthetical is opponent identity rather than site marker. 39 new HOME classifications including six prior terminal unknowns superseded; no arena inferred.",
+    "Earliest page 27 not used because it contains unmarked nonhome exception and early seasons with limited established home/neutral calibration. Distinct event/location-marked survivors left pending. No new external source search or claim of archival inspection.",
+    "No main mutation or venue research."
+  ],
+  "next_bounded_operation": "Continue 19 active residuals, assess early pre-1925 cohort and marked event/location exceptions; converge under permanent contract; stop at Stage3A1 boundary."
+}
