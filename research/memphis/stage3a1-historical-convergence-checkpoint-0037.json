@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 37,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "427b4c961ebaaa62fe6aa67d0d9974e1b1eee6b6",
+  "parent_checkpoint_sha256": "aabc317fc8cfee71e42b446e2facf06f5b5d9d9ed9222fc6b778e6f596ec0d7a",
+  "artifact": {
+    "filename": "memphis-stage3a1-historical-convergence-0037.zip",
+    "size": 20804028,
+    "sha256": "07fd715ecbc7910496116c0b7f1570c0cc582c92832e0bb01504b2c242eecca5",
+    "manifest_sha256": "149fddf383a31f166570430dd799c92677ef62ce27f8abec34178603652fa6e4",
+    "manifested_members": 34,
+    "ledger_sha256": "838f908bd1220cf867230a0269e40b58db05a0561ebec94eca0dfe6099237afd",
+    "unknown_queue_sha256": "fac1c9a0bcda763b60050c0117e711782c1711fc8469147261dab1ea9a691737",
+    "evidence_sha256": "fa15c54cc615d7aa529f6cc4ecc6e8d4dc213ae8195e07118576f6e1ea117e2c"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1369,
+      "OPPONENT_HOME": 988,
+      "NEUTRAL": 138,
+      "UNKNOWN": 36
+    },
+    "resolved_this_checkpoint": 12,
+    "remaining_unknown_pre_top_level": 36,
+    "residual_classes": {
+      "inaugural_archive_retrieval_limitation": 24,
+      "wartime_archive_retrieval_limitation": 3,
+      "specific_reciprocal_or_source_hold": 1,
+      "other_historical_residual": 8
+    }
+  },
+  "limitations": "Printed institutional schedule pp.170,172 exact marked/unmarked and paired fixtures, Union explicit home note, and Middle Tennessee/Delta State site corroboration despite score/date conflicts. Twelve HOME resolutions; unchanged prior accepted sites and all non-site fields. Wartime population conflict preserved. 34-member archive readback passed locally. Archive retrieval limitations remain, no stage completion or independent closeout proof claimed.",
+  "next_operation": "Converge remaining early historical and special-site cases proportionately, preserve archive limitations; permanent Stage 3A-1 closeout and independent verification."
+}
