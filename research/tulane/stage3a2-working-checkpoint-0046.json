@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 46,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "6860f5370370500487314594615fd041d6cb9056",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1374,
+    "home_venue_assigned": 1091,
+    "active_home_remaining": 283,
+    "new_venue_assignments": 24,
+    "venue_counts": {
+      "devlin_fieldhouse": 1040,
+      "caesars_superdome": 29,
+      "smoothie_king_center": 22
+    },
+    "residual_cohorts": {
+      "before_1933_arena_opening": 200,
+      "concurrent_arena_1975_82": 44,
+      "other_historical": 39
+    },
+    "non_site_discrepancies_total": 15
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0046.zip",
+    "sha256": "ad257d87d857e2beaaa655147d84ff3dd3247094fc53eaab920523a9167e3f07",
+    "bytes": 65161341,
+    "manifest_sha256": "184d2cba45b7d50621214f2ec7d5cd8b359b6a17fb1c4aed4da4e84caef1111f",
+    "ledger_sha256": "443ac5feeebdacc077e42e1006274d80ba7437d82496f066b4ed1e80ad1c637d",
+    "manifest_members": 80,
+    "library_file_id": "libfile_2b6a3758237081919776255bf6ac4149",
+    "library_backing_file_id": "file_000000002ae48212bb3b174cb8e85760"
+  },
+  "verification": "PASS independently materialized Library exact ZIP SHA256, CRCs, 80 manifested member hashes; 72 unchanged predecessor members byte-identical and archived parent status/manifest exact; 24 venue-only deltas, all 2730 unique IDs and non-venue fields unchanged; home and active queues and venue summary counts verified.",
+  "limitations": [
+    "12 ordinary 1981-82 HOME games assigned campus facility via official season-level return statement, older guide notation and exact target/opponent venue corroboration; ten further exact record-table cases, one exact opponent-history case and Cincinnati 1977 Superdome exact historical evidence. No extrapolation to earlier unmarked concurrent seasons.",
+    "Three Sugar Bowl games have specific Superdome event evidence but remain active pending bounded host-role treatment; no H/A/N change. Contemporary 1980-81 Memphis advance schedule conflicts with accepted explicit Superdome notation and is not used to overwrite it.",
+    "200 early, 44 concurrent-era and 39 other historical cases remain; Katrina relocation and final relationship authoring still pending. No protected-main mutation or Stage 3A-3 work."
+  ],
+  "next_bounded_operation": "Continue Stage 3A-2 early gym, concurrent era and historical event-site exceptions; complete exact relationship model, home accounting and card verification under existing authority."
+}
