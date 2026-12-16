@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 51,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "8de88602d73e2c1dc548e7ea8c324b79484b5622",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1374,
+    "home_venue_assigned": 1120,
+    "terminal_researched_unresolved_home_venue": 196,
+    "active_home_remaining": 58,
+    "new_venue_assignments": 21,
+    "venue_counts": {
+      "devlin_fieldhouse": 1065,
+      "caesars_superdome": 29,
+      "smoothie_king_center": 22,
+      "tulane_original_gymnasium": 4
+    },
+    "residual_cohorts": {
+      "concurrent_arena_1975_82": 40,
+      "other_historical": 18
+    },
+    "non_site_discrepancies_total": 17
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0051.zip",
+    "sha256": "bcf93d2e5704dbffb2200ad36744def389234b3fda03ea869dbaa77d2f304bb5",
+    "bytes": 65240849,
+    "manifest_sha256": "9be756d9d414996a3c06580063425ce7396eb956ec4523d383e1adca1ab5c038",
+    "ledger_sha256": "1be22c2d2de9e9241d7a4390af67eb5429e86b3a27d55c728784c4d4afcae454",
+    "manifest_members": 98,
+    "library_file_id": "libfile_c4cd8ab86de08191b9f693d8ef4c8c16",
+    "library_backing_file_id": "file_000000005f18821294a60374db92a8bf"
+  },
+  "verification": "PASS independently materialized exact Library ZIP SHA256, CRCs and all 98 manifest members, 2730 unique IDs and exact HOME/terminal/active queues. Parent/child comparison verified exactly 21 venue-only changes and 90 unchanged predecessor members.",
+  "limitations": [
+    "Contemporary 1981 Jambalaya yearbook reproduced text explicitly identifies three campus wins; image not independently inspected. Aggregate venue counts are corroboration only; not used to assign residual games.",
+    "18 ordinary pre-Dome/post-return cases supported by institutional facility chronology and visually inspected 2010–11 schedule pages plus exact primary guide; not independent exact box scores. Marked tournament and city-series cases excluded.",
+    "1989 Tennessee Tech tournament location conflict and Sugar Bowl host-role evidence recorded without site-classification changes; exact Municipal Auditorium lead preserved. 1990s institutional schedules remain incomplete/unavailable. No new non-site discrepancy.",
+    "No protected-main mutation or Stage 3A-3 work."
+  ],
+  "next_bounded_operation": "Resolve 40 concurrent-era and 18 other historical HOME exceptions; adjudicate site conflicts and finalize exact chronology/card before approval."
+}
