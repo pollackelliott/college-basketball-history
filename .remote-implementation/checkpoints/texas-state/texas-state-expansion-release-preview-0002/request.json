@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "texas-state-expansion-release-preview-0002",
+  "school_key": "texas-state",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "ec03279ae5215ee6144f5786b7019142f54bd1e0",
+  "previous_control_state_sha256": "b70365ec185b9271b50696bb97c9890a9d2321dc947e153d0102f0bb8a44bf2e",
+  "expected_protected_main_sha": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "creation_provenance": {
+    "origin": "Control 1049 independently verified refreshed readiness; existing PR 844 reopened with exact unchanged sealed head and packet body.",
+    "authorization": "Existing release preparation phase after verified compatibility repair. Verify refreshed exact-head CI and Preview only; no Gate 2, merge or Production."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": true
+  },
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "0e9b15bae374c269e728a3dbae5bd3d9485fb49b",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-release-readiness-0002/checkpoint-manifest.json",
+    "sha256": "fe94491c3c738f38383a3b948dcaa35c410b2f62f26d91d50c60350c728f91fa"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/texas-state/texas-state-expansion-release-readiness-0002/release-readiness-verification.json",
+    "sha256": "6cdf972349bebb0bf8d170de8e0aa93bdbac31e9171123c94a367413ff8b147a"
+  },
+  "approved_plan_hash": "89da4e28dbe80855c361fb1b1402b8cf98b2ff1a294ed9c230f2851c8d8f665e",
+  "release_manifest_sha256": "db3cd5b8aad919e945d84673a462ee2d5c57d2599d0cdd351a035c6a4adc10a7",
+  "pr_number": 844
+}

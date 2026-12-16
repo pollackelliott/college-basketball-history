@@ -1,0 +1,32 @@
+{
+  "approved_plan_hash": "89da4e28dbe80855c361fb1b1402b8cf98b2ff1a294ed9c230f2851c8d8f665e",
+  "checks": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_PR_PREVIEW_VERIFICATION",
+  "mergeability": "MERGEABLE",
+  "merged": false,
+  "owner_gate_2_approved": false,
+  "pr_body_sha256": "fc47324d98ef0a34614d920bd0a6a315fc62e81ee3a15ede0f6d98dca926384f",
+  "pr_created_by_runner": false,
+  "pr_number": 844,
+  "pr_url": "https://github.com/pollackelliott/college-basketball-history/pull/844",
+  "preview_deployment_id": 8584524947,
+  "preview_deployment_sha": "0e9b15bae374c269e728a3dbae5bd3d9485fb49b",
+  "preview_status": "success",
+  "preview_url": "https://college-basketball-history-bwy092bb5-elliott-pollacks-projects.vercel.app",
+  "principal_chronology_preview": {
+    "feed_sha256": "611fd4768657507b1b5456ec31ee93abec8e9549d0ea638c8b3222680cdae4f4",
+    "mode": "ACCOUNTED_PROJECTION",
+    "principal_relationship_count": 4,
+    "status": "PASS"
+  },
+  "production_proof": false,
+  "protected_main_sha": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "readiness_checkpoint_sha256": "fe94491c3c738f38383a3b948dcaa35c410b2f62f26d91d50c60350c728f91fa",
+  "readiness_request_id": "texas-state-expansion-release-readiness-0002",
+  "readiness_verification_sha256": "6cdf972349bebb0bf8d170de8e0aa93bdbac31e9171123c94a367413ff8b147a",
+  "release_manifest_sha256": "db3cd5b8aad919e945d84673a462ee2d5c57d2599d0cdd351a035c6a4adc10a7",
+  "school_key": "texas-state",
+  "status": "OWNER_GATE_2_READY",
+  "target_branch": "data/texas-state-onboarding",
+  "target_sha": "0e9b15bae374c269e728a3dbae5bd3d9485fb49b"
+}
