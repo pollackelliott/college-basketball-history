@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "boise-state-expansion-release-readiness-0002",
+  "request_id": "boise-state-expansion-release-preview-0002",
   "school_key": "boise-state",
-  "operation": "RELEASE_READINESS",
-  "previous_control_state_commit": "5b40dc511916932cce63da85e68c749a06c16077",
-  "previous_control_state_sha256": "3a6ce6d9421415b86354e0233d9ee0e334c4639e3793c693b85d9307cdb51c30",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "ba1525a0dc0395e88b337c32800fb564abd6f93d",
+  "previous_control_state_sha256": "3009eca824d7c2d639fcc4adda00772ac466b01de8adc78caa2fe68f0ff6590c",
   "expected_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
   "creation_provenance": {
-    "origin": "Fresh verified presentation refresh sequence 1065.",
-    "authorization": "Existing owner and Control Center authorized renewed release preparation after exact arena restoration; no Gate 2 or merge."
+    "origin": "Fresh verified renewed release readiness sequence 1066; existing exact PR #851 head/base/body authenticated.",
+    "authorization": "Existing owner and Control Center authorized renewed Preview verification after arena restoration; no Gate 2 or merge."
   },
   "authority": {
     "owner_gate_1": false,
@@ -25,32 +25,21 @@
     "stage2_preseal_rehearsal": false,
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": true,
-    "release_preview_verify": false,
+    "release_readiness": false,
+    "release_preview_verify": true,
     "release_presentation_refresh": false
   },
   "target_branch": "data/boise-state-onboarding",
   "target_sha": "1027d220093d1601fb7ebb38a83bf44dc45840e0",
-  "stage2_apply_successor": {
-    "path": ".remote-implementation/successors/boise-state/boise-state-expansion-stage2-apply-0001/successor-manifest.json",
-    "sha256": "07d9195febaebfe9515a575f7e04fad57b00b4ab139085d30fb679cc9cee2586"
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/boise-state/boise-state-expansion-release-readiness-0002/checkpoint-manifest.json",
+    "sha256": "285ca440d20920bd8b03751f857a778948c2eebea4309e6a62fce141dc6e64fd"
   },
-  "stage2_apply_verification": {
-    "path": ".remote-implementation/verifications/boise-state/boise-state-expansion-stage2-apply-0001/stage2-sealed-apply-verification.json",
-    "sha256": "cb5ecda20627776c8699c60c05deafc960c457136dcadc7085862e6053e23875"
-  },
-  "presentation_refresh_successor": {
-    "path": ".remote-implementation/successors/boise-state/boise-state-expansion-presentation-refresh-0001/successor-manifest.json",
-    "sha256": "2d2025889d4aed1f033a071e4c40c6405a1823d41aa5efcde8c48c773dc653c2"
-  },
-  "presentation_refresh_verification": {
-    "path": ".remote-implementation/verifications/boise-state/boise-state-expansion-presentation-refresh-0001/presentation-refresh-verification.json",
-    "sha256": "842891f951076b36e402087656e55a49182f54a264618e2f9cd23d4b84a5d072"
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/boise-state/boise-state-expansion-release-readiness-0002/release-readiness-verification.json",
+    "sha256": "ef1dbf18e9c6a95f079c2082dd4f25dc0e93f9f28cc6d5e52352fb389cb5e0dd"
   },
   "approved_plan_hash": "2bea16b2e43b16bd4196b5c6401473c89874866d2c6d8102ebd2a29f63641272",
   "release_manifest_sha256": "5ab79d89bc5741b0be1c6077703b5bd0d8ee0bf62c690048e78aca6f0eb53d5e",
-  "release_phase_continuation": {
-    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
-    "preview_request_id": "boise-state-expansion-release-preview-0002"
-  }
+  "pr_number": 851
 }
