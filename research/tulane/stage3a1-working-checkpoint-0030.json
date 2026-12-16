@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 30,
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "parent_checkpoint_commit": "5e28df76a5d5f0e14e8b772a95a8dcbe5cbef141",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1203,
+      "OPPONENT_HOME": 1059,
+      "NEUTRAL": 139,
+      "UNKNOWN": 201
+    },
+    "new_resolutions": 25,
+    "exact_reciprocal": 22,
+    "reciprocal_corroborated_score_conflict": 1,
+    "target_index": 2,
+    "prior_site_conflicts_resolved": 4,
+    "prior_site_conflicts_pending": 1,
+    "active_residual": 201,
+    "terminal_researched_unresolved": 0
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0030.zip",
+    "sha256": "6496a0cef6de8ed773e037357b17a6e50208794083abc6fa3a636acf36d806d8",
+    "bytes": 64779197,
+    "manifest_sha256": "0e5bdf52a3a22389c7550c27f48a4fcd3fc8177ef13863e1ce15c7409b5a2e28",
+    "ledger_sha256": "ca1c6f596e4cceea1965cfe8c7a124b11ee9ecd0e7c6147012d41926f5e41c4e",
+    "manifest_members": 21,
+    "library_file_id": "libfile_39543758d970819185516984b8c32b89",
+    "library_backing_file_id": "file_00000000565c82128641c2a9fb4640f9"
+  },
+  "verification": "PASS exact predecessor and all manifest members; only site_type changed on 25 previously UNKNOWN regular-season rows; full original historical fields, Stage2 site authority, Stage4 authoring capsule and Stage1 gap proof preserved; independently recovered Library bytes cmp identical.",
+  "limitations": [
+    "Published reciprocal source paths unavailable or lacked exact matches for several opponents; recorded without inference. SMU score mismatch and Dillard conflicting site remain pending. LSU 1915 reciprocal 37–19 differs from accepted 39–19; preserve both score assertions, away supported by literal notation plus reciprocal home. No venue adjudication, no protected-main mutation, no Stage3A1 completion claimed."
+  ],
+  "next_bounded_operation": "Resume systematic accepted project and target source pass for exact residual; group obvious opponent institutional families (including UNO), apply bounded convergence. Stop at Stage3A1 completion before venue research."
+}
