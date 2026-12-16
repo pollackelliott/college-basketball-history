@@ -143,13 +143,13 @@ def main(source, work, archive):
             while True:
                 active_sha = head(origin, CONTROL)
                 state = read_json(origin, active_sha, STATE)
-                if state.get("lifecycle_state") == "ACTIVE":
+                if state.get("lifecycle_state") == "READ_ONLY_ACTIVE":
                     require(state.get("active_request_id") == RID and
                             state.get("active_school_key") == "boise-state",
                             "unexpected isolated lock owner")
                     break
-                require(process.poll() is None, "runner ended before observing ACTIVE lock")
-                require(time.monotonic() < deadline, "ACTIVE observation timed out")
+                require(process.poll() is None, "runner ended before observing READ_ONLY_ACTIVE census")
+                require(time.monotonic() < deadline, "READ_ONLY_ACTIVE observation timed out")
                 time.sleep(0.1)
             overlap_start = time.time_ns()
             # A separate child interpreter executes only the original verifier.
@@ -163,9 +163,9 @@ def main(source, work, archive):
             require(rp.returncode == 0, "trusted Research replay failed")
             during_sha = head(origin, CONTROL)
             during = read_json(origin, during_sha, STATE)
-            require(during.get("lifecycle_state") == "ACTIVE" and
+            require(during.get("lifecycle_state") == "READ_ONLY_ACTIVE" and
                     during.get("active_request_id") == RID and process.poll() is None,
-                    "Research replay not contained in observed ACTIVE interval")
+                    "Research replay not contained in observed READ_ONLY_ACTIVE interval")
             require(process.wait(timeout=900) == 0, "permanent census runner failed")
         finally:
             if process.poll() is None:
