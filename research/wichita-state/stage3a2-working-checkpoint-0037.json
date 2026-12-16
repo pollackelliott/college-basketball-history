@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0037",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "de00923817dfeb0a30a1ea46ee2549d2fe75687b",
+  "parent_checkpoint_sha256": "2bd27f412cf8b99346e7d69355a914cc983be98579e225bad4c8a1be29ff28cd",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 167,
+  "historical_building_review": 114,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 5,
+  "assignment_modes": {
+    "bethany_bounded_terminal": 5
+  },
+  "ledger_sha256": "194d46cfdebda87f4cdfb8be5418bfd3564d8710bd1effaccd391cdc28476b1b",
+  "material_findings": [
+    "Four exact Bethany institutional series Wichita results and one exact 1944 schedule result lack physical venue. Archive holdings uninspected; no accessible game-specific building evidence found. PDF screenshot requested but unavailable; extracted table inspected.",
+    "Jan 28 1931 Bethany 18–16: current schedule Wichita HOME conflicts with 2017–18 series Lindsborg. Preserve original game and active hold.",
+    "Eight McPherson and seven Bethel rows remain active. Distinct digitized publication/yearbook/newspaper pathways identified; relevant volumes not inspected. Root/collection retrieval failures recorded; no repeated failed requests or claim of archive exhaustion."
+  ],
+  "verification": "Working structural PASS: exact predecessor ZIP, all 32 predecessor manifest hashes/lengths and CRC verified; 3005 unique IDs, all non-stage3a2 fields unchanged, exactly five HOME-only status/provenance deltas; successor 35 manifested hashes/lengths and CRC verified, embedded parent byte-identical. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0037.zip",
+    "sha256": "f9cc1e26e1f54770774631c4b36373b2a32b92b24b111cb4ee289dd9fd8bea0a",
+    "bytes": 69997283,
+    "manifested_members": 35,
+    "file_id": "file_00000000b7788212901a5c192ab83f6e",
+    "library_file_id": "libfile_a1cd9c4e3c008191a6be1d1e4b21f7b9"
+  },
+  "next": "Converge 114 active cases, preserving earlier holds and new Bethany conflict. Assess distinct McPherson/Bethel digital archive pathways without repeating failed collection requests. Card and independent closeout outstanding."
+}
