@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 50,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "3d2277e9b7b65f67b531686112e843146eedfddd",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1374,
+    "home_venue_assigned": 1099,
+    "terminal_researched_unresolved_home_venue": 196,
+    "active_home_remaining": 79,
+    "new_venue_assignments": 1,
+    "new_terminal_home_venue_dispositions": 176,
+    "venue_counts": {
+      "devlin_fieldhouse": 1044,
+      "caesars_superdome": 29,
+      "smoothie_king_center": 22,
+      "tulane_original_gymnasium": 4
+    },
+    "residual_cohorts": {
+      "concurrent_arena_1975_82": 43,
+      "other_historical": 36
+    },
+    "non_site_discrepancies_total": 17
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0050.zip",
+    "sha256": "e21e15fbf4ab42e99f5f4d5f772e3f1e1b1edb6b97ac8410da1ecd7a715b407c",
+    "bytes": 65223856,
+    "manifest_sha256": "49874004814a692921d63bb67c85e1d7326963b6e204d8fabd6c5c75e724fec8",
+    "ledger_sha256": "963579fce79353610eef90909b3f975b4969453464c011d3a006ad298bf3166b",
+    "manifest_members": 95,
+    "library_file_id": "libfile_16520bc3102c8191acf6b2d79cc1221f",
+    "library_backing_file_id": "file_00000000d11082129835314e61946677"
+  },
+  "verification": "PASS independently materialized exact Library ZIP SHA256, CRCs, all 95 member hashes and sizes; 86 unchanged predecessor members and exact archived parent manifest/status; exact 177 venue/geography/status-only changes (one assignment and 176 terminal dispositions); all 2730 stable IDs and all other historical fields unchanged; exact HOME, terminal and active queues reconciled.",
+  "limitations": [
+    "176 ancient 1913–1933 residual HOME games dispositioned under population-level convergence with established New Orleans LA geography and no accepted reciprocal building evidence. Original gym existence/1912 opening and four exact 1928 games established, but continuous normal playing tenure not supported by accessible evidence. New 1912 Rainbow index opening notice and 1917 institutional yearbook lead preserved; underlying PDF and archive text retrieval failed. No claim of exhaustive archive inspection. Later authoritative venue evidence must supersede terminal debt.",
+    "Exact 1976-02-04 Richmond 84–79 campus assignment established by Tulane Athletics Dec 26 2005 series history. No new discrepancy or historical-field change. Existing original gym key and physical identity ambiguity preserved.",
+    "43 concurrent-era and 36 other historical HOME exceptions remain active; final exact relationship chronology and card not approved. No protected-main mutation or Stage 3A-3 work."
+  ],
+  "next_bounded_operation": "Continue Stage 3A-2 remaining 79 historical HOME cases; finalize exact relationships, location accounting and card preview under existing authority."
+}
