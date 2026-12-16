@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 26,
+  "stage": "STAGE2",
+  "stage1_complete": true,
+  "stage2_complete": false,
+  "status": "SYSTEMATIC_INSTITUTIONAL_INDEX_FANOUT_AND_RESIDUAL_IDENTITY_REVIEW",
+  "parent_checkpoint_commit": "e0c2501a748c4692fb90c5a7bd9bccbcfddd6f52",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "identified_games": 2730,
+  "unidentified_games_not_added": 3,
+  "candidate_games": 2720,
+  "remaining_groups": 7,
+  "remaining_games": 10,
+  "distinct_candidate_keys": 326,
+  "new_mapped_games": 4,
+  "site_candidates": {
+    "AWAY": 1084,
+    "HOME": 1187,
+    "NEUTRAL": 232,
+    "UNKNOWN": 227
+  },
+  "new_site_assignments": 1363,
+  "site_conflicts": 5,
+  "artifact": {
+    "filename": "tulane-stage2-checkpoint-0026.zip",
+    "sha256": "8f09457ef9a8f052dfe34f7660feea1887f34413daac0e452e2f4721ebcc9433",
+    "bytes": 64461860,
+    "manifest_sha256": "f0aa993f67671b6736d95a52e51e5f316647dc0adc5908a8823a977743cab3e2",
+    "ledger_sha256": "81e54ebd1ee4ec6a0f695f349e5e66bf1226e1d9716b986205e21bf060905b99",
+    "manifest_members": 14,
+    "library_file_id": "libfile_c04bd8157d5c81918b6dc39d2b098ad5",
+    "library_backing_file_id": "file_00000000d40c82128dd4e5fa4f7a019a",
+    "verification": "PASS predecessor overlay hash, new coverage bundle hash, all manifest members, exact preservation of direct 0025 authority members and every historical field, independently materialized Library copy cmp identical."
+  },
+  "findings": [
+    "Naval Air Base (3 games) and Naval Station (1) receive research-local distinct service-team candidates; exact installation unconfirmed. No forced merges.",
+    "Correct provisional tulane-r0605 from ole-miss to mississippi-state: Tulane index exact 1946-01-18 67-50; official MSU schedule same date 66-50 at Starkville. Preserve original score and explicit one-point conflict.",
+    "Systematic institutional index parsed 2461 records; 2385 unique date/result/score pairs; 1363 new provisional site assignments, 1015 corroborations, 5 site contradictions retained, mixed Howard heading excluded."
+  ],
+  "limitations": [
+    "Remaining Mobile, Jefferson, St. Charles, Meridian, Bay St. Louis, Kentucky State, Westminster identities unassigned. Repeated broad searching exhausted; targeted archive evidence or defensible source-local disposition needed. Westminster newspaper screenshot retrieval failed; score text inspected only. No final identity/site acceptance claimed.",
+    "Stage 4 authoring proof retained byte-for-byte; no protected-main mutations or independent Stage 2 certification. Direct binary repository transport unavailable, verified Library fallback."
+  ],
+  "next_bounded_operation": "Validate whole candidate population; assess residual literal-series dispositions under stopping policy without forced merges, then finish Stage 2 authoring and independent closeout. Do not repeat broad searches or reopen Stage 1 absent concrete material game-universe evidence. No Stage 3 without authorization."
+}
