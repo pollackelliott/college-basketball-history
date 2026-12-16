@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 22,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "bd59e5cb2c0f98bde9b398feb9b24563f85565f7",
+  "parent_checkpoint_sha256": "0f70fbebb1ba9980094d9a456b2813d21923acc2bb281b0a2c0fcf57f916df1f",
+  "artifact": {
+    "filename": "memphis-stage3a1-institutional-sites-0022.zip",
+    "size": 12632015,
+    "sha256": "39f13ce7a68409d2a65e19d6b36c30269001b6e83a77a9282c5330f55bc6f7a6",
+    "manifest_sha256": "c1711f4d825285bcfcc5ae86042c2a5aa2acfc087e21d9b0c3495b00293326d0",
+    "manifested_members": 13,
+    "ledger_sha256": "020d7ee4f408176db0a0f6accac5d9f592945c8d40282fa852584e90a24077e3",
+    "unknown_queue_sha256": "7db9be251f8a21dec0ad807fa4085c0a7671de6e6f0713bd165c054b3deffc18",
+    "evidence_sha256": "bf91d432a475a1bba7ac6132af395c393fd1b1430b4a9409b4078d82e1939ebe"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 155,
+      "OPPONENT_HOME": 971,
+      "NEUTRAL": 8,
+      "UNKNOWN": 1397
+    },
+    "resolved_this_checkpoint": 22
+  },
+  "source": "https://gotigersgo.com/sports/mens-basketball/schedule/2017-18",
+  "limitations": "2017–18 regular-season residual fully resolved; no new historical fields beyond site and basis. Guide notation cannot be generalized across eras; unrelated-school text-only responses rejected. No postseason changes. Remaining season schedules not yet reconciled.",
+  "next_operation": "Continue systematic correct institutional season pages, beginning 2018–19; preserve existing stage authorization."
+}
