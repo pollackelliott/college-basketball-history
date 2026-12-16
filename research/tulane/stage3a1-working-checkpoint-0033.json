@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 33,
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "parent_checkpoint_commit": "e547a66cedde4fe84bcb2a11335974e33d21777c",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1241,
+      "OPPONENT_HOME": 1064,
+      "NEUTRAL": 148,
+      "UNKNOWN": 149
+    },
+    "new_resolutions": 22,
+    "cumulative_stage3a1_resolutions": 77,
+    "active_residual": 149,
+    "new_non_site_discrepancies": 1,
+    "non_site_discrepancies_total": 12
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0033.zip",
+    "sha256": "2572532637203bb61526dabb810dfa591028f9dd70c815ca9e5226513910d7db",
+    "bytes": 64739539,
+    "manifest_sha256": "67f1a0750f6ce1e9bff92330b988a260f9d5369d123555b410dd739e137163a2",
+    "ledger_sha256": "f9e3b129c8b124b123b2613b43afc38130fa76d924b39950a24addf02e537b4a",
+    "manifest_members": 33,
+    "library_file_id": "libfile_a61a8ca9da5c81918ef5108b9edb4d5f",
+    "library_backing_file_id": "file_00000000b73c8212b7bbd608d1f406d5"
+  },
+  "verification": "PASS: exact predecessor and all 29 members verified; successor 33 manifested members and 2730 unique IDs independently verified from byte-identical Library materialization; only site fields changed for 22 previously unknown regular-season rows; Stage1/Stage4/postseason evidence bytes and accepted rows unchanged.",
+  "limitations": [
+    "Stage 3A-1 remains in progress; no terminal unresolved assignments made.",
+    "One additional SMU score discrepancy recorded, three prior discrepancy candidates received corroboration, no accepted date or score altered.",
+    "Spring Hill guide screenshot inaccessible; aggregate series records insufficient to establish individual game sites. Wrong-sport results rejected.",
+    "No protected-main or venue-research mutation."
+  ],
+  "next_bounded_operation": "Continue coherent remaining institutional families from 149 unresolved rows; preserve discrepancy evidence; stop at Stage 3A-1 boundary."
+}
