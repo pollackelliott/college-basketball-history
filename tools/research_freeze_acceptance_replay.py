@@ -64,6 +64,18 @@ def verify_stage6_package(stage6: Path, package: Path, *,
         with parent.open(info) as stream:
             require(stream_sha(stream) == package_sha256,
                     "nested package differs from accepted ZIP")
+    members = flat_package_identity(package, package_sha256)
+    return {"stage6_sha256": stage6_sha256, "package_sha256": package_sha256,
+            "package_member": package_member, "members": members}
+
+
+def flat_package_identity(package: Path, package_sha256: str) -> dict:
+    """Authenticate the original six-file ZIP without repackaging."""
+    require(isinstance(package_sha256, str) and DIGEST.fullmatch(package_sha256),
+            "invalid accepted package digest")
+    require(package.is_file() and not package.is_symlink(),
+            "accepted package must be a regular file")
+    require(file_sha(package) == package_sha256, "accepted six-file ZIP differs")
     with zipfile.ZipFile(package) as archive:
         names = archive.namelist()
         require(len(names) == len(PACKAGE) and set(names) == PACKAGE,
@@ -74,8 +86,50 @@ def verify_stage6_package(stage6: Path, package: Path, *,
             require(regular_member(info), "nonregular package member")
             with archive.open(info) as stream:
                 members[name] = stream_sha(stream)
-    return {"stage6_sha256": stage6_sha256, "package_sha256": package_sha256,
-            "package_member": package_member, "members": members}
+    return members
+
+
+def ordinary_package_acceptance(package: Path, *, school_key: str,
+                                research_base_sha: str, expected_games: int,
+                                package_sha256: str, expected_members: dict) -> dict:
+    """Trusted mechanical gate for a separately authenticated ordinary package.
+
+    Both the original ZIP digest and the six member digests come from the
+    controlling accepted checkpoint, not from a candidate's own assertion.
+    This does not authenticate Stage 6 or owner approval by itself.
+    """
+    require(isinstance(school_key, str)
+            and re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", school_key)
+            and isinstance(research_base_sha, str) and SHA.fullmatch(research_base_sha),
+            "invalid trusted school or Research base")
+    require(type(expected_games) is int and expected_games > 0,
+            "invalid trusted game population")
+    require(isinstance(expected_members, dict) and set(expected_members) == PACKAGE
+            and all(isinstance(v, str) and DIGEST.fullmatch(v)
+                    for v in expected_members.values()),
+            "invalid accepted member population")
+    identity = flat_package_identity(package, package_sha256)
+    require(identity == expected_members, "accepted member digest mismatch")
+    from onboarding_hardening import chronology_bound_research_report
+    report = chronology_bound_research_report(
+        package.resolve(), school_key=school_key,
+        expected_sha256=package_sha256, research_base_sha=research_base_sha)
+    require(report.get("status") == "PASS"
+            and report.get("school_key") == school_key
+            and report.get("zip_sha256") == package_sha256
+            and report.get("errors") == [] and report.get("warnings") == []
+            and report.get("counts", {}).get("competitive_games") == expected_games
+            and report.get("counts", {}).get("unresolved_opponents") == 0,
+            "independent permanent acceptance or exact game population failed")
+    require(flat_package_identity(package, package_sha256) == identity,
+            "immutable package changed during acceptance replay")
+    return {"kind": "ORDINARY_PACKAGE_MECHANICAL_ACCEPTANCE_ONLY",
+            "status": "PASS", "school_key": school_key,
+            "research_base_sha": research_base_sha, "games": expected_games,
+            "package_sha256": package_sha256, "members": identity,
+            "errors": 0, "warnings": 0,
+            "research_frozen": False, "runtime_admitted": False}
+
 
 
 def ordinary_acceptance_replay(stage6: Path, package: Path, *,
@@ -97,19 +151,10 @@ def ordinary_acceptance_replay(stage6: Path, package: Path, *,
     params = dict(stage6_sha256=stage6_sha256, package_sha256=package_sha256,
                   package_member=package_member)
     identity = verify_stage6_package(stage6, package, **params)
-    # The permanent gate is resolved only from the independently authenticated
-    # verifier runtime. No permissive options or candidate report are accepted.
-    from onboarding_hardening import chronology_bound_research_report
-    report = chronology_bound_research_report(
-        package.resolve(), school_key=school_key,
-        expected_sha256=package_sha256, research_base_sha=research_base_sha)
-    require(report.get("status") == "PASS"
-            and report.get("school_key") == school_key
-            and report.get("zip_sha256") == package_sha256
-            and report.get("errors") == [] and report.get("warnings") == []
-            and report.get("counts", {}).get("competitive_games") == expected_games
-            and report.get("counts", {}).get("unresolved_opponents") == 0,
-            "independent permanent acceptance or exact game population failed")
+    ordinary_package_acceptance(
+        package, school_key=school_key, research_base_sha=research_base_sha,
+        expected_games=expected_games, package_sha256=package_sha256,
+        expected_members=identity["members"])
     require(verify_stage6_package(stage6, package, **params) == identity,
             "immutable package changed during acceptance replay")
     return {"kind": "ORDINARY_FREEZE_MECHANICAL_ACCEPTANCE_ONLY",

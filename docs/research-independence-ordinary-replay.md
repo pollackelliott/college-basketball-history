@@ -1,0 +1,9 @@
+# Ordinary Research actual-package acceptance rehearsal
+
+Engineering predecessor 46476a833a28f23ae47cd65e5df03ea7f4e992a8; component CI 49928290251 passed 38 tests, exact artifact 17058584454. All candidate and recovery certificates remain nonauthorizing.
+
+The ordinary trusted adapter now exposes one shared exact-package acceptance operation used by the existing Stage 6-bound replay. It verifies the original six-file ZIP and every member against authenticated digests, runs the unchanged chronology-bound permanent acceptance, requires zero warnings/errors and exact game population, and reauthenticates the archive afterward. No package reconstruction or historical adjudication is permitted.
+
+Actual archived ordinary-school proof: North Texas 2738 games, Freeze 0072 SHA256 c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429. The original verified Phase 0 input manifest and request are preserved at fdb8fd6b25487c0cc5da47965b7129f4db543565; the existing permanent transport helper reconstructs its 21 Git base64 parts from f968005b367d7a85d785bff28eac56b5c469d9aa. Replay the original protected-main permanent verifier 70771c1dd39d398c042f6e14296855f1b1e1e48e against the immutable Research base 740e4957eac4c91e2df95fe5d58ede639453ccc6. Require exact original member digests and all 2738 games. Read-only isolated workflow; no live school or control changes.
+
+This is an actual ordinary package acceptance test, not recovery of the full original Stage 6 checkpoint or newly authorized Stage 7. Full Stage 6 archive transport remains unavailable in the presently recovered ordinary fixture (no matching Library file surfaced). No fabricated terminal archive, fresh historical research, or new Freeze authority. Ordinary stage-level repair continuation and operative policy remain outstanding. Use this replay as a bounded actual-data gate before consolidation, not as proof that arbitrary verifier-changing repairs are admissible.

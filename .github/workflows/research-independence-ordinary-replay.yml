@@ -1,0 +1,96 @@
+name: Research independence ordinary actual package replay
+on:
+  push:
+    branches: [tooling/research-independence]
+    paths:
+      - .github/workflows/research-independence-ordinary-replay.yml
+      - tools/research_freeze_acceptance_replay.py
+permissions:
+  contents: read
+jobs:
+  historical-ordinary-acceptance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          path: engineering
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: 70771c1dd39d398c042f6e14296855f1b1e1e48e
+          path: trusted
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Authenticate and reconstruct original ordinary Research Freeze
+        working-directory: trusted
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --no-tags origin fdb8fd6b25487c0cc5da47965b7129f4db543565
+          git fetch --no-tags origin f968005b367d7a85d785bff28eac56b5c469d9aa
+          git fetch --no-tags origin 740e4957eac4c91e2df95fe5d58ede639453ccc6
+          test "$(git rev-parse HEAD)" = 70771c1dd39d398c042f6e14296855f1b1e1e48e
+          test "$(git rev-parse HEAD:tools/onboarding_hardening.py)" = e4113f6e2d08d04b767d72fb2b4dd010647d29c9
+          PYTHONPATH=tools python - <<'PY'
+          import hashlib, importlib.util, json, os, subprocess
+          from pathlib import Path
+          from remote_implementation_io import materialize_research_checkpoint
+          def require(ok, reason):
+              if not ok:
+                  raise ValueError(reason)
+          def git(*args):
+              return subprocess.check_output(["git", *args])
+          ref = "fdb8fd6b25487c0cc5da47965b7129f4db543565"
+          req = json.loads(git("show", ref + ":.remote-implementation/requests/north-texas-phase0-0002/request.json"))
+          prior = json.loads(git("show", ref + ":.remote-implementation/phase0-inputs/north-texas/north-texas-phase0-0002/input-manifest.json"))
+          freeze = "c37fadf0fbdcb0f15c15810ae4122dcf92b29454196080f7a72f71b496317429"
+          base = "740e4957eac4c91e2df95fe5d58ede639453ccc6"
+          trusted = "70771c1dd39d398c042f6e14296855f1b1e1e48e"
+          require(req["school_key"] == prior["school_key"] == "north-texas"
+                  and req["operation"] == "PHASE0"
+                  and req["request_id"] == prior["request_id"] == "north-texas-phase0-0002"
+                  and req["expected_protected_main_sha"] == prior["protected_main_sha"] == trusted
+                  and req["research_checkpoint"]["sha256"] == prior["research_checkpoint_sha256"] == freeze
+                  and req["research_checkpoint"]["research_base_sha"] == base
+                  and req["research_checkpoint"]["transport"]["commit_sha"] == "f968005b367d7a85d785bff28eac56b5c469d9aa"
+                  and req["research_checkpoint"]["transport"]["part_count"] == 21
+                  and prior["stage1_status"] == "PASS", "archived intake authority differs")
+          subprocess.run(["git","merge-base","--is-ancestor",base,trusted],check=True)
+          out = Path(os.environ["RUNNER_TEMP"]) / "ordinary-replay"
+          out.mkdir()
+          archive = out / "research-freeze.zip"
+          identity = materialize_research_checkpoint(req, archive)
+          require(identity["zip_sha256"] == freeze and identity["source_game_count"] == 2738
+                  and identity["member_sha256"] == prior["research_member_sha256"],
+                  "archived package identity differs")
+          # Execute only the new acceptance adapter from the exact engineering
+          # checkout; its permanent validator imports resolve in trusted/tools.
+          adapter = Path(os.environ["GITHUB_WORKSPACE"]) / "engineering/tools/research_freeze_acceptance_replay.py"
+          spec = importlib.util.spec_from_file_location("trusted_adapter", adapter)
+          module = importlib.util.module_from_spec(spec)
+          spec.loader.exec_module(module)
+          result = module.ordinary_package_acceptance(
+              archive, school_key="north-texas", research_base_sha=base,
+              expected_games=2738, package_sha256=freeze,
+              expected_members=prior["research_member_sha256"])
+          require(not git("status","--porcelain","--untracked-files=no").strip(),
+                  "historical trusted runtime mutated")
+          result.update(kind="ACTUAL_ORDINARY_HISTORICAL_PACKAGE_REPLAY_ONLY",
+                        verifier_runtime=trusted, intake_commit=ref,
+                        adapter_sha256=hashlib.sha256(adapter.read_bytes()).hexdigest(),
+                        terminal_stage6_replayed=False, stage7_authority_created=False,
+                        concurrency_certified=False)
+          (out/"ordinary-replay.json").write_text(json.dumps(result, indent=2, sort_keys=True)+"\n")
+          print(json.dumps(result, sort_keys=True))
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ordinary-actual-package-replay-${{ github.sha }}
+          path: ${{ runner.temp }}/ordinary-replay/
+          if-no-files-found: warn
