@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 39,
+  "stage": "STAGE_3A1",
+  "status": "COMPLETE",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "034a973a633a8b52f5b5356b3848866446ad2d29",
+  "parent_checkpoint_sha256": "b152c579ac71a0e1214c32b1ed3be91036720e45e1e05a3629e6c6077c299c48",
+  "artifact": {
+    "filename": "memphis-stage3a1-complete-0039.zip",
+    "size": 21997039,
+    "sha256": "7fd129259f57063edd7c6832d3fb2008908d0602860c6b41a36c20cba301905d",
+    "manifest_sha256": "eb24996770a54e0f7c52b9696640133dc5c6f0561ac7ea4c7bb596b8f45789ff",
+    "manifested_members": 36,
+    "ledger_sha256": "a9f4b94993294329076636dd0740bfa2202602cb92f883cdab6bd531c567604a",
+    "unknown_queue_sha256": "123b2921bd926d33469e15f3acf7a42bfe1aab827ed384a8c66a5639650a9447",
+    "evidence_sha256": "c59841b3abf6534f5da283308f1f68639ffdc147823d347bd2cdd36ddecd7cd3"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1373,
+      "OPPONENT_HOME": 988,
+      "NEUTRAL": 138,
+      "UNKNOWN": 32
+    },
+    "resolved_this_checkpoint": 1,
+    "researched_unresolved": 32,
+    "unaccounted_han": 0,
+    "residual_classes": {
+      "inaugural_researched_unresolved": 23,
+      "historical_researched_unresolved": 6,
+      "conflict_researched_unresolved": 2,
+      "wartime_researched_unresolved_archive_limitation": 1
+    }
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Separate local read-only verifier against exact parent and successor archive; no repository-owned dedicated Stage 3A-1 executable/workflow identified and no external historical reviewer claimed.",
+    "filename": "memphis-stage3a1-independent-verification-0039.json",
+    "sha256": "8f2901740b3aa16e4230ecbc9a887db6d49873ac0002b0c1e5c032553b1bf051",
+    "prior_accepted_site_changes": 0,
+    "non_site_field_changes": 0,
+    "all_queue_partitions_verified": true,
+    "prior_evidence_and_scope_unchanged": true
+  },
+  "limitations": "1921 DeSoto exact archival facsimile text accessed; screenshots failed. Union return game 25–19 at local YMCA supported by paired fixture and documented institutional YMCA use. Contemporary season narrative 23 wins in 30 versus later 22–8 isolated without historical correction. Remaining 32 pre-top-level H/A/N rows explicitly accounted under bounded convergence; 1943 DeSoto still uninspected, no archive-content exhaustion asserted. No new actionable systematic source path identified; no other historical judgments changed.",
+  "next_operation": "STOP at Stage 3A-2 owner authorization."
+}
