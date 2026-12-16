@@ -1,0 +1,33 @@
+{
+  "checkpoint": "0057",
+  "status": "STAGE3B_PREFLIGHT_PASS_PENDING_FINAL_CLOSEOUT",
+  "parent_commit": "96fb4edbe9f90fbef6d93e3aa8dde178fed5e69e",
+  "protected_main": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "research_base": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "artifact": {
+    "filename": "tulsa-stage3b-authoring-recovery-0057.zip",
+    "sha256": "03e190952a860d65d4c429bcbd251c6306264cdb06602ecf2058815dbca46cc0",
+    "size": 34548501,
+    "manifested_members": 121
+  },
+  "ledger_sha256": "86a19434237e000c1374a1c63e8208c40022a51d105466f801bbab2fbd78184d",
+  "games": 2832,
+  "postseason_exact_venues": 160,
+  "prior_corrections_preserved": 5,
+  "conference_intervals": 7,
+  "venue_rows": 129,
+  "new_venue_keys": 48,
+  "preflight": {
+    "status": "PASS",
+    "defects": 0,
+    "runtime_artifact": 16928044867,
+    "report_sha256": "ec482062934ee3ffc47fca0f5d8300b0f77b5295fdfe371818f1deee92a21536"
+  },
+  "coverage": "2025-2026",
+  "historical_research_complete": true,
+  "stage3b_complete": false,
+  "stage4_started": false,
+  "independent_closeout_verification": false,
+  "remaining": "Final venue assignment summaries and exact relationship reconciliation; terminal closeout and independent verification. Early conference start-year conversion documented. Nutter Center exact source Dayton vs base Fairborn preserved, numeric ID deferred.",
+  "protected_main_mutation": false
+}
