@@ -1,44 +1,42 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "texas-state-expansion-release-preview-0001",
+  "request_id": "texas-state-expansion-release-preview-recover-0001",
   "school_key": "texas-state",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "8b6e84e75ea71a52a6dd5249a7d271944ede9d44",
-  "previous_control_state_sha256": "8ef36f851acf2fc49007dd160f728cd94ae77e5083d750a7c7cf1150a5ee5a29",
+  "operation": "RECOVER",
+  "previous_control_state_commit": "c52988c0654a60da27ef83ae8da6895dabd2b2d4",
+  "previous_control_state_sha256": "1cf2765b5a26c1222162c53026f41ed9681f9961c6633549b570610c165d63b9",
   "expected_protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "recovery": {
+    "abandoned_request_id": "texas-state-expansion-release-preview-0001",
+    "lock_commit": null,
+    "target_branch": null
+  },
   "creation_provenance": {
-    "origin": "Fresh-verified release readiness checkpoint 1047 and exact packet-bound connector PR #844.",
-    "authorization": "Existing owner-authorized release preparation continuation; verify exact PR CI and Preview only; no Gate 2 approval, merge or Production."
+    "origin": "Texas State serialized ALL_HISTORY_EXPANSION — failed read-only Preview verification",
+    "authorization": "Existing owner-authorized release preparation permits deterministic recovery under AGENTS.md. Run 49685804379 failed on PR 844 required CI (run 49685786517: five population/scope test failures and one uncertain-inception display error). Active request hash verified; no mutation lock, prepared commit/tree or write-ahead; exact sealed target and protected main unchanged. Permanent RECOVER only, classify NOT_ATTEMPTED and return control safely to IDLE; no target mutation, historical changes, CI bypass, Gate 2, merge or release. Preserve approved Gate 1 and release-readiness authority."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
     "phase0": false,
-    "recovery": false,
+    "phase0_scope_supersession": false,
+    "expansion_phase0": false,
+    "recovery": true,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
     "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": false,
-    "release_preview_verify": true
-  },
-  "target_branch": "data/texas-state-onboarding",
-  "target_sha": "0e9b15bae374c269e728a3dbae5bd3d9485fb49b",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/texas-state/texas-state-expansion-release-readiness-0001/checkpoint-manifest.json",
-    "sha256": "66e5a01f85b3ef047fd3cba1a49e473ca15229b0bed61884ef2d813179059908"
-  },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/texas-state/texas-state-expansion-release-readiness-0001/release-readiness-verification.json",
-    "sha256": "c24a43d11db874066b8c46e9d607d76d693ec3c97cdd9c8d47a4991e471b3ad9"
-  },
-  "approved_plan_hash": "89da4e28dbe80855c361fb1b1402b8cf98b2ff1a294ed9c230f2851c8d8f665e",
-  "release_manifest_sha256": "db3cd5b8aad919e945d84673a462ee2d5c57d2599d0cdd351a035c6a4adc10a7",
-  "pr_number": 844
+    "venue_identity_maintenance": false
+  }
 }
