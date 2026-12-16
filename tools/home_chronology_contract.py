@@ -255,6 +255,30 @@ def _accepted_interim_overlap(program_key, a, b):
             and tuple(sorted((first, second))) in _TULSA_INTERIM_OVERLAPS)
 
 
+# Exact documented, nonexclusive HOME tenures approved in Wichita State
+# checkpoint 0052 (66d0d6670decebbfe4ac6272dfdcade12ae82ef2), recovered
+# and hash-verified at 0055. These are not exclusive principal relationships.
+# Evidence binds the accepted physical description, locality and source basis;
+# only the later authenticated registration and derived counts may change.
+_WICHITA_DOCUMENTED_HOME_AUTHORITY = {
+    ("fairmount-gymnasium", "DOCUMENTED_HOME", "1909", "1920", "YEAR"):
+        "c6df24a58efc5d2437f68712e9debc3d3477633e8f0f08bf100ae3ae1188c9a4",
+    ("henrion-gymnasium", "DOCUMENTED_HOME", "1921", "1955", "YEAR"):
+        "87d1f226512153d969af23549693262e5514c107412a8f99f8942d84412d1496",
+}
+
+
+def _approved_documented_home(program_key, row):
+    if program_key != "wichita-state" or _field(row, "source_program_key") != program_key:
+        return False
+    identity = relationship_identity(row)[1:]
+    evidence = [_field(row, field) for field in
+                ("canonical_name", "city", "state", "source_basis", "site_rule")]
+    digest = hashlib.sha256(json.dumps(evidence, ensure_ascii=False,
+                            separators=(",", ":")).encode("utf-8")).hexdigest()
+    return _WICHITA_DOCUMENTED_HOME_AUTHORITY.get(identity) == digest
+
+
 def _strict_legacy_role(program_key, row):
     if (program_key == "gonzaga"
             and _field(row, "venue_id") == "VEN-000640"
@@ -290,6 +314,10 @@ def project_primary_rows(program_key, rows, *, strict=False, require_registered=
         if strict and _field(row, "relationship_type").upper() in _INTERIM_ROLES:
             if _approved_interim_index(program_key, row) is not None:
                 role = _INTERIM_ROLES[_field(row, "relationship_type").upper()]
+        if strict and _field(row, "relationship_type").upper() == "DOCUMENTED_HOME":
+            if not _approved_documented_home(program_key, row):
+                raise ValueError("unapproved documented-home relationship")
+            role = "documented"
         if role is None:
             continue
         if _field(row, "source_program_key") != program_key:
@@ -308,7 +336,7 @@ def project_primary_rows(program_key, rows, *, strict=False, require_registered=
             projected["display_years"] = ("Dates not established" if first == last == "UNKNOWN"
                                           else f"{first_label}–{last_label}")
             projected["display_start_year"] = start[0].year if start else 0
-            if role in {"temporary", "interim", "shared_interim"}:
+            if role in {"temporary", "interim", "shared_interim", "documented"}:
                 projected["annotation_role"] = role
         result.append(projected)
     return result
@@ -448,7 +476,10 @@ def principal_chronology_report(program_key, rows, *, expected_relationships,
             start, end = _tenure_bounds(row)
             if not start or not end:
                 unknown.append(identity)
-            if projection[0]["display_role"] != "concurrent":
+            # Only explicitly authorized, nonexclusive relationships are
+            # outside the exclusive-tenure comparison. Every primary pair
+            # still enters the existing overlap checks.
+            if projection[0]["display_role"] not in {"concurrent", "documented"}:
                 intervals.append((identity, start, end, row))
         except (ValueError, TypeError) as exc:
             errors.append(f"{_field(row, 'venue_key')}: {exc}")

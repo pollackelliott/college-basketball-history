@@ -655,6 +655,45 @@ def exact_tulsa_interim_scope(repo, base, head, paths):
     return True
 
 
+# Exact pre-Integration Wichita State Stage 3A-2 repair. The immutable
+# 0055 checkpoint binds the accepted card and historical ledger. The
+# exact three candidate blobs must pass the actual checkpoint-derived
+# chronology and desktop/mobile renderer tests, not an unrelated live
+# Implementation proposal. Unknown or mixed paths retain ordinary replay.
+WICHITA_DOCUMENTED_BASE = "a6067612055de89be007bb9ac1fafd6f0d0cf135"
+WICHITA_DOCUMENTED_PROOF = "513f0c341d242076025afb6145e196b9bc023055"
+WICHITA_DOCUMENTED_PROOF_PATH = "research/wichita-state/stage3a2-working-checkpoint-0055.json"
+WICHITA_DOCUMENTED_PROOF_BLOB = "6a5394e2e6fd86f1dbcce0169e2e6a2325bf5aaf"
+WICHITA_DOCUMENTED_BLOBS = {
+    "tools/home_chronology_contract.py": "b75bd1e9b42b37f96438f47a206560f711ab3d40",
+    "tests/test_home_chronology_contract.py": "48e5931f072565decdac4593b1fcbf0ab571cfee",
+    "site/index.html": "0cc21497b8dcf31f5c02dd86ef540fea575558f5",
+}
+WICHITA_DOCUMENTED_ROUTING = frozenset({
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+})
+
+
+def exact_wichita_documented_scope(repo, base, head, paths):
+    if (base != WICHITA_DOCUMENTED_BASE
+            or set(paths) != WICHITA_DOCUMENTED_BLOBS.keys() | WICHITA_DOCUMENTED_ROUTING):
+        return False
+    try:
+        if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == blob
+                   for path, blob in WICHITA_DOCUMENTED_BLOBS.items()):
+            return False
+        git(repo, "fetch", "--no-tags", "origin", WICHITA_DOCUMENTED_PROOF)
+        if git(repo, "rev-parse", WICHITA_DOCUMENTED_PROOF + ":" + WICHITA_DOCUMENTED_PROOF_PATH
+               ).decode().strip() != WICHITA_DOCUMENTED_PROOF_BLOB:
+            return False
+    except subprocess.CalledProcessError:
+        return False
+    subprocess.run(["python", str((repo / "tests/test_home_chronology_contract.py").resolve()), "-v"],
+                   cwd=repo, check=True)
+    return True
+
+
 def exact_scope(repo, base, head, ref, event):
     require(event == "pull_request", "scope is PR-only")
     require(all(re.fullmatch(r"[0-9a-f]{40}", x) for x in (base, head)),
@@ -696,6 +735,8 @@ def exact_scope(repo, base, head, ref, event):
             repo, base, paths, os.environ.get("EXPANSION_CANDIDATE_PR_BODY", "")):
         route = "DISJOINT"
     if exact_tulsa_interim_scope(repo, base, head, paths):
+        route = "DISJOINT"
+    if exact_wichita_documented_scope(repo, base, head, paths):
         route = "DISJOINT"
     if route == "DISJOINT":
         require(subprocess.run(["git", "-C", str(repo), "merge-base",
