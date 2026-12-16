@@ -1106,18 +1106,19 @@
     "boise-state-expansion-stage2-gate1-fill-0001",
     "boise-state-expansion-stage2-preseal-0001",
     "boise-state-expansion-stage2-seal-0001",
-    "boise-state-expansion-stage2-apply-0001"
+    "boise-state-expansion-stage2-apply-0001",
+    "boise-state-expansion-release-readiness-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "boise-state-expansion-release-readiness-0001",
+  "active_request_sha256": "ff90d5b979afe99c2e0680e607d8f30e970c024ee434dcae833f33d1679ef078",
+  "active_school_key": "boise-state",
+  "active_target_branch": "data/boise-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2209,8 +2210,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/boise-state/boise-state-expansion-stage2-apply-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "419631c39dbfe80479642a6dc5090229389927b0ed2b5d8d7bb2c07087caae36"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49851916715",
+  "lock_acquisition_request_commit": "92af8c974bad7c9516b628877bab010239e492c0",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
