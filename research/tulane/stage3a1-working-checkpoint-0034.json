@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 34,
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "parent_checkpoint_commit": "ac783c15b4bc3e51e8561fea1d3150adbe17c645",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1256,
+      "OPPONENT_HOME": 1064,
+      "NEUTRAL": 148,
+      "UNKNOWN": 134
+    },
+    "new_resolutions": 15,
+    "cumulative_stage3a1_resolutions": 92,
+    "active_residual": 134,
+    "new_non_site_discrepancies": 2,
+    "non_site_discrepancies_total": 14
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0034.zip",
+    "sha256": "0ff3ab716f51858221332933b8187706fe4eab3d1ca7bd46708de7cbb68dcfbd",
+    "bytes": 64724025,
+    "manifest_sha256": "fe132524308c09240af7d5c6c51f2336f642ccac846ebcaa571f4decf5c7e3e7",
+    "ledger_sha256": "85e8f96238700927a39c8e3550e6955dbb8fc1de4d8323f325f43ace5f97ac7f",
+    "manifest_members": 37,
+    "library_file_id": "libfile_331887846d1c8191a55d9c726251ce4a",
+    "library_backing_file_id": "file_000000006bac8212aa80735704457780"
+  },
+  "verification": "PASS: parent digest and 33 manifest members authenticated; exact site-only 15-row delta, 2730 unique IDs, all unchanged evidence and other queues preserved; independently materialized Library ZIP byte-identical and all 37 member hashes verified.",
+  "limitations": [
+    "12 Mississippi College exact reciprocal rows and three Florida Southern explicit away rows resolved as Tulane HOME; two Florida Southern score discrepancies retained separately. Both institutional sources agree site even where scores disagree.",
+    "Rhodes, Birmingham-Southern, Tampa discovery did not furnish exact series; Southeastern Louisiana aggregate incomplete relative to target population. No terminal exhaustion claimed.",
+    "No protected-main mutation or venue research. Stage 3A-1 remains open."
+  ],
+  "next_bounded_operation": "Continue remaining coherent institutional families from 134 residuals; preserve discrepancy and conflict queues; stop at Stage 3A-1 boundary."
+}
