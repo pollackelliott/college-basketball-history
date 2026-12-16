@@ -1,0 +1,137 @@
+{
+  "accepted_asset_blob_sha": "6e74bf19678820f4b51e317dd007798ce1b9c63b",
+  "branch_published_exact": true,
+  "changed_paths": [
+    "site/index.html"
+  ],
+  "direct_card": {
+    "entry": {
+      "home": {
+        "expected": [
+          [
+            "VEN-000974",
+            "Bronco Gym",
+            "1956–1982",
+            1956,
+            false
+          ],
+          [
+            "VEN-000974",
+            "Bronco Gym",
+            "1970–1982",
+            1970,
+            false
+          ],
+          [
+            "VEN-000061",
+            "ExtraMile Arena",
+            "1982–Present",
+            1982,
+            true
+          ]
+        ],
+        "inherited_projection": {
+          "baseline_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+          "rows": [
+            [
+              "VEN-000974",
+              "Bronco Gym",
+              "1970–1982",
+              1970,
+              false
+            ],
+            [
+              "VEN-000061",
+              "ExtraMile Arena",
+              "1982–Present",
+              1982,
+              true
+            ]
+          ],
+          "supplemental_rows": [
+            [
+              "VEN-000974",
+              "Bronco Gym",
+              "1956–1982",
+              1956,
+              false
+            ]
+          ]
+        },
+        "patches": [
+          {
+            "display_years": "1956–1982",
+            "role": "primary",
+            "start_year": 1956,
+            "venue_id": "VEN-000974"
+          },
+          {
+            "display_years": "1982–Present",
+            "former_names": [
+              "BSU Pavilion",
+              "Taco Bell Arena"
+            ],
+            "role": "primary",
+            "start_year": 1982,
+            "venue_id": "VEN-000061"
+          }
+        ],
+        "source": "rendered"
+      }
+    },
+    "owner_instruction": "Preserve Bronco Gym 1956–1982. Restore ExtraMile Arena 1982–Present, formerly BSU Pavilion and Taco Bell Arena.",
+    "pr_number": 851,
+    "preview_deployment_id": 8606265628,
+    "preview_request_id": "boise-state-expansion-release-preview-0001"
+  },
+  "direct_card_renderer_proof": {
+    "after_sha256": {
+      "conference": "bd8e091c98665c6c6475493f1a8ae8f310089af501ce3f6e4170e375511f51ca",
+      "home": "6692df5fe68819ca9112bbbe84cc0fb60fdfbaf70b506e09bf412e3408bb4cc0"
+    },
+    "before_sha256": {
+      "conference": "bd8e091c98665c6c6475493f1a8ae8f310089af501ce3f6e4170e375511f51ca",
+      "home": "2f17e6c3af9f46245d9efb1241403d9b5d69383fa1f38ac8035a1fa87cc37e86"
+    },
+    "changed_cards": [
+      "home"
+    ],
+    "data_mutation": "NONE",
+    "final_home_rows": [
+      [
+        "VEN-000974",
+        "Bronco Gym",
+        "1956–1982",
+        1956,
+        false
+      ],
+      [
+        "VEN-000061",
+        "ExtraMile Arena",
+        "1982–Present",
+        1982,
+        true
+      ]
+    ],
+    "games": 1924,
+    "inherited_projection": {
+      "baseline_games": 1670,
+      "baseline_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+      "inherited_rows": 2,
+      "sealed_games": 1924,
+      "supplemental_rows": 1
+    },
+    "school_key": "boise-state",
+    "status": "PASS"
+  },
+  "fresh_presentation_tree_equivalence": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_PRESENTATION_REFRESH_FRESH_PROOF",
+  "original_sealed_apply_equivalence": "PASS",
+  "original_sealed_sha": "2dc731cfc9f9e75ef78cca6dc35dfb6d9ffd6bae",
+  "owner_gate_2_approved": false,
+  "protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "request_id": "boise-state-expansion-presentation-refresh-0001",
+  "school_key": "boise-state",
+  "successor_sha": "1027d220093d1601fb7ebb38a83bf44dc45840e0",
+  "successor_tree_sha": "8b9b91eafd0818e2be9e0a098b5aecc08c1e0e91"
+}
