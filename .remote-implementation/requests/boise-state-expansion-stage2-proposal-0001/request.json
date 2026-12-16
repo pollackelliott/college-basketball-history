@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "boise-state-expansion-stage2-proposal-0001",
+  "school_key": "boise-state",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "94353a015eb49ca049bc7ce08ba143ac27c30f66",
+  "previous_control_state_sha256": "4470b6fe814d04e523f31625d7af0028bc10b64c107c9aaba0e8230283c9e52e",
+  "expected_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "target_branch": "data/boise-state-onboarding",
+  "target_sha": "977adb996652614269498a8b3f650d720417a159",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/boise-state/boise-state-expansion-stage2-census-0002/checkpoint-manifest.json",
+    "sha256": "76a8e9cb72735af000bcca2667cff33549087eb7ef783497b5b9430a246ce731"
+  },
+  "integration_freeze_sha256": "c2404767d6ba68f62a55b5139fccaf19c92746ebfda9b46814a84a1f3a984d47",
+  "semantic_snapshot_sha256": "5134ef2c1b7f8372e87651e63fe1bc8a0acca66206ecd0f21c4722db8aa310ba",
+  "decision_universe_sha256": "6c5b1b24f139dc3e535e1dcaf51c95a3f55a4c38239f46e3a22881b981aeca1b",
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/boise-state/boise-state-expansion-stage2-proposal-0001/recommendation-map.json",
+    "sha256": "9fee2f222b3e327a22bf32a85cce8b76b5809e60779b02521a80f3e340d7e17b"
+  },
+  "creation_provenance": {
+    "origin": "Boise State serialized expansion Implementation; independently verified census 1057.",
+    "authorization": "Owner Continue under existing Stage 2 authority. Submit one evidence-bound recommendation for the sole score discrepancy, retaining both claims and unresolved status, through read-only proposal rehearsal. No Owner Gate 1 or 2 approval, tracked mutation, seal, apply, release or merge authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "stage2_current_main_refresh": false,
+    "venue_identity_maintenance": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": false,
+    "phase0_scope_supersession": false
+  }
+}
