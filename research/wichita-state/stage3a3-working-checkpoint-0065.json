@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0065",
+  "status": "STAGE3A3_TIER3_COMPLETE",
+  "parent_commit": "52617e3e9de798a9aafd9001b77cc2005fe06893",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 281,
+  "card_model_sha256": "2143e82879a6618e95b55ff455568b9fc90522e9b3bbb68f12e80da3955a1967",
+  "card_preview_sha256": "40bb81b3a500ec21871ab67bd36bab7c4f209a1278b5e9f80a73b6ee169e5b06",
+  "parent_zip_sha256": "f6eccc593389b61bd0e0a17e093b38e561a794cd8eb277eac00d225f285fff4f",
+  "authoritative_ledger": "stage3a3-tier3-working-ledger-0065.csv",
+  "authoritative_ledger_sha256": "5126e593687f1c671d69d1d11c4622f5f13ce4a37a34961bc2300b26d2959758",
+  "tier3": {
+    "status": "COMPLETE",
+    "status_sha256": "e6e3e799a0f8332ecd2eef6befc60f4c28a659e6d5327b51aa9cc17f6fdb7eed",
+    "source_register_sha256": "2849b84adcfc3a46de7f542767c6439de36768de1ae06b1b9e18b54b10dd03ae",
+    "delta_sha256": "c9a3ec03dd5fb4b6fe928e20037ec2918ba5b2ab1538a6ebc5cfbc9f54802163",
+    "new_exact": 3,
+    "exact_complete": 78,
+    "historical_locality_complete": 20,
+    "total_complete": 98,
+    "remaining_modern": 0,
+    "remaining_historical": 73,
+    "modern_queue_sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "historical_queue_sha256": "de1e68fa276afee9b08ce3a568a36756dc56a56db259a10451457a347c4d2cca",
+    "resolved": [
+      "2010 LSU — CenturyTel Center, Bossier City LA",
+      "2014 Memphis — Sanford Pentagon, Sioux Falls SD",
+      "2023 South Dakota State — INTRUST Bank Arena, Wichita KS"
+    ],
+    "scope": "Exact institutional schedules and box score, preserve existing NEUTRAL classification and game-period venue names. No new physical registration."
+  },
+  "verification": "Exact 0064 ZIP digest and all 126 manifested members verified. Three neutral-only site enrichments; all prior non-site fields and all 3005 IDs preserved. Historical queue exact bytes, HOME authoring and card authority exact bytes. All 131 successor manifest members, CRC, parent bytes, ledger round-trip and residual population verified.",
+  "artifact": {
+    "filename": "wichita-state-stage3a3-tier3-checkpoint-0065.zip",
+    "sha256": "31ebb98ab79f7f9ec9668816a0e2b50aa664061c4f3e545de4a8864e8edb26c9",
+    "bytes": 96533217,
+    "manifested_members": 131,
+    "file_id": "file_0000000071048212a81d4a2a20907bfa",
+    "library_file_id": "libfile_9ec8c5022ad481918094e43fe9461062"
+  },
+  "next": "Stage 3A-3 Tier 4 historical location-enrichment pass under existing authority. No repeated modern research."
+}
