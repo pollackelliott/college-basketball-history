@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 13,
+  "stage": "STAGE_2",
+  "status": "PARTIAL_IDENTITY_RECONCILIATION",
+  "stage2_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "c6d7a553b73bddae9a2c6a0f5dcca89bd411e323",
+  "parent_checkpoint_sha256": "6396e4ce158c91deebaa276a6a1772e72af789cbc1569590c9c124b8e4d1e994",
+  "artifact": {
+    "filename": "memphis-stage2-historical-series-0013.zip",
+    "size": 10376901,
+    "sha256": "8be7606400207821d27f29fb9b5713012e0774d39ffbc27d8cb10db336c9b299",
+    "manifest_sha256": "2b6d5b54fe30df6d7b71ef236e68c1fd093b2ed6b66ba95e165a601f8cbbd442",
+    "ledger_sha256": "274be8e75bc1f283528f18f7ac5a8328290d22c0b7a0f88ff2062dfab624bca9",
+    "map_sha256": "f37cc61ee9721656f49099e085a29dd0c8fd422ce9d30e430e9e09c20f400857",
+    "queue_sha256": "f8b8edf359b0eb09aea3f7634776f7b38a522969b4a307af9cc56416e77d894f",
+    "evidence_sha256": "ac5f415598597d6fffa071737ec74a35d9e1e7dcea79d090db50302ae196e9e2",
+    "lead_sha256": "2958358ca1344f9500b9f30af9029147b716ce8f169fd18b59c47a77058e0489",
+    "manifested_members": 78,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "games": 2774,
+    "resolved_games": 2597,
+    "remaining_games": 177,
+    "literal_labels": 854,
+    "resolved_literal_labels": 731,
+    "resolved_lexical_groups": 335,
+    "remaining_lexical_groups": 104,
+    "accepted_current_d1_keys": 254,
+    "accepted_non_d1_keys": 34,
+    "newly_resolved_groups": 25,
+    "newly_resolved_games": 182,
+    "site_counts": {
+      "UNKNOWN": 1642,
+      "AWAY": 983,
+      "HOME": 138,
+      "NEUTRAL": 11
+    }
+  },
+  "limitations": "Union 1968–69 series visually verified. Research-local qualified Union Tennessee identity, no global merge. Other older sources inspected through extracts; possible 1934–35 additional Union win appears only in unverified web description and contradicts multiple complete institutional 5–15 records; recorded as lead, not admitted game. No changes to prior accepted identity, played result, site or game population.",
+  "next_operation": "Continue bounded remaining historical/non-D1 groups; assess exact Union source lead if accessible before Stage 2 closeout; final capsule and independent verification. Stage 3A-0 not authorized."
+}
