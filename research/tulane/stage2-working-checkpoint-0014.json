@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE2",
+  "checkpoint_sequence": 14,
+  "stage2_complete": false,
+  "parent_checkpoint_commit": "bb73f352779a89eb4a3c813ea732408079ce24a0",
+  "observed_protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "identified_games": 2729,
+  "unidentified_games": 3,
+  "candidate_games": 2355,
+  "candidate_groups": 258,
+  "remaining_groups": 125,
+  "remaining_games": 374,
+  "distinct_candidate_keys": 225,
+  "artifact": {
+    "filename": "tulane-stage2-checkpoint-0014.zip",
+    "sha256": "606400ae36ac1888ca6949147428ccb566e944e9072cd701ad39af4da146d43d",
+    "bytes": 9214083,
+    "manifest_sha256": "70664724ce5fd27463c396e39ac4506a486d8735f32e773e664796861414d67e",
+    "ledger_sha256": "53abf93e6b907dfb5d95fe2473643d1bac5adf962e9c83e7fc326b2771ed0872",
+    "library_file_id": "libfile_eee3627d6c308191852acfa74ead1ac9",
+    "verification": "Local ZIP and 15 member hashes passed; all prior game fields unchanged except provisional candidate key/state. Library upload succeeded; roundtrip pending."
+  },
+  "limitations": [
+    "60 new alias groups are provisional, historical reciprocal verification pending; no final identity acceptance.",
+    "No protected-main mutation; binary repository transport unavailable."
+  ],
+  "next_bounded_operation": "Review ambiguous and non-D1 groups, validate provisional aliases and source notation."
+}
