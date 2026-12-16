@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 4,
+  "stage": "STAGE_1",
+  "status": "STAGE1_SOURCE_VERSION_COUNTS_EXPLAINED",
+  "stage1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "parent_checkpoint_commit": "5d522a39e9929ca880d2666104ab5f549f56bf61",
+  "parent_checkpoint_sha256": "279fbf3da960c0ac7ee3f55056580eb6fc839bfa9619225b476512c34d08d20a",
+  "accepted_top_level_scope": "1954-55+",
+  "primary_source_historical_cutoff": "2025-26",
+  "required_completed_season_cutoff": "2025-26",
+  "artifact": {
+    "filename": "memphis-stage1-source-version-accounting-0004.zip",
+    "sha256": "4c7dea9a57257800db607a50e4da4e488ce2ebb9af143426a3b1cf064d7e6de3",
+    "size": 9134025,
+    "manifest_sha256": "e861c0b71e913e9801e6cd6683e06ad718ac62abe11cd87c1252ed3668f9739e",
+    "ledger_sha256": "6772dea0f3fd139710046f724796d6473559cb6593588e3f185ab632aa0a6f6c",
+    "census_sha256": "4a85981f35abf1b1d50e45f1a30c6eae8ebdf131994facb9202c4918a778a0ac",
+    "residuals_sha256": "a0343b5ef724fdc11d6c9599fff5ad9cdee1196eac1b3553cbbb35a0c7860982",
+    "manifested_members": 24,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "identified_games": 2774,
+    "pre_top_level": 581,
+    "top_level": 2193,
+    "wins": 1771,
+    "losses": 1002,
+    "ties": 1,
+    "season_count_dispositions": 15,
+    "early_source_version_additional_games_preserved": 13,
+    "conference_tournament_type_refinements": 17,
+    "blocking_review_classes": 2
+  },
+  "limitations": "Eight source-version count differences explained using earlier institutional extracted schedules. Earlier PDF screenshots unavailable. 1931 tournament population and 1943 Feb 20 opponent conflict remain blocking; 11 other date/score source-version conflicts retained without altering primary values. Administrative accounting remains pending.",
+  "next_operation": "Bounded repair of 1931 tournament population and 1943 Feb 20 opponent identity; remaining game-type and administrative accounting; permanent closeout and independent verification when eligible. Stage 2 not authorized."
+}
