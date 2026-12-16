@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 27,
+  "stage": "STAGE_3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "a6067612055de89be007bb9ac1fafd6f0d0cf135",
+  "parent_checkpoint_commit": "172445eacc7f639d0ded7dfb1e30b6070b638392",
+  "parent_checkpoint_sha256": "6ff9c0e06250166d778caa04e2d2cb54ad9e228d4cc98162f7a83c1a4140ae25",
+  "artifact": {
+    "filename": "memphis-stage3a1-reciprocal-sites-0027.zip",
+    "size": 15161685,
+    "sha256": "ddf3713c9cdd495d43505b04cc97f5eaeed421e64e9cbb7f8441634b9ef23ba5",
+    "manifest_sha256": "2ef2ebf59e2a35b8841b885a28925cc6100b28c8f5986a125976234a0678200a",
+    "manifested_members": 17,
+    "ledger_sha256": "eca7508bfbaf501880dcdc3e1aac5748a7058d406c628fb760aaa54ce26a8814",
+    "unknown_queue_sha256": "c1341e0eab03f3a188c9e388cf00ebd355e9d78437129a2c3f810ff802cf0de7",
+    "evidence_sha256": "7752e1813cd76f19da57743cc0ec44decf6358cfbcbfed605a399247f4da84f2"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "regular_season_han": {
+      "HOME": 1221,
+      "OPPONENT_HOME": 982,
+      "NEUTRAL": 134,
+      "UNKNOWN": 194
+    },
+    "resolved_this_checkpoint": 8,
+    "corrected_established_sites": 2,
+    "retained_conflicts": 3,
+    "remaining_series_conflicts": 3,
+    "modern_neutral": 72,
+    "historical_neutral": 62
+  },
+  "limitations": "Exact date/identity/reversed-score accepted reciprocal evidence; Mississippi State 1947 away corrected to home and Auburn 2022 away to neutral. Three existing sites retained with contrary assertions preserved. New Mexico score corroborated; date conflict North Alabama and three site conflicts remain. Older guide screenshot unavailable and not used. No non-site changes. Local archive readback verified.",
+  "next_operation": "Continue coherent residual classes Rhodes, Union, Delta State, Loyola New Orleans, Oklahoma City under Stage 3A-1 authority."
+}
