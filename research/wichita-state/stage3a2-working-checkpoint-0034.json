@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0034",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "c721aa97dbf3f4513d469d29d5fb335cf78b285e",
+  "parent_checkpoint_sha256": "2ffd17611b55f5b6e1f4a1e69cd99e47f14f6ad8771cb0648d5c5b5a3bbed77e",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 152,
+  "historical_building_review": 129,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 2,
+  "assignment_modes": {
+    "ou_bounded_reciprocal_terminal": 2
+  },
+  "ledger_sha256": "e8cd835d91814d3009325de408b40c024e409476a8b9791089576ab79ed0d375",
+  "material_findings": [
+    "Oklahoma reciprocal season results corroborate two Wichita HOME games by reversed scores; no building. Contemporary January 21 1943 Oklahoma Daily preview supports Wichita charity game but no arena. Both retain locality and blank buildings following bounded review.",
+    "Phillips Haymaker catalog confirms two named follow-up issues Jan 15 1935 and Mar 10 1936; page/OCR retrieval failed. Do not repeat without a new access path or claim inspection. All ten Phillips rows remain active.",
+    "Phillips 1930 and 1936 yearbook extracted narratives support results but not buildings. Potential 1930 schedule date discrepancy from separated OCR columns remains unadjudicated. Institutional yearbook collection is next bounded path."
+  ],
+  "verification": "Working structural PASS: exact predecessor hash, 26 predecessor manifested members and CRC verified; all 3005 unique game IDs; two HOME-only status/provenance changes; all other ledger fields unchanged and prior evidence/authoring/queues preserved. New ZIP CRC and 28 manifest entries verified. No independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0034.zip",
+    "sha256": "dd9cf6c5e60ecccea79c4b71176200e7e45a1d259b2c77e364e03bae56ed7cf0",
+    "bytes": 68478442,
+    "manifested_members": 28,
+    "file_id": "file_00000000b2088212ba431619860f7a92",
+    "library_file_id": "libfile_e5a6c42cb400819195c32259f5863fcb"
+  },
+  "next": "Converge 129 remaining cases. Use available Phillips institutional yearbooks; no repeated inaccessible Haymaker requests. Preserve 1180 buildings, 152 researched unknowns and ten active Phillips rows. Card approval and independent closeout remain. No main mutation or Stage 3A-3."
+}
