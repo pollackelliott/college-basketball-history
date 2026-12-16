@@ -1,0 +1,67 @@
+{
+  "checkpoint": "0064",
+  "stage": "STAGE_6",
+  "status": "RECIPROCAL_AND_PHYSICAL_IDENTITY_CANDIDATE_PASS",
+  "parent_commit": "eda7a180e916bc7df211f7c14566c077496a1bfc",
+  "protected_main": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "research_base": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "artifact": {
+    "filename": "tulsa-stage6-reciprocal-checkpoint-0064.zip",
+    "sha256": "b04f4bf8c0112e8e27d659d0932a82ae3075ae2ecbbd3256efcb65125e449c38",
+    "size": 35417188,
+    "manifested_members": 4
+  },
+  "candidate_sha256": "81a5c03bd24fd7b8e4d73031b3abae0c5e72dc5d3b882199d1a060c3d0e42e3c",
+  "audit_sha256": "2f4239146ac5692ef61611b72ca64baa969244b0ed2e64cbabee6f6c9d4d3199",
+  "acceptance_report_sha256": "640547497ace0403f95cafb0838d73e46d742162648121b3b52a7ecf5efebd9d",
+  "games": 2832,
+  "changed_games": 3,
+  "other_games_unchanged": 2829,
+  "reciprocal_recoveries": [
+    {
+      "id": "TULSA-S1-1907-002",
+      "reciprocal": "OKSTRAW-00004",
+      "venue": "Oklahoma A&M Original Armory",
+      "date": ""
+    },
+    {
+      "id": "TULSA-S1-1908-004",
+      "reciprocal": "OKSTRAW-00008",
+      "venue": "Oklahoma A&M Original Armory",
+      "date": "1909-03-05"
+    },
+    {
+      "id": "TULSA-S1-1917-SUP-OKLRAW-00122",
+      "reciprocal": "OKLRAW-00122",
+      "venue": "OU Gymnasium",
+      "date": ""
+    }
+  ],
+  "venue_identity": {
+    "physical_keys": 97,
+    "numeric_bound": 85,
+    "definite_reuse": 86,
+    "new_at_immutable_base": 11,
+    "ambiguous_remaining_provisional_matches": 0,
+    "nutter_center": "Definite VEN-000464; source Dayton vs registry Fairborn preserved; numeric binding deferred."
+  },
+  "residual_census": {
+    "home_building_blank": 2,
+    "unknown_han": 6,
+    "exact_date_blank": 8,
+    "historical_neutral_building_blank": 101,
+    "modern_neutral_building_blank": 5,
+    "unaccounted_site_gaps": 0
+  },
+  "acceptance": {
+    "status": "PASS",
+    "runtime_main": "3d1feb3c79cf5e8f00ce702ff02744e0066452c2",
+    "runtime_artifact": 16928044867,
+    "current_main_final_replay_pending": true
+  },
+  "limitations": "Current published reciprocal exact records and accepted earlier basis inspected; no new direct archival inspection for surviving early and modern residuals. Oklahoma State 1908-09 score discrepancy is not used for date transfer. Missing other current-main school packages are not archive exhaustion claims. Final opponent identity challenge and residual terminal classification still required.",
+  "owner_scan_preserved": true,
+  "research_frozen": false,
+  "protected_main_mutation": false,
+  "next": "Complete remaining Stage 6 class-level challenge and opponent identity audit, then exact current-main acceptance and independent freeze verification."
+}
