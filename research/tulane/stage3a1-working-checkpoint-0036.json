@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 36,
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "stage3a1_complete": false,
+  "parent_checkpoint_commit": "816e1a16f8b45cbec0be183b2e8923ae31061c46",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "regular_season": 2602,
+    "postseason_deferred": 128,
+    "regular_season_sites": {
+      "HOME": 1259,
+      "OPPONENT_HOME": 1064,
+      "NEUTRAL": 152,
+      "UNKNOWN": 127
+    },
+    "new_resolutions": 2,
+    "cumulative_stage3a1_resolutions": 99,
+    "active_residual": 127,
+    "new_non_site_discrepancies": 0,
+    "non_site_discrepancies_total": 14
+  },
+  "artifact": {
+    "filename": "tulane-stage3a1-checkpoint-0036.zip",
+    "sha256": "59c30aa116c0f8ef904134ff0e56623d60bd1ccfc0753662f2ac8a5a3b24e1c3",
+    "bytes": 64739978,
+    "manifest_sha256": "abf33846ac7cf58122d097552a3656797605f51f785153bb0ab00829097d0edf",
+    "ledger_sha256": "72c505c475912b3af0ab1bc83533e54059df7b9ffd35bf0375886523a10ff232",
+    "manifest_members": 43,
+    "library_file_id": "libfile_e06809ff6ba481918fd07e00a0b1f4c3",
+    "library_backing_file_id": "file_00000000ce548212b1ef9e3131f2da51"
+  },
+  "verification": "PASS exact predecessor and all 40 manifested members; exactly two site-only row changes, 2730 unique stable IDs, all other historical fields and unchanged members preserved; independently materialized Library copy exact digest and all 43 member hashes verified.",
+  "limitations": [
+    "1980 Oklahoma City and 1982 West Texas A&M neutral at third-party host Mid-South Classic; explicit host and participant event evidence, no geography-only inference.",
+    "1971 Winona State at notation conflicts with Tulane New Castle tournament footnote; both New Castle rows remain unknown. 1967 Spring Hill and 1968 Oklahoma City host-role evidence insufficient. Two additional non-site discrepancy leads recorded as unadjudicated index excerpts, not added to accepted discrepancy count.",
+    "No terminal unresolved assignments or Stage 3A-2 work."
+  ],
+  "next_bounded_operation": "Continue remaining coherent historical source families and proportional convergence from 127 active residuals; preserve pending conflicts and stop at Stage 3A-1 boundary."
+}
