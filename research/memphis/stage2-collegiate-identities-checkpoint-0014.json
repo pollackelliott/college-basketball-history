@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 14,
+  "stage": "STAGE_2",
+  "status": "PARTIAL_IDENTITY_RECONCILIATION",
+  "stage2_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "parent_checkpoint_commit": "095d2bf3ffcf72d2df131e21d9daaacae9b670c7",
+  "parent_checkpoint_sha256": "8be7606400207821d27f29fb9b5713012e0774d39ffbc27d8cb10db336c9b299",
+  "artifact": {
+    "filename": "memphis-stage2-collegiate-identities-0014.zip",
+    "size": 10564117,
+    "sha256": "0c9ce5e3c79acbb308ccb03fce6feb8ccabd6165d84f8476a7656be5e20f0ccb",
+    "manifest_sha256": "e8efd462553cbe2306ba10b33f774c8ce3e6b9bb6365bf7a84caae4545e58e3d",
+    "ledger_sha256": "5a3de4392428a2d8981d9a42ca7e02f21cae80da8298214f706c4014a09d02b2",
+    "map_sha256": "9ffe12d9862ed8e137df2fbe0daa4b11fb8bd7c0d67752c7e90b209666dd1df3",
+    "queue_sha256": "9df1fe5f07c07023339e40661d3f36e3f99c11e51a56aa930f4906da5fc31cef",
+    "evidence_sha256": "dd7d3a3b7e6dfbce569d08ba150d918b8ca9e51901b4b7e3fca6a95bf8494b70",
+    "conflict_sha256": "2a0504d80b5d8d23da1cf7489ffb9bc7e8ad75700feb533c0047c629fcc5b968",
+    "manifested_members": 85,
+    "transport": "Conversation ZIP; hash-bound GitHub receipt"
+  },
+  "counts": {
+    "games": 2774,
+    "resolved_games": 2624,
+    "remaining_games": 150,
+    "literal_labels": 854,
+    "resolved_literal_labels": 756,
+    "resolved_lexical_groups": 360,
+    "remaining_lexical_groups": 79,
+    "accepted_current_d1_keys": 254,
+    "accepted_non_d1_keys": 58,
+    "newly_resolved_groups": 25,
+    "newly_resolved_games": 27,
+    "site_counts": {
+      "UNKNOWN": 1642,
+      "AWAY": 983,
+      "HOME": 138,
+      "NEUTRAL": 11
+    }
+  },
+  "limitations": "Bounded 25-group collegiate tranche. Exact authenticated published field extracts, qualified research-local keys where necessary. Visually verified 1996-97 and 1982-83 guide pages. NAIA and Union screenshot unavailable. Newly surfaced Dec 17 1952 St Francis NY vs PA source conflict isolated, no prior accepted mapping changed. All historical and site fields preserved.",
+  "next_operation": "Resolve remaining historical/non-D1 groups and exact St Francis Dec 17 conflict; preserve Union source lead; final capsule and independent Stage 2 verification. No Stage 3A-0 authority."
+}
