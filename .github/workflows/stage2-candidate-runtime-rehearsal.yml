@@ -964,13 +964,17 @@ jobs:
           assert baseline_blockers
           from partial_score_authority import (
               exact_partial_score_candidate_scope, exact_direct_partial_score_candidate_scope,
-              DIRECT_PARTIAL_DISPLAY_BLOCKERS,
+              DIRECT_PARTIAL_DISPLAY_BLOCKERS, exact_reviewed_package_partial_score_candidate_scope,
           )
           legacy_partial_score_route = exact_partial_score_candidate_scope(
               changed_paths, request, manifest, baseline_blockers)
           direct_partial_score_route = exact_direct_partial_score_candidate_scope(
               changed_paths, request, manifest, baseline_blockers)
-          partial_score_route = legacy_partial_score_route or direct_partial_score_route
+          reviewed_package_route = exact_reviewed_package_partial_score_candidate_scope(
+              changed_paths, request, manifest, baseline_blockers)
+          partial_score_route = legacy_partial_score_route or direct_partial_score_route or reviewed_package_route
+          if request['school_key'] == 'boise-state' and 'tools/partial_score_authority.py' in changed_paths:
+              assert reviewed_package_route, 'EXACT_REVIEWED_PACKAGE_PARTIAL_SCORE_CANDIDATE_SCOPE_MISMATCH'
           if request['school_key'] == 'texas-state' and 'tools/partial_score_authority.py' in changed_paths:
               assert direct_partial_score_route, 'EXACT_DIRECT_PARTIAL_SCORE_CANDIDATE_SCOPE_MISMATCH'
           if partial_score_route:
@@ -1006,7 +1010,7 @@ jobs:
                   school = request['school_key']
                   rows = read_csv(worktree / 'schools' / school / 'source-games.csv')
                   accepted, errors = source_score_authority(worktree, school, rows)
-                  expected_counts = (2707, 2) if direct_partial_score_route else (2621, 9)
+                  expected_counts = (1924, 1) if reviewed_package_route else ((2707, 2) if direct_partial_score_route else (2621, 9))
                   assert (len(rows), len(accepted)) == expected_counts and not errors, errors
                   # Exact frozen input rows through actual ingestion projection,
                   # linked assertions, canonical authority and both public perspectives.
@@ -1030,7 +1034,9 @@ jobs:
                           assert public['result'] == (row['played_result'] if team == school else
                                                      {'W':'L','L':'W'}[row['played_result']])
                   assert not canonical_score_errors(worktree, games, assertions)
-                  if direct_partial_score_route:
+                  if reviewed_package_route:
+                      print('EXACT_REVIEWED_PACKAGE_PARTIAL_SCORE_INGESTION_AND_PUBLIC_PROJECTION=PASS')
+                  elif direct_partial_score_route:
                       print('EXACT_TWO_DIRECT_PARTIAL_SCORE_INGESTION_AND_PUBLIC_PROJECTION=PASS')
                   else:
                       print('EXACT_NINE_PARTIAL_SCORE_INGESTION_AND_PUBLIC_PROJECTION=PASS')
@@ -1058,7 +1064,7 @@ jobs:
           status = result.get('status') or {}
           preflight = status.get('preflight') or {}
           candidate_blockers = set(status.get('blockers') or [])
-          if legacy_partial_score_route:
+          if legacy_partial_score_route or reviewed_package_route:
               assert not baseline_blockers & candidate_blockers, candidate_blockers
           if direct_partial_score_route:
               assert candidate_blockers == DIRECT_PARTIAL_DISPLAY_BLOCKERS, candidate_blockers
