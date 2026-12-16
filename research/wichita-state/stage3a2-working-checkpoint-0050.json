@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0050",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "22cf8a3457793cf1490fd087d1ece8ab4bcb640a",
+  "parent_checkpoint_sha256": "b6f5542662bf3893546990c728a144a1f01128675ec0e0499722e316e8799b6b",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 234,
+  "historical_building_review": 47,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 5,
+  "assignment_modes": {
+    "chilocco_bounded_terminal": 1,
+    "colorado_college_bounded_terminal": 1,
+    "morningside_bounded_terminal": 1,
+    "missouri_state_bounded_terminal": 1,
+    "tcu_bounded_terminal": 1
+  },
+  "ledger_sha256": "3362498ae46a9ad8e537d5deac533f180e4afea3803c10db37f8a9f4fe974563",
+  "material_findings": [
+    "Five previously specific archival leads converged under bounded accessible research: Chilocco public HathiTrust holdings end January 1923 and later alternative digital coverage is restricted; Colorado College physical boxes 0918/0365 confirmed, digital collection inaccessible; Morningside distinct newspaper portal returns zero readable lines; Missouri State targeted Ozarko page discovery no relevant retrievable page; TCU library digitization confirmed but linked collection inaccessible and exact 1950 file unrecovered. Relevant archival pages remain uninspected. No claim of archive exhaustion or new building authority.",
+    "All five accepted HOME and Wichita KS unchanged. Preserve all remaining 30 source discrepancy/coverage cases, 7 Benedictine, 8 Phillips, 2 UCO temporary outage. No renewed inaccessible page requests. No new historical decisions for holds."
+  ],
+  "verification": "Working structural PASS: exact predecessor SHA, CRC and 67 manifested hashes/lengths; 3005 unique IDs; exactly five HOME-only status/basis/evidence-ref deltas; all other fields unchanged; derived lists regenerated; 70 successor manifested hashes/lengths, CRC, exact embedded predecessor and ledger round-trip verified. Not independent closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0050.zip",
+    "sha256": "b1193a578b1244fbcbe48221e7ce7e252a2b77c559b4af3697408205b71f04e1",
+    "bytes": 76969019,
+    "manifested_members": 70,
+    "file_id": "file_000000005ec88212919bdb3535ab1b7c",
+    "library_file_id": "libfile_89845a690d248191a8a2b33a1493b9d7"
+  },
+  "next": "Consolidate remaining historical discrepancies for owner disposition and prepare chronology/card; preserve Phillips and UCO holds. No repeated inaccessible searches. Independent Stage 3A-2 closeout outstanding."
+}
