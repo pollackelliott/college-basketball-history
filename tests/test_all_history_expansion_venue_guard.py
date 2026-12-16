@@ -148,6 +148,49 @@ class ExpansionVenueGuardTest(unittest.TestCase):
         self.assertEqual(outcome["blocker_count"],1)
         self.assertEqual(outcome["blockers"][0]["global_venue_id"],"VEN-000274")
 
+    def test_documented_exact_key_after_shared_consolidation_ignores_distant_homonyms(self):
+        # Boise State's frozen supplemental support has no numeric ID. After
+        # the authorized Tacoma duplicate merge, its exact key and locality
+        # resolve to one survivor; unrelated Illinois/WV names remain global.
+        registered = [
+            {"venue_id": "VEN-001161", "venue_key": "memorial-fieldhouse-puget-sound",
+             "display_name": "Memorial Fieldhouse", "city": "Tacoma", "state": "WA"},
+            {"venue_id": "VEN-000597", "venue_key": "robertson-memorial-fieldhouse",
+             "display_name": "Robertson Memorial Fieldhouse", "city": "Peoria", "state": "IL"},
+            {"venue_id": "VEN-001107", "venue_key": "memorial-field-house-huntington",
+             "display_name": "Memorial Field House", "city": "Huntington", "state": "WV"},
+        ]
+        names = [
+            {"venue_id": "VEN-001161", "venue_name": "U.P.S. Fieldhouse",
+             "name_type": "HISTORICAL_OR_ALIAS"},
+            {"venue_id": "VEN-000597", "venue_name": "Memorial Field House",
+             "name_type": "HISTORICAL_OR_ALIAS"},
+        ]
+        local = {"venue_key": "memorial-fieldhouse-puget-sound", "venue_id": "",
+                 "canonical_name": "Memorial Fieldhouse",
+                 "aliases": "UPS Fieldhouse;U.P.S. Fieldhouse;Memorial Fieldhouse - Pamplin Sports Center",
+                 "city": "Tacoma", "state": "WA",
+                 "source_basis": "Original 1970 regional program and university facility history",
+                 "site_rule": "Accepted exact March 7 postseason game site"}
+        outcome = census([local], registered, names)
+        self.assertEqual(outcome["status"], "PASS", outcome["blockers"])
+        self.assertEqual(outcome["rows"][0]["existing_key_reuse_id"], "VEN-001161")
+        self.assertEqual(outcome["rows"][0]["disjoint_alias_global_ids"],
+                         ["VEN-000597", "VEN-001107"])
+        for change in ({"source_basis": ""}, {"site_rule": ""}, {"city": ""},
+                       {"venue_id": "VEN-999999"},
+                       {"canonical_name": "Different Building",
+                        "aliases": "Memorial Fieldhouse;UPS Fieldhouse"}):
+            with self.subTest(change=change):
+                self.assertGreater(census([dict(local, **change)], registered, names)["blocker_count"], 0)
+        for locality in ({"city": "Tacoma", "state": "WA"},
+                         {"city": "Seattle", "state": "WA"},
+                         {"city": "", "state": "IL"}, {"state": ""}):
+            with self.subTest(locality=locality):
+                competing = [dict(v) for v in registered]
+                competing[1].update(locality)
+                self.assertGreater(census([local], competing, names)["blocker_count"], 0)
+
     def test_known_new_distinct_local_venue_can_register(self):
         outcome=census([dict(self.umbc,venue_key="new-unique-gym",
                               canonical_name="Unique Town Gym")],
