@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE2",
+  "checkpoint_sequence": 16,
+  "stage2_complete": false,
+  "stage1_complete": true,
+  "status": "REGIONAL_COLLEGE_IDENTITY_TRANCHE_SERIALIZED",
+  "parent_checkpoint_commit": "26d9fc828daf8258717a3091cd00dbfdfa318d83",
+  "observed_protected_main_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "identified_games": 2729,
+  "unidentified_games_not_added": 3,
+  "candidate_games": 2540,
+  "candidate_groups": 305,
+  "remaining_groups": 78,
+  "remaining_games": 189,
+  "distinct_candidate_keys": 266,
+  "new_supported_groups": 25,
+  "new_mapped_games": 98,
+  "site_candidates": {
+    "AWAY": 1059,
+    "HOME": 77,
+    "NEUTRAL": 3,
+    "UNKNOWN": 1590
+  },
+  "new_exact_index_site_rows": 26,
+  "site_conflicts": 1,
+  "artifact": {
+    "filename": "tulane-stage2-checkpoint-0016.zip",
+    "sha256": "1b85c59d13c53495fc4debac86e70896fc3eddb30c2838cc5fcec2b32ac49e4f",
+    "bytes": 20259749,
+    "manifest_sha256": "88297da41f2a13227de8222663c77879f3f8c7eed6398c3e0d1a671121d88cef",
+    "ledger_sha256": "5c552d2e809553f9b20f62c71c0ad7ddd5e856e4e78bb23e76a48adcd491a096",
+    "manifest_members": 15,
+    "library_file_id": "libfile_81a2bb60097c8191801c4100d9a3ad92",
+    "library_backing_file_id": "file_000000006a1482128f26e7c7ca28fd60",
+    "verification": "PASS original 0015 hash and all manifest members, exact immediate parent, unique 2729 IDs, unchanged historical fields, all 15 successor members verified, Library independent materialization byte-identical."
+  },
+  "material_findings": [
+    "Target index explicitly identifies Sewanee/University of the South as a single series. Maryville University identified as St. Louis by official 2010-11 conference schedule; not Maryville College TN.",
+    "Dillard 1974-01-23 tulane-r1289: exact 93-91 target opponent index lists neutral Loyola Field House, contrary to schedule away notation; preserve both and prior provisional candidate, not final site authority.",
+    "Spring Hill alternative existing key spring-hill-college retained for current-main reconciliation; no global mutation."
+  ],
+  "limitations": [
+    "All 25 groups supported as candidates only; newly proposed local keys require final identity validation/current-main reconciliation. Earlier provisional aliases remain subject to validation.",
+    "Direct repository binary transport unavailable; exact verified Library fallback. Immediate parent embedded with original earlier ancestors preserved inside it, not redundantly copied.",
+    "No final site adjudication for Dillard conflict; no protected-main mutations."
+  ],
+  "next_bounded_operation": "Review remaining 78 groups through bounded ambiguous, military and club identity classes; validate earlier candidates and complete Stage 2 accounting. No Stage 3 without authorization."
+}
