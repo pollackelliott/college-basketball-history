@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": "STAGE2",
+  "checkpoint_sequence": 20,
+  "stage2_complete": false,
+  "stage1_complete": true,
+  "status": "BALTIMORE_RECIPROCAL_IDENTITY_AND_BOUNDED_RETRIEVAL_RECEIPT",
+  "parent_checkpoint_commit": "e898663c6f51ab3213b18b974da1dd92abaf197a",
+  "observed_protected_main_sha": "83686ce2a37e47f800e6ee8985afa9387ddc2493",
+  "identified_games": 2729,
+  "unidentified_games_not_added": 3,
+  "candidate_games": 2713,
+  "candidate_groups": 372,
+  "partial_candidate_groups": 1,
+  "remaining_groups": 11,
+  "remaining_games": 16,
+  "distinct_candidate_keys": 323,
+  "new_mapped_games": 2,
+  "site_candidates": {
+    "AWAY": 1059,
+    "HOME": 77,
+    "NEUTRAL": 3,
+    "UNKNOWN": 1590
+  },
+  "artifact": {
+    "filename": "tulane-stage2-checkpoint-0020.zip",
+    "sha256": "613d5c04fdaf7333a2b110f2b1e510303300f9df1957b60447669b2a69ae48ad",
+    "bytes": 27614306,
+    "manifest_sha256": "e7c82415b835e904bdb8ab405641b823472f6e10d3ccf70bb11c0b0e85bb52c3",
+    "ledger_sha256": "d71da1473d367fd8439b2abe8a420928f0e2d326a08d6febb966a581f8dd9764",
+    "manifest_members": 19,
+    "library_file_id": "libfile_43d39464be0481919c1a496889988e2b",
+    "library_backing_file_id": "file_0000000039dc8212b0fa63e12861f68c",
+    "verification": "PASS exact parent and all member hashes; 2729 unique IDs; only 2 rows' provisional identity fields modified; independent Library recovery cmp byte-identical."
+  },
+  "material_findings": [
+    "University of Baltimore 1940 Reporter printed p97 PDF p93 explicitly reports 43–25 over Tulane, matching 1939-12-23. 1941-12-20 provisional candidate uses Tulane 0–2 Baltimore series grouping plus same-era published peer mappings; not directly reciprocal. Key university-of-baltimore."
+  ],
+  "limitations": [
+    "Yearbook screenshot unavailable; extracted text inspected. Tulane student newspaper collection link inaccessible; issues uninspected. Search found no new disambiguation of Howard, Springfield, Westminster or Kentucky State. Remaining 16 games not forced into keys. No site or protected-main modifications."
+  ],
+  "next_bounded_operation": "Review remaining military and early geographic labels using targeted archival leads; complete provisional identity and site-notation validation. No Stage 3 without authorization."
+}
