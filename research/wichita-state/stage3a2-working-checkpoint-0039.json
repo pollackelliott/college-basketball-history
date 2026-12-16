@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0039",
+  "status": "STAGE3A2_WORKING_NOT_COMPLETE",
+  "parent_commit": "67387da7e778c67714df2e5d3ec84bab7ecb70e9",
+  "parent_checkpoint_sha256": "bf446127815b297de05538789b8038760d6dac629c44b42d2d14e6a795859d9d",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "protected_main_sha": "a05c77746e82d4bec9443a4eae5a8e18f97e395b",
+  "stage3a1_complete": true,
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "stage3a3_authorized": false,
+  "competitive_games": 3005,
+  "regular_home_games": 1461,
+  "building_and_locality_supported": 1180,
+  "researched_unresolved_home_venue": 186,
+  "historical_building_review": 95,
+  "new_building_assignments": 0,
+  "new_terminal_researched_unresolved": 7,
+  "assignment_modes": {
+    "ottawa_bounded_terminal": 4,
+    "baker_bounded_terminal": 3
+  },
+  "ledger_sha256": "29e18b775ba8402b17b7f5b2b0268828c44105f660778945900b29e85951522e",
+  "material_findings": [
+    "Ottawa four exact reciprocal dates, scores and Wichita localities; institutional PDF pp2–3 screenshots inspected, no physical building. Digital archives covering dates identified; search UI not actionable through retrieved text, indexed search no results. Exact issues remain uninspected. Three Baker exact target-series games, no venue; screenshot unavailable, extracted table inspected. No accessible reciprocal venue source; physical yearbook holdings preserved. Bounded researched-unresolved, not physical archive exhaustion.",
+    "All seven Benedictine cases held: older guide three Atchison locality contradictions and one result-token contradiction. Relevant archive/1927 scan lead not inspected. Preserve earlier holds and all game rows.",
+    "Current-main refresh compared two intervening commits; no applicable policy or shared historical data changes."
+  ],
+  "verification": "Working structural PASS: parent ZIP digest, CRC and 38 member hashes/lengths verified; 3005 unique IDs; every non-stage3a2 field unchanged; seven HOME status/provenance-only changes; new ZIP 41 member hashes/lengths and CRC verified; exact embedded predecessor. Not independent Stage 3A-2 closeout.",
+  "artifact": {
+    "filename": "wichita-state-stage3a2-checkpoint-0039.zip",
+    "sha256": "2061c8d5d75c5568f19cf330387b931d4f45c9effdb75d4479b10fbeedea29fc",
+    "bytes": 71009320,
+    "manifested_members": 41,
+    "file_id": "file_0000000085f082128f23ee3feb8b22bd",
+    "library_file_id": "libfile_371a64ac541c8191adc2a7c2fd05ac21"
+  },
+  "next": "Converge 95 active historical cases; preserve earlier holds and seven Benedictine cases. No repeated inaccessible archive retrieval. Home Arena History card and independent closeout outstanding."
+}
