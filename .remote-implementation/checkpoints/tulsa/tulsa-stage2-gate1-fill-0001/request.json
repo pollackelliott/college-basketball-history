@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "tulsa-stage2-gate1-fill-0001",
+  "school_key": "tulsa",
+  "operation": "STAGE2_GATE1_FILL",
+  "previous_control_state_commit": "b872fed4d1e655c553fe315c6803c6a54f69d713",
+  "previous_control_state_sha256": "2066a7c5454366d58935e0acdcca0c644014cc1dc47d270c31165c6a4d1e33e7",
+  "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "creation_provenance": {
+    "origin": "Independently verified Tulsa Owner Gate 1 READY, control sequence 1093; exact consolidated 150-entry recommendation packet.",
+    "authorization": "Owner expressly replied 'APPROVED. Procedd' to the exact consolidated Gate 1 packet. Authorize guarded fill through independently verified sealed apply only."
+  },
+  "authority": {
+    "owner_gate_1": true,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": true
+  },
+  "target_branch": "data/tulsa-onboarding",
+  "target_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176",
+  "stage2_proposal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulsa/tulsa-stage2-proposal-0002/checkpoint-manifest.json",
+    "sha256": "53520df1a8bc6ed806571fc55bac7f6e59f7f752016e6e58deb1aaf212a3c3b4"
+  },
+  "stage2_proposal_verification": {
+    "path": ".remote-implementation/verifications/tulsa/tulsa-stage2-proposal-0002/stage2-proposal-rehearsal-verification.json",
+    "sha256": "7cf1194600517d62576af9b880aa90f1e6c36001554f9e53ce2d0fca78599e23"
+  },
+  "integration_freeze_sha256": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
+  "semantic_snapshot_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+  "decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+  "recommendation_map_sha256": "9dc44fff633045b31ad018a1213fa405e6045c83a264bfabad53ab29c404feab",
+  "approved_plan_hash_preview": "4c8971cf3e8c07abf42079af2b5768ab391ac436a38f0596b44d9922f31e636e",
+  "owner_gate_1_approval": {
+    "approved": true,
+    "approval_basis": "Owner replied 'APPROVED. Procedd' to the exact consolidated Owner Gate 1 packet at sequence 1093, all 150 entries, disclosed low-confidence identities and unresolved historical site/score conflicts, accomplishments and publication scope of 2,832 frozen source games.",
+    "proposal_checkpoint_sha256": "53520df1a8bc6ed806571fc55bac7f6e59f7f752016e6e58deb1aaf212a3c3b4",
+    "decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+    "recommendation_map_sha256": "9dc44fff633045b31ad018a1213fa405e6045c83a264bfabad53ab29c404feab",
+    "approved_plan_hash_preview": "4c8971cf3e8c07abf42079af2b5768ab391ac436a38f0596b44d9922f31e636e"
+  },
+  "phase_continuation": {
+    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
+    "preseal_request_id": "tulsa-stage2-preseal-0001",
+    "seal_request_id": "tulsa-stage2-seal-0001",
+    "apply_request_id": "tulsa-stage2-apply-0001"
+  }
+}
