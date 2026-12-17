@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 62,
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "d1995595c4ff11ae4a1ca1074f13734939314ae4",
+  "parent_checkpoint_sha256": "c6b54aaaeec2fb76aed13397bdac9ae0fc8f17ae1cbd2ef1c78b78874351ea8f",
+  "artifact": {
+    "filename": "memphis-stage3b-early-postseason-0062.zip",
+    "size": 23915387,
+    "sha256": "344e5edc59cc82fe2899e22e2092ed429da4177e1f5e331b4b496243cc6d738a",
+    "manifest_sha256": "5d3e97e7f56c2c1232149e59d31a89b3e75dfe2b6d7c625f42b7ae63c5b21d4e",
+    "manifested_members": 97,
+    "ledger_sha256": "2c7660afc166675138aaea8e5539492a35a6ec97071b2585148226e99470fd9a",
+    "remaining_queue_sha256": "7d91fc4def8d1205006a003de1e51e2d0d1a742da5509105cc3526101d4e74d1",
+    "evidence_sha256": "4c5cf738a4cbcdeb72993929df8324aa7b08cf28e3a8cb804cdfbe34f8494f67"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_established": 221,
+    "site_remaining": 21,
+    "conference_site_complete": 110,
+    "ncaa_site_complete": 64,
+    "nit_site_complete": 42,
+    "other_site_complete": 5,
+    "remaining_with_locality": 19,
+    "remaining_with_han": 19,
+    "new_han": 13,
+    "new_locality": 2
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 97,
+    "changed_game_rows": 21,
+    "non_stage3b_fields_changed": 0
+  },
+  "limitations": "No exact building newly proven. March 1929 Ledger & Times archive PDFs inaccessible; 1934 newspaper scan not inspected. 1934 alternate locality evidence lost at 0060 transport failure; two rows retain unresolved locality and H/A/N. 1928 score conflict retained. No exhaustion or permanent Stage 3B closeout claimed.",
+  "next_operation": "Resolve remaining exact-building paths and 1934 conflict; complete round audit and authoring capsule, permanent preflight and independent closeout. Do not repeat 0062 searches."
+}
