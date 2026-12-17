@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 65,
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "c8e4b53eef25e9bc63d15fac0a0bff9249370f7b",
+  "parent_checkpoint_sha256": "524654da563f7413fb55874c00d8d6f7dc6e6a705a8d69afe9021fc0c82df225",
+  "artifact": {
+    "filename": "memphis-stage3b-conference-rounds-0065.zip",
+    "size": 23933237,
+    "sha256": "584c2ea9442033fe60e714ec082269d17ac899b30eaffbafb893b05518768d0e",
+    "manifest_sha256": "8c8e2093b0a177f867a79bd0dcddb83dafcde2eb49bbcda87ac45465833d83c1",
+    "manifested_members": 100,
+    "ledger_sha256": "ea9a32382ee6ec5054b72d1eb1bba86188d45a6f914ec9030674231294925f62",
+    "remaining_queue_sha256": "a1367d6c7afe716520e2027d105657678b358e5982761fd2f05b0ec4e12e8c4a",
+    "evidence_sha256": "90af70f3442d3206b4b3ea740b1d66b0854bd5582862c731934aff78c3fffd0c"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_established": 221,
+    "site_remaining": 21,
+    "conference_round_populated": 110,
+    "ncaa_round_populated": 64,
+    "nit_source_round_populated": 42,
+    "other_round_populated": 12,
+    "other_round_unestablished": 14,
+    "round_populated": 228,
+    "new_rounds": 71
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 100,
+    "changed_game_rows": 71,
+    "changed_fields": [
+      "stage3b_source_round"
+    ]
+  },
+  "limitations": "14 early postseason rounds and 21 building obligations remain unestablished; no inferred brackets or unsupported building assignments. Existing source-round labels preserved. No permanent preflight or independent closeout claimed.",
+  "next_operation": "Finish bounded residual dispositions, package-ready authoring tables, permanent preflight and independent Stage 3B closeout."
+}
