@@ -167,6 +167,8 @@ class FreezePublicationPacketTests(unittest.TestCase):
     def test_adopt_exact_prior_accepted_readback(self):
         packet, result, run, jobs, artifact = self.durable_fixture()
         record = prepare_durable_readback("fixture/project", run, jobs, artifact, packet, result)
+        result["durable_readback"] = record
+        self.assertEqual(json.loads(canonical(result))["durable_readback"], record)
         self.write(record["path"], canonical(record))
         checkpoint = self.commit()
         self.publish()
