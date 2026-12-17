@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 49,
+  "stage": "STAGE_3A3",
+  "status": "IN_PROGRESS",
+  "stage3a3_authorized": true,
+  "tier1_complete": true,
+  "tier2_complete": true,
+  "stage3a3_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "7e50edebd51d095773ce7a07d5dc9e0a2b52ea41",
+  "parent_checkpoint_sha256": "7ca9d4af37ba1699e25ccc46be686a7215ddef8acd3554d699fec99d8ae3ac8e",
+  "artifact": {
+    "filename": "memphis-stage3a3-tier2-complete-0049.zip",
+    "size": 23139214,
+    "sha256": "5b86ced721179015e524b023ed83e11ebd4441f8ca9c6cf1327e54ca9c36f8be",
+    "manifest_sha256": "e34825ef9df88657de91afa3e7529d07de96d79e6e4f8b63dd8b900e0430d815",
+    "manifested_members": 68,
+    "ledger_sha256": "3892c58179fab5fefd94ea0406b6bdc16d508c9c98984e96e3c9b13df055f047",
+    "remaining_queue_sha256": "9c1d064e3866f9b3a1b0c6d1d96804cf437badbc896113407435567c257ecc3c",
+    "evidence_sha256": "300e11594260a5c7602bdb6e243f26ffc4ba8788885f9a897384767f0edf2498"
+  },
+  "counts": {
+    "games": 2773,
+    "neutral_rows": 139,
+    "complete": 89,
+    "partial": 5,
+    "remaining": 50,
+    "remaining_modern": 11,
+    "remaining_historical": 39,
+    "new_resolutions": 10
+  },
+  "families": {
+    "Rainbow Classic": 2,
+    "Puerto Rico Shootout": 2,
+    "Guardians Classic": 2,
+    "Las Vegas Invitational": 2,
+    "Crossover Classic": 2
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 68,
+    "changed_game_rows": 10,
+    "non_site_changes": 0
+  },
+  "limitations": "Contemporary box scores establish Guerra Sports Complex, Bayamón, replacing prior partial San Juan label with provenance retained. Orleans Arena registry city field Las Vegas retained; registry note identifies Paradise jurisdiction. Host Sanford Pentagon retrospective score error 93 vs participant box scores 75 documented without changing accepted score. Eleven distinct-edition or individual modern fixtures deferred to Tier 3. No historical tier research, shared-reference changes, or stage completion claimed.",
+  "next_operation": "Tier 3 modern single-fixture / distinct-edition cases only; do not repeat Tier 1 or Tier 2."
+}
