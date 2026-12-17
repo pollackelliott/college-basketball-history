@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 53,
+  "stage": "STAGE_3A4",
+  "status": "COMPLETE",
+  "stage3a4_authorized": true,
+  "stage3a4_complete": true,
+  "stage3a_complete": true,
+  "stage3b_authorized": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "6308877d66b3cf061a2e45d7d3440e6f2c985770",
+  "parent_checkpoint_sha256": "84963f65a3a1d9dc230ea8bbe4b287ac60f900f0b486eddacd09ee9e54fc513d",
+  "artifact": {
+    "filename": "memphis-stage3a4-complete-0053.zip",
+    "size": 23497286,
+    "sha256": "22fe9ba7d94e82b35a5c587850558c7fdd27df134c4fec1bea8a01d230e518b6",
+    "manifest_sha256": "3a250bc928b56cbb0e307055f9ff4bd882ced54d8e26eb9ed71219971edebf4a",
+    "manifested_members": 84,
+    "ledger_sha256": "60b6a78b837e2fc0f54003860a6f5b43d2656361561a47eca5947743d2bd651d",
+    "status_sha256": "4d89c342ccd58dc56f3792927178d45d6e4e4815601062179f8e6cd12d45a1ad",
+    "opponent_home_sidecar_sha256": "da3088f431cb82e7315b04644c765986b701d0505a52b6e7eecdfdee91bf133f",
+    "qa_sha256": "0f398e1ff049c6e6a58b87b615ba03181dae25b234d847eb62f216dc27456812"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season": 2531,
+    "postseason": 242,
+    "home": 1373,
+    "home_exact": 1351,
+    "home_unresolved_building": 22,
+    "opponent_home": 988,
+    "neutral": 138,
+    "neutral_exact": 86,
+    "historical_neutral_building_debt": 52,
+    "unknown_han": 32,
+    "unaccounted": 0
+  },
+  "stage1_reconciliation": {
+    "original": 2774,
+    "owner_approved_stage2_exclusion": "MEMPHIS-1940-41-014",
+    "retained_field_differences": 0
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Separate read-only local verification, authenticated permanent Stage 3A-4 accounting reconciliation and Stage 4 debt projection; not external independent workflow",
+    "filename": "memphis-stage3a4-independent-verification-0053.json",
+    "sha256": "bc9958a6e1351e21ecd5f64d1d32876da99c16f14ecb9a619ac3ad8fbd30efd0",
+    "prior_members_preserved": 76,
+    "existing_ledger_fields_changed": 0,
+    "opponent_home_reconciled": 988,
+    "material_literal_source_gap_rows": 0,
+    "portable_artifact_id": 17050551076,
+    "portable_artifact_sha256": "37ee7451cb2ceb4079924823e2b88d45014a90414e66d30ea30dae7f5a4f3407",
+    "card_model_sha256": "2573d50cee5e895aa4dc0c5e63e90f4aee0608c2a75ff831c1c09c566c67d0c4",
+    "card_preview_sha256": "8ed96c01883b65af4ad094ed7755c57086840a9ff92cb9dfd7a14ea7c438bdcd"
+  },
+  "limitations": "106 accepted historical uncertainties preserved; existing raw text and fields unchanged. Parent schema lacks separate source venue token field; no fabricated tokens. Ten country labels derived mechanically from accepted Canadian/Bahamian localities, jurisdiction strings retained. QA corrected whitespace comparison and canonical-vs-file card hash distinction before final verification. No postseason research.",
+  "next_operation": "STOP at Stage 3B authorization; recover exact 242-game postseason handoff."
+}
