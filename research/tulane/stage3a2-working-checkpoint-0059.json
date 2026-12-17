@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 59,
+  "stage": "STAGE3A2",
+  "status": "COMPATIBILITY_VALIDATION_BLOCKED_COORDINATION_HOLD",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "591a004ddc7e4b8e5497c0f9fb3451d632f8c07d",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "artifact_authority": {
+    "checkpoint": 57,
+    "sha256": "9bf3ff210561ebce182c057dab3adeb3bc2af2e0ce72da9b19e046f37551c387",
+    "manifest_members": 123,
+    "manifest_verification": "PASS",
+    "candidate_sha256": "c7da977516b791731466a9cd31564a913929e6830ef89c41e09666e98df189de"
+  },
+  "accounting": {
+    "identified_games": 2730,
+    "home_population": 1357,
+    "home_venue_assigned": 1158,
+    "terminal_researched_unresolved_home_venue": 199,
+    "active_home_remaining": 0
+  },
+  "owner_card_model_sha256": "5f63810d174bbf90f732be004e109165b35cd107ec44369788a1c02028fc7222",
+  "owner_card_preview_sha256": "7e4359832febec361c0d39b5b3de845d9c479940de496eb48f5b1aa690bbb8b6",
+  "repair": {
+    "pr": 853,
+    "head": "dbe04cbb2f17ef2185ebe3307398f8af5dbc6ceb",
+    "base": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+    "changed_paths": [
+      "tests/test_home_chronology_contract.py",
+      "tools/home_chronology_contract.py"
+    ],
+    "validation_runs": [
+      {
+        "id": 49961559126,
+        "conclusion": "success"
+      },
+      {
+        "id": 49961559130,
+        "conclusion": "success"
+      },
+      {
+        "id": 49961559146,
+        "conclusion": "success"
+      }
+    ],
+    "runtime_rehearsal": {
+      "id": 49961559125,
+      "job_id": 153997823717,
+      "conclusion": "failure",
+      "failed_step": "Replay live census after opponent-display normalization",
+      "observed": "UTSA onboarding branch replay reached AssertionError at stdin line 142; no Tulane exact candidate closeout proof produced.",
+      "diagnostic_artifact": 17074920796
+    },
+    "merge_hold": "Control Center release required; UTSA exclusive Implementation authority undisturbed."
+  },
+  "limitations": [
+    "Exact candidate closeout and renderer equivalence remain unverified. Failed live UTSA replay does not establish a Tulane historical or chronology defect.",
+    "Local exact candidate codeload unavailable (DNS resolution failure); no alternative runtime or historical substitution used.",
+    "No new ZIP, ledger, authoring, PR head or main changes; no validation redispatch."
+  ],
+  "next": "Coordinate failed candidate route with Control Center; obtain exact candidate rehearsal and green required CI, await explicit coordination release, then guarded merge, independent verification and permanent Stage 3A-2 closeout. Stop at Stage 3A-3 authorization."
+}
