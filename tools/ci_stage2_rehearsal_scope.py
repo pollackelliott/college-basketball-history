@@ -802,6 +802,57 @@ def exact_research_installation_scope(repo, base, head, paths):
     return True
 
 
+
+# Exact Tulane Stage 3A-2 compatibility repair; independent checkpoint
+# evidence and actual candidate CSV regression replace an inapplicable live
+# Implementation census. Other scopes retain ordinary replay.
+TULANE_CHRONOLOGY_BASE = "7d4563e4a4ca80602b9973414e7006618c2017ff"
+TULANE_CHRONOLOGY_WITNESS = "a5f9ab51e5768f6e0ce1f681ff2e93673d9e39cd"
+TULANE_CHRONOLOGY_PROOF = "b13a6ee519e8f3f08accfe420503c2212f853136"
+TULANE_CHRONOLOGY_PROOF_PATH = "research/tulane/stage3a2-working-checkpoint-0059.json"
+TULANE_CHRONOLOGY_PROOF_BLOB = "c6575121d2f60df1dc19f0eb8161d94e1c9684bc"
+TULANE_CHRONOLOGY_BLOBS = {
+    "tools/home_chronology_contract.py": "3957942b9f2b2638e2312edf949c0d3295602445",
+    "tests/test_home_chronology_contract.py": "60ad9791ad90522663c9ebc19eb78e4067362bdd",
+}
+TULANE_CHRONOLOGY_ROUTING = frozenset({
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_tulane_chronology_ci_scope.py",
+})
+
+
+def exact_tulane_chronology_scope(repo, base, head, paths):
+    if (base != TULANE_CHRONOLOGY_BASE
+            or set(paths) != TULANE_CHRONOLOGY_BLOBS.keys() | TULANE_CHRONOLOGY_ROUTING):
+        return False
+    try:
+        if git(repo, "rev-list", "--parents", "-n", "1", head).decode().split() != [
+                head, TULANE_CHRONOLOGY_WITNESS]:
+            return False
+        if git(repo, "rev-list", "--parents", "-n", "1", TULANE_CHRONOLOGY_WITNESS).decode().split() != [
+                TULANE_CHRONOLOGY_WITNESS, "dbe04cbb2f17ef2185ebe3307398f8af5dbc6ceb", base]:
+            return False
+        for older, newer, expected in (
+                (base, TULANE_CHRONOLOGY_WITNESS, TULANE_CHRONOLOGY_BLOBS.keys()),
+                (TULANE_CHRONOLOGY_WITNESS, head, TULANE_CHRONOLOGY_ROUTING)):
+            raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+            if {p.decode("utf-8") for p in raw.split(b"\0") if p} != set(expected):
+                return False
+        if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == oid
+                   for path, oid in TULANE_CHRONOLOGY_BLOBS.items()):
+            return False
+        git(repo, "fetch", "--no-tags", "origin", TULANE_CHRONOLOGY_PROOF)
+        if git(repo, "rev-parse", TULANE_CHRONOLOGY_PROOF + ":" + TULANE_CHRONOLOGY_PROOF_PATH
+               ).decode().strip() != TULANE_CHRONOLOGY_PROOF_BLOB:
+            return False
+    except subprocess.CalledProcessError:
+        return False
+    for test in ("test_home_chronology_contract.py", "test_tulane_chronology_ci_scope.py"):
+        subprocess.run(["python", str((repo / "tests" / test).resolve()), "-v"],
+                       cwd=repo, check=True)
+    return True
+
+
 def exact_scope(repo, base, head, ref, event):
     require(event == "pull_request", "scope is PR-only")
     require(all(re.fullmatch(r"[0-9a-f]{40}", x) for x in (base, head)),
@@ -845,6 +896,8 @@ def exact_scope(repo, base, head, ref, event):
     if exact_tulsa_interim_scope(repo, base, head, paths):
         route = "DISJOINT"
     if exact_wichita_documented_scope(repo, base, head, paths):
+        route = "DISJOINT"
+    if exact_tulane_chronology_scope(repo, base, head, paths):
         route = "DISJOINT"
     if (exact_research_delivery_scope(repo, base, head, paths) or
             exact_research_installation_scope(repo, base, head, paths)):
