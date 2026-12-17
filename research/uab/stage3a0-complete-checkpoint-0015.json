@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3A0_COMPLETE_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0015",
+  "stage": "STAGE3A0",
+  "status": "COMPLETE",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "parent_checkpoint_commit": "f0785858ff892ef82a2e3da023a16e60aac91484",
+  "parent_checkpoint_sha256": "4ddbe81a3d91c225e4720c7aa5fcee458d9d6eaa019f313c4b78a5c876304592",
+  "checkpoint_zip": {
+    "filename": "uab-stage3a0-complete-0015.zip",
+    "sha256": "f0624193ea46a9539ebceec9b8d13f2cb06130b6b1091718fe8339d816c6c535",
+    "size_bytes": 664649,
+    "manifest_sha256": "6835c4067e97a91be0e3ee0adbb9a6094055381ed0814ac273bfa6ccece98228",
+    "envelope_sha256": "f356175284899787a54ea836eb05c53c52b3528e2a6120e3dd02ba494c6e8341",
+    "status_sha256": "b2efd3b01003221805de867ceae12483d8d01af5341108fa22b8a9a2523c0abb",
+    "ledger_sha256": "19f12fffffb51594daecc584fa30b4e49d2635eef7bc947fe480893abb64c46d",
+    "verified_members": 16,
+    "transport": "Original conversation ZIP, includes unchanged nested Stage 2 parent; receipt only on GitHub."
+  },
+  "runtime": {
+    "workflow_run_id": 50093076814,
+    "artifact_id": 17134631432,
+    "artifact_sha256": "7f57eaa3e71785222f755e8a8c3506976e4909e890126bca81309dd0ccbf4d8b",
+    "portable_verifier": "COMPLETE",
+    "unchanged_permanent_tool": "COMPLETE",
+    "local_replay": "PASS",
+    "replay_proof_sha256": "57ddcfee159b2f61caa48a6ffe738a488f7fd316e7aebd9e8e75a0cbef95b81a"
+  },
+  "games": 1553,
+  "regular_season": 1398,
+  "postseason": 155,
+  "site_counts": {
+    "HOME": 721,
+    "OPPONENT_HOME": 534,
+    "NEUTRAL": 122,
+    "UNKNOWN": 21
+  },
+  "neutral_era_counts": {
+    "historical": 55,
+    "modern": 67
+  },
+  "blocking_defects": 0,
+  "external_historical_research_used": false,
+  "limitations": "Fresh local replay in separate output directory; no remote independent replay. Direct raw GitHub transfer unavailable; authenticated exact-SHA workflow artifact fallback succeeded.",
+  "next_action": "Stop at owner authorization for Stage 3A-1. Tulsa exclusive Implementation unaffected."
+}
