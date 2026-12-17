@@ -1136,18 +1136,19 @@
     "tulsa-stage2-census-0001",
     "tulsa-stage2-opponent-display-0001",
     "tulsa-stage2-census-0002",
-    "tulsa-stage2-proposal-0001"
+    "tulsa-stage2-proposal-0001",
+    "tulsa-stage2-proposal-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_PROPOSAL_REHEARSAL",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "tulsa-stage2-proposal-0002",
+  "active_request_sha256": "f789243a8eecfd3616ebd01d95883270216c4d1f5ee1f8f98887daf34917d22c",
+  "active_school_key": "tulsa",
+  "active_target_branch": "data/tulsa-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2273,8 +2274,11 @@
     "target_branch": "data/tulsa-onboarding",
     "target_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50148664074",
+  "lock_acquisition_request_commit": "25d15c08d463e7161c181f7987ca989c2761b0b2",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_PROPOSAL_REHEARSAL_RUNNING"
 }
