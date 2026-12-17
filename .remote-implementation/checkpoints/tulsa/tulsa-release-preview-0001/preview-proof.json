@@ -1,0 +1,32 @@
+{
+  "approved_plan_hash": "75aca0fb790c8dcc5c78125a6da457b273904d5da862dd0c8310c5127978f146",
+  "checks": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_PR_PREVIEW_VERIFICATION",
+  "mergeability": "MERGEABLE",
+  "merged": false,
+  "owner_gate_2_approved": false,
+  "pr_body_sha256": "43a4bf756ff236f2d1c9554ce4abb988c6f4d20ea89b98e06d0b5250a00d7e0b",
+  "pr_created_by_runner": false,
+  "pr_number": 856,
+  "pr_url": "https://github.com/pollackelliott/college-basketball-history/pull/856",
+  "preview_deployment_id": 8646963335,
+  "preview_deployment_sha": "4afcd1fc81caaa074d0a5724ffd774ea9688832d",
+  "preview_status": "success",
+  "preview_url": "https://college-basketball-history-8x83tepnk-elliott-pollacks-projects.vercel.app",
+  "principal_chronology_preview": {
+    "feed_sha256": "a96b5abb766c2398acc4c61beadfa31770e2d2de4be19fe837fae95823e4014a",
+    "mode": "ACCOUNTED_PROJECTION",
+    "principal_relationship_count": 14,
+    "status": "PASS"
+  },
+  "production_proof": false,
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "readiness_checkpoint_sha256": "184fa5b3eac37ba38ced6d9d05d52a2ccc9e321d38917fa1ff3fdd80f251bc96",
+  "readiness_request_id": "tulsa-release-readiness-0001",
+  "readiness_verification_sha256": "cbf4817a9cf415b9d4ba33397c41af0fe8b887f06d051dc2f77e3a9ae90c925f",
+  "release_manifest_sha256": "5b2773222cf704ee4848f0ed77bdd4d60ec833ff394de6091d182ab2bd98ea2c",
+  "school_key": "tulsa",
+  "status": "OWNER_GATE_2_READY",
+  "target_branch": "data/tulsa-onboarding",
+  "target_sha": "4afcd1fc81caaa074d0a5724ffd774ea9688832d"
+}
