@@ -1,0 +1,30 @@
+{
+  "approval_proof_sha256": "0f2c7c8342c2c6dd554d46ad735c56dd266f6c5b1454dbd550c7816ab0af0c5a",
+  "approved_plan_hash": "262e6d68785090e6913561da64cda756a5a9ee9586530275bf2c6e52ba097c3b",
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "utsa-release-production-proof-0001"
+  },
+  "gate2_merge_packet_path": ".remote-implementation/checkpoints/utsa/utsa-release-gate2-approval-0001/gate2-merge-packet.json",
+  "gate2_merge_packet_sha256": "2f2b83b7ef2d5037f3f5ec48be946bf586747cdcf5e5ab19860ba057d48b4e6f",
+  "kind": "REMOTE_IMPLEMENTATION_OWNER_GATE_2_APPROVED_CHECKPOINT",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "1733b3615f32d25c5ad836b039289fb4e1bdc15c",
+  "pr_number": 855,
+  "preview_checkpoint_sha256": "e62adf6b283419adefe84b2e50ffc1d44df445130ce283e4ccda3cf57fc84497",
+  "preview_deployment_id": 8622799699,
+  "preview_url": "https://college-basketball-history-cbsyzjum5-elliott-pollacks-projects.vercel.app",
+  "preview_verification_sha256": "e8d51b02cb2d5bfb309ea122ccdbb48c711fb8a86ed8575c978de97ddd8fafb6",
+  "production_proof": false,
+  "production_request_id": "utsa-release-production-proof-0001",
+  "protected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "release_manifest_sha256": "662ff2a8ee074a577c11e65f43d3117d4c2452a0390e62b2d19f54135c1cd0d8",
+  "request_id": "utsa-release-gate2-approval-0001",
+  "request_sha256": "1f955ac7260278d2c992f5cbc412dd66a9db5fb44308fdc8205e5e322485731f",
+  "schema_version": 1,
+  "school_key": "utsa",
+  "status": "OWNER_GATE_2_APPROVED",
+  "target_branch": "data/utsa-onboarding",
+  "target_sha": "1733b3615f32d25c5ad836b039289fb4e1bdc15c"
+}
