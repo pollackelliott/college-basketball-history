@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 42,
+  "stage": "STAGE_3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "card_approved": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "110fdbc30a7aec7a439dcb621b6b206a5434c6ba",
+  "parent_checkpoint_sha256": "4104927338fafac3600bef4cfea9ba3f9aeaf1373205b60b93c91529241cd862",
+  "artifact": {
+    "filename": "memphis-stage3a2-ymca-locality-0042.zip",
+    "size": 22816404,
+    "sha256": "11a9a25b582cea46316f7a87c0f3c32f47c375c9da0dbdc2fd76099b264ec485",
+    "manifest_sha256": "d4d885ff5be1ab141bb7f2cb162d2bfc5e592a88e62835699eab7c9729956356",
+    "manifested_members": 42,
+    "ledger_sha256": "7a314290234be106d854063679b7541c12fa87526f12cc762cbfd305e01817ee",
+    "remaining_queue_sha256": "06a2841e71a4779177e6bc51c2a686ec756010b3298285cec2a14d83c4fd3cae",
+    "evidence_sha256": "9699d21c4d3d290622735e5c0f4b797537b50c61b5b260e8ce39381ef5a3be9d"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season_home": 1373,
+    "assigned": 1348,
+    "remaining": 25,
+    "new_assignments": 11,
+    "home_locality_established": 1373,
+    "venues": {
+      "Central YMCA": 11,
+      "Normal Cage": 2,
+      "Memorial Gym": 188,
+      "Ellis Auditorium": 15,
+      "Shelby County Building": 2,
+      "Messick High School Gym": 1,
+      "Memorial Fieldhouse": 141,
+      "Mid-South Coliseum": 414,
+      "The Pyramid": 203,
+      "FedExForum": 371
+    }
+  },
+  "limitations": "Central YMCA identity established as systematic default for 11 explicit YMCA-marked home fixtures using visually inspected National Register nomination and institutional historical evidence; individual address proof and continuous tenure not asserted. Remaining 23 early games have Memphis locality established but building open. 1947 Arkansas State Osceola hosting conflict and 1957 Louisville Field House vs Ellis Auditorium conflict preserved with localities; 1999-2000 guide screenshot failed, extracted text inspected; actual Louisville program not inspected. All prior assignments and non-home fields preserved; local archive manifest and row readback passed. Aggregate arena reconciliation remains OPEN; no card approval or completion claimed.",
+  "next_operation": "Converge early building residual, review two specific conflicts and aggregate arena discrepancy, then prepare supported chronology and card model."
+}
