@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0078",
+  "status": "STAGE3B_ALL_POSTSEASON_SITES_COMPLETE_FIELD_REVIEW_PENDING",
+  "parent_commit": "d2e6f01b058a314d18d3cc95a326d495d4100173",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "identified_games": 2730,
+  "regular_season_games": 2602,
+  "postseason_total": 128,
+  "ncaa_complete": 6,
+  "conference_tournament_complete": 105,
+  "nit_complete": 13,
+  "other_postseason_complete": 4,
+  "postseason_site_complete": 128,
+  "remaining_postseason": 0,
+  "owner_site_disposition": {
+    "literal": "Approved. Proceed",
+    "approved_ids": [
+      "tulane-r0333",
+      "tulane-r0556",
+      "tulane-r0578",
+      "tulane-r0649"
+    ],
+    "scope": "Four site dispositions only. No date or score changes; all competing evidence retained."
+  },
+  "field_review": {
+    "pending": 11,
+    "provisional_change_proposals": 3,
+    "provisional_retain_proposals": 8,
+    "qualification": "Proposals use preserved checkpoint 0077 evidence; 1944 and 1947 same-day semifinal/final implications warrant targeted chronology review before definitive adjudication. No new field authority inferred."
+  },
+  "authoritative_ledger": "structured-stage3b-ledger-0078.csv",
+  "ledger_sha256": "1d62b29f6858825b79d88bdd3fcb33db33925bfdac36a5531a0febe72d4edc0a",
+  "venues_sha256": "cd7877e3f58312c3b0941dfdfe5c34259e78342372737af1ba42eb8f82f27c50",
+  "qa_sha256": "e1c518906a580fa4e8edc76a84afc0b46c022ae879fc97ae46133e9dca9b8b31",
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 247,
+    "unchanged_parent_members": 238,
+    "prior_venue_table_preserved": true,
+    "changed_rows": 4,
+    "venue_rows": 115,
+    "projection_defects": 0,
+    "venue_summary": "PASS",
+    "continuity": "PASS",
+    "tool_artifact_id": 17133019033,
+    "boundary": "Separate process CRC, exact manifest hashes and bytes, exact allowed four-row delta, 2730 stable IDs, 128 complete postseason sites and 11 field disputes unchanged. Permanent projection, summary and capsule continuity checks passed. No Stage 3B closeout or Stage 4 preflight claimed."
+  },
+  "artifact": {
+    "filename": "tulane-stage3b-sites-complete-0078.zip",
+    "sha256": "2fa99caccf1dcda01c86b3271684f0c4ff898ea41bf96c9cc26072add7411094",
+    "bytes": 70586022,
+    "manifested_members": 247,
+    "file_id": "file_00000000c27c8212b971df2031b66e70",
+    "library_file_id": "libfile_a78bdf2b3efc819191cf9106f005785c"
+  },
+  "next": "Targeted field discrepancy review including 1944 and 1947 date sequences; obtain owner disposition of actual corrections. Round audit, conference authoring and permanent preflight remain. Existing Stage 3B authority persists."
+}
