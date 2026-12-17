@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "tulsa-release-gate2-approval-0001",
+  "request_id": "tulsa-release-production-proof-0001",
   "school_key": "tulsa",
-  "operation": "RELEASE_GATE2_APPROVAL",
-  "previous_control_state_commit": "6453d63d8aef83006a6a500326a1f4603774e621",
-  "previous_control_state_sha256": "bb3edbb4e143fb41ccc75af920ccb878289f6738026c794c9b1c025d456c5c70",
-  "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "d37d635da78c954cdae9d51c15f789120f198544",
+  "previous_control_state_sha256": "2c0c539e19aee86bc47646fb5f170c9e99bc9eb6b98e36d91d6c4d8fad158f1b",
+  "expected_protected_main_sha": "bcd2c199c77062617ce5905986d6fc2c2770a823",
   "creation_provenance": {
-    "origin": "Independently verified OWNER_GATE_2_READY at sequence 1099; PR #856.",
-    "authorization": "Owner explicitly approved Gate 2 in this succession, authorizing exact guarded approval recording, independent verification, merge and independent Production proof."
+    "origin": "Independently verified Gate 2 approval sequence 1100 and exact packet-bound PR #856 merge bcd2c199c77062617ce5905986d6fc2c2770a823.",
+    "authorization": "Existing explicit Owner Gate 2 approval and final release continuation; mandatory read-only exact Production deployment and independent proof, no further mutation."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": true,
+    "owner_gate_2": false,
     "release": false,
     "phase0": false,
     "recovery": false,
@@ -27,36 +27,19 @@
     "stage2_sealed_apply": false,
     "release_readiness": false,
     "release_preview_verify": false,
-    "release_gate2_approval": true,
-    "release_production_proof": false
+    "release_gate2_approval": false,
+    "release_production_proof": true
   },
   "target_branch": "data/tulsa-onboarding",
   "target_sha": "4afcd1fc81caaa074d0a5724ffd774ea9688832d",
   "pr_number": 856,
-  "preview_deployment_id": 8646963335,
-  "preview_url": "https://college-basketball-history-8x83tepnk-elliott-pollacks-projects.vercel.app",
-  "release_preview_checkpoint": {
-    "path": ".remote-implementation/checkpoints/tulsa/tulsa-release-preview-0001/checkpoint-manifest.json",
-    "sha256": "2a682c0daedd26ed9fcb9829ac4f1aeb16bc9588cb7257beb8577bff26a6bdcb"
+  "merge_sha": "bcd2c199c77062617ce5905986d6fc2c2770a823",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulsa/tulsa-release-gate2-approval-0001/checkpoint-manifest.json",
+    "sha256": "8a5d69f4ebb79d4e52bbc0375cc2a88cbcbccd77e191835a4e23d562ee83f804"
   },
-  "release_preview_verification": {
-    "path": ".remote-implementation/verifications/tulsa/tulsa-release-preview-0001/release-preview-verification.json",
-    "sha256": "5e22757ad52133c2c5753f5f9cf9189ff95af57e9111ef51c664da09d3fda3ae"
-  },
-  "approved_plan_hash": "75aca0fb790c8dcc5c78125a6da457b273904d5da862dd0c8310c5127978f146",
-  "release_manifest_sha256": "5b2773222cf704ee4848f0ed77bdd4d60ec833ff394de6091d182ab2bd98ea2c",
-  "owner_gate_2_approval": {
-    "approved": true,
-    "approval_basis": "Owner explicitly stated 'OWNER GATE 2 EXPLICITLY APPROVED' and identified PR #856, exact head 4afcd1fc81caaa074d0a5724ffd774ea9688832d and Preview deployment 8646963335 in Tulsa Implementation succession.",
-    "preview_checkpoint_sha256": "2a682c0daedd26ed9fcb9829ac4f1aeb16bc9588cb7257beb8577bff26a6bdcb",
-    "preview_verification_sha256": "5e22757ad52133c2c5753f5f9cf9189ff95af57e9111ef51c664da09d3fda3ae",
-    "pr_number": 856,
-    "pr_head_sha": "4afcd1fc81caaa074d0a5724ffd774ea9688832d",
-    "preview_deployment_id": 8646963335,
-    "preview_url": "https://college-basketball-history-8x83tepnk-elliott-pollacks-projects.vercel.app"
-  },
-  "final_release_continuation": {
-    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
-    "production_request_id": "tulsa-release-production-proof-0001"
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/tulsa/tulsa-release-gate2-approval-0001/gate2-approval-verification.json",
+    "sha256": "e139f85b05afc84b1032657cbe5f0f9b6f2464dfa26575732024ac1da01abb8f"
   }
 }
