@@ -1,5 +1,6 @@
 {
-  "approved_plan_hash_preview": "c13b958a77798b61b9774c6e996649d9fa43b6546e8a6abb8b41c4b840d43c84",
+  "approved_plan_hash": "262e6d68785090e6913561da64cda756a5a9ee9586530275bf2c6e52ba097c3b",
+  "approved_plan_sha256": "4b232a5cae9f7057d153a1dfd8796ee623a1348827a32d49106817fc38f39c87",
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -14,47 +15,40 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": true,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
+    "stage2_sealed_apply": true,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from utsa-stage2-preseal-0001",
+    "authorization": "phase-persistent owner/Control Center authority inherited from utsa-stage2-seal-0001",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "58b0f35c96057d487ada99c71cabaf372c17f7b0d53eaa2e8efec2124fd9a704",
   "decision_universe_sha256": "d350e175f0e0e04f0ade5a29cc8fbf77025502d983bc6589608abe58f614d65a",
-  "equivalence_sha256": "446d71bfc8bfb1ed33f40024940808ce9fea1af79bca4746caa827af33ac8b79",
   "expected_protected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
   "filled_review_sha256": "fd06953a051abfadfad8f3d40c034e2ef9a9674fa59a5cdd1f60ab16c1b33a92",
   "integration_freeze_sha256": "2502d2469b00764f56cdaccae0a7d80c86943d4544975a720aadbb77cae6b004",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_GATE1_SEAL",
+  "operation": "STAGE2_SEALED_APPLY",
   "owner_gate_1_approval_sha256": "1c8dcff514633747aab679ac9fd8897a34a364149e1b60b7f32c8bb6252d54df",
-  "phase_continuation": {
-    "apply_request_id": "utsa-stage2-apply-0001",
-    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
-    "preseal_request_id": "utsa-stage2-preseal-0001",
-    "seal_request_id": "utsa-stage2-seal-0001"
-  },
-  "previous_control_state_commit": "49fa7690f42c4b7b97bdf653ad316384202c6b29",
-  "previous_control_state_sha256": "712527267d279a0f085b365c5ea8e6a503391470df615b1789c4ec6999bdf2d0",
+  "previous_control_state_commit": "534020a280567ea5227acddc13400fed4901bdaa",
+  "previous_control_state_sha256": "315c9d7e16ed6e125dbdef7bbf2c1505431e532e3bf7af2e4b03377904f34f43",
   "recommendation_map_sha256": "61ff5580e68c197eb5d0d77d7bd39e6e3f302e3aefd7456fd57749f4d878dc62",
-  "request_id": "utsa-stage2-seal-0001",
+  "request_id": "utsa-stage2-apply-0001",
   "schema_version": 1,
   "school_key": "utsa",
   "semantic_snapshot_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
-  "stage2_preseal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/utsa/utsa-stage2-preseal-0001/checkpoint-manifest.json",
-    "sha256": "9cd5e0eb38aa0aba8755fe4d3f872393cb2f8c8293d06c1695ae3bdf5f2e821f"
+  "stage2_gate1_seal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/utsa/utsa-stage2-seal-0001/checkpoint-manifest.json",
+    "sha256": "4b33bb1e3caec6fe742f7231273930de068b9daa74b93000fee52a0399e8e0ed"
   },
-  "stage2_preseal_verification": {
-    "path": ".remote-implementation/verifications/utsa/utsa-stage2-preseal-0001/stage2-preseal-rehearsal-verification.json",
-    "sha256": "e5d79938d37921ad6aaffcafa944b3a52064c5fa18e13241e86f6c0afd67fe35"
+  "stage2_gate1_seal_verification": {
+    "path": ".remote-implementation/verifications/utsa/utsa-stage2-seal-0001/stage2-gate1-seal-verification.json",
+    "sha256": "09692976e0073c49661990261591a9ccfd38cd43459af6bd5b1863000fad64f3"
   },
   "target_branch": "data/utsa-onboarding",
   "target_sha": "6497ef1fdc58a7a77e0faf0596fee72ed3fd4307"
