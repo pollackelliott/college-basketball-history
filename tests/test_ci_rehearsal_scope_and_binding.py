@@ -649,5 +649,67 @@ class ResearchDeliveryScopeTests(unittest.TestCase):
                 guard.exact_research_delivery_scope(ROOT, base, head, paths)
 
 
+
+class ResearchInstallationScopeTests(unittest.TestCase):
+    def test_exact_witness_and_stable_control_only(self):
+        import ci_stage2_rehearsal_scope as guard
+        base, witness, head = guard.RESEARCH_INSTALLATION_BASE, guard.RESEARCH_INSTALLATION_WITNESS, "a"*40
+        paths = set(guard.RESEARCH_DELIVERY_BLOBS) | set(guard.RESEARCH_DELIVERY_ROUTING)
+
+        def read_git(repo, *args):
+            if args[0] == "ls-remote":
+                return (guard.RESEARCH_INSTALLATION_CONTROL + " " + guard.RESEARCH_INSTALLATION_CONTROL_REF).encode()
+            if args[0] == "rev-list":
+                return ((head + " " + witness) if args[-1] == head else
+                        (witness + " 139e208f189e5966f371e8bf9283956c58a8a272 " + base)).encode()
+            if args[0] == "diff":
+                return ("\0".join(sorted(guard.RESEARCH_DELIVERY_ROUTING)) + "\0").encode()
+            if args[0] == "rev-parse":
+                if args[-1] == witness + "^{tree}":
+                    return guard.RESEARCH_INSTALLATION_TREE.encode()
+                return guard.RESEARCH_DELIVERY_BLOBS[args[-1].split(":", 1)[1]].encode()
+            raise AssertionError(args)
+
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=read_git), \
+                patch("ci_stage2_rehearsal_scope.subprocess.run") as run:
+            self.assertTrue(guard.exact_research_installation_scope(ROOT, base, head, paths))
+            self.assertEqual(run.call_count, 2)
+            run.reset_mock()
+            for wrong_base, changed in (("b"*40, paths),
+                    (base, paths | {"data/canonical/games.csv"}),
+                    (base, paths - {"tools/research_repair_certification.py"})):
+                self.assertFalse(guard.exact_research_installation_scope(ROOT, wrong_base, head, changed))
+            run.assert_not_called()
+        for defect in ("ls-remote", "rev-list", "diff", "tree", "blob"):
+            def drift(repo, *args):
+                if (args[0] == defect or
+                        (defect == "tree" and args[-1] == witness + "^{tree}") or
+                        (defect == "blob" and args[0] == "rev-parse" and args[-1].startswith(head + ":"))):
+                    return b"wrong"
+                return read_git(repo, *args)
+            with self.subTest(defect=defect), patch("ci_stage2_rehearsal_scope.git", side_effect=drift), \
+                    patch("ci_stage2_rehearsal_scope.subprocess.run") as run:
+                self.assertFalse(guard.exact_research_installation_scope(ROOT, base, head, paths))
+                run.assert_not_called()
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=read_git), \
+                patch("ci_stage2_rehearsal_scope.subprocess.run",
+                      side_effect=subprocess.CalledProcessError(1, "regression")):
+            with self.assertRaises(subprocess.CalledProcessError):
+                guard.exact_research_installation_scope(ROOT, base, head, paths)
+        calls = 0
+        def moved_control(repo, *args):
+            nonlocal calls
+            if args[0] == "ls-remote":
+                calls += 1
+                if calls == 2:
+                    return b"moved"
+            return read_git(repo, *args)
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=moved_control), \
+                patch("ci_stage2_rehearsal_scope.subprocess.run"):
+            with self.assertRaises(SystemExit):
+                guard.exact_research_installation_scope(ROOT, base, head, paths)
+        self.assertEqual(route_for_paths(paths, "workflow_dispatch"), "REPLAY")
+
+
 if __name__ == "__main__":
     unittest.main()

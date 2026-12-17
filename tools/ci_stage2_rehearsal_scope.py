@@ -753,6 +753,55 @@ def exact_research_delivery_scope(repo, base, head, paths):
     return True
 
 
+# One-use installation-only successor after independently verified Production.
+# Exact refreshed witness retains all 15 payload blobs; only these two routing
+# files may change. No general exemption for idle state or tooling branches.
+RESEARCH_INSTALLATION_BASE = "60cfc6566c527ae5b470a1b9851ca93ff5c85dc0"
+RESEARCH_INSTALLATION_WITNESS = "d5dd3fb06e3d5cc4dfc5ca7d87123e5c71bd098d"
+RESEARCH_INSTALLATION_TREE = "b03cb04a8b4b91864ab87bc701a8663c139b2bd1"
+RESEARCH_INSTALLATION_CONTROL = "c34f8b1780c2c42c83ef54b71b466fabdc210519"
+RESEARCH_INSTALLATION_CONTROL_REF = "refs/heads/control/remote-implementation"
+
+
+def exact_research_installation_scope(repo, base, head, paths):
+    witness = RESEARCH_INSTALLATION_WITNESS
+    payload = set(RESEARCH_DELIVERY_BLOBS)
+    routing = set(RESEARCH_DELIVERY_ROUTING)
+    if base != RESEARCH_INSTALLATION_BASE or set(paths) != payload | routing:
+        return False
+    def control_fixed():
+        return git(repo, "ls-remote", "origin", RESEARCH_INSTALLATION_CONTROL_REF).decode().split() == [
+            RESEARCH_INSTALLATION_CONTROL, RESEARCH_INSTALLATION_CONTROL_REF]
+    try:
+        if not control_fixed():
+            return False
+        if git(repo, "rev-list", "--parents", "-n", "1", head).decode().split() != [head, witness]:
+            return False
+        if git(repo, "rev-list", "--parents", "-n", "1", witness).decode().split() != [
+                witness, "139e208f189e5966f371e8bf9283956c58a8a272", base]:
+            return False
+        if git(repo, "rev-parse", witness + "^{tree}").decode().strip() != RESEARCH_INSTALLATION_TREE:
+            return False
+        raw = git(repo, "diff", "--no-renames", "--name-only", "-z", witness + ".." + head)
+        if {p.decode("utf-8") for p in raw.split(b"\0") if p} != routing:
+            return False
+        for path in payload:
+            if git(repo, "rev-parse", head + ":" + path) != git(repo, "rev-parse", witness + ":" + path):
+                return False
+    except subprocess.CalledProcessError:
+        return False
+    # The witness is the exact installation candidate with four required checks
+    # passed, including Research certification regression. The remaining live
+    # rehearsal could not select authority after completed Production. Run the
+    # dedicated Research suites on the exact successor; no live authority.
+    env = {**os.environ, "PYTHONPATH": str((repo / "tools").resolve())}
+    for pattern in ("test_research_repair_*.py", "test_research_freeze_acceptance_replay.py"):
+        subprocess.run(["python", "-m", "unittest", "discover", "-s", "tests", "-p", pattern, "-v"],
+                       cwd=repo, env=env, check=True)
+    require(control_fixed(), "installation maintenance control moved during proof")
+    return True
+
+
 def exact_scope(repo, base, head, ref, event):
     require(event == "pull_request", "scope is PR-only")
     require(all(re.fullmatch(r"[0-9a-f]{40}", x) for x in (base, head)),
@@ -797,7 +846,8 @@ def exact_scope(repo, base, head, ref, event):
         route = "DISJOINT"
     if exact_wichita_documented_scope(repo, base, head, paths):
         route = "DISJOINT"
-    if exact_research_delivery_scope(repo, base, head, paths):
+    if (exact_research_delivery_scope(repo, base, head, paths) or
+            exact_research_installation_scope(repo, base, head, paths)):
         route = "DISJOINT"
     if route == "DISJOINT":
         require(subprocess.run(["git", "-C", str(repo), "merge-base",
