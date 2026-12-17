@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0076",
+  "status": "STAGE3B_INVITATIONAL_TRANCHE_COMPLETE_EARLY_TOURNAMENT_REVIEW_PENDING",
+  "parent_commit": "c526dfc1092b63269981e82d7dbaa72ae1a0f69b",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "identified_games": 2730,
+  "regular_season_games": 2602,
+  "postseason_total": 128,
+  "ncaa_complete": 6,
+  "conference_tournament_complete": 76,
+  "nit_complete": 13,
+  "other_postseason_complete": 4,
+  "postseason_site_complete": 99,
+  "remaining_postseason": 29,
+  "remaining_by_game_type": {
+    "POSTSEASON": 29
+  },
+  "modern_invitational": {
+    "games": 4,
+    "site_types": {
+      "SOURCE_PROGRAM_HOME": 2,
+      "OPPONENT_HOME": 1,
+      "NEUTRAL": 1
+    },
+    "venues": [
+      "Devlin Fieldhouse (2)",
+      "Renaissance Coliseum (1)",
+      "MGM Grand Garden Arena (1)"
+    ],
+    "notes": "Exact institutional game recaps establish all four sites and round labels. Renaissance Coliseum has provisional local key, not shared registry mutation. USC reciprocal Paradise NV versus target and canonical Las Vegas NV retained as source locality variation for same venue."
+  },
+  "historical_residual": {
+    "games": 29,
+    "scope": "1921–1947 rows labeled POSTSEASON with source conference tournament event marker; review exact tournament identity and scope of shared site reference before assignment. 22 exact date/opponent canonical candidates of broad conference tournament type, score agreement recorded separately. No historical row modified.",
+    "site_conflicts": [
+      {
+        "id": "tulane-r0333",
+        "date": "1930-02-28",
+        "opponent": "Georgia Tech",
+        "target": "OPPONENT_HOME",
+        "canonical": "NEUTRAL",
+        "canonical_id": "CBBG-0133184"
+      },
+      {
+        "id": "tulane-r0556",
+        "date": "1943-02-25",
+        "opponent": "Kentucky",
+        "target": "NEUTRAL",
+        "canonical": "OPPONENT_HOME",
+        "canonical_id": "CBBG-0015144"
+      },
+      {
+        "id": "tulane-r0649",
+        "date": "1947-03-01",
+        "opponent": "Kentucky",
+        "target": "NEUTRAL",
+        "canonical": "OPPONENT_HOME",
+        "canonical_id": "CBBG-0015255"
+      }
+    ]
+  },
+  "authoritative_ledger": "structured-stage3b-ledger-0076.csv",
+  "ledger_sha256": "68cff77bf8a719d4c0a4a064e1a332f92c6478dd51e35fd452351f66eaa1ac4c",
+  "venues_sha256": "c55e2e06dfdc25b96600aa7277cc2a432575699a6649ef7cf4f45fb7135c1388",
+  "qa_sha256": "975e1c1be92b2b53b9025b99c21a7c3d29c2bc012d4c056e2ab4cc69d2ac7f68",
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 231,
+    "unchanged_parent_members": 223,
+    "prior_venue_table_preserved": true,
+    "changed_rows": 4,
+    "venue_rows": 111,
+    "projection_defects": 0,
+    "venue_summary": "PASS",
+    "continuity": "PASS",
+    "tool_artifact_id": 17133019033,
+    "state_artifact_id": 17135305989,
+    "boundary": "Separate process CRC, all member hashes, exact four-row permitted delta, 2730 stable IDs and 29 untouched residuals passed. Permanent projection, venue summary and capsule continuity passed. No Stage 3B completion or Stage 4 preflight claimed."
+  },
+  "artifact": {
+    "filename": "tulane-stage3b-invitational-checkpoint-0076.zip",
+    "sha256": "6388fd3dd757c18894a07aeef14ca013b08141230033a0cc63c5359bcd9df009",
+    "bytes": 69911455,
+    "manifested_members": 231,
+    "file_id": "file_000000004e088212a42d0c5407e8faea",
+    "library_file_id": "libfile_7cbf0c1246ac8191a0b37f0031224e60"
+  },
+  "next": "Bounded early tournament tranche: check owner shared-reference coverage for exact historical conference/edition, then research unfilled sites and conflicting classifications and propose any material corrections. Preserve original evidence and all 2730 games. Round audit, conference authoring and preflight remain. Same Stage 3B authority."
+}
