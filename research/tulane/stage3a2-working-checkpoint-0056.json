@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 56,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "76084e05f93fdc2e85b7e418bf3111089b69f65e",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1357,
+    "home_venue_assigned": 1158,
+    "terminal_researched_unresolved_home_venue": 199,
+    "active_home_remaining": 0,
+    "neutral_population": 171,
+    "non_site_discrepancies_total": 21
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0056.zip",
+    "sha256": "e2df5f76c57bc51e6ea0af5a324b2059500f98179d43e7903e77a9b409ffa828",
+    "bytes": 65297927,
+    "manifest_sha256": "27696d9bda955a20b11519e8abdede24d16bd226d73465e0ef06e22542a0a128",
+    "ledger_sha256": "5c7951464c4d063b9909f246a59063dd3b5cfc6056b3af0dcbb76beda33536fb",
+    "manifest_members": 118,
+    "library_file_id": "libfile_a12499184d508191a224ffaedadde149",
+    "library_backing_file_id": "file_00000000e4b4821288078f221c8027d9"
+  },
+  "approved_card": {
+    "approval": "OWNER_APPROVED_EXACT_AMENDED_CARD",
+    "owner_literal": "I’d like to change fogelman to simply say 1933 to present. And omit reed arena entirely. Otherwise i approve",
+    "model_sha256": "5f63810d174bbf90f732be004e109165b35cd107ec44369788a1c02028fc7222",
+    "preview_sha256": "7e4359832febec361c0d39b5b3de845d9c479940de496eb48f5b1aa690bbb8b6",
+    "rows": [
+      [
+        "Avron B. Fogelman Arena in the Devlin Fieldhouse",
+        "1933–Present",
+        "Formerly Tulane Gymnasium / Fogelman Arena",
+        "Also known as Rose Bowl Gym"
+      ],
+      [
+        "Louisiana Superdome",
+        "1975–1981",
+        "Additional home venue"
+      ],
+      [
+        "New Orleans Arena",
+        "1999–2003",
+        "Additional home venue"
+      ]
+    ],
+    "scope": "Display-only continuous Fogelman range and Reed Arena exclusion, other proposed content approved including concurrent exceptions. Preserve actual history."
+  },
+  "verification": "PASS independent Library rematerialization exact digest, CRCs, all 118 manifested member hashes/sizes; 112 predecessor members byte-identical, only status changed, exact parent status/manifest archived; approval bound to exact model and preview, 2730 ledger rows preserved.",
+  "limitations": [
+    "Permanent executable preview/closeout not run; direct container GitHub DNS unavailable. No claim of permanent closeout. Exact approved presentation stored separately from unchanged historical relationship evidence. Relationship authoring and permanent verification remain pending. No new historical authority or Stage 3A-3 work."
+  ],
+  "next_bounded_operation": "Finalize historical relationship authoring, apply exact approved presentation exceptions, use permanent executable preview and closeout with independent proof. No repeat card approval. Stop at Stage 3A-3 authorization."
+}
