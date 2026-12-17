@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3A2_COMPLETE_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0020",
+  "stage": "STAGE3A2",
+  "status": "COMPLETE",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "parent_checkpoint_commit": "ef75226b00fb98ad880ceb49892d024798baa73a",
+  "parent_checkpoint_sha256": "501ce2b80472c70c2955cf53ff4e140209ad7aa6b0718833b63e59603dc3f547",
+  "checkpoint_zip": {
+    "filename": "uab-stage3a2-complete-0020.zip",
+    "sha256": "aa6c4375b536cd8b8c6bca9ad4e5d59e9c420471542d6df59de202ab47beb971",
+    "size_bytes": 1394463,
+    "manifest_sha256": "6b0a1d16c886cca89570c7b4312fa0887a285f231f535561b0f847fd5bda7a88",
+    "ledger_sha256": "9b0ace9d9e3d68fc452eb9f93f64133af3bb106b210a3a753143a54e0c0a834e",
+    "chronology_sha256": "0cf34bc5cdfd470e73b0c4ce470a970b7fa9b36b9a61ddce9708aadb41442e5c",
+    "venues_sha256": "5f3fbc4ae850498fc127d2403b15ae0410040d47156a8e8fce953f45983a6b53",
+    "closeout_audit_sha256": "52467f768e35038b4f59b7fc540ed4bd887fed5cc3979a7c826abf2dcd55eb45",
+    "verified_members": 14,
+    "transport": "Original conversation ZIP; includes unchanged nested parent; receipt only on GitHub."
+  },
+  "games": 1553,
+  "regular_season": 1398,
+  "postseason": 155,
+  "home_games": 733,
+  "home_exact_venues": 733,
+  "home_complete_locality": 733,
+  "home_unresolved": 0,
+  "venue_counts": {
+    "legacy-arena": 156,
+    "bartow-arena": 577
+  },
+  "occasional_home_post_tenure": 8,
+  "exception_review_rows": 23,
+  "exception_review_pending": 0,
+  "season_venue_record_reconciled": 26,
+  "card": {
+    "status": "OWNER_APPROVED",
+    "owner_message": "Approved. Continue",
+    "model_sha256": "72d027dcab9179e73657f26530e64f851f31bbc49f0a0ad8bc59ba1c9e77e7c4",
+    "preview_sha256": "aecbc3b1cc0c90c8a21b1424e8b0d500c7731366a9469f5e6c8a1f8b2bee5061",
+    "approval_sha256": "a0771d40085a58732cf3a98b8484eba14a0e4c8a3808dcd8b7155c9f93fbc676",
+    "exact_helper_preview": "PASS_REPEAT_IDENTICAL",
+    "runtime_artifact_id": 17133019033
+  },
+  "historical_non_venue_changes": 0,
+  "limitations": "Separate local mechanical verification, not remote independent execution. 22 seasons without independent arena-specific aggregate table retain supported chronology/default exception model. Eleven elevated attendance rows retain supported default rather than exact box-score proof. 1993 DePaul source conflict preserved; 2001-02 aggregate includes BJCC game. Postseason evidence deferred.",
+  "next_action": "Stop for Stage 3A-3 authorization; 130 regular-season neutral rows. No protected-main mutation."
+}
