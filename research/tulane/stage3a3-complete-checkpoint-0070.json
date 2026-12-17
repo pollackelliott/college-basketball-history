@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0070",
+  "status": "STAGE3A3_COMPLETE_INDEPENDENT_VERIFICATION_PASS",
+  "parent_commit": "a29e5ede363ea4d1fb316c1932a9c250289fdc44",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "stage3a3_authorized": true,
+  "stage3a3_complete": true,
+  "stage3a4_authorized": false,
+  "stage3b_authorized": false,
+  "identified_games": 2730,
+  "neutral_regular_season_games": 171,
+  "modern_complete": 72,
+  "historical_complete": 99,
+  "exact_buildings": 112,
+  "historical_building_debt": 59,
+  "remaining_total": 0,
+  "authoritative_ledger": "stage3a3-complete-ledger-0070.csv",
+  "ledger_sha256": "148ffaa278e9ebbb7c4ae4e055947ddcc0712b63d06dd15b15846da92a684d57",
+  "closeout": {
+    "report_sha256": "821eae041e874de6b2c15889a52d35c9e4e22299a9e0f9ae9dd1a02b417d8243",
+    "debt_sha256": "86e76d7a741c9e099382398b8b30704dfedbd89755eadc66fe8bc09a8831345e",
+    "mechanical_projection": "Two permanent neutral research accounting columns added, preserving every original field; 59 historical building debts include 38 Tier 4 and 21 earlier accepted locality-only resolutions. All 171 neutral localities complete. No new venue/site judgments."
+  },
+  "verification": {
+    "status": "PASS",
+    "tool_artifact_run": 50093076687,
+    "tool_artifact_id": 17133019033,
+    "tool_artifact_sha256": "80128396ee744aa2698853b40f21d3893d34e72f805bf35debb2d00c1c3238d6",
+    "independent_report_sha256": "f7e7f1dee110ab229c85e1e5bbd84df44256b8fe92f15e0fde84102453b7ed15",
+    "manifest_members": 186,
+    "all_parent_members_preserved": true,
+    "all_parent_fields_preserved": true,
+    "unaccounted_neutral_gaps": 0,
+    "site_errors": 0,
+    "site_warnings": 0,
+    "continuity_defects": 0,
+    "chronology_relationships": 6,
+    "card_entries": 3,
+    "boundary": "Permanent completeness, projection, manifest, authoring continuity and chronology components executed on neutral population; separate fresh-process archive readback passed. No standalone Stage 3A-3 terminal CLI or full Stage 3A-4 QA, Stage 3B preflight or Freeze acceptance claimed."
+  },
+  "artifact": {
+    "filename": "tulane-stage3a3-complete-0070.zip",
+    "sha256": "5c8b9ccd25129b1ade33ccdd502c3e993e254ca03f3f558acaa19a45dee2710e",
+    "bytes": 67962231,
+    "manifested_members": 186,
+    "file_id": "file_0000000037b88212adc80ea3a9a0556c",
+    "library_file_id": "libfile_1cd0d10829148191b330020746ea9f63"
+  },
+  "next": "Stop at Stage 3A-4 mechanical closeout and QA authorization. Do not initiate Stage 3B."
+}
