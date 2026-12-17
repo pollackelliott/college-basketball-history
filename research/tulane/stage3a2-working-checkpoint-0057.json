@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 57,
+  "stage": "STAGE3A2",
+  "status": "BLOCKED_PENDING_CONTROL_CENTER_COMPATIBILITY_AUTHORITY",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "3544954f6eeffd253a0e7c3f303fb549e92ebc1e",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1357,
+    "home_venue_assigned": 1158,
+    "terminal_researched_unresolved_home_venue": 199,
+    "active_home_remaining": 0,
+    "neutral_population": 171,
+    "non_site_discrepancies_total": 21
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0057.zip",
+    "sha256": "9bf3ff210561ebce182c057dab3adeb3bc2af2e0ce72da9b19e046f37551c387",
+    "bytes": 65314799,
+    "manifest_sha256": "f680c65625b70374a62515e1b5d45567d1447c7d310992418e224d3293d405e8",
+    "ledger_sha256": "5c7951464c4d063b9909f246a59063dd3b5cfc6056b3af0dcbb76beda33536fb",
+    "manifest_members": 123,
+    "library_file_id": "libfile_d765dfd57c848191b33e17cdc9e4b973",
+    "library_backing_file_id": "file_00000000074c8212a524c262f67aa84b"
+  },
+  "approved_card": {
+    "approval_checkpoint": "3544954f6eeffd253a0e7c3f303fb549e92ebc1e",
+    "model_sha256": "5f63810d174bbf90f732be004e109165b35cd107ec44369788a1c02028fc7222",
+    "preview_sha256": "7e4359832febec361c0d39b5b3de845d9c479940de496eb48f5b1aa690bbb8b6",
+    "approval": "OWNER_APPROVED_EXACT_AMENDED_CARD"
+  },
+  "candidate": {
+    "path": "stage3a2-closeout-candidate-0057/venues.csv",
+    "sha256": "c7da977516b791731466a9cd31564a913929e6830ef89c41e09666e98df189de",
+    "rows": 21,
+    "assigned_game_ids": 1174,
+    "principal_or_secondary_tenures": 6,
+    "concurrent_relationships": [
+      [
+        "VEN-000034",
+        "SECONDARY_HOME",
+        "1975-1976",
+        "1980-1981",
+        "SEASON"
+      ],
+      [
+        "VEN-000188",
+        "SECONDARY_HOME",
+        "1999-2000",
+        "2002-2003",
+        "SEASON"
+      ]
+    ],
+    "status": "STAGED_NOT_PROMOTED"
+  },
+  "blocker": {
+    "path": "tools/home_chronology_contract.py",
+    "blob_sha": "b75bd1e9b42b37f96438f47a206560f711ab3d40",
+    "basis": "Authenticated source inspection: CONCURRENT_HOME_EXCEPTIONS only includes St John's, Villanova and UConn. Tulane's exact SECONDARY_HOME relationships are not projected by presentation_role or _strict_legacy_role; principal_chronology_report requires exact expected relationship population. Narrow permanent compatibility needed, with existing guarded display path assessment for continuous Fogelman and Reed omission. No permanent executable proof claimed."
+  },
+  "verification": "PASS independent Library rematerialization, exact ZIP/CRC/all 123 member hashes and sizes, 117 unchanged predecessor members, exact parent status and manifest archived, 21 candidate rows bind exactly 1174 assigned game IDs, all 2730 ledger rows and existing authoring bytes unchanged.",
+  "limitations": [
+    "Candidate uses supported historical intervals separate from exact approved display. Reed temporary relationship has zero currently assigned games; later authorized site research retains classification decisions until adjudicated. No Stage 3A-3 research.",
+    "No permanent tool run, no renderer PASS or closeout claim. No shared tooling or protected-main mutation."
+  ],
+  "next_bounded_operation": "Control Center authorize narrowly evidence-bound chronology compatibility for two exact Tulane concurrent-home relationships and assess existing guarded presentation path for exact owner-approved card. Require exact candidate rehearsal and independent verification, coordinate with exclusive UTSA Implementation. Resume permanent Stage 3A-2 closeout without renewed Research or card approval."
+}
