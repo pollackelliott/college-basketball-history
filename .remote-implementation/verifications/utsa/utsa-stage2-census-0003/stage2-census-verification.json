@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "57ef34de25317cd287211056a1f70375bd0a5843786bd399d8d804a32acf3606",
+    "implementation-stage2-status.json": "fe03593911c2b5d124698d3bfa985647694c9485ededaa2aba5bb334ae5b1672",
+    "plan.json": "6b692d265a5f1db453cab56af853c700526669dbdac795759b7f234730ec2fe1",
+    "review.csv": "8d849f9699afd79316fe8f3d94193d9d9d7c78aecefa794bed2dfec0ed48d239",
+    "review.md": "5ea9b5d671166999474dc8be40459ecc7ae06edf8dc324aa499087c5283a1546"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "57ef34de25317cd287211056a1f70375bd0a5843786bd399d8d804a32acf3606",
+    "implementation-stage2-status.json": "1d15709dc5d720b222ce401f97a5a99f14098247b69930ef5c6cd3b314354b02",
+    "plan.json": "8540fbfd6cd1437ecc106e39a31bfd8a3356d131e366a83d18b0a38ee7731b5f",
+    "review.csv": "8d849f9699afd79316fe8f3d94193d9d9d7c78aecefa794bed2dfec0ed48d239",
+    "review.md": "a0291757f5e3f17febe922ad85f0c4ae2e1201d0dd21780d2f553b786643c4a3"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_sha256": "d350e175f0e0e04f0ade5a29cc8fbf77025502d983bc6589608abe58f614d65a",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "2502d2469b00764f56cdaccae0a7d80c86943d4544975a720aadbb77cae6b004",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "utsa-stage2-census-0003",
+  "schema_version": 1,
+  "school_key": "utsa",
+  "semantic_snapshot_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/utsa-onboarding",
+  "target_sha": "6497ef1fdc58a7a77e0faf0596fee72ed3fd4307",
+  "target_tree_sha": "c192d9959fe4b5f61ada20118d06a993fd949838",
+  "tracked_stage2_mutation": "NONE"
+}
