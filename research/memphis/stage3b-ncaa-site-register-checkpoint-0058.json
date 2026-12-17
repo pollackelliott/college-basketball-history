@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 58,
+  "stage": "STAGE_3B",
+  "status": "OWNER_DECISION_REQUIRED",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "7aba85d587d0f7df0528436541b44481dccaad55",
+  "parent_checkpoint_sha256": "71bfd40d7f727f35e289c4067bea415785b1ab61c751bb0ef437116db119c094",
+  "artifact": {
+    "filename": "memphis-stage3b-ncaa-site-register-0058.zip",
+    "size": 23896574,
+    "sha256": "d30ef8066831b8c5c5d84e0c7a91a1cc12ed7af8f5e507d4303e0d71d39a9f60",
+    "manifest_sha256": "e68030eaeaae47bc3ed584172af877c909cb60d731f1d68c437fea8414216e4b",
+    "manifested_members": 94,
+    "ledger_sha256": "2da70d74c251ba25ff156fbf1e73d2cae3190769d4db9ce6496246f9aee9cc5f",
+    "remaining_queue_sha256": "4fb7047260902f409a686f46a44c55563b8d20a488c00e49a7babe691ab14c76",
+    "evidence_sha256": "4f79f2ee207bbcdc1069f002894829df9ec1c3ea82cf4531e19f0678d217886f"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_established": 192,
+    "site_remaining": 50,
+    "new_site_complete": 17,
+    "conference_site_complete": 110,
+    "ncaa_site_complete": 63,
+    "ncaa_physical_established": 64,
+    "nit_site_complete": 19,
+    "other_site_complete": 0,
+    "new_ncaa_rounds": 18,
+    "owner_date_corrections": 1
+  },
+  "owner_authority": {
+    "literal": "Approved. Proceed",
+    "checkpoint": 57,
+    "game_id": "MEMPHIS-2009-10-032",
+    "source_game_date": "2010-03-10",
+    "accepted_game_date": "2010-03-11"
+  },
+  "owner_decision_pending": {
+    "ids": [
+      "MEMPHIS-1983-84-031",
+      "MEMPHIS-1983-84-032"
+    ],
+    "recommendation": "HOME both at Mid-South Coliseum",
+    "basis": "Official 1983–84 schedule HOME both, 2011–12 series table NEUTRAL both; existing Purdue HOME unchanged."
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 94,
+    "changed_game_rows": 19,
+    "unchanged_parent_members": 88,
+    "only_core_change": "owner-approved Houston accepted date; literal source retained"
+  },
+  "limitations": "NCAA site register screenshot transport failed, extracted text inspected and joined to institutional exact game evidence. Several institutional series pages visually inspected; other extracted text only. 1956 Oklahoma City older score 81–96 conflicts with NCAA 81–97; 1983 Georgetown retrospective date March 19 conflicts with NCAA and contemporary March 20. Accepted values retained. Oral Roberts H/A/N held. No NIT research in this tranche. Permanent authoring/preflight pending.",
+  "next_operation": "Resolve 1984 hosting conflict; NIT residuals, other postseason and full round audit."
+}
