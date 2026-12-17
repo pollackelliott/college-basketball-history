@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "kind": "TULSA_GATE1_RECOMMENDATION_WORK_IN_PROGRESS",
+  "authority": "Noncontrolling draft only. No owner approval or mutation authority. Exact Stage 2 census and permanent proposal rehearsal remain controlling.",
+  "school_key": "tulsa",
+  "control_sequence": 1091,
+  "control_commit": "0643515e8603d2d00b7a1925239f839b5b0807d8",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "target_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176",
+  "decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+  "census_manifest_sha256": "d31d32ca86583affa93566eebb6504c30668a4474346940d008ca83c6a6bc6da",
+  "identity_recommendations": [
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1908-003",
+      "source_game_id": "TULSA-S1-1908-003",
+      "action": "MATCH_CANONICAL:CBBG-0080485",
+      "confidence": "LOW",
+      "basis": "Both institutions list two 1908-09 games. TULSA-S1-1908-004 is already matched to the March 5 32-22 OSU win; remaining Tulsa win and OSU win/loss chronology align in outcome, but score and locality conflict: Tulsa 31-24 at Stillwater versus OSU 25-19 Tulsa win at Tulsa on Feb 20. Official OSU series confirms Feb 20 and Mar 5 (https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18?path=mbball); Tulsa's older institutional guide also preserves the two-game season record. Recommend same game, not a third invented encounter; preserve both assertions. Identity not proven by exact score.",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1909-02-20;1909-03-05",
+      "source_value": "date=[unknown]; score=31-24",
+      "canonical_value": "CBBG-0080485;CBBG-0080486"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1914-008",
+      "source_game_id": "TULSA-S1-1914-008",
+      "action": "MATCH_CANONICAL:CBBG-0061394",
+      "confidence": "HIGH",
+      "basis": "Remaining unclaimed OU 52-19 home record OKLRAW-00059; Tulsa 23-47 away Feb 19. Three other candidates already assigned to distinct games with matching reversed scores. Four-game season population agrees; score conflict remains.",
+      "source_game_date": "1915-02-19",
+      "canonical_game_date": "[unknown];[unknown];[unknown];[unknown]",
+      "source_value": "date=1915-02-19; score=23-47",
+      "canonical_value": "CBBG-0061393;CBBG-0061394;CBBG-0061398;CBBG-0061399"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1915-007",
+      "source_game_id": "TULSA-S1-1915-007",
+      "action": "MATCH_CANONICAL:CBBG-0061405",
+      "confidence": "HIGH",
+      "basis": "Remaining unclaimed OU 57-29 record OKLRAW-00070, explicit at Henry Kendall; Tulsa Jan 22 at Kendall Gym loss 29-55. Three other candidates occupied by distinct exact-score matches.",
+      "source_game_date": "1916-01-22",
+      "canonical_game_date": "[unknown];[unknown];[unknown];[unknown]",
+      "source_value": "date=1916-01-22; score=29-55",
+      "canonical_value": "CBBG-0061404;CBBG-0061405;CBBG-0061419;CBBG-0061420"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1916-016",
+      "source_game_id": "TULSA-S1-1916-016",
+      "action": "MATCH_CANONICAL:CBBG-0061442",
+      "confidence": "HIGH",
+      "basis": "Remaining unclaimed OU 22-31 loss OKLRAW-00109, at Henry Kendall, vs Tulsa Feb 24 Kendall Gym win 31-23. Three other candidates occupied. Preserve one-point discrepancy.",
+      "source_game_date": "1917-02-24",
+      "canonical_game_date": "[unknown];[unknown];[unknown];[unknown]",
+      "source_value": "date=1917-02-24; score=31-23",
+      "canonical_value": "CBBG-0061428;CBBG-0061429;CBBG-0061441;CBBG-0061442"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1917-002",
+      "source_game_id": "TULSA-S1-1917-002",
+      "action": "MATCH_CANONICAL:CBBG-0000175",
+      "confidence": "MEDIUM",
+      "basis": "One reciprocal Missouri game in season: MIZ-HIST-00175 Dec 20 Columbia 52-12 Missouri win vs Tulsa Dec 19 Columbia 50-20 loss. Same teams, same site and adjacent day, same winner; neither score nor day independently established. Recommend merge rather than fabricate separate encounter; retain conflicts.",
+      "source_game_date": "1917-12-19",
+      "canonical_game_date": "1917-12-20",
+      "source_value": "date=1917-12-19; score=20-50",
+      "canonical_value": "CBBG-0000175"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1921-012",
+      "source_game_id": "TULSA-S1-1921-012",
+      "action": "MATCH_CANONICAL:CBBG-0228590",
+      "confidence": "HIGH",
+      "basis": "UNT-1921-22-010 undated 42-29 North Texas win; Tulsa Feb 10 loss 28-42 at Denton. Other game UNT-1921-22-009 already matched to Feb 9 exact 32-28 Tulsa win. Same two-game series.",
+      "source_game_date": "1922-02-10",
+      "canonical_game_date": "[unknown];[unknown]",
+      "source_value": "date=1922-02-10; score=28-42",
+      "canonical_value": "CBBG-0228589;CBBG-0228590"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1922-002",
+      "source_game_id": "TULSA-S1-1922-002",
+      "action": "MATCH_CANONICAL:CBBG-0228601",
+      "confidence": "MEDIUM",
+      "basis": "Two UNT undated consecutive records UNT-1922-23-013 and -014 vs Tulsa Jan 16 and Jan 17 at Denton. Jan 16 31-20 UNT win best aligns with first UNT win 25-20 by sequence, winner and shared Tulsa score; second matched separately. Compiled series confirms dates and Tulsa scores https://www.mcubed.net/ncaab/series/nt/tulsa.shtml (not independent contemporary proof).",
+      "source_game_date": "1923-01-16",
+      "canonical_game_date": "[unknown];[unknown]",
+      "source_value": "date=1923-01-16; score=20-31",
+      "canonical_value": "CBBG-0228601;CBBG-0228602"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1922-003",
+      "source_game_id": "TULSA-S1-1922-003",
+      "action": "MATCH_CANONICAL:CBBG-0228602",
+      "confidence": "LOW",
+      "basis": "Remaining UNT-1922-23-014 (19-14 UNT win) versus Tulsa Jan 17 28-26 Tulsa win, opposite result. Both institutional records enumerate two games; consecutive sequence and other pairing favor this identity rather than manufacturing additional games, but identity and outcome are not independently proven. Compiled series agrees with Tulsa Jan 17 win https://www.mcubed.net/ncaab/series/nt/tulsa.shtml. Explicit owner adjudication needed at Gate 1.",
+      "source_game_date": "1923-01-17",
+      "canonical_game_date": "[unknown];[unknown]",
+      "source_value": "date=1923-01-17; score=28-26",
+      "canonical_value": "CBBG-0228601;CBBG-0228602"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1939-019",
+      "source_game_id": "TULSA-S1-1939-019",
+      "action": "MATCH_CANONICAL:CBBG-0196655",
+      "confidence": "HIGH",
+      "basis": "LAS-1939-40-014 Jan 29 neutral 36-46 loss; Tulsa Jan 30 Baltimore 45-36 win. One same-season meeting, adjacent dates, one-point margin discrepancy; both neutral. Preserve date/score conflict.",
+      "source_game_date": "1940-01-30",
+      "canonical_game_date": "1940-01-29",
+      "source_value": "date=1940-01-30; score=45-36",
+      "canonical_value": "CBBG-0196655"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1952-016",
+      "source_game_id": "TULSA-S1-1952-016",
+      "action": "MATCH_CANONICAL:CBBG-0040523",
+      "confidence": "HIGH",
+      "basis": "LSURAW-00803 Jan 26 LSU home 55-51 exact reversed score, other candidate already matched Dec 22. LSU institutional series and independent schedule corroborate Jan 26: https://www.sports-reference.com/cbb/schools/tulsa/men/1953-schedule.html ; https://static.lsusports.net/assets/docs/mb/pdf/13guide.pdf#page=163 .",
+      "source_game_date": "1953-01-22",
+      "canonical_game_date": "1952-12-22;1953-01-26",
+      "source_value": "date=1953-01-22; score=51-55",
+      "canonical_value": "CBBG-0040518;CBBG-0040523"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1958-013",
+      "source_game_id": "TULSA-S1-1958-013",
+      "action": "MATCH_CANONICAL:CBBG-0183264",
+      "confidence": "HIGH",
+      "basis": "Saint Louis reciprocal saint-louis-1958-59-011 Jan 21 76-61 exact reversed score; March 2 game already matched to separate source row. Site and date conflict; Tulsa says Jan 12 at St Louis, reciprocal says away Jan 21.",
+      "source_game_date": "1959-01-12",
+      "canonical_game_date": "1959-01-21;1959-03-02",
+      "source_value": "date=1959-01-12; score=61-76",
+      "canonical_value": "CBBG-0183264;CBBG-0183272"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1965-010",
+      "source_game_id": "TULSA-S1-1965-010",
+      "action": "MATCH_CANONICAL:CBBG-0079135",
+      "confidence": "HIGH",
+      "basis": "washington-1402 Dec 28 neutral 76-92 loss, Tulsa Dec 27 Honolulu 92-67 win. One same-season meeting, adjacent dates, identical Tulsa score, both neutral, probable opponent-score digit transposition. Retain competing values.",
+      "source_game_date": "1965-12-27",
+      "canonical_game_date": "1965-12-28",
+      "source_value": "date=1965-12-27; score=92-67",
+      "canonical_value": "CBBG-0079135"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1975-023",
+      "source_game_id": "TULSA-S1-1975-023",
+      "action": "MATCH_CANONICAL:CBBG-0144543",
+      "confidence": "HIGH",
+      "basis": "LOU-STG1-001317 Feb 17 at Louisville 98-90 OT exact reverse score and overtime; Tulsa Feb 19 at Louisville 90-98 OT. January candidate already matched separately.",
+      "source_game_date": "1976-02-19",
+      "canonical_game_date": "1976-01-15;1976-02-17",
+      "source_value": "date=1976-02-19; score=90-98",
+      "canonical_value": "CBBG-0144534;CBBG-0144543"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-2008-002",
+      "source_game_id": "TULSA-S1-2008-002",
+      "action": "MATCH_CANONICAL:CBBG-0082126",
+      "confidence": "HIGH",
+      "basis": "Exact score and site, Oklahoma State official box https://okstate.com/news/2008/11/21/Oklahoma_State_91_Tulsa_73 and contemporary Tulsa recap https://tulsahurricane.com/news/2008/11/20/Tulsa_Men_s_Basketball_Falls_to_Oklahoma_State establish Nov 20 2008 rather than guide Nov 18.",
+      "source_game_date": "2008-11-18",
+      "canonical_game_date": "2008-11-20",
+      "source_value": "date=2008-11-18; score=73-91",
+      "canonical_value": "CBBG-0082126"
+    }
+  ],
+  "conditionally_applicable_discrepancies": [
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080485-SCORE",
+      "source_game_id": "TULSA-S1-1908-003",
+      "canonical_game_id": "CBBG-0080485",
+      "field_name": "score",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1909-02-20",
+      "source_value": "24-31",
+      "canonical_value": "19-25"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080485-SITE_TYPE",
+      "source_game_id": "TULSA-S1-1908-003",
+      "canonical_game_id": "CBBG-0080485",
+      "field_name": "site_type",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1909-02-20",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061394-SCORE",
+      "source_game_id": "TULSA-S1-1914-008",
+      "canonical_game_id": "CBBG-0061394",
+      "field_name": "score",
+      "source_game_date": "1915-02-19",
+      "canonical_game_date": "[unknown]",
+      "source_value": "47-23",
+      "canonical_value": "52-19"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061405-SCORE",
+      "source_game_id": "TULSA-S1-1915-007",
+      "canonical_game_id": "CBBG-0061405",
+      "field_name": "score",
+      "source_game_date": "1916-01-22",
+      "canonical_game_date": "[unknown]",
+      "source_value": "55-29",
+      "canonical_value": "57-29"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061442-SCORE",
+      "source_game_id": "TULSA-S1-1916-016",
+      "canonical_game_id": "CBBG-0061442",
+      "field_name": "score",
+      "source_game_date": "1917-02-24",
+      "canonical_game_date": "[unknown]",
+      "source_value": "23-31",
+      "canonical_value": "22-31"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1917-002-CBBG-0000175-GAME_DATE",
+      "source_game_id": "TULSA-S1-1917-002",
+      "canonical_game_id": "CBBG-0000175",
+      "field_name": "game_date",
+      "source_game_date": "1917-12-19",
+      "canonical_game_date": "1917-12-20",
+      "source_value": "1917-12-19",
+      "canonical_value": "1917-12-20"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1917-002-CBBG-0000175-SCORE",
+      "source_game_id": "TULSA-S1-1917-002",
+      "canonical_game_id": "CBBG-0000175",
+      "field_name": "score",
+      "source_game_date": "1917-12-19",
+      "canonical_game_date": "1917-12-20",
+      "source_value": "50-20",
+      "canonical_value": "52-12"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228590-SCORE",
+      "source_game_id": "TULSA-S1-1921-012",
+      "canonical_game_id": "CBBG-0228590",
+      "field_name": "score",
+      "source_game_date": "1922-02-10",
+      "canonical_game_date": "[unknown]",
+      "source_value": "42-28",
+      "canonical_value": "42-29"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228590-SITE_TYPE",
+      "source_game_id": "TULSA-S1-1921-012",
+      "canonical_game_id": "CBBG-0228590",
+      "field_name": "site_type",
+      "source_game_date": "1922-02-10",
+      "canonical_game_date": "[unknown]",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "UNKNOWN"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228601-SCORE",
+      "source_game_id": "TULSA-S1-1922-002",
+      "canonical_game_id": "CBBG-0228601",
+      "field_name": "score",
+      "source_game_date": "1923-01-16",
+      "canonical_game_date": "[unknown]",
+      "source_value": "31-20",
+      "canonical_value": "25-20"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228601-SITE_TYPE",
+      "source_game_id": "TULSA-S1-1922-002",
+      "canonical_game_id": "CBBG-0228601",
+      "field_name": "site_type",
+      "source_game_date": "1923-01-16",
+      "canonical_game_date": "[unknown]",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "UNKNOWN"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-SCORE",
+      "source_game_id": "TULSA-S1-1922-003",
+      "canonical_game_id": "CBBG-0228602",
+      "field_name": "score",
+      "source_game_date": "1923-01-17",
+      "canonical_game_date": "[unknown]",
+      "source_value": "26-28",
+      "canonical_value": "19-14"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-SITE_TYPE",
+      "source_game_id": "TULSA-S1-1922-003",
+      "canonical_game_id": "CBBG-0228602",
+      "field_name": "site_type",
+      "source_game_date": "1923-01-17",
+      "canonical_game_date": "[unknown]",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "UNKNOWN"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-RESULT_WINNER_TEAM_KEY",
+      "source_game_id": "TULSA-S1-1922-003",
+      "canonical_game_id": "CBBG-0228602",
+      "field_name": "result_winner_team_key",
+      "source_game_date": "1923-01-17",
+      "canonical_game_date": "[unknown]",
+      "source_value": "tulsa",
+      "canonical_value": "north-texas"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1939-019-CBBG-0196655-GAME_DATE",
+      "source_game_id": "TULSA-S1-1939-019",
+      "canonical_game_id": "CBBG-0196655",
+      "field_name": "game_date",
+      "source_game_date": "1940-01-30",
+      "canonical_game_date": "1940-01-29",
+      "source_value": "1940-01-30",
+      "canonical_value": "1940-01-29"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1939-019-CBBG-0196655-SCORE",
+      "source_game_id": "TULSA-S1-1939-019",
+      "canonical_game_id": "CBBG-0196655",
+      "field_name": "score",
+      "source_game_date": "1940-01-30",
+      "canonical_game_date": "1940-01-29",
+      "source_value": "36-45",
+      "canonical_value": "36-46"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040523-GAME_DATE",
+      "source_game_id": "TULSA-S1-1952-016",
+      "canonical_game_id": "CBBG-0040523",
+      "field_name": "game_date",
+      "source_game_date": "1953-01-22",
+      "canonical_game_date": "1953-01-26",
+      "source_value": "1953-01-22",
+      "canonical_value": "1953-01-26"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183264-GAME_DATE",
+      "source_game_id": "TULSA-S1-1958-013",
+      "canonical_game_id": "CBBG-0183264",
+      "field_name": "game_date",
+      "source_game_date": "1959-01-12",
+      "canonical_game_date": "1959-01-21",
+      "source_value": "1959-01-12",
+      "canonical_value": "1959-01-21"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183264-SITE_TYPE",
+      "source_game_id": "TULSA-S1-1958-013",
+      "canonical_game_id": "CBBG-0183264",
+      "field_name": "site_type",
+      "source_game_date": "1959-01-12",
+      "canonical_game_date": "1959-01-21",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1965-010-CBBG-0079135-GAME_DATE",
+      "source_game_id": "TULSA-S1-1965-010",
+      "canonical_game_id": "CBBG-0079135",
+      "field_name": "game_date",
+      "source_game_date": "1965-12-27",
+      "canonical_game_date": "1965-12-28",
+      "source_value": "1965-12-27",
+      "canonical_value": "1965-12-28"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1965-010-CBBG-0079135-SCORE",
+      "source_game_id": "TULSA-S1-1965-010",
+      "canonical_game_id": "CBBG-0079135",
+      "field_name": "score",
+      "source_game_date": "1965-12-27",
+      "canonical_game_date": "1965-12-28",
+      "source_value": "92-67",
+      "canonical_value": "92-76"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1975-023-CBBG-0144543-GAME_DATE",
+      "source_game_id": "TULSA-S1-1975-023",
+      "canonical_game_id": "CBBG-0144543",
+      "field_name": "game_date",
+      "source_game_date": "1976-02-19",
+      "canonical_game_date": "1976-02-17",
+      "source_value": "1976-02-19",
+      "canonical_value": "1976-02-17"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-2008-002-CBBG-0082126-GAME_DATE",
+      "source_game_id": "TULSA-S1-2008-002",
+      "canonical_game_id": "CBBG-0082126",
+      "field_name": "game_date",
+      "source_game_date": "2008-11-18",
+      "canonical_game_date": "2008-11-20",
+      "source_value": "2008-11-18",
+      "canonical_value": "2008-11-20"
+    }
+  ],
+  "conditionally_inapplicable_discrepancy_ids": [
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080486-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080486-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061393-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061398-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061398-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061398-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061399-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061399-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061404-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061404-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061419-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061419-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061420-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061428-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061428-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061429-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061429-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061429-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061441-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228589-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228589-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228589-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228602-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228602-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228601-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228601-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228601-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040518-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040518-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040518-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040518-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183272-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183272-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1975-023-CBBG-0144534-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1975-023-CBBG-0144534-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1975-023-CBBG-0144534-SITE_TYPE"
+  ],
+  "confirmed_recommendations": {
+    "ACCOMPLISHMENTS-TULSA": {
+      "action": "VERIFY_REFERENCE_VALUES",
+      "basis": "Official 2025-26 Tulsa media guide lists 11 regular-season league titles, 6 tournament titles and 16 NCAA appearances; https://tulsahurricane.com/documents/download/2025/11/3/TU_MBB25_MG_Final.pdf#page=2 ; official 2025-26 Feb 23 game notes confirm 11,6,16 https://tulsahurricane.com/documents/download/2026/2/23/MBB_2526_G29_Tulane.pdf#page=1 . Existing canonical Elite Eight 2000 and 0 Final Fours/0 NCAA championships remain unchanged; confirm best finish against NCAA record before final packet."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-2008-002-CBBG-0082126-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Contemporary OSU box explicitly 11-20-08 in Stillwater and Tulsa contemporaneous recap dated 11/20/2008; https://okstate.com/news/2008/11/21/Oklahoma_State_91_Tulsa_73 ; https://tulsahurricane.com/news/2008/11/20/Tulsa_Men_s_Basketball_Falls_to_Oklahoma_State . Preserve literal source date."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040523-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "LSU institutional series and compiled schedule corroborate Jan 26 1953 55-51: https://static.lsusports.net/assets/docs/mb/pdf/13guide.pdf#page=163 ; https://www.sports-reference.com/cbb/schools/tulsa/men/1953-schedule.html . Preserve literal Tulsa Jan 22."
+    }
+  },
+  "remaining": "Adjudicate active conditional discrepancies, 74 definite discrepancies, conditional site patch and final accomplishments/publication; verify exact map and rehearse. Do not reopen Research or repeat completed identity sweep absent material evidence."
+}
