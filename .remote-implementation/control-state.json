@@ -1147,15 +1147,15 @@
   "active_lock_commit": "8882135babea85d990f423b096ef93dcfc40e6a8",
   "active_lock_owner": "github-actions:50165043810:1",
   "active_operation": "STAGE2_SEALED_APPLY",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "4afcd1fc81caaa074d0a5724ffd774ea9688832d",
+  "active_prepared_tree_sha": "aa4ed251fd46b20b5195eb69353701861660e3b8",
   "active_request_id": "tulsa-stage2-apply-0001",
   "active_request_sha256": "887316bfe94486999274567e092beae63ff95851854ae8511d09d69d3fc79e6d",
   "active_school_key": "tulsa",
   "active_target_branch": "data/tulsa-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/tulsa/tulsa-stage2-apply-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "8b58973fe33cf493de4b236085149a9ed28ff0f87b2759e4ecfe388b301f8707",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2289,5 +2289,5 @@
   "lock_acquisition_request_commit": "0b866b7564937f357ab631122a5cdd2db55d64ab",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
