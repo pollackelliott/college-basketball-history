@@ -1127,18 +1127,19 @@
     "utsa-stage2-seal-0001",
     "utsa-stage2-apply-0001",
     "utsa-release-readiness-0001",
-    "utsa-release-preview-0001"
+    "utsa-release-preview-0001",
+    "utsa-release-gate2-approval-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_GATE2_APPROVAL",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "utsa-release-gate2-approval-0001",
+  "active_request_sha256": "1f955ac7260278d2c992f5cbc412dd66a9db5fb44308fdc8205e5e322485731f",
+  "active_school_key": "utsa",
+  "active_target_branch": "data/utsa-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2248,8 +2249,11 @@
     "target_branch": "data/utsa-onboarding",
     "target_sha": "1733b3615f32d25c5ad836b039289fb4e1bdc15c"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50060133678",
+  "lock_acquisition_request_commit": "946ec7d7b1e284e2133c9db971ff09dcfd3e4fb5",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_GATE2_RUNNING"
 }

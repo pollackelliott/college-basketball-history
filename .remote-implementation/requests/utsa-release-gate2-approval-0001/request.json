@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "utsa-release-gate2-approval-0001",
+  "school_key": "utsa",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "previous_control_state_commit": "ea6c8a1656b3d543009ed55dbe76066f66e19d1d",
+  "previous_control_state_sha256": "5abaa2afdd83e60483b1afd7d98e89cfddc7e60049d3e2db77ad951d472c66ba",
+  "expected_protected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "creation_provenance": {
+    "origin": "Independent exact Preview verification PASS sequence 1083; PR #855.",
+    "authorization": "Owner explicitly replied Approved. Proceed to verified Owner Gate 2 Preview. Authorize guarded Gate 2 approval, exact PR merge after independent PASS, and mandatory independent Production proof."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": true,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": true,
+    "release_production_proof": false
+  },
+  "target_branch": "data/utsa-onboarding",
+  "target_sha": "1733b3615f32d25c5ad836b039289fb4e1bdc15c",
+  "pr_number": 855,
+  "preview_deployment_id": 8622799699,
+  "preview_url": "https://college-basketball-history-cbsyzjum5-elliott-pollacks-projects.vercel.app",
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/utsa/utsa-release-preview-0001/checkpoint-manifest.json",
+    "sha256": "e62adf6b283419adefe84b2e50ffc1d44df445130ce283e4ccda3cf57fc84497"
+  },
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/utsa/utsa-release-preview-0001/release-preview-verification.json",
+    "sha256": "e8d51b02cb2d5bfb309ea122ccdbb48c711fb8a86ed8575c978de97ddd8fafb6"
+  },
+  "approved_plan_hash": "262e6d68785090e6913561da64cda756a5a9ee9586530275bf2c6e52ba097c3b",
+  "release_manifest_sha256": "662ff2a8ee074a577c11e65f43d3117d4c2452a0390e62b2d19f54135c1cd0d8",
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner replied 'Approved. Proceed' to the exact independently verified UTSA Preview at sequence 1083 and PR #855, with 1,337 games and disclosed unavailable standalone visual-QA artifact.",
+    "preview_checkpoint_sha256": "e62adf6b283419adefe84b2e50ffc1d44df445130ce283e4ccda3cf57fc84497",
+    "preview_verification_sha256": "e8d51b02cb2d5bfb309ea122ccdbb48c711fb8a86ed8575c978de97ddd8fafb6",
+    "pr_number": 855,
+    "pr_head_sha": "1733b3615f32d25c5ad836b039289fb4e1bdc15c",
+    "preview_deployment_id": 8622799699,
+    "preview_url": "https://college-basketball-history-cbsyzjum5-elliott-pollacks-projects.vercel.app"
+  },
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "utsa-release-production-proof-0001"
+  }
+}
