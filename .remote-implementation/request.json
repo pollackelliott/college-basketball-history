@@ -14,45 +14,47 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
+    "stage2_gate1_seal": true,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": true,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from tulsa-stage2-gate1-fill-0001",
+    "authorization": "phase-persistent owner/Control Center authority inherited from tulsa-stage2-preseal-0001",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "db957d3a01c27d5028e3a0803329a7bea9be83921ae57263ddbe76a7217b8f3c",
   "decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+  "equivalence_sha256": "af702cb9f22ed8299f2b18330da9f4207145a27674e3655eb1401fab518d5e01",
   "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
   "filled_review_sha256": "f2f254da9aaaa4648a2e54692c1d0a819b3c93a371b88f0aacc4b7c1b91e6178",
   "integration_freeze_sha256": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_PRESEAL_REHEARSAL",
+  "operation": "STAGE2_GATE1_SEAL",
+  "owner_gate_1_approval_sha256": "e5c7353160c3b0f67dd95cfa17afb00d5e3f877b7aaf1b16e65dd5989d80b6d3",
   "phase_continuation": {
     "apply_request_id": "tulsa-stage2-apply-0001",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "tulsa-stage2-preseal-0001",
     "seal_request_id": "tulsa-stage2-seal-0001"
   },
-  "previous_control_state_commit": "c2c01e65cf2041c0d02f6f4d41bceb925d6655f0",
-  "previous_control_state_sha256": "d3638d456da3a7d35a10451fac887cb1ef829fc5c431e06e43df75aca3822dac",
+  "previous_control_state_commit": "04b9ad53680bb412962d308d88807a39ad2d0448",
+  "previous_control_state_sha256": "9e994a025d7539e0f3f2a12bc31c3ab9a7314133bedaf78420aa8b58d489eb34",
   "recommendation_map_sha256": "9dc44fff633045b31ad018a1213fa405e6045c83a264bfabad53ab29c404feab",
-  "request_id": "tulsa-stage2-preseal-0001",
+  "request_id": "tulsa-stage2-seal-0001",
   "schema_version": 1,
   "school_key": "tulsa",
   "semantic_snapshot_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
-  "stage2_gate1_fill_checkpoint": {
-    "path": ".remote-implementation/checkpoints/tulsa/tulsa-stage2-gate1-fill-0001/checkpoint-manifest.json",
-    "sha256": "760a5f251cf152c97b73f12ab6916ec507ad8457543d36dc28a83f1c35d6c552"
+  "stage2_preseal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulsa/tulsa-stage2-preseal-0001/checkpoint-manifest.json",
+    "sha256": "67de39ffdc3925dad5a64c33a5ccc80a306a226649ba1597058c3c88bba98a7e"
   },
-  "stage2_gate1_fill_verification": {
-    "path": ".remote-implementation/verifications/tulsa/tulsa-stage2-gate1-fill-0001/stage2-gate1-fill-verification.json",
-    "sha256": "600327dd8d6ce73ac5a5e5f329f554d33ee1171f893a73ad03aa27b2b1c33316"
+  "stage2_preseal_verification": {
+    "path": ".remote-implementation/verifications/tulsa/tulsa-stage2-preseal-0001/stage2-preseal-rehearsal-verification.json",
+    "sha256": "ec560aaf12deaeb57c94a374c3644ad97ca2fc97f06b9af45a56c9c8a2f68a17"
   },
   "target_branch": "data/tulsa-onboarding",
   "target_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176"
