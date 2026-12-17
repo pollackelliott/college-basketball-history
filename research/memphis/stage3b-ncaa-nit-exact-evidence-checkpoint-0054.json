@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 54,
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "1dea06c730bf45b1d482f7bd0ceeb89d06790e7f",
+  "parent_checkpoint_sha256": "22fe9ba7d94e82b35a5c587850558c7fdd27df134c4fec1bea8a01d230e518b6",
+  "artifact": {
+    "filename": "memphis-stage3b-ncaa-nit-exact-evidence-0054.zip",
+    "size": 23846165,
+    "sha256": "214327e8e87fbe9cee7508a2f368963bbcd7e7cb5062c9674ba53fdd6de28b3d",
+    "manifest_sha256": "893325b9c478bd2e9ad8a0a1ee8a3afc069976196cb9cb6da60411df2c30a082",
+    "manifested_members": 90,
+    "ledger_sha256": "e3cbdccd8ae1ecb2bbc9ad4d0ece8f614ed728c687b9e356e3b4f6cc0c828ca8",
+    "remaining_queue_sha256": "78e1fe8adcfc5a1865e1dc01395de725214d8c08bb0bc1745af19c97984e6c75",
+    "evidence_sha256": "f253464b38956a6640f20612a9ac01a2b132b9f308ed76776677d63f36017478"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "conference_tournament": 110,
+    "ncaa": 64,
+    "nit": 42,
+    "other_postseason": 26,
+    "exact_project_match_all_postseason": 138,
+    "ncaa_nit_written": 69,
+    "site_established": 65,
+    "ncaa_sites": 46,
+    "nit_sites": 19,
+    "partial_sites": 4,
+    "site_remaining": 177,
+    "round_evidence_established": 44
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "parent_members_preserved": 84,
+    "prior_columns_changed": 0,
+    "manifested_members": 90,
+    "accepted_project_snapshot_sha256": "a6194b4384b6e247e4507ae6226f639edeb0513875713d4bafa012cf5a529e19"
+  },
+  "limitations": "NCAA/NIT exact canonical and reciprocal match write-through only; no external research, no conference site reference applied yet. Isolated Fordham 1963 H/A/N unknown and New Mexico 2001 NIT vs broad postseason type conflict, four partial site rows. Site-established IDs do not imply completed postseason-round audit. Full 242-game round audit queue retained. Stage4 authoring and preflight pending. No permanent Stage 3B closeout claimed.",
+  "next_operation": "Consult owner-authorized conference tournament site reference, match scope/boundaries, apply supported site facts without inferring H/A/N. Continue accepted evidence and institutional postseason rounds, unresolved cases, authoring and preflight."
+}
