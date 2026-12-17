@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "utsa-stage2-proposal-0001",
+  "school_key": "utsa",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "39866427c3ea654adc0d5b0455acb4b70387bbf3",
+  "previous_control_state_sha256": "b3ffbb5528da69541cdee05c7aceb737982ed924764a26be525485bd7f74922c",
+  "expected_protected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "creation_provenance": {
+    "origin": "Independent Stage 2 census checkpoint 1076 after verified canonical maintenance PR #854.",
+    "authorization": "Existing phase-persistent serialized UTSA authority through Owner Gate 1 readiness. Read-only proposal rehearsal for 30 exact decisions; no owner approval, real source mutation, seal, apply, release, or new historical authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": true
+  },
+  "target_branch": "data/utsa-onboarding",
+  "target_sha": "6497ef1fdc58a7a77e0faf0596fee72ed3fd4307",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/utsa/utsa-stage2-census-0003/checkpoint-manifest.json",
+    "sha256": "b99cb55a5d19b6a9dd1fee831cbe50674d6e7bd2463f1915c2b95b59bd20667a"
+  },
+  "integration_freeze_sha256": "2502d2469b00764f56cdaccae0a7d80c86943d4544975a720aadbb77cae6b004",
+  "semantic_snapshot_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+  "decision_universe_sha256": "d350e175f0e0e04f0ade5a29cc8fbf77025502d983bc6589608abe58f614d65a",
+  "recommendation_map": {
+    "path": ".remote-implementation/inputs/utsa-stage2-proposal-0001/recommendation-map.json",
+    "sha256": "61ff5580e68c197eb5d0d77d7bd39e6e3f302e3aefd7456fd57749f4d878dc62"
+  }
+}
