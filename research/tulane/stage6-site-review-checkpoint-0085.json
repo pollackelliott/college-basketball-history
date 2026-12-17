@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0085",
+  "status": "STAGE6_OWNER_HISTORICAL_SITE_DISPOSITION_PENDING",
+  "parent_commit": "dcce9ce1747689ff8cf30b8e8363e4d841c24e8e",
+  "protected_main_sha": "bcd2c199c77062617ce5905986d6fc2c2770a823",
+  "audit_snapshot_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage5_complete": true,
+  "owner_non_d1_scan_approved": true,
+  "owner_approval_literal": "Approved. Proceed",
+  "owner_scan": {
+    "distinct_identities": 100,
+    "games": 344,
+    "receipt_sha256": "a4ee8832b544461fd9c78d31e9a11f99098f35c63a722081ee5abd5c4d220323"
+  },
+  "stage6_authorized": true,
+  "stage6_complete": false,
+  "stage7_authorized": false,
+  "research_frozen": false,
+  "identified_games": 2730,
+  "postseason_sites_complete": 130,
+  "challenge": {
+    "accounted_debt_rows": 267,
+    "home": 198,
+    "historical_neutral": 59,
+    "unknown_han": 10,
+    "exact_canonical_reciprocal_matches": 103,
+    "exact_site_disagreements": 6,
+    "proposed_site_corrections": [
+      {
+        "id": "tulane-r0072",
+        "date": "1914-02-13",
+        "opponent": "LSU",
+        "current": "HOME",
+        "proposed": "AWAY",
+        "locality": "Baton Rouge LA",
+        "building": "Old LSU Pavilion (reciprocal)",
+        "score": "retain 24-14; LSU 26-14 variant preserved",
+        "canonical": "CBBG-0040045",
+        "reciprocal": "LSURAW-00045"
+      },
+      {
+        "id": "tulane-r0073",
+        "date": "1914-02-14",
+        "opponent": "LSU",
+        "current": "HOME",
+        "proposed": "AWAY",
+        "locality": "Baton Rouge LA",
+        "building": "Old LSU Pavilion (reciprocal)",
+        "score": "retain 10-7",
+        "canonical": "CBBG-0040046",
+        "reciprocal": "LSURAW-00046"
+      }
+    ],
+    "recommended_retains": "1926 Georgia Tech HOME supported by contemporary Technique article contradicting later GT record; 1928 Georgia two HOME games supported by contemporary Tulane yearbook with competing Georgia location claims and Jan 12 score variant retained; 1930 Mississippi State two NEUTRAL and 1960 West Virginia NEUTRAL retain explicit target evidence.",
+    "review_sha256": "c595112c58e16ddeb4012c6b3f6d224a6ebe08ba31f9c72234a5030889eaeb6f",
+    "reciprocal_audit_sha256": "83fca5ce9dc6a04b638d983852fae786c0ad85629df055a375c578acdc93c22f",
+    "limits": "Stage 6 not complete. Remaining identity/venue/round challenge and permanent acceptance pending. Georgia Tech and Tulane yearbook PDF screenshot requests failed; extracted contemporary text inspected, LSU and Georgia institutional tables visually verified."
+  },
+  "main_advancement": {
+    "cause": "PR #856 Tulsa onboarding merge",
+    "policy_blobs_unchanged": [
+      "AGENTS.md:4e701ed59ea0acfd9469a1f5d3bdd7162502c67b",
+      "docs/research-freeze-self-challenge.md:36a30a99bf9dece72cb102e6519e63e9cbcb8864"
+    ],
+    "relevant_reciprocal_sources_unchanged": [
+      "lsu",
+      "georgia-tech",
+      "georgia",
+      "mississippi-state",
+      "west-virginia"
+    ],
+    "changed_registries": [
+      "programs.csv",
+      "venues.csv",
+      "venue-names.csv"
+    ],
+    "required": "Refresh newly published Tulsa reciprocal evidence and changed registry comparisons before Stage 6 completion. Audit archive intentionally binds previous exact snapshot, not a full census of new main."
+  },
+  "package_sha256": "1cd99a9ebaa03436506f82237b5216f5951f418c6d4bd8e59886aa83909ff44a",
+  "verification": {
+    "status": "PASS",
+    "scope": "Fresh-process exact parent bytes, four manifest member hashes/CRC, owner receipt, all 2730 games, 267 challenge rows and two proposed changes verified. No package bytes or classifications changed."
+  },
+  "artifact": {
+    "filename": "tulane-stage6-site-review-0085.zip",
+    "sha256": "76a21104d622ac934b6c4f244c43214770e1a27c0e65b3cf9d4ed54542351d56",
+    "bytes": 76836732,
+    "file_id": "file_000000000fb88212a29f4f8aa5855600",
+    "library_file_id": "libfile_62ea28c14c6081918d5160308b463882"
+  },
+  "next": "Owner disposition two LSU sites, retain source scores and other specified conflicting site assertions; refresh Tulsa/registry delta and finish remaining Stage 6 challenge and acceptance. No Stage 7 before separate authorization."
+}
