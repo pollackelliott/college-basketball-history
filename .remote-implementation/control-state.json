@@ -1141,18 +1141,19 @@
     "tulsa-stage2-gate1-fill-0001",
     "tulsa-stage2-preseal-0001",
     "tulsa-stage2-seal-0001",
-    "tulsa-stage2-apply-0001"
+    "tulsa-stage2-apply-0001",
+    "tulsa-release-readiness-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "tulsa-release-readiness-0001",
+  "active_request_sha256": "55df6ec9713a4f760ee1860607b382e7657515c0e9ae848356a89984c98ac170",
+  "active_school_key": "tulsa",
+  "active_target_branch": "data/tulsa-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2279,8 +2280,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/tulsa/tulsa-stage2-apply-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "8b58973fe33cf493de4b236085149a9ed28ff0f87b2759e4ecfe388b301f8707"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50174049228",
+  "lock_acquisition_request_commit": "753cf22d29b51ae2bc71b6fb7ce8787f31ec5cc7",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
