@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 43,
+  "stage": "STAGE_3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "card_approved": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "00dc33e5124f11eda66a10ebdb2cbaf5b3edf4f3",
+  "parent_checkpoint_sha256": "11a9a25b582cea46316f7a87c0f3c32f47c375c9da0dbdc2fd76099b264ec485",
+  "artifact": {
+    "filename": "memphis-stage3a2-arena-audit-0043.zip",
+    "size": 22819026,
+    "sha256": "f47a45930d9388602d2cef4068998b66667c9c00132303d05a3c48d4983e1f80",
+    "manifest_sha256": "82ae48976f820e2913081fff6aaefa220afea84d01701e080a44aa6dfa34a58e",
+    "manifested_members": 43,
+    "ledger_sha256": "7a314290234be106d854063679b7541c12fa87526f12cc762cbfd305e01817ee",
+    "remaining_queue_sha256": "06a2841e71a4779177e6bc51c2a686ec756010b3298285cec2a14d83c4fd3cae",
+    "evidence_sha256": "c541a2916b7f5cf66b021dcc57926f16bd81f8c6a7cb184b39f15a638977974f"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season_home": 1373,
+    "assigned": 1348,
+    "remaining": 25,
+    "new_assignments": 0,
+    "home_locality_established": 1373,
+    "early_buildings_open": 23,
+    "specific_historical_decisions": 2
+  },
+  "limitations": "Arena aggregate comparison exact and visually verified, differences remain unreconciled; no individual rows moved to match totals. 1995–96 guide visually confirms Osceola and Gaston Community Center footnotes. Louisville game-specific footnote and history favor Ellis Auditorium over conflicting archive description; program PDF inaccessible, cover thumbnail gives no venue. 1925 yearbook item and text inaccessible. Later 1993 Elma Roane naming established outside men's playing tenure. Prior ledger, remaining queue and all prior evidence byte-identical. All 43 manifest members verified on readback. No stage completion or card approval.",
+  "next_operation": "Obtain substantive owner dispositions on 1947 Arkansas State H/A/N and 1957 Louisville building; converge 23 early buildings and prepare exact card. No renewed approval of existing Mississippi State reciprocal decision."
+}
