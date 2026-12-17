@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 57,
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "6a486a34fa064f9747b14d99c5bd999e16a4088b",
+  "parent_checkpoint_sha256": "1bb90894bfc28339c9a00c6f5625084897fc51a4ef414f0cb967d902d099131f",
+  "artifact": {
+    "filename": "memphis-stage3b-conference-approved-0057.zip",
+    "size": 23889988,
+    "sha256": "71bfd40d7f727f35e289c4067bea415785b1ab61c751bb0ef437116db119c094",
+    "manifest_sha256": "8214264880216aa11898df5c47abd92ba22ef457805d8c998bead2affd2c033d",
+    "manifested_members": 93,
+    "ledger_sha256": "a6804b8e6aca183aaac50afdfcf0fc490cc869600de2706091118627f909c1fd",
+    "remaining_queue_sha256": "64bade3913f568b4d362dee141bc0bf6c95117a23b672c9c00d8a10790c2e5f0",
+    "evidence_sha256": "f43794e1c9f18591745147119c1a3b00251be57fad42039522f6cc906f4de1a8"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_established": 175,
+    "site_remaining": 67,
+    "new_site_complete": 15,
+    "conference_site_complete": 110,
+    "conference_site_remaining": 0,
+    "ncaa_site_complete": 46,
+    "nit_site_complete": 19,
+    "other_site_complete": 0,
+    "owner_approvals_applied": 4,
+    "new_source_rounds": 3
+  },
+  "owner_authority": {
+    "literal": "Approved. Proceed",
+    "checkpoint": 56,
+    "decisions_applied": 4
+  },
+  "owner_decision_pending": {
+    "id": "MEMPHIS-2009-10-032",
+    "existing_date": "2010-03-10",
+    "recommended_date": "2010-03-11",
+    "site": "NEUTRAL BOK Center Tulsa OK",
+    "source": "https://gotigersgo.com/news/2010/3/11/Houston_Sends_Memphis_to_Early_Exit_in_C_USA_Tournament_on_Coleman_Jumper_66_65"
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 93,
+    "changed_game_rows": 15,
+    "unchanged_parent_members": 87,
+    "non_site_core_fields_changed": 0
+  },
+  "limitations": "All conference site and H/A/N obligations accounted; rounds remain open. 1994 UAB reciprocal away label conflicts with explicit Memphis neutral label in Cincinnati, latter adopted and original conflict preserved; cross-school misreturned schedule pages rejected. 2010 Houston date remains unchanged pending decision. Stage 3B authoring and preflight pending.",
+  "next_operation": "Owner Houston date disposition; NCAA/NIT and other postseason residuals, round audit, authoring integration and preflight."
+}
