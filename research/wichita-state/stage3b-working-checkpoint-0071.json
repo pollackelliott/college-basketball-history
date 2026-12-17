@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0071",
+  "status": "STAGE3B_PROJECT_REUSE_AND_NCAA_OWNER_DISPOSITION_COMPLETE",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "parent_commit": "c30a5759a029a0ab7c4d76ea7aef637f91fb1587",
+  "parent_zip_sha256": "48ce1fc0a040baa7c8e3af2ef2aa08c95683f2c87ecea5879cad39104be10064",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "competitive_games": 3005,
+  "postseason": 166,
+  "exact_sites": 128,
+  "exact_site_census": {
+    "NIT": 18,
+    "NCAA_TOURNAMENT": 35,
+    "CONFERENCE_TOURNAMENT": 74,
+    "POSTSEASON": 1
+  },
+  "fully_accounted_site_and_han": 124,
+  "remaining_exact_sites": 38,
+  "remaining_any_site_or_han": 42,
+  "ncaa_owner_approved_home": [
+    "WICH-1963-64-029",
+    "WICH-1980-81-031"
+  ],
+  "project_exact_site_additions": 21,
+  "project_han_only_additions": 1,
+  "authoritative_ledger": "stage3b-working-ledger-0071.csv",
+  "authoritative_ledger_sha256": "c76ca97ce6553c1dfa234585323006de03e842d074b74b3fbc8fd0cdef489b49",
+  "delta_sha256": "41841fe7216bddefb7cb39ab2d5789f9a83c011514958a4e4aae35422209c32e",
+  "residual_queue_sha256": "094216cdcf86ce9c1e35c2d2e8c75837356ddd3ee7c9ffd995368867a004aee5",
+  "artifact": {
+    "filename": "wichita-state-stage3b-project-checkpoint-0071.zip",
+    "sha256": "7a57629f741ccee6b4e995e14dbba8216e3b279927242732ca3f0b0999e47f9e",
+    "bytes": 4771153,
+    "manifested_members": 165,
+    "file_id": "file_000000006f3882129009b12bbe4b038e"
+  },
+  "verification": "Independent local readback PASS: all 165 manifested members and all 161 inherited members, exactly 24 changed postseason rows limited to Stage 3B site fields, exact residual ID set reconciled. Accepted exact-main canonical/reciprocal evidence, 21 sites and one H/A/N-only; explicit owner HOME decisions applied to both NCAA conflicts. No protected-main mutation.",
+  "next": "Continue Stage 3B institutional evidence families, including remaining conference, NIT and early AAU/NAIB; no repeated NCAA research."
+}
