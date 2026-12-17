@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3A3_TIER1_WORKING_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0021",
+  "stage": "STAGE3A3",
+  "status": "IN_PROGRESS",
+  "tier1": "COMPLETE",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "bcd2c199c77062617ce5905986d6fc2c2770a823",
+  "parent_checkpoint_commit": "ff2d3fcecdeb5956ef34f61679f0afc4a247d783",
+  "parent_checkpoint_sha256": "aa6c4375b536cd8b8c6bca9ad4e5d59e9c420471542d6df59de202ab47beb971",
+  "checkpoint_zip": {
+    "filename": "uab-stage3a3-tier1-checkpoint-0021.zip",
+    "sha256": "c0aa2c04e56fef48038cfa4d3723cff86fe41a1fef806bf7a42c4500a76c7e3c",
+    "size_bytes": 1559978,
+    "manifest_sha256": "37cd1c1ebcce61954e96e317addfb8b12142e275a225325ccacc1d917d7e8c7d",
+    "ledger_sha256": "a511e95c40fb9d3ccb1f9346518910ee766276c6fe6ee0757e6aae99d51d0a35",
+    "status_sha256": "d1c97ce696515bce96c06b205083d67d609b95f8d6aa5f889243c168d1559a6b",
+    "conflicts_sha256": "ad8c8b6c410e259e304e67ca29e771804db1b5f0c2e0ac93c6cbecfe400aa32f",
+    "replay_sha256": "edb38281fa1a8006bb0fc371b67b4d58404aa9386a3513d30398f16d3e2095f9",
+    "verified_members": 20,
+    "transport": "Original conversation ZIP; includes immutable parent; receipt only on GitHub."
+  },
+  "runtime": {
+    "workflow_run_id": 50182472260,
+    "artifact_id": 17175891675,
+    "artifact_sha256": "018f12ea698189203512e7127061c5ebb60c9d3473e2c93e05c2ba8e813879a8",
+    "snapshot_file_count": 128,
+    "published_reciprocal_files": 125,
+    "permanent_execution": "COMPLETE",
+    "local_replay": "PASS"
+  },
+  "games": 1553,
+  "regular_season": 1398,
+  "postseason": 155,
+  "neutral": 130,
+  "permanent_tool_counts": {
+    "accepted": 45,
+    "complete": 38,
+    "partial": 7,
+    "contradictions": 0,
+    "remaining_modern": 53,
+    "remaining_historical": 39
+  },
+  "effective_lane_counts": {
+    "complete": 32,
+    "partial_applied": 7,
+    "remaining_modern": 55,
+    "remaining_historical": 43,
+    "source_conflicts_isolated": 7
+  },
+  "approved_card_unchanged": true,
+  "external_historical_research_used": false,
+  "limitations": "Permanent tool's raw outputs unchanged; seven project/source location conflicts or locality representation issues isolated against existing lane evidence, including one partial exact venue/country write-through. Local replay only, no remote independent execution. Direct codeload DNS failed; exact SHA artifact fallback succeeded. Neutral venue authoring table consolidation pending.",
+  "next_action": "Tier 2 modern recurring event/site families; preserve conflicts in appropriate bounded tiers. No protected-main mutation."
+}
