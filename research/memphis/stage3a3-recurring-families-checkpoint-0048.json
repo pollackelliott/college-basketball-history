@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 48,
+  "stage": "STAGE_3A3",
+  "status": "IN_PROGRESS",
+  "stage3a3_authorized": true,
+  "tier1_complete": true,
+  "tier2_complete": false,
+  "stage3a3_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "c3eda11320ce631bff7b05f80e09e0f9bf2ce178",
+  "parent_checkpoint_sha256": "3ac94d3d5a3a330b2aa6c6867c574b3d5157c3719f33103d72711d8a449b2bce",
+  "artifact": {
+    "filename": "memphis-stage3a3-recurring-families-0048.zip",
+    "size": 23121701,
+    "sha256": "7ca9d4af37ba1699e25ccc46be686a7215ddef8acd3554d699fec99d8ae3ac8e",
+    "manifest_sha256": "ac8d43686c8ce911404f9c8aa9118fdabe4b09adbb3ce50190ab20095e6935a7",
+    "manifested_members": 65,
+    "ledger_sha256": "b675d6e8aa0492bd37b5e8e9889808fe52ee4432858731f5afec280d1940ea29",
+    "remaining_queue_sha256": "006d3afe1892c328ae2c9ae24d1fdfc7d86fbed84b13771c52b2ba8650f09339",
+    "evidence_sha256": "5264f6f7f5cbf06bde7409d298ec87fec602e3beddd06a3285a5319c4c1f137f"
+  },
+  "counts": {
+    "games": 2773,
+    "neutral_rows": 139,
+    "complete": 79,
+    "partial": 10,
+    "remaining": 60,
+    "remaining_modern": 21,
+    "remaining_historical": 39,
+    "new_resolutions": 22
+  },
+  "families": {
+    "Maui Invitational": 7,
+    "Madison Square Garden / Coaches vs Cancer / Jimmy V": 6,
+    "Disney / ESPN Events Invitational": 6,
+    "Battle 4 Atlantis": 3
+  },
+  "limitations": "2024 Auburn score discrepancy 76–94 vs 76–90 isolated; scores unchanged. Existing shared registry identities used, Disney HP/State Farm Field House Kissimmee locality standardization and prior Orlando evidence preserved; Nassau/Paradise Island and Maui/Lahaina literal labels retained. Chaminade Honolulu conflict resolved by contemporary Lahaina box score and edition evidence; 2007 Oklahoma FedExForum schedule error resolved by game-specific notes. Exact 22 row changes limited to Stage 3A-3 fields, all other parent members except rolling ledger/summary preserved. Local manifest/readback verified; independent stage completion proof not claimed.",
+  "next_operation": "Continue remaining modern recurring edition families; close Tier 2 before one-offs. No Tier 1 replay or historical pass."
+}
