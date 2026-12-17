@@ -40,6 +40,9 @@ REF = "research/checkpoint-transport-requests/stage7/candidate-validation"
 FROZEN = "134182734759375a7035ed81b877b54aff8eff4e5edaa5e965c8aef13262d525"
 MANIFEST = "d68ad8e2df7466f5ef9d36c735358a9ff3d72092212a015424767b71a2b717be"
 CORE = "bb3c59148af72809f14ca39a17171827895f7f30"
+OWNER_PROCEED = "f0348150e5360890adfe948b5f7f729060c6d321"
+DELIVERY = "5de8be020d679d708b2c6c2f49cb243f9bdd7041"
+RESEARCH_REF = "refs/heads/research/texas-state"
 CANDIDATE_PATHS = {
     "tools/research_stage7_runner.py", "tests/test_research_stage7_runner.py",
     ".github/workflows/research-checkpoint-directory-transport.yml",
@@ -110,6 +113,125 @@ def verify_original_core(repo, out):
     print(json.dumps(report, sort_keys=True))
 
 
+def publication_cycle(binder, out, delivery_tools):
+    """Exercise the exact delivery packet and recovery helpers on a local ref.
+
+    The historical transport repair has its own exact scope proof, not the
+    initial venue profile. No claim that the main-dispatched generic workflow
+    or its actual GitHub artifact provenance is exercised by this local test.
+    """
+    sys.path.insert(0, str(delivery_tools))
+    sys.path.insert(0, str(binder / "tools"))
+    from research_stage7_runner import load_inputs, report_identity
+    from research_repair_freeze_packet import (
+        canonical, authority_path, prepare_packet, verify_publication,
+    )
+    from research_repair_freeze_recovery import recover
+    env = local_env()
+    req = read_json(binder, RREQUEST, RPATH)
+    prior = read_json(binder, OWNER_PROCEED,
+                      "research/texas-state/stage7/checkpoint-0059/freeze-startup-receipt.json")
+    require(prior["owner_authorization"] == "Proceed"
+            and prior["school_key"] == req["school_key"]
+            and prior["stage"] == "STAGE_7"
+            and prior["parent_receipt"] == req["stage6_commit"]
+            and prior["research_base_sha"] == req["research_base_sha"]
+            and prior["stage6"]["sha256"] == req["stage6_checkpoint_sha256"]
+            and prior["stage6"]["owner_scan_approval"] == req["owner_scan_commit"]
+            and prior["stage6"]["unique_supplemental_games"] == 1462,
+            "historical Stage 7 owner approval differs")
+    payload, package_sha = load_inputs(binder, req)
+    report = json.loads((out / "trusted-original-core-verification.json").read_text())
+    require(report["zip_sha256"] == FROZEN and report["manifest_sha256"] == MANIFEST
+            and report["supplemental_source_game_count"] == 1462
+            and prior["stage6"]["accepted_package_sha256"] == package_sha,
+            "independent original verifier or owner-approved package differs")
+    independent = report_identity(req, package_sha, report, "INDEPENDENT_VERIFY")
+    # This certificate is assembled only for the isolated historical proof,
+    # from the separately executed trusted binder and original core. The
+    # exact historical four-path scope was authenticated by main() already.
+    scope = {"kind": "EXACT_REPAIR_REQUEST_SCOPE_ONLY",
+             "profile": "HISTORICAL_TRANSPORT_REHEARSAL_ONLY",
+             "request_sha": RREQUEST, "request_sha256": sha(git(binder, "show", RREQUEST+":"+RPATH)),
+             "school_key": req["school_key"], "input_sha256": req["input_sha256"],
+             "research_base_sha": req["research_base_sha"],
+             "stage6_checkpoint_sha256": req["stage6_checkpoint_sha256"],
+             "accepted_stage6_package_sha256": package_sha,
+             "scope": {"base": MAIN, "candidate": CANDIDATE, "candidate_tree": CANDIDATE_TREE}}
+    certificate = {"kind": "TRUSTED_EXPANSION_REPAIR_CANDIDATE_CERTIFICATE",
+                   "status": "PASS", "request_scope": scope,
+                   "verifier_runtime": MAIN, "independent_result": independent,
+                   "candidate_only": True, "runtime_admitted": False,
+                   "research_frozen": False, "implementation_authorized": False}
+    origin = Path(git(binder, "remote", "get-url", "origin").decode().strip())
+    require(origin.is_dir() and origin.name == "origin.git", "not isolated origin")
+    lane = binder.parent / "publication-lane"
+    clone(origin, lane, RRECEIPT, env)
+    git(lane, "config", "user.name", "Isolated Research proof")
+    git(lane, "config", "user.email", "isolated-proof@example.invalid")
+    auth = {"schema_version": 1, "kind": "OWNER_AUTHORIZED_REPAIR_STAGE7",
+            "school_key": req["school_key"], "stage": "STAGE_7",
+            "stage7_authorized": True,
+            "owner_approval": {"decision": "PROCEED_STAGE_7",
+                               "provenance": "Historical checkpoint 0059 at " + OWNER_PROCEED},
+            "stage6_commit": req["stage6_commit"],
+            "stage6_checkpoint_sha256": req["stage6_checkpoint_sha256"],
+            "request_sha": RREQUEST, "request_sha256": scope["request_sha256"],
+            "candidate_tree": CANDIDATE_TREE, "input_sha256": req["input_sha256"],
+            "research_base_sha": req["research_base_sha"], "protected_main_sha": MAIN}
+    ap = authority_path(req["school_key"])
+    p = lane / ap
+    p.parent.mkdir(parents=True, exist_ok=True)
+    p.write_bytes(canonical(auth))
+    git(lane, "add", "--", ap)
+    git(lane, "commit", "-m", "Isolated replay of recorded historical owner Stage 7 authorization")
+    authority = head(lane, "HEAD")
+    command(["git","-C",str(lane),"push","--force-with-lease="+RESEARCH_REF+":"+RRECEIPT,
+             "origin",authority+":"+RESEARCH_REF],env=env)
+    git(binder, "fetch", "--no-tags", "origin", authority)
+    # Numeric fixture workflow identity, explicitly not a claim of actual
+    # protected-main-dispatched Actions provenance.
+    packet = prepare_packet(binder, req, certificate, authority,
+                            out/"expansion-research-freeze.zip", "1", "1")
+    require(packet["expected_parent"] == authority and packet["research_frozen"] is False,
+            "packet created premature authority")
+    prepared = recover(binder, packet)
+    require(prepared["classification"] == "PREPARED_NOT_PUBLISHED"
+            and prepared["research_frozen"] is False, "wrong initial recovery state")
+    for path, raw in ((packet["archive_path"],(out/"expansion-research-freeze.zip").read_bytes()),
+                      (packet["certificate_path"],canonical(certificate)),
+                      (packet["receipt_path"],canonical(packet["receipt"]))):
+        p = lane / path
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_bytes(raw)
+        git(lane, "add", "--", path)
+    git(lane, "commit", "-m", "Isolated exact Freeze packet publication")
+    published = head(lane, "HEAD")
+    require(head(lane, "HEAD^") == authority, "not exact authority predecessor")
+    command(["git","-C",str(lane),"push","--force-with-lease="+RESEARCH_REF+":"+authority,
+             "origin",published+":"+RESEARCH_REF],env=env)
+    # Fresh trusted verification checkout cannot inherit the author process
+    # or candidate modules; the stored packet is independently read back.
+    fresh = binder.parent / "publication-readback"
+    clone(origin, fresh, BRIDGE, env)
+    adopted = recover(fresh, packet)
+    require(adopted["classification"] == "EXACT_PUBLICATION_VERIFIED"
+            and adopted["research_frozen"] is True
+            and adopted["readback"]["commit"] == published,
+            "exact publication not independently adopted")
+    require(verify_publication(fresh, packet, published) == adopted["readback"],
+            "publication readback changed")
+    evidence = {"kind": "ISOLATED_ACTUAL_HISTORY_PUBLICATION_RECOVERY_ONLY",
+                "owner_proceed": OWNER_PROCEED, "authority": authority,
+                "published": published, "prepared": prepared, "adopted": adopted,
+                "freeze_sha256": FROZEN, "delivery_runtime": DELIVERY,
+                "live_mutations": 0, "actual_github_provenance_verified": False,
+                "operational_generic_profile_verified": False,
+                "live_research_frozen": False}
+    (out/"publication-cycle.json").write_bytes(canonical(evidence))
+    print(json.dumps(evidence, sort_keys=True))
+
+
 def main(source, work):
     env = local_env()
     require(not work.exists(), "disposable work directory exists")
@@ -119,7 +241,8 @@ def main(source, work):
     refs = [(MAIN, "refs/heads/main"), (REQUEST, CONTROL), (TARGET, SCHOOL),
             (VERIFIED, "refs/heads/proof/implementation"), (BRIDGE, "refs/heads/proof/binder"),
             (CANDIDATE, "refs/heads/proof/candidate"), (RREQUEST, "refs/heads/"+REF),
-            (RRECEIPT, "refs/heads/proof/research-receipt")]
+            (RRECEIPT, "refs/heads/proof/research-receipt"), (RRECEIPT, RESEARCH_REF),
+            (OWNER_PROCEED, "refs/heads/proof/owner-proceed"), (DELIVERY, "refs/heads/proof/delivery")]
     refs += [(s, "refs/heads/proof/research-input-"+str(i)) for i,s in enumerate(RINPUTS)]
     command(["git", "-C", str(origin), "fetch", "--no-tags", str(source),
              *(s+":"+ref for s,ref in refs)], env=env)
@@ -132,6 +255,8 @@ def main(source, work):
     for path,commit in ((runtime,MAIN),(control,REQUEST),(candidate,RREQUEST),
                         (binder,BRIDGE),(verifier,MAIN)):
         clone(origin,path,commit,env)
+    delivery = work / "delivery"
+    clone(origin, delivery, DELIVERY, env)
     # Exact historical transport gap: the old base lacks the direct remote
     # Stage 7 entrypoint. The candidate adds it, not new historical authority.
     missing = subprocess.run(["git","-C",str(verifier),"cat-file","-e",
@@ -194,6 +319,9 @@ def main(source, work):
                                       ("--verify",verifier,"research-verify.log")):
                 child([sys.executable,str(Path(__file__).resolve()),mode,str(repo),str(out)],
                       repo,env,work/logname,180)
+            child([sys.executable,str(Path(__file__).resolve()),"--publish",str(binder),str(out),
+                   str(delivery/"tools")], binder, env, work/"publication.log",180)
+            publication = json.loads((out/"publication-cycle.json").read_text())
             end = time.time_ns()
             during = head(origin,CONTROL)
             require(during == active and process.poll() is None,
@@ -223,9 +351,10 @@ def main(source, work):
         require(actual[key]==expected[key],"historical census differs: "+key)
     final_refs = git(origin,"for-each-ref","--format=%(refname) %(objectname)",
                      "refs/heads").decode().splitlines()
-    require([x for x in initial if not x.startswith(CONTROL+" ")] ==
-            [x for x in final_refs if not x.startswith(CONTROL+" ")],
-            "unexpected non-control ref change")
+    require([x for x in initial if not x.startswith((CONTROL+" ",RESEARCH_REF+" "))] ==
+            [x for x in final_refs if not x.startswith((CONTROL+" ",RESEARCH_REF+" "))],
+            "unexpected unrelated ref change")
+    require(head(origin,RESEARCH_REF)==publication["published"],"isolated publication moved")
     report = {"kind":"FRESH_CROSS_SCHOOL_HISTORICAL_REPAIR_REHEARSAL_ONLY","status":"PASS",
               "bound_main":MAIN,"research_school":"texas-state",
               "implementation_school":"north-texas","pre_repair_direct_entrypoint":"ABSENT",
@@ -234,7 +363,8 @@ def main(source, work):
               "active_control":active,"research_start_ns":start,"research_end_ns":end,
               "verified_control":verified,"sequence":1018,"implementation_equivalence":"PASS",
               "candidate_only":True,"runtime_admitted":False,"research_frozen":False,
-              "live_mutations":0,"full_concurrency_certified":False}
+              "live_mutations":0,"full_concurrency_certified":False,
+              "isolated_publication_recovery":publication}
     (work/"fresh-rehearsal-receipt.json").write_text(json.dumps(report,indent=2,sort_keys=True)+"\n")
     print(json.dumps(report,sort_keys=True))
 
@@ -244,5 +374,7 @@ if __name__ == "__main__":
         bind_and_compare(Path(sys.argv[2]),Path(sys.argv[3]))
     elif sys.argv[1] == "--verify":
         verify_original_core(Path(sys.argv[2]),Path(sys.argv[3]))
+    elif sys.argv[1] == "--publish":
+        publication_cycle(Path(sys.argv[2]),Path(sys.argv[3]),Path(sys.argv[4]))
     else:
         main(*(Path(p).resolve() for p in sys.argv[1:]))
