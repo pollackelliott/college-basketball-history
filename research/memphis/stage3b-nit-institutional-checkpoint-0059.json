@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 59,
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "366c7e29123f6d3b28602df476c0f3cffa0d5fe9",
+  "parent_checkpoint_sha256": "d30ef8066831b8c5c5d84e0c7a91a1cc12ed7af8f5e507d4303e0d71d39a9f60",
+  "artifact": {
+    "filename": "memphis-stage3b-nit-institutional-0059.zip",
+    "size": 23900111,
+    "sha256": "11b2b3bcff198e18e340882b2f6328c136e7313c1015b15f10883a21f919c692",
+    "manifest_sha256": "b07df577331d46bd37a226327f9bc886eae122d9c055dcbc7e7f14d09c34ada8",
+    "manifested_members": 95,
+    "ledger_sha256": "3f1083ecc56ad4cae676c7088f7f0749cea379b43368db069caf46109b0ae8b7",
+    "remaining_queue_sha256": "3db4a0609c5c6647e12d8bc21c98ca96b947acba2339c7b43d6174763fad43e6",
+    "evidence_sha256": "d10e92fccf3cd3e8b4e61ea8354818d3e2e53877cb71d269d2c83c05b04549b6"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_established": 214,
+    "site_remaining": 28,
+    "new_site_complete": 22,
+    "conference_site_complete": 110,
+    "ncaa_site_complete": 64,
+    "nit_site_complete": 40,
+    "other_site_complete": 0,
+    "owner_approval_applied": 2,
+    "nit_new_site_complete": 21
+  },
+  "owner_authority": {
+    "literal": "Approved. Proceed",
+    "checkpoint": 58,
+    "ids": [
+      "MEMPHIS-1983-84-031",
+      "MEMPHIS-1983-84-032"
+    ],
+    "decision": "HOME both, Mid-South Coliseum"
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 95,
+    "changed_game_rows": 23,
+    "unchanged_parent_members": 89,
+    "non_stage3b_fields_changed": 0
+  },
+  "limitations": "1977 Alabama locality/hosting conflict remains open; 1998 Ball State impossible institutional FedExForum label vs secondary Pyramid remains open. 1961 Holy Cross date March 16 vs March 18 isolated. 1957 Manhattan explicit Memphis AWAY label applied; score 85–73 retained. 1975 Oral Roberts opponent box score and visually inspected older Memphis guide support existing 95–97 despite later summary errors. ORU PDF screenshot failed, extracted text inspected. New Mexico contemporary exact box confirms NIT. Round audit remains open; no inferred round on unresolved cases.",
+  "next_operation": "Resolve two NIT residuals; other postseason; complete full round audit, authoring integration, preflight and independent verification."
+}
