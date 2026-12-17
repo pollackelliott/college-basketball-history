@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "tulsa-stage2-census-0002",
+  "school_key": "tulsa",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "7287f4610e47a8bd6f944a2999c37687816fb054",
+  "previous_control_state_sha256": "a857c8d6fbc00199e55db92a7ed80372289727fc85dd690020a81ea46e2c03e6",
+  "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "creation_provenance": {
+    "origin": "Verified normalization successor at sequence 1090; recovery of unscheduled read-only recensus after DISPLAY_CHAIN_INITIAL_AUTHORITY_MISMATCH.",
+    "authorization": "Existing owner-authorized Phase 0 and Stage 2 continuation; read-only recensus, no repair replay, owner gate, release, or further mutation."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/tulsa/tulsa-phase0-0001/successor-manifest.json",
+    "sha256": "35239144ec4d3f6ac80b258dba3f046cc6cceb31bab06c053022f2ec5ab654fc"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/tulsa/tulsa-stage2-opponent-display-0001/successor-manifest.json",
+    "sha256": "ac29297fbddec320e3867336fb7054302c068c514adb8525b920239264f1d6fe"
+  },
+  "target_branch": "data/tulsa-onboarding",
+  "target_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176",
+  "integration_freeze_sha256": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
+  "semantic_snapshot_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6"
+}
