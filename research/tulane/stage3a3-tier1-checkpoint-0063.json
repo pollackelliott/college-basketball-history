@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0063",
+  "status": "STAGE3A3_TIER1_COMPLETE",
+  "parent_commit": "8869905e4d42177cd90a13a2e7f9c15e0214b893",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "owner_authorization": "Approved following checkpoint 0062",
+  "identified_games": 2730,
+  "neutral_regular_season_games": 171,
+  "prior_complete": 17,
+  "permanent_tier1": {
+    "accepted": 67,
+    "complete": 62,
+    "partial": 5,
+    "contradictions": 0,
+    "raw_remaining_modern": 51,
+    "raw_remaining_historical": 58,
+    "artifact_run": 50093076515,
+    "artifact_id": 17135305989,
+    "artifact_sha256": "b5ecd9b8f6a6ea0af701857ee908529b325632eb6fa26a34d6104af645f17f8f",
+    "manifested_members": 127,
+    "published_reciprocal_files": 124,
+    "external_research": false
+  },
+  "effective": {
+    "complete": 74,
+    "new_complete": 57,
+    "remaining": 97,
+    "modern": 51,
+    "historical": 46,
+    "partial": 5,
+    "prior_overlap": 5,
+    "prior_conflicts": 0
+  },
+  "authoritative_ledger": "stage3a3-tier1-ledger-0063.csv",
+  "ledger_sha256": "4eded16e5307d844ac67ef709b9550758e2a71ba46c2bd0df91af2bd36dc4777",
+  "verification": "Independent fresh-process readback PASS: all 139 manifested members, all parent payload members byte-exact, 2730 rows, only previously blank neutral regular-season venue/locality fields filled, no classification or chronology changes.",
+  "artifact": {
+    "filename": "tulane-stage3a3-tier1-checkpoint-0063.zip",
+    "bytes": 65899532,
+    "sha256": "a17e034d52710932f51b115be4963fe81305e861d26d7ec9eccf0f179beeb0e3",
+    "manifested_members": 139,
+    "file_id": "file_0000000068908212a7c79c882a335f5c",
+    "library_file_id": "libfile_bfefdec149f08191a64745b2fd8a7b94"
+  },
+  "next": "Tier 2 modern recurring event/site families only; use effective queues in stage3a3-tier1-0063/, excluding previously established sites. Stop at coherent tranche boundary. No renewed approval."
+}
