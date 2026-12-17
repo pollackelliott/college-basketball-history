@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0081",
+  "status": "STAGE3B_ROUND_AUDIT_BOUNDARY_AND_SCORE_PROPOSALS_PENDING",
+  "parent_commit": "2761f791557ef920a9918c79f6760a5ced270de3",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "identified_games": 2730,
+  "regular_season_games": 2602,
+  "postseason_total": 128,
+  "postseason_site_complete": 128,
+  "proposed_partition": {
+    "regular_season_games": 2600,
+    "postseason_total": 130
+  },
+  "owner_review": {
+    "proposals": [
+      {
+        "id": "tulane-r0263",
+        "opponent": "Virginia",
+        "current": "1926-03-01 HOME REGULAR_SEASON",
+        "proposed": "1926-02-26 NEUTRAL CONFERENCE_TOURNAMENT, Atlanta Municipal Auditorium, First Round; score 25-29 unchanged"
+      },
+      {
+        "id": "tulane-r1353",
+        "opponent": "Georgia Tech",
+        "current": "1976-03-04 REGULAR_SEASON NEUTRAL Freedom Hall 68-74",
+        "proposed": "CONFERENCE_TOURNAMENT First Round; date, score, venue and site unchanged"
+      },
+      {
+        "id": "tulane-r0748",
+        "opponent": "Florida",
+        "current": "1951-03-01 68-62",
+        "proposed": "66-62"
+      },
+      {
+        "id": "tulane-r0773",
+        "opponent": "Kentucky",
+        "current": "1952-02-29 61-65",
+        "proposed": "61-85"
+      }
+    ],
+    "retains": [
+      [
+        "tulane-r0498",
+        "1939-03-02"
+      ],
+      [
+        "tulane-r0513",
+        "1940-02-29"
+      ]
+    ],
+    "evidence_member": "stage3b-round-review-0081/proposals.json",
+    "evidence_sha256": "bcdd30b53240c24467759fb37267dcc972b07617f2700088a8a3b7bc42ce2057",
+    "limitations": "SEC and Southern Conference source pages visually verified. Virginia, Kentucky and historical Metro PDF screenshot requests failed; extracted text and agreeing evidence used. Conflicting Memphis retrospective score variant and original Tulane assertions preserved. No changes authorized or made."
+  },
+  "authoritative_ledger": "structured-stage3b-ledger-0080.csv",
+  "ledger_sha256": "3d595a364c20436ad59e6ae5098b216c84a33374f36ddcfb2b667d872a3d2598",
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 260,
+    "unchanged_parent_payloads": 257,
+    "ledger_delta": 0,
+    "boundary": "Separate fresh-process ZIP CRC, manifest hashes and sizes, all predecessor payloads and exact parent manifest verified. No final round audit, conference authoring or Stage 4 preflight claimed."
+  },
+  "artifact": {
+    "filename": "tulane-stage3b-round-review-0081.zip",
+    "sha256": "45efff6744d143fe44b862f9ea6ac6a2d22aece4e336db13aab37410ce24bafe",
+    "bytes": 72583035,
+    "manifested_members": 260,
+    "file_id": "file_0000000059f08212a984e8129718095e",
+    "library_file_id": "libfile_43f28e7ec144819184e10a13006f3769"
+  },
+  "next": "Owner disposition four row corrections and two date retains, then bounded write-through and finish round audit, conference authoring and Stage 3B preflight. No broad Stage 3A reopening."
+}
