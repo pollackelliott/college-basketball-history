@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3A2_WORKING_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0019",
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "parent_checkpoint_commit": "b89040b081bdb464f8d203d018fd33dc57138057",
+  "parent_checkpoint_sha256": "0d0938d5b4ac16dbbce6d59794a1a26d3c318e4164515a21b90de84c96c52b53",
+  "checkpoint_zip": {
+    "filename": "uab-stage3a2-home-chronology-0019.zip",
+    "sha256": "501ce2b80472c70c2955cf53ff4e140209ad7aa6b0718833b63e59603dc3f547",
+    "size_bytes": 1258467,
+    "manifest_sha256": "56a4805f3f61ddd035e9ead707da41a4d81af3bab16ba3ce21b9f7fe53ed5f25",
+    "ledger_sha256": "2517101fbe2b4d4672a93ce0f88971732578a1584fbac7b23e1ad34390efe21d",
+    "chronology_sha256": "4f09ba7c6dab3ee7babee7de89ca5437460a57629c724d010e54cef9d20ce6d7",
+    "verified_members": 9,
+    "transport": "Original conversation ZIP; includes immutable parent; receipt only on GitHub."
+  },
+  "games": 1553,
+  "regular_season": 1398,
+  "postseason": 155,
+  "home_games": 733,
+  "home_venue_assigned": 732,
+  "venue_counts": {
+    "legacy-arena": 155,
+    "bartow-arena": 577,
+    "PENDING": 1
+  },
+  "post_tenure_legacy_home_games": 7,
+  "exception_review_rows": 23,
+  "historical_non_venue_changes": 0,
+  "card_status": "DRAFT_NOT_OWNER_APPROVED",
+  "limitations": "Chronology-based default assignments; 1993 DePaul building conflict and elevated-attendance/season-level QA pending. Local mechanical verification only; no independent closeout. No shared state changes.",
+  "next_action": "Continue Stage 3A-2 exception QA and closeout; present exact deterministic card for owner approval."
+}
