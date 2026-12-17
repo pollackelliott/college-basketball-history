@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0069",
+  "status": "STAGE3A3_TIER4_COMPLETE_CLOSEOUT_READY",
+  "parent_commit": "d750085d6deb9e351db34af2fd7f15a36063e429",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "identified_games": 2730,
+  "neutral_regular_season_games": 171,
+  "prior_complete": 125,
+  "new_complete": 46,
+  "effective_complete": 171,
+  "remaining_modern": 0,
+  "remaining_historical": 0,
+  "remaining_total": 0,
+  "new_exact_venues": 8,
+  "new_historical_building_debt": 38,
+  "authoritative_ledger": "stage3a3-tier4-ledger-0069.csv",
+  "ledger_sha256": "600a67e3240d0c00f49b3d1a9d02529d9f4f8880857ab4fa5b3898de05870988",
+  "evidence": {
+    "primary": "Tulane 2026 MBB Record Book printed pp101–105, exact game entries and season footnotes visually inspected",
+    "url": "https://tulanegreenwave.com/documents/download/2026/10/29/MBB_Record_Book_-_2026.pdf",
+    "supplemental": "Tulane 2008 Western Kentucky series history; Sugar Bowl official historical account; Dillard institutional history; Tulane Superdome history. Sources and exact game identifiers recorded in ZIP.",
+    "rule": "Location-first historical obligation; no building inference. 38 terminal historical building gaps retained. No change to classifications or owner-approved HOME exceptions. Dillard source away notation preserved alongside accepted neutral classification."
+  },
+  "verification": "Separate fresh-process archive integrity and ledger-delta readback PASS: 180 manifested members, all 173 parent members byte-identical, 2730 game IDs preserved, exact 46 historical neutral enrichments and only previously blank locality/building fields changed; no classifications or chronology changes; 8 exact buildings, 38 explicit historical building debts; zero remaining research rows.",
+  "artifact": {
+    "filename": "tulane-stage3a3-tier4-complete-0069.zip",
+    "sha256": "e19981dddbf07e2862ac748dc1ce0e58a68f7e3281451e6449a46003e771b7ba",
+    "bytes": 67669616,
+    "manifested_members": 180,
+    "file_id": "file_000000005fc08212b58a22f620220613",
+    "library_file_id": "libfile_066fa8a0a8b48191ab5cd210cc73170f"
+  },
+  "next": "Permanent Stage 3A-3 closeout and independent verification under existing authority. No Stage 3A-4 or 3B authorization inferred."
+}
