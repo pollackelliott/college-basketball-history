@@ -98,5 +98,27 @@ class TrustedRepairRequestTest(unittest.TestCase):
             request_identity(self.repo, self.request(), self.tree, PROFILE)
 
 
+class InstallationBoundaryTest(unittest.TestCase):
+    def test_installed_certification_is_candidate_only(self):
+        workflows = Path(__file__).resolve().parents[1] / ".github/workflows"
+        certification = (workflows / "research-repair-certification.yml").read_text()
+        for forbidden in ("authority_commit", "AUTHORITY_COMMIT", "--authority-commit",
+                          "--publication-packet", "freeze-receipt.json"):
+            self.assertNotIn(forbidden, certification)
+        self.assertEqual(certification.count("if: github.ref == 'refs/heads/main'"), 2)
+        self.assertIn("contents: read", certification)
+        self.assertNotIn("contents: write", certification)
+        self.assertIn("trusted-candidate-certificate.json", certification)
+
+    def test_live_recovery_refuses_before_checkout(self):
+        workflows = Path(__file__).resolve().parents[1] / ".github/workflows"
+        recovery = (workflows / "research-repair-freeze-recovery.yml").read_text()
+        refusal = recovery.index("Refuse live recovery during installation-only phase")
+        self.assertLess(refusal, recovery.index("exit 1"))
+        self.assertLess(recovery.index("exit 1"), recovery.index("uses: actions/checkout"))
+        self.assertNotIn("continue-on-error", recovery)
+        self.assertNotIn("contents: write", recovery)
+
+
 if __name__ == "__main__":
     unittest.main()
