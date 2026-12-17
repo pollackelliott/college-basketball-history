@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 66,
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "ecbc13b1cd26e6bc6b06ed8f4b1052d19575fe18",
+  "parent_checkpoint_sha256": "584c2ea9442033fe60e714ec082269d17ac899b30eaffbafb893b05518768d0e",
+  "artifact": {
+    "filename": "memphis-stage3b-authoring-candidate-0066.zip",
+    "size": 24270018,
+    "sha256": "80c93e7aa7cc700d2af837ee9717f55e624f18e825f3f94ddbf16df503b3748c",
+    "manifest_sha256": "22b4e9b9495c72e2df749c07747f87657fcce39b429d111554c7e1b9764b6d44",
+    "manifested_members": 105,
+    "ledger_sha256": "c99ace0b1c35b5d5f56ca818c174386bbbd5c6cd2a3fcae852470bf937789d46",
+    "venue_sha256": "cabe60d7e12e7e32de1f6a8ba0f47bff2def1291a512a341e82113866c54eb71",
+    "conference_sha256": "5deca2a50014e1a653706acf0c92a28a7fdb703a45d890ab02ff778ec1de3782",
+    "evidence_sha256": "ebb083b8e16601b2e4f77b548c42305352437c715ca5851e7584cf5915d5f593"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_established": 221,
+    "site_remaining": 21,
+    "round_populated": 228,
+    "round_remaining": 14,
+    "venue_authoring_rows": 94,
+    "conference_authoring_rows": 10,
+    "principal_relationships": 5,
+    "representation_only_msg_keys_added": 15
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 105,
+    "original_ledger_bytes_preserved": true,
+    "original_fields_changed": 0,
+    "venue_summary_refresh": "PASS",
+    "principal_chronology": "MECHANICALLY_READY",
+    "permanent_preflight": {
+      "status": "STAGE4_AUTHORING_INPUT_INVALID",
+      "projected_games": 2773,
+      "defects": [
+        {
+          "reason": "STAGE3B_NOT_COMPLETE",
+          "status": "IN_PROGRESS"
+        }
+      ],
+      "tool_artifact_id": 17077437057,
+      "tool_workflow_run_id": 49968187428
+    }
+  },
+  "limitations": "Candidate authoring capsule; provisional physical keys and historical Mississippi Valley conference registration remain subject to ordinary later shared-reference handling. Murray 1929 Shield download and Tennessee Tech Preservica yearbook access failed; underlying archive contents not inspected. MVC official chronology confirms withdrawal in 1973; retain conflicting Memphis summary. 21 building and 14 early round gaps still open; no exhaustion or independent closeout claimed.",
+  "next_operation": "Resolve residual historical disposition under policy, finalize Stage 3B, rerun permanent preflight and independently verify. Stop at Stage 4 authorization."
+}
