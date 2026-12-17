@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 64,
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "0451881b72c77f041501546509c891e23e28f3cf",
+  "parent_checkpoint_sha256": "04933600bdb5b58ac6910c89ccea3a7c8cc2dd2e10b25d0e95d43a0eb5ab0ab5",
+  "artifact": {
+    "filename": "memphis-stage3b-round-audit-0064.zip",
+    "size": 23929270,
+    "sha256": "524654da563f7413fb55874c00d8d6f7dc6e6a705a8d69afe9021fc0c82df225",
+    "manifest_sha256": "8ff1d36016a48c840c99b1d642366df58c2e6f9cb6e7f94738b1066803f511e5",
+    "manifested_members": 99,
+    "ledger_sha256": "13eb0032afaa5e11b8c0dbc1cb1a9a77c524ff35d376f5ee7f9172c8464a5ddd",
+    "remaining_queue_sha256": "a1367d6c7afe716520e2027d105657678b358e5982761fd2f05b0ec4e12e8c4a",
+    "evidence_sha256": "861689e47b9c5a0fda634816af46b242d6d30a3efc12454185b73ae9ffee0f3c"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_established": 221,
+    "remaining_with_han": 21,
+    "remaining_with_locality": 21,
+    "ncaa_round_audited": 64,
+    "nit_source_round_populated": 42,
+    "round_population_accounted": 242,
+    "conference_round_unestablished": 71,
+    "other_round_unestablished": 14
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 99,
+    "changed_game_rows": 65,
+    "changed_fields": [
+      "stage3b_source_round"
+    ]
+  },
+  "limitations": "No exact building newly proved; bounded access limitations explicitly recorded for 21 rows. Conference and other round corroboration remains unfinished. 1952 conflicting score preserved without edit. No Stage 3B completion or permanent preflight claimed.",
+  "next_operation": "Finish targeted conference and other round corroboration and building residual policy accounting, durable authoring tables, permanent preflight and independent closeout."
+}
