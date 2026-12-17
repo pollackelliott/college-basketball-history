@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 63,
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "69c3c80b3ead7a55f9707100cce8caf64e667886",
+  "parent_checkpoint_sha256": "344e5edc59cc82fe2899e22e2092ed429da4177e1f5e331b4b496243cc6d738a",
+  "artifact": {
+    "filename": "memphis-stage3b-locality-rounds-0063.zip",
+    "size": 23919574,
+    "sha256": "04933600bdb5b58ac6910c89ccea3a7c8cc2dd2e10b25d0e95d43a0eb5ab0ab5",
+    "manifest_sha256": "381fd259601e2bd25b6c602f382544b904d755efc3cb7fd5d0963506956e3ee6",
+    "manifested_members": 98,
+    "ledger_sha256": "d88d91f971a27b4c2771d26284aa3fa7edc2531d85982233f17eb6b2ed4c2a33",
+    "remaining_queue_sha256": "3d90ca7468fb8c89d7bc626fc198ac099d2cc7041f2cbea1ee72684d3afd4df2",
+    "evidence_sha256": "f4eb36bb55053b3a818839deaeab8327858c72e64c3789bd7dd35bc84d22c929"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_established": 221,
+    "site_remaining": 21,
+    "remaining_with_locality": 21,
+    "remaining_with_han": 21,
+    "ncaa_round_populated": 64,
+    "new_han": 2,
+    "new_locality": 2,
+    "new_ncaa_rounds": 4
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 98,
+    "changed_game_rows": 6,
+    "non_stage3b_fields_changed": 0
+  },
+  "limitations": "1934 HOME and Memphis locality resolved by converging men's game evidence and contemporaneous joint-event summary and women's institutional hosting history. Exact building evidence absent. PDF screenshots and yearbook text endpoints inaccessible; no archival inspection or exhaustion certification claimed. Full round audit, authoring preflight and independent closeout pending.",
+  "next_operation": "Finish bounded building-source exhaustion, full round audit, authoring capsule and permanent preflight/independent closeout."
+}
