@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "workflow_version": 1,
+  "school_key": "tulsa",
+  "created_at": "2026-12-17T17:51:39.740370+00:00",
+  "input_fingerprint": {
+    "sha256": "ae301029e91d0374695673d13f4ff53982d6f9db0aa00acfb79d48699ff36b75",
+    "git_head": "cc252e7c77ab5061fa5869d3bad0cad2195761f3",
+    "files": {
+      "schools/tulsa/source-games.csv": "b48c5782cbc3db8a9a24ee94ed106c1e364578552568460f1842e026f044c807",
+      "schools/tulsa/opponents.csv": "713b54196b0d002f90d60f0b08f2fdd21c7b6a44fa28faa04647a3d308f1dedb",
+      "schools/tulsa/venues.csv": "ed78cae5a38e594c0f37149189a24c51947825e288ef02ae1f3ce64889731f9d",
+      "schools/tulsa/conferences.csv": "9ad58afcf3bcd4f308be1f62518f700ef564306d752033157179b1a773cbe985",
+      "schools/tulsa/notes.md": "d7222cef7f29a40bd52af15be94d335f9d49392eb17d598ade894151062c8bc9",
+      "schools/tulsa/source-notes.md": "c86bb8db12b95d80e74e14b691c2ecc33dfa84a53bef4d46cc3a58f1f151b43b",
+      "data/canonical/games.csv": "6b84e75029ae0b32af1cb0d9939fc0c55201ebdca7ac088d328b3c8531bb2326",
+      "data/reconciliation/discrepancies.csv": "ce8e1e3809ee6ba9a2cf13fe185430da10acabf81b781258f2c141b4c7b19b28",
+      "data/reference/programs.csv": "b8959951ccc265d35d5a74c52d9a290b0b5580b7505fca4c4a2e2035db16f00f",
+      "data/reference/program-names.csv": "61dab03e6dd3f7a8121583837bb90ab2b17d0514a8d73a6e44f106ae30d01367",
+      "data/reference/program-accomplishments.csv": "9dd4fa38149a1e0ad4a6dece34d761083afabfe5860b5a28174de5fe3c961d48",
+      "data/reference/conference-membership.csv": "beb2ab5514fa88a7b1a221ea49a66b7c465b36e727d5d98b29f13854e529d2ef",
+      "data/reference/conferences.csv": "f98c8795235231b63d0e087c86762e126c21c192093f70a30e3098bf039d105e",
+      "data/reference/venues.csv": "59750f3a2b50ee8e4fbc293c80f6f1e0665f736b86a794001ca33d9de062d5f8",
+      "data/reference/venue-names.csv": "bf80b722c8a676c026d5830def2f8edfb6fa22c05d73b89ae2d6e154f1b82498",
+      "tools/administrative_status.py": "0c33f2963c5b9bcfdd78345b45dfe45a414429a91402f675188420a5f62436a7",
+      "tools/build_site_data.py": "55ec6d7c09211935130430ccaf1f33954f48aa804e5f51ede033c2c068f3be76",
+      "tools/conference_reference.py": "4b53595c9546f023ab87e26e96bd68f3d23093ebd588fb9f659f7c8c07630bbc",
+      "tools/game_assertion_store.py": "e2f21c89858ccd9b17441b996d4f8cfad1ed6f7d18e1fe18c30197b292f52a5a",
+      "tools/ingest_school.py": "e12231fac72c50cbe55bfbe9e5ab9782dc167b45642dbb54e098c8ef55cde475",
+      "tools/location_safety.py": "03a9a3a192d3f5e2207e1846e26e4f02ff84e0d5b11436dc78a08dc95bdf5c3c",
+      "tools/ncaa_safety.py": "fdec6a5b252dbf44ef6cd5e0ca1b2e46702bdb37a6437945b413ff925c9ed29f",
+      "tools/onboard_school.py": "723bb5fabbece92d7123477c5be9a551490f2aa694ecbd595adbd97e8d9d1847",
+      "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+      "tools/program_history.py": "42a4fa32771888bda662b73b8fe14a8a63e1f72e02f370c108e51b29e5279802",
+      "tools/validate_data.py": "02a911cb16335565112bd7fa1300adc61bcf8444d7162b77ce7a91e4a445bb5a",
+      "tools/verify_program_accomplishments.py": "9b2cd4ec6bafcd9f825fd6d6a1c42a52ecce0497c523f3fbdb48f157aab59dcb",
+      "tools/primary_home_history.py": "c7c94b5b9aade56e12c4653e642611e54e4fc015e13a8eaff7caf70343cf8245",
+      "tools/home_arena_annotation_overrides.py": "3a7a1b3f4d360fc796f7f6c84be9f251eb20f1c883fa084f37c6ec0bab9de40c",
+      "tools/home_chronology_contract.py": "e5de40a7a5ba5387be0e622033a272482b3113c0c1ba610972af4f3d2321bbf7",
+      "tools/home_chronology_accounting.py": "4d5c98ba934bcff4c442cbe45a01dbf744045348bb5962e3a11a4dd1e5a46853",
+      "tools/home_chronology_applicability.py": "6607f7aee30814ce16983f1a70c2b265862ca0f590692c63bc81179d6c489197",
+      "tools/home_chronology_publication_authority.py": "750bd9573078a276cae9030dab37b65bb17069ca69f9f3850ebf8092d7c96355",
+      "tools/expansion_venue_phase0_contract.py": "872c842fd3d5e03dc3072c6b6c0226606d5b7b1951a20fa3388ff0f32f236ece",
+      "tools/all_history_expansion_display_successor_guard.py": "5129c5414421248f4eb6ab6e9b9f316f5c852308acbc0ab87ab9374284ca9b33",
+      "tools/integration_freeze_guard.py": "347efe7c488c962d432456175626faeae0212d27e57bcf84658113a5e295a44a",
+      "tools/site_completeness.py": "f87edc2a5d3018e2b34a7cdf14e1468e3351e894e8ab0c9fea84e4b030797b23",
+      "tools/plan_home_chronology_remediation.py": "7e4bbcbc8246b38550579e012f6c29b773ef934f5881ba1d6c533491c7552fbe",
+      "tools/apply_home_chronology_remediation.py": "279c506d3e56d8c7152e55b97473d650ae454f6e888a7da678d2b9a9fb29aa25",
+      "tools/venue_reference.py": "d57f3bb5d14b498378effe3d2788e9ddd1424d2f7287187b1a4af880f34103bd",
+      "data/evidence/game-assertions.csv": "36f75a73d7656ebb23f76767ab854f55eb97f3c90f55eedcb752594dad0d0e03",
+      "data/evidence/game-assertions-0002.csv": "94a455312210ed3bb170a6d16cf38d0089d5b521809f768abf65f654b6517569",
+      ".onboarding/tulsa/integration-freeze.json": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b"
+    }
+  },
+  "package": {
+    "errors": [
+      "historical opponent display conflict: trinity-texas: ['Trinity (TX)', 'Trinity (Texas)']. Normalize the school opponent display to existing project authority before Gate 1."
+    ],
+    "warnings": [],
+    "source_consistency_issues": [],
+    "counts": {
+      "source_games": 2832,
+      "correction_unchanged_published_rows": 0,
+      "opponents": 984,
+      "venues": 139,
+      "conference_intervals": 7,
+      "source_consistency_issues": 0
+    }
+  },
+  "blockers": [
+    "historical opponent display conflict: trinity-texas: ['Trinity (TX)', 'Trinity (Texas)']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "warnings": [],
+  "summary": {},
+  "decisions": []
+}

@@ -1,0 +1,44 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from tulsa-phase0-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "integration_freeze_sha256": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/tulsa/tulsa-phase0-0001/successor-manifest.json",
+    "sha256": "35239144ec4d3f6ac80b258dba3f046cc6cceb31bab06c053022f2ec5ab654fc"
+  },
+  "previous_control_state_commit": "708a2b8e810ec6240acf0ac964ecbe44be9afcc5",
+  "previous_control_state_sha256": "083d710b1314acea582db1427a8568a1378b72040ca5ff7969b8e8c0cbdd070d",
+  "request_id": "tulsa-stage2-census-0001",
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "semantic_snapshot_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+  "target_branch": "data/tulsa-onboarding",
+  "target_sha": "cc252e7c77ab5061fa5869d3bad0cad2195761f3"
+}

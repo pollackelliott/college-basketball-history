@@ -1,0 +1,95 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "9bfb385062fd17647dd12cce994e83a071a1259108bea49bd630d05b5795b1d8",
+    "implementation-stage2-status.json": "1991fd00f69b66e2bfaffdfd383bacdff7bd7c9dc5b932991e672b3ba1f61552",
+    "plan.json": "09eaceb92357d3990ce07ae82121ea59384e9cd60a5304539c709a0f2be36da6",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "4745384abca3e56f35748191cddaaedbc0924bbe6682c98589cb5e8ad71e4d07"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "9bfb385062fd17647dd12cce994e83a071a1259108bea49bd630d05b5795b1d8",
+    "implementation-stage2-status.json": "b72c3c18d90aa7e2cc67f2ed395bea4cca49d818e3331c2124e9fce006fa10ab",
+    "plan.json": "0dcad02c05d5329acfe6a03d8fe5e6b458e8f7124dc552c133b0ec44e889dfd1",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "f4b361e59e883212779331a10e72dbb90da2a22443607a89f485b836f45bb905"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "9bfb385062fd17647dd12cce994e83a071a1259108bea49bd630d05b5795b1d8",
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "capability_preflight": {
+    "blocker_count": 1,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_fields": {},
+    "site_or_han_review_decision_ids": [],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 1,
+      "topology": "preflight_blockers"
+    }
+  ],
+  "command_exit_code": 1,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "tulsa"
+  ],
+  "phase0_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "phase0_successor_path": ".remote-implementation/successors/tulsa/tulsa-phase0-0001/successor-manifest.json",
+  "phase0_successor_sha256": "35239144ec4d3f6ac80b258dba3f046cc6cceb31bab06c053022f2ec5ab654fc",
+  "preflight": {
+    "blocker_count": 1,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/tulsa/plan.json",
+    "review_path": ".onboarding/tulsa/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "request_id": "tulsa-stage2-census-0001",
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "semantic_snapshot_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+  "stage2_current_main_refresh_successor_path": null,
+  "stage2_current_main_refresh_successor_sha256": null,
+  "stage2_current_main_refresh_verification_path": null,
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "BLOCKED",
+  "target_authority_kind": "PHASE0_SUCCESSOR",
+  "target_branch": "data/tulsa-onboarding",
+  "target_sha": "cc252e7c77ab5061fa5869d3bad0cad2195761f3",
+  "target_tree_sha": "0b9955f125591e5fa0f82796617e91eba265a739",
+  "tracked_mutation_proof": {
+    "after_head_sha": "cc252e7c77ab5061fa5869d3bad0cad2195761f3",
+    "after_status": "",
+    "after_tree_sha": "0b9955f125591e5fa0f82796617e91eba265a739",
+    "before_head_sha": "cc252e7c77ab5061fa5869d3bad0cad2195761f3",
+    "before_status": "",
+    "before_tree_sha": "0b9955f125591e5fa0f82796617e91eba265a739",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
