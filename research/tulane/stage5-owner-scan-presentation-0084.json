@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "stage": 5,
+  "status": "OWNER_NON_D1_SANITY_SCAN_AWAITING_DISPOSITION",
+  "parent_checkpoint": "0084",
+  "parent_commit": "f43b00579b89a4f8dd35cacdddd5a57d68ed8db2",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage5_authorized": "Proceed",
+  "stage5_started": true,
+  "owner_non_d1_scan_approved": false,
+  "stage6_started": false,
+  "identified_games": 2730,
+  "owner_scan": {
+    "distinct_identities": 100,
+    "games": 344,
+    "classification": "current_d1=No; not a historical season-by-season division classification",
+    "csv_member": "non-d1-owner-scan.csv",
+    "csv_sha256": "39dae9325fa77075ebde740c3c513b161fc50b2eff829165de35d6069347928b",
+    "md_member": "non-d1-owner-scan.md",
+    "md_sha256": "c4b69c1fe139c5d4040550107b5a2f7ba13f02e905a50da3f51e93c3cb534c42",
+    "scope": "Complete permanent Stage 4 owner-scan population, exact bytes extracted for owner review; distinct key and game-count checks passed."
+  },
+  "artifact": {
+    "filename": "tulane-stage4-complete-0084.zip",
+    "sha256": "4020cbbbf7c13fdb2497df6e587f1e61d7569263151574a6e88ec7c4ad213daa",
+    "file_id": "file_0000000029a081f6ba5959b56bed92ac",
+    "library_file_id": "libfile_1f2cf7ed86448191a28bbca4687ff8de"
+  },
+  "package_sha256": "1cd99a9ebaa03436506f82237b5216f5951f418c6d4bd8e59886aa83909ff44a",
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 15,
+    "crc": "PASS",
+    "scan_hashes": "PASS",
+    "distinct_keys": 100,
+    "game_count": 344
+  },
+  "next": "Obtain actual owner disposition of full NON_D1 scan. No package or historical authority changed. Do not initiate Stage 6 without approval."
+}
