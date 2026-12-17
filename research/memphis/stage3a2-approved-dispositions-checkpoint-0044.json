@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 44,
+  "stage": "STAGE_3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "card_approved": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "4bd6e5ea3878e1ed741999f246ce79975d0ee0ce",
+  "parent_checkpoint_sha256": "f47a45930d9388602d2cef4068998b66667c9c00132303d05a3c48d4983e1f80",
+  "artifact": {
+    "filename": "memphis-stage3a2-approved-dispositions-0044.zip",
+    "size": 22820807,
+    "sha256": "25c713964049299354f6b76d0986b474ddf6921e6dd481ecb1376b1cc395fd20",
+    "manifest_sha256": "40ec534ebe98937c7c230473527f2f5c6c3f9d5b561deb98e038ef0fb295506e",
+    "manifested_members": 44,
+    "ledger_sha256": "009fb11b3b7b98264b68b3e5f1c84e4e8dd44af604b070d06bd83775a9354388",
+    "remaining_queue_sha256": "6851910ed31d7318fc733769ba2e0c68758744a11105682a0fede4a0c225e93c",
+    "evidence_sha256": "9fd7b4f55a54c7a21c77f05348f3d0ee77e6de898d16c5182c433b84c32101bb"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season_home": 1372,
+    "assigned": 1349,
+    "remaining": 23,
+    "new_assignments": 1,
+    "regular_season_neutral": 139,
+    "home_locality_established": 1372,
+    "venues": {
+      "Central YMCA": 11,
+      "Normal Cage": 2,
+      "Memorial Gym": 188,
+      "Ellis Auditorium": 16,
+      "Shelby County Building": 2,
+      "Messick High School Gym": 1,
+      "Memorial Fieldhouse": 141,
+      "Mid-South Coliseum": 414,
+      "The Pyramid": 203,
+      "FedExForum": 371
+    }
+  },
+  "owner_authority": {
+    "literal": "Approved both. Proceed",
+    "checkpoint": 43,
+    "decisions": [
+      {
+        "id": "MEMPHIS-1946-47-012",
+        "site_type": "NEUTRAL",
+        "city": "Osceola",
+        "state": "AR",
+        "venue": null
+      },
+      {
+        "id": "MEMPHIS-1956-57-020",
+        "site_type": "HOME",
+        "venue": "Ellis Auditorium"
+      }
+    ]
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Separate local read-only exact parent/successor comparison, archive/member hash checks and queue partition checks",
+    "changed_game_rows": 2,
+    "prior_evidence_and_parent_members_preserved": 32,
+    "non_site_changes": 0
+  },
+  "limitations": "23 early building cases remain open with Memphis TN locality established. University 1926–28 yearbook catalogs inspected, full text retrieval failed; no archive-content exhaustion asserted. Published arena count audit still unreconciled; postseason population could account for later shortfalls but not Memorial Gym excess. No forced assignments or postseason adjudication. No card approval or Stage 3A-2 completion.",
+  "next_operation": "Converge 23 early building residuals proportionately and resolve or explicitly account for aggregate discrepancy; prepare supported exact card and obtain owner approval."
+}
