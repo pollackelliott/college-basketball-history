@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3A1_COMPLETE_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0018",
+  "stage": "STAGE3A1",
+  "status": "COMPLETE",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "parent_checkpoint_commit": "dadeb5a3329c6e9c26d3836d420b21f5792efd49",
+  "parent_checkpoint_sha256": "306cf8ec6f4ee8c6dea53aa44920d9e129d600a8f74d2cb400289aa857dd3c81",
+  "checkpoint_zip": {
+    "filename": "uab-stage3a1-complete-0018.zip",
+    "sha256": "0d0938d5b4ac16dbbce6d59794a1a26d3c318e4164515a21b90de84c96c52b53",
+    "size_bytes": 1130243,
+    "manifest_sha256": "01fe00803d67a69035ce9e8e2508a500f35d862d659c7c2e4c66475c58f1b937",
+    "ledger_sha256": "1ad11a2a1f084c2629d2fc66025641717977cfffbced34b63e736a44bbd1eed9",
+    "closeout_audit_sha256": "a2f6f30feb309ef7fb4ef285d375df13f0506851b45258b0a24b0f07192075bf",
+    "verified_members": 16,
+    "transport": "Original conversation ZIP; nested unchanged parent; receipt only on GitHub."
+  },
+  "games": 1553,
+  "regular_season": 1398,
+  "postseason": 155,
+  "regular_site_counts": {
+    "HOME": 733,
+    "OPPONENT_HOME": 535,
+    "NEUTRAL": 130,
+    "UNKNOWN": 0
+  },
+  "original_unknown_resolved": 21,
+  "parallel_conflicts_resolved": 25,
+  "additional_parallel_review": {
+    "agree": 64,
+    "conflict_adjudicated": 2,
+    "no_unique_match_retained_source_notation": 20,
+    "postseason_deferred": 6
+  },
+  "season_summary_variances": 22,
+  "historical_non_site_changes": 0,
+  "verification": "Separate local mechanical readback PASS against Stage 2 parent; no remote independent execution. Targeted published reciprocal checks, not repository-wide canonical comparison. No standalone Stage 3A-1 permanent tool identified.",
+  "limitations": "Conflicting retrospective classifications and shared notices preserved; season aggregate variances documented; postseason provisional. No venue research or protected-main mutation.",
+  "next_action": "Stop for owner authorization of Stage 3A-2. Tulsa exclusive Implementation unaffected."
+}
