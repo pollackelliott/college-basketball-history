@@ -1,0 +1,1314 @@
+{
+  "allowed_paths": [
+    "data/reference/conferences.csv",
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/tulsa/conferences.csv",
+    "schools/tulsa/notes.md",
+    "schools/tulsa/opponents.csv",
+    "schools/tulsa/source-games.csv",
+    "schools/tulsa/source-notes.md",
+    "schools/tulsa/venues.csv"
+  ],
+  "changed_file_sha256": {
+    "data/reference/conferences.csv": "f98c8795235231b63d0e087c86762e126c21c192093f70a30e3098bf039d105e",
+    "data/reference/programs.csv": "b8959951ccc265d35d5a74c52d9a290b0b5580b7505fca4c4a2e2035db16f00f",
+    "data/reference/venue-names.csv": "bf80b722c8a676c026d5830def2f8edfb6fa22c05d73b89ae2d6e154f1b82498",
+    "data/reference/venues.csv": "59750f3a2b50ee8e4fbc293c80f6f1e0665f736b86a794001ca33d9de062d5f8",
+    "schools/tulsa/conferences.csv": "9ad58afcf3bcd4f308be1f62518f700ef564306d752033157179b1a773cbe985",
+    "schools/tulsa/notes.md": "d7222cef7f29a40bd52af15be94d335f9d49392eb17d598ade894151062c8bc9",
+    "schools/tulsa/opponents.csv": "713b54196b0d002f90d60f0b08f2fdd21c7b6a44fa28faa04647a3d308f1dedb",
+    "schools/tulsa/source-games.csv": "b48c5782cbc3db8a9a24ee94ed106c1e364578552568460f1842e026f044c807",
+    "schools/tulsa/source-notes.md": "c86bb8db12b95d80e74e14b691c2ecc33dfa84a53bef4d46cc3a58f1f151b43b",
+    "schools/tulsa/venues.csv": "ed78cae5a38e594c0f37149189a24c51947825e288ef02ae1f3ce64889731f9d"
+  },
+  "changed_paths": [
+    "data/reference/conferences.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/tulsa/conferences.csv",
+    "schools/tulsa/notes.md",
+    "schools/tulsa/opponents.csv",
+    "schools/tulsa/source-games.csv",
+    "schools/tulsa/source-notes.md",
+    "schools/tulsa/venues.csv"
+  ],
+  "commit_message": "Add Tulsa onboarding source package",
+  "conference_mapping": [
+    {
+      "conference_key": "oklahoma-collegiate-conference",
+      "resolution": "NEW_GLOBAL_IDENTITY"
+    },
+    {
+      "conference_key": "big-four-conference",
+      "resolution": "NEW_GLOBAL_IDENTITY"
+    }
+  ],
+  "conference_reconciliation": {
+    "frozen_conferences_sha256": "9ad58afcf3bcd4f308be1f62518f700ef564306d752033157179b1a773cbe985",
+    "owner_approval_basis": "Owner explicitly approved both target-school registrations and full-name nonassertive display fallbacks (Approved. Proceed), after Stage 1 checkpoint 0ab150fd824dc03aa97d9067ce61e446407ae44a. Preserve Freeze 0066 conference membership exactly.",
+    "registration_count": 2,
+    "registrations": [
+      {
+        "conference_key": "oklahoma-collegiate-conference",
+        "conference_name": "Oklahoma Collegiate Conference",
+        "notes": "Owner-approved Tulsa Stage 1 registration; frozen institutional membership 1914-1915 through 1928-1929. Full conference name is a nonassertive display fallback only; no tournament existence asserted.",
+        "status": "historical",
+        "tournament_label": "Oklahoma Collegiate Conference"
+      },
+      {
+        "conference_key": "big-four-conference",
+        "conference_name": "Big Four Conference",
+        "notes": "Owner-approved Tulsa Stage 1 registration; frozen institutional membership 1929-1930 through 1933-1934. Full conference name is a nonassertive display fallback only; no tournament existence asserted.",
+        "status": "historical",
+        "tournament_label": "Big Four Conference"
+      }
+    ],
+    "replacement_history": [
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; accepted institutional inception and first league membership in 1914.",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "end_season": "1913-1914",
+        "membership_type": "Independent",
+        "notes": "Pre-affiliation interval; no claim of games in inactive seasons.",
+        "ongoing": "No",
+        "source_program_key": "tulsa",
+        "start_season": "1907-1908"
+      },
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; accepted primary guide conference-marked rows start 1914-15 and persist through 1928-29.",
+        "conference_key": "oklahoma-collegiate-conference",
+        "conference_name": "Oklahoma Collegiate Conference",
+        "end_season": "1928-1929",
+        "membership_type": "Full Member",
+        "notes": "Institutional basketball chronology 1914–29 interpreted as start-year transitions; research-local conference key, registration deferred.",
+        "ongoing": "No",
+        "source_program_key": "tulsa",
+        "start_season": "1914-1915"
+      },
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; accepted primary guide conference-marked rows 1929-30 through 1933-34.",
+        "conference_key": "big-four-conference",
+        "conference_name": "Big Four Conference",
+        "end_season": "1933-1934",
+        "membership_type": "Full Member",
+        "notes": "Institutional basketball chronology 1929–34 interpreted as start-year transitions; research-local conference key, registration deferred. No tournament assertion.",
+        "ongoing": "No",
+        "source_program_key": "tulsa",
+        "start_season": "1929-1930"
+      },
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; https://tulsahurricane.com/documents/download/2019/10/3/TU_MBB19_20_MG_Web.pdf#page=137",
+        "conference_key": "missouri-valley",
+        "conference_name": "Missouri Valley",
+        "end_season": "1995-1996",
+        "membership_type": "Full Member",
+        "notes": "Exact basketball season boundaries from institutional conference table; immutable base key.",
+        "ongoing": "No",
+        "source_program_key": "tulsa",
+        "start_season": "1934-1935"
+      },
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; https://tulsahurricane.com/documents/download/2019/10/3/TU_MBB19_20_MG_Web.pdf#page=137",
+        "conference_key": "wac",
+        "conference_name": "WAC",
+        "end_season": "2004-2005",
+        "membership_type": "Full Member",
+        "notes": "Immutable base historical naming-era identity.",
+        "ongoing": "No",
+        "source_program_key": "tulsa",
+        "start_season": "1996-1997"
+      },
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; https://tulsahurricane.com/documents/download/2019/10/3/TU_MBB19_20_MG_Web.pdf#page=137",
+        "conference_key": "cusa",
+        "conference_name": "CUSA",
+        "end_season": "2013-2014",
+        "membership_type": "Full Member",
+        "notes": "Immutable base identity.",
+        "ongoing": "No",
+        "source_program_key": "tulsa",
+        "start_season": "2005-2006"
+      },
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; https://tulsahurricane.com/documents/download/2019/10/3/TU_MBB19_20_MG_Web.pdf#page=137; https://tulsahurricane.com/news/2026/11/1/mens-basketball-tulsa-opens-2026-27-season-against-ottawa",
+        "conference_key": "american",
+        "conference_name": "American",
+        "end_season": "",
+        "membership_type": "Full Member",
+        "notes": "Ongoing membership; 2026–27 institutional preview confirms 13th season. Stable base identity, not a new naming-era decision.",
+        "ongoing": "Yes",
+        "source_program_key": "tulsa",
+        "start_season": "2014-2015"
+      }
+    ],
+    "replacement_row_count": 7,
+    "spec_path": "/tmp/remote-phase0-inputs-ip8eeqmd/conference-reconciliation.json",
+    "spec_sha256": "4968f0afa53cde1a10f1c8a76a95d6d6993ee4cf0ea5caa5b97b3d30b268c0dc"
+  },
+  "expected_target_predecessor_sha": null,
+  "global_lock_commit": "539807d141ec950591d97a90176903d81c91d6eb",
+  "history_scope": {
+    "history_scope_basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+    "history_scope_intervals": "",
+    "history_scope_notes": "Owner-approved Tulsa Freeze 0066 confirms INCEPTION+ from 1907-1908, matching protected-main reusable scope reference. Publication INCEPTION_THROUGH_PRESENT through completed 2025-2026; preserve all 2832 games.",
+    "history_scope_status": "OWNER_CONFIRMED",
+    "history_start_season": "1907-1908",
+    "top_level_scope_reference": {
+      "accepted_top_level_scope": "INCEPTION+",
+      "action": "CONFIRMED",
+      "changed": false,
+      "prior_top_level_scope": "INCEPTION+",
+      "school": "Tulsa"
+    }
+  },
+  "integration_freeze_sha256": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "package_member_sha256": {
+    "conferences.csv": "9ad58afcf3bcd4f308be1f62518f700ef564306d752033157179b1a773cbe985",
+    "notes.md": "d7222cef7f29a40bd52af15be94d335f9d49392eb17d598ade894151062c8bc9",
+    "opponents.csv": "713b54196b0d002f90d60f0b08f2fdd21c7b6a44fa28faa04647a3d308f1dedb",
+    "source-games.csv": "b48c5782cbc3db8a9a24ee94ed106c1e364578552568460f1842e026f044c807",
+    "source-notes.md": "c86bb8db12b95d80e74e14b691c2ecc33dfa84a53bef4d46cc3a58f1f151b43b",
+    "venues.csv": "ed78cae5a38e594c0f37149189a24c51947825e288ef02ae1f3ce64889731f9d"
+  },
+  "prepared_commit_sha": "cc252e7c77ab5061fa5869d3bad0cad2195761f3",
+  "prepared_parent_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "prepared_tree_sha": "0b9955f125591e5fa0f82796617e91eba265a739",
+  "program_alias_mapping": [],
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "repository_validation": "PASS",
+  "request_id": "tulsa-phase0-0001",
+  "request_sha256": "c66c386825d5f9ad34774b7be33d822ea7153e8b358f5804f68090d15dfae659",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_checkpoint_sha256": "7e2206e34f81491788ee529b11638ab20feb76945ddf637a41a5bc538dbad8ca",
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "semantic_snapshot_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+  "sidecars": {
+    "conference-reconciliation.json": "4968f0afa53cde1a10f1c8a76a95d6d6993ee4cf0ea5caa5b97b3d30b268c0dc",
+    "integration-freeze.json": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
+    "stage1-reconciliation.json": "423cf02d4d42c5f8498225e846d002346f34c0e6de2791eee4c78845e3b8fb34"
+  },
+  "target_branch": "data/tulsa-onboarding",
+  "venue_mapping": [
+    {
+      "canonical_name": "Kendall Gymnasium",
+      "final_venue_id": "VEN-001235",
+      "final_venue_key": "tulsa-kendall-gym",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "tulsa-kendall-gym"
+    },
+    {
+      "canonical_name": "Harwell Gymnasium",
+      "final_venue_id": "VEN-001236",
+      "final_venue_key": "tulsa-harwell-gym",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "tulsa-harwell-gym"
+    },
+    {
+      "canonical_name": "Central High School Gymnasium",
+      "final_venue_id": "VEN-001237",
+      "final_venue_key": "tulsa-central-high-historic-gym",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "tulsa-central-high-historic-gym"
+    },
+    {
+      "canonical_name": "Central High School Gymnasium",
+      "final_venue_id": "VEN-001237",
+      "final_venue_key": "tulsa-central-high-historic-gym",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-central-high-historic-gym"
+    },
+    {
+      "canonical_name": "Central High School Gymnasium",
+      "final_venue_id": "VEN-001237",
+      "final_venue_key": "tulsa-central-high-historic-gym",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-central-high-historic-gym"
+    },
+    {
+      "canonical_name": "Tulsa Coliseum",
+      "final_venue_id": "VEN-001238",
+      "final_venue_key": "tulsa-coliseum",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "tulsa-coliseum"
+    },
+    {
+      "canonical_name": "Tulsa Coliseum",
+      "final_venue_id": "VEN-001238",
+      "final_venue_key": "tulsa-coliseum",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-coliseum"
+    },
+    {
+      "canonical_name": "Tulsa Coliseum",
+      "final_venue_id": "VEN-001238",
+      "final_venue_key": "tulsa-coliseum",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-coliseum"
+    },
+    {
+      "canonical_name": "Tulsa Coliseum",
+      "final_venue_id": "VEN-001238",
+      "final_venue_key": "tulsa-coliseum",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-coliseum"
+    },
+    {
+      "canonical_name": "Tulsa Coliseum",
+      "final_venue_id": "VEN-001238",
+      "final_venue_key": "tulsa-coliseum",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-coliseum"
+    },
+    {
+      "canonical_name": "Cascia Hall Gymnasium",
+      "final_venue_id": "VEN-001239",
+      "final_venue_key": "tulsa-cascia-hall-gym",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "tulsa-cascia-hall-gym"
+    },
+    {
+      "canonical_name": "Cascia Hall Gymnasium",
+      "final_venue_id": "VEN-001239",
+      "final_venue_key": "tulsa-cascia-hall-gym",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-cascia-hall-gym"
+    },
+    {
+      "canonical_name": "Cascia Hall Gymnasium",
+      "final_venue_id": "VEN-001239",
+      "final_venue_key": "tulsa-cascia-hall-gym",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-cascia-hall-gym"
+    },
+    {
+      "canonical_name": "Cascia Hall Gymnasium",
+      "final_venue_id": "VEN-001239",
+      "final_venue_key": "tulsa-cascia-hall-gym",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-cascia-hall-gym"
+    },
+    {
+      "canonical_name": "Newblock Fieldhouse",
+      "final_venue_id": "VEN-001240",
+      "final_venue_key": "tulsa-newblock-fieldhouse",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "tulsa-newblock-fieldhouse"
+    },
+    {
+      "canonical_name": "Webster High School Gymnasium",
+      "final_venue_id": "VEN-001241",
+      "final_venue_key": "tulsa-webster-high-gym",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "tulsa-webster-high-gym"
+    },
+    {
+      "canonical_name": "Webster High School Gymnasium",
+      "final_venue_id": "VEN-001241",
+      "final_venue_key": "tulsa-webster-high-gym",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-webster-high-gym"
+    },
+    {
+      "canonical_name": "Webster High School Gymnasium",
+      "final_venue_id": "VEN-001241",
+      "final_venue_key": "tulsa-webster-high-gym",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-webster-high-gym"
+    },
+    {
+      "canonical_name": "Webster High School Gymnasium",
+      "final_venue_id": "VEN-001241",
+      "final_venue_key": "tulsa-webster-high-gym",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-webster-high-gym"
+    },
+    {
+      "canonical_name": "Webster High School Gymnasium",
+      "final_venue_id": "VEN-001241",
+      "final_venue_key": "tulsa-webster-high-gym",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-webster-high-gym"
+    },
+    {
+      "canonical_name": "Will Rogers High School Gymnasium",
+      "final_venue_id": "VEN-001242",
+      "final_venue_key": "tulsa-rogers-high-gym",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "tulsa-rogers-high-gym"
+    },
+    {
+      "canonical_name": "Tulsa Fairgrounds Pavilion",
+      "final_venue_id": "VEN-001243",
+      "final_venue_key": "tulsa-fairgrounds-pavilion",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "tulsa-fairgrounds-pavilion"
+    },
+    {
+      "canonical_name": "Tulsa Fairgrounds Pavilion",
+      "final_venue_id": "VEN-001243",
+      "final_venue_key": "tulsa-fairgrounds-pavilion",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-fairgrounds-pavilion"
+    },
+    {
+      "canonical_name": "Tulsa Fairgrounds Pavilion",
+      "final_venue_id": "VEN-001243",
+      "final_venue_key": "tulsa-fairgrounds-pavilion",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-fairgrounds-pavilion"
+    },
+    {
+      "canonical_name": "Tulsa Fairgrounds Pavilion",
+      "final_venue_id": "VEN-001243",
+      "final_venue_key": "tulsa-fairgrounds-pavilion",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-fairgrounds-pavilion"
+    },
+    {
+      "canonical_name": "Tulsa Fairgrounds Pavilion",
+      "final_venue_id": "VEN-001243",
+      "final_venue_key": "tulsa-fairgrounds-pavilion",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-fairgrounds-pavilion"
+    },
+    {
+      "canonical_name": "Tulsa Fairgrounds Armory",
+      "final_venue_id": "VEN-001244",
+      "final_venue_key": "tulsa-fairgrounds-armory",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "tulsa-fairgrounds-armory"
+    },
+    {
+      "canonical_name": "Tulsa Convention Center",
+      "final_venue_id": "VEN-000454",
+      "final_venue_key": "tulsa-convention-center",
+      "research_venue_id": "VEN-000454",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-convention-center"
+    },
+    {
+      "canonical_name": "Tulsa Convention Center",
+      "final_venue_id": "VEN-000454",
+      "final_venue_key": "tulsa-convention-center",
+      "research_venue_id": "VEN-000454",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-convention-center"
+    },
+    {
+      "canonical_name": "Tulsa Convention Center",
+      "final_venue_id": "VEN-000454",
+      "final_venue_key": "tulsa-convention-center",
+      "research_venue_id": "VEN-000454",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-convention-center"
+    },
+    {
+      "canonical_name": "Tulsa Convention Center",
+      "final_venue_id": "VEN-000454",
+      "final_venue_key": "tulsa-convention-center",
+      "research_venue_id": "VEN-000454",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-convention-center"
+    },
+    {
+      "canonical_name": "Tulsa Convention Center",
+      "final_venue_id": "VEN-000454",
+      "final_venue_key": "tulsa-convention-center",
+      "research_venue_id": "VEN-000454",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-convention-center"
+    },
+    {
+      "canonical_name": "Tulsa Convention Center",
+      "final_venue_id": "VEN-000454",
+      "final_venue_key": "tulsa-convention-center",
+      "research_venue_id": "VEN-000454",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-convention-center"
+    },
+    {
+      "canonical_name": "Tulsa Convention Center",
+      "final_venue_id": "VEN-000454",
+      "final_venue_key": "tulsa-convention-center",
+      "research_venue_id": "VEN-000454",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-convention-center"
+    },
+    {
+      "canonical_name": "Tulsa Convention Center",
+      "final_venue_id": "VEN-000454",
+      "final_venue_key": "tulsa-convention-center",
+      "research_venue_id": "VEN-000454",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-convention-center"
+    },
+    {
+      "canonical_name": "Mabee Center",
+      "final_venue_id": "VEN-000121",
+      "final_venue_key": "mabee-center",
+      "research_venue_id": "VEN-000121",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mabee-center"
+    },
+    {
+      "canonical_name": "Mabee Center",
+      "final_venue_id": "VEN-000121",
+      "final_venue_key": "mabee-center",
+      "research_venue_id": "VEN-000121",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mabee-center"
+    },
+    {
+      "canonical_name": "Mabee Center",
+      "final_venue_id": "VEN-000121",
+      "final_venue_key": "mabee-center",
+      "research_venue_id": "VEN-000121",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mabee-center"
+    },
+    {
+      "canonical_name": "Mabee Center",
+      "final_venue_id": "VEN-000121",
+      "final_venue_key": "mabee-center",
+      "research_venue_id": "VEN-000121",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mabee-center"
+    },
+    {
+      "canonical_name": "Mabee Center",
+      "final_venue_id": "VEN-000121",
+      "final_venue_key": "mabee-center",
+      "research_venue_id": "VEN-000121",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mabee-center"
+    },
+    {
+      "canonical_name": "Mabee Center",
+      "final_venue_id": "VEN-000121",
+      "final_venue_key": "mabee-center",
+      "research_venue_id": "VEN-000121",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mabee-center"
+    },
+    {
+      "canonical_name": "Donald W. Reynolds Center",
+      "final_venue_id": "VEN-000583",
+      "final_venue_key": "reynolds-center",
+      "research_venue_id": "VEN-000583",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "reynolds-center"
+    },
+    {
+      "canonical_name": "BOK Center",
+      "final_venue_id": "VEN-000024",
+      "final_venue_key": "bok-center",
+      "research_venue_id": "VEN-000024",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bok-center"
+    },
+    {
+      "canonical_name": "Acrisure Arena",
+      "final_venue_id": "VEN-000242",
+      "final_venue_key": "acrisure-arena",
+      "research_venue_id": "VEN-000242",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "acrisure-arena"
+    },
+    {
+      "canonical_name": "Alumni Hall",
+      "final_venue_id": "VEN-000525",
+      "final_venue_key": "alumni-hall-navy",
+      "research_venue_id": "VEN-000525",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "alumni-hall-navy"
+    },
+    {
+      "canonical_name": "Amerant Bank Arena",
+      "final_venue_id": "VEN-000009",
+      "final_venue_key": "amerant-bank-arena",
+      "research_venue_id": "VEN-000009",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "amerant-bank-arena"
+    },
+    {
+      "canonical_name": "Anaheim Convention Center",
+      "final_venue_id": "VEN-000386",
+      "final_venue_key": "anaheim-convention-center",
+      "research_venue_id": "VEN-000386",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "anaheim-convention-center"
+    },
+    {
+      "canonical_name": "Atlantic City Convention Hall",
+      "final_venue_id": "VEN-000433",
+      "final_venue_key": "boardwalk-hall",
+      "research_venue_id": "VEN-000433",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "boardwalk-hall"
+    },
+    {
+      "canonical_name": "Bradley Center",
+      "final_venue_id": "VEN-000026",
+      "final_venue_key": "bradley-center",
+      "research_venue_id": "VEN-000026",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bradley-center"
+    },
+    {
+      "canonical_name": "Cannon Activities Center",
+      "final_venue_id": "VEN-000389",
+      "final_venue_key": "cannon-activities-center",
+      "research_venue_id": "VEN-000389",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "cannon-activities-center"
+    },
+    {
+      "canonical_name": "Carlson Center",
+      "final_venue_id": "VEN-000466",
+      "final_venue_key": "carlson-center",
+      "research_venue_id": "VEN-000466",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "carlson-center"
+    },
+    {
+      "canonical_name": "Cole Field House",
+      "final_venue_id": "VEN-000047",
+      "final_venue_key": "cole-field-house",
+      "research_venue_id": "VEN-000047",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "cole-field-house"
+    },
+    {
+      "canonical_name": "Comerica Center",
+      "final_venue_id": "VEN-000557",
+      "final_venue_key": "comerica-center",
+      "research_venue_id": "VEN-000557",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "comerica-center"
+    },
+    {
+      "canonical_name": "Dean Smith Center",
+      "final_venue_id": "VEN-000053",
+      "final_venue_key": "dean-smith-center",
+      "research_venue_id": "VEN-000053",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "dean-smith-center"
+    },
+    {
+      "canonical_name": "Eugenio Guerra Sports Complex",
+      "final_venue_id": "VEN-000371",
+      "final_venue_key": "eugenio-guerra-sports-complex",
+      "research_venue_id": "VEN-000371",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "eugenio-guerra-sports-complex"
+    },
+    {
+      "canonical_name": "HTC Center",
+      "final_venue_id": "VEN-000354",
+      "final_venue_key": "htc-center",
+      "research_venue_id": "VEN-000354",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "htc-center"
+    },
+    {
+      "canonical_name": "International Center",
+      "final_venue_id": "VEN-001017",
+      "final_venue_key": "international-center-honolulu",
+      "research_venue_id": "VEN-001017",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "international-center-honolulu"
+    },
+    {
+      "canonical_name": "Jenny Craig Pavilion",
+      "final_venue_id": "VEN-000094",
+      "final_venue_key": "jenny-craig-pavilion",
+      "research_venue_id": "VEN-000094",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "jenny-craig-pavilion"
+    },
+    {
+      "canonical_name": "Madison Square Garden",
+      "final_venue_id": "VEN-000124",
+      "final_venue_key": "madison-square-garden-1968",
+      "research_venue_id": "VEN-000124",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "madison-square-garden-1968"
+    },
+    {
+      "canonical_name": "MGM Grand Garden Arena",
+      "final_venue_id": "VEN-000133",
+      "final_venue_key": "mgm-grand-garden-arena",
+      "research_venue_id": "VEN-000133",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mgm-grand-garden-arena"
+    },
+    {
+      "canonical_name": "Mohegan Sun Arena",
+      "final_venue_id": "VEN-000139",
+      "final_venue_key": "mohegan-sun-arena",
+      "research_venue_id": "VEN-000139",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mohegan-sun-arena"
+    },
+    {
+      "canonical_name": "Myriad Convention Center",
+      "final_venue_id": "VEN-000146",
+      "final_venue_key": "myriad-convention-center",
+      "research_venue_id": "VEN-000146",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "myriad-convention-center"
+    },
+    {
+      "canonical_name": "Neal S. Blaisdell Center",
+      "final_venue_id": "VEN-000149",
+      "final_venue_key": "neal-s-blaisdell-center",
+      "research_venue_id": "VEN-000149",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "neal-s-blaisdell-center"
+    },
+    {
+      "canonical_name": "Ocean Center",
+      "final_venue_id": "VEN-000482",
+      "final_venue_key": "ocean-center",
+      "research_venue_id": "VEN-000482",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "ocean-center"
+    },
+    {
+      "canonical_name": "Orleans Arena",
+      "final_venue_id": "VEN-000356",
+      "final_venue_key": "orleans-arena",
+      "research_venue_id": "VEN-000356",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "orleans-arena"
+    },
+    {
+      "canonical_name": "Paycom Center",
+      "final_venue_id": "VEN-000162",
+      "final_venue_key": "paycom-center",
+      "research_venue_id": "VEN-000162",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "paycom-center"
+    },
+    {
+      "canonical_name": "South Padre Island Convention Center",
+      "final_venue_id": "VEN-000445",
+      "final_venue_key": "south-padre-island-convention-center",
+      "research_venue_id": "VEN-000445",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "south-padre-island-convention-center"
+    },
+    {
+      "canonical_name": "UVI Sports & Fitness Center",
+      "final_venue_id": "VEN-000191",
+      "final_venue_key": "sports-and-fitness-center",
+      "research_venue_id": "VEN-000191",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "sports-and-fitness-center"
+    },
+    {
+      "canonical_name": "Stan Sheriff Center",
+      "final_venue_id": "VEN-000194",
+      "final_venue_key": "stan-sheriff-center",
+      "research_venue_id": "VEN-000194",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "stan-sheriff-center"
+    },
+    {
+      "canonical_name": "George M. Sullivan Arena",
+      "final_venue_id": "VEN-000361",
+      "final_venue_key": "sullivan-arena",
+      "research_venue_id": "VEN-000361",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "sullivan-arena"
+    },
+    {
+      "canonical_name": "T-Mobile Center",
+      "final_venue_id": "VEN-000202",
+      "final_venue_key": "t-mobile-center",
+      "research_venue_id": "VEN-000202",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "t-mobile-center"
+    },
+    {
+      "canonical_name": "TD Arena",
+      "final_venue_id": "VEN-000280",
+      "final_venue_key": "td-arena",
+      "research_venue_id": "VEN-000280",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "td-arena"
+    },
+    {
+      "canonical_name": "Compaq Center",
+      "final_venue_id": "VEN-000210",
+      "final_venue_key": "the-summit",
+      "research_venue_id": "VEN-000210",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "the-summit"
+    },
+    {
+      "canonical_name": "The Reef at FSCJ",
+      "final_venue_id": "VEN-001078",
+      "final_venue_key": "fscj-south-campus-gymnasium",
+      "research_venue_id": "VEN-001078",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fscj-south-campus-gymnasium"
+    },
+    {
+      "canonical_name": "WU Fieldhouse",
+      "final_venue_id": "VEN-001027",
+      "final_venue_key": "wu-fieldhouse-st-louis",
+      "research_venue_id": "VEN-001027",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "wu-fieldhouse-st-louis"
+    },
+    {
+      "canonical_name": "Comcast Center",
+      "final_venue_id": "VEN-000236",
+      "final_venue_key": "xfinity-center",
+      "research_venue_id": "VEN-000236",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "xfinity-center"
+    },
+    {
+      "canonical_name": "Ahearn Field House",
+      "final_venue_id": "VEN-000001",
+      "final_venue_key": "ahearn-field-house",
+      "research_venue_id": "VEN-000001",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "ahearn-field-house"
+    },
+    {
+      "canonical_name": "Amarillo Civic Center",
+      "final_venue_id": "VEN-001245",
+      "final_venue_key": "amarillo-civic-center",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "amarillo-civic-center"
+    },
+    {
+      "canonical_name": "Amway Center",
+      "final_venue_id": "VEN-000012",
+      "final_venue_key": "amway-center",
+      "research_venue_id": "VEN-000012",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "amway-center"
+    },
+    {
+      "canonical_name": "Beard-Eaves-Memorial Coliseum",
+      "final_venue_id": "VEN-000022",
+      "final_venue_key": "beard-eaves-memorial-coliseum",
+      "research_venue_id": "VEN-000022",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "beard-eaves-memorial-coliseum"
+    },
+    {
+      "canonical_name": "Brendan Byrne Arena",
+      "final_venue_id": "VEN-000028",
+      "final_venue_key": "brendan-byrne-arena",
+      "research_venue_id": "VEN-000028",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "brendan-byrne-arena"
+    },
+    {
+      "canonical_name": "Bridgestone Arena",
+      "final_venue_id": "VEN-000031",
+      "final_venue_key": "bridgestone-arena",
+      "research_venue_id": "VEN-000031",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bridgestone-arena"
+    },
+    {
+      "canonical_name": "Carver Arena",
+      "final_venue_id": "VEN-000463",
+      "final_venue_key": "carver-arena",
+      "research_venue_id": "VEN-000463",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "carver-arena"
+    },
+    {
+      "canonical_name": "Charles Koch Arena",
+      "final_venue_id": "VEN-000039",
+      "final_venue_key": "charles-koch-arena",
+      "research_venue_id": "VEN-000039",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charles-koch-arena"
+    },
+    {
+      "canonical_name": "Charlotte Coliseum",
+      "final_venue_id": "VEN-000041",
+      "final_venue_key": "charlotte-coliseum-1988",
+      "research_venue_id": "VEN-000041",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charlotte-coliseum-1988"
+    },
+    {
+      "canonical_name": "Convention Hall",
+      "final_venue_id": "VEN-000050",
+      "final_venue_key": "convention-hall-kc",
+      "research_venue_id": "VEN-000050",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "convention-hall-kc"
+    },
+    {
+      "canonical_name": "Dickies Arena",
+      "final_venue_id": "VEN-000057",
+      "final_venue_key": "dickies-arena",
+      "research_venue_id": "VEN-000057",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "dickies-arena"
+    },
+    {
+      "canonical_name": "Don Haskins Center",
+      "final_venue_id": "VEN-000325",
+      "final_venue_key": "don-haskins-center",
+      "research_venue_id": "VEN-000325",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "don-haskins-center"
+    },
+    {
+      "canonical_name": "Enterprise Center",
+      "final_venue_id": "VEN-000060",
+      "final_venue_key": "enterprise-center",
+      "research_venue_id": "VEN-000060",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "enterprise-center"
+    },
+    {
+      "canonical_name": "FedExForum",
+      "final_venue_id": "VEN-000062",
+      "final_venue_key": "fedexforum",
+      "research_venue_id": "VEN-000062",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fedexforum"
+    },
+    {
+      "canonical_name": "Frank Erwin Center",
+      "final_venue_id": "VEN-000068",
+      "final_venue_key": "frank-erwin-center",
+      "research_venue_id": "VEN-000068",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "frank-erwin-center"
+    },
+    {
+      "canonical_name": "Gainbridge Fieldhouse",
+      "final_venue_id": "VEN-000070",
+      "final_venue_key": "gainbridge-fieldhouse",
+      "research_venue_id": "VEN-000070",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "gainbridge-fieldhouse"
+    },
+    {
+      "canonical_name": "Gallagher-Iba Arena",
+      "final_venue_id": "VEN-000072",
+      "final_venue_key": "gallagher-iba-arena",
+      "research_venue_id": "VEN-000072",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "gallagher-iba-arena"
+    },
+    {
+      "canonical_name": "Hinkle Fieldhouse",
+      "final_venue_id": "VEN-000080",
+      "final_venue_key": "hinkle-fieldhouse",
+      "research_venue_id": "VEN-000080",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hinkle-fieldhouse"
+    },
+    {
+      "canonical_name": "Horton Field House",
+      "final_venue_id": "VEN-000820",
+      "final_venue_key": "horton-field-house",
+      "research_venue_id": "VEN-000820",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "horton-field-house"
+    },
+    {
+      "canonical_name": "Humphrey Coliseum",
+      "final_venue_id": "VEN-000087",
+      "final_venue_key": "humphrey-coliseum",
+      "research_venue_id": "VEN-000087",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "humphrey-coliseum"
+    },
+    {
+      "canonical_name": "Carrier Dome",
+      "final_venue_id": "VEN-000096",
+      "final_venue_key": "jma-wireless-dome",
+      "research_venue_id": "VEN-000096",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "jma-wireless-dome"
+    },
+    {
+      "canonical_name": "Kemper Arena",
+      "final_venue_id": "VEN-000099",
+      "final_venue_key": "kemper-arena",
+      "research_venue_id": "VEN-000099",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "kemper-arena"
+    },
+    {
+      "canonical_name": "Kiel Auditorium",
+      "final_venue_id": "VEN-000500",
+      "final_venue_key": "kiel-auditorium",
+      "research_venue_id": "VEN-000500",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "kiel-auditorium"
+    },
+    {
+      "canonical_name": "Lawlor Events Center",
+      "final_venue_id": "VEN-000579",
+      "final_venue_key": "lawlor-events-center",
+      "research_venue_id": "VEN-000579",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lawlor-events-center"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Lloyd Noble Center",
+      "final_venue_id": "VEN-000116",
+      "final_venue_key": "lloyd-noble-center",
+      "research_venue_id": "VEN-000116",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "lloyd-noble-center"
+    },
+    {
+      "canonical_name": "Mabee Center",
+      "final_venue_id": "VEN-000121",
+      "final_venue_key": "mabee-center",
+      "research_venue_id": "VEN-000121",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mabee-center"
+    },
+    {
+      "canonical_name": "Mabee Center",
+      "final_venue_id": "VEN-000121",
+      "final_venue_key": "mabee-center",
+      "research_venue_id": "VEN-000121",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mabee-center"
+    },
+    {
+      "canonical_name": "Mabee Center",
+      "final_venue_id": "VEN-000121",
+      "final_venue_key": "mabee-center",
+      "research_venue_id": "VEN-000121",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mabee-center"
+    },
+    {
+      "canonical_name": "Mabee Center",
+      "final_venue_id": "VEN-000121",
+      "final_venue_key": "mabee-center",
+      "research_venue_id": "VEN-000121",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mabee-center"
+    },
+    {
+      "canonical_name": "Madison Square Garden",
+      "final_venue_id": "VEN-000123",
+      "final_venue_key": "madison-square-garden-1925",
+      "research_venue_id": "VEN-000123",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "madison-square-garden-1925"
+    },
+    {
+      "canonical_name": "McKale Center",
+      "final_venue_id": "VEN-000127",
+      "final_venue_key": "mckale-center",
+      "research_venue_id": "VEN-000127",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mckale-center"
+    },
+    {
+      "canonical_name": "Memorial Athletic and Convocation Center",
+      "final_venue_id": "VEN-000442",
+      "final_venue_key": "memorial-athletic-convocation-center",
+      "research_venue_id": "VEN-000442",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "memorial-athletic-convocation-center"
+    },
+    {
+      "canonical_name": "MVP Arena",
+      "final_venue_id": "VEN-000145",
+      "final_venue_key": "mvp-arena",
+      "research_venue_id": "VEN-000145",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mvp-arena"
+    },
+    {
+      "canonical_name": "Numerica Veterans Arena",
+      "final_venue_id": "VEN-000152",
+      "final_venue_key": "numerica-veterans-arena",
+      "research_venue_id": "VEN-000152",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "numerica-veterans-arena"
+    },
+    {
+      "canonical_name": "Nutter Center",
+      "final_venue_id": "VEN-000464",
+      "final_venue_key": "nutter-center",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "nutter-center"
+    },
+    {
+      "canonical_name": "Omaha Civic Auditorium",
+      "final_venue_id": "VEN-000615",
+      "final_venue_key": "omaha-civic-auditorium",
+      "research_venue_id": "VEN-000615",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "omaha-civic-auditorium"
+    },
+    {
+      "canonical_name": "Pan American Center",
+      "final_venue_id": "VEN-000322",
+      "final_venue_key": "pan-american-center",
+      "research_venue_id": "VEN-000322",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "pan-american-center"
+    },
+    {
+      "canonical_name": "Redbird Arena",
+      "final_venue_id": "VEN-000369",
+      "final_venue_key": "redbird-arena",
+      "research_venue_id": "VEN-000369",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "redbird-arena"
+    },
+    {
+      "canonical_name": "Reunion Arena",
+      "final_venue_id": "VEN-000173",
+      "final_venue_key": "reunion-arena",
+      "research_venue_id": "VEN-000173",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "reunion-arena"
+    },
+    {
+      "canonical_name": "Robertson Memorial Fieldhouse",
+      "final_venue_id": "VEN-000597",
+      "final_venue_key": "robertson-memorial-fieldhouse",
+      "research_venue_id": "VEN-000597",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "robertson-memorial-fieldhouse"
+    },
+    {
+      "canonical_name": "Save Mart Center",
+      "final_venue_id": "VEN-000798",
+      "final_venue_key": "save-mart-center",
+      "research_venue_id": "VEN-000798",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "save-mart-center"
+    },
+    {
+      "canonical_name": "Selland Arena",
+      "final_venue_id": "VEN-000374",
+      "final_venue_key": "selland-arena",
+      "research_venue_id": "VEN-000374",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "selland-arena"
+    },
+    {
+      "canonical_name": "St. Louis Arena",
+      "final_venue_id": "VEN-000193",
+      "final_venue_key": "st-louis-arena",
+      "research_venue_id": "VEN-000193",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "st-louis-arena"
+    },
+    {
+      "canonical_name": "The Dome at America's Center",
+      "final_venue_id": "VEN-000204",
+      "final_venue_key": "the-dome-at-america-s-center",
+      "research_venue_id": "VEN-000204",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "the-dome-at-america-s-center"
+    },
+    {
+      "canonical_name": "The Pit",
+      "final_venue_id": "VEN-000208",
+      "final_venue_key": "the-pit",
+      "research_venue_id": "VEN-000208",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "the-pit"
+    },
+    {
+      "canonical_name": "Thomas & Mack Center",
+      "final_venue_id": "VEN-000377",
+      "final_venue_key": "thomas-and-mack-center",
+      "research_venue_id": "VEN-000377",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "thomas-and-mack-center"
+    },
+    {
+      "canonical_name": "University of Dayton Arena",
+      "final_venue_id": "VEN-000221",
+      "final_venue_key": "university-of-dayton-arena",
+      "research_venue_id": "VEN-000221",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "university-of-dayton-arena"
+    },
+    {
+      "canonical_name": "UW-Milwaukee Panther Arena",
+      "final_venue_id": "VEN-000224",
+      "final_venue_key": "uw-milwaukee-panther-arena",
+      "research_venue_id": "VEN-000224",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "uw-milwaukee-panther-arena"
+    },
+    {
+      "canonical_name": "Viejas Arena",
+      "final_venue_id": "VEN-000226",
+      "final_venue_key": "viejas-arena",
+      "research_venue_id": "VEN-000226",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "viejas-arena"
+    },
+    {
+      "canonical_name": "Williams Arena",
+      "final_venue_id": "VEN-000230",
+      "final_venue_key": "williams-arena",
+      "research_venue_id": "VEN-000230",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "williams-arena"
+    },
+    {
+      "canonical_name": "XL Center",
+      "final_venue_id": "VEN-000257",
+      "final_venue_key": "xl-center",
+      "research_venue_id": "VEN-000257",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "xl-center"
+    },
+    {
+      "canonical_name": "BOK Center",
+      "final_venue_id": "VEN-000024",
+      "final_venue_key": "bok-center",
+      "research_venue_id": "VEN-000024",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bok-center"
+    },
+    {
+      "canonical_name": "BOK Center",
+      "final_venue_id": "VEN-000024",
+      "final_venue_key": "bok-center",
+      "research_venue_id": "VEN-000024",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bok-center"
+    },
+    {
+      "canonical_name": "BOK Center",
+      "final_venue_id": "VEN-000024",
+      "final_venue_key": "bok-center",
+      "research_venue_id": "VEN-000024",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bok-center"
+    },
+    {
+      "canonical_name": "BOK Center",
+      "final_venue_id": "VEN-000024",
+      "final_venue_key": "bok-center",
+      "research_venue_id": "VEN-000024",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bok-center"
+    },
+    {
+      "canonical_name": "BOK Center",
+      "final_venue_id": "VEN-000024",
+      "final_venue_key": "bok-center",
+      "research_venue_id": "VEN-000024",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bok-center"
+    },
+    {
+      "canonical_name": "BOK Center",
+      "final_venue_id": "VEN-000024",
+      "final_venue_key": "bok-center",
+      "research_venue_id": "VEN-000024",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bok-center"
+    },
+    {
+      "canonical_name": "BOK Center",
+      "final_venue_id": "VEN-000024",
+      "final_venue_key": "bok-center",
+      "research_venue_id": "VEN-000024",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "bok-center"
+    },
+    {
+      "canonical_name": "Mabee Center",
+      "final_venue_id": "VEN-000121",
+      "final_venue_key": "mabee-center",
+      "research_venue_id": "VEN-000121",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mabee-center"
+    },
+    {
+      "canonical_name": "Tulsa Convention Center",
+      "final_venue_id": "VEN-000454",
+      "final_venue_key": "tulsa-convention-center",
+      "research_venue_id": "VEN-000454",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-convention-center"
+    },
+    {
+      "canonical_name": "Oklahoma A&M Original Armory",
+      "final_venue_id": "VEN-000452",
+      "final_venue_key": "oklahoma-a-m-original-armory",
+      "research_venue_id": "VEN-000452",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "oklahoma-a-m-original-armory"
+    },
+    {
+      "canonical_name": "OU Gymnasium",
+      "final_venue_id": "VEN-000341",
+      "final_venue_key": "ou-gymnasium",
+      "research_venue_id": "VEN-000341",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "ou-gymnasium"
+    }
+  ],
+  "venue_reconciliation": null
+}
