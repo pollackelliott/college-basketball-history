@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0074",
+  "status": "STAGE3B_CONFERENCE_TOURNAMENT_SITE_COMPLETE",
+  "parent_commit": "12c0124e51253dfe7847848832e0797bb2431145",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "identified_games": 2730,
+  "regular_season_games": 2602,
+  "postseason_total": 128,
+  "ncaa_complete": 6,
+  "conference_tournament_complete": 76,
+  "postseason_site_complete": 82,
+  "remaining_postseason": 46,
+  "remaining_by_game_type": {
+    "POSTSEASON": 33,
+    "NIT": 13
+  },
+  "metro_tranche": {
+    "games": 19,
+    "exact_canonical_matches": 14,
+    "exact_reciprocal_matches": 14,
+    "site_types": {
+      "OPPONENT_HOME": 3,
+      "NEUTRAL": 16
+    },
+    "shared_reference_blob": "efa131053d3a5e34e67169a1048fda7f403e297e",
+    "unknown_resolutions": [
+      {
+        "id": "tulane-r1546",
+        "date": "1983-03-13",
+        "opponent": "Louisville",
+        "classification": "NEUTRAL",
+        "basis": "Exact canonical CBBG-0144663 and reciprocal LOU-STG1-001544"
+      },
+      {
+        "id": "tulane-r1688",
+        "date": "1992-03-15",
+        "opponent": "Charlotte",
+        "classification": "NEUTRAL",
+        "basis": "Charlotte institutional opponent history printed p. 62, exact N1 score 64-63",
+        "url": "https://charlotte49ers.com/documents/download/2025/11/3/MBB_Record_Book.pdf",
+        "limitation": "PDF extracted text inspected; screenshot endpoint failed"
+      }
+    ],
+    "scope": "All 19 independently classified conference tournament games matched COMPLETE entire-tournament owner-authorized reference entries. No conflicting exact venue facts. Five physical venue identities actually used, authenticated at immutable Research base. No site inference from reference or shared mutation."
+  },
+  "authoritative_ledger": "structured-stage3b-ledger-0074.csv",
+  "ledger_sha256": "16b333d1c19d54e9644bca71f89008642be791e000aa994f189f96a320e1729e",
+  "venues_sha256": "194297a564cc78aced51f1a41e63460266dc7f849b747e7201744606456ebebb",
+  "qa_sha256": "1418d113471384a047ecec2e7ca9053513f8427807ef457ec86b8affb9207c8b",
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 217,
+    "unchanged_parent_members": 209,
+    "prior_venue_table_preserved": true,
+    "changed_rows": 19,
+    "venue_rows": 99,
+    "projection_defects": 0,
+    "venue_summary": "PASS",
+    "continuity": "PASS",
+    "tool_artifact_id": 17133019033,
+    "state_artifact_id": 17135305989,
+    "boundary": "Separate fresh-process archive readback, exact allowed ledger delta, full projection, venue summary and capsule continuity. Conference site tranche complete; round audit remains outstanding. No Stage 3B completion or Stage 4 preflight claimed."
+  },
+  "artifact": {
+    "filename": "tulane-stage3b-metro-checkpoint-0074.zip",
+    "sha256": "b28eb4b42ba758396fd9972dff206caa0e4fcbef8cf6735b85f32e161e0c975f",
+    "bytes": 69261043,
+    "manifested_members": 217,
+    "file_id": "file_00000000391882128de3c0f9fd663a31",
+    "library_file_id": "libfile_56d15cc474dc81918dd9d65b0a7c2697"
+  },
+  "next": "NIT tranche (13 games), other postseason (33), round audit, conference authoring and Stage 3B preflight. Existing Stage 3B authority persists."
+}
