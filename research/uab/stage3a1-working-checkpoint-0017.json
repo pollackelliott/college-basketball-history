@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3A1_WORKING_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0017",
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "parent_checkpoint_commit": "0959af8b21d47ba71c6770f205e0a91ab73cea72",
+  "parent_checkpoint_sha256": "a93816056b744410d4bcc76f4834fb4ab5d75c1b6d41e9c7643b81482bb3e972",
+  "checkpoint_zip": {
+    "filename": "uab-stage3a1-han-adjudication-0017.zip",
+    "sha256": "306cf8ec6f4ee8c6dea53aa44920d9e129d600a8f74d2cb400289aa857dd3c81",
+    "size_bytes": 908200,
+    "manifest_sha256": "11e8f5fbdc9e0207e40d6c32e3757b7e6774838ddc8de6a9afa9ebd7283c7efa",
+    "ledger_sha256": "6ccf9e2bca22d76e66088907862e7e7c81b2acd7a48d9908b6833a0a212aaf44",
+    "verified_members": 10,
+    "transport": "Original conversation ZIP, nested unchanged parent; receipt only on GitHub."
+  },
+  "games": 1553,
+  "regular_season": 1398,
+  "postseason": 155,
+  "regular_site_counts": {
+    "HOME": 732,
+    "OPPONENT_HOME": 535,
+    "NEUTRAL": 130,
+    "UNKNOWN": 1
+  },
+  "original_unknown_resolved": 20,
+  "parallel_conflicts_total": 25,
+  "parallel_conflicts_pending": 1,
+  "site_changes": 6,
+  "historical_non_site_changes": 0,
+  "limitations": "Local readback; Chattanooga and Arkansas remain unresolved; Ohio State shared contradiction documented; unmatched parallel rows pending bounded systematic audit. No protected-main change or Stage 3A-2 work.",
+  "next_action": "Complete remaining Stage 3A-1 conflict adjudication and closeout."
+}
