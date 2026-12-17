@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 61,
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "a7c5233839178c11f3b56beb2280c5d252f54da1",
+  "parent_checkpoint_sha256": "11b2b3bcff198e18e340882b2f6328c136e7313c1015b15f10883a21f919c692",
+  "lost_checkpoint_commit": "08743d780c2b3b44a1c2383558cdc209294608ad",
+  "lost_checkpoint_sha256": "ca9e5731079e8d824feba2b0d34d93aec2e0d5ded07e1d24d12fd45c67075f12",
+  "owner_recovery_authority": "It is not accessible. We will have to proceed from 59.",
+  "artifact": {
+    "filename": "memphis-stage3b-recovery-0061.zip",
+    "size": 23907752,
+    "sha256": "c6b54aaaeec2fb76aed13397bdac9ae0fc8f17ae1cbd2ef1c78b78874351ea8f",
+    "manifest_sha256": "47415da76f75e91388e908c710afc4cdbfeab11dc0274d3001da490713f33805",
+    "manifested_members": 96,
+    "ledger_sha256": "05b0934a0556cd7d124805ce3909b77d06bd15e590d0eeec5de692ec7ffe3632",
+    "remaining_queue_sha256": "c3fbabe9ea370bb9c4ddc1e404b7baba30b4bcfafee18588f82ef391d24b539d",
+    "evidence_sha256": "e2da39a2878035840dacf0e0db89517092c6dd53c979b68deff03f1205228446"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_established": 221,
+    "site_remaining": 21,
+    "new_site_complete": 7,
+    "conference_site_complete": 110,
+    "ncaa_site_complete": 64,
+    "nit_site_complete": 42,
+    "other_site_complete": 5,
+    "remaining_with_locality": 17,
+    "remaining_with_han": 6
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 96,
+    "changed_game_rows": 28,
+    "non_stage3b_fields_changed": 0
+  },
+  "limitations": "Owner-authorized reconstruction from exact 0059 after 0060 transport loss, not byte-identical 0060 recovery. Exact seven venue findings re-established, residual 1931 and 1934 locality conflicts and 1928 UT JC score conflict preserved. Official NAIA PDF screenshot failed; extracted official text inspected. No independent permanent closeout or authoring preflight claimed.",
+  "next_operation": "Complete 21 early postseason exact-venue obligations, round audit, Stage 4 authoring capsule and preflight, independent Stage 3B closeout. Stop at Stage 4 authorization."
+}
