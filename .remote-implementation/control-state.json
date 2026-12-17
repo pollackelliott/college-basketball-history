@@ -1115,18 +1115,19 @@
     "boise-state-expansion-release-gate2-0001",
     "boise-state-expansion-release-production-0001",
     "utsa-stage1-inventory-0001",
-    "utsa-phase0-0001"
+    "utsa-phase0-0001",
+    "utsa-stage2-census-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "utsa-stage2-census-0001",
+  "active_request_sha256": "3f9c9a8cc887ad2b810652d19aaef62cc0cccc7a1efd6a7be085fa8d87df1e01",
+  "active_school_key": "utsa",
+  "active_target_branch": "data/utsa-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2221,8 +2222,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/utsa/utsa-phase0-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "406b63b564e4f4e228fc4bc2b0567cf36c49f0bf6fd938366820757169b2b3d0"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49960019991",
+  "lock_acquisition_request_commit": "987bfff1e4dd99de4e6466457de27a4855e68c3f",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
