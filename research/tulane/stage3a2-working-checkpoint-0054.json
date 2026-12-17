@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 54,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "c1fe46474e603b8322d3953a4716039ad9cb0ee6",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1357,
+    "home_venue_assigned": 1158,
+    "terminal_researched_unresolved_home_venue": 199,
+    "active_home_remaining": 0,
+    "owner_approved_home_to_neutral": 17,
+    "neutral_population": 171,
+    "neutral_historical": 99,
+    "neutral_modern": 72,
+    "new_venue_assignments": 2,
+    "new_terminal_home_venue_dispositions": 3,
+    "home_venue_counts": {
+      "devlin_fieldhouse": 1103,
+      "caesars_superdome": 29,
+      "smoothie_king_center": 22,
+      "tulane_original_gymnasium": 4
+    },
+    "non_site_discrepancies_total": 21
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0054.zip",
+    "sha256": "01247b891c77775e3c6e54a36da985028c8b6a1eaa34ee2969ac0e4487e94ce2",
+    "bytes": 65278599,
+    "manifest_sha256": "d68bb5fa50bf0770e19be55ab85967ed6661702d6d1a40acaa75eb8140830bb9",
+    "ledger_sha256": "5c7951464c4d063b9909f246a59063dd3b5cfc6056b3af0dcbb76beda33536fb",
+    "manifest_members": 108,
+    "library_file_id": "libfile_6d78f2054cfc8191b2b8a108657b7ff1",
+    "library_backing_file_id": "file_000000005910821294f99b92a79f10ab"
+  },
+  "verification": "PASS independent Library rematerialization exact digest, CRC and 108 manifest members; 97 unchanged predecessor members; exact 21 owner-disposition ledger deltas, 17 HOME to NEUTRAL; 2730 stable IDs, no score/date/literal edits; exact HOME and NEUTRAL queue counts; all HOME geography present.",
+  "owner_authority": "Explicit owner confirmation 2026-12-16; three February 1975 City Series games HOME New Orleans LA building unresolved; Wagner HOME Fogelman Arena; Tennessee Tech NEUTRAL Jonesboro AR building unresolved; Virginia Tech NEUTRAL Loyola Field House W 62–57; 15 Sugar Bowl games NEUTRAL retaining buildings.",
+  "limitations": [
+    "Tennessee Tech exact building remains unresolved; not inferred from event city. Wagner campus assignment owner-authorized, not separately proven by game-level box score. Xavier reciprocal neutral conflict preserved with explicit owner decision. 21 deferred non-site discrepancies remain.",
+    "Working venue relationship envelopes require final supported exact chronology and permanent deterministic card preview, owner approval and independent closeout. No Stage 3A-3 research; no protected-main mutation."
+  ],
+  "next_bounded_operation": "Finalize supported home chronology and deterministic Home Arena History card preview; owner approval and permanent Stage 3A-2 closeout/independent verification. Stop at Stage 3A-3 authorization."
+}
