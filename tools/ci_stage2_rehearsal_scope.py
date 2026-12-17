@@ -694,6 +694,114 @@ def exact_wichita_documented_scope(repo, base, head, paths):
     return True
 
 
+# Initial Research-independence infrastructure delivery only. All 15 original
+# blobs are bound to the exact validated predecessor. This is a CI applicability
+# decision, NOT operational acceptance or permission to merge the draft.
+RESEARCH_DELIVERY_BASE = "be16960c916c19df5bbd5550c6fc684cddaac6b6"
+RESEARCH_DELIVERY_WITNESS = "0cc35fcb4f7e39838ed37d0cd3638e5629ec7a83"
+RESEARCH_DELIVERY_BLOBS = {
+    ".github/workflows/research-repair-certification.yml": "ed6ea87091541eb31d5bd6d28a123dbe8a307e5f",
+    ".github/workflows/research-repair-freeze-recovery.yml": "0370f8bd7f91c0ff9efc8bfc65d581f13f3cd0ca",
+    ".github/workflows/research-repair-regression.yml": "c196dd154888db8c3629a4327872baee1709c59a",
+    "docs/research-portable-execution.md": "6f79c0fa590d184a30b79324411548231f2a5d03",
+    "docs/research-repair-independence.md": "58dbcd4d49743526edc3e51e21d0cf184e952650",
+    "tests/test_research_freeze_acceptance_replay.py": "0e280920e126425081cdc208778a808b09051224",
+    "tests/test_research_repair_certification.py": "8b76b57f44de08cba29598a0c5682f8c4fc1c1ca",
+    "tests/test_research_repair_freeze_packet.py": "bd9700cc0227c1bbe3564587447e10591db5eeb9",
+    "tests/test_research_repair_freeze_recovery.py": "7de3d7ebdab52e218d0cd603e2fb2a7d5ee36c45",
+    "tests/test_research_repair_scope.py": "b89a0595c7b5907f49244a223d23a9d015582979",
+    "tools/research_freeze_acceptance_replay.py": "1805a8100e3636a164b1975f2e5cdcac65a28c58",
+    "tools/research_repair_certification.py": "1b7d33693503abdfd25c37f53c7f805803614a12",
+    "tools/research_repair_freeze_packet.py": "2f88ffc311fab088d8a64bb7e2be6a859b3224e6",
+    "tools/research_repair_freeze_recovery.py": "2afd8ec30075ed0909ac42679dec4f1b6f1d6099",
+    "tools/research_repair_scope.py": "fc381011ae11b1dbb1ac8f2bb88a8caf73ec566f",
+}
+RESEARCH_DELIVERY_ROUTING = frozenset({
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+})
+
+
+def exact_research_delivery_scope(repo, base, head, paths):
+    if (base != RESEARCH_DELIVERY_BASE or
+            set(paths) != RESEARCH_DELIVERY_BLOBS.keys() | RESEARCH_DELIVERY_ROUTING):
+        return False
+    try:
+        for commit, parent in ((head, RESEARCH_DELIVERY_WITNESS),
+                               (RESEARCH_DELIVERY_WITNESS, base)):
+            if git(repo, "rev-list", "--parents", "-n", "1", commit).decode().split() != [
+                    commit, parent]:
+                return False
+        for older, newer, expected in (
+                (base, RESEARCH_DELIVERY_WITNESS, RESEARCH_DELIVERY_BLOBS.keys()),
+                (RESEARCH_DELIVERY_WITNESS, head, RESEARCH_DELIVERY_ROUTING)):
+            raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+            if {p.decode("utf-8") for p in raw.split(b"\0") if p} != set(expected):
+                return False
+        if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == oid
+                   for path, oid in RESEARCH_DELIVERY_BLOBS.items()):
+            return False
+    except subprocess.CalledProcessError:
+        return False
+    # The independent full regression and conformance workflows remain
+    # required. Repeat the exact new Research regression suites here rather
+    # than attempting a nonexistent live Stage 2 proposal.
+    env = {**os.environ, "PYTHONPATH": str((repo / "tools").resolve())}
+    for pattern in ("test_research_repair_*.py", "test_research_freeze_acceptance_replay.py"):
+        subprocess.run(["python", "-m", "unittest", "discover", "-s", "tests", "-p", pattern, "-v"],
+                       cwd=repo, env=env, check=True)
+    return True
+
+
+# One-use installation-only successor after independently verified Production.
+# Exact refreshed witness retains all 15 payload blobs; only these two routing
+# files may change. No general exemption for idle state or tooling branches.
+RESEARCH_INSTALLATION_BASE = "60cfc6566c527ae5b470a1b9851ca93ff5c85dc0"
+RESEARCH_INSTALLATION_WITNESS = "d5dd3fb06e3d5cc4dfc5ca7d87123e5c71bd098d"
+RESEARCH_INSTALLATION_TREE = "b03cb04a8b4b91864ab87bc701a8663c139b2bd1"
+RESEARCH_INSTALLATION_CONTROL = "c34f8b1780c2c42c83ef54b71b466fabdc210519"
+RESEARCH_INSTALLATION_CONTROL_REF = "refs/heads/control/remote-implementation"
+
+
+def exact_research_installation_scope(repo, base, head, paths):
+    witness = RESEARCH_INSTALLATION_WITNESS
+    payload = set(RESEARCH_DELIVERY_BLOBS)
+    routing = set(RESEARCH_DELIVERY_ROUTING)
+    if base != RESEARCH_INSTALLATION_BASE or set(paths) != payload | routing:
+        return False
+    def control_fixed():
+        return git(repo, "ls-remote", "origin", RESEARCH_INSTALLATION_CONTROL_REF).decode().split() == [
+            RESEARCH_INSTALLATION_CONTROL, RESEARCH_INSTALLATION_CONTROL_REF]
+    try:
+        if not control_fixed():
+            return False
+        if git(repo, "rev-list", "--parents", "-n", "1", head).decode().split() != [head, witness]:
+            return False
+        if git(repo, "rev-list", "--parents", "-n", "1", witness).decode().split() != [
+                witness, "139e208f189e5966f371e8bf9283956c58a8a272", base]:
+            return False
+        if git(repo, "rev-parse", witness + "^{tree}").decode().strip() != RESEARCH_INSTALLATION_TREE:
+            return False
+        raw = git(repo, "diff", "--no-renames", "--name-only", "-z", witness + ".." + head)
+        if {p.decode("utf-8") for p in raw.split(b"\0") if p} != routing:
+            return False
+        for path in payload:
+            if git(repo, "rev-parse", head + ":" + path) != git(repo, "rev-parse", witness + ":" + path):
+                return False
+    except subprocess.CalledProcessError:
+        return False
+    # The witness is the exact installation candidate with four required checks
+    # passed, including Research certification regression. The remaining live
+    # rehearsal could not select authority after completed Production. Run the
+    # dedicated Research suites on the exact successor; no live authority.
+    env = {**os.environ, "PYTHONPATH": str((repo / "tools").resolve())}
+    for pattern in ("test_research_repair_*.py", "test_research_freeze_acceptance_replay.py"):
+        subprocess.run(["python", "-m", "unittest", "discover", "-s", "tests", "-p", pattern, "-v"],
+                       cwd=repo, env=env, check=True)
+    require(control_fixed(), "installation maintenance control moved during proof")
+    return True
+
+
 def exact_scope(repo, base, head, ref, event):
     require(event == "pull_request", "scope is PR-only")
     require(all(re.fullmatch(r"[0-9a-f]{40}", x) for x in (base, head)),
@@ -737,6 +845,9 @@ def exact_scope(repo, base, head, ref, event):
     if exact_tulsa_interim_scope(repo, base, head, paths):
         route = "DISJOINT"
     if exact_wichita_documented_scope(repo, base, head, paths):
+        route = "DISJOINT"
+    if (exact_research_delivery_scope(repo, base, head, paths) or
+            exact_research_installation_scope(repo, base, head, paths)):
         route = "DISJOINT"
     if route == "DISJOINT":
         require(subprocess.run(["git", "-C", str(repo), "merge-base",
