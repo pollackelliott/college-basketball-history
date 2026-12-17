@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "utsa-release-readiness-0001",
+  "request_id": "utsa-release-preview-0001",
   "school_key": "utsa",
-  "operation": "RELEASE_READINESS",
-  "previous_control_state_commit": "43d54f035c481ec25797c569da8cdfc32ac7eb75",
-  "previous_control_state_sha256": "3b955afacfe401f6f51b9c17c7bd289b06ba6b9cb8e4d5a0821f1d1617e8138f",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "78f0b1ef08b4544112fbf88f323392385f96b971",
+  "previous_control_state_sha256": "0e0d60bde31530212a8c754ccbbec0a2f418549352d5d8fb05b70ff10f2036ab",
   "expected_protected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
   "creation_provenance": {
-    "origin": "Fresh verified sealed apply sequence 1081, UTSA 1337 games.",
-    "authorization": "Owner Continue after authorized fill-to-apply phase; reversible release preparation through exact Preview verification only, no Gate 2 approval or merge."
+    "origin": "Independent release readiness PASS sequence 1082; exact hash-bound PR packet consumed by connector to create PR #855.",
+    "authorization": "Existing owner-authorized release preparation through exact PR CI and Preview verification only; no Gate 2 approval, merge or Production."
   },
   "authority": {
     "owner_gate_1": false,
@@ -25,23 +25,20 @@
     "stage2_preseal_rehearsal": false,
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": true,
-    "release_preview_verify": false
+    "release_readiness": false,
+    "release_preview_verify": true
   },
   "target_branch": "data/utsa-onboarding",
   "target_sha": "1733b3615f32d25c5ad836b039289fb4e1bdc15c",
-  "stage2_apply_successor": {
-    "path": ".remote-implementation/successors/utsa/utsa-stage2-apply-0001/successor-manifest.json",
-    "sha256": "a5a7536ca49766986daba1ee9819c2765b101b0942e30dd95f22b05e19d8f7c0"
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/utsa/utsa-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "0f49dbfd14e2ca8559ac0c32113eee1285512783d8dcb55ff5fbb1d901b029a8"
   },
-  "stage2_apply_verification": {
-    "path": ".remote-implementation/verifications/utsa/utsa-stage2-apply-0001/stage2-sealed-apply-verification.json",
-    "sha256": "0d1c246d58333b383615e596092cfed70b94f541a2b39dd36d8c2a96fcc0cb33"
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/utsa/utsa-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "1e47d1facfb4ab63afcda3969ad29c8ba67b04eafb23ec09ae1e4ac7f36ad93f"
   },
   "approved_plan_hash": "262e6d68785090e6913561da64cda756a5a9ee9586530275bf2c6e52ba097c3b",
   "release_manifest_sha256": "662ff2a8ee074a577c11e65f43d3117d4c2452a0390e62b2d19f54135c1cd0d8",
-  "release_phase_continuation": {
-    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
-    "preview_request_id": "utsa-release-preview-0001"
-  }
+  "pr_number": 855
 }
