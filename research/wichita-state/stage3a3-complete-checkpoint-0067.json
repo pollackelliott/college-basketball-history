@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0067",
+  "status": "STAGE3A3_COMPLETE",
+  "parent_commit": "e2826bcced17dd3e9d23f7b7982cee5a5d898d2c",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "parent_zip_sha256": "b493a5bbcd8d1a0bd6d73029068c9d20b85d800180c98755d2229b3c2b3c9b79",
+  "competitive_games": 3005,
+  "stage3a3_complete": true,
+  "stage3a4_authorized": false,
+  "stage3a4_complete": false,
+  "stage3b_authorized": false,
+  "authoritative_ledger": "stage3a3-complete-ledger-0067.csv",
+  "authoritative_ledger_sha256": "a17e70058f676b8170113ad914947555e9c94a3fa00cd95ced4848078ab13bf8",
+  "neutral": {
+    "accounted": 171,
+    "exact_venue_and_locality": 92,
+    "historical_locality_only": 78,
+    "historical_locality_terminal_unknown": 1,
+    "active_residual": 0,
+    "terminal_game_id": "WICH-1927-28-017",
+    "terminal_disposition": "Institutional literal Cathedral (Okla) H.S. preserved; city and physical identity unestablished. Location-first terminal debt; no exhaustive archival inspection claimed.",
+    "evidence": "https://goshockers.com/sports/mens-basketball/schedule/1927-28",
+    "status_sha256": "2cb5666941520a660a8da0e7199c0c2678cbf9704ef2ea191e02225ba8c13e1d",
+    "debt_sha256": "965cef7810d5c17f16cad4779447d85fa32899aa4bd546c7a05110251e1c6057",
+    "authoring_inventory_sha256": "8fc3afb96737b7ca0a009a9bbfca0a2cd2e78bc2cfcc0ccc29e2467dfeaf0f42",
+    "authoring_literal_groups": 36
+  },
+  "artifact": {
+    "filename": "wichita-state-stage3a3-complete-0067.zip",
+    "sha256": "7f8c92fa9f44772a4f4b67bb72bfcf0160e2b0eeb2cc23584642296d46d6deba",
+    "bytes": 102948988,
+    "manifested_members": 141,
+    "file_id": "file_0000000016e482128fe870c61437e824"
+  },
+  "verification": "Separate local Python readback PASS: 141 members, exact embedded parent, unchanged 3005 game identities; precisely two disposition/note fields changed on sole terminal row; all 170 accepted neutral resolutions and carried authoring/card bytes unchanged. No protected-main mutation. Stage 3A-4 permanent mechanical QA and package-ready neutral venue authoring remain pending.",
+  "next": "Owner Proceed to required Stage 3A-4 mechanical closeout/QA boundary; no repeated research. Stop at Stage 3B authorization."
+}
