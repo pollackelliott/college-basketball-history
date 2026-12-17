@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 55,
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "dfc050541a4d8b4a379823b5d3a46d59c09f59fd",
+  "parent_checkpoint_sha256": "214327e8e87fbe9cee7508a2f368963bbcd7e7cb5062c9674ba53fdd6de28b3d",
+  "artifact": {
+    "filename": "memphis-stage3b-conference-reference-0055.zip",
+    "size": 23872595,
+    "sha256": "e3d4199f43139d9037ed5a30f6f2b24280376db0835c53b1e508fd912d326f3d",
+    "manifest_sha256": "bd5ebb75d2007d5564b9d2c1e74edc746264f408a588469a8733d6ea147c493e",
+    "manifested_members": 91,
+    "ledger_sha256": "99901f690c7ef94a734ead6a693cd1ebbab63f3bfd582a2044bbf4e11cc547bd",
+    "remaining_queue_sha256": "eead69304b1c18c42eb108fef75c8f7953538e169a2430ac85f72643159c90b1",
+    "evidence_sha256": "e209cb00a5b260d9161e87838706231ce07941a60ff7908de106edb84b6d8bb1"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_established": 131,
+    "site_remaining": 111,
+    "new_site_complete": 66,
+    "conference_tournament": 110,
+    "conference_physical_established": 109,
+    "conference_han_established": 67,
+    "conference_site_complete": 66,
+    "conference_site_remaining": 44,
+    "conference_round_new": 2,
+    "hosting_review": 4,
+    "ncaa_site_complete": 46,
+    "nit_site_complete": 19,
+    "other_site_complete": 0
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 91,
+    "prior_non_stage3b_fields_changed": 0,
+    "non_conference_rows_changed": 0,
+    "reference_git_blob": "efa131053d3a5e34e67169a1048fda7f403e297e"
+  },
+  "limitations": "Authenticated exact reference blob decoded; applicable COMPLETE whole-edition source rows transcribed with original workbook row numbers and registry identity; no external research. No matching 1972 Missouri Valley edition, Nashville TN and neutral supported by exact game evidence; building remains open. Four potential inconsistent accepted project hosting cases held for institutional review. H/A/N never inferred from shared-site hosting fields. All 242 round audit rows retained. Authoring and preflight pending.",
+  "next_operation": "Bounded conference tournament institutional H/A/N and round systematic pass; review four hosting flags and research 1972 Nashville building. Then NCAA/NIT residuals and other postseason; preserve prior accepted work."
+}
