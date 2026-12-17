@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0070",
+  "status": "STAGE3B_NCAA_EXACT_SITE_PASS_COMPLETE",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "parent_commit": "a4186439ae0d6a5ecf307f3780e46e5ceffb7163",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "parent_zip_sha256": "435065b7a44d9e6d1e809c62f08debec7b1f1dbd3975d9ed920aeb1031569226",
+  "competitive_games": 3005,
+  "postseason": 166,
+  "exact_sites": 107,
+  "fully_accounted_site_and_han": 101,
+  "remaining_exact_sites": 59,
+  "remaining_any_site_or_han": 65,
+  "ncaa_exact_sites": 35,
+  "ncaa_project_matches": 30,
+  "ncaa_institutional_matches": 5,
+  "ncaa_han_conflicts": [
+    "WICH-1963-64-029",
+    "WICH-1980-81-031"
+  ],
+  "recommendation": "HOME for both, explicit target institutional classification contradicts existing canonical NEUTRAL. Preserve UNKNOWN until owner ruling.",
+  "authoritative_ledger": "stage3b-working-ledger-0070.csv",
+  "authoritative_ledger_sha256": "ff46fc765c79ea2189be849ce2ff973ef35da3aec98866fd934c9eac3fce6b8c",
+  "ncaa_delta_sha256": "fd35aa255c4b7f790ca5c4990be7ed7e182c8a1359db6acc023e90a3c58d16ff",
+  "residual_queue_sha256": "393c5e4840c7917bde57dd707315c1e49d0cf61ae8a3712dbd5e389609d0566d",
+  "artifact": {
+    "filename": "wichita-state-stage3b-ncaa-checkpoint-0070.zip",
+    "sha256": "48ce1fc0a040baa7c8e3af2ef2aa08c95683f2c87ecea5879cad39104be10064",
+    "bytes": 4424010,
+    "manifested_members": 161,
+    "file_id": "file_00000000d8008212b78afe28850acda1"
+  },
+  "verification": "Independent local readback PASS: 161 manifested members, all 157 inherited members byte-identical, all 3005 games preserved, changes isolated to NCAA site fields on 35 rows, 107 exact postseason sites. 30 canonical exact date/team/score/type matches from exact-main portable artifact and five institutional sources. Two explicit conflicting H/A/N remain unknown. No protected-main mutation.",
+  "next": "Owner disposition for two NCAA conflicts; continue remaining conference, NIT, other postseason families."
+}
