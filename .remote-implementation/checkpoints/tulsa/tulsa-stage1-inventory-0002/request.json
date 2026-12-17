@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "tulsa-stage1-inventory-0002",
+  "school_key": "tulsa",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "0ab150fd824dc03aa97d9067ce61e446407ae44a",
+  "previous_control_state_sha256": "c80a661fc7c374adf424d5f3c6128e7070aec880fc4a2c5769485daf3e20dc47",
+  "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "creation_provenance": {
+    "origin": "Tulsa Stage 1 inventory checkpoint 0ab150fd824dc03aa97d9067ce61e446407ae44a; owner approved both new historical conference registrations.",
+    "authorization": "Repeat complete read-only Stage 1 inventory with exact approved two-registration reconciliation; preserve all seven frozen history rows and all 2832 games. No Phase 0 or owner gate authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "7e2206e34f81491788ee529b11638ab20feb76945ddf637a41a5bc538dbad8ca",
+    "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "70ee0d17a0c3690722e732177ed906ac0aa5e5f4",
+      "path_prefix": "transport/tulsa-freeze-0066/part-",
+      "part_count": 5,
+      "sha256": "7e2206e34f81491788ee529b11638ab20feb76945ddf637a41a5bc538dbad8ca"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": {
+    "path": ".remote-implementation/inputs/tulsa/tulsa-stage1-inventory-0002/conference-reconciliation.json",
+    "sha256": "4968f0afa53cde1a10f1c8a76a95d6d6993ee4cf0ea5caa5b97b3d30b268c0dc"
+  }
+}
