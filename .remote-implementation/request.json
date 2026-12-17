@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "tulsa-release-readiness-0001",
+  "request_id": "tulsa-release-preview-0001",
   "school_key": "tulsa",
-  "operation": "RELEASE_READINESS",
-  "previous_control_state_commit": "445f79dac948c6329351039374cec4150bf3e570",
-  "previous_control_state_sha256": "e323f4e956635026fb123565b8e16d913404610881af1f23163a29f6e68d5859",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "e79f7cecb94cc166155d1e125e7ef2c5ec5ca9d6",
+  "previous_control_state_sha256": "ffb28e483eadeee9567d501fdc6a98e24aa4534cff4eee314df70d94fa3256bf",
   "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
   "creation_provenance": {
-    "origin": "Fresh verified sealed apply sequence 1097, Tulsa 2832 frozen games.",
-    "authorization": "Owner Continue after authorized fill-to-apply phase; reversible release preparation through exact Preview verification only, no Gate 2 approval or merge."
+    "origin": "Independent release readiness PASS sequence 1098; exact hash-bound PR packet consumed by connector to create PR #856.",
+    "authorization": "Existing owner-authorized release preparation through exact PR CI and Preview verification only; no Gate 2 approval, merge or Production."
   },
   "authority": {
     "owner_gate_1": false,
@@ -25,23 +25,20 @@
     "stage2_preseal_rehearsal": false,
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
-    "release_readiness": true,
-    "release_preview_verify": false
+    "release_readiness": false,
+    "release_preview_verify": true
   },
   "target_branch": "data/tulsa-onboarding",
   "target_sha": "4afcd1fc81caaa074d0a5724ffd774ea9688832d",
-  "stage2_apply_successor": {
-    "path": ".remote-implementation/successors/tulsa/tulsa-stage2-apply-0001/successor-manifest.json",
-    "sha256": "ed592cdc6ae84c912b347cba85cfc658b75cd4f74ec33a7aaaa7f8882c8cbf6e"
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulsa/tulsa-release-readiness-0001/checkpoint-manifest.json",
+    "sha256": "184fa5b3eac37ba38ced6d9d05d52a2ccc9e321d38917fa1ff3fdd80f251bc96"
   },
-  "stage2_apply_verification": {
-    "path": ".remote-implementation/verifications/tulsa/tulsa-stage2-apply-0001/stage2-sealed-apply-verification.json",
-    "sha256": "e8992cef8200321baf3181b9c86ab399f5fd0916094953cb8288450804581664"
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/tulsa/tulsa-release-readiness-0001/release-readiness-verification.json",
+    "sha256": "cbf4817a9cf415b9d4ba33397c41af0fe8b887f06d051dc2f77e3a9ae90c925f"
   },
   "approved_plan_hash": "75aca0fb790c8dcc5c78125a6da457b273904d5da862dd0c8310c5127978f146",
   "release_manifest_sha256": "5b2773222cf704ee4848f0ed77bdd4d60ec833ff394de6091d182ab2bd98ea2c",
-  "release_phase_continuation": {
-    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
-    "preview_request_id": "tulsa-release-preview-0001"
-  }
+  "pr_number": 856
 }
