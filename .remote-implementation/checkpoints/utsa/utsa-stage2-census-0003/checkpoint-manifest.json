@@ -1,0 +1,163 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "57ef34de25317cd287211056a1f70375bd0a5843786bd399d8d804a32acf3606",
+    "implementation-stage2-status.json": "fe03593911c2b5d124698d3bfa985647694c9485ededaa2aba5bb334ae5b1672",
+    "plan.json": "6b692d265a5f1db453cab56af853c700526669dbdac795759b7f234730ec2fe1",
+    "review.csv": "8d849f9699afd79316fe8f3d94193d9d9d7c78aecefa794bed2dfec0ed48d239",
+    "review.md": "5ea9b5d671166999474dc8be40459ecc7ae06edf8dc324aa499087c5283a1546"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "57ef34de25317cd287211056a1f70375bd0a5843786bd399d8d804a32acf3606",
+    "implementation-stage2-status.json": "1d15709dc5d720b222ce401f97a5a99f14098247b69930ef5c6cd3b314354b02",
+    "plan.json": "60677091bf000e376a1d9d12a2a1a4cebfd6654be92d8a50c9bfae4cc6ae6855",
+    "review.csv": "8d849f9699afd79316fe8f3d94193d9d9d7c78aecefa794bed2dfec0ed48d239",
+    "review.md": "2c13938d62b2a843534df70a7eb615002646fa223ed0fcc16d4b09ffd40fbf42"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "57ef34de25317cd287211056a1f70375bd0a5843786bd399d8d804a32acf3606",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 13,
+      "discrepancy": 13,
+      "identity": 2,
+      "publication": 1
+    },
+    "decision_count": 30,
+    "decision_fields": {
+      "game_date": 8,
+      "game_identity": 2,
+      "game_type": 1,
+      "overtime_periods": 5,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 1,
+      "score": 6,
+      "site_type": 5
+    },
+    "site_or_han_review_decision_ids": [
+      "CONDITIONAL-DISCREPANCY-UTSA-2001-02-027-CBBG-0182014-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UTSA-2001-02-027-CBBG-0182019-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UTSA-2004-05-020-CBBG-0182095-SITE_TYPE",
+      "DISCREPANCY-UTSA-1999-00-027-SITE_TYPE",
+      "DISCREPANCY-UTSA-2018-19-010-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 5,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0182014",
+          "fixed_confident_source_game_ids": [
+            "utsa-2001-02-023"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "utsa-2001-02-027"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0182019",
+          "fixed_confident_source_game_ids": [
+            "utsa-2001-02-028"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "utsa-2001-02-027"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0182095",
+          "fixed_confident_source_game_ids": [
+            "utsa-2004-05-027"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "utsa-2004-05-020"
+          ]
+        }
+      ],
+      "count": 3,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "command_exit_code": 0,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "d350e175f0e0e04f0ade5a29cc8fbf77025502d983bc6589608abe58f614d65a",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "2502d2469b00764f56cdaccae0a7d80c86943d4544975a720aadbb77cae6b004",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "utsa"
+  ],
+  "phase0_protected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "phase0_successor_path": ".remote-implementation/successors/utsa/utsa-phase0-0001/successor-manifest.json",
+  "phase0_successor_sha256": "f10f57631ac12881657202ccb2c473ab83a7bcba4debb6b7fd2bbef05034a6e5",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 13,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 13,
+      "discrepancy": 13,
+      "identity": 2,
+      "publication": 1
+    },
+    "decision_count": 30,
+    "decision_universe_sha256": "d350e175f0e0e04f0ade5a29cc8fbf77025502d983bc6589608abe58f614d65a",
+    "discrepancies_to_add": 13,
+    "existing_game_matches": 304,
+    "identity_cardinality_constraints": 3,
+    "new_canonical_games": 1031,
+    "plan_path": ".onboarding/utsa/plan.json",
+    "review_path": ".onboarding/utsa/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "request_id": "utsa-stage2-census-0003",
+  "schema_version": 1,
+  "school_key": "utsa",
+  "semantic_snapshot_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+  "stage2_current_main_refresh_successor_path": ".remote-implementation/successors/utsa/utsa-stage2-current-main-refresh-0001/successor-manifest.json",
+  "stage2_current_main_refresh_successor_sha256": "b186e165a6ed0e1402449b067b65782e9f843ccb802fa6d521e5f65289566daa",
+  "stage2_current_main_refresh_verification_path": ".remote-implementation/verifications/utsa/utsa-stage2-current-main-refresh-0001/stage2-current-main-refresh-verification.json",
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": ".remote-implementation/successors/utsa/utsa-stage2-opponent-display-0001/successor-manifest.json",
+  "stage2_opponent_display_successor_sha256": "dff768b1706d0326f8190039c18e6e5906f4522684daf69786cd9e05d2e9c205",
+  "stage2_opponent_display_verification_path": ".remote-implementation/verifications/utsa/utsa-stage2-opponent-display-0001/stage2-opponent-display-verification.json",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_authority_kind": "STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "target_branch": "data/utsa-onboarding",
+  "target_sha": "6497ef1fdc58a7a77e0faf0596fee72ed3fd4307",
+  "target_tree_sha": "c192d9959fe4b5f61ada20118d06a993fd949838",
+  "tracked_mutation_proof": {
+    "after_head_sha": "6497ef1fdc58a7a77e0faf0596fee72ed3fd4307",
+    "after_status": "",
+    "after_tree_sha": "c192d9959fe4b5f61ada20118d06a993fd949838",
+    "before_head_sha": "6497ef1fdc58a7a77e0faf0596fee72ed3fd4307",
+    "before_status": "",
+    "before_tree_sha": "c192d9959fe4b5f61ada20118d06a993fd949838",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
