@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "utsa-phase0-0001",
+  "school_key": "utsa",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "8e4b0c24a7ad7cf9bac92a3dc3f5e19f5a384af1",
+  "previous_control_state_sha256": "883eb8540005493b64b2bfbf974e217e189c07cc792f66a1f1d0790871537b0b",
+  "expected_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "creation_provenance": {
+    "origin": "Authenticated UTSA Freeze 0029 handoff a11687696237fd5604ac39ad121f073bd4cffcf2 and zero-blocker Stage 1 checkpoint 1070.",
+    "authorization": "Owner replied Proceed to Integration Freeze and Phase 0 after Stage 1 PASS. Ordinary serialized Phase 0 only; preserve 1337 games, frozen INCEPTION+ institutional scope and exact 1981-82+ classification. No gate or release authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": true,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "bf81b4bacb6caa87c82d40501cea25a7cac109a5845ad47fdd39ef95c134e355",
+    "research_base_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "8cf3fca380f83da1e7445e3bc36f2450cbf26b99",
+      "path_prefix": "research/utsa/freeze-0029-transport/part-",
+      "part_count": 5,
+      "sha256": "bf81b4bacb6caa87c82d40501cea25a7cac109a5845ad47fdd39ef95c134e355"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null,
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/utsa/utsa-stage1-inventory-0001/checkpoint-manifest.json",
+    "sha256": "e2c707e0fc3846f43e7528a6d7fbb76b41862b9dfd55baf009c2fe49c50d7752"
+  },
+  "target_branch": "data/utsa-onboarding",
+  "history_scope": {
+    "start_season": "1981-1982",
+    "basis": "TOP_LEVEL_INTERVALS",
+    "intervals": "1981-82+",
+    "notes": "Owner-approved Freeze 0029: institutional inception 1981-82; publication INCEPTION_THROUGH_PRESENT through 2025-26; accepted top-level classification 1981-82+. Frozen notes record no pre-existing reusable scope row and authorize target-only registration during serialized Implementation. Preserve all 1337 games."
+  }
+}
