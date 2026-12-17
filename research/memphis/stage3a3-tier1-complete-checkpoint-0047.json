@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 47,
+  "stage": "STAGE_3A3",
+  "status": "IN_PROGRESS",
+  "stage3a3_authorized": true,
+  "tier1_complete": true,
+  "stage3a3_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "11a4fb49d99a1a13c24b77c8780368c0f7e16e6d",
+  "parent_checkpoint_sha256": "7f2449d3d19aa1b632592e7dd739c52ff9079956ee588f9146df2cd08a10eb72",
+  "artifact": {
+    "filename": "memphis-stage3a3-tier1-complete-0047.zip",
+    "size": 23097024,
+    "sha256": "3ac94d3d5a3a330b2aa6c6867c574b3d5157c3719f33103d72711d8a449b2bce",
+    "manifest_sha256": "f61a462fb199522b26d2e3ddb83e5b62329a7541e69953b07785441623da28b7",
+    "manifested_members": 62,
+    "ledger_sha256": "3680ee3b8fd27d3caaf07afcdcef8d6dfdcb90afa142b045f9bf430fd662a0a9",
+    "remaining_queue_sha256": "4111b3e2de5e1ce76dbbd8b1cdf6d8b7b4c4f9466d3b39753b008ff80fb2f8c4",
+    "status_sha256": "680615b6fb5de3e89d16b2c2aa20c4d50a1417b9e0636c8863ca5a7e415bbbcf"
+  },
+  "portable_state": {
+    "workflow_run_id": 49906875850,
+    "artifact_id": 17047759044,
+    "sha256": "a6194b4384b6e247e4507ae6226f639edeb0513875713d4bafa012cf5a529e19",
+    "published_reciprocal_files": 123,
+    "verification": "COMPLETE"
+  },
+  "counts": {
+    "games": 2773,
+    "neutral_rows": 139,
+    "permanent_tool_complete": 53,
+    "permanent_tool_partial": 14,
+    "prior_checkpoint_complete_carryforward": 4,
+    "complete": 57,
+    "partial": 14,
+    "remaining": 82,
+    "remaining_modern": 43,
+    "remaining_historical": 39,
+    "tier1_contradictions": 0
+  },
+  "verification": {
+    "method": "Permanent portable snapshot verifier, unchanged Tier 1 entrypoint, local parent-column and ZIP manifest readback",
+    "prior_members_preserved": 49,
+    "prior_columns_changed": 0,
+    "external_research": false
+  },
+  "limitations": "Exact pinned archive DNS failed; authenticated artifact fallback succeeded. Four prior accepted checkpoint facts written through separately from unchanged tool outputs. No new external research. Existing historical discrepancies, prior owner card approval and all parent members preserved.",
+  "next_operation": "Modern recurring event/site families only; do not replay Tier 1."
+}
