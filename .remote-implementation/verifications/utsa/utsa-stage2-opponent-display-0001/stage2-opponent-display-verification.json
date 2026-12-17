@@ -1,0 +1,50 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "490cea133788da4ac1b6c8d838cde4638dd745949fd0007226ab01c6ebfb867c",
+    "implementation-stage2-status.json": "7e6224fccf0b344697e01a9dd03e90d73c679e5f5b8bd1c3953cd0ed9ea57d4d",
+    "plan.json": "6931b79eefe02061b453b3449099b550fe59d6ededb39a7df5c190ef44eb68f1",
+    "review.csv": "8d849f9699afd79316fe8f3d94193d9d9d7c78aecefa794bed2dfec0ed48d239",
+    "review.md": "4b12576a75241cf0b7635b7838961b462ad89cfc86e27ac891416bb3ecc453f2"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "490cea133788da4ac1b6c8d838cde4638dd745949fd0007226ab01c6ebfb867c",
+    "implementation-stage2-status.json": "0f9a06f1a8d147e62cfe6de3dd1042036115df158b05d655fe8e525f81706b20",
+    "plan.json": "2bc064741aedf17ffef5fae9534b1360208ecad4a79cf067d00bd49da152a298",
+    "review.csv": "8d849f9699afd79316fe8f3d94193d9d9d7c78aecefa794bed2dfec0ed48d239",
+    "review.md": "665a77c89961457f24bd72745ee2ff8d2d5ce01441c58faecbada730daaa2be2"
+  },
+  "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+  "changed_paths": [
+    "schools/utsa/opponents.csv",
+    "schools/utsa/source-games.csv"
+  ],
+  "decision_universe_sha256": "d350e175f0e0e04f0ade5a29cc8fbf77025502d983bc6589608abe58f614d65a",
+  "expected_blocker_keys": [
+    "arkansas-fort-smith",
+    "ottawa-arizona",
+    "southwestern-christian",
+    "texas-a-m-international",
+    "ut-tyler"
+  ],
+  "field_level_proof_sha256": "27561dde18d01430e97049851a2ca1e46e056edc67b307f99a9a7101b3f85bf1",
+  "integration_freeze_sha256": "2502d2469b00764f56cdaccae0a7d80c86943d4544975a720aadbb77cae6b004",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_VERIFICATION",
+  "normalization_report_sha256": "db8a47d872c134d53cc68dfaff67bdc20d97a12114ccd9f545de793f450e0540",
+  "normalized_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "remote_stage2_opponent_display_equivalence": "PASS",
+  "request_id": "utsa-stage2-opponent-display-0001",
+  "schema_version": 1,
+  "school_key": "utsa",
+  "semantic_drift": "PASS",
+  "semantic_snapshot_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/utsa-onboarding",
+  "target_predecessor_sha": "61e936b103a5b9894277d642520f269076807a42",
+  "target_sha": "b340a2746cbbdc40d42319cec9823225410cc33c",
+  "target_tree_sha": "2923273786a8778a58ef978164589e15fdec3697",
+  "tracked_stage2_mutation": "NONE"
+}
