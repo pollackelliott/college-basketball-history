@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 50,
+  "stage": "STAGE_3A3",
+  "status": "IN_PROGRESS",
+  "stage3a3_authorized": true,
+  "tier1_complete": true,
+  "tier2_complete": true,
+  "tier3_complete": true,
+  "stage3a3_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "9c116bd824c7a264bcca064e0f575ddd61121ac2",
+  "parent_checkpoint_sha256": "5b86ced721179015e524b023ed83e11ebd4441f8ca9c6cf1327e54ca9c36f8be",
+  "artifact": {
+    "filename": "memphis-stage3a3-tier3-complete-0050.zip",
+    "size": 23150598,
+    "sha256": "2f9951ae042ffbc1093bb02812c3ff0c61f5da1e3c60c84f7a26e7379501d93d",
+    "manifest_sha256": "d6cd457067117056275969c8412b77652886bfc218a7acd34e075306dac461a4",
+    "manifested_members": 71,
+    "ledger_sha256": "2f3ad3e87d32f3207ed45081c9f67ef93b8806421b14e70ee5110f7bbdaab44c",
+    "remaining_queue_sha256": "2d12a8a6597630bf9479639e732d1979c487ce9ae5f55b5d05bc20805ce1a3ed",
+    "evidence_sha256": "a30ee9bece3f98197ce65b72701c1f3cfcaa022973ffdf95be5b748996ded1fe"
+  },
+  "counts": {
+    "games": 2773,
+    "neutral_rows": 139,
+    "complete": 100,
+    "partial": 1,
+    "remaining": 39,
+    "remaining_modern": 0,
+    "remaining_historical": 39,
+    "new_resolutions": 11
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 71,
+    "changed_game_rows": 11,
+    "non_site_changes": 0,
+    "prior_accepted_rows_unchanged": true,
+    "historical_residual_unchanged": true
+  },
+  "limitations": "Eleven exact modern fixture sites established using institutional box scores, schedule announcement and contemporary guide visual inspection. Corel Centre Ottawa ON Canada retained as source-supported physical identity pending ordinary shared-reference rebase; other registered physical identities reused. Stale 2020 Auburn Sioux Falls event heading preserved; direct box score identifies State Farm Arena Atlanta. No shared-reference mutation, historical-tier research or independent stage completion claimed.",
+  "next_operation": "Tier 4 historical location-first enrichment only; do not replay prior tiers."
+}
