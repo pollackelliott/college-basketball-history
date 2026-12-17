@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "utsa-release-production-proof-0001",
+  "school_key": "utsa",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "be85c88efb4a68f6aea5d2849f34cd59caa9825e",
+  "previous_control_state_sha256": "58aa917fef4ef800e22172c0ea0f46d0056c9e8d8f77156eb28ce3484c73dad4",
+  "expected_protected_main_sha": "60cfc6566c527ae5b470a1b9851ca93ff5c85dc0",
+  "creation_provenance": {
+    "origin": "Independently verified Gate 2 approval sequence 1084 and exact packet-bound PR #855 two-parent merge 60cfc6566c527ae5b470a1b9851ca93ff5c85dc0.",
+    "authorization": "Existing explicit Owner Gate 2 approval and final release continuation; mandatory read-only exact Production deployment and independent proof, no further mutation."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": false,
+    "release_production_proof": true
+  },
+  "target_branch": "data/utsa-onboarding",
+  "target_sha": "1733b3615f32d25c5ad836b039289fb4e1bdc15c",
+  "pr_number": 855,
+  "merge_sha": "60cfc6566c527ae5b470a1b9851ca93ff5c85dc0",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/utsa/utsa-release-gate2-approval-0001/checkpoint-manifest.json",
+    "sha256": "a7f1e843a5c1b5afba00dbd6436898550fcf52cea5acb13639a4dd9eb8076a12"
+  },
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/utsa/utsa-release-gate2-approval-0001/gate2-approval-verification.json",
+    "sha256": "c0db4fb4b940c6afabe3ff162b7bc6ffb3ed4d477fa2f8381cdbdefd19fcf6a2"
+  }
+}
