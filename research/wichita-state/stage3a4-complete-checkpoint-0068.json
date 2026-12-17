@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0068",
+  "status": "STAGE3A4_COMPLETE_INDEPENDENTLY_VERIFIED",
+  "parent_commit": "7a05caff35a53be439b890b427a4dfe4902bbdca",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_zip_sha256": "7f8c92fa9f44772a4f4b67bb72bfcf0160e2b0eeb2cc23584642296d46d6deba",
+  "competitive_games": 3005,
+  "regular_season_games": 2839,
+  "regular_season_site_census": {
+    "HOME": 1461,
+    "AWAY": 1198,
+    "NEUTRAL": 171,
+    "UNKNOWN": 9
+  },
+  "postseason_deferred": 166,
+  "stage3a4_complete": true,
+  "stage3b_authorized": false,
+  "authoritative_ledger": "structured-stage3a4-ledger.csv",
+  "authoritative_ledger_sha256": "82a57469de095be61871e63c966a3855cb68e529d239fe4bf8e0e9c38b3f8dfc",
+  "venues_sha256": "5cdecdb70c629bf3bba9967f68d1ce1b98ad69dbb5c8b4a390e4864de0d2842c",
+  "qa_sha256": "b125874e48b3f100d03a538a2b602e3e812da7276027cf80118d94bb596eba5b",
+  "home_exact": 1180,
+  "home_terminal": 281,
+  "neutral_exact": 92,
+  "neutral_locality_only": 78,
+  "neutral_terminal_locality_unknown": 1,
+  "han_terminal_unknown": 9,
+  "venue_authoring_rows": 42,
+  "opponent_home_outside_responsibility": 1198,
+  "artifact": {
+    "filename": "wichita-state-stage3a4-checkpoint-0068.zip",
+    "sha256": "1e32d7dc63f54e91daad5205de5c6c102bae76fbbe0f47ca61ff316989c1ebb4",
+    "bytes": 106694303,
+    "manifested_members": 152,
+    "file_id": "file_00000000dddc8212a7ea560e2e5e4b05"
+  },
+  "verification": "Separate local process PASS: all manifest hashes, exact embedded predecessor, 3005 stable IDs, old fields unchanged except 92 neutral authoring key assignments, exact accepted neutral physical names/localities retained, unchanged inherited HOME/card authority, permanent opponent-home reconciliation, regular-season projection and venue summary PASS. No Stage 3B adjudication or shared-reference mutation.",
+  "next": "Stop at Stage 3B authorization."
+}
