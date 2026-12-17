@@ -9,6 +9,9 @@ from research_repair_freeze_packet import (
     authority_path, canonical, read_authority, require_lane_head, prepare_packet,
     verify_publication,
 )
+from research_repair_freeze_recovery import (
+    WORKFLOW, prepare_durable_readback, recover_accepted_readback,
+)
 
 
 class FreezePublicationPacketTests(unittest.TestCase):
@@ -134,3 +137,72 @@ class FreezePublicationPacketTests(unittest.TestCase):
         self.publish()
         with self.assertRaises(ValueError):
             verify_publication(self.repo, packet, commit)
+
+
+    def durable_fixture(self):
+        packet = self.packet(self.authorize())
+        self.write(packet["archive_path"], self.archive.read_bytes())
+        self.write(packet["receipt_path"], canonical(packet["receipt"]))
+        self.write(packet["certificate_path"], canonical(self.certificate))
+        publication = self.commit()
+        self.publish()
+        result = {"classification": "EXACT_PUBLICATION_VERIFIED",
+                  "research_frozen": True, "implementation_authorized": False,
+                  "school_key": "test-school", "school_head": publication,
+                  "expected_parent": packet["expected_parent"],
+                  "freeze_sha256": packet["archive_sha256"],
+                  "readback": verify_publication(self.repo, packet, publication)}
+        run = {"id": 123, "run_attempt": 1, "repository": {"full_name": "fixture/project"},
+               "path": WORKFLOW, "event": "workflow_dispatch", "head_branch": "main",
+               "head_sha": self.stage6, "status": "completed", "conclusion": "success"}
+        jobs = {"total_count": 2, "jobs": [
+            {"id": i, "name": name, "run_id": 123, "run_attempt": 1, "head_sha": self.stage6,
+             "status": "completed", "conclusion": "success"}
+            for i, name in enumerate(("author", "independent"), 1)]}
+        artifact = {"id": 456, "name": "trusted-repair-certificate-123-1", "expired": False,
+                    "size_in_bytes": 10, "digest": "sha256:" + "a"*64,
+                    "workflow_run": {"id": 123, "head_sha": self.stage6}}
+        return packet, result, run, jobs, artifact
+
+    def test_adopt_exact_prior_accepted_readback(self):
+        packet, result, run, jobs, artifact = self.durable_fixture()
+        record = prepare_durable_readback("fixture/project", run, jobs, artifact, packet, result)
+        self.write(record["path"], canonical(record))
+        checkpoint = self.commit()
+        self.publish()
+        adopted = recover_accepted_readback(self.repo, "test-school", checkpoint)
+        self.assertEqual(adopted["classification"], "EXACT_PRIOR_ACCEPTANCE_ADOPTED")
+        self.assertEqual(adopted["freeze_sha256"], packet["archive_sha256"])
+        self.assertFalse(adopted["fresh_provenance_verified"])
+        self.assertFalse(adopted["implementation_authorized"])
+
+    def test_reject_unpublished_or_expired_preparation(self):
+        packet, result, run, jobs, artifact = self.durable_fixture()
+        with self.assertRaises(ValueError):
+            prepare_durable_readback("fixture/project", run, jobs, artifact, packet,
+                                     {**result, "classification": "PREPARED_NOT_PUBLISHED"})
+        with self.assertRaises(ValueError):
+            prepare_durable_readback("fixture/project", run, jobs,
+                                     {**artifact, "expired": True}, packet, result)
+
+    def test_reject_durable_checkpoint_extra_changes(self):
+        packet, result, run, jobs, artifact = self.durable_fixture()
+        record = prepare_durable_readback("fixture/project", run, jobs, artifact, packet, result)
+        self.write(record["path"], canonical(record))
+        self.write("other.txt", b"not authorized")
+        checkpoint = self.commit()
+        self.publish()
+        with self.assertRaises(ValueError):
+            recover_accepted_readback(self.repo, "test-school", checkpoint)
+
+    def test_reject_moved_durable_checkpoint(self):
+        packet, result, run, jobs, artifact = self.durable_fixture()
+        record = prepare_durable_readback("fixture/project", run, jobs, artifact, packet, result)
+        self.write(record["path"], canonical(record))
+        checkpoint = self.commit()
+        self.publish()
+        self.write("other.txt", b"moved lane")
+        self.commit()
+        self.publish()
+        with self.assertRaises(ValueError):
+            recover_accepted_readback(self.repo, "test-school", checkpoint)
