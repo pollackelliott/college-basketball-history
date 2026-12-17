@@ -590,5 +590,64 @@ class FresnoReconciliationRouteTests(unittest.TestCase):
         self.assertEqual(route_for_paths(paths, "workflow_dispatch"), "REPLAY")
 
 
+
+class ResearchDeliveryScopeTests(unittest.TestCase):
+    def test_exact_delivery_and_fail_closed_variants(self):
+        import ci_stage2_rehearsal_scope as guard
+        base = guard.RESEARCH_DELIVERY_BASE
+        witness = guard.RESEARCH_DELIVERY_WITNESS
+        head = "a" * 40
+        paths = set(guard.RESEARCH_DELIVERY_BLOBS) | set(guard.RESEARCH_DELIVERY_ROUTING)
+
+        def read_git(repo, *args):
+            if args == ("rev-list", "--parents", "-n", "1", head):
+                return (head + " " + witness).encode()
+            if args == ("rev-list", "--parents", "-n", "1", witness):
+                return (witness + " " + base).encode()
+            if args == ("diff", "--no-renames", "--name-only", "-z", base + ".." + witness):
+                return ("\0".join(sorted(guard.RESEARCH_DELIVERY_BLOBS)) + "\0").encode()
+            if args == ("diff", "--no-renames", "--name-only", "-z", witness + ".." + head):
+                return ("\0".join(sorted(guard.RESEARCH_DELIVERY_ROUTING)) + "\0").encode()
+            if args[0] == "rev-parse" and args[1].startswith(head + ":"):
+                return guard.RESEARCH_DELIVERY_BLOBS[args[1].split(":", 1)[1]].encode()
+            raise AssertionError(args)
+
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=read_git), \
+                patch("ci_stage2_rehearsal_scope.subprocess.run") as run:
+            self.assertTrue(guard.exact_research_delivery_scope(ROOT, base, head, paths))
+            self.assertEqual(run.call_count, 2)
+            for b, p in (("b" * 40, paths), (base, paths | {"data/canonical/games.csv"}),
+                         (base, paths - {next(iter(guard.RESEARCH_DELIVERY_BLOBS))})):
+                self.assertFalse(guard.exact_research_delivery_scope(ROOT, b, head, p))
+        for defect in ("parent", "routing", "blob"):
+            def altered(repo, *args):
+                if defect == "parent" and args == ("rev-list", "--parents", "-n", "1", head):
+                    return b"wrong parent"
+                if defect == "routing" and args == ("diff", "--no-renames", "--name-only", "-z", witness + ".." + head):
+                    return b"unexpected.txt\0"
+                if defect == "blob" and args[0] == "rev-parse":
+                    return b"wrong blob"
+                return read_git(repo, *args)
+            with self.subTest(defect=defect), patch("ci_stage2_rehearsal_scope.git", side_effect=altered), \
+                    patch("ci_stage2_rehearsal_scope.subprocess.run") as run:
+                self.assertFalse(guard.exact_research_delivery_scope(ROOT, base, head, paths))
+                run.assert_not_called()
+
+    def test_regression_failure_is_not_disjoint(self):
+        import ci_stage2_rehearsal_scope as guard
+        base, witness, head = guard.RESEARCH_DELIVERY_BASE, guard.RESEARCH_DELIVERY_WITNESS, "a"*40
+        paths = set(guard.RESEARCH_DELIVERY_BLOBS) | set(guard.RESEARCH_DELIVERY_ROUTING)
+        def read_git(repo, *args):
+            if args[0] == "rev-list":
+                return ((head+" "+witness) if args[-1] == head else (witness+" "+base)).encode()
+            if args[0] == "diff":
+                return ("\0".join(sorted(guard.RESEARCH_DELIVERY_BLOBS if args[-1] == base+".."+witness else guard.RESEARCH_DELIVERY_ROUTING))+"\0").encode()
+            return guard.RESEARCH_DELIVERY_BLOBS[args[1].split(":",1)[1]].encode()
+        with patch("ci_stage2_rehearsal_scope.git", side_effect=read_git), \
+                patch("ci_stage2_rehearsal_scope.subprocess.run", side_effect=subprocess.CalledProcessError(1, "regression")):
+            with self.assertRaises(subprocess.CalledProcessError):
+                guard.exact_research_delivery_scope(ROOT, base, head, paths)
+
+
 if __name__ == "__main__":
     unittest.main()

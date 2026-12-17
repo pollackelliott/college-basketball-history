@@ -694,6 +694,65 @@ def exact_wichita_documented_scope(repo, base, head, paths):
     return True
 
 
+# Initial Research-independence infrastructure delivery only. All 15 original
+# blobs are bound to the exact validated predecessor. This is a CI applicability
+# decision, NOT operational acceptance or permission to merge the draft.
+RESEARCH_DELIVERY_BASE = "be16960c916c19df5bbd5550c6fc684cddaac6b6"
+RESEARCH_DELIVERY_WITNESS = "0cc35fcb4f7e39838ed37d0cd3638e5629ec7a83"
+RESEARCH_DELIVERY_BLOBS = {
+    ".github/workflows/research-repair-certification.yml": "ed6ea87091541eb31d5bd6d28a123dbe8a307e5f",
+    ".github/workflows/research-repair-freeze-recovery.yml": "0370f8bd7f91c0ff9efc8bfc65d581f13f3cd0ca",
+    ".github/workflows/research-repair-regression.yml": "c196dd154888db8c3629a4327872baee1709c59a",
+    "docs/research-portable-execution.md": "6f79c0fa590d184a30b79324411548231f2a5d03",
+    "docs/research-repair-independence.md": "58dbcd4d49743526edc3e51e21d0cf184e952650",
+    "tests/test_research_freeze_acceptance_replay.py": "0e280920e126425081cdc208778a808b09051224",
+    "tests/test_research_repair_certification.py": "8b76b57f44de08cba29598a0c5682f8c4fc1c1ca",
+    "tests/test_research_repair_freeze_packet.py": "bd9700cc0227c1bbe3564587447e10591db5eeb9",
+    "tests/test_research_repair_freeze_recovery.py": "7de3d7ebdab52e218d0cd603e2fb2a7d5ee36c45",
+    "tests/test_research_repair_scope.py": "b89a0595c7b5907f49244a223d23a9d015582979",
+    "tools/research_freeze_acceptance_replay.py": "1805a8100e3636a164b1975f2e5cdcac65a28c58",
+    "tools/research_repair_certification.py": "1b7d33693503abdfd25c37f53c7f805803614a12",
+    "tools/research_repair_freeze_packet.py": "2f88ffc311fab088d8a64bb7e2be6a859b3224e6",
+    "tools/research_repair_freeze_recovery.py": "2afd8ec30075ed0909ac42679dec4f1b6f1d6099",
+    "tools/research_repair_scope.py": "fc381011ae11b1dbb1ac8f2bb88a8caf73ec566f",
+}
+RESEARCH_DELIVERY_ROUTING = frozenset({
+    "tools/ci_stage2_rehearsal_scope.py",
+    "tests/test_ci_rehearsal_scope_and_binding.py",
+})
+
+
+def exact_research_delivery_scope(repo, base, head, paths):
+    if (base != RESEARCH_DELIVERY_BASE or
+            set(paths) != RESEARCH_DELIVERY_BLOBS.keys() | RESEARCH_DELIVERY_ROUTING):
+        return False
+    try:
+        for commit, parent in ((head, RESEARCH_DELIVERY_WITNESS),
+                               (RESEARCH_DELIVERY_WITNESS, base)):
+            if git(repo, "rev-list", "--parents", "-n", "1", commit).decode().split() != [
+                    commit, parent]:
+                return False
+        for older, newer, expected in (
+                (base, RESEARCH_DELIVERY_WITNESS, RESEARCH_DELIVERY_BLOBS.keys()),
+                (RESEARCH_DELIVERY_WITNESS, head, RESEARCH_DELIVERY_ROUTING)):
+            raw = git(repo, "diff", "--no-renames", "--name-only", "-z", older + ".." + newer)
+            if {p.decode("utf-8") for p in raw.split(b"\0") if p} != set(expected):
+                return False
+        if not all(git(repo, "rev-parse", head + ":" + path).decode().strip() == oid
+                   for path, oid in RESEARCH_DELIVERY_BLOBS.items()):
+            return False
+    except subprocess.CalledProcessError:
+        return False
+    # The independent full regression and conformance workflows remain
+    # required. Repeat the exact new Research regression suites here rather
+    # than attempting a nonexistent live Stage 2 proposal.
+    env = {**os.environ, "PYTHONPATH": str((repo / "tools").resolve())}
+    for pattern in ("test_research_repair_*.py", "test_research_freeze_acceptance_replay.py"):
+        subprocess.run(["python", "-m", "unittest", "discover", "-s", "tests", "-p", pattern, "-v"],
+                       cwd=repo, env=env, check=True)
+    return True
+
+
 def exact_scope(repo, base, head, ref, event):
     require(event == "pull_request", "scope is PR-only")
     require(all(re.fullmatch(r"[0-9a-f]{40}", x) for x in (base, head)),
@@ -737,6 +796,8 @@ def exact_scope(repo, base, head, ref, event):
     if exact_tulsa_interim_scope(repo, base, head, paths):
         route = "DISJOINT"
     if exact_wichita_documented_scope(repo, base, head, paths):
+        route = "DISJOINT"
+    if exact_research_delivery_scope(repo, base, head, paths):
         route = "DISJOINT"
     if route == "DISJOINT":
         require(subprocess.run(["git", "-C", str(repo), "merge-base",
