@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0073",
+  "status": "STAGE3B_CONFERENCE_AND_CBI_SITE_PASS_COMPLETE",
+  "parent_commit": "aea3e0cec2234d8021c0c1eb86a64222e2f9439f",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "parent_zip_sha256": "1b8604465a3f93c5998ff5951fae2e0f72b73ba5b4022f9542df413336392672",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "competitive_games": 3005,
+  "postseason": 166,
+  "exact_sites": 151,
+  "exact_site_census": {
+    "NIT": 27,
+    "CONFERENCE_TOURNAMENT": 87,
+    "NCAA_TOURNAMENT": 35,
+    "POSTSEASON": 2
+  },
+  "fully_accounted_site_and_han": 151,
+  "remaining_exact_sites": 15,
+  "remaining_any_site_or_han": 15,
+  "authoritative_ledger": "stage3b-working-ledger-0073.csv",
+  "authoritative_ledger_sha256": "38cb8b44c93f87758025f835053d8ecc9b2ee04f44a87fce7b300f2d2ca1f36c",
+  "delta_sha256": "bca23b03b4f8e9f8c0afd09dbefd5af021d5ec7211ff6f3b748eb5053f00ec86",
+  "residual_queue_sha256": "8e3cca55067e1b0f0ff3e345ecfe2bcc9fa29ef6ad9247b16c0cfe9632bb9b3f",
+  "artifact": {
+    "filename": "wichita-state-stage3b-conference-checkpoint-0073.zip",
+    "sha256": "35b2d9df37e6e8e6d813cc5286ceca19888e6ae6331ea280cd7785fd79f680d1",
+    "bytes": 5469598,
+    "manifested_members": 173,
+    "file_id": "file_0000000010708212857abbba69fecc13"
+  },
+  "verification": "Independent readback PASS: 173 manifested members, 169 inherited members unchanged, 3005 stable game IDs, exactly 13 changed rows restricted to Stage 3B site fields and provenance, 15-row residual. Eight campus HOME, four campus AWAY, one CBI HOME. Two remaining shared-reference conflicts retained in provenance, not overwritten globally; 1980 and 1987 target institutional schedules override whole-edition shared-site assumptions. No protected-main mutation.",
+  "next": "Research remaining 13 AAU and two NAIB games; one unresolved H/A/N. Preserve historical uncertainty and all prior assignments."
+}
