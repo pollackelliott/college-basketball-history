@@ -1,0 +1,36 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3A1_WORKING_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0016",
+  "stage": "STAGE3A1",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "parent_checkpoint_commit": "04094e841fdc13b30963c5a32fd6ca13bd94771d",
+  "parent_checkpoint_sha256": "f0624193ea46a9539ebceec9b8d13f2cb06130b6b1091718fe8339d816c6c535",
+  "checkpoint_zip": {
+    "filename": "uab-stage3a1-han-review-0016.zip",
+    "sha256": "a93816056b744410d4bcc76f4834fb4ab5d75c1b6d41e9c7643b81482bb3e972",
+    "size_bytes": 783303,
+    "manifest_sha256": "9c60513da0bd191d84c48fdcc2eda1b81655af94af579d33f2674e6d1f6ba041",
+    "ledger_sha256": "d68ee24b62255d153e85f0f6b1452a6d8b4451585a2ba7197cf6c89daa9766d3",
+    "verified_members": 9,
+    "transport": "Original conversation ZIP; includes unchanged parent ZIP; receipt only on GitHub."
+  },
+  "games": 1553,
+  "regular_season": 1398,
+  "postseason": 155,
+  "regular_site_counts": {
+    "HOME": 734,
+    "OPPONENT_HOME": 534,
+    "NEUTRAL": 128,
+    "UNKNOWN": 2
+  },
+  "original_unknown_resolved": 19,
+  "parallel_conflicts_total": 25,
+  "parallel_conflicts_pending": 24,
+  "historical_non_site_changes": 0,
+  "limitations": "Local manifest/readback only. Parallel exact-match site conflict audit; remaining unmatched parallel rows and project evidence require bounded review. Fresno State 1999 score conflict documented without alteration. No Stage 3A-2 work.",
+  "next_action": "Resolve two unknowns and remaining site conflicts; complete bounded Stage 3A-1 review and closeout."
+}
