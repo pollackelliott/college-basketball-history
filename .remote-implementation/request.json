@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "tulsa-release-preview-0001",
+  "request_id": "tulsa-release-gate2-approval-0001",
   "school_key": "tulsa",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "e79f7cecb94cc166155d1e125e7ef2c5ec5ca9d6",
-  "previous_control_state_sha256": "ffb28e483eadeee9567d501fdc6a98e24aa4534cff4eee314df70d94fa3256bf",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "previous_control_state_commit": "6453d63d8aef83006a6a500326a1f4603774e621",
+  "previous_control_state_sha256": "bb3edbb4e143fb41ccc75af920ccb878289f6738026c794c9b1c025d456c5c70",
   "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
   "creation_provenance": {
-    "origin": "Independent release readiness PASS sequence 1098; exact hash-bound PR packet consumed by connector to create PR #856.",
-    "authorization": "Existing owner-authorized release preparation through exact PR CI and Preview verification only; no Gate 2 approval, merge or Production."
+    "origin": "Independently verified OWNER_GATE_2_READY at sequence 1099; PR #856.",
+    "authorization": "Owner explicitly approved Gate 2 in this succession, authorizing exact guarded approval recording, independent verification, merge and independent Production proof."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": false,
+    "owner_gate_2": true,
     "release": false,
     "phase0": false,
     "recovery": false,
@@ -26,19 +26,37 @@
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
     "release_readiness": false,
-    "release_preview_verify": true
+    "release_preview_verify": false,
+    "release_gate2_approval": true,
+    "release_production_proof": false
   },
   "target_branch": "data/tulsa-onboarding",
   "target_sha": "4afcd1fc81caaa074d0a5724ffd774ea9688832d",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/tulsa/tulsa-release-readiness-0001/checkpoint-manifest.json",
-    "sha256": "184fa5b3eac37ba38ced6d9d05d52a2ccc9e321d38917fa1ff3fdd80f251bc96"
+  "pr_number": 856,
+  "preview_deployment_id": 8646963335,
+  "preview_url": "https://college-basketball-history-8x83tepnk-elliott-pollacks-projects.vercel.app",
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulsa/tulsa-release-preview-0001/checkpoint-manifest.json",
+    "sha256": "2a682c0daedd26ed9fcb9829ac4f1aeb16bc9588cb7257beb8577bff26a6bdcb"
   },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/tulsa/tulsa-release-readiness-0001/release-readiness-verification.json",
-    "sha256": "cbf4817a9cf415b9d4ba33397c41af0fe8b887f06d051dc2f77e3a9ae90c925f"
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/tulsa/tulsa-release-preview-0001/release-preview-verification.json",
+    "sha256": "5e22757ad52133c2c5753f5f9cf9189ff95af57e9111ef51c664da09d3fda3ae"
   },
   "approved_plan_hash": "75aca0fb790c8dcc5c78125a6da457b273904d5da862dd0c8310c5127978f146",
   "release_manifest_sha256": "5b2773222cf704ee4848f0ed77bdd4d60ec833ff394de6091d182ab2bd98ea2c",
-  "pr_number": 856
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly stated 'OWNER GATE 2 EXPLICITLY APPROVED' and identified PR #856, exact head 4afcd1fc81caaa074d0a5724ffd774ea9688832d and Preview deployment 8646963335 in Tulsa Implementation succession.",
+    "preview_checkpoint_sha256": "2a682c0daedd26ed9fcb9829ac4f1aeb16bc9588cb7257beb8577bff26a6bdcb",
+    "preview_verification_sha256": "5e22757ad52133c2c5753f5f9cf9189ff95af57e9111ef51c664da09d3fda3ae",
+    "pr_number": 856,
+    "pr_head_sha": "4afcd1fc81caaa074d0a5724ffd774ea9688832d",
+    "preview_deployment_id": 8646963335,
+    "preview_url": "https://college-basketball-history-8x83tepnk-elliott-pollacks-projects.vercel.app"
+  },
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "tulsa-release-production-proof-0001"
+  }
 }
