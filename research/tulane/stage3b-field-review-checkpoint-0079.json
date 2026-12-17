@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0079",
+  "status": "STAGE3B_FIELD_REVIEW_COMPLETE_OWNER_DISPOSITION_PENDING",
+  "parent_commit": "1bcc50d2692c33c7fe1da60525924fc6150d75ee",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "identified_games": 2730,
+  "regular_season_games": 2602,
+  "postseason_total": 128,
+  "postseason_site_complete": 128,
+  "remaining_postseason": 0,
+  "field_disputes_pending": 11,
+  "field_review": {
+    "change_count": 5,
+    "retain_count": 6,
+    "proposals": [
+      [
+        "tulane-r0183",
+        "score",
+        "30-20",
+        "31-20"
+      ],
+      [
+        "tulane-r0333",
+        "score",
+        "27-30",
+        "31-53"
+      ],
+      [
+        "tulane-r0392",
+        "date",
+        "1933-02-28",
+        "1933-02-25"
+      ],
+      [
+        "tulane-r0577",
+        "date",
+        "1944-03-02",
+        "1944-03-03"
+      ],
+      [
+        "tulane-r0578",
+        "date",
+        "1944-03-03",
+        "1944-03-04"
+      ]
+    ],
+    "retain": [
+      [
+        "tulane-r0242",
+        "score",
+        "37-20"
+      ],
+      [
+        "tulane-r0242",
+        "date",
+        "1925-02-27"
+      ],
+      [
+        "tulane-r0243",
+        "date",
+        "1925-02-28"
+      ],
+      [
+        "tulane-r0244",
+        "date",
+        "1925-03-02"
+      ],
+      [
+        "tulane-r0245",
+        "date",
+        "1925-03-03"
+      ],
+      [
+        "tulane-r0648",
+        "date",
+        "1947-03-01"
+      ]
+    ],
+    "full_evidence_member": "stage3b-field-review-0079/final-proposals.json",
+    "sha256": "cc0465e90f4935b7d9ae93fdf244ca5c20de3446611862b1a328a1734a481ec7",
+    "limitation": "SEC PDF screenshot failed; indexed/extracted text used. Contemporary newspaper text and referenced historical box score inspected; March 4 1944 final remains a competing historical assertion. No changes authorized yet."
+  },
+  "authoritative_ledger": "structured-stage3b-ledger-0078.csv",
+  "ledger_sha256": "1d62b29f6858825b79d88bdd3fcb33db33925bfdac36a5531a0febe72d4edc0a",
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 250,
+    "all_247_parent_payloads_byte_identical": true,
+    "ledger_delta": 0,
+    "scope": "Fresh-process archive CRC, manifest SHA-256/size, exact parent manifest and all parent payload members, 2730 ledger rows and 11 owner proposals checked; no Stage 3B closeout or preflight claimed."
+  },
+  "artifact": {
+    "filename": "tulane-stage3b-field-review-0079.zip",
+    "sha256": "5eded47402e9f953a4479b0df8d3b0a048183af5426fae541a49af6efc712934",
+    "bytes": 70834156,
+    "manifested_members": 250,
+    "file_id": "file_000000004bb88212a617edaecbe75dcc",
+    "library_file_id": "libfile_ff036fbb6ad88191bd62b057d933e225"
+  },
+  "next": "Owner disposition five proposed corrections and six retains, then bounded write-through, final postseason round audit, conference authoring and Stage 3B preflight."
+}
