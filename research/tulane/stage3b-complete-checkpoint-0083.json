@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0083",
+  "status": "STAGE3B_COMPLETE_STAGE4_AUTHORIZATION_PENDING",
+  "parent_commit": "f1e18a0cef4ece4b81b35ecbb992bc476aed16c8",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3b_authorized": true,
+  "stage3b_complete": true,
+  "stage4_authorized": false,
+  "stage4_started": false,
+  "identified_games": 2730,
+  "regular_season_games": 2600,
+  "postseason_total": 130,
+  "postseason_site_complete": 130,
+  "postseason_by_type": {
+    "CONFERENCE_TOURNAMENT": 107,
+    "NIT": 13,
+    "NCAA_TOURNAMENT": 6,
+    "POSTSEASON": 4
+  },
+  "round_audit": {
+    "status": "PASS",
+    "round_labels_added": 76,
+    "blank_rounds": 0,
+    "ncaa_controlled_rounds": 6,
+    "non_ncaa_curated_championships": 6,
+    "notes": "Non-NCAA earlier rounds remain in source_round, not controlled round. Inherited accepted literals preserved. SEC, C-USA, American tables visually verified; Metro year-by-year bracket results used for rounds only. 2013 Marshall retrospective 66-54 typo rejected in favor of exact 66-64 contemporary recap. NCAA alignment PDF screenshot unavailable, extracted text corroborated by institutional conference histories."
+  },
+  "conference_authoring": {
+    "rows": 8,
+    "sha256": "5b8d34558922e6ba12756408a23f92dae887c0328543c80d6b0fb0227921b6bb",
+    "notes": "SIAA through 1921-22, Southern 1922-23 through 1931-32, SEC 1932-33 through 1965-66, Independent 1966-67 through 1974-75, Metro (1975) 1975-76 through 1984-85 and 1989-90 through 1994-95, CUSA 1995-96 through 2013-14, American ongoing from 2014-15. Four no-team seasons not assigned conference membership."
+  },
+  "authoritative_ledger": "stage3b-working-ledger.csv",
+  "ledger_sha256": "645dbf56b02456039c79b1fc6f9bd1c34e20996273e70a81f0a787a521ba6ad3",
+  "qa_sha256": "d716f64edcfcde008354aa502c5da02c4af863ed550a35da354ec970a6f6c18f",
+  "status_sha256": "7e85b1110923a4e248dc6cd9da838bc044557ff4c0d66b776ccaa5a977f90d48",
+  "preflight": {
+    "status": "PASS",
+    "candidate_sha256": "95d4107d4692133b3954f52c9c2ed6caec570d384b9c9e1934926a4102c72f38",
+    "candidate_report_sha256": "09aeb7ee570dee2886533131376091808d49dea6f69d61a725ae6dc7ab264da2",
+    "final_archive_sha256": "67883dc7c45d25ec2c48fa52375cf7812947fc146eb841634c011bd3d5437624",
+    "independent_final_report_sha256": "d6529cbacaddb11b6a32f9ce6cbf9ed1c1ec7985d8fc459f16af565dd4c0bc4c",
+    "defects": 0,
+    "projected_source_games": 2730,
+    "opponent_rows": 942,
+    "venue_rows": 115,
+    "conference_rows": 8,
+    "mechanical_repair": "First unregistered candidate rejected 2730 SOURCE_LABEL_OPPONENT_MAPPING_MISSING defects. Added source_opponent_label exact copy of preexisting opponent_literal, each paired with accepted stage2_opponent_key in unchanged opponents.csv. No historical identity or tooling change. Rejected report, ledger and status retained."
+  },
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 280,
+    "preserved_parent_payloads": 267,
+    "raw_and_non_round_facts_unchanged": true,
+    "stable_game_ids": 2730,
+    "postseason_sites": 130,
+    "postseason_rounds": 130,
+    "continuity": "PASS",
+    "independent_final_preflight": "PASS",
+    "tool_artifact_sha256": "80128396ee744aa2698853b40f21d3893d34e72f805bf35debb2d00c1c3238d6",
+    "boundary": "Separate process manifest/CRC, exact parent bytes, allowed round/notes-only change plus exact additive literal alias, stable game identities, complete postseason round census, authoring continuity and permanent preflight on final archive all passed. Stage 4 not initiated."
+  },
+  "artifact": {
+    "filename": "tulane-stage3b-complete-0083.zip",
+    "sha256": "67883dc7c45d25ec2c48fa52375cf7812947fc146eb841634c011bd3d5437624",
+    "bytes": 73898407,
+    "manifested_members": 280,
+    "file_id": "file_0000000091bc81f6a0ac35e712a95cb2",
+    "library_file_id": "libfile_6e42a4bdc61081918cf0f3352da11959"
+  },
+  "next": "STOP for explicit Stage 4 authorization. Preserve three-entry approved home card, all 2730 games, historical uncertainty, original evidence, and exact scope. Do not initiate Implementation."
+}
