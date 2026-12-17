@@ -1,0 +1,104 @@
+{
+  "counts": {
+    "home_missing_both": 3,
+    "home_missing_location": 3,
+    "home_missing_venue": 5,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "neutral_missing_location": 1,
+    "neutral_missing_venue": 107,
+    "public_gap_rows": 118,
+    "reciprocal_research_accounted_gap": 2,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 2,
+    "researched_unresolved_home_venue_rows": 2,
+    "strict_home_gap": 3,
+    "strict_home_gap_rows": 3,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 2834,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0,
+    "unknown_site_type": 6
+  },
+  "errors": [
+    "3 in-scope target HOME canonical game(s) are missing venue and/or complete location without a valid researched-unresolved HOME venue exception or exact protected-main owner-authorized HOME locality exception. Ordinary research statuses remain nonwaivable."
+  ],
+  "examples": {
+    "home_missing_both": [
+      "CBBG-0061420",
+      "CBBG-0080485",
+      "CBBG-0100849"
+    ],
+    "home_missing_location": [
+      "CBBG-0061420",
+      "CBBG-0080485",
+      "CBBG-0100849"
+    ],
+    "home_missing_venue": [
+      "CBBG-0061420",
+      "CBBG-0080482",
+      "CBBG-0080485",
+      "CBBG-0100849",
+      "CBBG-0233257"
+    ],
+    "neutral_missing_location": [
+      "CBBG-0210311"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0003660",
+      "CBBG-0004079",
+      "CBBG-0007614",
+      "CBBG-0023332",
+      "CBBG-0028231",
+      "CBBG-0030804",
+      "CBBG-0032483",
+      "CBBG-0047929",
+      "CBBG-0061928",
+      "CBBG-0062167",
+      "CBBG-0062201",
+      "CBBG-0062236"
+    ],
+    "reciprocal_research_accounted_gap": [
+      "CBBG-0109947",
+      "CBBG-0210311"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0080482",
+      "CBBG-0233257"
+    ],
+    "strict_home_gap": [
+      "CBBG-0061420",
+      "CBBG-0080485",
+      "CBBG-0100849"
+    ],
+    "unknown_site_type": [
+      "CBBG-0233295",
+      "CBBG-0233296",
+      "CBBG-0233535",
+      "CBBG-0233537",
+      "CBBG-0233538",
+      "CBBG-0233619"
+    ]
+  },
+  "history_start_season": "1907-1908",
+  "school_key": "tulsa",
+  "source_site_counts": {
+    "home_missing_venue": 2,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 1291,
+    "neutral_missing_venue": 106,
+    "opponent_home_source_site_location_missing": 1177,
+    "opponent_home_source_venue_unpreserved": 1177,
+    "researched_gap_rows": 1291,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 2,
+    "unaccounted_gap_rows": 0,
+    "unknown_site_type": 6
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 2832
+  },
+  "status": "FAIL",
+  "warnings": []
+}

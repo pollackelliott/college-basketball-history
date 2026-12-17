@@ -1,0 +1,322 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 1,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 1,
+      "conditional_discrepancy": 59,
+      "discrepancy": 74,
+      "identity": 14,
+      "publication": 1
+    },
+    "decision_count": 150,
+    "decision_fields": {
+      "game_date": 24,
+      "game_identity": 14,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 8,
+      "score": 66,
+      "site_metadata": 1,
+      "site_type": 35
+    },
+    "site_or_han_review_decision_ids": [
+      "CANONICAL-SITE-PATCH-CBBG-0080485",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080485-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061398-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061399-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061404-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061419-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061428-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061429-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228589-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228590-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228601-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228602-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228601-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040518-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183264-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1975-023-CBBG-0144534-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1915-006-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1915-014-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1921-011-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1939-010-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1941-008-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1941-009-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1941-012-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1941-014-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1945-007-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1947-011-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1954-010-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1958-007-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1959-021-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1963-003-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1968-019-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1969-003-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1977-003-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-1982-031-SITE_TYPE",
+      "DISCREPANCY-TULSA-S1-2002-009-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_both": 3,
+      "home_missing_location": 3,
+      "home_missing_venue": 5,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 107,
+      "public_gap_rows": 118,
+      "reciprocal_research_accounted_gap": 2,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 2,
+      "researched_unresolved_home_venue_rows": 2,
+      "strict_home_gap": 3,
+      "strict_home_gap_rows": 3,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2834,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 6
+    },
+    "examples": {
+      "home_missing_both": [
+        "CBBG-0061420",
+        "CBBG-0080485",
+        "CBBG-0100849"
+      ],
+      "home_missing_location": [
+        "CBBG-0061420",
+        "CBBG-0080485",
+        "CBBG-0100849"
+      ],
+      "home_missing_venue": [
+        "CBBG-0061420",
+        "CBBG-0080482",
+        "CBBG-0080485",
+        "CBBG-0100849",
+        "CBBG-0233257"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0210311"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0003660",
+        "CBBG-0004079",
+        "CBBG-0007614",
+        "CBBG-0023332",
+        "CBBG-0028231",
+        "CBBG-0030804",
+        "CBBG-0032483",
+        "CBBG-0047929",
+        "CBBG-0061928",
+        "CBBG-0062167",
+        "CBBG-0062201",
+        "CBBG-0062236"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0109947",
+        "CBBG-0210311"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0080482",
+        "CBBG-0233257"
+      ],
+      "strict_home_gap": [
+        "CBBG-0061420",
+        "CBBG-0080485",
+        "CBBG-0100849"
+      ],
+      "unknown_site_type": [
+        "CBBG-0233295",
+        "CBBG-0233296",
+        "CBBG-0233535",
+        "CBBG-0233537",
+        "CBBG-0233538",
+        "CBBG-0233619"
+      ]
+    },
+    "status": "FAIL"
+  },
+  "status": "REPAIR_SCOPE_REQUIRED",
+  "topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 36,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0040518",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1952-006"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1952-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061393",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1914-009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1914-008"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061398",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1914-002"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1914-008"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061399",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1914-001"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1914-008"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061404",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1915-006"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1915-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061419",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1915-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1915-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061420",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1915-014"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1915-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061428",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1916-004"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1916-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061429",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1916-005"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1916-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061441",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1916-015"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1916-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0080486",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1908-004"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1908-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0144534",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1975-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1975-023"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0183272",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1958-024"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1958-013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0228589",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1921-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1921-012"
+          ]
+        }
+      ],
+      "count": 14,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    },
+    {
+      "classification": "UNCLASSIFIED_CAPABILITY_OR_HISTORY",
+      "count": 3,
+      "examples": [],
+      "topology": "strict_home_gap_rows"
+    }
+  ]
+}

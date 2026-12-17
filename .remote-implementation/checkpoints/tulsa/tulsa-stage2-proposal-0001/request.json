@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "tulsa-stage2-proposal-0001",
+  "school_key": "tulsa",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "0643515e8603d2d00b7a1925239f839b5b0807d8",
+  "previous_control_state_sha256": "96311d4731c4bb46f9f0729517f30827487da2ab64854608449b7cd0463a28ed",
+  "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "creation_provenance": {
+    "origin": "Independently verified census 1091 and complete recommendation draft db23215091538eea2cf81a53ba34f3ba10ee5645; exact decision/basis validation and targeted material evidence QA.",
+    "authorization": "Existing exclusive Tulsa ordinary implementation authority, read-only exact-map proposal rehearsal only. Preserve 2832 games; no owner Gate 1 approval, seal, apply, release, or new historical authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": true
+  },
+  "target_branch": "data/tulsa-onboarding",
+  "target_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/tulsa/tulsa-stage2-census-0002/checkpoint-manifest.json",
+    "sha256": "d31d32ca86583affa93566eebb6504c30668a4474346940d008ca83c6a6bc6da"
+  },
+  "integration_freeze_sha256": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
+  "semantic_snapshot_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+  "decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+  "recommendation_map": {
+    "path": ".remote-implementation/inputs/tulsa-stage2-proposal-0001/recommendation-map.json",
+    "sha256": "c0995f8cdb7a7b10d3bc26fa6df3d0276d83afceab82cdfef2df2d0afcb708e0"
+  }
+}
