@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0066",
+  "status": "STAGE3A3_TIER2_COMPLETE_TIER3_READY",
+  "parent_commit": "d03ee5517b39f74ccc46c05279a562a21427e786",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "identified_games": 2730,
+  "neutral_regular_season_games": 171,
+  "prior_complete": 116,
+  "new_complete": 3,
+  "effective_complete": 119,
+  "remaining_modern": 6,
+  "remaining_historical": 46,
+  "remaining_total": 52,
+  "isolated_prior_conflicts": 0,
+  "authoritative_ledger": "stage3a3-tier2-ledger-0066.csv",
+  "ledger_sha256": "c7fc03c16127bddbdde00f489855eac6623bf7caca9f693e83641d1a88f04ca0",
+  "new_resolutions": [
+    {
+      "id": "tulane-r2609",
+      "date": "2022-12-10",
+      "opponent": "Buffalo",
+      "venue": "State Farm Arena, Atlanta GA"
+    },
+    {
+      "id": "tulane-r2639",
+      "date": "2023-12-09",
+      "opponent": "Mississippi State",
+      "venue": "State Farm Arena, Atlanta GA"
+    },
+    {
+      "id": "tulane-r2669",
+      "date": "2024-11-26",
+      "opponent": "Wyoming",
+      "venue": "Hard Rock Hotel Riviera Maya, Puerto Aventuras, Quintana Roo, Mexico",
+      "owner_authorization": "Approved. Proceed",
+      "disposition": "Correct Tulane working ledger only; preserve original conflicting reciprocal evidence in immutable parent and receipt. No shared canonical or other school mutation."
+    }
+  ],
+  "verification": "Separate fresh-process readback PASS: 160 manifest members, all 152 parent payload members byte-identical, 2730 games, exactly three specified venue/provenance row changes, no classification or chronology changes, 6 modern and 46 historical residuals.",
+  "artifact": {
+    "filename": "tulane-stage3a3-tier2-complete-0066.zip",
+    "sha256": "38cda4bb3c590b9df480fa6b25e10abdea44adde92a78ede911bcc99b81420d6",
+    "bytes": 66786334,
+    "manifested_members": 160,
+    "file_id": "file_00000000a7d08212a13ef70c49075311",
+    "library_file_id": "libfile_d4f01cae4f588191951d143dee15caa0"
+  },
+  "next": "Tier 3 six modern one-offs only, using stage3a3-tier2-0066/effective-remaining-modern.json and preliminary source leads (not accepted findings). Initial source search surfaced one-off leads, no Tier 3 ledger changes. Preserve existing H/A/N classifications; narrowly review source label differences. No historical Tier 4 until Tier 3 disposition. Same Stage 3A-3 authority."
+}
