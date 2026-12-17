@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0069",
+  "status": "STAGE3B_SHARED_CONFERENCE_REFERENCE_PASS_COMPLETE",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "parent_commit": "9bb081f738a49b8d4c14c831be1734499dadc5c0",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "parent_zip_sha256": "1e32d7dc63f54e91daad5205de5c6c102bae76fbbe0f47ca61ff316989c1ebb4",
+  "competitive_games": 3005,
+  "postseason": 166,
+  "postseason_census": {
+    "CONFERENCE_TOURNAMENT": 87,
+    "NCAA_TOURNAMENT": 35,
+    "NIT": 27,
+    "POSTSEASON": 17
+  },
+  "shared_reference_exact_sites": 72,
+  "site_and_han_accounted": 68,
+  "remaining_exact_sites": 94,
+  "remaining_any_site_or_han": 98,
+  "remaining_conference_games": 19,
+  "shared_reference_locality_conflicts": 3,
+  "authoritative_ledger": "stage3b-working-ledger-0069.csv",
+  "authoritative_ledger_sha256": "868e07e0c66e21f97a9a76b3cde7fde5d1f26eed31e8b7b5bb59b23822c9a4dc",
+  "reference_blob_sha": "efa131053d3a5e34e67169a1048fda7f403e297e",
+  "workbook_sha256": "156a88311c2d76159dd22edd22c13a2b6cb422ec626745d6f9e183200fed80e0",
+  "artifact": {
+    "filename": "wichita-state-stage3b-conference-checkpoint-0069.zip",
+    "sha256": "435065b7a44d9e6d1e809c62f08debec7b1f1dbd3975d9ed920aeb1031569226",
+    "bytes": 4079593,
+    "manifested_members": 157,
+    "file_id": "file_000000001050821291114520691000d3"
+  },
+  "verification": "Independent local readback PASS. Exact parent and 151 carried non-archive members verified, all original ledger fields unchanged across 3005 games. 72 conference reference venue assignments; 98 residual IDs including four H/A/N-only. Compact transport detaches only recursively nested predecessor ZIP from successor; original 0068 bytes separately retained and exact digest, parent manifest, detached member hash preserved. Reference rows transcribed from authenticated decoded snapshot; no H/A/N inferred. No protected-main mutation or authoring finalization.",
+  "next": "Continue Stage 3B with accepted reciprocal/project evidence and remaining conference, NCAA, NIT and other postseason families."
+}
