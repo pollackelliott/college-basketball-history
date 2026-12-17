@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0086",
+  "status": "COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS",
+  "parent_commit": "7bcc1bcd23a493edc3a5e265cacd38286370ac6c",
+  "protected_main_sha": "bcd2c199c77062617ce5905986d6fc2c2770a823",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage5_complete": true,
+  "owner_non_d1_scan_approved": true,
+  "stage6_complete": true,
+  "stage7_authorized": false,
+  "research_frozen": false,
+  "identified_games": 2730,
+  "package_sha256": "a64a322164d5e00cb07a3964a2d83ef19e482fca4c1c07b9d04d962f2de26db7",
+  "artifact": {
+    "filename": "tulane-stage6-complete-checkpoint-0086.zip",
+    "sha256": "92638677693ab407c44c604d1c6bb0ad6033d3e42cfb2d744b33274c77dbc686",
+    "bytes": 74730777,
+    "file_id": "file_00000000741082129a2b4976633806f8",
+    "library_file_id": "libfile_a4391bf9f1c881919d8fe94f99ba9695"
+  },
+  "owner_site_approval": {
+    "ids": [
+      "tulane-r0072",
+      "tulane-r0073"
+    ],
+    "disposition": "AWAY, Old LSU Pavilion, Baton Rouge; preserve scores and reciprocal discrepancy"
+  },
+  "audit": {
+    "tulsa_games": 39,
+    "exact_date": 38,
+    "retained_date_disagreement": 1,
+    "road_building_reuses": 19,
+    "site_changes": 21,
+    "home": 1357,
+    "away": 1087,
+    "neutral": 276,
+    "unknown": 10,
+    "terminal_accounted_debt": 265,
+    "home_building_debt": 196,
+    "historical_neutral_building_debt": 59,
+    "postseason_sites": 130,
+    "ncaa_rounds_verified": 6,
+    "venue_physical_keys": 83,
+    "reuses": 79,
+    "new_candidates": 4,
+    "ambiguous": 0,
+    "opponent_rows": 942,
+    "current_program_key_splits": 0
+  },
+  "verification": {
+    "status": "PASS",
+    "scope": "Fresh process independently verified 12 manifest members and exact parent archive; all 2730 stable game IDs, only 21 authorized or accepted reciprocal site edits and one note-only date variant; all scores, dates and other non-site fields preserved; unchanged opponent and conference tables; owner scan digest and full successor ledger projection; permanent ordinary-package acceptance replay PASS, zero errors/warnings."
+  },
+  "next": "Stop at Stage 7 authorization. No Freeze or Implementation commenced."
+}
