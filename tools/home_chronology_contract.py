@@ -279,7 +279,32 @@ def _approved_documented_home(program_key, row):
     return _WICHITA_DOCUMENTED_HOME_AUTHORITY.get(identity) == digest
 
 
+# Exact 0057 owner-approved nonexclusive tenures. Bind identity and evidence;
+# do not promote other per-game HOME relationships or relax primary overlaps.
+_TULANE_CONCURRENT_HOME_AUTHORITY = {
+    ("caesars-superdome", "SECONDARY_HOME", "1975-1976", "1980-1981", "SEASON"):
+        ("VEN-000034", "4154b5a3bf568b042eb7ec1d0477b45579c100f2000c1ddcb7a4ee74ffe91155"),
+    ("smoothie-king-center", "SECONDARY_HOME", "1999-2000", "2002-2003", "SEASON"):
+        ("VEN-000188", "04871c32b5d026c057c125483ed24cfbb91307dddc623560ef8603d735060d8c"),
+}
+
+
+def _approved_tulane_concurrent_home(program_key, row):
+    if program_key != "tulane" or _field(row, "source_program_key") != program_key:
+        return False
+    evidence = [_field(row, field) for field in
+                ("canonical_name", "city", "state", "source_basis", "site_rule")]
+    digest = hashlib.sha256(json.dumps(evidence, ensure_ascii=False,
+                            separators=(",", ":")).encode("utf-8")).hexdigest()
+    return _TULANE_CONCURRENT_HOME_AUTHORITY.get(relationship_identity(row)[1:]) == (
+        _field(row, "venue_id"), digest)
+
+
 def _strict_legacy_role(program_key, row):
+    if program_key == "tulane" and _field(row, "relationship_type").upper() == "SECONDARY_HOME":
+        if not _approved_tulane_concurrent_home(program_key, row):
+            raise ValueError("unapproved Tulane concurrent-home relationship")
+        return "concurrent"
     if (program_key == "gonzaga"
             and _field(row, "venue_id") == "VEN-000640"
             and _field(row, "canonical_name") == "Spokane Coliseum"
