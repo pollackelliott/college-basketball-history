@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 72,
+  "stage": "STAGE_7",
+  "status": "RESEARCH_FROZEN",
+  "stage7_complete": true,
+  "implementation_started": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "0fce9f36b8af54e4a3122b021c06bac44d4a3c81",
+  "parent_checkpoint_sha256": "7abb4cdef22a2728e4ed9c4e0f9cd8e9ef617715df7fc065ac1290d7a45ec296",
+  "artifact": {
+    "filename": "memphis-research-freeze.zip",
+    "sha256": "4cba5d050480a23c9349ba185d43d2098d7fee49f02b9a6f9d8ac90ac1668185",
+    "size": 156675,
+    "members": 6
+  },
+  "counts": {
+    "games": 2773,
+    "opponents": 854,
+    "venues": 91,
+    "conferences": 10,
+    "non_d1_identities": 118,
+    "non_d1_games": 476,
+    "unaccounted_site_gaps": 0,
+    "home_chronology_conflicts": 0
+  },
+  "scope": {
+    "institutional": "INCEPTION_THROUGH_PRESENT",
+    "first_season": "1920-21",
+    "last_season": "2025-26",
+    "top_level": "1954-55+"
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Fresh extraction; 14 checkpoint manifest members and 168 tool manifest files verified; six-file byte equality; permanent research-check on exact Freeze SHA PASS",
+    "tool_artifact_id": 17077437057
+  },
+  "owner_non_d1_scan_approved": true,
+  "pre_freeze_self_challenge": "PASS",
+  "limitations": "Accepted historical uncertainty preserved; global Atlantis duplicate deferred to serialized Integration. No shared registry mutation.",
+  "next_operation": "Control Center holster registration; separate Implementation authorization required."
+}
