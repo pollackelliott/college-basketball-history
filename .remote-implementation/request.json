@@ -1,55 +1,47 @@
 {
-  "approved_plan_hash": "75aca0fb790c8dcc5c78125a6da457b273904d5da862dd0c8310c5127978f146",
-  "approved_plan_sha256": "57f1855e1e8855685dc01efd9bc52ef2cbd1433549a535ceaf2a818fe916d191",
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "tulsa-release-readiness-0001",
+  "school_key": "tulsa",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "445f79dac948c6329351039374cec4150bf3e570",
+  "previous_control_state_sha256": "e323f4e956635026fb123565b8e16d913404610881af1f23163a29f6e68d5859",
+  "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "creation_provenance": {
+    "origin": "Fresh verified sealed apply sequence 1097, Tulsa 2832 frozen games.",
+    "authorization": "Owner Continue after authorized fill-to-apply phase; reversible release preparation through exact Preview verification only, no Gate 2 approval or merge."
+  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": false,
-    "phase0_scope_supersession": false,
-    "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
+    "phase0": false,
+    "recovery": false,
     "stage2_census": false,
-    "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": true,
-    "venue_identity_maintenance": false
-  },
-  "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from tulsa-stage2-seal-0001",
-    "origin": "repository-owned Stage 2 phase continuation"
-  },
-  "decision_id_set_sha256": "db957d3a01c27d5028e3a0803329a7bea9be83921ae57263ddbe76a7217b8f3c",
-  "decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
-  "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
-  "filled_review_sha256": "f2f254da9aaaa4648a2e54692c1d0a819b3c93a371b88f0aacc4b7c1b91e6178",
-  "integration_freeze_sha256": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_SEALED_APPLY",
-  "owner_gate_1_approval_sha256": "e5c7353160c3b0f67dd95cfa17afb00d5e3f877b7aaf1b16e65dd5989d80b6d3",
-  "previous_control_state_commit": "dcf975efa3ef123cb73c370ec748718eb37fb5bf",
-  "previous_control_state_sha256": "43ce884daecfc2c24c3d31b9e39f75363635ea6ef7f71713082271e645f7ffd4",
-  "recommendation_map_sha256": "9dc44fff633045b31ad018a1213fa405e6045c83a264bfabad53ab29c404feab",
-  "request_id": "tulsa-stage2-apply-0001",
-  "schema_version": 1,
-  "school_key": "tulsa",
-  "semantic_snapshot_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
-  "stage2_gate1_seal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/tulsa/tulsa-stage2-seal-0001/checkpoint-manifest.json",
-    "sha256": "fbb87c108036836633b7fea00ed0f0c28b6f11c1d72fb4c4da829e02065bae9c"
-  },
-  "stage2_gate1_seal_verification": {
-    "path": ".remote-implementation/verifications/tulsa/tulsa-stage2-seal-0001/stage2-gate1-seal-verification.json",
-    "sha256": "dcd5ecfd002c812d9e8bfb483803d07462493e7be21be46d12c2eb7ba92627f7"
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": true,
+    "release_preview_verify": false
   },
   "target_branch": "data/tulsa-onboarding",
-  "target_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176"
+  "target_sha": "4afcd1fc81caaa074d0a5724ffd774ea9688832d",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/tulsa/tulsa-stage2-apply-0001/successor-manifest.json",
+    "sha256": "ed592cdc6ae84c912b347cba85cfc658b75cd4f74ec33a7aaaa7f8882c8cbf6e"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/tulsa/tulsa-stage2-apply-0001/stage2-sealed-apply-verification.json",
+    "sha256": "e8992cef8200321baf3181b9c86ab399f5fd0916094953cb8288450804581664"
+  },
+  "approved_plan_hash": "75aca0fb790c8dcc5c78125a6da457b273904d5da862dd0c8310c5127978f146",
+  "release_manifest_sha256": "5b2773222cf704ee4848f0ed77bdd4d60ec833ff394de6091d182ab2bd98ea2c",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "tulsa-release-preview-0001"
+  }
 }
