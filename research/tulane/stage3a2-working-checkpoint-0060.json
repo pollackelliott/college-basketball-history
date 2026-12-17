@@ -1,0 +1,48 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 60,
+  "stage": "STAGE3A2",
+  "status": "REFRESHED_COMPATIBILITY_CANDIDATE_AWAITING_CI",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "b13a6ee519e8f3f08accfe420503c2212f853136",
+  "observed_protected_main_sha": "7d4563e4a4ca80602b9973414e7006618c2017ff",
+  "artifact_authority": {
+    "checkpoint": 57,
+    "sha256": "9bf3ff210561ebce182c057dab3adeb3bc2af2e0ce72da9b19e046f37551c387",
+    "candidate_sha256": "c7da977516b791731466a9cd31564a913929e6830ef89c41e09666e98df189de",
+    "manifest_members": 123
+  },
+  "accounting": {
+    "identified_games": 2730,
+    "home_population": 1357,
+    "home_venue_assigned": 1158,
+    "terminal_researched_unresolved_home_venue": 199,
+    "active_home_remaining": 0
+  },
+  "owner_card_model_sha256": "5f63810d174bbf90f732be004e109165b35cd107ec44369788a1c02028fc7222",
+  "owner_card_preview_sha256": "7e4359832febec361c0d39b5b3de845d9c479940de496eb48f5b1aa690bbb8b6",
+  "repair": {
+    "pr": 853,
+    "base": "7d4563e4a4ca80602b9973414e7006618c2017ff",
+    "prior_head": "dbe04cbb2f17ef2185ebe3307398f8af5dbc6ceb",
+    "refresh_witness": "a5f9ab51e5768f6e0ce1f681ff2e93673d9e39cd",
+    "head": "af160be37c2ca7ebcd14ae384fa879e3eabaeb02",
+    "tree": "209140b69d2d597949e91f57eb813844db6ffe0b",
+    "changed_paths": [
+      "tests/test_home_chronology_contract.py",
+      "tests/test_tulane_chronology_ci_scope.py",
+      "tools/ci_stage2_rehearsal_scope.py",
+      "tools/home_chronology_contract.py"
+    ],
+    "coordination_hold": "RELEASED by explicit Control Center authorization 2026-12-17",
+    "routing": "Exact main, refresh parent/tree scope, immutable prior repair blobs and 0059 receipt; execute original chronology regressions plus full 21-row candidate CSV hash-bound test and routing negative cases. Mixed paths retain ordinary replay.",
+    "ci": "No run returned by initial exact-head query; PR open and mergeable, not merged. Do not assume validation passed."
+  },
+  "limitations": [
+    "Local codeload DNS failure; no local executable candidate validation. New tests authored but not yet observed running.",
+    "Actual chronology and approved card regression results, guarded merge and independent permanent closeout still pending.",
+    "No new ZIP, game, ledger, card or protected-main mutation."
+  ],
+  "next": "Adopt exact-head CI when visible; require actual candidate chronology and card regressions, all required checks, current-main and clean head reauthentication, guarded merge and independent parent/tree verification, then permanent Stage 3A-2 closeout and independent proof. Stop at Stage 3A-3 authorization."
+}
