@@ -1,0 +1,18 @@
+{
+  "approved_plan_hash": "262e6d68785090e6913561da64cda756a5a9ee9586530275bf2c6e52ba097c3b",
+  "authority_statement": "Exact connector-owned PR creation packet after fresh release readiness. The school Implementation lane may create or reuse only this exact head/base/body PR (using new_pr_title when creating a new PR), then queue the bound Preview verification request. This packet grants no Owner Gate 2, merge, Production, or tracked mutation authority.",
+  "base_branch": "main",
+  "body_checkpoint_path": ".remote-implementation/checkpoints/utsa/utsa-release-readiness-0001/pr-body.md",
+  "body_sha256": "48bbbe27cfe8d222cf716de279e6772e6c9195d721eff1ea5bf40efcf038be78",
+  "head_branch": "data/utsa-onboarding",
+  "head_sha": "1733b3615f32d25c5ad836b039289fb4e1bdc15c",
+  "kind": "REMOTE_IMPLEMENTATION_RELEASE_PR_PACKET",
+  "new_pr_title": "Ingest and publish UTSA history",
+  "owner_gate_2": false,
+  "pr_created_by_runner": false,
+  "preview_request_id": "utsa-release-preview-0001",
+  "readiness_request_id": "utsa-release-readiness-0001",
+  "release_manifest_sha256": "662ff2a8ee074a577c11e65f43d3117d4c2452a0390e62b2d19f54135c1cd0d8",
+  "schema_version": 1,
+  "school_key": "utsa"
+}
