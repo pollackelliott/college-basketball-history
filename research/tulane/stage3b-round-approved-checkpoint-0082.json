@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0082",
+  "status": "STAGE3B_ROUND_BOUNDARY_DISPOSITIONS_COMPLETE",
+  "parent_commit": "889f40fdf7413f236b1c0c3f27e9c8ee97bd8207",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "identified_games": 2730,
+  "regular_season_games": 2600,
+  "regular_season_site_census": {
+    "HOME": 1356,
+    "OPPONENT_HOME": 1064,
+    "NEUTRAL": 170,
+    "UNKNOWN": 10
+  },
+  "postseason_total": 130,
+  "postseason_site_complete": 130,
+  "remaining_postseason": 0,
+  "postseason_by_type": {
+    "CONFERENCE_TOURNAMENT": 107,
+    "NIT": 13,
+    "NCAA_TOURNAMENT": 6,
+    "POSTSEASON": 4
+  },
+  "postseason_rounds_blank": 76,
+  "owner_disposition": {
+    "literal": "Approved. Proceed",
+    "receipt_sha256": "55c6147461ffff40272de0def7b6b91a64341306d8d607d793061f78fa15ddd8",
+    "changes": [
+      [
+        "tulane-r0263",
+        "1926-02-26",
+        "NEUTRAL",
+        "CONFERENCE_TOURNAMENT",
+        "Atlanta Municipal Auditorium"
+      ],
+      [
+        "tulane-r1353",
+        "CONFERENCE_TOURNAMENT"
+      ],
+      [
+        "tulane-r0748",
+        "66-62"
+      ],
+      [
+        "tulane-r0773",
+        "61-85"
+      ]
+    ],
+    "retains": [
+      [
+        "tulane-r0498",
+        "1939-03-02"
+      ],
+      [
+        "tulane-r0513",
+        "1940-02-29"
+      ]
+    ],
+    "scope": "Exact four approved corrections and two retained dates; original raw source and parent ledger unchanged. Superseded Virginia regular-season HOME debt removed from active projection; original evidence retained."
+  },
+  "authoritative_ledger": "structured-stage3b-ledger-0082.csv",
+  "ledger_sha256": "2ef944a91f6a5de1c1cf8a81db6798e8638e7964336042d11ebe9cf554beefdb",
+  "venues_sha256": "1cc57d21082f5f84f941dbfb9b9ed3413b2a6fb91ac0fa9ca67f568debc00f01",
+  "qa_sha256": "5f25e5cc37af80bd2d29b11f6f57b6636608ac9ff83304d295151bbb9f9df5da",
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 267,
+    "prior_payloads_verified": 260,
+    "unchanged_at_original_paths": 259,
+    "prior_venue_table_preserved": true,
+    "changed_rows": 6,
+    "factual_rows_changed": 4,
+    "retained_date_rows": 2,
+    "venue_summary_refresh": "Atlanta Municipal Auditorium assignment count 12 to 13; no other venue fields changed.",
+    "projection_defects": 0,
+    "venue_summary": "PASS",
+    "continuity": "PASS",
+    "tool_artifact_sha256": "80128396ee744aa2698853b40f21d3893d34e72f805bf35debb2d00c1c3238d6",
+    "boundary": "Separate process verified all member hashes/CRC, parent payloads, exact approved ledger delta and retained literals, all 2730 stable IDs, revised exact partition, permanent projection, venue summary, authoring continuity. Full round audit and Stage 4 preflight not claimed."
+  },
+  "artifact": {
+    "filename": "tulane-stage3b-round-approved-0082.zip",
+    "sha256": "b574cb3af9ae5d60810cbf70074600a98bee97abc863357c13f6953c6dfa13c8",
+    "bytes": 73009394,
+    "manifested_members": 267,
+    "file_id": "file_00000000b75c81f6a34b5e7b7831e51c",
+    "library_file_id": "libfile_1da8a00f7cd48191b98c48ed8743a118"
+  },
+  "next": "Complete 76 blank round-label reviews, conference authoring, permanent preflight and independent Stage 3B closeout. No renewed site or field research absent material contradiction. Existing Stage 3B authority persists."
+}
