@@ -1117,18 +1117,19 @@
     "utsa-stage1-inventory-0001",
     "utsa-phase0-0001",
     "utsa-stage2-census-0001",
-    "utsa-stage2-opponent-display-0001"
+    "utsa-stage2-opponent-display-0001",
+    "utsa-stage2-census-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "utsa-stage2-census-0002",
+  "active_request_sha256": "566488c800f51c8d1a34792e5d0f55ca65ff0cdf690d5243cf12848407158157",
+  "active_school_key": "utsa",
+  "active_target_branch": "data/utsa-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2232,8 +2233,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/utsa/utsa-stage2-opponent-display-0001/writeahead-manifest.json",
     "writeahead_manifest_sha256": "fff7ca5d7a80d9ba3df971991b0cc21875c9f403b28bef3c4a0e74c80fc90a94"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49961370887",
+  "lock_acquisition_request_commit": "1191714019ba82691527b8e9afac522cb1ae3b0d",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }

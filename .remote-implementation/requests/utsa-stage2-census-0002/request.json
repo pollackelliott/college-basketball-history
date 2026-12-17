@@ -1,0 +1,48 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from utsa-stage2-opponent-display-0001",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "expected_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "integration_freeze_sha256": "2502d2469b00764f56cdaccae0a7d80c86943d4544975a720aadbb77cae6b004",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/utsa/utsa-phase0-0001/successor-manifest.json",
+    "sha256": "f10f57631ac12881657202ccb2c473ab83a7bcba4debb6b7fd2bbef05034a6e5"
+  },
+  "previous_control_state_commit": "d23064388c79c08347984fb111ff8f4226bc8854",
+  "previous_control_state_sha256": "d4f7e189ece2ad5acd56ba9f9bf23179c82e45e76e51ceb630ccf60d1412ffcb",
+  "request_id": "utsa-stage2-census-0002",
+  "schema_version": 1,
+  "school_key": "utsa",
+  "semantic_snapshot_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/utsa/utsa-stage2-opponent-display-0001/successor-manifest.json",
+    "sha256": "dff768b1706d0326f8190039c18e6e5906f4522684daf69786cd9e05d2e9c205"
+  },
+  "target_branch": "data/utsa-onboarding",
+  "target_sha": "b340a2746cbbdc40d42319cec9823225410cc33c"
+}
