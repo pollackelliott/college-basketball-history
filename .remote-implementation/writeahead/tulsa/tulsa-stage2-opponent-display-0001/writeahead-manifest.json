@@ -1,0 +1,66 @@
+{
+  "allowed_paths": [
+    "schools/tulsa/opponents.csv",
+    "schools/tulsa/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/tulsa/opponents.csv": "a234c7995138c4165cf3275b71842ee535d2650949c4c81df12ea07407590dbc",
+    "schools/tulsa/source-games.csv": "e7ca1e1b6f4c047f5aedef76dfc3171583e8ab1eb294b2943be433c36656d65c"
+  },
+  "changed_paths": [
+    "schools/tulsa/opponents.csv",
+    "schools/tulsa/source-games.csv"
+  ],
+  "commit_message": "Normalize tulsa historical opponent display representation",
+  "expected_blocker_keys": [
+    "trinity-texas"
+  ],
+  "expected_target_predecessor_sha": "cc252e7c77ab5061fa5869d3bad0cad2195761f3",
+  "field_level_proof_sha256": "2165c8bd5865e31c8ed4f67ddb4812f16caa9a9e617a19c669e65f6d73eaacb5",
+  "global_lock_commit": "e60abbec9214f85b1fcfab35f558082541330816",
+  "integration_freeze_sha256": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "2ba1d8ec2d2627bef12a1d935ec15ea757277278e24577d9d97eb9f54f323455",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176",
+  "prepared_parent_sha": "cc252e7c77ab5061fa5869d3bad0cad2195761f3",
+  "prepared_tree_sha": "be9482ce9a55dea814c9c907cf36d34ae5af94b0",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "repository_validation": "PASS",
+  "request_id": "tulsa-stage2-opponent-display-0001",
+  "request_sha256": "2554aa6f2e2dcda15dda24a46b59750c20cedf1d52907984c44ac1b6eda99df5",
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "semantic_drift_after": {
+    "baseline_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+    "integration_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+    "school_key": "tulsa",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+    "integration_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+    "school_key": "tulsa",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "f6766b5772c9c02ebfc4c9d4f60a5e797ceb71c10392455b6dacab6813f477af",
+    "field-level-proof.json": "2165c8bd5865e31c8ed4f67ddb4812f16caa9a9e617a19c669e65f6d73eaacb5",
+    "integration-freeze.json": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
+    "normalization-report.json": "2ba1d8ec2d2627bef12a1d935ec15ea757277278e24577d9d97eb9f54f323455",
+    "semantic-drift-proof.json": "ff24c24c30027a90e6a8f4e4731160c9f51bc3b736208940693f77a8031e193d"
+  },
+  "source_game_normalized_name_row_count": 1,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/tulsa/tulsa-stage2-census-0001/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "f6766b5772c9c02ebfc4c9d4f60a5e797ceb71c10392455b6dacab6813f477af",
+  "sync_current_d1": false,
+  "target_branch": "data/tulsa-onboarding"
+}
