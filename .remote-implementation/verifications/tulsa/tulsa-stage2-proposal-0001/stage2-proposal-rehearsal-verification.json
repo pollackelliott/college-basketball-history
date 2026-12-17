@@ -1,0 +1,50 @@
+{
+  "approved_plan_hash_preview": "0cd9993a4f5c59ea890f8b8cec0bb85541c9e8b562f7b0112b34f9fd03d10698",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "d0b176deb5d2aec625bc7407f693a0ad3483b2d81e339744e5a53fe4bc97d73d",
+    "implementation-stage2-status.json": "3d8f0f203c8a9f11306539c3c0b1b6bb4943205d466ee577c221e4ae9b06cbd6",
+    "last-rehearsal-site-gate.json": "1b202c9a3e89ed6093516c87ba39592f32d163d817a87184446ee7607822edde",
+    "plan.json": "fed281063480760851b54adef9dcadc692d72cca9702ac3e7a1778a9d10fc2ac",
+    "review.csv": "7ed61b6c341efe8beadf39c0147d7502f1226793c279fb60044892221e39d988",
+    "review.md": "adb9747590c42bc226f6dababef1b246f4229a72c268db26eba1734a6f7de863"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "d0b176deb5d2aec625bc7407f693a0ad3483b2d81e339744e5a53fe4bc97d73d",
+    "implementation-stage2-status.json": "e359e5ed8c87db1bf21a20a460ca8ad03d17fe4e78dbb67c35ccbc8f10914359",
+    "last-rehearsal-site-gate.json": "1b202c9a3e89ed6093516c87ba39592f32d163d817a87184446ee7607822edde",
+    "plan.json": "f2d3ff23b119683aba1c334ded5eb3d1e3f2dba8cf0970ffe084d94f811b66ca",
+    "review.csv": "7ed61b6c341efe8beadf39c0147d7502f1226793c279fb60044892221e39d988",
+    "review.md": "9a70e201ae842365e9fba6c7951940677ff3a750e416fb855d8f84c53faae146"
+  },
+  "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+    "runtime_decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "recommendation_map_sha256": "c0995f8cdb7a7b10d3bc26fa6df3d0276d83afceab82cdfef2df2d0afcb708e0",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "tulsa-stage2-proposal-0001",
+  "runtime_decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "semantic_snapshot_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/tulsa-onboarding",
+  "target_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176",
+  "target_tree_sha": "be9482ce9a55dea814c9c907cf36d34ae5af94b0",
+  "tracked_stage2_mutation": "NONE"
+}
