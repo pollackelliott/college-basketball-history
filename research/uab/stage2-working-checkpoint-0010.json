@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE2_WORKING_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0010",
+  "stage": "STAGE2",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "parent_checkpoint_commit": "0204df07a30ff686c84cefc436a4294a37edbfd0",
+  "parent_checkpoint_sha256": "140698dcd5caac5566f59461b7528b2907dd4a14d922b62b422d4008d13c1321",
+  "checkpoint_zip": {
+    "filename": "uab-stage2-identity-baseline-0010.zip",
+    "sha256": "0646fba270bf51bb5d2cd73306859561c358f891b245c47dca376a3c3acf9e2a",
+    "size_bytes": 300676,
+    "manifest_sha256": "290db6ac6bff17a31395166ed499b0a78e74fce72f720887c40386b6d79909f4",
+    "stage2_ledger_sha256": "c4ef3b13cda888324f96423521d107c0c39ff4c8b27b86192564c19d44d92c8b",
+    "verified_members": 37,
+    "transport": "Original conversation ZIP; receipt only on GitHub."
+  },
+  "stage1_metadata_repair": {
+    "parent_outer_flag": false,
+    "parent_status_and_receipt": true,
+    "successor_outer_flag": true,
+    "stage1_ledger_sha256": "4026870104999b67b3bbce578c26e0bfc6b5efac50e392242f19f68ef3fdf273",
+    "historical_changes": 0
+  },
+  "games": 1553,
+  "normalized_labels": 291,
+  "matched_labels": 216,
+  "matched_games": 1453,
+  "unique_matched_keys": 199,
+  "pending_labels": 75,
+  "pending_games": 100,
+  "limitations": "Baseline assignments, not accepted final opponent authoring table. Site notation audit not begun. Registry examined through authenticated connector, not direct filesystem transport.",
+  "next_action": "Resolve pending identities, canonical display values, site notation, and package-ready authoring artifacts within Stage 2. Tulsa exclusive Implementation unaffected."
+}
