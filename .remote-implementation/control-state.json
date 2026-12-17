@@ -1130,17 +1130,18 @@
     "utsa-release-preview-0001",
     "utsa-release-gate2-approval-0001",
     "utsa-release-production-proof-0001",
-    "tulsa-stage1-inventory-0001"
+    "tulsa-stage1-inventory-0001",
+    "tulsa-stage1-inventory-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "tulsa-stage1-inventory-0002",
+  "active_request_sha256": "8bd046e8d5535cb379f71bc39ebc3c0ca9d918bd97b7b6aa6164b43140d57144",
+  "active_school_key": "tulsa",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2246,8 +2247,11 @@
     "stage1_reconciliation_sha256": "de233f79377467c84604c33cc5d9a4783e5d0e55ede06c292e9c1798d7cf5d0e",
     "stage1_status": "BLOCKED"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50112279129",
+  "lock_acquisition_request_commit": "e2fa07d178338bb8533a44a50284093223ba6e31",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "STAGE1_RUNNING"
 }
