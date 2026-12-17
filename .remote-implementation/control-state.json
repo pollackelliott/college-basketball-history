@@ -1113,17 +1113,18 @@
     "boise-state-expansion-release-readiness-0002",
     "boise-state-expansion-release-preview-0002",
     "boise-state-expansion-release-gate2-0001",
-    "boise-state-expansion-release-production-0001"
+    "boise-state-expansion-release-production-0001",
+    "utsa-stage1-inventory-0001"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "utsa-stage1-inventory-0001",
+  "active_request_sha256": "1ccf3d406a9f6a724aac6193283692cb83a26e232e36b239794e076d737c2942",
+  "active_school_key": "utsa",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2219,8 +2220,11 @@
     "request_id": "boise-state-expansion-release-production-0001",
     "school_key": "boise-state"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "49956290452",
+  "lock_acquisition_request_commit": "775a9b626415054436095c20619a3351da3a37e1",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE1_RUNNING"
 }

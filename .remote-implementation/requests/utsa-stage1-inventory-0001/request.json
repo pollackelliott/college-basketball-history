@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "utsa-stage1-inventory-0001",
+  "school_key": "utsa",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "f8abc5a61e49c9e0953d7058e0c0d5b93c2dc8fc",
+  "previous_control_state_sha256": "74797a9b8562fda714031d4bb73743d9b99ccccf58ce4f6f9d03ef7008861277",
+  "expected_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "creation_provenance": {
+    "origin": "Authenticated Control Center handoff a11687696237fd5604ac39ad121f073bd4cffcf2; owner authorized exclusive ordinary UTSA Implementation from Freeze 0029.",
+    "authorization": "Explicit Control Center authorization to begin read-only Stage 1 inventory. Preserve 1,337 games, 1981-82 through 2025-26 INCEPTION+, frozen 1981-82+ top-level classification and all approved historical authority. PR #852 remains held; no Phase 0, Stage 2 or owner-gate approval granted by this request."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "bf81b4bacb6caa87c82d40501cea25a7cac109a5845ad47fdd39ef95c134e355",
+    "research_base_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "8cf3fca380f83da1e7445e3bc36f2450cbf26b99",
+      "path_prefix": "research/utsa/freeze-0029-transport/part-",
+      "part_count": 5,
+      "sha256": "bf81b4bacb6caa87c82d40501cea25a7cac109a5845ad47fdd39ef95c134e355"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null
+}
