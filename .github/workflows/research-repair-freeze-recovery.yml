@@ -1,4 +1,4 @@
-name: Trusted Research Freeze publication recovery
+name: Trusted Research Freeze publication recovery (disabled pending acceptance)
 on:
   workflow_dispatch:
     inputs:
@@ -28,6 +28,10 @@ jobs:
       ORIGINAL_ATTEMPT: ${{ inputs.attempt }}
       ORIGINAL_ARTIFACT: ${{ inputs.artifact_id }}
     steps:
+      - name: Refuse live recovery during installation-only phase
+        run: |
+          echo 'Live Research Freeze recovery is disabled pending independent operational acceptance and guarded activation.' >&2
+          exit 1
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.sha }}
