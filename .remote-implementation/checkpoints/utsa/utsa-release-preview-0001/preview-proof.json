@@ -1,0 +1,32 @@
+{
+  "approved_plan_hash": "262e6d68785090e6913561da64cda756a5a9ee9586530275bf2c6e52ba097c3b",
+  "checks": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_PR_PREVIEW_VERIFICATION",
+  "mergeability": "MERGEABLE",
+  "merged": false,
+  "owner_gate_2_approved": false,
+  "pr_body_sha256": "48bbbe27cfe8d222cf716de279e6772e6c9195d721eff1ea5bf40efcf038be78",
+  "pr_created_by_runner": false,
+  "pr_number": 855,
+  "pr_url": "https://github.com/pollackelliott/college-basketball-history/pull/855",
+  "preview_deployment_id": 8622799699,
+  "preview_deployment_sha": "1733b3615f32d25c5ad836b039289fb4e1bdc15c",
+  "preview_status": "success",
+  "preview_url": "https://college-basketball-history-cbsyzjum5-elliott-pollacks-projects.vercel.app",
+  "principal_chronology_preview": {
+    "feed_sha256": "e39d2c1afa59dc5e74eb1e1e2cd1be4cd3c57fbb59d833f450b72efd58940d0d",
+    "mode": "ACCOUNTED_PROJECTION",
+    "principal_relationship_count": 1,
+    "status": "PASS"
+  },
+  "production_proof": false,
+  "protected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "readiness_checkpoint_sha256": "0f49dbfd14e2ca8559ac0c32113eee1285512783d8dcb55ff5fbb1d901b029a8",
+  "readiness_request_id": "utsa-release-readiness-0001",
+  "readiness_verification_sha256": "1e47d1facfb4ab63afcda3969ad29c8ba67b04eafb23ec09ae1e4ac7f36ad93f",
+  "release_manifest_sha256": "662ff2a8ee074a577c11e65f43d3117d4c2452a0390e62b2d19f54135c1cd0d8",
+  "school_key": "utsa",
+  "status": "OWNER_GATE_2_READY",
+  "target_branch": "data/utsa-onboarding",
+  "target_sha": "1733b3615f32d25c5ad836b039289fb4e1bdc15c"
+}
