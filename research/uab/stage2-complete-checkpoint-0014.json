@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE2_COMPLETE_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0014",
+  "stage": "STAGE2",
+  "status": "COMPLETE",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "parent_checkpoint_commit": "ef9d691ef0a5aff5057f655d16c533a63203227d",
+  "parent_checkpoint_sha256": "b194544bc52cf46bad5c8d8d971a08839e63a9f2bca233323e3cb19f21078575",
+  "checkpoint_zip": {
+    "filename": "uab-stage2-complete-0014.zip",
+    "sha256": "4ddbe81a3d91c225e4720c7aa5fcee458d9d6eaa019f313c4b78a5c876304592",
+    "size_bytes": 389178,
+    "manifest_sha256": "558d1b9304f0402342b8872fe7076d253a3e443493efd31e4a0e02cdb474cc24",
+    "stage2_ledger_sha256": "717a78494bfefda3370b60c73e16072cac4c124f3b6ffb4c00ae887f4001905b",
+    "closeout_audit_sha256": "84c5ab481bb3fad66e0b3acf700238ccf24627e7b2d3d8efaaea215a1b97043c",
+    "opponents_sha256": "c3054f8e7028452bacda04231a74b855339479b38d60f51f89622179327fa6db",
+    "institutional_scope_sha256": "262482ef31197ace4754cfe1ab6cca82db0b34cbcaa7124e7155060bcda3d4a9",
+    "verified_members": 60,
+    "transport": "Original conversation ZIP; receipt only on GitHub."
+  },
+  "games": 1553,
+  "on_court_record": "980-573",
+  "normalized_labels": 291,
+  "literal_label_mappings": 698,
+  "unresolved_opponents": 0,
+  "current_d1_keys": 220,
+  "current_d1_games": 1490,
+  "non_d1_keys": 47,
+  "non_d1_games": 63,
+  "regular_season_site_counts": {
+    "HOME": 721,
+    "OPPONENT_HOME": 534,
+    "NEUTRAL": 122,
+    "UNKNOWN": 21
+  },
+  "postseason_site_counts": {
+    "HOME": 0,
+    "OPPONENT_HOME": 27,
+    "NEUTRAL": 114,
+    "UNKNOWN": 14
+  },
+  "limitations": "Separate local mechanical verification, no remote replay. Historical published display/key QA sampled; shared variants not consolidated. Notation assignments and aggregate summary conflicts await site research. Formal NON_D1 owner scan deferred to Stage 5.",
+  "next_action": "Stop at owner authorization for permanent checkpoint-only Stage 3A-0. Tulsa exclusive Implementation unaffected."
+}
