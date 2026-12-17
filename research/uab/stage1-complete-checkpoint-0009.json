@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE1_COMPLETE_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0009",
+  "stage": "STAGE1",
+  "status": "COMPLETE",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "checkpoint_zip": {
+    "filename": "uab-stage1-complete-0009.zip",
+    "sha256": "140698dcd5caac5566f59461b7528b2907dd4a14d922b62b422d4008d13c1321",
+    "size_bytes": 208530,
+    "parent_zip_sha256": "2c7289523ce12f6183532229f4bcf65e24d466fdf8c5676819282181db9ea9f1",
+    "manifest_sha256": "4d521c6a2c87e8de309dc909ec6c32ac24c3788b468db03520a51eb9052a4087",
+    "ledger_sha256": "4026870104999b67b3bbce578c26e0bfc6b5efac50e392242f19f68ef3fdf273",
+    "closeout_audit_sha256": "3e4cc28aaa75b6614b7c3200888f5fdde9488d99234c8cae514b2875261505d0",
+    "verified_members": 31,
+    "transport": "Original conversation checkpoint ZIP; receipt only on GitHub."
+  },
+  "scope": "INCEPTION+",
+  "first_season": "1978-79",
+  "last_season": "2025-26",
+  "games": 1553,
+  "on_court_wins": 980,
+  "on_court_losses": 573,
+  "game_types": {
+    "REGULAR_SEASON": 1398,
+    "CONFERENCE_TOURNAMENT": 93,
+    "NIT": 34,
+    "NCAA_TOURNAMENT": 27,
+    "POSTSEASON": 1
+  },
+  "blocking_residuals": 0,
+  "nonblocking_residuals": 1,
+  "corrections": 47,
+  "verification": "Separate local mechanical readback PASS; no remote independent execution. Conference section mapping audited; no independent full bracket audit.",
+  "next_action": "Await Stage 2 authorization. Tulsa retains exclusive Implementation authority."
+}
