@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0067",
+  "status": "STAGE3A3_TIER3_TRANCHE_COMPLETE_ONE_MODERN_BUILDING_EXCEPTION",
+  "parent_commit": "948805b7963b6f64dbda0dc0e47f720dc6770bbd",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "identified_games": 2730,
+  "neutral_regular_season_games": 171,
+  "prior_complete": 119,
+  "new_complete": 5,
+  "effective_complete": 124,
+  "remaining_modern": 1,
+  "remaining_historical": 46,
+  "remaining_total": 47,
+  "authoritative_ledger": "stage3a3-tier3-ledger-0067.csv",
+  "ledger_sha256": "0fe2a7bfde8f40d236e1121eb989abd98a1cda977aa787681ac8cef40c6ac8c4",
+  "new_resolutions": [
+    [
+      "1997-12-20",
+      "Alabama",
+      "Birmingham-Jefferson Civic Center, Birmingham AL"
+    ],
+    [
+      "2002-01-02",
+      "Kentucky",
+      "Freedom Hall, Louisville KY"
+    ],
+    [
+      "2005-12-31",
+      "New Orleans",
+      "Alario Center, Westwego LA"
+    ],
+    [
+      "2016-11-11",
+      "North Carolina",
+      "Smoothie King Center, New Orleans LA"
+    ],
+    [
+      "2025-12-13",
+      "UC San Diego",
+      "Lee's Family Forum, Henderson NV"
+    ]
+  ],
+  "exception": {
+    "id": "tulane-r1838",
+    "date": "1997-02-09",
+    "opponent": "Arizona",
+    "event": "7-Up Shootout",
+    "locality": "Phoenix AZ",
+    "building": "",
+    "unverified_lead": "Arizona Veterans Memorial Coliseum",
+    "disposition": "Official Arizona schedule/history/notes confirm exact game locality but not building; non-authoritative lead not accepted. Seek direct owner evidence or disposition of researched building debt. Existing neutral classification retained."
+  },
+  "verification": "Separate fresh-process ZIP readback PASS: 167 manifested members, all 160 parent members unchanged, 2730 games, only five previously blank neutral row venue/locality fields enriched, unchanged classifications, historical residual byte-identical. Arizona building remains blank. Kentucky, UNO and UNC source site-label differences explicitly retained in evidence; no classification changes.",
+  "artifact": {
+    "filename": "tulane-stage3a3-tier3-checkpoint-0067.zip",
+    "bytes": 67189567,
+    "sha256": "d4c3f2f1adf054c4a50565f94c0d2dc9555eda03120080ae58ffc211ce331eb7",
+    "manifested_members": 167,
+    "file_id": "file_00000000985882128639d29c27b2b74a",
+    "library_file_id": "libfile_7d0652cb203881918c59c328a5b3148d"
+  },
+  "next": "Dispose of Arizona modern building exception; then proceed to Tier 4 historical location-first pass. No historical research started."
+}
