@@ -1,0 +1,3675 @@
+{
+  "ambiguous_stop_count": 0,
+  "blocker_count": 0,
+  "conference": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NEW_GLOBAL_IDENTITY": 2,
+      "REUSE_CURRENT_IDENTITY": 5
+    },
+    "row_count": 7,
+    "rows": [
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "issues": []
+      },
+      {
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "conference_key": "oklahoma-collegiate-conference",
+        "conference_name": "Oklahoma Collegiate Conference",
+        "issues": []
+      },
+      {
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "conference_key": "big-four-conference",
+        "conference_name": "Big Four Conference",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "missouri-valley",
+        "conference_name": "Missouri Valley",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "wac",
+        "conference_name": "WAC",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "cusa",
+        "conference_name": "CUSA",
+        "issues": []
+      },
+      {
+        "classification": "REUSE_CURRENT_IDENTITY",
+        "conference_key": "american",
+        "conference_name": "American",
+        "issues": []
+      }
+    ],
+    "schema_version": 1
+  },
+  "conference_reconciliation": {
+    "frozen_conferences_sha256": "9ad58afcf3bcd4f308be1f62518f700ef564306d752033157179b1a773cbe985",
+    "owner_approval_basis": "Owner explicitly approved both target-school registrations and full-name nonassertive display fallbacks (Approved. Proceed), after Stage 1 checkpoint 0ab150fd824dc03aa97d9067ce61e446407ae44a. Preserve Freeze 0066 conference membership exactly.",
+    "registration_count": 2,
+    "registrations": [
+      {
+        "conference_key": "oklahoma-collegiate-conference",
+        "conference_name": "Oklahoma Collegiate Conference",
+        "notes": "Owner-approved Tulsa Stage 1 registration; frozen institutional membership 1914-1915 through 1928-1929. Full conference name is a nonassertive display fallback only; no tournament existence asserted.",
+        "status": "historical",
+        "tournament_label": "Oklahoma Collegiate Conference"
+      },
+      {
+        "conference_key": "big-four-conference",
+        "conference_name": "Big Four Conference",
+        "notes": "Owner-approved Tulsa Stage 1 registration; frozen institutional membership 1929-1930 through 1933-1934. Full conference name is a nonassertive display fallback only; no tournament existence asserted.",
+        "status": "historical",
+        "tournament_label": "Big Four Conference"
+      }
+    ],
+    "replacement_history": [
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; accepted institutional inception and first league membership in 1914.",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "end_season": "1913-1914",
+        "membership_type": "Independent",
+        "notes": "Pre-affiliation interval; no claim of games in inactive seasons.",
+        "ongoing": "No",
+        "source_program_key": "tulsa",
+        "start_season": "1907-1908"
+      },
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; accepted primary guide conference-marked rows start 1914-15 and persist through 1928-29.",
+        "conference_key": "oklahoma-collegiate-conference",
+        "conference_name": "Oklahoma Collegiate Conference",
+        "end_season": "1928-1929",
+        "membership_type": "Full Member",
+        "notes": "Institutional basketball chronology 1914–29 interpreted as start-year transitions; research-local conference key, registration deferred.",
+        "ongoing": "No",
+        "source_program_key": "tulsa",
+        "start_season": "1914-1915"
+      },
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; accepted primary guide conference-marked rows 1929-30 through 1933-34.",
+        "conference_key": "big-four-conference",
+        "conference_name": "Big Four Conference",
+        "end_season": "1933-1934",
+        "membership_type": "Full Member",
+        "notes": "Institutional basketball chronology 1929–34 interpreted as start-year transitions; research-local conference key, registration deferred. No tournament assertion.",
+        "ongoing": "No",
+        "source_program_key": "tulsa",
+        "start_season": "1929-1930"
+      },
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; https://tulsahurricane.com/documents/download/2019/10/3/TU_MBB19_20_MG_Web.pdf#page=137",
+        "conference_key": "missouri-valley",
+        "conference_name": "Missouri Valley",
+        "end_season": "1995-1996",
+        "membership_type": "Full Member",
+        "notes": "Exact basketball season boundaries from institutional conference table; immutable base key.",
+        "ongoing": "No",
+        "source_program_key": "tulsa",
+        "start_season": "1934-1935"
+      },
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; https://tulsahurricane.com/documents/download/2019/10/3/TU_MBB19_20_MG_Web.pdf#page=137",
+        "conference_key": "wac",
+        "conference_name": "WAC",
+        "end_season": "2004-2005",
+        "membership_type": "Full Member",
+        "notes": "Immutable base historical naming-era identity.",
+        "ongoing": "No",
+        "source_program_key": "tulsa",
+        "start_season": "1996-1997"
+      },
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; https://tulsahurricane.com/documents/download/2019/10/3/TU_MBB19_20_MG_Web.pdf#page=137",
+        "conference_key": "cusa",
+        "conference_name": "CUSA",
+        "end_season": "2013-2014",
+        "membership_type": "Full Member",
+        "notes": "Immutable base identity.",
+        "ongoing": "No",
+        "source_program_key": "tulsa",
+        "start_season": "2005-2006"
+      },
+      {
+        "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; https://tulsahurricane.com/documents/download/2019/10/3/TU_MBB19_20_MG_Web.pdf#page=137; https://tulsahurricane.com/news/2026/11/1/mens-basketball-tulsa-opens-2026-27-season-against-ottawa",
+        "conference_key": "american",
+        "conference_name": "American",
+        "end_season": "",
+        "membership_type": "Full Member",
+        "notes": "Ongoing membership; 2026–27 institutional preview confirms 13th season. Stable base identity, not a new naming-era decision.",
+        "ongoing": "Yes",
+        "source_program_key": "tulsa",
+        "start_season": "2014-2015"
+      }
+    ],
+    "replacement_row_count": 7,
+    "spec_path": "/tmp/remote-phase0-inputs-ip8eeqmd/conference-reconciliation.json",
+    "spec_sha256": "4968f0afa53cde1a10f1c8a76a95d6d6993ee4cf0ea5caa5b97b3d30b268c0dc"
+  },
+  "integration_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "maintenance_required_count": 0,
+  "origin_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "program_alias": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NO_CURRENT_VERIFIED_ALIAS": 160
+    },
+    "row_count": 160,
+    "rows": [
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "#15 Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "#18 Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Adams State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "adams-state",
+        "source_opponent_label": "Adams State (Colo.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "American Academy (Mexico)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "american-academy-mexico",
+        "source_opponent_label": "American Academy"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Bristow Prep (Oklahoma)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "bristow-prep",
+        "source_opponent_label": "Bristow Prep"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal State East Bay",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-state-east-bay",
+        "source_opponent_label": "Cal State-Hayward"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal Poly Pomona",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-poly-pomona",
+        "source_opponent_label": "Cal-Poly Pomona"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Chaffee",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-chaffee",
+        "source_opponent_label": "Camp Chaffee"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Crowder",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-crowder",
+        "source_opponent_label": "Camp Crowder (Mo.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Gruber",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-gruber",
+        "source_opponent_label": "Camp Gruber"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Centenary (LA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "centenary-louisiana",
+        "source_opponent_label": "Centenary"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Central Missouri",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "central-missouri",
+        "source_opponent_label": "Central Missouri St.^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Central Missouri",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "central-missouri",
+        "source_opponent_label": "Central Missouri State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Central Missouri",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "central-missouri",
+        "source_opponent_label": "Central Missouri^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Central Oklahoma",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "central-oklahoma",
+        "source_opponent_label": "Central State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Central Oklahoma",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "central-oklahoma",
+        "source_opponent_label": "Central State*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Chilocco",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "chilocco",
+        "source_opponent_label": "Chilocco Indian Sch."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Christian Brothers (Tennessee)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "christian-brothers-tennessee",
+        "source_opponent_label": "Christian Brothers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Claremore Prep",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "claremore-prep",
+        "source_opponent_label": "Claremore Prep"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "University of the Ozarks",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "university-of-the-ozarks",
+        "source_opponent_label": "College of the Ozarks"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Detroit YMCA",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "detroit-ymca",
+        "source_opponent_label": "Detroit YMCA#"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Doane",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "doane",
+        "source_opponent_label": "Doane College (Neb.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Drury",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "drury",
+        "source_opponent_label": "Drury College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "East Central",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "east-central",
+        "source_opponent_label": "East Central"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "East Central",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "east-central",
+        "source_opponent_label": "East Central%"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "East Central",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "east-central",
+        "source_opponent_label": "East Central*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Emporia State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "emporia-state",
+        "source_opponent_label": "Emporia College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Emporia State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "emporia-state",
+        "source_opponent_label": "Emporia State^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Florida Southern",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "florida-southern",
+        "source_opponent_label": "Florida Southern"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Fort Valley State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "fort-valley-state",
+        "source_opponent_label": "Fort Valley State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Glennan Army Hospital",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "glennan-army-hospital",
+        "source_opponent_label": "Glennan Hospital"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Grinnell",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "grinnell",
+        "source_opponent_label": "Grinnell"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Grinnell",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "grinnell",
+        "source_opponent_label": "Grinnell*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Hardin-Simmons",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "hardin-simmons",
+        "source_opponent_label": "Hardin-Simmons"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Henderson State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "henderson-state",
+        "source_opponent_label": "Henderson State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "LSU Shreveport",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lsu-shreveport",
+        "source_opponent_label": "LSU Shreveport"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cal State Los Angeles",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cal-state-los-angeles",
+        "source_opponent_label": "Los Angeles State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Loyola New Orleans",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "loyola-new-orleans",
+        "source_opponent_label": "Loyola (La.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "MacMurray College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "macmurray-college",
+        "source_opponent_label": "MacMurray (Texas)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Manhattan Christian",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "manhattan-christian",
+        "source_opponent_label": "Manhattan Christian"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Methodist Indian School (Oklahoma)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "methodist-indian-school",
+        "source_opponent_label": "Methodist Indian Sch."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Missouri-St. Louis",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "missouri-st-louis",
+        "source_opponent_label": "Missouri-St. Louis"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Morris Brown",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "morris-brown",
+        "source_opponent_label": "Morris Brown"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Truman State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "truman-state",
+        "source_opponent_label": "NE Missouri State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northeastern State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northeastern-state",
+        "source_opponent_label": "NE Oklahoma State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northeastern State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northeastern-state",
+        "source_opponent_label": "NE Oklahoma State%"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northeastern State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northeastern-state",
+        "source_opponent_label": "NE Oklahoma State*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northwestern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northwestern-oklahoma-state",
+        "source_opponent_label": "NW Oklahoma St.*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northwestern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northwestern-oklahoma-state",
+        "source_opponent_label": "NW Oklahoma State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northwestern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northwestern-oklahoma-state",
+        "source_opponent_label": "NW Oklahoma State*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northwestern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northwestern-oklahoma-state",
+        "source_opponent_label": "NW Oklahoma State^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "New York University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "new-york-university",
+        "source_opponent_label": "New York University^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northeastern State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northeastern-state",
+        "source_opponent_label": "Northeastern State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma Baptist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-baptist",
+        "source_opponent_label": "Oklahoma Baptist"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma Baptist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-baptist",
+        "source_opponent_label": "Oklahoma Baptist%"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma Baptist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-baptist",
+        "source_opponent_label": "Oklahoma Baptist*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma Baptist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-baptist",
+        "source_opponent_label": "Oklahoma Baptist^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma Christian",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-christian",
+        "source_opponent_label": "Oklahoma Christian"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "Oklahoma City*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "Oklahoma City^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Okmulgee Armed Service",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "okmulgee-armed-service",
+        "source_opponent_label": "Okmulgee Armed Ser."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma Panhandle State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-panhandle-state",
+        "source_opponent_label": "Panhandle State^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Phillips University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "phillips-university",
+        "source_opponent_label": "Phillips"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Phillips 66 Oilers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "phillips-66-oilers",
+        "source_opponent_label": "Phillips 66’ers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Phillips 66 Oilers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "phillips-66-oilers",
+        "source_opponent_label": "Phillips 66’er’s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Phillips University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "phillips-university",
+        "source_opponent_label": "Phillips University*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Phillips University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "phillips-university",
+        "source_opponent_label": "Phillips*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pittsburg State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pittsburg-state",
+        "source_opponent_label": "Pittsburg State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pittsburg State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pittsburg-state",
+        "source_opponent_label": "Pittsburg State^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Quincy College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "quincy-college",
+        "source_opponent_label": "Quincy College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southeastern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southeastern-oklahoma-state",
+        "source_opponent_label": "SE Oklahoma State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southeastern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southeastern-oklahoma-state",
+        "source_opponent_label": "SE Oklahoma State*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-oklahoma-state",
+        "source_opponent_label": "SW Oklahoma State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-oklahoma-state",
+        "source_opponent_label": "SW Oklahoma State*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southeastern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southeastern-oklahoma-state",
+        "source_opponent_label": "Southeastern Okla. State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southern Arkansas",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southern-arkansas",
+        "source_opponent_label": "Southern Arkansas"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern (Kansas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-kansas",
+        "source_opponent_label": "Southwest Kansas"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern (Kansas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-kansas",
+        "source_opponent_label": "Southwest Kansas^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern Christian",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-christian",
+        "source_opponent_label": "Southwestern Christian"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern (Kansas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-kansas",
+        "source_opponent_label": "Southwestern Kansas"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-oklahoma-state",
+        "source_opponent_label": "Southwestern Oklahoma"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Cloud State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-cloud-state",
+        "source_opponent_label": "St. Cloud (Minn.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Gregory's University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-gregorys-university",
+        "source_opponent_label": "St. Gregory’s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Mary's (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-marys-texas",
+        "source_opponent_label": "St. Mary’s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Mary's (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-marys-texas",
+        "source_opponent_label": "St. Mary’s (Texas)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Texas Wesleyan",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "texas-wesleyan",
+        "source_opponent_label": "Texas Wesleyan"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Trinity (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "trinity-texas",
+        "source_opponent_label": "Trinity (Texas)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Tulsa YMCA",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "tulsa-ymca",
+        "source_opponent_label": "Tulsa YMCA"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "U.S. International",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "u-s-international",
+        "source_opponent_label": "U.S. International (Calif.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Washburn",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "washburn",
+        "source_opponent_label": "Washburn *"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Washburn",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "washburn",
+        "source_opponent_label": "Washburn*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Washburn",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "washburn",
+        "source_opponent_label": "Washburn^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Washington University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "washington-university",
+        "source_opponent_label": "Washington (Mo.)*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "West Texas State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "West Texas State*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "West Texas State**"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "West Texas State^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Westminster (MO)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "westminster-missouri",
+        "source_opponent_label": "Westminister (Mo.)^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "at #10 Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "at #11 Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "at #18 Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Alaska Fairbanks",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "alaska-fairbanks",
+        "source_opponent_label": "at Alaska-Fairbanks^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Austin College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "austin-college",
+        "source_opponent_label": "at Austin College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Chaffee",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-chaffee",
+        "source_opponent_label": "at Camp Chaffee"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Crowder",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-crowder",
+        "source_opponent_label": "at Camp Crowder"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Crowder",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-crowder",
+        "source_opponent_label": "at Camp Crowder (Mo.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Camp Gruber",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "camp-gruber",
+        "source_opponent_label": "at Camp Gruber"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Centenary (LA)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "centenary-louisiana",
+        "source_opponent_label": "at Centenary"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Central Missouri",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "central-missouri",
+        "source_opponent_label": "at Central Missouri St."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Central Oklahoma",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "central-oklahoma",
+        "source_opponent_label": "at Central State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Central Oklahoma",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "central-oklahoma",
+        "source_opponent_label": "at Central State *"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Central Oklahoma",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "central-oklahoma",
+        "source_opponent_label": "at Central State*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Claremore Prep",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "claremore-prep",
+        "source_opponent_label": "at Claremore Prep"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Coffeyville JC",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "coffeyville-jc",
+        "source_opponent_label": "at Coffeyville JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Cullen-Boren (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "cullen-boren",
+        "source_opponent_label": "at Cullen-Boren"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Drury",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "drury",
+        "source_opponent_label": "at Drury"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Drury",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "drury",
+        "source_opponent_label": "at Drury College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "East Central",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "east-central",
+        "source_opponent_label": "at East Central"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "East Central",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "east-central",
+        "source_opponent_label": "at East Central*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Emporia State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "emporia-state",
+        "source_opponent_label": "at Emporia College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Grinnell",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "grinnell",
+        "source_opponent_label": "at Grinnell"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Grinnell",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "grinnell",
+        "source_opponent_label": "at Grinnell*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Independence JC (Kansas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "independence-jc",
+        "source_opponent_label": "at Independence JC"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Kansas City AC",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "kansas-city-ac",
+        "source_opponent_label": "at KC Athletic Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Kingfisher College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "kingfisher-college",
+        "source_opponent_label": "at Kingfisher College*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Lawrence Tech",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "lawrence-tech",
+        "source_opponent_label": "at Lawrence Tech"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Loyola New Orleans",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "loyola-new-orleans",
+        "source_opponent_label": "at Loyola (La.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Missouri S&T",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "missouri-s-t",
+        "source_opponent_label": "at Missouri-Rolla"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Morningside",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "morningside",
+        "source_opponent_label": "at Morningside Coll."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northeastern State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northeastern-state",
+        "source_opponent_label": "at NE Oklahoma St.*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northeastern State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northeastern-state",
+        "source_opponent_label": "at NE Oklahoma State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Northwestern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "northwestern-oklahoma-state",
+        "source_opponent_label": "at NW Oklahoma St.*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "New York University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "new-york-university",
+        "source_opponent_label": "at New York Univ."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma Baptist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-baptist",
+        "source_opponent_label": "at Oklahoma Baptist"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma Baptist",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-baptist",
+        "source_opponent_label": "at Oklahoma Baptist*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "at Oklahoma City"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "at Oklahoma City*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Oklahoma City",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "oklahoma-city",
+        "source_opponent_label": "at Oklahoma City^"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Okmulgee Armed Service",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "okmulgee-armed-service",
+        "source_opponent_label": "at Okmulgee Armed Ser."
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Phillips University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "phillips-university",
+        "source_opponent_label": "at Phillips"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Phillips 66 Oilers",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "phillips-66-oilers",
+        "source_opponent_label": "at Phillips 66’ers"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Phillips University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "phillips-university",
+        "source_opponent_label": "at Phillips*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Pittsburg State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "pittsburg-state",
+        "source_opponent_label": "at Pittsburg State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southeastern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southeastern-oklahoma-state",
+        "source_opponent_label": "at SE Oklahoma St.*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern Oklahoma State",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-oklahoma-state",
+        "source_opponent_label": "at SW Oklahoma St.*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sapulpa Prep",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sapulpa-prep",
+        "source_opponent_label": "at Sapulpa Prep"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Southwestern (Kansas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "southwestern-kansas",
+        "source_opponent_label": "at Southwest Kansas"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Sparks College",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "sparks-college",
+        "source_opponent_label": "at Sparks College"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Benedict’s (Kansas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-benedicts-kansas",
+        "source_opponent_label": "at St. Benedict’s"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. John’s (Kansas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-johns-kansas",
+        "source_opponent_label": "at St. John’s (Kan.)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "St. Mary's (Texas)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "st-marys-texas",
+        "source_opponent_label": "at St. Mary’s (Texas)"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Washburn",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "washburn",
+        "source_opponent_label": "at Washburn *"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Washburn",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "washburn",
+        "source_opponent_label": "at Washburn*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Washington University",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "washington-university",
+        "source_opponent_label": "at Washington (Mo.)*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "at West Texas State"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "at West Texas State*"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "West Texas A&M",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "west-texas-a-m",
+        "source_opponent_label": "at West Texas State**"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "Weston Athletic Club (Iowa)",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "weston-athletic-club",
+        "source_opponent_label": "at Weston Ath. Club"
+      },
+      {
+        "candidate_program_keys": [],
+        "canonical_opponent_name": "BYU-Hawaii",
+        "classification": "NO_CURRENT_VERIFIED_ALIAS",
+        "from_program_key": "byu-hawaii",
+        "source_opponent_label": "vs. BYU-Hawaii^"
+      }
+    ],
+    "schema_version": 1
+  },
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "research_zip_sha256": "7e2206e34f81491788ee529b11638ab20feb76945ddf637a41a5bc538dbad8ca",
+  "schema_version": 2,
+  "school_key": "tulsa",
+  "status": "PASS",
+  "venue": {
+    "blocker_count": 0,
+    "blockers": [],
+    "classification_counts": {
+      "NEW_GLOBAL_IDENTITY": 28,
+      "SAFE_REPRESENTATION_REUSE": 111
+    },
+    "rows": [
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Kendall Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-kendall-gym",
+        "venue_key": "tulsa-kendall-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Harwell Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-harwell-gym",
+        "venue_key": "tulsa-harwell-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Central High School Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-central-high-historic-gym",
+        "venue_key": "tulsa-central-high-historic-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Central High School Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-central-high-historic-gym",
+        "venue_key": "tulsa-central-high-historic-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Central High School Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-central-high-historic-gym",
+        "venue_key": "tulsa-central-high-historic-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Tulsa Coliseum",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-coliseum",
+        "venue_key": "tulsa-coliseum"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Tulsa Coliseum",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-coliseum",
+        "venue_key": "tulsa-coliseum"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Tulsa Coliseum",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-coliseum",
+        "venue_key": "tulsa-coliseum"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Tulsa Coliseum",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-coliseum",
+        "venue_key": "tulsa-coliseum"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Tulsa Coliseum",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-coliseum",
+        "venue_key": "tulsa-coliseum"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Cascia Hall Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-cascia-hall-gym",
+        "venue_key": "tulsa-cascia-hall-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Cascia Hall Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-cascia-hall-gym",
+        "venue_key": "tulsa-cascia-hall-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Cascia Hall Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-cascia-hall-gym",
+        "venue_key": "tulsa-cascia-hall-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Cascia Hall Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-cascia-hall-gym",
+        "venue_key": "tulsa-cascia-hall-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Newblock Fieldhouse",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-newblock-fieldhouse",
+        "venue_key": "tulsa-newblock-fieldhouse"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Webster High School Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-webster-high-gym",
+        "venue_key": "tulsa-webster-high-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Webster High School Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-webster-high-gym",
+        "venue_key": "tulsa-webster-high-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Webster High School Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-webster-high-gym",
+        "venue_key": "tulsa-webster-high-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Webster High School Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-webster-high-gym",
+        "venue_key": "tulsa-webster-high-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Webster High School Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-webster-high-gym",
+        "venue_key": "tulsa-webster-high-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Will Rogers High School Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-rogers-high-gym",
+        "venue_key": "tulsa-rogers-high-gym"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Tulsa Fairgrounds Pavilion",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-fairgrounds-pavilion",
+        "venue_key": "tulsa-fairgrounds-pavilion"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Tulsa Fairgrounds Pavilion",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-fairgrounds-pavilion",
+        "venue_key": "tulsa-fairgrounds-pavilion"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Tulsa Fairgrounds Pavilion",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-fairgrounds-pavilion",
+        "venue_key": "tulsa-fairgrounds-pavilion"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Tulsa Fairgrounds Pavilion",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-fairgrounds-pavilion",
+        "venue_key": "tulsa-fairgrounds-pavilion"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Tulsa Fairgrounds Pavilion",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-fairgrounds-pavilion",
+        "venue_key": "tulsa-fairgrounds-pavilion"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Tulsa Fairgrounds Armory",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "OK",
+        "target_venue_id": "",
+        "target_venue_key": "tulsa-fairgrounds-armory",
+        "venue_key": "tulsa-fairgrounds-armory"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000454"
+        ],
+        "canonical_name": "Tulsa Convention Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Convention Center"
+        ],
+        "research_venue_id": "VEN-000454",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000454",
+        "target_venue_key": "tulsa-convention-center",
+        "venue_key": "tulsa-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000454"
+        ],
+        "canonical_name": "Tulsa Convention Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Convention Center"
+        ],
+        "research_venue_id": "VEN-000454",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000454",
+        "target_venue_key": "tulsa-convention-center",
+        "venue_key": "tulsa-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000454"
+        ],
+        "canonical_name": "Tulsa Convention Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Convention Center"
+        ],
+        "research_venue_id": "VEN-000454",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000454",
+        "target_venue_key": "tulsa-convention-center",
+        "venue_key": "tulsa-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000454"
+        ],
+        "canonical_name": "Tulsa Convention Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Convention Center"
+        ],
+        "research_venue_id": "VEN-000454",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000454",
+        "target_venue_key": "tulsa-convention-center",
+        "venue_key": "tulsa-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000454"
+        ],
+        "canonical_name": "Tulsa Convention Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Convention Center"
+        ],
+        "research_venue_id": "VEN-000454",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000454",
+        "target_venue_key": "tulsa-convention-center",
+        "venue_key": "tulsa-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000454"
+        ],
+        "canonical_name": "Tulsa Convention Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Convention Center"
+        ],
+        "research_venue_id": "VEN-000454",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000454",
+        "target_venue_key": "tulsa-convention-center",
+        "venue_key": "tulsa-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000454"
+        ],
+        "canonical_name": "Tulsa Convention Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Convention Center"
+        ],
+        "research_venue_id": "VEN-000454",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000454",
+        "target_venue_key": "tulsa-convention-center",
+        "venue_key": "tulsa-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000454"
+        ],
+        "canonical_name": "Tulsa Convention Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Convention Center"
+        ],
+        "research_venue_id": "VEN-000454",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000454",
+        "target_venue_key": "tulsa-convention-center",
+        "venue_key": "tulsa-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000121"
+        ],
+        "canonical_name": "Mabee Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000121",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000121",
+        "target_venue_key": "mabee-center",
+        "venue_key": "mabee-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000121"
+        ],
+        "canonical_name": "Mabee Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000121",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000121",
+        "target_venue_key": "mabee-center",
+        "venue_key": "mabee-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000121"
+        ],
+        "canonical_name": "Mabee Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000121",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000121",
+        "target_venue_key": "mabee-center",
+        "venue_key": "mabee-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000121"
+        ],
+        "canonical_name": "Mabee Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000121",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000121",
+        "target_venue_key": "mabee-center",
+        "venue_key": "mabee-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000121"
+        ],
+        "canonical_name": "Mabee Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000121",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000121",
+        "target_venue_key": "mabee-center",
+        "venue_key": "mabee-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000121"
+        ],
+        "canonical_name": "Mabee Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000121",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000121",
+        "target_venue_key": "mabee-center",
+        "venue_key": "mabee-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000583"
+        ],
+        "canonical_name": "Donald W. Reynolds Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000583",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000583",
+        "target_venue_key": "reynolds-center",
+        "venue_key": "reynolds-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000024"
+        ],
+        "canonical_name": "BOK Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000024",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000024",
+        "target_venue_key": "bok-center",
+        "venue_key": "bok-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000242"
+        ],
+        "canonical_name": "Acrisure Arena",
+        "chronology_conflicts": [],
+        "city": "Palm Desert",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000242",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000242",
+        "target_venue_key": "acrisure-arena",
+        "venue_key": "acrisure-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000525"
+        ],
+        "canonical_name": "Alumni Hall",
+        "chronology_conflicts": [],
+        "city": "Annapolis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000525",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MD",
+        "target_venue_id": "VEN-000525",
+        "target_venue_key": "alumni-hall-navy",
+        "venue_key": "alumni-hall-navy"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000009"
+        ],
+        "canonical_name": "Amerant Bank Arena",
+        "chronology_conflicts": [],
+        "city": "Sunrise",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000009",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000009",
+        "target_venue_key": "amerant-bank-arena",
+        "venue_key": "amerant-bank-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000386"
+        ],
+        "canonical_name": "Anaheim Convention Center",
+        "chronology_conflicts": [],
+        "city": "Anaheim",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000386",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000386",
+        "target_venue_key": "anaheim-convention-center",
+        "venue_key": "anaheim-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000433"
+        ],
+        "canonical_name": "Atlantic City Convention Hall",
+        "chronology_conflicts": [],
+        "city": "Atlantic City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000433",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NJ",
+        "target_venue_id": "VEN-000433",
+        "target_venue_key": "boardwalk-hall",
+        "venue_key": "boardwalk-hall"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000026"
+        ],
+        "canonical_name": "Bradley Center",
+        "chronology_conflicts": [],
+        "city": "Milwaukee",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000026",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "WI",
+        "target_venue_id": "VEN-000026",
+        "target_venue_key": "bradley-center",
+        "venue_key": "bradley-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000389"
+        ],
+        "canonical_name": "Cannon Activities Center",
+        "chronology_conflicts": [],
+        "city": "Laie",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000389",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "HI",
+        "target_venue_id": "VEN-000389",
+        "target_venue_key": "cannon-activities-center",
+        "venue_key": "cannon-activities-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000466"
+        ],
+        "canonical_name": "Carlson Center",
+        "chronology_conflicts": [],
+        "city": "Fairbanks",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000466",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AK",
+        "target_venue_id": "VEN-000466",
+        "target_venue_key": "carlson-center",
+        "venue_key": "carlson-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000047"
+        ],
+        "canonical_name": "Cole Field House",
+        "chronology_conflicts": [],
+        "city": "College Park",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000047",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MD",
+        "target_venue_id": "VEN-000047",
+        "target_venue_key": "cole-field-house",
+        "venue_key": "cole-field-house"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000557"
+        ],
+        "canonical_name": "Comerica Center",
+        "chronology_conflicts": [],
+        "city": "Frisco",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000557",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000557",
+        "target_venue_key": "comerica-center",
+        "venue_key": "comerica-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000053"
+        ],
+        "canonical_name": "Dean Smith Center",
+        "chronology_conflicts": [],
+        "city": "Chapel Hill",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000053",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000053",
+        "target_venue_key": "dean-smith-center",
+        "venue_key": "dean-smith-center"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Eugenio Guerra Sports Complex",
+        "chronology_conflicts": [],
+        "city": "Bayamon",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "CANONICAL_GEOGRAPHY_NORMALIZATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000371",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "PR",
+        "target_venue_id": "VEN-000371",
+        "target_venue_key": "eugenio-guerra-sports-complex",
+        "venue_key": "eugenio-guerra-sports-complex"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000354"
+        ],
+        "canonical_name": "HTC Center",
+        "chronology_conflicts": [],
+        "city": "Conway",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000354",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "SC",
+        "target_venue_id": "VEN-000354",
+        "target_venue_key": "htc-center",
+        "venue_key": "htc-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001017"
+        ],
+        "canonical_name": "International Center",
+        "chronology_conflicts": [],
+        "city": "Honolulu",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-001017",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "HI",
+        "target_venue_id": "VEN-001017",
+        "target_venue_key": "international-center-honolulu",
+        "venue_key": "international-center-honolulu"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000094"
+        ],
+        "canonical_name": "Jenny Craig Pavilion",
+        "chronology_conflicts": [],
+        "city": "San Diego",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000094",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000094",
+        "target_venue_key": "jenny-craig-pavilion",
+        "venue_key": "jenny-craig-pavilion"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000123",
+          "VEN-000124"
+        ],
+        "canonical_name": "Madison Square Garden",
+        "chronology_conflicts": [],
+        "city": "New York",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP",
+          "DATE_BOUNDED_REGISTERED_NAME_DISAMBIGUATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000124",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NY",
+        "target_venue_id": "VEN-000124",
+        "target_venue_key": "madison-square-garden-1968",
+        "venue_key": "madison-square-garden-1968"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "MGM Grand Garden Arena",
+        "chronology_conflicts": [],
+        "city": "Paradise",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "CANONICAL_GEOGRAPHY_NORMALIZATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000133",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000133",
+        "target_venue_key": "mgm-grand-garden-arena",
+        "venue_key": "mgm-grand-garden-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000139"
+        ],
+        "canonical_name": "Mohegan Sun Arena",
+        "chronology_conflicts": [],
+        "city": "Uncasville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000139",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CT",
+        "target_venue_id": "VEN-000139",
+        "target_venue_key": "mohegan-sun-arena",
+        "venue_key": "mohegan-sun-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000146"
+        ],
+        "canonical_name": "Myriad Convention Center",
+        "chronology_conflicts": [],
+        "city": "Oklahoma City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000146",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000146",
+        "target_venue_key": "myriad-convention-center",
+        "venue_key": "myriad-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000149"
+        ],
+        "canonical_name": "Neal S. Blaisdell Center",
+        "chronology_conflicts": [],
+        "city": "Honolulu",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000149",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "HI",
+        "target_venue_id": "VEN-000149",
+        "target_venue_key": "neal-s-blaisdell-center",
+        "venue_key": "neal-s-blaisdell-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000482"
+        ],
+        "canonical_name": "Ocean Center",
+        "chronology_conflicts": [],
+        "city": "Daytona Beach",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000482",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000482",
+        "target_venue_key": "ocean-center",
+        "venue_key": "ocean-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000356"
+        ],
+        "canonical_name": "Orleans Arena",
+        "chronology_conflicts": [],
+        "city": "Las Vegas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000356",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000356",
+        "target_venue_key": "orleans-arena",
+        "venue_key": "orleans-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000162"
+        ],
+        "canonical_name": "Paycom Center",
+        "chronology_conflicts": [],
+        "city": "Oklahoma City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000162",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000162",
+        "target_venue_key": "paycom-center",
+        "venue_key": "paycom-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000445"
+        ],
+        "canonical_name": "South Padre Island Convention Center",
+        "chronology_conflicts": [],
+        "city": "South Padre Island",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000445",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000445",
+        "target_venue_key": "south-padre-island-convention-center",
+        "venue_key": "south-padre-island-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000191"
+        ],
+        "canonical_name": "UVI Sports & Fitness Center",
+        "chronology_conflicts": [],
+        "city": "St. Thomas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000191",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "VI",
+        "target_venue_id": "VEN-000191",
+        "target_venue_key": "sports-and-fitness-center",
+        "venue_key": "sports-and-fitness-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000194"
+        ],
+        "canonical_name": "Stan Sheriff Center",
+        "chronology_conflicts": [],
+        "city": "Honolulu",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000194",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "HI",
+        "target_venue_id": "VEN-000194",
+        "target_venue_key": "stan-sheriff-center",
+        "venue_key": "stan-sheriff-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000361"
+        ],
+        "canonical_name": "George M. Sullivan Arena",
+        "chronology_conflicts": [],
+        "city": "Anchorage",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "George M. Sullivan Arena"
+        ],
+        "research_venue_id": "VEN-000361",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AK",
+        "target_venue_id": "VEN-000361",
+        "target_venue_key": "sullivan-arena",
+        "venue_key": "sullivan-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000202"
+        ],
+        "canonical_name": "T-Mobile Center",
+        "chronology_conflicts": [],
+        "city": "Kansas City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000202",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000202",
+        "target_venue_key": "t-mobile-center",
+        "venue_key": "t-mobile-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000280"
+        ],
+        "canonical_name": "TD Arena",
+        "chronology_conflicts": [],
+        "city": "Charleston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000280",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "SC",
+        "target_venue_id": "VEN-000280",
+        "target_venue_key": "td-arena",
+        "venue_key": "td-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000210"
+        ],
+        "canonical_name": "Compaq Center",
+        "chronology_conflicts": [],
+        "city": "Houston",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000210",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000210",
+        "target_venue_key": "the-summit",
+        "venue_key": "the-summit"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001078"
+        ],
+        "canonical_name": "The Reef at FSCJ",
+        "chronology_conflicts": [],
+        "city": "Jacksonville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "The Reef at FSCJ"
+        ],
+        "research_venue_id": "VEN-001078",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-001078",
+        "target_venue_key": "fscj-south-campus-gymnasium",
+        "venue_key": "fscj-south-campus-gymnasium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-001027"
+        ],
+        "canonical_name": "WU Fieldhouse",
+        "chronology_conflicts": [],
+        "city": "St. Louis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-001027",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-001027",
+        "target_venue_key": "wu-fieldhouse-st-louis",
+        "venue_key": "wu-fieldhouse-st-louis"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000236"
+        ],
+        "canonical_name": "Comcast Center",
+        "chronology_conflicts": [],
+        "city": "College Park",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000236",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MD",
+        "target_venue_id": "VEN-000236",
+        "target_venue_key": "xfinity-center",
+        "venue_key": "xfinity-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000001"
+        ],
+        "canonical_name": "Ahearn Field House",
+        "chronology_conflicts": [],
+        "city": "Manhattan",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000001",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "KS",
+        "target_venue_id": "VEN-000001",
+        "target_venue_key": "ahearn-field-house",
+        "venue_key": "ahearn-field-house"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Amarillo Civic Center",
+        "chronology_conflicts": [],
+        "city": "Amarillo",
+        "classification": "NEW_GLOBAL_IDENTITY",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "NEW_GLOBAL_IDENTITY",
+        "state": "TX",
+        "target_venue_id": "",
+        "target_venue_key": "amarillo-civic-center",
+        "venue_key": "amarillo-civic-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000012"
+        ],
+        "canonical_name": "Amway Center",
+        "chronology_conflicts": [],
+        "city": "Orlando",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000012",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "FL",
+        "target_venue_id": "VEN-000012",
+        "target_venue_key": "amway-center",
+        "venue_key": "amway-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000022"
+        ],
+        "canonical_name": "Beard-Eaves-Memorial Coliseum",
+        "chronology_conflicts": [],
+        "city": "Auburn",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000022",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AL",
+        "target_venue_id": "VEN-000022",
+        "target_venue_key": "beard-eaves-memorial-coliseum",
+        "venue_key": "beard-eaves-memorial-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000028"
+        ],
+        "canonical_name": "Brendan Byrne Arena",
+        "chronology_conflicts": [],
+        "city": "East Rutherford",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000028",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NJ",
+        "target_venue_id": "VEN-000028",
+        "target_venue_key": "brendan-byrne-arena",
+        "venue_key": "brendan-byrne-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000031"
+        ],
+        "canonical_name": "Bridgestone Arena",
+        "chronology_conflicts": [],
+        "city": "Nashville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000031",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000031",
+        "target_venue_key": "bridgestone-arena",
+        "venue_key": "bridgestone-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000463"
+        ],
+        "canonical_name": "Carver Arena",
+        "chronology_conflicts": [],
+        "city": "Peoria",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000463",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "IL",
+        "target_venue_id": "VEN-000463",
+        "target_venue_key": "carver-arena",
+        "venue_key": "carver-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000039"
+        ],
+        "canonical_name": "Charles Koch Arena",
+        "chronology_conflicts": [],
+        "city": "Wichita",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000039",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "KS",
+        "target_venue_id": "VEN-000039",
+        "target_venue_key": "charles-koch-arena",
+        "venue_key": "charles-koch-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000040",
+          "VEN-000041"
+        ],
+        "canonical_name": "Charlotte Coliseum",
+        "chronology_conflicts": [],
+        "city": "Charlotte",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP",
+          "DATE_BOUNDED_REGISTERED_NAME_DISAMBIGUATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000041",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NC",
+        "target_venue_id": "VEN-000041",
+        "target_venue_key": "charlotte-coliseum-1988",
+        "venue_key": "charlotte-coliseum-1988"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000050"
+        ],
+        "canonical_name": "Convention Hall",
+        "chronology_conflicts": [],
+        "city": "Kansas City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000050",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000050",
+        "target_venue_key": "convention-hall-kc",
+        "venue_key": "convention-hall-kc"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000057"
+        ],
+        "canonical_name": "Dickies Arena",
+        "chronology_conflicts": [],
+        "city": "Fort Worth",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000057",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000057",
+        "target_venue_key": "dickies-arena",
+        "venue_key": "dickies-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000325"
+        ],
+        "canonical_name": "Don Haskins Center",
+        "chronology_conflicts": [],
+        "city": "El Paso",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000325",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000325",
+        "target_venue_key": "don-haskins-center",
+        "venue_key": "don-haskins-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000060"
+        ],
+        "canonical_name": "Enterprise Center",
+        "chronology_conflicts": [],
+        "city": "St. Louis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000060",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000060",
+        "target_venue_key": "enterprise-center",
+        "venue_key": "enterprise-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000062"
+        ],
+        "canonical_name": "FedExForum",
+        "chronology_conflicts": [],
+        "city": "Memphis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000062",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TN",
+        "target_venue_id": "VEN-000062",
+        "target_venue_key": "fedexforum",
+        "venue_key": "fedexforum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000068"
+        ],
+        "canonical_name": "Frank Erwin Center",
+        "chronology_conflicts": [],
+        "city": "Austin",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000068",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000068",
+        "target_venue_key": "frank-erwin-center",
+        "venue_key": "frank-erwin-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000070"
+        ],
+        "canonical_name": "Gainbridge Fieldhouse",
+        "chronology_conflicts": [],
+        "city": "Indianapolis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000070",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "IN",
+        "target_venue_id": "VEN-000070",
+        "target_venue_key": "gainbridge-fieldhouse",
+        "venue_key": "gainbridge-fieldhouse"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000072"
+        ],
+        "canonical_name": "Gallagher-Iba Arena",
+        "chronology_conflicts": [],
+        "city": "Stillwater",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000072",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000072",
+        "target_venue_key": "gallagher-iba-arena",
+        "venue_key": "gallagher-iba-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000080"
+        ],
+        "canonical_name": "Hinkle Fieldhouse",
+        "chronology_conflicts": [],
+        "city": "Indianapolis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000080",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "IN",
+        "target_venue_id": "VEN-000080",
+        "target_venue_key": "hinkle-fieldhouse",
+        "venue_key": "hinkle-fieldhouse"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000820"
+        ],
+        "canonical_name": "Horton Field House",
+        "chronology_conflicts": [],
+        "city": "Normal",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000820",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "IL",
+        "target_venue_id": "VEN-000820",
+        "target_venue_key": "horton-field-house",
+        "venue_key": "horton-field-house"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000087"
+        ],
+        "canonical_name": "Humphrey Coliseum",
+        "chronology_conflicts": [],
+        "city": "Starkville",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000087",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MS",
+        "target_venue_id": "VEN-000087",
+        "target_venue_key": "humphrey-coliseum",
+        "venue_key": "humphrey-coliseum"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000096"
+        ],
+        "canonical_name": "Carrier Dome",
+        "chronology_conflicts": [],
+        "city": "Syracuse",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000096",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NY",
+        "target_venue_id": "VEN-000096",
+        "target_venue_key": "jma-wireless-dome",
+        "venue_key": "jma-wireless-dome"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000099"
+        ],
+        "canonical_name": "Kemper Arena",
+        "chronology_conflicts": [],
+        "city": "Kansas City",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000099",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000099",
+        "target_venue_key": "kemper-arena",
+        "venue_key": "kemper-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000500"
+        ],
+        "canonical_name": "Kiel Auditorium",
+        "chronology_conflicts": [],
+        "city": "St. Louis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000500",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000500",
+        "target_venue_key": "kiel-auditorium",
+        "venue_key": "kiel-auditorium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000579"
+        ],
+        "canonical_name": "Lawlor Events Center",
+        "chronology_conflicts": [],
+        "city": "Reno",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000579",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000579",
+        "target_venue_key": "lawlor-events-center",
+        "venue_key": "lawlor-events-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000109"
+        ],
+        "canonical_name": "Legacy Arena",
+        "chronology_conflicts": [],
+        "city": "Birmingham",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000109",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AL",
+        "target_venue_id": "VEN-000109",
+        "target_venue_key": "legacy-arena",
+        "venue_key": "legacy-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000116"
+        ],
+        "canonical_name": "Lloyd Noble Center",
+        "chronology_conflicts": [],
+        "city": "Norman",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000116",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000116",
+        "target_venue_key": "lloyd-noble-center",
+        "venue_key": "lloyd-noble-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000121"
+        ],
+        "canonical_name": "Mabee Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000121",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000121",
+        "target_venue_key": "mabee-center",
+        "venue_key": "mabee-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000121"
+        ],
+        "canonical_name": "Mabee Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000121",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000121",
+        "target_venue_key": "mabee-center",
+        "venue_key": "mabee-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000121"
+        ],
+        "canonical_name": "Mabee Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000121",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000121",
+        "target_venue_key": "mabee-center",
+        "venue_key": "mabee-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000121"
+        ],
+        "canonical_name": "Mabee Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000121",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000121",
+        "target_venue_key": "mabee-center",
+        "venue_key": "mabee-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000123",
+          "VEN-000124"
+        ],
+        "canonical_name": "Madison Square Garden",
+        "chronology_conflicts": [],
+        "city": "New York",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "INTENTIONAL_RESEARCHED_SPLIT_NAME_OVERLAP"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000123",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NY",
+        "target_venue_id": "VEN-000123",
+        "target_venue_key": "madison-square-garden-1925",
+        "venue_key": "madison-square-garden-1925"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000127"
+        ],
+        "canonical_name": "McKale Center",
+        "chronology_conflicts": [],
+        "city": "Tucson",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000127",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "AZ",
+        "target_venue_id": "VEN-000127",
+        "target_venue_key": "mckale-center",
+        "venue_key": "mckale-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000442"
+        ],
+        "canonical_name": "Memorial Athletic and Convocation Center",
+        "chronology_conflicts": [],
+        "city": "Kent",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000442",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OH",
+        "target_venue_id": "VEN-000442",
+        "target_venue_key": "memorial-athletic-convocation-center",
+        "venue_key": "memorial-athletic-convocation-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000145"
+        ],
+        "canonical_name": "MVP Arena",
+        "chronology_conflicts": [],
+        "city": "Albany",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000145",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NY",
+        "target_venue_id": "VEN-000145",
+        "target_venue_key": "mvp-arena",
+        "venue_key": "mvp-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000152"
+        ],
+        "canonical_name": "Numerica Veterans Arena",
+        "chronology_conflicts": [],
+        "city": "Spokane",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000152",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "WA",
+        "target_venue_id": "VEN-000152",
+        "target_venue_key": "numerica-veterans-arena",
+        "venue_key": "numerica-veterans-arena"
+      },
+      {
+        "candidate_venue_ids": [],
+        "canonical_name": "Nutter Center",
+        "chronology_conflicts": [],
+        "city": "Dayton",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "CANONICAL_GEOGRAPHY_NORMALIZATION"
+        ],
+        "missing_registered_names": [],
+        "research_venue_id": "",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OH",
+        "target_venue_id": "VEN-000464",
+        "target_venue_key": "nutter-center",
+        "venue_key": "nutter-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000615"
+        ],
+        "canonical_name": "Omaha Civic Auditorium",
+        "chronology_conflicts": [],
+        "city": "Omaha",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000615",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NE",
+        "target_venue_id": "VEN-000615",
+        "target_venue_key": "omaha-civic-auditorium",
+        "venue_key": "omaha-civic-auditorium"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000322"
+        ],
+        "canonical_name": "Pan American Center",
+        "chronology_conflicts": [],
+        "city": "Las Cruces",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000322",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NM",
+        "target_venue_id": "VEN-000322",
+        "target_venue_key": "pan-american-center",
+        "venue_key": "pan-american-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000369"
+        ],
+        "canonical_name": "Redbird Arena",
+        "chronology_conflicts": [],
+        "city": "Normal",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000369",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "IL",
+        "target_venue_id": "VEN-000369",
+        "target_venue_key": "redbird-arena",
+        "venue_key": "redbird-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000173"
+        ],
+        "canonical_name": "Reunion Arena",
+        "chronology_conflicts": [],
+        "city": "Dallas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000173",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "TX",
+        "target_venue_id": "VEN-000173",
+        "target_venue_key": "reunion-arena",
+        "venue_key": "reunion-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000597"
+        ],
+        "canonical_name": "Robertson Memorial Fieldhouse",
+        "chronology_conflicts": [],
+        "city": "Peoria",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000597",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "IL",
+        "target_venue_id": "VEN-000597",
+        "target_venue_key": "robertson-memorial-fieldhouse",
+        "venue_key": "robertson-memorial-fieldhouse"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000798"
+        ],
+        "canonical_name": "Save Mart Center",
+        "chronology_conflicts": [],
+        "city": "Fresno",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000798",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000798",
+        "target_venue_key": "save-mart-center",
+        "venue_key": "save-mart-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000374"
+        ],
+        "canonical_name": "Selland Arena",
+        "chronology_conflicts": [],
+        "city": "Fresno",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000374",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000374",
+        "target_venue_key": "selland-arena",
+        "venue_key": "selland-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000193"
+        ],
+        "canonical_name": "St. Louis Arena",
+        "chronology_conflicts": [],
+        "city": "St. Louis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000193",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000193",
+        "target_venue_key": "st-louis-arena",
+        "venue_key": "st-louis-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000204"
+        ],
+        "canonical_name": "The Dome at America's Center",
+        "chronology_conflicts": [],
+        "city": "St. Louis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000204",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MO",
+        "target_venue_id": "VEN-000204",
+        "target_venue_key": "the-dome-at-america-s-center",
+        "venue_key": "the-dome-at-america-s-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000208"
+        ],
+        "canonical_name": "The Pit",
+        "chronology_conflicts": [],
+        "city": "Albuquerque",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000208",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NM",
+        "target_venue_id": "VEN-000208",
+        "target_venue_key": "the-pit",
+        "venue_key": "the-pit"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000377"
+        ],
+        "canonical_name": "Thomas & Mack Center",
+        "chronology_conflicts": [],
+        "city": "Las Vegas",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000377",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "NV",
+        "target_venue_id": "VEN-000377",
+        "target_venue_key": "thomas-and-mack-center",
+        "venue_key": "thomas-and-mack-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000221"
+        ],
+        "canonical_name": "University of Dayton Arena",
+        "chronology_conflicts": [],
+        "city": "Dayton",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000221",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OH",
+        "target_venue_id": "VEN-000221",
+        "target_venue_key": "university-of-dayton-arena",
+        "venue_key": "university-of-dayton-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000224"
+        ],
+        "canonical_name": "UW-Milwaukee Panther Arena",
+        "chronology_conflicts": [],
+        "city": "Milwaukee",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000224",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "WI",
+        "target_venue_id": "VEN-000224",
+        "target_venue_key": "uw-milwaukee-panther-arena",
+        "venue_key": "uw-milwaukee-panther-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000226"
+        ],
+        "canonical_name": "Viejas Arena",
+        "chronology_conflicts": [],
+        "city": "San Diego",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000226",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CA",
+        "target_venue_id": "VEN-000226",
+        "target_venue_key": "viejas-arena",
+        "venue_key": "viejas-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000230"
+        ],
+        "canonical_name": "Williams Arena",
+        "chronology_conflicts": [],
+        "city": "Minneapolis",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000230",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "MN",
+        "target_venue_id": "VEN-000230",
+        "target_venue_key": "williams-arena",
+        "venue_key": "williams-arena"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000257"
+        ],
+        "canonical_name": "XL Center",
+        "chronology_conflicts": [],
+        "city": "Hartford",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000257",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "CT",
+        "target_venue_id": "VEN-000257",
+        "target_venue_key": "xl-center",
+        "venue_key": "xl-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000024"
+        ],
+        "canonical_name": "BOK Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000024",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000024",
+        "target_venue_key": "bok-center",
+        "venue_key": "bok-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000024"
+        ],
+        "canonical_name": "BOK Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000024",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000024",
+        "target_venue_key": "bok-center",
+        "venue_key": "bok-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000024"
+        ],
+        "canonical_name": "BOK Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000024",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000024",
+        "target_venue_key": "bok-center",
+        "venue_key": "bok-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000024"
+        ],
+        "canonical_name": "BOK Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000024",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000024",
+        "target_venue_key": "bok-center",
+        "venue_key": "bok-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000024"
+        ],
+        "canonical_name": "BOK Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000024",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000024",
+        "target_venue_key": "bok-center",
+        "venue_key": "bok-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000024"
+        ],
+        "canonical_name": "BOK Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000024",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000024",
+        "target_venue_key": "bok-center",
+        "venue_key": "bok-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000024"
+        ],
+        "canonical_name": "BOK Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000024",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000024",
+        "target_venue_key": "bok-center",
+        "venue_key": "bok-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000121"
+        ],
+        "canonical_name": "Mabee Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000121",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000121",
+        "target_venue_key": "mabee-center",
+        "venue_key": "mabee-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000454"
+        ],
+        "canonical_name": "Tulsa Convention Center",
+        "chronology_conflicts": [],
+        "city": "Tulsa",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [
+          "GLOBAL_NAME_REGISTRATION_DURING_PHASE0"
+        ],
+        "missing_registered_names": [
+          "Convention Center"
+        ],
+        "research_venue_id": "VEN-000454",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000454",
+        "target_venue_key": "tulsa-convention-center",
+        "venue_key": "tulsa-convention-center"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000452"
+        ],
+        "canonical_name": "Oklahoma A&M Original Armory",
+        "chronology_conflicts": [],
+        "city": "Stillwater",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000452",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000452",
+        "target_venue_key": "oklahoma-a-m-original-armory",
+        "venue_key": "oklahoma-a-m-original-armory"
+      },
+      {
+        "candidate_venue_ids": [
+          "VEN-000341"
+        ],
+        "canonical_name": "OU Gymnasium",
+        "chronology_conflicts": [],
+        "city": "Norman",
+        "classification": "SAFE_REPRESENTATION_REUSE",
+        "issues": [],
+        "missing_registered_names": [],
+        "research_venue_id": "VEN-000341",
+        "resolution": "REUSE_EXACT_KEY",
+        "state": "OK",
+        "target_venue_id": "VEN-000341",
+        "target_venue_key": "ou-gymnasium",
+        "venue_key": "ou-gymnasium"
+      }
+    ],
+    "schema_version": 1,
+    "venue_count": 139
+  },
+  "venue_reconciliation": null
+}
