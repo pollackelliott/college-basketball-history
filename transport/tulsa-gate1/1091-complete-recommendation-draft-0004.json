@@ -1,0 +1,1083 @@
+{
+  "schema_version": 1,
+  "kind": "TULSA_GATE1_RECOMMENDATION_WORK_IN_PROGRESS",
+  "authority": "Noncontrolling draft only. No owner approval or mutation authority. Exact Stage 2 census and permanent proposal rehearsal remain controlling.",
+  "school_key": "tulsa",
+  "control_sequence": 1091,
+  "control_commit": "0643515e8603d2d00b7a1925239f839b5b0807d8",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "target_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176",
+  "decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+  "census_manifest_sha256": "d31d32ca86583affa93566eebb6504c30668a4474346940d008ca83c6a6bc6da",
+  "identity_recommendations": [
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1908-003",
+      "source_game_id": "TULSA-S1-1908-003",
+      "action": "MATCH_CANONICAL:CBBG-0080485",
+      "confidence": "LOW",
+      "basis": "Both institutions list two 1908-09 games. TULSA-S1-1908-004 is already matched to the March 5 32-22 OSU win; remaining Tulsa win and OSU win/loss chronology align in outcome, but score and locality conflict: Tulsa 31-24 at Stillwater versus OSU 25-19 Tulsa win at Tulsa on Feb 20. Official OSU series confirms Feb 20 and Mar 5 (https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18?path=mbball); Tulsa's older institutional guide also preserves the two-game season record. Recommend same game, not a third invented encounter; preserve both assertions. Identity not proven by exact score.",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1909-02-20;1909-03-05",
+      "source_value": "date=[unknown]; score=31-24",
+      "canonical_value": "CBBG-0080485;CBBG-0080486"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1914-008",
+      "source_game_id": "TULSA-S1-1914-008",
+      "action": "MATCH_CANONICAL:CBBG-0061394",
+      "confidence": "HIGH",
+      "basis": "Remaining unclaimed OU 52-19 home record OKLRAW-00059; Tulsa 23-47 away Feb 19. Three other candidates already assigned to distinct games with matching reversed scores. Four-game season population agrees; score conflict remains.",
+      "source_game_date": "1915-02-19",
+      "canonical_game_date": "[unknown];[unknown];[unknown];[unknown]",
+      "source_value": "date=1915-02-19; score=23-47",
+      "canonical_value": "CBBG-0061393;CBBG-0061394;CBBG-0061398;CBBG-0061399"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1915-007",
+      "source_game_id": "TULSA-S1-1915-007",
+      "action": "MATCH_CANONICAL:CBBG-0061405",
+      "confidence": "HIGH",
+      "basis": "Remaining unclaimed OU 57-29 record OKLRAW-00070, explicit at Henry Kendall; Tulsa Jan 22 at Kendall Gym loss 29-55. Three other candidates occupied by distinct exact-score matches.",
+      "source_game_date": "1916-01-22",
+      "canonical_game_date": "[unknown];[unknown];[unknown];[unknown]",
+      "source_value": "date=1916-01-22; score=29-55",
+      "canonical_value": "CBBG-0061404;CBBG-0061405;CBBG-0061419;CBBG-0061420"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1916-016",
+      "source_game_id": "TULSA-S1-1916-016",
+      "action": "MATCH_CANONICAL:CBBG-0061442",
+      "confidence": "HIGH",
+      "basis": "Remaining unclaimed OU 22-31 loss OKLRAW-00109, at Henry Kendall, vs Tulsa Feb 24 Kendall Gym win 31-23. Three other candidates occupied. Preserve one-point discrepancy.",
+      "source_game_date": "1917-02-24",
+      "canonical_game_date": "[unknown];[unknown];[unknown];[unknown]",
+      "source_value": "date=1917-02-24; score=31-23",
+      "canonical_value": "CBBG-0061428;CBBG-0061429;CBBG-0061441;CBBG-0061442"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1917-002",
+      "source_game_id": "TULSA-S1-1917-002",
+      "action": "MATCH_CANONICAL:CBBG-0000175",
+      "confidence": "MEDIUM",
+      "basis": "One reciprocal Missouri game in season: MIZ-HIST-00175 Dec 20 Columbia 52-12 Missouri win vs Tulsa Dec 19 Columbia 50-20 loss. Same teams, same site and adjacent day, same winner; neither score nor day independently established. Recommend merge rather than fabricate separate encounter; retain conflicts.",
+      "source_game_date": "1917-12-19",
+      "canonical_game_date": "1917-12-20",
+      "source_value": "date=1917-12-19; score=20-50",
+      "canonical_value": "CBBG-0000175"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1921-012",
+      "source_game_id": "TULSA-S1-1921-012",
+      "action": "MATCH_CANONICAL:CBBG-0228590",
+      "confidence": "HIGH",
+      "basis": "UNT-1921-22-010 undated 42-29 North Texas win; Tulsa Feb 10 loss 28-42 at Denton. Other game UNT-1921-22-009 already matched to Feb 9 exact 32-28 Tulsa win. Same two-game series.",
+      "source_game_date": "1922-02-10",
+      "canonical_game_date": "[unknown];[unknown]",
+      "source_value": "date=1922-02-10; score=28-42",
+      "canonical_value": "CBBG-0228589;CBBG-0228590"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1922-002",
+      "source_game_id": "TULSA-S1-1922-002",
+      "action": "MATCH_CANONICAL:CBBG-0228601",
+      "confidence": "MEDIUM",
+      "basis": "Two UNT undated consecutive records UNT-1922-23-013 and -014 vs Tulsa Jan 16 and Jan 17 at Denton. Jan 16 31-20 UNT win best aligns with first UNT win 25-20 by sequence, winner and shared Tulsa score; second matched separately. Compiled series confirms dates and Tulsa scores https://www.mcubed.net/ncaab/series/nt/tulsa.shtml (not independent contemporary proof).",
+      "source_game_date": "1923-01-16",
+      "canonical_game_date": "[unknown];[unknown]",
+      "source_value": "date=1923-01-16; score=20-31",
+      "canonical_value": "CBBG-0228601;CBBG-0228602"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1922-003",
+      "source_game_id": "TULSA-S1-1922-003",
+      "action": "MATCH_CANONICAL:CBBG-0228602",
+      "confidence": "LOW",
+      "basis": "Remaining UNT-1922-23-014 (19-14 UNT win) versus Tulsa Jan 17 28-26 Tulsa win, opposite result. Both institutional records enumerate two games; consecutive sequence and other pairing favor this identity rather than manufacturing additional games, but identity and outcome are not independently proven. Compiled series agrees with Tulsa Jan 17 win https://www.mcubed.net/ncaab/series/nt/tulsa.shtml. Explicit owner adjudication needed at Gate 1.",
+      "source_game_date": "1923-01-17",
+      "canonical_game_date": "[unknown];[unknown]",
+      "source_value": "date=1923-01-17; score=28-26",
+      "canonical_value": "CBBG-0228601;CBBG-0228602"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1939-019",
+      "source_game_id": "TULSA-S1-1939-019",
+      "action": "MATCH_CANONICAL:CBBG-0196655",
+      "confidence": "HIGH",
+      "basis": "LAS-1939-40-014 Jan 29 neutral 36-46 loss; Tulsa Jan 30 Baltimore 45-36 win. One same-season meeting, adjacent dates, one-point margin discrepancy; both neutral. Preserve date/score conflict.",
+      "source_game_date": "1940-01-30",
+      "canonical_game_date": "1940-01-29",
+      "source_value": "date=1940-01-30; score=45-36",
+      "canonical_value": "CBBG-0196655"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1952-016",
+      "source_game_id": "TULSA-S1-1952-016",
+      "action": "MATCH_CANONICAL:CBBG-0040523",
+      "confidence": "HIGH",
+      "basis": "LSURAW-00803 Jan 26 LSU home 55-51 exact reversed score, other candidate already matched Dec 22. LSU institutional series and independent schedule corroborate Jan 26: https://www.sports-reference.com/cbb/schools/tulsa/men/1953-schedule.html ; https://static.lsusports.net/assets/docs/mb/pdf/13guide.pdf#page=163 .",
+      "source_game_date": "1953-01-22",
+      "canonical_game_date": "1952-12-22;1953-01-26",
+      "source_value": "date=1953-01-22; score=51-55",
+      "canonical_value": "CBBG-0040518;CBBG-0040523"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1958-013",
+      "source_game_id": "TULSA-S1-1958-013",
+      "action": "MATCH_CANONICAL:CBBG-0183264",
+      "confidence": "HIGH",
+      "basis": "Saint Louis reciprocal saint-louis-1958-59-011 Jan 21 76-61 exact reversed score; March 2 game already matched to separate source row. Site and date conflict; Tulsa says Jan 12 at St Louis, reciprocal says away Jan 21.",
+      "source_game_date": "1959-01-12",
+      "canonical_game_date": "1959-01-21;1959-03-02",
+      "source_value": "date=1959-01-12; score=61-76",
+      "canonical_value": "CBBG-0183264;CBBG-0183272"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1965-010",
+      "source_game_id": "TULSA-S1-1965-010",
+      "action": "MATCH_CANONICAL:CBBG-0079135",
+      "confidence": "HIGH",
+      "basis": "washington-1402 Dec 28 neutral 76-92 loss, Tulsa Dec 27 Honolulu 92-67 win. One same-season meeting, adjacent dates, identical Tulsa score, both neutral, probable opponent-score digit transposition. Retain competing values.",
+      "source_game_date": "1965-12-27",
+      "canonical_game_date": "1965-12-28",
+      "source_value": "date=1965-12-27; score=92-67",
+      "canonical_value": "CBBG-0079135"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-1975-023",
+      "source_game_id": "TULSA-S1-1975-023",
+      "action": "MATCH_CANONICAL:CBBG-0144543",
+      "confidence": "HIGH",
+      "basis": "LOU-STG1-001317 Feb 17 at Louisville 98-90 OT exact reverse score and overtime; Tulsa Feb 19 at Louisville 90-98 OT. January candidate already matched separately.",
+      "source_game_date": "1976-02-19",
+      "canonical_game_date": "1976-01-15;1976-02-17",
+      "source_value": "date=1976-02-19; score=90-98",
+      "canonical_value": "CBBG-0144534;CBBG-0144543"
+    },
+    {
+      "decision_id": "IDENTITY-TULSA-S1-2008-002",
+      "source_game_id": "TULSA-S1-2008-002",
+      "action": "MATCH_CANONICAL:CBBG-0082126",
+      "confidence": "HIGH",
+      "basis": "Exact score and site, Oklahoma State official box https://okstate.com/news/2008/11/21/Oklahoma_State_91_Tulsa_73 and contemporary Tulsa recap https://tulsahurricane.com/news/2008/11/20/Tulsa_Men_s_Basketball_Falls_to_Oklahoma_State establish Nov 20 2008 rather than guide Nov 18.",
+      "source_game_date": "2008-11-18",
+      "canonical_game_date": "2008-11-20",
+      "source_value": "date=2008-11-18; score=73-91",
+      "canonical_value": "CBBG-0082126"
+    }
+  ],
+  "conditionally_applicable_discrepancies": [
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080485-SCORE",
+      "source_game_id": "TULSA-S1-1908-003",
+      "canonical_game_id": "CBBG-0080485",
+      "field_name": "score",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1909-02-20",
+      "source_value": "24-31",
+      "canonical_value": "19-25"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080485-SITE_TYPE",
+      "source_game_id": "TULSA-S1-1908-003",
+      "canonical_game_id": "CBBG-0080485",
+      "field_name": "site_type",
+      "source_game_date": "[unknown]",
+      "canonical_game_date": "1909-02-20",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061394-SCORE",
+      "source_game_id": "TULSA-S1-1914-008",
+      "canonical_game_id": "CBBG-0061394",
+      "field_name": "score",
+      "source_game_date": "1915-02-19",
+      "canonical_game_date": "[unknown]",
+      "source_value": "47-23",
+      "canonical_value": "52-19"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061405-SCORE",
+      "source_game_id": "TULSA-S1-1915-007",
+      "canonical_game_id": "CBBG-0061405",
+      "field_name": "score",
+      "source_game_date": "1916-01-22",
+      "canonical_game_date": "[unknown]",
+      "source_value": "55-29",
+      "canonical_value": "57-29"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061442-SCORE",
+      "source_game_id": "TULSA-S1-1916-016",
+      "canonical_game_id": "CBBG-0061442",
+      "field_name": "score",
+      "source_game_date": "1917-02-24",
+      "canonical_game_date": "[unknown]",
+      "source_value": "23-31",
+      "canonical_value": "22-31"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1917-002-CBBG-0000175-GAME_DATE",
+      "source_game_id": "TULSA-S1-1917-002",
+      "canonical_game_id": "CBBG-0000175",
+      "field_name": "game_date",
+      "source_game_date": "1917-12-19",
+      "canonical_game_date": "1917-12-20",
+      "source_value": "1917-12-19",
+      "canonical_value": "1917-12-20"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1917-002-CBBG-0000175-SCORE",
+      "source_game_id": "TULSA-S1-1917-002",
+      "canonical_game_id": "CBBG-0000175",
+      "field_name": "score",
+      "source_game_date": "1917-12-19",
+      "canonical_game_date": "1917-12-20",
+      "source_value": "50-20",
+      "canonical_value": "52-12"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228590-SCORE",
+      "source_game_id": "TULSA-S1-1921-012",
+      "canonical_game_id": "CBBG-0228590",
+      "field_name": "score",
+      "source_game_date": "1922-02-10",
+      "canonical_game_date": "[unknown]",
+      "source_value": "42-28",
+      "canonical_value": "42-29"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228590-SITE_TYPE",
+      "source_game_id": "TULSA-S1-1921-012",
+      "canonical_game_id": "CBBG-0228590",
+      "field_name": "site_type",
+      "source_game_date": "1922-02-10",
+      "canonical_game_date": "[unknown]",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "UNKNOWN"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228601-SCORE",
+      "source_game_id": "TULSA-S1-1922-002",
+      "canonical_game_id": "CBBG-0228601",
+      "field_name": "score",
+      "source_game_date": "1923-01-16",
+      "canonical_game_date": "[unknown]",
+      "source_value": "31-20",
+      "canonical_value": "25-20"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228601-SITE_TYPE",
+      "source_game_id": "TULSA-S1-1922-002",
+      "canonical_game_id": "CBBG-0228601",
+      "field_name": "site_type",
+      "source_game_date": "1923-01-16",
+      "canonical_game_date": "[unknown]",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "UNKNOWN"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-SCORE",
+      "source_game_id": "TULSA-S1-1922-003",
+      "canonical_game_id": "CBBG-0228602",
+      "field_name": "score",
+      "source_game_date": "1923-01-17",
+      "canonical_game_date": "[unknown]",
+      "source_value": "26-28",
+      "canonical_value": "19-14"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-SITE_TYPE",
+      "source_game_id": "TULSA-S1-1922-003",
+      "canonical_game_id": "CBBG-0228602",
+      "field_name": "site_type",
+      "source_game_date": "1923-01-17",
+      "canonical_game_date": "[unknown]",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "UNKNOWN"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-RESULT_WINNER_TEAM_KEY",
+      "source_game_id": "TULSA-S1-1922-003",
+      "canonical_game_id": "CBBG-0228602",
+      "field_name": "result_winner_team_key",
+      "source_game_date": "1923-01-17",
+      "canonical_game_date": "[unknown]",
+      "source_value": "tulsa",
+      "canonical_value": "north-texas"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1939-019-CBBG-0196655-GAME_DATE",
+      "source_game_id": "TULSA-S1-1939-019",
+      "canonical_game_id": "CBBG-0196655",
+      "field_name": "game_date",
+      "source_game_date": "1940-01-30",
+      "canonical_game_date": "1940-01-29",
+      "source_value": "1940-01-30",
+      "canonical_value": "1940-01-29"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1939-019-CBBG-0196655-SCORE",
+      "source_game_id": "TULSA-S1-1939-019",
+      "canonical_game_id": "CBBG-0196655",
+      "field_name": "score",
+      "source_game_date": "1940-01-30",
+      "canonical_game_date": "1940-01-29",
+      "source_value": "36-45",
+      "canonical_value": "36-46"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040523-GAME_DATE",
+      "source_game_id": "TULSA-S1-1952-016",
+      "canonical_game_id": "CBBG-0040523",
+      "field_name": "game_date",
+      "source_game_date": "1953-01-22",
+      "canonical_game_date": "1953-01-26",
+      "source_value": "1953-01-22",
+      "canonical_value": "1953-01-26"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183264-GAME_DATE",
+      "source_game_id": "TULSA-S1-1958-013",
+      "canonical_game_id": "CBBG-0183264",
+      "field_name": "game_date",
+      "source_game_date": "1959-01-12",
+      "canonical_game_date": "1959-01-21",
+      "source_value": "1959-01-12",
+      "canonical_value": "1959-01-21"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183264-SITE_TYPE",
+      "source_game_id": "TULSA-S1-1958-013",
+      "canonical_game_id": "CBBG-0183264",
+      "field_name": "site_type",
+      "source_game_date": "1959-01-12",
+      "canonical_game_date": "1959-01-21",
+      "source_value": "TEAM_A_HOME",
+      "canonical_value": "TEAM_B_HOME"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1965-010-CBBG-0079135-GAME_DATE",
+      "source_game_id": "TULSA-S1-1965-010",
+      "canonical_game_id": "CBBG-0079135",
+      "field_name": "game_date",
+      "source_game_date": "1965-12-27",
+      "canonical_game_date": "1965-12-28",
+      "source_value": "1965-12-27",
+      "canonical_value": "1965-12-28"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1965-010-CBBG-0079135-SCORE",
+      "source_game_id": "TULSA-S1-1965-010",
+      "canonical_game_id": "CBBG-0079135",
+      "field_name": "score",
+      "source_game_date": "1965-12-27",
+      "canonical_game_date": "1965-12-28",
+      "source_value": "92-67",
+      "canonical_value": "92-76"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-1975-023-CBBG-0144543-GAME_DATE",
+      "source_game_id": "TULSA-S1-1975-023",
+      "canonical_game_id": "CBBG-0144543",
+      "field_name": "game_date",
+      "source_game_date": "1976-02-19",
+      "canonical_game_date": "1976-02-17",
+      "source_value": "1976-02-19",
+      "canonical_value": "1976-02-17"
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-TULSA-S1-2008-002-CBBG-0082126-GAME_DATE",
+      "source_game_id": "TULSA-S1-2008-002",
+      "canonical_game_id": "CBBG-0082126",
+      "field_name": "game_date",
+      "source_game_date": "2008-11-18",
+      "canonical_game_date": "2008-11-20",
+      "source_value": "2008-11-18",
+      "canonical_value": "2008-11-20"
+    }
+  ],
+  "conditionally_inapplicable_discrepancy_ids": [
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080486-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080486-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061393-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061398-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061398-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061398-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061399-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061399-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061404-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061404-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061419-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061419-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061420-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061428-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061428-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061429-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061429-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061429-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061441-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228589-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228589-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228589-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228602-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228602-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228601-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228601-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228601-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040518-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040518-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040518-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040518-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183272-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183272-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1975-023-CBBG-0144534-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1975-023-CBBG-0144534-SCORE",
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1975-023-CBBG-0144534-SITE_TYPE"
+  ],
+  "confirmed_recommendations": {
+    "ACCOMPLISHMENTS-TULSA": {
+      "action": "VERIFY_REFERENCE_VALUES",
+      "basis": "Official 2025-26 media guide lists six tournament titles, 16 NCAA appearances and 2000 Elite Eight https://tulsahurricane.com/documents/download/2025/11/3/TU_MBB25_MG_Final.pdf#page=2 ; 2026-27 opening notes confirm 11 conference titles, 6 tournament titles and 16 appearances https://tulsahurricane.com/documents/download/2026/10/31/MBB_2627_GN_OTTAWA.pdf#page=1 ; official Hall of Fame confirms 2000 furthest NCAA finish https://tulsahurricane.com/sports/hall-of-fame/roster/1999-2000-ncaa-elite-eight-basketball-team/12378 . Verify 11,6,16,0,0,ELITE_EIGHT,2000."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-2008-002-CBBG-0082126-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Contemporary OSU box explicitly 11-20-08 in Stillwater and Tulsa contemporaneous recap dated 11/20/2008; https://okstate.com/news/2008/11/21/Oklahoma_State_91_Tulsa_73 ; https://tulsahurricane.com/news/2008/11/20/Tulsa_Men_s_Basketball_Falls_to_Oklahoma_State . Preserve literal source date."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040523-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "LSU institutional series and compiled schedule corroborate Jan 26 1953 55-51: https://static.lsusports.net/assets/docs/mb/pdf/13guide.pdf#page=163 ; https://www.sports-reference.com/cbb/schools/tulsa/men/1953-schedule.html . Preserve literal Tulsa Jan 22."
+    },
+    "DISCREPANCY-TULSA-S1-1921-011-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Frozen Tulsa 1921-011 explicit home/road marker or locality establishes Denton, TX, North Texas home; https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Reciprocal UNT-1921-22-009 https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/north-texas/source-games.csv has UNKNOWN site type, not a competing affirmative site assertion. Preserve reciprocal literal evidence and avoid inferring building where Tulsa has no accepted building."
+    },
+    "DISCREPANCY-TULSA-S1-1939-010-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Frozen Tulsa 1939-010 explicit home/road marker or locality establishes neutral Oklahoma City, OK, All-College Tournament; https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Reciprocal UNT-1939-40-011 https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/north-texas/source-games.csv has UNKNOWN site type, not a competing affirmative site assertion. Preserve reciprocal literal evidence and avoid inferring building where Tulsa has no accepted building."
+    },
+    "DISCREPANCY-TULSA-S1-1941-008-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Frozen Tulsa 1941-008 explicit home/road marker or locality establishes Will Rogers High School Gymnasium, Tulsa home; https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Reciprocal saint-louis-1941-42-010 https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv has UNKNOWN site type, not a competing affirmative site assertion. Preserve reciprocal literal evidence and avoid inferring building where Tulsa has no accepted building."
+    },
+    "DISCREPANCY-TULSA-S1-1941-009-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Frozen Tulsa 1941-009 explicit home/road marker or locality establishes St Louis, MO, Saint Louis home; https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Reciprocal saint-louis-1941-42-011 https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv has UNKNOWN site type, not a competing affirmative site assertion. Preserve reciprocal literal evidence and avoid inferring building where Tulsa has no accepted building."
+    },
+    "DISCREPANCY-TULSA-S1-1945-007-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Frozen Tulsa 1945-007 explicit home/road marker or locality establishes St Louis, MO, Saint Louis home; https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Reciprocal saint-louis-1945-46-014 https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv has UNKNOWN site type, not a competing affirmative site assertion. Preserve reciprocal literal evidence and avoid inferring building where Tulsa has no accepted building."
+    },
+    "DISCREPANCY-TULSA-S1-1947-011-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Frozen Tulsa 1947-011 explicit home/road marker or locality establishes Chicago, IL, Loyola home; https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Reciprocal LOY-STG1-00504 https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/loyola-chicago/source-games.csv has UNKNOWN site type, not a competing affirmative site assertion. Preserve reciprocal literal evidence and avoid inferring building where Tulsa has no accepted building."
+    },
+    "DISCREPANCY-TULSA-S1-1935-011-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Arkansas accepted ARKRAW-00283 says 42-28 Arkansas win in Fayetteville. Tulsa frozen chronology reverses winner, but Tulsa's own older series table also lists L 42-28 (opponent-first). Arkansas historical series confirms 42-28: https://www.hogstats.com/seriesresults.php?opponent=Tulsa . Retain competing frozen literal and canonical Arkansas win."
+    },
+    "DISCREPANCY-TULSA-S1-1935-011-RESULT_WINNER_TEAM_KEY": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Coupled to score decision: Arkansas ARKRAW-00283 explicitly W 42-28; Tulsa historical opponent-series table lists loss. https://www.hogstats.com/seriesresults.php?opponent=Tulsa . Preserve conflicting frozen source result; recommend Arkansas winner."
+    },
+    "DISCREPANCY-TULSA-S1-1941-012-SITE_TYPE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "OSU official opponent history explicitly Away Tulsa Feb 18 1942, 38-25: https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18?path=mbball ; frozen Tulsa explicitly at Oklahoma A&M, Stillwater. Recommend retaining existing canonical Tulsa home pending better contemporary evidence, not claiming definitive site. Do not fabricate a building."
+    },
+    "DISCREPANCY-TULSA-S1-1950-007-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Arkansas accepted ARKRAW-00633 and historical series https://www.hogstats.com/seriesresults.php?opponent=Tulsa say 53-44 Arkansas at All-College Tournament. Tulsa frozen 48-59; Tulsa older in-season tournament results table likewise reports Arkansas 53 Tulsa 44. Keep canonical; preserve discrepancy."
+    },
+    "DISCREPANCY-TULSA-S1-1953-013-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "ARKRAW-00702 records 55-49 Arkansas at Fayetteville, corroborated by compiled Tulsa season schedule https://www.sports-reference.com/cbb/schools/tulsa/men/1954-schedule.html . Frozen Tulsa 49-66; no contemporary box verified. Keep canonical with uncertainty."
+    },
+    "DISCREPANCY-TULSA-S1-1958-007-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Frozen Tulsa neutral Oklahoma City, All-College Tournament. Contemporary Dec 26 newspaper tournament coverage names Tulsa and Duquesne among field: https://oregonnews.uoregon.edu/lccn/sn85042470/1958-12-26/ed-1/seq-13/ ; compiled Tulsa tournament record and frozen source agree. Reciprocal DUQ-S1-1958-59-007 says at Tulsa. Recommend neutral Oklahoma City, building unresolved."
+    },
+    "DISCREPANCY-TULSA-S1-1959-021-SITE_TYPE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Tulsa frozen says away Houston, Houston accepted HOU-R-00245 says at Tulsa. Compiled sources disagree: https://www.sports-reference.com/cbb/schools/tulsa/men/1960-schedule.html says Houston; https://www.mcubed.net/ncaab/series/tulsa/houston.shtml says Tulsa home. Genuine competing locality, no contemporary box confirmed. Preserve both; no new site assertion."
+    },
+    "DISCREPANCY-TULSA-S1-1982-031-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa accepted NIT game 62-64, independently corroborated by TCU official NIT history (TCU 64 Tulsa 62, Mabee Center): https://gofrogs.com/documents/download/2019/3/25/35_NIT_vs_Creighton.pdf#page=40 ; TCU chronological reciprocal TCU-R-01509 says 78-62. Recommend 64-62, preserve raw conflicting assertion."
+    },
+    "DISCREPANCY-TULSA-S1-1982-031-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "TCU official NIT history explicitly Mabee Center, Tulsa: https://gofrogs.com/documents/download/2019/3/25/35_NIT_vs_Creighton.pdf#page=40 . Tulsa frozen home classification and building corroborated; TCU reciprocal chronological entry is inconsistent. Recommend Tulsa HOME, existing Mabee Center."
+    },
+    "DISCREPANCY-TULSA-S1-2002-009-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Iowa official retrospective explicitly road win 67-63 at Tulsa Dec 28 2002 https://hawkeyesports.com/news/2004/02/2/the-first-of-two-biggies ; compiled schedule agrees https://www.sports-reference.com/cbb/schools/tulsa/men/2003-schedule.html . Recommend 67-63 Iowa, preserve IOWARAW-02260 literal."
+    },
+    "DISCREPANCY-TULSA-S1-2002-009-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Iowa official retrospective explicitly road win at Tulsa https://hawkeyesports.com/news/2004/02/2/the-first-of-two-biggies ; Tulsa frozen and compiled schedule identify Reynolds Center https://www.sports-reference.com/cbb/schools/tulsa/men/2003-schedule.html . Recommend Tulsa HOME."
+    },
+    "DISCREPANCY-TULSA-S1-2008-020-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Tulsa official schedule and C-USA schedule agree Jan 24 2009, 78-70 at UTEP: https://tulsahurricane.com/sports/mens-basketball/schedule/2008-09 ; https://conferenceusa.com/schedule.aspx?schedule=116 . Preserve frozen Jan 23 literal."
+    },
+    "DISCREPANCY-TULSA-S1-2008-022-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Contemporary Tulsa recap Jan 31 2009 64-55 SMU https://tulsahurricane.com/news/2009/1/31/Tulsa_Tops_SMU_64_55 ; C-USA schedule concurs https://conferenceusa.com/schedule.aspx?schedule=116 ."
+    },
+    "DISCREPANCY-TULSA-S1-2022-006-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "OSU actual box https://okstate.com/sports/mens-basketball/stats/2022-23/tulsa/boxscore/15106 and Tulsa official opponent history https://tulsahurricane.com/sports/mbball/opponent-history/oklahoma-state/40 both Nov 25 2022. Preserve frozen Nov 26 literal."
+    },
+    "DISCREPANCY-TULSA-S1-2022-012-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Both institutions' actual boxes confirm Houston 89 Tulsa 50: https://tulsahurricane.com/sports/mens-basketball/stats/2022/houston/boxscore/14923 ; https://uhcougars.com/sports/mens-basketball/stats/2022/tulsa/boxscore/11957 . Recommend 89-50, retain reciprocal 89-60 evidence."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228590-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa Feb 10 at North Texas Denton; reciprocal UNT-1921-22-010 site UNKNOWN. Recommend North Texas HOME, no building inference. https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv"
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228601-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa explicitly at North Texas Denton; paired North Texas reciprocal records have UNKNOWN site. Conditional on owner approving proposed identities, recommend North Texas HOME, building unresolved. https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv"
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa explicitly at North Texas Denton; paired North Texas reciprocal records have UNKNOWN site. Conditional on owner approving proposed identities, recommend North Texas HOME, building unresolved. https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv"
+    },
+    "PUBLICATION-TULSA": {
+      "action": "ENABLE_PUBLIC_PAGE",
+      "basis": "Only after consolidated owner approval, guarded seal/apply, Preview approval and independent Production proof; all 2832 INCEPTION+ rows preserved."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080485-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "OSU official series records Tulsa 25-19 on Feb 20, 1909 at Tulsa; frozen Tulsa says 31-24 at Stillwater, unknown date. Same-game recommendation rests on two-game series accounting, not score agreement. Do not replace either score as historical truth. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1908-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 24-31 versus 19-25."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080485-SITE_TYPE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "OSU official history records away Tulsa, OK; frozen Tulsa row records at Oklahoma A&M in Stillwater. Even if proposed identity is accepted, site contradiction remains. No building or locality inferred. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1908-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_A_HOME versus TEAM_B_HOME."
+    },
+    "DISCREPANCY-TULSA-S1-1914-005-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "OKSTRAW-00043 26-41 vs Tulsa 29-41 opponent-first; Feb 6, 1915 same game and winner. OSU official series supports existing side but not independently contemporary; retain competing score assertions. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1914-005: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 29-41 versus 26-41."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061394-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Tulsa 23-47 on Feb 19 at Norman vs undated OKLRAW-00059 52-19 OU win. Identity follows four-game series/cardinality; neither score independently established. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/oklahoma/source-games.csv Frozen row TULSA-S1-1914-008: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 47-23 versus 52-19."
+    },
+    "DISCREPANCY-TULSA-S1-1915-006-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa explicitly Kendall Gym Jan 21, 1916; Oklahoma undated OKLRAW-00069 says OU home. Compiled series agrees Tulsa HOME on Jan 21, 20-40: https://mcubed.net/ncaab/yearly/tulsa/1916.shtml . Source site is more specific; preserve competing OU assertion. Frozen row TULSA-S1-1915-006: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_B_HOME versus TEAM_A_HOME."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061405-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Tulsa Jan 22 at Kendall Gym loss 29-55 vs undated OKLRAW-00070 57-29 OU win, same opponent score-side pairing and venue. Neither scoring variant established independently. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/oklahoma/source-games.csv Frozen row TULSA-S1-1915-007: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 55-29 versus 57-29."
+    },
+    "DISCREPANCY-TULSA-S1-1915-014-SITE_TYPE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Tulsa Feb 26 at Norman 33-43 vs undated OKLRAW-00087 explicit at Henry Kendall 43-33; exact reversed score does not establish location. Competing institutional site assertions retained. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/oklahoma/source-games.csv Frozen row TULSA-S1-1915-014: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_A_HOME versus TEAM_B_HOME."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061442-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Tulsa Feb 24 Kendall Gym 31-23 win vs undated OKLRAW-00109 22-31 loss; remaining four-game series candidate. One-point conflict, no primary corroboration. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/oklahoma/source-games.csv Frozen row TULSA-S1-1916-016: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 23-31 versus 22-31."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1917-002-CBBG-0000175-GAME_DATE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "MIZ-HIST-00175 dates Columbia game Dec 20, Tulsa Dec 19. Unique same-season opponent and adjacent dates support matching but do not prove exact date. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/missouri/source-games.csv Frozen row TULSA-S1-1917-002: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 1917-12-19 versus 1917-12-20."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1917-002-CBBG-0000175-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Tulsa 20-50 loss vs Missouri 52-12 win, same Columbia encounter and winner; no third authoritative box established. Preserve both. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/missouri/source-games.csv Frozen row TULSA-S1-1917-002: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 50-20 versus 52-12."
+    },
+    "DISCREPANCY-TULSA-S1-1919-006-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "OKSTRAW-00107 25-35 vs Tulsa 26-36 on Feb 6, 1920, same margin/winner, both one point different. Retain as unresolved. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1919-006: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 26-36 versus 25-35."
+    },
+    "DISCREPANCY-TULSA-S1-1920-009-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "SMU-S1-000058 23-30 vs Tulsa 31-23 win at Dallas Feb 2, 1921. No contemporary box established; preserve competing one-point difference. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/smu/source-games.csv Frozen row TULSA-S1-1920-009: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 23-31 versus 23-30."
+    },
+    "DISCREPANCY-TULSA-S1-1921-003-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "OSU official history Jan 26, 1922 explicitly 9-33; compiled series likewise 33-9 Tulsa, versus frozen 34-18. Jan 27 separate game preserved. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 ; https://www.mcubed.net/ncaab/series/tulsa/okst.shtml . Compiled source not necessarily independent of OSU; preserve literal Tulsa disagreement. Frozen row TULSA-S1-1921-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 18-34 versus 9-33."
+    },
+    "DISCREPANCY-TULSA-S1-1921-004-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "OSU accepted Jan 27 record 19-33 and compiled series agrees 33-19 Tulsa; frozen Tulsa 31-9 differs, but separate Jan 26 33-9 corroborated by same series. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 ; https://www.mcubed.net/ncaab/series/tulsa/okst.shtml . Retain competing literal. Frozen row TULSA-S1-1921-004: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 9-31 versus 19-33."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228590-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa Feb 10, 1922 loss 28-42 at Denton; compiled series explicitly 28-42 same date, reciprocal undated UNT-1921-22-010 42-29. Recommend dated Tulsa 42-28 opponent-first, with competing UNT literal and caveat compiled source may derive from Tulsa. https://www.mcubed.net/ncaab/series/tulsa/nt.shtml Frozen row TULSA-S1-1921-012: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 42-28 versus 42-29."
+    },
+    "DISCREPANCY-TULSA-S1-1921-016-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "OKSTRAW-00143 34-36 vs Tulsa 36-35 on Feb 25, 1922. One-point disagreement, no contemporary box established. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1921-016: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 35-36 versus 34-36."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228601-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Tulsa Jan 16 20-31 loss, undated UNT-1922-23-013 25-20 win. Compiled series lists both dated 31-20 UNT win and extra undated 25-20 UNT win marked **, so it does not independently resolve overlap. Recommend unresolved score conditional on provisional two-game identity; do not admit an additional game without evidence. https://www.mcubed.net/ncaab/series/tulsa/nt.shtml Frozen row TULSA-S1-1922-002: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 31-20 versus 25-20."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Tulsa Jan 17 28-26 win vs undated UNT-1922-23-014 19-14 UNT win; compiled series confirms dated Tulsa win but separately lists undated 25-20 entry; source independence/identity unresolved. Keep competing assertions, no fabricated game. https://www.mcubed.net/ncaab/series/tulsa/nt.shtml Frozen row TULSA-S1-1922-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 26-28 versus 19-14."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-RESULT_WINNER_TEAM_KEY": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Coupled to unresolved score; Tulsa and UNT report opposite winners. Compiled source agrees dated Tulsa victory but does not settle reciprocal identity. Explicit owner decision remains required. https://www.mcubed.net/ncaab/series/tulsa/nt.shtml Frozen row TULSA-S1-1922-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values tulsa versus north-texas."
+    },
+    "DISCREPANCY-TULSA-S1-1933-009-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "OSU official opponent history Feb 2, 1934 records 26-24; frozen Tulsa 22-24 loss. Same winner and margin but both scores differ. Existing canonical retained as nonconclusive preference; literal Tulsa preserved. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1933-009: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 24-22 versus 26-24."
+    },
+    "DISCREPANCY-TULSA-S1-1933-013-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "OSU official history Feb 23, 1934 records 31-19; Tulsa 17-31. Existing canonical corroborated by official reciprocal series, not independent primary box. Preserve disagreement. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1933-013: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 31-17 versus 31-19."
+    },
+    "DISCREPANCY-TULSA-S1-1934-003-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "ARKRAW-00256 33-14 win vs Tulsa 13-34 loss, Jan 5, 1935 at Fayetteville. Both one-point variants; no primary tie-breaker established. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/arkansas/source-games.csv Frozen row TULSA-S1-1934-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 34-13 versus 33-14."
+    },
+    "DISCREPANCY-TULSA-S1-1934-004-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "CREIGHTON-STG1-00325 38-22 win at Tulsa vs Tulsa 11-38 loss, Jan 8, 1935 Coliseum. Large opponent-score discrepancy; no primary tie-breaker established. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/creighton/source-games.csv Frozen row TULSA-S1-1934-004: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 38-11 versus 38-22."
+    },
+    "DISCREPANCY-TULSA-S1-1935-003-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "ARKRAW-00274 47-30 Arkansas win vs Tulsa 29-47 loss Dec 20, 1935 Central High. One-point conflict, no primary tie-breaker established. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/arkansas/source-games.csv Frozen row TULSA-S1-1935-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 47-29 versus 47-30."
+    },
+    "DISCREPANCY-TULSA-S1-1936-004-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "BAYRAW-00499 neutral 23-26 Baylor loss vs Tulsa 25-23 win Jan 1, 1937; frozen Research already accepted reciprocal site evidence but not score adjudication. Preserve competing scores. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/baylor/source-games.csv Frozen row TULSA-S1-1936-004: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 23-25 versus 23-26."
+    },
+    "DISCREPANCY-TULSA-S1-1941-014-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Frozen Tulsa names Rogers High on Feb 24, 1942; Arkansas compiled historical series explicitly @ Tulsa, Tulsa OK, 69-27 (https://www.hogstats.com/seriesresults.php?opponent=Tulsa), conflicting with Arkansas accepted ARKRAW-00425 home designation. Recommend Tulsa HOME at frozen building; retain raw reciprocal. Frozen row TULSA-S1-1941-014: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_B_HOME versus TEAM_A_HOME."
+    },
+    "DISCREPANCY-TULSA-S1-1952-002-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa 69-54 win Dec 10, 1952; compiled season schedule corroborates 69-54 at Expo Square Pavilion versus ARKRAW-00673 50-69 Arkansas loss. https://www.sports-reference.com/cbb/schools/tulsa/men/1953-schedule.html ; retain Arkansas discrepancy. Frozen row TULSA-S1-1952-002: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 54-69 versus 50-69."
+    },
+    "DISCREPANCY-TULSA-S1-1953-011-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Cincinnati accepted CIN-STG1-00845 neutral 70-76 loss Dec 30; compiled Tulsa schedule corroborates Wed Dec 30 (https://www.sports-reference.com/cbb/schools/tulsa/men/1954-schedule.html). Frozen Dec 29 remains literal. Frozen row TULSA-S1-1953-011: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 1953-12-29 versus 1953-12-30."
+    },
+    "DISCREPANCY-TULSA-S1-1953-028-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa Mar 8, 1954 78-69 win at Omaha, compiled season schedule confirms 78-69 (https://www.sports-reference.com/cbb/schools/tulsa/men/1954-schedule.html); Creighton accepted row 69-87, plausible transposition but not assumed. Preserve competing record. Frozen row TULSA-S1-1953-028: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 69-78 versus 69-87."
+    },
+    "DISCREPANCY-TULSA-S1-1954-010-GAME_DATE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Tulsa Dec 27 and compiled series Dec 27 (https://www.mcubed.net/ncaab/series/tulsa/az.shtml); Arizona official history Dec 28 (https://arizonawildcats.com/sports/mbball/opponent-history/tulsa/175). Contemporary Dec 28 Artesia Advocate search excerpt already reports score 71-49, suggests earlier date, but exact game-day report not fully inspected. Do not certify date. Frozen row TULSA-S1-1954-010: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 1954-12-27 versus 1954-12-28."
+    },
+    "DISCREPANCY-TULSA-S1-1954-010-SITE_TYPE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Tulsa names Fairground Pavilion; Arizona official series Dec 28 lists Wichita, Kansas (https://arizonawildcats.com/sports/mbball/opponent-history/tulsa/175); compiled series says Tulsa HOME. Opposing specific locations, no independently verified game-day venue. Preserve both. Frozen row TULSA-S1-1954-010: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_B_HOME versus NEUTRAL."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183264-GAME_DATE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa Jan 12 matches Sports Reference MVC schedule and Saint Louis season schedule Jan 12 76-61; SLU official online schedule instead Jan 17 while reciprocal media guide says Jan 21, demonstrating inconsistent institutional dates. Recommend Jan 12 with uncertainty, retain other dates. https://www.sports-reference.com/cbb/schools/saint-louis/men/1959-schedule.html ; https://slubillikens.com/sports/mens-basketball/schedule/1958-59 Frozen row TULSA-S1-1958-013: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 1959-01-12 versus 1959-01-21."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183264-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa at Saint Louis agrees compiled Saint Louis schedule home at Kiel Auditorium (https://www.sports-reference.com/cbb/schools/saint-louis/men/1959-schedule.html); SLU accepted reciprocal says AWAY and official schedule internally inconsistent (vs Tulsa, Tulsa OK). Recommend Saint Louis HOME; retain literal source disagreement, no newly inferred building. Frozen row TULSA-S1-1958-013: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_A_HOME versus TEAM_B_HOME."
+    },
+    "DISCREPANCY-TULSA-S1-1963-003-SITE_TYPE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Tulsa says at St Bonaventure; Sports Reference lists away Butler Memorial Gym and mcubed home Bonnies (https://www.sports-reference.com/cbb/schools/tulsa/men/1964-schedule.html ; https://www.mcubed.net/ncaab/series/stbon/tulsa.shtml). Accepted Bonnies reciprocal explicitly neutral Buffalo Memorial Auditorium. Neither source family is dispositive; retain competing site assertions, do not overwrite established Buffalo venue without stronger evidence. Frozen row TULSA-S1-1963-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_A_HOME versus NEUTRAL."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1965-010-CBBG-0079135-GAME_DATE": {
+      "action": "USE_SOURCE",
+      "basis": "Frozen Tulsa Dec 27 agrees compiled season schedule Mon Dec 27, Honolulu neutral (https://www.sports-reference.com/cbb/schools/tulsa/men/1966-schedule.html); Washington accepted Dec 28 and mcubed Dec 28. Recommend Dec 27 provisionally; preserve conflict. Frozen row TULSA-S1-1965-010: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 1965-12-27 versus 1965-12-28."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1965-010-CBBG-0079135-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Washington accepted 76-92 loss, both compiled season and series agree Tulsa 92-76 (https://www.sports-reference.com/cbb/schools/tulsa/men/1966-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/wa.shtml). Frozen 92-67 remains literal. Frozen row TULSA-S1-1965-010: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 92-67 versus 92-76."
+    },
+    "DISCREPANCY-TULSA-S1-1968-019-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Distinct Jan 13 1969 89-66 Tulsa win away and Feb 5 80-66 home win are independently differentiated by Tulsa 2025-26 opponent series search excerpt and compiled schedule https://www.sports-reference.com/cbb/schools/tulsa/men/1969-schedule.html . SLU duplicate 89-66 values for both meetings are contradicted; recommend 80-66 Feb 5. Frozen row TULSA-S1-1968-019: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 66-80 versus 66-89."
+    },
+    "DISCREPANCY-TULSA-S1-1968-019-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa frozen Feb 5 Fairground Pavilion agrees compiled schedule explicitly Tulsa home Expo Square Pavilion; Jan 13 was separately at Saint Louis. https://www.sports-reference.com/cbb/schools/tulsa/men/1969-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/stlouis.shtml . Preserve SLU competing home assertion. Frozen row TULSA-S1-1968-019: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_B_HOME versus TEAM_A_HOME."
+    },
+    "DISCREPANCY-TULSA-S1-1969-003-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Frozen Tulsa at San Jose State and compiled Spartans schedule lists home Spartan Gym Dec 6, 1969 76-81 loss. https://www.sports-reference.com/cbb/schools/san-jose-state/men/1970-schedule.html . SJSU accepted row erroneously labels away according to corroborating compilation; retain literal. Frozen row TULSA-S1-1969-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_A_HOME versus TEAM_B_HOME."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1975-023-CBBG-0144543-GAME_DATE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa Feb 19 agrees compiled Tulsa schedule Thu Feb 19, 1976 loss 90-98 at Freedom Hall (https://www.sports-reference.com/cbb/schools/tulsa/men/1976-schedule.html). Louisville accepted Feb 17; exact score/overtime same event; preserve competing date. Frozen row TULSA-S1-1975-023: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 1976-02-19 versus 1976-02-17."
+    },
+    "DISCREPANCY-TULSA-S1-1977-003-SITE_TYPE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa says at UNLV Las Vegas, 103-104 2OT. Compiled Tulsa schedule lists away Las Vegas Convention Center and UNLV compiled series HOME, 104-103 (https://www.sports-reference.com/cbb/schools/tulsa/men/1978-schedule.html ; https://www.mcubed.net/ncaab/series/unlv/tulsa.shtml). Recommend UNLV HOME, no new building assignment from compiled evidence alone. Frozen row TULSA-S1-1977-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_B_HOME versus TEAM_A_HOME."
+    },
+    "DISCREPANCY-TULSA-S1-1979-008-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Purdue accepted 82-58 win and compiled Tulsa season schedule confirms 58-82 at Mackey Arena Dec 29, 1979 (https://www.sports-reference.com/cbb/schools/tulsa/men/1980-schedule.html). Frozen Tulsa 58-92 remains literal. Frozen row TULSA-S1-1979-008: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 92-58 versus 82-58."
+    },
+    "DISCREPANCY-TULSA-S1-1993-002-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "UNT accepted 62-76 loss and compiled Tulsa schedule Dec 1, 1993 confirms 76-62 at Super Pit (https://www.sports-reference.com/cbb/schools/tulsa/men/1994-schedule.html). Preserve frozen 72-62. Frozen row TULSA-S1-1993-002: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 62-72 versus 62-76."
+    },
+    "DISCREPANCY-TULSA-S1-1993-013-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa 75-59 Jan 15, 1994 at Creighton; compiled Tulsa schedule confirms 75-59 at Omaha Civic Auditorium, Creighton accepted 69-75. https://www.sports-reference.com/cbb/schools/tulsa/men/1994-schedule.html . Retain competing Creighton literal. Frozen row TULSA-S1-1993-013: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 59-75 versus 69-75."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1939-019-CBBG-0196655-GAME_DATE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Frozen Tulsa Jan 30 vs La Salle Jan 29 Baltimore (LAS-1939-40-014); compiled La Salle series instead Feb 3, which does not support either institutional date. https://www.mcubed.net/ncaab/series/tulsa/lasalle.shtml . Retain competing dates. Frozen Tulsa row TULSA-S1-1939-019: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/la-salle/source-games.csv. Census competing values: 1940-01-30 versus 1940-01-29."
+    },
+    "CONDITIONAL-DISCREPANCY-TULSA-S1-1939-019-CBBG-0196655-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "La Salle accepted 36-46 loss corroborated by compiled series 46-36 Tulsa (same opponent/season, though compiled date and site differ); frozen Tulsa 45-36. Prefer 46-36 provisionally, not a contemporary proof. https://www.mcubed.net/ncaab/series/tulsa/lasalle.shtml Frozen Tulsa row TULSA-S1-1939-019: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/la-salle/source-games.csv. Census competing values: 36-45 versus 36-46."
+    },
+    "DISCREPANCY-TULSA-S1-1940-014-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Creighton official schedule Feb 5, 1941 31-38 loss https://gocreighton.com/sports/mens-basketball/schedule/text/1940-41 vs frozen Tulsa 39-31 win. Competing same-game one-point conflict; no independent game-day tie-breaker. Frozen Tulsa row TULSA-S1-1940-014: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/creighton/source-games.csv. Census competing values: 31-39 versus 31-38."
+    },
+    "DISCREPANCY-TULSA-S1-1942-008-GAME_DATE": {
+      "action": "USE_SOURCE",
+      "basis": "Frozen Tulsa Feb 20 1943 Rogers High; compiled series agrees Feb 20, 52-55 Tulsa loss; reciprocal Saint Louis Feb 21. Recommend Feb 20 with caveat compiled source provenance unknown. https://www.mcubed.net/ncaab/series/tulsa/stlouis.shtml Frozen Tulsa row TULSA-S1-1942-008: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv. Census competing values: 1943-02-20 versus 1943-02-21."
+    },
+    "DISCREPANCY-TULSA-S1-1945-014-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "CREIGHTON-STG1-00526 43-59 vs Tulsa 42-59 opponent-first at Rogers High; Tulsa older guide search excerpt has conflicting historical result labeling, not reliable independent adjudication. No game-day source established. Frozen Tulsa row TULSA-S1-1945-014: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/creighton/source-games.csv. Census competing values: 42-59 versus 43-59."
+    },
+    "DISCREPANCY-TULSA-S1-1947-014-GAME_DATE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "OSU accepted OKSTRAW-00732 and compiled season Feb 2; current official OSU opponent history itself says Feb 3, matching Tulsa frozen date. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18?path=mbball ; https://mcubed.net/ncaab/yearly/tulsa/1948.shtml . Retain conflict rather than treating online institutional history as conclusive. Frozen Tulsa row TULSA-S1-1947-014: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/oklahoma-state/source-games.csv. Census competing values: 1948-02-03 versus 1948-02-02."
+    },
+    "DISCREPANCY-TULSA-S1-1947-018-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa 39-48 loss Feb 13, 1948 agrees compiled series 39-48; SLU reciprocal 49-39. Recommend 48-39 opponent-first, caveat compilation may derive from Tulsa. https://www.mcubed.net/ncaab/series/tulsa/stlouis.shtml Frozen Tulsa row TULSA-S1-1947-018: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv. Census competing values: 48-39 versus 49-39."
+    },
+    "DISCREPANCY-TULSA-S1-1953-012-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Ole Miss official opponent history Dec 31, 1953 Oklahoma City and compiled Tulsa schedule 64-60 win Dec 31 agree: https://olemisssports.com/sports/mbball/opponent-history/tulsa/257 ; https://www.sports-reference.com/cbb/schools/tulsa/men/1954-schedule.html . Preserve Dec 30 literal. Frozen Tulsa row TULSA-S1-1953-012: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/ole-miss/source-games.csv. Census competing values: 1953-12-30 versus 1953-12-31."
+    },
+    "DISCREPANCY-TULSA-S1-1953-018-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Compiled season Jan 30 75-71 agrees SLU, compiled series 75-72 agrees Tulsa. Compilations disagree, no independent contemporary tie-breaker. https://www.sports-reference.com/cbb/schools/tulsa/men/1954-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/stlouis.shtml Frozen Tulsa row TULSA-S1-1953-018: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv. Census competing values: 72-75 versus 71-75."
+    },
+    "DISCREPANCY-TULSA-S1-1957-004-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa 55-94 at Utah Dec 14 1957 and compiled series agree; reciprocal Utah 94-54. Recommend 55-94 provisionally, retain Utah literal. https://www.mcubed.net/ncaab/series/tulsa/ut.shtml Frozen Tulsa row TULSA-S1-1957-004: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/utah/source-games.csv. Census competing values: 55-94 versus 54-94."
+    },
+    "DISCREPANCY-TULSA-S1-1961-001-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Colorado State official opponent history confirms 85-78 Dec 2 1961, contradicts its staged 85-72; both compiled team schedules agree 85-78. https://csurams.com/sports/mbball/opponent-history/tulsa/67 ; https://www.sports-reference.com/cbb/schools/tulsa/men/1962-schedule.html Frozen Tulsa row TULSA-S1-1961-001: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/colorado-state/source-games.csv. Census competing values: 85-78 versus 85-72."
+    },
+    "DISCREPANCY-TULSA-S1-1964-021-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Both compiled team schedules agree Tulsa 81-65 Xavier, Feb 16 1965; compiled series and Xavier reciprocal 80-65. Recommend 81-65 supported by both schedules, not contemporary proof. https://www.sports-reference.com/cbb/schools/tulsa/men/1965-schedule.html ; https://www.sports-reference.com/cbb/schools/xavier/men/1965-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/xav.shtml Frozen Tulsa row TULSA-S1-1964-021: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/xavier/source-games.csv. Census competing values: 81-65 versus 80-65."
+    },
+    "DISCREPANCY-TULSA-S1-1965-024-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Louisville accepted 64-50 and compiled series confirms Feb 17 1966 64-50; frozen 84-50. https://www.mcubed.net/ncaab/series/tulsa/louisvil.shtml ; retain competing literal. Frozen Tulsa row TULSA-S1-1965-024: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/louisville/source-games.csv. Census competing values: 84-50 versus 64-50."
+    },
+    "DISCREPANCY-TULSA-S1-1966-004-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Colorado State official schedule and opponent history say 64-77, supported by compiled season; alternate compiled series says 65-77. Prefer official reciprocal corroborated by compiled season; keep frozen 65-77 assertion. https://csurams.com/sports/mens-basketball/schedule/1966-67 ; https://www.sports-reference.com/cbb/schools/tulsa/men/1967-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/cost.shtml Frozen Tulsa row TULSA-S1-1966-004: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/colorado-state/source-games.csv. Census competing values: 65-77 versus 64-77."
+    },
+    "DISCREPANCY-TULSA-S1-1967-006-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Both compiled Tulsa schedule and compiled series date Tennessee game Dec 16, 1967, 56-48 Tennessee, agreeing with TENRAW-01121; frozen Dec 15. https://www.sports-reference.com/cbb/schools/tulsa/men/1968-schedule.html ; https://mcubed.net/ncaab/yearly/tulsa/1968.shtml Frozen Tulsa row TULSA-S1-1967-006: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/tennessee/source-games.csv. Census competing values: 1967-12-15 versus 1967-12-16."
+    },
+    "DISCREPANCY-TULSA-S1-1967-019-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Compiled season supports frozen 58-75; compiled series supports Cincinnati 75-68. No independent game-day result established. https://www.sports-reference.com/cbb/schools/tulsa/men/1968-schedule.html ; https://mcubed.net/ncaab/yearly/tulsa/1968.shtml Frozen Tulsa row TULSA-S1-1967-019: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/cincinnati/source-games.csv. Census competing values: 75-58 versus 75-68."
+    },
+    "DISCREPANCY-TULSA-S1-1969-019-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Compiled season lists Feb 5, 1970, 63-79 Tulsa at Saint Louis, matching accepted reciprocal; frozen Feb 4. https://mcubed.net/ncaab/yearly/tulsa/1970.shtml Frozen Tulsa row TULSA-S1-1969-019: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv. Census competing values: 1970-02-04 versus 1970-02-05."
+    },
+    "DISCREPANCY-TULSA-S1-1969-021-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Compiled season lists Feb 12, 1970, 67-77 Tulsa home vs Louisville, matching accepted reciprocal; frozen Feb 11. https://mcubed.net/ncaab/yearly/tulsa/1970.shtml Frozen Tulsa row TULSA-S1-1969-021: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/louisville/source-games.csv. Census competing values: 1970-02-11 versus 1970-02-12."
+    },
+    "DISCREPANCY-TULSA-S1-1969-022-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Compiled season lists Feb 14, 1970, 68-72 Tulsa home vs Cincinnati, matching accepted reciprocal; frozen Feb 13. https://mcubed.net/ncaab/yearly/tulsa/1970.shtml Frozen Tulsa row TULSA-S1-1969-022: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/cincinnati/source-games.csv. Census competing values: 1970-02-13 versus 1970-02-14."
+    },
+    "DISCREPANCY-TULSA-S1-1972-018-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Compiled Tulsa schedule 64-69 Feb 1 1973 agrees SLU reciprocal; compiled series supports 64-68. Prefer existing reciprocal supported by schedule; preserve frozen variant. https://www.sports-reference.com/cbb/schools/tulsa/men/1973-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/stlouis.shtml Frozen Tulsa row TULSA-S1-1972-018: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv. Census competing values: 68-64 versus 69-64."
+    },
+    "DISCREPANCY-TULSA-S1-1973-018-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Compiled season supports Tulsa 74-63; compiled series supports SLU reciprocal 64-73. Both score components differ by one, same Tulsa victory; no independent game-day tie-breaker. https://www.sports-reference.com/cbb/schools/tulsa/men/1974-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/stlouis.shtml Frozen Tulsa row TULSA-S1-1973-018: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv. Census competing values: 63-74 versus 64-73."
+    },
+    "DISCREPANCY-TULSA-S1-1974-009-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "San Jose State accepted Dec 28 neutral 74-82 and compiled SJSU schedule agree Dec 28. Frozen Dec 27. https://www.sports-reference.com/cbb/schools/san-jose-state/men/1975-schedule.html Frozen Tulsa row TULSA-S1-1974-009: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/san-jose-state/source-games.csv. Census competing values: 1974-12-27 versus 1974-12-28."
+    },
+    "DISCREPANCY-TULSA-S1-1974-022-SCORE": {
+      "action": "USE_SOURCE",
+      "basis": "Tulsa official retrospective independently repeats 84-77 over #3 Louisville Feb 8 1975 at Fairgrounds Pavilion, supporting frozen score vs Louisville accepted 77-82. https://tulsahurricane.com/news/2021/3/15/tulsa-hurricane-on-this-date . Preserve reciprocal. Frozen Tulsa row TULSA-S1-1974-022: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/louisville/source-games.csv. Census competing values: 77-84 versus 77-82."
+    },
+    "DISCREPANCY-TULSA-S1-1975-008-SCORE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Compiled season 74-92 agrees Auburn; alternate series supports frozen 75-92. Prefer existing reciprocal supported by compiled season, retain source discrepancy. https://www.sports-reference.com/cbb/schools/tulsa/men/1976-schedule.html ; https://mcubed.net/ncaab/yearly/tulsa/1976.shtml Frozen Tulsa row TULSA-S1-1975-008: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/auburn/source-games.csv. Census competing values: 92-75 versus 92-74."
+    },
+    "DISCREPANCY-TULSA-S1-1976-010-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Compiled Creighton series 75-86 matches Tulsa, reciprocal Creighton 88-75. No independent game-day tie-breaker. https://www.mcubed.net/ncaab/series/tulsa/creighto.shtml Frozen Tulsa row TULSA-S1-1976-010: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/creighton/source-games.csv. Census competing values: 86-75 versus 88-75."
+    },
+    "DISCREPANCY-TULSA-S1-1976-016-SCORE": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Compiled Tulsa season 66-61 agrees frozen, VCU accepted 60-66. One point difference, no independent game-day tie-breaker. https://mcubed.net/ncaab/yearly/tulsa/1977.shtml Frozen Tulsa row TULSA-S1-1976-016: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/vcu/source-games.csv. Census competing values: 66-61 versus 66-60."
+    },
+    "DISCREPANCY-TULSA-S1-1996-021-GAME_DATE": {
+      "action": "KEEP_CANONICAL",
+      "basis": "Both compiled team schedules match SMU Jan 30 1997 49-69 road loss, Tulsa Convention Center; frozen Jan 31. https://www.sports-reference.com/cbb/schools/tulsa/men/1997-schedule.html ; https://www.sports-reference.com/cbb/schools/southern-methodist/men/1997-schedule.html Frozen Tulsa row TULSA-S1-1996-021: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/smu/source-games.csv. Census competing values: 1997-01-31 versus 1997-01-30."
+    },
+    "CANONICAL-SITE-PATCH-CBBG-0080485": {
+      "action": "LEAVE_UNRESOLVED",
+      "basis": "Conditional reciprocal-only canonical site review. Proposed MATCH_CANONICAL:CBBG-0080485 for TULSA-S1-1908-003 makes this entry NOT_APPLICABLE in permanent approve_plan (tools/onboarding_plan.py lines 5952-5975); no standalone patch or venue inference. If owner changes identity, revisit reciprocal-only site locality and genuine unresolved building rather than inventing site."
+    }
+  },
+  "remaining": "All 150 entries covered; exact-map independent rehearsal still required. Prior draft source URLs and site outcomes should be checked for material contradictions before treating proposal as mature; compiled corroboration is not contemporary proof. No owner approval.",
+  "parent_draft_commit": "10bcac921e2c9b06feb271a2061e66e6e922bf2d",
+  "pending_recommendation_ids": [],
+  "recommendation_map": {
+    "identity": {
+      "TULSA-S1-1908-003": "MATCH_CANONICAL:CBBG-0080485",
+      "TULSA-S1-1914-008": "MATCH_CANONICAL:CBBG-0061394",
+      "TULSA-S1-1915-007": "MATCH_CANONICAL:CBBG-0061405",
+      "TULSA-S1-1916-016": "MATCH_CANONICAL:CBBG-0061442",
+      "TULSA-S1-1917-002": "MATCH_CANONICAL:CBBG-0000175",
+      "TULSA-S1-1921-012": "MATCH_CANONICAL:CBBG-0228590",
+      "TULSA-S1-1922-002": "MATCH_CANONICAL:CBBG-0228601",
+      "TULSA-S1-1922-003": "MATCH_CANONICAL:CBBG-0228602",
+      "TULSA-S1-1939-019": "MATCH_CANONICAL:CBBG-0196655",
+      "TULSA-S1-1952-016": "MATCH_CANONICAL:CBBG-0040523",
+      "TULSA-S1-1958-013": "MATCH_CANONICAL:CBBG-0183264",
+      "TULSA-S1-1965-010": "MATCH_CANONICAL:CBBG-0079135",
+      "TULSA-S1-1975-023": "MATCH_CANONICAL:CBBG-0144543",
+      "TULSA-S1-2008-002": "MATCH_CANONICAL:CBBG-0082126"
+    },
+    "decisions": {
+      "ACCOMPLISHMENTS-TULSA": "VERIFY_REFERENCE_VALUES",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-2008-002-CBBG-0082126-GAME_DATE": "KEEP_CANONICAL",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040523-GAME_DATE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1921-011-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1939-010-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1941-008-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1941-009-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1945-007-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1947-011-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1935-011-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1935-011-RESULT_WINNER_TEAM_KEY": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1941-012-SITE_TYPE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1950-007-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1953-013-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1958-007-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1959-021-SITE_TYPE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1982-031-SCORE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1982-031-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-2002-009-SCORE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-2002-009-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-2008-020-GAME_DATE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-2008-022-GAME_DATE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-2022-006-GAME_DATE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-2022-012-SCORE": "USE_SOURCE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228590-SITE_TYPE": "USE_SOURCE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228601-SITE_TYPE": "USE_SOURCE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-SITE_TYPE": "USE_SOURCE",
+      "PUBLICATION-TULSA": "ENABLE_PUBLIC_PAGE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080485-SCORE": "LEAVE_UNRESOLVED",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080485-SITE_TYPE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1914-005-SCORE": "LEAVE_UNRESOLVED",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061394-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1915-006-SITE_TYPE": "USE_SOURCE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061405-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1915-014-SITE_TYPE": "LEAVE_UNRESOLVED",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061442-SCORE": "LEAVE_UNRESOLVED",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1917-002-CBBG-0000175-GAME_DATE": "LEAVE_UNRESOLVED",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1917-002-CBBG-0000175-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1919-006-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1920-009-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1921-003-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1921-004-SCORE": "KEEP_CANONICAL",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228590-SCORE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1921-016-SCORE": "LEAVE_UNRESOLVED",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228601-SCORE": "LEAVE_UNRESOLVED",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-SCORE": "LEAVE_UNRESOLVED",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-RESULT_WINNER_TEAM_KEY": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1933-009-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1933-013-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1934-003-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1934-004-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1935-003-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1936-004-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1941-014-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1952-002-SCORE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1953-011-GAME_DATE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1953-028-SCORE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1954-010-GAME_DATE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1954-010-SITE_TYPE": "LEAVE_UNRESOLVED",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183264-GAME_DATE": "USE_SOURCE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183264-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1963-003-SITE_TYPE": "LEAVE_UNRESOLVED",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1965-010-CBBG-0079135-GAME_DATE": "USE_SOURCE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1965-010-CBBG-0079135-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1968-019-SCORE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1968-019-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1969-003-SITE_TYPE": "USE_SOURCE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1975-023-CBBG-0144543-GAME_DATE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1977-003-SITE_TYPE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1979-008-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1993-002-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1993-013-SCORE": "USE_SOURCE",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1939-019-CBBG-0196655-GAME_DATE": "LEAVE_UNRESOLVED",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1939-019-CBBG-0196655-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1940-014-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1942-008-GAME_DATE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1945-014-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1947-014-GAME_DATE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1947-018-SCORE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1953-012-GAME_DATE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1953-018-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1957-004-SCORE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1961-001-SCORE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1964-021-SCORE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1965-024-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1966-004-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1967-006-GAME_DATE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1967-019-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1969-019-GAME_DATE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1969-021-GAME_DATE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1969-022-GAME_DATE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1972-018-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1973-018-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1974-009-GAME_DATE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1974-022-SCORE": "USE_SOURCE",
+      "DISCREPANCY-TULSA-S1-1975-008-SCORE": "KEEP_CANONICAL",
+      "DISCREPANCY-TULSA-S1-1976-010-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1976-016-SCORE": "LEAVE_UNRESOLVED",
+      "DISCREPANCY-TULSA-S1-1996-021-GAME_DATE": "KEEP_CANONICAL",
+      "CANONICAL-SITE-PATCH-CBBG-0080485": "LEAVE_UNRESOLVED"
+    },
+    "basis_by_decision": {
+      "IDENTITY-TULSA-S1-1908-003": "Both institutions list two 1908-09 games. TULSA-S1-1908-004 is already matched to the March 5 32-22 OSU win; remaining Tulsa win and OSU win/loss chronology align in outcome, but score and locality conflict: Tulsa 31-24 at Stillwater versus OSU 25-19 Tulsa win at Tulsa on Feb 20. Official OSU series confirms Feb 20 and Mar 5 (https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18?path=mbball); Tulsa's older institutional guide also preserves the two-game season record. Recommend same game, not a third invented encounter; preserve both assertions. Identity not proven by exact score.",
+      "IDENTITY-TULSA-S1-1914-008": "Remaining unclaimed OU 52-19 home record OKLRAW-00059; Tulsa 23-47 away Feb 19. Three other candidates already assigned to distinct games with matching reversed scores. Four-game season population agrees; score conflict remains.",
+      "IDENTITY-TULSA-S1-1915-007": "Remaining unclaimed OU 57-29 record OKLRAW-00070, explicit at Henry Kendall; Tulsa Jan 22 at Kendall Gym loss 29-55. Three other candidates occupied by distinct exact-score matches.",
+      "IDENTITY-TULSA-S1-1916-016": "Remaining unclaimed OU 22-31 loss OKLRAW-00109, at Henry Kendall, vs Tulsa Feb 24 Kendall Gym win 31-23. Three other candidates occupied. Preserve one-point discrepancy.",
+      "IDENTITY-TULSA-S1-1917-002": "One reciprocal Missouri game in season: MIZ-HIST-00175 Dec 20 Columbia 52-12 Missouri win vs Tulsa Dec 19 Columbia 50-20 loss. Same teams, same site and adjacent day, same winner; neither score nor day independently established. Recommend merge rather than fabricate separate encounter; retain conflicts.",
+      "IDENTITY-TULSA-S1-1921-012": "UNT-1921-22-010 undated 42-29 North Texas win; Tulsa Feb 10 loss 28-42 at Denton. Other game UNT-1921-22-009 already matched to Feb 9 exact 32-28 Tulsa win. Same two-game series.",
+      "IDENTITY-TULSA-S1-1922-002": "Two UNT undated consecutive records UNT-1922-23-013 and -014 vs Tulsa Jan 16 and Jan 17 at Denton. Jan 16 31-20 UNT win best aligns with first UNT win 25-20 by sequence, winner and shared Tulsa score; second matched separately. Compiled series confirms dates and Tulsa scores https://www.mcubed.net/ncaab/series/nt/tulsa.shtml (not independent contemporary proof).",
+      "IDENTITY-TULSA-S1-1922-003": "Remaining UNT-1922-23-014 (19-14 UNT win) versus Tulsa Jan 17 28-26 Tulsa win, opposite result. Both institutional records enumerate two games; consecutive sequence and other pairing favor this identity rather than manufacturing additional games, but identity and outcome are not independently proven. Compiled series agrees with Tulsa Jan 17 win https://www.mcubed.net/ncaab/series/nt/tulsa.shtml. Explicit owner adjudication needed at Gate 1.",
+      "IDENTITY-TULSA-S1-1939-019": "LAS-1939-40-014 Jan 29 neutral 36-46 loss; Tulsa Jan 30 Baltimore 45-36 win. One same-season meeting, adjacent dates, one-point margin discrepancy; both neutral. Preserve date/score conflict.",
+      "IDENTITY-TULSA-S1-1952-016": "LSURAW-00803 Jan 26 LSU home 55-51 exact reversed score, other candidate already matched Dec 22. LSU institutional series and independent schedule corroborate Jan 26: https://www.sports-reference.com/cbb/schools/tulsa/men/1953-schedule.html ; https://static.lsusports.net/assets/docs/mb/pdf/13guide.pdf#page=163 .",
+      "IDENTITY-TULSA-S1-1958-013": "Saint Louis reciprocal saint-louis-1958-59-011 Jan 21 76-61 exact reversed score; March 2 game already matched to separate source row. Site and date conflict; Tulsa says Jan 12 at St Louis, reciprocal says away Jan 21.",
+      "IDENTITY-TULSA-S1-1965-010": "washington-1402 Dec 28 neutral 76-92 loss, Tulsa Dec 27 Honolulu 92-67 win. One same-season meeting, adjacent dates, identical Tulsa score, both neutral, probable opponent-score digit transposition. Retain competing values.",
+      "IDENTITY-TULSA-S1-1975-023": "LOU-STG1-001317 Feb 17 at Louisville 98-90 OT exact reverse score and overtime; Tulsa Feb 19 at Louisville 90-98 OT. January candidate already matched separately.",
+      "IDENTITY-TULSA-S1-2008-002": "Exact score and site, Oklahoma State official box https://okstate.com/news/2008/11/21/Oklahoma_State_91_Tulsa_73 and contemporary Tulsa recap https://tulsahurricane.com/news/2008/11/20/Tulsa_Men_s_Basketball_Falls_to_Oklahoma_State establish Nov 20 2008 rather than guide Nov 18.",
+      "ACCOMPLISHMENTS-TULSA": "Official 2025-26 media guide lists six tournament titles, 16 NCAA appearances and 2000 Elite Eight https://tulsahurricane.com/documents/download/2025/11/3/TU_MBB25_MG_Final.pdf#page=2 ; 2026-27 opening notes confirm 11 conference titles, 6 tournament titles and 16 appearances https://tulsahurricane.com/documents/download/2026/10/31/MBB_2627_GN_OTTAWA.pdf#page=1 ; official Hall of Fame confirms 2000 furthest NCAA finish https://tulsahurricane.com/sports/hall-of-fame/roster/1999-2000-ncaa-elite-eight-basketball-team/12378 . Verify 11,6,16,0,0,ELITE_EIGHT,2000.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-2008-002-CBBG-0082126-GAME_DATE": "Contemporary OSU box explicitly 11-20-08 in Stillwater and Tulsa contemporaneous recap dated 11/20/2008; https://okstate.com/news/2008/11/21/Oklahoma_State_91_Tulsa_73 ; https://tulsahurricane.com/news/2008/11/20/Tulsa_Men_s_Basketball_Falls_to_Oklahoma_State . Preserve literal source date.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1952-016-CBBG-0040523-GAME_DATE": "LSU institutional series and compiled schedule corroborate Jan 26 1953 55-51: https://static.lsusports.net/assets/docs/mb/pdf/13guide.pdf#page=163 ; https://www.sports-reference.com/cbb/schools/tulsa/men/1953-schedule.html . Preserve literal Tulsa Jan 22.",
+      "DISCREPANCY-TULSA-S1-1921-011-SITE_TYPE": "Frozen Tulsa 1921-011 explicit home/road marker or locality establishes Denton, TX, North Texas home; https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Reciprocal UNT-1921-22-009 https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/north-texas/source-games.csv has UNKNOWN site type, not a competing affirmative site assertion. Preserve reciprocal literal evidence and avoid inferring building where Tulsa has no accepted building.",
+      "DISCREPANCY-TULSA-S1-1939-010-SITE_TYPE": "Frozen Tulsa 1939-010 explicit home/road marker or locality establishes neutral Oklahoma City, OK, All-College Tournament; https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Reciprocal UNT-1939-40-011 https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/north-texas/source-games.csv has UNKNOWN site type, not a competing affirmative site assertion. Preserve reciprocal literal evidence and avoid inferring building where Tulsa has no accepted building.",
+      "DISCREPANCY-TULSA-S1-1941-008-SITE_TYPE": "Frozen Tulsa 1941-008 explicit home/road marker or locality establishes Will Rogers High School Gymnasium, Tulsa home; https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Reciprocal saint-louis-1941-42-010 https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv has UNKNOWN site type, not a competing affirmative site assertion. Preserve reciprocal literal evidence and avoid inferring building where Tulsa has no accepted building.",
+      "DISCREPANCY-TULSA-S1-1941-009-SITE_TYPE": "Frozen Tulsa 1941-009 explicit home/road marker or locality establishes St Louis, MO, Saint Louis home; https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Reciprocal saint-louis-1941-42-011 https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv has UNKNOWN site type, not a competing affirmative site assertion. Preserve reciprocal literal evidence and avoid inferring building where Tulsa has no accepted building.",
+      "DISCREPANCY-TULSA-S1-1945-007-SITE_TYPE": "Frozen Tulsa 1945-007 explicit home/road marker or locality establishes St Louis, MO, Saint Louis home; https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Reciprocal saint-louis-1945-46-014 https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv has UNKNOWN site type, not a competing affirmative site assertion. Preserve reciprocal literal evidence and avoid inferring building where Tulsa has no accepted building.",
+      "DISCREPANCY-TULSA-S1-1947-011-SITE_TYPE": "Frozen Tulsa 1947-011 explicit home/road marker or locality establishes Chicago, IL, Loyola home; https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Reciprocal LOY-STG1-00504 https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/loyola-chicago/source-games.csv has UNKNOWN site type, not a competing affirmative site assertion. Preserve reciprocal literal evidence and avoid inferring building where Tulsa has no accepted building.",
+      "DISCREPANCY-TULSA-S1-1935-011-SCORE": "Arkansas accepted ARKRAW-00283 says 42-28 Arkansas win in Fayetteville. Tulsa frozen chronology reverses winner, but Tulsa's own older series table also lists L 42-28 (opponent-first). Arkansas historical series confirms 42-28: https://www.hogstats.com/seriesresults.php?opponent=Tulsa . Retain competing frozen literal and canonical Arkansas win.",
+      "DISCREPANCY-TULSA-S1-1935-011-RESULT_WINNER_TEAM_KEY": "Coupled to score decision: Arkansas ARKRAW-00283 explicitly W 42-28; Tulsa historical opponent-series table lists loss. https://www.hogstats.com/seriesresults.php?opponent=Tulsa . Preserve conflicting frozen source result; recommend Arkansas winner.",
+      "DISCREPANCY-TULSA-S1-1941-012-SITE_TYPE": "OSU official opponent history explicitly Away Tulsa Feb 18 1942, 38-25: https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18?path=mbball ; frozen Tulsa explicitly at Oklahoma A&M, Stillwater. Recommend retaining existing canonical Tulsa home pending better contemporary evidence, not claiming definitive site. Do not fabricate a building.",
+      "DISCREPANCY-TULSA-S1-1950-007-SCORE": "Arkansas accepted ARKRAW-00633 and historical series https://www.hogstats.com/seriesresults.php?opponent=Tulsa say 53-44 Arkansas at All-College Tournament. Tulsa frozen 48-59; Tulsa older in-season tournament results table likewise reports Arkansas 53 Tulsa 44. Keep canonical; preserve discrepancy.",
+      "DISCREPANCY-TULSA-S1-1953-013-SCORE": "ARKRAW-00702 records 55-49 Arkansas at Fayetteville, corroborated by compiled Tulsa season schedule https://www.sports-reference.com/cbb/schools/tulsa/men/1954-schedule.html . Frozen Tulsa 49-66; no contemporary box verified. Keep canonical with uncertainty.",
+      "DISCREPANCY-TULSA-S1-1958-007-SITE_TYPE": "Frozen Tulsa neutral Oklahoma City, All-College Tournament. Contemporary Dec 26 newspaper tournament coverage names Tulsa and Duquesne among field: https://oregonnews.uoregon.edu/lccn/sn85042470/1958-12-26/ed-1/seq-13/ ; compiled Tulsa tournament record and frozen source agree. Reciprocal DUQ-S1-1958-59-007 says at Tulsa. Recommend neutral Oklahoma City, building unresolved.",
+      "DISCREPANCY-TULSA-S1-1959-021-SITE_TYPE": "Tulsa frozen says away Houston, Houston accepted HOU-R-00245 says at Tulsa. Compiled sources disagree: https://www.sports-reference.com/cbb/schools/tulsa/men/1960-schedule.html says Houston; https://www.mcubed.net/ncaab/series/tulsa/houston.shtml says Tulsa home. Genuine competing locality, no contemporary box confirmed. Preserve both; no new site assertion.",
+      "DISCREPANCY-TULSA-S1-1982-031-SCORE": "Tulsa accepted NIT game 62-64, independently corroborated by TCU official NIT history (TCU 64 Tulsa 62, Mabee Center): https://gofrogs.com/documents/download/2019/3/25/35_NIT_vs_Creighton.pdf#page=40 ; TCU chronological reciprocal TCU-R-01509 says 78-62. Recommend 64-62, preserve raw conflicting assertion.",
+      "DISCREPANCY-TULSA-S1-1982-031-SITE_TYPE": "TCU official NIT history explicitly Mabee Center, Tulsa: https://gofrogs.com/documents/download/2019/3/25/35_NIT_vs_Creighton.pdf#page=40 . Tulsa frozen home classification and building corroborated; TCU reciprocal chronological entry is inconsistent. Recommend Tulsa HOME, existing Mabee Center.",
+      "DISCREPANCY-TULSA-S1-2002-009-SCORE": "Iowa official retrospective explicitly road win 67-63 at Tulsa Dec 28 2002 https://hawkeyesports.com/news/2004/02/2/the-first-of-two-biggies ; compiled schedule agrees https://www.sports-reference.com/cbb/schools/tulsa/men/2003-schedule.html . Recommend 67-63 Iowa, preserve IOWARAW-02260 literal.",
+      "DISCREPANCY-TULSA-S1-2002-009-SITE_TYPE": "Iowa official retrospective explicitly road win at Tulsa https://hawkeyesports.com/news/2004/02/2/the-first-of-two-biggies ; Tulsa frozen and compiled schedule identify Reynolds Center https://www.sports-reference.com/cbb/schools/tulsa/men/2003-schedule.html . Recommend Tulsa HOME.",
+      "DISCREPANCY-TULSA-S1-2008-020-GAME_DATE": "Tulsa official schedule and C-USA schedule agree Jan 24 2009, 78-70 at UTEP: https://tulsahurricane.com/sports/mens-basketball/schedule/2008-09 ; https://conferenceusa.com/schedule.aspx?schedule=116 . Preserve frozen Jan 23 literal.",
+      "DISCREPANCY-TULSA-S1-2008-022-GAME_DATE": "Contemporary Tulsa recap Jan 31 2009 64-55 SMU https://tulsahurricane.com/news/2009/1/31/Tulsa_Tops_SMU_64_55 ; C-USA schedule concurs https://conferenceusa.com/schedule.aspx?schedule=116 .",
+      "DISCREPANCY-TULSA-S1-2022-006-GAME_DATE": "OSU actual box https://okstate.com/sports/mens-basketball/stats/2022-23/tulsa/boxscore/15106 and Tulsa official opponent history https://tulsahurricane.com/sports/mbball/opponent-history/oklahoma-state/40 both Nov 25 2022. Preserve frozen Nov 26 literal.",
+      "DISCREPANCY-TULSA-S1-2022-012-SCORE": "Both institutions' actual boxes confirm Houston 89 Tulsa 50: https://tulsahurricane.com/sports/mens-basketball/stats/2022/houston/boxscore/14923 ; https://uhcougars.com/sports/mens-basketball/stats/2022/tulsa/boxscore/11957 . Recommend 89-50, retain reciprocal 89-60 evidence.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228590-SITE_TYPE": "Tulsa Feb 10 at North Texas Denton; reciprocal UNT-1921-22-010 site UNKNOWN. Recommend North Texas HOME, no building inference. https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228601-SITE_TYPE": "Tulsa explicitly at North Texas Denton; paired North Texas reciprocal records have UNKNOWN site. Conditional on owner approving proposed identities, recommend North Texas HOME, building unresolved. https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-SITE_TYPE": "Tulsa explicitly at North Texas Denton; paired North Texas reciprocal records have UNKNOWN site. Conditional on owner approving proposed identities, recommend North Texas HOME, building unresolved. https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv",
+      "PUBLICATION-TULSA": "Only after consolidated owner approval, guarded seal/apply, Preview approval and independent Production proof; all 2832 INCEPTION+ rows preserved.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080485-SCORE": "OSU official series records Tulsa 25-19 on Feb 20, 1909 at Tulsa; frozen Tulsa says 31-24 at Stillwater, unknown date. Same-game recommendation rests on two-game series accounting, not score agreement. Do not replace either score as historical truth. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1908-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 24-31 versus 19-25.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1908-003-CBBG-0080485-SITE_TYPE": "OSU official history records away Tulsa, OK; frozen Tulsa row records at Oklahoma A&M in Stillwater. Even if proposed identity is accepted, site contradiction remains. No building or locality inferred. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1908-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_A_HOME versus TEAM_B_HOME.",
+      "DISCREPANCY-TULSA-S1-1914-005-SCORE": "OKSTRAW-00043 26-41 vs Tulsa 29-41 opponent-first; Feb 6, 1915 same game and winner. OSU official series supports existing side but not independently contemporary; retain competing score assertions. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1914-005: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 29-41 versus 26-41.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1914-008-CBBG-0061394-SCORE": "Tulsa 23-47 on Feb 19 at Norman vs undated OKLRAW-00059 52-19 OU win. Identity follows four-game series/cardinality; neither score independently established. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/oklahoma/source-games.csv Frozen row TULSA-S1-1914-008: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 47-23 versus 52-19.",
+      "DISCREPANCY-TULSA-S1-1915-006-SITE_TYPE": "Tulsa explicitly Kendall Gym Jan 21, 1916; Oklahoma undated OKLRAW-00069 says OU home. Compiled series agrees Tulsa HOME on Jan 21, 20-40: https://mcubed.net/ncaab/yearly/tulsa/1916.shtml . Source site is more specific; preserve competing OU assertion. Frozen row TULSA-S1-1915-006: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_B_HOME versus TEAM_A_HOME.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1915-007-CBBG-0061405-SCORE": "Tulsa Jan 22 at Kendall Gym loss 29-55 vs undated OKLRAW-00070 57-29 OU win, same opponent score-side pairing and venue. Neither scoring variant established independently. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/oklahoma/source-games.csv Frozen row TULSA-S1-1915-007: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 55-29 versus 57-29.",
+      "DISCREPANCY-TULSA-S1-1915-014-SITE_TYPE": "Tulsa Feb 26 at Norman 33-43 vs undated OKLRAW-00087 explicit at Henry Kendall 43-33; exact reversed score does not establish location. Competing institutional site assertions retained. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/oklahoma/source-games.csv Frozen row TULSA-S1-1915-014: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_A_HOME versus TEAM_B_HOME.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1916-016-CBBG-0061442-SCORE": "Tulsa Feb 24 Kendall Gym 31-23 win vs undated OKLRAW-00109 22-31 loss; remaining four-game series candidate. One-point conflict, no primary corroboration. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/oklahoma/source-games.csv Frozen row TULSA-S1-1916-016: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 23-31 versus 22-31.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1917-002-CBBG-0000175-GAME_DATE": "MIZ-HIST-00175 dates Columbia game Dec 20, Tulsa Dec 19. Unique same-season opponent and adjacent dates support matching but do not prove exact date. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/missouri/source-games.csv Frozen row TULSA-S1-1917-002: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 1917-12-19 versus 1917-12-20.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1917-002-CBBG-0000175-SCORE": "Tulsa 20-50 loss vs Missouri 52-12 win, same Columbia encounter and winner; no third authoritative box established. Preserve both. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/missouri/source-games.csv Frozen row TULSA-S1-1917-002: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 50-20 versus 52-12.",
+      "DISCREPANCY-TULSA-S1-1919-006-SCORE": "OKSTRAW-00107 25-35 vs Tulsa 26-36 on Feb 6, 1920, same margin/winner, both one point different. Retain as unresolved. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1919-006: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 26-36 versus 25-35.",
+      "DISCREPANCY-TULSA-S1-1920-009-SCORE": "SMU-S1-000058 23-30 vs Tulsa 31-23 win at Dallas Feb 2, 1921. No contemporary box established; preserve competing one-point difference. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/smu/source-games.csv Frozen row TULSA-S1-1920-009: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 23-31 versus 23-30.",
+      "DISCREPANCY-TULSA-S1-1921-003-SCORE": "OSU official history Jan 26, 1922 explicitly 9-33; compiled series likewise 33-9 Tulsa, versus frozen 34-18. Jan 27 separate game preserved. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 ; https://www.mcubed.net/ncaab/series/tulsa/okst.shtml . Compiled source not necessarily independent of OSU; preserve literal Tulsa disagreement. Frozen row TULSA-S1-1921-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 18-34 versus 9-33.",
+      "DISCREPANCY-TULSA-S1-1921-004-SCORE": "OSU accepted Jan 27 record 19-33 and compiled series agrees 33-19 Tulsa; frozen Tulsa 31-9 differs, but separate Jan 26 33-9 corroborated by same series. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 ; https://www.mcubed.net/ncaab/series/tulsa/okst.shtml . Retain competing literal. Frozen row TULSA-S1-1921-004: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 9-31 versus 19-33.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1921-012-CBBG-0228590-SCORE": "Tulsa Feb 10, 1922 loss 28-42 at Denton; compiled series explicitly 28-42 same date, reciprocal undated UNT-1921-22-010 42-29. Recommend dated Tulsa 42-28 opponent-first, with competing UNT literal and caveat compiled source may derive from Tulsa. https://www.mcubed.net/ncaab/series/tulsa/nt.shtml Frozen row TULSA-S1-1921-012: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 42-28 versus 42-29.",
+      "DISCREPANCY-TULSA-S1-1921-016-SCORE": "OKSTRAW-00143 34-36 vs Tulsa 36-35 on Feb 25, 1922. One-point disagreement, no contemporary box established. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1921-016: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 35-36 versus 34-36.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-002-CBBG-0228601-SCORE": "Tulsa Jan 16 20-31 loss, undated UNT-1922-23-013 25-20 win. Compiled series lists both dated 31-20 UNT win and extra undated 25-20 UNT win marked **, so it does not independently resolve overlap. Recommend unresolved score conditional on provisional two-game identity; do not admit an additional game without evidence. https://www.mcubed.net/ncaab/series/tulsa/nt.shtml Frozen row TULSA-S1-1922-002: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 31-20 versus 25-20.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-SCORE": "Tulsa Jan 17 28-26 win vs undated UNT-1922-23-014 19-14 UNT win; compiled series confirms dated Tulsa win but separately lists undated 25-20 entry; source independence/identity unresolved. Keep competing assertions, no fabricated game. https://www.mcubed.net/ncaab/series/tulsa/nt.shtml Frozen row TULSA-S1-1922-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 26-28 versus 19-14.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1922-003-CBBG-0228602-RESULT_WINNER_TEAM_KEY": "Coupled to unresolved score; Tulsa and UNT report opposite winners. Compiled source agrees dated Tulsa victory but does not settle reciprocal identity. Explicit owner decision remains required. https://www.mcubed.net/ncaab/series/tulsa/nt.shtml Frozen row TULSA-S1-1922-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values tulsa versus north-texas.",
+      "DISCREPANCY-TULSA-S1-1933-009-SCORE": "OSU official opponent history Feb 2, 1934 records 26-24; frozen Tulsa 22-24 loss. Same winner and margin but both scores differ. Existing canonical retained as nonconclusive preference; literal Tulsa preserved. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1933-009: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 24-22 versus 26-24.",
+      "DISCREPANCY-TULSA-S1-1933-013-SCORE": "OSU official history Feb 23, 1934 records 31-19; Tulsa 17-31. Existing canonical corroborated by official reciprocal series, not independent primary box. Preserve disagreement. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18 Frozen row TULSA-S1-1933-013: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 31-17 versus 31-19.",
+      "DISCREPANCY-TULSA-S1-1934-003-SCORE": "ARKRAW-00256 33-14 win vs Tulsa 13-34 loss, Jan 5, 1935 at Fayetteville. Both one-point variants; no primary tie-breaker established. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/arkansas/source-games.csv Frozen row TULSA-S1-1934-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 34-13 versus 33-14.",
+      "DISCREPANCY-TULSA-S1-1934-004-SCORE": "CREIGHTON-STG1-00325 38-22 win at Tulsa vs Tulsa 11-38 loss, Jan 8, 1935 Coliseum. Large opponent-score discrepancy; no primary tie-breaker established. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/creighton/source-games.csv Frozen row TULSA-S1-1934-004: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 38-11 versus 38-22.",
+      "DISCREPANCY-TULSA-S1-1935-003-SCORE": "ARKRAW-00274 47-30 Arkansas win vs Tulsa 29-47 loss Dec 20, 1935 Central High. One-point conflict, no primary tie-breaker established. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/arkansas/source-games.csv Frozen row TULSA-S1-1935-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 47-29 versus 47-30.",
+      "DISCREPANCY-TULSA-S1-1936-004-SCORE": "BAYRAW-00499 neutral 23-26 Baylor loss vs Tulsa 25-23 win Jan 1, 1937; frozen Research already accepted reciprocal site evidence but not score adjudication. Preserve competing scores. https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/baylor/source-games.csv Frozen row TULSA-S1-1936-004: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 23-25 versus 23-26.",
+      "DISCREPANCY-TULSA-S1-1941-014-SITE_TYPE": "Frozen Tulsa names Rogers High on Feb 24, 1942; Arkansas compiled historical series explicitly @ Tulsa, Tulsa OK, 69-27 (https://www.hogstats.com/seriesresults.php?opponent=Tulsa), conflicting with Arkansas accepted ARKRAW-00425 home designation. Recommend Tulsa HOME at frozen building; retain raw reciprocal. Frozen row TULSA-S1-1941-014: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_B_HOME versus TEAM_A_HOME.",
+      "DISCREPANCY-TULSA-S1-1952-002-SCORE": "Tulsa 69-54 win Dec 10, 1952; compiled season schedule corroborates 69-54 at Expo Square Pavilion versus ARKRAW-00673 50-69 Arkansas loss. https://www.sports-reference.com/cbb/schools/tulsa/men/1953-schedule.html ; retain Arkansas discrepancy. Frozen row TULSA-S1-1952-002: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 54-69 versus 50-69.",
+      "DISCREPANCY-TULSA-S1-1953-011-GAME_DATE": "Cincinnati accepted CIN-STG1-00845 neutral 70-76 loss Dec 30; compiled Tulsa schedule corroborates Wed Dec 30 (https://www.sports-reference.com/cbb/schools/tulsa/men/1954-schedule.html). Frozen Dec 29 remains literal. Frozen row TULSA-S1-1953-011: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 1953-12-29 versus 1953-12-30.",
+      "DISCREPANCY-TULSA-S1-1953-028-SCORE": "Tulsa Mar 8, 1954 78-69 win at Omaha, compiled season schedule confirms 78-69 (https://www.sports-reference.com/cbb/schools/tulsa/men/1954-schedule.html); Creighton accepted row 69-87, plausible transposition but not assumed. Preserve competing record. Frozen row TULSA-S1-1953-028: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 69-78 versus 69-87.",
+      "DISCREPANCY-TULSA-S1-1954-010-GAME_DATE": "Tulsa Dec 27 and compiled series Dec 27 (https://www.mcubed.net/ncaab/series/tulsa/az.shtml); Arizona official history Dec 28 (https://arizonawildcats.com/sports/mbball/opponent-history/tulsa/175). Contemporary Dec 28 Artesia Advocate search excerpt already reports score 71-49, suggests earlier date, but exact game-day report not fully inspected. Do not certify date. Frozen row TULSA-S1-1954-010: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 1954-12-27 versus 1954-12-28.",
+      "DISCREPANCY-TULSA-S1-1954-010-SITE_TYPE": "Tulsa names Fairground Pavilion; Arizona official series Dec 28 lists Wichita, Kansas (https://arizonawildcats.com/sports/mbball/opponent-history/tulsa/175); compiled series says Tulsa HOME. Opposing specific locations, no independently verified game-day venue. Preserve both. Frozen row TULSA-S1-1954-010: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_B_HOME versus NEUTRAL.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183264-GAME_DATE": "Tulsa Jan 12 matches Sports Reference MVC schedule and Saint Louis season schedule Jan 12 76-61; SLU official online schedule instead Jan 17 while reciprocal media guide says Jan 21, demonstrating inconsistent institutional dates. Recommend Jan 12 with uncertainty, retain other dates. https://www.sports-reference.com/cbb/schools/saint-louis/men/1959-schedule.html ; https://slubillikens.com/sports/mens-basketball/schedule/1958-59 Frozen row TULSA-S1-1958-013: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 1959-01-12 versus 1959-01-21.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1958-013-CBBG-0183264-SITE_TYPE": "Tulsa at Saint Louis agrees compiled Saint Louis schedule home at Kiel Auditorium (https://www.sports-reference.com/cbb/schools/saint-louis/men/1959-schedule.html); SLU accepted reciprocal says AWAY and official schedule internally inconsistent (vs Tulsa, Tulsa OK). Recommend Saint Louis HOME; retain literal source disagreement, no newly inferred building. Frozen row TULSA-S1-1958-013: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_A_HOME versus TEAM_B_HOME.",
+      "DISCREPANCY-TULSA-S1-1963-003-SITE_TYPE": "Tulsa says at St Bonaventure; Sports Reference lists away Butler Memorial Gym and mcubed home Bonnies (https://www.sports-reference.com/cbb/schools/tulsa/men/1964-schedule.html ; https://www.mcubed.net/ncaab/series/stbon/tulsa.shtml). Accepted Bonnies reciprocal explicitly neutral Buffalo Memorial Auditorium. Neither source family is dispositive; retain competing site assertions, do not overwrite established Buffalo venue without stronger evidence. Frozen row TULSA-S1-1963-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_A_HOME versus NEUTRAL.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1965-010-CBBG-0079135-GAME_DATE": "Frozen Tulsa Dec 27 agrees compiled season schedule Mon Dec 27, Honolulu neutral (https://www.sports-reference.com/cbb/schools/tulsa/men/1966-schedule.html); Washington accepted Dec 28 and mcubed Dec 28. Recommend Dec 27 provisionally; preserve conflict. Frozen row TULSA-S1-1965-010: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 1965-12-27 versus 1965-12-28.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1965-010-CBBG-0079135-SCORE": "Washington accepted 76-92 loss, both compiled season and series agree Tulsa 92-76 (https://www.sports-reference.com/cbb/schools/tulsa/men/1966-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/wa.shtml). Frozen 92-67 remains literal. Frozen row TULSA-S1-1965-010: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 92-67 versus 92-76.",
+      "DISCREPANCY-TULSA-S1-1968-019-SCORE": "Distinct Jan 13 1969 89-66 Tulsa win away and Feb 5 80-66 home win are independently differentiated by Tulsa 2025-26 opponent series search excerpt and compiled schedule https://www.sports-reference.com/cbb/schools/tulsa/men/1969-schedule.html . SLU duplicate 89-66 values for both meetings are contradicted; recommend 80-66 Feb 5. Frozen row TULSA-S1-1968-019: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 66-80 versus 66-89.",
+      "DISCREPANCY-TULSA-S1-1968-019-SITE_TYPE": "Tulsa frozen Feb 5 Fairground Pavilion agrees compiled schedule explicitly Tulsa home Expo Square Pavilion; Jan 13 was separately at Saint Louis. https://www.sports-reference.com/cbb/schools/tulsa/men/1969-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/stlouis.shtml . Preserve SLU competing home assertion. Frozen row TULSA-S1-1968-019: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_B_HOME versus TEAM_A_HOME.",
+      "DISCREPANCY-TULSA-S1-1969-003-SITE_TYPE": "Frozen Tulsa at San Jose State and compiled Spartans schedule lists home Spartan Gym Dec 6, 1969 76-81 loss. https://www.sports-reference.com/cbb/schools/san-jose-state/men/1970-schedule.html . SJSU accepted row erroneously labels away according to corroborating compilation; retain literal. Frozen row TULSA-S1-1969-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_A_HOME versus TEAM_B_HOME.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1975-023-CBBG-0144543-GAME_DATE": "Tulsa Feb 19 agrees compiled Tulsa schedule Thu Feb 19, 1976 loss 90-98 at Freedom Hall (https://www.sports-reference.com/cbb/schools/tulsa/men/1976-schedule.html). Louisville accepted Feb 17; exact score/overtime same event; preserve competing date. Frozen row TULSA-S1-1975-023: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 1976-02-19 versus 1976-02-17.",
+      "DISCREPANCY-TULSA-S1-1977-003-SITE_TYPE": "Tulsa says at UNLV Las Vegas, 103-104 2OT. Compiled Tulsa schedule lists away Las Vegas Convention Center and UNLV compiled series HOME, 104-103 (https://www.sports-reference.com/cbb/schools/tulsa/men/1978-schedule.html ; https://www.mcubed.net/ncaab/series/unlv/tulsa.shtml). Recommend UNLV HOME, no new building assignment from compiled evidence alone. Frozen row TULSA-S1-1977-003: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values TEAM_B_HOME versus TEAM_A_HOME.",
+      "DISCREPANCY-TULSA-S1-1979-008-SCORE": "Purdue accepted 82-58 win and compiled Tulsa season schedule confirms 58-82 at Mackey Arena Dec 29, 1979 (https://www.sports-reference.com/cbb/schools/tulsa/men/1980-schedule.html). Frozen Tulsa 58-92 remains literal. Frozen row TULSA-S1-1979-008: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 92-58 versus 82-58.",
+      "DISCREPANCY-TULSA-S1-1993-002-SCORE": "UNT accepted 62-76 loss and compiled Tulsa schedule Dec 1, 1993 confirms 76-62 at Super Pit (https://www.sports-reference.com/cbb/schools/tulsa/men/1994-schedule.html). Preserve frozen 72-62. Frozen row TULSA-S1-1993-002: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 62-72 versus 62-76.",
+      "DISCREPANCY-TULSA-S1-1993-013-SCORE": "Tulsa 75-59 Jan 15, 1994 at Creighton; compiled Tulsa schedule confirms 75-59 at Omaha Civic Auditorium, Creighton accepted 69-75. https://www.sports-reference.com/cbb/schools/tulsa/men/1994-schedule.html . Retain competing Creighton literal. Frozen row TULSA-S1-1993-013: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv. Competing census values 59-75 versus 69-75.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1939-019-CBBG-0196655-GAME_DATE": "Frozen Tulsa Jan 30 vs La Salle Jan 29 Baltimore (LAS-1939-40-014); compiled La Salle series instead Feb 3, which does not support either institutional date. https://www.mcubed.net/ncaab/series/tulsa/lasalle.shtml . Retain competing dates. Frozen Tulsa row TULSA-S1-1939-019: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/la-salle/source-games.csv. Census competing values: 1940-01-30 versus 1940-01-29.",
+      "CONDITIONAL-DISCREPANCY-TULSA-S1-1939-019-CBBG-0196655-SCORE": "La Salle accepted 36-46 loss corroborated by compiled series 46-36 Tulsa (same opponent/season, though compiled date and site differ); frozen Tulsa 45-36. Prefer 46-36 provisionally, not a contemporary proof. https://www.mcubed.net/ncaab/series/tulsa/lasalle.shtml Frozen Tulsa row TULSA-S1-1939-019: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/la-salle/source-games.csv. Census competing values: 36-45 versus 36-46.",
+      "DISCREPANCY-TULSA-S1-1940-014-SCORE": "Creighton official schedule Feb 5, 1941 31-38 loss https://gocreighton.com/sports/mens-basketball/schedule/text/1940-41 vs frozen Tulsa 39-31 win. Competing same-game one-point conflict; no independent game-day tie-breaker. Frozen Tulsa row TULSA-S1-1940-014: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/creighton/source-games.csv. Census competing values: 31-39 versus 31-38.",
+      "DISCREPANCY-TULSA-S1-1942-008-GAME_DATE": "Frozen Tulsa Feb 20 1943 Rogers High; compiled series agrees Feb 20, 52-55 Tulsa loss; reciprocal Saint Louis Feb 21. Recommend Feb 20 with caveat compiled source provenance unknown. https://www.mcubed.net/ncaab/series/tulsa/stlouis.shtml Frozen Tulsa row TULSA-S1-1942-008: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv. Census competing values: 1943-02-20 versus 1943-02-21.",
+      "DISCREPANCY-TULSA-S1-1945-014-SCORE": "CREIGHTON-STG1-00526 43-59 vs Tulsa 42-59 opponent-first at Rogers High; Tulsa older guide search excerpt has conflicting historical result labeling, not reliable independent adjudication. No game-day source established. Frozen Tulsa row TULSA-S1-1945-014: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/creighton/source-games.csv. Census competing values: 42-59 versus 43-59.",
+      "DISCREPANCY-TULSA-S1-1947-014-GAME_DATE": "OSU accepted OKSTRAW-00732 and compiled season Feb 2; current official OSU opponent history itself says Feb 3, matching Tulsa frozen date. https://okstate.com/sports/mens-basketball/opponent-history/tulsa/18?path=mbball ; https://mcubed.net/ncaab/yearly/tulsa/1948.shtml . Retain conflict rather than treating online institutional history as conclusive. Frozen Tulsa row TULSA-S1-1947-014: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/oklahoma-state/source-games.csv. Census competing values: 1948-02-03 versus 1948-02-02.",
+      "DISCREPANCY-TULSA-S1-1947-018-SCORE": "Tulsa 39-48 loss Feb 13, 1948 agrees compiled series 39-48; SLU reciprocal 49-39. Recommend 48-39 opponent-first, caveat compilation may derive from Tulsa. https://www.mcubed.net/ncaab/series/tulsa/stlouis.shtml Frozen Tulsa row TULSA-S1-1947-018: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv. Census competing values: 48-39 versus 49-39.",
+      "DISCREPANCY-TULSA-S1-1953-012-GAME_DATE": "Ole Miss official opponent history Dec 31, 1953 Oklahoma City and compiled Tulsa schedule 64-60 win Dec 31 agree: https://olemisssports.com/sports/mbball/opponent-history/tulsa/257 ; https://www.sports-reference.com/cbb/schools/tulsa/men/1954-schedule.html . Preserve Dec 30 literal. Frozen Tulsa row TULSA-S1-1953-012: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/ole-miss/source-games.csv. Census competing values: 1953-12-30 versus 1953-12-31.",
+      "DISCREPANCY-TULSA-S1-1953-018-SCORE": "Compiled season Jan 30 75-71 agrees SLU, compiled series 75-72 agrees Tulsa. Compilations disagree, no independent contemporary tie-breaker. https://www.sports-reference.com/cbb/schools/tulsa/men/1954-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/stlouis.shtml Frozen Tulsa row TULSA-S1-1953-018: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv. Census competing values: 72-75 versus 71-75.",
+      "DISCREPANCY-TULSA-S1-1957-004-SCORE": "Tulsa 55-94 at Utah Dec 14 1957 and compiled series agree; reciprocal Utah 94-54. Recommend 55-94 provisionally, retain Utah literal. https://www.mcubed.net/ncaab/series/tulsa/ut.shtml Frozen Tulsa row TULSA-S1-1957-004: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/utah/source-games.csv. Census competing values: 55-94 versus 54-94.",
+      "DISCREPANCY-TULSA-S1-1961-001-SCORE": "Colorado State official opponent history confirms 85-78 Dec 2 1961, contradicts its staged 85-72; both compiled team schedules agree 85-78. https://csurams.com/sports/mbball/opponent-history/tulsa/67 ; https://www.sports-reference.com/cbb/schools/tulsa/men/1962-schedule.html Frozen Tulsa row TULSA-S1-1961-001: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/colorado-state/source-games.csv. Census competing values: 85-78 versus 85-72.",
+      "DISCREPANCY-TULSA-S1-1964-021-SCORE": "Both compiled team schedules agree Tulsa 81-65 Xavier, Feb 16 1965; compiled series and Xavier reciprocal 80-65. Recommend 81-65 supported by both schedules, not contemporary proof. https://www.sports-reference.com/cbb/schools/tulsa/men/1965-schedule.html ; https://www.sports-reference.com/cbb/schools/xavier/men/1965-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/xav.shtml Frozen Tulsa row TULSA-S1-1964-021: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/xavier/source-games.csv. Census competing values: 81-65 versus 80-65.",
+      "DISCREPANCY-TULSA-S1-1965-024-SCORE": "Louisville accepted 64-50 and compiled series confirms Feb 17 1966 64-50; frozen 84-50. https://www.mcubed.net/ncaab/series/tulsa/louisvil.shtml ; retain competing literal. Frozen Tulsa row TULSA-S1-1965-024: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/louisville/source-games.csv. Census competing values: 84-50 versus 64-50.",
+      "DISCREPANCY-TULSA-S1-1966-004-SCORE": "Colorado State official schedule and opponent history say 64-77, supported by compiled season; alternate compiled series says 65-77. Prefer official reciprocal corroborated by compiled season; keep frozen 65-77 assertion. https://csurams.com/sports/mens-basketball/schedule/1966-67 ; https://www.sports-reference.com/cbb/schools/tulsa/men/1967-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/cost.shtml Frozen Tulsa row TULSA-S1-1966-004: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/colorado-state/source-games.csv. Census competing values: 65-77 versus 64-77.",
+      "DISCREPANCY-TULSA-S1-1967-006-GAME_DATE": "Both compiled Tulsa schedule and compiled series date Tennessee game Dec 16, 1967, 56-48 Tennessee, agreeing with TENRAW-01121; frozen Dec 15. https://www.sports-reference.com/cbb/schools/tulsa/men/1968-schedule.html ; https://mcubed.net/ncaab/yearly/tulsa/1968.shtml Frozen Tulsa row TULSA-S1-1967-006: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/tennessee/source-games.csv. Census competing values: 1967-12-15 versus 1967-12-16.",
+      "DISCREPANCY-TULSA-S1-1967-019-SCORE": "Compiled season supports frozen 58-75; compiled series supports Cincinnati 75-68. No independent game-day result established. https://www.sports-reference.com/cbb/schools/tulsa/men/1968-schedule.html ; https://mcubed.net/ncaab/yearly/tulsa/1968.shtml Frozen Tulsa row TULSA-S1-1967-019: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/cincinnati/source-games.csv. Census competing values: 75-58 versus 75-68.",
+      "DISCREPANCY-TULSA-S1-1969-019-GAME_DATE": "Compiled season lists Feb 5, 1970, 63-79 Tulsa at Saint Louis, matching accepted reciprocal; frozen Feb 4. https://mcubed.net/ncaab/yearly/tulsa/1970.shtml Frozen Tulsa row TULSA-S1-1969-019: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv. Census competing values: 1970-02-04 versus 1970-02-05.",
+      "DISCREPANCY-TULSA-S1-1969-021-GAME_DATE": "Compiled season lists Feb 12, 1970, 67-77 Tulsa home vs Louisville, matching accepted reciprocal; frozen Feb 11. https://mcubed.net/ncaab/yearly/tulsa/1970.shtml Frozen Tulsa row TULSA-S1-1969-021: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/louisville/source-games.csv. Census competing values: 1970-02-11 versus 1970-02-12.",
+      "DISCREPANCY-TULSA-S1-1969-022-GAME_DATE": "Compiled season lists Feb 14, 1970, 68-72 Tulsa home vs Cincinnati, matching accepted reciprocal; frozen Feb 13. https://mcubed.net/ncaab/yearly/tulsa/1970.shtml Frozen Tulsa row TULSA-S1-1969-022: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/cincinnati/source-games.csv. Census competing values: 1970-02-13 versus 1970-02-14.",
+      "DISCREPANCY-TULSA-S1-1972-018-SCORE": "Compiled Tulsa schedule 64-69 Feb 1 1973 agrees SLU reciprocal; compiled series supports 64-68. Prefer existing reciprocal supported by schedule; preserve frozen variant. https://www.sports-reference.com/cbb/schools/tulsa/men/1973-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/stlouis.shtml Frozen Tulsa row TULSA-S1-1972-018: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv. Census competing values: 68-64 versus 69-64.",
+      "DISCREPANCY-TULSA-S1-1973-018-SCORE": "Compiled season supports Tulsa 74-63; compiled series supports SLU reciprocal 64-73. Both score components differ by one, same Tulsa victory; no independent game-day tie-breaker. https://www.sports-reference.com/cbb/schools/tulsa/men/1974-schedule.html ; https://www.mcubed.net/ncaab/series/tulsa/stlouis.shtml Frozen Tulsa row TULSA-S1-1973-018: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/saint-louis/source-games.csv. Census competing values: 63-74 versus 64-73.",
+      "DISCREPANCY-TULSA-S1-1974-009-GAME_DATE": "San Jose State accepted Dec 28 neutral 74-82 and compiled SJSU schedule agree Dec 28. Frozen Dec 27. https://www.sports-reference.com/cbb/schools/san-jose-state/men/1975-schedule.html Frozen Tulsa row TULSA-S1-1974-009: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/san-jose-state/source-games.csv. Census competing values: 1974-12-27 versus 1974-12-28.",
+      "DISCREPANCY-TULSA-S1-1974-022-SCORE": "Tulsa official retrospective independently repeats 84-77 over #3 Louisville Feb 8 1975 at Fairgrounds Pavilion, supporting frozen score vs Louisville accepted 77-82. https://tulsahurricane.com/news/2021/3/15/tulsa-hurricane-on-this-date . Preserve reciprocal. Frozen Tulsa row TULSA-S1-1974-022: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/louisville/source-games.csv. Census competing values: 77-84 versus 77-82.",
+      "DISCREPANCY-TULSA-S1-1975-008-SCORE": "Compiled season 74-92 agrees Auburn; alternate series supports frozen 75-92. Prefer existing reciprocal supported by compiled season, retain source discrepancy. https://www.sports-reference.com/cbb/schools/tulsa/men/1976-schedule.html ; https://mcubed.net/ncaab/yearly/tulsa/1976.shtml Frozen Tulsa row TULSA-S1-1975-008: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/auburn/source-games.csv. Census competing values: 92-75 versus 92-74.",
+      "DISCREPANCY-TULSA-S1-1976-010-SCORE": "Compiled Creighton series 75-86 matches Tulsa, reciprocal Creighton 88-75. No independent game-day tie-breaker. https://www.mcubed.net/ncaab/series/tulsa/creighto.shtml Frozen Tulsa row TULSA-S1-1976-010: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/creighton/source-games.csv. Census competing values: 86-75 versus 88-75.",
+      "DISCREPANCY-TULSA-S1-1976-016-SCORE": "Compiled Tulsa season 66-61 agrees frozen, VCU accepted 60-66. One point difference, no independent game-day tie-breaker. https://mcubed.net/ncaab/yearly/tulsa/1977.shtml Frozen Tulsa row TULSA-S1-1976-016: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/vcu/source-games.csv. Census competing values: 66-61 versus 66-60.",
+      "DISCREPANCY-TULSA-S1-1996-021-GAME_DATE": "Both compiled team schedules match SMU Jan 30 1997 49-69 road loss, Tulsa Convention Center; frozen Jan 31. https://www.sports-reference.com/cbb/schools/tulsa/men/1997-schedule.html ; https://www.sports-reference.com/cbb/schools/southern-methodist/men/1997-schedule.html Frozen Tulsa row TULSA-S1-1996-021: https://github.com/pollackelliott/college-basketball-history/blob/a3a0bd082d564c31bfa95e5f2ace39fa160ee176/schools/tulsa/source-games.csv; reciprocal evidence https://github.com/pollackelliott/college-basketball-history/blob/4384d903c94c620e18f2a98a1b312d232eb57444/schools/smu/source-games.csv. Census competing values: 1997-01-31 versus 1997-01-30.",
+      "CANONICAL-SITE-PATCH-CBBG-0080485": "Conditional reciprocal-only canonical site review. Proposed MATCH_CANONICAL:CBBG-0080485 for TULSA-S1-1908-003 makes this entry NOT_APPLICABLE in permanent approve_plan (tools/onboarding_plan.py lines 5952-5975); no standalone patch or venue inference. If owner changes identity, revisit reciprocal-only site locality and genuine unresolved building rather than inventing site."
+    },
+    "defaults": {
+      "not_applicable_basis": "Conditional discrepancy belongs to an unselected candidate under the proposed identity map; no historical adjudication of unselected candidate."
+    }
+  },
+  "status": "RECOMMENDATION_DRAFT_COMPLETE_NOT_REHEARSED"
+}
