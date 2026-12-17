@@ -1,0 +1,62 @@
+{
+  "schema_version": 1,
+  "kind": "CONTROL_CENTER_RESEARCH_FREEZE_HANDOFF",
+  "school_key": "utsa",
+  "checkpoint": "0029",
+  "status": "OWNER_AUTHORIZED_SERIALIZED_IMPLEMENTATION_HANDOFF",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "observed_control_commit": "f8abc5a61e49c9e0953d7058e0c0d5b93c2dc8fc",
+  "observed_control_sequence": 1069,
+  "observed_control_state": "IDLE",
+  "research_base_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "freeze": {
+    "filename": "utsa-research-freeze.zip",
+    "sha256": "bf81b4bacb6caa87c82d40501cea25a7cac109a5845ad47fdd39ef95c134e355",
+    "size_bytes": 129241,
+    "competitive_games": 1337,
+    "unique_game_ids": 1337,
+    "season_count": 45,
+    "scope": "INCEPTION_THROUGH_PRESENT",
+    "top_level_intervals": "1981-82+",
+    "first_season": "1981-82",
+    "last_season": "2025-26",
+    "member_sha256": {
+      "conferences.csv": "dab1ac7253b2da1bf24c5e8d84170c95cc27317262212ee302f6862465af6f05",
+      "notes.md": "571cb457c6a10bd4861d3b4987ba7bd9ca56dc50321834a5cd73df0a62b77f1a",
+      "opponents.csv": "77aaaf8d9ebb2e2082a7b924ff765e92a94feaf4974f72c9662df111e7c0448d",
+      "source-games.csv": "d31bd9a62a5baa03725677fe363bf276fb1b302f8b9269d33d76a7b0b4e5c39c",
+      "source-notes.md": "328c91d3c6d7c534a9e63ab5b5b17a84d803b775e290b24dc39a97f2035eb6b5",
+      "venues.csv": "2c933ac30311eb19e2a225a8819817376272a08f3f3b590870082ce0621744dd"
+    },
+    "transport": "Owner-designated original conversation attachment; exact ZIP bytes not stored in this receipt"
+  },
+  "evidence": {
+    "zip_digest": "PASS",
+    "six_file_members": "PASS",
+    "crc": "PASS",
+    "game_identity_count": "PASS",
+    "research_base_ancestry": "PASS",
+    "permanent_research_acceptance": "PASS_REPORTED_BY_RESEARCH_HANDOFF_NOT_FRESH_REPLAYED",
+    "owner_non_d1_scan": "APPROVED_RECORDED_IN_FROZEN_NOTES",
+    "pre_freeze_self_challenge": "PASS_RECORDED_IN_FROZEN_NOTES",
+    "separate_checkpoint_0029_archive": "NOT_SUPPLIED"
+  },
+  "owner_authorization": {
+    "decision": "AUTHORIZED",
+    "provenance": "Owner replied Authorized to explicit request to authorize UTSA Implementation and parallel architectural commissioning, after designating UTSA ahead of Tulsa and supplying the exact Research Freeze ZIP.",
+    "authorized_school": "utsa",
+    "other_implementation_school_authorized": false,
+    "initial_operation": "STAGE1_INVENTORY",
+    "phase0_requires_existing_normal_authority": true,
+    "owner_gate_1": false,
+    "owner_gate_2": false
+  },
+  "coordination": {
+    "tulsa": "FROZEN_RESERVED_NOT_ACTIVATED",
+    "research_independence_pr": 852,
+    "engineering_commissioning": "PARALLEL_WITHOUT_INTERRUPTION_OF_UTSA",
+    "pr_merge_hold": "RETAIN_PENDING_OPERATIONAL_ACCEPTANCE_AND_SAFE_COORDINATION"
+  },
+  "implementation_started": false,
+  "next": "School Implementation lane authenticates current protected main/control and original ZIP; perform normal permanent ordinary Stage 1 inventory/current-main rebase and applicable Research intake acceptance. Preserve immutable Freeze and owner gates. No renewed Research. This receipt is a handoff locator, not global control state or a replacement Research Freeze."
+}
