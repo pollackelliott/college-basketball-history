@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "owner_approval_basis": "Owner explicitly approved both target-school registrations and full-name nonassertive display fallbacks (Approved. Proceed), after Stage 1 checkpoint 0ab150fd824dc03aa97d9067ce61e446407ae44a. Preserve Freeze 0066 conference membership exactly.",
+  "expected_conferences_sha256": "9ad58afcf3bcd4f308be1f62518f700ef564306d752033157179b1a773cbe985",
+  "replacement_history": [
+    {
+      "source_program_key": "tulsa",
+      "start_season": "1907-1908",
+      "end_season": "1913-1914",
+      "conference_key": "independent",
+      "conference_name": "Independent",
+      "membership_type": "Independent",
+      "ongoing": "No",
+      "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; accepted institutional inception and first league membership in 1914.",
+      "notes": "Pre-affiliation interval; no claim of games in inactive seasons."
+    },
+    {
+      "source_program_key": "tulsa",
+      "start_season": "1914-1915",
+      "end_season": "1928-1929",
+      "conference_key": "oklahoma-collegiate-conference",
+      "conference_name": "Oklahoma Collegiate Conference",
+      "membership_type": "Full Member",
+      "ongoing": "No",
+      "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; accepted primary guide conference-marked rows start 1914-15 and persist through 1928-29.",
+      "notes": "Institutional basketball chronology 1914–29 interpreted as start-year transitions; research-local conference key, registration deferred."
+    },
+    {
+      "source_program_key": "tulsa",
+      "start_season": "1929-1930",
+      "end_season": "1933-1934",
+      "conference_key": "big-four-conference",
+      "conference_name": "Big Four Conference",
+      "membership_type": "Full Member",
+      "ongoing": "No",
+      "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; accepted primary guide conference-marked rows 1929-30 through 1933-34.",
+      "notes": "Institutional basketball chronology 1929–34 interpreted as start-year transitions; research-local conference key, registration deferred. No tournament assertion."
+    },
+    {
+      "source_program_key": "tulsa",
+      "start_season": "1934-1935",
+      "end_season": "1995-1996",
+      "conference_key": "missouri-valley",
+      "conference_name": "Missouri Valley",
+      "membership_type": "Full Member",
+      "ongoing": "No",
+      "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; https://tulsahurricane.com/documents/download/2019/10/3/TU_MBB19_20_MG_Web.pdf#page=137",
+      "notes": "Exact basketball season boundaries from institutional conference table; immutable base key."
+    },
+    {
+      "source_program_key": "tulsa",
+      "start_season": "1996-1997",
+      "end_season": "2004-2005",
+      "conference_key": "wac",
+      "conference_name": "WAC",
+      "membership_type": "Full Member",
+      "ongoing": "No",
+      "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; https://tulsahurricane.com/documents/download/2019/10/3/TU_MBB19_20_MG_Web.pdf#page=137",
+      "notes": "Immutable base historical naming-era identity."
+    },
+    {
+      "source_program_key": "tulsa",
+      "start_season": "2005-2006",
+      "end_season": "2013-2014",
+      "conference_key": "cusa",
+      "conference_name": "CUSA",
+      "membership_type": "Full Member",
+      "ongoing": "No",
+      "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; https://tulsahurricane.com/documents/download/2019/10/3/TU_MBB19_20_MG_Web.pdf#page=137",
+      "notes": "Immutable base identity."
+    },
+    {
+      "source_program_key": "tulsa",
+      "start_season": "2014-2015",
+      "end_season": "",
+      "conference_key": "american",
+      "conference_name": "American",
+      "membership_type": "Full Member",
+      "ongoing": "Yes",
+      "basis": "https://tulsahurricane.com/news/2014/11/14/Tulsa_at_Oral_Roberts_MBB_Game_1_Preview; https://tulsahurricane.com/documents/download/2019/10/3/TU_MBB19_20_MG_Web.pdf#page=137; https://tulsahurricane.com/news/2026/11/1/mens-basketball-tulsa-opens-2026-27-season-against-ottawa",
+      "notes": "Ongoing membership; 2026–27 institutional preview confirms 13th season. Stable base identity, not a new naming-era decision."
+    }
+  ],
+  "registrations": [
+    {
+      "conference_key": "oklahoma-collegiate-conference",
+      "conference_name": "Oklahoma Collegiate Conference",
+      "tournament_label": "Oklahoma Collegiate Conference",
+      "status": "historical",
+      "notes": "Owner-approved Tulsa Stage 1 registration; frozen institutional membership 1914-1915 through 1928-1929. Full conference name is a nonassertive display fallback only; no tournament existence asserted."
+    },
+    {
+      "conference_key": "big-four-conference",
+      "conference_name": "Big Four Conference",
+      "tournament_label": "Big Four Conference",
+      "status": "historical",
+      "notes": "Owner-approved Tulsa Stage 1 registration; frozen institutional membership 1929-1930 through 1933-1934. Full conference name is a nonassertive display fallback only; no tournament existence asserted."
+    }
+  ]
+}

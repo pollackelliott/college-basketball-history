@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "tulsa-stage1-inventory-0001",
+  "request_id": "tulsa-stage1-inventory-0002",
   "school_key": "tulsa",
   "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "c34f8b1780c2c42c83ef54b71b466fabdc210519",
-  "previous_control_state_sha256": "9ee91c7904c4733aa6a050f7f856861c1e9eccef80aa89a0d5cf4f4ae6e8fd33",
+  "previous_control_state_commit": "0ab150fd824dc03aa97d9067ce61e446407ae44a",
+  "previous_control_state_sha256": "c80a661fc7c374adf424d5f3c6128e7070aec880fc4a2c5769485daf3e20dc47",
   "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
   "creation_provenance": {
-    "origin": "Owner-authorized Control Center handoff 1bbd7f78d5473afc5c151a8ab5cf4cf801730f58; exact Freeze 0066 uploaded by owner and independently hash-authenticated.",
-    "authorization": "Exclusive ordinary Tulsa Implementation; read-only Stage 1 inventory only. Preserve 2832 games, INCEPTION+, 1907-08 through 2025-26 and approved frozen authority. No Phase 0, owner gates, release or shared maintenance."
+    "origin": "Tulsa Stage 1 inventory checkpoint 0ab150fd824dc03aa97d9067ce61e446407ae44a; owner approved both new historical conference registrations.",
+    "authorization": "Repeat complete read-only Stage 1 inventory with exact approved two-registration reconciliation; preserve all seven frozen history rows and all 2832 games. No Phase 0 or owner gate authority."
   },
   "authority": {
     "owner_gate_1": false,
@@ -33,5 +33,8 @@
     }
   },
   "venue_reconciliation": null,
-  "conference_reconciliation": null
+  "conference_reconciliation": {
+    "path": ".remote-implementation/inputs/tulsa/tulsa-stage1-inventory-0002/conference-reconciliation.json",
+    "sha256": "4968f0afa53cde1a10f1c8a76a95d6d6993ee4cf0ea5caa5b97b3d30b268c0dc"
+  }
 }
