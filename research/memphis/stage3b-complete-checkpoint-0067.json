@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 67,
+  "stage": "STAGE_3B",
+  "status": "COMPLETE",
+  "stage3b_authorized": true,
+  "stage3b_complete": true,
+  "stage4_started": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "c62e5a96256506315cd4ab7e7e573b46152003fd",
+  "parent_checkpoint_sha256": "80c93e7aa7cc700d2af837ee9717f55e624f18e825f3f94ddbf16df503b3748c",
+  "owner_approval": "Approve. Proceed",
+  "artifact": {
+    "filename": "memphis-stage3b-complete-0067.zip",
+    "size": 24278174,
+    "sha256": "15207b4d8e58e5efbd778bd66fcc6ef53eb2c976f8d73a5e924bbd731072b592",
+    "manifest_sha256": "5428f3e4fd2cface5a2de3a3c625d7f960b45c2a29ee42241d7b3cd38be836d3",
+    "manifested_members": 107,
+    "ledger_sha256": "e316c8a4ec53fd340ac8b9cf81446809671d766bab514a1ce4e7c2fbf4ebf386",
+    "approval_evidence_sha256": "3f37f4c7ece9d72bdc6b579e2cbe38dbba7cb433098a0a811433f3da20be58a2"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_research_accounted": 242,
+    "site_established": 221,
+    "owner_approved_building_unknowns": 21,
+    "home_building_unknowns": 8,
+    "round_research_accounted": 242,
+    "round_populated": 228,
+    "owner_approved_round_unknowns": 14,
+    "ncaa_site_complete": 64,
+    "ncaa_round_complete": 64,
+    "authoring_opponents": 854,
+    "authoring_venues": 94,
+    "authoring_conferences": 10,
+    "principal_home_relationships": 5
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Fresh separate local runtime extraction, exact tool bundle verification, permanent preflight on terminal ZIP and independent parent-to-successor readback",
+    "manifest_members": 107,
+    "unchanged_parent_members": 103,
+    "original_game_fields_changed": 0,
+    "new_debt_rows": 21,
+    "tool_artifact_id": 17077437057,
+    "tool_workflow_run_id": 49968187428,
+    "tool_files_verified": 168,
+    "candidate_preflight": {
+      "status": "PASS",
+      "checkpoint_sha256": "39b58e5154d4122c2bfcd582e96e651185851538c403b75d974929d387d9cf16",
+      "report_sha256": "12890808f3cfc212ae663378c081d51963fc903aa77a5dd47554ba8d5224eea0"
+    },
+    "terminal_preflight": {
+      "status": "PASS",
+      "defects": 0,
+      "projected_games": 2773,
+      "report_sha256": "6c6c32e0fbb60a1561ca9902eb6331c89996e5207868f41492bc456d67e5efe2"
+    }
+  },
+  "limitations": "Owner accepted 21 unproved exact buildings and 14 early source rounds; bounded source passes and inaccessible archival paths explicitly preserved, not claimed inspected. Eight HOME venue gaps carry supported locality and explicit HOME venue research debt. Provisional keys and historical conference identity remain for normal later shared-reference review. No Stage 4 execution or Implementation mutation.",
+  "next_operation": "STOP at Stage 4 authorization. On owner Proceed run permanent Stage 4 author command on this exact terminal ZIP; no renewed Stage 3B research."
+}
