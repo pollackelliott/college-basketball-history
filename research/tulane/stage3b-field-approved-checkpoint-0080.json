@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0080",
+  "status": "STAGE3B_FIELD_DISPOSITIONS_COMPLETE_ROUND_AUDIT_READY",
+  "parent_commit": "a5b7da6cd18679d8d7eebf586e38c905cdbe4aed",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "identified_games": 2730,
+  "regular_season_games": 2602,
+  "postseason_total": 128,
+  "postseason_site_complete": 128,
+  "remaining_postseason": 0,
+  "field_disputes_pending": 0,
+  "field_corrections_applied": 5,
+  "field_values_retained": 6,
+  "owner_disposition": {
+    "literal": "approved. Proceed",
+    "receipt_sha256": "5c7255bfae588d807dd5f610cca0d0ad627ca313c4745bae009da3afdffcf9cd",
+    "changes": [
+      [
+        "tulane-r0183",
+        "score",
+        "30-20",
+        "31-20"
+      ],
+      [
+        "tulane-r0333",
+        "score",
+        "27-30",
+        "31-53"
+      ],
+      [
+        "tulane-r0392",
+        "date",
+        "1933-02-28",
+        "1933-02-25"
+      ],
+      [
+        "tulane-r0577",
+        "date",
+        "1944-03-02",
+        "1944-03-03"
+      ],
+      [
+        "tulane-r0578",
+        "date",
+        "1944-03-03",
+        "1944-03-04"
+      ]
+    ],
+    "retains": 6,
+    "scope": "All eleven approved dispositions and competing literal source assertions preserved; row notes project owner disposition. No changes to results, classifications, physical venue identities or shared data."
+  },
+  "authoritative_ledger": "structured-stage3b-ledger-0080.csv",
+  "ledger_sha256": "3d595a364c20436ad59e6ae5098b216c84a33374f36ddcfb2b667d872a3d2598",
+  "venues_sha256": "534f3b1a9b9fbcf7d5a11c5bc1cc9181e09ffd82bc6871e2e072b77fb8fbbf6e",
+  "qa_sha256": "c1c4c0278d848ff0e3df5587f707fddde46473a29ed202bb9894efb3c369b570",
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 257,
+    "unchanged_parent_payloads": 249,
+    "prior_venue_table_preserved": true,
+    "exact_factual_rows_changed": 5,
+    "retained_fields": 6,
+    "venue_summary_refresh": "One last_assigned_game 1933-02-28 to 1933-02-25; all other venue fields unchanged.",
+    "projection_defects": 0,
+    "venue_summary": "PASS",
+    "continuity": "PASS",
+    "tool_artifact_id": 17133019033,
+    "boundary": "Separate fresh-process manifest/CRC, exact original-column delta, raw evidence and 2730 game identities, preserved parent payloads and derived venue summary delta verified. Round audit and Stage 4 preflight not claimed."
+  },
+  "artifact": {
+    "filename": "tulane-stage3b-field-approved-0080.zip",
+    "sha256": "237975f78340bd60803f0b1070d31b371cc623a2c0f9e451360c6ccd5f3d071d",
+    "bytes": 71191094,
+    "manifested_members": 257,
+    "file_id": "file_00000000cb44821295132295ec1f87a2",
+    "library_file_id": "libfile_6dacca65b7448191b8b7fe99e4770159"
+  },
+  "next": "Final postseason round audit, conference authoring, permanent Stage 3B preflight and independent closeout. Existing Stage 3B authority persists; no renewed site or field research."
+}
