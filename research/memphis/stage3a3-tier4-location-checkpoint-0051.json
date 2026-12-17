@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 51,
+  "stage": "STAGE_3A3",
+  "status": "OWNER_DECISION_REQUIRED",
+  "stage3a3_authorized": true,
+  "tier1_complete": true,
+  "tier2_complete": true,
+  "tier3_complete": true,
+  "tier4_complete": false,
+  "stage3a3_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "8fb9df912dada41345ddf95ed634f7adf74f90d5",
+  "parent_checkpoint_sha256": "2f9951ae042ffbc1093bb02812c3ff0c61f5da1e3c60c84f7a26e7379501d93d",
+  "artifact": {
+    "filename": "memphis-stage3a3-tier4-location-0051.zip",
+    "size": 23157401,
+    "sha256": "a695b86193c5f45c3fb27f8a97b4b139fe144d3a3033949184977337a4e89432",
+    "manifest_sha256": "a21e32f94c897cfe06d7be1a7eba0a0daf7e39f334fd1191ff2c3ee4188970b6",
+    "manifested_members": 73,
+    "ledger_sha256": "1e2e0334642866b3de1f6add2c68dd52a2ef419cdb193a83053f33965a11e67e",
+    "remaining_queue_sha256": "a4c81b18ec217de6365a2b5fd2f24739292e9aa72569ecb3ea5f0e4b8fd3bc53",
+    "evidence_sha256": "b69bcded462a2e10686507a2a92d896f5396b5e827028fc73ab55de04edc8809"
+  },
+  "counts": {
+    "games": 2773,
+    "neutral_rows": 139,
+    "complete": 138,
+    "remaining": 1,
+    "remaining_modern": 0,
+    "remaining_historical": 1,
+    "new_resolutions": 38,
+    "new_exact": 2,
+    "new_locality_only": 36
+  },
+  "owner_decision": {
+    "game_id": "MEMPHIS-1986-87-002",
+    "date": "1986-11-24",
+    "opponent": "Michigan",
+    "score": "82-76",
+    "accepted_site_type": "NEUTRAL",
+    "recommendation": "HOME, Mid-South Coliseum, Memphis TN",
+    "evidence": [
+      "https://gotigersgo.com/sports/mens-basketball/schedule/text/1986-87",
+      "https://mgoblue.com/documents/download/2017/6/20/29301__m_baskbl_2012_13_misc_non_event__bkm-preseason-nit-records.pdf#page=5"
+    ]
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 73,
+    "changed_game_rows": 38,
+    "prior_members_preserved": 69,
+    "non_site_changes": 0,
+    "prior_accepted_rows_unchanged": true
+  },
+  "limitations": "33 explicit historical event headings, two official Maui edition locality matches, one Purdue institutional locality, two exact early venue footnotes. No building-only research. Michigan classification conflict held without mutation; permanent closeout not claimed.",
+  "next_operation": "Owner disposition of Michigan classification, then permanent Stage 3A-3 closeout and independent verification."
+}
