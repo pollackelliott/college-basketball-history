@@ -493,5 +493,94 @@ process.stdout.write(JSON.stringify({home:homeArenaHistoryMarkup(key),
         self.assertNotIn("Roundhouse", rendered["home"])
 
 
+
+class ApprovedTulaneConcurrentHomeTests(unittest.TestCase):
+    """Exact checkpoint 0057 concurrent evidence and historical topology."""
+    def setUp(self):
+        self.school = "tulane"
+        self.dome = row("1975-1976", "1980-1981", source_program_key=self.school,
+            venue_key="caesars-superdome", venue_id="VEN-000034",
+            canonical_name="Caesars Superdome", city="New Orleans", state="LA",
+            relationship_type="SECONDARY_HOME", relationship_date_precision="SEASON",
+            site_rule="SOURCE_PROGRAM_HOME", games_currently_assigned="26",
+            source_basis=("https://tulanegreenwave.com/facilities/avron-b.-fogelman-arena-in-the-devlin-fieldhouse/11 | Tulane 2026 MBB Record Book, SHA256 1fb763d68a41e9fdd52f1cb8b31f2559b5606e433c1c5e57768d3a71405d80db | https://tulanegreenwave.com/facilities/avron-b.-fogelman-arena-in-the-devlin-fieldhouse/11 | https://tulanegreenwave.com/sports/2016/6/13/sports-m-footbl-archive-superdome-html | https://tulanegreenwave.com/documents/download/2011/1/3/2010-11MBBmediaguide.pdf (printed p51, visually inspected) | https://tulanegreenwave.com/news/1999/11/1/Tulane_Men_s_Basketball_History | https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/tulanegreenwave.com/documents/2023/11/29/History_Final.pdf (visually inspected exact Sugar Bowl series entries)"))
+        self.downtown = row("1999-2000", "2002-2003", source_program_key=self.school,
+            venue_key="smoothie-king-center", venue_id="VEN-000188",
+            canonical_name="Smoothie King Center", city="New Orleans", state="LA",
+            relationship_type="SECONDARY_HOME", relationship_date_precision="SEASON",
+            site_rule="SOURCE_PROGRAM_HOME", games_currently_assigned="17",
+            source_basis=("https://tulanegreenwave.com/news/1999/10/7/1999_2000_Men_s_Basketball_Schedule_Released | https://tulanegreenwave.com/news/1999/11/16/Men_s_Basketball_Game_Notes | https://tulanegreenwave.com/news/2003/3/7/tulane_hosts_southern_miss_on_saturday_for_senior_day | https://tulanegreenwave.com/news/2003/8/25/tulane_men_s_basketball_releases_schedule | Tulane 2026 MBB Record Book, SHA256 1fb763d68a41e9fdd52f1cb8b31f2559b5606e433c1c5e57768d3a71405d80db | https://tulanegreenwave.com/facilities/avron-b.-fogelman-arena-in-the-devlin-fieldhouse/11 | https://tulanegreenwave.com/news/1999/11/16/Men_s_Basketball_Game_Notes | https://tulanegreenwave.com/news/2015/1/24/Men_s_Basketball_Drops_Heartbreak_to_Memphis"))
+        self.rows = [
+            row(start, end, source_program_key=self.school, venue_key="devlin-fieldhouse",
+                venue_id="VEN-000695", canonical_name="Devlin Fieldhouse",
+                city="New Orleans", state="LA", site_rule="SOURCE_PROGRAM_HOME",
+                relationship_date_precision=precision, games_currently_assigned=count)
+            for start, end, precision, count in (
+                ("1933-12-15", "1984-1985", "SEASON", "562"),
+                ("1989-1990", "2004-2005", "SEASON", "219"),
+                ("2005-12-27", "Present", "EXACT", "322"))]
+        self.rows += [self.dome, self.downtown,
+            row("2005-11-22", "2005-12-19", source_program_key=self.school,
+                venue_key="reed-arena", venue_id="VEN-000171", canonical_name="Reed Arena",
+                city="College Station", state="TX", site_rule="Temporary institutional home",
+                relationship_type="TEMPORARY_PRIMARY_HOME", relationship_date_precision="EXACT")]
+        self.expected = [relationship_identity(r) for r in self.rows]
+
+    def report(self, rows=None):
+        return principal_chronology_report(self.school, self.rows if rows is None else rows,
+            expected_relationships=self.expected, require_registered=True)
+
+    def test_exact_concurrent_intervals_preserve_interruptions(self):
+        before = [dict(r) for r in self.rows]
+        report = self.report()
+        self.assertEqual(report["status"], "MECHANICALLY_READY", report)
+        self.assertEqual(report["principal_relationship_count"], 6)
+        self.assertEqual([r["display_role"] for r in report["projection"]],
+            ["primary", "primary", "primary", "concurrent", "concurrent", "temporary"])
+        self.assertEqual([r["display_years"] for r in report["projection"]],
+            ["1933–1985", "1989–2005", "2005–Present", "1975–1981", "1999–2003", "2005–2005"])
+        self.assertEqual(report["unresolved_overlap_pairs"], [])
+        self.assertEqual(self.rows, before)
+        self.assertEqual(sum(int(r["games_currently_assigned"]) for r in self.rows), 1146)
+        self.assertEqual(project_primary_rows(self.school, [self.dome, self.downtown]), [])
+
+    def test_drift_and_unrelated_rows_fail_closed(self):
+        for index in (3, 4):
+            for field, value in (("source_basis", "different evidence"), ("city", "Other"),
+                    ("venue_id", "VEN-000001"), ("venue_key", "other"),
+                    ("source_program_key", "example"), ("relationship_start", "1970-1971"),
+                    ("relationship_end", "2010-2011"), ("relationship_date_precision", "YEAR"),
+                    ("relationship_type", "PER_GAME_ACCEPTED_HOME_ASSIGNMENT")):
+                with self.subTest(index=index, field=field):
+                    rows = [dict(r) for r in self.rows]
+                    rows[index][field] = value
+                    self.assertEqual(self.report(rows)["status"], "BLOCKED")
+        self.assertEqual(project_primary_rows("example", [dict(self.dome,
+            source_program_key="example")], strict=True), [])
+        overlap = dict(self.rows[0], venue_key="other", venue_id="VEN-000001")
+        report = principal_chronology_report(self.school, self.rows + [overlap],
+            expected_relationships=self.expected + [relationship_identity(overlap)])
+        self.assertEqual(report["status"], "BLOCKED")
+
+    def test_exact_owner_approved_preview_is_separate_from_history(self):
+        import hashlib
+        import json
+        from home_arena_presentation import preview_text
+        model = {"note": "", "rows": [
+            dict(venue_id="devlin-fieldhouse", name="Avron B. Fogelman Arena in the Devlin Fieldhouse",
+                years="1933–Present", start_year=1933, current=True, role="primary",
+                former_names=["Tulane Gymnasium", "Fogelman Arena"], alternate_names=["Rose Bowl Gym"]),
+            dict(venue_id="caesars-superdome", name="Louisiana Superdome", years="1975–1981",
+                start_year=1975, current=False, role="concurrent", former_names=[], alternate_names=[]),
+            dict(venue_id="smoothie-king-center", name="New Orleans Arena", years="1999–2003",
+                start_year=1999, current=False, role="concurrent", former_names=[], alternate_names=[])]}
+        self.assertEqual(hashlib.sha256((json.dumps(model, ensure_ascii=False, indent=2,
+            sort_keys=True) + "\n").encode()).hexdigest(),
+            "5f63810d174bbf90f732be004e109165b35cd107ec44369788a1c02028fc7222")
+        self.assertEqual(hashlib.sha256(preview_text(model).encode()).hexdigest(),
+            "7e4359832febec361c0d39b5b3de845d9c479940de496eb48f5b1aa690bbb8b6")
+        self.assertEqual(self.report()["principal_relationship_count"], 6)
+
+
 if __name__ == "__main__":
     unittest.main()
