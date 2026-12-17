@@ -1,0 +1,151 @@
+{
+  "actual_published_target_sha": "b340a2746cbbdc40d42319cec9823225410cc33c",
+  "changed_file_sha256": {
+    "schools/utsa/opponents.csv": "31f2518b21c1773fd5d737bcd1048c5e5559d0e022c04c031748a8ac3c6d0956",
+    "schools/utsa/source-games.csv": "51a57d993eec7278f9f28edb83370aeb7a02b0b8f28759018be18baec276baa7"
+  },
+  "changed_paths": [
+    "schools/utsa/opponents.csv",
+    "schools/utsa/source-games.csv"
+  ],
+  "expected_blocker_keys": [
+    "arkansas-fort-smith",
+    "ottawa-arizona",
+    "southwestern-christian",
+    "texas-a-m-international",
+    "ut-tyler"
+  ],
+  "expected_target_predecessor_sha": "61e936b103a5b9894277d642520f269076807a42",
+  "field_level_proof_sha256": "27561dde18d01430e97049851a2ca1e46e056edc67b307f99a9a7101b3f85bf1",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "c223ce151f80914f13ec76f2986766e1c0e596ca",
+  "integration_freeze_sha256": "2502d2469b00764f56cdaccae0a7d80c86943d4544975a720aadbb77cae6b004",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "normalization_report_sha256": "db8a47d872c134d53cc68dfaff67bdc20d97a12114ccd9f545de793f450e0540",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "post_repair_stage2": {
+    "artifact_normalized_sha256": {
+      "implementation-stage2-capability-census.json": "490cea133788da4ac1b6c8d838cde4638dd745949fd0007226ab01c6ebfb867c",
+      "implementation-stage2-status.json": "7e6224fccf0b344697e01a9dd03e90d73c679e5f5b8bd1c3953cd0ed9ea57d4d",
+      "plan.json": "6931b79eefe02061b453b3449099b550fe59d6ededb39a7df5c190ef44eb68f1",
+      "review.csv": "8d849f9699afd79316fe8f3d94193d9d9d7c78aecefa794bed2dfec0ed48d239",
+      "review.md": "4b12576a75241cf0b7635b7838961b462ad89cfc86e27ac891416bb3ecc453f2"
+    },
+    "artifact_sha256": {
+      "implementation-stage2-capability-census.json": "490cea133788da4ac1b6c8d838cde4638dd745949fd0007226ab01c6ebfb867c",
+      "implementation-stage2-status.json": "0f9a06f1a8d147e62cfe6de3dd1042036115df158b05d655fe8e525f81706b20",
+      "plan.json": "0cd4985f3311099dc7c0a0521a54e7a7c94b08e3c75be014ba7374a795272f6b",
+      "review.csv": "8d849f9699afd79316fe8f3d94193d9d9d7c78aecefa794bed2dfec0ed48d239",
+      "review.md": "f3123fa10af2f6d97c4740082423b3e223db25f8b3717ce6ab11de9abe3e3f60"
+    },
+    "blocker_count": 0,
+    "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+    "capability_topology_groups": [
+      {
+        "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+        "count": 5,
+        "topology": "site_or_han_review_population"
+      },
+      {
+        "classification": "PERMANENT_MAP_VALIDATION",
+        "constraints": [
+          {
+            "canonical_game_id": "CBBG-0182014",
+            "fixed_confident_source_game_ids": [
+              "utsa-2001-02-023"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "utsa-2001-02-027"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0182019",
+            "fixed_confident_source_game_ids": [
+              "utsa-2001-02-028"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "utsa-2001-02-027"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0182095",
+            "fixed_confident_source_game_ids": [
+              "utsa-2004-05-027"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "utsa-2004-05-020"
+            ]
+          }
+        ],
+        "count": 3,
+        "topology": "target_canonical_identity_cardinality_constraints"
+      },
+      {
+        "canonical_game_ids": [
+          "CBBG-0001704"
+        ],
+        "classification": "PREEXISTING_SHARED_CANONICAL_SITE_REPAIR_REQUIRED",
+        "count": 1,
+        "topology": "preexisting_partial_canonical_site_on_touched_game"
+      }
+    ],
+    "command_exit_code": 1,
+    "decision_count": 30,
+    "decision_universe_sha256": "d350e175f0e0e04f0ade5a29cc8fbf77025502d983bc6589608abe58f614d65a",
+    "stage2_status": "BLOCKED",
+    "tracked_mutation_proof": {
+      "after_head_sha": "b340a2746cbbdc40d42319cec9823225410cc33c",
+      "after_status": "",
+      "after_tree_sha": "2923273786a8778a58ef978164589e15fdec3697",
+      "before_head_sha": "b340a2746cbbdc40d42319cec9823225410cc33c",
+      "before_status": "",
+      "before_tree_sha": "2923273786a8778a58ef978164589e15fdec3697",
+      "tracked_stage2_mutation": "NONE"
+    },
+    "warning_count": 0
+  },
+  "prepared_commit_sha": "b340a2746cbbdc40d42319cec9823225410cc33c",
+  "prepared_parent_sha": "61e936b103a5b9894277d642520f269076807a42",
+  "prepared_tree_sha": "2923273786a8778a58ef978164589e15fdec3697",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "repository_validation": "PASS",
+  "request_id": "utsa-stage2-opponent-display-0001",
+  "request_sha256": "924e28f622d081a9a66fa1590621ac7c685400e71b443489e1bbd48dd5ec1233",
+  "schema_version": 1,
+  "school_key": "utsa",
+  "semantic_drift_after": {
+    "baseline_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+    "integration_base_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+    "school_key": "utsa",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+    "integration_base_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+    "school_key": "utsa",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+  "source_game_normalized_name_row_count": 7,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/utsa/utsa-stage2-census-0001/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "6589491db48d144f44d43896d30f6da2969b608aeab2c23f78e456084752e723",
+  "target_branch": "data/utsa-onboarding",
+  "writeahead_commit": "dacd1d84aab48c6f8b31878401752387aae93d5d",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/utsa/utsa-stage2-opponent-display-0001/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "fff7ca5d7a80d9ba3df971991b0cc21875c9f403b28bef3c4a0e74c80fc90a94"
+}
