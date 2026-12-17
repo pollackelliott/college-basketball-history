@@ -1,4 +1,4 @@
-name: Trusted expansion Research repair certification
+name: Trusted expansion Research repair certification (installation only)
 on:
   workflow_dispatch:
     inputs:
@@ -10,10 +10,6 @@ on:
         description: Exact single-parent repair candidate tree
         required: true
         type: string
-      authority_commit:
-        description: Optional exact school-lane Stage 7 authorization receipt commit
-        required: false
-        type: string
 permissions:
   contents: read
 jobs:
@@ -24,7 +20,6 @@ jobs:
     env:
       REQUEST_SHA: ${{ inputs.request_sha }}
       CANDIDATE_TREE: ${{ inputs.candidate_tree }}
-      AUTHORITY_COMMIT: ${{ inputs.authority_commit }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,12 +35,7 @@ jobs:
           [[ "$REQUEST_SHA" =~ ^[0-9a-f]{40}$ ]]
           [[ "$CANDIDATE_TREE" =~ ^[0-9a-f]{40}$ ]]
           git fetch --no-tags origin "$REQUEST_SHA"
-          args=()
-          if [[ -n "$AUTHORITY_COMMIT" ]]; then
-            [[ "$AUTHORITY_COMMIT" =~ ^[0-9a-f]{40}$ ]]
-            args+=(--authority-commit "$AUTHORITY_COMMIT")
-          fi
-          PYTHONPATH=tools python tools/research_repair_certification.py preflight --request-sha "$REQUEST_SHA" --candidate-tree "$CANDIDATE_TREE" --profile EXPANSION_VENUE_RELATIONSHIPS_V1 --output "$RUNNER_TEMP/preflight.json" "${args[@]}"
+          PYTHONPATH=tools python tools/research_repair_certification.py preflight --request-sha "$REQUEST_SHA" --candidate-tree "$CANDIDATE_TREE" --profile EXPANSION_VENUE_RELATIONSHIPS_V1 --output "$RUNNER_TEMP/preflight.json"
           git config --local --unset-all http.https://github.com/.extraheader || true
       - name: Execute candidate authoring and regression in disposable unprivileged checkout
         shell: bash
@@ -81,7 +71,6 @@ jobs:
     env:
       REQUEST_SHA: ${{ inputs.request_sha }}
       CANDIDATE_TREE: ${{ inputs.candidate_tree }}
-      AUTHORITY_COMMIT: ${{ inputs.authority_commit }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -101,19 +90,12 @@ jobs:
           [[ "$REQUEST_SHA" =~ ^[0-9a-f]{40}$ ]]
           [[ "$CANDIDATE_TREE" =~ ^[0-9a-f]{40}$ ]]
           git fetch --no-tags origin "$REQUEST_SHA"
-          args=()
-          if [[ -n "$AUTHORITY_COMMIT" ]]; then
-            [[ "$AUTHORITY_COMMIT" =~ ^[0-9a-f]{40}$ ]]
-            args+=(--authority-commit "$AUTHORITY_COMMIT" --publication-packet "$RUNNER_TEMP/publication-packet.json")
-          fi
-          PYTHONPATH=tools python tools/research_repair_certification.py verify --request-sha "$REQUEST_SHA" --candidate-tree "$CANDIDATE_TREE" --profile EXPANSION_VENUE_RELATIONSHIPS_V1 --artifact "$RUNNER_TEMP/author-output" --output "$RUNNER_TEMP/trusted-candidate-certificate.json" "${args[@]}"
+          PYTHONPATH=tools python tools/research_repair_certification.py verify --request-sha "$REQUEST_SHA" --candidate-tree "$CANDIDATE_TREE" --profile EXPANSION_VENUE_RELATIONSHIPS_V1 --artifact "$RUNNER_TEMP/author-output" --output "$RUNNER_TEMP/trusted-candidate-certificate.json"
       - uses: actions/upload-artifact@v4
         with:
           name: trusted-repair-certificate-${{ github.run_id }}-${{ github.run_attempt }}
           path: |
             ${{ runner.temp }}/trusted-candidate-certificate.json
             ${{ runner.temp }}/author-output/
-            ${{ runner.temp }}/publication-packet.json
-            ${{ runner.temp }}/freeze-receipt.json
           if-no-files-found: error
           retention-days: 7
