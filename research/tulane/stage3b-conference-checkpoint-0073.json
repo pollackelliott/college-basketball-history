@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0073",
+  "status": "STAGE3B_CONFERENCE_SHARED_REFERENCE_TRANCHE_COMPLETE",
+  "parent_commit": "2eb27340288e07be90142b71e44a2a1737c988e2",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "identified_games": 2730,
+  "regular_season_games": 2602,
+  "postseason_total": 128,
+  "ncaa_complete": 6,
+  "conference_tournament_complete": 57,
+  "postseason_site_complete": 63,
+  "remaining_postseason": 65,
+  "remaining_by_game_type": {
+    "CONFERENCE_TOURNAMENT": 19,
+    "POSTSEASON": 33,
+    "NIT": 13
+  },
+  "conference_tranche": {
+    "SEC": 11,
+    "Conference USA": 28,
+    "American": 18
+  },
+  "shared_reference": {
+    "blob": "efa131053d3a5e34e67169a1048fda7f403e297e",
+    "workbook_sha256": "156a88311c2d76159dd22edd22c13a2b6cb422ec626745d6f9e183200fed80e0",
+    "scope": "57 independently classified conference-tournament games, entire-tournament COMPLETE reference entries, exact conference and season; canonical and reciprocal contradictions checked, zero conflicts. Physical keys authenticated at immutable Research base; historical registry labels retained rather than current sponsor names.",
+    "han_resolution": "tulane-r2695, 2025-03-15 Memphis: UNKNOWN to NEUTRAL in Stage 3B fields only, independently established by Tulane opponent history and 2026 tournament preview, exact 2025 recap confirms site and semifinal. Original fields retained; no inference from shared reference."
+  },
+  "authoritative_ledger": "structured-stage3b-ledger-0073.csv",
+  "ledger_sha256": "228b4c0d426f2b3aff5e33ab93077d18b5209d364c6d04c83532827a9b9cfefd",
+  "venues_sha256": "dee991fe4d49d7eb3d98b21f54e6e796529b932d5e5ec41ce534fc8efa13b9bc",
+  "qa_sha256": "9e5cc9bb61dbb1755c6bdd26465375e51e7c064a0d7250514a51a810ca6e2ac3",
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 210,
+    "unchanged_parent_members": 201,
+    "prior_venue_table_preserved": true,
+    "exact_changed_rows": 57,
+    "venue_rows": 96,
+    "projection_defects": 0,
+    "venue_summary_errors": 0,
+    "continuity_defects": 0,
+    "all_unworked_rows_unchanged": true,
+    "tool_artifact_id": 17133019033,
+    "state_artifact_id": 17135305989,
+    "boundary": "Separate fresh-process archive readback, permanent projection, venue summary and continuity checks passed. Postseason round audit remains outstanding; no Stage 3B completion or Stage 4 preflight claimed."
+  },
+  "artifact": {
+    "filename": "tulane-stage3b-conference-checkpoint-0073.zip",
+    "sha256": "43b35d52c1c95f0b5e258bb76fb258562b9e6353a01ecd97b0aeea346958685e",
+    "bytes": 68938601,
+    "manifested_members": 210,
+    "file_id": "file_00000000282c82128f41305e251fb149",
+    "library_file_id": "libfile_fc549a94a15481918dc10a85c4ab56d1"
+  },
+  "next": "Finish 19 Metro Conference tournament games using exact shared-reference scope and reciprocal/target evidence, including remaining unknown site types. Then NIT and other postseason, round audit, conference authoring and Stage 3B preflight. Same stage authority persists."
+}
