@@ -1,0 +1,65 @@
+{
+  "counts": {
+    "invalid_home_venue_exception_marker_rows": 0,
+    "neutral_missing_location": 3,
+    "neutral_missing_venue": 21,
+    "public_gap_rows": 27,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 0,
+    "strict_home_gap_rows": 0,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 1337,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0,
+    "unknown_site_type": 6
+  },
+  "errors": [],
+  "examples": {
+    "neutral_missing_location": [
+      "CBBG-0233035",
+      "CBBG-0233036",
+      "CBBG-0233037"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0001704",
+      "CBBG-0062385",
+      "CBBG-0110487",
+      "CBBG-0149660",
+      "CBBG-0161569",
+      "CBBG-0181687",
+      "CBBG-0197548",
+      "CBBG-0232232",
+      "CBBG-0232296",
+      "CBBG-0232297",
+      "CBBG-0232317",
+      "CBBG-0232319"
+    ],
+    "unknown_site_type": [
+      "CBBG-0232305",
+      "CBBG-0232337",
+      "CBBG-0232395",
+      "CBBG-0232442",
+      "CBBG-0232660",
+      "CBBG-0232678"
+    ]
+  },
+  "history_start_season": "1981-1982",
+  "school_key": "utsa",
+  "source_site_counts": {
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 27,
+    "neutral_missing_venue": 21,
+    "researched_gap_rows": 27,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 0,
+    "unaccounted_gap_rows": 0,
+    "unknown_site_type": 6
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 1337
+  },
+  "status": "PASS",
+  "warnings": []
+}

@@ -1,0 +1,123 @@
+{
+  "branch": "remote-stage2-census/utsa-6497ef1fdc58",
+  "capability_census": {
+    "path": ".onboarding/utsa/implementation-stage2-capability-census.json",
+    "status": "PASS",
+    "topology_group_count": 2
+  },
+  "head_sha": "6497ef1fdc58a7a77e0faf0596fee72ed3fd4307",
+  "integration_base_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "integration_semantic_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+  "next_action": "Present the single consolidated Owner Gate 1 reconciliation packet. Do not fill, seal, or apply the real owner review until explicit approval.",
+  "origin_main_sha_at_integration_freeze": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 13,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 13,
+      "discrepancy": 13,
+      "identity": 2,
+      "publication": 1
+    },
+    "decision_count": 30,
+    "decision_universe_sha256": "d350e175f0e0e04f0ade5a29cc8fbf77025502d983bc6589608abe58f614d65a",
+    "discrepancies_to_add": 13,
+    "existing_game_matches": 304,
+    "identity_cardinality_constraints": 3,
+    "new_canonical_games": 1031,
+    "plan_path": ".onboarding/utsa/plan.json",
+    "review_path": ".onboarding/utsa/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "KEEP_CANONICAL": 5,
+      "MATCH_CANONICAL:CBBG-0182018": 1,
+      "MATCH_CANONICAL:CBBG-0182090": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 1,
+      "NOT_APPLICABLE": 11,
+      "USE_SOURCE": 9,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "c13b958a77798b61b9774c6e996649d9fa43b6546e8a6abb8b41c4b840d43c84",
+    "changed_path_count": 63
+  },
+  "recommendation_map": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "KEEP_CANONICAL": 5,
+      "MATCH_CANONICAL:CBBG-0182018": 1,
+      "MATCH_CANONICAL:CBBG-0182090": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 1,
+      "NOT_APPLICABLE": 11,
+      "USE_SOURCE": 9,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "c13b958a77798b61b9774c6e996649d9fa43b6546e8a6abb8b41c4b840d43c84",
+    "decision_count": 30,
+    "path": "/tmp/remote-stage2-proposal-map-ye1t1fds/recommendation-map.json",
+    "sha256": "61ff5580e68c197eb5d0d77d7bd39e6e3f302e3aefd7456fd57749f4d878dc62"
+  },
+  "research_base_sha": "d8a9511cfb7b466a849f58f997a77b1b35fd1244",
+  "schema_version": 1,
+  "school_key": "utsa",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "site_diagnostic": {
+    "counts": {
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_location": 3,
+      "neutral_missing_venue": 21,
+      "public_gap_rows": 27,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 0,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 1337,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 6
+    },
+    "errors": [],
+    "examples": {
+      "neutral_missing_location": [
+        "CBBG-0233035",
+        "CBBG-0233036",
+        "CBBG-0233037"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0001704",
+        "CBBG-0062385",
+        "CBBG-0110487",
+        "CBBG-0149660",
+        "CBBG-0161569",
+        "CBBG-0181687",
+        "CBBG-0197548",
+        "CBBG-0232232",
+        "CBBG-0232296",
+        "CBBG-0232297",
+        "CBBG-0232317",
+        "CBBG-0232319"
+      ],
+      "unknown_site_type": [
+        "CBBG-0232305",
+        "CBBG-0232337",
+        "CBBG-0232395",
+        "CBBG-0232442",
+        "CBBG-0232660",
+        "CBBG-0232678"
+      ]
+    },
+    "path": ".onboarding/utsa/last-rehearsal-site-gate.json",
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "OWNER_GATE_1_READY"
+}
