@@ -1,0 +1,96 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "conditional_discrepancy": 13,
+      "discrepancy": 13,
+      "identity": 2,
+      "publication": 1
+    },
+    "decision_count": 30,
+    "decision_fields": {
+      "game_date": 8,
+      "game_identity": 2,
+      "game_type": 1,
+      "overtime_periods": 5,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 1,
+      "score": 6,
+      "site_type": 5
+    },
+    "site_or_han_review_decision_ids": [
+      "CONDITIONAL-DISCREPANCY-UTSA-2001-02-027-CBBG-0182014-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UTSA-2001-02-027-CBBG-0182019-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-UTSA-2004-05-020-CBBG-0182095-SITE_TYPE",
+      "DISCREPANCY-UTSA-1999-00-027-SITE_TYPE",
+      "DISCREPANCY-UTSA-2018-19-010-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {},
+    "examples": {},
+    "status": ""
+  },
+  "status": "REPAIR_SCOPE_REQUIRED",
+  "topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 5,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0182014",
+          "fixed_confident_source_game_ids": [
+            "utsa-2001-02-023"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "utsa-2001-02-027"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0182019",
+          "fixed_confident_source_game_ids": [
+            "utsa-2001-02-028"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "utsa-2001-02-027"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0182095",
+          "fixed_confident_source_game_ids": [
+            "utsa-2004-05-027"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "utsa-2004-05-020"
+          ]
+        }
+      ],
+      "count": 3,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    },
+    {
+      "canonical_game_ids": [
+        "CBBG-0001704"
+      ],
+      "classification": "PREEXISTING_SHARED_CANONICAL_SITE_REPAIR_REQUIRED",
+      "count": 1,
+      "topology": "preexisting_partial_canonical_site_on_touched_game"
+    }
+  ]
+}
