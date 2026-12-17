@@ -1,0 +1,67 @@
+{
+  "actual_published_target_sha": "6497ef1fdc58a7a77e0faf0596fee72ed3fd4307",
+  "changed_file_sha256": {
+    "data/canonical/games.csv": "59c262c5c7ee8b084b68c829e336b85ceae1ee87af075b7ace16b2c35deb034f",
+    "site/data/teams/missouri.json": "ac7f2e9b8975478ac8ad5e59a817b5aa0dddff323725e0f924ef0fa7ad1aa1e3"
+  },
+  "changed_paths": [
+    "data/canonical/games.csv",
+    "site/data/teams/missouri.json"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "b340a2746cbbdc40d42319cec9823225410cc33c",
+  "final_transaction_state": "COMPLETE",
+  "integration_freeze_sha256": "2502d2469b00764f56cdaccae0a7d80c86943d4544975a720aadbb77cae6b004",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "main_changed_paths": [
+    "data/canonical/games.csv",
+    "site/data/teams/missouri.json"
+  ],
+  "merge_base_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "package_member_sha256": {
+    "conferences.csv": "dab1ac7253b2da1bf24c5e8d84170c95cc27317262212ee302f6862465af6f05",
+    "notes.md": "9766ec7b7bedcc5f527c8604e1ad160b40826d3babc22752e76db1d84661a63f",
+    "opponents.csv": "31f2518b21c1773fd5d737bcd1048c5e5559d0e022c04c031748a8ac3c6d0956",
+    "source-games.csv": "51a57d993eec7278f9f28edb83370aeb7a02b0b8f28759018be18baec276baa7",
+    "source-notes.md": "328c91d3c6d7c534a9e63ab5b5b17a84d803b775e290b24dc39a97f2035eb6b5",
+    "venues.csv": "ee77e148bf3a873fc4dddc321f6bedee9a3ea4a2e244f3b4398374db5f4c2ad4"
+  },
+  "predecessor_authority_kind": "STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "prepared_commit_sha": "6497ef1fdc58a7a77e0faf0596fee72ed3fd4307",
+  "prepared_main_parent_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "prepared_parent_sha": "b340a2746cbbdc40d42319cec9823225410cc33c",
+  "prepared_parents": [
+    "b340a2746cbbdc40d42319cec9823225410cc33c",
+    "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e"
+  ],
+  "prepared_tree_sha": "c192d9959fe4b5f61ada20118d06a993fd949838",
+  "prior_refresh_successor_path": null,
+  "prior_refresh_successor_sha256": null,
+  "protected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "refresh_proof_sha256": "a896162335b189e11438217430004fbe8a0246d8cd487bac3ee5f14c5f8c14f8",
+  "repository_validation": "PASS",
+  "request_id": "utsa-stage2-current-main-refresh-0001",
+  "request_sha256": "7ce6e25b40b5743cde6d36c9a283bfb3e280ae5133f59e292755b0a9b89c4686",
+  "schema_version": 1,
+  "school_key": "utsa",
+  "semantic_snapshot_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+  "target_branch": "data/utsa-onboarding",
+  "target_changed_paths": [
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/utsa/conferences.csv",
+    "schools/utsa/notes.md",
+    "schools/utsa/opponents.csv",
+    "schools/utsa/source-games.csv",
+    "schools/utsa/source-notes.md",
+    "schools/utsa/venues.csv"
+  ],
+  "writeahead_commit": "485340092309df0459ed8ee0f99820566f01f415",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/utsa/utsa-stage2-current-main-refresh-0001/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "99e20e20606f200e77085cc3e08ba4fcd2bf5acfe3605f7a5b7c2fc1cf41a953"
+}
