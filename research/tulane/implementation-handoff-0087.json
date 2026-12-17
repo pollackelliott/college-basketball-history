@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0087",
+  "status": "RESEARCH_FROZEN",
+  "parent_commit": "693da99172328b4c18b51a11e91ab6e762292d83",
+  "protected_main_sha": "bcd2c199c77062617ce5905986d6fc2c2770a823",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage7_authorized": true,
+  "owner_authorization": "Proceed following Stage 6 COMPLETE",
+  "research_frozen": true,
+  "implementation_authorized": false,
+  "current_main_rebase_required_before_tracked_phase0": true,
+  "identified_games": 2730,
+  "inception": "1905-06",
+  "coverage_through": "2025-26",
+  "top_level_scope": "1947-48..1984-85|1989-90+",
+  "publication_universe": "INCEPTION_THROUGH_PRESENT",
+  "stage6_checkpoint_sha256": "92638677693ab407c44c604d1c6bb0ad6033d3e42cfb2d744b33274c77dbc686",
+  "freeze": {
+    "filename": "tulane-RESEARCH_FROZEN.zip",
+    "bytes": 137133,
+    "sha256": "a64a322164d5e00cb07a3964a2d83ef19e482fca4c1c07b9d04d962f2de26db7",
+    "file_id": "file_00000000e42c8212a7a9935c9e45ed6b",
+    "library_file_id": "libfile_d978b20c585881918ff828a774f44715"
+  },
+  "verification": {
+    "status": "PASS",
+    "permanent_research_check": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "self_challenge": "PASS",
+    "owner_non_d1_scan": "APPROVED",
+    "six_member_hashes": "PASS",
+    "exact_stage6_package_bytes": "PASS",
+    "independent_stage6_parent_and_ledger_replay": "PASS"
+  },
+  "next": "Control Center holster registration; separate serialized Implementation authorization required."
+}
