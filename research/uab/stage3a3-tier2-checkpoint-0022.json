@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3A3_TIER2_WORKING_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0022",
+  "stage": "STAGE3A3",
+  "tier": "TIER2",
+  "status": "IN_PROGRESS",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "bcd2c199c77062617ce5905986d6fc2c2770a823",
+  "parent_checkpoint_commit": "3930c3e20c63f3b591c1c55adb6ee358380425f7",
+  "parent_checkpoint_sha256": "c0aa2c04e56fef48038cfa4d3723cff86fe41a1fef806bf7a42c4500a76c7e3c",
+  "checkpoint_zip": {
+    "filename": "uab-stage3a3-tier2-recurring-0022.zip",
+    "sha256": "739641b6f4fd34b4ff8247287cc65a600b611cede93e915d143a9d2c1dc8b513",
+    "size_bytes": 1713116,
+    "manifest_sha256": "804349f57799e798851d8a4638e96d5843f6a942705e70b80b03f8c511b8baed",
+    "ledger_sha256": "3eae77ff3484738049e20fcd613a0d6d4f1ae7005f611e719aa23cc29b297c8c",
+    "findings_sha256": "6bc16ffb7eb2993a9f857f199b4786547283de46f08251aa6094b82fbb1ab926",
+    "verified_members": 14,
+    "transport": "Original conversation ZIP; nested immutable parent; receipt only on GitHub."
+  },
+  "games": 1553,
+  "neutral": 130,
+  "new_satisfied": 39,
+  "effective_complete": 71,
+  "remaining_modern": 16,
+  "remaining_historical": 43,
+  "approved_card_unchanged": true,
+  "limitations": "Separate local hash readback only; no remote independent replay. Registry naming and locality variants, including Imperial Arena and HP Field House, preserved for consolidation. Remaining recurring families and one-offs separated by next-stage review. No protected-main mutation.",
+  "next_action": "Finish Tier 2 recurring families, including Puerto Rico Holiday Classic exact site; stop at Tier 3 boundary."
+}
