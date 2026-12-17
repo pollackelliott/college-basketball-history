@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 69,
+  "stage": "STAGE_4",
+  "status": "COMPLETE_OWNER_NON_D1_SANITY_SCAN_READY",
+  "stage4_complete": true,
+  "stage5_started": false,
+  "owner_non_d1_scan_approved": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "f920d7d4ef44239d30f06801ccab36bbe3f9aab4",
+  "parent_checkpoint_sha256": "1fc2fa616c5855decb49527f007b35db489673b887a8cae73726696153f2e983",
+  "artifact": {
+    "filename": "memphis-stage4-complete-0069.zip",
+    "size": 26771111,
+    "sha256": "c9808445ff24a6bcf8d6dfc93ba5e9fe26b3eb45b7571eec907a5917e8ad05f2",
+    "manifest_sha256": "b88734cffae10c22b3f2289dd656b6cb07cac9b7a6fa74457535f95fba568358",
+    "manifested_members": 15,
+    "six_file_package_sha256": "5e65d078b7eb4dc1b5972df6b3745e454f15120328c4141edc81b39f2bd44a35",
+    "qa_sha256": "4075f28f9a019013d0796339c56bdfd320ac1b7e4bbf4b2205ac01fd338f44dd",
+    "research_check_sha256": "d02d038252b581e7932c0fb902744aca4041c5b5c1ba9df4a2e2bb1cb3f05335",
+    "non_d1_scan_csv_sha256": "36fa11f813b195965e1f01d514ac277f6489bc2f3d5a6b0b7717ebaada76457e",
+    "non_d1_scan_md_sha256": "886a97fa932fc5979f6ccc9a7d3fb258d07db54873d43a263745def973aefdf1"
+  },
+  "counts": {
+    "games": 2773,
+    "opponent_rows": 854,
+    "venue_rows": 94,
+    "conference_rows": 10,
+    "non_d1_identities": 118,
+    "non_d1_games": 476,
+    "researched_site_gaps": 127,
+    "unaccounted_site_gaps": 0,
+    "unknown_han": 32,
+    "unresolved_opponents": 0,
+    "home_chronology_conflicts": 0,
+    "ncaa_rows": 64
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Exact-SHA portable tool freshly extracted and verified; permanent Stage 4 author replay; six-file package ZIP and both owner-scan members byte-identical; exact terminal ZIP manifest verified",
+    "tool_artifact_id": 17077437057,
+    "tool_workflow_run_id": 49968187428,
+    "tool_files_verified": 168
+  },
+  "limitations": "Stage 4 acceptance passed after bounded representation recovery 0068. Historical debt and prior approvals preserved. Stage 5 not started; no Implementation or protected-main mutation.",
+  "next_operation": "STOP at Stage 5 authorization. On owner Proceed present complete 118-identity NON_D1 scan and stop for actual owner disposition."
+}
