@@ -460,6 +460,12 @@ existing guards. No Git bundle export or school-specific workflow is created.
 Candidate artifacts remain rehearsal evidence only; permanent Research Freeze
 requires merged-main mode and its separate verified receipt.
 
+A separate initial off-main repair certification/publication contract is
+described in [Research repair independence](research-repair-independence.md).
+It has no operative authority until its guarded delivery acceptance and
+installation are complete. It never relabels a candidate artifact as a Freeze;
+the independently verified publication boundary is a distinct operation.
+
 For context conservation, process source ledgers, Git inventories, ZIP manifests
 and comparisons programmatically. Preserve exact artifacts and return only
 counts, digests, material exceptions and compact recovery locators. Do not

@@ -1,0 +1,119 @@
+name: Trusted expansion Research repair certification
+on:
+  workflow_dispatch:
+    inputs:
+      request_sha:
+        description: Exact candidate-only Stage 7 request commit
+        required: true
+        type: string
+      candidate_tree:
+        description: Exact single-parent repair candidate tree
+        required: true
+        type: string
+      authority_commit:
+        description: Optional exact school-lane Stage 7 authorization receipt commit
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  author:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      REQUEST_SHA: ${{ inputs.request_sha }}
+      CANDIDATE_TREE: ${{ inputs.candidate_tree }}
+      AUTHORITY_COMMIT: ${{ inputs.authority_commit }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Authenticate exact request and authority in protected-main runtime
+        run: |
+          set -euo pipefail
+          [[ "$REQUEST_SHA" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$CANDIDATE_TREE" =~ ^[0-9a-f]{40}$ ]]
+          git fetch --no-tags origin "$REQUEST_SHA"
+          args=()
+          if [[ -n "$AUTHORITY_COMMIT" ]]; then
+            [[ "$AUTHORITY_COMMIT" =~ ^[0-9a-f]{40}$ ]]
+            args+=(--authority-commit "$AUTHORITY_COMMIT")
+          fi
+          PYTHONPATH=tools python tools/research_repair_certification.py preflight --request-sha "$REQUEST_SHA" --candidate-tree "$CANDIDATE_TREE" --profile EXPANSION_VENUE_RELATIONSHIPS_V1 --output "$RUNNER_TEMP/preflight.json" "${args[@]}"
+          git config --local --unset-all http.https://github.com/.extraheader || true
+      - name: Execute candidate authoring and regression in disposable unprivileged checkout
+        shell: bash
+        run: |
+          set -euo pipefail
+          export GIT_ALLOW_PROTOCOL=file GIT_CONFIG_NOSYSTEM=1 GIT_CONFIG_GLOBAL=/dev/null
+          git clone --shared --no-checkout "$GITHUB_WORKSPACE" "$RUNNER_TEMP/candidate"
+          git -C "$RUNNER_TEMP/candidate" checkout --detach "$REQUEST_SHA"
+          cd "$RUNNER_TEMP/candidate"
+          PYTHONPATH=tools python -m unittest discover -s tests -p test_expansion_venue_relationships.py
+          PYTHONPATH=tools python -m unittest discover -s tests -p test_all_history_expansion_freeze.py
+          PYTHONPATH=tools python -m unittest discover -s tests -p test_research_stage7_runner.py
+          PYTHONPATH=tools python - <<'PY'
+          import json, os
+          from pathlib import Path
+          from research_stage7_runner import load_inputs, author
+          root = Path.cwd()
+          req = json.loads((root/".github/research-stage7-freeze-request.json").read_text())
+          payload, package_sha = load_inputs(root, req)
+          author(root, req, payload, package_sha, Path(os.environ["RUNNER_TEMP"])/"author-output")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trusted-repair-author-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/author-output/
+          if-no-files-found: error
+          retention-days: 7
+  independent:
+    if: github.ref == 'refs/heads/main'
+    needs: author
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      REQUEST_SHA: ${{ inputs.request_sha }}
+      CANDIDATE_TREE: ${{ inputs.candidate_tree }}
+      AUTHORITY_COMMIT: ${{ inputs.authority_commit }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.sha }}
+          fetch-depth: 0
+          persist-credentials: true
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/download-artifact@v4
+        with:
+          name: trusted-repair-author-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/author-output
+      - name: Independently authenticate request, bind inputs and replay permanent verifier
+        run: |
+          set -euo pipefail
+          [[ "$REQUEST_SHA" =~ ^[0-9a-f]{40}$ ]]
+          [[ "$CANDIDATE_TREE" =~ ^[0-9a-f]{40}$ ]]
+          git fetch --no-tags origin "$REQUEST_SHA"
+          args=()
+          if [[ -n "$AUTHORITY_COMMIT" ]]; then
+            [[ "$AUTHORITY_COMMIT" =~ ^[0-9a-f]{40}$ ]]
+            args+=(--authority-commit "$AUTHORITY_COMMIT" --publication-packet "$RUNNER_TEMP/publication-packet.json")
+          fi
+          PYTHONPATH=tools python tools/research_repair_certification.py verify --request-sha "$REQUEST_SHA" --candidate-tree "$CANDIDATE_TREE" --profile EXPANSION_VENUE_RELATIONSHIPS_V1 --artifact "$RUNNER_TEMP/author-output" --output "$RUNNER_TEMP/trusted-candidate-certificate.json" "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: trusted-repair-certificate-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            ${{ runner.temp }}/trusted-candidate-certificate.json
+            ${{ runner.temp }}/author-output/
+            ${{ runner.temp }}/publication-packet.json
+            ${{ runner.temp }}/freeze-receipt.json
+          if-no-files-found: error
+          retention-days: 7
