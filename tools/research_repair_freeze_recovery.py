@@ -189,7 +189,7 @@ def prepare_durable_readback(repository, run, jobs, artifact, packet, result):
             "original_artifact": {k: artifact[k] for k in ("id", "name", "expired",
                 "digest", "size_in_bytes")}
                 | {"workflow_run": {k: artifact["workflow_run"][k] for k in ("id", "head_sha")}},
-            "packet": packet, "readback": result, "implementation_authorized": False}
+            "packet": packet, "readback": dict(result), "implementation_authorized": False}
 
 
 def recover_accepted_readback(repo, school, accepted_checkpoint):
