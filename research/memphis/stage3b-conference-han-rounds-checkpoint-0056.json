@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 56,
+  "stage": "STAGE_3B",
+  "status": "OWNER_DECISION_REQUIRED",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "0da3a8a9dbb3ea8adcb5458ecf125276ea007f3b",
+  "parent_checkpoint_sha256": "e3d4199f43139d9037ed5a30f6f2b24280376db0835c53b1e508fd912d326f3d",
+  "artifact": {
+    "filename": "memphis-stage3b-conference-han-rounds-0056.zip",
+    "size": 23888409,
+    "sha256": "1bb90894bfc28339c9a00c6f5625084897fc51a4ef414f0cb967d902d099131f",
+    "manifest_sha256": "8024de1595e1c20971ebd0d6226f05ddc125188a610f04511503510f842ce787",
+    "manifested_members": 92,
+    "ledger_sha256": "b223541221c628604cbaab74ff9697c275d6833e6bbe6b46d96c287bd1975409",
+    "remaining_queue_sha256": "85130d51787d52bbe832911cb18add2c31827264d4b2955308a55c1a19da811a",
+    "evidence_sha256": "d9dc8132dd30727c784067dbbba3f0b5ab135323c491366fafe09d96400250d0"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_established": 160,
+    "site_remaining": 82,
+    "new_site_complete": 29,
+    "conference_physical_established": 110,
+    "conference_site_complete": 95,
+    "conference_site_remaining": 15,
+    "new_source_rounds": 36,
+    "new_championships": 16,
+    "hosting_review": 4,
+    "changed_game_rows": 55
+  },
+  "owner_decisions": [
+    {
+      "id": "MEMPHIS-1975-76-027",
+      "recommendation": "NEUTRAL",
+      "venue": "Freedom Hall",
+      "existing_project": "HOME"
+    },
+    {
+      "id": "MEMPHIS-1978-79-027",
+      "recommendation": "HOME",
+      "venue": "Mid-South Coliseum",
+      "existing_project": "NEUTRAL"
+    },
+    {
+      "id": "MEMPHIS-1995-96-029",
+      "recommendation": "HOME",
+      "venue": "Memphis Pyramid",
+      "existing_project": "NEUTRAL"
+    },
+    {
+      "id": "MEMPHIS-2013-14-032",
+      "recommendation": "HOME",
+      "venue": "FedExForum",
+      "existing_project": "NEUTRAL"
+    }
+  ],
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 92,
+    "existing_accepted_site_assignments_unchanged": true,
+    "non_site_core_fields_changed": 0
+  },
+  "limitations": "Vanderbilt explicitly establishes 1972 Memorial Gymnasium. Institutional hosting and exact schedule evidence, bracket source rounds kept separate from curated Championship. 2017 host-note PDF screenshot failed; extracted text corroborated by institutional history and visually inspected 2021 edition table. Misreturned cross-school schedule pages rejected. Four prior project hosting conflicts remain open; other institutional date/score/locality discrepancies isolated, accepted values unchanged. Stage 3B closeout and authoring preflight pending.",
+  "next_operation": "Resolve four specified hosting conflicts under owner authority; continue remaining eleven conference H/A/N and round audit; then NCAA/NIT and other postseason."
+}
