@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 68,
+  "stage": "STAGE_4",
+  "status": "REPRESENTATION_RECOVERY_COMPLETE",
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "78a5eb050970f8f6e7a93d1d49f9c2a9ffd33054",
+  "parent_checkpoint_sha256": "15207b4d8e58e5efbd778bd66fcc6ef53eb2c976f8d73a5e924bbd731072b592",
+  "artifact": {
+    "filename": "memphis-stage3b-representation-0068.zip",
+    "size": 24284795,
+    "sha256": "1fc2fa616c5855decb49527f007b35db489673b887a8cae73726696153f2e983",
+    "manifest_sha256": "a96a40be659c998652a8813bca64938b7d604e885ce88bbe05bb20206f7827ca",
+    "manifested_members": 109,
+    "ledger_sha256": "9a23acf83be409eee9844979cb9904a19c4f057f0e4b09a6303213e0da6995dd",
+    "evidence_sha256": "b0ae6cdd74712717b6486ed76aaf05e27b3134fc5d674872c9f4e9635fdc982b"
+  },
+  "repair": {
+    "initial_acceptance_errors": 64,
+    "unknown_score_pairs_normalized": 1,
+    "legacy_vacated_loss_labels_normalized": 6,
+    "administrative_notes_added": 57,
+    "affected_rows": 58,
+    "games": 2773,
+    "played_results_changed": 0,
+    "raw_source_tokens_changed": 0,
+    "unchanged_parent_members": 105
+  },
+  "limitations": "Representation-only successor; exact 0067 remains immutable. Original accepted vacatur labels retained in evidence; no new administrative determination.",
+  "verification": "PASS — fresh parent/member comparison, exact game IDs, bounded field diff and permanent Stage 4 acceptance."
+}
