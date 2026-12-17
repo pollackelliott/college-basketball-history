@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0072",
+  "status": "STAGE3B_NCAA_TRANCHE_COMPLETE",
+  "parent_commit": "5ce106e0ee828e60064025f146661362a2e33e73",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3b_authorized": true,
+  "owner_authorization": "Approved",
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "identified_games": 2730,
+  "regular_season_games": 2602,
+  "postseason_total": 128,
+  "ncaa_complete": 6,
+  "remaining_postseason": 122,
+  "remaining_by_game_type": {
+    "CONFERENCE_TOURNAMENT": 76,
+    "POSTSEASON": 33,
+    "NIT": 13
+  },
+  "authoritative_ledger": "structured-stage3b-ledger-0072.csv",
+  "ledger_sha256": "91d1280e46ff1a1ec617040505911d569e787eb04d90358666b5013e2a15a652",
+  "venues_sha256": "88dea9e0d79ffd9d71473c015107d64f881476023c4efcb9f2dc52e1a840473c",
+  "qa_sha256": "7bf7e989096d288ba24e59b38d6334697b8f54742566d88b23a0ff221108bf91",
+  "ncaa_exact_sites": [
+    {
+      "season": "1991-92",
+      "games": 2,
+      "venue": "Omni Coliseum",
+      "city": "Atlanta",
+      "state": "GA",
+      "venue_id": "VEN-000157"
+    },
+    {
+      "season": "1992-93",
+      "games": 2,
+      "venue": "Orlando Arena",
+      "city": "Orlando",
+      "state": "FL",
+      "venue_id": "VEN-000158"
+    },
+    {
+      "season": "1994-95",
+      "games": 2,
+      "venue": "Memphis Pyramid",
+      "city": "Memphis",
+      "state": "TN",
+      "venue_id": "VEN-000131"
+    }
+  ],
+  "authority": "All six exact canonical records agree in date, opponent, score, site type, venue and round. Five reciprocal records independently contain the same venue and locality; Kentucky reciprocal agrees in round but leaves venue blank, so its exact canonical site is used. All three venue identities authenticated at immutable Research base. No site inference, no external research.",
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 202,
+    "prior_payload_members_unchanged": 194,
+    "prior_venue_table_preserved": true,
+    "ncaa_changed_rows": 6,
+    "venue_rows": 87,
+    "projection_defects": 0,
+    "venue_summary_errors": 0,
+    "authoring_continuity_defects": 0,
+    "regular_season_rows_unchanged": true,
+    "tool_artifact_id": 17133019033,
+    "state_artifact_id": 17135305989,
+    "tool_artifact_sha256": "80128396ee744aa2698853b40f21d3893d34e72f805bf35debb2d00c1c3238d6",
+    "state_artifact_sha256": "b5ecd9b8f6a6ea0af701857ee908529b325632eb6fa26a34d6104af645f17f8f",
+    "boundary": "Separate fresh-process archive readback, full ledger projection and venue summary checks PASS. Bounded NCAA tranche only; no Stage 3B closeout or Stage 4 preflight."
+  },
+  "artifact": {
+    "filename": "tulane-stage3b-ncaa-checkpoint-0072.zip",
+    "sha256": "5f58d900c0535dd344071619133e166351ff428233b6ba16ea331f3d55ef1bac",
+    "bytes": 68605861,
+    "manifested_members": 202,
+    "file_id": "file_000000008aec8212a85bc94d1a5fd190",
+    "library_file_id": "libfile_0b25d02481a481918f3bdc906bbc150e"
+  },
+  "next": "Conference tournament shared site reference exact-scope reuse; research unmatched campus rounds and conflicts. NIT and other postseason remain active. Existing Stage 3B authority persists."
+}
