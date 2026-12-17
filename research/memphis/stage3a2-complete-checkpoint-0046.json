@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 46,
+  "stage": "STAGE_3A2",
+  "status": "COMPLETE",
+  "stage3a2_authorized": true,
+  "stage3a2_complete": true,
+  "card_approved": true,
+  "stage3a3_authorized": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "7cb03ff9a8fae1a677315e93c0f469d5a8a80971",
+  "parent_checkpoint_sha256": "ce47ddab0dc961f6eb11324f251fa383230f148663d82d3b7c61d133643ff5bb",
+  "artifact": {
+    "filename": "memphis-stage3a2-complete-0046.zip",
+    "size": 22832597,
+    "sha256": "7f2449d3d19aa1b632592e7dd739c52ff9079956ee588f9146df2cd08a10eb72",
+    "manifest_sha256": "a64970d26125a937e3981f947420089334048ac1bcb8db8219844596443416fa",
+    "manifested_members": 49,
+    "ledger_sha256": "78c122c782949dddf3bd2918ead0e4d60d90438343ebe1779aee969e2e8ba515",
+    "remaining_queue_sha256": "f81ddca98cf0007ad0f55b3de1233f7276931b9fc238086accd65a3a6b955bfe",
+    "evidence_sha256": "630a72c6ab01e14fd3911fb67e1dc4a6ecff6770f4315daca0da425bfae01a96"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season_home": 1372,
+    "assigned": 1350,
+    "remaining": 22,
+    "researched_unresolved_home_venue": 22,
+    "unaccounted_home_buildings": 0,
+    "home_locality_established": 1372,
+    "modern_neutral": 73,
+    "historical_neutral": 66,
+    "postseason": 242
+  },
+  "card": {
+    "model_sha256": "2573d50cee5e895aa4dc0c5e63e90f4aee0608c2a75ff831c1c09c566c67d0c4",
+    "preview_sha256": "8ed96c01883b65af4ad094ed7755c57086840a9ff92cb9dfd7a14ea7c438bdcd",
+    "permanent_helper_git_blob_sha": "7f35ce984962209c45c134bb305eb8b844b67969",
+    "approved": true,
+    "owner_approval_literal": "Approved. Proceed",
+    "approved_checkpoint_commit": "7cb03ff9a8fae1a677315e93c0f469d5a8a80971"
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Separate local read-only exact parent/successor archive comparison and ledger/queue validation; not external workflow.",
+    "filename": "memphis-stage3a2-independent-verification-0046.json",
+    "sha256": "78050c8377fa37abe65b82557ef6ee84b424ac252bfcf62567f0ba5897b058e2",
+    "game_rows_changed": 0,
+    "unchanged_parent_members": 47
+  },
+  "limitations": "22 researched-unresolved physical buildings with complete locality; uninspected archive limitations and Memorial Gym aggregate excess preserved. Approval-only closeout, no historical change.",
+  "next_operation": "STOP at Stage 3A-3 authorization."
+}
