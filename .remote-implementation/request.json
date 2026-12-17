@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "utsa-stage2-current-main-refresh-0001",
+  "request_id": "utsa-stage2-census-0003",
   "school_key": "utsa",
-  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
-  "previous_control_state_commit": "a7261807e9e93888e5ab86346cd0661e8ab1d15a",
-  "previous_control_state_sha256": "01a0c95953f02c56dd735908caa535036ebe5e6a3274df9c64d391337cd51803",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "4171a4e9951c5a67e17eb9baf0852c49d0ecb2f1",
+  "previous_control_state_sha256": "eb7ad9775ed2b8db6c525f6ad448a82df30aec3a19f756801f0388c0f895867b",
   "expected_protected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
   "creation_provenance": {
-    "origin": "Control Center authorized bounded CBBG-0001704 canonical site maintenance from verified sequence 1074; PR #854 merged and exact-tree verified.",
-    "authorization": "Explicit Control Center authorization to refresh protected main and rerun Stage 2 census under existing exclusive UTSA authority. Preserve 1337 games, immutable Research and Integration Freeze; no Owner Gate approval."
+    "origin": "Independently verified UTSA Stage 2 refresh sequence 1075 following exact Control Center-authorized PR #854.",
+    "authorization": "Phase-persistent Control Center authority to rerun permanent Stage 2 census following bounded canonical site maintenance. Preserve 1337 games and immutable historical authority; no owner gate approval."
   },
   "authority": {
     "owner_gate_1": false,
@@ -17,8 +17,7 @@
     "phase0": false,
     "recovery": false,
     "release": false,
-    "stage2_census": false,
-    "stage2_current_main_refresh": true,
+    "stage2_census": true,
     "stage2_opponent_display_normalize": false,
     "stage2_proposal_rehearsal": false
   },
@@ -30,13 +29,12 @@
     "path": ".remote-implementation/successors/utsa/utsa-stage2-opponent-display-0001/successor-manifest.json",
     "sha256": "dff768b1706d0326f8190039c18e6e5906f4522684daf69786cd9e05d2e9c205"
   },
+  "stage2_current_main_refresh_successor": {
+    "path": ".remote-implementation/successors/utsa/utsa-stage2-current-main-refresh-0001/successor-manifest.json",
+    "sha256": "b186e165a6ed0e1402449b067b65782e9f843ccb802fa6d521e5f65289566daa"
+  },
   "integration_freeze_sha256": "2502d2469b00764f56cdaccae0a7d80c86943d4544975a720aadbb77cae6b004",
   "semantic_snapshot_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
   "target_branch": "data/utsa-onboarding",
-  "target_sha": "b340a2746cbbdc40d42319cec9823225410cc33c",
-  "current_main_refresh_authorization": {
-    "approved": true,
-    "authority_kind": "CONTROL_CENTER_EXPLICIT",
-    "authorization_basis": "Owner/Control Center expressly authorized exact CBBG-0001704 correction then refresh and census; PR #854 exact merged tree 36085ed901b6f00f83b6c9ce40af4d0b6aa8915e; two changed paths disjoint from target."
-  }
+  "target_sha": "6497ef1fdc58a7a77e0faf0596fee72ed3fd4307"
 }
