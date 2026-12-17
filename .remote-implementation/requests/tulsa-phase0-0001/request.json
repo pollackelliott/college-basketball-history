@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "tulsa-phase0-0001",
+  "school_key": "tulsa",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "5c2681c7fdd0523433a5b2b2678bf157ff25c026",
+  "previous_control_state_sha256": "46c98861d106868a8e7691c8b13053371890f324fa8566ddb12b1aa71f411ab9",
+  "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "creation_provenance": {
+    "origin": "Owner-authorized Tulsa Freeze 0066 and zero-blocker Stage 1 checkpoint sequence 1087; owner Proceed after Stage 1 COMPLETE.",
+    "authorization": "Guarded ordinary Phase 0 and automatic read-only Stage 2 census after independent Phase 0 verification. Preserve all 2832 games, INCEPTION+ and exact approved two-conference registration. No owner gate, release or unrelated maintenance."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": true,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "7e2206e34f81491788ee529b11638ab20feb76945ddf637a41a5bc538dbad8ca",
+    "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "70ee0d17a0c3690722e732177ed906ac0aa5e5f4",
+      "path_prefix": "transport/tulsa-freeze-0066/part-",
+      "part_count": 5,
+      "sha256": "7e2206e34f81491788ee529b11638ab20feb76945ddf637a41a5bc538dbad8ca"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": {
+    "path": ".remote-implementation/inputs/tulsa/tulsa-stage1-inventory-0002/conference-reconciliation.json",
+    "sha256": "4968f0afa53cde1a10f1c8a76a95d6d6993ee4cf0ea5caa5b97b3d30b268c0dc"
+  },
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulsa/tulsa-stage1-inventory-0002/checkpoint-manifest.json",
+    "sha256": "81b411b78769924f7fb555c476685d7d29362d910c730b303c368cf606e7c41f"
+  },
+  "target_branch": "data/tulsa-onboarding",
+  "history_scope": {
+    "start_season": "1907-1908",
+    "basis": "ALWAYS_TOP_LEVEL_FROM_INCEPTION",
+    "intervals": "",
+    "notes": "Owner-approved Tulsa Freeze 0066 confirms INCEPTION+ from 1907-1908, matching protected-main reusable scope reference. Publication INCEPTION_THROUGH_PRESENT through completed 2025-2026; preserve all 2832 games."
+  },
+  "phase_continuation": {
+    "kind": "PHASE0_TO_STAGE2_CENSUS_V1",
+    "census_request_id": "tulsa-stage2-census-0001"
+  }
+}
