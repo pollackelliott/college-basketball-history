@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0075",
+  "status": "STAGE3B_NIT_TRANCHE_COMPLETE",
+  "parent_commit": "8f6a492d75f967e275b8e9ecf7ada597ca0019d2",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "identified_games": 2730,
+  "regular_season_games": 2602,
+  "postseason_total": 128,
+  "ncaa_complete": 6,
+  "conference_tournament_complete": 76,
+  "nit_complete": 13,
+  "postseason_site_complete": 95,
+  "remaining_postseason": 33,
+  "remaining_by_game_type": {
+    "POSTSEASON": 33
+  },
+  "nit_tranche": {
+    "games": 13,
+    "exact_canonical_venue_matches": 8,
+    "exact_reciprocal_venue_matches": 8,
+    "institutional_site_resolutions": 5,
+    "site_types": {
+      "OPPONENT_HOME": 10,
+      "SOURCE_PROGRAM_HOME": 1,
+      "NEUTRAL": 2
+    },
+    "rounds": "All 13 literal NIT round labels preserved from Tulane 2022-23 institutional media guide printed p.121. Standardized non-NCAA round fields not populated; full postseason audit remains.",
+    "limitation": "Institutional PDF extracted text inspected; screenshot endpoint failed. All venue assignments anchored to exact accepted canonical/reciprocal records or exact institutional game/event evidence; no historical inference or shared mutation."
+  },
+  "authoritative_ledger": "structured-stage3b-ledger-0075.csv",
+  "ledger_sha256": "c2c27f075d9af4a8e12a8daf6b7e48d7d1108f3d02af9db610b405d348720929",
+  "venues_sha256": "3bd62dbd9de09ed1d0771d57a39bec5d38c81519c226ccc235b8002f5102abb3",
+  "qa_sha256": "b70bd05e63a571b1354e492cced45032b6cef2faeb30d2fc086b08d2afe5ce5b",
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 224,
+    "unchanged_parent_members": 216,
+    "prior_venue_table_preserved": true,
+    "changed_rows": 13,
+    "venue_rows": 109,
+    "projection_defects": 0,
+    "venue_summary": "PASS",
+    "continuity": "PASS",
+    "tool_artifact_id": 17133019033,
+    "state_artifact_id": 17135305989,
+    "boundary": "Separate fresh-process manifest, CRC, exact 13-row delta, full projection, venue summary and capsule continuity checks PASS. No Stage 3B closeout or Stage 4 preflight claimed."
+  },
+  "artifact": {
+    "filename": "tulane-stage3b-nit-checkpoint-0075.zip",
+    "sha256": "5f9e722cce963da50007e4b2bf6684c0ac87682fc45b4075a36f103f36ea18ef",
+    "bytes": 69586366,
+    "manifested_members": 224,
+    "file_id": "file_00000000ee288212bf37f0c22bde5095",
+    "library_file_id": "libfile_c81cb553ab6c8191a97687de6e7499dd"
+  },
+  "next": "Other postseason 33 games, full postseason round audit, conference authoring and Stage 3B preflight. Same Stage 3B authority persists."
+}
