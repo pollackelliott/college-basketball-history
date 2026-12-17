@@ -1,0 +1,132 @@
+{
+  "ambiguous": [],
+  "ambiguous_key_count": 0,
+  "change_key_count": 5,
+  "change_row_count": 5,
+  "changes": [
+    {
+      "authority_names": [
+        "University of Arkansas–Fort Smith"
+      ],
+      "authority_signature": "universityofarkansasfortsmith",
+      "canonical_opponent_key": "arkansas-fort-smith",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Arkansas-Fort Smith"
+      ],
+      "target_row_count": 1,
+      "to_name": "University of Arkansas–Fort Smith"
+    },
+    {
+      "authority_names": [
+        "Ottawa University Arizona"
+      ],
+      "authority_signature": "ottawauniversityarizona",
+      "canonical_opponent_key": "ottawa-arizona",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Ottawa (AZ)"
+      ],
+      "target_row_count": 1,
+      "to_name": "Ottawa University Arizona"
+    },
+    {
+      "authority_names": [
+        "Southwestern Christian"
+      ],
+      "authority_signature": "southwesternchristian",
+      "canonical_opponent_key": "southwestern-christian",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Southwestern Christian (OK)"
+      ],
+      "target_row_count": 1,
+      "to_name": "Southwestern Christian"
+    },
+    {
+      "authority_names": [
+        "Texas A&M International University"
+      ],
+      "authority_signature": "texasaminternationaluniversity",
+      "canonical_opponent_key": "texas-a-m-international",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "Texas A&M International"
+      ],
+      "target_row_count": 1,
+      "to_name": "Texas A&M International University"
+    },
+    {
+      "authority_names": [
+        "University of Texas at Tyler"
+      ],
+      "authority_signature": "universityoftexasattyler",
+      "canonical_opponent_key": "ut-tyler",
+      "change_fields": [
+        "canonical_opponent_name"
+      ],
+      "from_names": [
+        "UT Tyler"
+      ],
+      "target_row_count": 1,
+      "to_name": "University of Texas at Tyler"
+    }
+  ],
+  "schema_version": 1,
+  "school_key": "utsa",
+  "source_game_display_change_keys": 5,
+  "source_game_display_change_rows": 7,
+  "source_game_display_changes": [
+    {
+      "from_name": "UT Tyler",
+      "normalized_opponent_key": "ut-tyler",
+      "source_game_id": "utsa-2003-04-010",
+      "to_name": "University of Texas at Tyler"
+    },
+    {
+      "from_name": "UT Tyler",
+      "normalized_opponent_key": "ut-tyler",
+      "source_game_id": "utsa-2004-05-001",
+      "to_name": "University of Texas at Tyler"
+    },
+    {
+      "from_name": "Texas A&M International",
+      "normalized_opponent_key": "texas-a-m-international",
+      "source_game_id": "utsa-2004-05-003",
+      "to_name": "Texas A&M International University"
+    },
+    {
+      "from_name": "Texas A&M International",
+      "normalized_opponent_key": "texas-a-m-international",
+      "source_game_id": "utsa-2006-07-001",
+      "to_name": "Texas A&M International University"
+    },
+    {
+      "from_name": "Ottawa (AZ)",
+      "normalized_opponent_key": "ottawa-arizona",
+      "source_game_id": "utsa-2017-18-008",
+      "to_name": "Ottawa University Arizona"
+    },
+    {
+      "from_name": "Arkansas-Fort Smith",
+      "normalized_opponent_key": "arkansas-fort-smith",
+      "source_game_id": "utsa-2023-24-009",
+      "to_name": "University of Arkansas–Fort Smith"
+    },
+    {
+      "from_name": "Southwestern Christian (OK)",
+      "normalized_opponent_key": "southwestern-christian",
+      "source_game_id": "utsa-2025-26-005",
+      "to_name": "Southwestern Christian"
+    }
+  ],
+  "status": "PASS"
+}

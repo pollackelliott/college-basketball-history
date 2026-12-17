@@ -1123,15 +1123,15 @@
   "active_lock_commit": "c223ce151f80914f13ec76f2986766e1c0e596ca",
   "active_lock_owner": "github-actions:49960727242:1",
   "active_operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "b340a2746cbbdc40d42319cec9823225410cc33c",
+  "active_prepared_tree_sha": "2923273786a8778a58ef978164589e15fdec3697",
   "active_request_id": "utsa-stage2-opponent-display-0001",
   "active_request_sha256": "924e28f622d081a9a66fa1590621ac7c685400e71b443489e1bbd48dd5ec1233",
   "active_school_key": "utsa",
   "active_target_branch": "data/utsa-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/utsa/utsa-stage2-opponent-display-0001/writeahead-manifest.json",
+  "active_writeahead_sha256": "fff7ca5d7a80d9ba3df971991b0cc21875c9f403b28bef3c4a0e74c80fc90a94",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2230,5 +2230,5 @@
   "lock_acquisition_request_commit": "9e23ebf3831e48ede2ed0d409f27a3b58acde9f1",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
