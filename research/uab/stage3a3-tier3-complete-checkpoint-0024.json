@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3A3_TIER3_COMPLETE_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0024",
+  "stage": "STAGE3A3",
+  "tier": "TIER3",
+  "status": "TIER3_COMPLETE",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "bcd2c199c77062617ce5905986d6fc2c2770a823",
+  "parent_checkpoint_commit": "1239475afe7444e37bdc08749debd1e81ff6ec36",
+  "parent_checkpoint_sha256": "1df8c393f4439bf3524efb7dc8876b28874c4450852564c58ddf656fd33bc2c6",
+  "checkpoint_zip": {
+    "filename": "uab-stage3a3-tier3-complete-0024.zip",
+    "sha256": "f1a24a02661cfa8b662bbef5ffe10e0cc14f789ab051897b179d8d16f1221837",
+    "size_bytes": 2026838,
+    "manifest_sha256": "08673d9592c3670c02161cc3e305fbb1995cbbc967d632781580baff5ada9d52",
+    "ledger_sha256": "419f49e8bd09eb04158e2c2479f7c0897fccd4751d199b9d0bd4c8e3d422a0bc",
+    "findings_sha256": "19d56959552854e00c97a88e0c73a3158ed180ca5bc8475d74b8d43d25dc1c45",
+    "verified_members": 16,
+    "transport": "Original conversation ZIP; nested immutable parent; receipt only on GitHub."
+  },
+  "games": 1553,
+  "neutral": 130,
+  "new_satisfied": 6,
+  "effective_complete": 87,
+  "remaining_modern": 0,
+  "remaining_historical": 43,
+  "approved_card_unchanged": true,
+  "limitations": "Game-era venue names retained in basis; canonical registry names used for physical keys. Venue authoring consolidation remains. Separate local verification, no remote replay.",
+  "next_action": "Tier 4 historical location-enrichment pass only. No Tier 4 research performed."
+}
