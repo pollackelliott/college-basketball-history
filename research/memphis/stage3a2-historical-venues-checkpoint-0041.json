@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 41,
+  "stage": "STAGE_3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "card_approved": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "49dfe36d31cb1bebf9d33604bc921d9070e41a3e",
+  "parent_checkpoint_sha256": "7cfaf923aadb619e43fe390e8b0e31bcaefc2862c78139e523155caf7ff2ade8",
+  "artifact": {
+    "filename": "memphis-stage3a2-historical-venues-0041.zip",
+    "size": 22812898,
+    "sha256": "4104927338fafac3600bef4cfea9ba3f9aeaf1373205b60b93c91529241cd862",
+    "manifest_sha256": "04b90ba27eca429986da703389ca18ef12c36e1d416079bd8d56b832670e60d9",
+    "manifested_members": 41,
+    "ledger_sha256": "766349aadbc6f3624871aa5a683aaaee6f7c80f269130ba9ab37971c48060644",
+    "remaining_queue_sha256": "7afab361ef10bb6d999d2ddccee06686a4f58e14a1155c4b7bd11b4bf6c22c26",
+    "evidence_sha256": "3722c0bdd0ea9f4f9aa48a915d84f8b51b1b3bba8ca1f6c795323671e5764442"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season_home": 1373,
+    "assigned": 1337,
+    "remaining": 36,
+    "new_assignments": 337,
+    "venues": {
+      "Normal Cage": 2,
+      "Memorial Gym": 188,
+      "Ellis Auditorium": 15,
+      "Shelby County Building": 2,
+      "Messick High School Gym": 1,
+      "Memorial Fieldhouse": 141,
+      "Mid-South Coliseum": 414,
+      "The Pyramid": 203,
+      "FedExForum": 371
+    }
+  },
+  "limitations": "Visually inspected institutional season tables and contemporary schedules, archive metadata, and facility chronology; exact alternate markers and principal defaults written through. Aggregate arena reconciliation remains OPEN, notably Memorial Gym 188 vs published 173. 1957 Louisville institutional venue conflict and 1947 Arkansas State Osceola site held; early YMCA branch remains unresolved. All preexisting assignments and non-home fields unchanged; manifest and ledger readback passed. No stage closeout or card approval claimed.",
+  "next_operation": "Resolve remaining early HOME and specific venue exceptions, reconcile aggregate arena counts with exact populations, establish geography and chronology, then present structured card for owner approval."
+}
