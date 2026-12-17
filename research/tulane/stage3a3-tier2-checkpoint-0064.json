@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0064",
+  "status": "STAGE3A3_TIER2_TRANCHE_COMPLETE_TIER2_CONTINUES",
+  "parent_commit": "c04bc146a962ca7a19144a381f1c2c7a246d8e75",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "stage3a2_complete": true,
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "identified_games": 2730,
+  "neutral_regular_season_games": 171,
+  "prior_complete": 74,
+  "new_complete": 18,
+  "effective_complete": 92,
+  "remaining_modern": 33,
+  "remaining_historical": 46,
+  "remaining_total": 79,
+  "authoritative_ledger": "stage3a3-tier2-ledger-0064.csv",
+  "ledger_sha256": "128ba0fb0653276b95f900be9c3a02d39655aba3d42d0766a4a2c49a323f9fea",
+  "source_families_completed": [
+    "Sugar Bowl Classic UNO series",
+    "2015 Challenge in Music City",
+    "2018 Gulf Coast Showcase",
+    "2018 Boardwalk Battle",
+    "2019 Myrtle Beach Invitational",
+    "2019 DC Holiday Hoops Fest",
+    "2021 Baha Mar Hoops Nassau Championship"
+  ],
+  "verification": "Separate fresh-process readback PASS: all 145 manifest members; all 139 parent payload members unchanged; 2730 games; exactly 18 previously blank modern regular-season neutral site facts populated, accepted evidence matches exact rows, no classification or chronology changes; 33 modern and 46 historical residuals.",
+  "artifact": {
+    "filename": "tulane-stage3a3-tier2-checkpoint-0064.zip",
+    "sha256": "e1ec864756c757cfa605920e76fbc19fe8a508b0d855e923e7a7603c49d2d330",
+    "bytes": 66193900,
+    "manifested_members": 145,
+    "file_id": "file_0000000014808212aee2673197c8fc13",
+    "library_file_id": "libfile_7dafe13c1f6881919379a9268747cfba"
+  },
+  "next": "Continue Tier 2 recurring event/site families using exact residual in stage3a3-tier2-0064/effective-remaining-modern.json; do not repeat these seven families or cross into Tier 3/historical research until appropriate. Existing authority persists."
+}
