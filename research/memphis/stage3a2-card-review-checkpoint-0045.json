@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 45,
+  "stage": "STAGE_3A2",
+  "status": "OWNER_CARD_REVIEW_READY",
+  "stage3a2_authorized": true,
+  "stage3a2_complete": false,
+  "card_approved": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "parent_checkpoint_commit": "a879fbee0c16c442528aaf1b125976430f66d67f",
+  "parent_checkpoint_sha256": "25c713964049299354f6b76d0986b474ddf6921e6dd481ecb1376b1cc395fd20",
+  "artifact": {
+    "filename": "memphis-stage3a2-card-review-0045.zip",
+    "size": 22831564,
+    "sha256": "ce47ddab0dc961f6eb11324f251fa383230f148663d82d3b7c61d133643ff5bb",
+    "manifest_sha256": "eb901037a7262d9e102565f0332c35c4fa02a7e089a20786ebc2585e998b6bd9",
+    "manifested_members": 48,
+    "ledger_sha256": "78c122c782949dddf3bd2918ead0e4d60d90438343ebe1779aee969e2e8ba515",
+    "remaining_queue_sha256": "f81ddca98cf0007ad0f55b3de1233f7276931b9fc238086accd65a3a6b955bfe",
+    "evidence_sha256": "df6839bb6a1c5360c7a4de001c73f2e27404a8d9806174be7637f13232ad3a6e"
+  },
+  "counts": {
+    "games": 2773,
+    "regular_season_home": 1372,
+    "assigned": 1350,
+    "remaining": 22,
+    "researched_unresolved_home_venue": 22,
+    "unaccounted_home_buildings": 0,
+    "new_assignments": 1,
+    "regular_season_neutral": 139,
+    "home_locality_established": 1372
+  },
+  "card": {
+    "model_sha256": "2573d50cee5e895aa4dc0c5e63e90f4aee0608c2a75ff831c1c09c566c67d0c4",
+    "preview_sha256": "8ed96c01883b65af4ad094ed7755c57086840a9ff92cb9dfd7a14ea7c438bdcd",
+    "permanent_helper_git_blob_sha": "7f35ce984962209c45c134bb305eb8b844b67969",
+    "approved": false
+  },
+  "verification": {
+    "status": "PASS",
+    "method": "Separate local read-only parent/successor archive and row comparison; exact permanent helper preview reproduced",
+    "manifest_members": 48,
+    "non_site_field_changes": 0,
+    "prior_assigned_venue_changes": 0,
+    "downstream_queues_unchanged": true
+  },
+  "limitations": "One explicit new Messick assignment (Lambuth, 1928-01-20). Twenty-two pre-top-level building cases accounted as researched-unresolved with supported Memphis TN locality; inaccessible yearbooks not claimed inspected or content-exhausted. Ambiguous Arkansas A&M YMCA literal preserved. Memorial Gym +15 aggregate discrepancy remains unreconciled; no forced row changes. Postseason comparison counts carried without adjudication. Proposed early shared-era note avoids invented individual tenures; owner card review pending. Later Elma Roane name excluded from proposed display because postdates men's tenure.",
+  "next_operation": "STOP for explicit owner approval of exact Home Arena History model and note, then verify Stage 3A-2 closeout before Stage 3A-3."
+}
