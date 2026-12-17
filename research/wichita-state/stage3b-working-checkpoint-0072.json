@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0072",
+  "status": "STAGE3B_NIT_AND_SHARED_REFERENCE_HAN_PASS_COMPLETE",
+  "parent_commit": "0fcedeedff9a599075c5c7b3b6857d17843df7cf",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "parent_zip_sha256": "7a57629f741ccee6b4e995e14dbba8216e3b279927242732ca3f0b0999e47f9e",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "competitive_games": 3005,
+  "postseason": 166,
+  "exact_sites": 138,
+  "exact_site_census": {
+    "NIT": 27,
+    "CONFERENCE_TOURNAMENT": 75,
+    "NCAA_TOURNAMENT": 35,
+    "POSTSEASON": 1
+  },
+  "fully_accounted_site_and_han": 138,
+  "remaining_exact_sites": 28,
+  "remaining_any_site_or_han": 28,
+  "authoritative_ledger": "stage3b-working-ledger-0072.csv",
+  "authoritative_ledger_sha256": "0db39546e709fe4fd49dd45f0d5bce52f4da13bd5aeae5ff8f615538270e4c5c",
+  "delta_sha256": "3d3a1a62662d4eec86eb48c5e7d31e5b77d194ee216d9104600fc8a8d79a4b20",
+  "residual_queue_sha256": "585fdad72048f73d59ad1208d36dd3bcb379c489af0bafd80677f15437bc73d5",
+  "artifact": {
+    "filename": "wichita-state-stage3b-nit-checkpoint-0072.zip",
+    "sha256": "1b8604465a3f93c5998ff5951fae2e0f72b73ba5b4022f9542df413336392672",
+    "bytes": 5119391,
+    "manifested_members": 169,
+    "file_id": "file_00000000c1388212b95d33f89b777f98"
+  },
+  "verification": "Independent readback: all 169 manifest members valid, all 165 prior payload members unchanged, 3005 stable IDs preserved, 14 changed rows limited to Stage 3B site fields, exact 28-row residual reconciles using accepted inherited site_type when no Stage 3B override exists. Nine NIT sites and one MVC playoff site added; four existing exact venue classifications resolved. Previously accepted 84–81 score for 2005 Western Kentucky independently corroborated, unchanged. Timmons Arena literal preserved pending immutable research-base identity reconciliation. No main mutation.",
+  "next": "Remaining 12 conference tournament and 16 other postseason exact-site obligations; preserve NCAA/NIT assignments."
+}
