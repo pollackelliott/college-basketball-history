@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "checkpoint": "0074",
+  "status": "STAGE3B_AAU_OWNER_DISPOSITION_PENDING",
+  "parent_commit": "436d9cd61f4573b83fe801020623e13b4da940d7",
+  "protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "parent_zip_sha256": "35b2d9df37e6e8e6d813cc5286ceca19888e6ae6331ea280cd7785fd79f680d1",
+  "competitive_games": 3005,
+  "postseason": 166,
+  "exact_sites": 153,
+  "fully_accounted_site_and_han": 153,
+  "exact_site_census": {
+    "CONFERENCE_TOURNAMENT": 87,
+    "NCAA_TOURNAMENT": 35,
+    "NIT": 27,
+    "POSTSEASON": 4
+  },
+  "remaining_exact_sites": 13,
+  "remaining_any_site_or_han": 13,
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "authoritative_ledger": "stage3b-working-ledger-0074.csv",
+  "authoritative_ledger_sha256": "e7e882e0dd1b89df981ff063c6ee93b7fd3f241aec0f2f017bbda9a69c32681a",
+  "delta_sha256": "12a32317b183abe6794cc9b817e419d9c2cefd74746a51e86c0a12199ee2f06d",
+  "residual_queue_sha256": "f88e90c022d4b8850eed817541bea6ba6948c874a07a464fcd46ef32762642bf",
+  "source_register_sha256": "b04e020477400df400bd99403436f9f7670d002a82ef5dcaf7e8de89cc9e6399",
+  "artifact": {
+    "filename": "wichita-state-stage3b-aau-naib-checkpoint-0074.zip",
+    "sha256": "30fd5939bccd06ebcb8e756e1a6dcd4c2939e214f69568ab10dca4a12b8906eb",
+    "bytes": 5823091,
+    "manifested_members": 178,
+    "file_id": "file_00000000e2d08212a5af2199afdb8231"
+  },
+  "verification": "Independent separate local readback PASS: 178 manifested members, all 173 inherited members identical, 3005 stable game IDs, precisely 15 residual rows changed only in Stage 3B site fields; two NAIB Municipal Auditorium exact sites, 13 AAU locality confirmed with building candidate not adopted, one remaining unknown H/A/N. Original yearbook retrieval unavailable; archival microfilm uninspected. No protected-main mutation.",
+  "next": "Owner disposition: Convention Hall VEN-000050 for 13 AAU games in 1923, 1926, 1927, 1928; recommend NEUTRAL for WICH-1925-26-019, March 15 1926 bank game. No automatic acceptance of unverified earlier-round venue scope."
+}
