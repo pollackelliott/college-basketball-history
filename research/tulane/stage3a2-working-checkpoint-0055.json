@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 55,
+  "stage": "STAGE3A2",
+  "status": "IN_PROGRESS",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "aab32c130c92ca1792a14bb5c3f53bd7562970eb",
+  "observed_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "accounting": {
+    "identified_games": 2730,
+    "unidentified_games_not_added": 3,
+    "home_population": 1357,
+    "home_venue_assigned": 1158,
+    "terminal_researched_unresolved_home_venue": 199,
+    "active_home_remaining": 0,
+    "neutral_population": 171,
+    "non_site_discrepancies_total": 21
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0055.zip",
+    "sha256": "8e73ddbda9b84e0e4b3aef1cda365e6aa96796325c4c462b685f71975ccb049f",
+    "bytes": 65288569,
+    "manifest_sha256": "af57e3ad86d19084b279672ac6cec6674efd2b38acc5c0a26ae1dead0f015439",
+    "ledger_sha256": "5c7951464c4d063b9909f246a59063dd3b5cfc6056b3af0dcbb76beda33536fb",
+    "manifest_members": 113,
+    "library_file_id": "libfile_fa29dfe6376081919d91c1840f4ea948",
+    "library_backing_file_id": "file_000000003be88212869e9739fa6900bc"
+  },
+  "proposed_card": {
+    "model_sha256": "2a7372a056743239bc7ae2d3f64c06951ecc23d35ecb1e6d0b0ca3ddb889b712",
+    "preview_sha256": "79db7c637f0f4d9ffb4018b75cc24c1c3315e18937dc9879525e6ae6d0770393",
+    "approval": "PENDING",
+    "rows": [
+      [
+        "Avron B. Fogelman Arena in the Devlin Fieldhouse",
+        "1933–1985; 1989–2005; 2005–Present",
+        "Formerly Tulane Gymnasium / Fogelman Arena",
+        "Also known as Rose Bowl Gym"
+      ],
+      [
+        "Louisiana Superdome",
+        "1975–1981",
+        "Additional home venue"
+      ],
+      [
+        "New Orleans Arena",
+        "1999–2003",
+        "Additional home venue"
+      ],
+      [
+        "Reed Arena",
+        "2005–2005",
+        "Temporary home"
+      ]
+    ]
+  },
+  "verification": "PASS independent Library rematerialization exact ZIP digest, CRCs and all 113 manifested hashes and sizes; 107 predecessor members byte-identical, only status changed, exact parent status and manifest archived; ledger and venue authoring unchanged.",
+  "limitations": [
+    "Proposed concurrent-home card exceptions require owner approval; 1999–2003 additional home tenure based on formal split schedule and 2003 return to campus-heavy schedule, not independently proven formal discontinuation. Later isolated games retained; no retroactive Smoothie King Center name.",
+    "Original gym excluded because full tenure not established; four exact 1928 games retained. Reed Arena documented temporary relocation; underlying accepted three neutral and one opponent-home designations preserved pending later site research. No Stage 3A-3 work.",
+    "Preview is a local deterministic text projection in authenticated helper format, not execution of permanent helper; permanent chronology authoring, preview invocation, closeout and independent verification outstanding. No main mutation."
+  ],
+  "next_bounded_operation": "Obtain owner approval of proposed four-row card and concurrent exceptions; finalize relationship authoring, invoke permanent preview and closeout, independently verify, stop at Stage 3A-3 authorization."
+}
