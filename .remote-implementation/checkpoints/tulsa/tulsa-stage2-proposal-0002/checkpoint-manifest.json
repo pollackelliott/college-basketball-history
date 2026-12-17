@@ -1,0 +1,426 @@
+{
+  "action_counts": {
+    "ENABLE_PUBLIC_PAGE": 1,
+    "KEEP_CANONICAL": 30,
+    "LEAVE_UNRESOLVED": 28,
+    "MATCH_CANONICAL:CBBG-0000175": 1,
+    "MATCH_CANONICAL:CBBG-0040523": 1,
+    "MATCH_CANONICAL:CBBG-0061394": 1,
+    "MATCH_CANONICAL:CBBG-0061405": 1,
+    "MATCH_CANONICAL:CBBG-0061442": 1,
+    "MATCH_CANONICAL:CBBG-0079135": 1,
+    "MATCH_CANONICAL:CBBG-0080485": 1,
+    "MATCH_CANONICAL:CBBG-0082126": 1,
+    "MATCH_CANONICAL:CBBG-0144543": 1,
+    "MATCH_CANONICAL:CBBG-0183264": 1,
+    "MATCH_CANONICAL:CBBG-0196655": 1,
+    "MATCH_CANONICAL:CBBG-0228590": 1,
+    "MATCH_CANONICAL:CBBG-0228601": 1,
+    "MATCH_CANONICAL:CBBG-0228602": 1,
+    "NOT_APPLICABLE": 36,
+    "USE_SOURCE": 40,
+    "VERIFY_REFERENCE_VALUES": 1
+  },
+  "approved_plan_hash_preview": "4c8971cf3e8c07abf42079af2b5768ab391ac436a38f0596b44d9922f31e636e",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "847e52d2e5a8307425e02729dfcb75bfe09237687aa9017d6f76745d5bfaa4dc",
+    "implementation-stage2-status.json": "350de642bbcecb19f7fa70822c791f0674f79bfa941f77d8d3aaa402b7f51ca2",
+    "last-rehearsal-site-gate.json": "3cda3b7f95137c2905e719f5ee5ad77e4631ac05581f16c8a16ecbc3cbb5d592",
+    "plan.json": "fed281063480760851b54adef9dcadc692d72cca9702ac3e7a1778a9d10fc2ac",
+    "review.csv": "7ed61b6c341efe8beadf39c0147d7502f1226793c279fb60044892221e39d988",
+    "review.md": "adb9747590c42bc226f6dababef1b246f4229a72c268db26eba1734a6f7de863"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "847e52d2e5a8307425e02729dfcb75bfe09237687aa9017d6f76745d5bfaa4dc",
+    "implementation-stage2-status.json": "3fce4b1cc3431b72316ef940de2ad4e35e6051b727d6aae8cc610f1dd0976183",
+    "last-rehearsal-site-gate.json": "3cda3b7f95137c2905e719f5ee5ad77e4631ac05581f16c8a16ecbc3cbb5d592",
+    "plan.json": "644900c0bd13e89fc9b39c4dd28883ab4fb26b8b9f1b6e86a2ea4a84c41e4711",
+    "review.csv": "7ed61b6c341efe8beadf39c0147d7502f1226793c279fb60044892221e39d988",
+    "review.md": "853c5b58a60bfc6327ff5875526d2e9558c5cea7383477b47765ded086c0d143"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "PASS",
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 36,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0040518",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1952-006"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1952-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061393",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1914-009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1914-008"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061398",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1914-002"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1914-008"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061399",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1914-001"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1914-008"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061404",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1915-006"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1915-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061419",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1915-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1915-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061420",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1915-014"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1915-007"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061428",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1916-004"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1916-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061429",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1916-005"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1916-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0061441",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1916-015"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1916-016"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0080486",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1908-004"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1908-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0144534",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1975-013"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1975-023"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0183272",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1958-024"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1958-013"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0228589",
+          "fixed_confident_source_game_ids": [
+            "TULSA-S1-1921-011"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "TULSA-S1-1921-012"
+          ]
+        }
+      ],
+      "count": 14,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "changed_path_count": 108,
+  "command_exit_code": 0,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+    "runtime_decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "tulsa",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 59,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 1,
+      "conditional_discrepancy": 59,
+      "discrepancy": 74,
+      "identity": 14,
+      "publication": 1
+    },
+    "decision_count": 150,
+    "decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+    "discrepancies_to_add": 74,
+    "existing_game_matches": 1145,
+    "identity_cardinality_constraints": 14,
+    "new_canonical_games": 1673,
+    "plan_path": ".onboarding/tulsa/plan.json",
+    "review_path": ".onboarding/tulsa/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "KEEP_CANONICAL": 30,
+      "LEAVE_UNRESOLVED": 28,
+      "MATCH_CANONICAL:CBBG-0000175": 1,
+      "MATCH_CANONICAL:CBBG-0040523": 1,
+      "MATCH_CANONICAL:CBBG-0061394": 1,
+      "MATCH_CANONICAL:CBBG-0061405": 1,
+      "MATCH_CANONICAL:CBBG-0061442": 1,
+      "MATCH_CANONICAL:CBBG-0079135": 1,
+      "MATCH_CANONICAL:CBBG-0080485": 1,
+      "MATCH_CANONICAL:CBBG-0082126": 1,
+      "MATCH_CANONICAL:CBBG-0144543": 1,
+      "MATCH_CANONICAL:CBBG-0183264": 1,
+      "MATCH_CANONICAL:CBBG-0196655": 1,
+      "MATCH_CANONICAL:CBBG-0228590": 1,
+      "MATCH_CANONICAL:CBBG-0228601": 1,
+      "MATCH_CANONICAL:CBBG-0228602": 1,
+      "NOT_APPLICABLE": 36,
+      "USE_SOURCE": 40,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "4c8971cf3e8c07abf42079af2b5768ab391ac436a38f0596b44d9922f31e636e",
+    "changed_path_count": 108
+  },
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "recommendation_map": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "KEEP_CANONICAL": 30,
+      "LEAVE_UNRESOLVED": 28,
+      "MATCH_CANONICAL:CBBG-0000175": 1,
+      "MATCH_CANONICAL:CBBG-0040523": 1,
+      "MATCH_CANONICAL:CBBG-0061394": 1,
+      "MATCH_CANONICAL:CBBG-0061405": 1,
+      "MATCH_CANONICAL:CBBG-0061442": 1,
+      "MATCH_CANONICAL:CBBG-0079135": 1,
+      "MATCH_CANONICAL:CBBG-0080485": 1,
+      "MATCH_CANONICAL:CBBG-0082126": 1,
+      "MATCH_CANONICAL:CBBG-0144543": 1,
+      "MATCH_CANONICAL:CBBG-0183264": 1,
+      "MATCH_CANONICAL:CBBG-0196655": 1,
+      "MATCH_CANONICAL:CBBG-0228590": 1,
+      "MATCH_CANONICAL:CBBG-0228601": 1,
+      "MATCH_CANONICAL:CBBG-0228602": 1,
+      "NOT_APPLICABLE": 36,
+      "USE_SOURCE": 40,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "4c8971cf3e8c07abf42079af2b5768ab391ac436a38f0596b44d9922f31e636e",
+    "decision_count": 150,
+    "path": "/tmp/remote-stage2-proposal-map-t6lchzbi/recommendation-map.json",
+    "sha256": "9dc44fff633045b31ad018a1213fa405e6045c83a264bfabad53ab29c404feab"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/tulsa/tulsa-stage2-proposal-0002/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/inputs/tulsa-stage2-proposal-0002/recommendation-map.json",
+  "recommendation_map_sha256": "9dc44fff633045b31ad018a1213fa405e6045c83a264bfabad53ab29c404feab",
+  "request_id": "tulsa-stage2-proposal-0002",
+  "request_sha256": "f789243a8eecfd3616ebd01d95883270216c4d1f5ee1f8f98887daf34917d22c",
+  "runtime_commit_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "runtime_decision_universe_sha256": "91581ba8529d168ae108d2ec5beab2d98a018a16cfe56f6b7bd4aec320dde84e",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "723bb5fabbece92d7123477c5be9a551490f2aa694ecbd595adbd97e8d9d1847",
+    "tools/onboarding_hardening.py": "a886fc47412f719fd2ac5fb99ed91691891a36b4210316426888dc940436289d",
+    "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "tulsa",
+  "semantic_snapshot_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 2,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 107,
+      "public_gap_rows": 116,
+      "reciprocal_research_accounted_gap": 2,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 2,
+      "researched_unresolved_home_venue_rows": 2,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2834,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 7
+    },
+    "errors": [],
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0080482",
+        "CBBG-0233257"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0210311"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0003660",
+        "CBBG-0004079",
+        "CBBG-0007614",
+        "CBBG-0023332",
+        "CBBG-0028231",
+        "CBBG-0030804",
+        "CBBG-0032483",
+        "CBBG-0047929",
+        "CBBG-0061928",
+        "CBBG-0062167",
+        "CBBG-0062201",
+        "CBBG-0062236"
+      ],
+      "reciprocal_research_accounted_gap": [
+        "CBBG-0109947",
+        "CBBG-0210311"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0080482",
+        "CBBG-0233257"
+      ],
+      "unknown_site_type": [
+        "CBBG-0080485",
+        "CBBG-0233295",
+        "CBBG-0233296",
+        "CBBG-0233535",
+        "CBBG-0233537",
+        "CBBG-0233538",
+        "CBBG-0233619"
+      ]
+    },
+    "history_start_season": "1907-1908",
+    "school_key": "tulsa",
+    "source_site_counts": {
+      "home_missing_venue": 2,
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 1291,
+      "neutral_missing_venue": 106,
+      "opponent_home_source_site_location_missing": 1177,
+      "opponent_home_source_venue_unpreserved": 1177,
+      "researched_gap_rows": 1291,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 2,
+      "unaccounted_gap_rows": 0,
+      "unknown_site_type": 6
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 2832
+    },
+    "status": "PASS",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/tulsa/tulsa-stage2-census-0002/checkpoint-manifest.json",
+  "stage2_authority_sha256": "d31d32ca86583affa93566eebb6504c30668a4474346940d008ca83c6a6bc6da",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/tulsa-onboarding",
+  "target_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176",
+  "target_tree_sha": "be9482ce9a55dea814c9c907cf36d34ae5af94b0",
+  "tracked_mutation_proof": {
+    "after_head_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176",
+    "after_status": "",
+    "after_tree_sha": "be9482ce9a55dea814c9c907cf36d34ae5af94b0",
+    "before_head_sha": "a3a0bd082d564c31bfa95e5f2ace39fa160ee176",
+    "before_status": "",
+    "before_tree_sha": "be9482ce9a55dea814c9c907cf36d34ae5af94b0",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
