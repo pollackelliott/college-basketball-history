@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0062",
+  "status": "STAGE3A2_COMPLETE_INDEPENDENT_VERIFICATION_PASS",
+  "parent_commit": "087506c00eb84ef6f1e09400c3aa16d3eee8dfc6",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3a1_complete": true,
+  "stage3a2_complete": true,
+  "stage3a3_authorized": false,
+  "identified_games": 2730,
+  "regular_home_games": 1357,
+  "building_and_locality_supported": 1158,
+  "researched_unresolved_home_venue": 199,
+  "historical_building_review": 0,
+  "authoritative_ledger": "stage3a2-complete-ledger-0062.csv",
+  "authoritative_ledger_sha256": "99c6e0862723f3fdb109998617c3a382976b7d338a83ab421be9dd5e12e782bc",
+  "card_model_sha256": "5f63810d174bbf90f732be004e109165b35cd107ec44369788a1c02028fc7222",
+  "card_preview_sha256": "7e4359832febec361c0d39b5b3de845d9c479940de496eb48f5b1aa690bbb8b6",
+  "compatibility": {
+    "pr": 853,
+    "merge_commit": "4384d903c94c620e18f2a98a1b312d232eb57444",
+    "candidate_rehearsal_run": 50088412537,
+    "independent_merge_readback": "PASS"
+  },
+  "authoring": {
+    "venue_rows": 29,
+    "physical_keys": 7,
+    "principal_relationships": 6,
+    "card_entries": 3,
+    "venues_sha256": "7e4707641d589035a9fac58a6ccf1b69aa176403553e5e91369f5867d342f931",
+    "accounting_sha256": "e8195349f5a37a56131722ad1386ca06edad61d4eb2297cc28a6a028519d69e5",
+    "closeout_report_sha256": "052876a13add4853a5393375db8ca8b0c08ac582b6cfd2e72bf4aba76eccf3a0",
+    "mechanical_projection": "Seven HOME consumer columns added; all original fields and original ledger preserved. Original 21-row venue candidate retained. Unbounded Superdome neutral-only row replaced by nine exact-date nonprincipal NEUTRAL rows from existing assignment bindings; other 20 candidate rows unchanged. No historical authority changes."
+  },
+  "verification": {
+    "status": "PASS",
+    "tool_artifact_run": 50093076687,
+    "tool_artifact_id": 17133019033,
+    "tool_artifact_sha256": "80128396ee744aa2698853b40f21d3893d34e72f805bf35debb2d00c1c3238d6",
+    "independent_report_sha256": "e2de3c5c03d4331d0e91d1b0d0a78bb5c9b7b0b8899e581a7cd5b73e5e47ca39",
+    "manifest_members": 128,
+    "venue_resolutions": 1174,
+    "all_parent_fields_preserved": true,
+    "all_unchanged_parent_members_preserved": true,
+    "venue_summary_errors": 0,
+    "continuity_defects": 0,
+    "boundary": "Separate fresh-process readback with permanent merged-main components; no standalone Stage 3A-2 CLI or Stage 3B/production proof claimed."
+  },
+  "artifact": {
+    "filename": "tulane-stage3a2-checkpoint-0062.zip",
+    "sha256": "0ac0828e91c235101a7c24050acb53927df27f608dfc90237082a212cb27f998",
+    "bytes": 82957559,
+    "manifested_members": 128,
+    "file_id": "file_00000000b2588212ad1eb66e1c40d207",
+    "library_file_id": "libfile_89cd76d39668819191dcdfbe42b957cd"
+  },
+  "next": {
+    "required_owner_action": "AUTHORIZE_STAGE3A3",
+    "neutral_regular_season_games": 171,
+    "modern": 72,
+    "historical": 99,
+    "first_operation": "Permanent Stage 3A-3 Tier 1 project-evidence reuse",
+    "authorization": false
+  }
+}
