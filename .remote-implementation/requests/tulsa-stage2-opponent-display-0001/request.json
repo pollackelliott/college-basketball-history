@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "tulsa-stage2-opponent-display-0001",
+  "school_key": "tulsa",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "239e604bb287092fbe88a9536425d902a72f3d31",
+  "previous_control_state_sha256": "bbd8ba3803568f94859304547336fa021a20ae7acb147df73280c314c2682c5d",
+  "expected_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "creation_provenance": {
+    "origin": "Verified Tulsa Stage 2 census sequence 1089; owner Continue under existing exclusive ordinary Implementation authority.",
+    "authorization": "Permanent census-bound representation-only display normalization for the sole trinity-texas conflict, followed by automatic verified recensus. No historical change, other repair, owner gate, or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": true,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulsa/tulsa-stage2-census-0001/checkpoint-manifest.json",
+    "sha256": "f6766b5772c9c02ebfc4c9d4f60a5e797ceb71c10392455b6dacab6813f477af"
+  },
+  "target_branch": "data/tulsa-onboarding",
+  "target_sha": "cc252e7c77ab5061fa5869d3bad0cad2195761f3",
+  "integration_freeze_sha256": "edb6b0357748971503b835be13c49d72dff0bb6994ea313927fd8ce02327778b",
+  "semantic_snapshot_sha256": "d2b62bfb6f36c7fc3262387bd7578ed42b1eec19cc7fafb389d78fec248c1ea6",
+  "phase_continuation": {
+    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
+    "initial_census_request_id": "tulsa-stage2-census-0001",
+    "display_request_id": "tulsa-stage2-opponent-display-0001",
+    "recensus_request_id": "tulsa-stage2-census-0002"
+  }
+}
