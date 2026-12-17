@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "utsa-stage2-census-0001",
+  "school_key": "utsa",
+  "operation": "STAGE2_CENSUS",
+  "previous_control_state_commit": "dd59f0c2f9fc778075b89b6e8dad8a405552f010",
+  "previous_control_state_sha256": "67c3ff45f5fe731146e6a7dad377c53189a108a4e2dd535f98c71c6084245a26",
+  "expected_protected_main_sha": "be16960c916c19df5bbd5550c6fc684cddaac6b6",
+  "creation_provenance": {
+    "origin": "Fresh-verified ordinary UTSA Phase 0 checkpoint 1071; Control Center handoff a11687696237fd5604ac39ad121f073bd4cffcf2.",
+    "authorization": "Owner replied Procee to Stage 2 through Owner Gate 1 readiness. Phase-persistent Stage 2 authority; no Gate 1 approval or release authority. Preserve 1337 games and frozen historical meaning."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": false,
+    "release": false,
+    "stage2_census": true,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/utsa/utsa-phase0-0001/successor-manifest.json",
+    "sha256": "f10f57631ac12881657202ccb2c473ab83a7bcba4debb6b7fd2bbef05034a6e5"
+  },
+  "integration_freeze_sha256": "2502d2469b00764f56cdaccae0a7d80c86943d4544975a720aadbb77cae6b004",
+  "semantic_snapshot_sha256": "5d5ef5a2a86ebacd5d421b778fd888ecf9291447e963ca23b15c8ec40e7203ad",
+  "target_branch": "data/utsa-onboarding",
+  "target_sha": "61e936b103a5b9894277d642520f269076807a42",
+  "phase_continuation": {
+    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
+    "initial_census_request_id": "utsa-stage2-census-0001",
+    "display_request_id": "utsa-stage2-opponent-display-0001",
+    "recensus_request_id": "utsa-stage2-census-0002"
+  }
+}
