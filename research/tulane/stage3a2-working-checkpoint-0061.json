@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint_sequence": 61,
+  "stage": "STAGE3A2",
+  "status": "COMPATIBILITY_MERGED_VERIFIED_CLOSEOUT_READY",
+  "stage3a2_complete": false,
+  "parent_checkpoint_commit": "7fd83e81078bf59b9ee546fd2aecc446e0b70780",
+  "observed_protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "artifact_authority": {
+    "checkpoint": 57,
+    "sha256": "9bf3ff210561ebce182c057dab3adeb3bc2af2e0ce72da9b19e046f37551c387",
+    "candidate_sha256": "c7da977516b791731466a9cd31564a913929e6830ef89c41e09666e98df189de",
+    "manifest_members": 123,
+    "manifest_verification": "PASS"
+  },
+  "accounting": {
+    "identified_games": 2730,
+    "regular_home_population": 1357,
+    "home_venue_assigned": 1158,
+    "terminal_researched_unresolved_home_venue": 199,
+    "active_home_remaining": 0
+  },
+  "owner_card_model_sha256": "5f63810d174bbf90f732be004e109165b35cd107ec44369788a1c02028fc7222",
+  "owner_card_preview_sha256": "7e4359832febec361c0d39b5b3de845d9c479940de496eb48f5b1aa690bbb8b6",
+  "repair": {
+    "pr": 853,
+    "base": "7d4563e4a4ca80602b9973414e7006618c2017ff",
+    "head": "af160be37c2ca7ebcd14ae384fa879e3eabaeb02",
+    "merge": "4384d903c94c620e18f2a98a1b312d232eb57444",
+    "verified_parents": [
+      "7d4563e4a4ca80602b9973414e7006618c2017ff",
+      "af160be37c2ca7ebcd14ae384fa879e3eabaeb02"
+    ],
+    "candidate_and_merged_tree": "209140b69d2d597949e91f57eb813844db6ffe0b",
+    "independent_merge_readback": "PASS",
+    "required_ci": [
+      50088412520,
+      50088412537,
+      50088412605,
+      50088412584
+    ],
+    "runtime_proof": "Actual candidate bytes, exact card hashes, strict six-relationship chronology and routing tests passed; DISJOINT scope confirmed twice."
+  },
+  "permanent_closeout_preparation": {
+    "artifact_run": 50093076687,
+    "artifact_id": 17133019033,
+    "artifact_digest": "80128396ee744aa2698853b40f21d3893d34e72f805bf35debb2d00c1c3238d6",
+    "tool_bundle_verification": "COMPLETE, 173 files, zero defects",
+    "original_checkpoint_manifest": "PASS",
+    "chronology_report": "MECHANICALLY_READY, 6 relationships, zero errors",
+    "approved_preview_equivalence": "PASS byte-exact permanent preview_text",
+    "ledger_rows": 2730
+  },
+  "limitations": [
+    "No successor authoring archive yet. Permanent HOME ledger projection, assignment summary refresh, chronology accounting declaration, capsule continuity and independent closeout archive readback remain to be completed.",
+    "Direct codeload unavailable; exact merged-main portable tool artifact successfully retrieved and verified. No renewed historical decisions."
+  ],
+  "next": "Promote exact accepted candidate to Stage 4 authoring using permanent components, serialize chronology accounting and mechanical ledger projection preserving parent fields, check summaries and continuity, emit and independently verify terminal Stage 3A-2 ZIP. Stop at Stage 3A-3 authorization."
+}
