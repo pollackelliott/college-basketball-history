@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "kind": "CONTROL_CENTER_RESEARCH_FREEZE_HANDOFF",
+  "school_key": "tulsa",
+  "checkpoint": "0066",
+  "status": "OWNER_AUTHORIZED_SERIALIZED_IMPLEMENTATION_HANDOFF",
+  "freeze_checkpoint_commit": "560a2efdeed801546e89d1ab3eb7d8139411f122",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "observed_control_commit": "c34f8b1780c2c42c83ef54b71b466fabdc210519",
+  "observed_control_sequence": 1085,
+  "observed_control_state": "IDLE",
+  "observed_control_transaction": "COMPLETE",
+  "research_base_sha": "48b09fb01543638f66e898663d2b114b140a4d6b",
+  "freeze": {
+    "filename": "tulsa-RESEARCH_FROZEN.zip",
+    "sha256": "7e2206e34f81491788ee529b11638ab20feb76945ddf637a41a5bc538dbad8ca",
+    "size_bytes": 160819,
+    "competitive_games": 2832,
+    "scope": "INCEPTION+",
+    "first_season": "1907-1908",
+    "last_season": "2025-2026",
+    "member_sha256": {
+      "conferences.csv": "9ad58afcf3bcd4f308be1f62518f700ef564306d752033157179b1a773cbe985",
+      "notes.md": "33e9697793220065a7d99ec0266cc375aaa8b335735039df4b4858f26c8ee913",
+      "opponents.csv": "713b54196b0d002f90d60f0b08f2fdd21c7b6a44fa28faa04647a3d308f1dedb",
+      "source-games.csv": "b48c5782cbc3db8a9a24ee94ed106c1e364578552568460f1842e026f044c807",
+      "source-notes.md": "c86bb8db12b95d80e74e14b691c2ecc33dfa84a53bef4d46cc3a58f1f151b43b",
+      "venues.csv": "7d1457a829efedd9efe75746477f83a311d1cf39b81171738c80c4b3ade26681"
+    },
+    "transport": "Original owner-supplied Research Freeze ZIP required; exact bytes not retrieved in this Control Center turn."
+  },
+  "evidence": {
+    "freeze_receipt": "AUTHENTICATED",
+    "permanent_research_acceptance": "PASS_RECORDED_IN_FREEZE",
+    "independent_replay": "PASS_BYTE_IDENTICAL_RECORDED_IN_FREEZE",
+    "owner_non_d1_scan": "APPROVED",
+    "pre_freeze_self_challenge": "PASS",
+    "fresh_zip_authentication": "REQUIRED_AT_IMPLEMENTATION_INTAKE"
+  },
+  "owner_authorization": {
+    "decision": "AUTHORIZED",
+    "provenance": "Owner replied Authorized to explicit request to authorize Tulsa Implementation after independently verified UTSA closeout and installed coordinator.",
+    "authorized_school": "tulsa",
+    "other_implementation_school_authorized": false,
+    "initial_operation": "STAGE1_INVENTORY",
+    "owner_gate_1": false,
+    "owner_gate_2": false
+  },
+  "coordination": {
+    "research_independence": "INSTALLATION_COMPLETE_ACTIVATION_HELD",
+    "engineering_commissioning": "PARALLEL_WITHOUT_INTERRUPTION_OF_TULSA",
+    "other_frozen_schools": "WICHITA_STATE_AND_MEMPHIS_HOLSTERED"
+  },
+  "implementation_started": false,
+  "next": "Authenticate original exact ZIP, current main/control and applicable policies; execute permanent ordinary Stage 1 inventory/current-main reconciliation and intake acceptance. Preserve all 2832 games, INCEPTION+ scope, approved history and owner gates. No renewed Research. Handoff locator only, not global control state."
+}
