@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0077",
+  "status": "STAGE3B_EARLY_TOURNAMENT_TRANCHE_COMPLETE_SITE_CONFLICTS_PENDING",
+  "parent_commit": "8af7e73426219b74411dfee6666159f51615d45c",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "stage4_authorized": false,
+  "identified_games": 2730,
+  "regular_season_games": 2602,
+  "postseason_total": 128,
+  "ncaa_complete": 6,
+  "conference_tournament_complete": 101,
+  "nit_complete": 13,
+  "other_postseason_complete": 4,
+  "postseason_site_complete": 124,
+  "remaining_postseason": 4,
+  "remaining_by_game_type": {
+    "POSTSEASON": 4
+  },
+  "early_tranche": {
+    "games": 29,
+    "accepted": 25,
+    "held": 4,
+    "refined_game_type": "CONFERENCE_TOURNAMENT",
+    "reference_blob": "efa131053d3a5e34e67169a1048fda7f403e297e",
+    "site_unknowns_resolved": 3,
+    "material_site_conflicts": [
+      {
+        "id": "tulane-r0333",
+        "date": "1930-02-28",
+        "opponent": "Georgia Tech",
+        "recommendation": "Retain AWAY; Atlanta Municipal Auditorium. Explicit target away, owner reference row 1516 notes GT home treatment; reciprocal and canonical neutral disagree. Score dispute separately."
+      },
+      {
+        "id": "tulane-r0556",
+        "date": "1943-02-25",
+        "opponent": "Kentucky",
+        "recommendation": "Retain NEUTRAL, Jefferson County Armory Louisville KY; conflicting canonical/reciprocal Lexington home."
+      },
+      {
+        "id": "tulane-r0578",
+        "date": "1944-03-03",
+        "opponent": "Kentucky",
+        "recommendation": "Retain NEUTRAL, Jefferson County Armory Louisville KY; conflicting reciprocal Lexington home March 4; SEC confirms March 3."
+      },
+      {
+        "id": "tulane-r0649",
+        "date": "1947-03-01",
+        "opponent": "Kentucky",
+        "recommendation": "Retain NEUTRAL, Jefferson County Armory Louisville KY; conflicting canonical/reciprocal Lexington home."
+      }
+    ],
+    "field_disagreements": 11,
+    "field_policy": "All dates and scores unchanged. Exact source variants and citations serialized for separate adjudication. SEC record book search-index tables accessible but PDF open failed; SoCon and Tulane PDF screenshots inspected. No external site inference from shared reference alone; no shared mutation."
+  },
+  "authoritative_ledger": "structured-stage3b-ledger-0077.csv",
+  "ledger_sha256": "13dcb7b58bde04438950b0f6424dfea1b521d70901bd7167d832e49fad829237",
+  "venues_sha256": "f4495f309efe0a4f495eae82b6de3ab8b9b78111d4b0c704aee8f8882043d440",
+  "qa_sha256": "9c5de0ea329a2e419fe79048e79f19db561cc112b1660dbf2b845bd7fef16b1a",
+  "verification": {
+    "status": "PASS",
+    "manifest_members": 239,
+    "unchanged_parent_members": 230,
+    "prior_venue_table_preserved": true,
+    "changed_rows": 25,
+    "venue_rows": 115,
+    "projection_defects": 0,
+    "venue_summary": "PASS",
+    "continuity": "PASS",
+    "tool_artifact_id": 17133019033,
+    "state_artifact_id": 17135305989,
+    "boundary": "Separate fresh-process CRC, manifest hashes, exact allowed 25-row delta, 2730 game IDs and four held rows unchanged. Permanent projection, venue summary and capsule continuity PASS. No Stage 3B completion or Stage 4 preflight claimed."
+  },
+  "artifact": {
+    "filename": "tulane-stage3b-early-checkpoint-0077.zip",
+    "sha256": "8c89cb30403bf9c8fbccdea97121be282c3e3ed5b87cdba21323be9c876db1a1",
+    "bytes": 70252163,
+    "manifested_members": 239,
+    "file_id": "file_0000000012c482129ed3e89373b0532e",
+    "library_file_id": "libfile_8bb8807846ac8191b403a909701e44d1"
+  },
+  "next": "Owner disposition four site conflicts. Review date/score discrepancies separately; round audit, conference authoring and permanent Stage 3B preflight remain. Same Stage 3B authority."
+}
