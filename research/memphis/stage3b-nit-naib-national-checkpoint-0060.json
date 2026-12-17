@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "school_key": "memphis",
+  "checkpoint_sequence": 60,
+  "stage": "STAGE_3B",
+  "status": "IN_PROGRESS",
+  "stage3b_authorized": true,
+  "stage3b_complete": false,
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "authenticated_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
+  "parent_checkpoint_commit": "a7c5233839178c11f3b56beb2280c5d252f54da1",
+  "parent_checkpoint_sha256": "11b2b3bcff198e18e340882b2f6328c136e7313c1015b15f10883a21f919c692",
+  "artifact": {
+    "filename": "memphis-stage3b-nit-naib-national-0060.zip",
+    "size": 23907898,
+    "sha256": "ca9e5731079e8d824feba2b0d34d93aec2e0d5ded07e1d24d12fd45c67075f12",
+    "manifest_sha256": "eb9ab48a9d163c6f052dbbe733c45f919097ecb7d2aa4b098bc2c0ea37fbe7de",
+    "manifested_members": 96,
+    "ledger_sha256": "741fdc641d6f8ccce355755ec82ed5facff46cbfb07842f6914ab308bff09881",
+    "remaining_queue_sha256": "f0f15cca4fa0dd5790c57d6e532761b7a40d4a5e91be2b45aff609bc44df9c6d",
+    "evidence_sha256": "86c40de5f1dfbcac1d41cd1655d58df616f58060c181b9d640cf4485183a1388"
+  },
+  "counts": {
+    "games": 2773,
+    "postseason": 242,
+    "site_established": 221,
+    "site_remaining": 21,
+    "new_site_complete": 7,
+    "conference_site_complete": 110,
+    "ncaa_site_complete": 64,
+    "nit_site_complete": 42,
+    "other_site_complete": 5,
+    "remaining_with_locality": 17,
+    "remaining_with_han": 6
+  },
+  "verification": {
+    "status": "LOCAL_READBACK_PASS",
+    "manifested_members": 96,
+    "changed_game_rows": 28,
+    "unchanged_parent_members": 90,
+    "non_stage3b_fields_changed": 0
+  },
+  "limitations": "All NIT sites established: exact secondary venue evidence combined with institutional H/A/N and contemporary event corroboration. NAIA official centralized national tournament evidence covers five exact games; PDF screenshot failed, extracted official text and published championship record inspected. 21 other postseason remain open; 17 have partial locality, four conflicting edition localities (1931 and 1934). No unproved building inference or broad game-type changes. 1928 UT JC score contradiction isolated. Full round audit, authoring and preflight pending.",
+  "next_operation": "Complete 21 early postseason residuals under exact venue research-to-exhaustion, round audit, authoring and preflight."
+}
