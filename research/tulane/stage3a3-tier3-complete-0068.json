@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "school_key": "tulane",
+  "checkpoint": "0068",
+  "status": "STAGE3A3_TIER3_COMPLETE_TIER4_READY",
+  "parent_commit": "d871b3d3fadc43310acad052810b6095b86db348",
+  "protected_main_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "stage3a3_authorized": true,
+  "stage3a3_complete": false,
+  "identified_games": 2730,
+  "neutral_regular_season_games": 171,
+  "prior_complete": 124,
+  "new_complete": 1,
+  "effective_complete": 125,
+  "remaining_modern": 0,
+  "remaining_historical": 46,
+  "remaining_total": 46,
+  "authoritative_ledger": "stage3a3-tier3-ledger-0068.csv",
+  "ledger_sha256": "6bac5dbe42f17bc5e42331d423d1e30d52a2180250f60792cb4563e03a4ee0f1",
+  "owner_disposition": {
+    "id": "tulane-r1838",
+    "date": "1997-02-09",
+    "opponent": "Arizona",
+    "venue": "Arizona Veterans Memorial Coliseum, Phoenix AZ",
+    "literal": "Veterans Memorial Coliseum confirmed",
+    "authority": "OWNER_CONFIRMED_EXACT_VENUE",
+    "receipt_sha256": "2915d08315a974aad61b8a1c888195d7d18aaf570d1f857f93ba3db16d4bbb0b",
+    "limitation": "Official Arizona sources established locality/event but not building; owner confirmation supplies building, not independent institutional confirmation."
+  },
+  "verification": "Separate fresh-process archive readback PASS: 173 manifested members, all 167 parent members byte-identical, 2730 games, exact one-row venue/status/provenance change, no classification changes, historical queue byte-identical, modern residual zero.",
+  "artifact": {
+    "filename": "tulane-stage3a3-tier3-complete-0068.zip",
+    "sha256": "12ae079d4fd18c89791ca59b8092a48843628639f8a6acab9873779b7015db52",
+    "bytes": 67376601,
+    "manifested_members": 173,
+    "file_id": "file_00000000a6448212bb671615f1851ae8",
+    "library_file_id": "libfile_eecf9fc51d14819196708dedc4425b4b"
+  },
+  "next": "Tier 4 historical location-first pass on 46 remaining rows. Existing Stage 3A-3 authority persists. No historical research initiated in this turn."
+}
