@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "utsa-release-preview-0001",
+  "request_id": "utsa-release-gate2-approval-0001",
   "school_key": "utsa",
-  "operation": "RELEASE_PREVIEW_VERIFY",
-  "previous_control_state_commit": "78f0b1ef08b4544112fbf88f323392385f96b971",
-  "previous_control_state_sha256": "0e0d60bde31530212a8c754ccbbec0a2f418549352d5d8fb05b70ff10f2036ab",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "previous_control_state_commit": "ea6c8a1656b3d543009ed55dbe76066f66e19d1d",
+  "previous_control_state_sha256": "5abaa2afdd83e60483b1afd7d98e89cfddc7e60049d3e2db77ad951d472c66ba",
   "expected_protected_main_sha": "1477d92ce0cacf44fa8d529e4f1a07b6387cc95e",
   "creation_provenance": {
-    "origin": "Independent release readiness PASS sequence 1082; exact hash-bound PR packet consumed by connector to create PR #855.",
-    "authorization": "Existing owner-authorized release preparation through exact PR CI and Preview verification only; no Gate 2 approval, merge or Production."
+    "origin": "Independent exact Preview verification PASS sequence 1083; PR #855.",
+    "authorization": "Owner explicitly replied Approved. Proceed to verified Owner Gate 2 Preview. Authorize guarded Gate 2 approval, exact PR merge after independent PASS, and mandatory independent Production proof."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": false,
+    "owner_gate_2": true,
     "release": false,
     "phase0": false,
     "recovery": false,
@@ -26,19 +26,37 @@
     "stage2_gate1_seal": false,
     "stage2_sealed_apply": false,
     "release_readiness": false,
-    "release_preview_verify": true
+    "release_preview_verify": false,
+    "release_gate2_approval": true,
+    "release_production_proof": false
   },
   "target_branch": "data/utsa-onboarding",
   "target_sha": "1733b3615f32d25c5ad836b039289fb4e1bdc15c",
-  "release_readiness_checkpoint": {
-    "path": ".remote-implementation/checkpoints/utsa/utsa-release-readiness-0001/checkpoint-manifest.json",
-    "sha256": "0f49dbfd14e2ca8559ac0c32113eee1285512783d8dcb55ff5fbb1d901b029a8"
+  "pr_number": 855,
+  "preview_deployment_id": 8622799699,
+  "preview_url": "https://college-basketball-history-cbsyzjum5-elliott-pollacks-projects.vercel.app",
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/utsa/utsa-release-preview-0001/checkpoint-manifest.json",
+    "sha256": "e62adf6b283419adefe84b2e50ffc1d44df445130ce283e4ccda3cf57fc84497"
   },
-  "release_readiness_verification": {
-    "path": ".remote-implementation/verifications/utsa/utsa-release-readiness-0001/release-readiness-verification.json",
-    "sha256": "1e47d1facfb4ab63afcda3969ad29c8ba67b04eafb23ec09ae1e4ac7f36ad93f"
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/utsa/utsa-release-preview-0001/release-preview-verification.json",
+    "sha256": "e8d51b02cb2d5bfb309ea122ccdbb48c711fb8a86ed8575c978de97ddd8fafb6"
   },
   "approved_plan_hash": "262e6d68785090e6913561da64cda756a5a9ee9586530275bf2c6e52ba097c3b",
   "release_manifest_sha256": "662ff2a8ee074a577c11e65f43d3117d4c2452a0390e62b2d19f54135c1cd0d8",
-  "pr_number": 855
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner replied 'Approved. Proceed' to the exact independently verified UTSA Preview at sequence 1083 and PR #855, with 1,337 games and disclosed unavailable standalone visual-QA artifact.",
+    "preview_checkpoint_sha256": "e62adf6b283419adefe84b2e50ffc1d44df445130ce283e4ccda3cf57fc84497",
+    "preview_verification_sha256": "e8d51b02cb2d5bfb309ea122ccdbb48c711fb8a86ed8575c978de97ddd8fafb6",
+    "pr_number": 855,
+    "pr_head_sha": "1733b3615f32d25c5ad836b039289fb4e1bdc15c",
+    "preview_deployment_id": 8622799699,
+    "preview_url": "https://college-basketball-history-cbsyzjum5-elliott-pollacks-projects.vercel.app"
+  },
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "utsa-release-production-proof-0001"
+  }
 }
