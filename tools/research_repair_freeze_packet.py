@@ -157,8 +157,8 @@ def prepare_packet(repo, req, certificate, authority_commit, archive, run_id, at
             "certificate_sha256": sha(canonical(certificate)), "receipt": receipt}
 
 
-def verify_publication(repo, packet, commit):
-    """Read-only exact-parent/path/blob verification and live school ref check."""
+def verify_publication_tree(repo, packet, commit):
+    """Verify publication tree without asserting live ref identity."""
     require(packet["kind"] == "PREPARED_RESEARCH_FREEZE_PUBLICATION_PACKET"
             and packet["status"] == "PREPARED_NOT_PUBLISHED",
             "wrong packet kind")
@@ -179,9 +179,14 @@ def verify_publication(repo, packet, commit):
                 "publication byte mismatch: " + path)
     require(json.loads(git(repo, "show", commit + ":" + packet["receipt_path"])) ==
             packet["receipt"], "published receipt differs")
-    require(require_lane_head(repo, packet["receipt"]["school_key"], commit) ==
-            packet["expected_ref"], "wrong publication ref")
     return {"kind": "EXACT_RESEARCH_FREEZE_PUBLICATION_READBACK",
             "status": "PASS", "commit": commit, "parent": parent,
             "school_key": packet["receipt"]["school_key"],
             "freeze_sha256": packet["archive_sha256"]}
+
+
+def verify_publication(repo, packet, commit):
+    result = verify_publication_tree(repo, packet, commit)
+    require(require_lane_head(repo, packet["receipt"]["school_key"], commit) ==
+            packet["expected_ref"], "wrong publication ref")
+    return result
