@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3B_CONFERENCE_SITES_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0031",
+  "stage": "STAGE3B",
+  "status": "IN_PROGRESS_ALL_POSTSEASON_SITES_ESTABLISHED_OWNER_REVIEW",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "parent_checkpoint_commit": "585089cad9857679ea782fdf67dc2d8c29fecf8a",
+  "parent_checkpoint_sha256": "529b1a121116870fc4d6aee16358fbb6eee79f88476e7e85b6c035a183ca207e",
+  "checkpoint_zip": {
+    "filename": "uab-stage3b-conference-sites-0031.zip",
+    "sha256": "bde9eaffdb57884a5743ed0f3d84ec4b234864c0adcf325eef0a74251d0860f2",
+    "size_bytes": 4954586,
+    "manifest_sha256": "ae064e20ccf7710755e0fad7ac9756b29dcd7e6f69d7fa7b2f982039a6f68a20",
+    "ledger_sha256": "1ad416da36df0c29537b422305ac4e908017dab64961847299fa5ac714e8c5c7",
+    "findings_sha256": "17617a32344a4efeb322216f63d71fd7c141d6002a3b093cc81c91a60b2a29a9",
+    "review_sha256": "7314c1a751188bfd38d2a0cc78eede029f2969699ff79535c1981746d9df6aac",
+    "reference_sha256": "0a4004d0213e6201fde34ccf01c2710615077d8dca0e48ff5e6bdc39a1bc7995",
+    "verified_members": 43,
+    "transport": "Original conversation ZIP; immutable parent nested; GitHub receipt only."
+  },
+  "games": 1553,
+  "postseason": 155,
+  "postseason_exact_sites": 155,
+  "conference_sites_established": 93,
+  "conference_reference_rows": 47,
+  "canonical_matches": 33,
+  "site_counts": {
+    "NEUTRAL": 114,
+    "OPPONENT_HOME": 27,
+    "HOME": 13,
+    "UNKNOWN": 1
+  },
+  "pending_site_review": 22,
+  "pending_score_review": 1,
+  "approved_card_unchanged": true,
+  "limitations": "Full gzip payload decompressed with CRC and ISIZE verification in connector isolate; 47 relevant source rows transferred to local runtime and permanent loader applied to filtered copy. Full original compressed bytes not in checkpoint; no complete snapshot local check. Shared reference source row 1130 wrong physical building, 33 overbroad tournament scope; proposals preserved, no shared mutation. Local verification only. Round normalization and authoring integration pending.",
+  "next_action": "Owner disposition for 22 site review rows and one score review, then postseason round audit and authoring/preflight closeout."
+}
