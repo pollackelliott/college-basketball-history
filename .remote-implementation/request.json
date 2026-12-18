@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "memphis-stage1-inventory-0002",
+  "request_id": "memphis-phase0-0003",
   "school_key": "memphis",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "26e01dbc8316e7162e64f24732da26aba10a9b08",
-  "previous_control_state_sha256": "92baf596e6d3b6fc7d46176218d93112c144754afaa6bce5bbf80ecb9c434aa9",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "4cffca51045ee6922773d2873472522b18014112",
+  "previous_control_state_sha256": "0ddffda2f1b0caaa35e257df05115ed0a13a79a8d4cc0ab7d63a558cb999e47f",
   "expected_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
   "creation_provenance": {
-    "origin": "Owner-authorized Memphis handoff 6084623c046c405109bdf69d4ca2053bfc51026b; Stage 1 checkpoint 1116; explicit nine-registration maintenance authorization and merged PR #859 exact candidate tree verified.",
-    "authorization": "Existing exclusive Memphis Implementation Stage 1 authority; complete read-only current-main inventory refresh after authorized registration batch. No Phase 0, historical revision, owner gates, release or shared maintenance."
+    "origin": "Owner-authorized handoff 6084623c046c405109bdf69d4ca2053bfc51026b; Stage 1 PASS checkpoint 1117 after authorized PR #859; owner Proceed.",
+    "authorization": "Guarded ordinary Phase 0 and first read-only Stage 2 census under exclusive Memphis Implementation authority. Preserve exact Freeze 0072, all 2773 games, 1920-21 through 2025-26 institutional coverage and owner-approved 1954-55+ top-level scope. No owner gates or release authority."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
-    "phase0": false,
+    "phase0": true,
     "recovery": false,
     "stage2_census": false,
     "stage2_opponent_display_normalize": false,
@@ -33,5 +33,20 @@
     }
   },
   "venue_reconciliation": null,
-  "conference_reconciliation": null
+  "conference_reconciliation": null,
+  "target_branch": "data/memphis-onboarding",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/memphis/memphis-stage1-inventory-0002/checkpoint-manifest.json",
+    "sha256": "9a71acf9467b18aac3a86427949b9c73b553bac216bf64c3f6773d50900951a5"
+  },
+  "history_scope": {
+    "start_season": "1954-1955",
+    "basis": "FIRST_TOP_LEVEL_SEASON",
+    "intervals": "",
+    "notes": "Owner-approved Research Freeze 0072: accepted top-level/D-I scope 1954-55+; supersedes stale 1955-56+ reference. Full institutional coverage 1920-21 through 2025-26 retained."
+  },
+  "phase_continuation": {
+    "kind": "PHASE0_TO_STAGE2_CENSUS_V1",
+    "census_request_id": "memphis-stage2-census-0004"
+  }
 }
