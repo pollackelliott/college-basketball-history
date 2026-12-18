@@ -1,0 +1,47 @@
+{
+  "blockers": [
+    "historical opponent display conflict: baltimore: ['Baltimore', 'University of Baltimore']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: benedictine-kansas: ['Benedictine', 'Benedictine College (KS)']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: hartwick: ['Hartwick', 'Hartwick College']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: hastings-college: ['Hastings College', 'Hastings College (NE)']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: lemoyne-owen: ['LeMoyne-Owen', 'LeMoyne-Owen College']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: mansfield: ['Mansfield', 'Mansfield (PA)']. Normalize the school opponent display to existing project authority before Gate 1.",
+    "historical opponent display conflict: northeastern-state: ['Northeastern State', 'Northeastern State (OK)']. Normalize the school opponent display to existing project authority before Gate 1."
+  ],
+  "branch": "remote-stage2-census/memphis-2a5d28bc3f14",
+  "capability_census": {
+    "path": ".onboarding/memphis/implementation-stage2-capability-census.json",
+    "status": "PREFLIGHT_BLOCKED",
+    "topology_group_count": 1
+  },
+  "head_sha": "2a5d28bc3f1402a45f6a2a9dbf64b4ed4a98389c",
+  "integration_base_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "integration_semantic_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "next_action": "Classify the complete durable capability census before the first generic tooling repair. Resolve the authoritative preflight blockers as one coherent repair scope where they share a topology, then rerun this same Stage-2 command.",
+  "origin_main_sha_at_integration_freeze": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "preflight": {
+    "blocker_count": 7,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/memphis/plan.json",
+    "review_path": ".onboarding/memphis/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "BLOCKED"
+}
