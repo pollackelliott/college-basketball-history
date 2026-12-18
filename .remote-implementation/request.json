@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "wichita-state-release-production-0014",
-  "school_key": "wichita-state",
-  "operation": "RELEASE_PRODUCTION_PROOF",
-  "previous_control_state_commit": "e8d096fc973e4ac08a4c4b82590e7921c39d82dd",
-  "previous_control_state_sha256": "2a8e3be0c09981e91db445890beed29ec524a8db3144c16b1cfc0b7a8b765dfb",
+  "request_id": "memphis-stage1-inventory-0001",
+  "school_key": "memphis",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "0078bcfcc03f55ba78082b6d1128c0255c5ee766",
+  "previous_control_state_sha256": "00ee71d1646de07fad6dc746f580e0923a542b5128d7982cbe300e683aba5094",
   "expected_protected_main_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
   "creation_provenance": {
-    "origin": "Exact independently verified Gate 2 checkpoint 1114; connector guarded merge of PR 858 returned 4363409642bc58f74326a01acc38ce2c65f0eeea.",
-    "authorization": "Previously approved final release phase; exact read-only Production proof and independent verification only."
+    "origin": "Owner-authorized handoff 6084623c046c405109bdf69d4ca2053bfc51026b; Research Freeze 0072 registered at aa9a675944e87bcb83cc3f362b5d0f58208b3d09; exact ZIP verified from committed transport.",
+    "authorization": "Exclusive ordinary Memphis Implementation; read-only Stage 1 inventory only. Preserve all 2773 games, complete institutional coverage 1920-21 through 2025-26, accepted 1954-55+ top-level scope and historical uncertainty. No Phase 0, owner gates, release or shared maintenance."
   },
   "authority": {
     "owner_gate_1": false,
@@ -19,27 +19,19 @@
     "recovery": false,
     "stage2_census": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_gate1_fill": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_gate1_seal": false,
-    "stage2_sealed_apply": false,
-    "release_readiness": false,
-    "release_preview_verify": false,
-    "release_gate2_approval": false,
-    "release_production_proof": true
+    "stage2_proposal_rehearsal": false
   },
-  "target_branch": "data/wichita-state-onboarding",
-  "target_sha": "be71097358ddc268f84a50bd1d236abb0dcbeaf3",
-  "pr_number": 858,
-  "merge_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
-  "owner_gate_2_checkpoint": {
-    "path": ".remote-implementation/checkpoints/wichita-state/wichita-state-release-gate2-0013/checkpoint-manifest.json",
-    "sha256": "865f77364a30cd39904a70b5869e5db09419275906186f669195b8b21e156299"
+  "research_checkpoint": {
+    "sha256": "4cba5d050480a23c9349ba185d43d2098d7fee49f02b9a6f9d8ac90ac1668185",
+    "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "50f04e0796607ac97543111af5eebe521937682a",
+      "path_prefix": "memphis-freeze-0072.part-000.b64",
+      "part_count": 1,
+      "sha256": "4cba5d050480a23c9349ba185d43d2098d7fee49f02b9a6f9d8ac90ac1668185"
+    }
   },
-  "owner_gate_2_verification": {
-    "path": ".remote-implementation/verifications/wichita-state/wichita-state-release-gate2-0013/gate2-approval-verification.json",
-    "sha256": "f8d1116b6985f9d7f24e9d2735420801a148997995832c0ad9655b48e81c676b"
-  }
+  "venue_reconciliation": null,
+  "conference_reconciliation": null
 }
