@@ -1,0 +1,134 @@
+{
+  "actual_published_target_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+  "changed_file_sha256": {
+    "schools/memphis/opponents.csv": "769ea77887176034055876a68df7a67d1a5daf463dd8823774ec1e05fb672a16",
+    "schools/memphis/source-games.csv": "3fc91f8309227cecfb18606b60128ca56b3e1b144c481a80d4c7e2d80c283a88"
+  },
+  "changed_paths": [
+    "schools/memphis/opponents.csv",
+    "schools/memphis/source-games.csv"
+  ],
+  "expected_blocker_keys": [
+    "baltimore",
+    "benedictine-kansas",
+    "hartwick",
+    "hastings-college",
+    "lemoyne-owen",
+    "mansfield",
+    "northeastern-state"
+  ],
+  "expected_target_predecessor_sha": "2a5d28bc3f1402a45f6a2a9dbf64b4ed4a98389c",
+  "field_level_proof_sha256": "1bddb7c6bf8d02d76042527f7ff53e69f56083c977c4c74d5d18e30dce218580",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "da217bc9617dd3fe674d7efcb0d4212d2e236314",
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "normalization_report_sha256": "74578e30c4d4d4ef7c26e32c811d0bdc98d3dd8491f756ceb414bf61c432b9ad",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "post_repair_stage2": {
+    "artifact_normalized_sha256": {
+      "implementation-stage2-capability-census.json": "78a116718852eb84d1b43c6e2144aea9e6fb92a642ba54e3ad5187aafc83c4d9",
+      "implementation-stage2-status.json": "292c0348a7f9c3736318a3c8d9fdd619960180cc1e65b78552e3f6677150642b",
+      "plan.json": "1feb606ebeac0ad21d710278c3c08a189fd8491bdf06951be3c0cc9a8f58fc20",
+      "review.csv": "cf99921fc0084d0720f19b7c3b1376ebc6525b8b43f8aa5e3255830fd3224e4d",
+      "review.md": "a9596db73abd4db763b1ebf53b4cdb0dc355bff3016a98c060df963808292de4"
+    },
+    "artifact_sha256": {
+      "implementation-stage2-capability-census.json": "78a116718852eb84d1b43c6e2144aea9e6fb92a642ba54e3ad5187aafc83c4d9",
+      "implementation-stage2-status.json": "453e07b468cb4462f3194a2616252698980e634c49b81afbf942c2c02363097e",
+      "plan.json": "e74b57aba551dbeb55a9db47890bf636c7a507204998d786da7ee4b1bcaa2976",
+      "review.csv": "cf99921fc0084d0720f19b7c3b1376ebc6525b8b43f8aa5e3255830fd3224e4d",
+      "review.md": "abe5a8f1f7d8a1f1e379c538c883f6a8c7d5991f1653bd6262b653a5635ff77c"
+    },
+    "blocker_count": 0,
+    "capability_census_status": "CENSUS_CAPTURED",
+    "capability_topology_groups": [
+      {
+        "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+        "count": 27,
+        "topology": "site_or_han_review_population"
+      },
+      {
+        "classification": "PERMANENT_MAP_VALIDATION",
+        "constraints": [
+          {
+            "canonical_game_id": "CBBG-0021699",
+            "fixed_confident_source_game_ids": [
+              "MEMPHIS-1989-90-030"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "MEMPHIS-1989-90-002"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0136712",
+            "fixed_confident_source_game_ids": [
+              "MEMPHIS-1990-91-012"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "MEMPHIS-1990-91-028"
+            ]
+          }
+        ],
+        "count": 2,
+        "topology": "target_canonical_identity_cardinality_constraints"
+      }
+    ],
+    "command_exit_code": 0,
+    "decision_count": 87,
+    "decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+    "stage2_status": "CAPABILITY_CENSUS_READY",
+    "tracked_mutation_proof": {
+      "after_head_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+      "after_status": "",
+      "after_tree_sha": "64d22e57eaf8e536582e2b60e878edb77979847c",
+      "before_head_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+      "before_status": "",
+      "before_tree_sha": "64d22e57eaf8e536582e2b60e878edb77979847c",
+      "tracked_stage2_mutation": "NONE"
+    },
+    "warning_count": 0
+  },
+  "prepared_commit_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+  "prepared_parent_sha": "2a5d28bc3f1402a45f6a2a9dbf64b4ed4a98389c",
+  "prepared_tree_sha": "64d22e57eaf8e536582e2b60e878edb77979847c",
+  "protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "repository_validation": "PASS",
+  "request_id": "memphis-stage2-opponent-display-0009",
+  "request_sha256": "b30b29e0bf2c81a7f39370760a43c508c21d5972fa9116f88ef7d4cbb5b316c0",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_drift_after": {
+    "baseline_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+    "integration_base_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+    "school_key": "memphis",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+    "integration_base_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+    "school_key": "memphis",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "source_game_normalized_name_row_count": 9,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/memphis/memphis-stage2-census-0008/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "8c033deddcdaedfcc88d1f122be9f8ced6c4389dd73995c0329f8b1fb5525eb2",
+  "target_branch": "data/memphis-onboarding",
+  "writeahead_commit": "1dbc6d2b6d49cbbbdb266c0871c6820c91d86c37",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/memphis/memphis-stage2-opponent-display-0009/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "2e9eccfd20a5bf4042ad9d6084589df7cba987d298d522b7496bf06d34e40a0a"
+}
