@@ -81,7 +81,8 @@ class ProgramDisplayLabelTests(unittest.TestCase):
         self.assertIn('badge.dataset.fullName || badge.textContent', SITE)
         self.assertIn('badge.dataset.shortName || badge.dataset.fullName', SITE)
         # Full team titles and full historical names in games remain unmodified.
-        self.assertIn('id="teamPageTitle">${esc(team.name)} ${esc(team.nickname)}', SITE)
+        self.assertIn('id="teamPageTitle"><span class="team-heading-part">${esc(team.name)}</span>', SITE)
+        self.assertIn('<span class="team-heading-part">${esc(team.nickname)}</span>', SITE)
         self.assertIn('aria-label="Open ${esc(program.name)} team history"', SITE)
 
 

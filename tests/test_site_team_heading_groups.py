@@ -19,7 +19,7 @@ def function_source(name):
 
 class TeamHeadingTests(unittest.TestCase):
     def test_shared_renderer_and_responsive_hooks(self):
-        self.assertIn("${teamLogo(key)}${teamHeadingMarkup(team)}", SITE)
+        self.assertIn('${teamLogo(key)}<div class="team-heading">', SITE)
         self.assertIn("flex-wrap:wrap", SITE.split(".team-heading h1,.team-heading .team-meta{", 1)[1].split("}", 1)[0])
         self.assertIn("max-width:100%;overflow-wrap:anywhere", SITE.split(".team-heading-part{", 1)[1].split("}", 1)[0])
         self.assertIn(".team-meta.is-wrapped .team-meta-dates::before{visibility:hidden}", SITE)
@@ -29,8 +29,10 @@ class TeamHeadingTests(unittest.TestCase):
     def test_actual_heading_renderer_and_separator(self):
         js = "\n".join(function_source(name) for name in (
             "esc", "formatSinceSeason", "teamHistoryLabel",
-            "teamHeadingMarkup", "fitTeamHeaderGroups",
+            "fitTeamHeaderGroups",
         ))
+        heading = SITE.split('class="team-head">${teamLogo(key)}', 1)[1].split('</div></section><div class="metrics">', 1)[0]
+        js += "\nfunction teamHeadingMarkup(team) { return `" + heading + "`; }\n"
         js += """
 const assert = require("node:assert/strict");
 const teams = JSON.parse(process.argv[1]);
