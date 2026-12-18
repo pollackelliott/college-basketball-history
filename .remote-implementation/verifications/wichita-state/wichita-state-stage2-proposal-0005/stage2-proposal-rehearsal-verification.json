@@ -1,0 +1,50 @@
+{
+  "approved_plan_hash_preview": "326e7fd844ad226b3d88b06a10dcf0b564dcf6805834f34e971c91aecaad865e",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "8398a7ac065e76fa48cd64127f94943c2ef335ebd750e341a6c3e9c3d321d992",
+    "implementation-stage2-status.json": "4e3b5d4defc82133c3b8a6209f7e4b7dcc56ab1b717b9cb08ad91dd2cf6b9feb",
+    "last-rehearsal-site-gate.json": "85c8dfe0a8d18823cb36e138f4a0a10cb0d99e416170fd1dbb7238d2715060f4",
+    "plan.json": "92ae413164bbd75f332b548932b004bc154f8b945dba1ac55bb2d90d576f5c8f",
+    "review.csv": "d4a0d94bf507188c852d2b6be7846483440490a014423396cb31e3be92d97b66",
+    "review.md": "1fb71a3712ec64e71519536e8e245e038271198029b3d33f77fd6e024a669365"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "8398a7ac065e76fa48cd64127f94943c2ef335ebd750e341a6c3e9c3d321d992",
+    "implementation-stage2-status.json": "9a129dfee4f51165c3bc9dc90b36fab910897d1cd79dfc1a6e4cafdb027349f0",
+    "last-rehearsal-site-gate.json": "85c8dfe0a8d18823cb36e138f4a0a10cb0d99e416170fd1dbb7238d2715060f4",
+    "plan.json": "485685efcdb79f4446bdd1adfcb91db148ea2e8fa4e3197f70cc13dd0adeee4e",
+    "review.csv": "d4a0d94bf507188c852d2b6be7846483440490a014423396cb31e3be92d97b66",
+    "review.md": "93c0ea4ae9d41e697d7856e12ee2d2d5715c199a55a3dde7ddc8b4ac6d2cf61e"
+  },
+  "capability_census_status": "REPAIR_SCOPE_REQUIRED",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+    "runtime_decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "5ba74ab1cbb55b6c64fbec28de42ca0067ede5862dca11a9d514f7b44ca5912f",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "recommendation_map_sha256": "02803e9bc636c142398935defb5f8ef8b493142720a232907238e0be106d5571",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "wichita-state-stage2-proposal-0005",
+  "runtime_decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "semantic_snapshot_sha256": "6e8cfabc5e5511bb763ba88509ff2700263303b1e121cca9b12ee6eba88e00f4",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/wichita-state-onboarding",
+  "target_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+  "target_tree_sha": "7b06c1a297c8fabff69010a86feb5be3d54a005e",
+  "tracked_stage2_mutation": "NONE"
+}
