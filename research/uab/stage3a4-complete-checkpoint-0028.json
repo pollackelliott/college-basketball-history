@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3A4_COMPLETE_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0028",
+  "stage": "STAGE3A4",
+  "status": "COMPLETE",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "parent_checkpoint_commit": "6520adddde13a06c89fc00a553a62156eb37e866",
+  "parent_checkpoint_sha256": "0307259fade6eca3d3470b8d0550e96252722bb59ef50acabd001b5633066509",
+  "checkpoint_zip": {
+    "filename": "uab-stage3a4-complete-0028.zip",
+    "sha256": "1bbe6c0b22f46980268ecc1df12dc385ef408380bfed1af1173569a1cefcaaf1",
+    "size_bytes": 3060919,
+    "manifest_sha256": "05c3271aef0e7c7ab7765dd86a56477b595c839827230571f9a4f87f9597f83a",
+    "ledger_sha256": "cbb1924ad828e17c36cba2d9782d5435dab4c1c9a13d02ea17fd8afe2d275a7c",
+    "venues_sha256": "2ef12ba738eb5d3818187d23a7ce9029c4f28f3545cff2118fe2baef18c90ae0",
+    "audit_sha256": "3a9dc536b19afaa6772204a15cdd70b3eefd949e153180f171880237987ab5dc",
+    "verified_members": 31,
+    "transport": "Original conversation ZIP; immutable parent nested; GitHub receipt only."
+  },
+  "games": 1553,
+  "regular_season": 1398,
+  "postseason": 155,
+  "site_counts": {
+    "HOME": 733,
+    "OPPONENT_HOME": 534,
+    "NEUTRAL": 131
+  },
+  "home_exact": 733,
+  "neutral_exact": 86,
+  "neutral_locality_only": 45,
+  "opponent_home_exact": 219,
+  "opponent_home_locality_only": 1,
+  "accepted_reuse_written": 219,
+  "venue_authoring_rows": 113,
+  "physical_venue_keys": 102,
+  "venue_summary_assignments": 1038,
+  "dispositions": [
+    {
+      "game": "UAB-R0112",
+      "site": "NEUTRAL",
+      "city": "Hampton",
+      "state": "VA",
+      "building": "historical unresolved"
+    },
+    {
+      "game": "UAB-R0436",
+      "score": "82-94 retained",
+      "published_conflict": "81-92",
+      "venue": "Allstate Arena",
+      "city": "Rosemont",
+      "state": "IL"
+    }
+  ],
+  "permanent_accounting": "PASS",
+  "approved_card_unchanged": true,
+  "limitations": "Separate local mechanical verification only; no remote independent replay. DePaul score contradiction retained for Integration; no protected-main mutation. Historical neutral building debt terminal. Registry variants deferred.",
+  "next_action": "Stop at Stage 3B owner authorization."
+}
