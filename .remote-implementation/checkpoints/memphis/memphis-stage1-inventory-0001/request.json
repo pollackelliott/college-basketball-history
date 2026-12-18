@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "memphis-stage1-inventory-0001",
+  "school_key": "memphis",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "0078bcfcc03f55ba78082b6d1128c0255c5ee766",
+  "previous_control_state_sha256": "00ee71d1646de07fad6dc746f580e0923a542b5128d7982cbe300e683aba5094",
+  "expected_protected_main_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
+  "creation_provenance": {
+    "origin": "Owner-authorized handoff 6084623c046c405109bdf69d4ca2053bfc51026b; Research Freeze 0072 registered at aa9a675944e87bcb83cc3f362b5d0f58208b3d09; exact ZIP verified from committed transport.",
+    "authorization": "Exclusive ordinary Memphis Implementation; read-only Stage 1 inventory only. Preserve all 2773 games, complete institutional coverage 1920-21 through 2025-26, accepted 1954-55+ top-level scope and historical uncertainty. No Phase 0, owner gates, release or shared maintenance."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "4cba5d050480a23c9349ba185d43d2098d7fee49f02b9a6f9d8ac90ac1668185",
+    "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "50f04e0796607ac97543111af5eebe521937682a",
+      "path_prefix": "memphis-freeze-0072.part-000.b64",
+      "part_count": 1,
+      "sha256": "4cba5d050480a23c9349ba185d43d2098d7fee49f02b9a6f9d8ac90ac1668185"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null
+}
