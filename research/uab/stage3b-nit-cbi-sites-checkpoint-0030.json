@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3B_NIT_CBI_SITES_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0030",
+  "stage": "STAGE3B",
+  "status": "IN_PROGRESS_NCAA_NIT_CBI_SITES_ESTABLISHED",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "parent_checkpoint_commit": "3435afa25415f3cef3524cecf638f0b7c3bba789",
+  "parent_checkpoint_sha256": "e21fb4229ebffb7872f5bd779ef83eeaf6df0c65062918f37c96043ad0eb2cc0",
+  "checkpoint_zip": {
+    "filename": "uab-stage3b-nit-cbi-sites-0030.zip",
+    "sha256": "529b1a121116870fc4d6aee16358fbb6eee79f88476e7e85b6c035a183ca207e",
+    "size_bytes": 4318011,
+    "manifest_sha256": "0ca086d0b4204610817b5e17e53dd207b7267e9639e03864e7ff025076ef806d",
+    "ledger_sha256": "8c59b3f3a449d5849cc324c8bd62d43d90d0fd495c1484f6b9a9c8c6ec0e8c35",
+    "findings_sha256": "606e3965f7b292183d27c3e74b92e3beaaa1967cc18743669b6b7904a5f0db44",
+    "approvals_sha256": "0da4a28ecfe6e263c5c57b33644edfae7d1d6c43fcabd0a831908682c3a542bb",
+    "verified_members": 38,
+    "transport": "Original conversation ZIP; immutable parent nested; GitHub receipt only."
+  },
+  "games": 1553,
+  "postseason": 155,
+  "ncaa_sites_established": 27,
+  "nit_sites_established": 34,
+  "cbi_sites_established": 1,
+  "ncaa_owner_approved_overlays": 7,
+  "nit_cbi_canonical_matches": 21,
+  "nit_cbi_other_exact_evidence": 14,
+  "nit_cbi_new_home_classifications": 9,
+  "remaining_conference_tournament": 93,
+  "provisional_venue_keys": [
+    "blackham-coliseum",
+    "pizzitola-sports-center"
+  ],
+  "approved_card_unchanged": true,
+  "limitations": "Prior authoring capsule preserved byte-for-byte. Round normalization, authoring integration and shared conference reference recovery remain pending. No external conference site research performed. Local manifest and semantic preservation checks only, no remote independent replay.",
+  "next_action": "Recover shared conference reference before conference tournament site research; then complete conference tranche, round audit and authoring closeout."
+}
