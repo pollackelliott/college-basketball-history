@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "kind": "CONTROL_CENTER_RESEARCH_FREEZE_HANDOFF",
+  "school_key": "wichita-state",
+  "checkpoint": "0079",
+  "status": "OWNER_AUTHORIZED_SERIALIZED_IMPLEMENTATION_HANDOFF",
+  "freeze_checkpoint_commit": "d7c273637b37df2343661159af6036552802700a",
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "observed_control_commit": "a3c6a1abedd6167b305bfb097cd9238c99b8d98d",
+  "observed_control_sequence": 1101,
+  "observed_control_state": "IDLE",
+  "observed_control_transaction": "COMPLETE",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "freeze": {
+    "filename": "wichita-state-research-freeze.zip",
+    "sha256": "46b5d78adccd7331ec25d066d9d2aa73cff7edd3d4b282e2e0d280f680867397",
+    "size_bytes": 166254,
+    "competitive_games": 3005,
+    "coverage": "INCEPTION_THROUGH_PRESENT",
+    "accepted_top_level_scope": "1945-46+",
+    "supersedes_current_reference_scope": "INCEPTION+",
+    "first_season": "1905-1906",
+    "last_season": "2025-2026",
+    "file_id": "file_00000000ae2082128648e46bbc6cddaf",
+    "transport": "Original exact ZIP required. Control Center authenticated the durable Freeze receipt; ZIP bytes not accessible in this turn. Authenticate exact ZIP and six members at Implementation intake."
+  },
+  "evidence": {
+    "freeze_receipt": "AUTHENTICATED",
+    "permanent_research_acceptance": "PASS_RECORDED_IN_FREEZE",
+    "independent_replay": "PASS_RECORDED_IN_FREEZE",
+    "owner_non_d1_scan": "APPROVED",
+    "pre_freeze_self_challenge": "PASS",
+    "fresh_zip_authentication": "REQUIRED_AT_IMPLEMENTATION_INTAKE"
+  },
+  "owner_authorization": {
+    "decision": "AUTHORIZED",
+    "provenance": "Owner: Excellent. Thank you. Let’s begin implementation Wichita State",
+    "authorized_school": "wichita-state",
+    "other_implementation_school_authorized": false,
+    "initial_operation": "STAGE1_INVENTORY",
+    "owner_gate_1": false,
+    "owner_gate_2": false
+  },
+  "coordination": {
+    "prior_school": "Tulsa independently verified COMPLETE sequence 1101",
+    "research_independence": "INSTALLATION_COMPLETE_ACTIVATION_HELD_PENDING_GENUINE_ELIGIBLE_DEFECT",
+    "other_frozen_school": "MEMPHIS_HOLSTERED"
+  },
+  "implementation_started": false,
+  "next": "Authenticate exact original Freeze ZIP, current main/control and controlling policies; execute ordinary Stage 1 inventory/current-main reconciliation under exclusive serialized authority. Preserve 3005 games and accepted 1945-46+ top-level scope within complete institutional coverage. Preserve immutable Freeze, accepted historical authority and genuine uncertainty. No renewed Research. Handoff locator only, not global control state."
+}
