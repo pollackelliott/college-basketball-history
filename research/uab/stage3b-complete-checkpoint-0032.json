@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3B_COMPLETE_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0032",
+  "stage": "STAGE_3B",
+  "status": "COMPLETE",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "parent_checkpoint_commit": "28d34464cc6af5e9e8c5c7d74c5863fd5b638117",
+  "parent_checkpoint_sha256": "bde9eaffdb57884a5743ed0f3d84ec4b234864c0adcf325eef0a74251d0860f2",
+  "checkpoint_zip": {
+    "filename": "uab-stage3b-complete-0032.zip",
+    "sha256": "eb55ca630a21682fadad628ab186837efd47831548c67c0b099c5edcbe6ff81c",
+    "size_bytes": 11368552,
+    "manifest_sha256": "f2a0d785b647b4257724c1daf84632084f0f5d51924b7b1a018b1e8d26eeb1d3",
+    "ledger_sha256": "9964810e15805b9ffbde5c5e8e816cc0849df5a8ddcf1d2fbb8abf7a8b3cb2f4",
+    "venues_sha256": "c83f15fbeb0c3f563e47f000f6681671afabd45e6f87b329c9099b5010a1025a",
+    "conferences_sha256": "1aad0d25b32a7603bdbfa47f80b11acd5164c12e3c317994a8df1930a81ba2d2",
+    "round_audit_sha256": "4a761bc8d619c026089f5acd58be06f84a0bccee8d9a547d9029e895a2a23dd5",
+    "approvals_sha256": "4c60d0eb1ae27e58e8dcd056d39864bf9c02638b77bc2e25f707f7b48e887778",
+    "verified_members": 50,
+    "transport": "Original conversation ZIP; immutable parent and preflight candidate nested; GitHub receipt only."
+  },
+  "games": 1553,
+  "record": {
+    "wins": 980,
+    "losses": 573
+  },
+  "regular_season": 1398,
+  "postseason": 155,
+  "postseason_exact_sites": 155,
+  "postseason_han": {
+    "HOME": 24,
+    "NEUTRAL": 104,
+    "OPPONENT_HOME": 27
+  },
+  "all_han": {
+    "HOME": 757,
+    "NEUTRAL": 235,
+    "OPPONENT_HOME": 561
+  },
+  "owner_dispositions": 23,
+  "ncaa_rounds": 27,
+  "conference_championship_rounds": 14,
+  "nit_championship_rounds": 1,
+  "conference_eras": 5,
+  "physical_venues": 139,
+  "venue_relationship_rows": 177,
+  "exact_venue_assignments": 1193,
+  "approved_card_unchanged": true,
+  "stage4_preflight": {
+    "status": "PASS",
+    "defects": 0,
+    "projected_source_games": 1553,
+    "final_checkpoint_sha256": "eb55ca630a21682fadad628ab186837efd47831548c67c0b099c5edcbe6ff81c",
+    "report_sha256": "c466d9759f8528c3874776b9771ef2fa6c8e9b9e86ba54138e117a8d4a7787b1",
+    "runtime_artifact_id": 17180546571,
+    "runtime_sha256": "78094abdccc31e315e1f3266d3590a9a1ce073c1476739abb70dc737d4185486"
+  },
+  "limitations": "Exact locally executed permanent preflight passed on final checkpoint; no independent remote replay. Non-NCAA controlled round populated only for championship, with NIT/CBI earlier-round evidence retained; nonfinal conference round details not inferred. Shared-reference proposals and two new physical identities deferred to Integration. Principal chronology declaration and approved card preserved; historical source exhaustion not independently verified by preflight.",
+  "next_action": "Stop for owner authorization of Stage 4 mechanical six-file authoring and QA; no Stage 4 authoring started."
+}
