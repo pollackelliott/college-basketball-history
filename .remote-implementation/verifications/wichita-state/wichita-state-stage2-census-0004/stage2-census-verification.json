@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "931bba54a82ab8f6255a5a3da773d0a5b01bed7b69699e06ef018de49a7e6734",
+    "implementation-stage2-status.json": "444b2d49f68e9e6859fae83f568b30d71fbb2dff032ddef81216254644658104",
+    "plan.json": "92ae413164bbd75f332b548932b004bc154f8b945dba1ac55bb2d90d576f5c8f",
+    "review.csv": "d4a0d94bf507188c852d2b6be7846483440490a014423396cb31e3be92d97b66",
+    "review.md": "1fb71a3712ec64e71519536e8e245e038271198029b3d33f77fd6e024a669365"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "931bba54a82ab8f6255a5a3da773d0a5b01bed7b69699e06ef018de49a7e6734",
+    "implementation-stage2-status.json": "b39e5b7d17afbb01a596c2db6d882ad2446a5472046e0e6f7cbb8d33e1a5ae25",
+    "plan.json": "f33d97b1ee1c17426c4540c3e73b5a3217bd702f59000d2b91d414eb2e7d2f50",
+    "review.csv": "d4a0d94bf507188c852d2b6be7846483440490a014423396cb31e3be92d97b66",
+    "review.md": "726ce0ce426f0fd26755649aba72a57cdc725a1665208ab4daf02a6283267bcc"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "5ba74ab1cbb55b6c64fbec28de42ca0067ede5862dca11a9d514f7b44ca5912f",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "wichita-state-stage2-census-0004",
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "semantic_snapshot_sha256": "6e8cfabc5e5511bb763ba88509ff2700263303b1e121cca9b12ee6eba88e00f4",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/wichita-state-onboarding",
+  "target_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+  "target_tree_sha": "7b06c1a297c8fabff69010a86feb5be3d54a005e",
+  "tracked_stage2_mutation": "NONE"
+}
