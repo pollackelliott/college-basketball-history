@@ -1166,18 +1166,19 @@
     "memphis-phase0-0003",
     "memphis-phase0-0006",
     "memphis-stage2-census-0008",
-    "memphis-stage2-opponent-display-0009"
+    "memphis-stage2-opponent-display-0009",
+    "memphis-stage2-census-0010"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_CENSUS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "memphis-stage2-census-0010",
+  "active_request_sha256": "9e454d0cce0b9a861e8b5fc3127d02e1450204f4348d1133cb88df9c556119fb",
+  "active_school_key": "memphis",
+  "active_target_branch": "data/memphis-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2329,8 +2330,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/memphis/memphis-stage2-opponent-display-0009/writeahead-manifest.json",
     "writeahead_manifest_sha256": "2e9eccfd20a5bf4042ad9d6084589df7cba987d298d522b7496bf06d34e40a0a"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50396661846",
+  "lock_acquisition_request_commit": "8dcaeb1ce21d31031df4cbd6b0e4fb8ced48b842",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_CENSUS_RUNNING"
 }
