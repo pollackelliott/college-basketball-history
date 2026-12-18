@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "memphis-stage2-proposal-0011",
+  "request_id": "memphis-stage2-proposal-0012",
   "school_key": "memphis",
   "operation": "STAGE2_PROPOSAL_REHEARSAL",
-  "previous_control_state_commit": "e5c1c957ba543f948314b4ce07d60b4ed6f0d26e",
-  "previous_control_state_sha256": "2d976bf7d75c577dcee8d9d294651eff927056dd596d23cfcdda0afca942de5e",
+  "previous_control_state_commit": "7c954277b8ef984d6b704d6c1d90c13f1c136345",
+  "previous_control_state_sha256": "c3d4e7519df8b4c0f4533b237692ab5f17e9b23898c806be9f81fb58b0e69c0b",
   "expected_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
   "creation_provenance": {
-    "origin": "Owner Proceed; fresh-verified census 1122; bounded source/reciprocal historical review with remaining uncertainty retained.",
-    "authorization": "Read-only exact 87-decision recommendation-map rehearsal. No Gate 1 approval or tracked mutation."
+    "origin": "Independent blocked rehearsal 1123; duplicate sealed GAME_SITE registration for one Spokane global identity.",
+    "authorization": "Existing Stage 2 authority. Remove duplicate venue relationship registration only; retain all 87 actions, evidence bases, and every individual source/canonical site patch. Full read-only rehearsal, no Gate 1 approval."
   },
   "authority": {
     "owner_gate_1": false,
@@ -28,8 +28,8 @@
     "sha256": "d2a87c78c1ff40634e479217c42830dd5c3f55e4432f5b01f620bb57c6126ccc"
   },
   "recommendation_map": {
-    "path": ".remote-implementation/payloads/memphis-stage2-proposal-0011/recommendation-map.json",
-    "sha256": "82b24821b5f1c6fa0421c124309d0ccfdce54c4cba41c99f6af80cfe25158003"
+    "path": ".remote-implementation/payloads/memphis-stage2-proposal-0012/recommendation-map.json",
+    "sha256": "a2007850e339b8d3eeabdba2b84f27d1ce6cdac7c008a2bc53c2484aa773857d"
   },
   "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
   "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
