@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "wichita-state-stage2-gate1-fill-0007",
+  "school_key": "wichita-state",
+  "operation": "STAGE2_GATE1_FILL",
+  "previous_control_state_commit": "46dace8990716a4ce8e37993e595fcc7600a39c8",
+  "previous_control_state_sha256": "c721f3bf09f792e2fa6f7ec590fd790debc92f3bb48e03918b7960c3dc74bc57",
+  "expected_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "creation_provenance": {
+    "origin": "Explicit owner Gate 1 approval of independently verified checkpoint 1107, exact proposal 0006.",
+    "authorization": "Record exact owner Gate 1 approval; guarded repository-owned continuation through preseal, seal and sealed apply only. No release or Gate 2 authority."
+  },
+  "authority": {
+    "owner_gate_1": true,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": true
+  },
+  "target_branch": "data/wichita-state-onboarding",
+  "target_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+  "stage2_proposal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/wichita-state/wichita-state-stage2-proposal-0006/checkpoint-manifest.json",
+    "sha256": "defc5dea1a1f52f2c630d1a238bb0abed8ae11c25fbc2b62744ef637f86326ff"
+  },
+  "stage2_proposal_verification": {
+    "path": ".remote-implementation/verifications/wichita-state/wichita-state-stage2-proposal-0006/stage2-proposal-rehearsal-verification.json",
+    "sha256": "8663438893e12fa39fad7189c4d1cee5a19c3601e3502dd995dda15e32d02623"
+  },
+  "integration_freeze_sha256": "5ba74ab1cbb55b6c64fbec28de42ca0067ede5862dca11a9d514f7b44ca5912f",
+  "semantic_snapshot_sha256": "6e8cfabc5e5511bb763ba88509ff2700263303b1e121cca9b12ee6eba88e00f4",
+  "decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+  "recommendation_map_sha256": "185c1c6b5a8fae181e817e7573e4a0f33ea3285ef86ef19fc6629b79102a8eef",
+  "approved_plan_hash_preview": "8e273a4999d280978a63d78b3f9588503dead27e96fb75fd24bdf4a54ad380e4",
+  "owner_gate_1_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly stated \"Approved. Proceed\" in response to OWNER GATE 1 READY, verified checkpoint 1107 (2026-12-18), exact 98-decision recommendation packet. No Gate 2 approval.",
+    "proposal_checkpoint_sha256": "defc5dea1a1f52f2c630d1a238bb0abed8ae11c25fbc2b62744ef637f86326ff",
+    "decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+    "recommendation_map_sha256": "185c1c6b5a8fae181e817e7573e4a0f33ea3285ef86ef19fc6629b79102a8eef",
+    "approved_plan_hash_preview": "8e273a4999d280978a63d78b3f9588503dead27e96fb75fd24bdf4a54ad380e4"
+  },
+  "phase_continuation": {
+    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
+    "preseal_request_id": "wichita-state-stage2-preseal-0008",
+    "seal_request_id": "wichita-state-stage2-seal-0009",
+    "apply_request_id": "wichita-state-stage2-apply-0010"
+  }
+}
