@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "owner_approval_basis": "Owner explicitly approved KCAC and CIC on 2026-12-18 in Wichita State Implementation, following Stage 1 checkpoint 1102. Preserve all five frozen conference history rows; only register the two accepted identities. Labels are nonassertive display fallbacks.",
+  "expected_conferences_sha256": "42b9722c0ae79a025278c34fcbc5ee63e71475d400c04207c7019af17bf941e2",
+  "replacement_history": [
+    {
+      "source_program_key": "wichita-state",
+      "start_season": "1905-1906",
+      "end_season": "1926-1927",
+      "conference_key": "kansas-collegiate-athletic-conference",
+      "conference_name": "Kansas Collegiate Athletic Conference",
+      "membership_type": "full",
+      "ongoing": "no",
+      "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2017/10/19/2017_18_MBB_FACT_BOOK.pdf#page=101",
+      "notes": "Institutional history lists 1905–27; no conference games 1917–18 and 1918–19. Provisional unregistered conference identity."
+    },
+    {
+      "source_program_key": "wichita-state",
+      "start_season": "1927-1928",
+      "end_season": "1939-1940",
+      "conference_key": "central-intercollegiate-conference",
+      "conference_name": "Central Intercollegiate Conference",
+      "membership_type": "full",
+      "ongoing": "no",
+      "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2017/10/19/2017_18_MBB_FACT_BOOK.pdf#page=101",
+      "notes": "Institutional history lists 1927–40; preserves suspension/eligibility evidence separately. Provisional unregistered conference identity."
+    },
+    {
+      "source_program_key": "wichita-state",
+      "start_season": "1940-1941",
+      "end_season": "1944-1945",
+      "conference_key": "independent",
+      "conference_name": "Independent",
+      "membership_type": "independent",
+      "ongoing": "no",
+      "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2017/10/19/2017_18_MBB_FACT_BOOK.pdf#page=101",
+      "notes": "No varsity team in 1943–44."
+    },
+    {
+      "source_program_key": "wichita-state",
+      "start_season": "1945-1946",
+      "end_season": "2016-2017",
+      "conference_key": "missouri-valley",
+      "conference_name": "Missouri Valley",
+      "membership_type": "full",
+      "ongoing": "no",
+      "basis": "https://s3.amazonaws.com/sidearm.sites/mvc.sidearmsports.com/documents/2023/10/19/MVC_Information.pdf#page=5",
+      "notes": ""
+    },
+    {
+      "source_program_key": "wichita-state",
+      "start_season": "2017-2018",
+      "end_season": "",
+      "conference_key": "american",
+      "conference_name": "American",
+      "membership_type": "full",
+      "ongoing": "yes",
+      "basis": "https://theamerican.org/news/2017/4/7/gen_0407172824.aspx",
+      "notes": "Effective July 1, 2017."
+    }
+  ],
+  "registrations": [
+    {
+      "conference_key": "kansas-collegiate-athletic-conference",
+      "conference_name": "Kansas Collegiate Athletic Conference",
+      "tournament_label": "KCAC",
+      "status": "historical",
+      "notes": "Owner-approved 2026-12-18 Wichita State Stage 1 registration; frozen institutional membership retained. Tournament label is a nonassertive display fallback; no tournament existence asserted."
+    },
+    {
+      "conference_key": "central-intercollegiate-conference",
+      "conference_name": "Central Intercollegiate Conference",
+      "tournament_label": "CIC",
+      "status": "historical",
+      "notes": "Owner-approved 2026-12-18 Wichita State Stage 1 registration; frozen institutional membership retained. Tournament label is a nonassertive display fallback; no tournament existence asserted."
+    }
+  ]
+}

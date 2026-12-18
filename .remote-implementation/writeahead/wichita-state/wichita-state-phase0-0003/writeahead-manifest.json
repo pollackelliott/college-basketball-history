@@ -1,0 +1,894 @@
+{
+  "allowed_paths": [
+    "data/reference/conferences.csv",
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/wichita-state/conferences.csv",
+    "schools/wichita-state/notes.md",
+    "schools/wichita-state/opponents.csv",
+    "schools/wichita-state/source-games.csv",
+    "schools/wichita-state/source-notes.md",
+    "schools/wichita-state/venues.csv"
+  ],
+  "changed_file_sha256": {
+    "data/reference/conferences.csv": "eaa2f650941755e290cda72879fb7a59e62dc6d594a0ed6e3a5cd797342d6261",
+    "data/reference/program-top-level-scope.csv": "4759e151a43241bfd1fd358499537adf55a2b45ca8d907d099f49adc079e4d95",
+    "data/reference/programs.csv": "49d14dc31f34c9e42ad1e37c86771cf9ac5dd1d63fbe7ef536c7d03b06928391",
+    "data/reference/venue-names.csv": "b9fd98dfca724413705bdeb9d7062dbe295d9e7dc1446572eb1628fb51c4779e",
+    "data/reference/venues.csv": "d37a44ab17098b6c052147b6d68e3c14ca0319c00d88a39f2915bc6f09899c9d",
+    "schools/wichita-state/conferences.csv": "42b9722c0ae79a025278c34fcbc5ee63e71475d400c04207c7019af17bf941e2",
+    "schools/wichita-state/notes.md": "8d1c5dc0d29b51bd071e6ba4e39012c827e5b9bb0fc21810b22691b1f5f02b1f",
+    "schools/wichita-state/opponents.csv": "d991e7a7577a8be59a1cdf0b7a2caa78ee85be525136f382ea4681b6d36aa03c",
+    "schools/wichita-state/source-games.csv": "81a457652ac9a182436cf3e768e380fae8d6b0d6cd3eca18bd4fd219212f4843",
+    "schools/wichita-state/source-notes.md": "7cd39b1bcc07d9e0aad92ee79112add392028e0328a86c36f3e4b23f90a8ec6d",
+    "schools/wichita-state/venues.csv": "cec90504f1d861f5839587b78a85f90678171efc08888145c42c80df41def7b4"
+  },
+  "changed_paths": [
+    "data/reference/conferences.csv",
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/wichita-state/conferences.csv",
+    "schools/wichita-state/notes.md",
+    "schools/wichita-state/opponents.csv",
+    "schools/wichita-state/source-games.csv",
+    "schools/wichita-state/source-notes.md",
+    "schools/wichita-state/venues.csv"
+  ],
+  "commit_message": "Add Wichita State onboarding source package",
+  "conference_mapping": [
+    {
+      "conference_key": "kansas-collegiate-athletic-conference",
+      "resolution": "NEW_GLOBAL_IDENTITY"
+    },
+    {
+      "conference_key": "central-intercollegiate-conference",
+      "resolution": "NEW_GLOBAL_IDENTITY"
+    }
+  ],
+  "conference_reconciliation": {
+    "frozen_conferences_sha256": "42b9722c0ae79a025278c34fcbc5ee63e71475d400c04207c7019af17bf941e2",
+    "owner_approval_basis": "Owner explicitly approved KCAC and CIC on 2026-12-18 in Wichita State Implementation, following Stage 1 checkpoint 1102. Preserve all five frozen conference history rows; only register the two accepted identities. Labels are nonassertive display fallbacks.",
+    "registration_count": 2,
+    "registrations": [
+      {
+        "conference_key": "kansas-collegiate-athletic-conference",
+        "conference_name": "Kansas Collegiate Athletic Conference",
+        "notes": "Owner-approved 2026-12-18 Wichita State Stage 1 registration; frozen institutional membership retained. Tournament label is a nonassertive display fallback; no tournament existence asserted.",
+        "status": "historical",
+        "tournament_label": "KCAC"
+      },
+      {
+        "conference_key": "central-intercollegiate-conference",
+        "conference_name": "Central Intercollegiate Conference",
+        "notes": "Owner-approved 2026-12-18 Wichita State Stage 1 registration; frozen institutional membership retained. Tournament label is a nonassertive display fallback; no tournament existence asserted.",
+        "status": "historical",
+        "tournament_label": "CIC"
+      }
+    ],
+    "replacement_history": [
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2017/10/19/2017_18_MBB_FACT_BOOK.pdf#page=101",
+        "conference_key": "kansas-collegiate-athletic-conference",
+        "conference_name": "Kansas Collegiate Athletic Conference",
+        "end_season": "1926-1927",
+        "membership_type": "full",
+        "notes": "Institutional history lists 1905–27; no conference games 1917–18 and 1918–19. Provisional unregistered conference identity.",
+        "ongoing": "no",
+        "source_program_key": "wichita-state",
+        "start_season": "1905-1906"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2017/10/19/2017_18_MBB_FACT_BOOK.pdf#page=101",
+        "conference_key": "central-intercollegiate-conference",
+        "conference_name": "Central Intercollegiate Conference",
+        "end_season": "1939-1940",
+        "membership_type": "full",
+        "notes": "Institutional history lists 1927–40; preserves suspension/eligibility evidence separately. Provisional unregistered conference identity.",
+        "ongoing": "no",
+        "source_program_key": "wichita-state",
+        "start_season": "1927-1928"
+      },
+      {
+        "basis": "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2017/10/19/2017_18_MBB_FACT_BOOK.pdf#page=101",
+        "conference_key": "independent",
+        "conference_name": "Independent",
+        "end_season": "1944-1945",
+        "membership_type": "independent",
+        "notes": "No varsity team in 1943–44.",
+        "ongoing": "no",
+        "source_program_key": "wichita-state",
+        "start_season": "1940-1941"
+      },
+      {
+        "basis": "https://s3.amazonaws.com/sidearm.sites/mvc.sidearmsports.com/documents/2023/10/19/MVC_Information.pdf#page=5",
+        "conference_key": "missouri-valley",
+        "conference_name": "Missouri Valley",
+        "end_season": "2016-2017",
+        "membership_type": "full",
+        "notes": "",
+        "ongoing": "no",
+        "source_program_key": "wichita-state",
+        "start_season": "1945-1946"
+      },
+      {
+        "basis": "https://theamerican.org/news/2017/4/7/gen_0407172824.aspx",
+        "conference_key": "american",
+        "conference_name": "American",
+        "end_season": "",
+        "membership_type": "full",
+        "notes": "Effective July 1, 2017.",
+        "ongoing": "yes",
+        "source_program_key": "wichita-state",
+        "start_season": "2017-2018"
+      }
+    ],
+    "replacement_row_count": 5,
+    "spec_path": "/tmp/remote-phase0-inputs-hzcx8v_4/conference-reconciliation.json",
+    "spec_sha256": "eff1561e7bd0ead5cdda92fd8fb748ba78d72c245d17d99a88f0daab3eb9e23b"
+  },
+  "expected_target_predecessor_sha": null,
+  "global_lock_commit": "ad5a9db60464b6919c5ca165e88f85bcf93990db",
+  "history_scope": {
+    "history_scope_basis": "FIRST_TOP_LEVEL_SEASON",
+    "history_scope_intervals": "",
+    "history_scope_notes": "Owner-approved Research Freeze 0079: accepted top-level/D-I scope 1945-46+; supersedes INCEPTION+ reference. Full institutional coverage 1905-06 through 2025-26 retained.",
+    "history_scope_status": "OWNER_CONFIRMED",
+    "history_start_season": "1945-1946",
+    "top_level_scope_reference": {
+      "accepted_top_level_scope": "1945-46+",
+      "action": "UPDATED",
+      "changed": true,
+      "prior_top_level_scope": "INCEPTION+",
+      "school": "Wichita State"
+    }
+  },
+  "integration_freeze_sha256": "5ba74ab1cbb55b6c64fbec28de42ca0067ede5862dca11a9d514f7b44ca5912f",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "package_member_sha256": {
+    "conferences.csv": "42b9722c0ae79a025278c34fcbc5ee63e71475d400c04207c7019af17bf941e2",
+    "notes.md": "8d1c5dc0d29b51bd071e6ba4e39012c827e5b9bb0fc21810b22691b1f5f02b1f",
+    "opponents.csv": "d991e7a7577a8be59a1cdf0b7a2caa78ee85be525136f382ea4681b6d36aa03c",
+    "source-games.csv": "81a457652ac9a182436cf3e768e380fae8d6b0d6cd3eca18bd4fd219212f4843",
+    "source-notes.md": "7cd39b1bcc07d9e0aad92ee79112add392028e0328a86c36f3e4b23f90a8ec6d",
+    "venues.csv": "cec90504f1d861f5839587b78a85f90678171efc08888145c42c80df41def7b4"
+  },
+  "prepared_commit_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+  "prepared_parent_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "prepared_tree_sha": "7b06c1a297c8fabff69010a86feb5be3d54a005e",
+  "program_alias_mapping": [],
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "repository_validation": "PASS",
+  "request_id": "wichita-state-phase0-0003",
+  "request_sha256": "971ef1657eb57f4d57424571570f51bc780af75ca38b411e9d81f29fb101f0ea",
+  "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+  "research_checkpoint_sha256": "46b5d78adccd7331ec25d066d9d2aa73cff7edd3d4b282e2e0d280f680867397",
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "semantic_snapshot_sha256": "6e8cfabc5e5511bb763ba88509ff2700263303b1e121cca9b12ee6eba88e00f4",
+  "sidecars": {
+    "conference-reconciliation.json": "eff1561e7bd0ead5cdda92fd8fb748ba78d72c245d17d99a88f0daab3eb9e23b",
+    "integration-freeze.json": "5ba74ab1cbb55b6c64fbec28de42ca0067ede5862dca11a9d514f7b44ca5912f",
+    "stage1-reconciliation.json": "172dc12f587a6a6e8fdeea093a013d4aef9d9a384610ac92d74ad7def96ce3c8"
+  },
+  "target_branch": "data/wichita-state-onboarding",
+  "venue_mapping": [
+    {
+      "canonical_name": "Fairmount Gymnasium (The Barn)",
+      "final_venue_id": "VEN-001246",
+      "final_venue_key": "fairmount-gymnasium",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "fairmount-gymnasium"
+    },
+    {
+      "canonical_name": "Henrion Gymnasium",
+      "final_venue_id": "VEN-001247",
+      "final_venue_key": "henrion-gymnasium",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "henrion-gymnasium"
+    },
+    {
+      "canonical_name": "The Forum",
+      "final_venue_id": "VEN-001248",
+      "final_venue_key": "wichita-forum",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "wichita-forum"
+    },
+    {
+      "canonical_name": "Charles Koch Arena",
+      "final_venue_id": "VEN-000039",
+      "final_venue_key": "charles-koch-arena",
+      "research_venue_id": "VEN-000039",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charles-koch-arena"
+    },
+    {
+      "canonical_name": "Britt Brown Arena (Kansas Coliseum)",
+      "final_venue_id": "VEN-000296",
+      "final_venue_key": "britt-brown-arena",
+      "research_venue_id": "VEN-000296",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "britt-brown-arena"
+    },
+    {
+      "canonical_name": "Charles Koch Arena",
+      "final_venue_id": "VEN-000039",
+      "final_venue_key": "charles-koch-arena",
+      "research_venue_id": "VEN-000039",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "charles-koch-arena"
+    },
+    {
+      "canonical_name": "The Forum",
+      "final_venue_id": "VEN-001248",
+      "final_venue_key": "wichita-forum",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "wichita-forum"
+    },
+    {
+      "canonical_name": "Fairmount Hall (basement)",
+      "final_venue_id": "VEN-001249",
+      "final_venue_key": "fairmount-hall-basement",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "fairmount-hall-basement"
+    },
+    {
+      "canonical_name": "INTRUST Bank Arena",
+      "final_venue_id": "VEN-000090",
+      "final_venue_key": "intrust-bank-arena",
+      "research_venue_id": "VEN-000090",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "intrust-bank-arena"
+    },
+    {
+      "canonical_name": "Wichita North High School Gymnasium",
+      "final_venue_id": "VEN-001250",
+      "final_venue_key": "wichita-north-high-school-gymnasium",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "wichita-north-high-school-gymnasium"
+    },
+    {
+      "canonical_name": "Alumni Hall",
+      "final_venue_id": "VEN-000525",
+      "final_venue_key": "alumni-hall-navy",
+      "research_venue_id": "VEN-000525",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "alumni-hall-navy"
+    },
+    {
+      "canonical_name": "Brookshire Grocery Arena",
+      "final_venue_id": "VEN-000555",
+      "final_venue_key": "brookshire-grocery-arena",
+      "research_venue_id": "VEN-000555",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "brookshire-grocery-arena"
+    },
+    {
+      "canonical_name": "Carlson Center",
+      "final_venue_id": "VEN-000466",
+      "final_venue_key": "carlson-center",
+      "research_venue_id": "VEN-000466",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "carlson-center"
+    },
+    {
+      "canonical_name": "Charlotte Coliseum (1955)",
+      "final_venue_id": "VEN-000040",
+      "final_venue_key": "charlotte-coliseum-1955",
+      "research_venue_id": "VEN-000040",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "charlotte-coliseum-1955"
+    },
+    {
+      "canonical_name": "Eugene Guerra Sports Complex",
+      "final_venue_id": "VEN-000371",
+      "final_venue_key": "eugenio-guerra-sports-complex",
+      "research_venue_id": "VEN-000371",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "eugenio-guerra-sports-complex"
+    },
+    {
+      "canonical_name": "Galactic Ballroom at Moon Palace Resort",
+      "final_venue_id": "VEN-000438",
+      "final_venue_key": "galactic-ballroom-moon-palace",
+      "research_venue_id": "VEN-000438",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "galactic-ballroom-moon-palace"
+    },
+    {
+      "canonical_name": "Hard Rock Hotel Riviera Maya Convention Center",
+      "final_venue_id": "VEN-000352",
+      "final_venue_key": "hard-rock-hotel-riviera-maya-convention-center",
+      "research_venue_id": "VEN-000352",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "hard-rock-hotel-riviera-maya-convention-center"
+    },
+    {
+      "canonical_name": "HP Field House",
+      "final_venue_id": "VEN-000084",
+      "final_venue_key": "hp-field-house",
+      "research_venue_id": "VEN-000084",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "hp-field-house-source-kissimmee"
+    },
+    {
+      "canonical_name": "HP Field House",
+      "final_venue_id": "VEN-000084",
+      "final_venue_key": "hp-field-house",
+      "research_venue_id": "VEN-000084",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "hp-field-house-source-orlando"
+    },
+    {
+      "canonical_name": "HTC Center",
+      "final_venue_id": "VEN-000354",
+      "final_venue_key": "htc-center",
+      "research_venue_id": "VEN-000354",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "htc-center"
+    },
+    {
+      "canonical_name": "Imperial Arena",
+      "final_venue_id": "VEN-000088",
+      "final_venue_key": "imperial-arena",
+      "research_venue_id": "VEN-000088",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "imperial-arena-source-nassau"
+    },
+    {
+      "canonical_name": "Imperial Arena",
+      "final_venue_id": "VEN-000088",
+      "final_venue_key": "imperial-arena",
+      "research_venue_id": "VEN-000088",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "imperial-arena-source-paradise-island"
+    },
+    {
+      "canonical_name": "INTRUST Bank Arena",
+      "final_venue_id": "VEN-000090",
+      "final_venue_key": "intrust-bank-arena",
+      "research_venue_id": "VEN-000090",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "intrust-bank-arena"
+    },
+    {
+      "canonical_name": "Kaneohe Armory",
+      "final_venue_id": "VEN-000752",
+      "final_venue_key": "kaneohe-armory",
+      "research_venue_id": "VEN-000752",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "kaneohe-armory"
+    },
+    {
+      "canonical_name": "Kemper Arena",
+      "final_venue_id": "VEN-000099",
+      "final_venue_key": "kemper-arena",
+      "research_venue_id": "VEN-000099",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "kemper-arena"
+    },
+    {
+      "canonical_name": "Lahaina Civic Center",
+      "final_venue_id": "VEN-000108",
+      "final_venue_key": "lahaina-civic-center",
+      "research_venue_id": "VEN-000108",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "lahaina-civic-center"
+    },
+    {
+      "canonical_name": "Oklahoma City Municipal Auditorium",
+      "final_venue_id": "VEN-000453",
+      "final_venue_key": "oklahoma-city-municipal-auditorium",
+      "research_venue_id": "VEN-000453",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "oklahoma-city-municipal-auditorium"
+    },
+    {
+      "canonical_name": "Orleans Arena",
+      "final_venue_id": "VEN-000356",
+      "final_venue_key": "orleans-arena",
+      "research_venue_id": "VEN-000356",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "orleans-arena"
+    },
+    {
+      "canonical_name": "Osakajo Hall",
+      "final_venue_id": "VEN-000545",
+      "final_venue_key": "osakajo-hall",
+      "research_venue_id": "VEN-000545",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "osakajo-hall"
+    },
+    {
+      "canonical_name": "Palestra",
+      "final_venue_id": "VEN-000159",
+      "final_venue_key": "palestra",
+      "research_venue_id": "VEN-000159",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "palestra"
+    },
+    {
+      "canonical_name": "José Miguel Agrelot Coliseum",
+      "final_venue_id": "VEN-000471",
+      "final_venue_key": "provisional-jose-miguel-agrelot-coliseum",
+      "research_venue_id": "VEN-000471",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "provisional-jose-miguel-agrelot-coliseum"
+    },
+    {
+      "canonical_name": "Sanford Pentagon",
+      "final_venue_id": "VEN-000251",
+      "final_venue_key": "sanford-pentagon",
+      "research_venue_id": "VEN-000251",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "sanford-pentagon"
+    },
+    {
+      "canonical_name": "South Padre Island Convention Center",
+      "final_venue_id": "VEN-000445",
+      "final_venue_key": "south-padre-island-convention-center",
+      "research_venue_id": "VEN-000445",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "south-padre-island-convention-center"
+    },
+    {
+      "canonical_name": "UVI Sports and Fitness Center",
+      "final_venue_id": "VEN-000191",
+      "final_venue_key": "sports-and-fitness-center",
+      "research_venue_id": "VEN-000191",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "sports-and-fitness-center"
+    },
+    {
+      "canonical_name": "Stan Sheriff Center",
+      "final_venue_id": "VEN-000194",
+      "final_venue_key": "stan-sheriff-center",
+      "research_venue_id": "VEN-000194",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "stan-sheriff-center"
+    },
+    {
+      "canonical_name": "State Fair Arena",
+      "final_venue_id": "VEN-000585",
+      "final_venue_key": "state-fair-arena-oklahoma-city",
+      "research_venue_id": "VEN-000585",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "state-fair-arena-oklahoma-city"
+    },
+    {
+      "canonical_name": "T-Mobile Arena",
+      "final_venue_id": "VEN-000201",
+      "final_venue_key": "t-mobile-arena",
+      "research_venue_id": "VEN-000201",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "t-mobile-arena"
+    },
+    {
+      "canonical_name": "T-Mobile Center",
+      "final_venue_id": "VEN-000202",
+      "final_venue_key": "t-mobile-center",
+      "research_venue_id": "VEN-000202",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "t-mobile-center"
+    },
+    {
+      "canonical_name": "TD Arena",
+      "final_venue_id": "VEN-000280",
+      "final_venue_key": "td-arena",
+      "research_venue_id": "VEN-000280",
+      "resolution": "REUSE_RESEARCH_BASE_IDENTITY",
+      "venue_key": "td-arena"
+    },
+    {
+      "canonical_name": "The Forum",
+      "final_venue_id": "VEN-001248",
+      "final_venue_key": "wichita-forum",
+      "research_venue_id": "",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "wichita-forum"
+    },
+    {
+      "canonical_name": "Wichita High School",
+      "final_venue_id": "VEN-001251",
+      "final_venue_key": "wichita-high-school-early",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "wichita-high-school-early"
+    },
+    {
+      "canonical_name": "Ahearn Field House",
+      "final_venue_id": "VEN-000001",
+      "final_venue_key": "ahearn-field-house",
+      "research_venue_id": "VEN-000001",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "ahearn-field-house"
+    },
+    {
+      "canonical_name": "Allen Fieldhouse",
+      "final_venue_id": "VEN-000003",
+      "final_venue_key": "allen-fieldhouse",
+      "research_venue_id": "VEN-000003",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "allen-fieldhouse"
+    },
+    {
+      "canonical_name": "Allstate Arena",
+      "final_venue_id": "VEN-000004",
+      "final_venue_key": "allstate-arena",
+      "research_venue_id": "VEN-000004",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "allstate-arena"
+    },
+    {
+      "canonical_name": "Amica Mutual Pavilion",
+      "final_venue_id": "VEN-000011",
+      "final_venue_key": "amica-mutual-pavilion",
+      "research_venue_id": "VEN-000011",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "amica-mutual-pavilion"
+    },
+    {
+      "canonical_name": "Kia Center",
+      "final_venue_id": "VEN-000012",
+      "final_venue_key": "amway-center",
+      "research_venue_id": "VEN-000012",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "amway-center"
+    },
+    {
+      "canonical_name": "Caesars Superdome",
+      "final_venue_id": "VEN-000034",
+      "final_venue_key": "caesars-superdome",
+      "research_venue_id": "VEN-000034",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "caesars-superdome"
+    },
+    {
+      "canonical_name": "Capital One Arena",
+      "final_venue_id": "VEN-000036",
+      "final_venue_key": "capital-one-arena",
+      "research_venue_id": "VEN-000036",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "capital-one-arena"
+    },
+    {
+      "canonical_name": "Carver Arena",
+      "final_venue_id": "VEN-000463",
+      "final_venue_key": "carver-arena",
+      "research_venue_id": "VEN-000463",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "carver-arena"
+    },
+    {
+      "canonical_name": "Cassell Coliseum",
+      "final_venue_id": "VEN-000329",
+      "final_venue_key": "cassell-coliseum",
+      "research_venue_id": "VEN-000329",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "cassell-coliseum"
+    },
+    {
+      "canonical_name": "CHI Health Center Omaha",
+      "final_venue_id": "VEN-000043",
+      "final_venue_key": "chi-health-center",
+      "research_venue_id": "VEN-000043",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "chi-health-center"
+    },
+    {
+      "canonical_name": "Convention Hall",
+      "final_venue_id": "VEN-000050",
+      "final_venue_key": "convention-hall-kc",
+      "research_venue_id": "VEN-000050",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "convention-hall-kc"
+    },
+    {
+      "canonical_name": "Crisler Center",
+      "final_venue_id": "VEN-000261",
+      "final_venue_key": "crisler-center",
+      "research_venue_id": "VEN-000261",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "crisler-center"
+    },
+    {
+      "canonical_name": "Crypto.com Arena",
+      "final_venue_id": "VEN-000051",
+      "final_venue_key": "crypto-com-arena",
+      "research_venue_id": "VEN-000051",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "crypto-com-arena"
+    },
+    {
+      "canonical_name": "Delta Center",
+      "final_venue_id": "VEN-000055",
+      "final_venue_key": "delta-center",
+      "research_venue_id": "VEN-000055",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "delta-center"
+    },
+    {
+      "canonical_name": "Dickies Arena",
+      "final_venue_id": "VEN-000057",
+      "final_venue_key": "dickies-arena",
+      "research_venue_id": "VEN-000057",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "dickies-arena"
+    },
+    {
+      "canonical_name": "Enterprise Center",
+      "final_venue_id": "VEN-000060",
+      "final_venue_key": "enterprise-center",
+      "research_venue_id": "VEN-000060",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "enterprise-center"
+    },
+    {
+      "canonical_name": "FedEx Forum",
+      "final_venue_id": "VEN-000062",
+      "final_venue_key": "fedexforum",
+      "research_venue_id": "VEN-000062",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "fedexforum"
+    },
+    {
+      "canonical_name": "Gainbridge Fieldhouse",
+      "final_venue_id": "VEN-000070",
+      "final_venue_key": "gainbridge-fieldhouse",
+      "research_venue_id": "VEN-000070",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "gainbridge-fieldhouse"
+    },
+    {
+      "canonical_name": "Gallagher-Iba Arena",
+      "final_venue_id": "VEN-000072",
+      "final_venue_key": "gallagher-iba-arena",
+      "research_venue_id": "VEN-000072",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "gallagher-iba-arena"
+    },
+    {
+      "canonical_name": "Georgia Dome",
+      "final_venue_id": "VEN-000073",
+      "final_venue_key": "georgia-dome",
+      "research_venue_id": "VEN-000073",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "georgia-dome"
+    },
+    {
+      "canonical_name": "Greensboro Coliseum",
+      "final_venue_id": "VEN-000076",
+      "final_venue_key": "greensboro-coliseum",
+      "research_venue_id": "VEN-000076",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "greensboro-coliseum"
+    },
+    {
+      "canonical_name": "Hilton Coliseum",
+      "final_venue_id": "VEN-000079",
+      "final_venue_key": "hilton-coliseum",
+      "research_venue_id": "VEN-000079",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "hilton-coliseum"
+    },
+    {
+      "canonical_name": "Jenison Fieldhouse",
+      "final_venue_id": "VEN-000093",
+      "final_venue_key": "jenison-fieldhouse",
+      "research_venue_id": "VEN-000093",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "jenison-fieldhouse"
+    },
+    {
+      "canonical_name": "Joyce Center",
+      "final_venue_id": "VEN-000098",
+      "final_venue_key": "joyce-center",
+      "research_venue_id": "VEN-000098",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "joyce-center"
+    },
+    {
+      "canonical_name": "Kiel Auditorium",
+      "final_venue_id": "VEN-000500",
+      "final_venue_key": "kiel-auditorium",
+      "research_venue_id": "VEN-000500",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "kiel-auditorium"
+    },
+    {
+      "canonical_name": "Legacy Arena",
+      "final_venue_id": "VEN-000109",
+      "final_venue_key": "legacy-arena",
+      "research_venue_id": "VEN-000109",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "legacy-arena"
+    },
+    {
+      "canonical_name": "Littlejohn Coliseum",
+      "final_venue_id": "VEN-000355",
+      "final_venue_key": "littlejohn-coliseum",
+      "research_venue_id": "VEN-000355",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "littlejohn-coliseum"
+    },
+    {
+      "canonical_name": "Mackey Arena",
+      "final_venue_id": "VEN-000122",
+      "final_venue_key": "mackey-arena",
+      "research_venue_id": "VEN-000122",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "mackey-arena"
+    },
+    {
+      "canonical_name": "Madison Square Garden (1925 building)",
+      "final_venue_id": "VEN-000123",
+      "final_venue_key": "madison-square-garden-1925",
+      "research_venue_id": "VEN-000123",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "madison-square-garden-1925"
+    },
+    {
+      "canonical_name": "Madison Square Garden",
+      "final_venue_id": "VEN-000124",
+      "final_venue_key": "madison-square-garden-1968",
+      "research_venue_id": "VEN-000124",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "madison-square-garden-1968"
+    },
+    {
+      "canonical_name": "Memorial Gymnasium",
+      "final_venue_id": "VEN-000130",
+      "final_venue_key": "memorial-gymnasium",
+      "research_venue_id": "VEN-000130",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "memorial-gymnasium"
+    },
+    {
+      "canonical_name": "Moda Center",
+      "final_venue_id": "VEN-000138",
+      "final_venue_key": "moda-center",
+      "research_venue_id": "VEN-000138",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "moda-center"
+    },
+    {
+      "canonical_name": "Municipal Auditorium",
+      "final_venue_id": "VEN-000143",
+      "final_venue_key": "municipal-auditorium-kc",
+      "research_venue_id": "VEN-000143",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "municipal-auditorium-kc"
+    },
+    {
+      "canonical_name": "Omni Coliseum",
+      "final_venue_id": "VEN-000157",
+      "final_venue_key": "omni-coliseum",
+      "research_venue_id": "VEN-000157",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "omni-coliseum"
+    },
+    {
+      "canonical_name": "Pan American Center",
+      "final_venue_id": "VEN-000322",
+      "final_venue_key": "pan-american-center",
+      "research_venue_id": "VEN-000322",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "pan-american-center"
+    },
+    {
+      "canonical_name": "CEFCU Arena",
+      "final_venue_id": "VEN-000369",
+      "final_venue_key": "redbird-arena",
+      "research_venue_id": "VEN-000369",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "redbird-arena"
+    },
+    {
+      "canonical_name": "Reynolds Center",
+      "final_venue_id": "VEN-000583",
+      "final_venue_key": "reynolds-center",
+      "research_venue_id": "VEN-000583",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "reynolds-center"
+    },
+    {
+      "canonical_name": "Robertson Memorial Field House",
+      "final_venue_id": "VEN-000597",
+      "final_venue_key": "robertson-memorial-fieldhouse",
+      "research_venue_id": "VEN-000597",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "robertson-memorial-fieldhouse"
+    },
+    {
+      "canonical_name": "Rocket Arena",
+      "final_venue_id": "VEN-000179",
+      "final_venue_key": "rocket-arena",
+      "research_venue_id": "VEN-000179",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "rocket-arena"
+    },
+    {
+      "canonical_name": "Assembly Hall",
+      "final_venue_id": "VEN-000186",
+      "final_venue_key": "simon-skjodt-assembly-hall",
+      "research_venue_id": "VEN-000186",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "simon-skjodt-assembly-hall"
+    },
+    {
+      "canonical_name": "St. Louis Arena",
+      "final_venue_id": "VEN-000193",
+      "final_venue_key": "st-louis-arena",
+      "research_venue_id": "VEN-000193",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "st-louis-arena"
+    },
+    {
+      "canonical_name": "Timmons Arena",
+      "final_venue_id": "VEN-001252",
+      "final_venue_key": "timmons-arena",
+      "research_venue_id": "",
+      "resolution": "NEW_GLOBAL_IDENTITY",
+      "venue_key": "timmons-arena"
+    },
+    {
+      "canonical_name": "Tulsa Convention Center",
+      "final_venue_id": "VEN-000454",
+      "final_venue_key": "tulsa-convention-center",
+      "research_venue_id": "VEN-000454",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-convention-center"
+    },
+    {
+      "canonical_name": "Tulsa Convention Center",
+      "final_venue_id": "VEN-000454",
+      "final_venue_key": "tulsa-convention-center",
+      "research_venue_id": "VEN-000454",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "tulsa-convention-center"
+    },
+    {
+      "canonical_name": "University of Dayton Arena",
+      "final_venue_id": "VEN-000221",
+      "final_venue_key": "university-of-dayton-arena",
+      "research_venue_id": "VEN-000221",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "university-of-dayton-arena"
+    },
+    {
+      "canonical_name": "UNT Coliseum",
+      "final_venue_id": "VEN-000273",
+      "final_venue_key": "unt-coliseum",
+      "research_venue_id": "VEN-000273",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "unt-coliseum"
+    },
+    {
+      "canonical_name": "Veterans Memorial Coliseum",
+      "final_venue_id": "VEN-000297",
+      "final_venue_key": "veterans-memorial-coliseum-portland",
+      "research_venue_id": "VEN-000297",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "veterans-memorial-coliseum-portland"
+    },
+    {
+      "canonical_name": "Viejas Arena",
+      "final_venue_id": "VEN-000226",
+      "final_venue_key": "viejas-arena",
+      "research_venue_id": "VEN-000226",
+      "resolution": "REUSE_EXACT_KEY",
+      "venue_key": "viejas-arena"
+    }
+  ],
+  "venue_reconciliation": null
+}
