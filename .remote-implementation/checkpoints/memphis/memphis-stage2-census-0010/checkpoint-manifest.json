@@ -1,0 +1,176 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "78a116718852eb84d1b43c6e2144aea9e6fb92a642ba54e3ad5187aafc83c4d9",
+    "implementation-stage2-status.json": "292c0348a7f9c3736318a3c8d9fdd619960180cc1e65b78552e3f6677150642b",
+    "plan.json": "1feb606ebeac0ad21d710278c3c08a189fd8491bdf06951be3c0cc9a8f58fc20",
+    "review.csv": "cf99921fc0084d0720f19b7c3b1376ebc6525b8b43f8aa5e3255830fd3224e4d",
+    "review.md": "a9596db73abd4db763b1ebf53b4cdb0dc355bff3016a98c060df963808292de4"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "78a116718852eb84d1b43c6e2144aea9e6fb92a642ba54e3ad5187aafc83c4d9",
+    "implementation-stage2-status.json": "453e07b468cb4462f3194a2616252698980e634c49b81afbf942c2c02363097e",
+    "plan.json": "629a83b6add268dad2f9a23b810b02a949d0eb5a89ac91835138f5d250510466",
+    "review.csv": "cf99921fc0084d0720f19b7c3b1376ebc6525b8b43f8aa5e3255830fd3224e4d",
+    "review.md": "36e9dea792280f9c5d8debef7f8a9f521602973f8dcfcb76c17628ab02c8a1b6"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "78a116718852eb84d1b43c6e2144aea9e6fb92a642ba54e3ad5187aafc83c4d9",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 1,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 1,
+      "conditional_discrepancy": 24,
+      "discrepancy": 50,
+      "identity": 10,
+      "publication": 1
+    },
+    "decision_count": 87,
+    "decision_fields": {
+      "game_date": 23,
+      "game_identity": 10,
+      "game_type": 2,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 3,
+      "score": 20,
+      "site_metadata": 1,
+      "site_type": 26
+    },
+    "site_or_han_review_decision_ids": [
+      "CANONICAL-SITE-PATCH-CBBG-0136720",
+      "CONDITIONAL-DISCREPANCY-MEMPHIS-1989-90-012-CBBG-0136701-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-MEMPHIS-1989-90-027-CBBG-0136690-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-MEMPHIS-1990-91-028-CBBG-0136712-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1939-40-001-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1952-53-009-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1955-56-018-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1957-58-017-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1959-60-014-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1961-62-009-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1962-63-005-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1962-63-025-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1963-64-014-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1969-70-013-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1973-74-003-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1975-76-027-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1976-77-024-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1977-78-025-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1978-79-010-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1978-79-012-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1978-79-027-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1989-90-010-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1995-96-029-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-2006-07-026-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-2008-09-023-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-2010-11-023-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-2013-14-032-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 27,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0021699",
+          "fixed_confident_source_game_ids": [
+            "MEMPHIS-1989-90-030"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "MEMPHIS-1989-90-002"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0136712",
+          "fixed_confident_source_game_ids": [
+            "MEMPHIS-1990-91-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "MEMPHIS-1990-91-028"
+          ]
+        }
+      ],
+      "count": 2,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "command_exit_code": 0,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "memphis"
+  ],
+  "phase0_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "phase0_successor_path": ".remote-implementation/successors/memphis/memphis-phase0-0006/successor-manifest.json",
+  "phase0_successor_sha256": "db60f41099e5d0df7c1c1af224a382d85d6e0334e18e9a07f46f1cd09bd25f0a",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 24,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 1,
+      "conditional_discrepancy": 24,
+      "discrepancy": 50,
+      "identity": 10,
+      "publication": 1
+    },
+    "decision_count": 87,
+    "decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+    "discrepancies_to_add": 50,
+    "existing_game_matches": 1221,
+    "identity_cardinality_constraints": 2,
+    "new_canonical_games": 1542,
+    "plan_path": ".onboarding/memphis/plan.json",
+    "review_path": ".onboarding/memphis/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "request_id": "memphis-stage2-census-0010",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "stage2_current_main_refresh_successor_path": null,
+  "stage2_current_main_refresh_successor_sha256": null,
+  "stage2_current_main_refresh_verification_path": null,
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": ".remote-implementation/successors/memphis/memphis-stage2-opponent-display-0009/successor-manifest.json",
+  "stage2_opponent_display_successor_sha256": "f85c4f064b0f18a013e59bf8f82a93403242392083cb5f1f75fcb86643d1e39b",
+  "stage2_opponent_display_verification_path": ".remote-implementation/verifications/memphis/memphis-stage2-opponent-display-0009/stage2-opponent-display-verification.json",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_authority_kind": "STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+  "target_tree_sha": "64d22e57eaf8e536582e2b60e878edb77979847c",
+  "tracked_mutation_proof": {
+    "after_head_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+    "after_status": "",
+    "after_tree_sha": "64d22e57eaf8e536582e2b60e878edb77979847c",
+    "before_head_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+    "before_status": "",
+    "before_tree_sha": "64d22e57eaf8e536582e2b60e878edb77979847c",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
