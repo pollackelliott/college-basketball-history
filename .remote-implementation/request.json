@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "memphis-stage1-inventory-0001",
+  "request_id": "memphis-stage1-inventory-0002",
   "school_key": "memphis",
   "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "0078bcfcc03f55ba78082b6d1128c0255c5ee766",
-  "previous_control_state_sha256": "00ee71d1646de07fad6dc746f580e0923a542b5128d7982cbe300e683aba5094",
-  "expected_protected_main_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
+  "previous_control_state_commit": "26e01dbc8316e7162e64f24732da26aba10a9b08",
+  "previous_control_state_sha256": "92baf596e6d3b6fc7d46176218d93112c144754afaa6bce5bbf80ecb9c434aa9",
+  "expected_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
   "creation_provenance": {
-    "origin": "Owner-authorized handoff 6084623c046c405109bdf69d4ca2053bfc51026b; Research Freeze 0072 registered at aa9a675944e87bcb83cc3f362b5d0f58208b3d09; exact ZIP verified from committed transport.",
-    "authorization": "Exclusive ordinary Memphis Implementation; read-only Stage 1 inventory only. Preserve all 2773 games, complete institutional coverage 1920-21 through 2025-26, accepted 1954-55+ top-level scope and historical uncertainty. No Phase 0, owner gates, release or shared maintenance."
+    "origin": "Owner-authorized Memphis handoff 6084623c046c405109bdf69d4ca2053bfc51026b; Stage 1 checkpoint 1116; explicit nine-registration maintenance authorization and merged PR #859 exact candidate tree verified.",
+    "authorization": "Existing exclusive Memphis Implementation Stage 1 authority; complete read-only current-main inventory refresh after authorized registration batch. No Phase 0, historical revision, owner gates, release or shared maintenance."
   },
   "authority": {
     "owner_gate_1": false,
