@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "school_key": "florida-atlantic",
+  "checkpoint": "0017",
+  "research_base_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "current_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "parent_registration_commit": "ef4fc87644c7c75b823be03eefdf549c56f6d6f9",
+  "parent_artifact_sha256": "77a207f58fc9a994870e2ca2a4eebb161f4015d963a5823abb7aa79d9fac27c9",
+  "artifact_filename": "fau-stage3a3-tier3-0017.zip",
+  "artifact_bytes": 766622,
+  "artifact_sha256": "f81485fea5dfc342f0a4fbe6c077111c9fa9f86d26f2af9e4437d9a04ed4b156",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 112,
+  "stage3a3_complete": false,
+  "tier1_complete": true,
+  "tier2_complete": true,
+  "tier3_complete": true,
+  "games": 1140,
+  "wins": 490,
+  "losses": 650,
+  "accepted_top_level_scope": "1993-94+",
+  "regular_season": 1091,
+  "postseason": 49,
+  "neutral_total": 66,
+  "neutral_complete": 53,
+  "tier3_new_complete": 3,
+  "modern_terminal_partial": 2,
+  "remaining_modern": 0,
+  "remaining_historical": 11,
+  "stage3a3_ledger_sha256": "7ce3c6a8dd604c6ac2a2461c49066f254c859f69938187a3080b073f4fcaba71",
+  "venues_sha256": "a6448803654636aa89fea43f4617e080039a03fb4d690fced28dd8072942cde5",
+  "owner_disposition": {
+    "game_id": "FAU-0503",
+    "date": "2006-03-02",
+    "opponent": "Stetson",
+    "game_type": "CONFERENCE_TOURNAMENT",
+    "round": "QUARTERFINAL",
+    "venue": "Memorial Center",
+    "city": "Johnson City",
+    "state": "TN",
+    "verbatim": "Approved. Proceed"
+  },
+  "terminal_partials": [
+    {
+      "game_id": "FAU-0333",
+      "city": "Miami",
+      "state": "FL",
+      "venue": "UNRESOLVED"
+    },
+    {
+      "game_id": "FAU-0341",
+      "city": "San Juan",
+      "state": "PR",
+      "venue": "UNRESOLVED"
+    }
+  ],
+  "independent_remote_verification": false,
+  "next_action": "Tier 4 historical location-enrichment pass only. Preserve terminal modern building debt and Disney locality conflicts."
+}
