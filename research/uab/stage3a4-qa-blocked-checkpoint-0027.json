@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3A4_QA_WORKING_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0027",
+  "stage": "STAGE3A4",
+  "status": "BLOCKED_PRIOR_STAGE_REMEDIATION",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "parent_checkpoint_commit": "17e52edb9c4710f86ee71a720a6c8cb8c7accc2f",
+  "parent_checkpoint_sha256": "ca4c49cddb500fd10d4d9b58ec3b8501123a59ffec01be201bb64652ed6b0061",
+  "checkpoint_zip": {
+    "filename": "uab-stage3a4-qa-blocked-0027.zip",
+    "sha256": "0307259fade6eca3d3470b8d0550e96252722bb59ef50acabd001b5633066509",
+    "size_bytes": 2572054,
+    "manifest_sha256": "eccb7328d9be05a6645217ab0c06949f0f02c8658ad07e81b734dad6004a4b0a",
+    "ledger_sha256": "56125dbe24383f7598b56def7db8a47f8ed5c8ea2ffba52ae0eda329ba936a28",
+    "reuse_sha256": "6b8f53d50deab8fd6770a8860c53a100767e8cad7438f79bea8cc18c90326626",
+    "contradictions_sha256": "5a4b861d4b0e6ab97e35cc4eb59b6fcba8b5c66218d61a06ae497e7dfe0bc3c8",
+    "audit_sha256": "9d0534b308eeab7ba28fec08078af36959deb6b26d8adb6d0b8b3296ac50d5c7",
+    "verified_members": 26,
+    "transport": "Original conversation ZIP; immutable parent nested; GitHub receipt only."
+  },
+  "games": 1553,
+  "regular_season": 1398,
+  "postseason": 155,
+  "home": 733,
+  "opponent_home": 535,
+  "neutral": 130,
+  "home_exact": 733,
+  "neutral_exact": 86,
+  "neutral_locality_only": 44,
+  "accepted_away_site_reuse_pending": 219,
+  "accepted_away_exact_venue_pending": 218,
+  "accepted_away_locality_only_pending": 1,
+  "contradictions": [
+    {
+      "research_game_id": "UAB-R0112",
+      "date": "1982-02-20",
+      "opponent": "vcu",
+      "issue": "OPPONENT_HOME versus NEUTRAL Hampton VA"
+    },
+    {
+      "research_game_id": "UAB-R0436",
+      "date": "1992-02-01",
+      "opponent": "depaul",
+      "issue": "UAB 82-94 versus published 81-92"
+    }
+  ],
+  "permanent_accounting": "PASS",
+  "approved_card_unchanged": true,
+  "limitations": "No historical changes. Local mechanical checks only. Previously authenticated Tier 1 evidence snapshot reused after exact tree comparison confirmed evidence surfaces unchanged. Historical contradiction and missing known evidence prevent Stage 3A-4 completion.",
+  "next_action": "Bounded prior-stage remediation: reuse 219 accepted facts, adjudicate two contradictions, refresh venue authoring and rerun Stage 3A-4. No broad research or opponent-home building searches."
+}
