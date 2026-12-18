@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "wichita-state-stage1-inventory-0002",
+  "school_key": "wichita-state",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "9f182d1ac9d2916ffe9273c755bc37d441b7e284",
+  "previous_control_state_sha256": "c41ed951345719c4f411f443a1172b0bbfccf26eeac2c638fa17c12b85715ac0",
+  "expected_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "creation_provenance": {
+    "origin": "Exact Freeze 0079; Stage 1 checkpoint 1102; owner approved KCAC and CIC 2026-12-18.",
+    "authorization": "Rerun read-only Stage 1 with two owner-approved conference registrations; preserve every frozen history row and all 3005 games. No Phase 0 or other authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "46b5d78adccd7331ec25d066d9d2aa73cff7edd3d4b282e2e0d280f680867397",
+    "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "541dd8409b4923f66a8cfb4e57428e6950405b9b",
+      "path_prefix": "transport/wichita-state-freeze-0079/part-",
+      "part_count": 5,
+      "sha256": "46b5d78adccd7331ec25d066d9d2aa73cff7edd3d4b282e2e0d280f680867397"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": {
+    "path": ".remote-implementation/payloads/wichita-state-stage1-inventory-0002/conference-reconciliation.json",
+    "sha256": "eff1561e7bd0ead5cdda92fd8fb748ba78d72c245d17d99a88f0daab3eb9e23b"
+  }
+}

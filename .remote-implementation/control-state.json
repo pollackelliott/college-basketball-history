@@ -1149,15 +1149,15 @@
     "wichita-state-stage1-inventory-0001",
     "wichita-state-stage1-inventory-0002"
   ],
-  "active_expected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "active_expected_main_sha": null,
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": "STAGE1_INVENTORY",
+  "active_operation": null,
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": "wichita-state-stage1-inventory-0002",
-  "active_request_sha256": "37ac648525292a665309be29b987b8d5e484518b15df73a00275914375f99ec6",
-  "active_school_key": "wichita-state",
+  "active_request_id": null,
+  "active_request_sha256": null,
+  "active_school_key": null,
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2265,25 +2265,23 @@
     "tulsa-release-preview-0001",
     "tulsa-release-gate2-approval-0001",
     "tulsa-release-production-proof-0001",
-    "wichita-state-stage1-inventory-0001"
+    "wichita-state-stage1-inventory-0001",
+    "wichita-state-stage1-inventory-0002"
   ],
-  "current_sequence": 1102,
+  "current_sequence": 1103,
   "kind": "REMOTE_IMPLEMENTATION_GLOBAL_CONTROL",
   "last_operation": {
-    "checkpoint_manifest_path": ".remote-implementation/checkpoints/wichita-state/wichita-state-stage1-inventory-0001/checkpoint-manifest.json",
-    "checkpoint_manifest_sha256": "cb3bff3c0efb4dd05fdcdc8a587e7b8201ce594cccb0f18774e7dbc714a6fb4d",
+    "checkpoint_manifest_path": ".remote-implementation/checkpoints/wichita-state/wichita-state-stage1-inventory-0002/checkpoint-manifest.json",
+    "checkpoint_manifest_sha256": "bfa43b87452a55d9e004b6a71e827876dbd24e116d3c3ff72970c6d3e722e90d",
     "operation": "STAGE1_INVENTORY",
     "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
-    "request_id": "wichita-state-stage1-inventory-0001",
+    "request_id": "wichita-state-stage1-inventory-0002",
     "school_key": "wichita-state",
-    "stage1_reconciliation_sha256": "e917918c0d43681f52a8b9ab767bca6bf82835ec47022c370f188a122fad6109",
-    "stage1_status": "BLOCKED"
+    "stage1_reconciliation_sha256": "7317d0dd74fdca779a55addc2f6d21d4ca72309145c3667bd0647248e287548a",
+    "stage1_status": "PASS"
   },
-  "lifecycle_state": "READ_ONLY_ACTIVE",
-  "lock_acquired_run_attempt": "1",
-  "lock_acquired_run_id": "50290736660",
-  "lock_acquisition_request_commit": "1f2f42a0308c2d02d1cbfb64ae0736f1d79c4df2",
-  "recovery_required": true,
+  "lifecycle_state": "IDLE",
+  "recovery_required": false,
   "schema_version": 1,
-  "transaction_state": "STAGE1_RUNNING"
+  "transaction_state": "IDLE"
 }
