@@ -1,0 +1,314 @@
+{
+  "action_counts": {
+    "APPLY_ACCOMPLISHMENT_PATCH": 1,
+    "ENABLE_PUBLIC_PAGE": 1,
+    "LEAVE_UNRESOLVED": 18,
+    "MATCH_CANONICAL:CBBG-0079836": 1,
+    "MATCH_CANONICAL:CBBG-0090627": 1,
+    "MATCH_CANONICAL:CBBG-0098669": 1,
+    "MATCH_CANONICAL:CBBG-0179504": 1,
+    "MATCH_CANONICAL:CBBG-0185424": 1,
+    "MATCH_CANONICAL:CBBG-0233415": 1,
+    "MATCH_CANONICAL:CBBG-0233597": 1,
+    "MATCH_CANONICAL:CBBG-0233863": 1,
+    "NORMALIZE_SOURCE_TO_CANONICAL": 10,
+    "NOT_APPLICABLE": 13,
+    "USE_SOURCE": 47
+  },
+  "approved_plan_hash_preview": "8e273a4999d280978a63d78b3f9588503dead27e96fb75fd24bdf4a54ad380e4",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "8604baae0b5a662740b55fac0de9790d34544421b8e81af01c8d213250668e59",
+    "implementation-stage2-status.json": "68fde077c59b6dbb516ba980855f014ee7ae64bb6b84beb5c4ace62f9b11baf5",
+    "last-rehearsal-site-gate.json": "3cc9ca27e3dabe9e0e9e1f0b6a7c34e0ed842f72140b265e7d8055b790dae2fa",
+    "plan.json": "92ae413164bbd75f332b548932b004bc154f8b945dba1ac55bb2d90d576f5c8f",
+    "review.csv": "d4a0d94bf507188c852d2b6be7846483440490a014423396cb31e3be92d97b66",
+    "review.md": "1fb71a3712ec64e71519536e8e245e038271198029b3d33f77fd6e024a669365"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "8604baae0b5a662740b55fac0de9790d34544421b8e81af01c8d213250668e59",
+    "implementation-stage2-status.json": "cb891ad0ee8c622bb1ee9ef7e4b6ad4d01d683251030e32044790daca79fe0b6",
+    "last-rehearsal-site-gate.json": "3cc9ca27e3dabe9e0e9e1f0b6a7c34e0ed842f72140b265e7d8055b790dae2fa",
+    "plan.json": "c5dc85cbe619233290cbe616b3d424c6f234c0d690985288b0291ddf744346fb",
+    "review.csv": "d4a0d94bf507188c852d2b6be7846483440490a014423396cb31e3be92d97b66",
+    "review.md": "3e465f2cb1c5bf0b8a7f304d3aeeb55a84fda964d228cfa3ef85dc49fe5e7aa4"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "PASS",
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 27,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0185420",
+          "fixed_confident_source_game_ids": [
+            "WICH-1971-72-009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "WICH-1971-72-020"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0233416",
+          "fixed_confident_source_game_ids": [
+            "WICH-1930-31-008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "WICH-1930-31-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0233594",
+          "fixed_confident_source_game_ids": [
+            "WICH-1945-46-016"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "WICH-1945-46-018"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0233869",
+          "fixed_confident_source_game_ids": [
+            "WICH-1967-68-026"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "WICH-1967-68-014"
+          ]
+        }
+      ],
+      "count": 4,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "changed_path_count": 122,
+  "command_exit_code": 0,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+    "runtime_decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "5ba74ab1cbb55b6c64fbec28de42ca0067ede5862dca11a9d514f7b44ca5912f",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "wichita-state",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 21,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 2,
+      "conditional_discrepancy": 21,
+      "discrepancy": 65,
+      "identity": 8,
+      "publication": 1
+    },
+    "decision_count": 98,
+    "decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+    "discrepancies_to_add": 65,
+    "existing_game_matches": 1017,
+    "identity_cardinality_constraints": 4,
+    "new_canonical_games": 1980,
+    "plan_path": ".onboarding/wichita-state/plan.json",
+    "review_path": ".onboarding/wichita-state/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "APPLY_ACCOMPLISHMENT_PATCH": 1,
+      "ENABLE_PUBLIC_PAGE": 1,
+      "LEAVE_UNRESOLVED": 18,
+      "MATCH_CANONICAL:CBBG-0079836": 1,
+      "MATCH_CANONICAL:CBBG-0090627": 1,
+      "MATCH_CANONICAL:CBBG-0098669": 1,
+      "MATCH_CANONICAL:CBBG-0179504": 1,
+      "MATCH_CANONICAL:CBBG-0185424": 1,
+      "MATCH_CANONICAL:CBBG-0233415": 1,
+      "MATCH_CANONICAL:CBBG-0233597": 1,
+      "MATCH_CANONICAL:CBBG-0233863": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 10,
+      "NOT_APPLICABLE": 13,
+      "USE_SOURCE": 47
+    },
+    "approved_plan_hash_preview": "8e273a4999d280978a63d78b3f9588503dead27e96fb75fd24bdf4a54ad380e4",
+    "changed_path_count": 122
+  },
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "recommendation_map": {
+    "action_counts": {
+      "APPLY_ACCOMPLISHMENT_PATCH": 1,
+      "ENABLE_PUBLIC_PAGE": 1,
+      "LEAVE_UNRESOLVED": 18,
+      "MATCH_CANONICAL:CBBG-0079836": 1,
+      "MATCH_CANONICAL:CBBG-0090627": 1,
+      "MATCH_CANONICAL:CBBG-0098669": 1,
+      "MATCH_CANONICAL:CBBG-0179504": 1,
+      "MATCH_CANONICAL:CBBG-0185424": 1,
+      "MATCH_CANONICAL:CBBG-0233415": 1,
+      "MATCH_CANONICAL:CBBG-0233597": 1,
+      "MATCH_CANONICAL:CBBG-0233863": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 10,
+      "NOT_APPLICABLE": 13,
+      "USE_SOURCE": 47
+    },
+    "approved_plan_hash_preview": "8e273a4999d280978a63d78b3f9588503dead27e96fb75fd24bdf4a54ad380e4",
+    "decision_count": 98,
+    "path": "/tmp/remote-stage2-proposal-map-gkx_8b9n/recommendation-map.json",
+    "sha256": "185c1c6b5a8fae181e817e7573e4a0f33ea3285ef86ef19fc6629b79102a8eef"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/wichita-state/wichita-state-stage2-proposal-0006/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/payloads/wichita-state-stage2-proposal-0006/recommendation-map.json",
+  "recommendation_map_sha256": "185c1c6b5a8fae181e817e7573e4a0f33ea3285ef86ef19fc6629b79102a8eef",
+  "request_id": "wichita-state-stage2-proposal-0006",
+  "request_sha256": "a4141187c4a5b6b657a171e194578fc4a336f51ca7eac3f95eec672b7173d4f4",
+  "runtime_commit_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "runtime_decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "723bb5fabbece92d7123477c5be9a551490f2aa694ecbd595adbd97e8d9d1847",
+    "tools/onboarding_hardening.py": "a886fc47412f719fd2ac5fb99ed91691891a36b4210316426888dc940436289d",
+    "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "semantic_snapshot_sha256": "6e8cfabc5e5511bb763ba88509ff2700263303b1e121cca9b12ee6eba88e00f4",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 281,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 78,
+      "public_gap_rows": 368,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 281,
+      "researched_unresolved_home_venue_rows": 281,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 3005,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 9
+    },
+    "errors": [],
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0011593",
+        "CBBG-0012123",
+        "CBBG-0061645",
+        "CBBG-0061727",
+        "CBBG-0068059",
+        "CBBG-0089809",
+        "CBBG-0099457",
+        "CBBG-0102766",
+        "CBBG-0148695",
+        "CBBG-0148720",
+        "CBBG-0148728",
+        "CBBG-0148765"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0235238"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0007077",
+        "CBBG-0021709",
+        "CBBG-0026782",
+        "CBBG-0036840",
+        "CBBG-0042460",
+        "CBBG-0049394",
+        "CBBG-0059819",
+        "CBBG-0066235",
+        "CBBG-0066273",
+        "CBBG-0066454",
+        "CBBG-0072062",
+        "CBBG-0072538"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0011593",
+        "CBBG-0012123",
+        "CBBG-0061645",
+        "CBBG-0061727",
+        "CBBG-0068059",
+        "CBBG-0089809",
+        "CBBG-0099457",
+        "CBBG-0102766",
+        "CBBG-0148695",
+        "CBBG-0148720",
+        "CBBG-0148728",
+        "CBBG-0148765"
+      ],
+      "unknown_site_type": [
+        "CBBG-0235017",
+        "CBBG-0235099",
+        "CBBG-0235194",
+        "CBBG-0235274",
+        "CBBG-0235275",
+        "CBBG-0235298",
+        "CBBG-0235393",
+        "CBBG-0235465",
+        "CBBG-0235620"
+      ]
+    },
+    "history_start_season": "1945-1946",
+    "school_key": "wichita-state",
+    "source_site_counts": {
+      "home_missing_venue": 281,
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 369,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 79,
+      "researched_gap_rows": 369,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 281,
+      "unaccounted_gap_rows": 0,
+      "unknown_site_type": 9
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 3005
+    },
+    "status": "PASS",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/wichita-state/wichita-state-stage2-census-0004/checkpoint-manifest.json",
+  "stage2_authority_sha256": "727860ac7ecad5e7bfb384b7ac1529a6bc353296c0322bd8a6ffb8be7fc4be38",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/wichita-state-onboarding",
+  "target_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+  "target_tree_sha": "7b06c1a297c8fabff69010a86feb5be3d54a005e",
+  "tracked_mutation_proof": {
+    "after_head_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+    "after_status": "",
+    "after_tree_sha": "7b06c1a297c8fabff69010a86feb5be3d54a005e",
+    "before_head_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+    "before_status": "",
+    "before_tree_sha": "7b06c1a297c8fabff69010a86feb5be3d54a005e",
+    "tracked_stage2_mutation": "NONE"
+  }
+}

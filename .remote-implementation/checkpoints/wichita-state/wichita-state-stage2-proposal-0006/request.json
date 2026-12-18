@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "wichita-state-stage2-proposal-0006",
+  "school_key": "wichita-state",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "713b51a2e05a883483180526c797d8d6c6abef15",
+  "previous_control_state_sha256": "c0067cff7b17a6a5daa1e86acac262afb853184c83aa3be2b9b9ee5fed92713b",
+  "expected_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "creation_provenance": {
+    "origin": "Independently reproduced blocked proposal 1106; one invalid gap-status token and populated gap basis on resolved Michigan State row.",
+    "authorization": "Read-only repeat proposal rehearsal with exactly two obsolete gap metadata values cleared. Historical choices, evidence, all 98 actions, patches otherwise unchanged. No Gate 1 approval."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": true
+  },
+  "target_branch": "data/wichita-state-onboarding",
+  "target_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/wichita-state/wichita-state-stage2-census-0004/checkpoint-manifest.json",
+    "sha256": "727860ac7ecad5e7bfb384b7ac1529a6bc353296c0322bd8a6ffb8be7fc4be38"
+  },
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/wichita-state-stage2-proposal-0006/recommendation-map.json",
+    "sha256": "185c1c6b5a8fae181e817e7573e4a0f33ea3285ef86ef19fc6629b79102a8eef"
+  },
+  "integration_freeze_sha256": "5ba74ab1cbb55b6c64fbec28de42ca0067ede5862dca11a9d514f7b44ca5912f",
+  "semantic_snapshot_sha256": "6e8cfabc5e5511bb763ba88509ff2700263303b1e121cca9b12ee6eba88e00f4",
+  "decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f"
+}

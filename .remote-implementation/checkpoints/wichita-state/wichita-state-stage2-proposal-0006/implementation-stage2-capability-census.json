@@ -1,0 +1,195 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 2,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 2,
+      "conditional_discrepancy": 21,
+      "discrepancy": 65,
+      "identity": 8,
+      "publication": 1
+    },
+    "decision_count": 98,
+    "decision_fields": {
+      "game_date": 19,
+      "game_identity": 8,
+      "overtime_periods": 14,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 1,
+      "score": 27,
+      "site_metadata": 2,
+      "site_type": 25
+    },
+    "site_or_han_review_decision_ids": [
+      "CANONICAL-SITE-PATCH-CBBG-0090627",
+      "CANONICAL-SITE-PATCH-CBBG-0233597",
+      "CONDITIONAL-DISCREPANCY-WICH-1930-31-003-CBBG-0233416-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-WICH-1945-46-018-CBBG-0233594-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-WICH-1967-68-014-CBBG-0233869-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-WICH-1971-72-020-CBBG-0185420-SITE_TYPE",
+      "DISCREPANCY-WICH-1941-42-005-SITE_TYPE",
+      "DISCREPANCY-WICH-1948-49-008-SITE_TYPE",
+      "DISCREPANCY-WICH-1950-51-002-SITE_TYPE",
+      "DISCREPANCY-WICH-1951-52-002-SITE_TYPE",
+      "DISCREPANCY-WICH-1957-58-003-SITE_TYPE",
+      "DISCREPANCY-WICH-1957-58-005-SITE_TYPE",
+      "DISCREPANCY-WICH-1963-64-029-SITE_TYPE",
+      "DISCREPANCY-WICH-1964-65-008-SITE_TYPE",
+      "DISCREPANCY-WICH-1964-65-015-SITE_TYPE",
+      "DISCREPANCY-WICH-1966-67-022-SITE_TYPE",
+      "DISCREPANCY-WICH-1968-69-004-SITE_TYPE",
+      "DISCREPANCY-WICH-1969-70-007-SITE_TYPE",
+      "DISCREPANCY-WICH-1972-73-023-SITE_TYPE",
+      "DISCREPANCY-WICH-1978-79-003-SITE_TYPE",
+      "DISCREPANCY-WICH-1979-80-005-SITE_TYPE",
+      "DISCREPANCY-WICH-1980-81-031-SITE_TYPE",
+      "DISCREPANCY-WICH-1984-85-012-SITE_TYPE",
+      "DISCREPANCY-WICH-2005-06-009-SITE_TYPE",
+      "DISCREPANCY-WICH-2006-07-007-SITE_TYPE",
+      "DISCREPANCY-WICH-2011-12-003-SITE_TYPE",
+      "DISCREPANCY-WICH-2023-24-013-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 281,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "neutral_missing_location": 1,
+      "neutral_missing_venue": 78,
+      "public_gap_rows": 368,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 281,
+      "researched_unresolved_home_venue_rows": 281,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 3005,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 9
+    },
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0011593",
+        "CBBG-0012123",
+        "CBBG-0061645",
+        "CBBG-0061727",
+        "CBBG-0068059",
+        "CBBG-0089809",
+        "CBBG-0099457",
+        "CBBG-0102766",
+        "CBBG-0148695",
+        "CBBG-0148720",
+        "CBBG-0148728",
+        "CBBG-0148765"
+      ],
+      "neutral_missing_location": [
+        "CBBG-0235238"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0007077",
+        "CBBG-0021709",
+        "CBBG-0026782",
+        "CBBG-0036840",
+        "CBBG-0042460",
+        "CBBG-0049394",
+        "CBBG-0059819",
+        "CBBG-0066235",
+        "CBBG-0066273",
+        "CBBG-0066454",
+        "CBBG-0072062",
+        "CBBG-0072538"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0011593",
+        "CBBG-0012123",
+        "CBBG-0061645",
+        "CBBG-0061727",
+        "CBBG-0068059",
+        "CBBG-0089809",
+        "CBBG-0099457",
+        "CBBG-0102766",
+        "CBBG-0148695",
+        "CBBG-0148720",
+        "CBBG-0148728",
+        "CBBG-0148765"
+      ],
+      "unknown_site_type": [
+        "CBBG-0235017",
+        "CBBG-0235099",
+        "CBBG-0235194",
+        "CBBG-0235274",
+        "CBBG-0235275",
+        "CBBG-0235298",
+        "CBBG-0235393",
+        "CBBG-0235465",
+        "CBBG-0235620"
+      ]
+    },
+    "status": "PASS"
+  },
+  "status": "PASS",
+  "topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 27,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0185420",
+          "fixed_confident_source_game_ids": [
+            "WICH-1971-72-009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "WICH-1971-72-020"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0233416",
+          "fixed_confident_source_game_ids": [
+            "WICH-1930-31-008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "WICH-1930-31-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0233594",
+          "fixed_confident_source_game_ids": [
+            "WICH-1945-46-016"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "WICH-1945-46-018"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0233869",
+          "fixed_confident_source_game_ids": [
+            "WICH-1967-68-026"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "WICH-1967-68-014"
+          ]
+        }
+      ],
+      "count": 4,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ]
+}
