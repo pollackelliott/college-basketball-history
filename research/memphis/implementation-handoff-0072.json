@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "kind": "CONTROL_CENTER_RESEARCH_FREEZE_HANDOFF",
+  "school_key": "memphis",
+  "checkpoint": "0072",
+  "status": "OWNER_AUTHORIZED_SERIALIZED_IMPLEMENTATION_HANDOFF",
+  "freeze_checkpoint_commit": "aa9a675944e87bcb83cc3f362b5d0f58208b3d09",
+  "protected_main_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
+  "observed_control_commit": "0078bcfcc03f55ba78082b6d1128c0255c5ee766",
+  "observed_control_sequence": 1115,
+  "observed_control_state": "IDLE",
+  "observed_control_transaction": "COMPLETE",
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "freeze": {
+    "filename": "memphis-research-freeze.zip",
+    "sha256": "4cba5d050480a23c9349ba185d43d2098d7fee49f02b9a6f9d8ac90ac1668185",
+    "size_bytes": 156675,
+    "competitive_games": 2773,
+    "coverage": "INCEPTION_THROUGH_PRESENT",
+    "accepted_top_level_scope": "1954-55+",
+    "first_season": "1920-21",
+    "last_season": "2025-26",
+    "transport": "Authenticate original exact ZIP and six members at intake; bytes not reverified by Control Center."
+  },
+  "owner_authorization": {
+    "decision": "AUTHORIZED",
+    "provenance": "Owner selected Memphis for Implementation following verified Wichita State completion.",
+    "authorized_school": "memphis",
+    "other_implementation_school_authorized": false,
+    "initial_operation": "STAGE1_INVENTORY",
+    "owner_gate_1": false,
+    "owner_gate_2": false
+  },
+  "coordination": {
+    "prior_school": "Wichita State independently verified COMPLETE sequence 1115",
+    "other_frozen_school": "Tulane remains holstered"
+  },
+  "implementation_started": false,
+  "next": "Authenticate exact Freeze ZIP and current main/control; ordinary Stage 1 under exclusive authority. Preserve accepted uncertainty and defer Atlantis duplicate to serialized Integration. Handoff locator only, not global control state."
+}
