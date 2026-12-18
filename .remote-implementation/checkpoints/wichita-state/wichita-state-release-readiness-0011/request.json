@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "wichita-state-release-readiness-0011",
+  "school_key": "wichita-state",
+  "operation": "RELEASE_READINESS",
+  "previous_control_state_commit": "22f4a33d018a269767b1bf02aba0ca7ba29614a5",
+  "previous_control_state_sha256": "35a9e27a03a6a465c34b4b714ca40e453d234a52ddd3a659c94ee3c6b55fde60",
+  "expected_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "creation_provenance": {
+    "origin": "Owner Continue after explicit Gate 1 approval; independently verified sealed apply checkpoint 1111.",
+    "authorization": "Ordinary bounded release preparation through independently verified Preview only; no Gate 2, merge or Production authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": true,
+    "release_preview_verify": false
+  },
+  "target_branch": "data/wichita-state-onboarding",
+  "target_sha": "be71097358ddc268f84a50bd1d236abb0dcbeaf3",
+  "stage2_apply_successor": {
+    "path": ".remote-implementation/successors/wichita-state/wichita-state-stage2-apply-0010/successor-manifest.json",
+    "sha256": "72695c01f24d5318bc5955d76c09e27a1992882fb47dbf0b152e73ef9a286e10"
+  },
+  "stage2_apply_verification": {
+    "path": ".remote-implementation/verifications/wichita-state/wichita-state-stage2-apply-0010/stage2-sealed-apply-verification.json",
+    "sha256": "e62828c2333d4fe885ffba3c44b9b161ee060fecad3ccd1ebc6b4ec7aff1f556"
+  },
+  "approved_plan_hash": "abfe68272368d0697bad584c328c0f474c7794ecbb24ebb302558f350ae2ce7b",
+  "release_manifest_sha256": "b9078750f8893f07f630626678ae0a6e62304f7db393c142952775c6a9ad34dc",
+  "release_phase_continuation": {
+    "kind": "RELEASE_READINESS_TO_PREVIEW_V1",
+    "preview_request_id": "wichita-state-release-preview-0012"
+  }
+}
