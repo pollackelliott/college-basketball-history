@@ -1,0 +1,30 @@
+{
+  "approval_proof_sha256": "45a9c87d95e476ec886b3fc2f9ac1f6c9f4a7d3faf3a24ee0e7837133c84bd98",
+  "approved_plan_hash": "abfe68272368d0697bad584c328c0f474c7794ecbb24ebb302558f350ae2ce7b",
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "wichita-state-release-production-0014"
+  },
+  "gate2_merge_packet_path": ".remote-implementation/checkpoints/wichita-state/wichita-state-release-gate2-0013/gate2-merge-packet.json",
+  "gate2_merge_packet_sha256": "769d3271c5978c3f902c29edf85646bfc23637587abe091cdc8e3cb6e71c30a4",
+  "kind": "REMOTE_IMPLEMENTATION_OWNER_GATE_2_APPROVED_CHECKPOINT",
+  "merged": false,
+  "owner_gate_2_approved": true,
+  "pr_head_sha": "be71097358ddc268f84a50bd1d236abb0dcbeaf3",
+  "pr_number": 858,
+  "preview_checkpoint_sha256": "e4919dc5424fea51dcb58c513828e7cf70ccd0457f4afcf930699091377c1f3b",
+  "preview_deployment_id": 8666898321,
+  "preview_url": "https://college-basketball-history-rdcg69c4v-elliott-pollacks-projects.vercel.app",
+  "preview_verification_sha256": "3a635c13a9bb63c07bb9f3ec2fc1ffd288dd5bce29ad8cf0c05d957885db644d",
+  "production_proof": false,
+  "production_request_id": "wichita-state-release-production-0014",
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "release_manifest_sha256": "b9078750f8893f07f630626678ae0a6e62304f7db393c142952775c6a9ad34dc",
+  "request_id": "wichita-state-release-gate2-0013",
+  "request_sha256": "997b3c3c62ce24482f4e8044cbb751a65ce1de30fdc3e3c6517b9dfc8de95cfa",
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "status": "OWNER_GATE_2_APPROVED",
+  "target_branch": "data/wichita-state-onboarding",
+  "target_sha": "be71097358ddc268f84a50bd1d236abb0dcbeaf3"
+}
