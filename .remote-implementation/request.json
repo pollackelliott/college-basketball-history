@@ -1,44 +1,37 @@
 {
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "wichita-state-stage2-proposal-0005",
+  "school_key": "wichita-state",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "a00ec38eab762ca893b12328703edb28c190ca2a",
+  "previous_control_state_sha256": "291c9ca365f7edf689eee3b4adeaf7ef010e8c1045b408d672c4ce8b40d82b2a",
+  "expected_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "creation_provenance": {
+    "origin": "Verified census 1105 and durable recommendation draft 914f3d5a21d9ff933484bd5a0c68bdb2fe58b284; final exact map review and explicit owner Proceed.",
+    "authorization": "Read-only exact-map proposal rehearsal only; no Gate 1 approval, tracked mutation, release or Phase 0 authority."
+  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "phase0": false,
-    "phase0_scope_supersession": false,
-    "recovery": false,
     "release": false,
-    "release_gate2_approval": false,
-    "release_preview_verify": false,
-    "release_production_proof": false,
-    "release_readiness": false,
-    "stage2_census": true,
-    "stage2_current_main_refresh": false,
-    "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
-    "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
-    "venue_identity_maintenance": false
+    "stage2_proposal_rehearsal": true
   },
-  "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from wichita-state-phase0-0003",
-    "origin": "repository-owned Stage 2 phase continuation"
-  },
-  "expected_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
-  "integration_freeze_sha256": "5ba74ab1cbb55b6c64fbec28de42ca0067ede5862dca11a9d514f7b44ca5912f",
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_CENSUS",
-  "phase0_successor": {
-    "path": ".remote-implementation/successors/wichita-state/wichita-state-phase0-0003/successor-manifest.json",
-    "sha256": "2ed765e5a7ca67f2c333936ce9c95a8d27ac5b62f5506aa64b6d08fbe8593521"
-  },
-  "previous_control_state_commit": "88e1866099317035cbfedd2f559ad3373ff0892a",
-  "previous_control_state_sha256": "734531789fa013c4e2062d49f055c4de23cf52504306e04abcdb5bc9ca02f049",
-  "request_id": "wichita-state-stage2-census-0004",
-  "schema_version": 1,
-  "school_key": "wichita-state",
-  "semantic_snapshot_sha256": "6e8cfabc5e5511bb763ba88509ff2700263303b1e121cca9b12ee6eba88e00f4",
   "target_branch": "data/wichita-state-onboarding",
-  "target_sha": "23a1fa115de77896ebb156353e5d01e072c41a13"
+  "target_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/wichita-state/wichita-state-stage2-census-0004/checkpoint-manifest.json",
+    "sha256": "727860ac7ecad5e7bfb384b7ac1529a6bc353296c0322bd8a6ffb8be7fc4be38"
+  },
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/wichita-state-stage2-proposal-0005/recommendation-map.json",
+    "sha256": "02803e9bc636c142398935defb5f8ef8b493142720a232907238e0be106d5571"
+  },
+  "integration_freeze_sha256": "5ba74ab1cbb55b6c64fbec28de42ca0067ede5862dca11a9d514f7b44ca5912f",
+  "semantic_snapshot_sha256": "6e8cfabc5e5511bb763ba88509ff2700263303b1e121cca9b12ee6eba88e00f4",
+  "decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f"
 }
