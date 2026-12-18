@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "wichita-state-stage1-inventory-0001",
+  "school_key": "wichita-state",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "a3c6a1abedd6167b305bfb097cd9238c99b8d98d",
+  "previous_control_state_sha256": "b55fd6d7d57371fa747a71a19cd5cb09d75a16211005df0f9f41b22026d25156",
+  "expected_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "creation_provenance": {
+    "origin": "Owner-authorized Control Center handoff 96b255c084f72dc63ed16ac53898102e1d7b32a6; exact Freeze 0079 independently hash-authenticated from uploaded Git transport.",
+    "authorization": "Exclusive ordinary Wichita State Implementation; read-only Stage 1 inventory only. Preserve all 3005 games, complete institutional coverage 1905-06 through 2025-26 and accepted 1945-46+ top-level scope. No Phase 0, owner gates, release or shared maintenance."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "46b5d78adccd7331ec25d066d9d2aa73cff7edd3d4b282e2e0d280f680867397",
+    "research_base_sha": "a2949c1b258b3a3fb3f59809c926265a90f90c30",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "541dd8409b4923f66a8cfb4e57428e6950405b9b",
+      "path_prefix": "transport/wichita-state-freeze-0079/part-",
+      "part_count": 5,
+      "sha256": "46b5d78adccd7331ec25d066d9d2aa73cff7edd3d4b282e2e0d280f680867397"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null
+}
