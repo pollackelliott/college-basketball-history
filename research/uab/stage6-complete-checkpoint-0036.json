@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE6_COMPLETE_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0036",
+  "stage": "STAGE_6",
+  "status": "COMPLETE_PRE_FREEZE_SELF_CHALLENGE_PASS",
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "parent_receipt_commit": "cfd9bcb15c83a8fc66b18dde9f5a9cd227208efe",
+  "parent_stage4_checkpoint_sha256": "e76794f8155b9136b18ea503c74ff9ea661f6d11cb9663ce111be8c59d3d3766",
+  "checkpoint_zip": {
+    "filename": "uab-stage6-complete-0036.zip",
+    "sha256": "d3a02ec1b5c7277d4445dbf1ba21644cf61e3a3d849d6c063d9625f6451e88ff",
+    "size_bytes": 11862042,
+    "manifest_sha256": "8c6894b4b715fe64b71fae73e14a8881faff9b58d26a31ae5e00e8d6cc6abbc2",
+    "verified_members": 13,
+    "transport": "Conversation ZIP; GitHub receipt only; original 0034 and owner approval embedded."
+  },
+  "six_file_package_sha256": "e6e9396d8f38697ce26361941f7f1859be11713533b7dff66116485155b3dcd0",
+  "package_member": "stage6-accepted-research-package.zip",
+  "package_members": {
+    "conferences.csv": "1aad0d25b32a7603bdbfa47f80b11acd5164c12e3c317994a8df1930a81ba2d2",
+    "notes.md": "4c11141692f8750dd7fc578eaaedd28edfe829ba7ceafc876f222c1e3ff6c134",
+    "opponents.csv": "c3054f8e7028452bacda04231a74b855339479b38d60f51f89622179327fa6db",
+    "source-games.csv": "97ddbd6e61a6a39736249819881756ba912b716e9b8418674d39dba22007687d",
+    "source-notes.md": "3335053214160a7bd208672dc4431822f766a275e22ac72ca03e3be860898cc6",
+    "venues.csv": "c83f15fbeb0c3f563e47f000f6681671afabd45e6f87b329c9099b5010a1025a"
+  },
+  "owner_scan": {
+    "commit": "cfd9bcb15c83a8fc66b18dde9f5a9cd227208efe",
+    "blob": "ec0c821f5189e0194e70b972f52c8d0af93de603",
+    "sha256": "ddc2debda1a7c347b2839ba8d78e22cd5befaff10f712e5631880806a9eeef33",
+    "identities": 47,
+    "games": 63,
+    "approved": true
+  },
+  "games": 1553,
+  "record": {
+    "wins": 980,
+    "losses": 573
+  },
+  "top_level_scope": "INCEPTION+",
+  "program_inception_season": "1978-79",
+  "last_season": "2025-26",
+  "self_challenge": "PASS",
+  "research_acceptance": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "report_sha256": "4d99e80d1d644a95c6099a92640da8971cba15f4a59a268b1ed93b7f31eb24db"
+  },
+  "ncaa_round_audit": {
+    "reviewed": 27,
+    "corrected": 3,
+    "retained": 24,
+    "controlled_round_blanks": 3,
+    "corrected_game_ids": [
+      "UAB-R0086",
+      "UAB-R0152",
+      "UAB-R0186"
+    ],
+    "reason": "1981/1983/1984 first rounds did not occur in a 64-team bracket. Preserve documented First Round; controlled round intentionally blank; exact dates, scores, game identity, site classification and venue unchanged.",
+    "existing_canonical_conflict": "CBBG-0062376 deferred to serialized Integration"
+  },
+  "site_audit": {
+    "unknown_dates": 0,
+    "unknown_scores": 0,
+    "unknown_han": 0,
+    "home_chronology_conflicts": 0,
+    "home_publication_blockers": 0,
+    "postseason_venue_gaps": 0,
+    "modern_neutral_gaps": 0,
+    "historical_neutral_building_gaps": 45,
+    "unaccounted_gaps": 0,
+    "physical_venue_reuses": 137,
+    "new_candidates": 2,
+    "ambiguous_physical_identities": 0
+  },
+  "opponent_audit": {
+    "current_d1_identities": 220,
+    "modern_non_d1_reviewed": 21,
+    "known_current_program_splits": 0,
+    "ambiguous_current_program_matches": 0
+  },
+  "tulsa_delta": {
+    "games": 21,
+    "score_date_han_disagreements": 0
+  },
+  "verification": {
+    "fresh_local_runtime_artifact_id": 17180546571,
+    "fresh_local_runtime_files_verified": 173,
+    "state_artifact_id": 17179278864,
+    "state_files_verified": 128,
+    "independent_local_mechanical_acceptance": "PASS",
+    "independent_exact_manifest_and_semantic_delta": "PASS",
+    "non_round_game_field_changes": 0,
+    "arena_card_preserved": true,
+    "owner_scan_preserved": true,
+    "remote_independent_replay": false
+  },
+  "limitations": "No independent remote replay. Original parent unchanged; pre-existing canonical/reference discrepancies deferred to serialized Integration. No shared-reference or protected-main changes.",
+  "stage7_authorized": false,
+  "research_frozen": false,
+  "next_action": "Stop for explicit Stage 7 owner authorization."
+}
