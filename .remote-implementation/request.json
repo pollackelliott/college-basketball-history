@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "wichita-state-stage1-inventory-0002",
+  "request_id": "wichita-state-phase0-0003",
   "school_key": "wichita-state",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "9f182d1ac9d2916ffe9273c755bc37d441b7e284",
-  "previous_control_state_sha256": "c41ed951345719c4f411f443a1172b0bbfccf26eeac2c638fa17c12b85715ac0",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "1e3e80be694b4fa264b3ef4fa8a40efed6434e2c",
+  "previous_control_state_sha256": "c4eb44fa81471781b52a501956242654fc87f5b0c886372659a5ec3b2126b30c",
   "expected_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
   "creation_provenance": {
-    "origin": "Exact Freeze 0079; Stage 1 checkpoint 1102; owner approved KCAC and CIC 2026-12-18.",
-    "authorization": "Rerun read-only Stage 1 with two owner-approved conference registrations; preserve every frozen history row and all 3005 games. No Phase 0 or other authority."
+    "origin": "Owner-authorized Wichita State ordinary Implementation; Stage 1 PASS checkpoint 1103; owner approved KCAC and CIC; owner Proceed 2026-12-18.",
+    "authorization": "Guarded ordinary Phase 0 and first read-only Stage 2 census under existing exclusive Wichita State Implementation authority. Preserve exact Freeze 0079, all 3005 games and accepted 1945-46+ scope; no owner gates or release authority."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
-    "phase0": false,
+    "phase0": true,
     "recovery": false,
     "stage2_census": false,
     "stage2_opponent_display_normalize": false,
@@ -34,7 +34,22 @@
   },
   "venue_reconciliation": null,
   "conference_reconciliation": {
-    "path": ".remote-implementation/payloads/wichita-state-stage1-inventory-0002/conference-reconciliation.json",
+    "path": ".remote-implementation/checkpoints/wichita-state/wichita-state-stage1-inventory-0002/conference-reconciliation.json",
     "sha256": "eff1561e7bd0ead5cdda92fd8fb748ba78d72c245d17d99a88f0daab3eb9e23b"
+  },
+  "target_branch": "data/wichita-state-onboarding",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/wichita-state/wichita-state-stage1-inventory-0002/checkpoint-manifest.json",
+    "sha256": "bfa43b87452a55d9e004b6a71e827876dbd24e116d3c3ff72970c6d3e722e90d"
+  },
+  "history_scope": {
+    "start_season": "1945-1946",
+    "basis": "FIRST_TOP_LEVEL_SEASON",
+    "intervals": "",
+    "notes": "Owner-approved Research Freeze 0079: accepted top-level/D-I scope 1945-46+; supersedes INCEPTION+ reference. Full institutional coverage 1905-06 through 2025-26 retained."
+  },
+  "phase_continuation": {
+    "kind": "PHASE0_TO_STAGE2_CENSUS_V1",
+    "census_request_id": "wichita-state-stage2-census-0004"
   }
 }
