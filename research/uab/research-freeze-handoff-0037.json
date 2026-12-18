@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_FREEZE_HANDOFF",
+  "school_key": "uab",
+  "checkpoint": "0037",
+  "stage": "STAGE_7",
+  "status": "RESEARCH_FROZEN",
+  "parent_receipt_commit": "cbc10f88c35c0d02a75f8a79d7e60470c5e3cbe9",
+  "parent_receipt_blob": "4e760207cfaad349c58ddbbf6f77af257c4bc7e0",
+  "parent_stage6_checkpoint_sha256": "d3a02ec1b5c7277d4445dbf1ba21644cf61e3a3d849d6c063d9625f6451e88ff",
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "owner_stage7_authorization": "Proceed",
+  "portfolio_zip": {
+    "filename": "uab-research-freeze.zip",
+    "sha256": "e6e9396d8f38697ce26361941f7f1859be11713533b7dff66116485155b3dcd0",
+    "size_bytes": 152599,
+    "member_hashes": {
+      "conferences.csv": "1aad0d25b32a7603bdbfa47f80b11acd5164c12e3c317994a8df1930a81ba2d2",
+      "notes.md": "4c11141692f8750dd7fc578eaaedd28edfe829ba7ceafc876f222c1e3ff6c134",
+      "opponents.csv": "c3054f8e7028452bacda04231a74b855339479b38d60f51f89622179327fa6db",
+      "source-games.csv": "97ddbd6e61a6a39736249819881756ba912b716e9b8418674d39dba22007687d",
+      "source-notes.md": "3335053214160a7bd208672dc4431822f766a275e22ac72ca03e3be860898cc6",
+      "venues.csv": "c83f15fbeb0c3f563e47f000f6681671afabd45e6f87b329c9099b5010a1025a"
+    },
+    "transport": "Exact original accepted nested Stage 6 six-file ZIP, exported without repackaging; GitHub receipt only."
+  },
+  "accepted_top_level_scope": "INCEPTION+",
+  "scope_baseline_disposition": "CONFIRMED",
+  "scope_basis": "Protected-main UAB 1978-79+ reference; institutional inception 1978-79, complete through 2025-26.",
+  "competitive_games": 1553,
+  "on_court_record": {
+    "wins": 980,
+    "losses": 573
+  },
+  "opponent_labels": 698,
+  "unresolved_opponent_identities": 0,
+  "han": {
+    "home": 757,
+    "away": 561,
+    "neutral": 235,
+    "unknown": 0
+  },
+  "game_types": {
+    "regular_season": 1398,
+    "conference_tournament": 93,
+    "ncaa_tournament": 27,
+    "nit": 34,
+    "postseason": 1
+  },
+  "unknown_exact_dates": 0,
+  "unknown_played_scores": 0,
+  "venue_rows": 177,
+  "physical_venues": 139,
+  "new_global_venue_candidates": [
+    "blackham-coliseum",
+    "pizzitola-sports-center"
+  ],
+  "home_missing_venue_or_location": 0,
+  "neutral_missing_venue": 45,
+  "neutral_missing_location": 0,
+  "postseason_missing_venue_or_location": 0,
+  "researched_material_site_gaps": 45,
+  "historical_neutral_debt_era": "1978-79 through 1995-96; all locality accounted",
+  "unaccounted_material_site_gaps": 0,
+  "owner_questions_remaining": [],
+  "owner_scan": {
+    "commit": "cfd9bcb15c83a8fc66b18dde9f5a9cd227208efe",
+    "blob": "ec0c821f5189e0194e70b972f52c8d0af93de603",
+    "sha256": "ddc2debda1a7c347b2839ba8d78e22cd5befaff10f712e5631880806a9eeef33",
+    "identities": 47,
+    "games": 63,
+    "approved": true
+  },
+  "pre_freeze_self_challenge": "PASS",
+  "acceptance": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "stage6_manifest_members_verified": 13,
+    "package_members_verified": 6,
+    "runtime_artifact_id": 17180546571,
+    "runtime_files_verified": 173,
+    "ordinary_acceptance_replay_report_sha256": "975c3d88c75f4a85a8baa4186345fae9f37969037236bb7a2b1e8a0aa9019a71",
+    "independent_local_replay": true,
+    "remote_replay": false
+  },
+  "limitations": "Ordinary existing protected-main Research process; local independent replay, not remote repair-certification or activation. Exact Stage 6 package unchanged; its historical Stage 6 notes predate Stage 7 approval. Existing canonical Oklahoma round discrepancy and provisional shared-reference candidates deferred to serialized Integration.",
+  "current_main_rebase_required_before_tracked_phase0": true,
+  "implementation_authorized": false
+}
