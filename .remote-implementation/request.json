@@ -1,16 +1,4 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "memphis-stage2-opponent-display-0009",
-  "school_key": "memphis",
-  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
-  "previous_control_state_commit": "4b8dffa482b7794dbf3ea4e10d2e7b3fa106ac42",
-  "previous_control_state_sha256": "35d592672b74b3d407323388837b12ca3a9f6629f8e770da07267d6b75ddd7c4",
-  "expected_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
-  "creation_provenance": {
-    "origin": "Verified Memphis Stage 2 census sequence 1120, existing exclusive ordinary Implementation phase authority.",
-    "authorization": "Permanent census-bound representation-only display normalization for all seven reported opponent display conflicts, followed by automatic verified recensus. No historical change, other repair, owner gate or release."
-  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -22,29 +10,39 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": false,
+    "stage2_census": true,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
-    "stage2_opponent_display_normalize": true,
+    "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
-  "stage2_census_checkpoint": {
-    "path": ".remote-implementation/checkpoints/memphis/memphis-stage2-census-0008/checkpoint-manifest.json",
-    "sha256": "8c033deddcdaedfcc88d1f122be9f8ced6c4389dd73995c0329f8b1fb5525eb2"
+  "creation_provenance": {
+    "origin": "Verified display normalization sequence 1121; auto-recensus queue rejected due to initial continuation mismatch. Exact standalone read-only recensus.",
+    "authorization": "Existing exclusive Memphis Stage 2 authority and phase-persistent owner authorization. Preserve verified Phase 0 and normalization successor; no new mutation or owner gate."
   },
-  "target_branch": "data/memphis-onboarding",
-  "target_sha": "2a5d28bc3f1402a45f6a2a9dbf64b4ed4a98389c",
+  "expected_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
   "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/memphis/memphis-phase0-0006/successor-manifest.json",
+    "sha256": "db60f41099e5d0df7c1c1af224a382d85d6e0334e18e9a07f46f1cd09bd25f0a"
+  },
+  "previous_control_state_commit": "b539ce5566df9edbf5437f6a607974cfb48e9165",
+  "previous_control_state_sha256": "6b14d1197833b386250f56d27d22289319114df3bc0fff20d612044bf057e447",
+  "request_id": "memphis-stage2-census-0010",
+  "schema_version": 1,
+  "school_key": "memphis",
   "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
-  "phase_continuation": {
-    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
-    "initial_census_request_id": "memphis-stage2-census-0008",
-    "display_request_id": "memphis-stage2-opponent-display-0009",
-    "recensus_request_id": "memphis-stage2-census-0010"
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/memphis/memphis-stage2-opponent-display-0009/successor-manifest.json",
+    "sha256": "f85c4f064b0f18a013e59bf8f82a93403242392083cb5f1f75fcb86643d1e39b"
   }
 }
