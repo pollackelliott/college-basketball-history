@@ -1,0 +1,415 @@
+{
+  "kind": "WICHITA_STATE_GATE1_RESEARCH_WORKLIST_DRAFT",
+  "status": "PARTIAL_NOT_EXECUTABLE_NOT_OWNER_APPROVED",
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "control_checkpoint": "a00ec38eab762ca893b12328703edb28c190ca2a",
+  "control_sequence": 1105,
+  "target_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+  "decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+  "authority": "Recommendation evidence only; no change to Freeze, canonical data, workflow authority or owner gates.",
+  "identity_recommendations": {
+    "WICH-1930-31-003": "CBBG-0233415",
+    "WICH-1945-46-018": "CBBG-0233597",
+    "WICH-1967-68-014": "CBBG-0233863",
+    "WICH-1971-72-020": "CBBG-0185424",
+    "WICH-1978-79-004": "CBBG-0090627",
+    "WICH-1985-86-002": "CBBG-0179504",
+    "WICH-1999-00-006": "CBBG-0079836",
+    "WICH-2009-10-011": "CBBG-0098669"
+  },
+  "conditional_inactive": [
+    "CONDITIONAL-DISCREPANCY-WICH-1930-31-003-CBBG-0233416-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-WICH-1930-31-003-CBBG-0233416-SCORE",
+    "CONDITIONAL-DISCREPANCY-WICH-1930-31-003-CBBG-0233416-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-WICH-1930-31-003-CBBG-0233416-RESULT_WINNER_TEAM_KEY",
+    "CONDITIONAL-DISCREPANCY-WICH-1945-46-018-CBBG-0233594-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-WICH-1945-46-018-CBBG-0233594-SCORE",
+    "CONDITIONAL-DISCREPANCY-WICH-1945-46-018-CBBG-0233594-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-WICH-1967-68-014-CBBG-0233869-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-WICH-1967-68-014-CBBG-0233869-SCORE",
+    "CONDITIONAL-DISCREPANCY-WICH-1967-68-014-CBBG-0233869-SITE_TYPE",
+    "CONDITIONAL-DISCREPANCY-WICH-1971-72-020-CBBG-0185420-GAME_DATE",
+    "CONDITIONAL-DISCREPANCY-WICH-1971-72-020-CBBG-0185420-SCORE",
+    "CONDITIONAL-DISCREPANCY-WICH-1971-72-020-CBBG-0185420-SITE_TYPE"
+  ],
+  "active_conditional_dates": [
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-WICH-1930-31-003-CBBG-0233415-GAME_DATE",
+      "source": "1931-01-06",
+      "canonical": "1930-12-20",
+      "status": "recommendation_prepared",
+      "recommended_action": "USE_SOURCE",
+      "recommended_date": "1931-01-06",
+      "basis": "Target series date; Tulsa conflicting date retained, no independent contemporary confirmation.",
+      "evidence_urls": [
+        "https://goshockers.com/sports/mens-basketball/opponent-history/tulsa/20"
+      ]
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-WICH-1945-46-018-CBBG-0233597-GAME_DATE",
+      "source": "1946-02-09",
+      "canonical": "1946-02-25",
+      "status": "recommendation_prepared",
+      "recommended_action": "USE_SOURCE",
+      "recommended_date": "1946-02-09",
+      "basis": "Target exact Henrion series date; Tulsa February 25 remains conflicting; recommendation rather than definitive adjudication.",
+      "evidence_urls": [
+        "https://goshockers.com/sports/mens-basketball/opponent-history/tulsa/20"
+      ]
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-WICH-1967-68-014-CBBG-0233863-GAME_DATE",
+      "source": "1968-01-27",
+      "canonical": "1968-01-20",
+      "status": "recommendation_prepared",
+      "recommended_action": "USE_SOURCE",
+      "recommended_date": "1968-01-27",
+      "basis": "Target schedule and independent series confirm.",
+      "evidence_urls": [
+        "https://goshockers.com/sports/mens-basketball/schedule/1967-68?grid=true",
+        "https://mcubed.net/ncaab/series/wichita/tulsa.shtml"
+      ]
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-WICH-1971-72-020-CBBG-0185424-GAME_DATE",
+      "source": "1972-02-12",
+      "canonical": "1972-02-15",
+      "status": "recommendation_prepared",
+      "recommended_action": "USE_SOURCE",
+      "recommended_date": "1972-02-12",
+      "basis": "Target schedule and independent season results confirm.",
+      "evidence_urls": [
+        "https://goshockers.com/sports/mens-basketball/schedule/1971-72?grid=true",
+        "https://www.sports-reference.com/cbb/schools/wichita-state/men/1972-schedule.html"
+      ]
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-WICH-1978-79-004-CBBG-0090627-GAME_DATE",
+      "source": "1978-12-09",
+      "canonical": "1978-12-13",
+      "status": "recommendation_prepared",
+      "recommended_action": "USE_SOURCE",
+      "recommended_date": "1978-12-09",
+      "basis": "Target series and reciprocal independent series agree.",
+      "evidence_urls": [
+        "https://goshockers.com/sports/mens-basketball/opponent-history/depaul/47",
+        "https://mcubed.net/ncaab/series/depaul/wichita.shtml"
+      ]
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-WICH-1985-86-002-CBBG-0179504-GAME_DATE",
+      "source": "1985-12-01",
+      "canonical": "1985-12-03",
+      "status": "recommendation_prepared",
+      "recommended_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "recommended_date": "1985-12-03",
+      "basis": "Fresno game center and Wichita contemporaneous preseason schedule agree December 3. Secondary score 81-71 conflicts with both frozen 61-51 assertions; score not changed, note residual for review. PDF search excerpt available, page render inaccessible.",
+      "evidence_urls": [
+        "https://gobulldogs.com/game-center/16692",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2018/5/2/MBB_Guide_1985_86.pdf#page=2",
+        "https://www.sports-reference.com/cbb/schools/wichita-state/men/1986-schedule.html"
+      ]
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-WICH-1999-00-006-CBBG-0079836-GAME_DATE",
+      "source": "1999-12-12",
+      "canonical": "1999-12-17",
+      "status": "recommendation_prepared",
+      "recommended_action": "NORMALIZE_SOURCE_TO_CANONICAL",
+      "recommended_date": "1999-12-17",
+      "basis": "Washington contemporary game/season record establishes December 17.",
+      "evidence_urls": [
+        "https://gohuskies.com/game-center/115",
+        "https://gohuskies.com/sports/2000/6/2/208006653"
+      ]
+    },
+    {
+      "decision_id": "CONDITIONAL-DISCREPANCY-WICH-2009-10-011-CBBG-0098669-GAME_DATE",
+      "source": "2009-12-19",
+      "canonical": "2009-12-10",
+      "status": "recommendation_prepared",
+      "recommended_action": "USE_SOURCE",
+      "recommended_date": "2009-12-19",
+      "basis": "Both contemporary game reports agree December 19.",
+      "evidence_urls": [
+        "https://goshockers.com/news/2009/12/19/204860188.aspx",
+        "https://texastech.com/news/2009/12/19/Red_Raiders_Edged_by_Shockers_85_83"
+      ]
+    }
+  ],
+  "site_review": [
+    {
+      "decision_id": "DISCREPANCY-WICH-1941-42-005-SITE_TYPE",
+      "canonical_game_id": "CBBG-0187135",
+      "source": "TEAM_A_HOME",
+      "canonical": "UNKNOWN",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Dayton reciprocal unknown (DAYTON-1941-42-004); Wichita literal at Dayton with date and score; resolves H/A/N without guessing building.",
+      "evidence_urls": []
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1948-49-008-SITE_TYPE",
+      "canonical_game_id": "CBBG-0175386",
+      "source": "NEUTRAL",
+      "canonical": "UNKNOWN",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Utah State UST-S1-00648 unknown; Wichita explicit vs. tournament marker and Emporia KS. No inferred building.",
+      "evidence_urls": []
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1950-51-002-SITE_TYPE",
+      "canonical_game_id": "CBBG-0175422",
+      "source": "TEAM_B_HOME",
+      "canonical": "UNKNOWN",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Utah State UST-S1-00709 unknown; Wichita literal home Wichita KS; accepted unresolved building.",
+      "evidence_urls": []
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1951-52-002-SITE_TYPE",
+      "canonical_game_id": "CBBG-0099519",
+      "source": "TEAM_B_HOME",
+      "canonical": "TEAM_A_HOME",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Target home Wichita independently corroborated by detailed institutional retrospective identifying Henrion Gymnasium; target frozen Forum assignment incorrect. Recommend coordinated source and canonical site/venue correction to Henrion, and source score 93-59. Preserve Baylor literal Waco/92 discrepancy.",
+      "evidence_urls": [
+        "https://goshockers.com/news/2018/11/30/mens-basketball-shockers-host-baylor-saturday-night.aspx",
+        "https://goshockers.com/sports/mens-basketball/opponent-history/baylor/24",
+        "https://www.sports-reference.com/cbb/schools/baylor/men/1952-schedule.html"
+      ]
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1957-58-003-SITE_TYPE",
+      "canonical_game_id": "CBBG-0193268",
+      "source": "TEAM_A_HOME",
+      "canonical": "NEUTRAL",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Target institutional history and Sports Reference both support St. Bonaventure home, not Buffalo neutral. Secondary source identifies Butler Memorial Gym; retain building as disputed until exact registered identity and adequate source support are confirmed. Do not carry Buffalo Memorial Auditorium into a different locality.",
+      "evidence_urls": [
+        "https://goshockers.com/sports/mens-basketball/opponent-history/st-bonaventure-university/2376",
+        "https://www.sports-reference.com/cbb/schools/st-bonaventure/men/1958-schedule.html"
+      ]
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1957-58-005-SITE_TYPE",
+      "canonical_game_id": "CBBG-0043647",
+      "source": "TEAM_B_HOME",
+      "canonical": "TEAM_A_HOME",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Iowa IOWARAW-00990 literal 'atWichita State' contradicts its curated HOME and Iowa Field House; Wichita home Charles Koch Arena. Propose exact site and venue change, not just H/A/N.",
+      "evidence_urls": []
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1963-64-029-SITE_TYPE",
+      "canonical_game_id": "CBBG-0085691",
+      "source": "TEAM_B_HOME",
+      "canonical": "NEUTRAL",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Recommend frozen actual home-floor classification, not automatic neutral merely because NCAA regional. Institutional facility history specifically identifies 1964 and 1981 as years Wichita State played NCAA games on its home floor. Physical venue agrees; retain reciprocal nominal neutral evidence. Verify project convention and permanent patch behavior before map.",
+      "evidence_urls": [
+        "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx?path=athletics",
+        "https://www.wichita.edu/about/wsunews/news/2025/03-march/ncaa_7.php"
+      ]
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1964-65-008-SITE_TYPE",
+      "canonical_game_id": "CBBG-0161203",
+      "source": "NEUTRAL",
+      "canonical": "UNKNOWN",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Villanova VIL-S1-00971 unknown; Wichita explicit vs tournament notation, Philadelphia PA; building remains unresolved.",
+      "evidence_urls": []
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1964-65-015-SITE_TYPE",
+      "canonical_game_id": "CBBG-0185310",
+      "source": "TEAM_A_HOME",
+      "canonical": "UNKNOWN",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Loyola LOY-STG1-00944 unknown; Wichita literal at Chicago, exact opponent venue not established.",
+      "evidence_urls": []
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1966-67-022-SITE_TYPE",
+      "canonical_game_id": "CBBG-0185347",
+      "source": "TEAM_A_HOME",
+      "canonical": "UNKNOWN",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Loyola LOY-STG1-01000 unknown; Wichita literal at Chicago.",
+      "evidence_urls": []
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1968-69-004-SITE_TYPE",
+      "canonical_game_id": "CBBG-0043818",
+      "source": "TEAM_B_HOME",
+      "canonical": "TEAM_A_HOME",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Iowa IOWARAW-01250 literal at Wichita State contradicts its curated Iowa HOME; Wichita home Charles Koch Arena. Exact venue/location patch needed.",
+      "evidence_urls": []
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1969-70-007-SITE_TYPE",
+      "canonical_game_id": "CBBG-0183422",
+      "source": "TEAM_B_HOME",
+      "canonical": "TEAM_A_HOME",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Prefer Wichita home classification and Charles Koch (Henry Levitt) Arena: target series and independent schedule both identify Wichita, while SLU lists both meetings home. Target 2024 game notes name exact arena. Preserve reciprocal disagreement; not absolute certainty.",
+      "evidence_urls": [
+        "https://goshockers.com/sports/mens-basketball/opponent-history/saint-louis/16",
+        "https://www.sports-reference.com/cbb/schools/wichita-state/men/1970-schedule.html",
+        "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2024/11/20/5_Saint_Louis.pdf#page=5",
+        "https://slubillikens.com/sports/mens-basketball/opponent-history/wichita-state-university/513"
+      ]
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1972-73-023-SITE_TYPE",
+      "canonical_game_id": "CBBG-0185443",
+      "source": "TEAM_A_HOME",
+      "canonical": "UNKNOWN",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Loyola LOY-STG1-01142 unknown; Wichita literal at Chicago.",
+      "evidence_urls": []
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1978-79-003-SITE_TYPE",
+      "canonical_game_id": "CBBG-0220902",
+      "source": "NEUTRAL",
+      "canonical": "TEAM_B_HOME",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Freeze Stage 6 expressly retains Wichita neutral Tempe AZ against San Jose State SJSU-1978-79-004 reciprocal away. Preserve genuine building uncertainty, do not reopen accepted conclusion.",
+      "evidence_urls": []
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1979-80-005-SITE_TYPE",
+      "canonical_game_id": "CBBG-0043997",
+      "source": "TEAM_B_HOME",
+      "canonical": "TEAM_A_HOME",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Iowa IOWARAW-01533 literal at Wichita State contradicts Iowa curated HOME; Wichita home Charles Koch Arena. Exact venue/location patch needed.",
+      "evidence_urls": []
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1980-81-031-SITE_TYPE",
+      "canonical_game_id": "CBBG-0044031",
+      "source": "TEAM_B_HOME",
+      "canonical": "NEUTRAL",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Recommend frozen actual home floor classification, as with 1964 regional. Official university/arena history explicitly describes Wichita State playing in its home arena in 1981. Same physical venue, reciprocal nominal neutral retained; verify project convention before map.",
+      "evidence_urls": [
+        "https://goshockers.com/sports/2015/4/29/Charles_Koch_Arena_Facility.aspx?path=athletics",
+        "https://www.wichita.edu/about/wsunews/news/2025/03-march/ncaa_7.php"
+      ]
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1984-85-012-SITE_TYPE",
+      "canonical_game_id": "CBBG-0013129",
+      "source": "NEUTRAL",
+      "canonical": "TEAM_A_HOME",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Wichita official schedule explicitly neutral Kansas City MO; reciprocal Kansas home representation conflicts. Check KU exact series before final map.",
+      "evidence_urls": [
+        "https://goshockers.com/sports/mens-basketball/schedule/1984-85?grid=true"
+      ]
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-2005-06-009-SITE_TYPE",
+      "canonical_game_id": "CBBG-0048538",
+      "source": "TEAM_A_HOME",
+      "canonical": "NEUTRAL",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Michigan State contemporary release explicitly hosted Spartan Clash at Palace of Auburn Hills; target at marker supports opponent home. Exact registered venue/locality required.",
+      "evidence_urls": [
+        "https://msuspartans.com/news/2005/12/10/spartans_extend_win_streak_to_six"
+      ]
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-2006-07-007-SITE_TYPE",
+      "canonical_game_id": "CBBG-0211297",
+      "source": "TEAM_B_HOME",
+      "canonical": "NEUTRAL",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Recommend Wyoming designated home off campus; Wichita series lists away Casper, Wyoming contemporary box explicitly labels Wyoming HOME, Wyoming Shoot-Out doubleheader. Retain Casper Events Center venue and Wyoming neutral record as competing evidence.",
+      "evidence_urls": [
+        "https://goshockers.com/sports/mens-basketball/opponent-history/wyoming/208",
+        "https://gowyo.com/story.aspx?file_date=6-29-2016&filename=5773fce6e4b0bdd131ac45a4_131478124891671958",
+        "https://goshockers.com/sports/mens-basketball/stats/2006-07/wyoming/boxscore/779"
+      ]
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-2011-12-003-SITE_TYPE",
+      "canonical_game_id": "CBBG-0029523",
+      "source": "NEUTRAL",
+      "canonical": "UNKNOWN",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Alabama ALARAW-02457 raw Neutral but curated UNKNOWN; Wichita explicit Puerto Rico Tip-Off San Juan, Coliseo de Puerto Rico.",
+      "evidence_urls": []
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-2023-24-013-SITE_TYPE",
+      "canonical_game_id": "CBBG-0014438",
+      "source": "NEUTRAL",
+      "canonical": "TEAM_A_HOME",
+      "recommended_action": "USE_SOURCE",
+      "basis": "Both institutional schedules explicitly neutral at T-Mobile Center; Kansas frozen HOME classification is contradicted by its own current institutional schedule.",
+      "evidence_urls": [
+        "https://kuathletics.com/sports/mens-basketball/schedule/text/2023-24",
+        "https://goshockers.com/sports/mens-basketball/schedule/2023-24?grid=true"
+      ]
+    }
+  ],
+  "conditional_canonical_site_patches": [
+    {
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0090627",
+      "status": "Proposed identity match activates target evidence; verify conditional suppression in permanent map, no fabricated reciprocal-only source."
+    },
+    {
+      "decision_id": "CANONICAL-SITE-PATCH-CBBG-0233597",
+      "status": "Proposed identity match activates target evidence; verify conditional suppression in permanent map, no fabricated reciprocal-only source."
+    }
+  ],
+  "score_findings": [
+    {
+      "decision_id": "DISCREPANCY-WICH-2004-05-023-SCORE",
+      "recommendation": "Correct target normalized score to 68-82 (loss); preserve original literal 62-68 and cite box score; canonical Creighton 82-Wichita 68 is correct.",
+      "evidence": [
+        "https://goshockers.com/sports/mens-basketball/stats/2004-05/creighton/boxscore/8529",
+        "https://goshockers.com/sports/mens-basketball/schedule/2004-05"
+      ]
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1984-85-017-SCORE",
+      "recommendation": "Target official schedule corroborates Wichita 82-Creighton 81; challenge reciprocal 82-91 before final map.",
+      "evidence": [
+        "https://goshockers.com/sports/mens-basketball/schedule/1984-85?grid=true"
+      ]
+    },
+    {
+      "decision_id": "DISCREPANCY-WICH-1951-52-002-SCORE",
+      "recommendation": "USE_SOURCE, Baylor 59 Wichita 93; explicit 2018 institutional retrospective",
+      "evidence": [
+        "https://goshockers.com/news/2018/11/30/mens-basketball-shockers-host-baylor-saturday-night.aspx"
+      ]
+    }
+  ],
+  "accomplishment_flag": "Official AD 2025 statement says 18 combined conference titles; staged metadata 16 regular +4 tournament=20. Need enumerate seasons and scope; do not silently verify.",
+  "accomplishment_evidence": "https://goshockers.com/news/2025/4/3/athletics-from-the-ad-mens-basketball-update.aspx",
+  "remaining": "Complete 11 definite date decisions, remaining 24 definite score conflicts, 14 OT decisions, exact patch feasibility and accomplishments scope; verify all 21 direct site recommendations and encode two conditional canonical site patch dispositions. No proposal dispatch yet.",
+  "accomplishment_review": {
+    "status": "scope_and_exact_patch_pending",
+    "top_level_regular_season": 12,
+    "top_level_tournament": 4,
+    "early_regular_season": 2,
+    "full_institutional_regular_season": 14,
+    "full_institutional_tournament": 4,
+    "reason": "Institution lists 11 MVC regular titles and 1 American; 4 MVC tournament titles, none American through 2025-26 runner-up. 2017 fact book conference table has one KCAC and one CIC title; full institutional 14+4 reconciles AD 18 total. Verify early title table via exact PDF render or local guide and controlling public accomplishment scope before proposed patch. Do not use 16 regular titles without support.",
+    "evidence_urls": [
+      "https://goshockers.com/news/2021/3/6/the-roundhouse-rh-from-mvc-to-aac.aspx",
+      "https://goshockers.com/news/2026/3/13/mens-basketball-mbb-preview-american-semifinals-march-14.aspx",
+      "https://goshockers.com/news/2026/7/31/mens-basketball-wichita-state-signs-mills-to-contract-extension.aspx",
+      "https://s3.us-east-2.amazonaws.com/sidearm.nextgen.sites/wichita.sidearmsports.com/documents/2017/10/19/2017_18_MBB_FACT_BOOK.pdf#page=101",
+      "https://goshockers.com/news/2025/4/3/athletics-from-the-ad-mens-basketball-update.aspx"
+    ]
+  },
+  "predecessor_draft_commit": "bae06a6cd96de35a1a61ee8a8f8e0e94b458f0c6",
+  "source_limitations": "Search excerpts for PDF evidence were available but direct PDF open failed; do not claim rendered-page verification. All recommendations provisional pending permanent map rehearsal."
+}
