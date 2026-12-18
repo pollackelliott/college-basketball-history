@@ -1,55 +1,44 @@
 {
-  "schema_version": 1,
-  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "memphis-phase0-0006",
-  "school_key": "memphis",
-  "operation": "PHASE0",
-  "previous_control_state_commit": "edf145609944158c2d5d86b98d104373f848e952",
-  "previous_control_state_sha256": "34949192fe0b20bb850c49e052ec2f3158dc20055e31546fedd0c1a7d98efbfd",
-  "expected_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
-  "creation_provenance": {
-    "origin": "Exact authorized Phase 0 request 0003, safely abandoned NOT_ATTEMPTED at 1118; exact frozen conferences.csv SHA reconstructed and verified; 20 mechanical season-label normalizations.",
-    "authorization": "Existing Phase 0 and automatic first census authority persists. No historical revision, new global maintenance, Gate 1, Gate 2 or release authority."
-  },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
-    "release": false,
-    "phase0": true,
+    "phase0": false,
+    "phase0_scope_supersession": false,
     "recovery": false,
-    "stage2_census": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": true,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
-    "stage2_proposal_rehearsal": false
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
   },
-  "research_checkpoint": {
-    "sha256": "4cba5d050480a23c9349ba185d43d2098d7fee49f02b9a6f9d8ac90ac1668185",
-    "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
-    "transport": {
-      "kind": "git_base64_parts",
-      "commit_sha": "50f04e0796607ac97543111af5eebe521937682a",
-      "path_prefix": "memphis-freeze-0072.part-000.b64",
-      "part_count": 1,
-      "sha256": "4cba5d050480a23c9349ba185d43d2098d7fee49f02b9a6f9d8ac90ac1668185"
-    }
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from memphis-phase0-0006",
+    "origin": "repository-owned Stage 2 phase continuation"
   },
-  "venue_reconciliation": null,
-  "conference_reconciliation": {
-    "path": ".remote-implementation/inputs/memphis/memphis-phase0-0006-conference-reconciliation.json",
-    "sha256": "cba82273dcdff731d7c3a942754bef8614298ee71f5b16e097ce172d0316d944"
+  "expected_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_CENSUS",
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/memphis/memphis-phase0-0006/successor-manifest.json",
+    "sha256": "db60f41099e5d0df7c1c1af224a382d85d6e0334e18e9a07f46f1cd09bd25f0a"
   },
+  "previous_control_state_commit": "f28ee4e6bc797c0e6db0e35ce5bca194c9a8e108",
+  "previous_control_state_sha256": "37d88612fc1fe5e25e6dc652d8c44743b7916ca035783df80987dee6dce2546a",
+  "request_id": "memphis-stage2-census-0007",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
   "target_branch": "data/memphis-onboarding",
-  "stage1_checkpoint": {
-    "path": ".remote-implementation/checkpoints/memphis/memphis-stage1-inventory-0002/checkpoint-manifest.json",
-    "sha256": "9a71acf9467b18aac3a86427949b9c73b553bac216bf64c3f6773d50900951a5"
-  },
-  "history_scope": {
-    "start_season": "1954-1955",
-    "basis": "FIRST_TOP_LEVEL_SEASON",
-    "intervals": "",
-    "notes": "Owner-approved Research Freeze 0072: accepted top-level/D-I scope 1954-55+; supersedes stale 1955-56+ reference. Full institutional coverage 1920-21 through 2025-26 retained."
-  },
-  "phase_continuation": {
-    "kind": "PHASE0_TO_STAGE2_CENSUS_V1",
-    "census_request_id": "memphis-stage2-census-0007"
-  }
+  "target_sha": "2a5d28bc3f1402a45f6a2a9dbf64b4ed4a98389c"
 }
