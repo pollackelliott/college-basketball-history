@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "memphis-stage2-opponent-display-0009",
+  "school_key": "memphis",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "previous_control_state_commit": "4b8dffa482b7794dbf3ea4e10d2e7b3fa106ac42",
+  "previous_control_state_sha256": "35d592672b74b3d407323388837b12ca3a9f6629f8e770da07267d6b75ddd7c4",
+  "expected_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "creation_provenance": {
+    "origin": "Verified Memphis Stage 2 census sequence 1120, existing exclusive ordinary Implementation phase authority.",
+    "authorization": "Permanent census-bound representation-only display normalization for all seven reported opponent display conflicts, followed by automatic verified recensus. No historical change, other repair, owner gate or release."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": true,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "stage2_census_checkpoint": {
+    "path": ".remote-implementation/checkpoints/memphis/memphis-stage2-census-0008/checkpoint-manifest.json",
+    "sha256": "8c033deddcdaedfcc88d1f122be9f8ced6c4389dd73995c0329f8b1fb5525eb2"
+  },
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "2a5d28bc3f1402a45f6a2a9dbf64b4ed4a98389c",
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "phase_continuation": {
+    "kind": "STAGE2_CENSUS_DISPLAY_RECENSUS_V1",
+    "initial_census_request_id": "memphis-stage2-census-0008",
+    "display_request_id": "memphis-stage2-opponent-display-0009",
+    "recensus_request_id": "memphis-stage2-census-0010"
+  }
+}
