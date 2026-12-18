@@ -1,52 +1,26 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "memphis-phase0-0003",
+  "request_id": "memphis-recover-phase0-0005",
   "school_key": "memphis",
-  "operation": "PHASE0",
-  "previous_control_state_commit": "4cffca51045ee6922773d2873472522b18014112",
-  "previous_control_state_sha256": "0ddffda2f1b0caaa35e257df05115ed0a13a79a8d4cc0ab7d63a558cb999e47f",
+  "operation": "RECOVER",
+  "previous_control_state_commit": "209a037fd0425658bda7cb7aa051c6c7aebfb1e4",
+  "previous_control_state_sha256": "726b279d9e2f09ee8d647e0186809d4d2ae7119133a1d25d160e3c86611aeaf2",
   "expected_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
   "creation_provenance": {
-    "origin": "Owner-authorized handoff 6084623c046c405109bdf69d4ca2053bfc51026b; Stage 1 PASS checkpoint 1117 after authorized PR #859; owner Proceed.",
-    "authorization": "Guarded ordinary Phase 0 and first read-only Stage 2 census under exclusive Memphis Implementation authority. Preserve exact Freeze 0072, all 2773 games, 1920-21 through 2025-26 institutional coverage and owner-approved 1954-55+ top-level scope. No owner gates or release authority."
+    "origin": "Failed authorized Phase 0 request memphis-phase0-0003, Actions run 50369314969; durable INPUTS_VERIFIED state, no writeahead or prepared commit and no target branch.",
+    "authorization": "Existing phase-persistent deterministic recovery authority under AGENTS.md; classify exact failure and abandon only if permanent recovery proves no publication; no school, historical, shared-reference, gate or release mutation."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
-    "phase0": true,
-    "recovery": false,
-    "stage2_census": false,
-    "stage2_opponent_display_normalize": false,
-    "stage2_proposal_rehearsal": false
+    "phase0": false,
+    "recovery": true
   },
-  "research_checkpoint": {
-    "sha256": "4cba5d050480a23c9349ba185d43d2098d7fee49f02b9a6f9d8ac90ac1668185",
-    "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
-    "transport": {
-      "kind": "git_base64_parts",
-      "commit_sha": "50f04e0796607ac97543111af5eebe521937682a",
-      "path_prefix": "memphis-freeze-0072.part-000.b64",
-      "part_count": 1,
-      "sha256": "4cba5d050480a23c9349ba185d43d2098d7fee49f02b9a6f9d8ac90ac1668185"
-    }
-  },
-  "venue_reconciliation": null,
-  "conference_reconciliation": null,
-  "target_branch": "data/memphis-onboarding",
-  "stage1_checkpoint": {
-    "path": ".remote-implementation/checkpoints/memphis/memphis-stage1-inventory-0002/checkpoint-manifest.json",
-    "sha256": "9a71acf9467b18aac3a86427949b9c73b553bac216bf64c3f6773d50900951a5"
-  },
-  "history_scope": {
-    "start_season": "1954-1955",
-    "basis": "FIRST_TOP_LEVEL_SEASON",
-    "intervals": "",
-    "notes": "Owner-approved Research Freeze 0072: accepted top-level/D-I scope 1954-55+; supersedes stale 1955-56+ reference. Full institutional coverage 1920-21 through 2025-26 retained."
-  },
-  "phase_continuation": {
-    "kind": "PHASE0_TO_STAGE2_CENSUS_V1",
-    "census_request_id": "memphis-stage2-census-0004"
+  "recovery": {
+    "abandoned_request_id": "memphis-phase0-0003",
+    "lock_commit": "1d984d0de3775064f11173165aaad9d8da3da7c0",
+    "target_branch": "data/memphis-onboarding"
   }
 }
