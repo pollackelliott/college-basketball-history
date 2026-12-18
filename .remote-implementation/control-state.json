@@ -1156,18 +1156,19 @@
     "wichita-state-stage2-preseal-0008",
     "wichita-state-stage2-seal-0009",
     "wichita-state-stage2-apply-0010",
-    "wichita-state-release-readiness-0011"
+    "wichita-state-release-readiness-0011",
+    "wichita-state-release-preview-0012"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_PREVIEW_VERIFY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "wichita-state-release-preview-0012",
+  "active_request_sha256": "a1f4798130133d192c93a3ee3c6e7b5b93944cca6d11259693ff0639acfcef0d",
+  "active_school_key": "wichita-state",
+  "active_target_branch": "data/wichita-state-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2304,8 +2305,11 @@
     "target_branch": "data/wichita-state-onboarding",
     "target_sha": "be71097358ddc268f84a50bd1d236abb0dcbeaf3"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50333394214",
+  "lock_acquisition_request_commit": "1560a60d4b42a48038bbbb9fa016751bf742ed69",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_PREVIEW_RUNNING"
 }

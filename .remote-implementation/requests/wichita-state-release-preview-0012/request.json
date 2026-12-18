@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "wichita-state-release-preview-0012",
+  "school_key": "wichita-state",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "e9e74dceedfe04e7e3dbf5f70bba45ed04d76ffa",
+  "previous_control_state_sha256": "fbf7cce8b68a7afeaedfcbdf0115d1bd03617be7a582fda12d444910b14da244",
+  "expected_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "creation_provenance": {
+    "origin": "Fresh release readiness checkpoint 1112 and exact connector-created PR 858.",
+    "authorization": "Existing owner-authorized release preparation through Preview verification; no Gate 2 approval, merge or Production authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": true
+  },
+  "target_branch": "data/wichita-state-onboarding",
+  "target_sha": "be71097358ddc268f84a50bd1d236abb0dcbeaf3",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/wichita-state/wichita-state-release-readiness-0011/checkpoint-manifest.json",
+    "sha256": "912431660fc58ac35a28669412f25f368c69613f889a0e896b45ee6a100304b3"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/wichita-state/wichita-state-release-readiness-0011/release-readiness-verification.json",
+    "sha256": "dfb8c260d42ee333dcf6fc71c71eba511acdc265e4c9035db29b8e93fbc0a05c"
+  },
+  "approved_plan_hash": "abfe68272368d0697bad584c328c0f474c7794ecbb24ebb302558f350ae2ce7b",
+  "release_manifest_sha256": "b9078750f8893f07f630626678ae0a6e62304f7db393c142952775c6a9ad34dc",
+  "pr_number": 858
+}
