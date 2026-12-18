@@ -1163,18 +1163,19 @@
     "wichita-state-release-production-0014",
     "memphis-stage1-inventory-0001",
     "memphis-stage1-inventory-0002",
-    "memphis-phase0-0003"
+    "memphis-phase0-0003",
+    "memphis-phase0-0006"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
   "active_lock_commit": null,
-  "active_lock_owner": null,
-  "active_operation": null,
+  "active_lock_owner": "github-actions:50374505336:1",
+  "active_operation": "PHASE0",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "memphis-phase0-0006",
+  "active_request_sha256": "02e2d17de64940f692e73aba411a31226410f03267c5f2b3ce723aafd20f893f",
+  "active_school_key": "memphis",
+  "active_target_branch": "data/memphis-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2317,8 +2318,11 @@
       "target_branch": "data/memphis-onboarding"
     }
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50374505336",
+  "lock_acquisition_request_commit": "697ffb5dcf727e5ce6b806cda9baead950611baf",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "ABANDONED_NOT_ATTEMPTED"
+  "transaction_state": "LOCKED"
 }
