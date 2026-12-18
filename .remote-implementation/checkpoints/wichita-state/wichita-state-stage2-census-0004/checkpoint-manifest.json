@@ -1,0 +1,198 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "931bba54a82ab8f6255a5a3da773d0a5b01bed7b69699e06ef018de49a7e6734",
+    "implementation-stage2-status.json": "444b2d49f68e9e6859fae83f568b30d71fbb2dff032ddef81216254644658104",
+    "plan.json": "92ae413164bbd75f332b548932b004bc154f8b945dba1ac55bb2d90d576f5c8f",
+    "review.csv": "d4a0d94bf507188c852d2b6be7846483440490a014423396cb31e3be92d97b66",
+    "review.md": "1fb71a3712ec64e71519536e8e245e038271198029b3d33f77fd6e024a669365"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "931bba54a82ab8f6255a5a3da773d0a5b01bed7b69699e06ef018de49a7e6734",
+    "implementation-stage2-status.json": "b39e5b7d17afbb01a596c2db6d882ad2446a5472046e0e6f7cbb8d33e1a5ae25",
+    "plan.json": "ddef32bec4841c957a71edaadbba1f2f7d47ee46eb3680ff4a5852c87a1b3e17",
+    "review.csv": "d4a0d94bf507188c852d2b6be7846483440490a014423396cb31e3be92d97b66",
+    "review.md": "b0507d7a214500cbdc0823098f36665b4e68f01b9d770f0dfbd181992d36a28b"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "931bba54a82ab8f6255a5a3da773d0a5b01bed7b69699e06ef018de49a7e6734",
+  "capability_census_status": "CENSUS_CAPTURED",
+  "capability_preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 2,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 2,
+      "conditional_discrepancy": 21,
+      "discrepancy": 65,
+      "identity": 8,
+      "publication": 1
+    },
+    "decision_count": 98,
+    "decision_fields": {
+      "game_date": 19,
+      "game_identity": 8,
+      "overtime_periods": 14,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 1,
+      "score": 27,
+      "site_metadata": 2,
+      "site_type": 25
+    },
+    "site_or_han_review_decision_ids": [
+      "CANONICAL-SITE-PATCH-CBBG-0090627",
+      "CANONICAL-SITE-PATCH-CBBG-0233597",
+      "CONDITIONAL-DISCREPANCY-WICH-1930-31-003-CBBG-0233416-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-WICH-1945-46-018-CBBG-0233594-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-WICH-1967-68-014-CBBG-0233869-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-WICH-1971-72-020-CBBG-0185420-SITE_TYPE",
+      "DISCREPANCY-WICH-1941-42-005-SITE_TYPE",
+      "DISCREPANCY-WICH-1948-49-008-SITE_TYPE",
+      "DISCREPANCY-WICH-1950-51-002-SITE_TYPE",
+      "DISCREPANCY-WICH-1951-52-002-SITE_TYPE",
+      "DISCREPANCY-WICH-1957-58-003-SITE_TYPE",
+      "DISCREPANCY-WICH-1957-58-005-SITE_TYPE",
+      "DISCREPANCY-WICH-1963-64-029-SITE_TYPE",
+      "DISCREPANCY-WICH-1964-65-008-SITE_TYPE",
+      "DISCREPANCY-WICH-1964-65-015-SITE_TYPE",
+      "DISCREPANCY-WICH-1966-67-022-SITE_TYPE",
+      "DISCREPANCY-WICH-1968-69-004-SITE_TYPE",
+      "DISCREPANCY-WICH-1969-70-007-SITE_TYPE",
+      "DISCREPANCY-WICH-1972-73-023-SITE_TYPE",
+      "DISCREPANCY-WICH-1978-79-003-SITE_TYPE",
+      "DISCREPANCY-WICH-1979-80-005-SITE_TYPE",
+      "DISCREPANCY-WICH-1980-81-031-SITE_TYPE",
+      "DISCREPANCY-WICH-1984-85-012-SITE_TYPE",
+      "DISCREPANCY-WICH-2005-06-009-SITE_TYPE",
+      "DISCREPANCY-WICH-2006-07-007-SITE_TYPE",
+      "DISCREPANCY-WICH-2011-12-003-SITE_TYPE",
+      "DISCREPANCY-WICH-2023-24-013-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 27,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0185420",
+          "fixed_confident_source_game_ids": [
+            "WICH-1971-72-009"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "WICH-1971-72-020"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0233416",
+          "fixed_confident_source_game_ids": [
+            "WICH-1930-31-008"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "WICH-1930-31-003"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0233594",
+          "fixed_confident_source_game_ids": [
+            "WICH-1945-46-016"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "WICH-1945-46-018"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0233869",
+          "fixed_confident_source_game_ids": [
+            "WICH-1967-68-026"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "WICH-1967-68-014"
+          ]
+        }
+      ],
+      "count": 4,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "command_exit_code": 0,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "5ba74ab1cbb55b6c64fbec28de42ca0067ede5862dca11a9d514f7b44ca5912f",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "wichita-state"
+  ],
+  "phase0_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "phase0_successor_path": ".remote-implementation/successors/wichita-state/wichita-state-phase0-0003/successor-manifest.json",
+  "phase0_successor_sha256": "2ed765e5a7ca67f2c333936ce9c95a8d27ac5b62f5506aa64b6d08fbe8593521",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 21,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 2,
+      "conditional_discrepancy": 21,
+      "discrepancy": 65,
+      "identity": 8,
+      "publication": 1
+    },
+    "decision_count": 98,
+    "decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
+    "discrepancies_to_add": 65,
+    "existing_game_matches": 1017,
+    "identity_cardinality_constraints": 4,
+    "new_canonical_games": 1980,
+    "plan_path": ".onboarding/wichita-state/plan.json",
+    "review_path": ".onboarding/wichita-state/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "request_id": "wichita-state-stage2-census-0004",
+  "schema_version": 1,
+  "school_key": "wichita-state",
+  "semantic_snapshot_sha256": "6e8cfabc5e5511bb763ba88509ff2700263303b1e121cca9b12ee6eba88e00f4",
+  "stage2_current_main_refresh_successor_path": null,
+  "stage2_current_main_refresh_successor_sha256": null,
+  "stage2_current_main_refresh_verification_path": null,
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_authority_kind": "PHASE0_SUCCESSOR",
+  "target_branch": "data/wichita-state-onboarding",
+  "target_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+  "target_tree_sha": "7b06c1a297c8fabff69010a86feb5be3d54a005e",
+  "tracked_mutation_proof": {
+    "after_head_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+    "after_status": "",
+    "after_tree_sha": "7b06c1a297c8fabff69010a86feb5be3d54a005e",
+    "before_head_sha": "23a1fa115de77896ebb156353e5d01e072c41a13",
+    "before_status": "",
+    "before_tree_sha": "7b06c1a297c8fabff69010a86feb5be3d54a005e",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
