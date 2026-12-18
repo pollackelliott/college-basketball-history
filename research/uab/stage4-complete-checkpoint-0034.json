@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE4_COMPLETE_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0034",
+  "stage": "STAGE_4",
+  "status": "COMPLETE_OWNER_NON_D1_SANITY_SCAN_READY",
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "parent_receipt_commit": "562cf83c22766334575a55544ed48dc413405d47",
+  "original_stage3b_checkpoint_sha256": "eb55ca630a21682fadad628ab186837efd47831548c67c0b099c5edcbe6ff81c",
+  "representation_only_stage3b_successor": {
+    "checkpoint": "0033",
+    "filename": "uab-stage3b-authoring-compatibility-0033.zip",
+    "sha256": "59cb182441fd60eb4b28b531a19d70c938a44ca49276feea56e5e3d9b06eb366",
+    "reason": "Permanent Stage 4 author reads accepted_venue_key but not curated_venue_key; original author failed at five Charlotte Coliseum rows, whose physical keys were already accepted.",
+    "repair": "Copy curated_venue_key verbatim into accepted_venue_key on all 1553 rows; 1193 nonblank keys; every original field and all authoring capsule/card members preserved.",
+    "historical_changes": 0
+  },
+  "checkpoint_zip": {
+    "filename": "uab-stage4-complete-0034.zip",
+    "sha256": "e76794f8155b9136b18ea503c74ff9ea661f6d11cb9663ce111be8c59d3d3766",
+    "size_bytes": 13938481,
+    "verified_members": 15,
+    "transport": "Conversation ZIP; receipt only; exact representation-only Stage 3B successor embedded."
+  },
+  "six_file_package_sha256": "6051602db4fcea6d80a054779814c8130dc116651569d272eee6ec4d8c4ef554",
+  "owner_scan_sha256": "ddc2debda1a7c347b2839ba8d78e22cd5befaff10f712e5631880806a9eeef33",
+  "runtime": {
+    "artifact_id": 17180546571,
+    "workflow_run_id": 50192992398,
+    "sha256": "78094abdccc31e315e1f3266d3590a9a1ce073c1476739abb70dc737d4185486",
+    "verified_files": 173
+  },
+  "verification": {
+    "original_stage3b_preflight": "PASS (fresh local runtime)",
+    "stage4_permanent_qa": "PASS",
+    "research_acceptance_contract": "PASS",
+    "fresh_local_author_replay": "PASS: exact six-file package ZIP SHA and owner scan bytes reproduced",
+    "remote_independent_replay": false,
+    "stage3b_semantic_mismatches": 0,
+    "venue_summary_changed_rows": 0,
+    "unaccounted_site_gap_rows": 0,
+    "home_chronology_conflicts": 0,
+    "unknown_han_rows": 0,
+    "unresolved_opponent_identities": 0
+  },
+  "games": 1553,
+  "record": {
+    "wins": 980,
+    "losses": 573
+  },
+  "top_level_scope": "INCEPTION+",
+  "program_inception_season": "1978-79",
+  "last_season": "2025-26",
+  "opponent_rows": 698,
+  "venue_rows": 177,
+  "conference_rows": 5,
+  "researched_neutral_building_gaps": 45,
+  "owner_non_d1_scan": {
+    "distinct_identities": 47,
+    "games": 63,
+    "ready": true,
+    "approved": false
+  },
+  "stage5_started": false,
+  "protected_main_mutations": 0,
+  "next_action": "Stop for Stage 5 continuation; present full NON_D1 scan for owner disposition. No Stage 6 or Implementation."
+}
