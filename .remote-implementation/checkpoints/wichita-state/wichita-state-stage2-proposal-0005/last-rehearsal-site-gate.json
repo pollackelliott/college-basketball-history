@@ -1,0 +1,102 @@
+{
+  "counts": {
+    "home_missing_venue": 281,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "neutral_missing_location": 1,
+    "neutral_missing_venue": 78,
+    "public_gap_rows": 368,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 281,
+    "researched_unresolved_home_venue_rows": 281,
+    "strict_home_gap_rows": 0,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 3005,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0,
+    "unknown_site_type": 9
+  },
+  "errors": [
+    "invalid site_research_status on 1 row(s); allowed values are RESEARCHED_PARTIAL, RESEARCHED_UNRESOLVED, RESEARCHED_UNRESOLVED_HOME_VENUE, and RESEARCHED_UNRESOLVED_HOME_LOCATION; examples: WICH-2005-06-009"
+  ],
+  "examples": {
+    "home_missing_venue": [
+      "CBBG-0011593",
+      "CBBG-0012123",
+      "CBBG-0061645",
+      "CBBG-0061727",
+      "CBBG-0068059",
+      "CBBG-0089809",
+      "CBBG-0099457",
+      "CBBG-0102766",
+      "CBBG-0148695",
+      "CBBG-0148720",
+      "CBBG-0148728",
+      "CBBG-0148765"
+    ],
+    "neutral_missing_location": [
+      "CBBG-0235238"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0007077",
+      "CBBG-0021709",
+      "CBBG-0026782",
+      "CBBG-0036840",
+      "CBBG-0042460",
+      "CBBG-0049394",
+      "CBBG-0059819",
+      "CBBG-0066235",
+      "CBBG-0066273",
+      "CBBG-0066454",
+      "CBBG-0072062",
+      "CBBG-0072538"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0011593",
+      "CBBG-0012123",
+      "CBBG-0061645",
+      "CBBG-0061727",
+      "CBBG-0068059",
+      "CBBG-0089809",
+      "CBBG-0099457",
+      "CBBG-0102766",
+      "CBBG-0148695",
+      "CBBG-0148720",
+      "CBBG-0148728",
+      "CBBG-0148765"
+    ],
+    "unknown_site_type": [
+      "CBBG-0235017",
+      "CBBG-0235099",
+      "CBBG-0235194",
+      "CBBG-0235274",
+      "CBBG-0235275",
+      "CBBG-0235298",
+      "CBBG-0235393",
+      "CBBG-0235465",
+      "CBBG-0235620"
+    ]
+  },
+  "history_start_season": "1945-1946",
+  "school_key": "wichita-state",
+  "source_site_counts": {
+    "home_missing_venue": 281,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 369,
+    "neutral_missing_location": 1,
+    "neutral_missing_venue": 79,
+    "researched_gap_rows": 369,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 281,
+    "unaccounted_gap_rows": 0,
+    "unknown_site_type": 9
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 3005
+  },
+  "status": "FAIL",
+  "warnings": [
+    "site-research metadata is populated on rows with no material site gap; 1 row(s) affected; examples: WICH-2005-06-009"
+  ]
+}
