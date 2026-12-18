@@ -1,5 +1,6 @@
 {
-  "approved_plan_hash_preview": "8e273a4999d280978a63d78b3f9588503dead27e96fb75fd24bdf4a54ad380e4",
+  "approved_plan_hash": "abfe68272368d0697bad584c328c0f474c7794ecbb24ebb302558f350ae2ce7b",
+  "approved_plan_sha256": "bb63294e8ca7d169d5f25f46a9e4c8e15aca20d0ac4fcf4e1633407a6536ef87",
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
@@ -14,47 +15,40 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": true,
+    "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
-    "stage2_sealed_apply": false,
+    "stage2_sealed_apply": true,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from wichita-state-stage2-preseal-0008",
+    "authorization": "phase-persistent owner/Control Center authority inherited from wichita-state-stage2-seal-0009",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "26cd2bd61b39f1fe55d15b34f885ba0e63147286a9feb5dc4cfccad4102b1fbe",
   "decision_universe_sha256": "9ee467e11b8c03076df245abfd1abc77c5fd02d87a6980532b41421acf5cb39f",
-  "equivalence_sha256": "6145234504c1a51b27bb71c4e2b02edcb92322dbea7b728207e1e03f486cb44e",
   "expected_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
   "filled_review_sha256": "edefdd5f4b35ec0a9864b021ed512f2f357dff7711a907b941ccbc3852b82df1",
   "integration_freeze_sha256": "5ba74ab1cbb55b6c64fbec28de42ca0067ede5862dca11a9d514f7b44ca5912f",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_GATE1_SEAL",
+  "operation": "STAGE2_SEALED_APPLY",
   "owner_gate_1_approval_sha256": "9953975a6fa8c2849f59b200cc42b0511481f6776b23faab56076d5e1a8a02dd",
-  "phase_continuation": {
-    "apply_request_id": "wichita-state-stage2-apply-0010",
-    "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
-    "preseal_request_id": "wichita-state-stage2-preseal-0008",
-    "seal_request_id": "wichita-state-stage2-seal-0009"
-  },
-  "previous_control_state_commit": "fc638a2521668afeaef005113d88a9acd4cb2a54",
-  "previous_control_state_sha256": "8b7dc738d60d0f1a95bc806cfc27dcb8005b0ec1dc5a6f242078d8f549b54b20",
+  "previous_control_state_commit": "d26e4ea9c45298c86d9550cdeaeeadb5bf217741",
+  "previous_control_state_sha256": "8d3dd8d1c8456266ff07ff228ce0a8327b87269e03f493801b64e3cc454add58",
   "recommendation_map_sha256": "185c1c6b5a8fae181e817e7573e4a0f33ea3285ef86ef19fc6629b79102a8eef",
-  "request_id": "wichita-state-stage2-seal-0009",
+  "request_id": "wichita-state-stage2-apply-0010",
   "schema_version": 1,
   "school_key": "wichita-state",
   "semantic_snapshot_sha256": "6e8cfabc5e5511bb763ba88509ff2700263303b1e121cca9b12ee6eba88e00f4",
-  "stage2_preseal_checkpoint": {
-    "path": ".remote-implementation/checkpoints/wichita-state/wichita-state-stage2-preseal-0008/checkpoint-manifest.json",
-    "sha256": "0839f342fb0ed37f515f2ea24cbeda50bb0419966462fee137b8028141eba1b9"
+  "stage2_gate1_seal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/wichita-state/wichita-state-stage2-seal-0009/checkpoint-manifest.json",
+    "sha256": "fe128938f626527a6b457861906abdd70626fa8d905d33190e23904fd66ad61e"
   },
-  "stage2_preseal_verification": {
-    "path": ".remote-implementation/verifications/wichita-state/wichita-state-stage2-preseal-0008/stage2-preseal-rehearsal-verification.json",
-    "sha256": "a8f4dd789cd5f257a4f8b6e946eaaa09df272b044cc6903e379b634dc9c1f028"
+  "stage2_gate1_seal_verification": {
+    "path": ".remote-implementation/verifications/wichita-state/wichita-state-stage2-seal-0009/stage2-gate1-seal-verification.json",
+    "sha256": "0f6efbad10ddefcff6241b2acf0c95842c5a08eb2f97c9e77a073dbae9c6740d"
   },
   "target_branch": "data/wichita-state-onboarding",
   "target_sha": "23a1fa115de77896ebb156353e5d01e072c41a13"
