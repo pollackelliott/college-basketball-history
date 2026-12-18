@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "44c3625924c9121e97088bd9c15566c12f71405a4622bae658845f29d2698d58",
+    "implementation-stage2-status.json": "0b0ba25a2e3e6467ac62681e3475662a7f702ea719b4f039e9f5ee2c524957d5",
+    "plan.json": "257a02fc91ca95ff03341040136bc667db70c70eaa463e4a3fa4190cff1e5262",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "d6f7c5afce9aad3a246f1810d6e9bead0b86a842524eac7281d46e30e41b10f6"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "44c3625924c9121e97088bd9c15566c12f71405a4622bae658845f29d2698d58",
+    "implementation-stage2-status.json": "7670e66719a7583e02be214476b48ff0e8ba36af0d7dfae2656b9ad048e6d8c5",
+    "plan.json": "f65807846944d8b27eba4c4ee29f0b4fbedc3a5e27cb17faafac515d7af18c05",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "2f84f18d192e799856dc71aa269385057f5e255ec78d73df3cd8dca64a4b704e"
+  },
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "memphis-stage2-census-0008",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "2a5d28bc3f1402a45f6a2a9dbf64b4ed4a98389c",
+  "target_tree_sha": "6d262ac063ce476c497c847a75388aa9834bb0ba",
+  "tracked_stage2_mutation": "NONE"
+}
