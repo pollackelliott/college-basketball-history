@@ -1,0 +1,95 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "44c3625924c9121e97088bd9c15566c12f71405a4622bae658845f29d2698d58",
+    "implementation-stage2-status.json": "0b0ba25a2e3e6467ac62681e3475662a7f702ea719b4f039e9f5ee2c524957d5",
+    "plan.json": "257a02fc91ca95ff03341040136bc667db70c70eaa463e4a3fa4190cff1e5262",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "d6f7c5afce9aad3a246f1810d6e9bead0b86a842524eac7281d46e30e41b10f6"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "44c3625924c9121e97088bd9c15566c12f71405a4622bae658845f29d2698d58",
+    "implementation-stage2-status.json": "7670e66719a7583e02be214476b48ff0e8ba36af0d7dfae2656b9ad048e6d8c5",
+    "plan.json": "4074aad7d83c8af297805cd5d1fc4d187cd2fe8289c9090a4ff9528695659b68",
+    "review.csv": "31d5646d8d259832295f4bb9134c99b5f59cc59400dc4293226246aaf5d8846d",
+    "review.md": "40c638b1e7cf1a7ea7b83bdeba082ae9c04803207cf2eedd795ee12d71114440"
+  },
+  "authority_statement": "Read-only remote Implementation Stage 2 discovery checkpoint. No tracked repair, recommendation map, Gate 1 rehearsal, owner approval, sealed apply, Preview, or release authority is included.",
+  "capability_census_sha256": "44c3625924c9121e97088bd9c15566c12f71405a4622bae658845f29d2698d58",
+  "capability_census_status": "PREFLIGHT_BLOCKED",
+  "capability_preflight": {
+    "blocker_count": 7,
+    "canonical_site_patch_reviews": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_fields": {},
+    "site_or_han_review_decision_ids": [],
+    "warning_count": 0
+  },
+  "capability_topology_groups": [
+    {
+      "classification": "UNCLASSIFIED",
+      "count": 7,
+      "topology": "preflight_blockers"
+    }
+  ],
+  "command_exit_code": 1,
+  "correction_integration_freeze_path": null,
+  "correction_integration_freeze_sha256": null,
+  "correction_origin_main_sha": null,
+  "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "memphis"
+  ],
+  "phase0_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "phase0_successor_path": ".remote-implementation/successors/memphis/memphis-phase0-0006/successor-manifest.json",
+  "phase0_successor_sha256": "db60f41099e5d0df7c1c1af224a382d85d6e0334e18e9a07f46f1cd09bd25f0a",
+  "preflight": {
+    "blocker_count": 7,
+    "conditional_discrepancies": 0,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {},
+    "decision_count": 0,
+    "decision_universe_sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    "discrepancies_to_add": 0,
+    "existing_game_matches": 0,
+    "identity_cardinality_constraints": 0,
+    "new_canonical_games": 0,
+    "plan_path": ".onboarding/memphis/plan.json",
+    "review_path": ".onboarding/memphis/review.csv",
+    "warning_count": 0
+  },
+  "protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "request_id": "memphis-stage2-census-0008",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "stage2_current_main_refresh_successor_path": null,
+  "stage2_current_main_refresh_successor_sha256": null,
+  "stage2_current_main_refresh_verification_path": null,
+  "stage2_current_program_key_rebase_successor_path": null,
+  "stage2_current_program_key_rebase_successor_sha256": null,
+  "stage2_opponent_display_successor_path": null,
+  "stage2_opponent_display_successor_sha256": null,
+  "stage2_opponent_display_verification_path": null,
+  "stage2_status": "BLOCKED",
+  "target_authority_kind": "PHASE0_SUCCESSOR",
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "2a5d28bc3f1402a45f6a2a9dbf64b4ed4a98389c",
+  "target_tree_sha": "6d262ac063ce476c497c847a75388aa9834bb0ba",
+  "tracked_mutation_proof": {
+    "after_head_sha": "2a5d28bc3f1402a45f6a2a9dbf64b4ed4a98389c",
+    "after_status": "",
+    "after_tree_sha": "6d262ac063ce476c497c847a75388aa9834bb0ba",
+    "before_head_sha": "2a5d28bc3f1402a45f6a2a9dbf64b4ed4a98389c",
+    "before_status": "",
+    "before_tree_sha": "6d262ac063ce476c497c847a75388aa9834bb0ba",
+    "tracked_stage2_mutation": "NONE"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "allowed_paths": [
+    "schools/memphis/opponents.csv",
+    "schools/memphis/source-games.csv"
+  ],
+  "changed_file_sha256": {
+    "schools/memphis/opponents.csv": "769ea77887176034055876a68df7a67d1a5daf463dd8823774ec1e05fb672a16",
+    "schools/memphis/source-games.csv": "3fc91f8309227cecfb18606b60128ca56b3e1b144c481a80d4c7e2d80c283a88"
+  },
+  "changed_paths": [
+    "schools/memphis/opponents.csv",
+    "schools/memphis/source-games.csv"
+  ],
+  "commit_message": "Normalize memphis historical opponent display representation",
+  "expected_blocker_keys": [
+    "baltimore",
+    "benedictine-kansas",
+    "hartwick",
+    "hastings-college",
+    "lemoyne-owen",
+    "mansfield",
+    "northeastern-state"
+  ],
+  "expected_target_predecessor_sha": "2a5d28bc3f1402a45f6a2a9dbf64b4ed4a98389c",
+  "field_level_proof_sha256": "1bddb7c6bf8d02d76042527f7ff53e69f56083c977c4c74d5d18e30dce218580",
+  "global_lock_commit": "da217bc9617dd3fe674d7efcb0d4212d2e236314",
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "kind": "REMOTE_IMPLEMENTATION_WRITEAHEAD",
+  "mutation_state": "PREPARED_NOT_PUBLISHED",
+  "normalization_report_sha256": "74578e30c4d4d4ef7c26e32c811d0bdc98d3dd8491f756ceb414bf61c432b9ad",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "prepared_commit_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+  "prepared_parent_sha": "2a5d28bc3f1402a45f6a2a9dbf64b4ed4a98389c",
+  "prepared_tree_sha": "64d22e57eaf8e536582e2b60e878edb77979847c",
+  "protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "repository_validation": "PASS",
+  "request_id": "memphis-stage2-opponent-display-0009",
+  "request_sha256": "b30b29e0bf2c81a7f39370760a43c508c21d5972fa9116f88ef7d4cbb5b316c0",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_drift_after": {
+    "baseline_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+    "integration_base_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+    "school_key": "memphis",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+    "integration_base_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+    "school_key": "memphis",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "sidecars": {
+    "census-checkpoint-manifest.json": "8c033deddcdaedfcc88d1f122be9f8ced6c4389dd73995c0329f8b1fb5525eb2",
+    "field-level-proof.json": "1bddb7c6bf8d02d76042527f7ff53e69f56083c977c4c74d5d18e30dce218580",
+    "integration-freeze.json": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+    "normalization-report.json": "74578e30c4d4d4ef7c26e32c811d0bdc98d3dd8491f756ceb414bf61c432b9ad",
+    "semantic-drift-proof.json": "a1eb2e11eb2a58048dd88fbc7926ec0b1e9b8c0fe9cfc58ffa24aca5e61a9f4c"
+  },
+  "source_game_normalized_name_row_count": 9,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/memphis/memphis-stage2-census-0008/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "8c033deddcdaedfcc88d1f122be9f8ced6c4389dd73995c0329f8b1fb5525eb2",
+  "sync_current_d1": false,
+  "target_branch": "data/memphis-onboarding"
+}
