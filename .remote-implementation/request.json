@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "wichita-state-stage1-inventory-0001",
+  "request_id": "wichita-state-stage1-inventory-0002",
   "school_key": "wichita-state",
   "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "a3c6a1abedd6167b305bfb097cd9238c99b8d98d",
-  "previous_control_state_sha256": "b55fd6d7d57371fa747a71a19cd5cb09d75a16211005df0f9f41b22026d25156",
+  "previous_control_state_commit": "9f182d1ac9d2916ffe9273c755bc37d441b7e284",
+  "previous_control_state_sha256": "c41ed951345719c4f411f443a1172b0bbfccf26eeac2c638fa17c12b85715ac0",
   "expected_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
   "creation_provenance": {
-    "origin": "Owner-authorized Control Center handoff 96b255c084f72dc63ed16ac53898102e1d7b32a6; exact Freeze 0079 independently hash-authenticated from uploaded Git transport.",
-    "authorization": "Exclusive ordinary Wichita State Implementation; read-only Stage 1 inventory only. Preserve all 3005 games, complete institutional coverage 1905-06 through 2025-26 and accepted 1945-46+ top-level scope. No Phase 0, owner gates, release or shared maintenance."
+    "origin": "Exact Freeze 0079; Stage 1 checkpoint 1102; owner approved KCAC and CIC 2026-12-18.",
+    "authorization": "Rerun read-only Stage 1 with two owner-approved conference registrations; preserve every frozen history row and all 3005 games. No Phase 0 or other authority."
   },
   "authority": {
     "owner_gate_1": false,
@@ -33,5 +33,8 @@
     }
   },
   "venue_reconciliation": null,
-  "conference_reconciliation": null
+  "conference_reconciliation": {
+    "path": ".remote-implementation/payloads/wichita-state-stage1-inventory-0002/conference-reconciliation.json",
+    "sha256": "eff1561e7bd0ead5cdda92fd8fb748ba78d72c245d17d99a88f0daab3eb9e23b"
+  }
 }
