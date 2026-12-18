@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "memphis-stage1-inventory-0002",
+  "school_key": "memphis",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "26e01dbc8316e7162e64f24732da26aba10a9b08",
+  "previous_control_state_sha256": "92baf596e6d3b6fc7d46176218d93112c144754afaa6bce5bbf80ecb9c434aa9",
+  "expected_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "creation_provenance": {
+    "origin": "Owner-authorized Memphis handoff 6084623c046c405109bdf69d4ca2053bfc51026b; Stage 1 checkpoint 1116; explicit nine-registration maintenance authorization and merged PR #859 exact candidate tree verified.",
+    "authorization": "Existing exclusive Memphis Implementation Stage 1 authority; complete read-only current-main inventory refresh after authorized registration batch. No Phase 0, historical revision, owner gates, release or shared maintenance."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "4cba5d050480a23c9349ba185d43d2098d7fee49f02b9a6f9d8ac90ac1668185",
+    "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "50f04e0796607ac97543111af5eebe521937682a",
+      "path_prefix": "memphis-freeze-0072.part-000.b64",
+      "part_count": 1,
+      "sha256": "4cba5d050480a23c9349ba185d43d2098d7fee49f02b9a6f9d8ac90ac1668185"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null
+}

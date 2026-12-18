@@ -1160,17 +1160,18 @@
     "wichita-state-release-preview-0012",
     "wichita-state-release-gate2-0013",
     "wichita-state-release-production-0014",
-    "memphis-stage1-inventory-0001"
+    "memphis-stage1-inventory-0001",
+    "memphis-stage1-inventory-0002"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE1_INVENTORY",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
+  "active_request_id": "memphis-stage1-inventory-0002",
+  "active_request_sha256": "68bd831478e7c4d4bf51a059932785c27755edc0e998405c9050e503796ec46c",
+  "active_school_key": "memphis",
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2306,8 +2307,11 @@
     "stage1_reconciliation_sha256": "e8cbdfa633b68a662e079862414d66f009b675ba26bcb234179f428190ab6a7b",
     "stage1_status": "MAINTENANCE_REQUIRED"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50362263182",
+  "lock_acquisition_request_commit": "3677c54e3e98a88b7f73a0ab8c22806b8dfe8fba",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "IDLE"
+  "transaction_state": "STAGE1_RUNNING"
 }
