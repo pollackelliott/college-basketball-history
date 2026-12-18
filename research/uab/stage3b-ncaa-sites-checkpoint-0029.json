@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "kind": "RESEARCH_STAGE3B_NCAA_SITES_CHECKPOINT",
+  "school_key": "uab",
+  "checkpoint": "0029",
+  "stage": "STAGE3B",
+  "status": "IN_PROGRESS_NCAA_SITES_ESTABLISHED",
+  "research_base_sha": "4384d903c94c620e18f2a98a1b312d232eb57444",
+  "protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "parent_checkpoint_commit": "2ff9663a17dcafc4c56e154e39e350cbbf44181c",
+  "parent_checkpoint_sha256": "1bbe6c0b22f46980268ecc1df12dc385ef408380bfed1af1173569a1cefcaaf1",
+  "checkpoint_zip": {
+    "filename": "uab-stage3b-ncaa-sites-0029.zip",
+    "sha256": "e21fb4229ebffb7872f5bd779ef83eeaf6df0c65062918f37c96043ad0eb2cc0",
+    "size_bytes": 3687767,
+    "manifest_sha256": "d594b6c9dd17e2861c408f97ce8b0450d7ea4c61aa50bc1f024c51975add7a3f",
+    "ledger_sha256": "469b851107aa702e9596aa21d7f2e6ad565eb60104a0638eef4aae5ace3c5a6f",
+    "findings_sha256": "8714cf153adbfd5a26309df8a037196e0fb25b30f582378c771248b137f84c2b",
+    "queue_sha256": "38d823a6a7be99460de74338d2f954284cfa2b7612512488cbde70778a287e79",
+    "verified_members": 36,
+    "transport": "Original conversation ZIP; immutable parent nested; GitHub receipt only."
+  },
+  "games": 1553,
+  "postseason": 155,
+  "ncaa_sites_established": 27,
+  "canonical_matches": 22,
+  "other_evidence": 5,
+  "round_candidates": 27,
+  "date_review": 3,
+  "site_review": 4,
+  "remaining": {
+    "CONFERENCE_TOURNAMENT": 93,
+    "NIT": 34,
+    "POSTSEASON": 1
+  },
+  "approved_card_unchanged": true,
+  "limitations": "2024 SDSU UNKNOWN resolved NEUTRAL; no other classification, date or score changed. NCAA dates and four BJCC H/A/N pending owner disposition. Conference compressed-reference transfer still blocked; no external conference site research undertaken. Prior authoring capsule byte preserved; postseason authoring integration pending. Local verification only, no independent remote replay.",
+  "next_action": "Owner NCAA adjudication; then NIT and other postseason, recover shared conference reference before conference site research."
+}
