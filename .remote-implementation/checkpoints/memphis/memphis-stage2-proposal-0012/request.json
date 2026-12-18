@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "memphis-stage2-proposal-0012",
+  "school_key": "memphis",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "7c954277b8ef984d6b704d6c1d90c13f1c136345",
+  "previous_control_state_sha256": "c3d4e7519df8b4c0f4533b237692ab5f17e9b23898c806be9f81fb58b0e69c0b",
+  "expected_protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "creation_provenance": {
+    "origin": "Independent blocked rehearsal 1123; duplicate sealed GAME_SITE registration for one Spokane global identity.",
+    "authorization": "Existing Stage 2 authority. Remove duplicate venue relationship registration only; retain all 87 actions, evidence bases, and every individual source/canonical site patch. Full read-only rehearsal, no Gate 1 approval."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": true
+  },
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/memphis/memphis-stage2-census-0010/checkpoint-manifest.json",
+    "sha256": "d2a87c78c1ff40634e479217c42830dd5c3f55e4432f5b01f620bb57c6126ccc"
+  },
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/memphis-stage2-proposal-0012/recommendation-map.json",
+    "sha256": "a2007850e339b8d3eeabdba2b84f27d1ce6cdac7c008a2bc53c2484aa773857d"
+  },
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674"
+}
