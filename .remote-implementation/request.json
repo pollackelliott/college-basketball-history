@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "wichita-state-release-gate2-0013",
+  "request_id": "wichita-state-release-production-0014",
   "school_key": "wichita-state",
-  "operation": "RELEASE_GATE2_APPROVAL",
-  "previous_control_state_commit": "ff308dc9466f8a9a20199ed862309a1da3fe8685",
-  "previous_control_state_sha256": "de23928dac1658901f537b88b25f41e4c5f67d01cda226e2924fc0cde70083f2",
-  "expected_protected_main_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "e8d096fc973e4ac08a4c4b82590e7921c39d82dd",
+  "previous_control_state_sha256": "2a8e3be0c09981e91db445890beed29ec524a8db3144c16b1cfc0b7a8b765dfb",
+  "expected_protected_main_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
   "creation_provenance": {
-    "origin": "Explicit owner Gate 2 approval following fresh-verified exact PR-head Preview checkpoint 1113.",
-    "authorization": "Record exact Gate 2 approval, independently verify, then consume guarded merge packet and request exact Production proof. No unbound changes."
+    "origin": "Exact independently verified Gate 2 checkpoint 1114; connector guarded merge of PR 858 returned 4363409642bc58f74326a01acc38ce2c65f0eeea.",
+    "authorization": "Previously approved final release phase; exact read-only Production proof and independent verification only."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": true,
+    "owner_gate_2": false,
     "release": false,
     "phase0": false,
     "recovery": false,
@@ -27,36 +27,19 @@
     "stage2_sealed_apply": false,
     "release_readiness": false,
     "release_preview_verify": false,
-    "release_gate2_approval": true,
-    "release_production_proof": false
+    "release_gate2_approval": false,
+    "release_production_proof": true
   },
   "target_branch": "data/wichita-state-onboarding",
   "target_sha": "be71097358ddc268f84a50bd1d236abb0dcbeaf3",
   "pr_number": 858,
-  "preview_deployment_id": 8666898321,
-  "preview_url": "https://college-basketball-history-rdcg69c4v-elliott-pollacks-projects.vercel.app",
-  "approved_plan_hash": "abfe68272368d0697bad584c328c0f474c7794ecbb24ebb302558f350ae2ce7b",
-  "release_manifest_sha256": "b9078750f8893f07f630626678ae0a6e62304f7db393c142952775c6a9ad34dc",
-  "release_preview_checkpoint": {
-    "path": ".remote-implementation/checkpoints/wichita-state/wichita-state-release-preview-0012/checkpoint-manifest.json",
-    "sha256": "e4919dc5424fea51dcb58c513828e7cf70ccd0457f4afcf930699091377c1f3b"
+  "merge_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/wichita-state/wichita-state-release-gate2-0013/checkpoint-manifest.json",
+    "sha256": "865f77364a30cd39904a70b5869e5db09419275906186f669195b8b21e156299"
   },
-  "release_preview_verification": {
-    "path": ".remote-implementation/verifications/wichita-state/wichita-state-release-preview-0012/release-preview-verification.json",
-    "sha256": "3a635c13a9bb63c07bb9f3ec2fc1ffd288dd5bce29ad8cf0c05d957885db644d"
-  },
-  "owner_gate_2_approval": {
-    "approved": true,
-    "approval_basis": "Owner explicitly stated \"Approved. Proceed\" in response to OWNER GATE 2 READY, verified checkpoint 1113, PR #858 and exact Preview deployment 8666898321.",
-    "preview_checkpoint_sha256": "e4919dc5424fea51dcb58c513828e7cf70ccd0457f4afcf930699091377c1f3b",
-    "preview_verification_sha256": "3a635c13a9bb63c07bb9f3ec2fc1ffd288dd5bce29ad8cf0c05d957885db644d",
-    "pr_number": 858,
-    "pr_head_sha": "be71097358ddc268f84a50bd1d236abb0dcbeaf3",
-    "preview_deployment_id": 8666898321,
-    "preview_url": "https://college-basketball-history-rdcg69c4v-elliott-pollacks-projects.vercel.app"
-  },
-  "final_release_continuation": {
-    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
-    "production_request_id": "wichita-state-release-production-0014"
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/wichita-state/wichita-state-release-gate2-0013/gate2-approval-verification.json",
+    "sha256": "f8d1116b6985f9d7f24e9d2735420801a148997995832c0ad9655b48e81c676b"
   }
 }
