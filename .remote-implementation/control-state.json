@@ -42,7 +42,8 @@
     "new-mexico-release-preview-0001",
     "new-mexico-release-preview-0002",
     "texas-state-expansion-stage2-opponent-display-0001",
-    "texas-state-expansion-release-preview-0001"
+    "texas-state-expansion-release-preview-0001",
+    "memphis-phase0-0003"
   ],
   "accepted_request_ids": [
     "liu-stage1-0001",
@@ -1164,16 +1165,16 @@
     "memphis-stage1-inventory-0002",
     "memphis-phase0-0003"
   ],
-  "active_expected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
-  "active_lock_commit": "1d984d0de3775064f11173165aaad9d8da3da7c0",
-  "active_lock_owner": "github-actions:50369314969:1",
-  "active_operation": "PHASE0",
+  "active_expected_main_sha": null,
+  "active_lock_commit": null,
+  "active_lock_owner": null,
+  "active_operation": null,
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": "memphis-phase0-0003",
-  "active_request_sha256": "5b90a0780dfc05d5c96889a1154ae37aa4f7dc1cfc93cd9de70c5e64414647e6",
-  "active_school_key": "memphis",
-  "active_target_branch": "data/memphis-onboarding",
+  "active_request_id": null,
+  "active_request_sha256": null,
+  "active_school_key": null,
+  "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2295,25 +2296,29 @@
     "wichita-state-release-gate2-0013",
     "wichita-state-release-production-0014",
     "memphis-stage1-inventory-0001",
-    "memphis-stage1-inventory-0002"
+    "memphis-stage1-inventory-0002",
+    "memphis-recover-phase0-0005"
   ],
-  "current_sequence": 1117,
+  "current_sequence": 1118,
   "kind": "REMOTE_IMPLEMENTATION_GLOBAL_CONTROL",
   "last_operation": {
-    "checkpoint_manifest_path": ".remote-implementation/checkpoints/memphis/memphis-stage1-inventory-0002/checkpoint-manifest.json",
-    "checkpoint_manifest_sha256": "9a71acf9467b18aac3a86427949b9c73b553bac216bf64c3f6773d50900951a5",
-    "operation": "STAGE1_INVENTORY",
-    "protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
-    "request_id": "memphis-stage1-inventory-0002",
-    "school_key": "memphis",
-    "stage1_reconciliation_sha256": "a40be0f0238156ed62735c3737b71087403026e80444cbb7c631814916d9a9b8",
-    "stage1_status": "PASS"
+    "disposition": "ABANDONED_NOT_ATTEMPTED",
+    "operation": "RECOVER",
+    "recovered_request_id": "memphis-phase0-0003",
+    "recovery_manifest": {
+      "actual_target_sha": null,
+      "kind": "REMOTE_IMPLEMENTATION_RECOVERY",
+      "lock_commit": "1d984d0de3775064f11173165aaad9d8da3da7c0",
+      "mutation_classification": "NOT_ATTEMPTED",
+      "protected_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+      "recovered_request_id": "memphis-phase0-0003",
+      "request_id": "memphis-recover-phase0-0005",
+      "schema_version": 1,
+      "target_branch": "data/memphis-onboarding"
+    }
   },
-  "lifecycle_state": "ACTIVE",
-  "lock_acquired_run_attempt": "1",
-  "lock_acquired_run_id": "50369314969",
-  "lock_acquisition_request_commit": "6be8377103425a3fd43cdfd4fd13566f38bdf821",
-  "recovery_required": true,
+  "lifecycle_state": "IDLE",
+  "recovery_required": false,
   "schema_version": 1,
-  "transaction_state": "INPUTS_VERIFIED"
+  "transaction_state": "ABANDONED_NOT_ATTEMPTED"
 }
