@@ -1,0 +1,55 @@
+{
+  "approved_plan_hash": "0d78140f84434dcc3f64025a1fbe65c16459f6f8b8b0972c2d53c5a20e28b5e3",
+  "approved_plan_sha256": "ccd5999b2b94b075da31e29ff30882e642c972a3dc043c90efc5a5b584b9c6fa",
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": true,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from memphis-stage2-seal-0018",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_id_set_sha256": "c00ec69f3acc55c7420b60d65abf9b76bb8acc19de3f50595287956a652395b6",
+  "decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+  "expected_protected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "filled_review_sha256": "0210d71a6bb6518f0e43fd9f88db6688bc4580b730017cfe6293d791e0da1559",
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_SEALED_APPLY",
+  "owner_gate_1_approval_sha256": "3de65ad43716336f0a7f1ede559d81939051c3f0c47cb4c7ec600f6b50003167",
+  "previous_control_state_commit": "586fa387b4dbdce2f87f690949b07d34a8026188",
+  "previous_control_state_sha256": "dae9140b739cebbf5147aeadc5a21d181a5f9fda399c081da12808fe72c9b974",
+  "recommendation_map_sha256": "a2007850e339b8d3eeabdba2b84f27d1ce6cdac7c008a2bc53c2484aa773857d",
+  "request_id": "memphis-stage2-apply-0019",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "stage2_gate1_seal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/memphis/memphis-stage2-seal-0018/checkpoint-manifest.json",
+    "sha256": "eb583bdcbda0cdfa78686d435b25ebbb1cbd6de893bb15582c552bbf22935e2a"
+  },
+  "stage2_gate1_seal_verification": {
+    "path": ".remote-implementation/verifications/memphis/memphis-stage2-seal-0018/stage2-gate1-seal-verification.json",
+    "sha256": "584bd0c0d10e75df13d3137de67d0320f8f7d2315630953df450725e153088ec"
+  },
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "09af1baba81e24accb604670795817cd2b38cd32"
+}
