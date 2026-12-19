@@ -12,9 +12,11 @@
     "matched_candidate_count": 23,
     "confirmed_by_report_examples": 22,
     "accepted_neutral_recommendation_changes": 5,
-    "remaining_away_home_conflicts": 18
+    "remaining_away_home_conflicts": 18,
+    "additional_targeted_proposals": 3,
+    "remaining_conflicting_cases": 15
   },
-  "next_action": "Targeted review of 18 HOME/AWAY conflicts, preserve explicit disagreement and venue uncertainty. Do not select source solely to pass site gate; classify any actual permanent capability gap before repair. Complete exact-map rehearsal only after evidence-based dispositions.",
+  "next_action": "For 15 genuinely competing site assertions, determine permanent owner-review path for unresolved canonical HOME with frozen opposing site, or obtain independent decisive evidence. No waiver or inferred building. Do not rerun full rehearsal solely to discover same unresolved cases.",
   "rows": [
     {
       "canonical_game_id": "CBBG-0033767",
@@ -28,7 +30,8 @@
       "raw_text": "F8 at Mississippi State............. W, 19-16",
       "prior_basis": "MSURAW-00009 both institutional sources say away, same score and one-day date difference; no independent host established.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "Mississippi State 2021-22 printed p141, visually verified: Feb 9 1909 New Orleans, 16-19 loss. Tulane frozen Feb 8 at Mississippi State. Two conflicting institutional claims; no independent contemporary host found. https://static.hailstate.com/custompages/pdf/mbk/mbk_2122mg.pdf#page=141"
     },
     {
       "canonical_game_id": "CBBG-0040048",
@@ -42,7 +45,8 @@
       "raw_text": "F27 at LSU................................. W, 25-12",
       "prior_basis": "LSURAW-00048 LSU away vs Tulane away. Same date/score; February 13-14 1914 accepted site ruling does not extend to Feb 27.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "LSU 2004-05 printed p180 visually verified Feb 27 away, 12-25; mcubed agrees Tulane HOME, but frozen Tulane away. LSU Feb13/14 separate pair already settled. No independent exact building or decisive contemporary host. https://storage.googleapis.com/lsusports-com/2019/10/e533a3a7-05mbguide157-214.pdf#page=24 ; https://mcubed.net/ncaab/series/tulane/lsu.shtml"
     },
     {
       "canonical_game_id": "CBBG-0040049",
@@ -56,7 +60,8 @@
       "raw_text": "F28 at LSU................................... W, 13-6",
       "prior_basis": "LSURAW-00049 LSU away vs Tulane away; independent host not established.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "LSU 2004-05 printed p180 visually verified Feb 28 away, 6-13; mcubed agrees Tulane HOME, frozen Tulane away. Do not transfer Feb13/14 site ruling. https://storage.googleapis.com/lsusports-com/2019/10/e533a3a7-05mbguide157-214.pdf#page=24"
     },
     {
       "canonical_game_id": "CBBG-0027697",
@@ -70,7 +75,8 @@
       "raw_text": "J13 at Alabama...........................L, 33-34",
       "prior_basis": "ALARAW-00033 at Tulane vs Tulane at Alabama; identical date, score; conflicting host.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "Alabama official 1915-16 schedule gives New Orleans; Tulane 2023 history printed p111 visually verified away, same score. Competing official site assertions remain. https://rolltide.com/sports/mens-basketball/schedule/1915-16 ; https://tulanegreenwave.com/documents/download/2023/11/29/History_Final.pdf#page=39"
     },
     {
       "canonical_game_id": "CBBG-0027716",
@@ -84,7 +90,8 @@
       "raw_text": "F1 at Alabama......................... W, 39-19",
       "prior_basis": "ALARAW-00052 at Tulane vs Tulane at Alabama; reciprocal scores also differ; two-game series Feb1/2.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "Alabama official 1916-17 schedule New Orleans and Tulane 2023 series history printed p111 visually verified A Feb1, W39-19; Alabama 42-21 competing score. Feb16/17 Tulane HOME claims remain separate. https://rolltide.com/sports/mens-basketball/schedule/1916-17 ; https://tulanegreenwave.com/documents/download/2023/11/29/History_Final.pdf#page=39"
     },
     {
       "canonical_game_id": "CBBG-0027717",
@@ -98,7 +105,8 @@
       "raw_text": "F2 at Alabama......................... W, 41-20",
       "prior_basis": "ALARAW-00053 at Tulane vs Tulane at Alabama; same date and exact score.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "Tulane 2023 history printed p111 visually verified A Feb2 W41-20; Alabama official schedule New Orleans. Both schools agree score, not host. https://rolltide.com/sports/mens-basketball/schedule/1916-17 ; https://tulanegreenwave.com/documents/download/2023/11/29/History_Final.pdf#page=39"
     },
     {
       "canonical_game_id": "CBBG-0033833",
@@ -112,7 +120,8 @@
       "raw_text": "F15 at Mississippi State...............L, 14-31",
       "prior_basis": "MSURAW-00103 competing January 23 New Orleans vs February 15 at Mississippi State; low-confidence identity and site.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "Mississippi State 2021-22 p141 visually verified Jan23 1920 New Orleans 30-14; Tulane Feb15 away 14-31. No decisive third source; provisional identity and site uncertainty. https://static.hailstate.com/custompages/pdf/mbk/mbk_2122mg.pdf#page=141"
     },
     {
       "canonical_game_id": "CBBG-0031996",
@@ -126,7 +135,8 @@
       "raw_text": "F7 at Mississippi........................L, 21-41",
       "prior_basis": "OMRAW-00131 Ole Miss away versus Tulane away; competing score too.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "Ole Miss institutional OMRAW-00131 at Tulane W27-25 vs frozen at Mississippi L21-41. Search of exact dates returned no decisive contemporary source; do not convert conflicting score/site into established truth."
     },
     {
       "canonical_game_id": "CBBG-0022936",
@@ -140,7 +150,8 @@
       "raw_text": "F13 at Vanderbilt....................... W, 32-25",
       "prior_basis": "VANRAW-00299 undated Vanderbilt opponent-home vs Tulane away, exact reciprocal score; undated reciprocal and host conflict.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "Vanderbilt 2019-20 history PDF indexed series 1924-25 away loss 25-32; mcubed and Tulane frozen say Tulane away Feb13. PDF text result corroborates existing Vanderbilt assertion but no independent host. https://storage.googleapis.com/vucommodores-prod/2019/12/2019-20-Fact-Book-History-and-Records.pdf#page=88 ; https://mcubed.net/ncaab/series/tulane/vandy.shtml"
     },
     {
       "canonical_game_id": "CBBG-0028018",
@@ -154,7 +165,8 @@
       "raw_text": "J4 *Alabama........................... W, 33-21",
       "prior_basis": "ALARAW-00410 raw at Tulane versus frozen opponent-home. Frozen Tulane literal unmarked Alabama itself supports New Orleans, so investigate possible frozen curation mismatch before change.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "Tulane 2023 series history printed p111 visually verified A Jan4 1937 W33-21, confirming frozen curated away despite unmarked year-by-year literal. Alabama official schedule New Orleans. Do not assume unmarked index overrides explicit series. https://tulanegreenwave.com/documents/download/2023/11/29/History_Final.pdf#page=39 ; https://rolltide.com/sports/mens-basketball/schedule/1936-37"
     },
     {
       "canonical_game_id": "CBBG-0028031",
@@ -168,7 +180,8 @@
       "raw_text": "J7 *at Alabama....................... W, 24-19",
       "prior_basis": "ALARAW-00430 at Tulane vs Tulane at Alabama; exact score/date, competing host.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "Tulane 2023 series history printed p111 visually verified A Jan7 W24-19; Alabama official game center at Tulane. No decisive contemporary host. https://tulanegreenwave.com/documents/download/2023/11/29/History_Final.pdf#page=39 ; https://rolltide.com/game-center/2023"
     },
     {
       "canonical_game_id": "CBBG-0028032",
@@ -182,7 +195,8 @@
       "raw_text": "J8 *at Alabama....................... W, 45-21",
       "prior_basis": "ALARAW-00431 at Tulane vs Tulane at Alabama; exact score/date, competing host.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "Tulane 2023 series history printed p111 visually verified A Jan8 W45-21; Alabama official game center at Tulane. Host genuinely disputed. https://tulanegreenwave.com/documents/download/2023/11/29/History_Final.pdf#page=39 ; https://rolltide.com/game-center/2024"
     },
     {
       "canonical_game_id": "CBBG-0040447",
@@ -213,7 +227,8 @@
       "raw_text": "D3 at Rice................................ W, 65-54",
       "prior_basis": "rice-1948-49-003 at Tulane vs frozen at Rice; reciprocal score and date differences; no decisive host.",
       "confirmed_example": false,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "PROPOSE_USE_CORROBORATED_SOURCE_SITE_DATE_SCORE",
+      "targeted_evidence": "Exact same series table visually verified in 2011 Tulane game notes and 2010 Rice-hosted Tulane game notes (shared textual source, not independent): Dec3 1948 Houston, Tulane 65-54. Earlier reciprocal Rice ledger Dec4 at Tulane 55-66 preserved as competing assertion. Recommend source date, score and site. Exact physical building not established; no inferred venue. https://tulanegreenwave.com/documents/download/2016/6/28/12098__m_baskbl__ricenotes2-2-11.pdf#page=3 ; https://riceowls.com/documents/download/2018/7/11/8592_riceowls_cstv_com_rice_m_baskbl__020310-TulaneGameNotes.pdf#page=3"
     },
     {
       "canonical_game_id": "CBBG-0030415",
@@ -227,7 +242,8 @@
       "raw_text": "F11 *at Auburn...........................L, 60-64",
       "prior_basis": "AUBRAW-00620 away at Tulane vs frozen at Auburn; identical reciprocal score; host disputed.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "Auburn official schedule Feb11 1950 at Tulane New Orleans W64-60; Tulane 2023 series history p111 visually verified A L60-64 and Sports Reference exact game Auburn Sports Arena agree with Tulane. Official schools contradict; third-party provenance not decisive on its own. https://auburntigers.com/sports/mens-basketball/schedule/season/1949-50 ; https://tulanegreenwave.com/documents/download/2023/11/29/History_Final.pdf#page=39 ; https://www.sports-reference.com/cbb/schools/tulane/men/1950-schedule.html"
     },
     {
       "canonical_game_id": "CBBG-0012355",
@@ -241,7 +257,8 @@
       "raw_text": "D11 at Kansas..............................L, 50-63",
       "prior_basis": "KURAW-01033 New Orleans vs frozen at Kansas; exact score/date; conflicting geography.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "PROPOSE_PROVISIONAL_CANONICAL_HOME_WITH_EXACT_VENUE",
+      "targeted_evidence": "Kansas official opponent history and game center Dec11 1952 away New Orleans W63-50; exact game Sports Reference indexed row identifies Avron B. Fogelman Arena. Tulane literal at Kansas conflicts. Recommend provisional canonical HOME and exact venue, with competing frozen claim preserved; indexed Sports Reference row available but full page access failed. https://kuathletics.com/sports/mbball/opponent-history/tulane/3282 ; https://kuathletics.com/game-center/7647 ; https://www.sports-reference.com/cbb/schools/kansas/men/1953-schedule.html"
     },
     {
       "canonical_game_id": "CBBG-0020890",
@@ -255,7 +272,8 @@
       "raw_text": "J13 *Tennessee...........................L, 58-71",
       "prior_basis": "Tennessee institutional series history and Tulane unmarked literal suggest Tulane HOME in New Orleans, while the frozen curated AWAY remains accepted and the exact physical site is not established. Preserve both claims, recommend no source/venue rewrite absent decisive historical evidence; disclose this material conflict. https://utsports.com/sports/mens-basketball/opponent-history/tulane-university/323",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "Tennessee official series New Orleans Jan13 1955 W71-58; Tulane unmarked literal supports HOME, but Tulane 2021-22 explicit series table indexed A. No exact building independently established; adjacent home games do not prove site. https://utsports.com/sports/mens-basketball/opponent-history/tulane-university/323 ; https://tulanegreenwave.com/documents/download/2022/1/1/09_2021_22_MBB_guide_History.pdf#page=45"
     },
     {
       "canonical_game_id": "CBBG-0040593",
@@ -269,7 +287,8 @@
       "raw_text": "F28 *at LSU.................................L, 63-67",
       "prior_basis": "LSURAW-00938 LSU away at Tulane vs frozen at LSU; both score and date match; host disputed.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "CONFLICT_RETAINED_PENDING_AUTHORITY_PATH",
+      "targeted_evidence": "LSU 2004-05 visually verified p180 away Feb28 1958 W67-63; Sports Reference indexed row also away at Tulane, but mcubed and frozen Tulane say at LSU. Exact arena text truncated in search; full page inaccessible. No decisive contemporary venue. https://storage.googleapis.com/lsusports-com/2019/10/e533a3a7-05mbguide157-214.pdf#page=24 ; https://www.sports-reference.com/cbb/schools/louisiana-state/men/1958-schedule.html ; https://mcubed.net/ncaab/series/tulane/lsu.shtml"
     },
     {
       "canonical_game_id": "CBBG-0040619",
@@ -283,7 +302,8 @@
       "raw_text": "M2 *at LSU............................... W, 64-54",
       "prior_basis": "LSURAW-00986 LSU away vs Tulane away; same score/date, conflicting host.",
       "confirmed_example": true,
-      "disposition": "REQUIRES_TARGETED_SITE_AUTHORITY_CHALLENGE"
+      "disposition": "PROPOSE_PROVISIONAL_CANONICAL_HOME_WITH_EXACT_VENUE",
+      "targeted_evidence": "LSU 2004-05 p180 visually verified away Mar2 1960 L54-64; Sports Reference full exact game row explicitly Avron B. Fogelman Arena, Tulane home, while Feb25 meeting at Baton Rouge. mcubed same home/away sequence. Recommend provisional canonical HOME with Devlin Fieldhouse physical identity; preserve frozen conflicting at-LSU literal. https://storage.googleapis.com/lsusports-com/2019/10/e533a3a7-05mbguide157-214.pdf#page=24 ; https://www.sports-reference.com/cbb/schools/tulane/men/1960-schedule.html ; https://mcubed.net/ncaab/series/tulane/lsu.shtml"
     },
     {
       "canonical_game_id": "CBBG-0021325",
@@ -353,5 +373,6 @@
       "venue_key": "caesars-superdome",
       "venue_authority": "Approved Sugar Bowl NEUTRAL games; no HOME relationship. Integration rebase resolved final global venue ID VEN-000034."
     }
-  ]
+  ],
+  "parent_recovery_draft": "b500e3ae1bfd06a11372bdb64c6eca5e5f9852c5"
 }
