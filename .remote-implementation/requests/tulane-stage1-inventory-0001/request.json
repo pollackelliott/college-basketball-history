@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "tulane-stage1-inventory-0001",
+  "school_key": "tulane",
+  "operation": "STAGE1_INVENTORY",
+  "previous_control_state_commit": "d2155c57fc5367393787aa1c946a08aa71dc816e",
+  "previous_control_state_sha256": "5d251af8954a173b28cf4b9032b742914f8c09d3b69c2b81c065c39e0eda6d74",
+  "expected_protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "creation_provenance": {
+    "origin": "Control Center authorization a5a551b6421a97050254a887d2903496a195b6dd; independently verified Freeze 0087 handoff ab5dc1c8a7ebf54a5b252b3350d3a46f596278b5; exact frozen ZIP transported at 9ea22c24474678b9ab0cec27c8b51a50d7e31ed2.",
+    "authorization": "Exclusive ordinary Tulane Implementation; read-only Stage 1 inventory. Preserve all 2730 games, complete institutional coverage 1905-06 through 2025-26, accepted 1947-48..1984-85|1989-90+ top-level scope, presentation card and historical uncertainty. No Phase 0, owner gates, shared maintenance, or release in this request."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "research_checkpoint": {
+    "sha256": "a64a322164d5e00cb07a3964a2d83ef19e482fca4c1c07b9d04d962f2de26db7",
+    "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+    "transport": {
+      "kind": "git_base64_parts",
+      "commit_sha": "9ea22c24474678b9ab0cec27c8b51a50d7e31ed2",
+      "path_prefix": "research/tulane/tulane-freeze-0087.part-000.b64",
+      "part_count": 1,
+      "sha256": "a64a322164d5e00cb07a3964a2d83ef19e482fca4c1c07b9d04d962f2de26db7"
+    }
+  },
+  "venue_reconciliation": null,
+  "conference_reconciliation": null
+}
