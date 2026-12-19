@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "tulane-stage1-inventory-0002",
+  "request_id": "tulane-phase0-0003",
   "school_key": "tulane",
-  "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "6c73bc55418d575a5f2ba4b0028af60b22874300",
-  "previous_control_state_sha256": "2c5f0d92b69f4e60db3d0c3542fd635befa05b597793d2c230d4fdf58cb9da6a",
+  "operation": "PHASE0",
+  "previous_control_state_commit": "b972cb67ddd2ce82335b230aaa6f844211ecb317",
+  "previous_control_state_sha256": "7b044e2e25ff6da1c53068f9e599aaabc2769670aca1dc8f3a85f13a11ce02fa",
   "expected_protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
   "creation_provenance": {
-    "origin": "Stage 1 checkpoint 1136 at 6c73bc55418d575a5f2ba4b0028af60b22874300; exact immutable Freeze 0087; two already-settled locality-variant reuse mappings.",
-    "authorization": "Existing exclusive Tulane Stage 1 authority and owner-approved frozen identity reuse. Read-only rerun only; no Phase 0 or owner gates."
+    "origin": "Stage 1 PASS checkpoint 1137 at b972cb67ddd2ce82335b230aaa6f844211ecb317; authenticated Freeze 0087; exact hash-bound venue reconciliation; owner Proceed and Continue.",
+    "authorization": "Existing exclusive ordinary Tulane Implementation authority; guarded Phase 0 staging and automatic first Stage 2 census. Preserve all 2730 games, full institutional coverage, accepted top-level intervals, presentation card and historical uncertainty. No Gate 1, Gate 2, release or shared maintenance."
   },
   "authority": {
     "owner_gate_1": false,
     "owner_gate_2": false,
     "release": false,
-    "phase0": false,
+    "phase0": true,
     "recovery": false,
     "stage2_census": false,
     "stage2_opponent_display_normalize": false,
@@ -36,5 +36,20 @@
     "path": ".remote-implementation/requests/tulane-stage1-inventory-0002/venue-reconciliation.json",
     "sha256": "f6e5a43e70e46f120dfa314d7130e8146b18d068a4862c9ca773765008b94526"
   },
-  "conference_reconciliation": null
+  "conference_reconciliation": null,
+  "target_branch": "data/tulane-onboarding",
+  "stage1_checkpoint": {
+    "path": ".remote-implementation/checkpoints/tulane/tulane-stage1-inventory-0002/checkpoint-manifest.json",
+    "sha256": "88a1ae00ee6ca79f288ce11e72f0a5d1344e61915f6f76e80ad5bae0dab020fd"
+  },
+  "history_scope": {
+    "start_season": "1947-1948",
+    "basis": "TOP_LEVEL_INTERVALS",
+    "intervals": "1947-48..1984-85|1989-90+",
+    "notes": "Owner-approved complete-institutional Research Freeze 0087 confirms existing top-level classification 1947-48..1984-85|1989-90+. The compatibility start season represents first top-level classification, not inception or a publication filter. Preserve all 2730 frozen competitive games from institutional inception 1905-06 through completed 2025-26."
+  },
+  "phase_continuation": {
+    "kind": "PHASE0_TO_STAGE2_CENSUS_V1",
+    "census_request_id": "tulane-stage2-census-0004"
+  }
 }
