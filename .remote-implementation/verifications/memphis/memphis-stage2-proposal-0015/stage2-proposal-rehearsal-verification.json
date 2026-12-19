@@ -1,0 +1,50 @@
+{
+  "approved_plan_hash_preview": "05b565a7adf943f4024d4e7157253bf1ef1c73ce93cf4590a69f1ed0b6ae9745",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "c4326df982277e7ec8a5b0915c9b189e1d089577356a0e19be95149a4e514747",
+    "implementation-stage2-status.json": "d3e6f799bff59b6053f161b2015fa34db210f16d5ec85869a389a5cf1e2ae049",
+    "last-rehearsal-site-gate.json": "d80ba819f2776b620499e2bbeb66625ff3aa8ab7c8f3120d93fa998e055620c9",
+    "plan.json": "bca2d3965f3eaa5d87f9f7e086a5fb4dfef7bf019737385fa357db35d53dc306",
+    "review.csv": "cf99921fc0084d0720f19b7c3b1376ebc6525b8b43f8aa5e3255830fd3224e4d",
+    "review.md": "b3b9f35e45fd51357cac4fc94f64fd8899b5a94d7e5048b9968d7ec435cb59e0"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "c4326df982277e7ec8a5b0915c9b189e1d089577356a0e19be95149a4e514747",
+    "implementation-stage2-status.json": "3ef2a9cb4c6a3d9834afd4627a5829d97336da8ba294eaae3ec597a6fbdb901f",
+    "last-rehearsal-site-gate.json": "d80ba819f2776b620499e2bbeb66625ff3aa8ab7c8f3120d93fa998e055620c9",
+    "plan.json": "dd7a2892687568fe2c3eec9b46da364cfc61cb286df0a8d74bdce0665d3510e2",
+    "review.csv": "cf99921fc0084d0720f19b7c3b1376ebc6525b8b43f8aa5e3255830fd3224e4d",
+    "review.md": "df42131b1c69ba9fb1bc44bdf4cb00f4c169457bc210325a4152ead177f634b3"
+  },
+  "capability_census_status": "PASS",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+    "runtime_decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "implementation-stage2-status.json",
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "recommendation_map_sha256": "a2007850e339b8d3eeabdba2b84f27d1ce6cdac7c008a2bc53c2484aa773857d",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "memphis-stage2-proposal-0015",
+  "runtime_decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "09af1baba81e24accb604670795817cd2b38cd32",
+  "target_tree_sha": "4c0515b8cc57db7cae51be9fc6cbf26eb91394fa",
+  "tracked_stage2_mutation": "NONE"
+}
