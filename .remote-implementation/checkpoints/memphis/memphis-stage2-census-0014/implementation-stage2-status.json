@@ -1,0 +1,45 @@
+{
+  "branch": "remote-stage2-census/memphis-09af1baba81e",
+  "capability_census": {
+    "path": ".onboarding/memphis/implementation-stage2-capability-census.json",
+    "status": "CENSUS_CAPTURED",
+    "topology_group_count": 2
+  },
+  "head_sha": "09af1baba81e24accb604670795817cd2b38cd32",
+  "integration_base_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "integration_semantic_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "next_action": "Review the durable capability census, complete the bounded deterministic/adversarial review and supported historical recommendations, then write one compact recommendation map and rerun this command with --map <path>. Do not merge the first generic tooling repair until the complete currently detected repair scope is classified.",
+  "origin_main_sha_at_integration_freeze": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 24,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 1,
+      "conditional_discrepancy": 24,
+      "discrepancy": 50,
+      "identity": 10,
+      "publication": 1
+    },
+    "decision_count": 87,
+    "decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+    "discrepancies_to_add": 50,
+    "existing_game_matches": 1221,
+    "identity_cardinality_constraints": 2,
+    "new_canonical_games": 1542,
+    "plan_path": ".onboarding/memphis/plan.json",
+    "review_path": ".onboarding/memphis/review.csv",
+    "warning_count": 0
+  },
+  "research_base_sha": "3d858cd3ddc34bea5b31c1c2951d97b9d28a0fda",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_drift": {
+    "change_count": 0,
+    "status": "PASS"
+  },
+  "stage": "IMPLEMENTATION_STAGE_2",
+  "status": "CAPABILITY_CENSUS_READY"
+}

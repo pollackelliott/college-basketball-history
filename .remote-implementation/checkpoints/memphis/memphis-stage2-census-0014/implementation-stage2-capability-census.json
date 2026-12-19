@@ -1,0 +1,100 @@
+{
+  "preflight": {
+    "blocker_count": 0,
+    "canonical_site_patch_reviews": 1,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 1,
+      "conditional_discrepancy": 24,
+      "discrepancy": 50,
+      "identity": 10,
+      "publication": 1
+    },
+    "decision_count": 87,
+    "decision_fields": {
+      "game_date": 23,
+      "game_identity": 10,
+      "game_type": 2,
+      "program_accomplishments": 1,
+      "public_page_enabled": 1,
+      "result_winner_team_key": 3,
+      "score": 20,
+      "site_metadata": 1,
+      "site_type": 26
+    },
+    "site_or_han_review_decision_ids": [
+      "CANONICAL-SITE-PATCH-CBBG-0136720",
+      "CONDITIONAL-DISCREPANCY-MEMPHIS-1989-90-012-CBBG-0136701-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-MEMPHIS-1989-90-027-CBBG-0136690-SITE_TYPE",
+      "CONDITIONAL-DISCREPANCY-MEMPHIS-1990-91-028-CBBG-0136712-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1939-40-001-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1952-53-009-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1955-56-018-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1957-58-017-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1959-60-014-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1961-62-009-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1962-63-005-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1962-63-025-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1963-64-014-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1969-70-013-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1973-74-003-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1975-76-027-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1976-77-024-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1977-78-025-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1978-79-010-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1978-79-012-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1978-79-027-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1989-90-010-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-1995-96-029-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-2006-07-026-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-2008-09-023-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-2010-11-023-SITE_TYPE",
+      "DISCREPANCY-MEMPHIS-2013-14-032-SITE_TYPE"
+    ],
+    "warning_count": 0
+  },
+  "repair_rule": "If any topology is a generic permanent-tool defect, classify the complete currently detected defect population and define one consolidated repair scope before merging the first tooling repair. Rerun/regeneration is verification, not the discovery mechanism.",
+  "schema_version": 1,
+  "site_diagnostic": {
+    "counts": {},
+    "examples": {},
+    "status": ""
+  },
+  "status": "CENSUS_CAPTURED",
+  "topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 27,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0021699",
+          "fixed_confident_source_game_ids": [
+            "MEMPHIS-1989-90-030"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "MEMPHIS-1989-90-002"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0136712",
+          "fixed_confident_source_game_ids": [
+            "MEMPHIS-1990-91-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "MEMPHIS-1990-91-028"
+          ]
+        }
+      ],
+      "count": 2,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ]
+}
