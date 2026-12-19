@@ -10,10 +10,11 @@
   "source_evidence": "Exact integrated schools/tulane/source-games.csv at target; reciprocal institutional source-games.csv at protected main for each named opponent; canonical candidates and constraints from exact census plan.",
   "counts": {
     "identity_rows": 37,
-    "draft_recommendations": 33,
-    "open_identity_reviews": 4,
+    "draft_recommendations": 37,
+    "open_identity_reviews": 0,
     "coupled_groups_investigated": 4,
-    "remaining_discrepancies": 332
+    "remaining_discrepancies": 332,
+    "low_confidence_targeted_recommendations": 3
   },
   "identity_rows": [
     {
@@ -32,9 +33,9 @@
       "source_value": "date=1911-01-26; score=7-45",
       "matchup": "tulane vs lsu",
       "season_label": "1910-1911",
-      "proposed_action": null,
-      "basis": "LSURAW-00012 Nov 26 47-7 vs Tulane Jan 26 45-7. Both list four series games and other three are occupied; only plausible existing candidate, but two-month date shift requires targeted source challenge before recommendation.",
-      "status": "OPEN_REVIEW"
+      "proposed_action": "MATCH_CANONICAL:CBBG-0040019",
+      "basis": "Tulane Athletics Dec 1 2006 official series preview explicitly identifies Jan 26 1911 in Baton Rouge, LSU 45-7, first of four 1910-11 games. LSURAW-00012 current Nov 26 47-7 row is the sole remaining reciprocal; three other games uniquely occupied. Strong same-game evidence. Recommend source date; source score supported by Tulane retrospective but LSU 47-7 remains a literal competing assertion; preserve discrepancy. URL https://tulanegreenwave.com/news/2006/12/1/Tulane_Basketball_Hosts_No_10_12_LSU_this_Saturday_at_New_Orleans_Arena",
+      "status": "DRAFT_RECOMMENDATION"
     },
     {
       "decision_id": "IDENTITY-TULANE-R0110",
@@ -62,9 +63,9 @@
       "source_value": "date=1920-02-15; score=14-31",
       "matchup": "tulane vs mississippi-state",
       "season_label": "1919-1920",
-      "proposed_action": null,
-      "basis": "MSURAW-00103 Jan 23 at Tulane 30-14 vs Tulane Feb 15 at Mississippi State 14-31. Date, host and score differ. Need distinguish same-game reporting conflict vs distinct game.",
-      "status": "OPEN_REVIEW"
+      "proposed_action": "MATCH_CANONICAL:CBBG-0033833",
+      "basis": "MSURAW-00103 and visually verified Mississippi State 2021-22 record book p141 (PDF index 140) show exactly one 1919-20 meeting, Jan 23 1920 in New Orleans, MSU 30-14. Tulane lists one Feb 15 at MSU 14-31 loss; unique season pair, identical Tulane points, same winner and one-point reciprocal difference support provisional identity. Date, site and score remain unresolved; do not create duplicate absent distinct-game evidence. https://static.hailstate.com/custompages/pdf/mbk/mbk_2122mg.pdf#page=141",
+      "status": "DRAFT_RECOMMENDATION_LOW_CONFIDENCE"
     },
     {
       "decision_id": "IDENTITY-TULANE-R0147",
@@ -132,9 +133,9 @@
       "source_value": "date=1922-02-10; score=26-27",
       "matchup": "tulane vs alabama",
       "season_label": "1921-1922",
-      "proposed_action": null,
-      "basis": "ALARAW-00124 Feb 11 26-20 and ALARAW-00125 undated 25-22 versus Tulane Feb 10 26-27 loss. Neither exact, both Alabama wins; needs targeted challenge.",
-      "status": "OPEN_REVIEW"
+      "proposed_action": "MATCH_CANONICAL:CBBG-0027788",
+      "basis": "Tulane Feb 10 1922 26-27 loss at Alabama; ALARAW-00124 Feb 11 26-20 is the closest dated candidate; ALARAW-00125 25-22 undated remains a distinct reciprocal-only assertion. Alabama official online 1921-22 schedule instead assigns these scores Feb 22 and Feb 23 at Tuscaloosa. Conflicting chronology prevents certainty; provisional first/dated game match, leave all conflicting fields unresolved, disclose alternative CBBG-0027789, preserve second reciprocal game and frozen single target row. https://rolltide.com/sports/mens-basketball/schedule/1921-22",
+      "status": "DRAFT_RECOMMENDATION_LOW_CONFIDENCE"
     },
     {
       "decision_id": "IDENTITY-TULANE-R0253",
@@ -152,9 +153,9 @@
       "source_value": "date=1927-01-31; score=12-32",
       "matchup": "tulane vs auburn",
       "season_label": "1926-1927",
-      "proposed_action": null,
-      "basis": "AUBRAW-00228..00231 four-game series; apparent score evidence suggests R0273 matches CBBG-0030129, but fixed confident R0273 currently occupies CBBG-0030130. R0271/R0272 and R0273 series assignments need permanent planner/cardinality challenge; do not force a false new game or patch source evidence.",
-      "status": "OPEN_REVIEW"
+      "proposed_action": "MATCH_CANONICAL:CBBG-0030129",
+      "basis": "Auburn official 1926-27 schedule and AUBRAW-00228..00231 agree four losses, two New Orleans then two Auburn: Jan28 42-33, Jan29 35-12, Jan30 50-11, Feb1 33-30. Tulane R0270..R0273 likewise four losses two HOME then two AWAY: Jan28 32-41, Jan29 30-31, Jan31 12-32, Feb1 11-50. Proposed ordinal/host pairing is R0270->0127, R0271->0128, R0272->0129, R0273->0130; dates/hosts/series order support it but scores conflict. R0273 exact score instead supports 0129 and could indicate reciprocal score transposition; alternate assignment would require reopening fixed R0273 identity within permanent Gate 1 machinery. No independent decisive contemporary evidence found. Provisional ordinal mapping keeps four distinct games, all literal scores, and all disagreement visible; do not silently normalize or imply exact score match. Highlight this entire group to owner. https://auburntigers.com/sports/mens-basketball/schedule/season/1926-27",
+      "status": "DRAFT_RECOMMENDATION_LOW_CONFIDENCE"
     },
     {
       "decision_id": "IDENTITY-TULANE-R0446",
@@ -386,5 +387,11 @@
       "basis": "BAYRAW-00112 second Waco game, exact reciprocal 20-19; date shifted one day.",
       "status": "DRAFT_RECOMMENDATION"
     }
+  ],
+  "parent_draft_commit": "db3d1a82bc5c6561164d56c81b6ad1b8d13953fe",
+  "material_exceptions": [
+    "1920 Mississippi State: date, host and score conflict despite unique-season match.",
+    "1922 Alabama: two reciprocal claims against one frozen target game; first dated candidate provisional.",
+    "1927 Auburn: host/order pairing proposed, competing score-based reassignment remains possible; all four game assertions must retain discrepancies."
   ]
 }
