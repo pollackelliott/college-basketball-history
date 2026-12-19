@@ -1,0 +1,47 @@
+{
+  "approved_plan_hash_preview": null,
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "91d6f5d3e6edf387d604e31d592470b60929e92abaadd6dd48a2075d4aaee4cf",
+    "implementation-stage2-status.json": "57ccbf40bbcbe4b009d610395adb2223d0ba0b5cbfc63391ca7c56f67a80f88b",
+    "plan.json": "5bf04dcb549ba49d049fc320d14790e9a54273176f002e44613a6d88cb08036f",
+    "review.csv": "ebc7e4acdc23c14ebaf7426d5d8d111fbf39aa63409d8b7af11a549878d768ba",
+    "review.md": "fd83f0aaeb6550df924d8bf64732496a5cf0f78f10982043b7074fd786a538fb"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "91d6f5d3e6edf387d604e31d592470b60929e92abaadd6dd48a2075d4aaee4cf",
+    "implementation-stage2-status.json": "78c9b36fe54c43fcb48de1bfdd11fb5fc7155e2bd1dc330df687f2fb0bb9d919",
+    "plan.json": "e8eaf6c0c6a257fd476e72015a25ae97f96989a43cf1e3da483df50b2de3702f",
+    "review.csv": "ebc7e4acdc23c14ebaf7426d5d8d111fbf39aa63409d8b7af11a549878d768ba",
+    "review.md": "a683f1f79eb9d0f8da79430e30fb66943a3fbe6a68c6cb15df865f4f219db6f2"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "b2aab5564b32f7f40ffa53f3712da0f8482871a1a2f0e47ca6044e271d8f0044",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "b2aab5564b32f7f40ffa53f3712da0f8482871a1a2f0e47ca6044e271d8f0044",
+    "runtime_decision_universe_sha256": "b2aab5564b32f7f40ffa53f3712da0f8482871a1a2f0e47ca6044e271d8f0044",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "b2aab5564b32f7f40ffa53f3712da0f8482871a1a2f0e47ca6044e271d8f0044",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "451dc0aaa7606bd59b3bbf8e4fe3217fbc8a309d1eb90926c343fed549c0b3bc",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_VERIFICATION",
+  "normalized_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "recommendation_map_sha256": "f65ec5a1e55efcf7809930a440ac7f279f99a304808d5373d948e9bc0ba6241a",
+  "remote_stage2_proposal_equivalence": "PASS",
+  "request_id": "tulane-stage2-proposal-0007",
+  "runtime_decision_universe_sha256": "b2aab5564b32f7f40ffa53f3712da0f8482871a1a2f0e47ca6044e271d8f0044",
+  "schema_version": 1,
+  "school_key": "tulane",
+  "semantic_snapshot_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+  "stage2_status": "BLOCKED",
+  "target_branch": "data/tulane-onboarding",
+  "target_sha": "a24d7c865c5c37404faa3c15116d0e5778a47d99",
+  "target_tree_sha": "3f3363fc1e5789e084fb2fd225c695f6a3a19139",
+  "tracked_stage2_mutation": "NONE"
+}
