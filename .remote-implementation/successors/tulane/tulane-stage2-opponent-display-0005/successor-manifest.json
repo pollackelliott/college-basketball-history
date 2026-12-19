@@ -1,0 +1,423 @@
+{
+  "actual_published_target_sha": "a24d7c865c5c37404faa3c15116d0e5778a47d99",
+  "changed_file_sha256": {
+    "schools/tulane/opponents.csv": "11a5118ff9e824ead8ca224eef6780f684e72c721490a856f652574a66ab983c",
+    "schools/tulane/source-games.csv": "a7616d21262373a49cfc58aaf06e90cae0e7bc49ae7af690f1817bbdd2fe421f"
+  },
+  "changed_paths": [
+    "schools/tulane/opponents.csv",
+    "schools/tulane/source-games.csv"
+  ],
+  "expected_blocker_keys": [
+    "columbus-ymca",
+    "montgomery-ymca",
+    "pensacola-nas",
+    "saint-josephs-indiana",
+    "springfield-college",
+    "winona-state",
+    "xavier-louisiana"
+  ],
+  "expected_target_predecessor_sha": "72074985fa14cdbfa5cd3c28fdbe5bc4f1652f2b",
+  "field_level_proof_sha256": "acf812b7fe493b2851f5e4f55e0c4f9ead786c18047d58d3e5c78b4cbd7e8de6",
+  "final_transaction_state": "COMPLETE",
+  "global_lock_commit": "3c87f184af1d73aa10ebaa301cf4f962d962b43c",
+  "integration_freeze_sha256": "451dc0aaa7606bd59b3bbf8e4fe3217fbc8a309d1eb90926c343fed549c0b3bc",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "normalization_report_sha256": "9d3dd9bae1d1fef7d25d207400bdbcbabc9a85df5e7ca5923d56430ef42ef52a",
+  "operation": "STAGE2_OPPONENT_DISPLAY_NORMALIZE",
+  "post_repair_stage2": {
+    "artifact_normalized_sha256": {
+      "implementation-stage2-capability-census.json": "91d6f5d3e6edf387d604e31d592470b60929e92abaadd6dd48a2075d4aaee4cf",
+      "implementation-stage2-status.json": "7288654a0dccbbdd4bf4460667ebcfe065479be39abbca70877756139fb0e17d",
+      "plan.json": "5bf04dcb549ba49d049fc320d14790e9a54273176f002e44613a6d88cb08036f",
+      "review.csv": "ebc7e4acdc23c14ebaf7426d5d8d111fbf39aa63409d8b7af11a549878d768ba",
+      "review.md": "fd83f0aaeb6550df924d8bf64732496a5cf0f78f10982043b7074fd786a538fb"
+    },
+    "artifact_sha256": {
+      "implementation-stage2-capability-census.json": "91d6f5d3e6edf387d604e31d592470b60929e92abaadd6dd48a2075d4aaee4cf",
+      "implementation-stage2-status.json": "6ff07c96ac2cf79bb7ed44fc004651e80ac9daa2193777fdb3499a47d228f0da",
+      "plan.json": "91bcb1cc47973d62630f1ffc7f3824105d28e1c4bd3c02fc8cbe18f7624990e9",
+      "review.csv": "ebc7e4acdc23c14ebaf7426d5d8d111fbf39aa63409d8b7af11a549878d768ba",
+      "review.md": "51377830fc58f08079d06dc78904dd8bd86d31ad91848ad5f99fedeeae55ffa6"
+    },
+    "blocker_count": 0,
+    "capability_census_status": "CENSUS_CAPTURED",
+    "capability_topology_groups": [
+      {
+        "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+        "count": 95,
+        "topology": "site_or_han_review_population"
+      },
+      {
+        "classification": "REPRESENTED_BY_COUPLED_IDENTITY_REVIEW",
+        "count": 4,
+        "groups": [
+          {
+            "canonical_game_id": "CBBG-0020528",
+            "representation": "COUPLED_IDENTITY_REVIEW",
+            "required_existing_canonical_matches": 1,
+            "source_game_ids": [
+              "tulane-r0417",
+              "tulane-r0418"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0030099",
+            "representation": "COUPLED_IDENTITY_REVIEW",
+            "required_existing_canonical_matches": 1,
+            "source_game_ids": [
+              "tulane-r0226",
+              "tulane-r0227"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0040284",
+            "representation": "COUPLED_IDENTITY_REVIEW",
+            "required_existing_canonical_matches": 1,
+            "source_game_ids": [
+              "tulane-r0365",
+              "tulane-r0366"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0099058",
+            "representation": "COUPLED_IDENTITY_REVIEW",
+            "required_existing_canonical_matches": 1,
+            "source_game_ids": [
+              "tulane-r0094",
+              "tulane-r0095"
+            ]
+          }
+        ],
+        "source_row_count": 8,
+        "topology": "confident_many_to_one_canonical_identity_collision"
+      },
+      {
+        "classification": "PERMANENT_MAP_VALIDATION",
+        "constraints": [
+          {
+            "canonical_game_id": "CBBG-0020528",
+            "fixed_confident_source_game_ids": [],
+            "reason": "CONFIDENT_CANONICAL_COLLISION",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0417",
+              "tulane-r0418"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0030099",
+            "fixed_confident_source_game_ids": [],
+            "reason": "CONFIDENT_CANONICAL_COLLISION",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0226",
+              "tulane-r0227"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0040284",
+            "fixed_confident_source_game_ids": [],
+            "reason": "CONFIDENT_CANONICAL_COLLISION",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0365",
+              "tulane-r0366"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0099058",
+            "fixed_confident_source_game_ids": [],
+            "reason": "CONFIDENT_CANONICAL_COLLISION",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0094",
+              "tulane-r0095"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0027716",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0104"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0110",
+              "tulane-r0111"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0027717",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0105"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0110",
+              "tulane-r0111"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0030127",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0270"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0272"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0030128",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0271"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0272"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0030130",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0273"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0272"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0032475",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0790"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0782"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0034025",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0445"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0446"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0040020",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0050"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0049"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0040026",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0056"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0049"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0040027",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0057"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0049"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0040157",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0181"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0170",
+              "tulane-r0171"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0040158",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0182"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0170",
+              "tulane-r0171"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0040285",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0367"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0365",
+              "tulane-r0366"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0040286",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0368"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0365",
+              "tulane-r0366"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0040603",
+            "fixed_confident_source_game_ids": [
+              "tulane-r0924"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r0933"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0040720",
+            "fixed_confident_source_game_ids": [
+              "tulane-r1152"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r1167"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0136693",
+            "fixed_confident_source_game_ids": [
+              "tulane-r1615"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r1624"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0136713",
+            "fixed_confident_source_game_ids": [
+              "tulane-r1642"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r1653"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0136729",
+            "fixed_confident_source_game_ids": [
+              "tulane-r1672"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r1681"
+            ]
+          },
+          {
+            "canonical_game_id": "CBBG-0136767",
+            "fixed_confident_source_game_ids": [
+              "tulane-r1719"
+            ],
+            "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+            "required_total_target_matches": 1,
+            "review_source_game_ids": [
+              "tulane-r1703",
+              "tulane-r1709"
+            ]
+          }
+        ],
+        "count": 24,
+        "topology": "target_canonical_identity_cardinality_constraints"
+      }
+    ],
+    "command_exit_code": 0,
+    "decision_count": 371,
+    "decision_universe_sha256": "b2aab5564b32f7f40ffa53f3712da0f8482871a1a2f0e47ca6044e271d8f0044",
+    "stage2_status": "CAPABILITY_CENSUS_READY",
+    "tracked_mutation_proof": {
+      "after_head_sha": "a24d7c865c5c37404faa3c15116d0e5778a47d99",
+      "after_status": "",
+      "after_tree_sha": "3f3363fc1e5789e084fb2fd225c695f6a3a19139",
+      "before_head_sha": "a24d7c865c5c37404faa3c15116d0e5778a47d99",
+      "before_status": "",
+      "before_tree_sha": "3f3363fc1e5789e084fb2fd225c695f6a3a19139",
+      "tracked_stage2_mutation": "NONE"
+    },
+    "warning_count": 0
+  },
+  "prepared_commit_sha": "a24d7c865c5c37404faa3c15116d0e5778a47d99",
+  "prepared_parent_sha": "72074985fa14cdbfa5cd3c28fdbe5bc4f1652f2b",
+  "prepared_tree_sha": "3f3363fc1e5789e084fb2fd225c695f6a3a19139",
+  "protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "repository_validation": "PASS",
+  "request_id": "tulane-stage2-opponent-display-0005",
+  "request_sha256": "62938a4ecce975efaa9987097c95c2aa6867ba5c93855df71a08d5e354a443b2",
+  "schema_version": 1,
+  "school_key": "tulane",
+  "semantic_drift_after": {
+    "baseline_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+    "integration_base_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+    "school_key": "tulane",
+    "status": "PASS"
+  },
+  "semantic_drift_before": {
+    "baseline_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+    "category_counts": {},
+    "changes": [],
+    "current_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+    "integration_base_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+    "school_key": "tulane",
+    "status": "PASS"
+  },
+  "semantic_snapshot_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+  "source_game_normalized_name_row_count": 16,
+  "stage2_census_checkpoint_path": ".remote-implementation/checkpoints/tulane/tulane-stage2-census-0004/checkpoint-manifest.json",
+  "stage2_census_checkpoint_sha256": "e87e28739558504517ce880827c293c24984f956cb3cae975ec41dc964af001a",
+  "target_branch": "data/tulane-onboarding",
+  "writeahead_commit": "5227eaae2ededbc6e1d00a8427d0afeba3bf033a",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/tulane/tulane-stage2-opponent-display-0005/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "b95bed504909f27d003554952206e2182c377112e3a5421784bf415d203f91bc"
+}
