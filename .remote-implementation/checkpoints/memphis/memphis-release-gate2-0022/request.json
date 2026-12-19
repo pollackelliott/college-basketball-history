@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "memphis-release-gate2-0022",
+  "school_key": "memphis",
+  "operation": "RELEASE_GATE2_APPROVAL",
+  "previous_control_state_commit": "33f835648e07e0bdebcd02a7a1d1b0a6e7bd9c86",
+  "previous_control_state_sha256": "0abada21982d4026b04c111c181948425644d477bfe5d8719fb002d4f80a63ca",
+  "expected_protected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "creation_provenance": {
+    "origin": "Independently verified checkpoint 1133, memphis-release-preview-0021; owner reply following exact Preview presentation.",
+    "authorization": "Owner explicitly stated 'Approved. Proceed' for PR 861, exact head and Preview deployment 8680479717; final release phase authorized."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": true,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": false,
+    "release_gate2_approval": true
+  },
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "2d152507736ed6e36ccd49081155c9c1f8ab28af",
+  "approved_plan_hash": "0d78140f84434dcc3f64025a1fbe65c16459f6f8b8b0972c2d53c5a20e28b5e3",
+  "release_manifest_sha256": "994ff2457ec42ace5017a28d61d5c6466263f3c3c5944f40a3edada67f55e3db",
+  "pr_number": 861,
+  "preview_deployment_id": 8680479717,
+  "preview_url": "https://college-basketball-history-2tdrvw9hb-elliott-pollacks-projects.vercel.app",
+  "release_preview_checkpoint": {
+    "path": ".remote-implementation/checkpoints/memphis/memphis-release-preview-0021/checkpoint-manifest.json",
+    "sha256": "598e17bebec3e3cb921b03d727dac0b3510f9e24ce79f74876f0c471e479fe22"
+  },
+  "release_preview_verification": {
+    "path": ".remote-implementation/verifications/memphis/memphis-release-preview-0021/release-preview-verification.json",
+    "sha256": "a8df656789f1721f21533fff6ca488dcc00b7a3df7d398c020efd562e3de29b3"
+  },
+  "owner_gate_2_approval": {
+    "approved": true,
+    "approval_basis": "Owner explicitly replied 'Approved. Proceed' after presentation of exact Preview, PR head, visual QA and source/public game counts.",
+    "preview_checkpoint_sha256": "598e17bebec3e3cb921b03d727dac0b3510f9e24ce79f74876f0c471e479fe22",
+    "preview_verification_sha256": "a8df656789f1721f21533fff6ca488dcc00b7a3df7d398c020efd562e3de29b3",
+    "pr_number": 861,
+    "pr_head_sha": "2d152507736ed6e36ccd49081155c9c1f8ab28af",
+    "preview_deployment_id": 8680479717,
+    "preview_url": "https://college-basketball-history-2tdrvw9hb-elliott-pollacks-projects.vercel.app"
+  },
+  "final_release_continuation": {
+    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
+    "production_request_id": "memphis-release-production-0023"
+  }
+}
