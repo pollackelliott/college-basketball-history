@@ -1189,18 +1189,19 @@
     "tulane-stage2-census-0006",
     "tulane-stage2-proposal-0007",
     "tulane-stage2-proposal-0008",
-    "tulane-stage2-proposal-0009"
+    "tulane-stage2-proposal-0009",
+    "tulane-stage2-gate1-fill-0010"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "STAGE2_GATE1_FILL",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "tulane-stage2-gate1-fill-0010",
+  "active_request_sha256": "5d1ffee244daad1cf4f800856a41a4794824abfca51f86a58ce2e27bc0e97baf",
+  "active_school_key": "tulane",
+  "active_target_branch": "data/tulane-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2378,8 +2379,11 @@
     "target_branch": "data/tulane-onboarding",
     "target_sha": "a24d7c865c5c37404faa3c15116d0e5778a47d99"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50531863837",
+  "lock_acquisition_request_commit": "7b5dad0f80facf0e454772abe86a84b835289821",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "STAGE2_GATE1_FILL_RUNNING"
 }
