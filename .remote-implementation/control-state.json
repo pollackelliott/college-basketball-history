@@ -1184,15 +1184,15 @@
     "tulane-stage1-inventory-0001",
     "tulane-stage1-inventory-0002"
   ],
-  "active_expected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "active_expected_main_sha": null,
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": "STAGE1_INVENTORY",
+  "active_operation": null,
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": "tulane-stage1-inventory-0002",
-  "active_request_sha256": "1ea988f0df9be275d8b1de804ad8c7518ed4302ce9ed5a7ede540e49349b4caa",
-  "active_school_key": "tulane",
+  "active_request_id": null,
+  "active_request_sha256": null,
+  "active_school_key": null,
   "active_target_branch": null,
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
@@ -2334,25 +2334,23 @@
     "memphis-release-preview-0021",
     "memphis-release-gate2-0022",
     "memphis-release-production-0023",
-    "tulane-stage1-inventory-0001"
+    "tulane-stage1-inventory-0001",
+    "tulane-stage1-inventory-0002"
   ],
-  "current_sequence": 1136,
+  "current_sequence": 1137,
   "kind": "REMOTE_IMPLEMENTATION_GLOBAL_CONTROL",
   "last_operation": {
-    "checkpoint_manifest_path": ".remote-implementation/checkpoints/tulane/tulane-stage1-inventory-0001/checkpoint-manifest.json",
-    "checkpoint_manifest_sha256": "1c38ca5ac52a101586a8a0b3190f5f7be47461f1f5e79ef7ee77d1cf44b2f5d9",
+    "checkpoint_manifest_path": ".remote-implementation/checkpoints/tulane/tulane-stage1-inventory-0002/checkpoint-manifest.json",
+    "checkpoint_manifest_sha256": "88a1ae00ee6ca79f288ce11e72f0a5d1344e61915f6f76e80ad5bae0dab020fd",
     "operation": "STAGE1_INVENTORY",
     "protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
-    "request_id": "tulane-stage1-inventory-0001",
+    "request_id": "tulane-stage1-inventory-0002",
     "school_key": "tulane",
-    "stage1_reconciliation_sha256": "e7d3f5840e6d808e714205d058f670ac603791915f35e87ff51252f46bbb93ed",
-    "stage1_status": "BLOCKED"
+    "stage1_reconciliation_sha256": "9f4d99e6ff39b592deadb44a286780e9c9384ac31a5406ef0033d4c22158959c",
+    "stage1_status": "PASS"
   },
-  "lifecycle_state": "READ_ONLY_ACTIVE",
-  "lock_acquired_run_attempt": "1",
-  "lock_acquired_run_id": "50497756643",
-  "lock_acquisition_request_commit": "f2cc474bf6a47d2bf4f6b9ae0e90bafd960060f0",
-  "recovery_required": true,
+  "lifecycle_state": "IDLE",
+  "recovery_required": false,
   "schema_version": 1,
-  "transaction_state": "STAGE1_RUNNING"
+  "transaction_state": "IDLE"
 }
