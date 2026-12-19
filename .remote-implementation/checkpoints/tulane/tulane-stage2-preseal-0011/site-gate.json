@@ -1,0 +1,114 @@
+{
+  "counts": {
+    "home_missing_venue": 200,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "neutral_missing_location": 1,
+    "neutral_missing_venue": 62,
+    "public_gap_rows": 275,
+    "reciprocal_only_unknown_site_provenance": 1,
+    "reciprocal_only_unresolved_home_venue": 7,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 200,
+    "researched_unresolved_home_venue_rows": 200,
+    "strict_home_gap_rows": 0,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 2741,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0,
+    "unknown_site_type": 13
+  },
+  "errors": [],
+  "examples": {
+    "home_missing_venue": [
+      "CBBG-0014852",
+      "CBBG-0020370",
+      "CBBG-0020371",
+      "CBBG-0020492",
+      "CBBG-0020493",
+      "CBBG-0022953",
+      "CBBG-0027751",
+      "CBBG-0027840",
+      "CBBG-0027841",
+      "CBBG-0027875",
+      "CBBG-0027876",
+      "CBBG-0027904"
+    ],
+    "neutral_missing_location": [
+      "CBBG-0019402"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0012222",
+      "CBBG-0015304",
+      "CBBG-0019402",
+      "CBBG-0023276",
+      "CBBG-0028233",
+      "CBBG-0028537",
+      "CBBG-0030372",
+      "CBBG-0033092",
+      "CBBG-0034729",
+      "CBBG-0036651",
+      "CBBG-0040836",
+      "CBBG-0040851"
+    ],
+    "reciprocal_only_unknown_site_provenance": [
+      "CBBG-0027789"
+    ],
+    "reciprocal_only_unresolved_home_venue": [
+      "CBBG-0027840",
+      "CBBG-0027841",
+      "CBBG-0030145",
+      "CBBG-0030146",
+      "CBBG-0032058",
+      "CBBG-0129003",
+      "CBBG-0129004"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0014852",
+      "CBBG-0020370",
+      "CBBG-0020371",
+      "CBBG-0020492",
+      "CBBG-0020493",
+      "CBBG-0022953",
+      "CBBG-0027751",
+      "CBBG-0027840",
+      "CBBG-0027841",
+      "CBBG-0027875",
+      "CBBG-0027876",
+      "CBBG-0027904"
+    ],
+    "unknown_site_type": [
+      "CBBG-0027789",
+      "CBBG-0028311",
+      "CBBG-0029104",
+      "CBBG-0238527",
+      "CBBG-0238528",
+      "CBBG-0238529",
+      "CBBG-0238533",
+      "CBBG-0238534",
+      "CBBG-0238538",
+      "CBBG-0238771",
+      "CBBG-0238778",
+      "CBBG-0238800"
+    ]
+  },
+  "history_start_season": "1947-1948",
+  "school_key": "tulane",
+  "source_site_counts": {
+    "home_missing_venue": 196,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 265,
+    "neutral_missing_venue": 59,
+    "researched_gap_rows": 265,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 196,
+    "unaccounted_gap_rows": 0,
+    "unknown_site_type": 10
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 2730
+  },
+  "status": "PASS",
+  "warnings": []
+}
