@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "tulane-stage1-inventory-0001",
+  "request_id": "tulane-stage1-inventory-0002",
   "school_key": "tulane",
   "operation": "STAGE1_INVENTORY",
-  "previous_control_state_commit": "d2155c57fc5367393787aa1c946a08aa71dc816e",
-  "previous_control_state_sha256": "5d251af8954a173b28cf4b9032b742914f8c09d3b69c2b81c065c39e0eda6d74",
+  "previous_control_state_commit": "6c73bc55418d575a5f2ba4b0028af60b22874300",
+  "previous_control_state_sha256": "2c5f0d92b69f4e60db3d0c3542fd635befa05b597793d2c230d4fdf58cb9da6a",
   "expected_protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
   "creation_provenance": {
-    "origin": "Control Center authorization a5a551b6421a97050254a887d2903496a195b6dd; independently verified Freeze 0087 handoff ab5dc1c8a7ebf54a5b252b3350d3a46f596278b5; exact frozen ZIP transported at 9ea22c24474678b9ab0cec27c8b51a50d7e31ed2.",
-    "authorization": "Exclusive ordinary Tulane Implementation; read-only Stage 1 inventory. Preserve all 2730 games, complete institutional coverage 1905-06 through 2025-26, accepted 1947-48..1984-85|1989-90+ top-level scope, presentation card and historical uncertainty. No Phase 0, owner gates, shared maintenance, or release in this request."
+    "origin": "Stage 1 checkpoint 1136 at 6c73bc55418d575a5f2ba4b0028af60b22874300; exact immutable Freeze 0087; two already-settled locality-variant reuse mappings.",
+    "authorization": "Existing exclusive Tulane Stage 1 authority and owner-approved frozen identity reuse. Read-only rerun only; no Phase 0 or owner gates."
   },
   "authority": {
     "owner_gate_1": false,
@@ -32,6 +32,9 @@
       "sha256": "a64a322164d5e00cb07a3964a2d83ef19e482fca4c1c07b9d04d962f2de26db7"
     }
   },
-  "venue_reconciliation": null,
+  "venue_reconciliation": {
+    "path": ".remote-implementation/requests/tulane-stage1-inventory-0002/venue-reconciliation.json",
+    "sha256": "f6e5a43e70e46f120dfa314d7130e8146b18d068a4862c9ca773765008b94526"
+  },
   "conference_reconciliation": null
 }

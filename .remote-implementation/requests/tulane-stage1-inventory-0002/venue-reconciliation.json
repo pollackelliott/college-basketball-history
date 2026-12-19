@@ -1,0 +1,37 @@
+{
+  "schema_version": 2,
+  "school_key": "tulane",
+  "owner_approval_basis": "Owner-approved Research Freeze 0087 and Control Center authorization a5a551b6421a97050254a887d2903496a195b6dd; frozen venues.csv explicitly preserves existing physical venue identity reuse, while source locality variants remain in game evidence. Same IDs, keys, names and cities already authenticated on protected main; no new historical decision or shared registry change.",
+  "expected_research_zip_sha256": "a64a322164d5e00cb07a3964a2d83ef19e482fca4c1c07b9d04d962f2de26db7",
+  "expected_venues_sha256": "470c1b88b871272aa77ce9b6eb488507d27e2ff4b71b0d34ba7b766d11631724",
+  "mappings": [
+    {
+      "action": "REUSE_CURRENT_IDENTITY",
+      "local_venue_key": "baha-mar-convention-center",
+      "expected_local_name": "Baha Mar Convention Center",
+      "expected_local_city": "Nassau",
+      "expected_local_state": "New Providence",
+      "global_venue_id": "VEN-000267",
+      "global_venue_key": "baha-mar-convention-center",
+      "expected_global_city": "Nassau",
+      "expected_global_state": "BS",
+      "resolution_basis": "Exact frozen registered ID/key/name and city match; reuse existing physical identity without changing frozen game evidence.",
+      "allow_locality_variant": true,
+      "locality_variant_basis": "New Providence is the frozen subnational locality in the Bahamas; protected main uses BS for the same Nassau facility."
+    },
+    {
+      "action": "REUSE_CURRENT_IDENTITY",
+      "local_venue_key": "montego-bay-convention-center",
+      "expected_local_name": "Montego Bay Convention Center",
+      "expected_local_city": "Montego Bay",
+      "expected_local_state": "St. James",
+      "global_venue_id": "VEN-000709",
+      "global_venue_key": "montego-bay-convention-center",
+      "expected_global_city": "Montego Bay",
+      "expected_global_state": "Jamaica",
+      "resolution_basis": "Exact frozen registered ID/key/name and city match; reuse existing physical identity without changing frozen game evidence.",
+      "allow_locality_variant": true,
+      "locality_variant_basis": "St. James is the frozen parish in Jamaica; protected main uses Jamaica for the same Montego Bay facility."
+    }
+  ]
+}
