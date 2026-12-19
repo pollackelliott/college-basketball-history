@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "kind": "CONTROL_CENTER_RESEARCH_FREEZE_HANDOFF",
+  "school_key": "tulane",
+  "checkpoint": "0087",
+  "status": "OWNER_AUTHORIZED_SERIALIZED_IMPLEMENTATION_HANDOFF",
+  "freeze_checkpoint_commit": "ab5dc1c8a7ebf54a5b252b3350d3a46f596278b5",
+  "protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "observed_control_commit": "d2155c57fc5367393787aa1c946a08aa71dc816e",
+  "observed_control_sequence": 1135,
+  "observed_control_state": "IDLE",
+  "observed_control_transaction": "COMPLETE",
+  "freeze": {
+    "filename": "tulane-RESEARCH_FROZEN.zip",
+    "sha256": "a64a322164d5e00cb07a3964a2d83ef19e482fca4c1c07b9d04d962f2de26db7",
+    "size_bytes": 137133,
+    "competitive_games": 2730,
+    "accepted_top_level_scope": "1947-48..1984-85|1989-90+",
+    "coverage": "INCEPTION_THROUGH_PRESENT"
+  },
+  "owner_authorization": {
+    "decision": "AUTHORIZED",
+    "provenance": "Owner requested Tulane Implementation following verified Memphis completion.",
+    "authorized_school": "tulane",
+    "other_implementation_school_authorized": false,
+    "initial_operation": "STAGE1_INVENTORY",
+    "owner_gate_1": false,
+    "owner_gate_2": false
+  },
+  "implementation_started": false,
+  "next": "Authenticate exact ZIP and current main/control; ordinary Stage 1. Preserve accepted historical authority and card. Current-main rebase before tracked phase0. Handoff locator only, not global control state."
+}
