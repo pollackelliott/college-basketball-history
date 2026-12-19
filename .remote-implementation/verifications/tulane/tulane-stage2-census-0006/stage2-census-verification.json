@@ -1,0 +1,37 @@
+{
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "91d6f5d3e6edf387d604e31d592470b60929e92abaadd6dd48a2075d4aaee4cf",
+    "implementation-stage2-status.json": "7288654a0dccbbdd4bf4460667ebcfe065479be39abbca70877756139fb0e17d",
+    "plan.json": "5bf04dcb549ba49d049fc320d14790e9a54273176f002e44613a6d88cb08036f",
+    "review.csv": "ebc7e4acdc23c14ebaf7426d5d8d111fbf39aa63409d8b7af11a549878d768ba",
+    "review.md": "fd83f0aaeb6550df924d8bf64732496a5cf0f78f10982043b7074fd786a538fb"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "91d6f5d3e6edf387d604e31d592470b60929e92abaadd6dd48a2075d4aaee4cf",
+    "implementation-stage2-status.json": "6ff07c96ac2cf79bb7ed44fc004651e80ac9daa2193777fdb3499a47d228f0da",
+    "plan.json": "37c0253db9fa1dc1c2963d6fdcce590434a0e1221c84d70eaca00c65b4cada94",
+    "review.csv": "ebc7e4acdc23c14ebaf7426d5d8d111fbf39aa63409d8b7af11a549878d768ba",
+    "review.md": "0363f60022bea40c329a1e4c2f3d00f49cfea64e860057852a59cba5111ca911"
+  },
+  "capability_census_status": "CENSUS_CAPTURED",
+  "decision_universe_sha256": "b2aab5564b32f7f40ffa53f3712da0f8482871a1a2f0e47ca6044e271d8f0044",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "451dc0aaa7606bd59b3bbf8e4fe3217fbc8a309d1eb90926c343fed549c0b3bc",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_VERIFICATION",
+  "normalized_path_equivalence_artifacts": [
+    "plan.json",
+    "review.md"
+  ],
+  "protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "remote_stage2_census_equivalence": "PASS",
+  "request_id": "tulane-stage2-census-0006",
+  "schema_version": 1,
+  "school_key": "tulane",
+  "semantic_snapshot_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+  "stage2_status": "CAPABILITY_CENSUS_READY",
+  "target_branch": "data/tulane-onboarding",
+  "target_sha": "a24d7c865c5c37404faa3c15116d0e5778a47d99",
+  "target_tree_sha": "3f3363fc1e5789e084fb2fd225c695f6a3a19139",
+  "tracked_stage2_mutation": "NONE"
+}
