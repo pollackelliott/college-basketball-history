@@ -10,52 +10,39 @@
     "release_preview_verify": false,
     "release_production_proof": false,
     "release_readiness": false,
-    "stage2_census": true,
+    "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
     "stage2_gate1_seal": false,
     "stage2_opponent_display_normalize": false,
     "stage2_preseal_rehearsal": false,
-    "stage2_proposal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from memphis-stage2-current-main-refresh-0013",
+    "authorization": "phase-persistent owner/Control Center authority inherited from memphis-stage2-census-0014",
     "origin": "repository-owned Stage 2 phase continuation"
   },
+  "decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
   "expected_protected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
   "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_CENSUS",
-  "phase0_successor": {
-    "path": ".remote-implementation/successors/memphis/memphis-phase0-0006/successor-manifest.json",
-    "sha256": "db60f41099e5d0df7c1c1af224a382d85d6e0334e18e9a07f46f1cd09bd25f0a"
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "c4b70dd8ebf226d80590c25d77136a8a3f616782",
+  "previous_control_state_sha256": "76de50da2c203c21dabfa228593195a98f6a142b18f3e3cea3017298bd05efdb",
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/memphis-stage2-proposal-0012/recommendation-map.json",
+    "sha256": "a2007850e339b8d3eeabdba2b84f27d1ce6cdac7c008a2bc53c2484aa773857d"
   },
-  "phase_continuation": {
-    "census_request_id": "memphis-stage2-census-0014",
-    "expected_decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
-    "kind": "STAGE2_REFRESH_CENSUS_PROPOSAL_V1",
-    "proposal_request_id": "memphis-stage2-proposal-0015",
-    "recommendation_map": {
-      "path": ".remote-implementation/payloads/memphis-stage2-proposal-0012/recommendation-map.json",
-      "sha256": "a2007850e339b8d3eeabdba2b84f27d1ce6cdac7c008a2bc53c2484aa773857d"
-    }
-  },
-  "previous_control_state_commit": "2d504e3065ac5ed399c38f38d8f9f2b2ee686213",
-  "previous_control_state_sha256": "5364f472a1fe993cfcd85d757ea56bb7899f3a42f8165310e5744bcb68b2a02a",
-  "request_id": "memphis-stage2-census-0014",
+  "request_id": "memphis-stage2-proposal-0015",
   "schema_version": 1,
   "school_key": "memphis",
   "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
-  "stage2_current_main_refresh_successor": {
-    "path": ".remote-implementation/successors/memphis/memphis-stage2-current-main-refresh-0013/successor-manifest.json",
-    "sha256": "b8b6a52697fc594f34d83a2da0775949baabd7eb424010e7e62f891faa103f7b"
-  },
-  "stage2_opponent_display_successor": {
-    "path": ".remote-implementation/successors/memphis/memphis-stage2-opponent-display-0009/successor-manifest.json",
-    "sha256": "f85c4f064b0f18a013e59bf8f82a93403242392083cb5f1f75fcb86643d1e39b"
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/memphis/memphis-stage2-census-0014/checkpoint-manifest.json",
+    "sha256": "9658ec1c1a3f390f6723c568943a2ddf7f29b3d28b9321ad8e54a7f0497cd473"
   },
   "target_branch": "data/memphis-onboarding",
   "target_sha": "09af1baba81e24accb604670795817cd2b38cd32"
