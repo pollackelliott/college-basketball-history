@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "school_key": "florida-atlantic",
+  "checkpoint": "0020",
+  "research_base_sha": "4d63ef0c0d9c66a8434ec7168a6873e3d0ec35a3",
+  "current_main_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "parent_registration_commit": "93df3d0a1215b6542ae24182ff9cff7e04cd8401",
+  "parent_artifact_sha256": "61303e63a6068f6484fc37bd45533402e78f2fe497562964653037b350bb9eb6",
+  "artifact_filename": "fau-stage3b-review-0020.zip",
+  "artifact_bytes": 986278,
+  "artifact_sha256": "566da36ac0664c1db8dfb5c99ced89b36ffd90683b1b586cacc77946ae726342",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 135,
+  "stage3a_complete": true,
+  "stage3b_complete": false,
+  "games": 1140,
+  "wins": 490,
+  "losses": 650,
+  "accepted_top_level_scope": "1993-94+",
+  "regular_season": 1091,
+  "postseason": 49,
+  "postseason_exact_venues": 49,
+  "ncaa_exact_venues": 7,
+  "ncaa_rounds": 7,
+  "conference_eras": 6,
+  "pending_round_audit": 11,
+  "pending_owner_rows": [
+    {
+      "game_id": "FAU-0661",
+      "field": "site_type",
+      "prior": "NEUTRAL",
+      "recommendation": "AWAY"
+    },
+    {
+      "game_id": "FAU-0755",
+      "field": "game_date",
+      "prior": "2014-03-08",
+      "recommendation": "2014-03-11"
+    },
+    {
+      "game_id": "FAU-1139",
+      "field": "game_date",
+      "prior": "2026-03-10",
+      "recommendation": "2026-03-11"
+    },
+    {
+      "game_id": "FAU-1140",
+      "field": "game_date",
+      "prior": "2026-03-11",
+      "recommendation": "2026-03-12"
+    }
+  ],
+  "stage3b_ledger_sha256": "87d911c807e41b2329a49612454d238d717ee3fffaa0eb49d95ca47e56446b3e",
+  "venues_sha256": "a55eb9be4d79cf6ddf3fba16f63e6d14e9e929a1a933e654a6c24a6a2471b31d",
+  "conferences_sha256": "2e33a430725eb13cd34f6ad8085cae602ab50e30c7c556257894477f9e89556d",
+  "local_validation": "PASS",
+  "permanent_stage4_preflight": "NOT_YET_RUN",
+  "independent_remote_verification": false,
+  "next_action": "Apply owner rulings, finish remaining round audit, run permanent Stage 4 preflight and closeout. Stop at Stage 4 authorization."
+}
