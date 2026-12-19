@@ -1,0 +1,24 @@
+{
+  "authority_statement": "Durable remote Stage 1 checkpoint only. A new bounded PHASE0 request is required before tracked mutation.",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE1_CHECKPOINT",
+  "protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "request_id": "tulane-stage1-inventory-0001",
+  "research_base_sha": "c9fa336f08482c0d00c2b9457627c2135a3b7e6f",
+  "research_checkpoint_sha256": "a64a322164d5e00cb07a3964a2d83ef19e482fca4c1c07b9d04d962f2de26db7",
+  "research_member_sha256": {
+    "conferences.csv": "5b8d34558922e6ba12756408a23f92dae887c0328543c80d6b0fb0227921b6bb",
+    "notes.md": "f6cd19d5ba511ed96d77aab5449795384304b195ebd2d07e2f8389103f9076c8",
+    "opponents.csv": "a0292ad86c16cd4f144b5de2035128d48bc43c62a6db7cd52fc0373e4d07e05f",
+    "source-games.csv": "4a17363343ea9287c43b0812f331dc6d614ff6a1fd1d52764e9bd201b314dadc",
+    "source-notes.md": "8000844dc6e7ea45fdc26c0abeea1f87ad06d0668517c66590df6f44587a6f6f",
+    "venues.csv": "470c1b88b871272aa77ce9b6eb488507d27e2ff4b71b0d34ba7b766d11631724"
+  },
+  "schema_version": 1,
+  "school_key": "tulane",
+  "sidecars": {
+    "request.json": "8ac32adaa194c8df96568e0de3325c6b891bedcd2470a72380dcaa56b53acc10",
+    "stage1-reconciliation.json": "e7d3f5840e6d808e714205d058f670ac603791915f35e87ff51252f46bbb93ed"
+  },
+  "stage1_blocker_count": 2,
+  "stage1_status": "BLOCKED"
+}
