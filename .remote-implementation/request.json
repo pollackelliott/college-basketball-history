@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "request_id": "memphis-release-gate2-0022",
+  "request_id": "memphis-release-production-0023",
   "school_key": "memphis",
-  "operation": "RELEASE_GATE2_APPROVAL",
-  "previous_control_state_commit": "33f835648e07e0bdebcd02a7a1d1b0a6e7bd9c86",
-  "previous_control_state_sha256": "0abada21982d4026b04c111c181948425644d477bfe5d8719fb002d4f80a63ca",
-  "expected_protected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "operation": "RELEASE_PRODUCTION_PROOF",
+  "previous_control_state_commit": "83909cf94a5fd7265b8af0626e5d5aa334b0d63d",
+  "previous_control_state_sha256": "9c034e06f7fe55ca52a6a8b02d425f26e67c88f09a081aa738cc98cfadd3d00d",
+  "expected_protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
   "creation_provenance": {
-    "origin": "Independently verified checkpoint 1133, memphis-release-preview-0021; owner reply following exact Preview presentation.",
-    "authorization": "Owner explicitly stated 'Approved. Proceed' for PR 861, exact head and Preview deployment 8680479717; final release phase authorized."
+    "origin": "Exact independently verified Gate 2 merge packet at checkpoint 1134 and connector merge of PR 861; exact two parents verified.",
+    "authorization": "Owner-approved final release phase; packet-bound read-only Production proof, no new owner or mutation authority."
   },
   "authority": {
     "owner_gate_1": false,
-    "owner_gate_2": true,
+    "owner_gate_2": false,
     "release": false,
     "phase0": false,
     "recovery": false,
@@ -27,35 +27,19 @@
     "stage2_sealed_apply": false,
     "release_readiness": false,
     "release_preview_verify": false,
-    "release_gate2_approval": true
+    "release_gate2_approval": false,
+    "release_production_proof": true
   },
   "target_branch": "data/memphis-onboarding",
   "target_sha": "2d152507736ed6e36ccd49081155c9c1f8ab28af",
-  "approved_plan_hash": "0d78140f84434dcc3f64025a1fbe65c16459f6f8b8b0972c2d53c5a20e28b5e3",
-  "release_manifest_sha256": "994ff2457ec42ace5017a28d61d5c6466263f3c3c5944f40a3edada67f55e3db",
   "pr_number": 861,
-  "preview_deployment_id": 8680479717,
-  "preview_url": "https://college-basketball-history-2tdrvw9hb-elliott-pollacks-projects.vercel.app",
-  "release_preview_checkpoint": {
-    "path": ".remote-implementation/checkpoints/memphis/memphis-release-preview-0021/checkpoint-manifest.json",
-    "sha256": "598e17bebec3e3cb921b03d727dac0b3510f9e24ce79f74876f0c471e479fe22"
+  "merge_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "owner_gate_2_checkpoint": {
+    "path": ".remote-implementation/checkpoints/memphis/memphis-release-gate2-0022/checkpoint-manifest.json",
+    "sha256": "0a6099384633fa1fd7f8d84dd9139eea673da5d49f5bbe882affe1151befb6f8"
   },
-  "release_preview_verification": {
-    "path": ".remote-implementation/verifications/memphis/memphis-release-preview-0021/release-preview-verification.json",
-    "sha256": "a8df656789f1721f21533fff6ca488dcc00b7a3df7d398c020efd562e3de29b3"
-  },
-  "owner_gate_2_approval": {
-    "approved": true,
-    "approval_basis": "Owner explicitly replied 'Approved. Proceed' after presentation of exact Preview, PR head, visual QA and source/public game counts.",
-    "preview_checkpoint_sha256": "598e17bebec3e3cb921b03d727dac0b3510f9e24ce79f74876f0c471e479fe22",
-    "preview_verification_sha256": "a8df656789f1721f21533fff6ca488dcc00b7a3df7d398c020efd562e3de29b3",
-    "pr_number": 861,
-    "pr_head_sha": "2d152507736ed6e36ccd49081155c9c1f8ab28af",
-    "preview_deployment_id": 8680479717,
-    "preview_url": "https://college-basketball-history-2tdrvw9hb-elliott-pollacks-projects.vercel.app"
-  },
-  "final_release_continuation": {
-    "kind": "RELEASE_GATE2_TO_PRODUCTION_V1",
-    "production_request_id": "memphis-release-production-0023"
+  "owner_gate_2_verification": {
+    "path": ".remote-implementation/verifications/memphis/memphis-release-gate2-0022/gate2-approval-verification.json",
+    "sha256": "289176888582c2faf58f6178eee37bca6f2df4755e872c4ebe7511f4c6415a4a"
   }
 }
