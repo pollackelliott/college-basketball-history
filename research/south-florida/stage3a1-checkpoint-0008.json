@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "school_key": "south-florida",
+  "checkpoint": "0008",
+  "stage": "3A-1",
+  "status": "OWNER_REVIEW_REQUIRED",
+  "research_base_sha": "4363409642bc58f74326a01acc38ce2c65f0eeea",
+  "current_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "parent_registration_commit": "2e75d162298787fe909a866ba077669ae42e235e",
+  "parent_artifact_sha256": "c5bc445a6f406056a20137ab28b6a79d76ff8c0905681e900a1454507d6821e2",
+  "artifact_filename": "usf-stage3a1-owner-review-0008.zip",
+  "artifact_bytes": 476500,
+  "artifact_sha256": "574823b1d6f358605ffa0fc13cc6959dffdf050d31398d0db418657cc79b38e9",
+  "artifact_transport": "OWNER_DOWNLOADABLE_ZIP_NOT_STORED_ON_GITHUB",
+  "manifest_members_locally_verified": 41,
+  "prior_members_byte_preserved": 36,
+  "games": 1628,
+  "regular_season": 1535,
+  "postseason": 93,
+  "regular_season_site_census": {
+    "HOME": 815,
+    "OPPONENT_HOME": 623,
+    "NEUTRAL": 96,
+    "UNKNOWN": 1
+  },
+  "unknown_resolved": 192,
+  "owner_pending": 5,
+  "pending_decisions": [
+    {
+      "game_id": "USF-0095",
+      "field": "site_type",
+      "existing": "AWAY",
+      "recommendation": "HOME"
+    },
+    {
+      "game_id": "USF-0634",
+      "field": "site_type",
+      "existing": "UNKNOWN",
+      "recommendation": "NEUTRAL"
+    },
+    {
+      "game_id": "USF-1060",
+      "field": "site_type",
+      "existing": "AWAY",
+      "recommendation": "NEUTRAL"
+    },
+    {
+      "game_id": "USF-1168",
+      "field": "score",
+      "existing": "W 64-59",
+      "recommendation": "W 64-49"
+    },
+    {
+      "game_id": "USF-1566",
+      "field": "score",
+      "existing": "W 75-55",
+      "recommendation": "W 74-55"
+    }
+  ],
+  "stage3a1_ledger_sha256": "d761da4d8498e17c85f78038e4f043db790047c2da91bde76110018cb269d46c",
+  "owner_review_sha256": "8de9ff3cd0368021046f1ebb9584035f0e3800685f1b948b2c9c9f1acb662b94",
+  "next_action": "Apply exact owner decisions and close Stage 3A-1; no venue research yet."
+}
