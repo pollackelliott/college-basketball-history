@@ -1,0 +1,49 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "origin": "Verified blocked proposal checkpoint 1143; bounded 23-case site review checkpoint 1ceacfb6f96699d9be0b48bb005f4d8b2184c2c0. Five owner-accepted neutral classifications restored; Rice corroborated away/date/score; Kansas and LSU provisional exact-venue home recommendations; remaining 15 competing HOME/AWAY assertions retain accepted frozen target classifications provisionally with individual evidence and explicit uncertainty. No fabricated home venue, no historical certainty claim. All proposals subject to Gate 1.",
+    "authorization": "Existing exclusive Tulane Stage 2 authority; read-only corrected permanent rehearsal. No owner gate, historical apply, shared registry mutation or release."
+  },
+  "decision_universe_sha256": "b2aab5564b32f7f40ffa53f3712da0f8482871a1a2f0e47ca6044e271d8f0044",
+  "expected_protected_main_sha": "1ee48f7ddbec3867633cc6a168ffe3172edf0d8e",
+  "integration_freeze_sha256": "451dc0aaa7606bd59b3bbf8e4fe3217fbc8a309d1eb90926c343fed549c0b3bc",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "430cf972dcb2428911968b172724b8c17e6150f6",
+  "previous_control_state_sha256": "e9c1d22f46bbbd24d5183a76a3f60f212a335a20eac7b17b29e91067c67027e2",
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/tulane-stage2-proposal-0009/recommendation-map.json",
+    "sha256": "d7ebd129977f047b6f1a02a87c8638c9504bbbb5781b4da252cd873320e67a8d"
+  },
+  "request_id": "tulane-stage2-proposal-0009",
+  "schema_version": 1,
+  "school_key": "tulane",
+  "semantic_snapshot_sha256": "ec4808323787884a8cc52abf339e0b2f3ae8879740229b48978d5ce28660af87",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/tulane/tulane-stage2-census-0006/checkpoint-manifest.json",
+    "sha256": "75c26d9b04f3109dcf8ffaa5fb15ca65565220dfbb13bd138f1249c7c2e59a07"
+  },
+  "target_branch": "data/tulane-onboarding",
+  "target_sha": "a24d7c865c5c37404faa3c15116d0e5778a47d99"
+}
