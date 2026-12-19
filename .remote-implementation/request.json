@@ -14,45 +14,47 @@
     "stage2_census": false,
     "stage2_current_main_refresh": false,
     "stage2_gate1_fill": false,
-    "stage2_gate1_seal": false,
+    "stage2_gate1_seal": true,
     "stage2_opponent_display_normalize": false,
-    "stage2_preseal_rehearsal": true,
+    "stage2_preseal_rehearsal": false,
     "stage2_proposal_rehearsal": false,
     "stage2_reconciliation_diagnostic": false,
     "stage2_sealed_apply": false,
     "venue_identity_maintenance": false
   },
   "creation_provenance": {
-    "authorization": "phase-persistent owner/Control Center authority inherited from memphis-stage2-gate1-fill-0016",
+    "authorization": "phase-persistent owner/Control Center authority inherited from memphis-stage2-preseal-0017",
     "origin": "repository-owned Stage 2 phase continuation"
   },
   "decision_id_set_sha256": "c00ec69f3acc55c7420b60d65abf9b76bb8acc19de3f50595287956a652395b6",
   "decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+  "equivalence_sha256": "ed5988bb93f284993c834c28be989b577ddc8c589b84cd504d9a7ef6d0d3b295",
   "expected_protected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
   "filled_review_sha256": "0210d71a6bb6518f0e43fd9f88db6688bc4580b730017cfe6293d791e0da1559",
   "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
   "kind": "REMOTE_IMPLEMENTATION_REQUEST",
-  "operation": "STAGE2_PRESEAL_REHEARSAL",
+  "operation": "STAGE2_GATE1_SEAL",
+  "owner_gate_1_approval_sha256": "3de65ad43716336f0a7f1ede559d81939051c3f0c47cb4c7ec600f6b50003167",
   "phase_continuation": {
     "apply_request_id": "memphis-stage2-apply-0019",
     "kind": "STAGE2_GATE1_FILL_TO_APPLY_V1",
     "preseal_request_id": "memphis-stage2-preseal-0017",
     "seal_request_id": "memphis-stage2-seal-0018"
   },
-  "previous_control_state_commit": "bb4a251874b449ad026b0aa7bfe4300884411a4a",
-  "previous_control_state_sha256": "393cefe3028c40388a54799a7df061e0dedf12292c2b6c41f39d66cddc4a8a3f",
+  "previous_control_state_commit": "7e0c40648f29350ce0280f9a1f2b3a803fc2e5b9",
+  "previous_control_state_sha256": "f5d6f675924f3dd6a78c0d875ce6d84f2e067265db3ee50fb660912bb98fc1ec",
   "recommendation_map_sha256": "a2007850e339b8d3eeabdba2b84f27d1ce6cdac7c008a2bc53c2484aa773857d",
-  "request_id": "memphis-stage2-preseal-0017",
+  "request_id": "memphis-stage2-seal-0018",
   "schema_version": 1,
   "school_key": "memphis",
   "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
-  "stage2_gate1_fill_checkpoint": {
-    "path": ".remote-implementation/checkpoints/memphis/memphis-stage2-gate1-fill-0016/checkpoint-manifest.json",
-    "sha256": "e6a8be67b105b855fb7c45627ca4dee59a6eadc9e690d957fd7dd74b8599205d"
+  "stage2_preseal_checkpoint": {
+    "path": ".remote-implementation/checkpoints/memphis/memphis-stage2-preseal-0017/checkpoint-manifest.json",
+    "sha256": "8132a2ab48647bcc36223465c3650b41178764828b0edd43b4fc5c016be5eea3"
   },
-  "stage2_gate1_fill_verification": {
-    "path": ".remote-implementation/verifications/memphis/memphis-stage2-gate1-fill-0016/stage2-gate1-fill-verification.json",
-    "sha256": "14c6f57c68ec089942fcf5da9aab1d78c44599e16525376444320419beb0ac11"
+  "stage2_preseal_verification": {
+    "path": ".remote-implementation/verifications/memphis/memphis-stage2-preseal-0017/stage2-preseal-rehearsal-verification.json",
+    "sha256": "30b8095fd72d43267f71879e76cb0295c4719bf8bd3d0404159764f9c31263e1"
   },
   "target_branch": "data/memphis-onboarding",
   "target_sha": "09af1baba81e24accb604670795817cd2b38cd32"
