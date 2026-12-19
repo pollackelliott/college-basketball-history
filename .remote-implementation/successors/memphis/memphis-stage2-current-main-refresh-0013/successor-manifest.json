@@ -1,0 +1,68 @@
+{
+  "actual_published_target_sha": "09af1baba81e24accb604670795817cd2b38cd32",
+  "changed_file_sha256": {
+    "tests/test_registered_opponent_home_venue.py": "574c9a02b38d6ec6871354c9a36c0336e688b39246766d7fae48b3e8aaf69323",
+    "tools/validate_data.py": "4692a839d4398a3253f281a21611f4fec1a181740205201238287d9e56400b59"
+  },
+  "changed_paths": [
+    "tests/test_registered_opponent_home_venue.py",
+    "tools/validate_data.py"
+  ],
+  "deleted_paths": [],
+  "expected_target_predecessor_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+  "final_transaction_state": "COMPLETE",
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_CURRENT_MAIN_REFRESH_SUCCESSOR",
+  "main_changed_paths": [
+    "tests/test_registered_opponent_home_venue.py",
+    "tools/validate_data.py"
+  ],
+  "merge_base_sha": "7bcb58186c2cad714662742ee6cf4611eff5f612",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "package_member_sha256": {
+    "conferences.csv": "f8b9820e2a81f3bd27c4d68b282032a8c8454446667d87704ddb01d3d251ad4d",
+    "notes.md": "5b35a37e90eabdca3a18758ef523eb74a69aac2c1847c3d2847556178faf334c",
+    "opponents.csv": "769ea77887176034055876a68df7a67d1a5daf463dd8823774ec1e05fb672a16",
+    "source-games.csv": "3fc91f8309227cecfb18606b60128ca56b3e1b144c481a80d4c7e2d80c283a88",
+    "source-notes.md": "b54c9e8f45adab7989c8ae8881422344708280dd5992e78ea7e93f70fb026319",
+    "venues.csv": "d527af8729c18edc5d9cbf99c92a067867e266a28a2e369dc8f79821afb72070"
+  },
+  "predecessor_authority_kind": "STAGE2_OPPONENT_DISPLAY_SUCCESSOR",
+  "prepared_commit_sha": "09af1baba81e24accb604670795817cd2b38cd32",
+  "prepared_main_parent_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "prepared_parent_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+  "prepared_parents": [
+    "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+    "290f6fe11ed27ced2626730547ec455538fe2576"
+  ],
+  "prepared_tree_sha": "4c0515b8cc57db7cae51be9fc6cbf26eb91394fa",
+  "prior_refresh_successor_path": null,
+  "prior_refresh_successor_sha256": null,
+  "protected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "publication_cas": "EXISTING_REF_CAS_PASS",
+  "recovery_classification": null,
+  "recovery_request_id": null,
+  "refresh_proof_sha256": "981fac231517827eddfd4d1c65c106ae414f6c8fbf40659dc4a47a0655e5426f",
+  "repository_validation": "PASS",
+  "request_id": "memphis-stage2-current-main-refresh-0013",
+  "request_sha256": "d862df1b1e3985c47c345ce597f5ffe5cb5871a9146c5c069f5da617b8510fe3",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "target_branch": "data/memphis-onboarding",
+  "target_changed_paths": [
+    "data/reference/program-top-level-scope.csv",
+    "data/reference/programs.csv",
+    "data/reference/venue-names.csv",
+    "data/reference/venues.csv",
+    "schools/memphis/conferences.csv",
+    "schools/memphis/notes.md",
+    "schools/memphis/opponents.csv",
+    "schools/memphis/source-games.csv",
+    "schools/memphis/source-notes.md",
+    "schools/memphis/venues.csv"
+  ],
+  "writeahead_commit": "35a3eb8ee43286836f3c159368cf2c8d78afd5d4",
+  "writeahead_manifest_path": ".remote-implementation/writeahead/memphis/memphis-stage2-current-main-refresh-0013/writeahead-manifest.json",
+  "writeahead_manifest_sha256": "eddaf94c0d6fe567d2184280f91da6a621bad32134012e0f3060f8fffda6a565"
+}
