@@ -1,0 +1,49 @@
+{
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "phase0_scope_supersession": false,
+    "recovery": false,
+    "release": false,
+    "release_gate2_approval": false,
+    "release_preview_verify": false,
+    "release_production_proof": false,
+    "release_readiness": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": false,
+    "stage2_gate1_fill": false,
+    "stage2_gate1_seal": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_proposal_rehearsal": true,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_sealed_apply": false,
+    "venue_identity_maintenance": false
+  },
+  "creation_provenance": {
+    "authorization": "phase-persistent owner/Control Center authority inherited from memphis-stage2-census-0014",
+    "origin": "repository-owned Stage 2 phase continuation"
+  },
+  "decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+  "expected_protected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "operation": "STAGE2_PROPOSAL_REHEARSAL",
+  "previous_control_state_commit": "c4b70dd8ebf226d80590c25d77136a8a3f616782",
+  "previous_control_state_sha256": "76de50da2c203c21dabfa228593195a98f6a142b18f3e3cea3017298bd05efdb",
+  "recommendation_map": {
+    "path": ".remote-implementation/payloads/memphis-stage2-proposal-0012/recommendation-map.json",
+    "sha256": "a2007850e339b8d3eeabdba2b84f27d1ce6cdac7c008a2bc53c2484aa773857d"
+  },
+  "request_id": "memphis-stage2-proposal-0015",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "stage2_authority": {
+    "path": ".remote-implementation/checkpoints/memphis/memphis-stage2-census-0014/checkpoint-manifest.json",
+    "sha256": "9658ec1c1a3f390f6723c568943a2ddf7f29b3d28b9321ad8e54a7f0497cd473"
+  },
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "09af1baba81e24accb604670795817cd2b38cd32"
+}
