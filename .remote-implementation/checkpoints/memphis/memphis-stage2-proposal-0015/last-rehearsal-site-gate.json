@@ -1,0 +1,131 @@
+{
+  "counts": {
+    "home_missing_venue": 31,
+    "invalid_home_venue_exception_marker_rows": 0,
+    "lower_level_postseason_researched_nonblocking": 13,
+    "neutral_missing_venue": 64,
+    "postseason_missing_venue": 21,
+    "public_gap_rows": 129,
+    "reciprocal_only_unresolved_home_venue": 1,
+    "reciprocal_unpropagated": 0,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue": 31,
+    "researched_unresolved_home_venue_rows": 31,
+    "strict_home_gap_rows": 0,
+    "strict_ncaa_gap_rows": 0,
+    "target_canonical_games": 2774,
+    "target_source_information_loss": 0,
+    "unaccounted_public_gap_rows": 0,
+    "unknown_site_type": 32
+  },
+  "errors": [],
+  "examples": {
+    "home_missing_venue": [
+      "CBBG-0022943",
+      "CBBG-0236917",
+      "CBBG-0236921",
+      "CBBG-0236935",
+      "CBBG-0236936",
+      "CBBG-0236938",
+      "CBBG-0236939",
+      "CBBG-0236943",
+      "CBBG-0236947",
+      "CBBG-0236951",
+      "CBBG-0236955",
+      "CBBG-0236959"
+    ],
+    "lower_level_postseason_researched_nonblocking": [
+      "CBBG-0237000",
+      "CBBG-0237001",
+      "CBBG-0237002",
+      "CBBG-0237018",
+      "CBBG-0237019",
+      "CBBG-0237020",
+      "CBBG-0237059",
+      "CBBG-0237060",
+      "CBBG-0237080",
+      "CBBG-0237081",
+      "CBBG-0237094",
+      "CBBG-0237408"
+    ],
+    "neutral_missing_venue": [
+      "CBBG-0004327",
+      "CBBG-0013226",
+      "CBBG-0018737",
+      "CBBG-0021196",
+      "CBBG-0032748",
+      "CBBG-0032848",
+      "CBBG-0034257",
+      "CBBG-0034272",
+      "CBBG-0034588",
+      "CBBG-0039213",
+      "CBBG-0041022",
+      "CBBG-0042420"
+    ],
+    "postseason_missing_venue": [
+      "CBBG-0237000",
+      "CBBG-0237001",
+      "CBBG-0237002",
+      "CBBG-0237018",
+      "CBBG-0237019",
+      "CBBG-0237020",
+      "CBBG-0237041",
+      "CBBG-0237042",
+      "CBBG-0237043",
+      "CBBG-0237044",
+      "CBBG-0237059",
+      "CBBG-0237060"
+    ],
+    "reciprocal_only_unresolved_home_venue": [
+      "CBBG-0022943"
+    ],
+    "researched_unresolved_home_venue": [
+      "CBBG-0022943",
+      "CBBG-0236917",
+      "CBBG-0236921",
+      "CBBG-0236935",
+      "CBBG-0236936",
+      "CBBG-0236938",
+      "CBBG-0236939",
+      "CBBG-0236943",
+      "CBBG-0236947",
+      "CBBG-0236951",
+      "CBBG-0236955",
+      "CBBG-0236959"
+    ],
+    "unknown_site_type": [
+      "CBBG-0236897",
+      "CBBG-0236898",
+      "CBBG-0236899",
+      "CBBG-0236900",
+      "CBBG-0236901",
+      "CBBG-0236902",
+      "CBBG-0236903",
+      "CBBG-0236904",
+      "CBBG-0236907",
+      "CBBG-0236908",
+      "CBBG-0236909",
+      "CBBG-0236910"
+    ]
+  },
+  "history_start_season": "1954-1955",
+  "school_key": "memphis",
+  "source_site_counts": {
+    "home_missing_venue": 30,
+    "home_publication_blocker_rows": 0,
+    "material_gap_rows": 128,
+    "neutral_missing_venue": 64,
+    "postseason_missing_venue": 21,
+    "researched_gap_rows": 128,
+    "researched_unresolved_home_location_rows": 0,
+    "researched_unresolved_home_venue_rows": 30,
+    "unaccounted_gap_rows": 0,
+    "unknown_site_type": 32
+  },
+  "source_validation_scope": {
+    "mode": "FULL_SOURCE_PACKAGE",
+    "scoped_source_games": 2773
+  },
+  "status": "PASS",
+  "warnings": []
+}

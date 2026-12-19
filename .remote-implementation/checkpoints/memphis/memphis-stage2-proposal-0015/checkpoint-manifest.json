@@ -1,0 +1,331 @@
+{
+  "action_counts": {
+    "ENABLE_PUBLIC_PAGE": 1,
+    "FORCE_NEW": 1,
+    "LEAVE_UNRESOLVED": 17,
+    "MATCH_CANONICAL:CBBG-0128342": 1,
+    "MATCH_CANONICAL:CBBG-0136690": 1,
+    "MATCH_CANONICAL:CBBG-0136701": 1,
+    "MATCH_CANONICAL:CBBG-0136720": 1,
+    "MATCH_CANONICAL:CBBG-0157102": 1,
+    "MATCH_CANONICAL:CBBG-0183910": 1,
+    "MATCH_CANONICAL:CBBG-0214710": 1,
+    "MATCH_CANONICAL:CBBG-0229461": 1,
+    "MATCH_CANONICAL:CBBG-0233994": 1,
+    "NORMALIZE_SOURCE_TO_CANONICAL": 9,
+    "NOT_APPLICABLE": 15,
+    "USE_SOURCE": 34,
+    "VERIFY_REFERENCE_VALUES": 1
+  },
+  "approved_plan_hash_preview": "05b565a7adf943f4024d4e7157253bf1ef1c73ce93cf4590a69f1ed0b6ae9745",
+  "artifact_normalized_sha256": {
+    "implementation-stage2-capability-census.json": "c4326df982277e7ec8a5b0915c9b189e1d089577356a0e19be95149a4e514747",
+    "implementation-stage2-status.json": "d3e6f799bff59b6053f161b2015fa34db210f16d5ec85869a389a5cf1e2ae049",
+    "last-rehearsal-site-gate.json": "d80ba819f2776b620499e2bbeb66625ff3aa8ab7c8f3120d93fa998e055620c9",
+    "plan.json": "bca2d3965f3eaa5d87f9f7e086a5fb4dfef7bf019737385fa357db35d53dc306",
+    "review.csv": "cf99921fc0084d0720f19b7c3b1376ebc6525b8b43f8aa5e3255830fd3224e4d",
+    "review.md": "b3b9f35e45fd51357cac4fc94f64fd8899b5a94d7e5048b9968d7ec435cb59e0"
+  },
+  "artifact_sha256": {
+    "implementation-stage2-capability-census.json": "c4326df982277e7ec8a5b0915c9b189e1d089577356a0e19be95149a4e514747",
+    "implementation-stage2-status.json": "90a2bcdc0c53b52ab9cff37bd203171bdf0a2be7e5192c28e1da4c3e225e28b2",
+    "last-rehearsal-site-gate.json": "d80ba819f2776b620499e2bbeb66625ff3aa8ab7c8f3120d93fa998e055620c9",
+    "plan.json": "0d575f9842971d7aee0f5fdf8bf7da536e3b7815f13f9b9c6864c816f9ca9375",
+    "review.csv": "cf99921fc0084d0720f19b7c3b1376ebc6525b8b43f8aa5e3255830fd3224e4d",
+    "review.md": "0919336eed4b5317239c6558ee615bb5129d6cc797afd97deb72828b95c56e83"
+  },
+  "authority_statement": "Read-only remote Stage 2 proposal rehearsal checkpoint. OWNER_GATE_1_READY means only that this exact recommendation map survived the permanent disposable rehearsal. No Owner Gate 1 approval, fill/seal/apply, Preview, merge, or release authority is included.",
+  "capability_census_status": "PASS",
+  "capability_topology_groups": [
+    {
+      "classification": "HISTORICAL_OR_REPRESENTATION_REVIEW",
+      "count": 27,
+      "topology": "site_or_han_review_population"
+    },
+    {
+      "classification": "PERMANENT_MAP_VALIDATION",
+      "constraints": [
+        {
+          "canonical_game_id": "CBBG-0021699",
+          "fixed_confident_source_game_ids": [
+            "MEMPHIS-1989-90-030"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "MEMPHIS-1989-90-002"
+          ]
+        },
+        {
+          "canonical_game_id": "CBBG-0136712",
+          "fixed_confident_source_game_ids": [
+            "MEMPHIS-1990-91-012"
+          ],
+          "reason": "CONFIDENT_MATCH_WITH_REVIEW_CANDIDATES",
+          "required_total_target_matches": 1,
+          "review_source_game_ids": [
+            "MEMPHIS-1990-91-028"
+          ]
+        }
+      ],
+      "count": 2,
+      "topology": "target_canonical_identity_cardinality_constraints"
+    }
+  ],
+  "changed_path_count": 119,
+  "command_exit_code": 0,
+  "decision_universe_compatibility": {
+    "authority_decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+    "kind": "EXACT_DECISION_UNIVERSE",
+    "legacy_compatible_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+    "runtime_decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+    "status": "EXACT"
+  },
+  "decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+  "historical_game_type_challenge_path": null,
+  "historical_game_type_challenge_sha256": null,
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "kind": "REMOTE_IMPLEMENTATION_STAGE2_PROPOSAL_REHEARSAL_CHECKPOINT",
+  "permanent_command": [
+    "python",
+    "tools/implementation_stage2.py",
+    "memphis",
+    "--map",
+    "<MAP>"
+  ],
+  "preflight": {
+    "blocker_count": 0,
+    "conditional_discrepancies": 24,
+    "confident_collision_groups": 0,
+    "confident_collision_source_rows": 0,
+    "decision_categories": {
+      "accomplishments": 1,
+      "canonical_site_patch": 1,
+      "conditional_discrepancy": 24,
+      "discrepancy": 50,
+      "identity": 10,
+      "publication": 1
+    },
+    "decision_count": 87,
+    "decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+    "discrepancies_to_add": 50,
+    "existing_game_matches": 1221,
+    "identity_cardinality_constraints": 2,
+    "new_canonical_games": 1542,
+    "plan_path": ".onboarding/memphis/plan.json",
+    "review_path": ".onboarding/memphis/review.csv",
+    "warning_count": 0
+  },
+  "proposal_rehearsal": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "FORCE_NEW": 1,
+      "LEAVE_UNRESOLVED": 17,
+      "MATCH_CANONICAL:CBBG-0128342": 1,
+      "MATCH_CANONICAL:CBBG-0136690": 1,
+      "MATCH_CANONICAL:CBBG-0136701": 1,
+      "MATCH_CANONICAL:CBBG-0136720": 1,
+      "MATCH_CANONICAL:CBBG-0157102": 1,
+      "MATCH_CANONICAL:CBBG-0183910": 1,
+      "MATCH_CANONICAL:CBBG-0214710": 1,
+      "MATCH_CANONICAL:CBBG-0229461": 1,
+      "MATCH_CANONICAL:CBBG-0233994": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 9,
+      "NOT_APPLICABLE": 15,
+      "USE_SOURCE": 34,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "05b565a7adf943f4024d4e7157253bf1ef1c73ce93cf4590a69f1ed0b6ae9745",
+    "changed_path_count": 119
+  },
+  "protected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "recommendation_map": {
+    "action_counts": {
+      "ENABLE_PUBLIC_PAGE": 1,
+      "FORCE_NEW": 1,
+      "LEAVE_UNRESOLVED": 17,
+      "MATCH_CANONICAL:CBBG-0128342": 1,
+      "MATCH_CANONICAL:CBBG-0136690": 1,
+      "MATCH_CANONICAL:CBBG-0136701": 1,
+      "MATCH_CANONICAL:CBBG-0136720": 1,
+      "MATCH_CANONICAL:CBBG-0157102": 1,
+      "MATCH_CANONICAL:CBBG-0183910": 1,
+      "MATCH_CANONICAL:CBBG-0214710": 1,
+      "MATCH_CANONICAL:CBBG-0229461": 1,
+      "MATCH_CANONICAL:CBBG-0233994": 1,
+      "NORMALIZE_SOURCE_TO_CANONICAL": 9,
+      "NOT_APPLICABLE": 15,
+      "USE_SOURCE": 34,
+      "VERIFY_REFERENCE_VALUES": 1
+    },
+    "approved_plan_hash_preview": "05b565a7adf943f4024d4e7157253bf1ef1c73ce93cf4590a69f1ed0b6ae9745",
+    "decision_count": 87,
+    "path": "/tmp/remote-stage2-proposal-map-iezo9yvk/recommendation-map.json",
+    "sha256": "a2007850e339b8d3eeabdba2b84f27d1ce6cdac7c008a2bc53c2484aa773857d"
+  },
+  "recommendation_map_checkpoint_path": ".remote-implementation/checkpoints/memphis/memphis-stage2-proposal-0015/recommendation-map.json",
+  "recommendation_map_request_path": ".remote-implementation/payloads/memphis-stage2-proposal-0012/recommendation-map.json",
+  "recommendation_map_sha256": "a2007850e339b8d3eeabdba2b84f27d1ce6cdac7c008a2bc53c2484aa773857d",
+  "request_id": "memphis-stage2-proposal-0015",
+  "request_sha256": "842de77afe82602263428f9f66bce4acde217a356a1cc133437eb774d12da953",
+  "runtime_commit_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "runtime_decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+  "runtime_tool_manifest_sha256": {
+    "tools/implementation_stage2.py": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+    "tools/onboard_school.py": "723bb5fabbece92d7123477c5be9a551490f2aa694ecbd595adbd97e8d9d1847",
+    "tools/onboarding_hardening.py": "a886fc47412f719fd2ac5fb99ed91691891a36b4210316426888dc940436289d",
+    "tools/onboarding_plan.py": "8a1103e2695d0f3cdcb6b3bfcc0b2b07ce0ee04a9b7012038442fee727613d90",
+    "tools/reconciliation_trace.py": "b127a9e1ad5db37eb9f6b6dadf03ed69db6817f5de455e2df804a35b2e73125d"
+  },
+  "runtime_tool_sha256": "ed609320902bbfdfe13df247e2160a5798b4f6c5120e2be96065ab982c1cb5dd",
+  "schema_version": 1,
+  "school_key": "memphis",
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "site_diagnostic": {
+    "counts": {
+      "home_missing_venue": 31,
+      "invalid_home_venue_exception_marker_rows": 0,
+      "lower_level_postseason_researched_nonblocking": 13,
+      "neutral_missing_venue": 64,
+      "postseason_missing_venue": 21,
+      "public_gap_rows": 129,
+      "reciprocal_only_unresolved_home_venue": 1,
+      "reciprocal_unpropagated": 0,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue": 31,
+      "researched_unresolved_home_venue_rows": 31,
+      "strict_home_gap_rows": 0,
+      "strict_ncaa_gap_rows": 0,
+      "target_canonical_games": 2774,
+      "target_source_information_loss": 0,
+      "unaccounted_public_gap_rows": 0,
+      "unknown_site_type": 32
+    },
+    "errors": [],
+    "examples": {
+      "home_missing_venue": [
+        "CBBG-0022943",
+        "CBBG-0236917",
+        "CBBG-0236921",
+        "CBBG-0236935",
+        "CBBG-0236936",
+        "CBBG-0236938",
+        "CBBG-0236939",
+        "CBBG-0236943",
+        "CBBG-0236947",
+        "CBBG-0236951",
+        "CBBG-0236955",
+        "CBBG-0236959"
+      ],
+      "lower_level_postseason_researched_nonblocking": [
+        "CBBG-0237000",
+        "CBBG-0237001",
+        "CBBG-0237002",
+        "CBBG-0237018",
+        "CBBG-0237019",
+        "CBBG-0237020",
+        "CBBG-0237059",
+        "CBBG-0237060",
+        "CBBG-0237080",
+        "CBBG-0237081",
+        "CBBG-0237094",
+        "CBBG-0237408"
+      ],
+      "neutral_missing_venue": [
+        "CBBG-0004327",
+        "CBBG-0013226",
+        "CBBG-0018737",
+        "CBBG-0021196",
+        "CBBG-0032748",
+        "CBBG-0032848",
+        "CBBG-0034257",
+        "CBBG-0034272",
+        "CBBG-0034588",
+        "CBBG-0039213",
+        "CBBG-0041022",
+        "CBBG-0042420"
+      ],
+      "postseason_missing_venue": [
+        "CBBG-0237000",
+        "CBBG-0237001",
+        "CBBG-0237002",
+        "CBBG-0237018",
+        "CBBG-0237019",
+        "CBBG-0237020",
+        "CBBG-0237041",
+        "CBBG-0237042",
+        "CBBG-0237043",
+        "CBBG-0237044",
+        "CBBG-0237059",
+        "CBBG-0237060"
+      ],
+      "reciprocal_only_unresolved_home_venue": [
+        "CBBG-0022943"
+      ],
+      "researched_unresolved_home_venue": [
+        "CBBG-0022943",
+        "CBBG-0236917",
+        "CBBG-0236921",
+        "CBBG-0236935",
+        "CBBG-0236936",
+        "CBBG-0236938",
+        "CBBG-0236939",
+        "CBBG-0236943",
+        "CBBG-0236947",
+        "CBBG-0236951",
+        "CBBG-0236955",
+        "CBBG-0236959"
+      ],
+      "unknown_site_type": [
+        "CBBG-0236897",
+        "CBBG-0236898",
+        "CBBG-0236899",
+        "CBBG-0236900",
+        "CBBG-0236901",
+        "CBBG-0236902",
+        "CBBG-0236903",
+        "CBBG-0236904",
+        "CBBG-0236907",
+        "CBBG-0236908",
+        "CBBG-0236909",
+        "CBBG-0236910"
+      ]
+    },
+    "history_start_season": "1954-1955",
+    "school_key": "memphis",
+    "source_site_counts": {
+      "home_missing_venue": 30,
+      "home_publication_blocker_rows": 0,
+      "material_gap_rows": 128,
+      "neutral_missing_venue": 64,
+      "postseason_missing_venue": 21,
+      "researched_gap_rows": 128,
+      "researched_unresolved_home_location_rows": 0,
+      "researched_unresolved_home_venue_rows": 30,
+      "unaccounted_gap_rows": 0,
+      "unknown_site_type": 32
+    },
+    "source_validation_scope": {
+      "mode": "FULL_SOURCE_PACKAGE",
+      "scoped_source_games": 2773
+    },
+    "status": "PASS",
+    "warnings": []
+  },
+  "stage2_authority_kind": "REMOTE_IMPLEMENTATION_STAGE2_CENSUS_CHECKPOINT",
+  "stage2_authority_path": ".remote-implementation/checkpoints/memphis/memphis-stage2-census-0014/checkpoint-manifest.json",
+  "stage2_authority_sha256": "9658ec1c1a3f390f6723c568943a2ddf7f29b3d28b9321ad8e54a7f0497cd473",
+  "stage2_status": "OWNER_GATE_1_READY",
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "09af1baba81e24accb604670795817cd2b38cd32",
+  "target_tree_sha": "4c0515b8cc57db7cae51be9fc6cbf26eb91394fa",
+  "tracked_mutation_proof": {
+    "after_head_sha": "09af1baba81e24accb604670795817cd2b38cd32",
+    "after_status": "",
+    "after_tree_sha": "4c0515b8cc57db7cae51be9fc6cbf26eb91394fa",
+    "before_head_sha": "09af1baba81e24accb604670795817cd2b38cd32",
+    "before_status": "",
+    "before_tree_sha": "4c0515b8cc57db7cae51be9fc6cbf26eb91394fa",
+    "tracked_stage2_mutation": "NONE"
+  }
+}
