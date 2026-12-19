@@ -155,7 +155,7 @@ class RegisteredOpponentHomeVenueTests(unittest.TestCase):
             ("city", "Davis"),
             ("state", "CA"),
             ("game_date", ""),
-            ("game_date", "1900-01-01"),
+            ("game_date", "not-a-date"),
             ("curated_venue_name", "Unregistered Dayton Hall"),
         ):
             with self.subTest(field=field, value=value):
@@ -172,6 +172,14 @@ class RegisteredOpponentHomeVenueTests(unittest.TestCase):
         self.assertEqual(resolve(self.source, local=existing), existing)
         context_key = ingest_school.REGISTERED_OPPONENT_HOME_GLOBAL_VENUES_KEY
         context = dict(venue_map[context_key])
+        dated_context = dict(context)
+        dated_context["global_venues_by_id"] = dict(context["global_venues_by_id"])
+        dated_context["global_venues_by_id"]["VEN-001043"] = dict(
+            self.by_id["VEN-001043"], opened="1964",
+        )
+        self.assertEqual(resolve(
+            self.source, metadata=dict(venue_map, **{context_key: dated_context})
+        ), [])
         context["local_venues"] = context["local_venues"] + [{
             "canonical_name": self.source["curated_venue_name"],
             "venue_key": "conflicting-local-identity",
