@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "memphis-stage2-current-main-refresh-0013",
+  "school_key": "memphis",
+  "operation": "STAGE2_CURRENT_MAIN_REFRESH",
+  "previous_control_state_commit": "061ed48c809a92e4d27930c98404738d029ee81f",
+  "previous_control_state_sha256": "45470a83b575dac1dcf216cc60c91e7df5891618b656265fb62be2d989e28136",
+  "expected_protected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "creation_provenance": {
+    "origin": "Exact PR #860 tooling-only merge verified; prior blocked proposal 1124, exact candidate rehearsal READY.",
+    "authorization": "Existing school Stage 2 disjoint refresh delegation; automatic verified census and exact-map proposal, no owner gate."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "phase0": false,
+    "recovery": false,
+    "release": false,
+    "stage2_census": false,
+    "stage2_current_main_refresh": true,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false
+  },
+  "phase0_successor": {
+    "path": ".remote-implementation/successors/memphis/memphis-phase0-0006/successor-manifest.json",
+    "sha256": "db60f41099e5d0df7c1c1af224a382d85d6e0334e18e9a07f46f1cd09bd25f0a"
+  },
+  "stage2_opponent_display_successor": {
+    "path": ".remote-implementation/successors/memphis/memphis-stage2-opponent-display-0009/successor-manifest.json",
+    "sha256": "f85c4f064b0f18a013e59bf8f82a93403242392083cb5f1f75fcb86643d1e39b"
+  },
+  "integration_freeze_sha256": "472215cc2a660566f4ea7a6cfaed284aad032d7abaebbe8c4b5b9dfd80564d62",
+  "semantic_snapshot_sha256": "921417af770548ec9480e3e20c57cbc6d5cb58557f6cc340fd616a5041e2973f",
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "5d8c3dfde9e92bebb5ae12b2714a8f1a13427a86",
+  "current_main_refresh_authorization": {
+    "approved": true,
+    "authority_kind": "SCHOOL_STAGE2_DISJOINT_DELEGATED",
+    "authorization_basis": "AGENTS.md disjoint Stage 2 refresh delegation. Exact verified PR #860 merge; 10 target-only paths and two intervening main tooling/test paths, intersection empty. No historical or shared authority changes."
+  },
+  "phase_continuation": {
+    "kind": "STAGE2_REFRESH_CENSUS_PROPOSAL_V1",
+    "census_request_id": "memphis-stage2-census-0014",
+    "proposal_request_id": "memphis-stage2-proposal-0015",
+    "expected_decision_universe_sha256": "7b1b8501ee3e547bc3cc1645bde3b535a1b4379bc91b6bebdddf72d97d0e1674",
+    "recommendation_map": {
+      "path": ".remote-implementation/payloads/memphis-stage2-proposal-0012/recommendation-map.json",
+      "sha256": "a2007850e339b8d3eeabdba2b84f27d1ce6cdac7c008a2bc53c2484aa773857d"
+    }
+  }
+}
