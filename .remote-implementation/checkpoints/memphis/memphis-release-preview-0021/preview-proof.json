@@ -1,0 +1,32 @@
+{
+  "approved_plan_hash": "0d78140f84434dcc3f64025a1fbe65c16459f6f8b8b0972c2d53c5a20e28b5e3",
+  "checks": "PASS",
+  "kind": "REMOTE_IMPLEMENTATION_PR_PREVIEW_VERIFICATION",
+  "mergeability": "MERGEABLE",
+  "merged": false,
+  "owner_gate_2_approved": false,
+  "pr_body_sha256": "8df96c793cfb028950fd5c5b4a529ca03cc8d39f58d1512a1d8baf893e15f474",
+  "pr_created_by_runner": false,
+  "pr_number": 861,
+  "pr_url": "https://github.com/pollackelliott/college-basketball-history/pull/861",
+  "preview_deployment_id": 8680479717,
+  "preview_deployment_sha": "2d152507736ed6e36ccd49081155c9c1f8ab28af",
+  "preview_status": "success",
+  "preview_url": "https://college-basketball-history-2tdrvw9hb-elliott-pollacks-projects.vercel.app",
+  "principal_chronology_preview": {
+    "feed_sha256": "e2b90511812750791e103b146f5205daa503257297904e44c136315be784c9e5",
+    "mode": "ACCOUNTED_PROJECTION",
+    "principal_relationship_count": 5,
+    "status": "PASS"
+  },
+  "production_proof": false,
+  "protected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "readiness_checkpoint_sha256": "f75c98ffb64a8a1f997ac19db883d7fa15b32a7c32db0bc3e2faf20690232829",
+  "readiness_request_id": "memphis-release-readiness-0020",
+  "readiness_verification_sha256": "19a10e66a9d16698d9b2da656beae6bcfdfefeb56f86f6ce7fceecd7965a752f",
+  "release_manifest_sha256": "994ff2457ec42ace5017a28d61d5c6466263f3c3c5944f40a3edada67f55e3db",
+  "school_key": "memphis",
+  "status": "OWNER_GATE_2_READY",
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "2d152507736ed6e36ccd49081155c9c1f8ab28af"
+}
