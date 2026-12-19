@@ -54,6 +54,7 @@ from program_history import (
 from venue_reference import (
     canonical_venue_geography_errors,
     load_global_venue_reference,
+    registered_opponent_home_venue,
     school_venue_reference_errors,
 )
 
@@ -236,6 +237,40 @@ def resolved_assertion_venue_key(
         assertion,
         venue_metadata_map,
     ).get("venue_key", "").strip()
+
+
+def registry_fallback_reference_rows(
+    canonical: dict[str, str],
+    marker: dict[str, str],
+    linked: list[dict[str, str]],
+    local_entries: list[dict[str, str]],
+    venue_metadata_map: dict[str, Any],
+) -> list[dict[str, str]]:
+    """Resolve provenance using local relationships or exact opponent-home authority.
+
+    Keep local relationships authoritative. The existing global resolver checks
+    exact date, physical identity, locality, and absence of local name conflict.
+    This only supplies registry evidence; ordinary marker checks still apply.
+    """
+    if local_entries or len(linked) != 1:
+        return local_entries
+    assertion = linked[0]
+    if not source_site_agrees_with_canonical(assertion, canonical):
+        return []
+    context = venue_metadata_map.get(
+        ingest_school.REGISTERED_OPPONENT_HOME_GLOBAL_VENUES_KEY, {}
+    )
+    if not isinstance(context, dict):
+        return []
+    external = registered_opponent_home_venue(
+        assertion,
+        context.get("local_venues", []),
+        context.get("global_venues_by_id", {}),
+        context.get("global_name_ids", {}),
+    )
+    if external is None or external.get("venue_key", "").strip() != marker["venue_key"]:
+        return []
+    return [external]
 
 
 def generated_publication_scope_errors(
@@ -894,7 +929,6 @@ def main() -> int:
     # Venue registries must use atomic locations, and a stable venue identity
     # must not silently acquire incompatible public geography across packages.
     registry_rows: list[tuple[str, dict[str, str]]] = []
-    registry_keys_by_program: dict[str, set[str]] = defaultdict(set)
     registry_rows_by_program_key: dict[
         tuple[str, str], list[dict[str, str]]
     ] = defaultdict(list)
@@ -933,7 +967,6 @@ def main() -> int:
                 registry_rows.append((str(venue_path.relative_to(repo_root)), row))
                 key = row.get("venue_key", "").strip()
                 if key:
-                    registry_keys_by_program[program].add(key)
                     registry_rows_by_program_key[(program, key)].append(row)
                 if location_pair_status(
                     row.get("city", ""), row.get("state", "")
@@ -993,9 +1026,18 @@ def main() -> int:
                         f"{game_id}: registry fallback marker lacks independent "
                         "source/canonical site-type agreement."
                     )
-            if marker["venue_key"] not in registry_keys_by_program.get(
-                marker["source_program_key"], set()
-            ):
+            registry_entries = registry_fallback_reference_rows(
+                row,
+                marker,
+                linked,
+                registry_rows_by_program_key.get(
+                    (marker["source_program_key"], marker["venue_key"]), []
+                ),
+                registry_venue_metadata_by_program.get(
+                    marker["source_program_key"], {}
+                ),
+            )
+            if not registry_entries:
                 errors.append(
                     f"{game_id}: registry fallback marker venue_key "
                     f"{marker['venue_key']!r} is absent from "
@@ -1027,9 +1069,6 @@ def main() -> int:
                     "matches its provenance marker."
                 )
             if "venue_id" in fields:
-                registry_entries = registry_rows_by_program_key.get(
-                    (marker["source_program_key"], marker["venue_key"]), []
-                )
                 registry_ids = {
                     entry.get("venue_id", "").strip()
                     for entry in registry_entries
@@ -1041,12 +1080,9 @@ def main() -> int:
                 ):
                     errors.append(
                         f"{game_id}: registry-derived canonical venue_id is not "
-                        "traceable to one matching school venue row."
+                        "traceable to one matching school or eligible global opponent-home venue row."
                     )
             if fields & {"site_city", "site_state"}:
-                registry_entries = registry_rows_by_program_key.get(
-                    (marker["source_program_key"], marker["venue_key"]), []
-                )
                 registry_locations = {
                     (
                         entry.get("city", "").strip(),
