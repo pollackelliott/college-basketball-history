@@ -1176,18 +1176,19 @@
     "memphis-stage2-gate1-fill-0016",
     "memphis-stage2-preseal-0017",
     "memphis-stage2-seal-0018",
-    "memphis-stage2-apply-0019"
+    "memphis-stage2-apply-0019",
+    "memphis-release-readiness-0020"
   ],
-  "active_expected_main_sha": null,
+  "active_expected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
   "active_lock_commit": null,
   "active_lock_owner": null,
-  "active_operation": null,
+  "active_operation": "RELEASE_READINESS",
   "active_prepared_commit_sha": null,
   "active_prepared_tree_sha": null,
-  "active_request_id": null,
-  "active_request_sha256": null,
-  "active_school_key": null,
-  "active_target_branch": null,
+  "active_request_id": "memphis-release-readiness-0020",
+  "active_request_sha256": "304841a23b82dac495200111670ad6372c7d68863d5e15a4cbdec3b338b3637d",
+  "active_school_key": "memphis",
+  "active_target_branch": "data/memphis-onboarding",
   "active_writeahead_commit": null,
   "active_writeahead_path": null,
   "active_writeahead_sha256": null,
@@ -2348,8 +2349,11 @@
     "writeahead_manifest_path": ".remote-implementation/writeahead/memphis/memphis-stage2-apply-0019/writeahead-manifest.json",
     "writeahead_manifest_sha256": "817e40a449296b6de2de81c4d248cb40674f10ddcf7a6ce8a900a8456a74bbe6"
   },
-  "lifecycle_state": "IDLE",
-  "recovery_required": false,
+  "lifecycle_state": "READ_ONLY_ACTIVE",
+  "lock_acquired_run_attempt": "1",
+  "lock_acquired_run_id": "50439440585",
+  "lock_acquisition_request_commit": "4241339fc3ac3e54745ff03dac327f7b3c36e1d4",
+  "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "COMPLETE"
+  "transaction_state": "RELEASE_READINESS_RUNNING"
 }
