@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "kind": "REMOTE_IMPLEMENTATION_REQUEST",
+  "request_id": "memphis-release-preview-0021",
+  "school_key": "memphis",
+  "operation": "RELEASE_PREVIEW_VERIFY",
+  "previous_control_state_commit": "7e0ec05d72cd43a0658cbc19a9e5c57ba14c0315",
+  "previous_control_state_sha256": "b7341ffeb7f021f1ce72e888565dce99ac7f1ced24a04fc83702c489ac844f60",
+  "expected_protected_main_sha": "290f6fe11ed27ced2626730547ec455538fe2576",
+  "creation_provenance": {
+    "origin": "Fresh release readiness checkpoint 1132 and exact connector-created PR 861.",
+    "authorization": "Existing owner-authorized release preparation through Preview verification; no Gate 2 approval, merge or Production authority."
+  },
+  "authority": {
+    "owner_gate_1": false,
+    "owner_gate_2": false,
+    "release": false,
+    "phase0": false,
+    "recovery": false,
+    "stage2_census": false,
+    "stage2_opponent_display_normalize": false,
+    "stage2_proposal_rehearsal": false,
+    "stage2_reconciliation_diagnostic": false,
+    "stage2_gate1_fill": false,
+    "stage2_preseal_rehearsal": false,
+    "stage2_gate1_seal": false,
+    "stage2_sealed_apply": false,
+    "release_readiness": false,
+    "release_preview_verify": true
+  },
+  "target_branch": "data/memphis-onboarding",
+  "target_sha": "2d152507736ed6e36ccd49081155c9c1f8ab28af",
+  "release_readiness_checkpoint": {
+    "path": ".remote-implementation/checkpoints/memphis/memphis-release-readiness-0020/checkpoint-manifest.json",
+    "sha256": "f75c98ffb64a8a1f997ac19db883d7fa15b32a7c32db0bc3e2faf20690232829"
+  },
+  "release_readiness_verification": {
+    "path": ".remote-implementation/verifications/memphis/memphis-release-readiness-0020/release-readiness-verification.json",
+    "sha256": "19a10e66a9d16698d9b2da656beae6bcfdfefeb56f86f6ce7fceecd7965a752f"
+  },
+  "approved_plan_hash": "0d78140f84434dcc3f64025a1fbe65c16459f6f8b8b0972c2d53c5a20e28b5e3",
+  "release_manifest_sha256": "994ff2457ec42ace5017a28d61d5c6466263f3c3c5944f40a3edada67f55e3db",
+  "pr_number": 861
+}
