@@ -1182,15 +1182,15 @@
   "active_lock_commit": "d84de49bcfe838cdcd41f73236e456742c10a8f1",
   "active_lock_owner": "github-actions:50434693631:1",
   "active_operation": "STAGE2_SEALED_APPLY",
-  "active_prepared_commit_sha": null,
-  "active_prepared_tree_sha": null,
+  "active_prepared_commit_sha": "2d152507736ed6e36ccd49081155c9c1f8ab28af",
+  "active_prepared_tree_sha": "4ab3a54c0bcdb6ad0b9bf99bbf1dd0ce1502c36e",
   "active_request_id": "memphis-stage2-apply-0019",
   "active_request_sha256": "8c8c200adef8e727e753f69892684617d0fc922858a28aad1bee05e8f09434ee",
   "active_school_key": "memphis",
   "active_target_branch": "data/memphis-onboarding",
   "active_writeahead_commit": null,
-  "active_writeahead_path": null,
-  "active_writeahead_sha256": null,
+  "active_writeahead_path": ".remote-implementation/writeahead/memphis/memphis-stage2-apply-0019/writeahead-manifest.json",
+  "active_writeahead_sha256": "817e40a449296b6de2de81c4d248cb40674f10ddcf7a6ce8a900a8456a74bbe6",
   "authority_statement": "Global serialized remote Implementation control authority. This state never supplies Owner Gate 1 or Owner Gate 2 approval.",
   "consumed_request_ids": [
     "liu-stage1-0001",
@@ -2358,5 +2358,5 @@
   "lock_acquisition_request_commit": "d41cdd435cb9c00c1cd7897c51b6c00a9667d179",
   "recovery_required": true,
   "schema_version": 1,
-  "transaction_state": "LOCKED"
+  "transaction_state": "PREPARED_NOT_PUBLISHED"
 }
