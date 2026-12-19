@@ -131,6 +131,55 @@ class RegisteredOpponentHomeVenueTests(unittest.TestCase):
             self.source, self.local, extra, duplicated
         ))
 
+    def test_registry_fallback_provenance_for_registered_opponent_home(self):
+        from validate_data import registry_fallback_reference_rows
+
+        venue_map = ingest_school.load_venue_metadata_map_with_name_periods(
+            ROOT, self.local_path, self.by_id,
+        )
+        canonical = ingest_school.build_new_canonical(
+            self.source, "CBBG-TEST-MARKER", {}, venue_map
+        )
+        marker = {"venue_key": "university-of-dayton-fieldhouse"}
+
+        def resolve(source, *, game=canonical, provenance=marker, local=None,
+                    metadata=venue_map):
+            return registry_fallback_reference_rows(
+                game, provenance, [source], local or [], metadata
+            )
+
+        self.assertEqual(resolve(self.source), [self.by_id["VEN-001043"]])
+        for field, value in (
+            ("curated_site_type", "NEUTRAL"),
+            ("curated_site_type", "SOURCE_PROGRAM_HOME"),
+            ("city", "Davis"),
+            ("state", "CA"),
+            ("game_date", ""),
+            ("game_date", "1900-01-01"),
+            ("curated_venue_name", "Unregistered Dayton Hall"),
+        ):
+            with self.subTest(field=field, value=value):
+                self.assertEqual(resolve(dict(self.source, **{field: value})), [])
+        self.assertEqual(resolve(self.source, game=dict(canonical, site_type="NEUTRAL")), [])
+        self.assertEqual(resolve(self.source, provenance={"venue_key": "wrong-venue"}), [])
+        self.assertEqual(registry_fallback_reference_rows(
+            canonical, marker, [], [], venue_map
+        ), [])
+        self.assertEqual(registry_fallback_reference_rows(
+            canonical, marker, [self.source, self.source], [], venue_map
+        ), [])
+        existing = [{"venue_key": marker["venue_key"], "venue_id": "VEN-LOCAL"}]
+        self.assertEqual(resolve(self.source, local=existing), existing)
+        context_key = ingest_school.REGISTERED_OPPONENT_HOME_GLOBAL_VENUES_KEY
+        context = dict(venue_map[context_key])
+        context["local_venues"] = context["local_venues"] + [{
+            "canonical_name": self.source["curated_venue_name"],
+            "venue_key": "conflicting-local-identity",
+        }]
+        self.assertEqual(resolve(
+            self.source, metadata=dict(venue_map, **{context_key: context})
+        ), [])
+
     def test_stated_physical_chronology_cannot_be_contradicted(self):
         for field, value in (
             ("opened", "1964"), ("opened", "1964-01"),
